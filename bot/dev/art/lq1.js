@@ -19,6 +19,7 @@
     A.box(c, x - 74, h - 58, 148, 56, { col: '#f6f5ee', r: 5 }); A.box(c, x - 68, h - 52, 136, 43, { col: '#1d3b92', r: 2 }); T(c, 'CASA FONDATA A', x, h - 36, { f: 'Futura', w: 500, s: 9.5, tr: 1.4, col: '#eadfb8' }); T(c, 'PADOVA · ITALIA', x, h - 17, { f: 'Futura', w: 700, s: 17, tr: 1, col: '#f8f5e6', fit: 122 });
   });
   A.add('aperol-emb', 280, 115, (c, w, h) => { T(c, 'APEROL', w / 2, 66, { f: 'Futura', w: 700, s: 62, fill: 250 }); T(c, 'DAL 1919', w / 2, 100, { f: 'Futura', w: 700, s: 22, tr: 6 }); });
+  A.add('aperol-emb2', 100, 100, (c, w, h) => { A.circle(c, 50, 50, 44, { st: 6 }); T(c, 'A', 50, 76, { f: 'Futura', w: 700, s: 70 }); });
   back('aperol-back', 200, 270);
   A.add('aperol-neck', 480, 106, (c, w, h) => { A.fill(c, '#1f3078', 0, 0, w, h); A.fill(c, '#d3ae55', 0, h - 7, w, 3); for (const x of [0, w / 2, w]) { T(c, 'APEROL', x, 60, { f: 'Futura', w: 700, s: 44, col: '#fadf2e', fit: 140, rot: -5 }); T(c, '1919', x, 88, { f: 'Futura', w: 500, s: 17, tr: 2, col: '#f1e7a0', rot: -5 }); A.line(c, x - 44, 86, x - 26, 84, 1.6, '#f1e7a0'); A.line(c, x + 26, 80, x + 44, 78, 1.6, '#f1e7a0'); } });
 
@@ -110,12 +111,13 @@
 
   /* ---------- 意塔利库斯 ---------- */
   A.add('italicus-main', 295, 295, (c, w, h) => {
-    const K = '#1e2428', x = w / 2, n = 20; c.beginPath(); c.moveTo(n, 0); c.lineTo(w - n, 0); c.arc(w, 0, n, Math.PI, Math.PI / 2, true); c.lineTo(w, h - n); c.arc(w, h, n, -Math.PI / 2, Math.PI, true); c.lineTo(n, h); c.arc(0, h, n, 0, -Math.PI / 2, true); c.lineTo(0, n); c.arc(0, 0, n, Math.PI / 2, 0, true); c.closePath(); c.fillStyle = '#ead49a'; c.fill(); c.save(); c.clip(); const r = A.rnd(4); for (let i = 0; i < 900; i++) A.fill(c, r() > .5 ? 'rgba(255,244,205,.35)' : 'rgba(160,130,70,.22)', r() * w, r() * h, 1.6, 1.6); c.restore();
+    const K = '#1e2428', x = w / 2, n = 20; c.beginPath(); c.moveTo(n, 0); c.lineTo(w - n, 0); c.arc(w, 0, n, Math.PI, Math.PI / 2, true); c.lineTo(w, h - n); c.arc(w, h, n, -Math.PI / 2, Math.PI, true); c.lineTo(n, h); c.arc(0, h, n, 0, -Math.PI / 2, true); c.lineTo(0, n); c.arc(0, 0, n, Math.PI / 2, 0, true); c.closePath(); c.fillStyle = '#dcc07c'; c.fill(); c.save(); c.clip(); const r = A.rnd(4); for (let i = 0; i < 900; i++) A.fill(c, r() > .5 ? 'rgba(255,244,205,.35)' : 'rgba(160,130,70,.22)', r() * w, r() * h, 1.6, 1.6); c.restore();
     T(c, 'ITALICUS', x, 108, { f: 'Futura', w: 700, s: 52, tr: 5, col: K, fill: 232 }); A.line(c, x - 20, 134, x + 20, 134, 2.6, K); T(c, 'ROSOLIO DI', x, 172, { f: 'Futura', w: 500, s: 25, tr: 4, col: K, fit: 172 }); T(c, 'BERGAMOTTO', x, 202, { f: 'Futura', w: 500, s: 25, tr: 4, col: K, fit: 188 }); A.line(c, x - 20, 222, x + 20, 222, 2.6, K); T(c, '70 CL℮ - 20% ALC. VOL.', x, 262, { f: 'Futura', w: 500, s: 20, tr: 2, col: K, fit: 224 });
   });
+  back('italicus-back', 320, 280, '#dcc07c', '#243244', 13);
   A.add('italicus-frame', 330, 330, (c, w, h) => A.box(c, 6, 6, w - 12, h - 12, { st: 7, stc: '#000', r: 22 }));
-  A.add('italicus-neck', 500, 235, (c, w, h) => { const K = '#243244'; A.fill(c, '#ead49a', 0, 0, w, h); A.fill(c, K, 0, 10, w, 2); for (const x of [0, w / 2, w]) { T(c, 'MADE IN', x, 38, { f: 'Futura', w: 500, s: 12, tr: 2, col: K }); T(c, 'ITALY', x, 66, { f: 'Futura', w: 500, s: 28, tr: 5, col: K }); A.line(c, x - 34, 80, x + 34, 80, 2, K); T(c, 'BERGAMOTTO', x, 118, { f: 'Futura', w: 700, s: 27, tr: 1, col: K, fit: 156 }); T(c, 'NATURALE', x, 146, { f: 'Futura', w: 700, s: 27, tr: 2, col: K, fit: 142 }); T(c, "DELL'ITALIA MERIDIONALE", x, 164, { f: 'Futura', s: 11, tr: 1, col: K, fit: 150 }); A.box(c, x - 60, 176, 120, 24, { st: 1.6, stc: K }); T(c, 'No.  010921', x, 194, { f: 'Futura', s: 15, tr: 2, col: K }); } A.fill(c, K, 0, h - 14, w, 2); });
-  A.add('italicus-cap', 640, 62, (c, w, h) => { for (let i = 0; i < 20; i++) A.fill(c, i & 1 ? '#23221f' : '#e6e6e2', i * w / 20 - w / 40, 0, w / 20 + 1, h); A.fill(c, '#23221f', w - w / 40, 0, w / 40, h); A.fill(c, '#d8d8d4', 0, 0, w, 6); A.fill(c, '#d8d8d4', 0, h - 6, w, 6); });
+  A.add('italicus-neck', 500, 235, (c, w, h) => { const K = '#243244'; A.fill(c, '#dcc07c', 0, 0, w, h); A.fill(c, K, 0, 10, w, 2); for (const x of [0, w / 2, w]) { T(c, 'MADE IN', x, 38, { f: 'Futura', w: 500, s: 12, tr: 2, col: K }); T(c, 'ITALY', x, 66, { f: 'Futura', w: 500, s: 28, tr: 5, col: K }); A.line(c, x - 34, 80, x + 34, 80, 2, K); T(c, 'BERGAMOTTO', x, 118, { f: 'Futura', w: 700, s: 27, tr: 1, col: K, fit: 156 }); T(c, 'NATURALE', x, 146, { f: 'Futura', w: 700, s: 27, tr: 2, col: K, fit: 142 }); T(c, "DELL'ITALIA MERIDIONALE", x, 164, { f: 'Futura', s: 11, tr: 1, col: K, fit: 150 }); A.box(c, x - 60, 176, 120, 24, { st: 1.6, stc: K }); T(c, 'No.  010921', x, 194, { f: 'Futura', s: 15, tr: 2, col: K }); } A.fill(c, K, 0, h - 14, w, 2); });
+  A.add('italicus-cap', 640, 62, (c, w, h) => { for (let i = 0; i < 20; i++) A.fill(c, i & 1 ? '#23221f' : '#e6e6e2', i * w / 20 - w / 40, 0, w / 20 + 1, h); A.fill(c, '#23221f', w - w / 40, 0, w / 40, h); A.fill(c, '#cdb684', 0, 0, w, 8); A.fill(c, '#cdb684', 0, h - 8, w, 8); });
 
   /* ---------- 路萨朵白苦酒：红花藤 ---------- */
   A.add('bitterb-main', 410, 525, (c, w, h) => {
@@ -192,7 +194,7 @@
   });
   A.add('yvette-strip', 48, 300, (c, w, h) => { A.fill(c, '#9c94a2', 0, 0, w, h); A.fill(c, '#453a5e', 0, 0, 5, h); A.fill(c, '#453a5e', w - 5, 0, 5, h); let d = ''; for (let i = 0; i < 9; i++) d += `M34 ${10 + i * 34} C4 ${4 + i * 34} 8 ${30 + i * 34} 24 ${24 + i * 34} C40 ${20 + i * 34} 34 ${40 + i * 34} 16 ${44 + i * 34} `; A.path(c, d, { st: 3.2, stc: '#2e2542' }); });
   A.add('yvette-seal', 290, 170, (c, w, h) => { const x = w / 2, y = h / 2; A.circle(c, x, y, 141, { ry: 82, col: '#c3a254' }); A.circle(c, x, y, 134, { ry: 75, col: '#eceae2' }); A.arc(c, 'CORDIAL', x, 178, 128, { f: 'Bodoni 72', w: 700, s: 22, tr: 5, col: '#4a4652' }); T(c, 'Yvette', x, 76, { f: 'Snell Roundhand', w: 700, s: 34, col: '#4a4652' }); T(c, '1890', x, 124, { f: 'American Typewriter', w: 700, s: 50, tr: 3, col: '#1d1b22', st: 1 }); });
-  A.add('yvette-foil', 540, 235, (c, w, h) => { A.fill(c, '#3d3158', 0, 0, w, h); A.fill(c, '#2c2342', 0, h - 4, w, 4); for (const x of [0, w / 3, w * 2 / 3, w]) T(c, 'Crème Yvette', x + 100, 118, { f: 'Snell Roundhand', w: 700, s: 56, col: '#c9a550', rot: -56, fill: 250 }); });
+  A.add('yvette-foil', 540, 235, (c, w, h) => { A.fill(c, '#2f2b52', 0, 0, w, h); A.fill(c, '#22203c', 0, h - 4, w, 4); for (const x of [0, w / 3, w * 2 / 3, w]) T(c, 'Crème Yvette', x + 100, 118, { f: 'Snell Roundhand', w: 700, s: 56, col: '#c9ccd2', rot: -56, fill: 250 }); });
 
   /* ---------- 廊酒 ---------- */
   A.add('benedictine-main', 440, 392, (c, w, h) => {

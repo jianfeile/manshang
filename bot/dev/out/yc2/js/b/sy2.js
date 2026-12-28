@@ -35,7 +35,9 @@
   const LIP = (y, r, n) => [[y - 1.35, n], [y - 1.15, r, , , .18], [y - .12, r, , , .15], [y, n + .02, , , .08]];
   /* 麻绳吊牌：挂在颈上，靠着瓶肩 */
   const hang = (art, w, h, o) => {
-    const { a, ty, roll = 0, off = .14 } = o; return [{ make: k => { const T0 = k.surf(a, ty, .42)[0], a2 = a + roll; let y = ty - h; for (let i = 0; i < 40; i++) { const e = hypot(...sub(k.surf(a2, y, off)[0], T0)); y += (e - h) * .6; } const E = k.surf(a2, max(.2, y), off)[0], N = k.surf(mix(a, a2, .5), (ty + y) / 2, 0)[1], d = nor(sub(E, T0)), s = nor(crs(d, N)), n = nor(crs(s, d)), g = geo(), B = 8; for (let j = 0; j <= B; j++) for (let i = 0; i <= 4; i++) { const v = j / B, u = i / 4 - .5, q = add(add(add(T0, d, v * h), s, -u * w), n, sin(v * PI) * (o.bow ?? .12)); g.p.push(...q); g.n.push(...nor(add(n, d, (v - .5) * -.18))); g.t.push(.5 + u, v); } quad(g, 0, 4, B); return k.mesh(g.p, g.n, g.t, g.x); }, top: 0, art, cm: w, mat: 'paper' },
+    const { a, ty, roll = 0, off = .14 } = o, tg = e => k => { const T0 = k.surf(a, ty, .42)[0], a2 = a + roll; let y = ty - h; for (let i = 0; i < 40; i++) { const e = hypot(...sub(k.surf(a2, y, off)[0], T0)); y += (e - h) * .6; } const E = k.surf(a2, max(.2, y), off)[0], N = k.surf(mix(a, a2, .5), (ty + y) / 2, 0)[1], d = nor(sub(E, T0)), s = nor(crs(d, N)), n = nor(crs(s, d)), g = geo(), B = 8; for (let j = 0; j <= B; j++) for (let i = 0; i <= 4; i++) { const v = j / B, u = i / 4 - .5, q = add(add(add(T0, d, v * h), s, -u * w), n, sin(v * PI) * (o.bow ?? .12) + e); g.p.push(...q); g.n.push(...nor(add(n, d, (v - .5) * -.18)).map(c => e < 0 ? -c : c)); g.t.push(.5 + u, v); } quad(g, 0, 4, B); return k.mesh(g.p, g.n, g.t, g.x); };
+    /* 吊牌背面另垫一张素牛皮纸，从后面看不到反过来的字 */
+    return [{ make: tg(0), top: 0, art, cm: w, mat: 'paper' }, { make: tg(-.035), top: 0, art: o.back, cm: w, mat: 'paper' },
     { make: k => { const T0 = k.surf(a, ty, .42)[0], T1 = k.surf(a + roll, ty - h, .3)[0], H = add(T0, nor(sub(T1, T0)), w * .16), g = geo(); for (const s of [-1, 1]) tub(g, curve([k.surf(a + s * .16, o.ny, .1)[0], add(k.surf(a + s * .1, mix(o.ny, ty, .55), .24)[0], [s * .05, 0, 0]), add(H, [0, .02, .05])]), .05, 6); return k.mesh(g.p, g.n, g.t, g.x); }, top: 0, ...TWINE }, { torus: [o.nr + .06, .065], at: [0, o.ny, 0], rot: [0, 180, 0], ...TWINE }, { torus: [o.nr + .06, .065], at: [0, o.ny + .12, 0], rot: [2, 180, 2], ...TWINE }];
   };
   /* 泡着东西的瓶子，引擎会把酒画得半透明；浓的、浑的酒在里面垫一层酒色，东西贴着玻璃露出来 */
@@ -47,19 +49,19 @@
   const kilner = (w, h) => [[0, w - .25], [.5, w], [h * .47, w, , 1, 3], [h * .66, w * .77, , .8, 3], [h * .81, w * .47, , .15, 2], [h * .885, 1.42, , 0, .8], ...LIP(h, 1.62, 1.38)];
   const boston = k => [[0, 3.35 * k], [.6 * k, 3.75 * k], [10.9 * k, 3.75 * k], [14.0 * k, 3.4 * k, , , 2.6 * k], [14.75 * k, 1.62 * k, , , .9], [15.4 * k, 1.42 * k, , , .4], [17.0 * k, 1.4 * k]];
   const DURAN = [[0, 3.8], [.8, 4.3], [10.4, 4.3], [13.5, 3.15, , , 1.8], [14.7, 2.15, , , 1.0], [15.5, 2.05], [17.5, 2.05]], FRENCH = [[0, 3.2], [.5, 3.45], [12.4, 3.45], [14.7, 3.1, , 1, 1.5], [15.4, 1.9, , .2, .7], [15.9, 1.56, , 0, .3], [17.5, 1.5]];
-  const lab = (id, zh, short, en, o) => A(id, { zh, short, en, body: DURAN, glass: '#f2f7f6', wall: .26, foot: .7, heel: 1.1, fill: 13.4, ...o, labels: [...o.labels, { art: 'sy2-scale', y0: 2.2, y1: 10.2, w: 3.8, th: 62, mat: 'print', back: null }],
+  const lab = (id, zh, short, en, o) => A(id, { zh, short, en, body: DURAN, glass: '#f2f7f6', wall: .26, foot: .7, heel: 1.1, fill: 13.4, ...o, labels: [...o.labels, { art: 'sy2-scale', y0: 2.2, y1: 10.2, w: 3.8, th: 55, mat: 'print', back: null }],
     parts: [{ body: [[14.95, 2.1], [15.15, 2.5, , , .1], [15.5, 2.5, , , .1], [15.6, 2.12]], base: false, mat: 'plastic', col: '#2a66c4' }], cap: [screw(15.72, 18.3, 2.74, '#2a66c4', { n: 40 })] });
 
   /* ==================== 黄油金酒：方形铁丝扣瓶 ==================== */
   A('buttergin', { zh: '自制黄油洗金酒', short: '黄油金酒', en: 'House Butter-Washed Gin',
-    body: kilner(3.6, 25.4), sec: { t: 'rect', r: .85 }, glass: CLEAR, wall: .34, foot: .9, fill: 19.6, liquid: '#f8e4a6', look: 'tinted',
+    body: kilner(3.6, 25.4), sec: { t: 'rect', r: .85 }, glass: CLEAR, wall: .34, foot: .9, fill: 19.6, liquid: '#f8e4a6', look: 'cloudy',
     labels: [{ art: 'buttergin-main', y0: 2.6, y1: 10.2, w: 5.4, mat: 'paper', back: '#b48a5a' }], parts: [collar(25.4, 1.38)], cap: clip(25.4, 1.62, 1.38) });
 
   /* ==================== 椰子朗姆：圆锥铁丝扣瓶，里面是烤椰片 ==================== */
   const coco = geo(), cr = rnd(31); { const chip = (a, r, y, l, w, rx, ry, rz) => { const R = RT(rx, ry, rz), P = []; for (let i = 0; i <= 12; i++) { const k = i / 12 - .5, q = k * 1.9; P.push(add([sin(a) * r, y, cos(a) * r], R([sin(q) * l * .5, (1 - cos(q)) * l * .42, sin(k * 5) * .09]))); } rib(coco, P, k => w * Math.pow(max(.02, sin(PI * (.06 + .88 * k))), .5), R([0, 0, 1]), .10); }; for (let i = 0; i < 17; i++) { const a = i * 2.4 + cr() * .5, lay = i / 17; chip(a, 1.1 + cr() * 1.9, 1.35 + lay * 3.6 + cr() * .3, 2.1 + cr() * .9, .7 + cr() * .35, -1.1 + cr() * 1.3, cr() * 6.28, cr() * .9 - .45); } for (const [a, r, y, rx, ry, rz] of [[-.75, 1.7, 12.9, -.5, -.4, .6], [-.3, 1.3, 15.3, -.3, -.3, -.6], [2.4, 1.3, 13.6, -.4, 2.2, .3], [-1.0, 2.0, 11.2, -.9, .5, -.2]]) chip(a, r, y, 2.1, .75, rx, ry, rz); }
   A('cocorum', { zh: '自制椰子朗姆', short: '椰子朗姆', en: 'House Coconut Rum',
     body: [[0, 3.95], [.6, 4.25], [2.6, 4.25], [10.2, 3.6, , , 4], [15.8, 2.5, , , 4], [19.4, 1.62, , , 2], [20.9, 1.40], ...LIP(23.6, 1.62, 1.38)], glass: CLEAR, wall: .32, foot: .8, fill: 16.6, liquid: '#ecd89a', look: 'tinted', inside: [done(coco, { art: 'sy2-coco', cm: 1, mat: 'matte' })],
-    labels: [{ art: 'cocorum-tape', y0: 6.0, y1: 9.1, w: 7.5, skew: .02, mat: 'paper', back: '#d8c8a2' }], parts: [collar(23.6, 1.38), ...hang('cocorum-tag', 2.9, 4.5, { a: .42, ty: 17.0, roll: .12, ny: 19.3, nr: 1.62 })], cap: clip(23.6, 1.62, 1.38) });
+    labels: [{ art: 'cocorum-tape', y0: 6.0, y1: 9.1, w: 7.5, skew: .02, mat: 'paper', back: '#d8c8a2' }], parts: [collar(23.6, 1.38), ...hang('cocorum-tag', 2.9, 4.5, { a: .42, ty: 17.0, roll: .12, ny: 19.3, nr: 1.62, back: 'cocorum-tagback' })], cap: clip(23.6, 1.62, 1.38) });
 
   /* ==================== 甜姜汁：挤压瓶，旁边一块姜 ==================== */
   const gin = geo(); {
@@ -71,7 +73,7 @@
     blob(gin, F, uv, [-3, -1.2, -1.3], [3.5, 2.6, 2.3], .125, [3.7, 1.0, 3.0]);
   }
   A('gingersy', { zh: '自制甜姜汁', short: '甜姜汁', en: 'House Ginger Syrup', R: 5.4,
-    body: [[0, 3.1], [.4, 3.35], [15.8, 3.35], [16.5, 3.12, , , .5], [17.4, 3.0], [17.9, 3.0], [18.3, 2.7, , , .3], [18.72, 1.3, , , .4], [19.4, .8, , , .4], [23.0, .32], [23.33, .31]], glass: '#eef1ee', wall: .16, foot: .3, frost: .45, fill: 14.4, liquid: '#e6c25c', look: 'cloudy',
+    body: [[0, 3.1], [.4, 3.35], [15.8, 3.35], [16.5, 3.12, , , .5], [17.4, 3.0], [17.9, 3.0], [18.3, 2.7, , , .3], [18.72, 1.3, , , .4], [19.4, .8, , , .4], [23.0, .32], [23.33, .31]], glass: '#eef1ee', wall: .16, foot: .3, frost: .78, fill: 14.4, liquid: '#efd070', look: 'cloudy',
     labels: [{ art: 'gingersy-tape', y0: 7.2, y1: 10.7, w: 7.0, skew: -.018, mat: 'paper', back: '#d9caa4' }, { art: 'sy2-dot-TUE', y0: 12.6, y1: 14.0, w: 1.4, th: 24, mat: 'coated' }],
     parts: [{ body: [[16.7, 3.2], [18.1, 3.2, , , .2], [18.6, 2.85, , , .4], [18.95, 1.5, , , .5], [19.5, .98, , , .4], [23.28, .42, , , .04], [23.35, .345, , , .03], [23.3, .3]], mat: 'plastic', col: '#eceeeb', ribs: [60, .12, 16.8, 18.0], top: 'open' }], cap: [done(gin, { art: 'sy2-ginger', cm: 4, mat: 'skin' })] });
 
@@ -89,28 +91,28 @@
     labels: [{ art: 'pandan-main', y0: 2.2, y1: 7.0, w: 4.8, mat: 'paper', back: null }], parts: [collar(24.6, 1.38)], cap: clip(24.6, 1.62, 1.38, { f: .3 }) });
 
   /* ==================== 乳清糖液：蓝盖瓶 ==================== */
-  lab('whey', '自制乳清糖液', '乳清糖液', 'House Whey Cordial', { liquid: '#f8f1dc', look: 'cloudy', labels: [{ art: 'whey-tape', y0: 4.6, y1: 8.4, w: 8.0, skew: .02, mat: 'paper', back: '#d8c8a2' }] });
+  lab('whey', '自制乳清糖液', '乳清糖液', 'House Whey Cordial', { liquid: '#f8f1dc', look: 'cloudy', labels: [{ art: 'whey-tape', y0: 4.6, y1: 8.4, w: 8.0, th: -8, skew: .02, mat: 'paper', off: .05, back: '#d8c8a2' }] });
 
   /* ==================== 柠檬糖液：梅森罐，柠檬皮 ==================== */
-  const peel = inner((k, g) => { for (const [a, y, len, w, tilt] of [[.42, 9.0, 1.15, .95, 1.5], [-.75, 8.2, 1.25, .9, -1.9], [.05, 7.2, 1.0, .85, -.9], [1.35, 7.0, 1.0, .95, 1.6], [-.35, 2.0, 1.2, .85, .5], [.80, 2.05, .8, .8, -.7], [2.4, 8.0, 1.3, .9, 1.6], [3.5, 4.6, 1.3, .95, -1.4], [4.5, 7.4, 1.2, .9, 1.4], [-1.55, 4.2, 1.0, .9, 2.4], [2.0, 3.6, 1.1, .9, -1.4], [-1.3, 8.9, .8, .8, .6]]) wallRib(k, g, [-.5, -.25, 0, .25, .5].map(t => [a + t * len, y + t * tilt + .28 * sin(t * 6.3)]), t => w * Math.pow(max(.02, sin(PI * (.05 + .9 * t))), .35), .14, .05); }, { art: 'sy2-peel', cm: 1, mat: 'skin' });
+  const peel = inner((k, g) => { for (const [a, y, len, w, tilt] of [[.42, 9.0, 1.15, .95, 1.5], [-.75, 8.2, 1.25, .9, -1.9], [.05, 7.2, 1.0, .85, -.9], [1.35, 7.0, 1.0, .95, 1.6], [-.35, 2.0, 1.2, .85, .5], [.80, 2.05, .8, .8, -.7], [2.4, 8.0, 1.3, .9, 1.6], [3.5, 4.6, 1.3, .95, -1.4], [4.5, 7.4, 1.2, .9, 1.4], [-1.55, 4.2, 1.0, .9, 2.4], [2.0, 3.6, 1.1, .9, -1.4], [-1.3, 8.9, .8, .8, .6]]) wallRib(k, g, [-.5, -.25, 0, .25, .5].map(t => [a + t * len, y + t * tilt + .28 * sin(t * 6.3)]), t => w * Math.pow(max(.02, sin(PI * (.02 + .96 * t))), .6), .14, .05); }, { art: 'sy2-peel', cm: 1, mat: 'skin' });
   A('lemonsh', { zh: '自制柠檬糖液', short: '柠檬糖液', en: 'House Lemon Sherbet',
     body: [[0, 3.35], [.6, 3.9], [1.6, 4.05], [9.4, 4.05], [11.0, 3.6, , , 1.2], [11.5, 3.42, , , .3], [13.3, 3.4]], glass: '#eef5f3', wall: .32, foot: .7, fill: 10.6, liquid: '#f1e07c', look: 'cloudy', inside: [core(10.58, .74, .30, '#faeeae'), peel],
     labels: [{ art: 'lemonsh-tape', y0: 2.8, y1: 5.8, w: 7.5, skew: .015, mat: 'paper', back: null }, { art: 'sy2-mason', y0: 6.6, y1: 9.4, w: 5.6, mat: 'emboss', back: null }],
     cap: [{ body: [[11.75, 3.62], [11.85, 3.74, , , .06], [12.15, 3.70, , , .08], [12.45, 3.76, , , .08], [12.75, 3.70, , , .08], [13.4, 3.72], [13.55, 3.58, , , .1]], mat: 'satin', col: '#d6d5cf', ribs: [90, .10, 12.8, 13.35] }, { body: [[13.4, 3.5], [13.62, 3.45, , , .08], [13.6, 3.1], [13.66, 2.9]], mat: 'metal', col: '#c9ccce' }] });
 
   /* ==================== 莳萝酸甜汁：圆扣瓶，一枝莳萝 ==================== */
-  const dill = inner((k, g) => { for (const [a, w, y0, y1, off] of [[.03, 5.4, 4.4, 14.7, .17], [2.6, 5.0, 2.4, 12.6, .17], [-2.0, 4.6, 1.4, 11.0, .17]]) { const b = g.p.length / 3; for (let j = 0; j <= 14; j++) for (let i = 0; i <= 10; i++) { const u = i / 10 - .5, y = mix(y1, y0, j / 14), r = k.T.at(y)[0], [p, n] = k.surf(a + u * w / r, y, -off - .07 * sin(j * .9 + i * .7)); g.p.push(...p); g.n.push(...n); g.t.push(u + .5, j / 14); } quad(g, b, 10, 14); } }, { art: 'sy2-dill', cm: 5, mat: 'skin' });
+  const dill = inner((k, g) => { for (const [a, w, y0, y1, off] of [[.03, 5.4, 4.4, 14.7, .17], [2.6, 5.0, 2.4, 12.6, .17], [-2.5, 4.2, 1.4, 11.0, .17]]) { const b = g.p.length / 3; for (let j = 0; j <= 14; j++) for (let i = 0; i <= 10; i++) { const u = i / 10 - .5, y = mix(y1, y0, j / 14), r = k.T.at(y)[0], [p, n] = k.surf(a + u * w / r, y, -off - .07 * sin(j * .9 + i * .7)); g.p.push(...p); g.n.push(...n); g.t.push(u + .5, j / 14); } quad(g, b, 10, 14); } }, { art: 'sy2-dill', cm: 5, mat: 'skin' });
   A('dillsh', { zh: '自制莳萝酸甜汁', short: '莳萝酸甜汁', en: 'House Dill & Rocket Sherbet',
     body: [[0, 3.5], [.5, 3.75], [11.2, 3.75], [14.2, 3.0, , , 2.2], [16.6, 1.6, , , 1.8], [17.9, 1.40], ...LIP(20.4, 1.62, 1.38)], glass: CLEAR, wall: .32, foot: .8, fill: 15.2, liquid: '#a3b352', look: 'cloudy', inside: [core(15.17, .84, .34, '#cdd596'), dill],
     labels: [{ art: 'dillsh-main', y0: 1.9, y1: 5.2, w: 6.1, mat: 'paper', back: null }], parts: [collar(20.4, 1.38)], cap: clip(20.4, 1.62, 1.38) });
 
   /* ==================== 盐曲椰子糖浆：法式方瓶白盖 ==================== */
   A('cocosy', { zh: '自制盐曲椰子糖浆', short: '盐曲椰子', en: 'House Koji Coconut Syrup',
-    body: FRENCH, sec: { t: 'rect', r: 1.0 }, glass: CLEAR, wall: .3, foot: .8, fill: 13.9, liquid: '#f8cdc8', look: 'tinted',
+    body: FRENCH, sec: { t: 'rect', r: 1.0 }, glass: CLEAR, wall: .3, foot: .8, fill: 13.9, liquid: '#f8cdc8', look: 'cloudy',
     labels: [{ art: 'cocosy-form', y0: 3.2, y1: 8.5, w: 5.3, mat: 'paper', back: '#d9d4c6' }], cap: [screw(15.85, 17.8, 1.84, '#f3f2ee')] });
 
   /* ==================== 可乐糖浆：蓝盖瓶 ==================== */
-  lab('colasy', '自制可乐糖浆', '可乐糖浆', 'House Cola Reduction', { liquid: '#4a1705', look: 'tinted', fill: 12.6, labels: [{ art: 'colasy-tape', y0: 4.6, y1: 8.4, w: 8.0, skew: -.018, mat: 'paper', back: '#a3885a' }] });
+  lab('colasy', '自制可乐糖浆', '可乐糖浆', 'House Cola Reduction', { liquid: '#4a1705', look: 'tinted', fill: 12.6, labels: [{ art: 'colasy-tape', y0: 4.6, y1: 8.4, w: 8.0, th: -8, skew: -.018, mat: 'paper', off: .05, back: '#a3885a' }] });
 
   /* ==================== 尤加利糖浆：Weck 果汁瓶，圆叶子 ==================== */
   const euc = geo(), eucS = geo(); { const leaf = (at, r, R) => { const b = euc.p.length / 3, M = 24; for (let j = 0; j <= 4; j++) for (let i = 0; i <= M; i++) { const a = i / M * 2 * PI, q = j / 4, u = q * sin(a), v = q * cos(a); euc.p.push(...add(at, R([u * r * .94, v * r, (u * u - v * v * .4) * r * .22]))); euc.n.push(...R(nor([-u * .4, v * .16, 1]))); euc.t.push(.5 + u * .485, .5 - v * .485); } quad(euc, b, M, 4); };
@@ -136,7 +138,7 @@
 
   /* ==================== 香料糖浆：法式方瓶黑盖，肉桂和八角 ==================== */
   const cin = geo(), ani = geo(), seed = geo(); { const quill = (at, R, len, r) => { const b = cin.p.length / 3, M = 40; for (let j = 0; j <= 6; j++) for (let i = 0; i <= M; i++) { const u = i / M * 2 - 1, s = Math.sign(u) || 1, a = Math.abs(u), th = a * 7.2, q = r * (1 - a * .62), x = s * (r * .92 - q * cos(th) * .98), y = q * sin(th) - r * .1; cin.p.push(...add(at, R([x, (j / 6 - .5) * len, y]))); cin.n.push(...R(nor([-s * cos(th), 0, sin(th)]))); cin.t.push(i / M, j / 6); } quad(cin, b, M, 6); }; quill([-1.15, 7.7, 2.84], RT(0, 0, .10), 10.8, .50); quill([-.05, 7.1, 2.90], RT(0, 0, -.05), 10.0, .43); quill([.7, 6.6, -2.84], RT(0, PI, -.16), 10.0, .48);
-    const star = (at, R, s) => { for (let i = 0; i < 8; i++) { const a = i * PI / 4 + .15, l = s * (.92 + .14 * sin(i * 2.3)), Q = RT(0, 0, -a); ell(ani, add(at, R([sin(a) * l * .56, cos(a) * l * .56, 0])), [l * .19, l * .56, l * .24], v => R(Q(v)), 10, 8, q => q[1] > .5 ? 1 - (q[1] - .5) * .25 : 1); ell(seed, add(at, R([sin(a) * l * .60, cos(a) * l * .60, l * .17])), [l * .10, l * .19, l * .12], v => R(Q(v)), 8, 6); } ell(ani, at, [s * .2, s * .2, s * .2], R, 8, 6); }; star([1.45, 10.4, 3.10], RT(-.06, .10, .2), 1.45); star([3.10, 4.6, .5], RT(0, PI / 2, .3), 1.35); star([-.9, 11.2, -3.10], RT(0, PI, .5), 1.35); star([-3.10, 8.8, -.6], RT(0, -PI / 2, .1), 1.3); }
+    const star = (at, R, s, f = 1) => { for (let i = 0; i < 8; i++) { const a = i * PI / 4 + .15, l = s * (.92 + .14 * sin(i * 2.3)), Q = RT(0, 0, -a); ell(ani, add(at, R([sin(a) * l * .56, cos(a) * l * .56, 0])), [l * .19, l * .56, l * .24 * f], v => R(Q(v)), 10, 8, q => q[1] > .5 ? 1 - (q[1] - .5) * .25 : 1); ell(seed, add(at, R([sin(a) * l * .60, cos(a) * l * .60, l * .17 * f])), [l * .10, l * .19, l * .12 * f], v => R(Q(v)), 8, 6); } ell(ani, at, [s * .2, s * .2, s * .2 * f], R, 8, 6); }; star([1.45, 10.4, 3.10], RT(-.06, .10, .2), 1.45, .75); star([3.10, 4.6, .5], RT(0, PI / 2, .3), 1.35, .4); star([-.9, 11.2, -3.10], RT(0, PI, .5), 1.35, .75); star([-3.10, 8.8, -.6], RT(0, -PI / 2, .1), 1.3, .4); }
   A('spicesy', { zh: '自制香料糖浆', short: '香料糖浆', en: 'House Spiced Syrup',
     body: FRENCH, sec: { t: 'rect', r: 1.0 }, glass: CLEAR, wall: .3, foot: .8, fill: 13.9, liquid: '#8a3f12', look: 'tinted', inside: [core(13.88, .84, .36, '#b8692c', { t: 'rect', r: .8 }), done(cin, { mat: 'wood', col: '#8a4a22' }), done(ani, { mat: 'skin', col: '#5e2d12' }), done(seed, { mat: 'gloss', col: '#c4803c' })],
     labels: [{ art: 'spicesy-main', y0: 2.6, y1: 7.6, w: 5.6, mat: 'paper', back: null }], cap: [screw(15.85, 17.8, 1.84, '#1b1b1d')] });

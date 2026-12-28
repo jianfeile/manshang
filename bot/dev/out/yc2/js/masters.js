@@ -50,7 +50,7 @@
     pimento: ['多香果酒', 'Pimento dram', '利口酒', 22.5, 28, 0, 1.5, 1.07, '#7a3012', 'tinted', 0, '糖浆里煮几粒丁香和多香果'],
     absinthe: ['苦艾酒', 'Absinthe', '利口酒', 68, 0, 0, 1.5, .89, '#d2e294', 'tinted', 0, '茴香酒'],
     pandanliq: ['斑斓利口酒', 'Pandan liqueur', '利口酒', 18, 22, 0, 0.2, 1.05, '#a4d050', 'tinted', 0, '斑斓糖浆加白朗姆'],
-    walnut: ['核桃利口酒', 'Walnut liqueur', '利口酒', 30, 25, 0, 2, 1.05, '#3e1e0e', 'tinted', 0, '咖啡利口酒'],
+    walnut: ['核桃利口酒', 'Walnut liqueur', '利口酒', 32, 25, 0, 2, 1.05, '#3e1e0e', 'tinted', 0, '咖啡利口酒'],
     kijoshu: ['贵酿酒', 'Kijoshu sake', '葡萄酒和清酒', 16, 12, 0.2, 0.1, 1.03, '#f3dfa0', 'tinted', 0, '清酒加一点糖浆'],
     yuzusake: ['日本柚子酒', 'Yuzu sake', '葡萄酒和清酒', 10, 12, 1, 0.2, 1.03, '#f4eaa4', 'cloudy', 0, '清酒加一点柠檬汁和糖浆'],
     obitters: ['橙味苦精', 'Orange bitters', '苦精', 35, 4, 0, 5, 0.96, '#cc7a20', 'tinted', 0, '苦精'],

@@ -31,7 +31,7 @@
   /* 吊牌：上头两个切角，一个孔 */
   const tag = (id, w, h, f, o = {}) => A.add(id, w, h, (c) => { const k = w * .2; c.save(); A.poly(c, [[k, 2], [w - k, 2], [w - 2, k], [w - 2, h - 2], [2, h - 2], [2, k]], { col: o.col || KR }); c.clip(); fibre(c, w, h, o.seed || 4); c.restore(); A.circle(c, w / 2, k * .72, w * .085, { col: '#8f5f30' }); A.circle(c, w / 2, k * .72, w * .045, { col: '#efe6d2' }); f(c, w, h); });
   /* 刻度印：实验室瓶那种白釉字 */
-  A.add('sy2-scale', 190, 400, (c, w, h) => { const W = '#fbfcfb'; for (let i = 0; i < 9; i++) { const y = 30 + i * 41, L = i % 2 === 0; A.line(c, L ? 20 : 48, y, 96, y, 5, W); if (L) T(c, String(400 - i * 50), 106, y + 10, { f: 'Helvetica Neue', w: 500, s: 29, col: W, a: 'left' }); } T(c, 'ml', 106, 392, { f: 'Helvetica Neue', w: 500, s: 24, col: W, a: 'left' }); });
+  A.add('sy2-scale', 190, 400, (c, w, h) => { const W = '#fbfcfb'; for (let i = 0; i < 7; i++) { const y = 78 + i * 50, L = i % 2 === 0; A.line(c, L ? 20 : 48, y, 96, y, 5, W); if (L) T(c, String(400 - i * 50), 106, y + 10, { f: 'Helvetica Neue', w: 500, s: 29, col: W, a: 'left' }); } T(c, 'ml', 106, 42, { f: 'Helvetica Neue', w: 500, s: 24, col: W, a: 'left' }); });
   A.add('sy2-mason', 380, 190, (c, w, h) => { T(c, 'Mason', w / 2, 112, { f: 'Snell Roundhand', w: 700, s: 122, col: '#fff', fit: 330, rot: -4 }); A.line(c, 70, 148, w - 70, 137, 4, '#fff'); });
   /* 玻璃罐盖：半透明，两道深边 */
   A.add('sy2-lid', 1000, 80, (c, w, h) => { A.fill(c, 'rgba(226,236,232,.50)', 0, 0, w, h); A.fill(c, 'rgba(120,136,132,.40)', 0, 0, w, 8); A.fill(c, 'rgba(255,255,255,.75)', 0, 10, w, 9); A.fill(c, 'rgba(110,126,122,.34)', 0, h - 14, w, 14); });
@@ -43,6 +43,7 @@
   /* ---------- 椰子朗姆 ---------- 两条胶带 */
   A.add('cocorum-tape', 400, 165, (c, w, h) => { strip(c, 3, 3, w - 6, h - 6, '#f2ead2', 5); hand(c, 'COCONUT', w / 2, 86, { h: 60, fill: 316, seed: 4 }); hand(c, 'RUM', w / 2, 142, { h: 36, seed: 6, tr: 24 }); });
   tag('cocorum-tag', 160, 250, (c, w, h) => { hand(c, 'BATCH', w / 2, 98, { h: 22, seed: 4 }); hand(c, '04', w / 2, 146, { h: 36, seed: 8 }); A.line(c, 22, 162, w - 22, 162, 1.5, '#3a2a1a'); hand(c, '12/20', w / 2, 200, { h: 25, seed: 3, col: '#24407c' }); tw(c, '40%', w / 2, 230, 17); });
+  tag('cocorum-tagback', 160, 250, () => { }, { seed: 9 });   /* 吊牌背面：素牛皮纸 */
   /* ---------- 甜姜汁 ---------- */
   A.add('gingersy-tape', 400, 200, (c, w, h) => { strip(c, 3, 4, w - 6, 118, '#f4edd8', 11); hand(c, 'GINGER', w / 2, 100, { h: 76, fill: 286, seed: 8 }); strip(c, 100, 130, w - 186, 60, '#f4edd8', 3); hand(c, '12/22', w / 2 + 6, 175, { h: 30, seed: 3, col: '#24407c' }); });
   /* ---------- 浓糖浆 ---------- 白色表格标 */
