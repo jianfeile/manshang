@@ -29,7 +29,7 @@
     body: [[0, 4.1], [.5, 4.35], [15.8, 4.38], [18.2, 3.9, , , 2.4], [18.9, 1.9, , , .8], [19.5, 1.62, , , .5], [21.5, 1.58], [21.6, 1.78, , , .1], [22.0, 1.78, , , .1], [22.1, 1.5, , , .1], [23.4, 1.5]],
     glass: '#f1f8f7', wall: .5, foot: 1.3, fill: 19.6, liquid: '#fdfefb',
     labels: [{ art: 'citron-print', y0: 1.5, y1: 14.9, w: 8.8, mat: 'print', back: null }, { art: 'citron-seal', y0: 15.05, y1: 17.3, w: 2.48, mat: 'print', back: null }],
-    cap: [{ body: [[21.9, 1.86], [24.2, 1.86]], mat: 'satin', col: '#d0d3d5' }],
+    cap: [{ body: [[21.9, 1.86], [24.2, 1.86]], mat: 'satin', col: '#b6b9bb' }],
   });
   A('rum', { zh: '百加得白朗姆', short: '百加得', en: 'Bacardí Carta Blanca',
     body: [[0, 3.1], [.6, 3.35], [1.2, 3.58], [1.9, 3.55], [2.6, 3.46], [3.3, 3.42], [4.6, 3.5], [6, 3.5], [8.4, 3.42], [12, 3.38], [16, 3.4], [19.2, 3.54], [20.2, 3.5, , , .8], [20.9, 3.25], [21.5, 2.55], [22.1, 1.78], [22.8, 1.5], [24, 1.45], [29.6, 1.36]],
@@ -69,7 +69,7 @@
     parts: [{ body: [[25.5, 1.47], [29.6, 1.42], [30.2, 1.5]], base: false, mat: 'satin', col: '#2c4034' }],
     cap: [{ body: [[30.2, 1.5], [32.3, 1.48]], mat: 'satin', col: '#2c4034' }],
   });
-  A('repo', { zh: '唐胡里奥微陈', short: '唐胡里奥', en: 'Don Julio Reposado', abv: 40,
+  A('repo', { zh: '唐胡里奥微陈龙舌兰', short: '唐胡里奥', en: 'Don Julio Reposado', abv: 40,
     body: [[0, 5.6, 3.6], [.5, 5.95, 3.85], [1, 6.05, 3.9], [2.4, 5.97, 3.85], [5.2, 5.82, 3.78], [7.5, 5.69, 3.7], [8.9, 5.6, 3.65], [9.8, 5.44, 3.58], [10.8, 5.1, 3.45], [11.2, 4.85, 3.35], [11.7, 4.53, 3.2], [12.2, 4.17, 3.0], [12.6, 3.62, 2.75, .7], [13.1, 2.86, 2.4, .3], [13.5, 2.03, 1.95, 0], [14, 1.84], [16.9, 1.84], [17.2, 2.3, , , .2], [17.5, 2.6, , , .2], [18.0, 2.55, , , .3]], sec: { t: 'rect', r: 2.6 },
     glass: '#96560f', wall: .5, foot: 1.3, fill: 13.0, liquid: '#f0c987',
     labels: [{ art: 'repo-main', y0: 2.45, y1: 11.15, w: 8.2, mat: 'paper', foil: '#c9a24a', back: '#a8844e' }, { art: 'repo-relief', y0: 7.9, y1: 13.0, w: 10.4, mat: 'emboss' }, { art: 'repo-back', y0: 3.4, y1: 9, w: 5.6, th: 180, back: '#b98a52' }],
@@ -83,19 +83,19 @@
     parts: [{ body: [[19.4, 1.66], [23.4, 1.55]], base: false, mat: 'coated', art: 'oldtom-neck' }],
     cap: [{ body: [[23.4, 1.6], [25.5, 1.58]], mat: 'coated', art: 'oldtom-cap' }],
   });
-  A('vvodka', { zh: '苏红香草伏特加', short: '苏红香草', en: 'Stoli Vanil', abv: 37.5,
+  A('vvodka', { zh: '苏联红牌香草伏特加', short: '苏红香草', en: 'Stoli Vanil', abv: 37.5,
     body: [[0, 3.1, , , , 0], [.5, 3.3, , , , .003], [1.4, 3.4, , , , .0035], [2.6, 3.42, , , , .0035], [3.4, 3.36, , , , 0], [4, 3.24], [13.6, 3.24], [15, 3.3], [17.8, 3.36], [19.4, 3.36], [20.2, 3.28], [20.9, 3.0], [21.6, 2.53], [22.3, 1.98], [23.1, 1.64], [24.8, 1.45], [31, 1.35]], sec: { fk: 60 },
     glass: '#f6faf8', wall: .34, foot: 1.0, fill: 22.6, liquid: '#fdfefc',
-    labels: [{ art: 'vvodka-main', y0: 3.95, y1: 17.8, w: 9.2, mat: 'coated', foil: '#cdbf78', back: '#e6e2d2' }, { art: 'vvodka-back', y0: 6, y1: 14, w: 6, th: 180, back: '#e2e0e6' }],
+    labels: [{ art: 'vvodka-main', y0: 3.95, y1: 17.8, w: 9.2, mat: 'coated', foil: '#cdbf78', back: '#e6e2d2' }, { art: 'vvodka-back', y0: 6, y1: 14, w: 6, th: 180, back: '#e6e4da' }, { art: 'vvodka-emb', y0: 19.7, y1: 22.2, w: 4.0, mat: 'emboss' }],
     parts: [{ body: [[25.7, 1.54], [29.6, 1.5]], base: false, mat: 'satin', art: 'vvodka-neck' }],
-    cap: [{ body: [[29.6, 1.53], [32, 1.5]], mat: 'metal', col: '#b98257', ribs: [46, .2, 30.5, 31.8] }],
+    cap: [{ body: [[29.6, 1.53], [32, 1.5]], mat: 'metal', col: '#cb9a52', ribs: [46, .2, 30.5, 31.8] }],
   });
   A('pisco', { zh: '恩坎托皮斯科', short: '恩坎托', en: 'Campo de Encanto Pisco',
     body: [[0, 3.0], [.6, 3.22], [1.3, 3.34], [2.7, 3.38], [5.6, 3.48], [9, 3.56], [12, 3.65], [15, 3.74], [17.2, 3.78], [18, 3.73], [18.6, 3.58], [19.3, 3.22], [20, 2.48], [20.7, 1.88], [21.4, 1.46], [22.2, 1.3], [28.4, 1.26], [28.5, 1.36, , , .1], [29.3, 1.36, , , .1]],
     glass: '#eef7f2', wall: .36, foot: 2.4, fill: 21, liquid: '#fdfefc',
     labels: [{ art: 'pisco-main', y0: 4.8, y1: 17.1, w: 9.6, mat: 'paper', foil: '#b99a52', back: '#e6e0ca' }, { art: 'pisco-sign', y0: 3.0, y1: 4.5, w: 6.4, mat: 'print', back: null }, { art: 'pisco-back', y0: 6.4, y1: 14.4, w: 6, th: 180, back: '#e2dcc4' }],
     parts: [{ body: [[22.1, 1.38], [28.0, 1.33], [28.2, 1.42]], base: false, mat: 'satin', art: 'pisco-neck', foil: '#d2ac5e' }],
-    cap: [{ body: [[28.2, 1.44], [30, 1.42]], mat: 'satin', col: '#962026' }],
+    cap: [{ body: [[28.2, 1.44], [30, 1.42]], mat: 'satin', col: '#8e2c1e' }],
   });
   A('grappa', { zh: '诺尼诺麝香格拉巴', short: '诺尼诺', en: 'Nonino Grappa Il Moscato', abv: 41,
     body: [[0, 3.4], [.3, 3.7], [.8, 4.05], [1.4, 4.3], [2.9, 4.38], [6.6, 4.4], [13, 4.48], [14.6, 4.48], [15.4, 4.4], [16.1, 4.03], [16.7, 3.55], [17.2, 2.73], [17.6, 1.7], [18, 1.24], [19, 1.2], [20, 1.34], [21, 1.42]],
@@ -107,13 +107,13 @@
     body: [[0, 2.7], [.4, 3.25], [1, 3.9], [1.5, 4.42], [2.1, 4.87], [2.65, 5.18], [3.2, 5.42], [3.9, 5.58], [4.9, 5.66], [5.5, 5.6], [6, 5.5], [6.6, 5.28], [7.1, 5.0], [7.6, 4.7], [8.2, 4.42], [8.8, 4.2], [9.9, 3.92], [11.6, 3.75], [13.8, 3.62], [14.6, 3.5], [15.3, 3.28], [16, 2.8], [16.5, 2.3], [17.1, 1.98], [18.3, 1.86], [18.6, 2.15, , , .2], [19.0, 2.24, , , .2], [19.4, 2.1, , , .2]],
     glass: '#f5f9f7', wall: .36, foot: .7, fill: 16.2, liquid: '#fefefb',
     inside: [{ body: [[0, .5], [.25, 1.8], [1, 3.1], [2.1, 3.85], [3.4, 4.0], [4.8, 3.5], [6, 2.65], [7, 1.95], [7.8, 1.45], [8.3, .8]], at: [-1.95, 1.3, 0], rot: [0, 0, -29], mat: 'skin', art: 'pearbrandy-pear' }, { tube: [[1.95, 8.3, 0], [2.35, 9.1, .05], [2.85, 9.8, .1], [3.0, 10.35, .1]], r: .17, mat: 'wood', col: '#7a5030' }],
-    labels: [{ art: 'pearbrandy-main', y0: 8.85, y1: 14.95, w: 9.8, mat: 'coated', foil: '#cfae62', back: '#b89a5a' }, { art: 'pearbrandy-oval', y0: 6.75, y1: 8.7, w: 3.7, mat: 'coated', back: null }],
+    labels: [{ art: 'pearbrandy-main', y0: 8.85, y1: 14.95, w: 9.8, mat: 'coated', foil: '#cfae62', back: '#b89a5a' }],
     cap: [{ body: [[19.45, 1.35], [20.3, 1.5], [24.3, 2.26], [24.75, 2.28, , , .2], [25, 2.0, , , .2]], mat: 'gloss', art: 'pearbrandy-stop' }],
   });
-  A('framboise', { zh: '马斯内野生覆盆子', short: '马斯内覆盆子', en: 'Massenez Framboise Sauvage', abv: 40,
+  A('framboise', { zh: '马斯内野生覆盆子白兰地', short: '马斯内覆盆子', en: 'Massenez Framboise Sauvage', abv: 40,
     body: [[0, 3.0], [.5, 3.2], [1.4, 3.44], [11.5, 3.44], [13.2, 3.36], [14.5, 3.26], [16.1, 3.04], [17.7, 2.76], [19.3, 2.38], [20.9, 2.02], [22.5, 1.73], [24.1, 1.53], [25.7, 1.41], [32, 1.32]],
     glass: '#f6faf8', wall: .32, foot: 1.0, fill: 25.4, liquid: '#fdfdfd',
-    labels: [{ art: 'framboise-main', y0: .95, y1: 12.2, w: 9.6, mat: 'paper', back: '#e6e1cc' }, { art: 'framboise-back', y0: 3, y1: 10.2, w: 5.6, th: 180, back: '#e9e4d0' }],
+    labels: [{ art: 'framboise-main', y0: .95, y1: 12.2, w: 9.6, mat: 'paper', back: '#e6e1cc' }, { art: 'framboise-back', y0: 3, y1: 10.2, w: 5.6, th: 180, back: '#e9e4d0' }, { art: 'framboise-sash', y0: 16.0, y1: 18.2, w: 6.6, skew: .36, mat: 'paper', back: '#e6e1cc' }, { art: 'framboise-seal', y0: 19.1, y1: 20.9, w: 1.8, mat: 'paper', back: '#e6e1cc' }],
     parts: [{ body: [[27.4, 1.44], [30.8, 1.42]], base: false, mat: 'coated', art: 'framboise-neck', foil: '#c2a35a' }],
     cap: [{ body: [[30.8, 1.46], [33, 1.42]], mat: 'coated', col: '#e9e2c6', ribs: [46, .14, 31.5, 32.8] }],
   });
@@ -124,7 +124,7 @@
     body: [[0, 3.4], [.3, 3.75], [.9, 4.45], [1.4, 4.7], [3, 4.68], [8, 4.63], [11, 4.65], [12.7, 4.68], [13.3, 4.64], [13.8, 4.55], [14.3, 4.36], [14.9, 4.05], [15.4, 3.62], [15.9, 2.94], [16.4, 2.0], [16.9, 1.65], [17.6, 1.56], [22.6, 1.52]],
     glass: '#f6faf8', wall: .5, foot: 1.9, fill: 16.6, liquid: '#fdfefd',
     labels: [{ art: 'newmake-main', y0: 3.4, y1: 11.85, w: 11, mat: 'paper', foil: '#d9ae52', back: '#d8753e' }, { art: 'newmake-back', y0: 4.4, y1: 10.8, w: 6, th: 180, back: '#cf6a34' }],
-    parts: [{ body: [[18.7, 1.64], [21.4, 1.6]], base: false, mat: 'coated', art: 'newmake-neck' }, { make: relief([...monkey(.8, 15.6, 1.06), ...monkey(1.62, 14.8, 1.06), ...monkey(2.4, 13.9, 1.06)]), mat: 'satin', col: '#94814f' }],
+    parts: [{ body: [[18.7, 1.64], [21.4, 1.6]], base: false, mat: 'coated', art: 'newmake-neck' }, { make: relief([...monkey(.8, 15.6, 1.06), ...monkey(1.62, 14.8, 1.06), ...monkey(2.4, 13.9, 1.06)]), mat: 'satin', col: '#a8a294' }],
     cap: [{ body: [[21.4, 1.78], [23.9, 1.76]], mat: 'coated', art: 'newmake-cap', foil: '#d9ae52' }],
   });
 })();

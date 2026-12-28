@@ -24,6 +24,6 @@ ABOUT.add('campari', {
   trivia: ['它的红，早年是用一种小虫子染的，叫胭脂虫。2006 年前后，多数国家卖的都换成了人工色素，酒厂说是虫子那头供货不稳。', 'Campari Soda 的小瓶是 1932 年设计的，像个倒放的高脚杯，到现在还在卖。', '金巴利跟五粮液一起出过一杯“五谷罗尼”：把尼格罗尼里的金酒换成白酒，比例也重新调了。', '007 在小说里点的头一杯酒，就是用金巴利调的“美国佬”。'],
   myth: [['阿佩罗比金巴利甜多了。', '糖差不多，每 100 毫升里都是二十三四克。阿佩罗喝着更甜，是因为没那么苦。']],
   care: '红是色素染的。酒标上多半写着 E122、E102、E133，有的写 E120，那就是胭脂虫。对胭脂虫过敏的，买之前看一眼。',
-  dots: [[17.5, -20, '这个红', '是染出来的。早年用虫子，现在多半用人工色素。'], [11.6, 0, 'BITTER', '苦。牌子名前头先写这个字，丑话说在前头。'], [7, 0, 'DAVIDE CAMPARI', '创始人的儿子达维德，1867 年生在米兰那家店里。这酒是从他手上卖到国外的。']],
+  dots: [[17.5, -20, '这个红', '是染出来的。早年用虫子，现在多半用人工色素。'], [12.7, 0, 'BITTER', '苦。牌子名前头先写这个字，丑话说在前头。'], [8.1, 0, 'DAVIDE CAMPARI', '创始人的儿子达维德，1867 年生在米兰那家店里。这酒是从他手上卖到国外的。']],
   src: [['金巴利官网', 'https://www.campari.com/our-products/campari/'], ['Difford’s Guide', 'https://www.diffordsguide.com/producer/1120/campari/crafting'], ['国际调酒师协会', 'https://iba-world.com/negroni/'], ['VinePair', 'https://vinepair.com/articles/difference-between-aperol-campari/'], ['Tasting Table', 'https://www.tastingtable.com/1018286/campari-the-ultimate-bottle-guide/'], ['瑞典酒类专卖店', 'https://www.systembolaget.se/produkt/vin/70104'], ['意大利人物辞典', 'https://www.treccani.it/enciclopedia/davide-campari_(Dizionario-Biografico)/']], on: '2026 年 12 月'
 });

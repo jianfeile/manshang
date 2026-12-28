@@ -7,7 +7,7 @@
   /* ---------- 怡泉苏打：灰色上半身 + 斜着绕一圈的黄带 ---------- */
   A.add('soda-band', 1260, 960, (c, w, h) => {
     const y0 = 7.4, y1 = 17.0, P = h / (y1 - y0), yc = 10.4, hw = 1.7, am = 1.45, r = lerpTab([[7.4, 2.92], [8.2, 2.9], [10.1, 2.54], [11.5, 2.1], [13.2, 1.62], [14.6, 1.4], [17, 1.28]]);
-    c.beginPath(); c.moveTo(0, 0); c.lineTo(w, 0); for (let i = 60; i >= 0; i--) { const u = i / 60, y = yc + hw + am * Math.sin((u - .5) * 6.2832); c.lineTo(u * w, (y1 - y) * P + 4); } c.closePath(); c.fillStyle = A.grad(c, 0, 0, 0, h, [[0, '#cfd2d4'], [.45, '#c3c7ca'], [1, '#d6d8da']]); c.fill();
+    c.beginPath(); c.moveTo(0, 0); c.lineTo(w, 0); for (let i = 60; i >= 0; i--) { const u = i / 60, y = yc + hw + am * Math.sin((u - .5) * 6.2832); c.lineTo(u * w, (y1 - y) * P + 4); } c.closePath(); c.fillStyle = A.grad(c, 0, 0, 0, h, [[0, '#dadcde'], [.45, '#d0d3d5'], [1, '#dfe1e2']]); c.fill();
     const s = mk(2000, 380), K = 100; A.fill(s, '#f2bb2e', 0, 20, 2000, 340); T(s, 'Schweppes', 948, 262, { f: 'Cochin', w: 700, i: 1, s: 270, col: '#17140f', fill: 590, st: 6 }); 
     remap(c, w, h, 1.6, s, (u, v) => { const th = (u - .5) * 6.2832, y = y1 - v * (y1 - y0), yy = y - yc - am * Math.sin(th); if (Math.abs(yy) > 1.9) return null; return [1000 + th * r(y) * K, 190 - yy * K]; });
     const X = w / 2, sx = 1.36; T(c, 'Soda Water', X, (y1 - 13.95) * P, { f: 'Didot', w: 500, s: 66, col: '#17150f', fill: 420, st: 1 }); A.crown(c, X, 122, 62, '#6f7478'); A.shield(c, X, 172, 62, 62, { col: '#7b8084' }); A.lion(c, X - 62, 168, 74, '#7b8084'); A.lion(c, X + 62, 168, 74, '#7b8084', 1); A.tiny(c, X - 230, 128, 110, 5, { s: 9, col: '#8b9094' }); A.tiny(c, X + 120, 128, 110, 5, { s: 9, col: '#8b9094' });
@@ -30,11 +30,11 @@
     T(c, o.s1, X, 288, { f: 'Optima', w: 700, s: 17, col: D, fill: 340 }); T(c, o.s2, X, 318, { f: 'Optima', w: 800, s: 19, col: D, fill: 370 });
     A.fill(c, o.bar, 18, 338, w - 36, 34); T(c, o.s3, X, 363, { f: 'Optima', w: 800, s: 25, col: D, tr: 3, fill: 250 }); A.fill(c, o.bar, 18, 376, w - 36, h - 388); A.line(c, 60, 376, w - 60, 376, 2, D); A.line(c, 60, 428, w - 60, 428, 2, D); A.line(c, 292, 378, 292, 428, 2, D); A.tiny(c, 78, 388, 196, 3, { s: 9, g: 13, col: D }); T(c, '200 ml e', 354, 416, { f: 'Avenir Next Condensed', w: 600, s: 34, col: D, fit: 108 });
   };
-  A.add('tonic-main', 480, 440, ftMain({ bg: '#eeb34a', tr: '#dd8a2c', bar: '#f6cd7c', lines: [['PREMIUM INDIAN', 145, 32, 306], ['TONIC', 200, 56, 190], ['WATER', 252, 56, 206]], s1: 'WITH NATURAL FLAVOURS including', s2: 'QUININE FROM CENTRAL AFRICA', s3: 'CRISP & FRESH' }));
-  A.add('tonic-neck', 886, 290, ftNeck('#f0ae44', '#f8cf8a', '#4a2410'));
+  A.add('tonic-main', 480, 440, ftMain({ bg: '#ebb745', tr: '#dc9a2e', bar: '#f6e2b2', lines: [['PREMIUM INDIAN', 145, 32, 306], ['TONIC', 200, 56, 190], ['WATER', 252, 56, 206]], s1: 'WITH NATURAL FLAVOURS including', s2: 'QUININE FROM CENTRAL AFRICA', s3: 'CRISP & FRESH' }));
+  A.add('tonic-neck', 886, 290, ftNeck('#ecb23e', '#f6d382', '#8c5216'));
   A.add('ft-tree', 310, 280, (c, w, h) => tree(c, w / 2, h * .9, h * .86, '#fff', { l: 12, n: 120 }));
 
-  /* ---------- 班德堡 ---------- */
+  /* ---------- 宾得宝（Bundaberg） ---------- */
   const barrel = (c, x, y, w, h) => { c.save(); c.translate(x, y); const p = 'M-40 -50 C-54 -20 -54 20 -40 50 C-20 56 20 56 40 50 C54 20 54 -20 40 -50 C20 -56 -20 -56 -40 -50 Z'; c.scale(w / 104, h / 108); const P = new Path2D(p); c.fillStyle = A.grad(c, -52, 0, 52, 0, [[0, '#4a2a12'], [.3, '#a9682c'], [.55, '#b97a38'], [1, '#3f2410']]); c.fill(P); c.save(); c.clip(P); for (let i = -4; i <= 4; i++) { c.beginPath(); c.moveTo(i * 10, -56); c.quadraticCurveTo(i * 13.5, 0, i * 10, 56); c.lineWidth = 1.6; c.strokeStyle = '#3b200c'; c.stroke(); } for (const yy of [-42, -22, 22, 42]) { c.beginPath(); c.moveTo(-60, yy - 3); c.quadraticCurveTo(0, yy + 7, 60, yy - 3); c.lineWidth = 7; c.strokeStyle = '#3c3b3a'; c.stroke(); } c.restore(); c.lineWidth = 2.5; c.strokeStyle = '#1c120a'; c.stroke(P); c.beginPath(); c.ellipse(0, -51, 39, 7, 0, 0, 7); c.fillStyle = '#6e4320'; c.fill(); c.stroke(); c.restore(); };
   const roo = (c, x, y, k, col) => A.path(c, 'M-60 14 C-40 16 -30 6 -20 -2 C-12 -12 4 -16 18 -14 C28 -14 32 -20 36 -26 L36 -34 L40 -28 L44 -32 L45 -24 C52 -22 56 -20 56 -17 C50 -14 44 -14 40 -8 C36 0 28 2 22 2 L30 10 L22 8 L12 2 C6 6 0 8 -2 12 L14 20 L20 24 L8 22 L-14 14 C-14 10 -14 8 -16 6 C-28 16 -44 20 -60 14 Z', { x, y, k, col });
   const bunda = o => (c, w, h) => {
@@ -71,6 +71,7 @@
     A.arc(c, 'SINCE 1904', 0, 420, 536, { f: 'Avenir Next', w: 700, s: 25, col: G, tr: 5 });
     c.transform(1, -.1, 0, 1, 0, 0); const cd = (t, x, y, W, z) => { T(c, t, x, y, { f: 'Superclarendon', w: 700, s: z, col: P, fill: W, st: 20, stc: P }); T(c, t, x, y, { f: 'Superclarendon', w: 700, s: z, col: '#c4122e', fill: W, st: 2 }); }; cd('CANADA', 0, 26, 520, 138); cd('DRY', 14, 156, 290, 138); c.restore();
     T(c, 'GINGER ALE', X, 734, { f: 'Superclarendon', w: 400, s: 58, col: '#f4f6ee', fill: 380, st: 1.2 }); T(c, '100% Natural Flavors', X, 774, { f: 'Snell Roundhand', w: 700, s: 36, col: '#f4f6ee' }); T(c, '12 FL OZ (355 mL)', X, 826, { f: 'Avenir Next', w: 700, s: 30, col: '#f4f6ee' }); A.box(c, 26, 650, 62, 96, { col: '#eef2e6', r: 6 }); T(c, '140', 57, 690, { f: 'Avenir Next', w: 800, s: 28, col: G }); A.tiny(c, 34, 700, 46, 4, { s: 6, col: G });
+    c.save(); c.translate(X + 218, 544); c.rotate(-.2); A.box(c, -42, -34, 84, 68, { col: '#c4122e', r: 8, st: 4, stc: P }); A.tiny(c, -28, -14, 56, 3, { s: 7, g: 14, col: '#fff', op: .95 }); c.restore();
   });
   A.add('gingerale-neck', 320, 100, (c, w, h) => { T(c, 'Made from', w * .4, 38, { f: 'Snell Roundhand', w: 700, i: 1, s: 34, col: '#e8f2dc' }); T(c, 'Real Ginger', w * .54, 82, { f: 'Snell Roundhand', w: 700, s: 46, col: '#e8f2dc' }); });
 
@@ -99,13 +100,13 @@
   A.add('sprite-dots', 1800, 740, (c, w, h) => { for (let j = 0; j < 6; j++) for (let i = 0; i < 14; i++) { const x = (i + .5) * w / 14, y = 66 + j * 122, g = c.createRadialGradient(x, y, 2, x, y, 25); g.addColorStop(0, 'rgba(255,255,255,1)'); g.addColorStop(.5, 'rgba(255,255,255,.7)'); g.addColorStop(1, 'rgba(255,255,255,0)'); c.fillStyle = g; c.fillRect(x - 26, y - 26, 52, 52); } });
 
   /* ---------- 三分钱 ---------- */
-  const dove = (c, x, y, k) => { c.save(); c.translate(x, y); c.scale(k, k); const B = '#3f2a1c', F = '#8f6f4e', V = '#d9bc92'; const fan = (px, py, a0, a1, n, l0, l1, col) => { for (let i = 0; i < n; i++) { const t = i / (n - 1), a = a0 + (a1 - a0) * t, l = l0 + (l1 - l0) * t; A.leaf(c, px, py, l + 2.6, a, B); A.leaf(c, px, py, l, a, col, V); } };
-    fan(28, 0, -86, -44, 8, 128, 84, '#6f5238'); fan(32, 4, -70, -38, 5, 66, 48, F);   /* 远处的翅膀 */
+  const dove = (c, x, y, k) => { c.save(); c.translate(x, y); c.scale(k, k); const B = '#33221a', F = '#6e5540', V = '#bfa37c'; const fan = (px, py, a0, a1, n, l0, l1, col) => { for (let i = 0; i < n; i++) { const t = i / (n - 1), a = a0 + (a1 - a0) * t, l = l0 + (l1 - l0) * t; A.leaf(c, px, py, l + 2.6, a, B); A.leaf(c, px, py, l, a, col, V); } };
+    fan(28, 0, -86, -44, 8, 128, 84, '#55402e'); fan(32, 4, -70, -38, 5, 66, 48, F);   /* 远处的翅膀 */
     fan(-20, 36, 126, 166, 6, 64, 68, F);   /* 尾羽 */
-    A.path(c, 'M-34 48 C-26 26 -8 6 18 -2 C32 -8 44 -18 56 -14 C64 -11 66 -4 63 2 L74 7 L61 9 C54 30 34 46 8 50 C-10 52 -24 52 -34 48 Z', { col: '#a98660', st: 3, stc: B }); for (let i = 0; i < 7; i++) A.path(c, `M${-18 + i * 9} ${40 - i * 2.4} C${-12 + i * 9} ${46 - i * 2.6} ${-6 + i * 9} ${44 - i * 3} ${-2 + i * 9} ${36 - i * 3}`, { st: 1.6, stc: B });
-    fan(16, 14, -170, -112, 11, 88, 148, F); fan(14, 14, -162, -114, 7, 50, 82, '#7d5f42'); A.circle(c, 55, -4, 2.8, { col: '#1c120a' }); c.restore(); };
+    A.path(c, 'M-34 48 C-26 26 -8 6 18 -2 C32 -8 44 -18 56 -14 C64 -11 66 -4 63 2 L74 7 L61 9 C54 30 34 46 8 50 C-10 52 -24 52 -34 48 Z', { col: '#86694c', st: 3, stc: B }); for (let i = 0; i < 7; i++) A.path(c, `M${-18 + i * 9} ${40 - i * 2.4} C${-12 + i * 9} ${46 - i * 2.6} ${-6 + i * 9} ${44 - i * 3} ${-2 + i * 9} ${36 - i * 3}`, { st: 1.6, stc: B });
+    fan(16, 14, -170, -112, 11, 88, 148, F); fan(14, 14, -162, -114, 7, 50, 82, '#5f4835'); A.circle(c, 55, -4, 2.8, { col: '#1c120a' }); c.restore(); };
   A.add('gfsoda-main', 1650, 640, (c, w, h) => {
-    const X = w / 2, D = '#cf4d55', K = '#4a3426'; A.paper(c, w, h, '#e4c89c'); for (const s of [-1, 1]) { A.line(c, X + s * 105, 36, X + s * 330, 36, 4, D); A.line(c, X + s * 70, 602, X + s * 330, 602, 4, D); }
+    const X = w / 2, D = '#cf4d55', K = '#4a3426'; A.paper(c, w, h, '#e9d2aa'); for (const s of [-1, 1]) { A.line(c, X + s * 105, 36, X + s * 330, 36, 4, D); A.line(c, X + s * 70, 602, X + s * 330, 602, 4, D); }
     A.circle(c, X, 114, 84, { col: D }); A.circle(c, X, 114, 76, { st: 2.5, stc: '#f3e0c0' }); brush(c, [[X - 24, 84, 8], [X - 14, 66, 12], [X + 14, 62, 17], [X + 24, 84, 15], [X, 104, 7], [X + 26, 116, 13], [X + 24, 146, 18], [X - 4, 166, 14], [X - 32, 154, 8], [X - 40, 138, 5]], '#fbf1dc');
     T(c, 'THREE', X - 152, 138, { f: 'Avenir Next Condensed', w: 600, s: 74, col: D, fill: 78 }); T(c, 'CENTS', X + 152, 138, { f: 'Avenir Next Condensed', w: 600, s: 74, col: D, fill: 78 }); T(c, 'ARTISANAL', X - 152, 160, { f: 'Avenir Next Condensed', w: 700, s: 13, col: K, fill: 78 }); T(c, 'BEVERAGES', X + 152, 160, { f: 'Avenir Next Condensed', w: 700, s: 13, col: K, fill: 78 }); T(c, 'EST. 2014', X, 214, { f: 'Avenir Next Condensed', w: 700, s: 15, col: D });
     dove(c, X + 6, 380, 1.08); T(c, 'Pink Grapefruit Soda', X, 540, { f: 'SignPainter', s: 84, col: D, fill: 440 }); T(c, '200ml', X, 612, { f: 'Avenir Next Condensed', w: 800, s: 36, col: '#2a1c14' });
@@ -113,13 +114,13 @@
   });
 
   /* ---------- 芬味树树莓大黄 ---------- */
-  A.add('rhubsoda-main', 480, 440, ftMain({ bg: '#e08890', tr: '#cf5f6c', bar: '#eeb0b4', lines: [['RASPBERRY', 150, 46, 270], ['& RHUBARB', 200, 46, 280], ['TONIC WATER', 238, 32, 204]], s1: 'WITH NATURAL FLAVOURS including', s2: 'BRITISH RASPBERRY & RHUBARB', s3: 'DELICATE & FRUITY' }));
-  A.add('rhubsoda-neck', 886, 290, ftNeck('#d9606c', '#e88f96', '#f3f0ec'));
+  A.add('rhubsoda-main', 480, 440, ftMain({ bg: '#e08890', tr: '#cf5f6c', bar: '#f3d6d5', lines: [['RASPBERRY', 150, 46, 270], ['& RHUBARB', 200, 46, 280], ['TONIC WATER', 238, 32, 204]], s1: 'WITH NATURAL FLAVOURS including', s2: 'BRITISH RASPBERRY & RHUBARB', s3: 'DELICATE & FRUITY' }));
+  A.add('rhubsoda-neck', 886, 290, ftNeck('#eaaeac', '#d95f69', '#4a1c2c'));
 
   /* ---------- 优鲜沛 ---------- */
   const berry = (c, x, y, r, R) => { const g = c.createRadialGradient(x - r * .35, y - r * .4, r * .1, x, y, r); g.addColorStop(0, '#f28a94'); g.addColorStop(.35, '#d3203c'); g.addColorStop(1, '#7c0a20'); c.save(); c.translate(x, y); c.rotate(R()); c.translate(-x, -y); c.beginPath(); c.ellipse(x, y, r, r * .84, 0, 0, 7); c.fillStyle = g; c.fill(); c.restore(); A.circle(c, x - r * .3, y - r * .38, r * .16, { col: 'rgba(255,255,255,.85)' }); };
   A.add('cranberry-main', 1092, 552, (c, w, h) => {
-    const X = w / 2, R = A.rnd(21); A.fill(c, '#7d1737', 0, 0, w, h); c.fillStyle = A.grad(c, X - 290, 0, X + 290, 0, [[0, '#7d1737'], [.12, '#bd1c35'], [.85, '#c51f38'], [1, '#7d1737']]); c.fillRect(X - 290, 0, 580, 330);
+    const X = w / 2, R = A.rnd(21); A.fill(c, '#ad1b33', 0, 0, w, h); c.fillStyle = A.grad(c, X - 290, 0, X + 290, 0, [[0, '#ad1b33'], [.12, '#bd1c35'], [.85, '#c51f38'], [1, '#ad1b33']]); c.fillRect(X - 290, 0, 580, 330);
     /* 海浪 */
     c.beginPath(); c.moveTo(0, 330); c.bezierCurveTo(180, 330, 300, 390, 420, 350); c.bezierCurveTo(480, 330, 430, 250, 500, 210); c.bezierCurveTo(580, 160, 700, 176, 760, 250); c.bezierCurveTo(810, 310, 940, 300, w, 250); c.lineTo(w, h); c.lineTo(0, h); c.closePath(); c.fillStyle = '#eef7fb'; c.fill();
     c.beginPath(); c.moveTo(0, 352); c.bezierCurveTo(200, 356, 320, 430, 470, 400); c.bezierCurveTo(560, 380, 520, 300, 600, 290); c.bezierCurveTo(700, 280, 760, 400, 900, 350); c.bezierCurveTo(980, 322, 1040, 300, w, 284); c.lineTo(w, h); c.lineTo(0, h); c.closePath(); c.fillStyle = A.grad(c, 0, 300, 0, h, [[0, '#8fd0ea'], [.4, '#3f9fcc'], [1, '#1f6fa6']]); c.fill();
@@ -129,7 +130,7 @@
     T(c, 'THE ORIGINAL', X - 4, 42, { f: 'Avenir Next', w: 800, s: 34, col: '#fff', fill: 280 }); T(c, 'CRANBERRY', X - 2, 146, { f: 'Avenir Next Condensed', w: 900, s: 124, col: '#fff', fill: 452, sh: [4, 4, '#7d1737'] }); T(c, 'JUICE COCKTAIL', X - 228, 172, { f: 'Avenir Next', w: 800, s: 20, a: 'left', col: '#fff' });
     T(c, '100%', X, 506, { f: 'Avenir Next', w: 800, s: 36, col: '#fff' }); A.line(c, X - 88, 494, X - 60, 494, 4, '#fff'); A.line(c, X + 60, 494, X + 88, 494, 4, '#fff'); T(c, 'VITAMIN C', X, 536, { f: 'Avenir Next', w: 800, s: 28, col: '#fff', tr: 1 }); T(c, 'FROM CONCENTRATE', X - 246, 532, { f: 'Avenir Next', w: 700, s: 18, col: '#0c2c4c' }); T(c, '64 FL OZ (1.89 L)', X + 246, 532, { f: 'Avenir Next', w: 700, s: 20, col: '#0c2c4c' }); A.box(c, X + 262, 404, 62, 78, { col: '#f4f8fa', r: 5 }); T(c, '110', X + 293, 438, { f: 'Avenir Next', w: 800, s: 28, col: '#123' }); A.tiny(c, X + 270, 448, 46, 3, { s: 6 });
   });
-  A.add('cranberry-back', 1104, 552, (c, w, h) => { A.fill(c, '#7d1737', 0, 0, w, h); for (const [q, col] of [[0, '#eef7fb'], [1, 0]]) { c.beginPath(); c.moveTo(0, q ? 284 : 250); c.bezierCurveTo(260, q ? 430 : 400, 700, q ? 470 : 450, w, q ? 352 : 330); c.lineTo(w, h); c.lineTo(0, h); c.closePath(); c.fillStyle = col || A.grad(c, 0, 300, 0, h, [[0, '#8fd0ea'], [.4, '#3f9fcc'], [1, '#1f6fa6']]); c.fill(); } A.box(c, 230, 50, 260, 440, { col: '#fff', st: 3, stc: '#111' }); T(c, 'Nutrition Facts', 360, 90, { f: 'Helvetica Neue', w: 800, s: 34, fill: 236 }); A.fill(c, '#111', 242, 104, 236, 9); A.tiny(c, 244, 128, 232, 18, { s: 9, g: 18, just: 1 }); T(c, 'Ocean Spray', 700, 110, { f: 'Avenir Next', w: 800, s: 52, col: '#fff' }); A.tiny(c, 540, 150, 320, 12, { s: 9, g: 19, col: '#fff' }); A.box(c, 560, 400, 240, 110, { col: '#fff' }); for (let i = 0; i < 40; i++) A.fill(c, '#111', 574 + i * 5.3, 410, 1 + (i * 5 % 4), 78); });
+  A.add('cranberry-back', 1104, 552, (c, w, h) => { A.fill(c, '#ad1b33', 0, 0, w, h); for (const [q, col] of [[0, '#eef7fb'], [1, 0]]) { c.beginPath(); c.moveTo(0, q ? 284 : 250); c.bezierCurveTo(260, q ? 430 : 400, 700, q ? 470 : 450, w, q ? 352 : 330); c.lineTo(w, h); c.lineTo(0, h); c.closePath(); c.fillStyle = col || A.grad(c, 0, 300, 0, h, [[0, '#8fd0ea'], [.4, '#3f9fcc'], [1, '#1f6fa6']]); c.fill(); } A.box(c, 230, 50, 260, 440, { col: '#fff', st: 3, stc: '#111' }); T(c, 'Nutrition Facts', 360, 90, { f: 'Helvetica Neue', w: 800, s: 34, fill: 236 }); A.fill(c, '#111', 242, 104, 236, 9); A.tiny(c, 244, 128, 232, 18, { s: 9, g: 18, just: 1 }); T(c, 'Ocean Spray', 700, 110, { f: 'Avenir Next', w: 800, s: 52, col: '#fff' }); A.tiny(c, 540, 150, 320, 12, { s: 9, g: 19, col: '#fff' }); A.box(c, 560, 400, 240, 110, { col: '#fff' }); for (let i = 0; i < 40; i++) A.fill(c, '#111', 574 + i * 5.3, 410, 1 + (i * 5 % 4), 78); });
   A.add('cranberry-logo', 660, 400, (c, w, h) => {
     const X = w / 2, y = 222; A.circle(c, X, y, 322, { ry: 172, col: '#fff' }); A.circle(c, X, y, 306, { ry: 156, col: '#0f2f6e' }); A.circle(c, X, y, 288, { ry: 139, st: 4, stc: '#6fb7e0' });
     /* 顶上的浪头 */
@@ -139,12 +140,12 @@
 
   /* ---------- Big Tom ---------- */
   A.add('tomato-main', 680, 650, (c, w, h) => {
-    const X = w / 2, W = '#f7f4ee', G = '#7fb92e'; A.circle(c, X, 341, 330, { ry: 293, st: 5, stc: W });
+    const X = w / 2, W = '#f7f4ee', G = '#7fb92e'; A.circle(c, X, 341, 298, { ry: 300, st: 5, stc: W });
     c.save(); c.translate(X, 78); for (const [a, l] of [[-90, 66], [-150, 92], [-28, 100], [168, 112], [14, 116], [120, 74], [58, 74]]) A.leaf(c, 0, 8, l, a, G, '#4f8a1c'); A.circle(c, 0, 6, 20, { col: G }); c.restore();
-    T(c, 'BIG', X, 296, { f: 'Superclarendon', w: 900, s: 236, col: W, fill: 440, st: 3 }); T(c, 'TOM', X, 572, { f: 'Superclarendon', w: 900, s: 236, col: W, fill: 440, st: 3 }); T(c, 'SPICED TOMATO MIX', X, 366, { f: 'Superclarendon', w: 700, s: 40, col: W, fill: 620, st: .8 });
+    T(c, 'BIG', X, 296, { f: 'Superclarendon', w: 900, s: 236, col: W, fill: 398, st: 3 }); T(c, 'TOM', X, 572, { f: 'Superclarendon', w: 900, s: 236, col: W, fill: 418, st: 3 }); T(c, 'SPICED TOMATO MIX', X, 366, { f: 'Superclarendon', w: 700, s: 40, col: W, fill: 584, st: .8 });
   });
 
-  /* ---------- 马蒂内利 ---------- */
+  /* ---------- 马添利（Martinelli's） ---------- */
   A.add('apple-main', 1176, 348, (c, w, h) => {
     const G = '#a8904a', R = '#c01f34', K = '#15110d'; A.box(c, 0, 0, w, h, { r: 26, col: '#fbfaf6' });
     A.medal(c, 232, 132, 86, G, '#4a3d1a', 'S.MARTINELLI', 'GOLD MEDAL'); A.circle(c, 232, 132, 52, { col: '#8d783a' }); T(c, 'S.M.', 232, 130, { f: 'Didot', w: 700, s: 30, col: '#efe2b8' }); T(c, '1868', 232, 156, { f: 'Didot', w: 700, s: 24, col: '#efe2b8' });
