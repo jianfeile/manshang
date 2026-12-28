@@ -1,0 +1,192 @@
+[
+{
+"id": "w-mommessin-saint-amour",
+"seq": null,
+"zh": "莫梅森 圣阿穆尔",
+"aka": [],
+"name": "Mommessin Grand Caractère Saint-Amour",
+"maker": "Mommessin",
+"reg": "fr-beaujolais-saint-amour",
+"where": "法国 > 博若莱 > 博若莱特级村 > 圣阿穆尔",
+"grapes": [
+"佳美"
+],
+"grapesFrom": "产区规定",
+"tier": "平价",
+"cls": "特级村",
+"why": "村名字面就是“圣爱”，法国人情人节爱开这个村的酒；法国超市不到十欧。",
+"band": "eu5-15",
+"note": "价：E.Leclerc 2026-12-25 标 9.95 欧（2025 年份）。",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.e.leclerc/cat/vins-du-beaujolais"
+]
+},
+{
+"id": "w-chateau-du-moulin-a-vent",
+"seq": null,
+"zh": "风车磨坊城堡",
+"aka": [],
+"name": "Château du Moulin-à-Vent Couvent des Thorins",
+"maker": "Château du Moulin-à-Vent",
+"reg": "fr-beaujolais-moulin-a-vent",
+"where": "法国 > 博若莱 > 博若莱特级村 > 风车磨坊",
+"grapes": [
+"佳美"
+],
+"grapesFrom": "网页",
+"tier": "代表",
+"cls": "特级村",
+"why": "博若莱里最像勃艮第、最能放的村，这家跟村同名。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": []
+},
+{
+"id": "w-marrans-fleurie",
+"seq": null,
+"zh": "马朗 福乐里",
+"aka": [],
+"name": "Domaine des Marrans Fleurie Clos du Pavillon",
+"maker": "Domaine des Marrans",
+"reg": "fr-beaujolais-fleurie",
+"where": "法国 > 博若莱 > 博若莱特级村 > 福乐里",
+"grapes": [
+"佳美"
+],
+"grapesFrom": "产区规定",
+"tier": "代表",
+"cls": "特级村",
+"why": "福乐里花香最足，这家是村里有口碑的小农。",
+"band": "",
+"note": "E.Leclerc 上有它 2022 年的福乐里，没标价，也没写是哪块园。",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.e.leclerc/cat/vins-du-beaujolais?page=2"
+]
+},
+{
+"id": "w-foillard-morgon",
+"seq": null,
+"zh": "富瓦亚 墨贡 皮丘",
+"aka": [],
+"name": "Jean Foillard Morgon Côte du Py",
+"maker": "Jean Foillard",
+"reg": "fr-beaujolais-morgon",
+"where": "法国 > 博若莱 > 博若莱特级村 > 墨贡",
+"grapes": [
+"佳美"
+],
+"grapesFrom": "网页",
+"tier": "代表",
+"cls": "特级村",
+"why": "自然酒这一派的老将，墨贡最有名的坡，喝过的人对佳美会改观。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": []
+},
+{
+"id": "w-lapierre-morgon",
+"seq": null,
+"zh": "拉皮埃尔 墨贡",
+"aka": [],
+"name": "Marcel Lapierre Morgon",
+"maker": "Domaine Marcel Lapierre",
+"reg": "fr-beaujolais-morgon",
+"where": "法国 > 博若莱 > 博若莱特级村 > 墨贡",
+"grapes": [
+"佳美"
+],
+"grapesFrom": "产区规定",
+"tier": "代表",
+"cls": "特级村",
+"why": "法国自然酒的起头人家，现在两个孩子接着做。",
+"band": "",
+"note": "现在酒标上写 Mathieu & Camille Lapierre。E.Leclerc 2026-12-25 有同一家标“博若莱”的那款，20.50 欧，不是墨贡。",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": []
+},
+{
+"id": "w-pierreux-brouilly",
+"seq": null,
+"zh": "皮埃勒 布鲁伊",
+"aka": [],
+"name": "Château de Pierreux Brouilly",
+"maker": "Château de Pierreux",
+"reg": "fr-beaujolais-brouilly",
+"where": "法国 > 博若莱 > 博若莱特级村 > 布鲁伊",
+"grapes": [
+"佳美"
+],
+"grapesFrom": "产区规定",
+"tier": "平价",
+"cls": "特级村",
+"why": "特级村里最大的一个村，荷兰连锁店 16 欧、会员 12 欧。",
+"band": "eu5-15、cn100?",
+"note": "15 欧以内说的是会员价。",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.gall.nl/wijn/rode-wijn/frankrijk/"
+]
+},
+{
+"id": "w-jaboulet-parallele-45",
+"seq": null,
+"zh": "嘉伯乐 北纬45度",
+"aka": [],
+"name": "Paul Jaboulet Aîné Côtes du Rhône Parallèle 45 Rouge",
+"maker": "Paul Jaboulet Aîné",
+"reg": "fr-rhone-cdr",
+"where": "法国 > 罗讷河谷 > 罗讷河谷丘",
+"grapes": [
+"歌海娜",
+"西拉"
+],
+"grapesFrom": "记忆",
+"tier": "平价",
+"cls": "",
+"why": "北纬 45 度线从酒窖旁边过，名字就这么来的；德国网店 11.58 欧。",
+"band": "eu5-15、cn100?",
+"note": "价：E.Leclerc 2026-12-25 标 8.80 欧（2024 年份，有机），Vinello 11.58 欧。",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.e.leclerc/cat/vins-rouges?page=2",
+"https://www.e.leclerc/cat/vins-de-la-vallee-du-rhone",
+"https://www.vinello.eu/paul-jaboulet-aine"
+]
+},
+{
+"id": "w-chapoutier-belleruche",
+"seq": null,
+"zh": "莎普蒂尔 罗讷河谷红",
+"aka": [],
+"name": "M. Chapoutier Belleruche Côtes-du-Rhône Rouge",
+"maker": "M. Chapoutier",
+"reg": "fr-rhone-cdr",
+"where": "法国 > 罗讷河谷 > 罗讷河谷丘",
+"grapes": [
+"歌海娜",
+"西拉"
+],
+"grapesFrom": "记忆",
+"tier": "平价",
+"cls": "",
+"why": "名家的入门款，德国网店 11.38 欧，跟吉佳乐那款正好对着喝。",
+"band": "eu5-15、cn100?",
+"note": "",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": [
+"https://www.vinello.eu/m.-chapoutier"
+]
+}
+]

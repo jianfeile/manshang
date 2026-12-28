@@ -1,0 +1,142 @@
+{
+ "viognier": {
+  "zh": "维欧尼",
+  "name": "Viognier",
+  "aka": [
+   "维奥尼"
+  ]
+ },
+ "marsanne": {
+  "zh": "玛珊",
+  "name": "Marsanne",
+  "aka": [
+   "马尔萨纳"
+  ]
+ },
+ "roussanne": {
+  "zh": "瑚珊",
+  "name": "Roussanne",
+  "aka": [
+   "胡珊"
+  ]
+ },
+ "trebbiano": {
+  "zh": "特雷比奥罗",
+  "name": "Trebbiano",
+  "aka": [
+   "棠比内洛"
+  ]
+ },
+ "malvasia-bianca": {
+  "zh": "白玛尔维萨",
+  "name": "Malvasia Bianca",
+  "aka": [
+   "玛尔维萨"
+  ]
+ },
+ "viura": {
+  "zh": "维尤拉",
+  "name": "Viura / Macabeo",
+  "aka": [
+   "马卡贝奥",
+   "马家婆"
+  ]
+ },
+ "tinta-francisca": {
+  "zh": "弗朗西斯卡红",
+  "name": "Tinta Francisca",
+  "aka": []
+ },
+ "semillon": {
+  "zh": "赛美蓉",
+  "name": "Sémillon",
+  "aka": []
+ },
+ "chardonnay": {
+  "zh": "霞多丽",
+  "name": "Chardonnay",
+  "aka": []
+ },
+ "sauvignon-blanc": {
+  "zh": "长相思",
+  "name": "Sauvignon Blanc",
+  "aka": []
+ },
+ "clairette": {
+  "zh": "克莱雷",
+  "name": "Clairette",
+  "aka": []
+ },
+ "grenache-blanc": {
+  "zh": "白歌海娜",
+  "name": "Grenache Blanc",
+  "aka": []
+ },
+ "picpoul-noir": {
+  "zh": "黑皮克葡",
+  "name": "Piquepoul Noir",
+  "aka": []
+ },
+ "riesling": {
+  "zh": "雷司令",
+  "name": "Riesling",
+  "aka": []
+ },
+ "charbono": {
+  "zh": "夏波诺",
+  "name": "Charbono",
+  "aka": []
+ },
+ "carcajolo": {
+  "zh": "卡尔卡约洛",
+  "name": "Carcajolo Nero",
+  "aka": [
+   "卡尔卡古洛"
+  ]
+ },
+ "graciano": {
+  "zh": "格拉西亚诺",
+  "name": "Graciano",
+  "aka": [
+   "格拉西亚",
+   "Tintilla de Rota"
+  ]
+ },
+ "caino": {
+  "zh": "卡伊尼奥",
+  "name": "Caíño Tinto",
+  "aka": [
+   "Caiño Tinto"
+  ]
+ },
+ "fogoneu": {
+  "zh": "福戈内乌",
+  "name": "Fogoneu",
+  "aka": [
+   "Fogoneu"
+  ]
+ },
+ "castellana-negra": {
+  "zh": "黑卡斯特亚纳",
+  "name": "Castellana Negra",
+  "aka": [
+   "Castellana Negra"
+  ]
+ },
+ "grand-noir": {
+  "zh": "格朗诺瓦",
+  "name": "Grand Noir",
+  "aka": []
+ },
+ "tarrango": {
+  "zh": "塔兰戈",
+  "name": "Tarrango"
+ },
+ "albillo": {
+  "zh": "阿尔比略",
+  "name": "Albillo Mayor",
+  "aka": [
+   "Albillo"
+  ]
+ }
+}

@@ -1,0 +1,397 @@
+O trimbach-pinot-noir | Maison Trimbach Alsace Pinot Noir Réserve
+B saint-verny-privilege | Desprat Saint-Verny Privilège Rouge Côtes d’Auvergne
+B brun-lancien | Jean-Paul Brun Terres Dorées L’Ancien Beaujolais <Domaine des Terres Dorées>
+O duboeuf-nouveau | Georges Duboeuf Beaujolais Nouveau
+O pierreux-brouilly | Château de Pierreux Brouilly
+O thillardon-chenas-vibrations | Domaine Thillardon Chénas Vibrations
+O javernand-chiroubles-vieilles-vignes | Château de Javernand Chiroubles Vieilles Vignes
+O thivin-cote-de-brouilly | Château Thivin Côte de Brouilly Les Sept Vignes
+O grand-cour-fleurie | Domaine de la Grand’Cour Fleurie Clos de la Grand’Cour
+B marrans-fleurie | Domaine des Marrans Fleurie Clos du Pavillon
+O chateau-de-julienas-1582 | Château de Juliénas Cuvée 1582 Juliénas
+O foillard-morgon | Jean Foillard Morgon Côte du Py <Domaine Jean Foillard>
+B lapierre-morgon | Marcel Lapierre Morgon <Domaine Marcel Lapierre>
+B chateau-du-moulin-a-vent | Château du Moulin-à-Vent Couvent des Thorins
+O hospices-de-beaujeu-regnie | Hospices de Beaujeu Régnié
+O mommessin-saint-amour | Mommessin Grand Caractère Saint-Amour
+O duboeuf-beaujolais-villages | Georges Duboeuf Beaujolais-Villages
+B jadot-combe-aux-jacques | Louis Jadot Beaujolais-Villages Combe aux Jacques <Maison Louis Jadot>
+N chateau-bonnet-rouge | Château Bonnet Rouge <André Lurton>
+B mouton-cadet | Mouton Cadet Rouge <Baron Philippe de Rothschild>
+O thomas-barton-bordeaux | Thomas Barton Réserve Bordeaux Rouge <Barton & Guestier>
+O calvet-prestige-bordeaux | Calvet Prestige Bordeaux Rouge
+N baron-de-lestac | Baron de Lestac Bordeaux Rouge <Castel>
+O reignac | Grand Vin de Reignac <Château de Reignac>
+B marjosse | Château Marjosse Rouge
+B clarendelle | Clarendelle Bordeaux Rouge <Clarence Dillon Wines>
+O mont-perat | Château Mont-Pérat Rouge <Despagne>
+O tour-de-mirambeau | Château Tour de Mirambeau Rouge <Despagne>
+O legende-bordeaux | Légende R Bordeaux Rouge <Domaines Barons de Rothschild (Lafite)>
+O saga-bordeaux | Saga R Bordeaux Rouge <Domaines Barons de Rothschild (Lafite)>
+O paradis-casseuil | Château Paradis Casseuil <Domaines Barons de Rothschild (Lafite)>
+O malesan-bordeaux | Malesan Bordeaux Rouge
+O bad-boy | Bad Boy Bordeaux <Thunevin>
+O thieuley | Château Thieuley Rouge <Vignobles Courselle>
+B pey-la-tour | Château Pey La Tour Réserve du Château <Vignobles Dourthe>
+O petit-boyer-blaye | Château Petit Boyer Blaye
+O roc-de-cambes | Roc de Cambes Côtes de Bourg
+B reynon-cadillac | Château Reynon Rouge <Denis Dubourdieu Domaines>
+O canon-pecresse | Château Canon Pécresse
+B aiguilhe-castillon | Château d'Aiguilhe Castillon Côtes de Bordeaux <Château d'Aiguilhe (von Neipperg)>
+B puygueraud | Château Puygueraud
+B dauphine-fronsac | Château de La Dauphine
+N ferrande | Château Ferrande Rouge <Castel>
+O la-tour-carnet | Château La Tour Carnet <Bernard Magrez>
+B belgrave | Château Belgrave
+B cantemerle | Château Cantemerle
+O citran | Château Citran
+B camensac | Château de Camensac
+B la-lagune | Château La Lagune
+B sociando-mallet | Château Sociando-Mallet
+O fleur-de-bouard | La Fleur de Boüard
+O clarke-listrac | Château Clarke
+O fourcas-hosten | Château Fourcas Hosten
+O chateau-de-lussac | Château de Lussac
+B boyd-cantenac | Château Boyd-Cantenac
+B brane-cantenac | Château Brane-Cantenac
+B cantenac-brown | Château Cantenac Brown
+B issan | Château d’Issan
+B dauzac | Château Dauzac
+O desmirail | Château Desmirail
+O du-tertre | Château du Tertre
+O durfort-vivens | Château Durfort-Vivens
+B ferriere | Château Ferrière
+B giscours | Château Giscours
+B kirwan | Château Kirwan
+B labegorce | Château Labégorce
+B lascombes | Château Lascombes
+B malescot-st-exupery | Château Malescot St. Exupéry
+B margaux | Château Margaux
+B pavillon-rouge | Pavillon Rouge du Château Margaux
+B marquis-dalesme | Château Marquis d’Alesme
+B marquis-de-terme | Château Marquis de Terme
+B palmer | Château Palmer
+B pouget | Château Pouget
+B prieure-lichine | Château Prieuré-Lichine
+O rauzan-gassies | Château Rauzan-Gassies
+B rauzan-segla | Château Rauzan-Ségla
+B siran | Château Siran
+O tour-de-by | Château La Tour de By
+B potensac | Château Potensac
+O baudon-terres-brunes | Domaine Baudon Terres Brunes Montagne-Saint-Émilion
+B chasse-spleen | Château Chasse-Spleen
+B maucaillou | Château Maucaillou
+B poujeaux | Château Poujeaux
+N batailley | Château Batailley
+B clerc-milon | Château Clerc Milon
+B croizet-bages | Château Croizet-Bages
+B armailhac | Château d’Armailhac
+B duhart-milon | Château Duhart-Milon
+B grand-puy-ducasse | Château Grand-Puy Ducasse
+B grand-puy-lacoste | Château Grand-Puy-Lacoste
+B haut-bages-liberal | Château Haut-Bages Libéral
+B haut-batailley | Château Haut-Batailley
+B lafite | Château Lafite Rothschild
+B carruades | Carruades de Lafite <Château Lafite Rothschild>
+B latour | Château Latour
+B forts-de-latour | Les Forts de Latour <Château Latour>
+B lynch-bages | Château Lynch-Bages
+B lynch-moussas | Château Lynch-Moussas
+B mouton | Château Mouton Rothschild
+B petit-mouton | Le Petit Mouton de Mouton Rothschild <Château Mouton Rothschild>
+B pedesclaux | Château Pédesclaux
+B pichon-baron | Château Pichon Longueville Baron
+B pichon-comtesse | Château Pichon Longueville Comtesse de Lalande
+B pontet-canet | Château Pontet-Canet
+B pape-clement | Château Pape Clément <Bernard Magrez>
+O bouscaut | Château Bouscaut
+B carbonnieux | Château Carbonnieux
+B fieuzal | Château de Fieuzal
+B haut-bailly | Château Haut-Bailly
+B haut-brion | Château Haut-Brion
+B clarence-de-haut-brion | Le Clarence de Haut-Brion <Château Haut-Brion>
+B latour-martillac | Château Latour-Martillac
+B carmes-haut-brion | Château Les Carmes Haut-Brion
+B malartic-lagraviere | Château Malartic-Lagravière
+B olivier | Château Olivier
+B smith-haut-lafitte | Château Smith Haut Lafitte
+B la-mission-haut-brion | Château La Mission Haut-Brion <Domaine Clarence Dillon>
+B domaine-de-chevalier | Domaine de Chevalier
+B beauregard-pomerol | Château Beauregard
+B clinet | Château Clinet
+B gazin | Château Gazin
+B hosanna | Hosanna <Château Hosanna>
+B eglise-clinet | Château L’Église-Clinet
+B levangile | Château L’Évangile
+B la-conseillante | Château La Conseillante
+B croix-de-gay | Château La Croix de Gay
+B la-fleur-petrus | Château La Fleur-Pétrus
+B lafleur | Château Lafleur
+B latour-a-pomerol | Château Latour à Pomerol
+B nenin | Château Nénin
+B petit-village | Château Petit-Village
+B rouget | Château Rouget
+B trotanoy | Château Trotanoy
+O le-pin | Le Pin
+B petrus | Petrus
+B vieux-chateau-certan | Vieux Château Certan
+O laurets-puisseguin | Château des Laurets
+O dourthe-saint-emilion | Dourthe Saint-Émilion
+B fombrauge | Château Fombrauge <Bernard Magrez>
+B angelus | Château Angélus
+B ausone | Château Ausone
+B beau-sejour-becot | Château Beau-Séjour Bécot
+B beausejour-duffau | Château Beauséjour (héritiers Duffau-Lagarrosse)
+B belair-monange | Château Bélair-Monange
+B canon | Château Canon
+B canon-la-gaffeliere | Château Canon La Gaffelière
+B cheval-blanc | Château Cheval Blanc
+B figeac | Château Figeac
+B fleur-cardinale | Château Fleur Cardinale
+B larcis-ducasse | Château Larcis Ducasse
+B pavie | Château Pavie
+B pavie-macquin | Château Pavie Macquin
+B soutard | Château Soutard
+B troplong-mondot | Château Troplong Mondot
+B trottevieille | Château Trotte Vieille
+B clos-fourtet | Clos Fourtet
+B la-mondotte | La Mondotte
+N tertre-roteboeuf | Tertre Rôteboeuf
+O valandraud | Château Valandraud <Thunevin>
+B calon-segur | Château Calon-Ségur
+B cos-destournel | Château Cos d'Estournel
+B pagodes-de-cos | Les Pagodes de Cos <Château Cos d’Estournel>
+B cos-labory | Château Cos Labory
+O de-pez | Château de Pez
+O haut-marbuzet | Château Haut-Marbuzet
+O laffitte-carcasset | Château Laffitte Carcasset
+B lafon-rochet | Château Lafon-Rochet
+B meyney | Château Meyney
+B montrose | Château Montrose
+B ormes-de-pez | Château Ormes de Pez
+B phelan-segur | Château Phélan Ségur
+O chateau-saint-georges | Château Saint-Georges
+B beychevelle | Château Beychevelle
+B branaire-ducru | Château Branaire-Ducru
+B ducru-beaucaillou | Château Ducru-Beaucaillou
+B gloria | Château Gloria
+B gruaud-larose | Château Gruaud-Larose
+B lagrange-saint-julien | Château Lagrange
+B langoa-barton | Château Langoa Barton
+B leoville-barton | Château Léoville-Barton
+B leoville-las-cases | Château Léoville-Las Cases
+B leoville-poyferre | Château Léoville-Poyferré
+B saint-pierre | Château Saint-Pierre
+B talbot | Château Talbot
+N martet-reserve-famille | Château Martet La Réserve de Famille
+O cantelaudette | Château Cantelaudette Rouge
+N latour-aloxe-corton | Louis Latour Aloxe-Corton Domaine Latour <Maison Louis Latour>
+O bouchard-aine-bourgogne | Bouchard Aîné & Fils Bourgogne Pinot Noir
+N bouchard-bourgogne | Bouchard Père & Fils Bourgogne Pinot Noir
+N boisset-ursulines | Jean-Claude Boisset Bourgogne Pinot Noir Les Ursulines
+O faiveley-bourgogne | Joseph Faiveley Bourgogne Pinot Noir
+B drouhin-bourgogne | Joseph Drouhin Bourgogne Pinot Noir <Maison Joseph Drouhin>
+B jadot-bourgogne | Louis Jadot Bourgogne Pinot Noir “Couvent des Jacobins” <Maison Louis Jadot>
+B louis-latour-bourgogne | Louis Latour Bourgogne Pinot Noir <Maison Louis Latour>
+O comte-armand-auxey | Domaine du Comte Armand Auxey-Duresses Rouge
+B bouchard-greves-enfant-jesus | Bouchard Père & Fils Beaune 1er Cru Grèves Vigne de l’Enfant Jésus
+N chanson-clos-des-feves | Chanson Beaune 1er Cru Clos des Fèves Monopole <Domaine Chanson>
+B drouhin-clos-des-mouches | Joseph Drouhin Beaune Premier Cru Clos des Mouches Rouge <Maison Joseph Drouhin>
+B jadot-clos-des-ursules | Louis Jadot Beaune 1er Cru Clos des Ursules Monopole <Maison Louis Jadot>
+O drouhin-cote-de-beaune-villages | Joseph Drouhin Côte de Beaune-Villages <Maison Joseph Drouhin>
+B vogue-bonnes-mares | Domaine Comte Georges de Vogüé Bonnes-Mares
+O rousseau-chambertin | Domaine Armand Rousseau Chambertin Grand Cru
+O amiot-servelle-chambolle | Domaine Amiot-Servelle Chambolle-Musigny
+O roumier-chambolle | Domaine Georges Roumier Chambolle-Musigny
+O hudelot-noellat | Domaine Hudelot-Noëllat Chambolle-Musigny
+B trapet-chapelle | Domaine Trapet Père & Fils Chapelle-Chambertin Grand Cru
+O arlaud-charmes-chambertin | Domaine Arlaud Charmes-Chambertin Grand Cru
+O fontaine-gagnard-chassagne-rouge | Domaine Fontaine-Gagnard Chassagne-Montrachet Rouge
+O tollot-beaut-chorey | Domaine Tollot-Beaut Chorey-lès-Beaune
+B faiveley-clos-de-beze | Domaine Faiveley Chambertin-Clos de Bèze Grand Cru
+O ponsot-clos-de-la-roche | Domaine Ponsot Clos de la Roche Vieilles Vignes
+B clos-de-tart | Clos de Tart Grand Cru Monopole
+N bichot-clos-de-vougeot | Albert Bichot Clos de Vougeot Grand Cru Domaine du Clos Frantin
+O meo-camuzet-clos-de-vougeot | Domaine Méo-Camuzet Clos de Vougeot Grand Cru
+O clos-des-lambrays | Domaine des Lambrays Clos des Lambrays Grand Cru
+O dujac-clos-saint-denis | Domaine Dujac Clos Saint-Denis Grand Cru
+O faiveley-clos-des-cortons | Domaine Faiveley Corton Clos des Cortons Faiveley Grand Cru Monopole
+B louis-latour-corton-grancey | Louis Latour Château Corton Grancey Grand Cru <Maison Louis Latour>
+O emmanuel-rouget | Emmanuel Rouget Échezeaux Grand Cru <Domaine Emmanuel Rouget>
+N mongeard-echezeaux | Domaine Mongeard-Mugneret Échezeaux Grand Cru
+N gelin-fixin | Domaine Pierre Gelin Fixin
+O rousseau-clos-saint-jacques | Domaine Armand Rousseau Gevrey-Chambertin 1er Cru Clos Saint-Jacques
+O claude-dugat | Claude Dugat Gevrey-Chambertin <Domaine Claude Dugat>
+O denis-mortet | Domaine Denis Mortet Gevrey-Chambertin Mes Cinq Terroirs
+O dugat-py | Domaine Dugat-Py Gevrey-Chambertin Cœur de Roy Très Vieilles Vignes
+O drouhin-gevrey | Joseph Drouhin Gevrey-Chambertin <Maison Joseph Drouhin>
+O joblot-givry-preface | Domaine Joblot Givry Préface Rouge
+O drc-grands-echezeaux | Domaine de la Romanée-Conti · Grands-Échezeaux Grand Cru
+O laurent-ponsot-griotte | Laurent Ponsot Griotte-Chambertin Grand Cru Cuvée du Saule
+O nicolas-potel-hautes-beaune | Nicolas Potel Bourgogne Hautes-Côtes de Beaune Rouge <Maison Nicolas Potel>
+N bichot-hautes-cotes-de-nuits | Albert Bichot Bourgogne Hautes-Côtes de Nuits Les Dames Huguettes
+O dampt-irancy | Vignoble Dampt Irancy <Vignoble Dampt (Dampt Frères)>
+O lamarche-grande-rue | Domaine Nicole Lamarche La Grande Rue Grand Cru Monopole
+N liger-belair-la-romanee | Domaine du Comte Liger-Belair La Romanée
+O drc-la-tache | Domaine de la Romanée-Conti · La Tâche Grand Cru
+O claire-naudin-ladoix | Claire Naudin Ladoix 1er Cru La Corvée Rouge <Domaine Naudin-Ferrand (Claire Naudin)>
+O rossignol-trapet-latricieres | Domaine Rossignol-Trapet Latricières-Chambertin Grand Cru
+O lapalus-macon-pierreclos | Domaine Lapalus Mâcon-Pierreclos Rouge
+O bachelet-monnot-maranges | Domaine Bachelet-Monnot Maranges 1er Cru La Fussière Rouge
+N jadot-marsannay | Louis Jadot Marsannay Clos du Roy <Maison Louis Jadot>
+O rebourseau-mazis | Domaine Henri Rebourseau Mazis-Chambertin Grand Cru
+O henri-richard-mazoyeres | Domaine Henri Richard Mazoyères-Chambertin Grand Cru
+B faiveley-mercurey-framboisiere | Domaine Faiveley Mercurey La Framboisière Monopole
+O hubert-lignier-monthelie | Domaine Hubert Lignier Monthelie 1er Cru Sur la Velle
+O dujac-morey | Domaine Dujac Morey-Saint-Denis
+O hubert-lignier | Domaine Hubert Lignier Morey-Saint-Denis Trilogie
+O perrot-minot | Domaine Perrot-Minot Morey-Saint-Denis En la Rue de Vergy
+B vogue-musigny | Domaine Comte Georges de Vogüé Musigny Grand Cru Vieilles Vignes
+O leroy-musigny | Domaine Leroy Musigny Grand Cru
+O arnoux-lachaux | Domaine Arnoux-Lachaux Nuits-Saint-Georges Les Poisets
+O faiveley-nuits-porets | Domaine Faiveley Nuits-Saint-Georges 1er Cru Les Porêts Saint-Georges
+O henri-gouges | Domaine Henri Gouges Nuits-Saint-Georges
+O mugnier-marechale | Jacques-Frédéric Mugnier Nuits-Saint-Georges 1er Cru Clos de la Maréchale Monopole <Domaine Jacques-Frédéric Mugnier>
+O robert-chevillon | Domaine Robert Chevillon Nuits-Saint-Georges Vieilles Vignes
+B drouhin-cote-de-nuits-villages | Joseph Drouhin Côte de Nuits-Villages <Maison Joseph Drouhin>
+O chandon-briailles-pernand | Domaine Chandon de Briailles Pernand-Vergelesses 1er Cru Île des Vergelesses Rouge
+B courcel-pommard-rugiens | Domaine de Courcel Pommard 1er Cru Les Rugiens
+O comte-armand-epeneaux | Domaine du Comte Armand Pommard 1er Cru Clos des Epeneaux Monopole
+O drc-richebourg | Domaine de la Romanée-Conti · Richebourg Grand Cru
+O romanee-conti | Domaine de la Romanée-Conti · Romanée-Conti Grand Cru
+O drc-romanee-saint-vivant | Domaine de la Romanée-Conti · Romanée-Saint-Vivant Grand Cru
+O mugneret-gibourg-ruchottes | Domaine Georges Mugneret-Gibourg Ruchottes-Chambertin Grand Cru
+O antonin-rodet-rully-rouge | Antonin Rodet Rully Rouge
+B buisson-saint-romain | Domaine Henri & Gilles Buisson Saint-Romain Sous Roche Rouge
+O jadot-santenay-clos-de-malte | Louis Jadot Santenay Clos de Malte Rouge <Maison Louis Jadot>
+O bize-savigny | Domaine Simon Bize et Fils Savigny-lès-Beaune
+B bouchard-volnay-caillerets | Bouchard Père & Fils Volnay 1er Cru Caillerets Ancienne Cuvée Carnot
+O pousse-dor | Domaine de la Pousse d’Or Volnay 1er Cru Clos de la Bousse d’Or Monopole
+O montille | Domaine de Montille Volnay 1er Cru Les Mitans
+O angerville-volnay | Domaine Marquis d’Angerville Volnay 1er Cru Clos des Ducs
+O lafarge-volnay | Domaine Michel Lafarge Volnay
+O eugenie-vosne | Domaine d’Eugénie Vosne-Romanée
+O grivot-vosne | Domaine Jean Grivot Vosne-Romanée
+B michel-gros-clos-des-reas | Domaine Michel Gros Vosne-Romanée 1er Cru Clos des Réas
+O cathiard-vosne | Domaine Sylvain Cathiard Vosne-Romanée 1er Cru En Orveaux
+O vougeraie-clos-du-prieure | Domaine de la Vougeraie Vougeot Clos du Prieuré Monopole Rouge
+O pouillon-mareuil-rouge | R. Pouillon & Fils Coteaux Champenois Mareuil Rouge
+O vaccelli-ajaccio | Domaine de Vaccelli Ajaccio Rouge
+O reserve-du-president-corse | Réserve du Président Corse Rouge
+O canarelli-figari | Clos Canarelli Corse Figari Rouge
+O arena-grotte-di-sole | Domaine Jean-Baptiste Arena Patrimonio Grotte di Sole Rouge
+O ganevat | Anne & Jean-François Ganevat Mon Rouge <Domaine Ganevat>
+B rolet-arbois-trousseau | Domaine Rolet Arbois Trousseau
+O tissot-poulsard | Domaine Stéphane Tissot Arbois Poulsard Vieilles Vignes
+O grange-des-peres | Domaine de la Grange des Pères Rouge
+O fat-bastard-pinot-noir | Fat Bastard Pinot Noir
+O gerard-bertrand-cigalus | Gérard Bertrand Cigalus Rouge
+O daumas-gassac | Mas de Daumas Gassac Rouge
+O voulte-gasparets-romain-pauc | Château La Voulte-Gasparets Cuvée Romain Pauc Corbières-Boutenac
+O voulte-gasparets-corbieres | Château La Voulte-Gasparets Corbières
+O estanilles-faugeres | Château des Estanilles Faugères
+O bertrand-berge-megalithes | Domaine Bertrand-Bergé Fitou Les Mégalithes
+O hospitalet-la-clape | Château l’Hospitalet La Clape <Gérard Bertrand>
+O lorgeril-la-liviniere | Famille de Lorgeril Grande Cuvée Minervois-La Livinière <Maison Lorgeril>
+O escalette-grand-pas | Domaine du Pas de l'Escalette Le Grand Pas
+O mas-jullien | Mas Jullien Autour de Jonquières
+O ostal-cazes-minervois | Domaine L’Ostal Cazes Estibals Minervois <Famille Jean-Michel Cazes>
+N roche-mazet | Roche Mazet Cabernet Sauvignon <Castel>
+O aussieres-a | A d’Aussières Rouge <Domaine d’Aussières>
+B arrogant-frog | Arrogant Frog Cabernet Sauvignon Merlot <Domaines Paul Mas>
+O paul-mas | Paul Mas Estate Single Vineyard Collection Merlot <Domaines Paul Mas>
+O gerard-bertrand-cote-des-roses | Gérard Bertrand Côte des Roses Pinot Noir
+O jp-chenet | J.P. Chenet Cabernet-Syrah
+N maison-castel-cabernet | Maison Castel Cabernet Sauvignon IGP Pays d’Oc
+O hortus-bergerie-pic-saint-loup | Bergerie de l'Hortus Rouge Pic Saint-Loup <Domaine de l'Hortus>
+O clos-bagatelle-origine | Clos Bagatelle À l’Origine Saint-Chinian
+O plaisance-grand-lopin-anjou | Château de Plaisance Anjou Rouge Grand Lopin
+O butte-bourgueil | Domaine de la Butte Bourgueil Le Pied de la Butte
+N baudry-grezeaux | Bernard Baudry Chinon Les Grézeaux <Domaine Bernard Baudry>
+N joguet-dioterie | Charles Joguet Chinon Clos de la Dioterie <Domaine Charles Joguet>
+N bougrier-chinon | Famille Bougrier Chinon Confidences
+O taluau-saint-nicolas | Joël Taluau Saint-Nicolas-de-Bourgueil
+N crochet-sancerre-rouge | Lucien Crochet Sancerre Rouge La Croix du Roy
+O guiberteau-les-moulins-saumur | Domaine Guiberteau Saumur Rouge Les Moulins
+O clos-rougeard | Clos Rougeard Saumur-Champigny Le Bourg
+B roches-neuves-saumur-champigny | Domaine des Roches Neuves Saumur-Champigny
+O marionnet-touraine-gamay | Henry Marionnet Domaine de la Charmoise Touraine Gamay
+N trevallon | Domaine de Trévallon Rouge
+O vignelaure-rouge | Château Vignelaure Rouge Coteaux d’Aix-en-Provence
+O pibarnon-bandol | Château de Pibarnon Bandol Rouge
+O tempier-bandol | Domaine Tempier Bandol Rouge “Lulu & Lucien”
+O mas-de-la-dame-stele | Mas de la Dame La Stèle Rouge Les Baux-de-Provence
+O berne-cotes-de-provence | Berne Grande Récolte Côtes de Provence Rouge <Château de Berne>
+O chateau-simone-palette | Château Simone Palette Rouge
+O rhonea-dom-venitia | Rhonéa Dom Venitia Beaumes de Venise
+O brunely-cairanne | Domaine Brunely Cairanne Rouge
+O brusset-cairanne-travers | Domaine Brusset Cairanne Les Travers
+N delas-saint-esprit | Delas Saint-Esprit Côtes-du-Rhône Rouge <Delas Frères>
+B guigal-cotes-du-rhone | E. Guigal Côtes du Rhône Rouge
+B perrin-reserve | Famille Perrin Côtes du Rhône Réserve Rouge
+B chapoutier-belleruche | M. Chapoutier Belleruche Côtes-du-Rhône Rouge
+B louis-bernard-cotes-du-rhone | Louis Bernard Côtes du Rhône Rouge <Maison Louis Bernard>
+N ogier-artesis | Ogier Artésis Côtes du Rhône Rouge Bio <Maison Ogier>
+O jaboulet-parallele-45 | Paul Jaboulet Aîné Côtes du Rhône Parallèle 45 Rouge
+O vidal-fleury-cotes-du-rhone | Vidal-Fleury Côtes du Rhône Rouge
+O cellier-dauphins-signature-villages | Cellier des Dauphins Signature Côtes du Rhône Villages
+B beaucastel | Château de Beaucastel Châteauneuf-du-Pape Rouge
+O nerthe-cdp | Château La Nerthe Châteauneuf-du-Pape Rouge
+O mont-redon-cdp | Château Mont-Redon Châteauneuf-du-Pape Rouge
+B rayas | Château Rayas Châteauneuf-du-Pape Réservé
+B clos-des-papes | Clos des Papes Châteauneuf-du-Pape Rouge
+O janasse-cdp | Domaine de la Janasse Châteauneuf-du-Pape Rouge
+O pegau-reservee | Domaine du Pégau Châteauneuf-du-Pape Cuvée Réservée Rouge
+O guigal-chateauneuf | E. Guigal Châteauneuf-du-Pape Rouge
+B la-fiole-du-pape | La Fiole du Pape Châteauneuf-du-Pape Rouge <Maison Brotte>
+O vieux-telegraphe | Domaine du Vieux Télégraphe Châteauneuf-du-Pape La Crau Rouge <Vignobles Brunier>
+O voge-cornas | Domaine Alain Voge Cornas Les Chailles
+O clape-cornas | Domaine Auguste Clape Cornas
+O colombo-cornas | Jean-Luc Colombo Cornas
+O allemand-cornas | Thierry Allemand Cornas Chaillot
+B jamet-cote-rotie | Domaine Jamet Côte-Rôtie
+O gerin-champin | Domaine Jean-Michel Gerin Côte-Rôtie Champin le Seigneur
+B rostaing-ampodium | Domaine Rostaing Côte-Rôtie Ampodium
+O ogier-cote-rotie | Stéphane Ogier Côte-Rôtie Mon Village <Domaine Stéphane Ogier>
+B guigal-la-landonne | E. Guigal Côte-Rôtie La Landonne
+O guigal-brune-et-blonde | E. Guigal Côte-Rôtie Brune et Blonde
+O cave-de-tain-crozes | Cave de Tain Crozes-Hermitage Nobles Rives
+B chapoutier-les-meysonniers | M. Chapoutier Crozes-Hermitage Les Meysonniers
+B jaboulet-thalabert | Paul Jaboulet Aîné Crozes-Hermitage Domaine de Thalabert
+B saint-cosme-gigondas | Château de Saint Cosme Gigondas
+O santa-duc-gigondas | Domaine Santa Duc Gigondas Aux Lieux-Dits
+B chave-hermitage | Domaine Jean-Louis Chave Hermitage Rouge
+B chapoutier-le-pavillon | M. Chapoutier Ermitage Le Pavillon
+B jaboulet-la-chapelle | Paul Jaboulet Aîné Hermitage La Chapelle
+O brunel-gardine-lirac | Brunel de la Gardine Lirac
+O citadelle-artemes | Domaine de la Citadelle Les Artèmes Rouge
+O mourgues-gres-galets-rouges | Château Mourgues du Grès Galets Rouges
+O perrin-grand-prebois-rasteau | Famille Perrin Le Grand Prébois Rasteau
+O gonon-saint-joseph | Pierre Gonon Saint-Joseph Rouge <Domaine Pierre Gonon>
+O guigal-saint-joseph | E. Guigal Saint-Joseph Rouge
+O cuilleron-saint-joseph | Yves Cuilleron Saint-Joseph Les Serines
+B la-vieille-ferme | La Vieille Ferme Rouge <Famille Perrin>
+O santa-duc-les-aubes | Domaine Santa Duc Vacqueyras Les Aubes
+B pesquie-ventoux | Château Pesquié Terrasses Ventoux
+O perrin-vinsobres | Famille Perrin Vinsobres Les Cornuds
+O clos-des-fees-sorcieres | Domaine du Clos des Fées Les Sorcières
+O gauby-vieilles | Domaine Gauby Vieilles Vignes Rouge
+O lafage-authentique | Domaine Lafage Cuvée Authentique Côtes du Roussillon Rouge
+O paulilles-jules-pams | Les Clos de Paulilles Cuvée Jules Pams Collioure
+O mas-amiel-maury | Mas Amiel Vintage Maury
+O chapoutier-roussillon-villages | M. Chapoutier Côtes du Roussillon Villages
+N cruet-mondeuse | Cave de Cruet Mondeuse Cœur de Combe
+O verdots-bergerac | Vignoble des Verdots Originel Bergerac Rouge
+O baron-ardeuil-buzet | Baron d’Ardeuil Buzet Rouge <Les Vignerons de Buzet>
+B cedre-cahors | Château du Cèdre Cahors Extra Libre
+O triguedina-cahors | Clos Triguedina Cahors
+N mas-del-perie-cahors | Mas del Périé Cahors B763 <Fabien Jouves>
+O bellevue-la-foret-fronton | Château Bellevue la Forêt Caprice Fronton Rouge
+O rotier-renaissance-gaillac | Domaine Rotier Gaillac Renaissance Rouge
+O arretxea-irouleguy | Domaine Arretxea Irouléguy Tradition Rouge
+B montus-madiran | Château Montus Madiran Rouge <Vignobles Brumont>
+O bouscasse-reserve-madiran | Alain Brumont La Réserve de Bouscassé Madiran <Vignobles Brumont>
+O laurens-marcillac-flars | Domaine Laurens Marcillac Flars Rouge
+O elian-da-ros-chante-coucou | Domaine Elian Da Ros Côtes du Marmandais Chante Coucou Rouge
+O tiregand-pecharmant | Château de Tiregand Pécharmant
+O plaimont-saint-mont | Plaimont L’Empreinte de Saint Mont Rouge <Producteurs Plaimont>

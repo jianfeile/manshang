@@ -1,0 +1,96 @@
+{
+ "group": "sy2",
+ "bottles": [
+  {
+   "id": "buttergin",
+   "product": "自制黄油洗金酒：Kilner 式 1L 方形铁丝扣瓶，白瓷塞红胶圈，牛皮纸标，酒色淡黄",
+   "builderDoubt": "转到约 35 度时瓶子两侧偏黑，这是引擎对方瓶折射的表现，正面看不到",
+   "photoChecked": true
+  },
+  {
+   "id": "cocorum",
+   "product": "自制椰子朗姆：圆锥形铁丝扣瓶，瓶底和酒里有烤椰片，胶带标加麻绳牛皮纸吊牌",
+   "builderDoubt": "椰片没对过照片，边缘焦色偏均匀",
+   "photoChecked": true
+  },
+  {
+   "id": "gingersy",
+   "product": "自制甜姜汁：16oz 挤压瓶，两条胶带加星期圆贴，瓶旁一块切开的鲜姜（倒酒时自动收走）",
+   "builderDoubt": "瓶身应是半透明软塑料，现在还是有点像玻璃；姜块没对过照片",
+   "photoChecked": true
+  },
+  {
+   "id": "rich",
+   "product": "自制浓糖浆 2:1：波士顿圆瓶，黑盖，备料表格标，糖浆近乎无色",
+   "builderDoubt": "透明糖浆的瓶子两侧偏灰黑；从背面看标签被放大成一整条色带，都是引擎效果",
+   "photoChecked": true
+  },
+  {
+   "id": "pandan",
+   "product": "自制斑斓糖浆：Kilner 式细高方扣瓶，瓶里三片斑斓叶（正面两片、背面一片），牛皮纸标",
+   "builderDoubt": "瓶形对过照片，叶子没有。糖浆垫了一层不透明的酒色，不如真糖浆通透",
+   "photoChecked": true
+  },
+  {
+   "id": "whey",
+   "product": "自制乳清糖液：Duran 式 500ml 蓝盖实验室瓶，白刻度，胶带标，奶白浑浊",
+   "builderDoubt": "白刻度印在奶白液体上很淡；没有放 Duran 的商标",
+   "photoChecked": true
+  },
+  {
+   "id": "lemonsh",
+   "product": "自制柠檬糖液：Mason 16oz 罐，银色螺圈盖，Mason 凸字，罐壁贴着柠檬皮",
+   "builderDoubt": "柠檬皮两端偏平，没对过照片；凸字叠在柠檬皮上略乱",
+   "photoChecked": true
+  },
+  {
+   "id": "dillsh",
+   "product": "自制莳萝酸甜汁：圆形铁丝扣瓶，瓶里莳萝枝，牛皮纸横标，浑浊黄绿",
+   "builderDoubt": "瓶形对过同类照片，莳萝没有。莳萝是贴着瓶壁的弯曲贴图，凑近看偏平、偏规整",
+   "photoChecked": true
+  },
+  {
+   "id": "cocosy",
+   "product": "自制盐曲椰子糖浆：法式方瓶，白盖，备料表格标，淡粉色",
+   "builderDoubt": "法式方瓶没有搜过照片，按了解做的；液体颜色偏平",
+   "photoChecked": false
+  },
+  {
+   "id": "colasy",
+   "product": "自制可乐糖浆：Duran 式蓝盖瓶，白刻度，胶带标，深褐近黑",
+   "builderDoubt": "没有放 Duran 的商标，其余没看出明显问题",
+   "photoChecked": true
+  },
+  {
+   "id": "eucal",
+   "product": "自制尤加利糖浆：Weck 式果汁瓶，玻璃盖、橙色胶圈、钢夹，瓶里一枝圆叶尤加利，底部胶带标",
+   "builderDoubt": "Weck 瓶和尤加利叶都没搜照片，按了解做的；玻璃盖是半透明贴图，不是真折射",
+   "photoChecked": false
+  },
+  {
+   "id": "buckw",
+   "product": "自制炒荞麦糖液：大一号波士顿圆瓶，金色盖，牛皮纸标上画了荞麦粒",
+   "builderDoubt": "金色盖是自己配的，照片里多为黑盖",
+   "photoChecked": true
+  },
+  {
+   "id": "spicran",
+   "product": "自制香料蔓越莓酱：Kilner 式方形卡扣罐，橙色胶圈、钢丝扣，深红酱里可见整颗蔓越莓",
+   "builderDoubt": "罐壁一圈略发粉，是酒色内芯和玻璃之间的缝；玻璃盖是半透明贴图",
+   "photoChecked": true
+  },
+  {
+   "id": "spicesy",
+   "product": "自制香料糖浆：法式方瓶，黑盖，肉桂卷和八角贴着玻璃，牛皮纸标",
+   "builderDoubt": "法式方瓶、肉桂和八角都没有搜过照片；斜看时瓶边有一道比糖浆浅的边",
+   "photoChecked": false
+  },
+  {
+   "id": "lavhoney",
+   "product": "自制薰衣草蜂蜜：六角蜜罐，淡紫格子布盖，麻绳蝴蝶结，插三枝薰衣草",
+   "builderDoubt": "布盖顶面的格子呈放射状，正面看不明显；照片里的蜜罐多为金属盖加麻绳吊牌，布盖是按任务要求加的",
+   "photoChecked": true
+  }
+ ],
+ "builderNotes": "15 样全部做完，只写了两个文件：bot/js/b/sy2.js 和 bot/dev/art/sy2.js。\n\n检查情况：\n- 两个文件都通过 node --check，酒标没有缺图。\n- 正面每瓶都看过。去盖倾倒除 colasy 外都看过；转 35 度看了 8 瓶，转 140 或 180 度看了 11 瓶，每瓶至少看过一个转角。吊牌镜像、肉桂戳出玻璃、薰衣草梗悬空都已修好，最后几张图里没再看到报错、悬空零件或镜像文字。\n- 最后一轮只调了表格标上的日期位置、删了没用到的图，之后只重看了正面。\n- 分组图在 bot/dev/out/sy2-all1.jpg 和 bot/dev/out/sy2-all2.jpg。前一张只加载 sy2，后一张加载了所有组的文件，也没报错。\n\n照片说明：photoChecked 指容器外形看过同类真品照片。看的是必应搜索页的缩略图，凭眼睛对比，没有逐像素量。法式方瓶和 Weck 瓶没看；姜、斑斓叶、莳萝、尤加利、肉桂、八角、椰片这些内容物都没对过照片。\n\n瓶形一共 10 种，任务写的是 5–6 种，为了让相邻的不重样多做了几种。标上有手写英文名和日期，一部分盖了“满上”小红章，没有用任何品牌商标。我自己开的浏览器标签页已关。"
+}

@@ -1,0 +1,132 @@
+[
+{
+"id": "w-lafite",
+"seq": 1,
+"zh": "拉菲古堡",
+"name": "Château Lafite Rothschild",
+"country": "法国",
+"region": "波尔多",
+"sub": "波亚克",
+"wave": 0
+},
+{
+"id": "w-latour",
+"seq": 2,
+"zh": "拉图",
+"name": "Château Latour",
+"country": "法国",
+"region": "波尔多",
+"sub": "波亚克",
+"wave": 0
+},
+{
+"id": "w-margaux",
+"seq": 3,
+"zh": "玛歌",
+"name": "Château Margaux",
+"country": "法国",
+"region": "波尔多",
+"sub": "玛歌",
+"wave": 0
+},
+{
+"id": "w-mouton",
+"seq": 4,
+"zh": "木桐",
+"name": "Château Mouton Rothschild",
+"country": "法国",
+"region": "波尔多",
+"sub": "波亚克",
+"wave": 0
+},
+{
+"id": "w-haut-brion",
+"seq": 5,
+"zh": "侯伯王",
+"name": "Château Haut-Brion",
+"country": "法国",
+"region": "波尔多",
+"sub": "佩萨克-雷奥良",
+"wave": 0
+},
+{
+"id": "w-cos-destournel",
+"seq": 6,
+"zh": "爱士图尔",
+"name": "Château Cos d'Estournel",
+"country": "法国",
+"region": "波尔多",
+"sub": "圣埃斯泰夫",
+"wave": 0
+},
+{
+"id": "w-palmer",
+"seq": 7,
+"zh": "宝马庄",
+"name": "Château Palmer",
+"country": "法国",
+"region": "波尔多",
+"sub": "玛歌",
+"wave": 0
+},
+{
+"id": "w-beychevelle",
+"seq": 8,
+"zh": "龙船",
+"name": "Château Beychevelle",
+"country": "法国",
+"region": "波尔多",
+"sub": "圣朱利安",
+"wave": 0
+},
+{
+"id": "w-lynch-bages",
+"seq": 9,
+"zh": "靓茨伯",
+"name": "Château Lynch-Bages",
+"country": "法国",
+"region": "波尔多",
+"sub": "波亚克",
+"wave": 0
+},
+{
+"id": "w-carruades",
+"seq": 10,
+"zh": "拉菲珍宝",
+"name": "Carruades de Lafite",
+"country": "法国",
+"region": "波尔多",
+"sub": "波亚克",
+"wave": 0
+},
+{
+"id": "w-petrus",
+"seq": 11,
+"zh": "柏图斯",
+"name": "Petrus",
+"country": "法国",
+"region": "波尔多",
+"sub": "波美侯",
+"wave": 0
+},
+{
+"id": "w-cheval-blanc",
+"seq": 12,
+"zh": "白马",
+"name": "Château Cheval Blanc",
+"country": "法国",
+"region": "波尔多",
+"sub": "圣埃美隆",
+"wave": 0
+},
+{
+"id": "w-figeac",
+"seq": 13,
+"zh": "飞卓",
+"name": "Château Figeac",
+"country": "法国",
+"region": "波尔多",
+"sub": "圣埃美隆",
+"wave": 0
+}
+]

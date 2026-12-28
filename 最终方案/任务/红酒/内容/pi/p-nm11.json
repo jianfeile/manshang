@@ -1,0 +1,267 @@
+[
+ {
+  "id": "w-cakebread-cabernet",
+  "seq": null,
+  "zh": "蛋糕面包 纳帕谷 赤霞珠",
+  "aka": [
+   "凯克布雷德"
+  ],
+  "name": "Cakebread Cellars Napa Valley Cabernet Sauvignon",
+  "maker": "Cakebread Cellars",
+  "reg": "us-napa",
+  "where": "美国 > 加利福尼亚 > 纳帕谷",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "这是真姓，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-groth-cabernet",
+  "seq": null,
+  "zh": "格罗斯 奥克维尔 赤霞珠",
+  "aka": [
+   "古鲁斯"
+  ],
+  "name": "Groth Oakville Cabernet Sauvignon",
+  "maker": "Groth Vineyards & Winery",
+  "reg": "us-napa-oakville",
+  "where": "美国 > 加利福尼亚 > 纳帕谷 > 奥克维尔",
+  "grapes": [
+   "赤霞珠",
+   "梅洛"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "头一个拿满分的加州赤霞珠（别写分数），要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-nickel-nickel",
+  "seq": null,
+  "zh": "尼克尔 苏伦格园 赤霞珠",
+  "aka": [
+   "镍与镍"
+  ],
+  "name": "Nickel & Nickel John C. Sullenger Vineyard Cabernet Sauvignon",
+  "maker": "Nickel & Nickel",
+  "reg": "us-napa-oakville",
+  "where": "美国 > 加利福尼亚 > 纳帕谷 > 奥克维尔",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "远年那家人的，只做单一园",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-staglin",
+  "seq": null,
+  "zh": "斯塔格林 庄园 赤霞珠",
+  "aka": [
+   "史德林"
+  ],
+  "name": "Staglin Family Vineyard Estate Cabernet Sauvignon",
+  "maker": "Staglin Family Vineyard",
+  "reg": "us-napa-rutherford",
+  "where": "美国 > 加利福尼亚 > 纳帕谷 > 卢瑟福",
+  "grapes": [
+   "赤霞珠",
+   "品丽珠",
+   "小维多"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "卢瑟福坡地",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-freemark-abbey",
+  "seq": null,
+  "zh": "自由马克修道院 纳帕谷 赤霞珠",
+  "aka": [
+   "弗里马克"
+  ],
+  "name": "Freemark Abbey Napa Valley Cabernet Sauvignon",
+  "maker": "Freemark Abbey",
+  "reg": "us-napa",
+  "where": "美国 > 加利福尼亚 > 纳帕谷",
+  "grapes": [
+   "赤霞珠",
+   "品丽珠",
+   "小维多",
+   "梅洛"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "1976 年巴黎品酒会上场的一家；从来不是修道院，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-hess-cabernet",
+  "seq": null,
+  "zh": "赫斯 阿洛米园 赤霞珠",
+  "aka": [
+   "海丝"
+  ],
+  "name": "Hess Allomi Vineyard Napa Valley Cabernet Sauvignon",
+  "maker": "Hess Persson Estates",
+  "reg": "us-napa",
+  "where": "美国 > 加利福尼亚 > 纳帕谷",
+  "grapes": [
+   "赤霞珠",
+   "小西拉",
+   "马尔贝克",
+   "小维多"
+  ],
+  "tier": "常见",
+  "cls": "",
+  "why": "酒庄里有一座现代美术馆，要核；产区看挑的那款挂",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-clos-du-val",
+  "seq": null,
+  "zh": "杜瓦尔 纳帕谷 赤霞珠",
+  "aka": [
+   "克洛杜瓦"
+  ],
+  "name": "Clos Du Val Napa Valley Cabernet Sauvignon",
+  "maker": "Clos Du Val",
+  "reg": "us-napa",
+  "where": "美国 > 加利福尼亚 > 纳帕谷",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "1976 年巴黎品酒会上场的一家，要核；产区看酒标挂",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-trefethen",
+  "seq": null,
+  "zh": "特雷费森 橡树丘 赤霞珠",
+  "aka": [
+   "翠菲登"
+  ],
+  "name": "Trefethen Oak Knoll District Cabernet Sauvignon",
+  "maker": "Trefethen Family Vineyards",
+  "reg": "us-napa-oakknoll",
+  "where": "美国 > 加利福尼亚 > 纳帕谷 > 橡树丘",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "这一片还没有酒；有座 1886 年的木楼，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-simi-cabernet",
+  "seq": null,
+  "zh": "西蜜 赤霞珠",
+  "aka": [
+   "思美"
+  ],
+  "name": "SIMI Cabernet Sauvignon",
+  "maker": "SIMI Winery",
+  "reg": "us-sonoma",
+  "where": "美国 > 加利福尼亚 > 索诺玛县",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "tier": "常见",
+  "cls": "",
+  "why": "1876 年起，禁酒令那几年靠祭酒撑过来，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-seghesio-zinfandel",
+  "seq": null,
+  "zh": "塞格西奥 索诺玛 仙粉黛",
+  "aka": [
+   "塞吉欧"
+  ],
+  "name": "Seghesio Sonoma County Zinfandel",
+  "maker": "Seghesio Family Vineyards",
+  "reg": "us-sonoma",
+  "where": "美国 > 加利福尼亚 > 索诺玛县",
+  "grapes": [
+   "仙粉黛"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "索诺玛老意大利家族",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-chateau-st-jean",
+  "seq": null,
+  "zh": "圣让堡 五种葡萄",
+  "aka": [
+   "圣琼"
+  ],
+  "name": "Chateau St. Jean Cinq Cépages",
+  "maker": "Chateau St. Jean",
+  "reg": "us-sonoma",
+  "where": "美国 > 加利福尼亚 > 索诺玛县",
+  "grapes": [
+   "赤霞珠",
+   "马尔贝克",
+   "梅洛",
+   "品丽珠",
+   "小维多"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "索诺玛谷；产区看酒标挂",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-daou-cabernet",
+  "seq": null,
+  "zh": "道乌 帕索罗布尔斯 赤霞珠",
+  "aka": [
+   "道 酒庄"
+  ],
+  "name": "DAOU Paso Robles Cabernet Sauvignon",
+  "maker": "DAOU Vineyards",
+  "reg": "us-paso",
+  "where": "美国 > 加利福尼亚 > 帕索罗布尔斯",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "tier": "常见",
+  "cls": "",
+  "why": "黎巴嫩出来的两兄弟，2023 年卖给了富邑，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ }
+]

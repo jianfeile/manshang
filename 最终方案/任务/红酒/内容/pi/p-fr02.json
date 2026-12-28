@@ -1,0 +1,249 @@
+[
+{
+"id": "w-cantemerle",
+"seq": null,
+"zh": "佳得美",
+"aka": [
+"佳得美庄园"
+],
+"name": "Château Cantemerle",
+"maker": "Château Cantemerle",
+"reg": "fr-bordeaux-haut-medoc",
+"where": "法国 > 波尔多 > 梅多克 > 上梅多克",
+"grapes": [
+"赤霞珠",
+"梅洛"
+],
+"grapesFrom": "记忆",
+"tier": "代表",
+"cls": "1855 五级庄",
+"why": "1855 五级庄，1856 年补进名单的，列级庄里价钱靠下。",
+"band": "",
+"note": "价：E.Leclerc 2026-12-25 标 23.75 欧（2023 年份）。中文名取自京东的品牌筛选栏，没看到单独的在售链接。",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://en.wikipedia.org/wiki/Bordeaux_Wine_Official_Classification_of_1855",
+"https://www.e.leclerc/cat/vins-de-bordeaux?page=2"
+]
+},
+{
+"id": "w-la-tour-carnet",
+"seq": null,
+"zh": "拉图嘉利",
+"aka": [
+"拉图嘉利庄园"
+],
+"name": "Château La Tour Carnet",
+"maker": "Bernard Magrez",
+"reg": "fr-bordeaux-haut-medoc",
+"where": "法国 > 波尔多 > 梅多克 > 上梅多克",
+"grapes": [
+"梅洛",
+"赤霞珠"
+],
+"grapesFrom": "记忆",
+"tier": "常见",
+"cls": "1855 四级庄",
+"why": "1855 四级庄，2026 年 12 月什么值得买上到手一百七十多块，列级庄里算便宜的。",
+"band": "",
+"note": "名字里也有“拉图”，跟一级庄拉图没关系，别当成拉图买。",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://en.wikipedia.org/wiki/Bordeaux_Wine_Official_Classification_of_1855",
+"https://www.smzdm.com/sou/4851/",
+"https://www.jd.com/jiage/12259441f7710d3473f3a.html"
+]
+},
+{
+"id": "w-sociando-mallet",
+"seq": null,
+"zh": "索西安多马莱",
+"aka": [],
+"name": "Château Sociando-Mallet",
+"maker": "Château Sociando-Mallet",
+"reg": "fr-bordeaux-haut-medoc",
+"where": "法国 > 波尔多 > 梅多克 > 上梅多克",
+"grapes": [
+"赤霞珠",
+"梅洛"
+],
+"grapesFrom": "记忆",
+"tier": "代表",
+"cls": "",
+"why": "哪个名单都没进、也不去申请，口碑却不输列级庄，懂行的人最爱举的例子。",
+"band": "",
+"note": "价：E.Leclerc 2026-12-25 标 29.95 欧（2023 年份）。",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://en.wikipedia.org/wiki/Cru_Bourgeois",
+"https://www.e.leclerc/cat/vins-de-bordeaux?page=5"
+]
+},
+{
+"id": "w-montrose",
+"seq": null,
+"zh": "玫瑰山",
+"aka": [
+"玫瑰庄园",
+"梦玫瑰"
+],
+"name": "Château Montrose",
+"maker": "Château Montrose",
+"reg": "fr-bordeaux-saint-estephe",
+"where": "法国 > 波尔多 > 梅多克 > 圣埃斯泰夫",
+"grapes": [
+"赤霞珠",
+"梅洛"
+],
+"grapesFrom": "记忆",
+"tier": "名庄",
+"cls": "1855 二级庄",
+"why": "1855 二级庄，圣埃斯泰夫最耐放的代表。",
+"band": "",
+"note": "京东上写“玫瑰庄园”。",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": [
+"https://en.wikipedia.org/wiki/Bordeaux_Wine_Official_Classification_of_1855",
+"https://www.jd.com/tupian/122596fb597b06ca4e36b.html",
+"https://www.jd.com/tupian/12259df906008efb72bcb.html"
+]
+},
+{
+"id": "w-calon-segur",
+"seq": null,
+"zh": "凯隆世家",
+"aka": [
+"凯龙世家"
+],
+"name": "Château Calon-Ségur",
+"maker": "Château Calon-Ségur",
+"reg": "fr-bordeaux-saint-estephe",
+"where": "法国 > 波尔多 > 梅多克 > 圣埃斯泰夫",
+"grapes": [
+"赤霞珠",
+"梅洛",
+"品丽珠"
+],
+"grapesFrom": "记忆",
+"tier": "名庄",
+"cls": "1855 三级庄",
+"why": "1855 三级庄，酒标上一颗大爱心，送人、摆婚宴的多。",
+"band": "",
+"note": "中文名取自京东上这家的副牌。",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://en.wikipedia.org/wiki/Bordeaux_Wine_Official_Classification_of_1855"
+]
+},
+{
+"id": "w-pagodes-de-cos",
+"seq": null,
+"zh": "爱士图尔副牌",
+"aka": [
+"爱士图尔宝塔"
+],
+"name": "Les Pagodes de Cos",
+"maker": "Château Cos d’Estournel",
+"reg": "fr-bordeaux-saint-estephe",
+"where": "法国 > 波尔多 > 梅多克 > 圣埃斯泰夫",
+"grapes": [
+"赤霞珠",
+"梅洛"
+],
+"grapesFrom": "记忆",
+"tier": "代表",
+"cls": "爱士图尔的副牌",
+"why": "爱士图尔的副牌，比一级庄的副牌便宜一大截，国内有卖。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://www.jd.com/tupian/122596fb597b06ca4e36b.html"
+]
+},
+{
+"id": "w-phelan-segur",
+"seq": null,
+"zh": "飞龙世家",
+"aka": [
+"菲兰世家"
+],
+"name": "Château Phélan Ségur",
+"maker": "Château Phélan Ségur",
+"reg": "fr-bordeaux-saint-estephe",
+"where": "法国 > 波尔多 > 梅多克 > 圣埃斯泰夫",
+"grapes": [
+"赤霞珠",
+"梅洛"
+],
+"grapesFrom": "记忆",
+"tier": "代表",
+"cls": "",
+"why": "圣埃斯泰夫没进 1855 名单里最好的几家之一，2003 年评过特等中级庄。",
+"band": "",
+"note": "2025 年中级庄特等名单上没有它。",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": [
+"https://en.wikipedia.org/wiki/Cru_Bourgeois"
+]
+},
+{
+"id": "w-laffitte-carcasset",
+"seq": null,
+"zh": "拉斐特卡尔卡塞",
+"aka": [],
+"name": "Château Laffitte Carcasset",
+"maker": "Château Laffitte Carcasset",
+"reg": "fr-bordeaux-saint-estephe",
+"where": "法国 > 波尔多 > 梅多克 > 圣埃斯泰夫",
+"grapes": [
+"赤霞珠",
+"梅洛"
+],
+"grapesFrom": "记忆",
+"tier": "代表",
+"cls": "2025 特等中级庄",
+"why": "2025 年 14 家特等中级庄之一。",
+"band": "",
+"note": "名字跟拉菲像，两家没有关系，页面上要提醒。",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": []
+},
+{
+"id": "w-pichon-baron",
+"seq": null,
+"zh": "碧尚男爵",
+"aka": [
+"男爵古堡"
+],
+"name": "Château Pichon Longueville Baron",
+"maker": "Château Pichon Baron",
+"reg": "fr-bordeaux-pauillac",
+"where": "法国 > 波尔多 > 梅多克 > 波亚克",
+"grapes": [
+"赤霞珠",
+"梅洛"
+],
+"grapesFrom": "记忆",
+"tier": "名庄",
+"cls": "1855 二级庄",
+"why": "1855 二级庄，京东上叫“碧尚男爵”，跟对门的女爵是一对。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://en.wikipedia.org/wiki/Bordeaux_Wine_Official_Classification_of_1855",
+"https://www.jd.com/tupian/12259e389bb2cfe385287.html",
+"https://www.jd.com/tupian/12259df906008efb72bcb.html"
+]
+}
+]

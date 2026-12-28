@@ -1,0 +1,48 @@
+# svermouth ['甜味美思', '红味美思', '甜红味美思', '甜红威末酒', '香艾酒（台湾叫法）', '味美思酒（海关商品名）'] | Vermouth rosso（意大利语）/ Sweet vermouth（英语）；网站照着画的瓶子是 Martini Rosso | it-IT Vermut rosso 韦尔木特 罗索（重音在“韦尔”和“罗”，只当参考）
+数 ["15度：大体对，但不同资料不一样。Difford's 和荷兰零售商写15度，德文维基写14.4度，马天尼官网没标。建议写“约15度”。依据 https://www.diffordsguide.com/beer-wine-spirits/223/martini-rosso-vermouth 、https://www.drankgigant.nl/martini-rosso.html 、https://de.wikipedia.org/wiki/Martini_%26_Rossi", "每100毫升14.5克糖：对得上。Difford's 写每升140到150克，正好在中间，也过了欧盟“甜”的线（每升130克）。Open Food Facts 用户上传的是11.1克，比网站少3.4克，但同页热量倒推约13.5克，不太可信。依据 https://www.diffordsguide.com/beer-wine-spirits/223/martini-rosso-vermouth 、https://world.openfoodfacts.org/product/5010677915007", "酸0.45克：没找到能核的来源，不能说对也不能说错，建议标成估计值。", "苦2/5：没有官方刻度可核。官方和 Difford's 都写苦甜参半，2/5说得过去，但属于主观打分。依据 https://www.martini.com/how-to-drink-martini/ 和 https://www.diffordsguide.com/beer-wine-spirits/223/martini-rosso-vermouth", "替代写“波特酒加一滴苦精”：靠谱。有调酒作者明说波特缺草药香料味、可以加芳香苦精补；另一家专业菜谱用茶色波特代替甜味美思。建议写明用茶色波特，换了以后更圆、果味更重。依据 https://cocktailswithsuderman.substack.com/p/cocktail-question-port-in-cocktails 和 https://www.americastestkitchen.com/recipes/13493-chancellor"]
+没查到 ["马天尼官网没写红款的度数、糖和配料表；这几个数靠的是 Difford's、零售商和用户上传的数据。", '酸0.45克没找到来源可核。', '各国度数到底差多少没查清：14.4度只有德文维基写了，它没注明出处，也没看到德国酒标原文。', '对菊科植物过敏的人能不能喝，没查到针对味美思的权威说法（欧洲药监局只讲了苦艾草药制剂）。', '马天尼红款的品牌官方中文名没查到。', '当地人怎么喝只查到品牌官方和国际调酒师协会的写法，都灵产区协会网站上没找到喝法。', '这轮搜索额度基本用完，主要靠直接打开官网和已知网页核对，中文资料查得少。']
+0 【叫什么】(两处独立来源) 名字来自德语 Wermut，就是苦艾这种草。 ｜ rosso 是意大利语的“红”。朗读用意大利语拼法 vermut，重音在前半截（Treccani 词典）。中文叫法不统一：中文维基的尼格罗尼页写甜红味美思，曼哈顿页写甜红威末酒，台湾叫香艾酒；海关商品名是味美思酒。 ｜ martini.com/a-guide-to-vermouth/ treccani.it/vocabolario/vermut/
+1 【是什么】(两处独立来源) 它不是烈酒，是加了草药、糖和酒精的葡萄酒。 ｜  ｜ martini.com/a-guide-to-vermouth/ en.wikipedia.org/wiki/Vermouth
+2 【是什么】(官方说的) 欧盟规定：葡萄酒占75%以上，14.5度到不满22度，要有蒿草味。 ｜ 蒿草味指蒿属植物，苦艾就是其中一种。还必须额外加过酒精；每升130克糖以上才能标“甜”。 ｜ legislation.gov.uk/eur/2014/251/article/3 legislation.gov.uk/eur/2014/251/annex/II
+3 【从哪来】(两处独立来源) 老家是意大利都灵，十八世纪后半叶时兴起来。 ｜  ｜ martini.com/our-heritage/history-of-vermouth/ de.wikipedia.org/wiki/Wermut_(Getränk)
+4 【从哪来】(说法不一) 常说1786年都灵的卡尔帕诺首创，但这说法是后人补记的。 ｜ 卡尔帕诺自家官网说是他首创；意大利文维基说他是把做法变成了生意，不算真正发明。 ｜ carpano.com/en/the-history/ http://saperebere.com/vermouth/
+5 【从哪来】(两处独立来源) 马天尼1863年成立，第二年在都灵旁的佩西奥内建厂，至今还在用。 ｜ 红款的配方是合伙人罗西调的（官网）。1993年公司归了百加得。 ｜ martini.com/heritage/ martini.com/casa-martini/
+6 【怎么做的】(两处独立来源) 第一步：挑清淡的葡萄酒打底，现在多半是白葡萄酒。 ｜ Food Network 说甜红款是用红葡萄酒做的，跟这几家对不上；都灵的产区协会说白的红的都行。 ｜ martini.com/a-guide-to-vermouth/ diffordsguide.com/beer-wine-spirits/category/55/rosso/rouge/rojo-sweet
+7 【怎么做的】(两处独立来源) 第二步：干草药泡在酒精和水里十五到二十天，泡出浓汁。 ｜ 天数是都灵味美思协会写的，马天尼自己没写天数。 ｜ vermouthditorino.org/leredita-del-vermouth-di-torino/ martini.com/a-guide-to-vermouth/
+8 【怎么做的】(两处独立来源) 第三步：葡萄酒里化进糖，兑草药浓汁，再加酒精提度数。 ｜ 加酒精这一下是马天尼写的，协会那页没单独写。 ｜ martini.com/a-guide-to-vermouth/ vermouthditorino.org/leredita-del-vermouth-di-torino/
+9 【怎么做的】(两处独立来源) 第四步：加焦糖调成红棕色，这红不是葡萄皮来的。 ｜ 马天尼官网把红款的颜色比作红木。少数牌子真用红葡萄酒打底，是例外（VinePair）。 ｜ martini.com/a-guide-to-vermouth/ diffordsguide.com/beer-wine-spirits/category/55/rosso/rouge/rojo-sweet
+10 【怎么做的】(两处独立来源) 第五步：静置、降温、滤清，再装瓶。 ｜ 降温是让酒石结晶、好滤掉（Difford's）；静置、过滤、装瓶是协会写的。马天尼官网没写这一步。 ｜ diffordsguide.com/beer-wine-spirits/category/55/rosso/rouge/rojo-sweet vermouthditorino.org/leredita-del-vermouth-di-torino/
+11 【怎么做的】(官方说的) 马天尼用四十多种草药，官方说只有两个人知道配方。 ｜ Difford's 点名的有苦艾、苦木、夏香薄荷等。都灵味美思常用的还有肉桂、肉豆蔻、丁香、苦橙皮（产区协会），不等于马天尼一定用了。 ｜ bacardilimited.com/our-brands/martini/ diffordsguide.com/beer-wine-spirits/223/martini-rosso-vermouth
+12 【度数和糖】(说法不一) 马天尼红，英国和荷兰的资料写15度，德文维基写14.4度。 ｜ 马天尼官网没标度数；vermouth101 提醒各国卖的内容可能不一样。欧盟规定味美思至少14.5度，德文维基把14.4度的红款叫“葡萄酒开胃酒”，但没给出处。 ｜ diffordsguide.com/beer-wine-spirits/223/martini-rosso-vermouth drankgigant.nl/martini-rosso.html
+13 【度数和糖】(说法不一) 每100毫升大约14到15克糖，够得上欧盟“甜”的标准。 ｜ 14到15克出自 Difford's。Open Food Facts 上用户传的是11.1克，但同页热量倒推约13.5克，自己对不上。 ｜ diffordsguide.com/beer-wine-spirits/223/martini-rosso-vermouth legislation.gov.uk/eur/2014/251/article/6
+14 【什么味道】(两处独立来源) 闻着有水果和香料味，还带点烟叶、月桂叶香。 ｜ 香料味两边都写了；水果、烟叶、月桂叶出自 Difford's。 ｜ diffordsguide.com/beer-wine-spirits/223/martini-rosso-vermouth winestyle.ru/products/Martini-Rosso.html
+15 【什么味道】(两处独立来源) 喝着像可乐里加了肉桂和甘草。 ｜ Difford's 讲的就是马天尼红，还提到浓缩咖啡、八角、肉豆蔻；Food Network 讲的是甜味美思这一类，还提到西梅和香草太妃糖。 ｜ diffordsguide.com/beer-wine-spirits/223/martini-rosso-vermouth foodnetwork.com/how-to/packages/food-network-essentials/what-is-vermou
+16 【什么味道】(两处独立来源) 又甜又苦：先是软软的甜，苦味跟着就上来。 ｜  ｜ martini.com/how-to-drink-martini/ diffordsguide.com/beer-wine-spirits/223/martini-rosso-vermouth
+17 【什么味道】(两处独立来源) 咽下去苦甜味留得久，还有淡淡的香料味。 ｜  ｜ martini.com/how-to-drink-martini/ diffordsguide.com/beer-wine-spirits/223/martini-rosso-vermouth
+18 【怎么喝】(两处独立来源) 官方最简单的喝法：75毫升倒在冰块上，直接喝。 ｜ 75毫升是马天尼写的，它只说加个装饰，没说加什么；Difford's 也说这类酒加冰净饮很好。 ｜ martini.com/drinks/rosso-on-the-rocks/ diffordsguide.com/beer-wine-spirits/category/55/rosso/rouge/rojo-sweet
+19 【怎么喝】(官方说的) 兑汤力水：一比一，加冰，放一片橙子。 ｜ 官方还推荐兑普罗塞克起泡酒和一点苏打水，也放橙片。 ｜ martini.com/how-to-drink-martini/
+20 【怎么喝】(两处独立来源) 美国佬：它和金巴利各30毫升，加冰，再加一点苏打水。 ｜ IBA：直接在矮杯里调，放半片橙子和柠檬皮。马天尼自家版用自家苦酒，两样各35毫升配70毫升苏打。 ｜ iba-world.com/iba-cocktail/americano/ martini.com/drinks/martini-americano/
+21 【怎么喝】(两处独立来源) 尼格罗尼：它、金酒、金巴利各30毫升，加满冰轻轻搅。 ｜ 矮杯，放半片橙子。把金酒换成45毫升威士忌，搅冰后滤进鸡尾酒杯，就是花花公子（IBA）。 ｜ iba-world.com/iba-cocktail/negroni/ martini.com/drinks/martini-negroni/
+22 【怎么喝】(官方说的) 曼哈顿：20毫升它配50毫升黑麦威士忌，加几滴苦精搅冰。 ｜ 搅完滤进冰过的鸡尾酒杯，放一颗樱桃。IBA 是国际调酒师协会。 ｜ iba-world.com/iba-cocktail/manhattan/
+23 【怎么喝】(两处独立来源) 冰到9到13度就好，太冷香味出不来。 ｜ 温度是美国进口商给的（48到55华氏度）；“别太冷”是马天尼说的。 ｜ martini.com/how-to-drink-martini/ alpenz.com/storage_and_handling_guidance.html
+24 【调酒里干什么】(两处独立来源) 它给酒加甜味和香料味，还能压住金巴利的苦。 ｜ 压金巴利的苦出自 VinePair；维基还说它能把整杯的度数拉低。 ｜ vinepair.com/articles/best-sweet-vermouth-cocktails/ en.wikipedia.org/wiki/Vermouth
+25 【调酒里干什么】(两处独立来源) 跟威士忌、金酒、金巴利搭最稳。 ｜  ｜ vinepair.com/articles/best-sweet-vermouth-cocktails/ iba-world.com/iba-cocktail/negroni/
+26 【调酒里干什么】(两处独立来源) 常见的错：开了很久、又没进冰箱的，还拿来调酒。 ｜ 另一个错是用摇的：尼格罗尼、曼哈顿这种全是酒的，要搅不要摇（Difford's、IBA）。 ｜ vinepair.com/articles/bartenders-best-at-home-manhattan-recipe/ salon.com/2021/10/22/want-to-make-a-better-manhattan-pay-close-attenti
+27 【怎么挑】(两处独立来源) 瓶上写 Rosso、Rouge 或 Sweet 的是甜的，写 Extra Dry 的不甜。 ｜ 欧盟规定 extra dry 每升不到30克糖，sweet 每升130克以上。 ｜ diffordsguide.com/beer-wine-spirits/category/55/rosso/rouge/rojo-sweet legislation.gov.uk/eur/2014/251/article/6
+28 【怎么挑】(官方说的) 写 Vermouth di Torino 的，必须在皮埃蒙特大区做，至少16度。 ｜ 再写 Superiore 的至少17度，葡萄酒一半以上来自当地。网站画的马天尼红是15度，没到这条线，别把它写成“都灵味美思”产区酒。 ｜ gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1
+29 【怎么挑】(两处独立来源) 同类里 Antica Formula 香草味重，Punt e Mes 更苦，Dolin 红更清淡。 ｜ Punt e Mes 意思是“一点半”，来历有两种说法：酒厂说是股市涨了一点半，VinePair 说是一份甜配半份苦。 ｜ carpano.com/en/antica-formula/ vinepair.com/buy-this-booze/9-best-vermouth-manhattan/
+30 【怎么放】(两处独立来源) 没开的放阴凉、不见光的地方，进口商说最多放两年。 ｜ 进口商给的温度是10到18度左右。买的时候别拿落灰的瓶子（vermouth101）。 ｜ alpenz.com/storage_and_handling_guidance.html martini.com/what-is-dry-vermouth/
+31 【怎么放】(两处独立来源) 开了就当葡萄酒看：盖紧，放冰箱。 ｜  ｜ martini.com/a-guide-to-vermouth/ vinepair.com/articles/half-bottle-vermouth-hack/
+32 【怎么放】(说法不一) 开瓶后多半说一个月内喝完，也有说三周或两三个月。 ｜ 马天尼说一个月左右；进口商说一到三周；荷兰零售商写两个月；英文维基写一到三个月。喝得慢就买375毫升的小瓶（VinePair）。 ｜ martini.com/a-guide-to-vermouth/ alpenz.com/storage_and_handling_guidance.html
+33 【怎么放】(两处独立来源) 坏了先是没香气、味道发平，再放会变色、有醋味。 ｜ 刚过最好喝的时候，还能拿来做菜（vermouth101）。 ｜ martini.com/a-guide-to-vermouth/ vinepair.com/articles/half-bottle-vermouth-hack/
+34 【别搞混】(两处独立来源) 马天尼是牌子，也是一杯鸡尾酒的名字，那杯用的是干味美思。 ｜  ｜ en.wikipedia.org/wiki/Martini_(cocktail) martini.com/a-guide-to-vermouth/
+35 【别搞混】(只有一处) 别跟苦艾酒（absinthe）弄混，那是45度往上的烈酒。 ｜ 中文里味美思有时也被写成“苦艾酒”，所以最容易搞错。 ｜ zh.wikipedia.org/wiki/苦艾酒 zh.wikipedia.org/wiki/味美思
+36 【没有它怎么办】(两处独立来源) 茶色波特酒能顶：更圆、果味更重，就是少了草药味。 ｜ 也有人拿阿玛罗这类意大利苦甜酒顶（Food Network、VinePair）。 ｜ cocktailswithsuderman.substack.com/p/cocktail-question-port-in-cocktai americastestkitchen.com/recipes/13493-chancellor
+37 【没有它怎么办】(只有一处) 波特里滴点苦精，正好补上香料味，这个换法靠谱。 ｜ 加苦精只有第一处明写，嫌不够甜还可以加一小勺糖浆；第二处只说波特可以一比一换。 ｜ cocktailswithsuderman.substack.com/p/cocktail-question-port-in-cocktai cozymeal.com/magazine/vermouth-substitutes
+38 【喝之前】(官方说的) 它含亚硫酸盐，有哮喘的人更容易起反应，会喘、咳或起疹。 ｜ 哮喘这句出自克利夫兰诊所；含亚硫酸盐是 Difford's 和 Open Food Facts 写的。欧盟规定每升超过10毫克就得在标签上写明。 ｜ my.clevelandclinic.org/health/diseases/11323-sulfite-sensitivity diffordsguide.com/beer-wine-spirits/223/martini-rosso-vermouth
+39 【喝之前】(官方说的) 怀孕、备孕的人和没成年的人，都别喝。 ｜  ｜ cdc.gov/alcohol-pregnancy/about/index.html who.int/zh/news-room/fact-sheets/detail/alcohol
+40 【喝之前】(官方说的) 正在吃安眠药、降压药、降糖药或抗生素，别喝酒。 ｜ 美国国家酒精研究机构列的，还包括抗过敏药、止痛药和抗凝血药。 ｜ niaaa.nih.gov/publications/brochures-and-fact-sheets/harmful-interacti
+41 【有意思的事】(只有一处) 007 小说里，邦德点的第一杯酒是美国佬，不是马天尼。 ｜ 说的是第一本小说《皇家赌场》。英文维基的小说条目没提美国佬，只讲了后来那杯自创的马天尼。 ｜ en.wikipedia.org/wiki/Americano_(cocktail)
+42 【有意思的事】(说法不一) 尼格罗尼伯爵1919年发明那杯酒的故事，至今没有定论。 ｜ 三样等量的配方，1929年印在法国的书里。 ｜ en.wikipedia.org/wiki/Negroni diffordsguide.com/g/1078/negroni-cocktail/history
+43 【有意思的事】(只有一处) 电影《土拨鼠之日》里，女主角点的就是它加冰、加一条果皮。 ｜ 文章说，这是因为导演的太太平时就这么喝。 ｜ vinepair.com/articles/groundhog-day-sweet-vermouth-on-the-rocks-drink/
+44 【搭什么吃】(两处独立来源) 配火腿腊肠、老奶酪和橄榄。 ｜ 老奶酪出自马天尼；腌肉和橄榄两边都写了（进口商讲的是 Dolin 红）。 ｜ martini.com/how-to-drink-martini/ alpenz.com/producer-dolin.html

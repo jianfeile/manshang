@@ -1,0 +1,2417 @@
+[
+{
+"k": "原料名",
+"at": [
+"js/app.js:545"
+],
+"ctx": "`}</button><button class=\"sub\" id=\"wNew\" type=\"button\">${T`列表里没有？自己加原料`}</button></div><div id=\"wBox\" hidden class=\"two\"><label>${T('原料名')}<input id=\"wN\" maxlength=\"${Z ? 8 : 22}\"></label><label>${T`颜色`}<input id=\"wC\" type=\"colo"
+},
+{
+"k": "颜色",
+"at": [
+"js/app.js:545"
+],
+"ctx": "加原料`}</button></div><div id=\"wBox\" hidden class=\"two\"><label>${T('原料名')}<input id=\"wN\" maxlength=\"${Z ? 8 : 22}\"></label><label>${T`颜色`}<input id=\"wC\" type=\"color\" value=\"#e08a4a\"></label><label>${T`酒精度`}<input id=\"wA\" type=\""
+},
+{
+"k": "酒精度",
+"at": [
+"js/app.js:545"
+],
+"ctx": "料名')}<input id=\"wN\" maxlength=\"${Z ? 8 : 22}\"></label><label>${T`颜色`}<input id=\"wC\" type=\"color\" value=\"#e08a4a\"></label><label>${T`酒精度`}<input id=\"wA\" type=\"number\" inputmode=\"decimal\" min=\"0\" max=\"95\" value=\"0\"></label><labe"
+},
+{
+"k": "质地",
+"at": [
+"js/app.js:545"
+],
+"ctx": "ue=\"#e08a4a\"></label><label>${T`酒精度`}<input id=\"wA\" type=\"number\" inputmode=\"decimal\" min=\"0\" max=\"95\" value=\"0\"></label><label>${T`质地`}<select id=\"wL\">${opt('tinted', T('透明¦这样原料看着什么样'), '')}${opt('cloudy', T('有点浑¦这样原料看着什么样')"
+},
+{
+"k": "透明¦这样原料看着什么样",
+"at": [
+"js/app.js:545"
+],
+"ctx": "input id=\"wA\" type=\"number\" inputmode=\"decimal\" min=\"0\" max=\"95\" value=\"0\"></label><label>${T`质地`}<select id=\"wL\">${opt('tinted', T('透明¦这样原料看着什么样'), '')}${opt('cloudy', T('有点浑¦这样原料看着什么样'), '')}${opt('opaque', T('不透明¦这样原料看着什么样'), '')}</se"
+},
+{
+"k": "有点浑¦这样原料看着什么样",
+"at": [
+"js/app.js:545"
+],
+"ctx": "decimal\" min=\"0\" max=\"95\" value=\"0\"></label><label>${T`质地`}<select id=\"wL\">${opt('tinted', T('透明¦这样原料看着什么样'), '')}${opt('cloudy', T('有点浑¦这样原料看着什么样'), '')}${opt('opaque', T('不透明¦这样原料看着什么样'), '')}</select></label><button class=\"sub\" id=\"wOk"
+},
+{
+"k": "不透明¦这样原料看着什么样",
+"at": [
+"js/app.js:545"
+],
+"ctx": "bel><label>${T`质地`}<select id=\"wL\">${opt('tinted', T('透明¦这样原料看着什么样'), '')}${opt('cloudy', T('有点浑¦这样原料看着什么样'), '')}${opt('opaque', T('不透明¦这样原料看着什么样'), '')}</select></label><button class=\"sub\" id=\"wOk\" type=\"button\">${T`加进列表`}</button></div"
+},
+{
+"k": "加进列表",
+"at": [
+"js/app.js:545"
+],
+"ctx": "y', T('有点浑¦这样原料看着什么样'), '')}${opt('opaque', T('不透明¦这样原料看着什么样'), '')}</select></label><button class=\"sub\" id=\"wOk\" type=\"button\">${T`加进列表`}</button></div> <div class=\"two\"><label>${T`杯子`}<select id=\"wG\">${GL.map(g => opt(g, "
+},
+{
+"k": "杯子",
+"at": [
+"js/app.js:546"
+],
+"ctx": "料看着什么样'), '')}</select></label><button class=\"sub\" id=\"wOk\" type=\"button\">${T`加进列表`}</button></div> <div class=\"two\"><label>${T`杯子`}<select id=\"wG\">${GL.map(g => opt(g, E.G[g].zh, src ? src.glass : 'coupe')).join('')}</se"
+},
+{
+"k": "手法",
+"at": [
+"js/app.js:546"
+],
+"ctx": "wo\"><label>${T`杯子`}<select id=\"wG\">${GL.map(g => opt(g, E.G[g].zh, src ? src.glass : 'coupe')).join('')}</select></label><label>${T`手法`}<select id=\"wH\">${opt('build', HOW.build, src ? src.how : '')}${opt('shake', HOW.shake, s"
+},
+{
+"k": "杯里的冰",
+"at": [
+"js/app.js:546"
+],
+"ctx": "ow : '')}${opt('shake', HOW.shake, src ? src.how : 'shake')}${opt('stir', HOW.stir, src ? src.how : '')}</select></label><label>${T`杯里的冰`}<select id=\"wI\">${[[0, T('不加¦杯里的冰')], ...(few ? [[['1.0', 2][few - 1], [T('一块¦杯里的冰'), T('"
+},
+{
+"k": "不加¦杯里的冰",
+"at": [
+"js/app.js:546"
+],
+"ctx": "ke, src ? src.how : 'shake')}${opt('stir', HOW.stir, src ? src.how : '')}</select></label><label>${T`杯里的冰`}<select id=\"wI\">${[[0, T('不加¦杯里的冰')], ...(few ? [[['1.0', 2][few - 1], [T('一块¦杯里的冰'), T('两块¦杯里的冰')][few - 1]]] : []), [1, T('"
+},
+{
+"k": "一块¦杯里的冰",
+"at": [
+"js/app.js:546"
+],
+"ctx": "ir, src ? src.how : '')}</select></label><label>${T`杯里的冰`}<select id=\"wI\">${[[0, T('不加¦杯里的冰')], ...(few ? [[['1.0', 2][few - 1], [T('一块¦杯里的冰'), T('两块¦杯里的冰')][few - 1]]] : []), [1, T('一块大冰¦杯里的冰')], [3, T('三块¦杯里的冰')], [4, T('四块¦杯里的冰')"
+},
+{
+"k": "两块¦杯里的冰",
+"at": [
+"js/app.js:546"
+],
+"ctx": "how : '')}</select></label><label>${T`杯里的冰`}<select id=\"wI\">${[[0, T('不加¦杯里的冰')], ...(few ? [[['1.0', 2][few - 1], [T('一块¦杯里的冰'), T('两块¦杯里的冰')][few - 1]]] : []), [1, T('一块大冰¦杯里的冰')], [3, T('三块¦杯里的冰')], [4, T('四块¦杯里的冰')], [18, T('碎冰¦"
+},
+{
+"k": "一块大冰¦杯里的冰",
+"at": [
+"js/app.js:546"
+],
+"ctx": "T`杯里的冰`}<select id=\"wI\">${[[0, T('不加¦杯里的冰')], ...(few ? [[['1.0', 2][few - 1], [T('一块¦杯里的冰'), T('两块¦杯里的冰')][few - 1]]] : []), [1, T('一块大冰¦杯里的冰')], [3, T('三块¦杯里的冰')], [4, T('四块¦杯里的冰')], [18, T('碎冰¦杯里的冰')]].map(([v, t]) => `<option valu"
+},
+{
+"k": "三块¦杯里的冰",
+"at": [
+"js/app.js:546"
+],
+"ctx": "I\">${[[0, T('不加¦杯里的冰')], ...(few ? [[['1.0', 2][few - 1], [T('一块¦杯里的冰'), T('两块¦杯里的冰')][few - 1]]] : []), [1, T('一块大冰¦杯里的冰')], [3, T('三块¦杯里的冰')], [4, T('四块¦杯里的冰')], [18, T('碎冰¦杯里的冰')]].map(([v, t]) => `<option value=\"${v}\"${(src ? (s"
+},
+{
+"k": "四块¦杯里的冰",
+"at": [
+"js/app.js:546"
+],
+"ctx": "冰')], ...(few ? [[['1.0', 2][few - 1], [T('一块¦杯里的冰'), T('两块¦杯里的冰')][few - 1]]] : []), [1, T('一块大冰¦杯里的冰')], [3, T('三块¦杯里的冰')], [4, T('四块¦杯里的冰')], [18, T('碎冰¦杯里的冰')]].map(([v, t]) => `<option value=\"${v}\"${(src ? (src.crushed ? 18 : f"
+},
+{
+"k": "碎冰¦杯里的冰",
+"at": [
+"js/app.js:546"
+],
+"ctx": "1.0', 2][few - 1], [T('一块¦杯里的冰'), T('两块¦杯里的冰')][few - 1]]] : []), [1, T('一块大冰¦杯里的冰')], [3, T('三块¦杯里的冰')], [4, T('四块¦杯里的冰')], [18, T('碎冰¦杯里的冰')]].map(([v, t]) => `<option value=\"${v}\"${(src ? (src.crushed ? 18 : few ? ['1.0', 2][few "
+},
+{
+"k": "不放¦不放装饰",
+"at": [
+"js/app.js:546"
+],
+"ctx": "src.ice || 0)]) : 0) === v ? ' selected' : ''}>${t}</option>`).join('')}</select></label><label>${T`装饰`}<select id=\"wD\">${opt('', T('不放¦不放装饰'), '')}${['orange', 'lime', 'lemon', 'cherry', 'mint', 'olive', 'peelO', 'peelL', 'beans', "
+},
+{
+"k": "一句话说说它",
+"at": [
+"js/app.js:546"
+],
+"ctx": "ns', 'pineapple', 'raspberry'].map(g => opt(g, GARN[g], src && src.garn && src.garn[0])).join('')}</select></label></div><label>${T`一句话说说它`}<textarea id=\"wT\" maxlength=\"60\" placeholder=\"${T`比如：下雨天喝的，酸一点`}\">${esc(src ? src.line ||"
+},
+{
+"k": "比如：下雨天喝的，酸一点",
+"at": [
+"js/app.js:546"
+],
+"ctx": "c && src.garn && src.garn[0])).join('')}</select></label></div><label>${T`一句话说说它`}<textarea id=\"wT\" maxlength=\"60\" placeholder=\"${T`比如：下雨天喝的，酸一点`}\">${esc(src ? src.line || '' : '')}</textarea></label> <div class=\"btns\"><p class=\"er"
+},
+{
+"k": "存进酒单",
+"at": [
+"js/app.js:547"
+],
+"ctx": "</textarea></label> <div class=\"btns\"><p class=\"err\" id=\"wE\" role=\"alert\"></p><button class=\"main\" id=\"wSave\" type=\"button\">${T`存进酒单`}</button>${d ? '' : `<button class=\"sub\" id=\"wImp\" type=\"button\">${T`粘贴分享码`}</button>`}</"
+},
+{
+"k": "第 {0} 样原料",
+"at": [
+"js/app.js:548"
+],
+"ctx": "`}</div>`); const rows = () => { $('wIng').innerHTML = it.map((x, i) => `<div class=\"ing\"><select data-k=\"${i}\" aria-label=\"${T`第 ${i + 1} 样原料`}\">${[...CATS, '自己加的'].map(c => { const l = allIng().filter(g => g.cat === c); return l.le"
+},
+{
+"k": "毫升",
+"at": [
+"js/app.js:548"
+],
+"ctx": "in('')}</select><input data-m=\"${i}\" type=\"number\" inputmode=\"decimal\" min=\"1\" max=\"250\" step=\"0.5\" value=\"${x.ml}\" aria-label=\"${T`毫升`}\"><button data-x=\"${i}\" type=\"button\" aria-label=\"${T`去掉这一样`}\">−</button></div>`).join(''"
+},
+{
+"k": "去掉这一样",
+"at": [
+"js/app.js:548"
+],
+"ctx": "de=\"decimal\" min=\"1\" max=\"250\" step=\"0.5\" value=\"${x.ml}\" aria-label=\"${T`毫升`}\"><button data-x=\"${i}\" type=\"button\" aria-label=\"${T`去掉这一样`}\">−</button></div>`).join(''); }; rows(); $('wIng').oninput = e => { const t = e.targ"
+},
+{
+"k": "给原料写个名字",
+"at": [
+"js/app.js:552"
+],
+"ctx": "extContent = ''; } keep(); }; // 没存就关掉也不丢，下次接着写 $('wOk').onclick = () => { const n = $('wN').value.trim(); if (!n) return bad(T('给原料写个名字'), $('wN')); const c = { id: 'u' + Date.now().toString(36), zh: n, en: '', color: $('wC').v"
+},
+{
+"k": "毫升数要大于 0，不要的那一样点右边的减号",
+"at": [
+"js/app.js:554"
+],
+"ctx": "if (!$('wBox').hidden && $('wN').value.trim()) $('wOk').click(); const z = it.findIndex(x => !(x.ml > 0)); if (z >= 0) return bad(T('毫升数要大于 0，不要的那一样点右边的减号'), $('wIng').querySelector(`[data-m=\"${z}\"]`)); const w = shape(), use = it.filter(x "
+},
+{
+"k": "还没写名字",
+"at": [
+"js/app.js:555"
+],
+"ctx": "ilter(x => x.ml > 0), g = E.G[w.glass], tot = use.reduce((a, b) => a + b.ml, 0), room = roomOf(w.glass, w); if (!w.zh) return bad(T('还没写名字'), $('wName')); if (!use.length) return bad(T('至少要有一样原料'), $('wAdd')); if (tot > room"
+},
+{
+"k": "至少要有一样原料",
+"at": [
+"js/app.js:555"
+],
+"ctx": "uce((a, b) => a + b.ml, 0), room = roomOf(w.glass, w); if (!w.zh) return bad(T('还没写名字'), $('wName')); if (!use.length) return bad(T('至少要有一样原料'), $('wAdd')); if (tot > room) return bad(w.ice ? T`一共 ${fmt(tot)} ml，${g.zh}加了冰以后只装得"
+},
+{
+"k": "一共 {0} ml，{1}加了冰以后只装得下约 {2} ml，换大一点的杯子或减量¦第二个空格子是杯子名",
+"at": [
+"js/app.js:556"
+],
+"ctx": "turn bad(T('还没写名字'), $('wName')); if (!use.length) return bad(T('至少要有一样原料'), $('wAdd')); if (tot > room) return bad(w.ice ? T`一共 ${fmt(tot)} ml，${g.zh}加了冰以后只装得下约 ${Math.floor(room / 5) * 5} ml，换大一点的杯子或减量¦第二个空格子是杯子名` : T`一共 ${fmt(tot)} ml，${g.zh}只装得下约 ${Math.floor(room / 5) * 5} ml，换大一点的杯子或减量¦第二个空格子是杯子名`,"
+},
+{
+"k": "一共 {0} ml，{1}只装得下约 {2} ml，换大一点的杯子或减量¦第二个空格子是杯子名",
+"at": [
+"js/app.js:556"
+],
+"ctx": " if (tot > room) return bad(w.ice ? T`一共 ${fmt(tot)} ml，${g.zh}加了冰以后只装得下约 ${Math.floor(room / 5) * 5} ml，换大一点的杯子或减量¦第二个空格子是杯子名` : T`一共 ${fmt(tot)} ml，${g.zh}只装得下约 ${Math.floor(room / 5) * 5} ml，换大一点的杯子或减量¦第二个空格子是杯子名`, $('wG')); const x = make({ ...w, id: edit ? d.id : newId(), items: use }); if (!d)"
+},
+{
+"k": "把朋友发来的整段配方贴进来就行。",
+"at": [
+"js/app.js:565"
+],
+"ctx": "; keepMine(); moreFont(r.zh + r.items.map(i => ing(i.id).zh).join('')); } function importer() { sheet(`<h2>${T`粘贴分享码`}</h2><p>${T`把朋友发来的整段配方贴进来就行。`}</p><textarea id=\"pT\" rows=\"5\" aria-label=\"${T`分享码`}\"></textarea><div class=\"btns\"><p cla"
+},
+{
+"k": "分享码",
+"at": [
+"js/app.js:565"
+],
+"ctx": "('')); } function importer() { sheet(`<h2>${T`粘贴分享码`}</h2><p>${T`把朋友发来的整段配方贴进来就行。`}</p><textarea id=\"pT\" rows=\"5\" aria-label=\"${T`分享码`}\"></textarea><div class=\"btns\"><p class=\"err\" id=\"pE\" role=\"alert\"></p><button class=\"mai"
+},
+{
+"k": "导入",
+"at": [
+"js/app.js:565"
+],
+"ctx": "el=\"${T`分享码`}\"></textarea><div class=\"btns\"><p class=\"err\" id=\"pE\" role=\"alert\"></p><button class=\"main\" id=\"pGo\" type=\"button\">${T`导入`}</button></div>`); $('pGo').onclick = () => { const v = $('pT').value, m = v.match(/(?:分享"
+},
+{
+"k": "没认出分享码，检查一下有没有贴全",
+"at": [
+"js/app.js:565"
+],
+"ctx": "/\\b[a-z0-9]{16,}\\b/gi) || []) if (d = decode(x)) break; /* 哪种语言的页发出来的都认得：整段里头够长、解得开的那一串就是 */ if (!d) return $('pE').textContent = T('没认出分享码，检查一下有没有贴全'); saveMine(d); dlg.close(); toHome(d.id); recipe(d); }; } /* 分享码：字节 -> 36 进制，只有小写字母和数字，"
+},
+{
+"k": "满上¦网站名，海报右上角",
+"at": [
+"js/app.js:587"
+],
+"ctx": ", small(d.zh, 88, z => `400 ${z}px ${F}`, s - m * 2 - 130), ink); if (enOf(d)) wr(d.en, m, 232, `italic 400 46px ${I}`, soft); wr(T('满上¦网站名，海报右上角'), s - m, 128, `400 36px ${F}`, ink, 'right'); if (score) { const w = wr(T('分¦海报上，跟在大号分数后头'"
+},
+{
+"k": "分¦海报上，跟在大号分数后头",
+"at": [
+"js/app.js:587"
+],
+"ctx": ", 232, `italic 400 46px ${I}`, soft); wr(T('满上¦网站名，海报右上角'), s - m, 128, `400 36px ${F}`, ink, 'right'); if (score) { const w = wr(T('分¦海报上，跟在大号分数后头'), s - m, 262, `400 26px ${B}`, soft, 'right'); wr(String(score), s - m - w - 12, 262, `ita"
+},
+{
+"k": "这一杯的海报",
+"at": [
+"js/app.js:591"
+],
+"ctx": " === 'MacIntel' && navigator.maxTouchPoints > 1), name = `${Z ? d.zh : d.zh.replace(/[\\\\/:*?\"<>|]/g, ' ')}.jpg`; sheet(`<h2>${T`这一杯的海报`}</h2><p>${touch ? T('长按图片，存到相册。') : T('右键图片可以另存。')}</p><img alt=\"${T`${esc(d.zh)}的海报¦空格子是"
+},
+{
+"k": "长按图片，存到相册。",
+"at": [
+"js/app.js:591"
+],
+"ctx": ".maxTouchPoints > 1), name = `${Z ? d.zh : d.zh.replace(/[\\\\/:*?\"<>|]/g, ' ')}.jpg`; sheet(`<h2>${T`这一杯的海报`}</h2><p>${touch ? T('长按图片，存到相册。') : T('右键图片可以另存。')}</p><img alt=\"${T`${esc(d.zh)}的海报¦空格子是酒名`}\" src=\"${c.toDataURL('image/jp"
+},
+{
+"k": "右键图片可以另存。",
+"at": [
+"js/app.js:591"
+],
+"ctx": "1), name = `${Z ? d.zh : d.zh.replace(/[\\\\/:*?\"<>|]/g, ' ')}.jpg`; sheet(`<h2>${T`这一杯的海报`}</h2><p>${touch ? T('长按图片，存到相册。') : T('右键图片可以另存。')}</p><img alt=\"${T`${esc(d.zh)}的海报¦空格子是酒名`}\" src=\"${c.toDataURL('image/jpeg', .92)}\">${wx "
+},
+{
+"k": "{0}的海报¦空格子是酒名",
+"at": [
+"js/app.js:591"
+],
+"ctx": "eplace(/[\\\\/:*?\"<>|]/g, ' ')}.jpg`; sheet(`<h2>${T`这一杯的海报`}</h2><p>${touch ? T('长按图片，存到相册。') : T('右键图片可以另存。')}</p><img alt=\"${T`${esc(d.zh)}的海报¦空格子是酒名`}\" src=\"${c.toDataURL('image/jpeg', .92)}\">${wx ? '' : `<div class=\"btns\"><button class=\"m"
+},
+{
+"k": "下载图片",
+"at": [
+"js/app.js:591"
+],
+"ctx": "¦空格子是酒名`}\" src=\"${c.toDataURL('image/jpeg', .92)}\">${wx ? '' : `<div class=\"btns\"><button class=\"main\" id=\"pSave\" type=\"button\">${T`下载图片`}</button></div>`}`); const b = $('pSave'); if (!b) return; // 微信里点下载没有反应，只留长按 const b"
+},
+{
+"k": "没有保存，长按图片也可以¦按钮上的字，没存成时变成这句",
+"at": [
+"js/app.js:593"
+],
+"ctx": "); if (dl) { b.parentNode.hidden = false; b.onclick = () => dl.save({ filename: name, data: blob }).catch(() => { b.textContent = T('没有保存，长按图片也可以¦按钮上的字，没存成时变成这句'); }); } } else if (ios && navigator.canShare && navigator.canShare({ files: [file] }))"
+},
+{
+"k": "存到相册或分享",
+"at": [
+"js/app.js:594"
+],
+"ctx": "片也可以¦按钮上的字，没存成时变成这句'); }); } } else if (ios && navigator.canShare && navigator.canShare({ files: [file] })) { b.textContent = T('存到相册或分享'); b.onclick = () => navigator.share({ files: [file] }).catch(() => { }); } else b.oncl"
+},
+{
+"k": "我的配方¦筛选，自己写的那几杯",
+"at": [
+"js/app.js:600"
+],
+"ctx": "on type=\"button\" data-t=\"${t}\" aria-pressed=\"${F.taste.has(t)}\">${tasteN(t)}</button>`).join(''); const m = mine.length ? { mine: T('我的配方¦筛选，自己写的那几杯') } : {}; $('fBase').innerHTML = `<button type=\"button\" data-o=\"1\" aria-pressed=\"${F.own}\">"
+},
+{
+"k": "我家能调的¦筛选，照家里有的料",
+"at": [
+"js/app.js:600"
+],
+"ctx": ".length ? { mine: T('我的配方¦筛选，自己写的那几杯') } : {}; $('fBase').innerHTML = `<button type=\"button\" data-o=\"1\" aria-pressed=\"${F.own}\">${T('我家能调的¦筛选，照家里有的料')}</button>` + Object.entries({ ...m, ...BASES }).map(([k, v]) => `<button type=\"button\" da"
+},
+{
+"k": "全部 {0} 杯",
+"at": [
+"js/app.js:602",
+"js/about.js:138"
+],
+"ctx": ">${v}</button>`).join(''); } function list() { pk.open && pk.close(); if (!own.size) F.own = false; $('iAll').textContent = T`全部 ${deck.length} 杯`; if (F.base === 'mine' && !mine.length) F.base = ''; chips(); const q = fold(F.q.trim()),"
+},
+{
+"k": "大师¦搜索用的词",
+"at": [
+"js/app.js:602"
+],
+"ctx": "? d.mine : (d.base || '').split(' ').includes(F.base))) && (!q || [...names(d), ALIAS[d.id], ...(d.by ? [...names(MASTERS[d.by]), T('大师¦搜索用的词')] : []), ...d.items.flatMap(i => [...names(ingOf(d, i.id)), ALIAS[i.id]]), ...(d.muddle ? "
+},
+{
+"k": "{0} 杯现在就能调，{1} 杯只差一样",
+"at": [
+"js/app.js:603"
+],
+"ctx": "&& !dead) return shelfWall(); const can = L.filter(x => x.m && !x.m.length).length; $('lCount').textContent = F.own && own.size ? T`${can} 杯现在就能调，${L.length - can} 杯只差一样` : L.length ? dead ? T`${L.length} 杯，都能看配方` : T`${L.length} 杯，每一杯都能上手调` : T('0 杯¦筛完一杯也不剩')"
+},
+{
+"k": "{0} 杯，都能看配方",
+"at": [
+"js/app.js:603"
+],
+"ctx": "& !x.m.length).length; $('lCount').textContent = F.own && own.size ? T`${can} 杯现在就能调，${L.length - can} 杯只差一样` : L.length ? dead ? T`${L.length} 杯，都能看配方` : T`${L.length} 杯，每一杯都能上手调` : T('0 杯¦筛完一杯也不剩'); $('none').hidden = L.length > 0; $('none'"
+},
+{
+"k": "{0} 杯，每一杯都能上手调",
+"at": [
+"js/app.js:603"
+],
+"ctx": "'lCount').textContent = F.own && own.size ? T`${can} 杯现在就能调，${L.length - can} 杯只差一样` : L.length ? dead ? T`${L.length} 杯，都能看配方` : T`${L.length} 杯，每一杯都能上手调` : T('0 杯¦筛完一杯也不剩'); $('none').hidden = L.length > 0; $('none').textContent = q && !F.tast"
+},
+{
+"k": "0 杯¦筛完一杯也不剩",
+"at": [
+"js/app.js:603"
+],
+"ctx": "n && own.size ? T`${can} 杯现在就能调，${L.length - can} 杯只差一样` : L.length ? dead ? T`${L.length} 杯，都能看配方` : T`${L.length} 杯，每一杯都能上手调` : T('0 杯¦筛完一杯也不剩'); $('none').hidden = L.length > 0; $('none').textContent = q && !F.taste.size && !F.base &"
+},
+{
+"k": "没找到“{0}”。换个叫法试试，或者去自由调里自己来一杯。",
+"at": [
+"js/app.js:603"
+],
+"ctx": "，每一杯都能上手调` : T('0 杯¦筛完一杯也不剩'); $('none').hidden = L.length > 0; $('none').textContent = q && !F.taste.size && !F.base && !F.own ? T`没找到“${F.q.trim()}”。换个叫法试试，或者去自由调里自己来一杯。` : T('没有同时符合的酒。少选一个条件试试，或者去自由调里自己来一杯。'); const tip = F.own && own.size ? buyTip() : []; $("
+},
+{
+"k": "没有同时符合的酒。少选一个条件试试，或者去自由调里自己来一杯。",
+"at": [
+"js/app.js:603"
+],
+"ctx": "en = L.length > 0; $('none').textContent = q && !F.taste.size && !F.base && !F.own ? T`没找到“${F.q.trim()}”。换个叫法试试，或者去自由调里自己来一杯。` : T('没有同时符合的酒。少选一个条件试试，或者去自由调里自己来一杯。'); const tip = F.own && own.size ? buyTip() : []; $('buy').textContent = tip.length ? T`最值得"
+},
+{
+"k": "{0}（多 {1} 杯）¦原料名，添上它能多调几杯",
+"at": [
+"js/app.js:603"
+],
+"ctx": "或者去自由调里自己来一杯。'); const tip = F.own && own.size ? buyTip() : []; $('buy').textContent = tip.length ? T`最值得添的：${tip.map(([i, n]) => T`${nameOf(i)}（多 ${n} 杯）¦原料名，添上它能多调几杯`).join(COMMA)}¦空格子是一串原料` : ''; const best = store.get('best', {}); $('grid').inner"
+},
+{
+"k": "最值得添的：{0}¦空格子是一串原料",
+"at": [
+"js/app.js:603"
+],
+"ctx": "己来一杯。` : T('没有同时符合的酒。少选一个条件试试，或者去自由调里自己来一杯。'); const tip = F.own && own.size ? buyTip() : []; $('buy').textContent = tip.length ? T`最值得添的：${tip.map(([i, n]) => T`${nameOf(i)}（多 ${n} 杯）¦原料名，添上它能多调几杯`).join(COMMA)}¦空格子是一串原料` : ''; const best = store.get('best', {}); $('grid').innerHTML = L.map(({ d, m }, "
+},
+{
+"k": "现在能调",
+"at": [
+"js/app.js:605"
+],
+"ctx": "原料` : ''; const best = store.get('best', {}); $('grid').innerHTML = L.map(({ d, m }, n) => { const tag = m && !m.length ? T('现在能调') : m && m.length === 1 ? T`差${nameOf(m[0])}¦家里就差这一样，格子里的小字` : d.mine ? T('我的配方') : ''; ret"
+},
+{
+"k": "差{0}¦家里就差这一样，格子里的小字",
+"at": [
+"js/app.js:605",
+"js/app.js:606"
+],
+"ctx": "et('best', {}); $('grid').innerHTML = L.map(({ d, m }, n) => { const tag = m && !m.length ? T('现在能调') : m && m.length === 1 ? T`差${nameOf(m[0])}¦家里就差这一样，格子里的小字` : d.mine ? T('我的配方') : ''; return card(n, d.id, d.zh, d.en ? enOf(d) : T('自己的配方¦酒名底下的小字')"
+},
+{
+"k": "我的配方",
+"at": [
+"js/app.js:605",
+"js/app.js:606"
+],
+"ctx": "p(({ d, m }, n) => { const tag = m && !m.length ? T('现在能调') : m && m.length === 1 ? T`差${nameOf(m[0])}¦家里就差这一样，格子里的小字` : d.mine ? T('我的配方') : ''; return card(n, d.id, d.zh, d.en ? enOf(d) : T('自己的配方¦酒名底下的小字'), [tastes(d.taste.sli"
+},
+{
+"k": "最好 {0} 分",
+"at": [
+"js/app.js:605"
+],
+"ctx": "方') : ''; return card(n, d.id, d.zh, d.en ? enOf(d) : T('自己的配方¦酒名底下的小字'), [tastes(d.taste.slice(0, 3)), abvText(d), best[d.id] && T`最好 ${best[d.id]} 分`, tag].filter(Boolean).join(SEP)); }).join(''); if (!dead) WALL.set(L.map(({ d, m }) ="
+},
+{
+"k": "能调¦格子柜里酒名底下的小字",
+"at": [
+"js/app.js:606"
+],
+"ctx": " if (!dead) WALL.set(L.map(({ d, m }) => ({ key: d.id, d, name: d.zh, hot: !!(m && m.length < 2 || d.mine), sub: m && !m.length ? T('能调¦格子柜里酒名底下的小字') : m && m.length === 1 ? T`差${nameOf(m[0])}¦家里就差这一样，格子里的小字` : d.mine ? T('我的配方') : best[d."
+},
+{
+"k": "{0} 分¦得分，格子里的小字",
+"at": [
+"js/app.js:606"
+],
+"ctx": "调¦格子柜里酒名底下的小字') : m && m.length === 1 ? T`差${nameOf(m[0])}¦家里就差这一样，格子里的小字` : d.mine ? T('我的配方') : best[d.id] ? abvText(d) + SEP + T`${best[d.id]} 分¦得分，格子里的小字` : byZh(d) || abvText(d), make: () => cupBody(d) })), {}); } const card = (n, id, zh, "
+},
+{
+"k": "{0} 杯¦这位调酒师的作品有几杯",
+"at": [
+"js/app.js:618"
+],
+"ctx": "].nick) : T('全部¦筛选，一个也不挑')}</button>`).join(''); $('fWho').scrollLeft = x; $('none').hidden = true; $('lCount').textContent = m ? T`${L.length} 杯¦这位调酒师的作品有几杯` : dead ? T`${ids.length} 位调酒师，${L.length} 杯，都能看配方` : T`${ids.length} 位调酒师，${L.length} 杯，都"
+},
+{
+"k": "{0} 位调酒师，{1} 杯，都能看配方",
+"at": [
+"js/app.js:618"
+],
+"ctx": ".join(''); $('fWho').scrollLeft = x; $('none').hidden = true; $('lCount').textContent = m ? T`${L.length} 杯¦这位调酒师的作品有几杯` : dead ? T`${ids.length} 位调酒师，${L.length} 杯，都能看配方` : T`${ids.length} 位调酒师，${L.length} 杯，都能上手调`; $('mBio').innerHTML = m ? `<b>${esc(m.zh"
+},
+{
+"k": "{0} 位调酒师，{1} 杯，都能上手调",
+"at": [
+"js/app.js:618"
+],
+"ctx": "').hidden = true; $('lCount').textContent = m ? T`${L.length} 杯¦这位调酒师的作品有几杯` : dead ? T`${ids.length} 位调酒师，${L.length} 杯，都能看配方` : T`${ids.length} 位调酒师，${L.length} 杯，都能上手调`; $('mBio').innerHTML = m ? `<b>${esc(m.zh)}</b>${enOf(m) ? `<span class=\"nb\">${esc(m."
+},
+{
+"k": "头衔出处{0}¦链接，空格子是第几个",
+"at": [
+"js/app.js:619"
+],
+"ctx": "ig ? ext(`https://www.instagram.com/${m.ig}/`, `Instagram @${m.ig}`) : ''}${[m.url].flat().map((u, i, a) => ext(u, a.length > 1 ? T`头衔出处${Z ? '一二'[i] : i + 1}¦链接，空格子是第几个` : T('这些头衔的出处¦链接'))).join('')}` : T('配方来自本人、酒吧、比赛和酒类媒体公开的资料，每杯注明出处。画面和介绍是我们自己做的，和他们没有合作关系。"
+},
+{
+"k": "这些头衔的出处¦链接",
+"at": [
+"js/app.js:619"
+],
+"ctx": "/`, `Instagram @${m.ig}`) : ''}${[m.url].flat().map((u, i, a) => ext(u, a.length > 1 ? T`头衔出处${Z ? '一二'[i] : i + 1}¦链接，空格子是第几个` : T('这些头衔的出处¦链接'))).join('')}` : T('配方来自本人、酒吧、比赛和酒类媒体公开的资料，每杯注明出处。画面和介绍是我们自己做的，和他们没有合作关系。'); $('grid')."
+},
+{
+"k": "配方来自本人、酒吧、比赛和酒类媒体公开的资料，每杯注明出处。画面和介绍是我们自己做的，和他们没有合作关系。",
+"at": [
+"js/app.js:619"
+],
+"ctx": "${[m.url].flat().map((u, i, a) => ext(u, a.length > 1 ? T`头衔出处${Z ? '一二'[i] : i + 1}¦链接，空格子是第几个` : T('这些头衔的出处¦链接'))).join('')}` : T('配方来自本人、酒吧、比赛和酒类媒体公开的资料，每杯注明出处。画面和介绍是我们自己做的，和他们没有合作关系。'); $('grid').innerHTML = L.map((d, n) => card(n, d.id, d.zh, enOf(d), byZh(d) + SEP + a"
+},
+{
+"k": "家里有 {0} 样，现在能调 {1} 杯",
+"at": [
+"js/app.js:626"
+],
+"ctx": "{ const can = deck.filter(d => !lack(d).length).length, tip = own.size ? buyTip() : []; $('lCount').textContent = own.size ? [T`家里有 ${[...own].filter(got).length} 样，现在能调 ${can} 杯`, tip[0] && T`再添一样${nameOf(tip[0][0])}，能多调 ${tip[0][1]} 杯¦第一个空格子是原料名`].filter(Boolean).joi"
+},
+{
+"k": "点一下你家里有的，那一格就亮灯。按住不放，看它的介绍",
+"at": [
+"js/app.js:626"
+],
+"ctx": "gth} 样，现在能调 ${can} 杯`, tip[0] && T`再添一样${nameOf(tip[0][0])}，能多调 ${tip[0][1]} 杯¦第一个空格子是原料名`].filter(Boolean).join(STOP) : tapOwn ? T('点一下你家里有的，那一格就亮灯。按住不放，看它的介绍') : T('点一瓶，看它是什么、什么味、怎么喝。按住不放，记成家里有'); $('bGo').textContent = can ? T`看这 ${can} 杯¦按钮，看现"
+},
+{
+"k": "点一瓶，看它是什么、什么味、怎么喝。按住不放，记成家里有",
+"at": [
+"js/app.js:626"
+],
+"ctx": "`再添一样${nameOf(tip[0][0])}，能多调 ${tip[0][1]} 杯¦第一个空格子是原料名`].filter(Boolean).join(STOP) : tapOwn ? T('点一下你家里有的，那一格就亮灯。按住不放，看它的介绍') : T('点一瓶，看它是什么、什么味、怎么喝。按住不放，记成家里有'); $('bGo').textContent = can ? T`看这 ${can} 杯¦按钮，看现在能调的那几杯` : T('看还差什么¦按钮'); $('bGo').d"
+},
+{
+"k": "家里有¦格子里原料名底下的小字",
+"at": [
+"js/app.js:629"
+],
+"ctx": ".disabled = !own.size; $('bClr').hidden = !own.size; $('none').hidden = true; } const bSub = g => own.has(g.id) ? got(g.id) ? T('家里有¦格子里原料名底下的小字') : T('用完了¦格子里原料名底下的小字') : g.fresh ? T('鲜¦格子里原料名底下的小字，说这是新鲜的料') : BOT.has(g.id) ? T(BOT.DEF"
+},
+{
+"k": "用完了¦格子里原料名底下的小字",
+"at": [
+"js/app.js:629"
+],
+"ctx": "$('bClr').hidden = !own.size; $('none').hidden = true; } const bSub = g => own.has(g.id) ? got(g.id) ? T('家里有¦格子里原料名底下的小字') : T('用完了¦格子里原料名底下的小字') : g.fresh ? T('鲜¦格子里原料名底下的小字，说这是新鲜的料') : BOT.has(g.id) ? T(BOT.DEF[g.id].short) : g.abv >"
+},
+{
+"k": "鲜¦格子里原料名底下的小字，说这是新鲜的料",
+"at": [
+"js/app.js:629"
+],
+"ctx": "none').hidden = true; } const bSub = g => own.has(g.id) ? got(g.id) ? T('家里有¦格子里原料名底下的小字') : T('用完了¦格子里原料名底下的小字') : g.fresh ? T('鲜¦格子里原料名底下的小字，说这是新鲜的料') : BOT.has(g.id) ? T(BOT.DEF[g.id].short) : g.abv >= .5 ? T`${fmt(g.abv)} 度¦酒精度，写在原料名底下或后头"
+},
+{
+"k": "{0}的作品¦空格子是调酒师的名字",
+"at": [
+"js/app.js:661"
+],
+"ctx": "; $('kName').textContent = d.zh; $('kEn').textContent = enOf(d); $('kEn').hidden = !enOf(d); const by = d.by && !it.g ? d.team || T`${byZh(d)}的作品¦空格子是调酒师的名字` : ''; $('kBy').textContent = it.g ? d.by : by && d.year ? T`${by}，${d.year} 年¦第一个空格子是“某人的"
+},
+{
+"k": "{0}，{1} 年¦第一个空格子是“某人的作品”那半句，第二个是年份",
+"at": [
+"js/app.js:661"
+],
+"ctx": "Of(d); const by = d.by && !it.g ? d.team || T`${byZh(d)}的作品¦空格子是调酒师的名字` : ''; $('kBy').textContent = it.g ? d.by : by && d.year ? T`${by}，${d.year} 年¦第一个空格子是“某人的作品”那半句，第二个是年份` : by; $('kBy').hidden = !d.by; $('kLine').textContent = d.line || ''; $('kFacts').textCon"
+},
+{
+"k": "当装饰¦写在酒名右边，代替用量",
+"at": [
+"js/app.js:671"
+],
+"ctx": "=> x.id === id); return i ? kAmt(i) : d.muddle && MUD[d.muddle[0]] === id ? (Z ? '放 ' : '') + d.muddle[2] : d.garn.includes(id) ? T('当装饰¦写在酒名右边，代替用量') : ''; }; /* 酒名底下那一句：添上它能多调几杯，或者酒单里几杯用到它 */ const kCan = () => deck.filter(d => !lack("
+},
+{
+"k": "照你家现在有的，添上它能多调 {0} 杯",
+"at": [
+"js/app.js:673"
+],
+"ctx": " m = 0; if (own.size && !own.has(g.id)) { const had = kCan(); own.add(g.id); m = kCan() - had; own.delete(g.id); } return m > 0 ? T`照你家现在有的，添上它能多调 ${m} 杯` : n ? T`酒单里有 ${n} 杯用到它` : ''; }; /* 单子上“放多少”和“家里还差几样”，照现在的重写一遍：刚记了家里有、刚换了单位，都会变 */ fu"
+},
+{
+"k": "酒单里有 {0} 杯用到它",
+"at": [
+"js/app.js:673"
+],
+"ctx": "s(g.id)) { const had = kCan(); own.add(g.id); m = kCan() - had; own.delete(g.id); } return m > 0 ? T`照你家现在有的，添上它能多调 ${m} 杯` : n ? T`酒单里有 ${n} 杯用到它` : ''; }; /* 单子上“放多少”和“家里还差几样”，照现在的重写一遍：刚记了家里有、刚换了单位，都会变 */ function kRows() { const i"
+},
+{
+"k": "瓶子是照着{0}做的，那瓶 {1} 度。¦第一个空格子是牌子和酒名，第二个是酒精度",
+"at": [
+"js/app.js:682"
+],
+"ctx": " (ab && ab.by || by.en); $('kBy').textContent = [brand && !dead && by.zh !== zh0(g) && (by.abv && Math.abs(by.abv - g.abv) > .4 ? T`瓶子是照着${like}做的，那瓶 ${fmt(by.abv)} 度。¦第一个空格子是牌子和酒名，第二个是酒精度` : T`瓶子是照着${like}做的。¦空格子是牌子和酒名`), by && ab && ab.dots && !dead && T('瓶身上有小圆点，点哪儿讲哪儿。')].fi"
+},
+{
+"k": "瓶子是照着{0}做的。¦空格子是牌子和酒名",
+"at": [
+"js/app.js:682"
+],
+"ctx": "d && by.zh !== zh0(g) && (by.abv && Math.abs(by.abv - g.abv) > .4 ? T`瓶子是照着${like}做的，那瓶 ${fmt(by.abv)} 度。¦第一个空格子是牌子和酒名，第二个是酒精度` : T`瓶子是照着${like}做的。¦空格子是牌子和酒名`), by && ab && ab.dots && !dead && T('瓶身上有小圆点，点哪儿讲哪儿。')].filter(Boolean).join(sp); $('kBy'"
+},
+{
+"k": "瓶身上有小圆点，点哪儿讲哪儿。",
+"at": [
+"js/app.js:682"
+],
+"ctx": ".4 ? T`瓶子是照着${like}做的，那瓶 ${fmt(by.abv)} 度。¦第一个空格子是牌子和酒名，第二个是酒精度` : T`瓶子是照着${like}做的。¦空格子是牌子和酒名`), by && ab && ab.dots && !dead && T('瓶身上有小圆点，点哪儿讲哪儿。')].filter(Boolean).join(sp); $('kBy').hidden = !$('kBy').textContent; kMineLine(g.id); "
+},
+{
+"k": "这是你自己加的。",
+"at": [
+"js/app.js:683"
+],
+"ctx": "an).join(sp); $('kBy').hidden = !$('kBy').textContent; kMineLine(g.id); $('kLine').textContent = P.one || (g.cat === '自己加的' ? T('这是你自己加的。') : g.fresh ? used.length ? T('这一样的介绍还没写，先看看拿它调什么。') : T('这一样的介绍还没写，先看看。') : used.length ? "
+},
+{
+"k": "这一样的介绍还没写，先看看拿它调什么。",
+"at": [
+"js/app.js:683"
+],
+"ctx": ").textContent; kMineLine(g.id); $('kLine').textContent = P.one || (g.cat === '自己加的' ? T('这是你自己加的。') : g.fresh ? used.length ? T('这一样的介绍还没写，先看看拿它调什么。') : T('这一样的介绍还没写，先看看。') : used.length ? T('这一样的介绍还没写，先看看它的数字，和拿它调什么。') : T('这一样的介绍还没写，先看看它的"
+},
+{
+"k": "这一样的介绍还没写，先看看。",
+"at": [
+"js/app.js:683"
+],
+"ctx": "e(g.id); $('kLine').textContent = P.one || (g.cat === '自己加的' ? T('这是你自己加的。') : g.fresh ? used.length ? T('这一样的介绍还没写，先看看拿它调什么。') : T('这一样的介绍还没写，先看看。') : used.length ? T('这一样的介绍还没写，先看看它的数字，和拿它调什么。') : T('这一样的介绍还没写，先看看它的数字。')); $('kFacts').te"
+},
+{
+"k": "这一样的介绍还没写，先看看它的数字，和拿它调什么。",
+"at": [
+"js/app.js:683"
+],
+"ctx": "one || (g.cat === '自己加的' ? T('这是你自己加的。') : g.fresh ? used.length ? T('这一样的介绍还没写，先看看拿它调什么。') : T('这一样的介绍还没写，先看看。') : used.length ? T('这一样的介绍还没写，先看看它的数字，和拿它调什么。') : T('这一样的介绍还没写，先看看它的数字。')); $('kFacts').textContent = P.warn; $('kSay').hidden = !P.say; "
+},
+{
+"k": "这一样的介绍还没写，先看看它的数字。",
+"at": [
+"js/app.js:683"
+],
+"ctx": "自己加的。') : g.fresh ? used.length ? T('这一样的介绍还没写，先看看拿它调什么。') : T('这一样的介绍还没写，先看看。') : used.length ? T('这一样的介绍还没写，先看看它的数字，和拿它调什么。') : T('这一样的介绍还没写，先看看它的数字。')); $('kFacts').textContent = P.warn; $('kSay').hidden = !P.say; $('kAka').textContent = P."
+},
+{
+"k": "瓶子旁边这杯是“{0}”。¦空格子是酒名",
+"at": [
+"js/app.js:697"
+],
+"ctx": "set.c : 'b:' + b.dataset.v)); const w = $('kOutWho'), d = key.startsWith('d:') && find(key.slice(2)); if (w && d) w.textContent = T`瓶子旁边这杯是“${d.zh}”。¦空格子是酒名`; }; kRoll.addEventListener('scroll', () => { kSpy(); noteOff(); clearTimeout(kPT); kPT "
+},
+{
+"k": "正在念……¦按钮上的字，正念着",
+"at": [
+"js/app.js:701"
+],
+"ctx": "'); } $('kSay').onclick = () => { const it = WALL.at(pi); if (!it || !it.g) return; ABOUT.say(it.g.id); $('kSay').textContent = T('正在念……¦按钮上的字，正念着'); clearTimeout(kSayT); kSayT = setTimeout(kSayOff, 2500); }; $('kMore').addEventListener"
+},
+{
+"k": "记错了，去掉¦按钮，去掉记下的开瓶日期",
+"at": [
+"js/app.js:714",
+"js/app.js:729"
+],
+"ctx": "kFlip(it) : kHave(it); o[id] = Date.now(); } store.set('opened', o); if (!o[id]) kUndo(it); kOpenSay(id); b.textContent = o[id] ? T('记错了，去掉¦按钮，去掉记下的开瓶日期') : T('今天开的，帮我记着¦按钮，记下开瓶日期'); kMineLine(id); SND.tick(); } }); /* 拖一下“瓶里还剩多少”，瓶子里的酒跟着降下"
+},
+{
+"k": "今天开的，帮我记着¦按钮，记下开瓶日期",
+"at": [
+"js/app.js:714",
+"js/app.js:729"
+],
+"ctx": "] = Date.now(); } store.set('opened', o); if (!o[id]) kUndo(it); kOpenSay(id); b.textContent = o[id] ? T('记错了，去掉¦按钮，去掉记下的开瓶日期') : T('今天开的，帮我记着¦按钮，记下开瓶日期'); kMineLine(id); SND.tick(); } }); /* 拖一下“瓶里还剩多少”，瓶子里的酒跟着降下去；记在这台设备上，下回打开还是这么多 */ $("
+},
+{
+"k": "换回{0}¦按钮，空格子是原料名",
+"at": [
+"js/app.js:785"
+],
+"ctx": " (sw ? kOffs.huan : kOffs.tiao) === to, out = b.nextElementSibling; b.setAttribute('aria-pressed', on); b.textContent = sw ? on ? T`换回${zh}¦按钮，空格子是原料名` : T`换到${b.dataset.in}里看看¦按钮，空格子是酒名` : on ? T`把${zh}放回去¦按钮，空格子是原料名` : T`把${zh}拿掉，看看差多少¦按钮，"
+},
+{
+"k": "换到{0}里看看¦按钮，空格子是酒名",
+"at": [
+"js/app.js:785"
+],
+"ctx": "s.tiao) === to, out = b.nextElementSibling; b.setAttribute('aria-pressed', on); b.textContent = sw ? on ? T`换回${zh}¦按钮，空格子是原料名` : T`换到${b.dataset.in}里看看¦按钮，空格子是酒名` : on ? T`把${zh}放回去¦按钮，空格子是原料名` : T`把${zh}拿掉，看看差多少¦按钮，空格子是原料名`; const h = on ? sw ? ABOUT."
+},
+{
+"k": "把{0}放回去¦按钮，空格子是原料名",
+"at": [
+"js/app.js:785"
+],
+"ctx": "g; b.setAttribute('aria-pressed', on); b.textContent = sw ? on ? T`换回${zh}¦按钮，空格子是原料名` : T`换到${b.dataset.in}里看看¦按钮，空格子是酒名` : on ? T`把${zh}放回去¦按钮，空格子是原料名` : T`把${zh}拿掉，看看差多少¦按钮，空格子是原料名`; const h = on ? sw ? ABOUT.swapped(s.g, ING[to], d, spec(d"
+},
+{
+"k": "把{0}拿掉，看看差多少¦按钮，空格子是原料名",
+"at": [
+"js/app.js:785"
+],
+"ctx": "essed', on); b.textContent = sw ? on ? T`换回${zh}¦按钮，空格子是原料名` : T`换到${b.dataset.in}里看看¦按钮，空格子是酒名` : on ? T`把${zh}放回去¦按钮，空格子是原料名` : T`把${zh}拿掉，看看差多少¦按钮，空格子是原料名`; const h = on ? sw ? ABOUT.swapped(s.g, ING[to], d, spec(d), spec(lessOf(d, s.g.id, to)))"
+},
+{
+"k": "{0}，没放{1}¦酒名和原料名，写在瓶子旁边那杯底下的小字",
+"at": [
+"js/app.js:788"
+],
+"ctx": "alse; a.dirty = true; m.v = [a.vol, b.vol, 0]; dump(c); m.c.push[0] = .5; $('kCap').textContent = !m.off ? d.zh : m.off === 'x' ? T`${d.zh}，没放${s.g.zh}¦酒名和原料名，写在瓶子旁边那杯底下的小字` : T`${d.zh}，${s.g.zh}换成${ING[m.off].zh}¦酒名和两样原料，写在瓶子旁边那杯底下的小字`; } const SEEN = new Se"
+},
+{
+"k": "{0}，{1}换成{2}¦酒名和两样原料，写在瓶子旁边那杯底下的小字",
+"at": [
+"js/app.js:788"
+],
+"ctx": " dump(c); m.c.push[0] = .5; $('kCap').textContent = !m.off ? d.zh : m.off === 'x' ? T`${d.zh}，没放${s.g.zh}¦酒名和原料名，写在瓶子旁边那杯底下的小字` : T`${d.zh}，${s.g.zh}换成${ING[m.off].zh}¦酒名和两样原料，写在瓶子旁边那杯底下的小字`; } const SEEN = new Set(); let sip = null; const glassOf = (gl, l) => { const c = new"
+},
+{
+"k": "旁边是{0}，点它看介绍¦小字，空格子是原料名",
+"at": [
+"js/app.js:793"
+],
+"ctx": "artsWith('b:')) { const id = key.slice(2), z = BOT.size(id); return { id, tool: { bot: id, g: ING[id], at: null, hi: true }, cap: T`旁边是${ING[id].zh}，点它看介绍¦小字，空格子是原料名`, r: z.r, foot: z.foot || z.r, H: z.H }; } if (key === 'water') return g.cat === '苦精' "
+},
+{
+"k": "往一杯水里甩几下{0}¦小字，空格子是一种苦精",
+"at": [
+"js/app.js:794"
+],
+"ctx": ".r, foot: z.foot || z.r, H: z.H }; } if (key === 'water') return g.cat === '苦精' ? cup(glassOf('collins', [[ING.water, 165]]), T`往一杯水里甩几下${g.zh}¦小字，空格子是一种苦精`, 6) : cup(glassOf('collins', [[ING.water, 165]]), T`往一杯水里倒 45 毫升${g.zh}¦小字，空格子是原料名`, 45);"
+},
+{
+"k": "往一杯水里倒 45 毫升{0}¦小字，空格子是原料名",
+"at": [
+"js/app.js:794"
+],
+"ctx": "精' ? cup(glassOf('collins', [[ING.water, 165]]), T`往一杯水里甩几下${g.zh}¦小字，空格子是一种苦精`, 6) : cup(glassOf('collins', [[ING.water, 165]]), T`往一杯水里倒 45 毫升${g.zh}¦小字，空格子是原料名`, 45); if (key[0] === 's' && ab && ab.drink && ab.drink[+key.slice(1)][2]) { const w ="
+},
+{
+"k": "几滴，什么都没加",
+"at": [
+"js/app.js:797"
+],
+"ctx": "IP.其他, first = !SEEN.has(g.id) && !calm.matches; SEEN.add(g.id); return cup(glassOf(gl, first ? [] : [[g, ml]]), g.cat === '苦精' ? T('几滴，什么都没加') : T`${ml} 毫升，什么都没加`, first ? ml : 0); } function sipOff() { if (!sip) return; const s"
+},
+{
+"k": "{0} 毫升，什么都没加",
+"at": [
+"js/app.js:797"
+],
+"ctx": "SEEN.has(g.id) && !calm.matches; SEEN.add(g.id); return cup(glassOf(gl, first ? [] : [[g, ml]]), g.cat === '苦精' ? T('几滴，什么都没加') : T`${ml} 毫升，什么都没加`, first ? ml : 0); } function sipOff() { if (!sip) return; const s = sip, b = s.it.bod"
+},
+{
+"k": "先写好这 {0} 样，点名字直接看：¦后头跟着几个原料名",
+"at": [
+"js/app.js:843"
+],
+"ctx": "= Object.keys(ABOUT.T).filter(id => ING[id]); if (l.length) { const p = document.createElement('p'); p.id = 'yang'; p.innerHTML = T`先写好这 ${l.length} 样，点名字直接看：¦后头跟着几个原料名` + l.map(id => `<button type=\"button\" data-id=\"${id}\">${esc(ING[id].zh)}</button>`).join('"
+},
+{
+"k": "家里没有的话，可以换成：{0}¦空格子是拿什么顶替",
+"at": [
+"js/app.js:847"
+],
+"ctx": "h; return { zh: g.zh, en: bEn(g), by: b && Z ? b.zh : '', line: !g.sub ? '' : /^(自己做|家里|可以不放)/.test(g.sub0 || g.sub) ? noSub(g) : T`家里没有的话，可以换成：${g.sub}¦空格子是拿什么顶替`, facts: [g.abv >= .5 ? T`约 ${fmt(g.abv)} 度¦酒精度` : T('无酒精'), n && T`${n} 杯酒用到它`].filter(Bo"
+},
+{
+"k": "{0} 杯酒用到它",
+"at": [
+"js/app.js:847"
+],
+"ctx": "(g.sub0 || g.sub) ? noSub(g) : T`家里没有的话，可以换成：${g.sub}¦空格子是拿什么顶替`, facts: [g.abv >= .5 ? T`约 ${fmt(g.abv)} 度¦酒精度` : T('无酒精'), n && T`${n} 杯酒用到它`].filter(Boolean).join(SEP) }; } const kBtns = it => { const g = it.g; $('kGo').textCont"
+},
+{
+"k": "家里有了¦按钮，已经记上了，再点就去掉",
+"at": [
+"js/app.js:848"
+],
+"ctx": "它`].filter(Boolean).join(SEP) }; } const kBtns = it => { const g = it.g; $('kGo').textContent = g ? own.has(g.id) ? got(g.id) ? T('家里有了¦按钮，已经记上了，再点就去掉') : T('又买了一瓶¦按钮，用完了的这样又有了') : T('我家有这样¦按钮，记成家里有') : T('上手调这杯'); $('kGo').classList.toggle('"
+},
+{
+"k": "又买了一瓶¦按钮，用完了的这样又有了",
+"at": [
+"js/app.js:848"
+],
+"ctx": "P) }; } const kBtns = it => { const g = it.g; $('kGo').textContent = g ? own.has(g.id) ? got(g.id) ? T('家里有了¦按钮，已经记上了，再点就去掉') : T('又买了一瓶¦按钮，用完了的这样又有了') : T('我家有这样¦按钮，记成家里有') : T('上手调这杯'); $('kGo').classList.toggle('has', !!g && got(g.id)); $"
+},
+{
+"k": "我家有这样¦按钮，记成家里有",
+"at": [
+"js/app.js:848"
+],
+"ctx": " => { const g = it.g; $('kGo').textContent = g ? own.has(g.id) ? got(g.id) ? T('家里有了¦按钮，已经记上了，再点就去掉') : T('又买了一瓶¦按钮，用完了的这样又有了') : T('我家有这样¦按钮，记成家里有') : T('上手调这杯'); $('kGo').classList.toggle('has', !!g && got(g.id)); $('kRec').textContent ="
+},
+{
+"k": "倒一杯试试",
+"at": [
+"js/app.js:848"
+],
+"ctx": "钮，用完了的这样又有了') : T('我家有这样¦按钮，记成家里有') : T('上手调这杯'); $('kGo').classList.toggle('has', !!g && got(g.id)); $('kRec').textContent = g ? T('倒一杯试试') : T('看配方'); $('kRec').hidden = !!g && (!!g.fresh || dead); }; const step_ = n => { cons"
+},
+{
+"k": "酒名¦导出表格的表头",
+"at": [
+"js/app.js:864"
+],
+"ctx": ".dataset.n) : flip(b.dataset.id, b); } }); } addEventListener('claude:export', e => e.detail.setRows('#grid', deck.map(d => ({ [T('酒名¦导出表格的表头')]: d.zh, [T('英文¦导出表格的表头，写着外文名的一列')]: d.en, [T('口味¦导出表格的表头')]: Z ? d.taste.join(' ') : tast"
+},
+{
+"k": "英文¦导出表格的表头，写着外文名的一列",
+"at": [
+"js/app.js:864"
+],
+"ctx": "set.id, b); } }); } addEventListener('claude:export', e => e.detail.setRows('#grid', deck.map(d => ({ [T('酒名¦导出表格的表头')]: d.zh, [T('英文¦导出表格的表头，写着外文名的一列')]: d.en, [T('口味¦导出表格的表头')]: Z ? d.taste.join(' ') : tastes(d.taste), [T('杯子¦导出表格的表头')]: E."
+},
+{
+"k": "口味¦导出表格的表头",
+"at": [
+"js/app.js:864"
+],
+"ctx": "ener('claude:export', e => e.detail.setRows('#grid', deck.map(d => ({ [T('酒名¦导出表格的表头')]: d.zh, [T('英文¦导出表格的表头，写着外文名的一列')]: d.en, [T('口味¦导出表格的表头')]: Z ? d.taste.join(' ') : tastes(d.taste), [T('杯子¦导出表格的表头')]: E.G[d.glass].zh, [T('配方¦导出表"
+},
+{
+"k": "杯子¦导出表格的表头",
+"at": [
+"js/app.js:864"
+],
+"ctx": "p(d => ({ [T('酒名¦导出表格的表头')]: d.zh, [T('英文¦导出表格的表头，写着外文名的一列')]: d.en, [T('口味¦导出表格的表头')]: Z ? d.taste.join(' ') : tastes(d.taste), [T('杯子¦导出表格的表头')]: E.G[d.glass].zh, [T('配方¦导出表格的表头')]: lines(d).join(COMMA), [T('做法¦导出表格的表头')]: stepText(d"
+},
+{
+"k": "配方¦导出表格的表头",
+"at": [
+"js/app.js:864"
+],
+"ctx": "T('英文¦导出表格的表头，写着外文名的一列')]: d.en, [T('口味¦导出表格的表头')]: Z ? d.taste.join(' ') : tastes(d.taste), [T('杯子¦导出表格的表头')]: E.G[d.glass].zh, [T('配方¦导出表格的表头')]: lines(d).join(COMMA), [T('做法¦导出表格的表头')]: stepText(d).join(Z ? '；' : '. ') })))); /* "
+},
+{
+"k": "做法¦导出表格的表头",
+"at": [
+"js/app.js:864"
+],
+"ctx": "出表格的表头')]: Z ? d.taste.join(' ') : tastes(d.taste), [T('杯子¦导出表格的表头')]: E.G[d.glass].zh, [T('配方¦导出表格的表头')]: lines(d).join(COMMA), [T('做法¦导出表格的表头')]: stepText(d).join(Z ? '；' : '. ') })))); /* ================= 换语言 ================= *"
+},
+{
+"k": "画面断了，点这里刷新",
+"at": [
+"js/app.js:894"
+],
+"ctx": "st')) return; const b = document.createElement('button'); b.id = 'lost'; b.className = 'main'; b.type = 'button'; b.textContent = T('画面断了，点这里刷新'); b.onclick = () => location.reload(); document.body.append(b); }, 3000); }; let rT; con"
+},
+{
+"k": "这个浏览器画不出 3D 杯子，酒谱和配方还能照常看。换新版 Safari 或 Chrome 就能上手调。",
+"at": [
+"js/app.js:902"
+],
+"ctx": ") { dead = true; document.body.classList.add('no3d'); const f = document.createElement('div'); f.id = 'fail'; f.textContent = T('这个浏览器画不出 3D 杯子，酒谱和配方还能照常看。换新版 Safari 或 Chrome 就能上手调。'); $('hero').append(f); if (mode !== 'home') { history.replaceState(null, '', bare()); "
+},
+{
+"k": "糖是可乐的 {0} 倍¦空格子是一到八，也可能带半",
+"at": [
+"js/about.js:20"
+],
+"ctx": "]}倍` : m < .4 ? `糖是可乐的${CN[k]}倍多` : m < .65 ? `糖是可乐的${CN[k]}倍半` : `糖差不多是可乐的${CN[k + 1]}倍`; return m < .15 || m >= .4 && m < .65 ? T`糖是可乐的 ${m < .15 ? k : k + .5} 倍¦空格子是一到八，也可能带半` : m < .4 ? T`糖是可乐的 ${k} 倍多` : T`糖差不多是可乐的 ${k + 1} 倍`; }; const sayAbv = (v, g) => v < ."
+},
+{
+"k": "糖是可乐的 {0} 倍多",
+"at": [
+"js/about.js:20"
+],
+"ctx": "倍半` : `糖差不多是可乐的${CN[k + 1]}倍`; return m < .15 || m >= .4 && m < .65 ? T`糖是可乐的 ${m < .15 ? k : k + .5} 倍¦空格子是一到八，也可能带半` : m < .4 ? T`糖是可乐的 ${k} 倍多` : T`糖差不多是可乐的 ${k + 1} 倍`; }; const sayAbv = (v, g) => v < .5 ? T('没有酒精') : g && g.cat ="
+},
+{
+"k": "糖差不多是可乐的 {0} 倍",
+"at": [
+"js/about.js:20"
+],
+"ctx": "[k + 1]}倍`; return m < .15 || m >= .4 && m < .65 ? T`糖是可乐的 ${m < .15 ? k : k + .5} 倍¦空格子是一到八，也可能带半` : m < .4 ? T`糖是可乐的 ${k} 倍多` : T`糖差不多是可乐的 ${k + 1} 倍`; }; const sayAbv = (v, g) => v < .5 ? T('没有酒精') : g && g.cat === '苦精' && v >= 35 && v <"
+},
+{
+"k": "没有酒精",
+"at": [
+"js/about.js:21"
+],
+"ctx": "< .15 ? k : k + .5} 倍¦空格子是一到八，也可能带半` : m < .4 ? T`糖是可乐的 ${k} 倍多` : T`糖差不多是可乐的 ${k + 1} 倍`; }; const sayAbv = (v, g) => v < .5 ? T('没有酒精') : g && g.cat === '苦精' && v >= 35 && v < 46 ? T('度数赶得上烈酒，比 52 度的白酒低一点¦这样东西是调料，三十五到四十五度，换成当"
+},
+{
+"k": "度数赶得上烈酒，比 52 度的白酒低一点¦这样东西是调料，三十五到四十五度，换成当地人认得的比法",
+"at": [
+"js/about.js:21"
+],
+"ctx": " ${k} 倍多` : T`糖差不多是可乐的 ${k + 1} 倍`; }; const sayAbv = (v, g) => v < .5 ? T('没有酒精') : g && g.cat === '苦精' && v >= 35 && v < 46 ? T('度数赶得上烈酒，比 52 度的白酒低一点¦这样东西是调料，三十五到四十五度，换成当地人认得的比法') : v < 4 ? T('比啤酒还淡¦说酒精') : v < 9 ? T('跟啤酒差不多¦说酒精') : v < 15 ? T('跟葡萄酒差不多¦说酒精') : v < 23 ?"
+},
+{
+"k": "比啤酒还淡¦说酒精",
+"at": [
+"js/about.js:21"
+],
+"ctx": "> v < .5 ? T('没有酒精') : g && g.cat === '苦精' && v >= 35 && v < 46 ? T('度数赶得上烈酒，比 52 度的白酒低一点¦这样东西是调料，三十五到四十五度，换成当地人认得的比法') : v < 4 ? T('比啤酒还淡¦说酒精') : v < 9 ? T('跟啤酒差不多¦说酒精') : v < 15 ? T('跟葡萄酒差不多¦说酒精') : v < 23 ? T('比葡萄酒烈一些') : v < 35 ? "
+},
+{
+"k": "跟啤酒差不多¦说酒精",
+"at": [
+"js/about.js:21"
+],
+"ctx": "&& g.cat === '苦精' && v >= 35 && v < 46 ? T('度数赶得上烈酒，比 52 度的白酒低一点¦这样东西是调料，三十五到四十五度，换成当地人认得的比法') : v < 4 ? T('比啤酒还淡¦说酒精') : v < 9 ? T('跟啤酒差不多¦说酒精') : v < 15 ? T('跟葡萄酒差不多¦说酒精') : v < 23 ? T('比葡萄酒烈一些') : v < 35 ? (Z ? `大约是葡萄酒的${half(v / 13"
+},
+{
+"k": "跟葡萄酒差不多¦说酒精",
+"at": [
+"js/about.js:21"
+],
+"ctx": "5 && v < 46 ? T('度数赶得上烈酒，比 52 度的白酒低一点¦这样东西是调料，三十五到四十五度，换成当地人认得的比法') : v < 4 ? T('比啤酒还淡¦说酒精') : v < 9 ? T('跟啤酒差不多¦说酒精') : v < 15 ? T('跟葡萄酒差不多¦说酒精') : v < 23 ? T('比葡萄酒烈一些') : v < 35 ? (Z ? `大约是葡萄酒的${half(v / 13, '倍')}` : T`大约是葡萄酒的 ${h2(v "
+},
+{
+"k": "比葡萄酒烈一些",
+"at": [
+"js/about.js:21"
+],
+"ctx": "2 度的白酒低一点¦这样东西是调料，三十五到四十五度，换成当地人认得的比法') : v < 4 ? T('比啤酒还淡¦说酒精') : v < 9 ? T('跟啤酒差不多¦说酒精') : v < 15 ? T('跟葡萄酒差不多¦说酒精') : v < 23 ? T('比葡萄酒烈一些') : v < 35 ? (Z ? `大约是葡萄酒的${half(v / 13, '倍')}` : T`大约是葡萄酒的 ${h2(v / 13)} 倍¦说酒精，空格子是二或者二点五`"
+},
+{
+"k": "大约是葡萄酒的 {0} 倍¦说酒精，空格子是二或者二点五",
+"at": [
+"js/about.js:21"
+],
+"ctx": "精') : v < 9 ? T('跟啤酒差不多¦说酒精') : v < 15 ? T('跟葡萄酒差不多¦说酒精') : v < 23 ? T('比葡萄酒烈一些') : v < 35 ? (Z ? `大约是葡萄酒的${half(v / 13, '倍')}` : T`大约是葡萄酒的 ${h2(v / 13)} 倍¦说酒精，空格子是二或者二点五`) : v < 46 ? T('烈酒，比 52 度的白酒淡一点¦三十五到四十五度，换成当地人认得的比法') : v < 56 ? T('跟 52 度的白酒差不多¦四十六到五十五度，"
+},
+{
+"k": "烈酒，比 52 度的白酒淡一点¦三十五到四十五度，换成当地人认得的比法",
+"at": [
+"js/about.js:21"
+],
+"ctx": "精') : v < 23 ? T('比葡萄酒烈一些') : v < 35 ? (Z ? `大约是葡萄酒的${half(v / 13, '倍')}` : T`大约是葡萄酒的 ${h2(v / 13)} 倍¦说酒精，空格子是二或者二点五`) : v < 46 ? T('烈酒，比 52 度的白酒淡一点¦三十五到四十五度，换成当地人认得的比法') : v < 56 ? T('跟 52 度的白酒差不多¦四十六到五十五度，换成当地人认得的比法') : T('比 52 度的白酒还烈¦五十六度往上，换成当地人认得的比法'); "
+},
+{
+"k": "跟 52 度的白酒差不多¦四十六到五十五度，换成当地人认得的比法",
+"at": [
+"js/about.js:21"
+],
+"ctx": "${half(v / 13, '倍')}` : T`大约是葡萄酒的 ${h2(v / 13)} 倍¦说酒精，空格子是二或者二点五`) : v < 46 ? T('烈酒，比 52 度的白酒淡一点¦三十五到四十五度，换成当地人认得的比法') : v < 56 ? T('跟 52 度的白酒差不多¦四十六到五十五度，换成当地人认得的比法') : T('比 52 度的白酒还烈¦五十六度往上，换成当地人认得的比法'); const saySug = (v, g) => v < .3 ? T('几乎没有糖') : v "
+},
+{
+"k": "比 52 度的白酒还烈¦五十六度往上，换成当地人认得的比法",
+"at": [
+"js/about.js:21"
+],
+"ctx": " / 13)} 倍¦说酒精，空格子是二或者二点五`) : v < 46 ? T('烈酒，比 52 度的白酒淡一点¦三十五到四十五度，换成当地人认得的比法') : v < 56 ? T('跟 52 度的白酒差不多¦四十六到五十五度，换成当地人认得的比法') : T('比 52 度的白酒还烈¦五十六度往上，换成当地人认得的比法'); const saySug = (v, g) => v < .3 ? T('几乎没有糖') : v < 4.5 ? g && g.acid > 2 ? T('几乎不甜') :"
+},
+{
+"k": "几乎没有糖",
+"at": [
+"js/about.js:22"
+],
+"ctx": "得的比法') : v < 56 ? T('跟 52 度的白酒差不多¦四十六到五十五度，换成当地人认得的比法') : T('比 52 度的白酒还烈¦五十六度往上，换成当地人认得的比法'); const saySug = (v, g) => v < .3 ? T('几乎没有糖') : v < 4.5 ? g && g.acid > 2 ? T('几乎不甜') : T('带一点点甜') : v < 8.5 ? T('没有可乐甜') : v < 12.5 ? "
+},
+{
+"k": "几乎不甜",
+"at": [
+"js/about.js:22"
+],
+"ctx": "度，换成当地人认得的比法') : T('比 52 度的白酒还烈¦五十六度往上，换成当地人认得的比法'); const saySug = (v, g) => v < .3 ? T('几乎没有糖') : v < 4.5 ? g && g.acid > 2 ? T('几乎不甜') : T('带一点点甜') : v < 8.5 ? T('没有可乐甜') : v < 12.5 ? T('跟可乐差不多甜') : v < 19 ? T('比可乐还甜') : col"
+},
+{
+"k": "带一点点甜",
+"at": [
+"js/about.js:22"
+],
+"ctx": "') : T('比 52 度的白酒还烈¦五十六度往上，换成当地人认得的比法'); const saySug = (v, g) => v < .3 ? T('几乎没有糖') : v < 4.5 ? g && g.acid > 2 ? T('几乎不甜') : T('带一点点甜') : v < 8.5 ? T('没有可乐甜') : v < 12.5 ? T('跟可乐差不多甜') : v < 19 ? T('比可乐还甜') : cola(v / 10.6); "
+},
+{
+"k": "没有可乐甜",
+"at": [
+"js/about.js:22"
+],
+"ctx": "度往上，换成当地人认得的比法'); const saySug = (v, g) => v < .3 ? T('几乎没有糖') : v < 4.5 ? g && g.acid > 2 ? T('几乎不甜') : T('带一点点甜') : v < 8.5 ? T('没有可乐甜') : v < 12.5 ? T('跟可乐差不多甜') : v < 19 ? T('比可乐还甜') : cola(v / 10.6); const sayAcid = (v, g"
+},
+{
+"k": "跟可乐差不多甜",
+"at": [
+"js/about.js:22"
+],
+"ctx": "t saySug = (v, g) => v < .3 ? T('几乎没有糖') : v < 4.5 ? g && g.acid > 2 ? T('几乎不甜') : T('带一点点甜') : v < 8.5 ? T('没有可乐甜') : v < 12.5 ? T('跟可乐差不多甜') : v < 19 ? T('比可乐还甜') : cola(v / 10.6); const sayAcid = (v, g) => v < .08 ? T('不酸') : v"
+},
+{
+"k": "比可乐还甜",
+"at": [
+"js/about.js:22"
+],
+"ctx": " .3 ? T('几乎没有糖') : v < 4.5 ? g && g.acid > 2 ? T('几乎不甜') : T('带一点点甜') : v < 8.5 ? T('没有可乐甜') : v < 12.5 ? T('跟可乐差不多甜') : v < 19 ? T('比可乐还甜') : cola(v / 10.6); const sayAcid = (v, g) => v < .08 ? T('不酸') : v < .35 ? T('有一点点酸') : "
+},
+{
+"k": "不酸",
+"at": [
+"js/about.js:23"
+],
+"ctx": "') : v < 8.5 ? T('没有可乐甜') : v < 12.5 ? T('跟可乐差不多甜') : v < 19 ? T('比可乐还甜') : cola(v / 10.6); const sayAcid = (v, g) => v < .08 ? T('不酸') : v < .35 ? T('有一点点酸') : v < .85 ? (g && g.id === 'oj' ? T('跟葡萄酒差不多¦说酸') : T('跟葡萄酒、橙汁差不多¦"
+},
+{
+"k": "有一点点酸",
+"at": [
+"js/about.js:23"
+],
+"ctx": "可乐甜') : v < 12.5 ? T('跟可乐差不多甜') : v < 19 ? T('比可乐还甜') : cola(v / 10.6); const sayAcid = (v, g) => v < .08 ? T('不酸') : v < .35 ? T('有一点点酸') : v < .85 ? (g && g.id === 'oj' ? T('跟葡萄酒差不多¦说酸') : T('跟葡萄酒、橙汁差不多¦说酸')) : v < 2 ? T('比橙汁酸"
+},
+{
+"k": "跟葡萄酒差不多¦说酸",
+"at": [
+"js/about.js:23"
+],
+"ctx": "'比可乐还甜') : cola(v / 10.6); const sayAcid = (v, g) => v < .08 ? T('不酸') : v < .35 ? T('有一点点酸') : v < .85 ? (g && g.id === 'oj' ? T('跟葡萄酒差不多¦说酸') : T('跟葡萄酒、橙汁差不多¦说酸')) : v < 2 ? T('比橙汁酸') : T('很酸，跟柠檬一个级别'); const sayBit = v => v < .1"
+},
+{
+"k": "跟葡萄酒、橙汁差不多¦说酸",
+"at": [
+"js/about.js:23"
+],
+"ctx": "/ 10.6); const sayAcid = (v, g) => v < .08 ? T('不酸') : v < .35 ? T('有一点点酸') : v < .85 ? (g && g.id === 'oj' ? T('跟葡萄酒差不多¦说酸') : T('跟葡萄酒、橙汁差不多¦说酸')) : v < 2 ? T('比橙汁酸') : T('很酸，跟柠檬一个级别'); const sayBit = v => v < .15 ? T('不苦') : v < .7 "
+},
+{
+"k": "比橙汁酸",
+"at": [
+"js/about.js:23"
+],
+"ctx": " g) => v < .08 ? T('不酸') : v < .35 ? T('有一点点酸') : v < .85 ? (g && g.id === 'oj' ? T('跟葡萄酒差不多¦说酸') : T('跟葡萄酒、橙汁差不多¦说酸')) : v < 2 ? T('比橙汁酸') : T('很酸，跟柠檬一个级别'); const sayBit = v => v < .15 ? T('不苦') : v < .7 ? T('几乎不苦') : v < 1.6"
+},
+{
+"k": "很酸，跟柠檬一个级别",
+"at": [
+"js/about.js:23"
+],
+"ctx": "08 ? T('不酸') : v < .35 ? T('有一点点酸') : v < .85 ? (g && g.id === 'oj' ? T('跟葡萄酒差不多¦说酸') : T('跟葡萄酒、橙汁差不多¦说酸')) : v < 2 ? T('比橙汁酸') : T('很酸，跟柠檬一个级别'); const sayBit = v => v < .15 ? T('不苦') : v < .7 ? T('几乎不苦') : v < 1.6 ? T('有一点苦') : v <"
+},
+{
+"k": "不苦",
+"at": [
+"js/about.js:24"
+],
+"ctx": "g && g.id === 'oj' ? T('跟葡萄酒差不多¦说酸') : T('跟葡萄酒、橙汁差不多¦说酸')) : v < 2 ? T('比橙汁酸') : T('很酸，跟柠檬一个级别'); const sayBit = v => v < .15 ? T('不苦') : v < .7 ? T('几乎不苦') : v < 1.6 ? T('有一点苦') : v < 2.6 ? T('能尝出苦') : v < 4 ? T('明显的苦') : T("
+},
+{
+"k": "几乎不苦",
+"at": [
+"js/about.js:24"
+],
+"ctx": "? T('跟葡萄酒差不多¦说酸') : T('跟葡萄酒、橙汁差不多¦说酸')) : v < 2 ? T('比橙汁酸') : T('很酸，跟柠檬一个级别'); const sayBit = v => v < .15 ? T('不苦') : v < .7 ? T('几乎不苦') : v < 1.6 ? T('有一点苦') : v < 2.6 ? T('能尝出苦') : v < 4 ? T('明显的苦') : T('最苦的一档'); /* 每条线上的小"
+},
+{
+"k": "有一点苦",
+"at": [
+"js/about.js:24"
+],
+"ctx": "'跟葡萄酒、橙汁差不多¦说酸')) : v < 2 ? T('比橙汁酸') : T('很酸，跟柠檬一个级别'); const sayBit = v => v < .15 ? T('不苦') : v < .7 ? T('几乎不苦') : v < 1.6 ? T('有一点苦') : v < 2.6 ? T('能尝出苦') : v < 4 ? T('明显的苦') : T('最苦的一档'); /* 每条线上的小刻度，是酒柜里另外那些原料的位置 */ "
+},
+{
+"k": "能尝出苦",
+"at": [
+"js/about.js:24"
+],
+"ctx": "< 2 ? T('比橙汁酸') : T('很酸，跟柠檬一个级别'); const sayBit = v => v < .15 ? T('不苦') : v < .7 ? T('几乎不苦') : v < 1.6 ? T('有一点苦') : v < 2.6 ? T('能尝出苦') : v < 4 ? T('明显的苦') : T('最苦的一档'); /* 每条线上的小刻度，是酒柜里另外那些原料的位置 */ const LAB = { 酒精: T('酒"
+},
+{
+"k": "明显的苦",
+"at": [
+"js/about.js:24"
+],
+"ctx": "'很酸，跟柠檬一个级别'); const sayBit = v => v < .15 ? T('不苦') : v < .7 ? T('几乎不苦') : v < 1.6 ? T('有一点苦') : v < 2.6 ? T('能尝出苦') : v < 4 ? T('明显的苦') : T('最苦的一档'); /* 每条线上的小刻度，是酒柜里另外那些原料的位置 */ const LAB = { 酒精: T('酒精¦几条横线左边的名字，地方窄'), 甜"
+},
+{
+"k": "最苦的一档",
+"at": [
+"js/about.js:24"
+],
+"ctx": "); const sayBit = v => v < .15 ? T('不苦') : v < .7 ? T('几乎不苦') : v < 1.6 ? T('有一点苦') : v < 2.6 ? T('能尝出苦') : v < 4 ? T('明显的苦') : T('最苦的一档'); /* 每条线上的小刻度，是酒柜里另外那些原料的位置 */ const LAB = { 酒精: T('酒精¦几条横线左边的名字，地方窄'), 甜: T('甜¦几条横线左边"
+},
+{
+"k": "酒精¦几条横线左边的名字，地方窄",
+"at": [
+"js/about.js:26"
+],
+"ctx": " : v < 1.6 ? T('有一点苦') : v < 2.6 ? T('能尝出苦') : v < 4 ? T('明显的苦') : T('最苦的一档'); /* 每条线上的小刻度，是酒柜里另外那些原料的位置 */ const LAB = { 酒精: T('酒精¦几条横线左边的名字，地方窄'), 甜: T('甜¦几条横线左边的名字，地方窄'), 酸: T('酸¦几条横线左边的名字，地方窄'), 苦: T('苦¦几条横线左边的名字，地方窄'), 烈: T('烈¦几条横线左"
+},
+{
+"k": "甜¦几条横线左边的名字，地方窄",
+"at": [
+"js/about.js:26"
+],
+"ctx": " < 2.6 ? T('能尝出苦') : v < 4 ? T('明显的苦') : T('最苦的一档'); /* 每条线上的小刻度，是酒柜里另外那些原料的位置 */ const LAB = { 酒精: T('酒精¦几条横线左边的名字，地方窄'), 甜: T('甜¦几条横线左边的名字，地方窄'), 酸: T('酸¦几条横线左边的名字，地方窄'), 苦: T('苦¦几条横线左边的名字，地方窄'), 烈: T('烈¦几条横线左边的名字，地方窄') }; /* 程序认左边的中文"
+},
+{
+"k": "酸¦几条横线左边的名字，地方窄",
+"at": [
+"js/about.js:26"
+],
+"ctx": "4 ? T('明显的苦') : T('最苦的一档'); /* 每条线上的小刻度，是酒柜里另外那些原料的位置 */ const LAB = { 酒精: T('酒精¦几条横线左边的名字，地方窄'), 甜: T('甜¦几条横线左边的名字，地方窄'), 酸: T('酸¦几条横线左边的名字，地方窄'), 苦: T('苦¦几条横线左边的名字，地方窄'), 烈: T('烈¦几条横线左边的名字，地方窄') }; /* 程序认左边的中文，显示右边的 */ const F = [['"
+},
+{
+"k": "苦¦几条横线左边的名字，地方窄",
+"at": [
+"js/about.js:26"
+],
+"ctx": "); /* 每条线上的小刻度，是酒柜里另外那些原料的位置 */ const LAB = { 酒精: T('酒精¦几条横线左边的名字，地方窄'), 甜: T('甜¦几条横线左边的名字，地方窄'), 酸: T('酸¦几条横线左边的名字，地方窄'), 苦: T('苦¦几条横线左边的名字，地方窄'), 烈: T('烈¦几条横线左边的名字，地方窄') }; /* 程序认左边的中文，显示右边的 */ const F = [['酒精', 'abv', v => v / 70, "
+},
+{
+"k": "烈¦几条横线左边的名字，地方窄",
+"at": [
+"js/about.js:26"
+],
+"ctx": "原料的位置 */ const LAB = { 酒精: T('酒精¦几条横线左边的名字，地方窄'), 甜: T('甜¦几条横线左边的名字，地方窄'), 酸: T('酸¦几条横线左边的名字，地方窄'), 苦: T('苦¦几条横线左边的名字，地方窄'), 烈: T('烈¦几条横线左边的名字，地方窄') }; /* 程序认左边的中文，显示右边的 */ const F = [['酒精', 'abv', v => v / 70, sayAbv, T('度¦酒精度的单位，紧跟在数字"
+},
+{
+"k": "度¦酒精度的单位，紧跟在数字后头，要空格自己带",
+"at": [
+"js/about.js:27"
+],
+"ctx": "字，地方窄'), 苦: T('苦¦几条横线左边的名字，地方窄'), 烈: T('烈¦几条横线左边的名字，地方窄') }; /* 程序认左边的中文，显示右边的 */ const F = [['酒精', 'abv', v => v / 70, sayAbv, T('度¦酒精度的单位，紧跟在数字后头，要空格自己带'), .5], ['甜', 'sugar', v => Math.sqrt(v / 85), saySug, T('克¦重量的单位，紧跟在数字后头，要空格自己带'), .3], ['"
+},
+{
+"k": "克¦重量的单位，紧跟在数字后头，要空格自己带",
+"at": [
+"js/about.js:27",
+"js/about.js:27"
+],
+"ctx": " const F = [['酒精', 'abv', v => v / 70, sayAbv, T('度¦酒精度的单位，紧跟在数字后头，要空格自己带'), .5], ['甜', 'sugar', v => Math.sqrt(v / 85), saySug, T('克¦重量的单位，紧跟在数字后头，要空格自己带'), .3], ['酸', 'acid', v => Math.sqrt(v / 6.2), sayAcid, T('克¦重量的单位，紧跟在数字后头，要空格自己带'), .08], "
+},
+{
+"k": "酒精 {0} 克¦接在“里面有”后头",
+"at": [
+"js/about.js:33"
+],
+"ctx": " g.cat === '自己加的'; const can = al / 13, cube = h2(su / 4.5); /* 这几句是一串里的一样，接在“里面有”后头 */ if (al >= .5) bit.push(can < .2 ? T`酒精 ${n1(al)} 克¦接在“里面有”后头` : can < .4 ? T`酒精 ${n1(al)} 克（差不多三分之一罐啤酒）` : can < .65 ? T`酒精 ${n1(al)} 克（差不多半罐啤酒）` : can"
+},
+{
+"k": "酒精 {0} 克（差不多三分之一罐啤酒）",
+"at": [
+"js/about.js:33"
+],
+"ctx": "3, cube = h2(su / 4.5); /* 这几句是一串里的一样，接在“里面有”后头 */ if (al >= .5) bit.push(can < .2 ? T`酒精 ${n1(al)} 克¦接在“里面有”后头` : can < .4 ? T`酒精 ${n1(al)} 克（差不多三分之一罐啤酒）` : can < .65 ? T`酒精 ${n1(al)} 克（差不多半罐啤酒）` : can < .9 ? T`酒精 ${n1(al)} 克（差不多大半罐啤酒）` : Z ? `"
+},
+{
+"k": "酒精 {0} 克（差不多半罐啤酒）",
+"at": [
+"js/about.js:33"
+],
+"ctx": "”后头 */ if (al >= .5) bit.push(can < .2 ? T`酒精 ${n1(al)} 克¦接在“里面有”后头` : can < .4 ? T`酒精 ${n1(al)} 克（差不多三分之一罐啤酒）` : can < .65 ? T`酒精 ${n1(al)} 克（差不多半罐啤酒）` : can < .9 ? T`酒精 ${n1(al)} 克（差不多大半罐啤酒）` : Z ? `酒精 ${n1(al)} 克（差不多${half(can, '罐')}啤酒）` :"
+},
+{
+"k": "酒精 {0} 克（差不多大半罐啤酒）",
+"at": [
+"js/about.js:33"
+],
+"ctx": ".2 ? T`酒精 ${n1(al)} 克¦接在“里面有”后头` : can < .4 ? T`酒精 ${n1(al)} 克（差不多三分之一罐啤酒）` : can < .65 ? T`酒精 ${n1(al)} 克（差不多半罐啤酒）` : can < .9 ? T`酒精 ${n1(al)} 克（差不多大半罐啤酒）` : Z ? `酒精 ${n1(al)} 克（差不多${half(can, '罐')}啤酒）` : T`酒精 ${n1(al)} 克（差不多 ${h2(can)} 罐啤酒）¦第二个"
+},
+{
+"k": "酒精 {0} 克（差不多 {1} 罐啤酒）¦第二个空格子是一、一点五、二这样的数",
+"at": [
+"js/about.js:33"
+],
+"ctx": " can < .65 ? T`酒精 ${n1(al)} 克（差不多半罐啤酒）` : can < .9 ? T`酒精 ${n1(al)} 克（差不多大半罐啤酒）` : Z ? `酒精 ${n1(al)} 克（差不多${half(can, '罐')}啤酒）` : T`酒精 ${n1(al)} 克（差不多 ${h2(can)} 罐啤酒）¦第二个空格子是一、一点五、二这样的数`); if (su >= .5) bit.push(su < 3 ? T`糖 ${n1(su)} 克¦接在“里面有”后头` : cube === .5 ? T`糖 ${n1"
+},
+{
+"k": "糖 {0} 克¦接在“里面有”后头",
+"at": [
+"js/about.js:34"
+],
+"ctx": "(al)} 克（差不多${half(can, '罐')}啤酒）` : T`酒精 ${n1(al)} 克（差不多 ${h2(can)} 罐啤酒）¦第二个空格子是一、一点五、二这样的数`); if (su >= .5) bit.push(su < 3 ? T`糖 ${n1(su)} 克¦接在“里面有”后头` : cube === .5 ? T`糖 ${n1(su)} 克（差不多半块方糖）` : Z ? `糖 ${n1(su)} 克（差不多${half(su / 4.5, '块')}方"
+},
+{
+"k": "糖 {0} 克（差不多半块方糖）",
+"at": [
+"js/about.js:34"
+],
+"ctx": "1(al)} 克（差不多 ${h2(can)} 罐啤酒）¦第二个空格子是一、一点五、二这样的数`); if (su >= .5) bit.push(su < 3 ? T`糖 ${n1(su)} 克¦接在“里面有”后头` : cube === .5 ? T`糖 ${n1(su)} 克（差不多半块方糖）` : Z ? `糖 ${n1(su)} 克（差不多${half(su / 4.5, '块')}方糖）` : T`糖 ${n1(su)} 克（差不多 ${cube} 块方糖）¦第二个"
+},
+{
+"k": "糖 {0} 克（差不多 {1} 块方糖）¦第二个空格子是一、一点五、二这样的数",
+"at": [
+"js/about.js:34"
+],
+"ctx": "u < 3 ? T`糖 ${n1(su)} 克¦接在“里面有”后头` : cube === .5 ? T`糖 ${n1(su)} 克（差不多半块方糖）` : Z ? `糖 ${n1(su)} 克（差不多${half(su / 4.5, '块')}方糖）` : T`糖 ${n1(su)} 克（差不多 ${cube} 块方糖）¦第二个空格子是一、一点五、二这样的数`); if (fat >= .5) bit.push(T`脂肪 ${n1(fat)} 克¦接在“里面有”后头`); if (salt >= .05) bit.push(T`盐 ${"
+},
+{
+"k": "脂肪 {0} 克¦接在“里面有”后头",
+"at": [
+"js/about.js:34"
+],
+"ctx": "Z ? `糖 ${n1(su)} 克（差不多${half(su / 4.5, '块')}方糖）` : T`糖 ${n1(su)} 克（差不多 ${cube} 块方糖）¦第二个空格子是一、一点五、二这样的数`); if (fat >= .5) bit.push(T`脂肪 ${n1(fat)} 克¦接在“里面有”后头`); if (salt >= .05) bit.push(T`盐 ${n1(salt)} 克¦接在“里面有”后头`); if (kc >= 5 && !me) bit.push(T"
+},
+{
+"k": "盐 {0} 克¦接在“里面有”后头",
+"at": [
+"js/about.js:34"
+],
+"ctx": "n1(su)} 克（差不多 ${cube} 块方糖）¦第二个空格子是一、一点五、二这样的数`); if (fat >= .5) bit.push(T`脂肪 ${n1(fat)} 克¦接在“里面有”后头`); if (salt >= .05) bit.push(T`盐 ${n1(salt)} 克¦接在“里面有”后头`); if (kc >= 5 && !me) bit.push(T`热量 ${Math.round(kc / 5) * 5} 大卡¦接在“里面有”后头`); const sum ="
+},
+{
+"k": "热量 {0} 大卡¦接在“里面有”后头",
+"at": [
+"js/about.js:34"
+],
+"ctx": ".5) bit.push(T`脂肪 ${n1(fat)} 克¦接在“里面有”后头`); if (salt >= .05) bit.push(T`盐 ${n1(salt)} 克¦接在“里面有”后头`); if (kc >= 5 && !me) bit.push(T`热量 ${Math.round(kc / 5) * 5} 大卡¦接在“里面有”后头`); const sum = T`倒 ${cup} 毫升，里面有${YU.list(bit, 1)}。¦第二个空格子是“酒精几克、糖几克、热量多少”这样一串`; const"
+},
+{
+"k": "倒 {0} 毫升，里面有{1}。¦第二个空格子是“酒精几克、糖几克、热量多少”这样一串",
+"at": [
+"js/about.js:34"
+],
+"ctx": ") bit.push(T`盐 ${n1(salt)} 克¦接在“里面有”后头`); if (kc >= 5 && !me) bit.push(T`热量 ${Math.round(kc / 5) * 5} 大卡¦接在“里面有”后头`); const sum = T`倒 ${cup} 毫升，里面有${YU.list(bit, 1)}。¦第二个空格子是“酒精几克、糖几克、热量多少”这样一串`; const L = F.filter(x => !hide.includes(x[0]) && (!me || x[1] === 'abv')); if (!L.len"
+},
+{
+"k": "你加的时候只填了度数，甜、酸、苦就不写了。",
+"at": [
+"js/about.js:36"
+],
+"ctx": "[2](g[x[1]])).toFixed(3)}\"></i><em>${val(g, x)}</em><span>${x[3](g[x[1]], g)}</span></li>`).join('')}</ul><p class=\"numt\">${[me ? T('你加的时候只填了度数，甜、酸、苦就不写了。') : T('甜和酸的克数，都按 100 毫升算。'), T('线上的小刻度，是别的原料排在哪儿。'), g.cat === '糖浆' && g.id !== 'syrup' && "
+},
+{
+"k": "甜和酸的克数，都按 100 毫升算。",
+"at": [
+"js/about.js:36"
+],
+"ctx": "i><em>${val(g, x)}</em><span>${x[3](g[x[1]], g)}</span></li>`).join('')}</ul><p class=\"numt\">${[me ? T('你加的时候只填了度数，甜、酸、苦就不写了。') : T('甜和酸的克数，都按 100 毫升算。'), T('线上的小刻度，是别的原料排在哪儿。'), g.cat === '糖浆' && g.id !== 'syrup' && Math.abs(g.sugar / ING.syr"
+},
+{
+"k": "线上的小刻度，是别的原料排在哪儿。",
+"at": [
+"js/about.js:36"
+],
+"ctx": "pan>${x[3](g[x[1]], g)}</span></li>`).join('')}</ul><p class=\"numt\">${[me ? T('你加的时候只填了度数，甜、酸、苦就不写了。') : T('甜和酸的克数，都按 100 毫升算。'), T('线上的小刻度，是别的原料排在哪儿。'), g.cat === '糖浆' && g.id !== 'syrup' && Math.abs(g.sugar / ING.syrup.sugar - 1) > .08 ? g."
+},
+{
+"k": "拿它代替白糖浆要少放点，它 1 勺顶 {0} 勺。",
+"at": [
+"js/about.js:36"
+],
+"ctx": "度，是别的原料排在哪儿。'), g.cat === '糖浆' && g.id !== 'syrup' && Math.abs(g.sugar / ING.syrup.sugar - 1) > .08 ? g.sugar > ING.syrup.sugar ? T`拿它代替白糖浆要少放点，它 1 勺顶 ${n1(g.sugar / ING.syrup.sugar)} 勺。` : T`拿它代替白糖浆要多放点，它 1 勺只顶 ${n1(g.sugar / ING.syrup.sugar)} 勺。` : '', bit.length && cup > 1 "
+},
+{
+"k": "拿它代替白糖浆要多放点，它 1 勺只顶 {0} 勺。",
+"at": [
+"js/about.js:36"
+],
+"ctx": "bs(g.sugar / ING.syrup.sugar - 1) > .08 ? g.sugar > ING.syrup.sugar ? T`拿它代替白糖浆要少放点，它 1 勺顶 ${n1(g.sugar / ING.syrup.sugar)} 勺。` : T`拿它代替白糖浆要多放点，它 1 勺只顶 ${n1(g.sugar / ING.syrup.sugar)} 勺。` : '', bit.length && cup > 1 ? sum : ''].filter(Boolean).join(sp)}</p>`; } /* 两样放一起比：黑"
+},
+{
+"k": "{0} <small>和</small> {1}¦两样各是多少，两个数字并排，地方很窄",
+"at": [
+"js/about.js:39"
+],
+"ctx": "><u><i style=\"--k:${box(x[2](g[x[1]])).toFixed(3)}\"></i><i class=\"h\" style=\"--k:${box(x[2](h[x[1]])).toFixed(3)}\"></i></u><span>${T`${n1(g[x[1]])} <small>和</small> ${n1(h[x[1]])}¦两样各是多少，两个数字并排，地方很窄`}</span></div>`).join('')}</div>`; /* ---------- 沉还是浮 ---------- */ const LADDER = [["
+},
+{
+"k": "伏特加¦沉浮那条线底下的小字，越短越好",
+"at": [
+"js/about.js:42"
+],
+"ctx": "x[1]])}¦两样各是多少，两个数字并排，地方很窄`}</span></div>`).join('')}</div>`; /* ---------- 沉还是浮 ---------- */ const LADDER = [[.948, '伏特加', T('伏特加¦沉浮那条线底下的小字，越短越好')], [.998, '水', T('水¦沉浮那条线底下的小字，越短越好')], [1.045, '橙汁', T('橙汁¦沉浮那条线底下的小字，越短越好')], [1.13, '咖啡"
+},
+{
+"k": "水¦沉浮那条线底下的小字，越短越好",
+"at": [
+"js/about.js:42"
+],
+"ctx": "v>`).join('')}</div>`; /* ---------- 沉还是浮 ---------- */ const LADDER = [[.948, '伏特加', T('伏特加¦沉浮那条线底下的小字，越短越好')], [.998, '水', T('水¦沉浮那条线底下的小字，越短越好')], [1.045, '橙汁', T('橙汁¦沉浮那条线底下的小字，越短越好')], [1.13, '咖啡利口酒', T('咖啡利口酒¦沉浮那条线底下的小字，越短越好')], [1"
+},
+{
+"k": "橙汁¦沉浮那条线底下的小字，越短越好",
+"at": [
+"js/about.js:42"
+],
+"ctx": " 沉还是浮 ---------- */ const LADDER = [[.948, '伏特加', T('伏特加¦沉浮那条线底下的小字，越短越好')], [.998, '水', T('水¦沉浮那条线底下的小字，越短越好')], [1.045, '橙汁', T('橙汁¦沉浮那条线底下的小字，越短越好')], [1.13, '咖啡利口酒', T('咖啡利口酒¦沉浮那条线底下的小字，越短越好')], [1.23, '糖浆', T('糖浆¦沉浮那条线底下的小字，越短越好')], [1."
+},
+{
+"k": "咖啡利口酒¦沉浮那条线底下的小字，越短越好",
+"at": [
+"js/about.js:42"
+],
+"ctx": "8, '伏特加', T('伏特加¦沉浮那条线底下的小字，越短越好')], [.998, '水', T('水¦沉浮那条线底下的小字，越短越好')], [1.045, '橙汁', T('橙汁¦沉浮那条线底下的小字，越短越好')], [1.13, '咖啡利口酒', T('咖啡利口酒¦沉浮那条线底下的小字，越短越好')], [1.23, '糖浆', T('糖浆¦沉浮那条线底下的小字，越短越好')], [1.3, '红石榴糖浆', T('红石榴糖浆¦沉浮那条线底下的小字，越短越好')]]; c"
+},
+{
+"k": "糖浆¦沉浮那条线底下的小字，越短越好",
+"at": [
+"js/about.js:42"
+],
+"ctx": ", '水', T('水¦沉浮那条线底下的小字，越短越好')], [1.045, '橙汁', T('橙汁¦沉浮那条线底下的小字，越短越好')], [1.13, '咖啡利口酒', T('咖啡利口酒¦沉浮那条线底下的小字，越短越好')], [1.23, '糖浆', T('糖浆¦沉浮那条线底下的小字，越短越好')], [1.3, '红石榴糖浆', T('红石榴糖浆¦沉浮那条线底下的小字，越短越好')]]; const fallSay = g => { if (X[g.id] && X["
+},
+{
+"k": "红石榴糖浆¦沉浮那条线底下的小字，越短越好",
+"at": [
+"js/about.js:42"
+],
+"ctx": "橙汁', T('橙汁¦沉浮那条线底下的小字，越短越好')], [1.13, '咖啡利口酒', T('咖啡利口酒¦沉浮那条线底下的小字，越短越好')], [1.23, '糖浆', T('糖浆¦沉浮那条线底下的小字，越短越好')], [1.3, '红石榴糖浆', T('红石榴糖浆¦沉浮那条线底下的小字，越短越好')]]; const fallSay = g => { if (X[g.id] && X[g.id].fall) return X[g.id].fall; const d = g"
+},
+{
+"k": "比水轻，甩进去先浮在上面，搅一搅才匀。",
+"at": [
+"js/about.js:43"
+],
+"ctx": " const fallSay = g => { if (X[g.id] && X[g.id].fall) return X[g.id].fall; const d = g.density; return d < .985 ? g.cat === '苦精' ? T('比水轻，甩进去先浮在上面，搅一搅才匀。') : T('比水轻。贴着勺背慢慢倒，能浮在最上面。') : d < 1.012 ? T('跟水差不多重，倒进去就混开了，叠不出层。') : d < 1.06 ? g.abv >= "
+},
+{
+"k": "比水轻。贴着勺背慢慢倒，能浮在最上面。",
+"at": [
+"js/about.js:43"
+],
+"ctx": "(X[g.id] && X[g.id].fall) return X[g.id].fall; const d = g.density; return d < .985 ? g.cat === '苦精' ? T('比水轻，甩进去先浮在上面，搅一搅才匀。') : T('比水轻。贴着勺背慢慢倒，能浮在最上面。') : d < 1.012 ? T('跟水差不多重，倒进去就混开了，叠不出层。') : d < 1.06 ? g.abv >= .5 ? T('比水重一点。想分层，就先倒它，轻的后倒"
+},
+{
+"k": "跟水差不多重，倒进去就混开了，叠不出层。",
+"at": [
+"js/about.js:43"
+],
+"ctx": "].fall; const d = g.density; return d < .985 ? g.cat === '苦精' ? T('比水轻，甩进去先浮在上面，搅一搅才匀。') : T('比水轻。贴着勺背慢慢倒，能浮在最上面。') : d < 1.012 ? T('跟水差不多重，倒进去就混开了，叠不出层。') : d < 1.06 ? g.abv >= .5 ? T('比水重一点。想分层，就先倒它，轻的后倒。') : T('比水重一点，倒进去先往下走，一搅就匀了。') : d < 1."
+},
+{
+"k": "比水重一点。想分层，就先倒它，轻的后倒。",
+"at": [
+"js/about.js:43"
+],
+"ctx": "=== '苦精' ? T('比水轻，甩进去先浮在上面，搅一搅才匀。') : T('比水轻。贴着勺背慢慢倒，能浮在最上面。') : d < 1.012 ? T('跟水差不多重，倒进去就混开了，叠不出层。') : d < 1.06 ? g.abv >= .5 ? T('比水重一点。想分层，就先倒它，轻的后倒。') : T('比水重一点，倒进去先往下走，一搅就匀了。') : d < 1.15 ? T('比水重不少，倒进去先往下走。想分层，就先倒它。') : g.id === 'grenadi"
+},
+{
+"k": "比水重一点，倒进去先往下走，一搅就匀了。",
+"at": [
+"js/about.js:43"
+],
+"ctx": "一搅才匀。') : T('比水轻。贴着勺背慢慢倒，能浮在最上面。') : d < 1.012 ? T('跟水差不多重，倒进去就混开了，叠不出层。') : d < 1.06 ? g.abv >= .5 ? T('比水重一点。想分层，就先倒它，轻的后倒。') : T('比水重一点，倒进去先往下走，一搅就匀了。') : d < 1.15 ? T('比水重不少，倒进去先往下走。想分层，就先倒它。') : g.id === 'grenadine' ? T('很重，倒进去直接沉到杯底。“龙舌兰日出"
+},
+{
+"k": "比水重不少，倒进去先往下走。想分层，就先倒它。",
+"at": [
+"js/about.js:43"
+],
+"ctx": "< 1.012 ? T('跟水差不多重，倒进去就混开了，叠不出层。') : d < 1.06 ? g.abv >= .5 ? T('比水重一点。想分层，就先倒它，轻的后倒。') : T('比水重一点，倒进去先往下走，一搅就匀了。') : d < 1.15 ? T('比水重不少，倒进去先往下走。想分层，就先倒它。') : g.id === 'grenadine' ? T('很重，倒进去直接沉到杯底。“龙舌兰日出”底下红、上头黄，就是这么来的。') : T('很重，倒进去直接沉到杯底。'); }"
+},
+{
+"k": "很重，倒进去直接沉到杯底。“龙舌兰日出”底下红、上头黄，就是这么来的。",
+"at": [
+"js/about.js:43"
+],
+"ctx": " >= .5 ? T('比水重一点。想分层，就先倒它，轻的后倒。') : T('比水重一点，倒进去先往下走，一搅就匀了。') : d < 1.15 ? T('比水重不少，倒进去先往下走。想分层，就先倒它。') : g.id === 'grenadine' ? T('很重，倒进去直接沉到杯底。“龙舌兰日出”底下红、上头黄，就是这么来的。') : T('很重，倒进去直接沉到杯底。'); }; function fall(g) { const lo = .92, hi = 1.34, x = v => Mat"
+},
+{
+"k": "很重，倒进去直接沉到杯底。",
+"at": [
+"js/about.js:43"
+],
+"ctx": "一点，倒进去先往下走，一搅就匀了。') : d < 1.15 ? T('比水重不少，倒进去先往下走。想分层，就先倒它。') : g.id === 'grenadine' ? T('很重，倒进去直接沉到杯底。“龙舌兰日出”底下红、上头黄，就是这么来的。') : T('很重，倒进去直接沉到杯底。'); }; function fall(g) { const lo = .92, hi = 1.34, x = v => Math.min(100, Math.max(0"
+},
+{
+"k": "{0}一毫升重 {1} 克",
+"at": [
+"js/about.js:46"
+],
+"ctx": "DDER.filter(([v, n]) => n !== raw(g) && Math.abs(v - g.density) > .012); return `<div class=\"ladder\" role=\"img\" aria-label=\"${T`${esc(g.zh)}一毫升重 ${r1(g.density * 1000) / 1000} 克`}\"><u></u>${near.map(([v, , n]) => `<s style=\"left:${x(v)}%\"><q>${n}</q></s>`).join('')}<b"
+},
+{
+"k": "轻，往上浮",
+"at": [
+"js/about.js:46"
+],
+"ctx": "t:${x(v)}%\"><q>${n}</q></s>`).join('')}<b style=\"left:${p}%\"><q style=\"transform:translateX(-${q}%)\">${esc(g.zh)}</q></b><small>${T('轻，往上浮')}</small><small>${T('重，往下沉')}</small></div><p>${fallSay(g)}</p>`; } /* ---------- 没有它"
+},
+{
+"k": "重，往下沉",
+"at": [
+"js/about.js:46"
+],
+"ctx": ").join('')}<b style=\"left:${p}%\"><q style=\"transform:translateX(-${q}%)\">${esc(g.zh)}</q></b><small>${T('轻，往上浮')}</small><small>${T('重，往下沉')}</small></div><p>${fallSay(g)}</p>`; } /* ---------- 没有它怎么办：资料里没写的，从那句话里认出是哪几样 -----"
+},
+{
+"k": "最接近¦小标，跟在能顶替的那样东西的名字后头",
+"at": [
+"js/about.js:50"
+],
+"ctx": "写的，从那句话里认出是哪几样 ---------- */ const NAMES = all.map(g => [raw(g), g.id]).sort((a, b) => b[0].length - a[0].length), GRADE = ['', T('最接近¦小标，跟在能顶替的那样东西的名字后头'), T('也能顶¦小标，跟在能顶替的那样东西的名字后头'), T('换了就是另一杯¦小标，跟在能顶替的那样东西的名字后头')]; function alts(g, d) { i"
+},
+{
+"k": "也能顶¦小标，跟在能顶替的那样东西的名字后头",
+"at": [
+"js/about.js:50"
+],
+"ctx": " const NAMES = all.map(g => [raw(g), g.id]).sort((a, b) => b[0].length - a[0].length), GRADE = ['', T('最接近¦小标，跟在能顶替的那样东西的名字后头'), T('也能顶¦小标，跟在能顶替的那样东西的名字后头'), T('换了就是另一杯¦小标，跟在能顶替的那样东西的名字后头')]; function alts(g, d) { if (d.alt) return d.alt; const"
+},
+{
+"k": "换了就是另一杯¦小标，跟在能顶替的那样东西的名字后头",
+"at": [
+"js/about.js:50"
+],
+"ctx": "[raw(g), g.id]).sort((a, b) => b[0].length - a[0].length), GRADE = ['', T('最接近¦小标，跟在能顶替的那样东西的名字后头'), T('也能顶¦小标，跟在能顶替的那样东西的名字后头'), T('换了就是另一杯¦小标，跟在能顶替的那样东西的名字后头')]; function alts(g, d) { if (d.alt) return d.alt; const s = g.sub0 || g.sub || '', x = N"
+},
+{
+"k": "开了 {0} 天，早过了最好喝的时候，倒出来闻一闻再用。",
+"at": [
+"js/about.js:61"
+],
+"ctx": "天` : '今天开的'}，${left > 0 ? `最好在${y > 0 ? '' : ' '}${day}以前${d.solidUse || '喝完'}` : '早过了最好喝的时候，倒出来闻一闻再用'}。`; return left <= 0 ? T`开了 ${n} 天，早过了最好喝的时候，倒出来闻一闻再用。` : d.solidUse ? n ? T`开了 ${n} 天，最好在 ${day} 以前用完。¦第二个空格子是日子，像 3 March` : T`今天开的，最好在 ${day} "
+},
+{
+"k": "开了 {0} 天，最好在 {1} 以前用完。¦第二个空格子是日子，像 3 March",
+"at": [
+"js/about.js:61"
+],
+"ctx": "ay}以前${d.solidUse || '喝完'}` : '早过了最好喝的时候，倒出来闻一闻再用'}。`; return left <= 0 ? T`开了 ${n} 天，早过了最好喝的时候，倒出来闻一闻再用。` : d.solidUse ? n ? T`开了 ${n} 天，最好在 ${day} 以前用完。¦第二个空格子是日子，像 3 March` : T`今天开的，最好在 ${day} 以前用完。¦空格子是日子，像 3 March` : n ? T`开了 ${n} 天，最好在 ${day} 以前喝完。¦第二个空格子是日子，"
+},
+{
+"k": "今天开的，最好在 {0} 以前用完。¦空格子是日子，像 3 March",
+"at": [
+"js/about.js:61"
+],
+"ctx": "`; return left <= 0 ? T`开了 ${n} 天，早过了最好喝的时候，倒出来闻一闻再用。` : d.solidUse ? n ? T`开了 ${n} 天，最好在 ${day} 以前用完。¦第二个空格子是日子，像 3 March` : T`今天开的，最好在 ${day} 以前用完。¦空格子是日子，像 3 March` : n ? T`开了 ${n} 天，最好在 ${day} 以前喝完。¦第二个空格子是日子，像 3 March` : T`今天开的，最好在 ${day} 以前喝完。¦空格子是日子，"
+},
+{
+"k": "开了 {0} 天，最好在 {1} 以前喝完。¦第二个空格子是日子，像 3 March",
+"at": [
+"js/about.js:61"
+],
+"ctx": "倒出来闻一闻再用。` : d.solidUse ? n ? T`开了 ${n} 天，最好在 ${day} 以前用完。¦第二个空格子是日子，像 3 March` : T`今天开的，最好在 ${day} 以前用完。¦空格子是日子，像 3 March` : n ? T`开了 ${n} 天，最好在 ${day} 以前喝完。¦第二个空格子是日子，像 3 March` : T`今天开的，最好在 ${day} 以前喝完。¦空格子是日子，像 3 March`; }; /* ---------- 瓶里还剩多少，够调几杯 ---------- *"
+},
+{
+"k": "今天开的，最好在 {0} 以前喝完。¦空格子是日子，像 3 March",
+"at": [
+"js/about.js:61"
+],
+"ctx": " 以前用完。¦第二个空格子是日子，像 3 March` : T`今天开的，最好在 ${day} 以前用完。¦空格子是日子，像 3 March` : n ? T`开了 ${n} 天，最好在 ${day} 以前喝完。¦第二个空格子是日子，像 3 March` : T`今天开的，最好在 ${day} 以前喝完。¦空格子是日子，像 3 March`; }; /* ---------- 瓶里还剩多少，够调几杯 ---------- */ const count = (v, U) => { const a = U.fi"
+},
+{
+"k": "够调 {0} 杯“{1}”，或者 {2} 杯“{3}”¦半句话，接在“一瓶按多少毫升算，”或“大约还有多少毫升，”后头",
+"at": [
+"js/about.js:64"
+],
+"ctx": "cups = x => x < 100 ? Math.floor(x) : Math.floor(x / 10) * 10; const [p, q] = l.map(u => [cups(v / u.ml), esc(u.zh)]); return q ? T`够调 ${p[0]} 杯“${p[1]}”，或者 ${q[0]} 杯“${q[1]}”¦半句话，接在“一瓶按多少毫升算，”或“大约还有多少毫升，”后头` : p ? T`够调 ${p[0]} 杯“${p[1]}”¦半句话，接在“一瓶按多少毫升算，”或“大约还有多少毫升，”后头` : ''; }; const left = (i"
+},
+{
+"k": "够调 {0} 杯“{1}”¦半句话，接在“一瓶按多少毫升算，”或“大约还有多少毫升，”后头",
+"at": [
+"js/about.js:64"
+],
+"ctx": " => [cups(v / u.ml), esc(u.zh)]); return q ? T`够调 ${p[0]} 杯“${p[1]}”，或者 ${q[0]} 杯“${q[1]}”¦半句话，接在“一瓶按多少毫升算，”或“大约还有多少毫升，”后头` : p ? T`够调 ${p[0]} 杯“${p[1]}”¦半句话，接在“一瓶按多少毫升算，”或“大约还有多少毫升，”后头` : ''; }; const left = (id, k, U) => { const ml = TX[id].ml, v = ml * k, c = count(v, U)"
+},
+{
+"k": "一瓶按 {0} 毫升算，{1}。¦第二个空格子是“够调几杯”那半句",
+"at": [
+"js/about.js:65"
+],
+"ctx": "].ml, v = ml * k, c = count(v, U); const w = v < 95 ? Math.round(v / 5) * 5 || 5 : Math.round(v / 10) * 10; return k > .995 ? c ? T`一瓶按 ${ml} 毫升算，${c}。¦第二个空格子是“够调几杯”那半句` : T`一瓶按 ${ml} 毫升算。` : k < .012 ? T('见底了。') : c ? T`大约还有 ${w} 毫升，${c}。¦第二个空格子是“够调几杯”那半句` :"
+},
+{
+"k": "一瓶按 {0} 毫升算。",
+"at": [
+"js/about.js:65"
+],
+"ctx": " = v < 95 ? Math.round(v / 5) * 5 || 5 : Math.round(v / 10) * 10; return k > .995 ? c ? T`一瓶按 ${ml} 毫升算，${c}。¦第二个空格子是“够调几杯”那半句` : T`一瓶按 ${ml} 毫升算。` : k < .012 ? T('见底了。') : c ? T`大约还有 ${w} 毫升，${c}。¦第二个空格子是“够调几杯”那半句` : T`大约还有 ${w} 毫升，不够调一"
+},
+{
+"k": "见底了。",
+"at": [
+"js/about.js:65"
+],
+"ctx": " 5 || 5 : Math.round(v / 10) * 10; return k > .995 ? c ? T`一瓶按 ${ml} 毫升算，${c}。¦第二个空格子是“够调几杯”那半句` : T`一瓶按 ${ml} 毫升算。` : k < .012 ? T('见底了。') : c ? T`大约还有 ${w} 毫升，${c}。¦第二个空格子是“够调几杯”那半句` : T`大约还有 ${w} 毫升，不够调一杯了。`; }; /* 你家这一瓶：开了"
+},
+{
+"k": "大约还有 {0} 毫升，{1}。¦第二个空格子是“够调几杯”那半句",
+"at": [
+"js/about.js:65"
+],
+"ctx": "ound(v / 10) * 10; return k > .995 ? c ? T`一瓶按 ${ml} 毫升算，${c}。¦第二个空格子是“够调几杯”那半句` : T`一瓶按 ${ml} 毫升算。` : k < .012 ? T('见底了。') : c ? T`大约还有 ${w} 毫升，${c}。¦第二个空格子是“够调几杯”那半句` : T`大约还有 ${w} 毫升，不够调一杯了。`; }; /* 你家这一瓶：开了几天，还剩多少 */ const mine = (id, at, k) => { co"
+},
+{
+"k": "大约还有 {0} 毫升，不够调一杯了。",
+"at": [
+"js/about.js:65"
+],
+"ctx": "T`一瓶按 ${ml} 毫升算，${c}。¦第二个空格子是“够调几杯”那半句` : T`一瓶按 ${ml} 毫升算。` : k < .012 ? T('见底了。') : c ? T`大约还有 ${w} 毫升，${c}。¦第二个空格子是“够调几杯”那半句` : T`大约还有 ${w} 毫升，不够调一杯了。`; }; /* 你家这一瓶：开了几天，还剩多少 */ const mine = (id, at, k) => { const o = []; if (at > 1e12)"
+},
+{
+"k": "开了 {0} 天¦半句，接在“你家这瓶，”后头",
+"at": [
+"js/about.js:68"
+],
+"ctx": "一杯了。`; }; /* 你家这一瓶：开了几天，还剩多少 */ const mine = (id, at, k) => { const o = []; if (at > 1e12) { const n = since(at); o.push(n ? T`开了 ${n} 天¦半句，接在“你家这瓶，”后头` : T('今天开的¦半句，接在“你家这瓶，”后头')); } if (k < .995) o.push(k > .85 ? T('差不多还是满的¦半句，接在“你家这瓶，”后头')"
+},
+{
+"k": "今天开的¦半句，接在“你家这瓶，”后头",
+"at": [
+"js/about.js:68"
+],
+"ctx": "少 */ const mine = (id, at, k) => { const o = []; if (at > 1e12) { const n = since(at); o.push(n ? T`开了 ${n} 天¦半句，接在“你家这瓶，”后头` : T('今天开的¦半句，接在“你家这瓶，”后头')); } if (k < .995) o.push(k > .85 ? T('差不多还是满的¦半句，接在“你家这瓶，”后头') : k > .6 ? T('还剩一大半¦半句，接在“"
+},
+{
+"k": "差不多还是满的¦半句，接在“你家这瓶，”后头",
+"at": [
+"js/about.js:68"
+],
+"ctx": "1e12) { const n = since(at); o.push(n ? T`开了 ${n} 天¦半句，接在“你家这瓶，”后头` : T('今天开的¦半句，接在“你家这瓶，”后头')); } if (k < .995) o.push(k > .85 ? T('差不多还是满的¦半句，接在“你家这瓶，”后头') : k > .6 ? T('还剩一大半¦半句，接在“你家这瓶，”后头') : k > .4 ? T('还剩一半¦半句，接在“你家这瓶，”后头') : k > .15 ? T('还"
+},
+{
+"k": "还剩一大半¦半句，接在“你家这瓶，”后头",
+"at": [
+"js/about.js:68"
+],
+"ctx": " T`开了 ${n} 天¦半句，接在“你家这瓶，”后头` : T('今天开的¦半句，接在“你家这瓶，”后头')); } if (k < .995) o.push(k > .85 ? T('差不多还是满的¦半句，接在“你家这瓶，”后头') : k > .6 ? T('还剩一大半¦半句，接在“你家这瓶，”后头') : k > .4 ? T('还剩一半¦半句，接在“你家这瓶，”后头') : k > .15 ? T('还剩一小半¦半句，接在“你家这瓶，”后头') : k > .012 ? T("
+},
+{
+"k": "还剩一半¦半句，接在“你家这瓶，”后头",
+"at": [
+"js/about.js:68"
+],
+"ctx": "的¦半句，接在“你家这瓶，”后头')); } if (k < .995) o.push(k > .85 ? T('差不多还是满的¦半句，接在“你家这瓶，”后头') : k > .6 ? T('还剩一大半¦半句，接在“你家这瓶，”后头') : k > .4 ? T('还剩一半¦半句，接在“你家这瓶，”后头') : k > .15 ? T('还剩一小半¦半句，接在“你家这瓶，”后头') : k > .012 ? T('快见底了¦半句，接在“你家这瓶，”后头') : T('用完了¦半句，接"
+},
+{
+"k": "还剩一小半¦半句，接在“你家这瓶，”后头",
+"at": [
+"js/about.js:68"
+],
+"ctx": "o.push(k > .85 ? T('差不多还是满的¦半句，接在“你家这瓶，”后头') : k > .6 ? T('还剩一大半¦半句，接在“你家这瓶，”后头') : k > .4 ? T('还剩一半¦半句，接在“你家这瓶，”后头') : k > .15 ? T('还剩一小半¦半句，接在“你家这瓶，”后头') : k > .012 ? T('快见底了¦半句，接在“你家这瓶，”后头') : T('用完了¦半句，接在“你家这瓶，”后头')); return o.length ? T`你家这"
+},
+{
+"k": "快见底了¦半句，接在“你家这瓶，”后头",
+"at": [
+"js/about.js:68"
+],
+"ctx": "”后头') : k > .6 ? T('还剩一大半¦半句，接在“你家这瓶，”后头') : k > .4 ? T('还剩一半¦半句，接在“你家这瓶，”后头') : k > .15 ? T('还剩一小半¦半句，接在“你家这瓶，”后头') : k > .012 ? T('快见底了¦半句，接在“你家这瓶，”后头') : T('用完了¦半句，接在“你家这瓶，”后头')); return o.length ? T`你家这瓶，${o.join(Z ? '，' : ', ')}¦空格子是“开了几天、"
+},
+{
+"k": "用完了¦半句，接在“你家这瓶，”后头",
+"at": [
+"js/about.js:68"
+],
+"ctx": "句，接在“你家这瓶，”后头') : k > .4 ? T('还剩一半¦半句，接在“你家这瓶，”后头') : k > .15 ? T('还剩一小半¦半句，接在“你家这瓶，”后头') : k > .012 ? T('快见底了¦半句，接在“你家这瓶，”后头') : T('用完了¦半句，接在“你家这瓶，”后头')); return o.length ? T`你家这瓶，${o.join(Z ? '，' : ', ')}¦空格子是“开了几天、还剩多少”` : ''; }; /* ----"
+},
+{
+"k": "你家这瓶，{0}¦空格子是“开了几天、还剩多少”",
+"at": [
+"js/about.js:68"
+],
+"ctx": "瓶，”后头') : k > .15 ? T('还剩一小半¦半句，接在“你家这瓶，”后头') : k > .012 ? T('快见底了¦半句，接在“你家这瓶，”后头') : T('用完了¦半句，接在“你家这瓶，”后头')); return o.length ? T`你家这瓶，${o.join(Z ? '，' : ', ')}¦空格子是“开了几天、还剩多少”` : ''; }; /* ---------- 把它从一杯酒里拿掉，这杯差多少（a 原来，b 拿掉以后，都是照配方算的） ---------- */ const NOUN"
+},
+{
+"k": "酒劲¦名词，列在“这杯里的……主要靠它”“……差不多”里",
+"at": [
+"js/about.js:71"
+],
+"ctx": " ? '，' : ', ')}¦空格子是“开了几天、还剩多少”` : ''; }; /* ---------- 把它从一杯酒里拿掉，这杯差多少（a 原来，b 拿掉以后，都是照配方算的） ---------- */ const NOUN = { 烈: T('酒劲¦名词，列在“这杯里的……主要靠它”“……差不多”里'), 甜: T('甜¦名词，列在“这杯里的……主要靠它”“……差不多”里'), 酸: T('酸¦名词，列在“这杯里的……主要靠它”“……差不多”里'), 苦: T('苦¦名词，列在“"
+},
+{
+"k": "甜¦名词，列在“这杯里的……主要靠它”“……差不多”里",
+"at": [
+"js/about.js:71"
+],
+"ctx": " }; /* ---------- 把它从一杯酒里拿掉，这杯差多少（a 原来，b 拿掉以后，都是照配方算的） ---------- */ const NOUN = { 烈: T('酒劲¦名词，列在“这杯里的……主要靠它”“……差不多”里'), 甜: T('甜¦名词，列在“这杯里的……主要靠它”“……差不多”里'), 酸: T('酸¦名词，列在“这杯里的……主要靠它”“……差不多”里'), 苦: T('苦¦名词，列在“这杯里的……主要靠它”“……差不多”里') }, was = T('原来¦"
+},
+{
+"k": "酸¦名词，列在“这杯里的……主要靠它”“……差不多”里",
+"at": [
+"js/about.js:71"
+],
+"ctx": "a 原来，b 拿掉以后，都是照配方算的） ---------- */ const NOUN = { 烈: T('酒劲¦名词，列在“这杯里的……主要靠它”“……差不多”里'), 甜: T('甜¦名词，列在“这杯里的……主要靠它”“……差不多”里'), 酸: T('酸¦名词，列在“这杯里的……主要靠它”“……差不多”里'), 苦: T('苦¦名词，列在“这杯里的……主要靠它”“……差不多”里') }, was = T('原来¦图例，旁边那个是“拿掉某样”或“换成某样”'); function w"
+},
+{
+"k": "苦¦名词，列在“这杯里的……主要靠它”“……差不多”里",
+"at": [
+"js/about.js:71"
+],
+"ctx": "const NOUN = { 烈: T('酒劲¦名词，列在“这杯里的……主要靠它”“……差不多”里'), 甜: T('甜¦名词，列在“这杯里的……主要靠它”“……差不多”里'), 酸: T('酸¦名词，列在“这杯里的……主要靠它”“……差不多”里'), 苦: T('苦¦名词，列在“这杯里的……主要靠它”“……差不多”里') }, was = T('原来¦图例，旁边那个是“拿掉某样”或“换成某样”'); function without(g, d, a, b) { const R = [["
+},
+{
+"k": "原来¦图例，旁边那个是“拿掉某样”或“换成某样”",
+"at": [
+"js/about.js:71"
+],
+"ctx": "……差不多”里'), 甜: T('甜¦名词，列在“这杯里的……主要靠它”“……差不多”里'), 酸: T('酸¦名词，列在“这杯里的……主要靠它”“……差不多”里'), 苦: T('苦¦名词，列在“这杯里的……主要靠它”“……差不多”里') }, was = T('原来¦图例，旁边那个是“拿掉某样”或“换成某样”'); function without(g, d, a, b) { const R = [['烈', a.abv, b.abv, v => v / 45], ['甜', "
+},
+{
+"k": "少了它冲淡，酒从 {0} 度变成 {1} 度。",
+"at": [
+"js/about.js:75"
+],
+"ctx": "d) > .4) L.push(NOUN.酸); if (a.bitter - b.bitter > .35) L.push(NOUN.苦); const up = b.abv > a.abv * 1.3 && b.abv - a.abv > 3 ? T`少了它冲淡，酒从 ${n1(a.abv)} 度变成 ${n1(b.abv)} 度。` : ''; return `<div class=\"vs\"><p><i></i>${was}<i class=\"h\"></i>${T`拿掉${esc(g.zh)}¦图例，"
+},
+{
+"k": "拿掉{0}¦图例，旁边那个是“原来”",
+"at": [
+"js/about.js:76"
+],
+"ctx": "v - a.abv > 3 ? T`少了它冲淡，酒从 ${n1(a.abv)} 度变成 ${n1(b.abv)} 度。` : ''; return `<div class=\"vs\"><p><i></i>${was}<i class=\"h\"></i>${T`拿掉${esc(g.zh)}¦图例，旁边那个是“原来”`}</p>${R.map(x => `<div><b>${LAB[x[0]]}</b><u><i style=\"--k:${box(x[3](x[1])).toFixed(3)}\""
+},
+{
+"k": "{0} <small>变</small> {1}¦从多少变成多少，两个数字并排，地方很窄",
+"at": [
+"js/about.js:76",
+"js/about.js:85"
+],
+"ctx": "]]}</b><u><i style=\"--k:${box(x[3](x[1])).toFixed(3)}\"></i><i class=\"h\" style=\"--k:${box(x[3](x[2])).toFixed(3)}\"></i></u><span>${T`${n1(x[1])} <small>变</small> ${n1(x[2])}¦从多少变成多少，两个数字并排，地方很窄`}</span></div>`).join('')}</div><p>${[L.length ? T`“${esc(d.zh)}”里的${YU.list(L, 1)}，主要靠它。¦"
+},
+{
+"k": "“{0}”里的{1}，主要靠它。¦第一个空格子是酒名，第二个是“酒劲、甜、酸、苦”里的几样",
+"at": [
+"js/about.js:76"
+],
+"ctx": "\"></i></u><span>${T`${n1(x[1])} <small>变</small> ${n1(x[2])}¦从多少变成多少，两个数字并排，地方很窄`}</span></div>`).join('')}</div><p>${[L.length ? T`“${esc(d.zh)}”里的${YU.list(L, 1)}，主要靠它。¦第一个空格子是酒名，第二个是“酒劲、甜、酸、苦”里的几样` : up ? '' : T('光看数字，几乎没变。它管的是香味，得喝到嘴里才知道少了什么。'), up].filter(Boolean).join(sp)}</p>`; } "
+},
+{
+"k": "光看数字，几乎没变。它管的是香味，得喝到嘴里才知道少了什么。",
+"at": [
+"js/about.js:76"
+],
+"ctx": "/span></div>`).join('')}</div><p>${[L.length ? T`“${esc(d.zh)}”里的${YU.list(L, 1)}，主要靠它。¦第一个空格子是酒名，第二个是“酒劲、甜、酸、苦”里的几样` : up ? '' : T('光看数字，几乎没变。它管的是香味，得喝到嘴里才知道少了什么。'), up].filter(Boolean).join(sp)}</p>`; } /* 换成另一样，这杯差多少 */ function swapped(g, h, d,"
+},
+{
+"k": "更烈¦说一杯酒，跟在“这杯”后头",
+"at": [
+"js/about.js:81"
+],
+"ctx": "知道少了什么。'), up].filter(Boolean).join(sp)}</p>`; } /* 换成另一样，这杯差多少 */ function swapped(g, h, d, a, b) { const MORE = { 烈: T('更烈¦说一杯酒，跟在“这杯”后头'), 甜: T('更甜¦说一杯酒，跟在“这杯”后头'), 酸: T('更酸¦说一杯酒，跟在“这杯”后头'), 苦: T('更苦¦说一杯酒，跟在“这杯”后头') }, LESS = {"
+},
+{
+"k": "更甜¦说一杯酒，跟在“这杯”后头",
+"at": [
+"js/about.js:81"
+],
+"ctx": "ean).join(sp)}</p>`; } /* 换成另一样，这杯差多少 */ function swapped(g, h, d, a, b) { const MORE = { 烈: T('更烈¦说一杯酒，跟在“这杯”后头'), 甜: T('更甜¦说一杯酒，跟在“这杯”后头'), 酸: T('更酸¦说一杯酒，跟在“这杯”后头'), 苦: T('更苦¦说一杯酒，跟在“这杯”后头') }, LESS = { 烈: T('没那么烈¦说一杯酒，跟在“这杯”后头'"
+},
+{
+"k": "更酸¦说一杯酒，跟在“这杯”后头",
+"at": [
+"js/about.js:81"
+],
+"ctx": " /* 换成另一样，这杯差多少 */ function swapped(g, h, d, a, b) { const MORE = { 烈: T('更烈¦说一杯酒，跟在“这杯”后头'), 甜: T('更甜¦说一杯酒，跟在“这杯”后头'), 酸: T('更酸¦说一杯酒，跟在“这杯”后头'), 苦: T('更苦¦说一杯酒，跟在“这杯”后头') }, LESS = { 烈: T('没那么烈¦说一杯酒，跟在“这杯”后头'), 甜: T('没那么甜¦说一杯酒，跟在“这杯”后"
+},
+{
+"k": "更苦¦说一杯酒，跟在“这杯”后头",
+"at": [
+"js/about.js:81"
+],
+"ctx": "tion swapped(g, h, d, a, b) { const MORE = { 烈: T('更烈¦说一杯酒，跟在“这杯”后头'), 甜: T('更甜¦说一杯酒，跟在“这杯”后头'), 酸: T('更酸¦说一杯酒，跟在“这杯”后头'), 苦: T('更苦¦说一杯酒，跟在“这杯”后头') }, LESS = { 烈: T('没那么烈¦说一杯酒，跟在“这杯”后头'), 甜: T('没那么甜¦说一杯酒，跟在“这杯”后头'), 酸: T('没那么酸¦说一杯酒，跟在“这杯"
+},
+{
+"k": "没那么烈¦说一杯酒，跟在“这杯”后头",
+"at": [
+"js/about.js:81"
+],
+"ctx": "st MORE = { 烈: T('更烈¦说一杯酒，跟在“这杯”后头'), 甜: T('更甜¦说一杯酒，跟在“这杯”后头'), 酸: T('更酸¦说一杯酒，跟在“这杯”后头'), 苦: T('更苦¦说一杯酒，跟在“这杯”后头') }, LESS = { 烈: T('没那么烈¦说一杯酒，跟在“这杯”后头'), 甜: T('没那么甜¦说一杯酒，跟在“这杯”后头'), 酸: T('没那么酸¦说一杯酒，跟在“这杯”后头'), 苦: T('没那么苦¦说一杯酒，跟在“这杯”后头') }; "
+},
+{
+"k": "没那么甜¦说一杯酒，跟在“这杯”后头",
+"at": [
+"js/about.js:81"
+],
+"ctx": "“这杯”后头'), 甜: T('更甜¦说一杯酒，跟在“这杯”后头'), 酸: T('更酸¦说一杯酒，跟在“这杯”后头'), 苦: T('更苦¦说一杯酒，跟在“这杯”后头') }, LESS = { 烈: T('没那么烈¦说一杯酒，跟在“这杯”后头'), 甜: T('没那么甜¦说一杯酒，跟在“这杯”后头'), 酸: T('没那么酸¦说一杯酒，跟在“这杯”后头'), 苦: T('没那么苦¦说一杯酒，跟在“这杯”后头') }; const R = [['烈', a.abv, b."
+},
+{
+"k": "没那么酸¦说一杯酒，跟在“这杯”后头",
+"at": [
+"js/about.js:81"
+],
+"ctx": "杯”后头'), 酸: T('更酸¦说一杯酒，跟在“这杯”后头'), 苦: T('更苦¦说一杯酒，跟在“这杯”后头') }, LESS = { 烈: T('没那么烈¦说一杯酒，跟在“这杯”后头'), 甜: T('没那么甜¦说一杯酒，跟在“这杯”后头'), 酸: T('没那么酸¦说一杯酒，跟在“这杯”后头'), 苦: T('没那么苦¦说一杯酒，跟在“这杯”后头') }; const R = [['烈', a.abv, b.abv, v => v / 45], ['甜', a.s"
+},
+{
+"k": "没那么苦¦说一杯酒，跟在“这杯”后头",
+"at": [
+"js/about.js:81"
+],
+"ctx": "后头'), 苦: T('更苦¦说一杯酒，跟在“这杯”后头') }, LESS = { 烈: T('没那么烈¦说一杯酒，跟在“这杯”后头'), 甜: T('没那么甜¦说一杯酒，跟在“这杯”后头'), 酸: T('没那么酸¦说一杯酒，跟在“这杯”后头'), 苦: T('没那么苦¦说一杯酒，跟在“这杯”后头') }; const R = [['烈', a.abv, b.abv, v => v / 45], ['甜', a.sugar, b.sugar, v => Math.sqr"
+},
+{
+"k": "换成{0}¦图例，旁边那个是“原来”",
+"at": [
+"js/about.js:85"
+],
+"ctx": "S.join('、')].filter(Boolean).join('，') : YU.list([...M, ...S], 1); return `<div class=\"vs\"><p><i></i>${was}<i class=\"h\"></i>${T`换成${esc(h.zh)}¦图例，旁边那个是“原来”`}</p>${R.map(x => `<div><b>${LAB[x[0]]}</b><u><i style=\"--k:${box(x[3](x[1])).toFixed(3)}\""
+},
+{
+"k": "这杯{0}。¦空格子是“更烈、没那么甜”这样一串",
+"at": [
+"js/about.js:85"
+],
+"ctx": "xed(3)}\"></i></u><span>${T`${n1(x[1])} <small>变</small> ${n1(x[2])}¦从多少变成多少，两个数字并排，地方很窄`}</span></div>`).join('')}</div><p>${t ? [T`这杯${t}。¦空格子是“更烈、没那么甜”这样一串`, same.length ? T`${Z ? same.join('、') : YU.list(same.map(n => NOUN[n]), 1)}差不多。¦空格子是“酒劲、甜"
+},
+{
+"k": "{0}差不多。¦空格子是“酒劲、甜”这样一串，跟换之前比",
+"at": [
+"js/about.js:85"
+],
+"ctx": "l>变</small> ${n1(x[2])}¦从多少变成多少，两个数字并排，地方很窄`}</span></div>`).join('')}</div><p>${t ? [T`这杯${t}。¦空格子是“更烈、没那么甜”这样一串`, same.length ? T`${Z ? same.join('、') : YU.list(same.map(n => NOUN[n]), 1)}差不多。¦空格子是“酒劲、甜”这样一串，跟换之前比` : ''].filter(Boolean).join(sp) : T('光看数字差不多，差在香味。')}</p>`; } /* 一天别超过多少克酒精，各国说法不一样：中"
+},
+{
+"k": "光看数字差不多，差在香味。",
+"at": [
+"js/about.js:85"
+],
+"ctx": ".length ? T`${Z ? same.join('、') : YU.list(same.map(n => NOUN[n]), 1)}差不多。¦空格子是“酒劲、甜”这样一串，跟换之前比` : ''].filter(Boolean).join(sp) : T('光看数字差不多，差在香味。')}</p>`; } /* 一天别超过多少克酒精，各国说法不一样：中国 15 克（《中国居民膳食指南》）；法国 20 克（Santé publique France：一天最"
+},
+{
+"k": "“{0}”¦引号里是一种喝法的名字",
+"at": [
+"js/about.js:93"
+],
+"ctx": "th.floor(LIM / (g.abv / 100 * .789) / 5 + .1) * 5, o = (d.drink || []).filter(x => x[2] && grams(x[2].items) > LIM + .5).map(x => T`“${esc(x[0])}”¦引号里是一种喝法的名字`), l = Z ? o.join('') : YU.list(o, 1); return o.length > 1 ? T`换成它，大约 ${ml} 毫升，上面写的${l"
+},
+{
+"k": "换成它，大约 {0} 毫升，上面写的{1}，哪种都是一杯就超了。",
+"at": [
+"js/about.js:94"
+],
+"ctx": "ms(x[2].items) > LIM + .5).map(x => T`“${esc(x[0])}”¦引号里是一种喝法的名字`), l = Z ? o.join('') : YU.list(o, 1); return o.length > 1 ? T`换成它，大约 ${ml} 毫升，上面写的${l}，哪种都是一杯就超了。` : o.length ? T`换成它，大约 ${ml} 毫升，上面写的${l}，一杯就超了。` : T`换成它，大约 ${ml} 毫升。`; } /* --------"
+},
+{
+"k": "换成它，大约 {0} 毫升，上面写的{1}，一杯就超了。",
+"at": [
+"js/about.js:94"
+],
+"ctx": "¦引号里是一种喝法的名字`), l = Z ? o.join('') : YU.list(o, 1); return o.length > 1 ? T`换成它，大约 ${ml} 毫升，上面写的${l}，哪种都是一杯就超了。` : o.length ? T`换成它，大约 ${ml} 毫升，上面写的${l}，一杯就超了。` : T`换成它，大约 ${ml} 毫升。`; } /* ---------- 接着看谁：一样苦（甜、酸）的，老跟它一起的，颜色像又没有酒的 ---------- */ "
+},
+{
+"k": "换成它，大约 {0} 毫升。",
+"at": [
+"js/about.js:94"
+],
+"ctx": "YU.list(o, 1); return o.length > 1 ? T`换成它，大约 ${ml} 毫升，上面写的${l}，哪种都是一杯就超了。` : o.length ? T`换成它，大约 ${ml} 毫升，上面写的${l}，一杯就超了。` : T`换成它，大约 ${ml} 毫升。`; } /* ---------- 接着看谁：一样苦（甜、酸）的，老跟它一起的，颜色像又没有酒的 ---------- */ const lab = h => { c"
+},
+{
+"k": "一样苦¦说另一样原料，列在它名字后头",
+"at": [
+"js/about.js:101"
+],
+"ctx": "turn o; const N = { bitter: v => v / 5, acid: v => Math.sqrt(v / 6.2), sugar: v => Math.sqrt(v / 85) }, [t, zh] = [['bitter', T('一样苦¦说另一样原料，列在它名字后头')], ['acid', T('一样酸¦说另一样原料，列在它名字后头')], ['sugar', T('一样甜¦说另一样原料，列在它名字后头')]].map(x => [...x, "
+},
+{
+"k": "一样酸¦说另一样原料，列在它名字后头",
+"at": [
+"js/about.js:101"
+],
+"ctx": "> v / 5, acid: v => Math.sqrt(v / 6.2), sugar: v => Math.sqrt(v / 85) }, [t, zh] = [['bitter', T('一样苦¦说另一样原料，列在它名字后头')], ['acid', T('一样酸¦说另一样原料，列在它名字后头')], ['sugar', T('一样甜¦说另一样原料，列在它名字后头')]].map(x => [...x, N[x[0]](g[x[0]])]).sort((a, b) => b"
+},
+{
+"k": "一样甜¦说另一样原料，列在它名字后头",
+"at": [
+"js/about.js:101"
+],
+"ctx": "2), sugar: v => Math.sqrt(v / 85) }, [t, zh] = [['bitter', T('一样苦¦说另一样原料，列在它名字后头')], ['acid', T('一样酸¦说另一样原料，列在它名字后头')], ['sugar', T('一样甜¦说另一样原料，列在它名字后头')]].map(x => [...x, N[x[0]](g[x[0]])]).sort((a, b) => b[2] - a[2])[0], me = N[t](g[t]); "
+},
+{
+"k": "有酒精¦接在“一样苦，”后头",
+"at": [
+"js/about.js:102"
+],
+"ctx": "th.abs(b.abv - g.abv) - Math.abs(a.abv - g.abv)), x = l[0]; if (x) { const d = x.abv - g.abv; put(x.id, [zh, d > 6 ? g.abv < .5 ? T('有酒精¦接在“一样苦，”后头') : T('更烈¦说另一样原料，接在“一样苦，”后头') : d < -6 ? x.abv < .5 ? T('没有酒¦接在“一样苦，”后头') : T('没那么烈¦说另一样原料，"
+},
+{
+"k": "更烈¦说另一样原料，接在“一样苦，”后头",
+"at": [
+"js/about.js:102"
+],
+"ctx": "- Math.abs(a.abv - g.abv)), x = l[0]; if (x) { const d = x.abv - g.abv; put(x.id, [zh, d > 6 ? g.abv < .5 ? T('有酒精¦接在“一样苦，”后头') : T('更烈¦说另一样原料，接在“一样苦，”后头') : d < -6 ? x.abv < .5 ? T('没有酒¦接在“一样苦，”后头') : T('没那么烈¦说另一样原料，接在“一样苦，”后头') : ''].filter(Bo"
+},
+{
+"k": "没有酒¦接在“一样苦，”后头",
+"at": [
+"js/about.js:102"
+],
+"ctx": "st d = x.abv - g.abv; put(x.id, [zh, d > 6 ? g.abv < .5 ? T('有酒精¦接在“一样苦，”后头') : T('更烈¦说另一样原料，接在“一样苦，”后头') : d < -6 ? x.abv < .5 ? T('没有酒¦接在“一样苦，”后头') : T('没那么烈¦说另一样原料，接在“一样苦，”后头') : ''].filter(Boolean).join(Z ? '，' : ', ')); } } if (pa"
+},
+{
+"k": "没那么烈¦说另一样原料，接在“一样苦，”后头",
+"at": [
+"js/about.js:102"
+],
+"ctx": "put(x.id, [zh, d > 6 ? g.abv < .5 ? T('有酒精¦接在“一样苦，”后头') : T('更烈¦说另一样原料，接在“一样苦，”后头') : d < -6 ? x.abv < .5 ? T('没有酒¦接在“一样苦，”后头') : T('没那么烈¦说另一样原料，接在“一样苦，”后头') : ''].filter(Boolean).join(Z ? '，' : ', ')); } } if (pal && pal[1] > 1) put(pal[0], T"
+},
+{
+"k": "{0} 杯里有 {1} 杯一起用",
+"at": [
+"js/about.js:103"
+],
+"ctx": "在“一样苦，”后头') : T('没那么烈¦说另一样原料，接在“一样苦，”后头') : ''].filter(Boolean).join(Z ? '，' : ', ')); } } if (pal && pal[1] > 1) put(pal[0], T`${pal[2]} 杯里有 ${pal[1]} 杯一起用`); if (g.abv >= .5) { const c = lab(g.color), l = all.filter(x => x.abv < .5 && side(x"
+},
+{
+"k": "颜色像，没有酒",
+"at": [
+"js/about.js:104"
+],
+"ctx": "color).map((v, i) => v - c[i]))]).sort((a, b) => a[1] - b[1])[0]; if (l && l[1] < 14 && Math.hypot(c[1], c[2]) > 25) put(l[0].id, T('颜色像，没有酒')); } return o; } /* 过敏、忌口。[最上面那句，“喝之前”那句]；最上面那句空着的，只在“喝之前”里说。⚠ 这几句要各找一处官方的出处，核过再用"
+},
+{
+"k": "杏仁¦会过敏的东西，接在“里面有”后头",
+"at": [
+"js/about.js:109"
+],
+"ctx": ".id, T('颜色像，没有酒')); } return o; } /* 过敏、忌口。[最上面那句，“喝之前”那句]；最上面那句空着的，只在“喝之前”里说。⚠ 这几句要各找一处官方的出处，核过再用 */ const FN = { 杏仁: T('杏仁¦会过敏的东西，接在“里面有”后头'), 核桃: T('核桃¦会过敏的东西，接在“里面有”后头'), 荞麦: T('荞麦¦会过敏的东西，接在“里面有”后头'), 芹菜: T('芹菜¦会过敏的东西，接在“里面有”后头')"
+},
+{
+"k": "核桃¦会过敏的东西，接在“里面有”后头",
+"at": [
+"js/about.js:109"
+],
+"ctx": "rn o; } /* 过敏、忌口。[最上面那句，“喝之前”那句]；最上面那句空着的，只在“喝之前”里说。⚠ 这几句要各找一处官方的出处，核过再用 */ const FN = { 杏仁: T('杏仁¦会过敏的东西，接在“里面有”后头'), 核桃: T('核桃¦会过敏的东西，接在“里面有”后头'), 荞麦: T('荞麦¦会过敏的东西，接在“里面有”后头'), 芹菜: T('芹菜¦会过敏的东西，接在“里面有”后头'), 鱼: T('鱼¦会过敏的东西，接在“里面有”后头'), "
+},
+{
+"k": "荞麦¦会过敏的东西，接在“里面有”后头",
+"at": [
+"js/about.js:109"
+],
+"ctx": "喝之前”那句]；最上面那句空着的，只在“喝之前”里说。⚠ 这几句要各找一处官方的出处，核过再用 */ const FN = { 杏仁: T('杏仁¦会过敏的东西，接在“里面有”后头'), 核桃: T('核桃¦会过敏的东西，接在“里面有”后头'), 荞麦: T('荞麦¦会过敏的东西，接在“里面有”后头'), 芹菜: T('芹菜¦会过敏的东西，接在“里面有”后头'), 鱼: T('鱼¦会过敏的东西，接在“里面有”后头'), 大豆: T('大豆¦会过敏的东西，接在“里面有”后头'), "
+},
+{
+"k": "芹菜¦会过敏的东西，接在“里面有”后头",
+"at": [
+"js/about.js:109"
+],
+"ctx": "几句要各找一处官方的出处，核过再用 */ const FN = { 杏仁: T('杏仁¦会过敏的东西，接在“里面有”后头'), 核桃: T('核桃¦会过敏的东西，接在“里面有”后头'), 荞麦: T('荞麦¦会过敏的东西，接在“里面有”后头'), 芹菜: T('芹菜¦会过敏的东西，接在“里面有”后头'), 鱼: T('鱼¦会过敏的东西，接在“里面有”后头'), 大豆: T('大豆¦会过敏的东西，接在“里面有”后头'), 小麦: T('小麦¦会过敏的东西，接在“里面有”后头'), "
+},
+{
+"k": "鱼¦会过敏的东西，接在“里面有”后头",
+"at": [
+"js/about.js:109"
+],
+"ctx": "FN = { 杏仁: T('杏仁¦会过敏的东西，接在“里面有”后头'), 核桃: T('核桃¦会过敏的东西，接在“里面有”后头'), 荞麦: T('荞麦¦会过敏的东西，接在“里面有”后头'), 芹菜: T('芹菜¦会过敏的东西，接在“里面有”后头'), 鱼: T('鱼¦会过敏的东西，接在“里面有”后头'), 大豆: T('大豆¦会过敏的东西，接在“里面有”后头'), 小麦: T('小麦¦会过敏的东西，接在“里面有”后头'), 大麦: T('大麦¦会过敏的东西，接在“里面有”后头')"
+},
+{
+"k": "大豆¦会过敏的东西，接在“里面有”后头",
+"at": [
+"js/about.js:109"
+],
+"ctx": "有”后头'), 核桃: T('核桃¦会过敏的东西，接在“里面有”后头'), 荞麦: T('荞麦¦会过敏的东西，接在“里面有”后头'), 芹菜: T('芹菜¦会过敏的东西，接在“里面有”后头'), 鱼: T('鱼¦会过敏的东西，接在“里面有”后头'), 大豆: T('大豆¦会过敏的东西，接在“里面有”后头'), 小麦: T('小麦¦会过敏的东西，接在“里面有”后头'), 大麦: T('大麦¦会过敏的东西，接在“里面有”后头'), 芥末: T('芥末¦会过敏的东西，接在“里面有”后头')"
+},
+{
+"k": "小麦¦会过敏的东西，接在“里面有”后头",
+"at": [
+"js/about.js:109"
+],
+"ctx": "有”后头'), 荞麦: T('荞麦¦会过敏的东西，接在“里面有”后头'), 芹菜: T('芹菜¦会过敏的东西，接在“里面有”后头'), 鱼: T('鱼¦会过敏的东西，接在“里面有”后头'), 大豆: T('大豆¦会过敏的东西，接在“里面有”后头'), 小麦: T('小麦¦会过敏的东西，接在“里面有”后头'), 大麦: T('大麦¦会过敏的东西，接在“里面有”后头'), 芥末: T('芥末¦会过敏的东西，接在“里面有”后头'), 奶: T('奶¦会过敏的东西，接在“里面有”后头') }"
+},
+{
+"k": "大麦¦会过敏的东西，接在“里面有”后头",
+"at": [
+"js/about.js:109"
+],
+"ctx": "有”后头'), 芹菜: T('芹菜¦会过敏的东西，接在“里面有”后头'), 鱼: T('鱼¦会过敏的东西，接在“里面有”后头'), 大豆: T('大豆¦会过敏的东西，接在“里面有”后头'), 小麦: T('小麦¦会过敏的东西，接在“里面有”后头'), 大麦: T('大麦¦会过敏的东西，接在“里面有”后头'), 芥末: T('芥末¦会过敏的东西，接在“里面有”后头'), 奶: T('奶¦会过敏的东西，接在“里面有”后头') }; /* 介绍里已经说过的就不再说一遍。外文页的介绍是译"
+},
+{
+"k": "芥末¦会过敏的东西，接在“里面有”后头",
+"at": [
+"js/about.js:109"
+],
+"ctx": "有”后头'), 鱼: T('鱼¦会过敏的东西，接在“里面有”后头'), 大豆: T('大豆¦会过敏的东西，接在“里面有”后头'), 小麦: T('小麦¦会过敏的东西，接在“里面有”后头'), 大麦: T('大麦¦会过敏的东西，接在“里面有”后头'), 芥末: T('芥末¦会过敏的东西，接在“里面有”后头'), 奶: T('奶¦会过敏的东西，接在“里面有”后头') }; /* 介绍里已经说过的就不再说一遍。外文页的介绍是译文，拿这个词的译法去找；单独的一个词，别带冠词 */ c"
+},
+{
+"k": "奶¦会过敏的东西，接在“里面有”后头",
+"at": [
+"js/about.js:109"
+],
+"ctx": "”后头'), 大豆: T('大豆¦会过敏的东西，接在“里面有”后头'), 小麦: T('小麦¦会过敏的东西，接在“里面有”后头'), 大麦: T('大麦¦会过敏的东西，接在“里面有”后头'), 芥末: T('芥末¦会过敏的东西，接在“里面有”后头'), 奶: T('奶¦会过敏的东西，接在“里面有”后头') }; /* 介绍里已经说过的就不再说一遍。外文页的介绍是译文，拿这个词的译法去找；单独的一个词，别带冠词 */ const WD = { 杏仁: T('杏仁¦光一个词，用"
+},
+{
+"k": "杏仁¦光一个词，用单数，别带冠词，拿它在介绍里找",
+"at": [
+"js/about.js:111"
+],
+"ctx": "T('芥末¦会过敏的东西，接在“里面有”后头'), 奶: T('奶¦会过敏的东西，接在“里面有”后头') }; /* 介绍里已经说过的就不再说一遍。外文页的介绍是译文，拿这个词的译法去找；单独的一个词，别带冠词 */ const WD = { 杏仁: T('杏仁¦光一个词，用单数，别带冠词，拿它在介绍里找'), 核桃: T('核桃¦光一个词，用单数，别带冠词，拿它在介绍里找'), 荞麦: T('荞麦¦光一个词，用单数，别带冠词，拿它在介绍里找'), 芹菜: T('芹菜¦光一个词，用单数"
+},
+{
+"k": "核桃¦光一个词，用单数，别带冠词，拿它在介绍里找",
+"at": [
+"js/about.js:111"
+],
+"ctx": "过敏的东西，接在“里面有”后头') }; /* 介绍里已经说过的就不再说一遍。外文页的介绍是译文，拿这个词的译法去找；单独的一个词，别带冠词 */ const WD = { 杏仁: T('杏仁¦光一个词，用单数，别带冠词，拿它在介绍里找'), 核桃: T('核桃¦光一个词，用单数，别带冠词，拿它在介绍里找'), 荞麦: T('荞麦¦光一个词，用单数，别带冠词，拿它在介绍里找'), 芹菜: T('芹菜¦光一个词，用单数，别带冠词，拿它在介绍里找'), 鱼: T('鱼¦光一个词，用单数，别"
+},
+{
+"k": "荞麦¦光一个词，用单数，别带冠词，拿它在介绍里找",
+"at": [
+"js/about.js:111"
+],
+"ctx": "不再说一遍。外文页的介绍是译文，拿这个词的译法去找；单独的一个词，别带冠词 */ const WD = { 杏仁: T('杏仁¦光一个词，用单数，别带冠词，拿它在介绍里找'), 核桃: T('核桃¦光一个词，用单数，别带冠词，拿它在介绍里找'), 荞麦: T('荞麦¦光一个词，用单数，别带冠词，拿它在介绍里找'), 芹菜: T('芹菜¦光一个词，用单数，别带冠词，拿它在介绍里找'), 鱼: T('鱼¦光一个词，用单数，别带冠词，拿它在介绍里找'), 大豆: T('大豆¦光一个词，用单数，别"
+},
+{
+"k": "芹菜¦光一个词，用单数，别带冠词，拿它在介绍里找",
+"at": [
+"js/about.js:111"
+],
+"ctx": "冠词 */ const WD = { 杏仁: T('杏仁¦光一个词，用单数，别带冠词，拿它在介绍里找'), 核桃: T('核桃¦光一个词，用单数，别带冠词，拿它在介绍里找'), 荞麦: T('荞麦¦光一个词，用单数，别带冠词，拿它在介绍里找'), 芹菜: T('芹菜¦光一个词，用单数，别带冠词，拿它在介绍里找'), 鱼: T('鱼¦光一个词，用单数，别带冠词，拿它在介绍里找'), 大豆: T('大豆¦光一个词，用单数，别带冠词，拿它在介绍里找'), 小麦: T('小麦¦光一个词，用单数，别"
+},
+{
+"k": "鱼¦光一个词，用单数，别带冠词，拿它在介绍里找",
+"at": [
+"js/about.js:111"
+],
+"ctx": "词，用单数，别带冠词，拿它在介绍里找'), 核桃: T('核桃¦光一个词，用单数，别带冠词，拿它在介绍里找'), 荞麦: T('荞麦¦光一个词，用单数，别带冠词，拿它在介绍里找'), 芹菜: T('芹菜¦光一个词，用单数，别带冠词，拿它在介绍里找'), 鱼: T('鱼¦光一个词，用单数，别带冠词，拿它在介绍里找'), 大豆: T('大豆¦光一个词，用单数，别带冠词，拿它在介绍里找'), 小麦: T('小麦¦光一个词，用单数，别带冠词，拿它在介绍里找'), 大麦: T('大麦¦光一个词，用单数"
+},
+{
+"k": "大豆¦光一个词，用单数，别带冠词，拿它在介绍里找",
+"at": [
+"js/about.js:111"
+],
+"ctx": "个词，用单数，别带冠词，拿它在介绍里找'), 荞麦: T('荞麦¦光一个词，用单数，别带冠词，拿它在介绍里找'), 芹菜: T('芹菜¦光一个词，用单数，别带冠词，拿它在介绍里找'), 鱼: T('鱼¦光一个词，用单数，别带冠词，拿它在介绍里找'), 大豆: T('大豆¦光一个词，用单数，别带冠词，拿它在介绍里找'), 小麦: T('小麦¦光一个词，用单数，别带冠词，拿它在介绍里找'), 大麦: T('大麦¦光一个词，用单数，别带冠词，拿它在介绍里找'), 芥末: T('芥末¦光一个词，用单数"
+},
+{
+"k": "小麦¦光一个词，用单数，别带冠词，拿它在介绍里找",
+"at": [
+"js/about.js:111"
+],
+"ctx": "个词，用单数，别带冠词，拿它在介绍里找'), 芹菜: T('芹菜¦光一个词，用单数，别带冠词，拿它在介绍里找'), 鱼: T('鱼¦光一个词，用单数，别带冠词，拿它在介绍里找'), 大豆: T('大豆¦光一个词，用单数，别带冠词，拿它在介绍里找'), 小麦: T('小麦¦光一个词，用单数，别带冠词，拿它在介绍里找'), 大麦: T('大麦¦光一个词，用单数，别带冠词，拿它在介绍里找'), 芥末: T('芥末¦光一个词，用单数，别带冠词，拿它在介绍里找'), 奶: T('奶¦光一个词，用单数，别"
+},
+{
+"k": "大麦¦光一个词，用单数，别带冠词，拿它在介绍里找",
+"at": [
+"js/about.js:111"
+],
+"ctx": "个词，用单数，别带冠词，拿它在介绍里找'), 鱼: T('鱼¦光一个词，用单数，别带冠词，拿它在介绍里找'), 大豆: T('大豆¦光一个词，用单数，别带冠词，拿它在介绍里找'), 小麦: T('小麦¦光一个词，用单数，别带冠词，拿它在介绍里找'), 大麦: T('大麦¦光一个词，用单数，别带冠词，拿它在介绍里找'), 芥末: T('芥末¦光一个词，用单数，别带冠词，拿它在介绍里找'), 奶: T('奶¦光一个词，用单数，别带冠词，拿它在介绍里找'), 生鸡蛋: T('生鸡蛋¦光一个词，用单数"
+},
+{
+"k": "芥末¦光一个词，用单数，别带冠词，拿它在介绍里找",
+"at": [
+"js/about.js:111"
+],
+"ctx": "，用单数，别带冠词，拿它在介绍里找'), 大豆: T('大豆¦光一个词，用单数，别带冠词，拿它在介绍里找'), 小麦: T('小麦¦光一个词，用单数，别带冠词，拿它在介绍里找'), 大麦: T('大麦¦光一个词，用单数，别带冠词，拿它在介绍里找'), 芥末: T('芥末¦光一个词，用单数，别带冠词，拿它在介绍里找'), 奶: T('奶¦光一个词，用单数，别带冠词，拿它在介绍里找'), 生鸡蛋: T('生鸡蛋¦光一个词，用单数，别带冠词，拿它在介绍里找'), 奎宁: T('奎宁¦光一个词，用单数"
+},
+{
+"k": "奶¦光一个词，用单数，别带冠词，拿它在介绍里找",
+"at": [
+"js/about.js:111"
+],
+"ctx": "词，用单数，别带冠词，拿它在介绍里找'), 小麦: T('小麦¦光一个词，用单数，别带冠词，拿它在介绍里找'), 大麦: T('大麦¦光一个词，用单数，别带冠词，拿它在介绍里找'), 芥末: T('芥末¦光一个词，用单数，别带冠词，拿它在介绍里找'), 奶: T('奶¦光一个词，用单数，别带冠词，拿它在介绍里找'), 生鸡蛋: T('生鸡蛋¦光一个词，用单数，别带冠词，拿它在介绍里找'), 奎宁: T('奎宁¦光一个词，用单数，别带冠词，拿它在介绍里找'), 西柚: T('西柚¦光一个词，用"
+},
+{
+"k": "生鸡蛋¦光一个词，用单数，别带冠词，拿它在介绍里找",
+"at": [
+"js/about.js:111"
+],
+"ctx": "词，用单数，别带冠词，拿它在介绍里找'), 大麦: T('大麦¦光一个词，用单数，别带冠词，拿它在介绍里找'), 芥末: T('芥末¦光一个词，用单数，别带冠词，拿它在介绍里找'), 奶: T('奶¦光一个词，用单数，别带冠词，拿它在介绍里找'), 生鸡蛋: T('生鸡蛋¦光一个词，用单数，别带冠词，拿它在介绍里找'), 奎宁: T('奎宁¦光一个词，用单数，别带冠词，拿它在介绍里找'), 西柚: T('西柚¦光一个词，用单数，别带冠词，拿它在介绍里找'), 蜂蜜: T('蜂蜜¦光一个词，用单数"
+},
+{
+"k": "奎宁¦光一个词，用单数，别带冠词，拿它在介绍里找",
+"at": [
+"js/about.js:111"
+],
+"ctx": "，用单数，别带冠词，拿它在介绍里找'), 芥末: T('芥末¦光一个词，用单数，别带冠词，拿它在介绍里找'), 奶: T('奶¦光一个词，用单数，别带冠词，拿它在介绍里找'), 生鸡蛋: T('生鸡蛋¦光一个词，用单数，别带冠词，拿它在介绍里找'), 奎宁: T('奎宁¦光一个词，用单数，别带冠词，拿它在介绍里找'), 西柚: T('西柚¦光一个词，用单数，别带冠词，拿它在介绍里找'), 蜂蜜: T('蜂蜜¦光一个词，用单数，别带冠词，拿它在介绍里找'), 亚硫酸盐: T('亚硫酸盐¦光一个词"
+},
+{
+"k": "西柚¦光一个词，用单数，别带冠词，拿它在介绍里找",
+"at": [
+"js/about.js:111"
+],
+"ctx": "，用单数，别带冠词，拿它在介绍里找'), 奶: T('奶¦光一个词，用单数，别带冠词，拿它在介绍里找'), 生鸡蛋: T('生鸡蛋¦光一个词，用单数，别带冠词，拿它在介绍里找'), 奎宁: T('奎宁¦光一个词，用单数，别带冠词，拿它在介绍里找'), 西柚: T('西柚¦光一个词，用单数，别带冠词，拿它在介绍里找'), 蜂蜜: T('蜂蜜¦光一个词，用单数，别带冠词，拿它在介绍里找'), 亚硫酸盐: T('亚硫酸盐¦光一个词，用单数，别带冠词，拿它在介绍里找'), 咖啡因: T('咖啡因¦光一"
+},
+{
+"k": "蜂蜜¦光一个词，用单数，别带冠词，拿它在介绍里找",
+"at": [
+"js/about.js:111"
+],
+"ctx": "单数，别带冠词，拿它在介绍里找'), 生鸡蛋: T('生鸡蛋¦光一个词，用单数，别带冠词，拿它在介绍里找'), 奎宁: T('奎宁¦光一个词，用单数，别带冠词，拿它在介绍里找'), 西柚: T('西柚¦光一个词，用单数，别带冠词，拿它在介绍里找'), 蜂蜜: T('蜂蜜¦光一个词，用单数，别带冠词，拿它在介绍里找'), 亚硫酸盐: T('亚硫酸盐¦光一个词，用单数，别带冠词，拿它在介绍里找'), 咖啡因: T('咖啡因¦光一个词，用单数，别带冠词，拿它在介绍里找') }; const to"
+},
+{
+"k": "亚硫酸盐¦光一个词，用单数，别带冠词，拿它在介绍里找",
+"at": [
+"js/about.js:111"
+],
+"ctx": "单数，别带冠词，拿它在介绍里找'), 奎宁: T('奎宁¦光一个词，用单数，别带冠词，拿它在介绍里找'), 西柚: T('西柚¦光一个词，用单数，别带冠词，拿它在介绍里找'), 蜂蜜: T('蜂蜜¦光一个词，用单数，别带冠词，拿它在介绍里找'), 亚硫酸盐: T('亚硫酸盐¦光一个词，用单数，别带冠词，拿它在介绍里找'), 咖啡因: T('咖啡因¦光一个词，用单数，别带冠词，拿它在介绍里找') }; const told = (t, w) => t.includes(w) || !Z && !"
+},
+{
+"k": "咖啡因¦光一个词，用单数，别带冠词，拿它在介绍里找",
+"at": [
+"js/about.js:111"
+],
+"ctx": "别带冠词，拿它在介绍里找'), 西柚: T('西柚¦光一个词，用单数，别带冠词，拿它在介绍里找'), 蜂蜜: T('蜂蜜¦光一个词，用单数，别带冠词，拿它在介绍里找'), 亚硫酸盐: T('亚硫酸盐¦光一个词，用单数，别带冠词，拿它在介绍里找'), 咖啡因: T('咖啡因¦光一个词，用单数，别带冠词，拿它在介绍里找') }; const told = (t, w) => t.includes(w) || !Z && !!WD[w] && t.toLowerCase().includes(WD"
+},
+{
+"k": "这是生鸡蛋，怀孕的、小孩、老人别吃生的。",
+"at": [
+"js/about.js:114"
+],
+"ctx": " && !!WD[w] && t.toLowerCase().includes(WD[w].toLowerCase()); const FOOD = Object.keys(FN), AVOID = { /* 小麦、大麦都算麸质 */ 生鸡蛋: [T('这是生鸡蛋，怀孕的、小孩、老人别吃生的。'), T('对鸡蛋过敏的别碰。怀孕的、小孩、老人、身子弱的别吃生鸡蛋，要用就买杀过菌的蛋液。')], 奎宁: [T('里面有奎宁，怀孕的别喝。'), T('对奎宁过敏的别喝。"
+},
+{
+"k": "对鸡蛋过敏的别碰。怀孕的、小孩、老人、身子弱的别吃生鸡蛋，要用就买杀过菌的蛋液。",
+"at": [
+"js/about.js:114"
+],
+"ctx": "e().includes(WD[w].toLowerCase()); const FOOD = Object.keys(FN), AVOID = { /* 小麦、大麦都算麸质 */ 生鸡蛋: [T('这是生鸡蛋，怀孕的、小孩、老人别吃生的。'), T('对鸡蛋过敏的别碰。怀孕的、小孩、老人、身子弱的别吃生鸡蛋，要用就买杀过菌的蛋液。')], 奎宁: [T('里面有奎宁，怀孕的别喝。'), T('对奎宁过敏的别喝。心律不齐的、在吃抗凝血药的，先问医生。')], 西柚: [T('在吃药的先问医生，西柚"
+},
+{
+"k": "里面有奎宁，怀孕的别喝。",
+"at": [
+"js/about.js:115"
+],
+"ctx": "keys(FN), AVOID = { /* 小麦、大麦都算麸质 */ 生鸡蛋: [T('这是生鸡蛋，怀孕的、小孩、老人别吃生的。'), T('对鸡蛋过敏的别碰。怀孕的、小孩、老人、身子弱的别吃生鸡蛋，要用就买杀过菌的蛋液。')], 奎宁: [T('里面有奎宁，怀孕的别喝。'), T('对奎宁过敏的别喝。心律不齐的、在吃抗凝血药的，先问医生。')], 西柚: [T('在吃药的先问医生，西柚会影响一些药。'), T('西柚会影响一些药，像有些降脂药"
+},
+{
+"k": "对奎宁过敏的别喝。心律不齐的、在吃抗凝血药的，先问医生。",
+"at": [
+"js/about.js:115"
+],
+"ctx": " /* 小麦、大麦都算麸质 */ 生鸡蛋: [T('这是生鸡蛋，怀孕的、小孩、老人别吃生的。'), T('对鸡蛋过敏的别碰。怀孕的、小孩、老人、身子弱的别吃生鸡蛋，要用就买杀过菌的蛋液。')], 奎宁: [T('里面有奎宁，怀孕的别喝。'), T('对奎宁过敏的别喝。心律不齐的、在吃抗凝血药的，先问医生。')], 西柚: [T('在吃药的先问医生，西柚会影响一些药。'), T('西柚会影响一些药，像有些降脂药、降压药。在吃药的，先问医生。')], 蜂蜜: [T('一岁以"
+},
+{
+"k": "在吃药的先问医生，西柚会影响一些药。",
+"at": [
+"js/about.js:116"
+],
+"ctx": "别吃生的。'), T('对鸡蛋过敏的别碰。怀孕的、小孩、老人、身子弱的别吃生鸡蛋，要用就买杀过菌的蛋液。')], 奎宁: [T('里面有奎宁，怀孕的别喝。'), T('对奎宁过敏的别喝。心律不齐的、在吃抗凝血药的，先问医生。')], 西柚: [T('在吃药的先问医生，西柚会影响一些药。'), T('西柚会影响一些药，像有些降脂药、降压药。在吃药的，先问医生。')], 蜂蜜: [T('一岁以下的孩子不能吃蜂蜜。'), T('一岁以下的孩子不能吃蜂蜜，一点也不行"
+},
+{
+"k": "西柚会影响一些药，像有些降脂药、降压药。在吃药的，先问医生。",
+"at": [
+"js/about.js:116"
+],
+"ctx": "小孩、老人、身子弱的别吃生鸡蛋，要用就买杀过菌的蛋液。')], 奎宁: [T('里面有奎宁，怀孕的别喝。'), T('对奎宁过敏的别喝。心律不齐的、在吃抗凝血药的，先问医生。')], 西柚: [T('在吃药的先问医生，西柚会影响一些药。'), T('西柚会影响一些药，像有些降脂药、降压药。在吃药的，先问医生。')], 蜂蜜: [T('一岁以下的孩子不能吃蜂蜜。'), T('一岁以下的孩子不能吃蜂蜜，一点也不行。')], 亚硫酸盐: ['', T('葡萄酒里多半有亚硫酸盐。有"
+},
+{
+"k": "一岁以下的孩子不能吃蜂蜜。",
+"at": [
+"js/about.js:117"
+],
+"ctx": "奎宁，怀孕的别喝。'), T('对奎宁过敏的别喝。心律不齐的、在吃抗凝血药的，先问医生。')], 西柚: [T('在吃药的先问医生，西柚会影响一些药。'), T('西柚会影响一些药，像有些降脂药、降压药。在吃药的，先问医生。')], 蜂蜜: [T('一岁以下的孩子不能吃蜂蜜。'), T('一岁以下的孩子不能吃蜂蜜，一点也不行。')], 亚硫酸盐: ['', T('葡萄酒里多半有亚硫酸盐。有哮喘的、对它过敏的，先问医生。')], 咖啡因: ["
+},
+{
+"k": "一岁以下的孩子不能吃蜂蜜，一点也不行。",
+"at": [
+"js/about.js:117"
+],
+"ctx": "敏的别喝。心律不齐的、在吃抗凝血药的，先问医生。')], 西柚: [T('在吃药的先问医生，西柚会影响一些药。'), T('西柚会影响一些药，像有些降脂药、降压药。在吃药的，先问医生。')], 蜂蜜: [T('一岁以下的孩子不能吃蜂蜜。'), T('一岁以下的孩子不能吃蜂蜜，一点也不行。')], 亚硫酸盐: ['', T('葡萄酒里多半有亚硫酸盐。有哮喘的、对它过敏的，先问医生。')], 咖啡因: ['', T('里面有咖啡因。怀孕的、喂奶的少喝，睡不"
+},
+{
+"k": "葡萄酒里多半有亚硫酸盐。有哮喘的、对它过敏的，先问医生。",
+"at": [
+"js/about.js:118"
+],
+"ctx": "吃药的先问医生，西柚会影响一些药。'), T('西柚会影响一些药，像有些降脂药、降压药。在吃药的，先问医生。')], 蜂蜜: [T('一岁以下的孩子不能吃蜂蜜。'), T('一岁以下的孩子不能吃蜂蜜，一点也不行。')], 亚硫酸盐: ['', T('葡萄酒里多半有亚硫酸盐。有哮喘的、对它过敏的，先问医生。')], 咖啡因: ['', T('里面有咖啡因。怀孕的、喂奶的少喝，睡不好的晚上别喝。')], }; const food = l => l.length > 1 ?"
+},
+{
+"k": "里面有咖啡因。怀孕的、喂奶的少喝，睡不好的晚上别喝。",
+"at": [
+"js/about.js:119"
+],
+"ctx": "问医生。')], 蜂蜜: [T('一岁以下的孩子不能吃蜂蜜。'), T('一岁以下的孩子不能吃蜂蜜，一点也不行。')], 亚硫酸盐: ['', T('葡萄酒里多半有亚硫酸盐。有哮喘的、对它过敏的，先问医生。')], 咖啡因: ['', T('里面有咖啡因。怀孕的、喂奶的少喝，睡不好的晚上别喝。')], }; const food = l => l.length > 1 ? T`里面有${YU.list(l.map(w => FN[w]), 1)}，对哪样过敏都别碰。"
+},
+{
+"k": "里面有{0}，对哪样过敏都别碰。",
+"at": [
+"js/about.js:121"
+],
+"ctx": " ['', T('葡萄酒里多半有亚硫酸盐。有哮喘的、对它过敏的，先问医生。')], 咖啡因: ['', T('里面有咖啡因。怀孕的、喂奶的少喝，睡不好的晚上别喝。')], }; const food = l => l.length > 1 ? T`里面有${YU.list(l.map(w => FN[w]), 1)}，对哪样过敏都别碰。` : l.length ? T`里面有${FN[l[0]]}，对它过敏的别碰。` : '', wary = g => (X[g.id] || {}).avoid || []; "
+},
+{
+"k": "里面有{0}，对它过敏的别碰。",
+"at": [
+"js/about.js:121"
+],
+"ctx": "咖啡因。怀孕的、喂奶的少喝，睡不好的晚上别喝。')], }; const food = l => l.length > 1 ? T`里面有${YU.list(l.map(w => FN[w]), 1)}，对哪样过敏都别碰。` : l.length ? T`里面有${FN[l[0]]}，对它过敏的别碰。` : '', wary = g => (X[g.id] || {}).avoid || []; const top = (g, d) => { const l = wary(g"
+},
+{
+"k": "里面有没有容易过敏的东西，我们还没查，用之前看一眼瓶子上的配料表。",
+"at": [
+"js/about.js:123"
+],
+"ctx": "rn (f.length ? `<p>${food(f)}</p>` : '') + a.map(t => `<p>${t}</p>`).join('') + (!X[g.id] && !g.fresh && g.cat !== '自己加的' ? `<p>${T`里面有没有容易过敏的东西，我们还没查，用之前看一眼瓶子上的配料表。`}</p>` : ''); }; const WHO = T('没成年的、怀孕的、准备怀孕的、在喂奶的、有慢性病的，都别喝，喝了别开车。吃头孢、甲硝唑、安眠药的，一口也别碰，"
+},
+{
+"k": "没成年的、怀孕的、准备怀孕的、在喂奶的、有慢性病的，都别喝，喝了别开车。吃头孢、甲硝唑、安眠药的，一口也别碰，头孢停了药还要再等七天以上。吃别的药，先问医生。",
+"at": [
+"js/about.js:125"
+],
+"ctx": ".join('') + (!X[g.id] && !g.fresh && g.cat !== '自己加的' ? `<p>${T`里面有没有容易过敏的东西，我们还没查，用之前看一眼瓶子上的配料表。`}</p>` : ''); }; const WHO = T('没成年的、怀孕的、准备怀孕的、在喂奶的、有慢性病的，都别喝，喝了别开车。吃头孢、甲硝唑、安眠药的，一口也别碰，头孢停了药还要再等七天以上。吃别的药，先问医生。'); const lackSay = n => n < 0 ? '' : n ? T`家里还差 ${n} 样` : T('家里料齐了'); /* ---------- 拼"
+},
+{
+"k": "家里还差 {0} 样",
+"at": [
+"js/about.js:127"
+],
+"ctx": " = T('没成年的、怀孕的、准备怀孕的、在喂奶的、有慢性病的，都别喝，喝了别开车。吃头孢、甲硝唑、安眠药的，一口也别碰，头孢停了药还要再等七天以上。吃别的药，先问医生。'); const lackSay = n => n < 0 ? '' : n ? T`家里还差 ${n} 样` : T('家里料齐了'); /* ---------- 拼成一页。七章：味道、用法、当心、替换、挑选、存放、来历。先后照人最常问的来 ---------- */ con"
+},
+{
+"k": "家里料齐了",
+"at": [
+"js/about.js:127"
+],
+"ctx": "怀孕的、在喂奶的、有慢性病的，都别喝，喝了别开车。吃头孢、甲硝唑、安眠药的，一口也别碰，头孢停了药还要再等七天以上。吃别的药，先问医生。'); const lackSay = n => n < 0 ? '' : n ? T`家里还差 ${n} 样` : T('家里料齐了'); /* ---------- 拼成一页。七章：味道、用法、当心、替换、挑选、存放、来历。先后照人最常问的来 ---------- */ const CH = [[T('"
+},
+{
+"k": "味道¦页签，七个排一行，越短越好",
+"at": [
+"js/about.js:130"
+],
+"ctx": " < 0 ? '' : n ? T`家里还差 ${n} 样` : T('家里料齐了'); /* ---------- 拼成一页。七章：味道、用法、当心、替换、挑选、存放、来历。先后照人最常问的来 ---------- */ const CH = [[T('味道¦页签，七个排一行，越短越好'), 'wei'], [T('用法¦页签，七个排一行，越短越好'), 'he tiao chen'], [T('当心¦页签，七个排一行，越短越好'), 'xin'], [T('替换¦"
+},
+{
+"k": "用法¦页签，七个排一行，越短越好",
+"at": [
+"js/about.js:130"
+],
+"ctx": " T('家里料齐了'); /* ---------- 拼成一页。七章：味道、用法、当心、替换、挑选、存放、来历。先后照人最常问的来 ---------- */ const CH = [[T('味道¦页签，七个排一行，越短越好'), 'wei'], [T('用法¦页签，七个排一行，越短越好'), 'he tiao chen'], [T('当心¦页签，七个排一行，越短越好'), 'xin'], [T('替换¦页签，七个排一行，越短越好'), 'huan fen zi'],"
+},
+{
+"k": "当心¦页签，七个排一行，越短越好",
+"at": [
+"js/about.js:130"
+],
+"ctx": "用法、当心、替换、挑选、存放、来历。先后照人最常问的来 ---------- */ const CH = [[T('味道¦页签，七个排一行，越短越好'), 'wei'], [T('用法¦页签，七个排一行，越短越好'), 'he tiao chen'], [T('当心¦页签，七个排一行，越短越好'), 'xin'], [T('替换¦页签，七个排一行，越短越好'), 'huan fen zi'], [T('挑选¦页签，七个排一行，越短越好'), 'xuan'], [T('存放¦"
+},
+{
+"k": "替换¦页签，七个排一行，越短越好",
+"at": [
+"js/about.js:130"
+],
+"ctx": "------ */ const CH = [[T('味道¦页签，七个排一行，越短越好'), 'wei'], [T('用法¦页签，七个排一行，越短越好'), 'he tiao chen'], [T('当心¦页签，七个排一行，越短越好'), 'xin'], [T('替换¦页签，七个排一行，越短越好'), 'huan fen zi'], [T('挑选¦页签，七个排一行，越短越好'), 'xuan'], [T('存放¦页签，七个排一行，越短越好'), 'cun'], [T('来历¦"
+},
+{
+"k": "挑选¦页签，七个排一行，越短越好",
+"at": [
+"js/about.js:130"
+],
+"ctx": "越短越好'), 'wei'], [T('用法¦页签，七个排一行，越短越好'), 'he tiao chen'], [T('当心¦页签，七个排一行，越短越好'), 'xin'], [T('替换¦页签，七个排一行，越短越好'), 'huan fen zi'], [T('挑选¦页签，七个排一行，越短越好'), 'xuan'], [T('存放¦页签，七个排一行，越短越好'), 'cun'], [T('来历¦页签，七个排一行，越短越好'), 'zuo lai myth leng']], "
+},
+{
+"k": "存放¦页签，七个排一行，越短越好",
+"at": [
+"js/about.js:130"
+],
+"ctx": "短越好'), 'he tiao chen'], [T('当心¦页签，七个排一行，越短越好'), 'xin'], [T('替换¦页签，七个排一行，越短越好'), 'huan fen zi'], [T('挑选¦页签，七个排一行，越短越好'), 'xuan'], [T('存放¦页签，七个排一行，越短越好'), 'cun'], [T('来历¦页签，七个排一行，越短越好'), 'zuo lai myth leng']], ORDER = CH.flatMap(c => c[1].spli"
+},
+{
+"k": "来历¦页签，七个排一行，越短越好",
+"at": [
+"js/about.js:130"
+],
+"ctx": "签，七个排一行，越短越好'), 'xin'], [T('替换¦页签，七个排一行，越短越好'), 'huan fen zi'], [T('挑选¦页签，七个排一行，越短越好'), 'xuan'], [T('存放¦页签，七个排一行，越短越好'), 'cun'], [T('来历¦页签，七个排一行，越短越好'), 'zuo lai myth leng']], ORDER = CH.flatMap(c => c[1].split(' ')); const ps = x => (Arra"
+},
+{
+"k": "什么味道",
+"at": [
+"js/about.js:136"
+],
+"ctx": ", html]); }, tip = t => `<p class=\"numt\">${t}</p>`, U = o.used, rows = l => `<ul class=\"uses\">${l.join('')}</ul>`; sec('wei', T('什么味道'), d.taste && `<dl class=\"sip\">${[[T('闻¦左边的小标，右边写闻着什么样'), d.taste[0]], [T('喝¦左边的小标，右边写喝到嘴里什"
+},
+{
+"k": "闻¦左边的小标，右边写闻着什么样",
+"at": [
+"js/about.js:136"
+],
+"ctx": "t}</p>`, U = o.used, rows = l => `<ul class=\"uses\">${l.join('')}</ul>`; sec('wei', T('什么味道'), d.taste && `<dl class=\"sip\">${[[T('闻¦左边的小标，右边写闻着什么样'), d.taste[0]], [T('喝¦左边的小标，右边写喝到嘴里什么样'), d.taste[1]], [T('咽下去¦左边的小标，右边写咽下去以后什么样'), d.taste"
+},
+{
+"k": "喝¦左边的小标，右边写喝到嘴里什么样",
+"at": [
+"js/about.js:136"
+],
+"ctx": " class=\"uses\">${l.join('')}</ul>`; sec('wei', T('什么味道'), d.taste && `<dl class=\"sip\">${[[T('闻¦左边的小标，右边写闻着什么样'), d.taste[0]], [T('喝¦左边的小标，右边写喝到嘴里什么样'), d.taste[1]], [T('咽下去¦左边的小标，右边写咽下去以后什么样'), d.taste[2]]].filter(x => x[1]).map(([a, b]) =>"
+},
+{
+"k": "咽下去¦左边的小标，右边写咽下去以后什么样",
+"at": [
+"js/about.js:136"
+],
+"ctx": "sec('wei', T('什么味道'), d.taste && `<dl class=\"sip\">${[[T('闻¦左边的小标，右边写闻着什么样'), d.taste[0]], [T('喝¦左边的小标，右边写喝到嘴里什么样'), d.taste[1]], [T('咽下去¦左边的小标，右边写咽下去以后什么样'), d.taste[2]]].filter(x => x[1]).map(([a, b]) => `<dt>${a}</dt><dd>${esc(b)}</dd>`).join('"
+},
+{
+"k": "怎么喝",
+"at": [
+"js/about.js:137"
+],
+"ctx": " => x[1]).map(([a, b]) => `<dt>${a}</dt><dd>${esc(b)}</dd>`).join('')}</dl>${d.who ? ps(d.who) : ''}`); sec('he', d.heName || T('怎么喝'), d.drink && (d.drink.some(x => x[2]) ? tip([flat ? '' : T('带下划线的，点哪杯，瓶子旁边就换成哪杯。'), d.drin"
+},
+{
+"k": "带下划线的，点哪杯，瓶子旁边就换成哪杯。",
+"at": [
+"js/about.js:137"
+],
+"ctx": "('')}</dl>${d.who ? ps(d.who) : ''}`); sec('he', d.heName || T('怎么喝'), d.drink && (d.drink.some(x => x[2]) ? tip([flat ? '' : T('带下划线的，点哪杯，瓶子旁边就换成哪杯。'), d.drink.some(x => (Z ? /毫升/ : /\\d\\s*[mc]l\\b/i).test(x[1])) ? T('没有量杯，就用喝白酒的一两杯，倒满大约 50 毫"
+},
+{
+"k": "没有量杯，就用喝白酒的一两杯，倒满大约 50 毫升；一汤勺大约 15 毫升。¦换成当地家里有的量具，毫升数跟着改对",
+"at": [
+"js/about.js:137"
+],
+"ctx": ".drink.some(x => x[2]) ? tip([flat ? '' : T('带下划线的，点哪杯，瓶子旁边就换成哪杯。'), d.drink.some(x => (Z ? /毫升/ : /\\d\\s*[mc]l\\b/i).test(x[1])) ? T('没有量杯，就用喝白酒的一两杯，倒满大约 50 毫升；一汤勺大约 15 毫升。¦换成当地家里有的量具，毫升数跟着改对') : ''].filter(Boolean).join(sp)) : '') + ways(d.drink.map(([a, b, v]) => { const n = v ? g"
+},
+{
+"k": "一杯就超过 {0} 克酒精¦小标，跟在喝法名字后头",
+"at": [
+"js/about.js:137"
+],
+"ctx": "') + ways(d.drink.map(([a, b, v]) => { const n = v ? grams(v.items) : 0; return [a, b, v && !flat ? true : '', '', n > LIM + .5 ? T`一杯就超过 ${LIM} 克酒精¦小标，跟在喝法名字后头` : n >= 1 && g.abv < .5 ? T('有酒¦小标，跟在喝法名字后头') : '']; }), 's')); sec('tiao', T('拿它调什么')"
+},
+{
+"k": "有酒¦小标，跟在喝法名字后头",
+"at": [
+"js/about.js:137"
+],
+"ctx": "s(v.items) : 0; return [a, b, v && !flat ? true : '', '', n > LIM + .5 ? T`一杯就超过 ${LIM} 克酒精¦小标，跟在喝法名字后头` : n >= 1 && g.abv < .5 ? T('有酒¦小标，跟在喝法名字后头') : '']; }), 's')); sec('tiao', T('拿它调什么'), (d.bar ? ps(d.bar) : '') + (U.length ? rows"
+},
+{
+"k": "拿它调什么",
+"at": [
+"js/about.js:138"
+],
+"ctx": "'', n > LIM + .5 ? T`一杯就超过 ${LIM} 克酒精¦小标，跟在喝法名字后头` : n >= 1 && g.abv < .5 ? T('有酒¦小标，跟在喝法名字后头') : '']; }), 's')); sec('tiao', T('拿它调什么'), (d.bar ? ps(d.bar) : '') + (U.length ? rows(U.map((u, i) => `<li${i > 4 ? ' hidden' : ''"
+},
+{
+"k": "{0}的配方",
+"at": [
+"js/about.js:138"
+],
+"ctx": "{lackSay(u.lack)}</small></button><span>${esc(u.amt)}</span><button type=\"button\" class=\"sub\" data-d=\"${esc(u.id)}\" aria-label=\"${T`${esc(u.zh)}的配方`}\">${T`配方`}</button></li>`)) + (U.length > 5 ? `<button type=\"button\" class=\"sub\" data-all"
+},
+{
+"k": "配方",
+"at": [
+"js/about.js:138"
+],
+"ctx": "l></button><span>${esc(u.amt)}</span><button type=\"button\" class=\"sub\" data-d=\"${esc(u.id)}\" aria-label=\"${T`${esc(u.zh)}的配方`}\">${T`配方`}</button></li>`)) + (U.length > 5 ? `<button type=\"button\" class=\"sub\" data-all=\"1\">${T`全"
+},
+{
+"k": "把{0}拿掉，看看差多少",
+"at": [
+"js/about.js:138"
+],
+"ctx": "& side(g.id) && !flat ? `<div class=\"out\"><p id=\"kOutWho\"></p><button type=\"button\" class=\"sub\" data-x=\"1\" aria-pressed=\"false\">${T`把${esc(g.zh)}拿掉，看看差多少`}</button><div role=\"status\"></div></div>` : '') + (d.trap ? `<p class=\"trap\"><b>${T('容易出错"
+},
+{
+"k": "容易出错的地方¦小标题，后头接一段话",
+"at": [
+"js/about.js:138"
+],
+"ctx": "aria-pressed=\"false\">${T`把${esc(g.zh)}拿掉，看看差多少`}</button><div role=\"status\"></div></div>` : '') + (d.trap ? `<p class=\"trap\"><b>${T('容易出错的地方¦小标题，后头接一段话')}</b>${esc(d.trap)}</p>` : '')); sec('chen', T('倒进水里，沉还是浮'), !g.fresh && g.cat !== '自己"
+},
+{
+"k": "倒进水里，沉还是浮",
+"at": [
+"js/about.js:139"
+],
+"ctx": "us\"></div></div>` : '') + (d.trap ? `<p class=\"trap\"><b>${T('容易出错的地方¦小标题，后头接一段话')}</b>${esc(d.trap)}</p>` : '')); sec('chen', T('倒进水里，沉还是浮'), !g.fresh && g.cat !== '自己加的' && fall(g) + (flat ? '' : `<button type=\"button\" class=\"sub"
+},
+{
+"k": "再往水里倒一次",
+"at": [
+"js/about.js:139"
+],
+"ctx": "ec('chen', T('倒进水里，沉还是浮'), !g.fresh && g.cat !== '自己加的' && fall(g) + (flat ? '' : `<button type=\"button\" class=\"sub\" data-w=\"1\">${T`再往水里倒一次`}</button>`)); const A = alts(g, d); sec('huan', T('没有它怎么办'), (d.swap ? ps(d.swap) : !"
+},
+{
+"k": "没有它怎么办",
+"at": [
+"js/about.js:140"
+],
+"ctx": "(g) + (flat ? '' : `<button type=\"button\" class=\"sub\" data-w=\"1\">${T`再往水里倒一次`}</button>`)); const A = alts(g, d); sec('huan', T('没有它怎么办'), (d.swap ? ps(d.swap) : !d.alt && g.sub ? `<p>${esc(Z ? g.sub.replace(/[。]?$/, '。') : ful"
+},
+{
+"k": "换到{0}里看看",
+"at": [
+"js/about.js:140"
+],
+"ctx": "t\"><button type=\"button\" class=\"sub\" data-sw=\"${id}\" data-dr=\"${esc(o.top.id)}\" data-in=\"${esc(o.top.zh)}\" aria-pressed=\"false\">${T`换到${esc(o.top.zh)}里看看`}</button><div role=\"status\"></div></div>` : ''), GRADE[k]] : [id, t, '', '', GRADE[k]]), "
+},
+{
+"k": "没写放多少的，先倒一样多，尝一口再加减。",
+"at": [
+"js/about.js:140"
+],
+"ctx": "iv>` : ''), GRADE[k]] : [id, t, '', '', GRADE[k]]), 'v') : '') + (A.some(x => x[1] && x[1] < 3 && !(Z && /放|倒/.test(x[2]))) ? tip(T('没写放多少的，先倒一样多，尝一口再加减。')) : '')); sec('fen', T('别搞混'), d.mixup && ways(d.mixup.map(([id, t]) => ING[id] ? [ING"
+},
+{
+"k": "别搞混",
+"at": [
+"js/about.js:141"
+],
+"ctx": ", 'v') : '') + (A.some(x => x[1] && x[1] < 3 && !(Z && /放|倒/.test(x[2]))) ? tip(T('没写放多少的，先倒一样多，尝一口再加减。')) : '')); sec('fen', T('别搞混'), d.mixup && ways(d.mixup.map(([id, t]) => ING[id] ? [ING[id].zh, t, side(id) ? id : ''] :"
+},
+{
+"k": "怎么挑",
+"at": [
+"js/about.js:143"
+],
+"ctx": "e\">${d.diy[1].map(x => `<li>${esc(x)}</li>`).join('')}</ol>${d.diy[2] ? tip(esc(d.diy[2])) : ''}`); sec('xuan', d.pickName || T('怎么挑'), d.pick && ps(d.pick)); const op = o.opened > 1e12 ? o.opened : 0, keep = d.keep, kn "
+},
+{
+"k": "没开¦左边的小标，右边写没开的瓶子怎么放",
+"at": [
+"js/about.js:144"
+],
+"ctx": " d.pickName || T('怎么挑'), d.pick && ps(d.pick)); const op = o.opened > 1e12 ? o.opened : 0, keep = d.keep, kn = d.keepName || [T('没开¦左边的小标，右边写没开的瓶子怎么放'), T('开了¦左边的小标，右边写开了以后怎么放'), T('坏了¦左边的小标，右边写坏了是什么样')]; sec('cun', d.cunName || T('开了能放多久'),"
+},
+{
+"k": "开了¦左边的小标，右边写开了以后怎么放",
+"at": [
+"js/about.js:144"
+],
+"ctx": "pick && ps(d.pick)); const op = o.opened > 1e12 ? o.opened : 0, keep = d.keep, kn = d.keepName || [T('没开¦左边的小标，右边写没开的瓶子怎么放'), T('开了¦左边的小标，右边写开了以后怎么放'), T('坏了¦左边的小标，右边写坏了是什么样')]; sec('cun', d.cunName || T('开了能放多久'), keep && `<dl class=\"sip\">"
+},
+{
+"k": "坏了¦左边的小标，右边写坏了是什么样",
+"at": [
+"js/about.js:144"
+],
+"ctx": "onst op = o.opened > 1e12 ? o.opened : 0, keep = d.keep, kn = d.keepName || [T('没开¦左边的小标，右边写没开的瓶子怎么放'), T('开了¦左边的小标，右边写开了以后怎么放'), T('坏了¦左边的小标，右边写坏了是什么样')]; sec('cun', d.cunName || T('开了能放多久'), keep && `<dl class=\"sip\">${kn.map((n, i) => [n, ke"
+},
+{
+"k": "开了能放多久",
+"at": [
+"js/about.js:144"
+],
+"ctx": ".keep, kn = d.keepName || [T('没开¦左边的小标，右边写没开的瓶子怎么放'), T('开了¦左边的小标，右边写开了以后怎么放'), T('坏了¦左边的小标，右边写坏了是什么样')]; sec('cun', d.cunName || T('开了能放多久'), keep && `<dl class=\"sip\">${kn.map((n, i) => [n, keep[i]]).filter(x => x[1]).map(([a, b])"
+},
+{
+"k": "记错了，去掉",
+"at": [
+"js/about.js:144"
+],
+"ctx": "=\"tipp\" id=\"kOpen\">${op && (o.left ?? 1) > .012 ? esc(opened(d, op)) : ''}</p><button type=\"button\" class=\"sub\" data-o=\"1\">${op ? T('记错了，去掉') : T('今天开的，帮我记着')}</button>` : ''}${d.ml && side(g.id) && !BOT.DEF[g.id].solid ? `<div cla"
+},
+{
+"k": "今天开的，帮我记着",
+"at": [
+"js/about.js:144"
+],
+"ctx": "pen\">${op && (o.left ?? 1) > .012 ? esc(opened(d, op)) : ''}</p><button type=\"button\" class=\"sub\" data-o=\"1\">${op ? T('记错了，去掉') : T('今天开的，帮我记着')}</button>` : ''}${d.ml && side(g.id) && !BOT.DEF[g.id].solid ? `<div class=\"left\"><label "
+},
+{
+"k": "瓶里还剩多少",
+"at": [
+"js/about.js:144"
+],
+"ctx": "'记错了，去掉') : T('今天开的，帮我记着')}</button>` : ''}${d.ml && side(g.id) && !BOT.DEF[g.id].solid ? `<div class=\"left\"><label for=\"kLeft\">${T`瓶里还剩多少`}</label><input id=\"kLeft\" type=\"range\" min=\"0\" max=\"100\" value=\"${Math.round((o.left ?? 1"
+},
+{
+"k": "怎么做的",
+"at": [
+"js/about.js:145"
+],
+"ctx": "left ?? 1) * 100)}%\"><p id=\"kLeftSay\" class=\"tipp\" role=\"status\">${left(g.id, o.left ?? 1, U)}</p></div>` : ''}`); sec('zuo', T('怎么做的'), d.made && `<ol class=\"made\">${d.made.map(x => `<li>${esc(x)}</li>`).join('')}</ol>${d.wi"
+},
+{
+"k": "从哪来",
+"at": [
+"js/about.js:146"
+],
+"ctx": " ? `<dl class=\"sip in\">${d.within.map(([a, b]) => `<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join('')}</dl>` : ''}`); sec('lai', T('从哪来'), d.from && `<p class=\"where\">${esc(d.from[0])}${d.from[1] ? `<span>${esc(d.from[1])}</spa"
+},
+{
+"k": "顺便一说",
+"at": [
+"js/about.js:147"
+],
+"ctx": "<p class=\"where\">${esc(d.from[0])}${d.from[1] ? `<span>${esc(d.from[1])}</span>` : ''}</p>${ps(d.story || [])}`); sec('leng', T('顺便一说'), d.trivia && ps(d.trivia)); sec('myth', T('别信这句'), d.myth && d.myth.map(([a, b]) => `"
+},
+{
+"k": "别信这句",
+"at": [
+"js/about.js:148"
+],
+"ctx": ">${esc(d.from[1])}</span>` : ''}</p>${ps(d.story || [])}`); sec('leng', T('顺便一说'), d.trivia && ps(d.trivia)); sec('myth', T('别信这句'), d.myth && d.myth.map(([a, b]) => `<dl class=\"sip myth\"><dt>${T('常听说¦左边的小标，右边是一句听来的话')}</"
+},
+{
+"k": "常听说¦左边的小标，右边是一句听来的话",
+"at": [
+"js/about.js:148"
+],
+"ctx": "g', T('顺便一说'), d.trivia && ps(d.trivia)); sec('myth', T('别信这句'), d.myth && d.myth.map(([a, b]) => `<dl class=\"sip myth\"><dt>${T('常听说¦左边的小标，右边是一句听来的话')}</dt><dd>${esc(a)}</dd><dt>${T('其实¦左边的小标，右边是实情')}</dt><dd>${esc(b)}</dd></dl>`).join(''))"
+},
+{
+"k": "其实¦左边的小标，右边是实情",
+"at": [
+"js/about.js:148"
+],
+"ctx": "h', T('别信这句'), d.myth && d.myth.map(([a, b]) => `<dl class=\"sip myth\"><dt>${T('常听说¦左边的小标，右边是一句听来的话')}</dt><dd>${esc(a)}</dd><dt>${T('其实¦左边的小标，右边是实情')}</dt><dd>${esc(b)}</dd></dl>`).join('')); sec('xin', d.careName || T('喝之前'), (d.care "
+},
+{
+"k": "喝之前",
+"at": [
+"js/about.js:149"
+],
+"ctx": "是一句听来的话')}</dt><dd>${esc(a)}</dd><dt>${T('其实¦左边的小标，右边是实情')}</dt><dd>${esc(b)}</dd></dl>`).join('')); sec('xin', d.careName || T('喝之前'), (d.care ? ps(d.care) : '') + low(g, d) + (g.abv >= .5 ? `<p>${[T('有酒精。'), WHO].join(sp)}"
+},
+{
+"k": "有酒精。",
+"at": [
+"js/about.js:149"
+],
+"ctx": "(b)}</dd></dl>`).join('')); sec('xin', d.careName || T('喝之前'), (d.care ? ps(d.care) : '') + low(g, d) + (g.abv >= .5 ? `<p>${[T('有酒精。'), WHO].join(sp)}</p><p>${[T('《中国居民膳食指南》说，成年人真要喝，一天的酒精也别超过 15 克，也就是一罐啤酒多一点。¦各国说法不一样，译文照自己国家"
+},
+{
+"k": "《中国居民膳食指南》说，成年人真要喝，一天的酒精也别超过 15 克，也就是一罐啤酒多一点。¦各国说法不一样，译文照自己国家的写：法国是一天最多两个标准杯、也别天天喝，英国是一周十四个单位",
+"at": [
+"js/about.js:149"
+],
+"ctx": "('xin', d.careName || T('喝之前'), (d.care ? ps(d.care) : '') + low(g, d) + (g.abv >= .5 ? `<p>${[T('有酒精。'), WHO].join(sp)}</p><p>${[T('《中国居民膳食指南》说，成年人真要喝，一天的酒精也别超过 15 克，也就是一罐啤酒多一点。¦各国说法不一样，译文照自己国家的写：法国是一天最多两个标准杯、也别天天喝，英国是一周十四个单位'), daily(g, d)].filter(Boolean).join(sp)}</p>` : U.length || (d.drink || []).some(x => x[2]"
+},
+{
+"k": "它自己没有酒精，兑成酒就有了。",
+"at": [
+"js/about.js:149"
+],
+"ctx": "位'), daily(g, d)].filter(Boolean).join(sp)}</p>` : U.length || (d.drink || []).some(x => x[2] && grams(x[2].items) >= 1) ? `<p>${[T('它自己没有酒精，兑成酒就有了。'), WHO].join(sp)}</p>` : '')); S.sort((a, b) => ORDER.indexOf(a[0]) - ORDER.indexOf(b[0"
+},
+{
+"k": "资料来自 {0}，{1}核对。¦第一个空格子是几个网站的名字，第二个是年月",
+"at": [
+"js/about.js:151"
+],
+"ctx": "rc.map(([a, u]) => `<a href=\"${esc(u)}\" target=\"_blank\" rel=\"noopener\">${esc(a)}</a>`)), src = `<p class=\"fine\">${[d.src ? d.on ? T`资料来自 ${SL}，${esc(d.on)}核对。¦第一个空格子是几个网站的名字，第二个是年月` : T`资料来自 ${SL}。¦空格子是几个网站的名字` : '', g.cat === '自己加的' || g.fresh || (X[g.id] || {}).hide =="
+},
+{
+"k": "资料来自 {0}。¦空格子是几个网站的名字",
+"at": [
+"js/about.js:151"
+],
+"ctx": "\" rel=\"noopener\">${esc(a)}</a>`)), src = `<p class=\"fine\">${[d.src ? d.on ? T`资料来自 ${SL}，${esc(d.on)}核对。¦第一个空格子是几个网站的名字，第二个是年月` : T`资料来自 ${SL}。¦空格子是几个网站的名字` : '', g.cat === '自己加的' || g.fresh || (X[g.id] || {}).hide === '酒精甜酸苦' ? '' : o.brand ? T("
+},
+{
+"k": "甜和酸是参考数，你手里那瓶会差一点；苦是我们自己打的分，最高 5 分。",
+"at": [
+"js/about.js:151"
+],
+"ctx": "网站的名字，第二个是年月` : T`资料来自 ${SL}。¦空格子是几个网站的名字` : '', g.cat === '自己加的' || g.fresh || (X[g.id] || {}).hide === '酒精甜酸苦' ? '' : o.brand ? T('甜和酸是参考数，你手里那瓶会差一点；苦是我们自己打的分，最高 5 分。') : T('甜和酸是参考数，你手里那份会差一点；苦是我们自己打的分，最高 5 分。'), o.brand ? T('瓶子是照着真瓶的样子做的，不是厂家的图。') : ''].fil"
+},
+{
+"k": "甜和酸是参考数，你手里那份会差一点；苦是我们自己打的分，最高 5 分。",
+"at": [
+"js/about.js:151"
+],
+"ctx": ": '', g.cat === '自己加的' || g.fresh || (X[g.id] || {}).hide === '酒精甜酸苦' ? '' : o.brand ? T('甜和酸是参考数，你手里那瓶会差一点；苦是我们自己打的分，最高 5 分。') : T('甜和酸是参考数，你手里那份会差一点；苦是我们自己打的分，最高 5 分。'), o.brand ? T('瓶子是照着真瓶的样子做的，不是厂家的图。') : ''].filter(Boolean).join(sp)}</p>`; return { o"
+},
+{
+"k": "瓶子是照着真瓶的样子做的，不是厂家的图。",
+"at": [
+"js/about.js:151"
+],
+"ctx": ".hide === '酒精甜酸苦' ? '' : o.brand ? T('甜和酸是参考数，你手里那瓶会差一点；苦是我们自己打的分，最高 5 分。') : T('甜和酸是参考数，你手里那份会差一点；苦是我们自己打的分，最高 5 分。'), o.brand ? T('瓶子是照着真瓶的样子做的，不是厂家的图。') : ''].filter(Boolean).join(sp)}</p>`; return { one: d.one || '', warn: top(g, d), aka"
+},
+{
+"k": "也叫{0}。",
+"at": [
+"js/about.js:152"
+],
+"ctx": " ? T('瓶子是照着真瓶的样子做的，不是厂家的图。') : ''].filter(Boolean).join(sp)}</p>`; return { one: d.one || '', warn: top(g, d), aka: [d.aka && T`也叫${d.aka}。`, d.like && full(d.like)].filter(Boolean).join(sp), say: d.say && (Z || d.say[0].slice(0, "
+},
+{
+"k": "跳到¦读屏念的，后头是几个页签",
+"at": [
+"js/about.js:152"
+],
+"ctx": "ss=\"keys\">${d.key.map(k => `<span>${esc(k)}</span>`).join('')}</p>` : ''}${g.fresh ? '' : nums(g)}<nav class=\"jump\" aria-label=\"${T('跳到¦读屏念的，后头是几个页签')}\">${CH.map(([n, ks]) => [n, ks, S.find(s => ks.split(' ').includes(s[0]))]).filter(x => x"
+},
+{
+"k": "接着看¦小标题，底下是几样别的原料",
+"at": [
+"js/about.js:152"
+],
+"ctx": ".map(([k, n, h]) => `<section data-k=\"${k}\"><h3>${esc(n)}</h3>${h}</section>`).join('')}${K.length ? `<section data-k=\"jie\"><h3>${T('接着看¦小标题，底下是几样别的原料')}</h3>${rows(K.map(([id, t]) => `<li><button type=\"button\" data-g=\"${id}\"><b>${esc(ING[id]"
+}
+]

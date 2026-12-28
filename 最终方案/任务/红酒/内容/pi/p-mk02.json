@@ -1,0 +1,188 @@
+[
+ {
+  "id": "w-maison-castel-cabernet",
+  "seq": null,
+  "zh": "卡思黛乐 赤霞珠",
+  "aka": [
+   "卡斯特",
+   "Castel",
+   "Maison Castel"
+  ],
+  "name": "Maison Castel Cabernet Sauvignon IGP Pays d’Oc",
+  "maker": "Maison Castel",
+  "reg": "fr-languedoc-paysdoc",
+  "where": "法国 > 朗格多克 > 奥克地区餐酒",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "tier": "常见",
+  "cls": "",
+  "why": "法国最大的葡萄酒公司之一，国内商标打过官司，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-fat-bastard-pinot-noir",
+  "seq": null,
+  "zh": "胖杂种 黑皮诺",
+  "aka": [
+   "Fat Bastard"
+  ],
+  "name": "Fat Bastard Pinot Noir",
+  "maker": "Fat Bastard",
+  "reg": "fr-languedoc",
+  "where": "法国 > 朗格多克",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "名字粗得出名，标上一头河马",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-calvet-prestige-bordeaux",
+  "seq": null,
+  "zh": "嘉威 Prestige 波尔多红",
+  "aka": [
+   "卡尔维",
+   "Calvet Prestige"
+  ],
+  "name": "Calvet Prestige Bordeaux Rouge",
+  "maker": "Calvet",
+  "reg": "fr-bordeaux-aoc",
+  "where": "法国 > 波尔多 > 波尔多 AOC 和超级波尔多",
+  "grapes": [
+   "梅洛",
+   "赤霞珠"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "波尔多老酒商",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-malesan-bordeaux",
+  "seq": null,
+  "zh": "马勒桑 波尔多红",
+  "aka": [
+   "马莱桑",
+   "Malesan"
+  ],
+  "name": "Malesan Bordeaux Rouge",
+  "maker": "Malesan",
+  "reg": "fr-bordeaux-aoc",
+  "where": "法国 > 波尔多 > 波尔多 AOC 和超级波尔多",
+  "grapes": [
+   "梅洛",
+   "赤霞珠"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "法国超市里天天见的",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-delas-saint-esprit",
+  "seq": null,
+  "zh": "德拉斯 圣灵 罗讷河谷红",
+  "aka": [
+   "德拉斯",
+   "Saint-Esprit"
+  ],
+  "name": "Delas Saint-Esprit Côtes-du-Rhône Rouge",
+  "maker": "Delas Frères",
+  "reg": "fr-rhone-cdr",
+  "where": "法国 > 罗讷河谷 > 罗讷河谷丘",
+  "grapes": [
+   "歌海娜",
+   "西拉",
+   "马瑟兰",
+   "慕合怀特",
+   "佳丽酿"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "罗讷四大酒商里的一家，便宜的那款",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-ogier-artesis",
+  "seq": null,
+  "zh": "奥吉尔 阿泰西斯 有机红",
+  "aka": [
+   "奥日尔",
+   "Artésis",
+   "Ogier"
+  ],
+  "name": "Ogier Artésis Côtes du Rhône Rouge Bio",
+  "maker": "Maison Ogier",
+  "reg": "fr-rhone-cdr",
+  "where": "法国 > 罗讷河谷 > 罗讷河谷丘",
+  "grapes": [
+   "歌海娜",
+   "西拉",
+   "慕合怀特",
+   "神索"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "教皇新堡村里的老酒商；跟罗第丘的奥吉耶是两家",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-chanson-clos-des-feves",
+  "seq": null,
+  "zh": "香颂 蚕豆园 伯恩一级园",
+  "aka": [
+   "尚松",
+   "Clos des Fèves"
+  ],
+  "name": "Chanson Beaune 1er Cru Clos des Fèves Monopole",
+  "maker": "Domaine Chanson",
+  "reg": "fr-bourgogne-beaune",
+  "where": "法国 > 勃艮第 > 伯恩丘 > 伯恩",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "勃艮第老酒商，酒窖在一座老城堡塔楼里，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-boisset-ursulines",
+  "seq": null,
+  "zh": "布瓦塞 于尔叙勒 勃艮第黑皮诺",
+  "aka": [
+   "宝瑟",
+   "Les Ursulines"
+  ],
+  "name": "Jean-Claude Boisset Bourgogne Pinot Noir Les Ursulines",
+  "maker": "Jean-Claude Boisset",
+  "reg": "fr-bourgogne-aoc",
+  "where": "法国 > 勃艮第 > 勃艮第 AOC（大区级）",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "常见",
+  "cls": "",
+  "why": "勃艮第最大的酒业集团",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ }
+]

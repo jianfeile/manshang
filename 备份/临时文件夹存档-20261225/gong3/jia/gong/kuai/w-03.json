@@ -1,0 +1,3221 @@
+[
+ {
+  "id": "w-vega-sicilia-unico",
+  "seq": 22,
+  "zh": "贝加西西里亚 “唯一”",
+  "short": "贝加西西里亚",
+  "aka": [
+   "维加西西利亚",
+   "贝加西西利亚",
+   "Unico"
+  ],
+  "name": "Vega Sicilia Único",
+  "maker": "Bodegas Vega Sicilia",
+  "mz": "贝加西西里亚酒庄",
+  "reg": "es-cyl-ribera",
+  "cls": "",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "丹魄",
+   "赤霞珠"
+  ],
+  "pct": [
+   96,
+   4
+  ],
+  "pctv": "2016 年份",
+  "abv": "14–14.5",
+  "lev": [
+   4,
+   3.5,
+   3.5,
+   4
+  ],
+  "kw": [
+   "黑樱桃",
+   "雪松",
+   "可可",
+   "红茶",
+   "皮革"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "esp",
+  "screw": 0,
+  "vin": 2016,
+  "y0": 1982,
+  "y1": 2016,
+  "type": "ribera-top",
+  "win": [
+   10,
+   11,
+   34,
+   60
+  ],
+  "winb": "酒庄和两位酒评人",
+  "now": {
+   "p": 480.4,
+   "c": "EUR",
+   "v": 2016,
+   "d": "2026-12-25",
+   "s": "El Petit Celler（西班牙酒商）",
+   "u": "https://www.petitceller.com/es/bodegas/bodegas-vega-sicilia"
+  },
+  "ps": [
+   {
+    "p": 445.55,
+    "c": "EUR",
+    "v": 2016,
+    "d": "2026-12-25",
+    "s": "Vinissimus（西班牙网店）",
+    "u": "https://www.vinissimus.com/es/vino/vega-sicilia-unico/"
+   },
+   {
+    "p": 279,
+    "c": "GBP",
+    "v": 2016,
+    "d": "2026-12-25",
+    "s": "Farr Vintners（伦敦酒商）",
+    "tx": 0,
+    "k": "英国保税价",
+    "u": "https://www.farrvintners.com/wine.php?wine=115056"
+   },
+   {
+    "p": 702,
+    "c": "CAD",
+    "v": 2013,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "tx": 0,
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   }
+  ],
+  "geo": [
+   41.629,
+   -4.294
+  ],
+  "text": {
+   "one": "酒庄先替你存满 10 年才肯卖的西班牙红酒。",
+   "what": [
+    "杜埃罗河岸的老庄子，“唯一”是它的头牌。主料是丹魄，西班牙老产区里奥哈用的也是它，再掺一点赤霞珠，2016 年份掺了 4%。",
+    "它跟别家不一样的地方是养得久：差不多 6 年待在木头里，小桶换大木槽，再在瓶里躺 4 年。所以 2026 年能买到的新酒，是 2016 年采的。"
+   ],
+   "money": [
+    "西班牙两家店标 446 和 480 欧，英国酒商保税仓里的（还没交税）279 镑，都是 2016 年份。酒压在窖里，十年后才收得回钱，年份差的干脆不出，这两样都算在价里。"
+   ],
+   "now": [
+    "酒庄说出厂就能喝，2016 年份能放 60 年；两位酒评人都排在 2050 年以前喝。急着开，先倒出来放一两个钟头，让木头味散一散。老年份果味往后退，2002 年份酒庄写的是薄荷、英国烟草。"
+   ],
+   "get": "西班牙、英国有现货，英国那边三瓶一箱。国内得问专做名酒的店。",
+   "nose": "黑樱桃、雪松、可可先出来，放一会儿是红茶和皮革，像掀开一只老木箱。",
+   "mouth": "厚，可是不闷，酸一直在底下托着。涩有分量，颗粒磨得很细。",
+   "end": "可可、雪松味慢慢散，末了剩一点红茶似的微涩。",
+   "cmp": "奔富 389 的木头味像椰子和巧克力，它像雪松柜子。果子没那么甜，酸高一点，轻重差不多，涩更细。",
+   "land": [
+    "杜埃罗河岸是一片高原，葡萄园在 700 到 900 米上。夜里凉得快，果子熟透了，酸还留着。",
+    "庄子近 1,000 公顷，种葡萄的只有 210 公顷，酒庄在里头数出 19 种土。一株藤只留 1 到 1.5 公斤果子，不到 10 岁的藤不用。"
+   ],
+   "food": [
+    [
+     "烤羊排",
+     "羊油厚，它的涩和酸刚好刮干净。"
+    ],
+    [
+     "红烧牛腩",
+     "炖得烂、汁水浓，酒也厚，谁都盖不掉谁。"
+    ],
+    [
+     "冬笋炒腊肉",
+     "腊肉的烟熏味，配它的雪松味正香。"
+    ],
+    [
+     "蘑菇炖鸡",
+     "留给老年份，那时酒里有皮革、泥土味，像蘑菇。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-castillo-ygay",
+     "里奥哈的，也压十来年才卖，价钱六成上下"
+    ],
+    [
+     "w-riscal-reserva",
+     "同一种葡萄，不到二十欧就能尝到路数"
+    ],
+    [
+     "w-tignanello",
+     "意大利的，也掺赤霞珠，酸更冲一些"
+    ]
+   ],
+   "label": [
+    [
+     "Único",
+     "西班牙语“唯一”，这款酒的名字"
+    ],
+    [
+     "Ribera del Duero",
+     "产区名，意思是杜埃罗河的岸边"
+    ],
+    [
+     "Denominación de Origen",
+     "法定产区，种什么、怎么酿都有规矩；这一带 1982 年才评上"
+    ],
+    [
+     "Valbuena 5º",
+     "它家另一款酒，别跟 Único 拿混"
+    ],
+    [
+     "Reserva Especial",
+     "又是另一款，几个年份兑在一起，不按年份卖"
+    ]
+   ],
+   "story": [
+    "1864 年，Eloy Lecanda y Chaves 建了这个庄。那时从波尔多运来 18,000 根葡萄枝条，赤霞珠、梅洛、马尔贝克都有，本来想做白兰地。园里现在还有 1910 年种的老藤。",
+    "1982 年 Álvarez 家族买下它。1991 年干了件少见的事：1968 和 1982 两个年份同一年放出来卖，前一个已经等了 23 年。"
+   ],
+   "myth": [
+    [
+     "名字里有“西西里”，是意大利酒",
+     "西班牙的。庄子在巴利亚多利德省的 Valbuena de Duero，跟西西里岛隔着一片地中海。"
+    ]
+   ],
+   "src": [
+    [
+     "酒庄官网（唯一）",
+     "https://www.temposvegasicilia.com/en/wine/234/unico"
+    ],
+    [
+     "酒庄官网（葡萄园）",
+     "https://www.temposvegasicilia.com/en/terroirs/3/vega-sicilia"
+    ],
+    [
+     "维基百科",
+     "https://en.wikipedia.org/wiki/Vega_Sicilia"
+    ],
+    [
+     "维基百科（西班牙文）",
+     "https://es.wikipedia.org/wiki/Vega_Sicilia"
+    ],
+    [
+     "El Petit Celler（西班牙酒商）",
+     "https://www.petitceller.com/es/bodegas/bodegas-vega-sicilia"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "现价 480.40 欧，2016 年份，在酒商的列表页上；页面没写含不含税，按西班牙零售的习惯当含税。单品页写 75cl，14.5 度，樱桃、熟果、木头、可可、烤香：https://www.petitceller.com/es/vino/unico-2016",
+    "https://www.petitceller.com/es/bodegas/bodegas-vega-sicilia"
+   ],
+   [
+    "Vinissimus 2016 年份 0.75 升 445.55 欧，标着有货；页面没写含不含税，按西班牙零售的习惯当含税",
+    "https://www.vinissimus.com/es/vino/vega-sicilia-unico/"
+   ],
+   [
+    "英国保税价：2016 年份 3 瓶 837 镑，合 279 镑一瓶；同一页引的说法：丹魄 96%、赤霞珠 4%，红茶、皮革、泥土、雪松味；两位酒评人写的适饮期是 2026 到 2050、2027 到 2046",
+    "https://www.farrvintners.com/wine.php?wine=115056"
+   ],
+   [
+    "BC 省 2026-09：2013 年份 702 加元，14 度；2012 年份 650 加元，14.5 度",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "酒庄说：丹魄 92% 到 97%，随年份变；至少 10 年，约 6 年木头、4 年瓶里；酒精度 14 到 14.5；海拔 700 到 900 米；19 种土；2002 年份写的是薄荷、英国烟草、木器味。适饮四个数里，第 10 年（出厂就能喝）和第 60 年（2016 年份能放 60 年）是酒庄说的，第 11 年、第 34 年照 Farr 页上两位酒评人写的 2027 起、2050 止。提前多久倒出来酒庄没说，按同类写的",
+    "https://www.temposvegasicilia.com/en/wine/234/unico"
+   ],
+   [
+    "葡萄园 210 公顷，每株 1 到 1.5 公斤，藤至少 10 岁，有 1910 年种的老园",
+    "https://www.temposvegasicilia.com/en/terroirs/3/vega-sicilia"
+   ],
+   [
+    "庄园近 1,000 公顷；产区 1982 年拿到 DO",
+    "https://www.temposvegasicilia.com/en/terroirniveau1/4/ribera-del-duero"
+   ],
+   [
+    "1864 年 Eloy Lecanda y Chaves 建庄；差年份不出；1991 年同时放出 1968 和 1982 两个年份。1982 年 Álvarez 家族买下，酒庄官网也这么写：https://www.temposvegasicilia.com/en/presentation/history",
+    "https://en.wikipedia.org/wiki/Vega_Sicilia"
+   ],
+   [
+    "从波尔多运来 18,000 株插条，本来想做白兰地；酒庄在 Valbuena de Duero",
+    "https://es.wikipedia.org/wiki/Vega_Sicilia"
+   ],
+   [
+    "Reserva Especial 是几个年份兑的，2026 年那一批用的是 2011、2012、2014",
+    "https://www.temposvegasicilia.com/en/wine/235/unico-reserva-especial"
+   ]
+  ]
+ },
+ {
+  "id": "w-castillo-ygay",
+  "seq": 23,
+  "zh": "伊格城堡 特级珍藏",
+  "short": "伊格城堡",
+  "aka": [
+   "姆利达侯爵 特级珍藏",
+   "伊盖城堡",
+   "慕瑞塔侯爵"
+  ],
+  "name": "Marqués de Murrieta Castillo Ygay Gran Reserva Especial",
+  "maker": "Marqués de Murrieta",
+  "mz": "姆利达侯爵酒庄",
+  "reg": "es-rioja-alta",
+  "cls": "特级珍藏",
+  "rk": [
+   [
+    "rioja",
+    1
+   ]
+  ],
+  "tier": "名庄",
+  "gr": [
+   "丹魄",
+   "佳丽酿"
+  ],
+  "pct": [
+   81,
+   19
+  ],
+  "pctv": "2012 年份",
+  "abv": "14",
+  "lev": [
+   3,
+   3,
+   4,
+   3.5
+  ],
+  "kw": [
+   "酸樱桃",
+   "李子",
+   "茶叶",
+   "雪松",
+   "干花"
+  ],
+  "depth": 3.5,
+  "shape": "bordeaux",
+  "look": "esp",
+  "screw": 0,
+  "vin": 2012,
+  "y0": 2000,
+  "y1": 2012,
+  "type": "rioja-gr",
+  "win": [
+   12,
+   22,
+   32,
+   88
+  ],
+  "winb": "一位酒评人",
+  "now": {
+   "p": 285.55,
+   "c": "EUR",
+   "v": 2012,
+   "d": "2026-12-25",
+   "s": "Vinissimus（西班牙网店）",
+   "u": "https://www.vinissimus.com/es/vino/castillo-ygay-gran-reserva-especial/"
+  },
+  "ps": [
+   {
+    "p": 145.83,
+    "c": "GBP",
+    "v": 2012,
+    "d": "2026-12-25",
+    "s": "Farr Vintners（伦敦酒商）",
+    "tx": 0,
+    "k": "英国保税价",
+    "u": "https://www.farrvintners.com/wine.php?wine=106504"
+   },
+   {
+    "p": 465.99,
+    "c": "CAD",
+    "v": 2009,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "tx": 0,
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   }
+  ],
+  "text": {
+   "one": "里奥哈的老派特级珍藏，架上最新的一年还是 2012。",
+   "what": [
+    "姆利达侯爵家的看家酒。葡萄全从自家一块叫 La Plana 的地里来，藤是 1950 年种的。丹魄占 81%，剩下 19% 是佳丽酿，一种又酸又涩、耐得住放的葡萄。",
+    "“特级珍藏”是里奥哈按年头分的一档：采下来至少放 5 年才许卖，桶里、瓶里各不少于 2 年。它超出去一大截，桶里待了 34 个月，又进水泥槽 20 个月，2019 年才装瓶。"
+   ],
+   "money": [
+    "西班牙网店标 286 欧，英国酒商保税仓里的（还没交税）146 镑，都是 2012 年份。贵在只用一块地的老藤，又压了十来年才卖，这一年一共灌了 10 万瓶出头。",
+    "下一个年份是 2016，中间 2013 到 2015 三年都没出。酒评人 2024 年初写的是 2026 或 2027 年上市，买之前看看新的到了没有。"
+   ],
+   "now": [
+    "2012 年份出厂前已经熬了十来年，现在就能喝，先倒出来放一个钟头。有位酒评人说，再放十年、二十年更出彩，他一直排到 2100 年。买到 2000 年前后的，慢慢倒，留神瓶底的渣。"
+   ],
+   "get": "西班牙网店按单瓶卖，英国酒商六瓶一箱。酒庄自己也开着网店。",
+   "nose": "熟酸樱桃、李子，接着是茶叶、雪松，还有一把晒干的花。",
+   "mouth": "不靠劲大。酸亮，涩磨得很细，像一壶老茶泡到第三道。",
+   "end": "干花、木头味慢慢淡下去，嘴里清清爽爽。",
+   "cmp": "酸比张裕解百纳高一截，没有青椒味，多出来的是茶叶、干花和雪松。喝惯浓甜果子的，头一口会觉得它瘦。",
+   "land": [
+    "La Plana 有 40 公顷，海拔 485 米，是 300 公顷 Ygay 庄园里地势顶高的一片，黏土混着石灰岩。",
+    "上里奥哈在产区西头，地势高，生长季短，酒的酸亮、身子轻。酸足，才经得起在桶里、瓶里耗十来年。"
+   ],
+   "food": [
+    [
+     "红烧肉",
+     "酸高，肥肉吃几块也不腻。"
+    ],
+    [
+     "葱烧海参",
+     "茶叶、木头味跟葱香合得来，不盖海参。"
+    ],
+    [
+     "烤羊腿",
+     "羊油重，配它像配一壶浓茶，不挂嘴。"
+    ],
+    [
+     "菌菇焖饭",
+     "官网配的是牛肝菌，换成家里的菌子也行。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-faustino-i",
+     "也是里奥哈特级珍藏，二十来欧"
+    ],
+    [
+     "w-riscal-reserva",
+     "里奥哈日常一点的，果味更足"
+    ],
+    [
+     "w-vega-sicilia-unico",
+     "往西去的杜埃罗，更厚更黑，也更贵"
+    ]
+   ],
+   "label": [
+    [
+     "Gran Reserva Especial",
+     "Gran Reserva 是官方的年头档，Especial（特别）是酒庄自己加的"
+    ],
+    [
+     "Castillo Ygay",
+     "庄园里那座城堡的名字，2019 年改成了博物馆"
+    ],
+    [
+     "Finca Ygay",
+     "自家的庄园，酒庄和城堡都在里头"
+    ],
+    [
+     "Cosecha 2012",
+     "2012 年采收的"
+    ],
+    [
+     "Rioja DOCa",
+     "里奥哈的产区标志，年头够不够由产区来查"
+    ]
+   ],
+   "story": [
+    "Luciano Murrieta 生在秘鲁，酿酒是在波尔多学的。1852 年他做出里奥哈头一批装船出海的酒，卖去墨西哥和古巴。1872 年他买下 Ygay 庄园。",
+    "1983 年庄园换到 Cebrián-Sagarriga 家手里。2020 年，美国《葡萄酒观察家》杂志把它的 2010 年份选成那一年的年度酒，当时在美国卖 139 美元。"
+   ],
+   "serve": {
+    "air": "西班牙网店的说法是喝前一个小时倒出来；2000 年前后的老瓶先站半天，慢慢倒，把渣留在瓶底"
+   },
+   "src": [
+    [
+     "酒庄官网（这一款）",
+     "https://marquesdemurrieta.com/pages/castillo-ygay-tinto-gran-reserva-especial"
+    ],
+    [
+     "酒庄官网（来历）",
+     "https://marquesdemurrieta.com/pages/sobre-nosotros-marques-de-murrieta"
+    ],
+    [
+     "维基百科",
+     "https://en.wikipedia.org/wiki/Marqu%C3%A9s_de_Murrieta"
+    ],
+    [
+     "里奥哈产区官网（年头怎么分）",
+     "https://riojawine.com/en-gb/the-designation/classification/"
+    ],
+    [
+     "《葡萄酒观察家》2020 年度酒",
+     "https://top100.winespectator.com/2020/wine/1-marques-de-murrieta/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "现价 285.55 欧，2012 年份，0.75 升，列在页面的“别的瓶型和年份”那一栏（页面主打的是 1968 年份，793.05 欧）。页面没写含不含税，按西班牙零售的习惯当含税；也没写 2012 这一瓶还有没有货。同一页说喝前一个小时倒出来，能放几十年",
+    "https://www.vinissimus.com/es/vino/castillo-ygay-gran-reserva-especial/"
+   ],
+   [
+    "英国保税价：2012 年份 6 瓶 875 镑，合 145.83 镑一瓶。酒评人 Luis Gutiérrez 2024 年 2 月写的：2013、2014、2015 不出，下一个是 2016，2026 或 2027 年上市（他 2022 年写的是 2027 或 2028，按新的）。酒庄官网的技术单最新到 2012。适饮四个数：第 12 年（2024）和第 88 年（2100）是酒评人 John Gilman 给 2012 年份写的；第 22、32 年照他 2024 年 3 月说的“再放十年、二十年更出彩”",
+    "https://www.farrvintners.com/wine.php?wine=106504"
+   ],
+   [
+    "BC 省 2026-09：2009 年份 465.99 加元，14 度",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "2012 年份：丹魄 81%、马士罗（就是佳丽酿）19%，14 度，桶里 34 个月，水泥槽 20 个月，2019 年 5 月装瓶，103,216 瓶",
+    "https://marquesdemurrieta.com/pages/castillo-ygay-tinto-gran-reserva-especial"
+   ],
+   [
+    "La Plana 40 公顷，1950 年种，海拔 485 米，黏土石灰岩，官网写它是 300 公顷庄园里地势顶高的一片，上里奥哈；味道：熟酸樱桃、李子、茶叶、雪松、香草、干花；官网配牛肝菌。年份滑条从 2000 起，因为这一页挂着 2000 到 2012 各年份的技术单，更老的没查",
+    "https://marquesdemurrieta.com/en/pages/castillo-ygay-tinto-gran-reserva-especial"
+   ],
+   [
+    "1852 年头一批酒运去墨西哥和古巴；1983 年起归 Cebrián-Sagarriga 家族；城堡 2019 年成了博物馆",
+    "https://marquesdemurrieta.com/pages/sobre-nosotros-marques-de-murrieta"
+   ],
+   [
+    "创始人生在秘鲁；1872 年买下 Ygay 庄园。在波尔多学酿酒见 https://es.wikipedia.org/wiki/Luciano_Murrieta",
+    "https://en.wikipedia.org/wiki/Marqu%C3%A9s_de_Murrieta"
+   ],
+   [
+    "特级珍藏：总共至少 5 年，桶里 2 年、瓶里 2 年（产区官网现在的写法；英文维基百科写“瓶里 36 个月”，是老规矩，没用）",
+    "https://riojawine.com/en-gb/the-designation/classification/"
+   ],
+   [
+    "2010 年份是《葡萄酒观察家》2020 年度酒，上市价 139 美元",
+    "https://top100.winespectator.com/2020/wine/1-marques-de-murrieta/"
+   ],
+   [
+    "上里奥哈地势高、生长季短、酒身轻",
+    "https://en.wikipedia.org/wiki/Rioja_(wine)"
+   ]
+  ]
+ },
+ {
+  "id": "w-sangre-de-toro",
+  "seq": 37,
+  "zh": "桃乐丝 公牛血",
+  "short": "公牛血",
+  "aka": [
+   "桃乐丝公牛血 经典",
+   "赤腾公牛血",
+   "多利士 公牛血"
+  ],
+  "name": "Torres Sangre de Toro Original",
+  "maker": "Familia Torres",
+  "mz": "桃乐丝",
+  "reg": "es-catalunya-do",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "歌海娜",
+   "佳丽酿"
+  ],
+  "abv": "13.5",
+  "lev": [
+   2.5,
+   2,
+   3,
+   3
+  ],
+  "kw": [
+   "草莓",
+   "红果子",
+   "黑胡椒"
+  ],
+  "depth": 3.5,
+  "shape": "bordeaux",
+  "look": "esp",
+  "screw": 0,
+  "vin": 2025,
+  "y0": 2019,
+  "y1": 2025,
+  "type": "es-basic",
+  "now": {
+   "p": 5.05,
+   "c": "EUR",
+   "v": 2025,
+   "d": "2026-12-25",
+   "s": "El Petit Celler（西班牙酒商）",
+   "u": "https://www.petitceller.com/es/bodegas/torres-essentials"
+  },
+  "ps": [
+   {
+    "p": 100,
+    "c": "CNY",
+    "d": "2026-12-25",
+    "s": "桃乐丝酒类旗舰店（买购网上看到的）",
+    "k": "经典款",
+    "u": "https://www.maigoo.com/news/557703.html"
+   },
+   {
+    "p": 59,
+    "c": "CNY",
+    "d": "2026-12-25",
+    "s": "桃乐丝自营旗舰店（买购网上看到的）",
+    "k": "赤腾款",
+    "u": "https://www.maigoo.com/news/557703.html"
+   },
+   {
+    "p": 8.75,
+    "c": "GBP",
+    "d": "2026-12-25",
+    "s": "英国乐购 Tesco（比价网 Trolley 上看到的）",
+    "u": "https://www.trolley.co.uk/product/torres-sangre-de-toro/KWB461"
+   },
+   {
+    "p": 17.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "tx": 0,
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   }
+  ],
+  "text": {
+   "one": "五欧一瓶的西班牙日常红，草莓味里带点黑胡椒。",
+   "what": [
+    "桃乐丝家走量的日常酒，歌海娜打头，搭佳丽酿。酿好在木桶里待半年，木头味很淡，喝的还是果子。"
+   ],
+   "money": [
+    "西班牙酒商 5.05 欧，英国乐购 8.75 镑。国内旗舰店经典款 100 元一瓶，自营店的“赤腾公牛血” 59 元，下单前问清是不是同一款。“特选级”是另一款，138 元往上。"
+   ],
+   "now": [
+    "趁新鲜喝。2025 年份放过三四年，草莓味就掉光了。天热先在冰箱里搁二十分钟，15 °C 上下喝着爽快。"
+   ],
+   "get": "国内电商有自营店也有旗舰店，好买。英国乐购、加拿大 BC 省专卖也都有。",
+   "nose": "熟草莓、红果子，后头冒出一点黑胡椒。",
+   "mouth": "入口暖乎乎的，不厚，酸挺细，涩很少。",
+   "end": "胡椒味辣一下舌尖，很快就干净了。",
+   "cmp": "比张裕解百纳轻一点、涩少一点，青椒味换成了草莓和黑胡椒，酒劲反倒大些。",
+   "land": [
+    "加泰罗尼亚这个产区划得宽，从地中海边一直到比利牛斯山脚。海边太阳足，歌海娜耐旱，熟得透，酒劲上得快。"
+   ],
+   "food": [
+    [
+     "大盘鸡",
+     "香料重、带点辣，它的果味接得住。"
+    ],
+    [
+     "京酱肉丝",
+     "甜面酱配草莓味，甜咸都顾到了。"
+    ],
+    [
+     "火腿奶酪拼盘",
+     "咸的一衬，果味更显。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-riscal-reserva",
+     "添点钱，尝西班牙的陈年味道"
+    ],
+    [
+     "w-guigal-cotes-du-rhone",
+     "法国南边的，胡椒味更重，身子厚些"
+    ],
+    [
+     "w-yellow-tail-shiraz",
+     "澳洲的，甜味明显，身子厚一点"
+    ]
+   ],
+   "label": [
+    [
+     "Sangre de Toro",
+     "西班牙语，公牛的血"
+    ],
+    [
+     "Original",
+     "原味款。样子差不多、写着 0.0 的是无醇的，别拿错"
+    ],
+    [
+     "DO Catalunya",
+     "加泰罗尼亚产区，桃乐丝老家就在这儿"
+    ],
+    [
+     "Garnacha、Cariñena",
+     "歌海娜和佳丽酿，西班牙人这么写"
+    ],
+    [
+     "Familia Torres",
+     "桃乐丝家族，牌子和酒庄都是他们的"
+    ]
+   ],
+   "story": [
+    "家底是在古巴挣的。Jaime Torres 1860 年去了那边，靠跑海运做买卖发了财，1870 年在巴塞罗那附近的 Vilafranca del Penedès 开了酒庄。",
+    "西班牙内战快打完的那几个月，飞机来炸旁边的火车站，把酒庄也炸毁了。第三代 Miguel Torres Carbó 1942 年把它重建起来，不再论桶卖散酒，改成自己装瓶、贴标。公牛血这个牌子从 1954 年卖到现在。"
+   ],
+   "myth": [
+    [
+     "公牛血里真有牛血",
+     "没有，就是葡萄酒。西班牙的店里还给它标着“纯素”（Vegano）。"
+    ]
+   ],
+   "src": [
+    [
+     "桃乐丝官网",
+     "https://www.torres.es/vinos/torres-essentials/sangre-de-toro-original"
+    ],
+    [
+     "桃乐丝官网（来历）",
+     "https://www.torres.es/es/nuestra-historia"
+    ],
+    [
+     "El Petit Celler（西班牙酒商）",
+     "https://www.petitceller.com/es/vino/sangre-de-toro-2025"
+    ],
+    [
+     "买购网（国内旗舰店标价）",
+     "https://www.maigoo.com/news/557703.html"
+    ],
+    [
+     "Vinissimus（西班牙网店）",
+     "https://www.vinissimus.com/es/vino/sangre-de-toro/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "现价 5.05 欧，2025 年份，价在列表页上，瓶子大小照单品页是 75cl；没写含不含税，按西班牙零售习惯当含税。无醇的 0.0 也是 5.05 欧",
+    "https://www.petitceller.com/es/bodegas/torres-essentials"
+   ],
+   [
+    "2025 年份：13.5 度，歌海娜、佳丽酿和别的葡萄；深樱桃色，草莓、黑胡椒，入口暖，酸细；15 到 17 °C；标着 Vegano",
+    "https://www.petitceller.com/es/vino/sangre-de-toro-2025"
+   ],
+   [
+    "国内标价（参考价，没写更新时间，商品名里没写英文 Original）：经典 750ml 100 元，赤腾 59 元，特选 138、146 元",
+    "https://www.maigoo.com/news/557703.html"
+   ],
+   [
+    "乐购 8.75 镑，75cl",
+    "https://www.trolley.co.uk/product/torres-sangre-de-toro/KWB461"
+   ],
+   [
+    "BC 省 2026-09：17.99 加元。那张表写 11 度，跟别处对不上，没采用",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "歌海娜加佳丽酿，没写比例；DO Catalunya 从海边到比利牛斯山脚；1954 年起的牌子",
+    "https://www.torres.es/vinos/torres-essentials/sangre-de-toro-original"
+   ],
+   [
+    "桃乐丝官网：Jaime Torres 1860 年去古巴，靠海上贸易发财；1870 年建庄；内战结束前几个月，轰炸旁边火车站时酒庄被毁；第三代 Miguel Torres Carbó（1909–1991）重建，时间轴上写 1942 年，开始自己装瓶；1954 年推出公牛血",
+    "https://www.torres.es/es/nuestra-historia"
+   ],
+   [
+    "原来不再论桶卖散酒，是维基百科说的。维基写 1855 年去古巴、靠石油和海运、1940 年重建，英文版还写成第四代，都跟官网对不上，正文按官网",
+    "https://es.wikipedia.org/wiki/Bodegas_Torres"
+   ],
+   [
+    "Vinissimus 写 2024 年份在法国、美国橡木桶里待 6 个月；El Petit Celler 的 2025 年份那一栏填的是 0，正文按前一家",
+    "https://www.vinissimus.com/es/vino/sangre-de-toro/"
+   ]
+  ]
+ },
+ {
+  "id": "w-riscal-reserva",
+  "seq": 38,
+  "zh": "瑞格尔侯爵 珍藏",
+  "short": "瑞格尔珍藏",
+  "aka": [
+   "里斯卡尔侯爵",
+   "里斯卡侯爵 珍藏",
+   "金丝网那瓶里奥哈"
+  ],
+  "name": "Marqués de Riscal Reserva",
+  "maker": "Marqués de Riscal",
+  "mz": "瑞格尔侯爵酒庄",
+  "reg": "es-rioja-alavesa",
+  "cls": "珍藏",
+  "rk": [
+   [
+    "rioja",
+    2
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "丹魄",
+   "格拉西亚诺"
+  ],
+  "pct": [
+   90,
+   10
+  ],
+  "pctv": "2021 年份，西班牙网店写的",
+  "abv": "14–14.5",
+  "lev": [
+   3.5,
+   3,
+   3.5,
+   4
+  ],
+  "kw": [
+   "熟樱桃",
+   "桂皮",
+   "甘草",
+   "香草",
+   "松针"
+  ],
+  "depth": 3.5,
+  "shape": "bordeaux",
+  "look": "esp",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2010,
+  "y1": 2022,
+  "type": "rioja-reserva",
+  "now": {
+   "p": 18.9,
+   "c": "EUR",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "酒庄官方网店",
+   "u": "https://tienda.marquesderiscal.com/marques-de-riscal-reserva"
+  },
+  "ps": [
+   {
+    "p": 19.8,
+    "c": "EUR",
+    "v": 2022,
+    "d": "2026-12-25",
+    "s": "Vinissimus（西班牙网店）",
+    "u": "https://www.vinissimus.com/es/vino/marques-de-riscal-reserva/"
+   },
+   {
+    "p": 22.7,
+    "c": "EUR",
+    "v": 2022,
+    "d": "2026-12-25",
+    "s": "El Petit Celler（西班牙酒商）",
+    "u": "https://www.petitceller.com/es/origen/espana/rioja"
+   },
+   {
+    "p": 17.5,
+    "c": "GBP",
+    "d": "2026-12-25",
+    "s": "英国乐购 Tesco（比价网 Trolley 上看到的）",
+    "u": "https://www.trolley.co.uk/product/marques-de-riscal-reserva/WVH991"
+   },
+   {
+    "p": 34.99,
+    "c": "CAD",
+    "v": 2016,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "tx": 0,
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   }
+  ],
+  "geo": [
+   42.512,
+   -2.618
+  ],
+  "text": {
+   "one": "想知道里奥哈“珍藏”是什么味儿，从这瓶起头，十九欧。",
+   "what": [
+    "酒庄在埃布罗河北岸的 Elciego 村，1858 年建的。丹魄占九成，掺一成格拉西亚诺，后头这种葡萄不多见，专门添颜色、添酸。",
+    "“珍藏”管的是年头：采收后满 3 年才许卖，里头至少 1 年待在桶里。它在美国橡木桶里待了差不多 2 年，香草、桂皮的味道明摆着。"
+   ],
+   "money": [
+    "酒庄自己的网店 18.9 欧，含税；西班牙别的店 19.8、22.7 欧都有，英国乐购 17.5 镑。2022 年采的葡萄，桶里躺过两年，卖的还是超市酒的价。"
+   ],
+   "now": [
+    "2022 年份能喝了，喝前一个钟头先倒进大杯。放到 2031 年往后，木头味化进酒里，更顺；最迟 2041 年前后喝完。不想等，找 2016 年前后的，那几年的正当喝。"
+   ],
+   "get": "酒庄网店、英国的超市都摆着，不用抢。",
+   "nose": "熟樱桃、桂皮、甘草，还有一丝松针似的凉气。",
+   "mouth": "入口就是果子，涩是软的，酸不躲着，木头味占一半。",
+   "end": "香料味拖一会儿，收得干净，正好夹下一口菜。",
+   "cmp": "拿红魔鬼来比：它厚一点，酸高一点，涩差不多；没有青椒味，果子没那么甜，多出来的是桂皮、甘草。",
+   "land": [
+    "这一带叫里奥哈阿拉维萨，土薄，葡萄株只能种得稀。气候跟上里奥哈差不多凉，酒却更厚一点，酸也更高。"
+   ],
+   "food": [
+    [
+     "红烧排骨",
+     "锅里放桂皮，酒里也带桂皮味，顺口。"
+    ],
+    [
+     "葱爆羊肉",
+     "羊膻味让酸压住，葱香留下。"
+    ],
+    [
+     "西红柿炖牛腩",
+     "西红柿酸，它也酸，谁都不抢谁。"
+    ],
+    [
+     "西班牙火腿",
+     "酒庄自己也这么配，咸的衬得果味更甜。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-faustino-i",
+     "差不多的价就是特级珍藏，更老更柔"
+    ],
+    [
+     "w-sangre-de-toro",
+     "西班牙的日常酒，五欧，果味直来直去"
+    ],
+    [
+     "w-castillo-ygay",
+     "想看里奥哈能做到多细就找它，贵十几倍"
+    ]
+   ],
+   "label": [
+    [
+     "Reserva",
+     "珍藏，比特级珍藏低一档，比陈酿高一档"
+    ],
+    [
+     "标上那张老证书",
+     "波尔多博览会给的荣誉证书，拿到以后就一直印着"
+    ],
+    [
+     "Elciego (Álava)",
+     "村名和省名，酒庄就在那儿"
+    ],
+    [
+     "Herederos del Marqués de Riscal",
+     "“瑞格尔侯爵的继承人”，酒庄的正式名字"
+    ]
+   ],
+   "story": [
+    "1895 年，它在波尔多博览会上拿了荣誉证书，头一回发给法国以外的酒。为了防人拿空瓶灌假酒，酒庄给瓶子套上金丝网。2024 年宣布从 2020 年份起拿掉，说能省下 14 吨黄铜丝。",
+    "酒窖里存着 13 万多瓶老酒，从 1862 年头一批排到今天。2006 年，Frank Gehry 设计的酒店在酒庄里开了张。"
+   ],
+   "src": [
+    [
+     "酒庄官方网店",
+     "https://tienda.marquesderiscal.com/marques-de-riscal-reserva"
+    ],
+    [
+     "酒庄官网（来历）",
+     "https://www.marquesderiscal.com/nuestra-historia"
+    ],
+    [
+     "酒庄官网（拿掉金丝网）",
+     "https://marquesderiscal.com/marques-de-riscal-removes-the-iconic-netting-from-its-reserva-as-part-of-its-sustainability-strategy"
+    ],
+    [
+     "El Petit Celler（西班牙酒商）",
+     "https://www.petitceller.com/es/vino/marques-de-riscal-reserva-2022"
+    ],
+    [
+     "维基百科：里奥哈",
+     "https://en.wikipedia.org/wiki/Rioja_(wine)"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "现价 18.90 欧含税，2022 年份，14.5 度，丹魄加格拉西亚诺，官网没写比例",
+    "https://tienda.marquesderiscal.com/marques-de-riscal-reserva"
+   ],
+   [
+    "Vinissimus：2022 年份 0.75 升 19.80 欧，2021 年份 18.90 欧，没写含不含税，按西班牙零售的习惯当含税；2021 年份写着丹魄 90%、格拉西亚诺 10%，美国橡木桶 2 年、瓶里约 1 年，14 度。这家说采收后 6 到 8 年里喝，比类型表保守，正文按类型表",
+    "https://www.vinissimus.com/es/vino/marques-de-riscal-reserva/"
+   ],
+   [
+    "El Petit Celler 2022 年份 22.70 欧（价在列表页：https://www.petitceller.com/es/origen/espana/rioja）；单品页写 75cl、14 度（跟官网的 14.5 不一样），桶里 24 个月，熟果、香料、松针那类香",
+    "https://www.petitceller.com/es/vino/marques-de-riscal-reserva-2022"
+   ],
+   [
+    "英国乐购 17.50 镑，75cl，页面没写年份",
+    "https://www.trolley.co.uk/product/marques-de-riscal-reserva/WVH991"
+   ],
+   [
+    "2021 年份：香草、胡椒、桂皮、皮革、可可，收尾有甘草味；美国橡木桶约 24 个月",
+    "https://www.vinissimus.com/es/vino/marques-de-riscal-reserva/"
+   ],
+   [
+    "1858 年创立；1862 年头一批装瓶；1895 年成了头一个在波尔多博览会拿荣誉证书的非法国酒，证书从此印在标上；2006 年 Frank Gehry 设计的酒店开张。酒窖 13 万多瓶、从 1862 年份起，见 https://www.marquesderiscal.com/la-botelleria",
+    "https://www.marquesderiscal.com/nuestra-historia"
+   ],
+   [
+    "2020 年份起不套金丝网，省约 14,000 公斤黄铜丝，2024 年 6 月 17 日的消息；网和蜡封是用来看有没有被人重灌的",
+    "https://marquesderiscal.com/marques-de-riscal-removes-the-iconic-netting-from-its-reserva-as-part-of-its-sustainability-strategy"
+   ],
+   [
+    "珍藏：至少 36 个月，其中桶里至少 12 个月；阿拉维萨在埃布罗河北岸，土薄、株距大、酒身更厚酸更高",
+    "https://en.wikipedia.org/wiki/Rioja_(wine)"
+   ],
+   [
+    "BC 省 2026-09：2016 年份 34.99 加元，14 度",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "格拉西亚诺添颜色、添酸，是菲斯特官网讲里奥哈这三种葡萄时说的",
+    "http://www.bodegasfaustino.com/faustinoI/index-en.html"
+   ]
+  ]
+ },
+ {
+  "id": "w-faustino-i",
+  "seq": 39,
+  "zh": "菲斯特一世 特级珍藏",
+  "short": "菲斯特一世",
+  "aka": [
+   "福斯蒂诺一世",
+   "佛斯蒂诺一世",
+   "浮士德一世"
+  ],
+  "name": "Faustino I Gran Reserva",
+  "maker": "Bodegas Faustino",
+  "mz": "菲斯特酒庄",
+  "reg": "es-rioja-alavesa",
+  "cls": "特级珍藏",
+  "rk": [
+   [
+    "rioja",
+    1
+   ]
+  ],
+  "tier": "常见",
+  "gr": [
+   "丹魄",
+   "格拉西亚诺",
+   "佳丽酿"
+  ],
+  "pct": [
+   87,
+   8,
+   5
+  ],
+  "pctv": "2016 年份",
+  "abv": "14",
+  "lev": [
+   3,
+   2.5,
+   3.5,
+   3.5
+  ],
+  "kw": [
+   "熟樱桃",
+   "李子",
+   "香草",
+   "烟丝",
+   "皮革"
+  ],
+  "depth": 3,
+  "shape": "bordeaux",
+  "look": "esp",
+  "screw": 0,
+  "vin": 2017,
+  "y0": 1964,
+  "y1": 2017,
+  "type": "rioja-gr",
+  "now": {
+   "p": 18.5,
+   "c": "EUR",
+   "v": 2017,
+   "d": "2026-12-25",
+   "s": "Vinissimus（西班牙网店）",
+   "u": "https://www.vinissimus.com/es/vino/faustino-i-gran-reserva/"
+  },
+  "ps": [
+   {
+    "p": 18.5,
+    "c": "GBP",
+    "d": "2026-12-25",
+    "s": "英国乐购 Tesco（比价网 Trolley 上看到的）",
+    "u": "https://www.trolley.co.uk/product/faustino-i-gran-reserva/GLE072"
+   },
+   {
+    "p": 46.99,
+    "c": "CAD",
+    "v": 2009,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "tx": 0,
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   }
+  ],
+  "geo": [
+   42.491,
+   -2.435
+  ],
+  "text": {
+   "one": "超市里就有的里奥哈特级珍藏，现在买到的是 2017 年采的，不到二十欧。",
+   "what": [
+    "酒庄在里奥哈的 Oyón 村，葡萄收自这里和 Laguardia。丹魄当家，2016 年份占 87%，再掺格拉西亚诺和佳丽酿。美国桶、法国桶混着养，至少两年，剩下的日子在瓶里过。"
+   ],
+   "money": [
+    "西班牙网店 Vinissimus 的 2017 年份 18.50 欧，英国超市 18.50 镑。特级珍藏按规定要放够五年才能卖。",
+    "同样叫特级珍藏，同一家店里伊格城堡要 285.55 欧，是它的 15 倍：那边只认 40 公顷的一块地，它家在里奥哈有 650 公顷。"
+   ],
+   "now": [
+    "2017 年份买来就能喝，开瓶放半个钟头。2030 年往后更顺，好时候到 2036 年前后，再久果味就越来越像干果。真碰上 1964、1970 年的老瓶，别倒来倒去，开了就喝。"
+   ],
+   "get": "英国超市里就有，西班牙网上也好买。加拿大 BC 省还在卖 2009 年份。",
+   "nose": "熟樱桃、李子、香草、桂皮，底下压着烟丝和一点皮革味。",
+   "mouth": "不重。涩磨软了，酸还精神，像红茶里泡了几颗话梅。",
+   "end": "收尾有点甜，是熟透的果子和香草的味道。",
+   "cmp": "跟瑞格尔珍藏比，它更软更老成，果味退了一步，烟丝、皮革味站到前头。比奔富 389 轻得多，也没那么甜熟。",
+   "land": [
+    "葡萄园在埃布罗河北边，石灰混黏土。丹魄在这种土上酸留得住，才经得起先桶后瓶地放好几年。"
+   ],
+   "food": [
+    [
+     "红烧带鱼",
+     "酒软、涩少，配重口味的鱼不发腥。"
+    ],
+    [
+     "腊肠煲仔饭",
+     "腊肠又甜又咸，它收尾也带点甜，顺着就下去了。"
+    ],
+    [
+     "卤鸭腿",
+     "卤料味重，也盖不掉它的桂皮、烟丝味。"
+    ],
+    [
+     "半硬的奶酪",
+     "奶味把酸压圆，烟丝味就显出来了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-riscal-reserva",
+     "价钱差不多，果味更鲜"
+    ],
+    [
+     "w-castillo-ygay",
+     "只用一块地，细得多，也贵得多"
+    ],
+    [
+     "w-ruffino-ducale",
+     "意大利的珍藏，酸更高，樱桃味更冲"
+    ]
+   ],
+   "label": [
+    [
+     "Gran Reserva",
+     "特级珍藏：采下来至少放 5 年，桶里、瓶里各不少于 2 年"
+    ],
+    [
+     "Faustino I",
+     "“一世”。第三代起的名，纪念家里上一代当家的 Faustino"
+    ],
+    [
+     "Faustino V、VII",
+     "五世、七世，是它家另外的系列，别当成一世"
+    ],
+    [
+     "圆框里的人像",
+     "外头一圈印花边，酒标改版时留了下来"
+    ],
+    [
+     "不透光的瓶子",
+     "酒庄定做的，挡光用"
+    ],
+    [
+     "Oyón (Álava)",
+     "村名和省名，酒庄在这儿"
+    ]
+   ],
+   "story": [
+    "酒庄是 1861 年 Eleuterio Martínez Arzok 建的，做出“一世”的是第三代 Julio Faustino Martínez。头一瓶采的是 1958 年，存到 1964 年才拿出来卖。",
+    "酒庄现在传到第四代。2024 年 9 月，Oyón 的新楼开了门，设计的是 Foster + Partners，北京首都机场 3 号航站楼也是他们做的。"
+   ],
+   "src": [
+    [
+     "酒庄官网（这一款）",
+     "https://www.bodegasfaustino.com/en/wines/faustino-i-gran-reserva"
+    ],
+    [
+     "酒庄官网（Faustino I 专页）",
+     "http://www.bodegasfaustino.com/faustinoI/index-en.html"
+    ],
+    [
+     "酒庄官网（葡萄园）",
+     "https://www.bodegasfaustino.com/en/vineyards"
+    ],
+    [
+     "里奥哈产区官网（年头怎么分）",
+     "https://riojawine.com/en-gb/the-designation/classification/"
+    ],
+    [
+     "Vinissimus（西班牙网店）",
+     "https://www.vinissimus.com/es/vino/faustino-i-gran-reserva/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "现价 18.50 欧，2017 年份，0.75 升，有货，没写含不含税，按西班牙零售的习惯当含税；香料、木头、烘烤、皮革、香草。同一家店里伊格城堡 2012 年份 285.55 欧，是它的 15 倍。这家写 13.5 度，跟官网的 14 度对不上，没采用",
+    "https://www.vinissimus.com/es/vino/faustino-i-gran-reserva/"
+   ],
+   [
+    "乐购、阿斯达 18.50 镑，75cl，没写年份",
+    "https://www.trolley.co.uk/product/faustino-i-gran-reserva/GLE072"
+   ],
+   [
+    "BC 省 2026-09：2009 年份 46.99 加元，14 度",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "2016 年份：丹魄 87%、格拉西亚诺 8%、佳丽酿 5%，14 度",
+    "https://www.decanter.com/wine-reviews/spain/northern-spain/faustino-faustino-i-gran-reserva-rioja-2016-104115/"
+   ],
+   [
+    "14 度；美国桶、法国桶至少 24 个月；官网配肉、蘑菇饭、金枪鱼、鳕鱼、半熟奶酪；尾巴长而滑；同一个网站上还有 Faustino V、VII 两个系列",
+    "https://www.bodegasfaustino.com/en/wines/faustino-i-gran-reserva"
+   ],
+   [
+    "头一瓶 1958 年份、1964 年上市；第三代 Julio Faustino Martínez 做出来的，起这个名是向长辈 Faustino 致敬；圆框人像带印花边，改版时排得更协调；专门定做的不透光瓶子；葡萄来自 Oyón 和 Laguardia；1964、1970 列在“特别年份”里；香草、桂皮、烟丝、可可味，收尾带甜",
+    "http://www.bodegasfaustino.com/faustinoI/index-en.html"
+   ],
+   [
+    "约 650 公顷，石灰黏土，Laguardia 和 Oyón；酒庄坐标 42º29'26\" N, 2º26'07\" W。创始人 Eleuterio Martínez Arzok 见官网历史页 https://www.bodegasfaustino.com/en/history ；1861 年建、Faustino 1930 年接手、第三代 1957 年接手，见 https://en.wikipedia.org/wiki/Bodegas_Faustino （这一页还说酒标人像是伦勃朗 1641 年画的 Nicolaes van Bambeeck，没注出处，配图是五世；一世是不是同一幅没核实，正文没写）",
+    "https://www.bodegasfaustino.com/en/vineyards"
+   ],
+   [
+    "第四代；2024 年 9 月新楼在 Oyón 开张，Foster + Partners 设计。这家做过北京首都机场 3 号航站楼（2008），见 https://en.wikipedia.org/wiki/Foster_and_Partners",
+    "https://www.bodegasfaustino.com/en/bodegas-faustino-legacy"
+   ],
+   [
+    "特级珍藏：总共至少 5 年，桶里 2 年、瓶里 2 年（产区官网现在的写法）",
+    "https://riojawine.com/en-gb/the-designation/classification/"
+   ]
+  ]
+ },
+ {
+  "id": "w-opus-one",
+  "seq": 24,
+  "zh": "作品一号",
+  "short": "作品一号",
+  "aka": [
+   "作品壹号",
+   "Opus 1",
+   "第一乐章"
+  ],
+  "name": "Opus One",
+  "maker": "Opus One",
+  "mz": "作品一号酒庄",
+  "reg": "us-napa-oakville",
+  "cls": "",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "赤霞珠",
+   "梅洛",
+   "品丽珠",
+   "小维多",
+   "马尔贝克"
+  ],
+  "pct": [
+   81,
+   7,
+   6,
+   5,
+   1
+  ],
+  "pctv": "2023 年份",
+  "abv": "13.5–14.5",
+  "lev": [
+   4.5,
+   3.5,
+   3,
+   3.5
+  ],
+  "kw": [
+   "红李子",
+   "干紫罗兰",
+   "铅笔芯",
+   "烟草",
+   "甜木头"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "nap",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 1990,
+  "y1": 2023,
+  "type": "napa-top",
+  "win": [
+   3,
+   27
+  ],
+  "winb": "英国酒商页上几位酒评人",
+  "now": {
+   "p": 490,
+   "c": "USD",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "酒庄官网",
+   "tx": 0,
+   "u": "https://www.opusonewinery.com/current-releases/"
+  },
+  "ps": [
+   {
+    "p": 546.7,
+    "c": "EUR",
+    "v": 2022,
+    "d": "2026-12-25",
+    "s": "Vinissimus（西班牙网店）",
+    "u": "https://www.vinissimus.com/es/vino/opus-one/"
+   },
+   {
+    "p": 235,
+    "c": "GBP",
+    "v": 2023,
+    "d": "2026-12-25",
+    "s": "Farr Vintners（伦敦酒商）",
+    "tx": 0,
+    "k": "英国保税价",
+    "u": "https://www.farrvintners.com/wine.php?wine=119050"
+   },
+   {
+    "p": 3099,
+    "c": "CNY",
+    "v": 2017,
+    "d": "2026-12-25",
+    "s": "京东（什么值得买上看到的）",
+    "u": "https://wiki.smzdm.com/p/vmq1orp/"
+   },
+   {
+    "p": 699.99,
+    "c": "CAD",
+    "v": 2021,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "tx": 0,
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   }
+  ],
+  "geo": [
+   38.441,
+   -122.4
+  ],
+  "text": {
+   "one": "木桐的男爵和纳帕的蒙大菲合开的，拿加州的太阳做波尔多的样子。",
+   "what": [
+    "酒庄在纳帕谷的奥克维尔，主打就这一款。赤霞珠打头，配四种波尔多葡萄，2023 年份赤霞珠占 81%，在全新法国桶里养了 19 个月。",
+    "另有一款低一档的叫 Overture（序曲），官网 210 美元，下单前看清是哪一款。"
+   ],
+   "money": [
+    "官网 490 美元，税另算；西班牙网店 2022 年份标 547 欧。英国酒商保税仓里的 235 镑，合 300 美元上下，也还没交税。国内京东上见过 2017 年份，3,099 元。",
+    "涨得不慢：2014 年份当年零售 325 美元，现在的新年份贵了一半。"
+   ],
+   "now": [
+    "2023 年份涩已经滑了，性急也能开，就是木头味压着果味，得提前一两个钟头倒出来。2032 年往后才舒展，能喝到 2050 年。想马上喝，2013 到 2016 年份正当时候。"
+   ],
+   "get": "国内大电商见得到，认准自营或者老店。英国、加拿大的酒商也有货。",
+   "nose": "红果子、干紫罗兰，后头是铅笔芯、烟草，还有新木头的甜味。",
+   "mouth": "滑。果子熟透了但不齁，涩像一层细绒，酸刚够提神。",
+   "end": "红李子和甜木头味，收得圆，留得久。",
+   "cmp": "拿蒙特斯欧法来比，它厚一点，涩更细，烟熏味换成了铅笔芯和甜木头。跟木桐比，它更熟更软，不用等那么多年。",
+   "land": [
+    "奥克维尔在纳帕谷中段，有一大片平地全是砾石，存不住水。藤渴一点，果子就小，颜色和涩都足。",
+    "酒庄四块地都在奥克维尔西边，两块在 To Kalon 老园里，两块围着酒庄。白天热，早晚有海湾来的雾，酸还留得住。"
+   ],
+   "food": [
+    [
+     "黑椒牛柳",
+     "黑椒的辣有熟果子垫着，不呛。"
+    ],
+    [
+     "红烧牛尾",
+     "胶质厚、汁浓，得这么满的酒来接。"
+    ],
+    [
+     "孜然羊排",
+     "孜然和炭火气，配它的烟草味正合适。"
+    ],
+    [
+     "煎牛排",
+     "肉汁一裹，涩更滑，煎焦的边配它的木头香。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-mondavi-napa-cabernet",
+     "马路对面蒙大菲家的，价钱十分之一上下"
+    ],
+    [
+     "w-almaviva",
+     "木桐跟智利人合开的，路数很像"
+    ],
+    [
+     "w-mouton",
+     "合伙人自己家的，更紧，熟得更慢"
+    ]
+   ],
+   "label": [
+    [
+     "Opus One",
+     "opus 是音乐里的“作品”，连起来就是作品一号"
+    ],
+    [
+     "2023",
+     "采收的年份，隔三年的 10 月 1 日才上市"
+    ],
+    [
+     "Napa Valley",
+     "葡萄是纳帕谷的，酒庄在谷里的奥克维尔"
+    ]
+   ],
+   "story": [
+    "木桐的 Philippe 男爵和 Robert Mondavi（蒙大菲）1970 年在夏威夷一家旅馆里头一回碰面。1978 年蒙大菲去了木桐，一个钟头就把合伙的事谈定：只做一款酒。1980 年才对外说。",
+    "头几年没定名字，叫过 napamedoc，把纳帕和木桐所在的梅多克拼到了一块儿。1979 和 1980 两个年份 1984 年一起上市。1991 年才有自己的酒庄，就在蒙大菲对面。"
+   ],
+   "src": [
+    [
+     "酒庄官网（在售）",
+     "https://www.opusonewinery.com/current-releases/"
+    ],
+    [
+     "酒庄官网（各年份比例）",
+     "https://www.opusonewinery.com/vintage-notes/"
+    ],
+    [
+     "酒庄官网（来历和葡萄园）",
+     "https://www.opusonewinery.com/estate/"
+    ],
+    [
+     "维基百科",
+     "https://en.wikipedia.org/wiki/Opus_One_Winery"
+    ],
+    [
+     "维基百科：奥克维尔",
+     "https://en.wikipedia.org/wiki/Oakville_AVA"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "现价 490 美元，2023 年份 750ml；副牌 Overture 210 美元。页面没提税，美国标价一般不含销售税",
+    "https://www.opusonewinery.com/current-releases/"
+   ],
+   [
+    "2023 年份：赤霞珠 81%、梅洛 7%、品丽珠 6%、小维多 5%、马尔贝克 1%，新法国桶 19 个月；味道：红果、樱花、干紫罗兰、石墨、烟草",
+    "https://www.opusonewinery.com/vintage-notes/"
+   ],
+   [
+    "英国保税价：2023 年份 6 瓶 1,410 镑，合 235 镑；按欧洲央行 12 月 24 日汇率合 300 美元。同一页五位酒评人写的适饮期：2025 到 2065、2026 到 2048、2026 到 2050、2027 到 2050、2031 到 2053。win 取第 3 年（2026）和第 27 年（2050）",
+    "https://www.farrvintners.com/wine.php?wine=119050"
+   ],
+   [
+    "Vinissimus：2022 年份 0.75 升 546.70 欧，2019 年份 575.85 欧，2018 年份 612.30 欧；没写含不含税，按西班牙零售的习惯当含税",
+    "https://www.vinissimus.com/es/vino/opus-one/"
+   ],
+   [
+    "京东 2017 年份 3,099 元，页面没写更新时间",
+    "https://wiki.smzdm.com/p/vmq1orp/"
+   ],
+   [
+    "BC 省 2026-09：2021 年份 699.99 加元，14 度；2019 年份 13.5 度",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "2016 年份 14.5 度，适饮 2024 到 2047",
+    "https://www.bbr.com/products-20168015994-2016-opus-one-napa-valley-california-usa"
+   ],
+   [
+    "1978 年两人在木桐一个钟头谈定；名字来自音乐里的 opus；四块地在奥克维尔西边，两块在 To Kalon；1991 年 10 月酒庄开张；每年 10 月 1 日上市",
+    "https://www.opusonewinery.com/estate/"
+   ],
+   [
+    "1970 年在夏威夷旅馆头一回见面；1980 年公布；1982 年以前叫 napamedoc；1979 和 1980 两个年份 1984 年同时上市；酒庄在蒙大菲对面；2014 年份零售 325 美元",
+    "https://en.wikipedia.org/wiki/Opus_One_Winery"
+   ],
+   [
+    "奥克维尔在纳帕谷中南段，有大片排水很好的砾石平地，早晚受圣巴勃罗湾的风和雾影响",
+    "https://en.wikipedia.org/wiki/Oakville_AVA"
+   ]
+  ]
+ },
+ {
+  "id": "w-stags-leap-slv",
+  "seq": 25,
+  "zh": "鹿跃酒窖 S.L.V.",
+  "short": "鹿跃 SLV",
+  "aka": [
+   "鹿跃 SLV 赤霞珠",
+   "鹿跃园"
+  ],
+  "name": "Stag's Leap Wine Cellars S.L.V. Cabernet Sauvignon",
+  "maker": "Stag's Leap Wine Cellars",
+  "mz": "鹿跃酒窖",
+  "reg": "us-napa-stagsleap",
+  "cls": "",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "赤霞珠"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2021 年份；2023 年份掺了 5% 品丽珠",
+  "abv": "14.8",
+  "lev": [
+   4.5,
+   4,
+   3,
+   4.5
+  ],
+  "kw": [
+   "黑加仑",
+   "可可",
+   "铅笔芯",
+   "雪松",
+   "铁锈"
+  ],
+  "depth": 5,
+  "shape": "bordeaux",
+  "look": "nap",
+  "screw": 0,
+  "vin": 2021,
+  "y0": 1990,
+  "y1": 2023,
+  "type": "napa-top",
+  "win": [
+   6,
+   24
+  ],
+  "winb": "英国酒商页上三位酒评人",
+  "now": {
+   "p": 160,
+   "c": "GBP",
+   "v": 2021,
+   "d": "2026-12-25",
+   "s": "Farr Vintners（伦敦酒商）",
+   "tx": 0,
+   "k": "英国保税价",
+   "u": "https://www.farrvintners.com/wine.php?wine=116044"
+  },
+  "ps": [
+   {
+    "p": 224.8,
+    "c": "USD",
+    "v": 2021,
+    "d": "2026-12-25",
+    "s": "SaratogaWine（美国网店）",
+    "tx": 0,
+    "k": "预订价",
+    "u": "https://www.saratogawine.com/product/stags-leap-wine-cellars-cabernet-sauvignon-s-l-v-2021-750ml/"
+   }
+  ],
+  "geo": [
+   38.399,
+   -122.326
+  ],
+  "text": {
+   "one": "1976 年在巴黎品酒会上赢过波尔多名庄的那块地，酒现在还在出。",
+   "what": [
+    "S.L.V. 是鹿跃酒窖起家的那块地，1970 年种的。2021、2022 两年全用赤霞珠，2023 年份掺了 5% 品丽珠。",
+    "全新法国桶里养 21 个月，14.8 度。隔壁还有块地叫 FAY，也单独装瓶；两瓶摆一起，这瓶更黑、更紧。"
+   ],
+   "money": [
+    "英国酒商保税仓里 3 瓶 480 镑，合 160 镑一瓶，还没交税。美国网店预订价 225 美元，也得一次要 3 瓶。说实话，价里有一份是那场品酒会的名气。"
+   ],
+   "now": [
+    "2021 年份还早，酒评人写的都是 2027 到 2029 年才开始好喝，能放到 2045 年上下。现在喝，涩顶着上颚。非开不可就提前两个钟头倒出来，想省事找 2012 到 2015 年份的。"
+   ],
+   "get": "美国、英国的酒商零星有货，都要三瓶起买。",
+   "nose": "黑加仑、黑樱桃、可可，还有削铅笔时那股木屑味。",
+   "mouth": "厚。涩又多又密，像嚼了口浓茶叶，酸撑得住，喝着不腻。",
+   "end": "收得紧，铁锈味先走，苦巧克力留在后头。",
+   "cmp": "跟作品一号比，那瓶圆、滑，这瓶黑、紧，得多等几年。换成蒙特斯欧法来比，它涩重一截，烟熏味少，多一股铁锈味。",
+   "land": [
+    "鹿跃区贴着纳帕谷东边的山，土是山上冲下来的火山石混黏土。海湾的凉风让山口一夹，直往里灌，赤霞珠熟得慢，酸留得住。",
+    "这块地有 35 英亩赤霞珠，差不多 20 个足球场，另外种了一英亩半品丽珠。"
+   ],
+   "food": [
+    [
+     "烤牛肋排",
+     "肥瘦相间，嚼着正好化开它的涩。"
+    ],
+    [
+     "红焖羊肉",
+     "羊肉味重、有嚼头，配得上它这么多涩。"
+    ],
+    [
+     "酱爆牛肉",
+     "酱香里带点甜，正好垫着它的苦巧克力味。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-mondavi-napa-cabernet",
+     "也是纳帕赤霞珠，四五十美元，软一些"
+    ],
+    [
+     "w-opus-one",
+     "纳帕另一路，圆滑，不用等那么久，更贵"
+    ],
+    [
+     "w-don-melchor",
+     "智利的赤霞珠，也是能放的那种"
+    ]
+   ],
+   "label": [
+    [
+     "S.L.V.",
+     "Stag's Leap Vineyard 的缩写，地块名"
+    ],
+    [
+     "Stag's Leap Wine Cellars",
+     "看撇号：在 s 前头的才是它"
+    ],
+    [
+     "Stags Leap District",
+     "产区名，没有撇号，1989 年划的"
+    ],
+    [
+     "Napa Valley",
+     "鹿跃区在纳帕谷里头，两个名字常一起印"
+    ]
+   ],
+   "story": [
+    "1976 年 5 月 24 日，英国酒商 Steven Spurrier 在巴黎办了场盲品，九位法国评委不知道杯里是谁家的酒。这块地 1973 年的酒排到了 1970 年的木桐前头。评委 Odette Kahn 听完结果，要把自己的打分表拿回去。",
+    "创始人 Warren Winiarski 是喝了隔壁 Nathan Fay 自酿的赤霞珠，不到一年就把边上的地买下来的。酒庄现在归意大利的安东尼家，做天娜的就是他们。"
+   ],
+   "myth": [
+    [
+     "跟 Stags' Leap Winery 是一家",
+     "两家。为名字打过官司，加州最高法院 1986 年判都能用，分别就在撇号放哪儿。"
+    ]
+   ],
+   "src": [
+    [
+     "酒庄官网（这一款）",
+     "https://www.stagsleapwinecellars.com/wines/slv-cabernet-sauvignon"
+    ],
+    [
+     "酒庄官网（葡萄园）",
+     "https://www.stagsleapwinecellars.com/estate/vineyards/"
+    ],
+    [
+     "维基百科",
+     "https://en.wikipedia.org/wiki/Stag%27s_Leap_Wine_Cellars"
+    ],
+    [
+     "维基百科：巴黎盲品",
+     "https://en.wikipedia.org/wiki/Judgment_of_Paris_(wine)"
+    ],
+    [
+     "Farr Vintners（英国酒商）",
+     "https://www.farrvintners.com/wine.php?wine=116044"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "英国保税价：2021 年份 3 瓶 480 镑，合 160 镑。同一页三位酒评人写的适饮期：2027 到 2045、2029 到 2044、“2029 年起最好”；win 取第 6 年（2027）和第 24 年（2045）。比 FAY 更黑、更浓、更涩",
+    "https://www.farrvintners.com/wine.php?wine=116044"
+   ],
+   [
+    "美国网店 224.80 美元，长期预订货，3 瓶起，含关税，没说销售税",
+    "https://www.saratogawine.com/product/stags-leap-wine-cellars-cabernet-sauvignon-s-l-v-2021-750ml/"
+   ],
+   [
+    "2023 年份：赤霞珠 95%、品丽珠 5%，14.8 度，新法国桶 21 个月；黑果、可可、黑加仑、雪松，石子和铁的味道，收尾黑巧克力。大瓶 1.5L 的 50 周年版是另一个配方（99% 和 1%，14 度）",
+    "https://www.stagsleapwinecellars.com/wines/slv-cabernet-sauvignon"
+   ],
+   [
+    "2022 年份 100% 赤霞珠，14.8 度，新法国桶 20 个月",
+    "https://www.stagsleapwinecellars.com/wines/2022-slv-cabernet-sauvignon"
+   ],
+   [
+    "2021 年份 100% 赤霞珠，14.8 度，新法国桶 21 个月",
+    "https://www.stagsleapwinecellars.com/wines/2021-slv-cabernet-sauvignon"
+   ],
+   [
+    "赤霞珠 35 英亩、品丽珠 1.5 英亩，1970 年种；隔壁 FAY 1961 年种；Winiarski 喝了 Fay 的酒，不到一年买下边上的地。35 英亩合 14.2 公顷，按一个球场 0.7 公顷算约 20 个",
+    "https://www.stagsleapwinecellars.com/estate/vineyards/"
+   ],
+   [
+    "跟 Stags' Leap Winery 的官司，1986 年加州最高法院判两家都能用；2023 年 5 月起归安东尼一家；坐标",
+    "https://en.wikipedia.org/wiki/Stag%27s_Leap_Wine_Cellars"
+   ],
+   [
+    "1976 年 5 月 24 日，Steven Spurrier 办，算 9 位法国评委的分；1973 年 S.L.V. 排在木桐 1970 前；Odette Kahn 要回打分表",
+    "https://en.wikipedia.org/wiki/Judgment_of_Paris_(wine)"
+   ],
+   [
+    "产区 1989 年 1 月 26 日设立；土里有瓦卡山冲下来的火山沉积；海湾的风让周围的山收窄了灌进来",
+    "https://en.wikipedia.org/wiki/Stags_Leap_District_AVA"
+   ],
+   [
+    "没查到国内标价",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-carlo-rossi",
+  "seq": 48,
+  "zh": "加州乐事 红",
+  "short": "加州乐事",
+  "aka": [
+   "加州乐事 柔顺红",
+   "卡罗罗西",
+   "Carlo Rossi 红"
+  ],
+  "name": "Carlo Rossi California Red",
+  "maker": "Carlo Rossi (E. & J. Gallo Winery)",
+  "mz": "加州乐事",
+  "reg": "us-ca",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [],
+  "abv": "11.5–12",
+  "lev": [
+   2.5,
+   1.5,
+   2.5,
+   1.5
+  ],
+  "kw": [
+   "樱桃",
+   "覆盆子",
+   "黑莓",
+   "香草"
+  ],
+  "depth": 2.5,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 1,
+  "nv": 1,
+  "sweet": 1,
+  "type": "plain",
+  "now": {
+   "p": 65,
+   "c": "CNY",
+   "d": "2026-12-25",
+   "s": "京东加州乐事官方旗舰店（买购网上看到的）",
+   "u": "https://www.maigoo.com/brand/product_111901.html"
+  },
+  "ps": [
+   {
+    "p": 49.67,
+    "c": "CNY",
+    "d": "2026-12-25",
+    "s": "京东加州乐事官方旗舰店（买购网上看到的）",
+    "k": "6 瓶箱价摊",
+    "u": "https://www.maigoo.com/brand/product_111901.html"
+   },
+   {
+    "p": 168,
+    "c": "CNY",
+    "ml": 3000,
+    "d": "2026-12-25",
+    "s": "京东加州乐事官方旗舰店（买购网上看到的）",
+    "k": "3 升盒装",
+    "u": "https://www.maigoo.com/brand/product_111901.html"
+   },
+   {
+    "p": 20.49,
+    "c": "CAD",
+    "ml": 1500,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "tx": 0,
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   }
+  ],
+  "text": {
+   "one": "加州来的平价半干红，微甜、几乎不涩，几十块一瓶。",
+   "what": [
+    "国内卖的叫“柔顺红”，标着半干，就是酒里还留着一点糖，喝着微甜。几种葡萄兑的，厂家没说是哪几种。",
+    "做它的是美国的嘉露（Gallo），葡萄来自加州中央山谷。跟纳帕谷论块地卖的酒，是两门生意。"
+   ],
+   "money": [
+    "京东旗舰店单瓶 65 元，6 瓶一箱 298 元，摊下来不到 50 元。人多就看 3 升盒装，168 元，够倒四瓶，合 42 元一瓶。"
+   ],
+   "now": [
+    "标上不写年份，灌好就是让人马上喝的，搁久了只会越来越没味。看背标的灌装日期，挑近的。开了盖放冰箱，两三天里喝掉。"
+   ],
+   "get": "京东有官方旗舰店，别的电商也有，随时买得到，不用囤。",
+   "nose": "樱桃、覆盆子，带一丝香草，都淡淡的。",
+   "mouth": "不厚，微甜，涩轻得快觉不出来，凉一点更顺。",
+   "end": "收尾还是甜的，挂着一丝酸，几秒钟就没了。",
+   "cmp": "喝过张裕解百纳的，会觉得它轻一点、甜一点，几乎不涩，也没有青椒味。跟黄尾袋鼠比，颜色浅、果味淡，酒劲也小。",
+   "land": [
+    "加州中央山谷长 720 公里，夏天又干又热，白天常过 38 °C，地靠水库、水渠浇。葡萄长得快、收得多，糖足酸少，适合做便宜顺口的酒。"
+   ],
+   "food": [
+    [
+     "可乐鸡翅",
+     "甜口碰甜口，不打架。"
+    ],
+    [
+     "披萨",
+     "聚会就这么吃，番茄酸，它微甜。"
+    ],
+    [
+     "麻辣香锅",
+     "微甜压得住辣，酒劲小，不火上浇油。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-yellow-tail-shiraz",
+     "澳洲的，果味更浓，也带点甜头"
+    ],
+    [
+     "w-jp-chenet",
+     "法国的，也软，果味重些，稍微涩一点"
+    ],
+    [
+     "w-casillero-cabernet",
+     "想试不甜的，从这瓶智利酒起"
+    ]
+   ],
+   "label": [
+    [
+     "California Red",
+     "加州红，只说了哪儿来的、什么颜色"
+    ],
+    [
+     "半干",
+     "每升糖不过 12 克，喝得出一点甜"
+    ],
+    [
+     "Carlo Rossi",
+     "人名，真有这么个人"
+    ],
+    [
+     "Gallo",
+     "嘉露，做它的公司，在加州莫德斯托"
+    ]
+   ],
+   "story": [
+    "Charles Rossi 外号 Carlo，1953 年进嘉露上班。1962 年公司出了种带指环把手的大玻璃壶，一壶 1 加仑，酒名用了他的名字。1975 年他自己上电视、上电台吆喝，成了这牌子的脸。"
+   ],
+   "myth": [
+    [
+     "带甜味的红酒都是勾兑的",
+     "不一定。发酵停得早，葡萄自己的糖就剩在酒里。加没加别的，翻背标看配料那一行。"
+    ]
+   ],
+   "src": [
+    [
+     "买购网（旗舰店标价）",
+     "https://www.maigoo.com/brand/product_111901.html"
+    ],
+    [
+     "加州乐事官网（来历）",
+     "https://www.carlorossi.com/our-story.html"
+    ],
+    [
+     "WalterMart（菲律宾超市，写了味道）",
+     "https://www.waltermartdelivery.com.ph/shop/shop_by_category/beer_wine/wines_spirits/carlo_rossi_california_red_wine_750ml/p/1564405684702503977"
+    ],
+    [
+     "维基百科：嘉露",
+     "https://en.wikipedia.org/wiki/E_%26_J_Gallo_Winery"
+    ],
+    [
+     "维基百科：加州中央山谷",
+     "https://en.wikipedia.org/wiki/Central_Valley_(California)"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "现价：柔顺红 750ml 65 元；6 瓶 298 元；3 升盒装 168 元，标半干。买购网叫“参考价”，没写更新时间",
+    "https://www.maigoo.com/brand/product_111901.html"
+   ],
+   [
+    "把国内的“柔顺红”当成 California Red 是按名单来的，没找到写明两者是同一款的网页，属估计",
+    ""
+   ],
+   [
+    "BC 省 2026-09：CALIFORNIA RED 1.5 升 20.49 加元、3 升 33.99，12 度",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "葡萄品种没查到，gr 空着，超市页只说是“几种葡萄兑的”；美国官网现在的酒单里没有 California Red 这一款；葡萄来自中央山谷",
+    "https://www.carlorossi.com/our-wines.html"
+   ],
+   [
+    "1953 年进公司；1962 年 Carlo Rossi Red Mountain；1975 年去掉 Red Mountain，他上电视电台",
+    "https://www.carlorossi.com/our-story.html"
+   ],
+   [
+    "1 加仑带指环的壶，1962 年；公司在莫德斯托",
+    "https://en.wikipedia.org/wiki/E_%26_J_Gallo_Winery"
+   ],
+   [
+    "中央山谷约 720 公里长，夏天白天常过 38 °C，靠水库和水渠灌溉",
+    "https://en.wikipedia.org/wiki/Central_Valley_(California)"
+   ],
+   [
+    "半干：欧盟的 medium dry 是每升糖不超过 12 克；残糖是发酵停下来以后剩的",
+    "https://en.wikipedia.org/wiki/Sweetness_of_wine"
+   ],
+   [
+    "California Red 750ml：11.5 度，樱桃、覆盆子、一点香草，身子中等，涩轻，收尾甜而清爽。黑莓、11.5 度另有一处：https://www.nataliemaclean.com/winepicks/userreviews.aspx?wid=7439",
+    "https://www.waltermartdelivery.com.ph/shop/shop_by_category/beer_wine/wines_spirits/carlo_rossi_california_red_wine_750ml/p/1564405684702503977"
+   ],
+   [
+    "国内版标签上的酒精度没查到；螺旋盖是按同类估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-mondavi-napa-cabernet",
+  "seq": 49,
+  "zh": "蒙大菲 纳帕谷赤霞珠",
+  "short": "蒙大菲纳帕",
+  "aka": [
+   "罗伯特蒙大维 纳帕谷赤霞珠",
+   "蒙大维 赤霞珠"
+  ],
+  "name": "Robert Mondavi Winery Napa Valley Cabernet Sauvignon",
+  "maker": "Robert Mondavi Winery",
+  "mz": "罗伯特·蒙大菲酒庄",
+  "reg": "us-napa",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "赤霞珠",
+   "小维多",
+   "品丽珠",
+   "马尔贝克"
+  ],
+  "pct": [
+   91,
+   5,
+   3,
+   1
+  ],
+  "pctv": "2021 年份",
+  "abv": "14.5",
+  "lev": [
+   4,
+   3.5,
+   3,
+   4
+  ],
+  "kw": [
+   "黑莓",
+   "黑李子",
+   "黑巧克力",
+   "干花",
+   "草药"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "nap",
+  "screw": 0,
+  "vin": 2021,
+  "y0": 2010,
+  "y1": 2023,
+  "type": "napa",
+  "win": [
+   2,
+   12
+  ],
+  "winb": "一位酒评人",
+  "now": {
+   "p": 44.99,
+   "c": "USD",
+   "v": 2021,
+   "d": "2026-12-25",
+   "s": "Liquorama（美国网店）",
+   "tx": 0,
+   "k": "促销价",
+   "u": "https://liquorama.com/robert-mondavi-napa-cabernet-2021.html"
+  },
+  "ps": [
+   {
+    "p": 59.99,
+    "c": "USD",
+    "v": 2021,
+    "d": "2026-12-25",
+    "s": "Liquorama（美国网店）",
+    "tx": 0,
+    "k": "原价",
+    "u": "https://liquorama.com/robert-mondavi-napa-cabernet-2021.html"
+   },
+   {
+    "p": 59.99,
+    "c": "CAD",
+    "v": 2019,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "tx": 0,
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   }
+  ],
+  "geo": [
+   38.441,
+   -122.409
+  ],
+  "text": {
+   "one": "作品一号马路对面那家酿的纳帕赤霞珠，价钱只有它的十分之一上下。",
+   "what": [
+    "蒙大菲酒庄在纳帕谷几处收葡萄酿的，差不多一半出自自家门口的奥克维尔。2021 年份赤霞珠占 91%，小维多、品丽珠、马尔贝克打下手，法国桶里养了 18 个月，新桶三成出头。"
+   ],
+   "money": [
+    "美国网店原价 59.99 美元，促销 44.99，没含税；加拿大 BC 省 59.99 加元。酒庄官网首页摆的是 125 美元的 60 周年纪念款，别把那个价当成它的。"
+   ],
+   "now": [
+    "2021 年份现在正好，倒出来透一个钟头就松了。有酒评人写的是 2033 年前喝完。它不是拿来囤的，十来年里开掉，果味正足。"
+   ],
+   "get": "美国网店、加拿大 BC 省专卖都有货。",
+   "nose": "黑莓、黑李子，夹着干花和干草药的味道。",
+   "mouth": "果子走在前头，身子偏厚，涩细，不咬人。",
+   "end": "黑巧克力味化得慢，末了带一点泥土气。",
+   "cmp": "跟作品一号是一条路子上的，薄一点，木头味少，涩粗一点。换成张裕解百纳来比，它熟得多、厚得多，涩也重，没有青椒味。",
+   "land": [
+    "纳帕谷夹在两道山当中，北头热，南头挨着海湾，凉。热地方出熟果味，凉地方出酸，几处兑到一块儿，就周全了。"
+   ],
+   "food": [
+    [
+     "土豆炖牛肉",
+     "肉烂、土豆面，配它这种厚度正好。"
+    ],
+    [
+     "汉堡",
+     "牛肉饼的油、芝士的咸，它的果味都兜得住。"
+    ],
+    [
+     "铁板黑椒牛肉",
+     "滋啦响的焦香，配它的黑巧克力味。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-opus-one",
+     "蒙大菲跟木桐合开的，更圆更滑，也贵得多"
+    ],
+    [
+     "w-montes-alpha-cabernet",
+     "智利的，也熟也厚，烟熏味重，一百多块"
+    ],
+    [
+     "w-stags-leap-slv",
+     "纳帕另一块名地，更黑更紧，要等"
+    ]
+   ],
+   "label": [
+    [
+     "Napa Valley",
+     "纳帕谷。标上只写 California 的，范围就宽多了"
+    ],
+    [
+     "Cabernet Sauvignon",
+     "赤霞珠，标上单写这一个，因为它占了大头"
+    ],
+    [
+     "Vint by Robert Mondavi",
+     "同名的便宜系列，BC 省 18 加元，不是这一款"
+    ],
+    [
+     "Reserve",
+     "写着 To Kalon Reserve 的是高一档的，官网 250 美元"
+    ]
+   ],
+   "story": [
+    "Robert Mondavi 本来跟家里人一起管 Charles Krug 酒庄。1965 年他跟弟弟 Peter 为酒庄往哪儿走闹翻，出来单干，1966 年在奥克维尔开了自己的，那会儿他五十出头。",
+    "那是美国禁酒令以后，纳帕谷新开的头一家大酒庄。2004 年酒庄连债一起，以将近 13.6 亿美元卖给了酒业公司 Constellation（星座）。"
+   ],
+   "src": [
+    [
+     "酒庄官网（来历）",
+     "https://robertmondaviwinery.com/pages/our-story"
+    ],
+    [
+     "Liquorama（美国网店）",
+     "https://liquorama.com/robert-mondavi-napa-cabernet-2021.html"
+    ],
+    [
+     "Gismondi on Wine（加拿大酒评）",
+     "https://gismondionwine.com/tasting-notes/202501/robert-mondavi-cabernet-sauvignon-2021?note=42505"
+    ],
+    [
+     "维基百科：罗伯特·蒙大菲",
+     "https://en.wikipedia.org/wiki/Robert_Mondavi"
+    ],
+    [
+     "维基百科：纳帕谷",
+     "https://en.wikipedia.org/wiki/Napa_Valley_AVA"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "现价：2021 年份促销 44.99 美元，原价 59.99；赤霞珠 91%、小维多 5%、品丽珠 3%、马尔贝克 1%；18 个月，新法国桶占 32%；黑莓、干草药、干花、黑巧克力；页上一位酒评人写的适饮期是 2023 到 2033，win 取第 2 年和第 12 年。页面没写瓶子大小，按单瓶 750ml 算",
+    "https://liquorama.com/robert-mondavi-napa-cabernet-2021.html"
+   ],
+   [
+    "2021 年份 BC 省 59.99 加元，750ml；比例同上；近一半来自奥克维尔；黑李子、黑莓，涩细，收尾带土味",
+    "https://gismondionwine.com/tasting-notes/202501/robert-mondavi-cabernet-sauvignon-2021?note=42505"
+   ],
+   [
+    "BC 省 2026-09：2019 年份 59.99 加元，14.5 度；Vint by Robert Mondavi 17.99 到 18.49 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "2021 年份的酒精度没查到，14.5 是 2019 年份的",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "官网首页：2023 年份 60 周年纪念款 125 美元，To Kalon Reserve 2021 是 250 美元；普通款不在首页，列表页一直限流",
+    "https://robertmondaviwinery.com/"
+   ],
+   [
+    "1966 年开，禁酒令后纳帕头一家大酒庄，To Kalon 是核心",
+    "https://robertmondaviwinery.com/pages/our-story"
+   ],
+   [
+    "1913 年 6 月生；1965 年跟弟弟 Peter 闹翻离开 Charles Krug；2004 年 12 月 22 日 Constellation 以近 13.6 亿美元（含债）买下",
+    "https://en.wikipedia.org/wiki/Robert_Mondavi"
+   ],
+   [
+    "作品一号在 29 号公路上，对面是蒙大菲",
+    "https://en.wikipedia.org/wiki/Opus_One_Winery"
+   ],
+   [
+    "纳帕谷西边是玛雅卡玛斯山，东边是瓦卡山，北头热，南头靠海湾凉",
+    "https://en.wikipedia.org/wiki/Napa_Valley_AVA"
+   ],
+   [
+    "酒庄坐标",
+    "https://nominatim.openstreetmap.org/search?q=Robert+Mondavi+Winery+Oakville&format=json&limit=5"
+   ]
+  ]
+ },
+ {
+  "id": "w-penfolds-grange",
+  "seq": 26,
+  "zh": "奔富 葛兰许",
+  "short": "葛兰许",
+  "aka": [
+   "奔富 Bin 95",
+   "葛兰许 Bin 95",
+   "格兰奇"
+  ],
+  "name": "Penfolds Grange",
+  "maker": "Penfolds",
+  "mz": "奔富",
+  "reg": "au-sa",
+  "cls": "兰顿第一档",
+  "rk": [
+   [
+    "langton",
+    1
+   ]
+  ],
+  "tier": "名庄",
+  "gr": [
+   "西拉",
+   "赤霞珠"
+  ],
+  "pct": [
+   97,
+   3
+  ],
+  "pctv": "2022 年份",
+  "abv": "14.5",
+  "lev": [
+   5,
+   4,
+   3,
+   4
+  ],
+  "kw": [
+   "黑樱桃",
+   "黑巧克力",
+   "橘子皮",
+   "核桃",
+   "甘草"
+  ],
+  "depth": 5,
+  "shape": "bordeaux",
+  "look": "aus",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 1971,
+  "y1": 2022,
+  "type": "grange",
+  "win": [
+   6,
+   9,
+   36,
+   53
+  ],
+  "winb": "酒庄和英国酒商 Berry Bros",
+  "now": {
+   "p": 1000,
+   "c": "AUD",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "奔富官网（澳大利亚）",
+   "u": "https://www.penfolds.com/en-au/grange-2022-8122541.html"
+  },
+  "ps": [
+   {
+    "p": 4588,
+    "c": "CNY",
+    "d": "2026-12-25",
+    "s": "京东（什么值得买上看到的）",
+    "u": "https://wiki.smzdm.com/p/3q6zj8j/"
+   },
+   {
+    "p": 300,
+    "c": "GBP",
+    "v": 2022,
+    "d": "2026-12-25",
+    "s": "Farr Vintners（伦敦酒商）",
+    "tx": 0,
+    "k": "英国保税价",
+    "u": "https://www.farrvintners.com/wine.php?wine=119496"
+   },
+   {
+    "p": 1050,
+    "c": "CAD",
+    "v": 2021,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "tx": 0,
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   }
+  ],
+  "rel": {
+   "p": 1000,
+   "c": "AUD",
+   "v": 2022,
+   "d": "2026-09",
+   "u": "https://worldoffinewine.com/news-features/2026-penfolds-collection"
+  },
+  "geo": [
+   -34.922,
+   138.679
+  ],
+  "text": {
+   "one": "奔富的头牌，几乎全是西拉，存得好能放半个世纪。",
+   "what": [
+    "2022 年份西拉占 97%，剩下 3% 是赤霞珠。酒标上还写着 Bin 95，网上搜“奔富 Bin 95”，说的也是它。",
+    "全用新的美国橡木大桶，养 18 个月。美国桶比法国桶味道冲，甜香也重，好在酒够浓，扛得住。"
+   ],
+   "money": [
+    "官网 1,000 澳元，合 4,350 元人民币上下；京东上见过 4,588 元，没写年份。英国酒商保税仓里的 300 镑，还没交税。",
+    "一年出 7,000 到 9,000 箱（2013 年的说法），全世界分，价下不来。"
+   ],
+   "now": [
+    "2022 年份先别碰，酒庄写的是 2028 到 2075 年。现在开又浓又紧，像咬一块没化开的苦巧克力。要马上喝，找 2016 年份往前的，越老皮革、雪茄味越明显。"
+   ],
+   "get": "新年份国内电商就有。老年份多在拍卖场和专门店，先问清是怎么存的。",
+   "nose": "黑樱桃、黑巧克力、核桃，还有带苦的橘子皮味。酒庄自己连鞋油都写上了。",
+   "mouth": "浓，厚，几乎要嚼着咽。涩很多，磨得细，铺满一嘴。",
+   "end": "黑巧克力和橘子皮的苦香，隔几分钟还在。",
+   "cmp": "奔富 389 买来就能开，它还得再放几年。更厚更黑，木头味更重，少了赤霞珠那股青胡椒味。",
+   "land": [
+    "它不守着一块地，哪年哪片西拉好就用哪片。2022 年份用了巴罗萨、麦克拉伦谷、库纳瓦拉三处，巴罗萨占 87%。波尔多一家守一块地，它反着来。",
+    "巴罗萨晒得足，西拉熟透了，皮厚色深，酒自然就浓。2022 年份偏凉，头年 10 月底还下过冰雹，收得少。"
+   ],
+   "food": [
+    [
+     "红烧牛腱",
+     "酱香重、筋多，压得住它。"
+    ],
+    [
+     "东坡肉",
+     "肥肉化在嘴里，正需要这么多涩来收。"
+    ],
+    [
+     "烤羊腿",
+     "撒把迷迭香或者孜然，西拉本来就带香料味。"
+    ],
+    [
+     "放老了的硬奶酪",
+     "咸、硬、带脆粒，衬得巧克力味更甜。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-penfolds-389",
+     "外号小葛兰许，价钱不到八分之一"
+    ],
+    [
+     "w-jacobs-creek",
+     "同样西拉当家，先花小钱试合不合口味"
+    ],
+    [
+     "w-catena-argentino",
+     "阿根廷的浓酒，换马尔贝克，也耐放"
+    ]
+   ],
+   "label": [
+    [
+     "Bin 95",
+     "Bin 是酒窖里放酒的格子，95 是编号"
+    ],
+    [
+     "Shiraz",
+     "西拉，澳大利亚人的叫法"
+    ],
+    [
+     "South Australia",
+     "南澳。几个产区兑的，只能写大的"
+    ],
+    [
+     "Grange",
+     "奔富夫妇头一间小屋的名字"
+    ],
+    [
+     "Hermitage",
+     "老标上才有，是法国地名，欧盟不让用，1990 年份起去掉"
+    ]
+   ],
+   "story": [
+    "酿酒师 Max Schubert 1950 年去欧洲转了一圈，1951 年试着做了 1,800 瓶，多半送人。评酒的把它骂了一通，1957 年公司下令停掉。他瞒着上头接着酿，偷偷做到 1959 年。",
+    "这么着，从 1951 年起一年都没断过。兰顿公司看拍卖成交给澳大利亚酒排档次，1991 年起它一直在头一档，2023 年第八版也在。"
+   ],
+   "serve": {
+    "air": "提前半个到两个小时倒出来，这是酒庄的说法"
+   },
+   "src": [
+    [
+     "奔富官网（2022 年份）",
+     "https://www.penfolds.com/en-au/grange-2022-8122541.html"
+    ],
+    [
+     "奔富官网（葛兰许）",
+     "https://www.penfolds.com/en-au/wines/collections/grange"
+    ],
+    [
+     "维基百科",
+     "https://en.wikipedia.org/wiki/Penfolds_Grange"
+    ],
+    [
+     "The World of Fine Wine（2026 年新酒）",
+     "https://worldoffinewine.com/news-features/2026-penfolds-collection"
+    ],
+    [
+     "兰顿第八版名单",
+     "https://www.jcfinewines.au/blogs/news/introducing-the-8th-edition-of-langtons-classification"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "现价 1,000 澳元，2022 年份，14.5 度，西拉 97%、赤霞珠 3%，三个产区，新美国橡木大桶 18 个月，适饮 2028 到 2075，软木塞。页面没写含税，按澳大利亚零售习惯当含税",
+    "https://www.penfolds.com/en-au/grange-2022-8122541.html"
+   ],
+   [
+    "1951 年起一年没断；醒半小时到两小时；存得好能放 50 年",
+    "https://www.penfolds.com/en-au/wines/collections/grange"
+   ],
+   [
+    "适饮四个数：第 6 年和第 53 年是酒庄给 2022 年份的；第 9 年和第 36 年是 BBR 给 2016 年份的 2025 到 2052",
+    "https://www.bbr.com/products-20161004285-2016-penfolds-grange-bin-95-australia"
+   ],
+   [
+    "官方建议价 1,000 澳元、600 镑、700 欧；巴罗萨占 87%",
+    "https://worldoffinewine.com/news-features/2026-penfolds-collection"
+   ],
+   [
+    "京东 4,588 元，会员价 4,585，没标年份；1,000 澳元按 12 月 24 日汇率合 4,352 元",
+    "https://wiki.smzdm.com/p/3q6zj8j/"
+   ],
+   [
+    "英国保税价：2022 年份 6 瓶 1,800 镑",
+    "https://www.farrvintners.com/wine.php?wine=119496"
+   ],
+   [
+    "BC 省 2026-09：2021 年份 1,050 加元，14.5 度",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "1951 年 1,800 瓶；评论不好，1957 年叫停，偷着酿到 1959；1990 年份起去掉 Hermitage；兰顿 1991 年起在头一档；每年 7,000 到 9,000 箱（2013）",
+    "https://en.wikipedia.org/wiki/Penfolds_Grange"
+   ],
+   [
+    "兰顿第八版（2023 年 12 月 14 日）只剩两档，葛兰许在 1st Classified；按约五年拍卖成交排的",
+    "https://www.jcfinewines.au/blogs/news/introducing-the-8th-edition-of-langtons-classification"
+   ],
+   [
+    "老夫妇的小屋叫 The Grange，在 Magill；坐标用的是 Magill 庄园。Bin 是酒窖格子、老年份有皮革雪茄味，这两句是行里通行的说法，没找到能引的网页，属同类写法",
+    "https://en.wikipedia.org/wiki/Penfolds"
+   ]
+  ]
+ },
+ {
+  "id": "w-penfolds-389",
+  "seq": 41,
+  "zh": "奔富 Bin 389",
+  "short": "奔富 389",
+  "aka": [
+   "小葛兰许",
+   "Baby Grange",
+   "Bin 389 赤霞珠西拉"
+  ],
+  "name": "Penfolds Bin 389 Cabernet Shiraz",
+  "maker": "Penfolds",
+  "mz": "奔富",
+  "reg": "au-sa",
+  "cls": "兰顿第一档",
+  "rk": [
+   [
+    "langton",
+    1
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "赤霞珠",
+   "西拉"
+  ],
+  "pct": [
+   53,
+   47
+  ],
+  "pctv": "2024 年份",
+  "abv": "14.5",
+  "lev": [
+   4.5,
+   3.5,
+   3,
+   4
+  ],
+  "kw": [
+   "桑葚",
+   "蓝莓",
+   "黑橄榄",
+   "黑巧克力",
+   "椰子"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "aus",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2000,
+  "y1": 2024,
+  "type": "penfolds-bin",
+  "win": [
+   2,
+   8,
+   17,
+   27
+  ],
+  "winb": "酒庄和两家英国酒商",
+  "now": {
+   "p": 120,
+   "c": "AUD",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "奔富官网（澳大利亚）",
+   "u": "https://www.penfolds.com/en-au/bin-389-cabernet-shiraz-2024-8136050.html"
+  },
+  "ps": [
+   {
+    "p": 598,
+    "c": "CNY",
+    "d": "2026-12-25",
+    "s": "京东洛神山庄自营旗舰店（买购网上看到的）",
+    "k": "行货",
+    "u": "https://www.maigoo.com/news/529767.html"
+   },
+   {
+    "p": 498,
+    "c": "CNY",
+    "v": 2019,
+    "d": "2026-12-25",
+    "s": "京东（什么值得买上看到的）",
+    "u": "https://wiki.smzdm.com/p/qj0403j/"
+   },
+   {
+    "p": 55,
+    "c": "GBP",
+    "v": 2019,
+    "d": "2026-12-25",
+    "s": "英国葡萄酒协会",
+    "u": "https://www.thewinesociety.com/product/penfolds-bin-389-cabernet-shiraz-2019/"
+   },
+   {
+    "p": 99.99,
+    "c": "CAD",
+    "v": 2023,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "tx": 0,
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   }
+  ],
+  "rel": {
+   "p": 120,
+   "c": "AUD",
+   "v": 2024,
+   "d": "2026-09",
+   "u": "https://worldoffinewine.com/news-features/2026-penfolds-collection"
+  },
+  "text": {
+   "one": "赤霞珠搭西拉的奔富，外号“小葛兰许”，国内酒桌上的老熟人。",
+   "what": [
+    "2024 年份赤霞珠 53%、西拉 47%。赤霞珠给涩，西拉给果味和厚度，这么搭是澳大利亚人的习惯，波尔多不这么干。",
+    "外号有来头：一部分酒放在装过葛兰许的旧桶里养。用的是美国橡木大桶，13 个月，新桶占三成多，椰子、巧克力味从这儿来。"
+   ],
+   "money": [
+    "官网 120 澳元，合 520 元人民币上下。京东自营店的行货标 598 元，2019 年份见过 498 元，跨境店便宜到 408 元。差价多半在年份和是不是行货上，问清再下单。"
+   ],
+   "now": [
+    "2024 年份酒庄写的是“现在到 2051 年”，能开，倒出来透两个钟头，木头味才肯让路。英国葡萄酒协会说 2019 年份现在到 2036 年都能喝。想存的挑新年份，放二十年没问题。"
+   ],
+   "get": "京东自营有行货，京东国际有跨境的。认准标上的 Penfolds，名字像的别拿错。",
+   "nose": "桑葚、蓝莓，夹着黑橄榄、烟叶，木头带出椰子和黑巧克力。",
+   "mouth": "满满一口熟果子，涩跟着上来，细得像爽身粉，厚而不糙。",
+   "end": "黑巧克力拖着走，带一点青胡椒的辛味。",
+   "cmp": "跟黄尾袋鼠比，都是澳洲那种熟果子，它涩得多、厚得多，不靠甜味讨好。跟波尔多比，酸低一截，木头香得多。",
+   "land": [
+    "葡萄从南澳四个产区收：库纳瓦拉、巴罗萨、麦克拉伦谷、帕史维。南头凉，赤霞珠涩重、耐放；北边热，西拉肉厚。兑着来，年年味道差不离。"
+   ],
+   "food": [
+    [
+     "黑椒牛仔骨",
+     "它自己就带胡椒味，跟黑椒凑一对。"
+    ],
+    [
+     "烤鸭",
+     "鸭皮的油它刮得动，甜面酱跟熟果子合拍。"
+    ],
+    [
+     "酱牛肉",
+     "肉瘦、咸香，靠它的果味润一润。"
+    ],
+    [
+     "孜然羊肉串",
+     "炭火烤的焦香，配它的椰子、巧克力味，越嚼越香。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-penfolds-grange",
+     "同一位酿酒师的大哥，八九倍的价"
+    ],
+    [
+     "w-rawsons-retreat",
+     "同一家的，四五十块，轻松得多"
+    ],
+    [
+     "w-montes-alpha-cabernet",
+     "智利的，烟熏味顶了椰子味，一百多块"
+    ]
+   ],
+   "label": [
+    [
+     "Bin 389",
+     "酒窖格子的编号，后来就成了酒名"
+    ],
+    [
+     "Cabernet Shiraz",
+     "赤霞珠写前头，因为它占得多"
+    ],
+    [
+     "Vintage 2024",
+     "2024 年采收，南半球三四月就采，比欧洲早半年"
+    ],
+    [
+     "South Australia",
+     "只写到南澳，因为葡萄来自四个产区"
+    ],
+    [
+     "Penfolds",
+     "奔富，1844 年到澳洲的那对夫妇的姓"
+    ]
+   ],
+   "story": [
+    "1960 年，Max Schubert 头一次做它，就是那位瞒着公司偷酿葛兰许的酿酒师。路子也是从试酿葛兰许那几年里摸出来的。",
+    "2023 年底，兰顿公司看拍卖成交给澳大利亚酒重排档次，它从第二档升进头一档，跟葛兰许排在一张单子上。"
+   ],
+   "myth": [
+    [
+     "Bin 后头的数字越大，酒越高级",
+     "数字只是编号。葛兰许是 Bin 95，官网 1,000 澳元；Bin 389 是 120，Bin 407 是 130。"
+    ]
+   ],
+   "src": [
+    [
+     "奔富官网（2024 年份）",
+     "https://www.penfolds.com/en-au/bin-389-cabernet-shiraz-2024-8136050.html"
+    ],
+    [
+     "奔富官网（Bin 389）",
+     "https://www.penfolds.com/en-au/wines/collections/bin-389"
+    ],
+    [
+     "英国葡萄酒协会",
+     "https://www.thewinesociety.com/product/penfolds-bin-389-cabernet-shiraz-2019/"
+    ],
+    [
+     "兰顿第八版名单",
+     "https://www.jcfinewines.au/blogs/news/introducing-the-8th-edition-of-langtons-classification"
+    ],
+    [
+     "什么值得买（京东标价）",
+     "https://wiki.smzdm.com/p/qj0403j/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "现价 120 澳元，2024 年份，14.5 度，赤霞珠 53%、西拉 47%，四个产区，美国橡木大桶 13 个月，新桶 34%，适饮“现在到 2051”，软木塞；桑葚、黑橄榄、青胡椒、烟叶、黑巧克力、椰子、蓝莓，涩细得像滑石粉",
+    "https://www.penfolds.com/en-au/bin-389-cabernet-shiraz-2024-8136050.html"
+   ],
+   [
+    "1960 年 Max Schubert 头一次做；从试酿葛兰许发展来的；一部分酒在装过上一年葛兰许的桶里养，所以叫 Baby Grange",
+    "https://www.penfolds.com/en-au/wines/collections/bin-389"
+   ],
+   [
+    "适饮四个数：第 2 和第 27 年是酒庄给 2024 年份的；第 8 年照 BBR 给 2021 年份的 2029 起",
+    "https://www.bbr.com/products-20218125703-2021-penfolds-bin-389-cabernet-shiraz-australia"
+   ],
+   [
+    "2019 年份 55 镑一瓶，75cl，14.5 度，没写含不含税；适饮写的是“现在到 2036 年”（四个数里的第 17 年）",
+    "https://www.thewinesociety.com/product/penfolds-bin-389-cabernet-shiraz-2019/"
+   ],
+   [
+    "京东洛神山庄自营旗舰店，写明“行货”的单支 598 元，没标年份",
+    "https://www.maigoo.com/news/529767.html"
+   ],
+   [
+    "2019 年份京东 498 元、京东国际 408 元，页面没写更新时间",
+    "https://wiki.smzdm.com/p/qj0403j/"
+   ],
+   [
+    "BC 省 2026-09：2023 年份 99.99 加元，14.5 度",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "兰顿第八版（2023 年 12 月）从 Outstanding 升到 1st Classified",
+    "https://www.jcfinewines.au/blogs/news/introducing-the-8th-edition-of-langtons-classification"
+   ],
+   [
+    "官方建议价 120 澳元、70 镑、80 欧",
+    "https://worldoffinewine.com/news-features/2026-penfolds-collection"
+   ],
+   [
+    "Bin 407 官网 130 澳元，2024 年份 750ml（重开过，对得上）",
+    "https://www.penfolds.com/en-au/wines/ranges/australian"
+   ]
+  ]
+ },
+ {
+  "id": "w-rawsons-retreat",
+  "seq": 42,
+  "zh": "奔富 洛神山庄 西拉赤霞珠",
+  "short": "洛神山庄",
+  "aka": [
+   "洛神山庄 设拉子赤霞珠",
+   "洛神山庄 经典红",
+   "奔富洛神"
+  ],
+  "name": "Rawson's Retreat Shiraz Cabernet",
+  "maker": "Rawson's Retreat (Treasury Wine Estates)",
+  "mz": "洛神山庄",
+  "reg": "au-southeastern",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "西拉",
+   "赤霞珠"
+  ],
+  "abv": "13–13.5",
+  "lev": [
+   3,
+   2.5,
+   3,
+   3
+  ],
+  "kw": [
+   "黑加仑",
+   "黑莓",
+   "甜香料",
+   "咖啡豆"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "aus",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2018,
+  "y1": 2025,
+  "type": "au-basic",
+  "now": {
+   "p": 54.67,
+   "c": "CNY",
+   "d": "2026-12-25",
+   "s": "天猫（什么值得买上看到的）",
+   "k": "6 瓶箱价摊",
+   "u": "https://wiki.smzdm.com/p/21prg4/"
+  },
+  "ps": [
+   {
+    "p": 42.9,
+    "c": "CNY",
+    "d": "2026-12-25",
+    "s": "京东洛神山庄自营旗舰店（买购网上看到的）",
+    "k": "经典红",
+    "u": "https://www.maigoo.com/news/529767.html"
+   },
+   {
+    "p": 29.5,
+    "c": "CNY",
+    "d": "2026-12-14",
+    "s": "京东（什么值得买上看到的）",
+    "k": "促销箱价摊",
+    "u": "https://wiki.smzdm.com/p/21prg4/"
+   }
+  ],
+  "text": {
+   "one": "奔富家的口粮酒，西拉掺赤霞珠，四五十块一瓶。",
+   "what": [
+    "按口味兑出来的酒，要的是软和、熟果子味。名字里挂着奔富，味道跟 Bin 系列是两回事，别照着 389 去想。"
+   ],
+   "money": [
+    "天猫 6 瓶一箱 328 元，摊下来 55 元；京东自营的“经典红”单瓶 42.9 元。12 月中旬促销，京东、天猫超市整箱卖过 177 到 187 元，合 30 元上下一瓶。"
+   ],
+   "now": [
+    "涩少，撑不住久放，采收后三四年里喝完。倒进杯子晃两下就能入口，不用醒。翻出五六年前的，果味多半掉光了，拿去炖牛肉也不亏。"
+   ],
+   "get": "京东有自营旗舰店，天猫也有。不急就等大促，整箱能便宜快一半。",
+   "nose": "熟黑莓、黑加仑，一点甜香料和浅浅的木头味。",
+   "mouth": "不轻不重，涩很软，果味甜熟，酸刚好够清口。",
+   "end": "一点烤咖啡豆的香，留一小会儿就散。",
+   "cmp": "跟奔富 389 比，薄一大截，涩也轻一截，没有椰子和巧克力那股木头香。放到红魔鬼旁边，它果味更甜熟，青椒味少。",
+   "land": [
+    "东南澳划得大，占了澳大利亚三分之一，装得下四个法国。用这么大的地名，图的是哪儿的葡萄合适就用哪儿的，年年一个味。"
+   ],
+   "food": [
+    [
+     "宫保鸡丁",
+     "甜酸微辣，跟熟果子味凑得上。"
+    ],
+    [
+     "红烧狮子头",
+     "肉松软，用不着多涩的酒。"
+    ],
+    [
+     "烤鸡腿",
+     "皮焦肉嫩，它不抢戏。"
+    ],
+    [
+     "孜然土豆片",
+     "孜然碰上酒里那点甜香料，下酒正好。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-penfolds-389",
+     "想知道奔富为什么出名，喝这瓶"
+    ],
+    [
+     "w-jacobs-creek",
+     "同样西拉加赤霞珠，胡椒味多一点"
+    ],
+    [
+     "w-casillero-cabernet",
+     "智利的，也是几十块，赤霞珠味更正"
+    ]
+   ],
+   "label": [
+    [
+     "Rawson's Retreat",
+     "Rawson 是奔富创始人的中间名，Retreat 是避静的小屋"
+    ],
+    [
+     "Shiraz Cabernet",
+     "澳大利亚人管西拉叫 Shiraz，Cabernet 是赤霞珠的简称"
+    ],
+    [
+     "South Eastern Australia",
+     "东南澳，法定的大产区名，许可跨州兑酒"
+    ],
+    [
+     "经典红",
+     "国内常见的中文名，京东上标 13 度"
+    ]
+   ],
+   "story": [
+    "奔富的创始人是位医生，全名 Christopher Rawson Penfold，1811 年生在英国。1844 年他带太太 Mary 到了阿德莱德，在 Magill 买下 500 英亩地，绕着小屋种葡萄。他忙着看病，酿酒多半归 Mary 管。"
+   ],
+   "src": [
+    [
+     "什么值得买（天猫、京东标价）",
+     "https://wiki.smzdm.com/p/21prg4/"
+    ],
+    [
+     "买购网（自营旗舰店标价）",
+     "https://www.maigoo.com/news/529767.html"
+    ],
+    [
+     "Firstleaf（2010 年份介绍）",
+     "https://www.firstleaf.com/a/wine-directory/product/rawson-s-retreat-2010-penfolds-1204288"
+    ],
+    [
+     "维基百科：奔富创始人",
+     "https://en.wikipedia.org/wiki/Christopher_Rawson_Penfold"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "现价：设拉子赤霞珠 750ml×6 天猫精选 328 元，合 54.67 元；13.5 度；没写年份。同页 12 月 14 日京东 6 瓶 177 元，合 29.5 元（标题只写“奔富 西拉/设拉子”，页面归在洛神山庄底下），天猫超市 6 瓶 187.42 元（要会员和券）；12 月 13 日单瓶用券 33 元。页面标题把它写成“半甜型”，跟别处说的干型对不上，没采用",
+    "https://wiki.smzdm.com/p/21prg4/"
+   ],
+   [
+    "京东自营旗舰店：经典干红单支 42.9 元；经典红 13 度，6 瓶 269 元。没写葡萄，是不是西拉赤霞珠没法确定",
+    "https://www.maigoo.com/news/529767.html"
+   ],
+   [
+    "东南澳：澳大利亚东南边三分之一；中等身子、红果、香料、软涩、干型",
+    "https://www.firstleaf.com/a/wine-directory/product/rawson-s-retreat-2010-penfolds-1204288"
+   ],
+   [
+    "同牌子 Private Release 款：红黑莓果、黑加仑、咖啡豆、混合香料，13.5 度，中等长度",
+    "https://luenheng.com/product/rawsons-retreat-private-release-shiraz-cabernet/"
+   ],
+   [
+    "三分之一约 256 万平方公里，按法国本土 55 万算，合四个半",
+    "https://www.firstleaf.com/a/wine-directory/product/rawson-s-retreat-2010-penfolds-1204288"
+   ],
+   [
+    "创始人 1811 年生，1844 年到阿德莱德，Magill 500 英亩，绕着小屋种葡萄，后来 Mary 接手酿酒",
+    "https://en.wikipedia.org/wiki/Christopher_Rawson_Penfold"
+   ],
+   [
+    "比例没查到；年份只在搜索结果里见过 2025，没打开能引的网页，2024 和 2018 到 2025 是估的；母公司富邑官网现在列的牌子里没有它",
+    "https://www.tweglobal.com/brands/rawsons-retreat"
+   ]
+  ]
+ },
+ {
+  "id": "w-yellow-tail-shiraz",
+  "seq": 43,
+  "zh": "黄尾袋鼠 西拉",
+  "short": "黄尾袋鼠",
+  "aka": [
+   "黄尾",
+   "黄尾袋鼠 设拉子",
+   "Yellow Tail 西拉"
+  ],
+  "name": "[yellow tail] Shiraz",
+  "maker": "Casella Family Brands",
+  "mz": "卡塞拉酒庄",
+  "reg": "au-southeastern",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "西拉"
+  ],
+  "abv": "13.5",
+  "lev": [
+   3,
+   2,
+   2.5,
+   3
+  ],
+  "kw": [
+   "红樱桃",
+   "李子",
+   "香草",
+   "摩卡"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "aus",
+  "screw": 1,
+  "nv": 1,
+  "sweet": 1,
+  "type": "au-basic",
+  "now": {
+   "p": 58.6,
+   "c": "CNY",
+   "d": "2026-12-25",
+   "s": "京东黄尾袋鼠官方旗舰店（买购网上看到的）",
+   "k": "澳洲版",
+   "u": "https://www.maigoo.com/news/529768.html"
+  },
+  "ps": [
+   {
+    "p": 37,
+    "c": "CNY",
+    "v": 2023,
+    "d": "2026-12-25",
+    "s": "京东（什么值得买上看到的）",
+    "k": "智利产",
+    "u": "https://wiki.smzdm.com/p/nz3zne8/"
+   },
+   {
+    "p": 7.5,
+    "c": "GBP",
+    "d": "2026-12-25",
+    "s": "英国 Waitrose（比价网 Trolley 上看到的）",
+    "u": "https://www.trolley.co.uk/product/yellow-tail-shiraz/NRN595"
+   },
+   {
+    "p": 11.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "tx": 0,
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   }
+  ],
+  "geo": [
+   -34.25,
+   146.171
+  ],
+  "text": {
+   "one": "标上有只小袋鼠的澳洲西拉，熟果子味，不涩，微甜。",
+   "what": [
+    "澳大利亚卡塞拉家的日常酒。干红里的糖，每升一般不过 4 克，它留了 8 克，所以喝着软，带一点甜。",
+    "国内要留神：叫“缤纷系列”“世界系列”的，有些是智利产的。想要澳大利亚的，看背标上写的原产国。"
+   ],
+   "money": [
+    "京东旗舰店“澳洲版”单瓶 58.6 元，产地写智利的那种 37 元上下。英国超市 7.5 到 8.5 镑。同一只袋鼠，差的二十来块就在产地上。"
+   ],
+   "now": [
+    "不用等，也别存。标上没年份的，是几年的酒兑到一起的，买回来几个月里喝掉。喝前冰箱里放半个钟头，甜味收一收，更爽口。"
+   ],
+   "get": "国内电商到处是。下单前找“澳洲版”三个字，没写的问客服。",
+   "nose": "熟樱桃、李子，带着香草和摩卡的甜香。",
+   "mouth": "顺，软，像樱桃果酱化在嘴里，不用皱眉头。",
+   "end": "一点香草、一点辛香料，收得快。",
+   "cmp": "没有奔富 389 那么厚，也没多少涩，甜头明显。跟张裕解百纳比，果味甜熟得多，没有青椒味。",
+   "land": [
+    "酒庄在新南威尔士州的 Yenda，一年只下 420 毫米雨，靠水渠浇地。葡萄三分之一是附近自家种的，剩下的从东南澳各处收。太阳足、水管够，果子熟得透，甜熟味就是这么来的。"
+   ],
+   "food": [
+    [
+     "羊肉串",
+     "孜然、辣椒面配熟果子，夜宵就它。"
+    ],
+    [
+     "蜜汁叉烧",
+     "叉烧的甜，正好接住酒里那点糖。"
+    ],
+    [
+     "番茄肉酱面",
+     "番茄的酸，它的甜来补。"
+    ],
+    [
+     "牛排",
+     "煎到八九分熟也行，肉干了有果味润着。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-jacobs-creek",
+     "也是澳洲平价，不那么甜，多点胡椒味"
+    ],
+    [
+     "w-guigal-cotes-du-rhone",
+     "法国人拿西拉做主料的，不甜，更辛"
+    ],
+    [
+     "w-penfolds-389",
+     "想要涩一点、厚一点，往上走是它"
+    ]
+   ],
+   "label": [
+    [
+     "[yellow tail]",
+     "“黄尾巴”，方括号是牌子自己的写法"
+    ],
+    [
+     "那只袋鼠",
+     "黄足岩袋鼠，袋鼠的小个子亲戚"
+    ],
+    [
+     "Shiraz",
+     "西拉在澳大利亚的叫法，法国写 Syrah"
+    ],
+    [
+     "South Eastern Australia",
+     "东南澳，澳洲版的葡萄从这一大片来"
+    ],
+    [
+     "原产国：智利",
+     "背标有这几个字，就是智利的葡萄"
+    ]
+   ],
+   "story": [
+    "Filippo 和 Maria Casella 夫妇 1957 年从西西里来到澳大利亚，1969 年在 Yenda 开了酒庄。",
+    "2001 年 John Casella 推出黄尾，头一年指望在美国卖 25,000 箱，酒庄说卖了一百多万箱。到 2005 年，它在美国的销量超过了法国各家酒庄加起来。"
+   ],
+   "myth": [
+    [
+     "黄尾袋鼠都是澳大利亚产的",
+     "国内卖的有一部分是智利中央山谷产的，牌子一样，葡萄不一样，商品页和背标上都写着。"
+    ]
+   ],
+   "src": [
+    [
+     "黄尾官网（西拉）",
+     "https://www.yellowtailwine.com/wine/shiraz/"
+    ],
+    [
+     "黄尾官网（常见问题）",
+     "https://www.yellowtailwine.com/en-au/faqs/"
+    ],
+    [
+     "黄尾官网（来历）",
+     "https://www.yellowtailwine.com/en-au/our-story/"
+    ],
+    [
+     "维基百科",
+     "https://en.wikipedia.org/wiki/Yellow_Tail_(wine)"
+    ],
+    [
+     "什么值得买（智利产那款）",
+     "https://wiki.smzdm.com/p/nz3zne8/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "现价：西拉 750ml“澳洲版单支” 58.6 元，黄尾袋鼠葡萄酒官方旗舰店；买购网的参考价，没写更新时间",
+    "https://www.maigoo.com/news/529768.html"
+   ],
+   [
+    "缤纷系列西拉 2023，产地写智利中央山谷，13.5 度，半干，京东 37 元起。世界系列西拉京东 39 元，页面一处写澳大利亚、一处写智利进口，买家说是旋盖（https://wiki.smzdm.com/p/zjjydz1/）",
+    "https://wiki.smzdm.com/p/nz3zne8/"
+   ],
+   [
+    "Waitrose 7.50 镑，75cl；同一页阿斯达 7.75，乐购、塞恩斯伯里、莫里森都是 8.50",
+    "https://www.trolley.co.uk/product/yellow-tail-shiraz/NRN595"
+   ],
+   [
+    "BC 省 2026-09：11.99 加元，13.5 度",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "13.5 度；红樱桃、李子、香草、摩卡、香料；配牛排",
+    "https://www.yellowtailwine.com/wine/shiraz/"
+   ],
+   [
+    "西拉每 100 毫升含糖 0.8 克；没标年份的是几年兑的",
+    "https://www.yellowtailwine.com/en-au/faqs/"
+   ],
+   [
+    "1957 年从西西里来，1969 年建庄，2001 年推出，目标 25,000 箱、卖了一百多万箱（维基写 2001 年 20 万箱、2002 年 220 万箱，两边对不上，正文按官网）",
+    "https://www.yellowtailwine.com/en-au/our-story/"
+   ],
+   [
+    "名字来自黄足岩袋鼠；三分之一葡萄来自自家在 Riverina 的园子，其余来自东南澳；2005 年在美国卖得比法国酒庄加起来多",
+    "https://en.wikipedia.org/wiki/Yellow_Tail_(wine)"
+   ],
+   [
+    "Yenda 年雨量 419.7 毫米，在马兰比季灌区；坐标是镇子的",
+    "https://en.wikipedia.org/wiki/Yenda,_New_South_Wales"
+   ],
+   [
+    "干红：欧盟的 dry 是每升糖不超过 4 克，酸够的可以到 9 克",
+    "https://en.wikipedia.org/wiki/Sweetness_of_wine"
+   ]
+  ]
+ },
+ {
+  "id": "w-jacobs-creek",
+  "seq": 44,
+  "zh": "杰卡斯 经典 西拉赤霞珠",
+  "short": "杰卡斯经典",
+  "aka": [
+   "杰卡斯 经典系列 西拉加本纳",
+   "杰卡斯 设拉子赤霞珠",
+   "雅各布溪"
+  ],
+  "name": "Jacob's Creek Classic Shiraz Cabernet",
+  "maker": "Jacob's Creek",
+  "mz": "杰卡斯",
+  "reg": "au-southeastern",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "西拉",
+   "赤霞珠"
+  ],
+  "pct": [
+   65,
+   35
+  ],
+  "pctv": "美国超市商品页写的，没说哪一年",
+  "abv": "13.5–13.9",
+  "lev": [
+   3,
+   2.5,
+   3,
+   3
+  ],
+  "kw": [
+   "黑樱桃",
+   "李子",
+   "黑莓",
+   "胡椒",
+   "摩卡"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "aus",
+  "screw": 1,
+  "vin": 2023,
+  "y0": 2018,
+  "y1": 2025,
+  "type": "au-basic",
+  "now": {
+   "p": 7.49,
+   "c": "USD",
+   "d": "2026-12-25",
+   "s": "Brookshire's（美国超市）",
+   "tx": 0,
+   "k": "促销价",
+   "u": "https://www.brookshires.com/product/jacobs-creek-shiraz-cabernet-classic-australia-id-00080432344071"
+  },
+  "ps": [
+   {
+    "p": 25.9,
+    "c": "SGD",
+    "d": "2026-12-25",
+    "s": "Cold Storage（新加坡超市）",
+    "k": "促销价",
+    "u": "https://coldstorage.com.sg/product/jacobs-creek-australia-shiraz-cabernet-750ml"
+   }
+  ],
+  "geo": [
+   -34.58,
+   138.928
+  ],
+  "text": {
+   "one": "澳洲老牌子里入门的一款，西拉加赤霞珠，十美元上下。",
+   "what": [
+    "西拉占 65%，给李子味、胡椒味；赤霞珠占 35%，添一点涩。木头味很轻，喝的是果子。",
+    "国内架上现在多是“酿酒师臻选”“澳意”这些系列，也有西拉加本纳（就是西拉赤霞珠），但跟经典款不是同一款。"
+   ],
+   "money": [
+    "美国超市原价 10.99 美元，促销 7.49；新加坡的超市贵得多，促销还要 25.9 新元。国内京东自营卖的是同牌子“酿酒师臻选”的西拉加本纳，68 元。"
+   ],
+   "now": [
+    "酒庄自己写的是“现在就喝”，采下来三四年里开掉，放久了不会变出什么花样。12 到 18 °C 都行，天热就往凉里喝。"
+   ],
+   "get": "美国、新加坡的超市里就有。国内这牌子好买，经典款难找。",
+   "nose": "黑樱桃、李子，带点摩卡和甜香料。",
+   "mouth": "不厚不薄，李子和煮熟的莓果味，涩软，不硌嘴。",
+   "end": "一点胡椒味，不长不短，收得清爽。",
+   "cmp": "跟黄尾袋鼠比，甜头少，胡椒味多一点，更像吃饭时喝的。比奔富 389 薄得多，木头味几乎没有。",
+   "land": [
+    "葡萄从东南澳好几处收来兑。名字里那条溪倒是真的，在巴罗萨谷的 Rowland Flat，头一片葡萄就种在溪边。"
+   ],
+   "food": [
+    [
+     "回锅肉",
+     "豆瓣咸辣，配软涩的酒不冲。"
+    ],
+    [
+     "番茄牛肉面",
+     "汤里番茄酸，酒里果子熟，一酸一甜正好。"
+    ],
+    [
+     "披萨",
+     "奶酪一裹，涩就没了，胡椒味还在。"
+    ],
+    [
+     "烤牛排",
+     "黑胡椒多撒点，酒里那点胡椒味就出来了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-yellow-tail-shiraz",
+     "更甜更软，不爱涩的选它"
+    ],
+    [
+     "w-rawsons-retreat",
+     "也是西拉加赤霞珠，国内好买"
+    ],
+    [
+     "w-penfolds-389",
+     "差不多的葡萄，往厚里、往久里做"
+    ]
+   ],
+   "label": [
+    [
+     "Jacob's Creek",
+     "杰卡斯溪，巴罗萨谷里的一条小溪"
+    ],
+    [
+     "Classic",
+     "经典系列，这牌子的入门款"
+    ],
+    [
+     "Shiraz Cabernet",
+     "西拉加赤霞珠，谁写前头谁占得多"
+    ],
+    [
+     "South Eastern Australia",
+     "东南澳，葡萄不止从巴罗萨来"
+    ]
+   ],
+   "story": [
+    "巴伐利亚人 Johann Gramp 1847 年在这条溪边种下葡萄，1850 年酿出头一批：一小桶白葡萄酒，装了 12 打瓶。",
+    "“杰卡斯”这个名字 1976 年才上酒标，头一款就是西拉、赤霞珠加马尔贝克。1989 年起归保乐力加。2025 年 4 月保乐力加把它连同别的酒庄一起卖了，现在的东家叫 Vinarchy。"
+   ],
+   "src": [
+    [
+     "杰卡斯官网（这一款）",
+     "https://jacobscreek.com/products/classic-shiraz-cabernet"
+    ],
+    [
+     "Brookshire's（美国超市）",
+     "https://www.brookshires.com/product/jacobs-creek-shiraz-cabernet-classic-australia-id-00080432344071"
+    ],
+    [
+     "Cold Storage（新加坡超市）",
+     "https://coldstorage.com.sg/product/jacobs-creek-australia-shiraz-cabernet-750ml"
+    ],
+    [
+     "维基百科",
+     "https://en.wikipedia.org/wiki/Jacob%27s_Creek_(wine)"
+    ],
+    [
+     "维基百科：Vinarchy",
+     "https://en.wikipedia.org/wiki/Vinarchy"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "现价 7.49 美元，原价 10.99，750ml；西拉 65%、赤霞珠 35%；黑莓、李子、胡椒，涩软，木头味轻",
+    "https://www.brookshires.com/product/jacobs-creek-shiraz-cabernet-classic-australia-id-00080432344071"
+   ],
+   [
+    "新加坡促销 25.90 新元，原价 33.00；13.9 度；东南澳",
+    "https://coldstorage.com.sg/product/jacobs-creek-australia-shiraz-cabernet-750ml"
+   ],
+   [
+    "国内 2013 年的旧帖写 13.5 度，那时 69 元；太老，价没用",
+    "https://www.smzdm.com/p/1324779/"
+   ],
+   [
+    "国内没查到经典款西拉赤霞珠的价；酿酒师臻选西拉加本纳 750ml 京东自营 68 元，澳意系列 85 元",
+    "https://www.maigoo.com/news/557704.html"
+   ],
+   [
+    "官网：黑樱桃、李子、摩卡香料，李子和热莓果，涩软，中等长度；配牛排、披萨、番茄意面；12 到 18 °C；现在就喝",
+    "https://jacobscreek.com/products/classic-shiraz-cabernet"
+   ],
+   [
+    "1847 年种葡萄，1850 年约 12 打白葡萄酒；1976 年头一次用这个名字，1973 年份的西拉赤霞珠马尔贝克；1989 年起归保乐力加；Rowland Flat；坐标",
+    "https://en.wikipedia.org/wiki/Jacob%27s_Creek_(wine)"
+   ],
+   [
+    "保乐力加的葡萄酒生意 2025 年 4 月卖出，跟 Accolade 合成 Vinarchy，牌子里有杰卡斯",
+    "https://en.wikipedia.org/wiki/Vinarchy"
+   ],
+   [
+    "年份几处商品页都没写，2023 和 2018 到 2025 是估的；螺旋盖按澳大利亚同类平价酒写的",
+    ""
+   ]
+  ]
+ }
+]

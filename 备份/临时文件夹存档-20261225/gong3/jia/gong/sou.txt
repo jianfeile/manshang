@@ -1,0 +1,213 @@
+137 137 set() set()
+## batailley 巴特利 | Château Batailley | 词 BATAILLEY | 命中 11 红 11
+     PAUILLAC - CHATEAU HAUT BATAILLEY 2020 0.75L 145 357795 FRA 
+     PAUILLAC - CHATEAU HAUT BATAILLEY 2022 0.75L 145 353652 FRA 
+     PAUILLAC - CHATEAU HAUT BATAILLEY 2018 0.75L 150 50126 FRA 
+     PAUILLAC - CHATEAU HAUT BATAILLEY 2021 0.75L 145 450089 FRA 
+     PAUILLAC - CHATEAU HAUT BATAILLEY 2022 0.75L 145 272974 FRA 
+     PAUILLAC - CHATEAU HAUT BATAILLEY 2023 0.75L 135 246152 FRA 
+     PAUILLAC - CHATEAU HAUT BATAILLEY 2023 0.75L 135 315742 FRA 
+     PAUILLAC - CHATEAU HAUT BATAILLEY 2020 0.75L 145 466014 FRA 
+     PAUILLAC - CHATEAU HAUT BATAILLEY 2019 0.75L 150 390829 FRA 
+## chateau-bonnet-rouge 宝奈 | Château Bonnet Rouge | 词 CHATEAU BONNET\b|\bBONNET\b | 命中 1 红 0
+     DOMAINE ALEXANDRE BONNET - BLANC DE NOIRS CHAMPAGNE 0.75L 91.97 342629 FRA France Champagne Wine
+## helan-mountain-xiaofeng 贺兰山 霄峰 赤霞珠 | Helan Mountain Xiao Feng Cabernet Sauvignon | 词 HELAN|XIAO ?FENG|NINGXIA | 命中 20 红 20
+     ST ESTEPHE - CHATEAU PHELAN SEGUR 2020 0.75L 110 382107 FRA 
+     ST ESTEPHE - CHATEAU PHELAN SEGUR 2023 0.75L 115 246411 FRA 
+     ST ESTEPHE - CHATEAU PHELAN SEGUR 2021 0.75L 110 324569 FRA 
+     ST ESTEPHE - FRANK PHELAN 2022 0.75L 65 319671 FRA 
+     ST ESTEPHE - CHATEAU PHELAN SEGUR 2018 0.75L 110 97434 FRA 
+     ST ESTEPHE - CHATEAU PHELAN SEGUR 2018 0.75L 110 98101 FRA 
+     ST ESTEPHE - CHATEAU PHELAN SEGUR 2015 0.75L 130 619332 FRA 
+     ST ESTEPHE - CHATEAU PHELAN SEGUR 2023 0.75L 115 316097 FRA 
+     ST ESTEPHE - FRANK PHELAN 2023 0.75L 65 385391 FRA 
+## copower-jade-marselan 长和翡翠 珍藏 马瑟兰 | Chateau Copower Jade Fei Tswei Reserve Marselan | 词 COPOWER|CHANGHE|JADE\b | 命中 1 红 0
+     FIANO - UNICO ZELO JADE AND JASPER 0.75L 26.99 58209 AUS Australia White Wine
+## hansen-desert-five-star 汉森 沙漠窖藏 五星 | Hansen Desert Cellar Five Star | 词 HANSEN|HANSON | 命中 1 红 1
+     BOURGOGNE PASSE TOUT GRAINS - CHANSON 0.75L 49.99 192562 FRA 
+## polinryuu-dalian 宝盈龙 干红 | Polinryuu Winery Limited Edition | 词 POLIN|DALIAN | 命中 1 红 1
+     BRUNELLO DI MONTALCINO RISERVA - SAN POLINO 2016 0.75L 169.99 379269 ITA 
+## canaan-mastery-merlot 诗百篇 特选 美乐 | Canaan Winery Chapter and Verse Mastery Merlot | 词 CANAAN|MASTERY|CHAPTER AND VERSE | 命中 1 红 0
+     MACALLAN - TIME:SPACE MASTERY 0.7L 2400 315552 UNI Single Malt Scotch Whisky
+## iwanohara-muscat-bailey-a 岩之原 贝利A麝香 | Iwanohara Wine Muscat Bailey A | 词 IWANOHARA|BAILEY | 命中 12 红 0
+     BAILEYS - ORIGINAL IRISH CREAM 0.2L 11.79 393678 IRE Cream/Dairy Liqueurs
+     BAILEYS - STRAWBERRIES AND CREAM 0.75L 28.99 209638 IRE Cream/Dairy Liqueurs
+     BAILEYS - CHOCOLATE 0.75L 33.49 318640 IRE Cream/Dairy Liqueurs
+     BAILEYS - ORIGINAL IRISH CREAM 1.75L 61.99 193490 IRE Cream/Dairy Liqueurs
+     BAILEYS - COUPE GIFT PACK 0.75L 32.97 271542 IRE Cream/Dairy Liqueurs
+     BAILEYS - ORIGINAL IRISH CREAM 0.05L 4.49 554204 IRE Cream/Dairy Liqueurs
+     BAILEYS - ORIGINAL IRISH CREAM 0.75L 32.49 5959 IRE Cream/Dairy Liqueurs
+     BAILEYS - ESPRESSO CREME 0.75L 33.49 85749 IRE Cream/Dairy Liqueurs
+     BAILEYS - ORIGINAL IRISH CREAM 0.375L 19.49 74393 IRE Cream/Dairy Liqueurs
+## ferrande 费朗德城堡 | Château Ferrande Rouge | 词 FERRANDE?\b | 命中 3 红 2
+     ST EMILION - CHATEAU DE FERRAND 2016 0.75L 85 672559 FRA 
+     ST EMILION - CHATEAU DE FERRAND 2020 0.75L 75 362181 FRA 
+## bouchard-bourgogne 宝尚 勃艮第黑皮诺 | Bouchard Père & Fils Bourgogne Pinot Noir | 词 BOUCHARD | 命中 28 红 12
+     BEAUNE 1ER GREVES VIGNE DE L'ENFANT JESUS - DOM BOUCHARD PER 0.75L 329.99 284378 FRA 
+     VOLNAY 1ER CAILLERETS ANC CUVEE CARNOT - BOUCHARD PERE 2019 0.75L 145.99 464600 FRA 
+     BEAUNE 1ER MARCONNETS - BOUCHARD PERE ET FILS 0.75L 108.99 372932 FRA 
+     BEAUNE 1ER CLOS DE LA MOUSSE - BOUCHARD PERE ET FILS 0.75L 149.99 372929 FRA 
+     BEAUJOLAIS - BOUCHARD AINE 0.75L 19.99 147546 FRA 
+     BEAUNE 1ER GREVES - DOM BOUCHARD PERE L'ENFANT JESUS 2017 0.75L 169.99 366310 FRA 
+     CLOS VOUGEOT - BOUCHARD PERE ET FILS 2019 0.75L 379.99 439576 FRA 
+     CORTON - BOUCHARD PERS ET FILS 2019 0.75L 245.99 439579 FRA 
+     BEAUNE 1ER GREVES - DOM BOUCHARD PERE LENFANT JESUS 2019 0.75L 205.99 487473 FRA 
+## jadot-marsannay 路易亚都 马沙内 | Louis Jadot Marsannay Clos du Roy | 词 MARSANNAY | 命中 7 红 5
+     MARSANNAY - CHATEAU DE MARSANNAY LONGEROIES 0.75L 98.99 374871 FRA 
+     MARSANNAY - DOMAINE TRAPET 0.75L 85.99 374957 FRA 
+     MARSANNAY ROUGE - JOSEPH ROTY 0.75L 95.99 62287 FRA 
+     CLOS VOUGEOT - CHATEAU DE MARSANNAY 2021 0.75L 525 318168 FRA 
+     MARSANNAY - LOUIS LATOUR 2022 0.75L 61.99 313534 FRA 
+## bichot-clos-de-vougeot 亚伯必修 伏旧园（弗兰丹庄园） | Albert Bichot Clos de Vougeot Grand Cru Domaine du Clos Frantin | 词 BICHOT|FRANTIN | 命中 19 红 10
+     VOLNAY 1ER LES SANTENOTS - ALBERT BICHOT ORGANIC 0.75L 119.99 419195 FRA 
+     FIXIN - ALBERT BICHOT 2020 0.75L 68.99 250732 FRA 
+     COTE DE BEAUNE VILLAGES - ALBERT BICHOT 2019 0.75L 61.99 250726 FRA 
+     BOURGOGNE PINOT NOIR - ALBERT BICHOT SECRET DE FAMILLE 0.75L 44.97 256001 FRA 
+     VOSNE ROMANEE - ALBERT BICHOT 2020 0.75L 145.99 250744 FRA 
+     BEAUNE 1ER - BICHOT HOSPICE DE BEAUNE DAMES HOSPITALIERS 201 0.75L 189.99 196306 FRA 
+     FIXIN 1ER CLOS DE LA PERRIERE MONOPOLE - ALBERT BICHOT 2018 0.75L 105.99 224439 FRA 
+     SANTENAY LES CHARMES - ALBERT BICHOT 0.75L 67.99 80818 FRA 
+     SANTENAY - ALBERT BICHOT 2020 0.75L 67.99 250741 FRA 
+## bichot-hautes-cotes-de-nuits 亚伯必修 上夜丘 | Albert Bichot Bourgogne Hautes-Côtes de Nuits Les Dames Huguettes | 词 BICHOT|HAUTES COTES DE NUITS|HUGUETTES | 命中 27 红 17
+     VOLNAY 1ER LES SANTENOTS - ALBERT BICHOT ORGANIC 0.75L 119.99 419195 FRA 
+     BOURGOGNE HAUTES COTES DE NUITS - FONTAINE SAINT MARTIN DOMA 0.75L 58.99 483738 FRA 
+     FIXIN - ALBERT BICHOT 2020 0.75L 68.99 250732 FRA 
+     COTE DE BEAUNE VILLAGES - ALBERT BICHOT 2019 0.75L 61.99 250726 FRA 
+     HAUTES COTES DE NUITS - DOM MICHEL GROS FONTAINE ST MARTIN 2 0.75L 61.99 120986 FRA 
+     BOURGOGNE HAUTES COTES DE NUITS - AU VALLON DOMAINE MICHEL G 0.75L 58.99 483730 FRA 
+     BOURGOGNE PINOT NOIR - ALBERT BICHOT SECRET DE FAMILLE 0.75L 44.97 256001 FRA 
+     HAUTES COTES DE NUITS - MAISON A GOICHOT 0.75L 50.99 254535 FRA 
+     BOURGOGNE HAUTES COTES DE NUITS M. GROS FONTAINE ST MARTIN 0.75L 64.99 239895 FRA 
+## mas-del-perie-cahors 佩里耶庄 卡奥尔 B763 | Mas del Périé Cahors B763 | 词 PERIE|JOUVES|B763|^CAHORS | 命中 7 红 7
+     BORDEAUX SUPERIEUR - LES PERRIERES DE LAFLEUR 2018 0.75L 135 90528 FRA 
+     CAHORS MALBEC - CHATEAU FAMAEY CUVEE LE GREZ 0.75L 39.99 332979 FRA 
+     CAHORS MALBEC - DOMAINE CAPELANEL AMPHUT 2017 0.75L 42.99 180238 FRA 
+     BORDEAUX SUPERIEUR - CHATEAU PEY LA TOUR RES DU CHATEAU 0.75L 29.99 442392 FRA 
+     BORDEAUX SUPERIEUR - CHATEAU LANDEREAU 2022 0.75L 28.99 341787 FRA 
+     CAHORS - CHATEAU DU CEDRE EXTRA LIBRE VIN NATURAL 0.75L 35.49 131147 FRA 
+     CAHORS MALBEC - GERARD BERTRAND HERITAGE AN 1152 0.75L 29.99 366159 FRA 
+## bougrier-chinon 布格里耶 希农 | Famille Bougrier Chinon Confidences | 词 BOUGRIER|CHINON | 命中 3 红 2
+     CHINON - DOMAINE DE L'R LE CANAL DES GRANDS PIECES 2023 0.75L 30.99 11043 FRA 
+     CHINON - BEATRICE ET PASCAL LAMBERT TERRASSES 0.75L 34.99 452560 FRA 
+## crochet-sancerre-rouge 克罗谢 桑塞尔红 | Lucien Crochet Sancerre Rouge La Croix du Roy | 词 CROCHET|SANCERRE.*(ROUGE|NOIR) | 命中 1 红 1
+     SANCERRE PINOT NOIR - PIERRE MARTIN 0.75L 59.99 311046 FRA 
+## cruet-mondeuse 克吕埃合作社 蒙德斯 | Cave de Cruet Mondeuse Cœur de Combe | 词 CRUET|MONDEUSE|VIN DE SAVOIE | 命中 1 红 1
+     VIN DE SAVOIE - DOMAINE VENDANGE MONDEUSE 0.75L 31.99 112009 FRA 
+## santa-carolina-winemakers-cabernet 胜卡罗 酿酒师之选 赤霞珠 | Santa Carolina Winemaker's Selection Cabernet Sauvignon | 词 SANTA CAROLINA|WINEMAKER.?S | 命中 19 红 11
+     CABERNET SAUVIGNON - SANTA CAROLINA PACTO CACHAPOAL 2022 0.75L 14.99 476799 CHI 
+     INNISKILLIN - WINEMAKERS SERIES CABERNET SAUVIGNON 2024 0.75L 14.99 651409 CAN 
+     RED BLEND - SANTA CAROLINA 150 ANNIVERSARY 0.75L 22.97 241362 CHI 
+     CABERNET SAUVIGNON - SANTA CAROLINA GRAN RESERVA 2022 0.75L 14.99 310092 CHI 
+     CALIFORNIA RED - APOTHIC WINEMAKERS BLEND 0.75L 17.99 125617 UNI 
+     WINEMAKER'S CUT - Q AND A 2020 0.75L 46.99 511358 CAN 
+     CALIFORNIA RED - APOTHIC WINEMAKERS BLEND 3L 54.99 126709 UNI 
+     CARMENERE - SANTA CAROLINA PACTO LOS LINGUES 2023 0.75L 19.99 476802 CHI 
+     JACKSON TRIGGS RESERVE - WINEMAKERS SERIES MERLOT 2024 0.75L 13.99 731842 CAN 
+## norton-porteno-malbec 诺藤庄园 港湾 马尔贝克 | Norton Porteño Malbec | 词 NORTON|PORTENO | 命中 1 红 0
+     CHARDONNAY - NORTON RESERVA 0.75L 18.99 562306 ARG Argentina White Wine
+## trapiche-melodias-malbec 翠帝 乐章 马尔贝克 | Trapiche Melodías Malbec | 词 TRAPICHE|MELODIAS | 命中 4 红 3
+     MALBEC CABERNET FRANC - TRAPICHE ISCAY MENDOZA 2012 0.75L 79.99 768598 ARG 
+     MALBEC - TRAPICHE RESERVE MENDOZA 3L 44.99 95268 ARG 
+     MALBEC - TRAPICHE RESERVE MENDOZA 0.75L 12.99 343327 ARG 
+## yajianggu-beibinghong-icewine 鸭江谷 北冰红 冰酒（甜） | Yajianggu Icewine Beibinghong | 词 YALU|YAJIANG|BEIBING | 命中 2 红 0
+     CHARDONNAY - YALUMBA Y SERIES LIGHTER 0.75L 16.97 313599 AUS Australia White Wine
+     VIOGNIER - YALUMBA Y SERIES 0.75L 14.99 624502 AUS Australia White Wine
+## maison-castel-cabernet 卡思黛乐 赤霞珠 | Maison Castel Cabernet Sauvignon IGP Pays d’Oc | 词 MAISON CASTEL|\bCASTEL\b | 命中 3 红 3
+     CASTEL DEL MONTE - TORMARESCA TRENTANGELI ORGANIC 2020 0.75L 32.99 675843 ITA 
+     CASTEL DEL MONTE - TORMARESCA BOCCA DI LUPO 0.75L 109.99 148668 ITA 
+     CASTEL DEL MONTE RISERVA - RIVERA IL FALCONE 0.75L 34.99 883348 ITA 
+## delas-saint-esprit 德拉斯 圣灵 罗讷河谷红 | Delas Saint-Esprit Côtes-du-Rhône Rouge | 词 \bDELAS\b | 命中 5 红 5
+     COTES DU RHONE - DELAS ST ESPRIT 2017 0.75L 24.99 915470 FRA 
+     COTE ROTIE - DELAS HERMITAGE SEIGNEUR DE MAUGIRON 0.75L 105.99 480166 FRA 
+     SAINT JOSEPH - DELAS SAINTE EPINE 0.75L 90.99 480169 FRA 
+     SAINT JOSEPH - DELAS SAINTE EPINE 2015 0.75L 51.99 129646 FRA 
+     HERMITAGE - DELAS LES BESSARDS 2013 1.5L 415.99 316760 FRA 
+## ogier-artesis 奥吉尔 阿泰西斯 有机红 | Ogier Artésis Côtes du Rhône Rouge Bio | 词 OGIER|ARTESIS | 命中 1 红 1
+     COTE ROTIE - OGIER LA SERINE 0.75L 78.99 40145 FRA 
+## chanson-clos-des-feves 香颂 蚕豆园 伯恩一级园 | Chanson Beaune 1er Cru Clos des Fèves Monopole | 词 CHANSON|FEVES | 命中 1 红 1
+     BOURGOGNE PASSE TOUT GRAINS - CHANSON 0.75L 49.99 192562 FRA 
+## boisset-ursulines 布瓦塞 于尔叙勒 勃艮第黑皮诺 | Jean-Claude Boisset Bourgogne Pinot Noir Les Ursulines | 词 BOISSET|URSULINES | 命中 3 红 2
+     CLOS DE VOUGEOT - JC BOISSET 0.75L 470.99 345579 FRA 
+     POMMARD 1ER CRU LES ARVELETS - JC BOISSET 0.75L 135.99 229680 FRA 
+## brown-brothers-tarrango 布琅兄弟 塔兰戈 | Brown Brothers Tarrango | 词 BROWN BROTHERS|TARRANGO | 命中 1 红 0
+     CHARDONNAY - BROWN BROTHERS DEVILS CORNER 0.75L 34.99 226790 AUS Australia White Wine
+## cupcake-red-velvet 纸杯蛋糕 红丝绒 | Cupcake Vineyards Red Velvet | 词 CUPCAKE|RED VELVET | 命中 3 红 0
+     SAUVIGNON BLANC - CUPCAKE 0.75L 16.99 846766 NEW New Zealand White Wine
+     (REPACK) CHARDONNAY - CUPCAKE 0.75L 16.49 143776 UNI USA White Wine
+     CUPCAKE - PROSECCO DRY 0.75L 21.99 203489 ITA Prosecco Wine
+## castillo-de-almansa-reserva 阿尔曼萨城堡 珍藏 | Castillo de Almansa Reserva | 词 ALMANSA|PIQUERAS | 命中 1 红 1
+     ALMANSA - LAYA 0.75L 19.99 189902 SPA 
+## marani-saperavi-cabernet 玛拉尼 萨别拉维赤霞珠 | Marani Saperavi-Cabernet | 词 MARANI|SAPERAVI|TELAVI|TELIANI | 命中 1 红 1
+     SAPERAVI - GODORI 0.75L 17.49 688747 GEO 
+## massaya-gold-reserve 马萨雅 金标珍藏 | Massaya Gold Reserve | 词 MASSAYA|LEBANON|MUSAR|KSARA | 命中 1 红 1
+     CHATEAU MUSAR 2015 0.75L 79.99 420869 LEB 
+## joguet-dioterie 乔杰特 迪奥特利园 | Charles Joguet Chinon Clos de la Dioterie | 词 JOGUET|DIOTERIE|CHINON | 命中 3 红 2
+     CHINON - DOMAINE DE L'R LE CANAL DES GRANDS PIECES 2023 0.75L 30.99 11043 FRA 
+     CHINON - BEATRICE ET PASCAL LAMBERT TERRASSES 0.75L 34.99 452560 FRA 
+## baudry-grezeaux 博德里 希农 格雷佐 | Bernard Baudry Chinon Les Grézeaux | 词 BAUDRY|GREZEAUX|CHINON | 命中 3 红 2
+     CHINON - DOMAINE DE L'R LE CANAL DES GRANDS PIECES 2023 0.75L 30.99 11043 FRA 
+     CHINON - BEATRICE ET PASCAL LAMBERT TERRASSES 0.75L 34.99 452560 FRA 
+## cantine-notaio 公证人酒窖 登记簿 | Cantine del Notaio Il Repertorio Aglianico del Vulture | 词 NOTAIO|REPERTORIO|AGLIANICO | 命中 2 红 2
+     AGLIANICO DEL VULTURE - BASILISCO TEODOSIO 2021 0.75L 24.99 783498 ITA 
+     AGLIANICO DEL VULTURE - SIIR SAN MARTINO 0.75L 35.99 282263 ITA 
+## martinborough-te-tera 马丁堡庄园 特特拉 黑皮诺 | Martinborough Vineyard Te Tera Pinot Noir | 词 MARTINBOROUGH|TE TERA | 命中 1 红 0
+     SAUVIGNON BLANC - CRAGGY RANGE TE MUNA MARTINBOROUGH 0.75L 31.99 614420 NEW New Zealand White Wine
+## herencia-carmenere 胜卡罗 遗产 佳美娜 | Santa Carolina Herencia Carmenère | 词 HERENCIA|SANTA CAROLINA | 命中 7 红 4
+     CABERNET SAUVIGNON - SANTA CAROLINA PACTO CACHAPOAL 2022 0.75L 14.99 476799 CHI 
+     RED BLEND - SANTA CAROLINA 150 ANNIVERSARY 0.75L 22.97 241362 CHI 
+     CABERNET SAUVIGNON - SANTA CAROLINA GRAN RESERVA 2022 0.75L 14.99 310092 CHI 
+     CARMENERE - SANTA CAROLINA PACTO LOS LINGUES 2023 0.75L 19.99 476802 CHI 
+## umani-ronchi-cumaro 乌曼尼隆基 库马罗 | Umani Ronchi Cùmaro Conero Riserva | 词 UMANI|CUMARO|CONERO | 命中 2 红 1
+     MARCHE SANGIOVESE - UMANI RONCHI MEDORO 0.75L 14.99 113592 ITA 
+## elena-fucci-titolo 埃琳娜福奇 蒂托洛 | Elena Fucci Titolo Aglianico del Vulture | 词 FUCCI|TITOLO|VULTURE | 命中 2 红 2
+     AGLIANICO DEL VULTURE - BASILISCO TEODOSIO 2021 0.75L 24.99 783498 ITA 
+     AGLIANICO DEL VULTURE - SIIR SAN MARTINO 0.75L 35.99 282263 ITA 
+## bessa-enira 贝萨谷 埃尼拉 | Bessa Valley Enira | 词 BESSA|ENIRA|BULGARIA | 命中 1 红 1
+     HERMITAGE - DELAS LES BESSARDS 2013 1.5L 415.99 316760 FRA 
+## tvrdos-vranac 特夫尔多什修道院 威尔娜 | Tvrdoš Vranac | 词 TVRDOS|VRANAC | 命中 1 红 1
+     VRANAC - PLANTAZE 0.75L 14.99 495085 MON 
+## mars-hosaka-bailey-a 玛尔斯山梨 穗坂 贝利A麝香 | Mars Hosaka Muscat Bailey A Cold Maceration | 词 \bMARS\b|HOSAKA|BAILEY | 命中 13 红 0
+     BAILEYS - ORIGINAL IRISH CREAM 0.2L 11.79 393678 IRE Cream/Dairy Liqueurs
+     BAILEYS - STRAWBERRIES AND CREAM 0.75L 28.99 209638 IRE Cream/Dairy Liqueurs
+     BAILEYS - CHOCOLATE 0.75L 33.49 318640 IRE Cream/Dairy Liqueurs
+     BAILEYS - ORIGINAL IRISH CREAM 1.75L 61.99 193490 IRE Cream/Dairy Liqueurs
+     BAILEYS - COUPE GIFT PACK 0.75L 32.97 271542 IRE Cream/Dairy Liqueurs
+     BAILEYS - ORIGINAL IRISH CREAM 0.05L 4.49 554204 IRE Cream/Dairy Liqueurs
+     BAILEYS - ORIGINAL IRISH CREAM 0.75L 32.49 5959 IRE Cream/Dairy Liqueurs
+     BAILEYS - ESPRESSO CREME 0.75L 33.49 85749 IRE Cream/Dairy Liqueurs
+     BAILEYS - ORIGINAL IRISH CREAM 0.375L 19.49 74393 IRE Cream/Dairy Liqueurs
+## las-moras-shiraz 拉斯莫拉斯 黑标 西拉 | Finca Las Moras Black Label Syrah | 词 LAS MORAS | 命中 2 红 1
+     TANNAT - FINCA LAS MORAS RESERVA 0.75L 13.97 104018 ARG 
+## aranjuez-tannat 阿兰胡埃斯 丹娜 | Bodega Aranjuez Tannat | 词 ARANJUEZ|BOLIVIA|^TANNAT | 命中 3 红 3
+     TANNAT - FINCA LAS MORAS RESERVA 0.75L 13.97 104018 ARG 
+     TANNAT - FELIX LAVAQUE QUARA CAFAYATE 0.75L 14.49 218175 ARG 
+     TANNAT - BODEGA GARZON RESERVA 0.75L 24.99 199810 URU 
+## bannockburn-pinot 班诺克本 黑皮诺 | Bannockburn Vineyards Pinot Noir Geelong | 词 BANNOCKBURN | 命中 1 红 1
+     PINOT NOIR - FELTON ROAD BANNOCKBURN 0.75L 94.99 391511 NEW 
+## gelin-fixin 热兰 菲克桑 | Domaine Pierre Gelin Fixin | 词 GELIN|FIXIN | 命中 4 红 4
+     FIXIN LES CRAIS - DOMAINE DENIS BERTHAUT 2010 0.75L 54.99 718999 FRA 
+     FIXIN - ALBERT BICHOT 2020 0.75L 68.99 250732 FRA 
+     FIXIN 1ER CLOS DU CHAPITRE - PATRIARCHE 0.75L 65.99 328768 FRA 
+     FIXIN 1ER CLOS DE LA PERRIERE MONOPOLE - ALBERT BICHOT 2018 0.75L 105.99 224439 FRA 
+## mongeard-echezeaux 蒙雅穆涅雷 埃雪索 | Domaine Mongeard-Mugneret Échezeaux Grand Cru | 词 MONGEARD|MUGNERET|ECHEZEAUX | 命中 2 红 2
+     NUIT ST GEORGES "AUX BOUDOTS" - DOMAINE MONGEARD MUGNERET 0.75L 169.99 8100 FRA 
+     ECHEZEAUX GRAND CRU - DOMAINE JACQUES PRIEUR 2018 0.75L 730 67496 FRA 
+## liger-belair-la-romanee 里贝伯爵 罗曼尼园 | Domaine du Comte Liger-Belair La Romanée | 词 LIGER|LA ROMANEE | 命中 7 红 6
+     CORTONS LES RENARDES - THIBAULT LIGER BELAIR 2011 0.75L 165.99 48926 FRA 
+     BOURGOGONE - THIBAULT LIGER-BELAIR LES DEAUX TERRES 2019 0.75L 51.99 155832 FRA 
+     NUITS ST. GEORGES - THIBAULT LIGER BELAIR 1ER LES SAINT 0.75L 269.99 406722 FRA 
+     CLOS VOUGEOT - LIGER BELAIR GRAND CRU 0.75L 405.99 406725 FRA 
+     NUITS ST GEORGES - THIBAULT LIGER-BELAIR LA CHARMOTTE 2019 0.75L 185.99 874404 FRA 
+     CHARMES CHAMBERTIN - THIBAULT LIGER BELAIR 2019 0.75L 525 86830 FRA 
+## latour-aloxe-corton 路易拉图 阿罗克斯-科尔登 | Louis Latour Aloxe-Corton Domaine Latour | 词 ALOXE | 命中 4 红 4
+     ALOXE CORTON 1ER LES VALOZIERES - GERARD JULIEN 0.75L 105.99 423076 FRA 
+     ALOXE CORTON - MAISON A GOICHOT 0.75L 80.99 421423 FRA 
+     ALOXE CORTON - MICHEL MALLARD 2006 1.5L 389.99 459076 FRA 
+     ALOXE CORTON 1ER LES CHAILLOTS - LOUIS LATOUR 2020 0.75L 155.99 459209 FRA 
+## cayuse-cailloux-syrah 卡尤斯 石子园 西拉 | Cayuse Vineyards Cailloux Vineyard Syrah | 词 CAYUSE|CAILLOUX | 命中 1 红 0
+     PETIT CHABLIS - PASCAL BOUCHARD BLANCS CAILLOUX 0.75L 35.99 864280 FRA France White Wine
+## bleasdale-mainsail-malbec 布里斯代尔 主帆 马尔贝克 | Bleasdale Mainsail Malbec | 词 BLEASDALE|MAINSAIL | 命中 1 红 1
+     CABERNET SAUVIGNON MERLOT - WILD PLUM BLEASDALE 2019 0.75L 19.99 92233 AUS 
+## terrunyo-carmenere 干露 园中园 佳美娜 | Terrunyo Carmenere | 词 TERRUNYO | 命中 1 红 1
+     CABERNET SAUVIGNON - CONCHA Y TORO TERRUNYO PIRQUE 2021 0.75L 56.99 413252 CHI 
+没命中 86 ['tertre-roteboeuf', 'martet-reserve-famille', 'hedong-root-syrah', 'lisi-family-reserve', 'luoshan-618', 'changyu-rena-r388-syrah', 'zhongfei-marselan', 'xiangdu-anthony-cabernet', 'silk-road-birds-nest-petit-verdot', 'guofeng-max-cabernet', 'qilian-legend-pinot-noir', 'grace-tasya-marselan', 'amethyst-classic-marselan', 'langes-coast-marselan', 'bolongbao-organic', 'nine-peaks-qi', 'junding-selection', 'shangri-la-holy-land', 'sula-dindori-shiraz', 'sula-rasa-cabernet', 'baron-de-lestac', 'roche-mazet', 'ceretto-bernardot', 'ventisquero-explorador-cabernet', 'huadong-cellar-five-cabernet', 'fengshou-huailai-cabernet', 'yuma-rongyao-cabernet', 'leirenshou-r5-gernischt', 'taiyanghun-meili-cabernet', 'guofei-cabernet', 'fangxiang-merlot', 'wunvshan-jiqing', 'st-hugo-cabernet', 'castillo-de-molina-cabernet', 'clerico-ciabot', 'voerzio-barolo', 'burlotto-pelaverga', 'petrolo-galatrona', 'volpaia-cc', 'bryant-family', 'scarecrow', 'corison', 'kalleske', 'katnook-cabernet', 'kilikanoon', 'giaconda', 'voyager-cabernet', 'trevallon', 'montevetrano', 'clos-obac', 'chryseia-post-scriptum', 'williams-selyem', 'peter-michael-pavots', 'saxum', 'tablas-creek', 'stonecroft-syrah', 'black-estate-home-pinot', 'rust-en-vrede', 'bouchard-finlayson', 'viu-manent', 'cousino-macul-antiguas', 'matetic-eq', 'neyen', 'auswan-consul-30', 'tarrawarra-pinot-noir', 'terre-bianche-rossese', 'valle-pradinhos', 'douloufakis-dafnios', 'dougos-rapsani', 'zambartas-maratheftiko', 'kavaklidere-kalecik-karasi', 'khvanchkara', 'zorah-karasi', 'monsoon-valley-shiraz', 'dr-frank-cabernet-franc', 'henry-of-pelham-baco', 'manso-de-velasco', 'el-esteco-chanar-punco', 'cederberg-shiraz', 'stonyridge-larose', 'fiamberti-solenga', 'aphros-vinhao', 'cain-five', 'guanyi-marselan', 'dongfang-yuxing-marselan', 'k-vintners-powerline-syrah']

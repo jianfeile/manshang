@@ -1,0 +1,909 @@
+[
+ {
+  "id": "w-danbury-ridge-pinot",
+  "seq": null,
+  "zh": "丹伯里岭 黑皮诺",
+  "short": "丹伯里岭黑皮诺",
+  "aka": [
+   "丹伯里山脊"
+  ],
+  "name": "Danbury Ridge Pinot Noir",
+  "maker": "Danbury Ridge Wine Estate",
+  "mz": "丹伯里岭酒庄",
+  "reg": "gb-essex",
+  "cls": "",
+  "rk": [],
+  "tier": "新锐",
+  "gr": [
+   "黑皮诺"
+  ],
+  "abv": "12–13.5",
+  "lev": [
+   2.5,
+   2.5,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "黑樱桃",
+   "李子",
+   "花香",
+   "甜香料"
+  ],
+  "depth": 2.5,
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2018,
+  "y1": 2023,
+  "type": "nz",
+  "now": {
+   "p": 42.95,
+   "c": "GBP",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "NY Wines（英国酒铺）",
+   "u": "https://www.nywines.co.uk/search?q=danbury+ridge"
+  },
+  "ps": [
+   {
+    "p": 38.83,
+    "c": "GBP",
+    "v": 2023,
+    "d": "2026-12-25",
+    "s": "NY Wines（英国酒铺）",
+    "u": "https://www.nywines.co.uk/search?q=danbury+ridge",
+    "k": "6 瓶整箱折单瓶"
+   }
+  ],
+  "text": {
+   "one": "英国也酿得出红酒，产地就在伦敦东北边的埃塞克斯，用的是黑皮诺。",
+   "what": [
+    "酒庄在丹伯里村，属于埃塞克斯郡的克劳奇谷。英国酒庄多半做起泡酒，跟着香槟走；这家先做的是不带气泡的黑皮诺和霞多丽，2024 年才添了起泡酒。",
+    "这一款是庄园的平常款。瓶上多写了 Sleipnir Block 或 River Valley 的，是单独一块地的黑皮诺，别弄混；写 Octagon Block 的是白葡萄酒。"
+   ],
+   "money": [
+    "英国的酒铺卖 2023 年份 42.95 镑一瓶，买整箱 6 瓶是 233 镑，摊下来不到 39 镑。",
+    "酒庄 2021 年才有酒卖，酿酒的房子也是 2019 年刚盖好的，酒还要在橡木桶里放 16 个月。图便宜就别选它。"
+   ],
+   "now": [
+    "2023 年份眼下已经能开，果子味正鲜。不急的话放到 2027 至 2030 年，涩味会更软，还会多出点蘑菇味。2033 年前要喝完。"
+   ],
+   "get": "英国的酒铺有现货，单瓶、整箱都卖。",
+   "nose": "花香明显，跟着是红果子、李子和黑樱桃。",
+   "mouth": "身子偏轻，酸明显，涩味又细又软，果子味里带一点香料。",
+   "end": "酸味收尾，嘴里清爽，还剩一点香料味。",
+   "cmp": "路子跟路易亚都的勃艮第黑皮诺很近，都是酸明显、颜色浅。它稍厚一点，涩也多一点点。",
+   "land": [
+    "这块地原先是农田，当地人嫌它又瘦又干，冬天潮的时候拿来练赛马还行，种粮食不成。葡萄倒不怕地瘦。",
+    "动手前，这家人先把庄园的小气候和土都摸了一遍，再挑适合这条谷的黑皮诺。同是黑皮诺也分好多种苗，这儿多数用德国来的。"
+   ],
+   "food": [
+    [
+     "盐水鸭",
+     "鸭肉咸鲜带油，它的酸正好解腻。"
+    ],
+    [
+     "香菇滑鸡",
+     "香菇的味跟黑皮诺合得来，鸡肉也不会给盖住。"
+    ],
+    [
+     "煎三文鱼",
+     "鱼油厚，涩又少，不会吃出腥味。"
+    ],
+    [
+     "水煮牛肉（别配）",
+     "又麻又辣，这么轻的酒一口就没影了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-jadot-bourgogne",
+     "勃艮第的平常款，更好买"
+    ],
+    [
+     "w-meyer-naekel-spaetburgunder",
+     "德国阿尔的，也是冷地方"
+    ],
+    [
+     "w-tolpuddle-pinot-noir",
+     "塔斯马尼亚的，也是凉地方"
+    ],
+    [
+     "w-cono-sur-bicicleta-pinot-noir",
+     "花小钱先认认黑皮诺"
+    ]
+   ],
+   "label": [
+    [
+     "Danbury Ridge",
+     "酒庄名，丹伯里是村名，ridge 是山脊"
+    ],
+    [
+     "Pinot Noir",
+     "黑皮诺，葡萄的名字"
+    ],
+    [
+     "Crouch Valley",
+     "克劳奇谷，埃塞克斯郡里种葡萄的一条谷"
+    ]
+   ],
+   "story": [
+    "迈克尔和希瑟·邦克夫妇早年住在亚洲，1987 年搬回埃塞克斯，在丹伯里村落脚。种葡萄的念头，是跟朋友在自家地里散步时冒出来的。",
+    "2014 年种下头一块地，2016 年头一回采收。两个女儿贾宁和索菲也一起干。2025 年又跟杜洛谢酒庄（Domaine Duroché）签了合作。"
+   ],
+   "src": [
+    [
+     "丹伯里岭官网：我们的故事",
+     "https://www.danburyridge.com/our-story"
+    ],
+    [
+     "丹伯里岭官网：庄园款",
+     "https://www.danburyridge.com/estate-wines"
+    ],
+    [
+     "丹伯里岭官网：单一园的酒",
+     "https://www.danburyridge.com/single-vineyard-wines"
+    ],
+    [
+     "NY Wines（英国酒铺）：价钱",
+     "https://www.nywines.co.uk/search?q=danbury+ridge"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2023 年份单瓶 42.95 镑，有货；整箱 6 瓶 233 镑，折 38.83 镑一瓶。页面没标瓶子大小，也没写含不含税，按英国零售惯例当 750 毫升含税",
+    "https://www.nywines.co.uk/search?q=danbury+ridge"
+   ],
+   [
+    "酒精度没查到，12–13.5 是照英国黑皮诺一般的范围估的",
+    "估的"
+   ],
+   [
+    "2023 年份庄园黑皮诺：红果子、花香、李子、黑樱桃、柔和香料，单宁细软，橡木桶 16 个月（酒庄页上引的几位酒评人的说法）；轻重、酸是按英国黑皮诺一般的样子定的",
+    "https://www.danburyridge.com/estate-wines"
+   ],
+   [
+    "2013 年做完小气候和土壤研究，2014 年头一次种藤，2016 年头一次采收，2017 年种 Sleipnir，2019 年酒庄建成，2021 年头一批酒上市，2025 年签杜洛谢合作",
+    "https://www.danburyridge.com/our-story"
+   ],
+   [
+    "邦克夫妇 Michael、Heather 和女儿 Janine、Sophie；1987 年从亚洲回到埃塞克斯，住丹伯里村；当地农民说地又瘦又干，适合冬天潮湿时练赛马",
+    "https://www.danburyridge.com/our-story"
+   ],
+   [
+    "庄园多数用德国品系，Sleipnir 用第戎 777；Octagon Block 是霞多丽",
+    "https://www.danburyridge.com/single-vineyard-wines"
+   ],
+   [
+    "y0 取 2018 是估的",
+    "估的"
+   ],
+   [
+    "2024 年出了起泡酒",
+    "https://www.danburyridge.com/our-story"
+   ]
+  ]
+ },
+ {
+  "id": "w-dr-frank-cabernet-franc",
+  "seq": null,
+  "zh": "弗兰克博士 手指湖 品丽珠",
+  "short": "弗兰克品丽珠",
+  "aka": [
+   "五指湖品丽珠",
+   "康斯坦丁弗兰克博士"
+  ],
+  "name": "Dr. Konstantin Frank Cabernet Franc",
+  "maker": "Dr. Konstantin Frank",
+  "mz": "弗兰克博士酒庄",
+  "reg": "us-ny-fingerlakes",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "品丽珠"
+  ],
+  "abv": "13",
+  "lev": [
+   3,
+   2.5,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "蓝莓",
+   "黑加仑",
+   "紫罗兰",
+   "白胡椒",
+   "雪松"
+  ],
+  "depth": 3,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2016,
+  "y1": 2023,
+  "type": "loire",
+  "text": {
+   "one": "纽约州不光有纽约市，往里走的湖区也产酒，这瓶品丽珠就种在湖边。",
+   "what": [
+    "手指湖在纽约州偏西的地方，一排又细又长的湖，跟尼亚加拉瀑布同在一个州。弗兰克博士酒庄守着其中的库卡湖，这款的葡萄来自两处园子。",
+    "品丽珠是赤霞珠的亲戚，熟得早，身子也轻，冷地方种它比种赤霞珠稳当。"
+   ],
+   "money": [
+    "酒庄网上卖的酒，便宜的 19.99 美元，贵的 59.99 美元。",
+    "这款在法国橡木桶里放了 16 个月，五分之一是新桶。新桶贵，成本比不进桶的酒高。"
+   ],
+   "now": [
+    "2023 年份这会儿喝正好，果子味足，涩也细，这个状态能保持到 2029 年。再往后果味慢慢退，土味冒出来，别拖过 2032 年。"
+   ],
+   "get": "主要在美国卖，酒庄网站上有这款，国内不好碰上。",
+   "nose": "先是紫罗兰和蓝莓，再是黑加仑，后头带点白胡椒和雪松。",
+   "mouth": "不轻不重，酸很提神，满口红果子味，还有一丝泥土味，涩味细。",
+   "end": "留得挺久，先是清爽的酸，再是一点香料味。",
+   "cmp": "张裕解百纳也有紫罗兰香。这瓶酸一些，青椒味少，多了白胡椒。两款都不厚，涩得差不多。",
+   "land": [
+    "湖边的土很浅，底下全是一片片的页岩。酒庄说，酒里的酸就是打这儿来的，喝着才这么利落。",
+    "2023 年 5 月中旬来了一场冻害，芽冻掉一到五成，酒庄说这种事百年才碰上一回。剩下的芽少，果子反倒更浓。"
+   ],
+   "food": [
+    [
+     "孜然烤排骨",
+     "猪肉不膻，它的酸能解油，胡椒味也接得上。"
+    ],
+    [
+     "小鸡炖蘑菇",
+     "蘑菇的土味跟它对路，鸡肉也压不住它。"
+    ],
+    [
+     "番茄牛腩",
+     "番茄酸，得找个酸度够的酒，它就够。"
+    ],
+    [
+     "玛格丽特披萨",
+     "酒庄自己推荐的，番茄的酸跟它合拍。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-butte-bourgueil",
+     "法国卢瓦尔的品丽珠，也是凉地方"
+    ],
+    [
+     "w-longting-cabernet-franc",
+     "山东蓬莱的品丽珠，国内好找"
+    ],
+    [
+     "w-taluau-saint-nicolas",
+     "也是卢瓦尔的，更平价"
+    ],
+    [
+     "w-gran-enemigo-gualtallary",
+     "阿根廷高山上的品丽珠，浓得多"
+    ]
+   ],
+   "label": [
+    [
+     "Dr. Konstantin Frank",
+     "创办人的名字，酒庄就叫这个"
+    ],
+    [
+     "Cabernet Franc",
+     "品丽珠，跟赤霞珠 Cabernet Sauvignon 是两种葡萄"
+    ],
+    [
+     "Finger Lakes",
+     "手指湖，产区名"
+    ],
+    [
+     "Keuka Lake",
+     "库卡湖，手指湖里的一个"
+    ]
+   ],
+   "story": [
+    "创办人康斯坦丁·弗兰克 1958 年在这儿种下黑皮诺，酒庄说那批藤的年纪在美国排得上第二。1960 年代初，他又把格鲁吉亚的萨佩拉维葡萄带进了手指湖。",
+    "这款品丽珠有一部分藤是 1974 年种的。另一处园子 1990 年由酒庄头一任葡萄园经理沃尔特·沃尔兹种下，现在管园子的是他儿子埃里克，也是弗兰克的孙辈。"
+   ],
+   "src": [
+    [
+     "弗兰克博士酒庄：2023 年份品丽珠",
+     "https://www.drfrankwines.com/wine/cabernet-franc/"
+    ],
+    [
+     "弗兰克博士酒庄：全部酒款",
+     "https://www.drfrankwines.com/our-wines/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2023 年份，酒精度 13，标 Finger Lakes；葡萄来自 Keuka Estate 和 Eric Volz 两处园子",
+    "https://www.drfrankwines.com/wine/cabernet-franc/"
+   ],
+   [
+    "法国橡木桶 16 个月，20% 新桶（单品页；酒款列表页写的是 18 个月，照单品页写）",
+    "https://www.drfrankwines.com/wine/cabernet-franc/"
+   ],
+   [
+    "味道：紫罗兰、蓝莓、黑加仑、白胡椒、雪松，中等酒体，酸度清爽，单宁细",
+    "https://www.drfrankwines.com/wine/cabernet-franc/"
+   ],
+   [
+    "2023 年 5 月中旬冻害，芽损失 10%–50%，酒庄说百年一遇；土浅，页岩多",
+    "https://www.drfrankwines.com/wine/cabernet-franc/"
+   ],
+   [
+    "Keuka Estate 的品丽珠种于 1974、1997、1999 年；Eric Volz 园 1990 年由 Walter Volz 种下，他是首任葡萄园经理；配餐有玛格丽特披萨",
+    "https://www.drfrankwines.com/wine/cabernet-franc/"
+   ],
+   [
+    "1958 年种黑皮诺，酒庄称是美国第二老的黑皮诺藤；1960 年代初引进萨佩拉维；酒款列表的价格筛选范围 19.99 到 59.99 美元",
+    "https://www.drfrankwines.com/our-wines/"
+   ],
+   [
+    "这一款的单瓶价没查到，酒庄页面没显示",
+    "https://www.drfrankwines.com/wine/cabernet-franc/"
+   ],
+   [
+    "y0 取 2016 是估的",
+    "估的"
+   ]
+  ]
+ },
+ {
+  "id": "w-barboursville-octagon",
+  "seq": null,
+  "zh": "巴伯斯维尔 八角",
+  "short": "巴伯斯维尔八角",
+  "aka": [],
+  "name": "Barboursville Vineyards Octagon",
+  "maker": "Barboursville Vineyards",
+  "mz": "巴伯斯维尔酒庄",
+  "reg": "us-va-monticello",
+  "cls": "",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "梅洛",
+   "品丽珠",
+   "小维多"
+  ],
+  "pct": [
+   64,
+   21,
+   15
+  ],
+  "pctv": "2021 年份",
+  "abv": "13.5",
+  "lev": [
+   3.5,
+   3,
+   3.5,
+   3
+  ],
+  "kw": [
+   "蓝莓",
+   "黑加仑",
+   "鲜花",
+   "干草药"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0,
+  "vin": 2021,
+  "y0": 2010,
+  "y1": 2021,
+  "type": "right-gc",
+  "now": {
+   "p": 75,
+   "c": "USD",
+   "v": 2021,
+   "d": "2026-12-25",
+   "s": "酒庄官网",
+   "u": "https://www.bbvwine.com/wines/octagon/",
+   "tx": 0
+  },
+  "geo": [
+   38.16,
+   -78.277
+  ],
+  "text": {
+   "one": "美国不只加州出红酒，这瓶来自弗吉尼亚，梅洛当家，走波尔多的路子。",
+   "what": [
+    "弗吉尼亚在东海岸，紧挨着首都华盛顿，跟加州隔着整个美国。这家酒庄在州中部的蒙蒂塞洛产区，八角是它的招牌酒。",
+    "2021 年份梅洛占 64%，剩下的是品丽珠和小维多，三样都是波尔多常用的葡萄。"
+   ],
+   "money": [
+    "酒庄卖 75 美元一瓶，是 2021 年份。美国的标价一般不含税，结账时还要加一点。",
+    "酒庄说只有好年份才做八角，2003 年就空了一年。酒要在法国小橡木桶里放 12 个月，四成是新桶。"
+   ],
+   "now": [
+    "2021 年份现在就能开，只是还嫩，要喝就提前一个多小时倒出来。2032 到 2044 年是好时候。酒庄说能在酒窖里放 30 年，也就是到 2051 年。"
+   ],
+   "get": "酒庄网店直接卖。国内难见，去弗吉尼亚玩可以上门带一瓶。",
+   "nose": "蓝莓和黑加仑，夹着花香，还有一点晒干的草药味。",
+   "mouth": "中等厚，涩味细滑，酸让它喝着清爽，一点不腻。",
+   "end": "收得干净，草药味慢慢散掉。",
+   "cmp": "没有蒙特斯欧法那么稠，少了咖啡和烟熏味，酸多一点，多出来的是花香和草药。",
+   "land": [
+    "酒庄自己拿波尔多的波美侯来比，那儿也以梅洛出名：两边都是黏土，季节也差不多。黏土存得住水，梅洛正好喜欢。",
+    "2021 年从 8 月 14 日采到 9 月 21 日，前后五个多礼拜。几种葡萄熟得有早有晚，各等各的。"
+   ],
+   "food": [
+    [
+     "黄焖羊肉",
+     "酒庄自己也推羊肉，草药味能压膻。"
+    ],
+    [
+     "红酒炖牛小腿",
+     "筋多汁浓，梅洛的软劲接得上。"
+    ],
+    [
+     "梅菜扣肉",
+     "肉肥，要靠它的酸和涩来刮油。"
+    ],
+    [
+     "橄榄烧鸡",
+     "酒庄的配法，还拿这酒一起炖。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-gazin",
+     "波美侯的正主，也是梅洛当家"
+    ],
+    [
+     "w-duckhorn-napa-merlot",
+     "加州的梅洛，更熟更甜"
+    ],
+    [
+     "w-canaan-mastery-merlot",
+     "河北怀来的梅洛，国内好买"
+    ],
+    [
+     "w-black-hills-nota-bene",
+     "加拿大的波尔多式混酿"
+    ]
+   ],
+   "label": [
+    [
+     "Octagon",
+     "八角形，说的是老宅里那间客厅"
+    ],
+    [
+     "Barboursville Vineyards",
+     "酒庄名，也是所在的小地方的名字"
+    ],
+    [
+     "Virginia",
+     "弗吉尼亚州"
+    ],
+    [
+     "Monticello",
+     "蒙蒂塞洛，酒庄所在的产区"
+    ]
+   ],
+   "story": [
+    "庄园里有座老宅，1814 到 1822 年盖的，主人是当过州长的詹姆斯·巴伯。图纸是他的朋友、美国前总统杰斐逊出的，正中一间八角客厅，酒名就从这儿来。杰斐逊自己也种过欧洲葡萄，没成。",
+    "1976 年，意大利人詹尼·佐宁来这儿建酒庄；1990 年，卢卡·帕斯基纳来做顾问，后来当了总酿酒师。八角头一回做是 1991 年。2026 年 3 月酒庄换了东家，新东家没露名字，帕斯基纳还在管。"
+   ],
+   "src": [
+    [
+     "巴伯斯维尔官网：八角",
+     "https://www.bbvwine.com/wines/octagon/"
+    ],
+    [
+     "维基百科（英文）：巴伯斯维尔酒庄",
+     "https://en.wikipedia.org/wiki/Barboursville_Vineyards"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2021 年份 750 毫升 75 美元（美国标价，未含税）",
+    "https://www.bbvwine.com/wines/octagon/"
+   ],
+   [
+    "2021 年份梅洛 64%、品丽珠 21%、小维多 15%，酒精度 13.5",
+    "https://www.bbvwine.com/wines/octagon/"
+   ],
+   [
+    "法国橡木小桶 12 个月，40% 新桶；酒庄写 Cellar life 30 years",
+    "https://www.bbvwine.com/wines/octagon/"
+   ],
+   [
+    "味道：蓝莓、黑加仑、鲜花、干草药，中等酒体，单宁丝滑，收尾干净；拿波美侯的黏土作比；2021 年 8 月 14 日到 9 月 21 日采收",
+    "https://www.bbvwine.com/wines/octagon/"
+   ],
+   [
+    "名字取自杰斐逊给巴伯州长宅子设计的八角客厅；配餐有炖小牛腿、羊排、黑橄榄炖鸡",
+    "https://www.bbvwine.com/wines/octagon/"
+   ],
+   [
+    "1976 年 Gianni Zonin 创办；宅子 1814–1822 年；八角 1991 年头一次做，1995 年再做，1998 年起常做，2003 年没做；Paschina 1990 年来做顾问；2026 年 3 月卖给投资人；庄园 350 公顷，葡萄园 49 公顷；在 Monticello AVA 里；坐标 38.160, -78.277",
+    "https://en.wikipedia.org/wiki/Barboursville_Vineyards"
+   ],
+   [
+    "杰斐逊种欧洲葡萄没成",
+    "https://en.wikipedia.org/wiki/Barboursville_Vineyards"
+   ],
+   [
+    "酒庄页没写酒标上印的产区，挂蒙蒂塞洛是照维基说的酒庄位置；y0 取 2010 是估的",
+    "https://en.wikipedia.org/wiki/Barboursville_Vineyards"
+   ],
+   [
+    "酒庄说现在就能喝，还会继续变化，酒窖里能放 30 年；适饮期按 2026 到 2051 年写。只在好年份做",
+    "https://www.bbvwine.com/wines/octagon/"
+   ]
+  ],
+  "win": [
+   5,
+   30
+  ],
+  "winb": "酒庄"
+ },
+ {
+  "id": "w-7-deadly-zins",
+  "seq": null,
+  "zh": "七宗罪 仙粉黛",
+  "short": "七宗罪仙粉黛",
+  "aka": [
+   "Seven Deadly Zins",
+   "七宗罪老藤仙粉黛"
+  ],
+  "name": "7 Deadly Zins Old Vine Zinfandel Lodi",
+  "maker": "7 Deadly Wines",
+  "mz": "七宗罪",
+  "reg": "us-lodi",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "仙粉黛"
+  ],
+  "abv": "14.9",
+  "lev": [
+   3.5,
+   2,
+   2.5,
+   4.5
+  ],
+  "kw": [
+   "黑樱桃",
+   "草莓酱",
+   "黑胡椒",
+   "焦糖",
+   "皮革"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2017,
+  "y1": 2023,
+  "type": "us-mid",
+  "now": {
+   "p": 13.99,
+   "c": "USD",
+   "d": "2026-12-25",
+   "s": "ABC Fine Wine & Spirits（美国佛州连锁）",
+   "u": "https://abcfws.com/7-deadly-zins/585505",
+   "tx": 0,
+   "k": "建议零售价"
+  },
+  "ps": [
+   {
+    "p": 24.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "加州洛代的老藤仙粉黛，果味像草莓酱，喝着软，酒劲可不小。",
+   "what": [
+    "洛代在旧金山往东的内陆平地上，种仙粉黛出名。七宗罪是个牌子，归美国的大酒业公司 The Wine Group，葡萄从洛代各处的园子收来。",
+    "仙粉黛是加州种得很多的黑皮葡萄，酿出来果味重，常带胡椒味。官网把这款叫洛代老藤仙粉黛，老藤就是年纪大的葡萄藤。"
+   ],
+   "money": [
+    "美国连锁酒铺标 13.99 美元，折下来一百块上下，加拿大 BC 省的专卖店卖 24.99 加元，都没算税。",
+    "这酒不靠放，买的时候看一眼瓶上的年份，挑近两三年的。放旧了的，便宜也别要。"
+   ],
+   "now": [
+    "2023 年份正当喝，2029 年以前果子味都足。拖过 2031 年，樱桃味淡了，剩下的酒劲会显得冲。"
+   ],
+   "get": "美国的连锁酒铺、加拿大的专卖店都摆着，不用抢。",
+   "nose": "焦糖、皮革和烤木头的味道在前，底下是黑樱桃。",
+   "mouth": "软，几乎不涩，熟得像草莓酱，带点胡椒味。果味甜熟，其实是不甜的干型酒。",
+   "end": "滑，咽下去喉咙发热，还留一点香料味。",
+   "cmp": "喜欢黄尾袋鼠西拉的多半也喜欢它：一样软，一样不涩。它厚一点，多一股胡椒味，14.9 度，劲大一截。",
+   "land": [
+    "加州内陆夏天太阳毒，葡萄晒得透，糖攒得足。发酵时糖变成酒精，就有了 14.9 度，也有了那股果酱似的熟味。"
+   ],
+   "food": [
+    [
+     "牛肉汉堡",
+     "肉汁和烤焦的边配胡椒味，店里也这么推荐。"
+    ],
+    [
+     "蜜汁叉烧",
+     "甜咸口的肉，正需要果味重的酒来接。"
+    ],
+    [
+     "酱爆鸭丁",
+     "鸭子油大，酱又浓，它不会给盖过去。"
+    ],
+    [
+     "清蒸鱼（别配）",
+     "酒劲大、味道重，鱼的鲜味全没了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-bogle-old-vine-zinfandel",
+     "也是加州老藤仙粉黛，也便宜"
+    ],
+    [
+     "w-ridge-lytton-springs",
+     "仙粉黛的讲究版，能放，也贵"
+    ],
+    [
+     "w-apothic-red",
+     "加州的混酿，更甜，酒劲小两格"
+    ],
+    [
+     "w-yellow-tail-shiraz",
+     "酒劲小些，国内到处有"
+    ]
+   ],
+   "label": [
+    [
+     "7 Deadly Zins",
+     "拿英文“七宗罪”开的玩笑，把 Sins 改成了 Zins"
+    ],
+    [
+     "Zinfandel",
+     "仙粉黛，美国人爱简称 Zin"
+    ],
+    [
+     "Old Vine",
+     "老藤，说的是葡萄藤年纪大"
+    ],
+    [
+     "Lodi",
+     "洛代，产区名"
+    ]
+   ],
+   "story": [
+    "名字是个谐音。英文里七宗罪叫 seven deadly sins，仙粉黛的小名是 Zin，换一个字母，罪就成了酒。这个牌子还卖混酿红和赤霞珠，一样顶着七宗罪的名头。背后的 The Wine Group 是 1981 年成立的，手里牌子一大串。"
+   ],
+   "src": [
+    [
+     "七宗罪官网：仙粉黛",
+     "https://www.7deadlywines.com/zinfandel"
+    ],
+    [
+     "ABC Fine Wine & Spirits：7 Deadly Zins",
+     "https://abcfws.com/7-deadly-zins/585505"
+    ],
+    [
+     "The Wine Group：旗下牌子",
+     "https://www.thewinegroup.com/our-brands/"
+    ],
+    [
+     "维基百科（英文）：The Wine Group",
+     "https://en.wikipedia.org/wiki/The_Wine_Group"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "750 毫升标价（MSRP）13.99 美元，页面写着在打折，但没显示折后价；没标年份",
+    "https://abcfws.com/7-deadly-zins/585505"
+   ],
+   [
+    "酒精度 14.9，仙粉黛，干型，软木塞；有辛香、胡椒、黑樱桃、泥土味，中等酒体，口感软；配汉堡、烤肉、鸭、羊",
+    "https://abcfws.com/7-deadly-zins/585505"
+   ],
+   [
+    "BC 省公开价目：SEVEN DEADLY ZINS LODI OLD VINE，750 毫升 24.99 加元，不含税",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "牌子现归 The Wine Group：集团牌子页链到 7deadlywines.com，两边页脚都写 Ripon, CA；维基的牌子名单里也有 7 Deadly Wines，集团 1981 年成立。迈克尔大卫酒庄首页的牌子名单里还列着 Seven Deadly，两边关系没找到说明",
+    "https://www.thewinegroup.com/our-brands/"
+   ],
+   [
+    "官网现在摆的是 2023 年份，产区 Lodi AVA；味道：深色莓果、草莓酱、香料，闻着有焦糖、皮革、烤橡木，收尾顺滑；页题写 Lodi Old Vine Zin",
+    "https://www.7deadlywines.com/zinfandel"
+   ],
+   [
+    "洛代夏天热、葡萄熟得透，按加州内陆的一般情况写；发热感按 14.9 度的同类酒写",
+    "味道有一部分按同类写的"
+   ],
+   [
+    "两处价都没标年份，vin 按官网的 2023 摆",
+    "https://www.7deadlywines.com/zinfandel"
+   ],
+   [
+    "集团 1981 年成立，牌子名单里有 7 Deadly Wines",
+    "https://en.wikipedia.org/wiki/The_Wine_Group"
+   ]
+  ]
+ },
+ {
+  "id": "w-henry-of-pelham-baco",
+  "seq": null,
+  "zh": "亨利佩勒姆 黑巴科",
+  "short": "佩勒姆黑巴科",
+  "aka": [
+   "佩勒姆亨利黑巴科"
+  ],
+  "name": "Henry of Pelham Baco Noir",
+  "maker": "Henry of Pelham",
+  "mz": "亨利佩勒姆酒庄",
+  "reg": "ca-on",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "黑巴科"
+  ],
+  "abv": "12.5–13.5",
+  "lev": [
+   3.5,
+   2,
+   4,
+   2.5
+  ],
+  "kw": [
+   "黑莓",
+   "李子",
+   "烟熏",
+   "甜香料"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2018,
+  "y1": 2024,
+  "type": "us-mid",
+  "text": {
+   "one": "加拿大安大略省的红酒，葡萄叫黑巴科，颜色深，涩味却很轻。",
+   "what": [
+    "酒庄在安大略省的圣凯瑟琳斯，离尼亚加拉瀑布不远，隔着湖就是多伦多。红酒都进橡木桶，法国桶、美国桶搭着用。",
+    "黑巴科是法国人配出来的杂交葡萄，如今主要种在北美。皮厚，颜色蓝得发黑，酿出来的酒也黑。"
+   ],
+   "money": [
+    "同一种葡萄，这家做了两档：平常款只写 Baco Noir，珍藏款多一行 Speck Family Reserve。付钱前先找找瓶上有没有这行字，两款别买混了。"
+   ],
+   "now": [
+    "喝的就是新鲜果味，买来就能开。2024 年份在 2026 到 2029 年喝正好，2031 年就算到头，久放没什么好处。"
+   ],
+   "get": "主要在加拿大卖，酒庄有自己的网店，去多伦多可以带一瓶。",
+   "nose": "熟黑莓和李子，后头跟着烟熏味和一点甜香料。",
+   "mouth": "果味大，酸也大，涩却很少。颜色看着吓人，喝着不扎嘴。",
+   "end": "酸味清爽，最后剩一点烟熏和李子皮的味道。",
+   "cmp": "颜色比红魔鬼赤霞珠还深，涩反倒少一截，酸高出不少，也没有青椒味。",
+   "land": [
+    "安大略的冬天能把娇气的欧洲葡萄冻死。黑巴科这样的杂交葡萄带着北美野葡萄的血，皮实，挨得过去。凉地方长的果子酸高，这瓶喝着提神也是因为这个。"
+   ],
+   "food": [
+    [
+     "糖醋排骨",
+     "菜酸酒也酸，谁也不抢谁，排骨的油也解了。"
+    ],
+    [
+     "烟熏腊肉炒蒜苗",
+     "腊肉的烟味跟它的烟味接得上。"
+    ],
+    [
+     "烤鸡翅",
+     "焦皮带油，正好用它的酸来解腻。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-bogle-old-vine-zinfandel",
+     "加州的，也是果味大、不涩"
+    ],
+    [
+     "w-mission-hill-oculus",
+     "加拿大西边的，波尔多路子"
+    ],
+    [
+     "w-yellow-tail-shiraz",
+     "果味浓、不涩，国内好找"
+    ]
+   ],
+   "label": [
+    [
+     "Baco Noir",
+     "黑巴科，葡萄名，Baco 是育种人的姓"
+    ],
+    [
+     "Henry of Pelham",
+     "酒庄名，它就在佩勒姆路上"
+    ],
+    [
+     "Speck Family Reserve",
+     "斯佩克家族珍藏，有这行字的是高一档"
+    ],
+    [
+     "VQA",
+     "安大略管酒的标志，说明葡萄是本省的"
+    ]
+   ],
+   "story": [
+    "19 世纪末，法国育种人弗朗索瓦·巴科拿法国的白福尔和北美的野葡萄配出了它，葡萄就跟了他的姓。1950 年代，它才传到北美的冷地方。",
+    "安大略省如今年头很老的几片黑巴科，是这家酒庄的创办人 1984 年种下的。酒庄归斯佩克家兄弟几个，旗下还有个牌子，干脆就叫 Speck Bros.，斯佩克兄弟。"
+   ],
+   "src": [
+    [
+     "亨利佩勒姆官网：红酒",
+     "https://henryofpelham.com/red-wines"
+    ],
+    [
+     "亨利佩勒姆官网",
+     "https://henryofpelham.com/"
+    ],
+    [
+     "维基百科（英文）：黑巴科",
+     "https://en.wikipedia.org/wiki/Baco_noir"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "黑巴科是杂交品种，主要种在北美，皮厚，深蓝黑色；19 世纪末由法国育种人 François Baco 培育；酒庄说它果味大胆成熟",
+    "https://henryofpelham.com/red-wines"
+   ],
+   [
+    "酒庄在安大略省圣凯瑟琳斯 Pelham Road 1469 号；一家几代人住在这块地上；有 Speck Bros. 这个牌子；酒里有 VQA 酒",
+    "https://henryofpelham.com/"
+   ],
+   [
+    "有一款 Speck Family Reserve Baco Noir，归在珍藏款里",
+    "https://henryofpelham.com/our-wines/"
+   ],
+   [
+    "现价没查到：酒庄网店打不开（429），BC 省价目里没有",
+    "https://store.henryofpelham.com/"
+   ],
+   [
+    "酒精度没查到，12.5–13.5 是照这类酒一般的范围估的",
+    "估的"
+   ],
+   [
+    "年份是估的，按 2024 摆",
+    "估的"
+   ],
+   [
+    "味道按同类写的：酒庄只说果味大胆成熟，黑莓、李子、烟熏、高酸、少涩是黑巴科一般的样子",
+    "味道按同类写的"
+   ],
+   [
+    "黑巴科是白福尔和北美河岸葡萄的杂交；1951 年传到北美冷凉产区，1955 年回到加拿大；安大略最老的几片里有 1984 年由酒庄联合创办人种的；酒体中等、颜色深",
+    "https://en.wikipedia.org/wiki/Baco_noir"
+   ],
+   [
+    "酒庄说红酒都在法国、美国橡木桶里陈放",
+    "https://henryofpelham.com/red-wines"
+   ]
+  ]
+ }
+]

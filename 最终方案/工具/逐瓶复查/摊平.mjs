@@ -1,0 +1,7 @@
+#!/usr/bin/env node
+/* 把酒标摊平了看（不贴在瓶子上）。用法：node 最终方案/工具/逐瓶复查/摊平.mjs <组> <图案名,图案名> <图名.jpg> [--标 art.js] [--大 倍数，默认 1] */
+import { ui, rd, args } from './公用.mjs';
+const A = args(process.argv.slice(2)), [grp, names, out] = A._; if (!/^[\w-]+\.jpg$/.test(out || '')) { console.error('图名只能是字母、数字、连字符加 .jpg'); process.exit(2); }
+const files = grp === 'bs1' ? 'bs1,s1' : grp, ev = `(()=>{const a=${JSON.stringify(rd(A['标']))};if(a)(0,eval)(a);const N=${JSON.stringify(names.split(','))},K=${+A['大'] || 1};document.body.innerHTML='';document.body.style.cssText='margin:0;background:#8f9498;overflow:hidden;display:block';let x=14,y=14,row=0;const r=[];for(const n of N){if(!ART.LIB[n]){r.push('没有 '+n);continue}const c=ART.draw(n,2*K),w=c.width/2,h=c.height/2;if(x+w>innerWidth-10){x=14;y+=row+14;row=0}c.style.cssText='position:absolute;left:'+x+'px;top:'+y+'px;width:'+w+'px;height:'+h+'px';document.body.append(c);r.push(n+' '+ART.LIB[n].w+'x'+ART.LIB[n].h+(y+h>innerHeight?' 出了画面':''));x+=w+14;row=Math.max(row,h)}return r.join('；')})()`;
+const r = await ui({ url: `/dev/index.html?files=${files}&blind=1&v=${Date.now()}`, mobile: false, w: 1500, h: 1000, dpr: 1, timeout: 100000, steps: [{ until: "document.body.classList.contains('ready')", ms: 30000 }, { wait: 100 }, { ev }, { wait: 200 }, { shot: out }] });
+console.log(out, r.out.filter(x => x && (x.ev || x.error)).map(x => x.error || x.ev).join(' '), r.logs.length ? '日志 ' + JSON.stringify(r.logs).slice(0, 300) : '');

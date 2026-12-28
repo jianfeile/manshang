@@ -1,0 +1,64 @@
+{
+ "批次": "base2",
+ "站": "/index.html",
+ "屏幕": "m390",
+ "组": "分享码",
+ "snaps": {},
+ "boxes": {},
+ "other": {
+  "分享码": {
+   "A": true,
+   "B": {
+    "zh": "回归样本二",
+    "line": "表尾原料",
+    "glass": "flute",
+    "how": "stir",
+    "ice": 0,
+    "crushed": false,
+    "big": false,
+    "garn": [
+     "peelP"
+    ],
+    "items": [
+     "gin 20",
+     "soy 2.5 dash",
+     "aquavit 15 float",
+     "champagne 60 top"
+    ]
+   },
+   "D": {
+    "zh": "回归样本四",
+    "line": "碎冰",
+    "glass": "collins",
+    "how": "shake",
+    "ice": 18,
+    "crushed": true,
+    "big": false,
+    "garn": [
+     "mint"
+    ],
+    "items": [
+     "rum 45",
+     "lime 20 pre"
+    ]
+   },
+   "rt": 98,
+   "bad": [
+    null,
+    null,
+    null,
+    null
+   ]
+  }
+ },
+ "logs": [],
+ "errs": [],
+ "收工": {
+  "t": "收工：存储已还原",
+  "ok": true,
+  "v": {
+   "ms.best": "{\"sixty-forty\":5}",
+   "ms.peek": "1"
+  }
+ }
+}

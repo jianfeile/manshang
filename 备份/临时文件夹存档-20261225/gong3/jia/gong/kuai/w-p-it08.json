@@ -1,0 +1,1591 @@
+[
+ {
+  "id": "w-tormaresca-neprica",
+  "seq": null,
+  "zh": "托玛雷斯卡 奈普利卡",
+  "short": "奈普利卡",
+  "aka": [
+   "托马雷斯卡",
+   "NePriCa"
+  ],
+  "name": "Tormaresca Neprica Primitivo Puglia",
+  "maker": "Tormaresca (Antinori)",
+  "mz": "托玛雷斯卡（安东尼世家）",
+  "reg": "it-puglia",
+  "cls": "IGT",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "普里米蒂沃"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "德国网店写的单一品种",
+  "abv": "14.5",
+  "lev": [
+   3.5,
+   2.5,
+   2.5,
+   4
+  ],
+  "kw": [
+   "黑樱桃",
+   "李子",
+   "橙皮",
+   "甘草"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2018,
+  "y1": 2025,
+  "type": "it-south",
+  "now": {
+   "p": 11.38,
+   "c": "EUR",
+   "d": "2026-12-25",
+   "s": "Vinello（德国网店）",
+   "u": "https://www.vinello.eu/neprica-primitivo-puglia-tormaresca"
+  },
+  "text": {
+   "one": "托斯卡纳大户安东尼跑到意大利南边做的平价红，果子熟，没进过木桶。",
+   "what": [
+    "做天娜的安东尼家，在普利亚另开了一个牌子，叫托玛雷斯卡。这瓶只用一种葡萄：普里米蒂沃，14.5 度。",
+    "酒庄说它在不锈钢罐里待 8 个月，装瓶后再放 4 个月才卖。没有木桶给的香草味，喝到的都是葡萄自己的味道。"
+   ],
+   "money": [
+    "德国网店一瓶 11.38 欧，一次拿 12 瓶再打九五折。用的是大区一级的葡萄，不限哪个村子，又不用买木桶，所以便宜。"
+   ],
+   "now": [
+    "2024 年份现在开正合适，2025 到 2027 年果味最足，2029 年以前开掉。德国网店给得更紧，说从采收算起放 4 年。存久了，先淡掉的是果子味。"
+   ],
+   "get": "德国网店有单瓶，2024、2025 两个年份都列着。",
+   "nose": "黑樱桃和李子，带一丝糖渍橙皮，再闻有点野玫瑰、甘草。",
+   "mouth": "满口熟果子，圆滚滚的，涩薄，酸也低。14.5 度不低，咽下去喉咙发热。",
+   "end": "咽下去还是果子味，甘草跟在后头，散得快。",
+   "cmp": "黄尾西拉的老主顾可以试试它：一样是熟果子，酸也差不多。它更厚、酒劲更大，没有香草和摩卡味。",
+   "land": [
+    "普利亚是意大利地图上的靴子后跟，太阳大，葡萄熟得透，糖高，酿出来度数就高。托玛雷斯卡在这儿有两处园子，一处在萨伦托，一处在曼杜里亚。"
+   ],
+   "food": [
+    [
+     "孜然羊肉",
+     "德国网店配辣羊肉咖喱，咱们换成孜然的。"
+    ],
+    [
+     "糖醋排骨",
+     "酒里果子熟，碰上甜口不会发酸。"
+    ],
+    [
+     "茄汁肉丸",
+     "番茄酱带点甜，跟酒里的李子味合得来。"
+    ],
+    [
+     "清蒸鱼（别配）",
+     "14.5 度加一身熟果味，鱼就没味了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-doppio-passo-primitivo",
+     "同是普利亚的普里米蒂沃，也是平价"
+    ],
+    [
+     "w-varvaglione-papale",
+     "价钱差不多，进过木桶，带焦糖味"
+    ],
+    [
+     "w-villa-antinori-rosso",
+     "同一家在托斯卡纳做的，换个产地"
+    ]
+   ],
+   "label": [
+    [
+     "NePriCa",
+     "酒庄自己这么写，三个字母大写"
+    ],
+    [
+     "Primitivo",
+     "普里米蒂沃，葡萄的名字"
+    ],
+    [
+     "Puglia IGT",
+     "普利亚大区的酒，规矩比 DOC 松"
+    ],
+    [
+     "Tormaresca",
+     "牌子名，背后是安东尼家"
+    ]
+   ],
+   "story": [
+    "1990 年代中期，皮耶罗·安东尼和管酿酒的伦佐·科塔雷拉到南边走了一趟，半是度假，半是看地。1998 年，家里用托玛雷斯卡这个牌子在普利亚开了工。2009 年，萨伦托那处园子的酒窖启用。"
+   ],
+   "src": [
+    [
+     "酒庄官网：这款酒",
+     "https://www.tormaresca.it/en/wines/neprica-primitivo/"
+    ],
+    [
+     "酒庄官网：来历",
+     "https://www.tormaresca.it/en/our-story/"
+    ],
+    [
+     "Vinello：价钱、度数",
+     "https://www.vinello.eu/neprica-primitivo-puglia-tormaresca"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "750 毫升含税 11.38 欧，12 瓶 95 折；年份选项 2024 和 2025，没标明这个价是哪一年的，所以 now 不写年份",
+    "https://www.vinello.eu/neprica-primitivo-puglia-tormaresca"
+   ],
+   [
+    "酒精度 14.4 / 14.5，两处写法；单一品种普里米蒂沃；从年份算起约 4 年；配辣羊肉咖喱",
+    "https://www.vinello.eu/neprica-primitivo-puglia-tormaresca"
+   ],
+   [
+    "不锈钢罐约 8 个月，瓶中 4 个月，不用木桶；黑樱桃、李子、糖渍橙皮、野玫瑰、甘草",
+    "https://www.tormaresca.it/en/wines/neprica-primitivo/"
+   ],
+   [
+    "德国网店写有木桶味（丁香、香草、桂皮），跟酒庄官网对不上，照官网写",
+    "https://www.vinello.eu/neprica-primitivo-puglia-tormaresca"
+   ],
+   [
+    "1990 年代中期皮耶罗·安东尼和伦佐·科塔雷拉来南边，半度假半考察，1998 年起用这个牌子，2009 年 Masseria Maime 酒窖启用；两处园子：Masseria Maime（萨伦托）、Tenuta Carrubo（曼杜里亚）",
+    "https://www.tormaresca.it/en/our-story/"
+   ],
+   [
+    "涩、酸的数是按同类估的；y0 照店里图片上的 2018 写",
+    "https://www.vinello.eu/neprica-primitivo-puglia-tormaresca"
+   ]
+  ]
+ },
+ {
+  "id": "w-san-marzano-sessantanni",
+  "seq": null,
+  "zh": "圣马扎诺 六十年老藤 普里米蒂沃",
+  "short": "六十年老藤",
+  "aka": [
+   "60 年老藤",
+   "圣马扎诺 60 年"
+  ],
+  "name": "San Marzano Sessantanni Primitivo di Manduria",
+  "maker": "Cantine San Marzano",
+  "mz": "圣马扎诺酒庄",
+  "reg": "it-puglia-manduria",
+  "cls": "DOC",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "普里米蒂沃"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "德国网店写的单一品种",
+  "abv": "14.5",
+  "lev": [
+   4.5,
+   2.5,
+   3,
+   4
+  ],
+  "kw": [
+   "李子干",
+   "樱桃酱",
+   "可可",
+   "咖啡",
+   "烟草"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2021,
+  "y0": 2016,
+  "y1": 2021,
+  "type": "it-mid",
+  "now": {
+   "p": 19.98,
+   "c": "EUR",
+   "d": "2026-12-25",
+   "s": "Vinello（德国网店）",
+   "u": "https://www.vinello.eu/sessantanni-primitivo-di-manduria-cantine-san-marzano"
+  },
+  "sweet": 1,
+  "text": {
+   "one": "六十岁往上的老藤结的果，酿出来像李子干加樱桃酱，再撒一层可可粉。",
+   "what": [
+    "曼杜里亚在普利亚南边，专做普里米蒂沃这种葡萄，法定级别是 DOC。圣马扎诺这一瓶百分百用它，14.5 度。",
+    "先在不锈钢罐里把酸变柔，再进法国、美国橡木桶放 12 个月。咖啡、可可、香草味就是桶里带出来的。"
+   ],
+   "money": [
+    "德国网店 19.98 欧，将近同产区“教皇”那瓶的两倍。贵在老藤，也贵在那一年的橡木桶。",
+    "同名的还有限量款、桃红，买前把瓶上那行小字看全。"
+   ],
+   "now": [
+    "2021 年份正是好喝的时候，2024 到 2028 年最顺，2031 年前喝完稳当。德国网店给得宽，说能放 12 年上下。放老了，果酱味退下去，烟草味会冒出来。"
+   ],
+   "get": "德国网店列着 2020、2021 两个年份，按单瓶卖。",
+   "nose": "李子干、樱桃酱打头，后面有烟草，还有点树林里落叶的味道。",
+   "mouth": "稠，带点甜，德国网店标的是半干，一升约 17 克糖。涩软，有酸托着，不腻。",
+   "end": "可可、咖啡、香草轮着来，留得久，像吃完一块黑巧克力。",
+   "cmp": "跟奔富 389 一样厚，酒劲也一样大，涩要轻一些。389 有黑橄榄和椰子味，它是李子干、樱桃酱，还带点甜。",
+   "land": [
+    "这里的老藤不搭架子，一棵一棵矮矮立着，当地叫 alberello，意思是小树。藤一老，结的串就少，每串分到的味道更浓。同一种葡萄，到了美国加州改叫仙粉黛。"
+   ],
+   "food": [
+    [
+     "红酒炖牛肉",
+     "店里配的就是炖牛、炖羊，汤汁稠，酒也稠。"
+    ],
+    [
+     "东坡肉",
+     "肉带甜口，跟李子干味顺着走。"
+    ],
+    [
+     "酱焖羊蝎子",
+     "味重带膻，淡一点的酒会被它盖住。"
+    ],
+    [
+     "黑巧克力",
+     "挑苦的，跟它收尾那点可可正好对上。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-varvaglione-papale",
+     "同一个产区，价钱一半，没这么浓"
+    ],
+    [
+     "w-bogle-old-vine-zinfandel",
+     "美国老藤仙粉黛，跟它是同一种葡萄"
+    ],
+    [
+     "w-masi-costasera",
+     "晾过葡萄的阿玛罗尼，酒劲大一格，也更贵"
+    ]
+   ],
+   "label": [
+    [
+     "Sessantanni",
+     "意大利语的“六十年”"
+    ],
+    [
+     "Primitivo di Manduria",
+     "曼杜里亚的普里米蒂沃，法定产区名"
+    ],
+    [
+     "DOP",
+     "就是 DOC，欧盟的统一写法"
+    ],
+    [
+     "Limited Edition",
+     "另一款限量版，别跟这瓶搞混"
+    ]
+   ],
+   "story": [
+    "“六十年”有两层：葡萄藤最少六十岁；酒庄也说，这酒是为了纪念圣马扎诺建厂 60 周年做的。这名字后来用开了，酿到第二十个年份时出过一版纪念款，连格拉巴烈酒也叫 Sessantanni。"
+   ],
+   "src": [
+    [
+     "酒庄官网：这款酒",
+     "https://sanmarzano.wine/en/sessantanni-primitivo-di-manduria-dop/"
+    ],
+    [
+     "酒庄官网：60 周年",
+     "https://www.sanmarzano.wine/en/"
+    ],
+    [
+     "Vinello：价钱、度数",
+     "https://www.vinello.eu/sessantanni-primitivo-di-manduria-cantine-san-marzano"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "750 毫升含税 19.98 欧；年份选项 2020 和 2021，没标明是哪一年的价，所以 now 不写年份",
+    "https://www.vinello.eu/sessantanni-primitivo-di-manduria-cantine-san-marzano"
+   ],
+   [
+    "酒精度 14.5，普里米蒂沃 100%，软木塞，能放约 12 年，配炖牛羊、野味、苦巧克力；标半干，残糖约 17 克/升，酸 6.5 克/升",
+    "https://www.vinello.eu/sessantanni-primitivo-di-manduria-cantine-san-marzano"
+   ],
+   [
+    "藤最少六十年，alberello 矮株；不锈钢罐做苹果酸乳酸发酵，法国和美国橡木桶 12 个月；梅干、樱桃酱、烟草、可可、咖啡、香草",
+    "https://sanmarzano.wine/en/sessantanni-primitivo-di-manduria-dop/"
+   ],
+   [
+    "为纪念 Cantine San Marzano 60 周年做的",
+    "https://www.sanmarzano.wine/en/"
+   ],
+   [
+    "同名还有 Limited Edition、Ventesima Vendemmia、Rosé Salento IGP、Grappa di Primitivo",
+    "https://sanmarzano.wine/en/sessantanni-primitivo-di-manduria-dop/"
+   ],
+   [
+    "普里米蒂沃和仙粉黛是同一种葡萄（队里产区表查过的）",
+    "https://en.wikipedia.org/wiki/Zinfandel"
+   ],
+   [
+    "名单说瓶子厚、普利亚红里名气响，没核到，没写进正文；y0 是估的",
+    "没查到"
+   ]
+  ]
+ },
+ {
+  "id": "w-varvaglione-papale",
+  "seq": null,
+  "zh": "瓦尔瓦廖内 教皇 曼杜里亚",
+  "short": "教皇曼杜里亚",
+  "aka": [
+   "瓦尔瓦里奥内",
+   "帕帕莱"
+  ],
+  "name": "Varvaglione Papale Primitivo di Manduria",
+  "maker": "Varvaglione 1921",
+  "mz": "瓦尔瓦廖内酒庄",
+  "reg": "it-puglia-manduria",
+  "cls": "DOC",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "普里米蒂沃"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2024 年份，单一品种",
+  "abv": "14",
+  "lev": [
+   4,
+   2.5,
+   2.5,
+   3.5
+  ],
+  "kw": [
+   "黑莓",
+   "烤木头",
+   "焦糖",
+   "甘草",
+   "香草"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2018,
+  "y1": 2024,
+  "type": "it-south",
+  "now": {
+   "p": 10.48,
+   "c": "EUR",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "Vinello（德国网店）",
+   "u": "https://www.vinello.eu/papale-primitivo-di-manduria-varvaglione"
+  },
+  "text": {
+   "one": "十欧出头就能喝到曼杜里亚，黑莓味里带一股熬糖的焦香。",
+   "what": [
+    "瓦尔瓦廖内是普利亚普尔萨诺镇上的一家人，1921 年起家。Papale 是他们家的曼杜里亚，百分百普里米蒂沃，14 度，级别 DOC。",
+    "酿好在法国橡木大桶里放 8 个月，一桶 900 升，是常见小桶的四倍。桶大，木头味就淡，刚够添点焦糖和香草。"
+   ],
+   "money": [
+    "2024 年份德国网店 10.48 欧。同名还有一款 Linea Oro，17.98 欧，贵出七成。两款都叫 Papale，下单时认准是哪一款。"
+   ],
+   "now": [
+    "2024 年份买来就能开，2025 到 2027 年正好，2029 年前喝完。德国网店说得宽一点，从采收算能放 7 年。放久了，黑莓味会先退。"
+   ],
+   "get": "德国网店单瓶就能买。3 瓶、6 瓶、12 瓶的套装是 Linea Oro，别拿错。",
+   "nose": "黑莓、红醋栗，加上烤过的木头和焦糖，凑近了有甘草。",
+   "mouth": "滑，稠稠的，带一丝甜，德国网店标一升约 7 克糖。涩轻，酸也低。",
+   "end": "香草和焦糖在舌头上留一会儿，不苦。",
+   "cmp": "蒙特斯欧法赤霞珠跟它一样厚，酒劲也一样。它没那么涩，酸低一点，没有黑加仑和烟草，是黑莓、焦糖味。",
+   "land": [
+    "葡萄来自一片叫 Papale 的地，酒名就是地名。整个曼杜里亚都在意大利的靴子后跟上，太阳毒，普里米蒂沃晒出来颜色深、度数高，喝着有股甜熟劲。"
+   ],
+   "food": [
+    [
+     "新疆大盘鸡",
+     "有辣有香料，它果味重，扛得住。"
+    ],
+    [
+     "青椒牛柳",
+     "店里配的是牛排加炖青椒，家常版就是这道。"
+    ],
+    [
+     "叉烧",
+     "蜜汁烤出来的焦边，跟酒里的焦糖一个味。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-san-marzano-sessantanni",
+     "同一产区的老藤，贵一倍，浓得多"
+    ],
+    [
+     "w-tormaresca-neprica",
+     "没进木桶，果味更直，差不多价"
+    ],
+    [
+     "w-borsao-garnacha",
+     "西班牙的平价熟果红，换种葡萄"
+    ]
+   ],
+   "label": [
+    [
+     "Papale",
+     "意大利语“教皇的”，也是那片地的名字"
+    ],
+    [
+     "Primitivo di Manduria",
+     "法定产区名，也说明了葡萄"
+    ],
+    [
+     "1921",
+     "这家人起家的年份，别当成酒的年份"
+    ],
+    [
+     "Linea Oro",
+     "“金线”，自家贵一档的那款"
+    ]
+   ],
+   "story": [
+    "酒庄说，Papale 这片地从前归一位普利亚出身的教皇。德国网店点了名：是本笃十三世家里的葡萄园。酒庄现在的主人科西莫自己管酿酒，底子是祖父打下的，第四代的马尔齐娅、安杰洛和弗兰切斯卡也在家里帮着管。"
+   ],
+   "src": [
+    [
+     "酒庄官网",
+     "https://varvaglione.com/en/"
+    ],
+    [
+     "酒庄官网：Papale",
+     "https://varvaglione.com/en/papale/"
+    ],
+    [
+     "Vinello：2024 年份",
+     "https://www.vinello.eu/papale-primitivo-di-manduria-varvaglione"
+    ],
+    [
+     "Vinello：这家的几款酒",
+     "https://www.vinello.eu/varvaglione"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2024 年份 750 毫升含税 10.48 欧",
+    "https://www.vinello.eu/papale-primitivo-di-manduria-varvaglione"
+   ],
+   [
+    "酒精度 14，单一品种，法国橡木 900 升大桶 8 个月，能放 7 年，软木塞，残糖约 7 克/升，酸 5.6 克/升；黑莓、红醋栗、烤木头、焦糖、甘草、香草",
+    "https://www.vinello.eu/papale-primitivo-di-manduria-varvaglione"
+   ],
+   [
+    "Papale Linea Oro 17.98 欧；3、6、12 瓶套装都是 Linea Oro，普通款只见单瓶；科西莫是庄主兼酿酒师，祖父打底，第四代 Marzia、Angelo、Francesca 一起管",
+    "https://www.vinello.eu/varvaglione"
+   ],
+   [
+    "1921 年在 Pulsano 起家；家里人 Cosimo、Maria Teresa、Marzia、Angelo、Chicca",
+    "https://varvaglione.com/en/"
+   ],
+   [
+    "Contrada Papale 从前归一位普利亚出身的教皇",
+    "https://varvaglione.com/en/papale/"
+   ],
+   [
+    "老葡萄园属于教皇本笃十三世家族，只有德国网店这么说",
+    "https://www.vinello.eu/papale-primitivo-di-manduria-varvaglione"
+   ],
+   [
+    "曼杜里亚颜色深、度数高（队里产区表查过的）；y0 是估的",
+    "https://www.quattrocalici.it/denominazioni/primitivo-di-manduria-doc/"
+   ]
+  ],
+  "sweet": 1
+ },
+ {
+  "id": "w-cusumano-nero-davola",
+  "seq": null,
+  "zh": "库苏玛诺 黑达沃拉",
+  "short": "库苏玛诺",
+  "aka": [
+   "库苏马诺"
+  ],
+  "name": "Cusumano Nero d’Avola Terre Siciliane",
+  "maker": "Cusumano",
+  "mz": "库苏玛诺酒庄",
+  "reg": "it-sicilia",
+  "cls": "IGT",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "黑达沃拉"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2024 年份，单一品种",
+  "abv": "13.5",
+  "lev": [
+   3,
+   3,
+   3,
+   3
+  ],
+  "kw": [
+   "黑莓",
+   "黑加仑",
+   "甘草",
+   "黑胡椒"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2018,
+  "y1": 2024,
+  "type": "it-south",
+  "now": {
+   "p": 8.98,
+   "c": "EUR",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "Vinello（德国网店）",
+   "u": "https://www.vinello.eu/nero-davola-cusumano"
+  },
+  "ps": [
+   {
+    "p": 8.4,
+    "c": "EUR",
+    "v": 2024,
+    "d": "2026-12-25",
+    "s": "Bernabei（意大利网店）",
+    "u": "https://www.bernabei.it/catalogsearch/result/?q=cusumano"
+   },
+   {
+    "p": 19.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "想知道黑达沃拉是什么味，花八九欧从这瓶认起，没有木桶味打岔。",
+   "what": [
+    "黑达沃拉是西西里的看家红葡萄，名字里的阿沃拉是岛东南角的一个小镇。库苏玛诺这瓶只用它一种，13.5 度。",
+    "全程待在不锈钢罐里，一天木桶都没进。所以闻不到香草、烤面包，就是黑莓和一点胡椒。"
+   ],
+   "money": [
+    "2024 年份，意大利网店 8.4 欧，德国 8.98 欧，差几毛钱。加拿大 BC 省要 19.99 加元，还没算税。"
+   ],
+   "now": [
+    "2024 年份现在就能喝，2025 到 2027 年状态正好，2029 年前收尾。德国网店说放 4 年。没进过桶，喝的就是鲜果味，不用囤。"
+   ],
+   "get": "意大利、德国的网店都有，加拿大 BC 省的专卖店也卖。",
+   "nose": "黑莓、黑加仑，夹着甘草和现磨胡椒的味道。",
+   "mouth": "不厚不薄，涩抓舌头，像泡久了一点的红茶。酸刚好，果子不甜腻。",
+   "end": "胡椒味收尾，微微发干，走得利落。",
+   "cmp": "跟红魔鬼赤霞珠一样重、一样涩、一样酸，差在味道：红魔鬼有青椒、香草、咖啡味，它是甘草和胡椒。",
+   "land": [
+    "库苏玛诺的园子散在西西里各处，一共八处。大的 Ficuzza 有 189 公顷，在海拔 800 米的山上，小的 Milioto 才 3 公顷。酒标上只写“西西里的土地”，葡萄不必出自一处。"
+   ],
+   "food": [
+    [
+     "肉酱千层面",
+     "德国网店也这么配，番茄肉酱接得住涩。"
+    ],
+    [
+     "回锅肉",
+     "肥肉片子油亮，涩味正好刮一刮。"
+    ],
+    [
+     "黑椒牛柳",
+     "黑胡椒对黑胡椒，牛肉也压得住涩。"
+    ],
+    [
+     "土豆炖排骨",
+     "家常炖菜不抢戏，这个价的酒配着不心疼。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-planeta-la-segreta",
+     "同种葡萄，多点可可味，涩轻一些"
+    ],
+    [
+     "w-casillero-cabernet",
+     "轻重差不多，多了青椒和咖啡味"
+    ],
+    [
+     "w-tormaresca-neprica",
+     "更熟更厚，酒劲也更大"
+    ]
+   ],
+   "label": [
+    [
+     "Nero d’Avola",
+     "葡萄名，“阿沃拉的黑葡萄”"
+    ],
+    [
+     "Terre Siciliane",
+     "“西西里的土地”，能用全岛的葡萄"
+    ],
+    [
+     "IGT",
+     "比 DOC 松一档的法定级别"
+    ],
+    [
+     "Cusumano",
+     "庄主家的姓"
+    ]
+   ],
+   "story": [
+    "父亲弗朗切斯科·库苏玛诺在二战后打下底子。2001 年，两个儿子阿尔贝托和迭戈接着干，把库苏玛诺做成了自家牌子。黑达沃拉还有个老名字叫 Calabrese，意大利官方的葡萄名册上登记的就是它。"
+   ],
+   "src": [
+    [
+     "Vinello：2024 年份",
+     "https://www.vinello.eu/nero-davola-cusumano"
+    ],
+    [
+     "Vinello：酒庄介绍",
+     "https://www.vinello.eu/cusumano"
+    ],
+    [
+     "Bernabei：价钱",
+     "https://www.bernabei.it/catalogsearch/result/?q=cusumano"
+    ],
+    [
+     "维基百科（英文）：黑达沃拉",
+     "https://en.wikipedia.org/wiki/Nero_d%27Avola"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2024 年份 750 毫升含税 8.98 欧",
+    "https://www.vinello.eu/nero-davola-cusumano"
+   ],
+   [
+    "2024 年份 750 毫升 8.40 欧",
+    "https://www.bernabei.it/catalogsearch/result/?q=cusumano"
+   ],
+   [
+    "750 毫升 19.99 加元，没标年份，没含税",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "酒精度 13.5，单一品种，不锈钢罐，能放 4 年；黑莓、黑加仑、甘草、胡椒，涩紧实；配牛肉千层面",
+    "https://www.vinello.eu/nero-davola-cusumano"
+   ],
+   [
+    "名单说是玻璃塞，这家店写 2024 年份是软木塞，正文没提塞子",
+    "https://www.vinello.eu/nero-davola-cusumano"
+   ],
+   [
+    "父亲 Francesco 战后打底，2001 年兄弟 Alberto、Diego 起步；八处园子，Ficuzza 189 公顷（海拔 800 米），Milioto 3 公顷，Alta Mora 18 公顷",
+    "https://www.vinello.eu/cusumano"
+   ],
+   [
+    "黑达沃拉意为“阿沃拉的黑葡萄”，阿沃拉在西西里东南部；西西里最重要的红葡萄；别名 Calabrese，国家品种登记用这个名",
+    "https://en.wikipedia.org/wiki/Nero_d%27Avola"
+   ],
+   [
+    "y0 是估的，没查到最老还在卖的年份",
+    "估的"
+   ]
+  ]
+ },
+ {
+  "id": "w-tasca-rosso-del-conte",
+  "seq": null,
+  "zh": "塔斯卡 伯爵红",
+  "short": "塔斯卡伯爵红",
+  "aka": [
+   "孔特红",
+   "雷加莱阿利伯爵红"
+  ],
+  "name": "Tasca d’Almerita Rosso del Conte Tenuta Regaleali",
+  "maker": "Tasca d’Almerita",
+  "mz": "塔斯卡酒庄",
+  "reg": "it-sicilia",
+  "cls": "DOC",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "黑达沃拉",
+   "佩里科内"
+  ],
+  "pct": [
+   53,
+   47
+  ],
+  "pctv": "2019 年份",
+  "abv": "14.5",
+  "lev": [
+   4.5,
+   3.5,
+   3.5,
+   4
+  ],
+  "kw": [
+   "李子",
+   "黑胡椒",
+   "可可"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2019,
+  "y0": 2005,
+  "y1": 2019,
+  "type": "it-south-top",
+  "now": {
+   "p": 55,
+   "c": "EUR",
+   "v": 2019,
+   "d": "2026-12-25",
+   "s": "Bernabei（意大利网店）",
+   "u": "https://www.bernabei.it/contea-di-sclafani-doc-rosso-del-conte-tasca-d-almerita"
+  },
+  "text": {
+   "one": "西西里的老牌红，浓，涩和酸都不缺，是能放上十几二十年的那种。",
+   "what": [
+    "塔斯卡家在西西里岛内陆的雷加莱阿利庄园酿的。2019 年份里黑达沃拉 53%，剩下 47% 是佩里科内，当地的另一种老葡萄。",
+    "葡萄出自庄园里那块叫圣卢乔的老园子，在全新的法国小橡木桶里放 18 个月，14.5 度。法定产区写的是 Contea di Sclafani。"
+   ],
+   "money": [
+    "2019 年份意大利网店标 55 欧。圣卢乔园就 7 公顷左右，大半是 1959 年种的老藤，再加 18 个月新木桶，便宜不下来。"
+   ],
+   "now": [
+    "2019 年份已经能喝，不过再等等更好，2028 到 2034 年正当时，最晚留到 2039 年。酒庄说它年轻时劲头足，放久了变得丝滑，味道不散。急着开就早点倒出来透透气。"
+   ],
+   "get": "意大利网店有 2019 年份，酒庄官网摆的也是这一年。",
+   "nose": "李子先出来，跟着是黑胡椒，再往后有可可粉的味道。",
+   "mouth": "浓，酸也跟得上，喝着不闷。涩不少，但是细，不剌嘴。",
+   "end": "可可的微苦和胡椒味一起留着，过一阵才散。",
+   "cmp": "靓茨伯跟它一样厚，酸和酒劲也一样，可是涩得多，喝着是黑加仑和烟草。这瓶是李子和可可味。",
+   "land": [
+    "圣卢乔园在海拔 480 米的山坡上。1959 年种的那 5.5 公顷，黑达沃拉和佩里科内混着栽；1965 年又补了 1.5 公顷，只种黑达沃拉。山上夜里凉，酸留得住。"
+   ],
+   "food": [
+    [
+     "烤羊腿",
+     "肉厚带油，涩味正好解腻，胡椒味也搭。"
+    ],
+    [
+     "土豆炖牛腩",
+     "酸能解腻，涩有肥肉垫着。"
+    ],
+    [
+     "风干牛肉",
+     "越嚼越咸香，拿来慢慢下酒。"
+    ],
+    [
+     "陈年硬奶酪",
+     "意大利店家推荐的，咸味把李子味衬甜。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-cusumano-nero-davola",
+     "八九欧，先尝尝黑达沃拉本来的味"
+    ],
+    [
+     "w-donnafugata-mille-e-una-notte",
+     "西西里另一瓶高价红，酸低一点"
+    ],
+    [
+     "w-mastroberardino-radici-taurasi",
+     "南意另一瓶耐放的，更涩"
+    ]
+   ],
+   "label": [
+    [
+     "Rosso del Conte",
+     "“伯爵的红酒”"
+    ],
+    [
+     "Contea di Sclafani",
+     "法定产区名，西西里岛内陆的一块"
+    ],
+    [
+     "Regaleali",
+     "庄园名，雷加莱阿利"
+    ],
+    [
+     "Tasca d’Almerita",
+     "家族的姓"
+    ]
+   ],
+   "story": [
+    "1830 年，塔斯卡家两兄弟卢乔和卡尔梅洛买下雷加莱阿利庄园，约 1200 公顷。二战后，朱塞佩伯爵一心想酿一瓶能跟外国名酒比的，1959 年种下新园，1970 年份头一回做成，1975 年才拿出来卖。",
+    "换过不少桶：先后用过栗木、斯拉沃尼亚橡木，后来才换成法国小桶。"
+   ],
+   "src": [
+    [
+     "酒庄官网：这款酒",
+     "https://www.tascadalmerita.it/en/wine/rosso-del-conte/"
+    ],
+    [
+     "维基百科（意大利文）：塔斯卡",
+     "https://it.wikipedia.org/wiki/Tasca_d%27Almerita"
+    ],
+    [
+     "Bernabei：2019 年份",
+     "https://www.bernabei.it/contea-di-sclafani-doc-rosso-del-conte-tasca-d-almerita"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2019 年份 750 毫升 55 欧，没标促销",
+    "https://www.bernabei.it/contea-di-sclafani-doc-rosso-del-conte-tasca-d-almerita"
+   ],
+   [
+    "2019 年份酒精度 14.5，黑达沃拉 53%、佩里科内 47%，225 升新法国橡木桶 18 个月",
+    "https://www.tascadalmerita.it/en/wine/rosso-del-conte/"
+   ],
+   [
+    "圣卢乔园海拔 480 米，约 7 公顷：5.5 公顷 1959 年种、两种混植，1.5 公顷 1965 年种、只有黑达沃拉；年轻时活泼，陈后丝滑；用过栗木、斯拉沃尼亚橡木",
+    "https://www.tascadalmerita.it/en/wine/rosso-del-conte/"
+   ],
+   [
+    "1830 年卢乔和卡尔梅洛买下约 1200 公顷；1959 年朱塞佩种新园；1970 年头一个年份，1975 年上市",
+    "https://it.wikipedia.org/wiki/Tasca_d%27Almerita"
+   ],
+   [
+    "李子、黑胡椒、可可，涩柔、酸清爽；配牛排、野味、陈年奶酪、风干肉",
+    "https://www.bernabei.it/contea-di-sclafani-doc-rosso-del-conte-tasca-d-almerita"
+   ],
+   [
+    "产区是 Contea di Sclafani DOC，产区表里没有这一条，先放西西里",
+    "https://www.bernabei.it/contea-di-sclafani-doc-rosso-del-conte-tasca-d-almerita"
+   ],
+   [
+    "名单只写了黑达沃拉，实际 47% 是佩里科内；y0 是估的",
+    "https://www.tascadalmerita.it/en/wine/rosso-del-conte/"
+   ]
+  ]
+ },
+ {
+  "id": "w-planeta-la-segreta",
+  "seq": null,
+  "zh": "普拉内塔 秘密 黑达沃拉",
+  "short": "普拉内塔秘密",
+  "aka": [
+   "普兰尼塔",
+   "拉塞格雷塔"
+  ],
+  "name": "Planeta La Segreta Nero d’Avola",
+  "maker": "Planeta",
+  "mz": "普拉内塔酒庄",
+  "reg": "it-sicilia-doc",
+  "cls": "DOC",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "黑达沃拉"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "酒庄官网写的",
+  "abv": "13–13.5",
+  "lev": [
+   3,
+   2.5,
+   3,
+   3
+  ],
+  "kw": [
+   "李子",
+   "可可",
+   "野莓",
+   "香料"
+  ],
+  "depth": 3.5,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2016,
+  "y1": 2024,
+  "type": "it-south",
+  "now": {
+   "p": 10.59,
+   "c": "EUR",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "Gall & Gall（荷兰连锁酒铺）",
+   "u": "https://www.gall.nl/planeta-la-segreta-nero-davola-rood-75cl-105228.html",
+   "k": "平时价"
+  },
+  "text": {
+   "one": "普拉内塔家的入门红，李子味里撒了把可可，涩轻，平时吃饭就能开。",
+   "what": [
+    "普拉内塔在西西里有好几处园子，La Segreta 是它的日常系列。这一瓶百分百黑达沃拉，级别是西西里 DOC，葡萄来自岛西南的门菲。",
+    "同系列还有白的，也有一款只写 Rosso 的红，瓶上不提葡萄名。认准 Nero d’Avola 这几个字，才是这一款。"
+   ],
+   "money": [
+    "荷兰的连锁酒铺 2024 年份 10.59 欧，会员价 7 欧多。同系列只写 Rosso 的那款，意大利网店打完折 8.3 欧。它是这家的低价线，两瓶都不贵。"
+   ],
+   "now": [
+    "照 2024 年份算，买来就能喝，2025 到 2027 年果味正旺，过了 2029 年就别留了。趁果子还新鲜喝，早喝比晚喝强。"
+   ],
+   "get": "荷兰的连锁酒铺有现货。意大利网店多半摆的是 Rosso，看清瓶上的葡萄名。",
+   "nose": "熟李子，可可，一点野莓，香料味很清楚。",
+   "mouth": "满口果子，涩有一点，轻轻带过，不会皱眉头。",
+   "end": "香料味收得快，嘴里干净，接着吃菜正好。",
+   "cmp": "喝过木桐嘉棣红就好懂：轻重、涩、酸差不多，酒劲大一点点。木桐是酸樱桃、覆盆子，它是李子和可可，颜色也深些。",
+   "land": [
+    "葡萄园叫 Dispensa。酒庄说，酿这酒的葡萄全出自自家的地，在家里传了几百年。按有机的办法种，行间留着三叶草、豆子和芥菜，防病的铜和硫能少用就少用。"
+   ],
+   "food": [
+    [
+     "地三鲜",
+     "茄子吸油，酒里的酸把油味带走。"
+    ],
+    [
+     "可乐鸡翅",
+     "酱汁甜咸，跟李子味合得来。"
+    ],
+    [
+     "番茄牛肉面",
+     "汤酸肉香，它涩轻，喝着不打架。"
+    ],
+    [
+     "玛格丽特披萨",
+     "番茄奶酪加这种果味红，意大利家常吃法。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-cusumano-nero-davola",
+     "同种葡萄，胡椒味重，涩明显些"
+    ],
+    [
+     "w-mouton-cadet",
+     "轻重一样，换成酸樱桃味"
+    ],
+    [
+     "w-tormaresca-neprica",
+     "普利亚的，更熟更厚"
+    ]
+   ],
+   "label": [
+    [
+     "La Segreta",
+     "“秘密的”，取自园子边上的树林"
+    ],
+    [
+     "Nero d’Avola",
+     "黑达沃拉，葡萄名"
+    ],
+    [
+     "Sicilia DOC",
+     "西西里法定产区，比 IGT 严一档"
+    ],
+    [
+     "Planeta",
+     "酒庄名，也是家族的姓"
+    ]
+   ],
+   "story": [
+    "名字来自一片林子：普拉内塔家在乌尔莫有块葡萄园，四周围着树，La Segreta 说的就是那片树林。老酒标印的是 18 世纪西西里地图的一角，现在换成花草，来自一位药剂师的植物图谱。单写葡萄名的这一款来得晚，2016 年份才头一回出。"
+   ],
+   "src": [
+    [
+     "酒庄官网：这款酒",
+     "https://planeta.it/en/wines/la-segreta-nero-davola/"
+    ],
+    [
+     "Bernabei：同系列的 Rosso",
+     "https://www.bernabei.it/catalogsearch/result/?q=planeta+la+segreta"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "百分百黑达沃拉，西西里 DOC，门菲的 Dispensa 园；成熟李子、可可、野果、香料，涩不强",
+    "https://planeta.it/en/wines/la-segreta-nero-davola/"
+   ],
+   [
+    "头一个年份 2016；名字取自乌尔莫园周围的树林；老酒标取自 18 世纪西西里地图，现在的灵感是药剂师 Giuseppe Riggio 的植物图谱；葡萄全出自家里握了几百年的地（不是专说 Dispensa 园）；有机，行间种三叶草、豆类、芥菜，少用硫和铜",
+    "https://planeta.it/en/wines/la-segreta-nero-davola/"
+   ],
+   [
+    "同系列 La Segreta Rosso 2024 年份 8.30 欧，标着 -9%；这是另一款，所以没写进 now",
+    "https://www.bernabei.it/catalogsearch/result/?q=planeta+la+segreta"
+   ],
+   [
+    "酒精度 13–13.5 是按同类写的，荷兰连锁店写 13.5",
+    "https://www.gall.nl/planeta-la-segreta-nero-davola-rood-75cl-105228.html"
+   ],
+   [
+    "年份照荷兰连锁店在卖的 2024 写，同系列 Rosso 也在卖 2024",
+    "https://www.gall.nl/planeta-la-segreta-nero-davola-rood-75cl-105228.html"
+   ],
+   [
+    "别处没查到：Vinello、Bernabei、Callmewine、Secret Bottle Shop、BC 省都没有这一款",
+    "没查到"
+   ],
+   [
+    "Gall & Gall：2024 年份平时价 10.59 欧，75 厘升，网上有货；会员价 7 欧多（页面上几分钱没显示全）",
+    "https://www.gall.nl/planeta-la-segreta-nero-davola-rood-75cl-105228.html"
+   ]
+  ]
+ },
+ {
+  "id": "w-donnafugata-mille-e-una-notte",
+  "seq": null,
+  "zh": "多娜佳塔 一千零一夜",
+  "short": "一千零一夜",
+  "aka": [
+   "多娜富佳塔",
+   "多纳富加塔"
+  ],
+  "name": "Donnafugata Mille e una Notte",
+  "maker": "Donnafugata",
+  "mz": "多娜佳塔酒庄",
+  "reg": "it-sicilia-doc",
+  "cls": "DOC",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "黑达沃拉",
+   "小维多",
+   "西拉"
+  ],
+  "abv": "14",
+  "lev": [
+   4.5,
+   3.5,
+   3,
+   3.5
+  ],
+  "kw": [
+   "桑葚",
+   "李子",
+   "黑胡椒",
+   "薄荷",
+   "可可"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2021,
+  "y0": 1997,
+  "y1": 2021,
+  "type": "it-south-top",
+  "now": {
+   "p": 68.5,
+   "c": "EUR",
+   "v": 2021,
+   "d": "2026-12-25",
+   "s": "Bernabei（意大利网店）",
+   "u": "https://www.bernabei.it/mille-e-una-notte-donnafugata-2021",
+   "k": "联名版"
+  },
+  "text": {
+   "one": "名字就叫“一千零一夜”，熟桑葚味打头，胡椒跟上，浓，涩却是软的。",
+   "what": [
+    "多娜佳塔是西西里的酒庄，这是它家的高档红。2021 年份黑达沃拉占九成，剩下一成是小维多和西拉。",
+    "葡萄主要长在岛西南的孔泰萨恩泰利纳。酿好进全新的法国小橡木桶 12 个月，装瓶后再压将近两年才放出来，14 度。"
+   ],
+   "money": [
+    "2021 年份意大利网店标 68.5 欧，抵得上七八瓶平价的黑达沃拉。这一年是跟电视剧《豹》合作的特别版。全新小桶本来就贵，装瓶后又压了两年才卖。"
+   ],
+   "now": [
+    "2021 年份刚到能喝的时候，2030 到 2036 年更舒展，2041 年前喝掉。现在就想开，倒进大杯，多等它一会儿。"
+   ],
+   "get": "意大利网店有 2021 年份。同名还有半升装的格拉巴烈酒，别点错。",
+   "nose": "黑桑葚、李子，加黑胡椒和甘草，仔细闻有一丝薄荷和可可。",
+   "mouth": "饱满，汁水浓，涩像细绒布，擦过去不刮人。",
+   "end": "桑葚味先走，胡椒和可可留在后头，过好一会儿还有。",
+   "cmp": "吉佳乐世家的罗讷河谷红也有黑胡椒和甘草。它比那瓶厚得多，也更涩一点，多了桑葚和薄荷味，酒劲反而小些。",
+   "land": [
+    "孔泰萨恩泰利纳是西西里西南的一个镇，庄园在这儿，别处合适的地也收一点。酒庄说，王后玛丽亚·卡罗琳娜当年逃难，躲的就是如今种着葡萄的这片地方。"
+   ],
+   "food": [
+    [
+     "红烧羊排",
+     "酒庄自己就推荐羊排，酱香也接得住。"
+    ],
+    [
+     "肉酱面",
+     "炖得久的肉酱，油和番茄都裹得住涩。"
+    ],
+    [
+     "红焖鱼块",
+     "酒庄说能配炖鱼，挑重酱油、重口的做法。"
+    ],
+    [
+     "松露炒蛋",
+     "意大利店家提过松露，家里炒蛋擦一点就行。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-tasca-rosso-del-conte",
+     "西西里老牌子，一半佩里科内，酸更高"
+    ],
+    [
+     "w-planeta-la-segreta",
+     "平价黑达沃拉，先认认葡萄"
+    ],
+    [
+     "w-guigal-cotes-du-rhone",
+     "也有黑胡椒味，轻一截，便宜得多"
+    ]
+   ],
+   "label": [
+    [
+     "Donnafugata",
+     "“逃走的女人”，说的是那位王后"
+    ],
+    [
+     "Mille e una Notte",
+     "“一千零一夜”"
+    ],
+    [
+     "Sicilia DOC Rosso",
+     "西西里法定产区的红酒"
+    ],
+    [
+     "Il Gattopardo",
+     "2021 年份联名款，跟电视剧《豹》合作"
+    ]
+   ],
+   "story": [
+    "1983 年，贾科莫·拉洛和妻子加布里埃拉·安卡创办多娜佳塔，他家 1851 年起就在马尔萨拉做酒。名字出自小说《豹》，酒庄的标志是个头发被风吹起来的女人。",
+    "1995 年份头一回出这款酒，跟拉洛一起琢磨的是酿酒师贾科莫·塔基斯。酒庄的酒标是插画家斯特凡诺·维塔莱画的。"
+   ],
+   "src": [
+    [
+     "酒庄官网：这款酒",
+     "https://www.donnafugata.it/en/wines/mille-e-una-notte/"
+    ],
+    [
+     "酒庄官网：来历",
+     "https://www.donnafugata.it/en/roots/"
+    ],
+    [
+     "Bernabei：2021 年份",
+     "https://www.bernabei.it/mille-e-una-notte-donnafugata-2021"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2021 年份 750 毫升 68.50 欧，没标促销",
+    "https://www.bernabei.it/mille-e-una-notte-donnafugata-2021"
+   ],
+   [
+    "黑达沃拉 90%，小维多和西拉合计 10%，没拆开，所以没写 pct",
+    "https://www.bernabei.it/mille-e-una-notte-donnafugata-2021"
+   ],
+   [
+    "酒精度 14，新法国橡木小桶 12 个月，瓶中近 2 年；黑桑葚、李子、黑胡椒、甘草、薄荷、可可；配烤炖肉、羊排、炖鱼",
+    "https://www.donnafugata.it/en/wines/mille-e-una-notte/"
+   ],
+   [
+    "产区：酒庄写 Sicilia DOC Rosso，Bernabei 写 Terre Siciliane IGT，照酒庄写",
+    "https://www.donnafugata.it/en/wines/mille-e-una-notte/"
+   ],
+   [
+    "1983 年创立，1851 年起在马尔萨拉做酒；名字出自《豹》，王后玛丽亚·卡罗琳娜；标志是头发被风吹起的女子；1995 年头一个年份，塔基斯参与；维塔莱画酒标",
+    "https://www.donnafugata.it/en/roots/"
+   ],
+   [
+    "2021 年份是跟 Netflix 剧《豹》的合作版",
+    "https://www.bernabei.it/mille-e-una-notte-donnafugata-2021"
+   ],
+   [
+    "同名格拉巴 50 cl，35.90 欧",
+    "https://www.bernabei.it/catalogsearch/result/?q=mille+e+una+notte"
+   ],
+   [
+    "官网年份列表最老到 1997，y0 照这个写",
+    "https://www.donnafugata.it/en/wines/mille-e-una-notte/"
+   ]
+  ]
+ },
+ {
+  "id": "w-terre-nere-etna-rosso",
+  "seq": null,
+  "zh": "黑土庄 埃特纳红",
+  "short": "黑土庄埃特纳",
+  "aka": [
+   "特雷内雷",
+   "黑土酒庄",
+   "艾特纳红"
+  ],
+  "name": "Tenuta delle Terre Nere Etna Rosso",
+  "maker": "Tenuta delle Terre Nere",
+  "mz": "黑土庄",
+  "reg": "it-sicilia-etna",
+  "cls": "DOC",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "马斯卡斯奈莱洛",
+   "奈莱洛卡普乔"
+  ],
+  "pct": [
+   96,
+   4
+  ],
+  "pctv": "酒庄说的大概",
+  "abv": "13.5–14.5",
+  "lev": [
+   2.5,
+   3,
+   4,
+   3.5
+  ],
+  "kw": [
+   "红莓",
+   "酸樱桃",
+   "干花",
+   "香料"
+  ],
+  "depth": 2,
+  "shape": "burgundy",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2015,
+  "y1": 2024,
+  "type": "etna",
+  "now": {
+   "p": 53.99,
+   "c": "CAD",
+   "d": "2026-09",
+   "s": "加拿大 BC 省专卖",
+   "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+   "tx": 0
+  },
+  "text": {
+   "one": "活火山坡上长出来的红，颜色浅得能看见杯底，酸亮，带花香。",
+   "what": [
+    "酒庄在西西里的埃特纳火山上，这是它的基本款。主料是马斯卡斯奈莱洛，另外掺 3% 到 4% 的奈莱洛卡普乔，两种都是火山上的本地葡萄。",
+    "藤有年轻的有老的，从 7 年到 50 年。酿好在木桶里待到采收后一年上下才装瓶，每公顷收的葡萄不超过 6 吨。"
+   ],
+   "money": [
+    "加拿大 BC 省卖 53.99 加元，还没含税。这是它家的入门价，往上那些写着园名的单一园，意大利网店标 71 到 240 欧。"
+   ],
+   "now": [
+    "2024 年份刚能喝，2027 到 2031 年更好，留到 2033 年差不多就该收尾了。酒庄说它年轻时清爽、香气足，放几年会变厚一些，味道也多起来。"
+   ],
+   "get": "加拿大 BC 省有。意大利网店多摆着园名的那几款，这瓶反倒难碰上。",
+   "nose": "红莓、酸樱桃，夹着干花香和一点香料。",
+   "mouth": "不厚，酸先到，像咬了口酸樱桃。涩细，但喝得出来，不甜。",
+   "end": "收得清爽，嘴里留点酸，想接着夹菜。",
+   "cmp": "颜色像路易亚都的勃艮第黑皮诺，一样浅。喝着比它厚一点，涩和酒劲都明显大一些，酸也更高。",
+   "land": [
+    "埃特纳的葡萄园在 450 到 1100 米之间，绕着火山的北、东、南三面。脚下是熔岩、火山灰和沙子，石头多，水一下就漏走，没多少养分，藤长得慢。"
+   ],
+   "food": [
+    [
+     "烤鸭",
+     "鸭皮油，正要这样的酸来解。"
+    ],
+    [
+     "小鸡炖蘑菇",
+     "酒轻，蘑菇的鲜盖不掉它。"
+    ],
+    [
+     "葱爆羊肉",
+     "羊肉油大，这酒酸高，吃着不腻。"
+    ],
+    [
+     "番茄鱼片",
+     "酒酸汤也酸，涩又不重，不会显腥。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-jadot-bourgogne",
+     "也是浅色的红，更轻更软，好买"
+    ],
+    [
+     "w-planeta-la-segreta",
+     "西西里的黑达沃拉，熟果味，便宜"
+    ],
+    [
+     "w-produttori-del-barbaresco",
+     "一样酸，更厚一点，也更涩一点"
+    ]
+   ],
+   "label": [
+    [
+     "Terre Nere",
+     "意大利语的“黑土”"
+    ],
+    [
+     "Etna Rosso",
+     "埃特纳红，法定产区名"
+    ],
+    [
+     "Tenuta",
+     "庄园"
+    ],
+    [
+     "Calderara Sottana、Guardiola",
+     "单一园的名字，写了就是贵的那几款"
+    ]
+   ],
+   "story": [
+    "庄主说自己在葡萄酒这行干了四十多年，最后挑中这座火山，有时又觉得是火山挑中了他。埃特纳 1968 年就定成了法定产区，规矩写明，红酒里马斯卡斯奈莱洛至少要占八成。"
+   ],
+   "src": [
+    [
+     "酒庄官网：埃特纳红",
+     "https://www.tenutaterrenere.com/en/wines/etna-rosso/"
+    ],
+    [
+     "酒庄官网：首页",
+     "https://www.tenutaterrenere.com/en/"
+    ],
+    [
+     "维基百科（英文）：埃特纳产区",
+     "https://en.wikipedia.org/wiki/Etna_DOC"
+    ],
+    [
+     "Xtrawine：单一园的价",
+     "https://www.xtrawine.com/search?q=tenuta+delle+terre+nere+etna+rosso"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "BC 省 750 毫升 53.99 加元，没标年份，没含税",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "马斯卡斯奈莱洛为主，约 3% 到 4% 奈莱洛卡普乔；藤 7 到 50 年；木桶里待到采收后约一年；每公顷不超过 60 公担；年轻时清新、香，陈后更厚更复杂",
+    "https://www.tenutaterrenere.com/en/wines/etna-rosso/"
+   ],
+   [
+    "庄主在葡萄酒这行四十多年，选了埃特纳，说有时觉得是它选了自己",
+    "https://www.tenutaterrenere.com/en/"
+   ],
+   [
+    "单一园：Moganazzi 2023 年份 71 欧、Guardiola 2024 年份 83 欧、Calderara Sottana 89 欧、Don Peppino 240 欧，都显示卖完",
+    "https://www.xtrawine.com/search?q=tenuta+delle+terre+nere+etna+rosso"
+   ],
+   [
+    "1968 年设 DOC；马斯卡斯奈莱洛至少 80%；海拔 450 到 1100 米；北、东、南坡；熔岩、火山灰、沙子，排水快、养分少",
+    "https://en.wikipedia.org/wiki/Etna_DOC"
+   ],
+   [
+    "酒精度是估的，按同类写；年份是估的，照它家单一园在卖的 2024 写",
+    "估的"
+   ],
+   [
+    "味道按同类写的：红莓、花香、香料，酸爽，像勃艮第（队里产区表查过的）",
+    "https://www.quattrocalici.it/denominazioni/etna-doc/"
+   ]
+  ]
+ },
+ {
+  "id": "w-sella-mosca-cannonau",
+  "seq": null,
+  "zh": "塞拉莫斯卡 卡诺娜 珍藏",
+  "short": "塞拉莫斯卡珍藏",
+  "aka": [
+   "塞拉与莫斯卡",
+   "Dimonios"
+  ],
+  "name": "Sella & Mosca Cannonau di Sardegna Riserva",
+  "maker": "Sella & Mosca",
+  "mz": "塞拉莫斯卡酒庄",
+  "reg": "it-sardegna-cannonau",
+  "cls": "DOC 珍藏",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "卡诺娜"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2022 年份",
+  "abv": "14",
+  "lev": [
+   3.5,
+   2.5,
+   2.5,
+   3.5
+  ],
+  "kw": [
+   "黑莓",
+   "紫罗兰",
+   "野草药",
+   "香料"
+  ],
+  "depth": 3,
+  "shape": "bordeaux",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2017,
+  "y1": 2022,
+  "type": "it-south",
+  "now": {
+   "p": 14.48,
+   "c": "EUR",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "Vinello（德国网店）",
+   "u": "https://www.vinello.eu/cannonau-di-sardegna-riserva-sella-mosca"
+  },
+  "ps": [
+   {
+    "p": 10.9,
+    "c": "EUR",
+    "v": 2022,
+    "d": "2026-12-25",
+    "s": "Bernabei（意大利网店）",
+    "u": "https://www.bernabei.it/cannonau-riserva-dimonios-sella-mosca-2021",
+    "k": "名字带 Dimonios"
+   }
+  ],
+  "text": {
+   "one": "撒丁岛的歌海娜，换了个名叫卡诺娜，喝着暖乎乎，有股山坡野草味。",
+   "what": [
+    "撒丁岛西北角阿尔盖罗的老酒庄。这瓶百分百卡诺娜，也就是法国、西班牙人说的歌海娜，2022 年份 14 度。",
+    "Riserva 是珍藏的意思，规矩要求多放些时候再卖。它待的是斯拉沃尼亚橡木桶，木头味轻，不会一鼻子香草。"
+   ],
+   "money": [
+    "2022 年份德国网店 14.48 欧，意大利网店那瓶也是这家的 2022 年份珍藏，名字多一个 Dimonios，10.9 欧，便宜两成多。"
+   ],
+   "now": [
+    "2022 年份得抓紧，2023 到 2025 年那几年果味最旺，拖到 2027 年就到头了。德国网店说的是放 4 年，也就到 2026 年。手里有就趁早开。"
+   ],
+   "get": "意大利、德国网店都有，德国那家还有一升半的大瓶，30.98 欧。",
+   "nose": "黑莓、紫罗兰，还有山坡上太阳晒过的野草药味。",
+   "mouth": "圆，软，咽下去喉咙暖暖的。涩和酸都不明显，怕涩的人也能喝。",
+   "end": "香料味慢慢退，嘴里温温的，不苦。",
+   "cmp": "跟瑞格尔侯爵珍藏差不多厚，木头味可少多了。那瓶有桂皮、香草，酸也明显；这瓶酸低得多，是黑莓和野草药味。",
+   "land": [
+    "园子在阿尔盖罗北边，一个叫 I Piani 的地方，意思就是“平地”。岛上长着成片的地中海灌木，桃金娘就是一种，酒里那股草药香闻着正像它们。"
+   ],
+   "food": [
+    [
+     "孜然烤羊排",
+     "意大利店家推荐炭烤红肉，羊排正合适。"
+    ],
+    [
+     "酿青椒",
+     "德国网店配的就是酿甜椒，塞肉的更搭。"
+    ],
+    [
+     "盐水鸭",
+     "鸭肉咸香，酒不涩，不会抢。"
+    ],
+    [
+     "酸辣土豆丝（别配）",
+     "酒的酸本来就低，碰上醋更显得没味。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-borsao-garnacha",
+     "西班牙的歌海娜，涩更轻，更便宜"
+    ],
+    [
+     "w-guigal-cotes-du-rhone",
+     "罗讷河的红，胡椒味重，涩一些"
+    ],
+    [
+     "w-penfolds-138",
+     "澳大利亚的歌海娜混酿，更浓更贵"
+    ]
+   ],
+   "label": [
+    [
+     "Cannonau di Sardegna",
+     "撒丁岛的卡诺娜，法定产区名"
+    ],
+    [
+     "Riserva",
+     "珍藏，比普通款多放些时候"
+    ],
+    [
+     "Dimonios",
+     "意大利店里这款珍藏用的名字"
+    ],
+    [
+     "Sella & Mosca",
+     "两位创始人的姓，一个塞拉，一个莫斯卡"
+    ]
+   ],
+   "story": [
+    "1899 年，一个姓塞拉的工程师和一个姓莫斯卡的律师合伙，在撒丁岛办起这家酒庄，两人的姓拼在一起就成了招牌。一百多年下来，园子铺到五六百公顷。"
+   ],
+   "src": [
+    [
+     "Vinello：2022 年份",
+     "https://www.vinello.eu/cannonau-di-sardegna-riserva-sella-mosca"
+    ],
+    [
+     "Vinello：酒庄介绍",
+     "https://www.vinello.eu/sella-mosca"
+    ],
+    [
+     "Bernabei：Dimonios 珍藏 2022",
+     "https://www.bernabei.it/cannonau-riserva-dimonios-sella-mosca-2021"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2022 年份 750 毫升含税 14.48 欧",
+    "https://www.vinello.eu/cannonau-di-sardegna-riserva-sella-mosca"
+   ],
+   [
+    "Cannonau Riserva Dimonios 2022 年份 750 毫升 10.90 欧，没标促销；网址里写的是 2021，标题是 2022",
+    "https://www.bernabei.it/cannonau-riserva-dimonios-sella-mosca-2021"
+   ],
+   [
+    "1.5 升大瓶 30.98 欧；1899 年由工程师塞拉、律师莫斯卡创立，阿尔盖罗北边 I Piani；公顷数一处写 650，一处写 550",
+    "https://www.vinello.eu/sella-mosca"
+   ],
+   [
+    "酒精度 14（德国网店另一处写 13.5），卡诺娜 100%",
+    "https://www.bernabei.it/cannonau-riserva-dimonios-sella-mosca-2021"
+   ],
+   [
+    "斯拉沃尼亚橡木桶：德国网店写 24 个月，意大利网店写 12 个月，正文没写月数",
+    "https://www.vinello.eu/cannonau-di-sardegna-riserva-sella-mosca"
+   ],
+   [
+    "黑莓、紫罗兰，圆润；能放 4 年；配羊肉、酿甜椒、鸭胸",
+    "https://www.vinello.eu/cannonau-di-sardegna-riserva-sella-mosca"
+   ],
+   [
+    "地中海灌木、桃金娘、香料，暖、圆、涩柔",
+    "https://www.bernabei.it/cannonau-riserva-dimonios-sella-mosca-2021"
+   ],
+   [
+    "卡诺娜就是歌海娜（队里产区表查过的）；y0 是估的",
+    "https://www.quattrocalici.it/vitigni/cannonau/"
+   ]
+  ]
+ }
+]

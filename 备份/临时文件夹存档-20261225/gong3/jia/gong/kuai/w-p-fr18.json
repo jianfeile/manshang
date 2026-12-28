@@ -1,0 +1,1621 @@
+[
+ {
+  "id": "w-roches-neuves-saumur-champigny",
+  "seq": null,
+  "zh": "新岩酒庄 索米尔-尚皮尼",
+  "short": "新岩酒庄",
+  "aka": [
+   "蒂埃里·热尔曼"
+  ],
+  "name": "Domaine des Roches Neuves Saumur-Champigny",
+  "maker": "Domaine des Roches Neuves",
+  "mz": "新岩酒庄",
+  "reg": "fr-loire-saumur-champigny",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "品丽珠"
+  ],
+  "abv": "12.5–13.5",
+  "lev": [
+   2.5,
+   2,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "覆盆子",
+   "红醋栗",
+   "草莓"
+  ],
+  "depth": 2,
+  "shape": "burgundy",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2017,
+  "y1": 2024,
+  "type": "loire-basic",
+  "now": {
+   "p": 38.99,
+   "c": "CAD",
+   "d": "2026-09",
+   "s": "加拿大 BC 省专卖",
+   "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+   "tx": 0,
+   "k": "没写哪一款"
+  },
+  "text": {
+   "one": "卢瓦尔河边的淡红酒，颜色浅得透光，图的是一口新鲜红果子味。",
+   "what": [
+    "卢瓦尔河边索米尔-尚皮尼产区的庄，28 公顷地切成 61 小块，只种两样葡萄：红的品丽珠，白的白诗南。这一款叫 Cuvée Domaine，是它家红酒里打底的一瓶，只用品丽珠。"
+   ],
+   "money": [
+    "加拿大 BC 省标 38.99 加元，税另算，没说是哪一款。这个产区的入门价低得多：法国超市里，别家 2025 年份的有 6.80 欧一瓶的。",
+    "它家红酒有七款，Les Mémoires、La Marginale 这些各有各的名字，付钱前看清瓶上写的是哪一款。"
+   ],
+   "now": [
+    "2024 年份装瓶就能喝，2025 到 2027 年这几年红果子味最足，最晚留到 2029 年。它在罐和桶里只待三四个月就装瓶，存久了先丢的是果味。"
+   ],
+   "get": "国内不常见，得找专做卢瓦尔的进口商。问价时把款名一起说清。",
+   "nose": "一把刚洗过的红浆果，覆盆子、草莓都有，干干净净。",
+   "mouth": "轻，凉，果汁感重。酸把口水勾出来，涩只在舌头两边蹭一下。",
+   "end": "走得快，嘴里剩一点红醋栗的酸。",
+   "cmp": "比木桐嘉棣轻一点，酸高一点，涩再少一点，没有那股甜香料味。",
+   "land": [
+    "地底下是白垩，当地人管这种软石头叫图佛，松，有孔。下雨时它把水吸住，天旱了再慢慢放给葡萄根。上面盖着沙和掺石灰的黏土，这一款就种在这种地上。"
+   ],
+   "food": [
+    [
+     "卤鸭翅",
+     "卤味咸香，凉凉的果酸解腻。"
+    ],
+    [
+     "白切鸡",
+     "肉嫩味淡，这酒也不重，谁也不压谁。"
+    ],
+    [
+     "猪头肉",
+     "法国人拿它配熟肉冷盘，换成这个一样顺。"
+    ],
+    [
+     "重辣火锅（别配）",
+     "辣会把那点涩和酸都放大，果味没了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-taluau-saint-nicolas",
+     "也是品丽珠，法国超市 6.95 欧"
+    ],
+    [
+     "w-clos-rougeard",
+     "同一个产区，要放很多年的路子"
+    ],
+    [
+     "w-duboeuf-beaujolais-villages",
+     "换成佳美，更软，更不涩"
+    ]
+   ],
+   "label": [
+    [
+     "Domaine des Roches Neuves",
+     "酒庄名，字面是“新石头”"
+    ],
+    [
+     "Thierry Germain",
+     "庄主蒂埃里·热尔曼的名字"
+    ],
+    [
+     "Saumur-Champigny",
+     "索米尔城边上的法定产区"
+    ],
+    [
+     "Cabernet Franc",
+     "葡萄名，品丽珠"
+    ]
+   ],
+   "story": [
+    "这庄 1850 年由迪沃家建起来。蒂埃里·热尔曼是波尔多人，家里到他是第六代种葡萄的。1991 年，他和玛丽·热尔曼一眼看中这儿，接了手。",
+    "90 年代末全园改成有机种植，后来又改用生物动力法。2018 年起，家里的珍妮管着两匹马，叫 Ben 和 Comtesse，用马犁 4 公顷地。"
+   ],
+   "src": [
+    [
+     "酒庄官网",
+     "https://www.rochesneuves.com/"
+    ],
+    [
+     "酒庄官网：Cuvée Domaine",
+     "https://rochesneuves.com/produit/cuvee-domaine/"
+    ],
+    [
+     "酒庄官网：一家人",
+     "https://rochesneuves.com/en-famille/"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ],
+    [
+     "E.Leclerc（法国超市）：卢瓦尔酒",
+     "https://www.e.leclerc/cat/vins-de-loire"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "BC 省价目 750 毫升 38.99 加元，名字到 DOMAINE DES ROCHES NEUVES ROCHE 就截断了，没年份、没写款名",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "Cuvée Domaine：品丽珠，白垩底土，沙和石灰黏土；浸皮 8–10 天，不锈钢罐和木桶里 3–4 个月；颜色近乎透明，红浆果，轻、鲜",
+    "https://rochesneuves.com/produit/cuvee-domaine/"
+   ],
+   [
+    "1850 年迪沃家创建，1991 年蒂埃里和玛丽·热尔曼接手；约 28 公顷、61 小块；只种品丽珠和白诗南；90 年代末有机，2000 年代初生物动力；图佛石多孔，能存水，天旱时放出来",
+    "https://www.rochesneuves.com/"
+   ],
+   [
+    "热尔曼原籍波尔多，第六代；珍妮 2018 年起管马，用马耕 4 公顷",
+    "https://rochesneuves.com/en-famille/"
+   ],
+   [
+    "七款红：Cuvée Domaine、Terres Chaudes、La Marginale、Clos de l'Échelier、Les Mémoires、Outre Terre、Franc de Pied，都标品丽珠",
+    "https://rochesneuves.com/vins/"
+   ],
+   [
+    "酒精度 12.5–13.5 是估的，照卢瓦尔品丽珠一般范围",
+    ""
+   ],
+   [
+    "年份 2024 是估的，价目没标年份；滑条两头也是估的",
+    ""
+   ],
+   [
+    "产区红酒主要用品丽珠，配角最多 15%",
+    "https://fr.wikipedia.org/wiki/Saumur-champigny"
+   ],
+   [
+    "同产区参照价：Domaine des Damoiselles 索米尔-尚皮尼 2025 年份 750 毫升 6.80 欧，不是这家的",
+    "https://www.e.leclerc/cat/vins-de-loire"
+   ]
+  ]
+ },
+ {
+  "id": "w-clos-rougeard",
+  "seq": null,
+  "zh": "鲁杰园 索米尔-尚皮尼",
+  "short": "鲁杰园",
+  "aka": [],
+  "name": "Clos Rougeard Saumur-Champigny Le Bourg",
+  "maker": "Clos Rougeard",
+  "mz": "鲁杰园",
+  "reg": "fr-loire-saumur-champigny",
+  "cls": "",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "品丽珠"
+  ],
+  "abv": "12.5–14",
+  "lev": [
+   4,
+   3.5,
+   3.5,
+   3
+  ],
+  "kw": [
+   "黑莓",
+   "黑樱桃",
+   "甘草",
+   "湿泥土"
+  ],
+  "depth": 3.5,
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "vin": 2020,
+  "y0": 2010,
+  "y1": 2020,
+  "type": "loire-top",
+  "now": {
+   "p": 295,
+   "c": "EUR",
+   "v": 2020,
+   "d": "2026-12-25",
+   "s": "Cave Spirituelle（法国网店）",
+   "u": "https://www.cave-spirituelle.com/clos-rougeard-le-bourg-rouge-2020.html",
+   "k": "每人限一瓶"
+  },
+  "ps": [
+   {
+    "p": 340,
+    "c": "EUR",
+    "v": 2019,
+    "d": "2026-12-25",
+    "s": "Cave Spirituelle（法国网店）",
+    "u": "https://www.cave-spirituelle.com/recherche?controller=search&s=rougeard",
+    "k": "暂缺货"
+   },
+   {
+    "p": 385,
+    "c": "USD",
+    "v": 2019,
+    "d": "2026-12-25",
+    "s": "J.J. Buckley（美国酒商）",
+    "u": "https://www.jjbuckley.com/wine/2019-clos-rougeard-saumur-champigny-le-bourg/2019-15131-750",
+    "tx": 0,
+    "k": "暂缺货"
+   }
+  ],
+  "text": {
+   "one": "索米尔-尚皮尼的一块老藤地，品丽珠在桶里养满两年才装瓶。",
+   "what": [
+    "鲁杰园在沙塞村，15 公顷，分成 25 块。红的出三款：Le Clos 是 15 小块凑的，Les Poyeux 和 Le Bourg 各出自一块地。Le Bourg 就在村子正中间，藤非常老，酒庄说它更熟、更满。"
+   ],
+   "money": [
+    "法国网店 2020 年份卖 295 欧，2019 年份标 340 欧，已经卖空。同一家店，另外两款 Le Clos 和 Les Poyeux 的 2020 年份都是 195 欧，它贵出 100 欧。",
+    "酒要在窖里多躺几年才放出来，想要哪一年得碰运气。Le Bourg 标得比这两款低一大截的，先问从哪儿来的。"
+   ],
+   "now": [
+    "2020 年份现在能开，只是涩还明显，2028 到 2033 年更合适，最晚别过 2038 年。现在就开的话，先倒进大杯放半个小时。老了以后果味退下去，会露出泥土和菌子味。"
+   ],
+   "get": "不好买，法国网店一个人只让买一瓶。碰不到它，同门的 Le Clos 好找些。",
+   "nose": "熟透的黑莓和黑樱桃，底下压着一点甘草、湿泥土。",
+   "mouth": "满口都是，像浓一点的桑葚汁。涩有劲但不刮嘴，酸也够，喝着不腻。",
+   "end": "果味散得慢，末了有点凉凉的土味。",
+   "cmp": "跟蒙特斯欧法差不多厚，酸和涩都多一点，没有咖啡和烟熏味。那瓶一开就甜，这瓶得等。",
+   "land": [
+    "Le Bourg 那块地，薄薄一层带黏的土，底下就是石灰岩。Les Poyeux 在酒庄正前方的缓坡上，黏土混着风吹来的沙，水走得快，酒细一些，有时带花香。",
+    "酒窖挖在 7 米深的白垩石头里，装好瓶的酒还要在里头躺几年。"
+   ],
+   "food": [
+    [
+     "红酒炖牛肉",
+     "汤汁收浓了，跟它的厚度对得上。"
+    ],
+    [
+     "东坡肉",
+     "肥肉化在嘴里，正好拿涩去刮一刮。"
+    ],
+    [
+     "烤羊腿",
+     "外皮焦香，配得住黑果子味。"
+    ],
+    [
+     "清炒牛肝菌",
+     "给放老了的年份，菌子味碰到一起。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-roches-neuves-saumur-champigny",
+     "同产区，轻快，不用等"
+    ],
+    [
+     "w-gran-enemigo-gualtallary",
+     "阿根廷的品丽珠，果味更熟"
+    ],
+    [
+     "w-lynch-bages",
+     "想要更涩更有劲的波尔多"
+    ]
+   ],
+   "label": [
+    [
+     "Clos Rougeard",
+     "酒庄名，clos 是有围墙的葡萄园"
+    ],
+    [
+     "Le Bourg",
+     "地块名，意思是“村子里头”"
+    ],
+    [
+     "Les Poyeux",
+     "另一块地，另一款酒，别拿错"
+    ],
+    [
+     "Saumur-Champigny",
+     "产区名，在卢瓦尔河中游"
+    ]
+   ],
+   "story": [
+    "酒庄说自己 1664 年就在沙塞村了，传过八代。80 年代起当家的是福柯兄弟，查理和纳迪。他俩做酒少插手，像泡茶那样，慢慢把葡萄皮里的味道泡出来。藤上不用化学药，有些老藤快一百岁了，一次也没沾过。",
+    "2017 年，布依格家族买下这里，说兄弟俩的路子接着走。"
+   ],
+   "src": [
+    [
+     "酒庄官网",
+     "https://www.clos-rougeard.com/"
+    ],
+    [
+     "酒庄官网（英文）",
+     "https://www.clos-rougeard.com/en/"
+    ],
+    [
+     "La Cave du Château：同一家的另两款",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=clos+rougeard"
+    ],
+    [
+     "维基百科（法文）：产区",
+     "https://fr.wikipedia.org/wiki/Saumur-champigny"
+    ],
+    [
+     "Cave Spirituelle：Le Bourg 2020",
+     "https://www.cave-spirituelle.com/clos-rougeard-le-bourg-rouge-2020.html"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "1664 年在沙塞村；80 年代起查理和纳迪·福柯兄弟，少干预，像泡茶那样浸；2017 年布依格家族接手；15 公顷 25 块；桶里两年，再在 7 米深的石灰岩酒窖里瓶陈几年",
+    "https://www.clos-rougeard.com/en/"
+   ],
+   [
+    "Le Bourg 在村中心，很老的藤，石灰岩上浅层黏壤土，果味更熟、更满、更密；Les Poyeux 3 公顷，黏土和风积沙；Le Clos 15 小块；有的藤约百年没碰过化学品",
+    "https://www.clos-rougeard.com/en/"
+   ],
+   [
+    "2020 年份 Le Clos 165 欧、2019 年份 Les Poyeux 232 欧，750 毫升含税；店里没有 Le Bourg",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=clos+rougeard"
+   ],
+   [
+    "Cave Spirituelle：Le Bourg 2020 年份 75 厘升单瓶 295 欧，有货，每人限一瓶，页面没写含不含税；年份照它写",
+    "https://www.cave-spirituelle.com/clos-rougeard-le-bourg-rouge-2020.html"
+   ],
+   [
+    "产区红酒主要用品丽珠，配角最多 15%；酒庄说 Le Clos 是品丽珠",
+    "https://fr.wikipedia.org/wiki/Saumur-champigny"
+   ],
+   [
+    "J.J. Buckley（美国）：Le Bourg 2019 年份 385 美元，没货，13 度；酒精度 12.5–14 是照产区一般范围估的",
+    "https://www.jjbuckley.com/wine/2019-clos-rougeard-saumur-champigny-le-bourg/2019-15131-750"
+   ],
+   [
+    "同店列表：Le Bourg 2019 年份 340 欧，已卖空；Le Clos 2020 年份 195 欧，有货；Les Poyeux 2020 年份 195 欧，已卖空",
+    "https://www.cave-spirituelle.com/recherche?controller=search&s=rougeard"
+   ],
+   [
+    "具体香味词按同类写的，酒庄只说果味熟、满、密",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-bougrier-chinon",
+  "seq": null,
+  "zh": "布格里耶 希农",
+  "short": "布格里耶希农",
+  "aka": [],
+  "name": "Famille Bougrier Chinon Confidences",
+  "maker": "Famille Bougrier",
+  "mz": "布格里耶",
+  "reg": "fr-loire-chinon",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "品丽珠"
+  ],
+  "abv": "12–13",
+  "lev": [
+   2.5,
+   2.5,
+   3.5,
+   2
+  ],
+  "kw": [
+   "覆盆子",
+   "酸樱桃",
+   "青椒"
+  ],
+  "depth": 2.5,
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2018,
+  "y1": 2024,
+  "type": "loire-basic",
+  "text": {
+   "one": "希农的平价红，品丽珠做的，一股红果子配青椒的味道。",
+   "what": [
+    "希农是卢瓦尔河支流维埃纳河边的产区，红酒最多掺一成赤霞珠，剩下全是品丽珠。布格里耶家这款叫 Confidences，是便宜、趁早喝的那种。"
+   ],
+   "money": [
+    "这个产区的入门价不高：法国 E.Leclerc 超市里，2025 年份的希农有 5.25 欧的，也有 7.60 欧的。到了国内，运费和税还得另加。"
+   ],
+   "now": [
+    "这种平价款不用存。2024 年份现在正是时候，2027 年之前最鲜，拖到 2029 年果味就淡了，青椒味反倒顶出来。"
+   ],
+   "get": "国内少见。找不到这一瓶，别家写着 Chinon 的平价红也能喝个大概。",
+   "nose": "酸樱桃、覆盆子在前，后头跟着一丝掰开青椒的味道。",
+   "mouth": "瘦，爽口，涩像凉了的绿茶，酸比国内常喝的红酒明显。",
+   "end": "收得干脆，喝完想夹一筷子菜。",
+   "cmp": "张裕解百纳里也有青椒味。这瓶轻一点、酸一点，涩差不多，黑加仑少，红果子多。",
+   "land": [
+    "希农的地分两种。河滩上是沙混着石子，水留不住，酒就轻，红果子味；坡上是白垩和带燧石的黏土，酒更厚，有黑果子和香料味。"
+   ],
+   "food": [
+    [
+     "青椒炒肉",
+     "青椒碰青椒，酒里那点生味就不显了。"
+    ],
+    [
+     "肉夹馍",
+     "腊汁肉油润，酸来冲一冲。"
+    ],
+    [
+     "西红柿炖牛腩",
+     "番茄本来就酸，酒不会显得更酸。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-taluau-saint-nicolas",
+     "河对岸的邻居，更软一点"
+    ],
+    [
+     "w-butte-bourgueil",
+     "也是品丽珠，稍厚一点"
+    ],
+    [
+     "w-longting-cabernet-franc",
+     "山东蓬莱的品丽珠，国产的"
+    ]
+   ],
+   "label": [
+    [
+     "Chinon",
+     "希农，城名，也是产区名"
+    ],
+    [
+     "Famille Bougrier",
+     "布格里耶家，做酒的这家人"
+    ],
+    [
+     "Confidences",
+     "这一款的名字，“悄悄话”"
+    ],
+    [
+     "Appellation Chinon Protégée",
+     "法定产区酒，葡萄和做法都有规矩"
+    ]
+   ],
+   "story": [
+    "19 世纪末，一种叫根瘤蚜的小虫子啃坏了这里大片葡萄根。1937 年 7 月 31 日，希农成了法定产区。那时候地里还靠马拉犁，到六七十年代，能骑在葡萄行上走的拖拉机才把马换下来。"
+   ],
+   "src": [
+    [
+     "维基百科（法文）：希农产区",
+     "https://fr.wikipedia.org/wiki/Chinon_(AOC)"
+    ],
+    [
+     "E.Leclerc（法国超市）：卢瓦尔酒",
+     "https://www.e.leclerc/cat/vins-de-loire"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "希农红酒以品丽珠为主，赤霞珠不超过 10%",
+    "https://fr.wikipedia.org/wiki/Chinon_(AOC)"
+   ],
+   [
+    "1937 年 7 月 31 日法令，1938 年 12 月 6 日修改；2023 年种植 2376 公顷",
+    "https://fr.wikipedia.org/wiki/Chinon_(AOC)"
+   ],
+   [
+    "维埃纳河边沙砾土的酒轻、红果；黏土燧石和石灰岩坡的酒厚、黑果、香料",
+    "https://fr.wikipedia.org/wiki/Chinon_(AOC)"
+   ],
+   [
+    "19 世纪末根瘤蚜；1960 到 1970 年代跨行拖拉机取代马",
+    "https://fr.wikipedia.org/wiki/Chinon_(AOC)"
+   ],
+   [
+    "同产区参照价：2025 年份希农 750 毫升 5.25 欧、7.60 欧，都不是布格里耶的",
+    "https://www.e.leclerc/cat/vins-de-loire"
+   ],
+   [
+    "布格里耶这一款的现价没查到能引的，官网几个猜的网址都打不开",
+    ""
+   ],
+   [
+    "酒精度 12–13 是估的，照平价卢瓦尔红一般范围",
+    ""
+   ],
+   [
+    "年份 2024 是估的",
+    ""
+   ],
+   [
+    "味道按同类写的，照平价希农",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-butte-bourgueil",
+  "seq": null,
+  "zh": "山丘酒庄 布尔格伊",
+  "short": "山丘酒庄",
+  "aka": [],
+  "name": "Domaine de la Butte Bourgueil Le Pied de la Butte",
+  "maker": "Domaine de la Butte",
+  "mz": "山丘酒庄",
+  "reg": "fr-loire-bourgueil",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "品丽珠"
+  ],
+  "abv": "13–13.5",
+  "lev": [
+   3,
+   2.5,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "酸樱桃",
+   "覆盆子",
+   "甘草"
+  ],
+  "depth": 3,
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "vin": 2025,
+  "y0": 2017,
+  "y1": 2025,
+  "type": "loire",
+  "win": [
+   1,
+   5
+  ],
+  "winb": "英国葡萄酒协会",
+  "now": {
+   "p": 15,
+   "c": "EUR",
+   "d": "2026-12-25",
+   "s": "Divine Loire（法国卢瓦尔酒网站）",
+   "u": "https://divineloire.fr/en/boutique/domaine-de-la-butte-le-pied-de-la-butte/",
+   "k": "没标年份"
+  },
+  "ps": [
+   {
+    "p": 19,
+    "c": "EUR",
+    "v": 2025,
+    "d": "2026-12-25",
+    "s": "Cave Spirituelle（法国网店）",
+    "u": "https://www.cave-spirituelle.com/domaine-de-la-butte-le-pied-de-la-butte-rouge-2025.html",
+    "k": "暂缺货"
+   }
+  ],
+  "text": {
+   "one": "卢瓦尔河北岸的品丽珠，酸樱桃味，带点甘草，不轻不重。",
+   "what": [
+    "布尔格伊在卢瓦尔河北岸，红酒几乎全靠品丽珠。Butte 是小土坡，酒庄拿它当名字，这一款叫 Le Pied de la Butte，就是坡脚。"
+   ],
+   "money": [
+    "法国一个专讲卢瓦尔酒的网站标 15 欧，没写年份；另一家网店 2025 年份标 19 欧，已经卖空。同一个酒庄坡顶那款 Le Haut de la Butte，2022 年份 26 欧。",
+    "酒庄名和款名里都有 Butte，付钱前看后半截，写着 Le Pied de la Butte 才是坡脚这款。"
+   ],
+   "now": [
+    "2025 年份现在开正鲜，配着菜喝就好。想等它软一点，2027 到 2029 年再开，英国葡萄酒协会说喝到 2030 年。放够几年，樱桃味会往甘草、皮革上走。"
+   ],
+   "get": "国内少见，得找做卢瓦尔酒的进口商问。瓶上认准 Bourgueil 这个词。",
+   "nose": "酸樱桃先出来，接着是覆盆子，再闻有一点甘草。",
+   "mouth": "不厚不薄，软，滑。酸走在前头，涩像刚泡开的红茶。",
+   "end": "咽下去嘴里清爽，甘草味多待一会儿。",
+   "cmp": "跟红魔鬼赤霞珠差不多厚，更酸，涩少一点，果子偏红，也闻不到香草和咖啡。",
+   "land": [
+    "布尔格伊从河边往北走，先是河水冲出来的卵石小丘，再上去是沙石高台，靠近树林才是石灰岩山坡。卵石地的酒软、红果子多；石灰岩坡的酒厚，有皮革和烤东西的味道。"
+   ],
+   "food": [
+    [
+     "葱爆羊肉",
+     "羊肉有油有膻，喝口酸的就清爽了。"
+    ],
+    [
+     "香煎鸭胸",
+     "鸭皮出油，喝一口就不腻。"
+    ],
+    [
+     "萝卜干腊肉",
+     "咸香里带点甜，甘草味接得上。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-taluau-saint-nicolas",
+     "隔壁村，超市价，早喝"
+    ],
+    [
+     "w-bougrier-chinon",
+     "对岸希农的平价款"
+    ],
+    [
+     "w-roches-neuves-saumur-champigny",
+     "往下游走，更轻更透"
+    ]
+   ],
+   "label": [
+    [
+     "Bourgueil",
+     "布尔格伊，镇名，也是产区名"
+    ],
+    [
+     "Le Pied de la Butte",
+     "“坡脚”，这一款的名字"
+    ],
+    [
+     "Domaine",
+     "自己种葡萄、自己做酒的庄"
+    ],
+    [
+     "Cabernet Franc",
+     "品丽珠，卢瓦尔红酒的主力"
+    ]
+   ],
+   "story": [
+    "1937 年 7 月 31 日这一天，法国同时定下了三个挨着的产区：布尔格伊、圣尼古拉-布尔格伊，还有河对岸的希农。赤霞珠来得晚，布尔格伊 1962 年才准往里掺，1980 年又收紧，最多一成。"
+   ],
+   "src": [
+    [
+     "维基百科（法文）：布尔格伊产区",
+     "https://fr.wikipedia.org/wiki/Bourgueil_(AOC)"
+    ],
+    [
+     "维基百科（法文）：希农产区",
+     "https://fr.wikipedia.org/wiki/Chinon_(AOC)"
+    ],
+    [
+     "Divine Loire（法国卢瓦尔酒网站）",
+     "https://divineloire.fr/en/boutique/domaine-de-la-butte-le-pied-de-la-butte/"
+    ],
+    [
+     "Cave Spirituelle（法国网店）",
+     "https://www.cave-spirituelle.com/domaine-de-la-butte-le-pied-de-la-butte-rouge-2025.html"
+    ],
+    [
+     "英国葡萄酒协会：2025 年份",
+     "https://www.thewinesociety.com/product/bourgueil-pied-de-la-butte-jacky-blot-2025-en.aspx"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "布尔格伊以品丽珠为主；1937 年 7 月 31 日法令；赤霞珠 1962 年起准用，1980 年限到不超过 10%",
+    "https://fr.wikipedia.org/wiki/Bourgueil_(AOC)"
+   ],
+   [
+    "河边卵石小丘、沙砾高台、靠森林的石灰岩坡；砾石地的酒有酸樱桃、草莓、覆盆子、甘草，口感软；石灰岩坡的酒厚，有皮革、烘烤味",
+    "https://fr.wikipedia.org/wiki/Bourgueil_(AOC)"
+   ],
+   [
+    "2023 年种植 1182 公顷",
+    "https://fr.wikipedia.org/wiki/Bourgueil_(AOC)"
+   ],
+   [
+    "希农同一天的法令",
+    "https://fr.wikipedia.org/wiki/Chinon_(AOC)"
+   ],
+   [
+    "同产区参照价：Domaine des Mailloches 老藤 2022 年份 16.95 镑，搜索页没写瓶子大小和含不含税",
+    "https://www.nywines.co.uk/search?q=bourgueil"
+   ],
+   [
+    "Divine Loire：75 厘升 15 欧，没写年份，标着有货",
+    "https://divineloire.fr/en/boutique/domaine-de-la-butte-le-pied-de-la-butte/"
+   ],
+   [
+    "Cave Spirituelle：2025 年份 75 厘升 19 欧，已卖空，13 度；轻、软，蓝莓、红醋栗、樱桃味；说买来就能喝，能放 8 年",
+    "https://www.cave-spirituelle.com/domaine-de-la-butte-le-pied-de-la-butte-rouge-2025.html"
+   ],
+   [
+    "英国葡萄酒协会：2025 年份，已卖完，没显示价；13.5 度，现在喝到 2030 年（win 和年份照它写）；红果、香料、甘草，30 年的藤，不锈钢罐酿",
+    "https://www.thewinesociety.com/product/bourgueil-pied-de-la-butte-jacky-blot-2025-en.aspx"
+   ],
+   [
+    "味道按同类写的，照砾石地的布尔格伊",
+    ""
+   ],
+   [
+    "同一个酒庄的 Le Haut de la Butte 2022 年份 26 欧",
+    "https://www.cave-spirituelle.com/recherche?controller=search&s=butte"
+   ],
+   [
+    "酒庄官网打不开，酒庄自己的介绍没查到",
+    "没查到"
+   ]
+  ]
+ },
+ {
+  "id": "w-taluau-saint-nicolas",
+  "seq": null,
+  "zh": "塔吕奥 圣尼古拉-布尔格伊",
+  "short": "塔吕奥",
+  "aka": [],
+  "name": "Joël Taluau Saint-Nicolas-de-Bourgueil",
+  "maker": "Joël Taluau",
+  "mz": "塔吕奥",
+  "reg": "fr-loire-saint-nicolas",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "品丽珠"
+  ],
+  "abv": "13",
+  "lev": [
+   2.5,
+   2,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "草莓",
+   "覆盆子",
+   "紫罗兰"
+  ],
+  "depth": 3,
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "vin": 2025,
+  "y0": 2019,
+  "y1": 2025,
+  "type": "loire-basic",
+  "win": [
+   0,
+   4
+  ],
+  "winb": "E.Leclerc（法国超市）",
+  "now": {
+   "p": 6.95,
+   "c": "EUR",
+   "v": 2025,
+   "d": "2026-12-25",
+   "s": "E.Leclerc（法国超市）",
+   "u": "https://www.e.leclerc/fp/joel-taluau-2025-saint-nicolas-de-bourgueil-aop-rouge-75-cl-3512242024012"
+  },
+  "text": {
+   "one": "法国超市 6.95 欧的品丽珠，鲜，脆，冰一下就能喝。",
+   "what": [
+    "圣尼古拉-布尔格伊是卢瓦尔河北岸的一个村，也是单独的产区，只有一千来公顷。塔吕奥这款用品丽珠做，酒精度 13，趁年轻喝。"
+   ],
+   "money": [
+    "E.Leclerc 标 6.95 欧，折成人民币几十块。同一家店里，同村的另一瓶卖 6.25 欧，这个产区的入门酒大概就是这个价。"
+   ],
+   "now": [
+    "2025 年份买来就开，超市标的是四年之内喝，也就是 2029 年前。2026 到 2028 年果子味最足，再放就淡了。"
+   ],
+   "get": "在法国，逛 E.Leclerc 顺手就拿了。国内少见，买瓶同类的更省事。",
+   "nose": "红果子，草莓和覆盆子，像刚切开的。凑近闻有点紫罗兰花香。",
+   "mouth": "软，脆，水分足，像咬了口冰镇草莓。涩薄得几乎不用管。",
+   "end": "收得快，嘴里清清爽爽。",
+   "cmp": "比黄尾袋鼠西拉轻，酸高一截，涩差不多。那瓶像果酱，这瓶像鲜果子。",
+   "land": [
+    "这村的地多半是河水冲来的沙和石子，水一浇就漏，酒软，红果子味重，两到五年就该喝。山坡脚下才有石灰黏土，那边的酒厚些，能放五到十年。"
+   ],
+   "food": [
+    [
+     "盐水鸭",
+     "皮下那层油咸香，凉着吃，酒也凉着喝。"
+    ],
+    [
+     "羊肉串",
+     "炭火和孜然够冲，冰过的酒正好压一压。"
+    ],
+    [
+     "火腿片",
+     "超市自己就建议拿熟肉配。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-bougrier-chinon",
+     "对岸的希农，青椒味多一点"
+    ],
+    [
+     "w-duboeuf-beaujolais-villages",
+     "也能冰着喝，葡萄换成佳美"
+    ],
+    [
+     "w-roches-neuves-saumur-champigny",
+     "同一种葡萄，酒庄更讲究"
+    ]
+   ],
+   "label": [
+    [
+     "Saint-Nicolas-de-Bourgueil",
+     "产区名，跟布尔格伊是两个产区"
+    ],
+    [
+     "Joël Taluau",
+     "酿酒人的名字，也是牌子"
+    ],
+    [
+     "AOP",
+     "法定产区，跟老写法 AOC 一回事"
+    ],
+    [
+     "2025",
+     "采葡萄的年份，这酒越新越好"
+    ]
+   ],
+   "story": [
+    "1937 年 3 月，布尔格伊和圣尼古拉两个村合起来成立了一个会，专门护着自己的酒名。到 7 月底，法令就下来了，两个村各拿一个产区。本地人不说品丽珠，叫它 cabernet breton，布列塔尼的卡本内。"
+   ],
+   "myth": [
+    [
+     "红酒都得常温喝。",
+     "这瓶就不用。超市建议 14 °C 喝，夏天从冰箱拿出来，放一会儿就差不多。"
+    ]
+   ],
+   "src": [
+    [
+     "E.Leclerc（法国超市）：塔吕奥 2025 年份",
+     "https://www.e.leclerc/fp/joel-taluau-2025-saint-nicolas-de-bourgueil-aop-rouge-75-cl-3512242024012"
+    ],
+    [
+     "E.Leclerc：卢瓦尔酒",
+     "https://www.e.leclerc/cat/vins-de-loire"
+    ],
+    [
+     "维基百科（法文）：产区",
+     "https://fr.wikipedia.org/wiki/Saint-nicolas-de-bourgueil_(AOC)"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2025 年份 750 毫升 6.95 欧，酒精度 13，品丽珠；红果，鲜、脆、软；14 度喝；四年之内喝；配熟肉",
+    "https://www.e.leclerc/fp/joel-taluau-2025-saint-nicolas-de-bourgueil-aop-rouge-75-cl-3512242024012"
+   ],
+   [
+    "同村另一瓶 Les Tribordais 2025 年份 6.25 欧",
+    "https://www.e.leclerc/cat/vins-de-loire"
+   ],
+   [
+    "2024 年种植约 1080 公顷；品丽珠为主，当地叫 cabernet breton，赤霞珠不超过 10%",
+    "https://fr.wikipedia.org/wiki/Saint-nicolas-de-bourgueil_(AOC)"
+   ],
+   [
+    "1937 年 3 月 2 日两村成立护名的会，7 月 31 日拿到法令",
+    "https://fr.wikipedia.org/wiki/Saint-nicolas-de-bourgueil_(AOC)"
+   ],
+   [
+    "多数是沙砾冲积土，这种地的酒 2 到 5 年喝，14 度左右；石灰黏土坡的 5 到 10 年",
+    "https://fr.wikipedia.org/wiki/Saint-nicolas-de-bourgueil_(AOC)"
+   ],
+   [
+    "适饮：店页说四年之内，从 2025 年算到 2029 年",
+    "https://www.e.leclerc/fp/joel-taluau-2025-saint-nicolas-de-bourgueil-aop-rouge-75-cl-3512242024012"
+   ],
+   [
+    "紫罗兰味按产区砾石地的说法写",
+    "https://fr.wikipedia.org/wiki/Saint-nicolas-de-bourgueil_(AOC)"
+   ]
+  ]
+ },
+ {
+  "id": "w-crochet-sancerre-rouge",
+  "seq": null,
+  "zh": "克罗谢 桑塞尔红",
+  "short": "克罗谢桑塞尔",
+  "aka": [
+   "吕西安·克罗谢"
+  ],
+  "name": "Lucien Crochet Sancerre Rouge La Croix du Roy",
+  "maker": "Lucien Crochet",
+  "mz": "克罗谢",
+  "reg": "fr-loire-sancerre",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "黑皮诺"
+  ],
+  "abv": "12.5–14",
+  "lev": [
+   2.5,
+   2.5,
+   3.5,
+   3
+  ],
+  "kw": [
+   "黑樱桃",
+   "蓝莓",
+   "摩卡",
+   "黑胡椒"
+  ],
+  "depth": 3,
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2015,
+  "y1": 2022,
+  "type": "burg-vil",
+  "win": [
+   2,
+   6
+  ],
+  "winb": "酒庄",
+  "text": {
+   "one": "桑塞尔出名的是白酒，这瓶是红的：黑皮诺，黑樱桃味，进过一年木桶。",
+   "what": [
+    "克罗谢家在比埃村，35 公顷地，26 公顷种白的长相思，9 公顷种黑皮诺，拿来做红酒和桃红酒。La Croix du Roy 是红的，藤平均 40 岁，葡萄手摘，梗全去掉。"
+   ],
+   "money": [
+    "桑塞尔的红酒，法国超市里拉丰伯爵 2023 年份 24.40 欧，Petite Moussière 的 2022 年份 28.75 欧。",
+    "它在橡木桶里待满一年，装瓶前又在罐里放了三个月，比那些做完就卖的黑皮诺费工夫。"
+   ],
+   "now": [
+    "酒庄说 2022 年份已经能喝，能放五六年，从采收那年算，到 2028 年。2025 到 2027 年正合适，手上有就趁早开。"
+   ],
+   "get": "桑塞尔白的多、红的少，下单前认准 Rouge 这个词。",
+   "nose": "熟黑樱桃、蓝莓，晃几下有摩卡和甜香料，还有点黑橄榄。",
+   "mouth": "圆，滑，有点像奶油。樱桃味像拿酒泡过的，涩很细。",
+   "end": "黑胡椒味，再加一丝新木头味。",
+   "cmp": "路易亚都勃艮第黑皮诺是草莓、覆盆子味，这瓶颜色深一点，樱桃偏黑，多了摩卡味，也稍微厚些、涩些。",
+   "land": [
+    "几块地，两种土：一种是石灰岩，当地叫 caillottes；另一种是掺了石灰的泥灰土，都是侏罗纪留下来的。酒庄不分开装，把几块地拼成这一款。"
+   ],
+   "food": [
+    [
+     "迷迭香烤羊肩",
+     "酒庄自己给的搭配，香草和胡椒味合得来。"
+    ],
+    [
+     "鸭胸配樱桃酱",
+     "樱桃碰樱桃，肉香更明显。"
+    ],
+    [
+     "话梅排骨",
+     "酸甜口，正好接它的熟果子味。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-trimbach-pinot-noir",
+     "没进过桶的黑皮诺，更清爽"
+    ],
+    [
+     "w-jadot-bourgogne",
+     "勃艮第入门款，好买"
+    ],
+    [
+     "w-drouhin-cote-de-beaune-villages",
+     "勃艮第，路子差不多"
+    ]
+   ],
+   "label": [
+    [
+     "Sancerre Rouge",
+     "桑塞尔红，别跟白的拿混"
+    ],
+    [
+     "La Croix du Roy",
+     "这一款的名字，“国王的十字架”"
+    ],
+    [
+     "Lucien Crochet",
+     "酒庄名，也是上一代庄主的名字"
+    ],
+    [
+     "Mis en bouteille au domaine",
+     "在酒庄里装的瓶"
+    ]
+   ],
+   "serve": {
+    "c": "12–14"
+   },
+   "story": [
+    "外祖父吕西安·皮卡尔是 50 年代初最早把桑塞尔自己装瓶卖的几个人之一，祖父安德烈·克罗谢种葡萄。后来父亲吕西安把两家的地合成一家。儿子 1978 年去第戎学酿酒，1983 年回来接班。"
+   ],
+   "src": [
+    [
+     "酒庄官网：La Croix du Roy",
+     "https://www.lucien-crochet.fr/en/vins/sancerre-rouge-la-croix-du-roy-1-5.html"
+    ],
+    [
+     "酒庄官网：酒庄",
+     "https://www.lucien-crochet.fr/en/domaine/"
+    ],
+    [
+     "酒庄官网：各款酒",
+     "https://www.lucien-crochet.fr/en/vins/"
+    ],
+    [
+     "E.Leclerc（法国超市）：别家桑塞尔红的价",
+     "https://www.e.leclerc/recherche?q=sancerre+rouge+crochet"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2022 年份：藤平均 40 岁，手摘，100% 去梗，浸皮约 25 天；228 升橡木桶一年，2023 年 10 月调配，再在罐里 3 个月，2024 年 1 月装瓶",
+    "https://www.lucien-crochet.fr/en/vins/sancerre-rouge-la-croix-du-roy-1-5.html"
+   ],
+   [
+    "颜色深宝石红；黑樱桃、蓝莓、摩卡、可可、甜香料、黑橄榄；涩细，收尾有胡椒和木头味",
+    "https://www.lucien-crochet.fr/en/vins/sancerre-rouge-la-croix-du-roy-1-5.html"
+   ],
+   [
+    "酒庄说已经能喝，能放 5 到 6 年；12–14 度；配烤羊肩、樱桃鸭胸、牛肋排。开头写第 2 年，是按 2024 年 1 月装瓶推的",
+    "https://www.lucien-crochet.fr/en/vins/sancerre-rouge-la-croix-du-roy-1-5.html"
+   ],
+   [
+    "35 公顷，26 公顷长相思、9 公顷黑皮诺（做红酒和桃红酒）",
+    "https://www.lucien-crochet.fr/en/domaine/"
+   ],
+   [
+    "外祖父吕西安·皮卡尔 50 年代初装瓶先驱；祖父安德烈·克罗谢；父亲吕西安合并两家；1978 年去第戎、1983 年回来",
+    "https://www.lucien-crochet.fr/en/domaine/"
+   ],
+   [
+    "酒庄在比埃村（Bué）",
+    "https://www.lucien-crochet.fr/en/accueil/"
+   ],
+   [
+    "黑皮诺，caillottes 和 terres blanches 两种土",
+    "https://www.lucien-crochet.fr/en/vins/"
+   ],
+   [
+    "vin-malin（法国）：Lucien Crochet Sancerre Rouge 2016 年份 19.50 欧，没货，没写是哪一款，没放进价钱",
+    "https://www.vin-malin.fr/16353-domaine-lucien-crochet-sancerre-rouge-2016.html"
+   ],
+   [
+    "酒精度 12.5–14 是照同类黑皮诺估的范围",
+    "估的"
+   ],
+   [
+    "别家的桑塞尔红，75 厘升：Comte Lafond 2023 年份 24.40 欧，Petite Moussière 2022 年份 28.75 欧，Alphonse Mellot 2022 年份 41.50 欧",
+    "https://www.e.leclerc/recherche?q=sancerre+rouge+crochet"
+   ]
+  ]
+ },
+ {
+  "id": "w-trimbach-pinot-noir",
+  "seq": null,
+  "zh": "婷芭克 黑皮诺 珍藏",
+  "short": "婷芭克黑皮诺",
+  "aka": [
+   "廷巴克",
+   "特林巴赫"
+  ],
+  "name": "Maison Trimbach Alsace Pinot Noir Réserve",
+  "maker": "Maison Trimbach",
+  "mz": "婷芭克酒庄",
+  "reg": "fr-alsace-pinot",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "黑皮诺"
+  ],
+  "abv": "13",
+  "lev": [
+   2.5,
+   1.5,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "红樱桃",
+   "草莓",
+   "覆盆子"
+  ],
+  "depth": 2.5,
+  "shape": "flute",
+  "look": "ger",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2017,
+  "y1": 2023,
+  "type": "light",
+  "win": [
+   0,
+   5
+  ],
+  "winb": "E.Leclerc（法国超市）",
+  "now": {
+   "p": 18.5,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "E.Leclerc（法国超市）",
+   "u": "https://www.e.leclerc/fp/trimbach-2023-alsace-pinot-noir-aop-rouge-75-cl-3760105300517",
+   "k": "页面没写珍藏"
+  },
+  "text": {
+   "one": "做白酒出名的阿尔萨斯老牌子，也出黑皮诺：清爽，涩很少，没进过木桶。",
+   "what": [
+    "婷芭克在阿尔萨斯的里博维莱镇，招牌是雷司令。红酒只有两款，都用黑皮诺：这瓶叫 Réserve，另一瓶 Cuve 7 只在好年份出，更厚更能放。"
+   ],
+   "money": [
+    "2023 年份在法国超市 18.50 欧。同一家超市里，别的牌子的阿尔萨斯黑皮诺，2025 年份有 6.20 欧的，想先尝尝可以从那种试起。付钱前看看瓶上有没有 Réserve。"
+   ],
+   "now": [
+    "2023 年份正好喝，2027 年之前都在好时候，2028 年收尾。酒庄说这款大概能放五年，它喝的就是果子味，放久了会淡。"
+   ],
+   "get": "法国大超市有。这家白的多，下单前认准 Pinot Noir，再看年份新不新。",
+   "nose": "红樱桃、草莓，干干净净的果味。",
+   "mouth": "果味足，顺，几乎不涩，酸得清爽。",
+   "end": "红果子味留一会儿，清爽，不发干。",
+   "cmp": "跟路易亚都勃艮第黑皮诺是同一种葡萄，酸也差不多。这瓶稍厚一点，涩更少，没有甘草味。",
+   "land": [
+    "里博维莱靠着孚日山，山把西边来的雨挡掉不少，雨少，太阳足。这一带九成是白酒，黑皮诺 2008 年只占葡萄地的一成不到，做出来多半颜色浅，还有不少做成桃红。"
+   ],
+   "food": [
+    [
+     "烟熏鸭胸",
+     "酒庄就建议配熏肉，咸味把果子衬得更甜。"
+    ],
+    [
+     "白灼虾",
+     "酒清淡，涩很少，抢不走虾的鲜。"
+    ],
+    [
+     "窑鸡",
+     "鸡肉嫩，皮香，酒轻，不抢味。"
+    ],
+    [
+     "小鸡炖蘑菇",
+     "蘑菇跟黑皮诺一向对味。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-crochet-sancerre-rouge",
+     "进过木桶的黑皮诺，颜色深些"
+    ],
+    [
+     "w-faiveley-bourgogne",
+     "勃艮第大区级，土味多一点"
+    ],
+    [
+     "w-oyster-bay-pinot-noir",
+     "新西兰的，果味更甜"
+    ]
+   ],
+   "label": [
+    [
+     "Alsace",
+     "阿尔萨斯，法国东北，挨着德国"
+    ],
+    [
+     "Pinot Noir",
+     "黑皮诺，这里的瓶上写葡萄名"
+    ],
+    [
+     "Réserve",
+     "这家的一个系列，不等于年头更久"
+    ],
+    [
+     "Trimbach",
+     "家族姓氏，也是牌子"
+    ]
+   ],
+   "story": [
+    "1626 年，让·特林巴赫（婷芭克就是这个姓）在里克维尔村开了酒庄。1840 年代搬到于纳维尔，一战以后又搬到里博维莱，待到今天。酒庄说传到现在是第 13 代，最响的一瓶是雷司令，叫 Clos Ste Hune。"
+   ],
+   "myth": [
+    [
+     "细长瓶子装的都是甜白酒。",
+     "阿尔萨斯的酒大多装这种细长瓶，不甜的也这么装，看瓶上的字才准。"
+    ]
+   ],
+   "src": [
+    [
+     "酒庄官网：各款酒",
+     "https://www.trimbach.fr/en/vins-alsace"
+    ],
+    [
+     "E.Leclerc（法国超市）：2023 年份",
+     "https://www.e.leclerc/fp/trimbach-2023-alsace-pinot-noir-aop-rouge-75-cl-3760105300517"
+    ],
+    [
+     "维基百科（英文）：婷芭克",
+     "https://en.wikipedia.org/wiki/Maison_Trimbach"
+    ],
+    [
+     "维基百科（英文）：阿尔萨斯葡萄酒",
+     "https://en.wikipedia.org/wiki/Alsace_wine"
+    ],
+    [
+     "E.Leclerc：阿尔萨斯酒",
+     "https://www.e.leclerc/cat/vins-d-alsace"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2023 年份 750 毫升 18.50 欧，酒精度 13，五年之内喝；页面标题只写 Trimbach Alsace Pinot Noir，没写 Réserve",
+    "https://www.e.leclerc/fp/trimbach-2023-alsace-pinot-noir-aop-rouge-75-cl-3760105300517"
+   ],
+   [
+    "Pinot Noir Réserve：红果，软，鲜，不进橡木桶，配冷切肉、熏肉、家禽，约能放 5 年",
+    "https://www.trimbach.fr/en/vins-alsace"
+   ],
+   [
+    "酒庄网页只列两款黑皮诺，另一款 Cuve 7 只在好年份出，能放 10 到 15 年",
+    "https://www.trimbach.fr/en/vins-alsace"
+   ],
+   [
+    "同超市 Henri Ehrhart 2025 年份阿尔萨斯黑皮诺 6.20 欧",
+    "https://www.e.leclerc/cat/vins-d-alsace"
+   ],
+   [
+    "1626 年让·特林巴赫在里克维尔创立；1840 年代于纳维尔；一战后里博维莱；代表酒 Clos Ste Hune",
+    "https://en.wikipedia.org/wiki/Maison_Trimbach"
+   ],
+   [
+    "第 13 代",
+    "https://www.trimbach.fr/en/"
+   ],
+   [
+    "约九成是白酒，黑皮诺 2008 年占 9.6%，颜色浅、常做成桃红；孚日山挡雨；法规要求装细长瓶",
+    "https://en.wikipedia.org/wiki/Alsace_wine"
+   ]
+  ]
+ },
+ {
+  "id": "w-rolet-arbois-trousseau",
+  "seq": null,
+  "zh": "罗莱 阿尔布瓦 特鲁索",
+  "short": "罗莱特鲁索",
+  "aka": [],
+  "name": "Domaine Rolet Arbois Trousseau",
+  "maker": "Domaine Rolet",
+  "mz": "罗莱酒庄",
+  "reg": "fr-jura-arbois",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "特鲁索"
+  ],
+  "abv": "12.5–14",
+  "lev": [
+   3,
+   3,
+   3.5,
+   3
+  ],
+  "kw": [
+   "红樱桃",
+   "覆盆子",
+   "黑胡椒",
+   "肉干"
+  ],
+  "depth": 3,
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 1997,
+  "y1": 2023,
+  "type": "jura",
+  "now": {
+   "p": 47.99,
+   "c": "CAD",
+   "v": 2023,
+   "d": "2026-09",
+   "s": "加拿大 BC 省专卖",
+   "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+   "tx": 0
+  },
+  "text": {
+   "one": "法国汝拉山区自己的红葡萄，酸高，红果子里夹着胡椒和肉干味。",
+   "what": [
+    "阿尔布瓦在法国东边、挨着瑞士的汝拉山区，罗莱是当年带头把这里的葡萄园做大的几家之一。特鲁索是汝拉的红葡萄，这一瓶就只用它做。"
+   ],
+   "money": [
+    "加拿大 BC 省标 2023 年份 47.99 加元，税另算。想便宜点尝这种葡萄，法国超市里有别家的阿尔布瓦特鲁索，同是 2023 年份，含税 9.30 欧。"
+   ],
+   "now": [
+    "现在开 2023 年份也行，就是酸还有点尖。放到 2027 至 2030 年会顺得多，过了 2032 年就别等了。这种葡萄经得住放，存得好，常能放到十年。"
+   ],
+   "get": "冷门葡萄，在国内得碰运气，下单前核对瓶上写的是 Trousseau。",
+   "nose": "红樱桃、覆盆子，接着是胡椒和一点肉干味。",
+   "mouth": "不厚不薄，酸高，像咬了颗酸味水果糖。涩比黑皮诺明显。",
+   "end": "酸味拖着香料慢慢走，嘴里干净。",
+   "cmp": "喝过吉佳乐罗讷河谷红的，会认得那股胡椒味。这瓶轻一点，酸更高，酒劲小些，果子偏红。",
+   "land": [
+    "汝拉靠着山，太阳不算富余，附近的隆勒索涅一年日照 1900 小时左右。特鲁索比当地别的葡萄更要太阳，不晒够就熟不了，所以种的人少，整个汝拉只占 5% 上下。"
+   ],
+   "food": [
+    [
+     "孜然羊肉",
+     "香料对香料，酸把羊油带走。"
+    ],
+    [
+     "香菇滑鸡",
+     "芡汁滑，喝一口酸的，嘴里就利落了。"
+    ],
+    [
+     "牛肉干",
+     "酒里本来就有点肉干味，凑到一块儿了。"
+    ],
+    [
+     "硬奶酪",
+     "奶酪咸，酒酸，换着吃都不腻。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-cruet-mondeuse",
+     "隔壁萨瓦的本地葡萄，更酸更瘦"
+    ],
+    [
+     "w-foillard-morgon",
+     "博若莱的名家，果味更软"
+    ],
+    [
+     "w-jadot-bourgogne",
+     "没喝过汝拉的，先从黑皮诺起步"
+    ]
+   ],
+   "label": [
+    [
+     "Arbois",
+     "阿尔布瓦，镇名，也是产区名"
+    ],
+    [
+     "Trousseau",
+     "葡萄名，特鲁索"
+    ],
+    [
+     "Domaine Rolet",
+     "罗莱酒庄，1942 年建的"
+    ],
+    [
+     "Jura",
+     "汝拉，山名，侏罗纪也是从它来的"
+    ]
+   ],
+   "story": [
+    "1942 年，德西雷·罗莱建起酒庄，后来四个孩子皮埃尔、埃利安娜、居伊、贝尔纳分工接着干。2018 年，罗莱家把庄子交了出去，现在归两家人：一家开酒店，一家做体育用品。"
+   ],
+   "myth": [
+    [
+     "特鲁索是颜色很浅的葡萄。",
+     "它做出来是深樱桃红，酒也结实。汝拉确实有颜色很浅的红酒，别都算到它头上。"
+    ]
+   ],
+   "src": [
+    [
+     "酒庄官网：历史",
+     "https://domaine-rolet.com/pages/notre-histoire"
+    ],
+    [
+     "维基百科（法文）：阿尔布瓦",
+     "https://fr.wikipedia.org/wiki/Arbois_(AOC)"
+    ],
+    [
+     "维基百科（英文）：特鲁索",
+     "https://en.wikipedia.org/wiki/Trousseau_(grape)"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "BC 省价目 2023 年份 750 毫升 47.99 加元，未税；同一张单子上有 1997 年份特鲁索 1.5 升 86.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "1942 年德西雷·罗莱创立，四个子女；2018 年交给新团队，归 Flambert（酒店业）和 Dupuis（体育用品）两家",
+    "https://domaine-rolet.com/pages/notre-histoire"
+   ],
+   [
+    "特鲁索是阿尔布瓦红酒主要葡萄之一，结实，颜色浓，熟红果和香料，存得好常能放到 10 年；年日照约 1906 小时，是隆勒索涅（Lons-le-Saunier）的数；2023 年 779 公顷",
+    "https://fr.wikipedia.org/wiki/Arbois_(AOC)"
+   ],
+   [
+    "特鲁索约占汝拉 5%，比别的汝拉葡萄更要太阳；深樱桃红，酸高、像酸味糖，酒精度偏高，红果，有时有肉干味",
+    "https://en.wikipedia.org/wiki/Trousseau_(grape)"
+   ],
+   [
+    "酒庄列出的代表葡萄有特鲁索",
+    "https://www.domaine-rolet.com/"
+   ],
+   [
+    "别家 Michel Tissot 2023 年份阿尔布瓦特鲁索 9.30 欧",
+    "https://www.e.leclerc/recherche?q=rolet+arbois"
+   ],
+   [
+    "酒精度 12.5–14 是估的：汝拉红酒一般范围，维基说特鲁索酒精度偏高，所以上头放宽到 14",
+    ""
+   ],
+   [
+    "味道按同类写的，照特鲁索一般的样子",
+    ""
+   ],
+   [
+    "酒庄自己说是汝拉葡萄园发展的带头人之一（l'un des leaders）；四个子女分工，没写各管什么",
+    "https://domaine-rolet.com/pages/notre-histoire"
+   ]
+  ]
+ },
+ {
+  "id": "w-cruet-mondeuse",
+  "seq": null,
+  "zh": "克吕埃合作社 蒙德斯",
+  "short": "克吕埃蒙德斯",
+  "aka": [],
+  "name": "Cave de Cruet Mondeuse Cœur de Combe",
+  "maker": "Cave de Cruet",
+  "mz": "克吕埃合作社",
+  "reg": "fr-savoie-vin",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "蒙德斯"
+  ],
+  "abv": "11.5–12",
+  "lev": [
+   2.5,
+   3,
+   4,
+   1.5
+  ],
+  "kw": [
+   "酸樱桃",
+   "黑加仑",
+   "黑胡椒",
+   "话梅"
+  ],
+  "depth": 4,
+  "shape": "burgundy",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2018,
+  "y1": 2024,
+  "type": "light",
+  "text": {
+   "one": "阿尔卑斯山脚的本地葡萄，酸，带胡椒味，配奶酪火锅正对路。",
+   "what": [
+    "克吕埃是萨瓦的村子，村里的酿酒合作社把周围农户的葡萄收上来一起做。蒙德斯是萨瓦自己的红葡萄，熟得晚，也结实。Cœur de Combe 说的是山坳中间那块地方。"
+   ],
+   "money": [
+    "合作社做酒不贵。它自家网站上，另外两款蒙德斯一瓶 8.30 欧，一瓶 9 欧，可以当个参照。国内要加上运费和税，会贵一截。"
+   ],
+   "now": [
+    "2024 年份从眼下到 2028 年都在好时候，再晚也别过 2030 年。合作社说蒙德斯是能放的酒，香味会跟着年头变。可这款不贵，想喝果子味就早点开。"
+   ],
+   "get": "国内少见。合作社自己的网站就卖酒，去萨瓦玩可以顺路找它。",
+   "nose": "酸樱桃、黑加仑、话梅，还有磨胡椒的味道。",
+   "mouth": "不厚，酸得明显，涩有点抓舌头，还带点樱桃核似的苦。",
+   "end": "留着胡椒和酸樱桃味，酸得人想再吃口奶酪。",
+   "cmp": "跟黄尾袋鼠西拉的葡萄沾亲，喝着却差得远：这瓶轻，酸高得多，也更涩，没有果酱那种甜。",
+   "land": [
+    "萨瓦在阿尔卑斯山里，葡萄种在山坡和山坳。蒙德斯熟得晚，冷的年份酒会又酸又硬，种在哪块地很要紧。克吕埃合作社管着 360 公顷，萨瓦的酒有两成多从这儿出。"
+   ],
+   "food": [
+    [
+     "奶酪火锅",
+     "奶酪又咸又黏，高酸一口冲开。"
+    ],
+    [
+     "腊肠煲仔饭",
+     "腊肠油亮，萨瓦人也拿它配香肠。"
+    ],
+    [
+     "火腿蒸蛋",
+     "火腿咸香，鸡蛋软和，酸来提神。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-rolet-arbois-trousseau",
+     "汝拉的本地葡萄，果味更圆"
+    ],
+    [
+     "w-porcupine-ridge-syrah",
+     "想要胡椒味又嫌酸，选这瓶西拉"
+    ],
+    [
+     "w-cave-de-tain-crozes",
+     "也是合作社，北罗讷的西拉"
+    ]
+   ],
+   "label": [
+    [
+     "Vin de Savoie",
+     "萨瓦产区的酒"
+    ],
+    [
+     "Mondeuse",
+     "蒙德斯，葡萄名"
+    ],
+    [
+     "Cave de Cruet",
+     "克吕埃合作社，农户合开的酒窖"
+    ],
+    [
+     "Cœur de Combe",
+     "这一款的名字，combe 是山坳"
+    ]
+   ],
+   "story": [
+    "1939 年，三个村的葡萄农合伙开了这家合作社，当年的罐子能装 75 万升，如今是 470 万升。蒙德斯也起起落落：19 世纪让根瘤蚜毁掉一大片，70 年代又少了很多，2000 年全法国只有两百公顷出头，2009 年回到三百公顷。"
+   ],
+   "myth": [
+    [
+     "蒙德斯就是西拉的别名。",
+     "它有个外号叫“大西拉”，可是两种葡萄。白蒙德斯是西拉的妈，红蒙德斯跟它是近亲。"
+    ]
+   ],
+   "src": [
+    [
+     "合作社官网",
+     "https://www.cavedecruet.com/"
+    ],
+    [
+     "合作社官网：历史",
+     "https://cavedecruet.com/pages/histoire-de-la-cave-des-vins-fins-de-cruet"
+    ],
+    [
+     "合作社官网：蒙德斯",
+     "https://cavedecruet.com/pages/cepage-mondeuse"
+    ],
+    [
+     "维基百科（英文）：蒙德斯",
+     "https://en.wikipedia.org/wiki/Mondeuse_noire"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "官网上另两款蒙德斯：Sublime 8.30 欧，St Jean de la Porte 9 欧，都是 750 毫升",
+    "https://www.cavedecruet.com/"
+   ],
+   [
+    "1939 年三个村的葡萄农成立；容量 7500 百升到 47000 百升；360 公顷；占萨瓦酒两成以上",
+    "https://cavedecruet.com/pages/histoire-de-la-cave-des-vins-fins-de-cruet"
+   ],
+   [
+    "蒙德斯：酸樱桃、黑加仑、话梅、香料；能放（vin de garde）；配肉、熟食、奶酪、萨瓦香肠、奶酪配火腿；熟得晚；酒精度约 11.5–12；自家另几款是深紫色",
+    "https://cavedecruet.com/pages/cepage-mondeuse"
+   ],
+   [
+    "19 世纪根瘤蚜毁掉许多，1970 年代又大减；2000 年约 200 公顷，2009 年约 300 公顷；冷的年份容易过酸发涩；有苦樱桃味；颜色深，涩偏高",
+    "https://en.wikipedia.org/wiki/Mondeuse_noire"
+   ],
+   [
+    "白蒙德斯是西拉的母本，红的跟西拉是近亲，别名 Grosse Syrah",
+    "https://en.wikipedia.org/wiki/Mondeuse_noire"
+   ],
+   [
+    "Cœur de Combe 这一款的现价没查到能引的，官网首页也没看到它",
+    ""
+   ],
+   [
+    "酒精度 11.5–12 是合作社说蒙德斯一般的度数，不是这一款的酒标",
+    "https://cavedecruet.com/pages/cepage-mondeuse"
+   ],
+   [
+    "年份 2024 是估的",
+    ""
+   ],
+   [
+    "味道按同类写的，照合作社对蒙德斯的描述",
+    ""
+   ]
+  ]
+ }
+]

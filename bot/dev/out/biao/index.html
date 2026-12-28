@@ -1,0 +1,18 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><title>酒标试画</title><style>body{margin:0;background:#8b8b88;font:12px sans-serif;color:#fff}#g{display:flex;flex-wrap:wrap;gap:14px;padding:14px}#g div{text-align:center}canvas{display:block;box-shadow:0 2px 10px #0006}</style><div id="g"></div>
+<script src="tag.js"></script><script src="../hong/data/list.js"></script><script>
+/* 地址：index.html?f=b1,b2&only=w-lafite,w-latour&z=1.4  f 是 b/ 里的文件名，only 只画哪几款，z 放大几倍 */
+const Q = new URLSearchParams(location.search), get = s => new Promise((r, j) => { const e = document.createElement('script'); e.src = s; e.onload = r; e.onerror = () => j(s + ' 没载到'); document.head.append(e); });
+const css = u => new Promise(r => { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = u; l.onload = r; l.onerror = r; document.head.append(l); });
+window.OK = 0; window.ERR = []; addEventListener('error', e => ERR.push(e.message)); const ce = console.error; console.error = (...a) => { ERR.push(a.map(String).join(' ')); ce(...a); };
+(async () => {
+  TAG.SIL && Object.assign(TAG.SIL, HONG.sil || {}); for (const f of (Q.get('f') || '').split(',').filter(Boolean)) await get('b/' + f + '.js?' + Date.now());
+  const ex = [...new Set(Object.values(TAG.Z).flatMap(z => z.fonts || []))]; await css('https://fonts.googleapis.com/css2?' + [...TAG.FONTS, ...ex.map(f => f.replace(/ /g, '+'))].map(f => 'family=' + f).join('&') + '&display=block');
+  await css('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;900&display=block');
+  await Promise.all([...document.fonts].filter(f => !/Noto Serif SC/.test(f.family)).map(f => f.load().catch(() => 0))); await document.fonts.load('600 40px "Noto Serif SC"', '张裕长城解百纳敖云瓏岱赤霞珠干红葡萄酒贺兰山东麓年份产区珍藏特选级星').catch(() => 0); await document.fonts.ready;
+  const only = (Q.get('only') || '').split(',').filter(Boolean), z = +(Q.get('z') || 1), by = new Map(HONG.wines.map(w => [w.id, w])), reg = new Map(HONG.regions.map(r => [r.id, r]));
+  for (const id of only.length ? only : Object.keys(TAG.Z)) { const w = by.get(id), o = TAG.Z[id]; if (!w || !o) { ERR.push('没有 ' + id); continue; } const r = reg.get(w.reg) || {}; let land = r; while (land.parent) land = reg.get(land.parent);
+    const L = { look: w.look, name: w.tag || w.name, maker: w.maker, app: w.app || r.name, vin: String(w.vin || ''), cls: w.lcls || '', zh: w.zh, reg: w.reg, land: land.name, area: w.area }, all = [[id, o.w || 7.9, o.y || [4.3, 13.8], o], ...(o.more || []).map(m => [id + '~' + m.id, m.w, m.y, m])];
+    for (const [k, W, y, q] of all) { TAG.add(k, { ...L, w: W, hh: y[1] - y[0], ...(k === id ? {} : { zd: q }) }); const c = TAG.draw(k + '@'); c.style.width = W * 40 * z + 'px'; const d = document.createElement('div'); d.append(c, k + '  ' + w.zh); g.append(d); } }
+  window.OK = 1;
+})().catch(e => { ERR.push(String(e)); window.OK = 1; });
+</script></html>

@@ -1,0 +1,69 @@
+瓶子三步（瓶口、五样、方瓶）写进网站以后的静态检查。2026-12-24。一共写了三次，前面几节是 12:23 对第二次（12:04）以后的网站跑的，第三次（14:00，只动 shaders.js 两行）以后重跑的在最后一节。
+第一次写：11:10:31，改前的备份在 备份/P1.4-写进网站-前-20261224-111031/。第二次，小修：12:04:18，改前的备份在 备份/P1.3-第二轮-前-20261224-120418/。第三次，小修：14:00:50，改前的备份在 备份/P1.3-第四稿-前-20261224-140050/。
+
+== node --check（动过的 7 个文件）
+bot/js/b/bs2.js 过
+bot/js/b/s1.js 过
+bot/js/b/sy1.js 过
+bot/js/b/sy2.js 过
+bot/js/b/sf.js 过
+bot/js/b/jc.js 过
+bot/js/shaders.js 过
+
+== node 核对文件.mjs
+原料和模型 145 款，酒谱 98 杯，调酒师 10 位。
+酒标图案 444 个，贴图 149 份，复查清单覆盖 145 款。静态检查通过。
+
+== 比定义（任务卡 P1.3 里那段命令，参数是 11:10 以前的备份）
+bitters 变了 body、parts
+wholeegg 变了 body、cap、parts
+cream 变了 body、labels、parts、top、cap
+triple 变了 body
+pineapple 变了 body、top、parts、cap
+syrup 变了 body
+grenadine 变了 body
+agave 变了 body
+gingersy 变了 body、cap、parts
+比了 bs1.js bs2.js jc.js lq1.js lq2.js s1.js sf.js sy1.js sy2.js wn.js ，变了 9 瓶
+
+== 和 11:10 以前比（瓶型定义逐瓶比，文件逐个比）
+—— 变了的瓶
+9 瓶： bitters wholeegg cream triple pineapple syrup grenadine agave gingersy ；一共 145
+—— 动了的文件
+js/b/bs2.js
+js/b/jc.js
+js/b/s1.js
+js/b/sf.js
+js/b/sy1.js
+js/b/sy2.js
+js/shaders.js
+
+== 第二轮小修动了哪些（和 11:10 写完时比）
+bot/js/shaders.js 变了 4 行
+bot/js/b/s1.js 变了 1 行
+bot/js/b/jc.js 变了 2 行
+
+== 不该动的没动
+d6e2bb22ab20080a50b987d299fbfdea  bot/js/app.js
+0255debc983ce24855f35e9fc33bedfa  bot/css/style.css
+9d5c42218e8f38c3acd30aba1b9bc509  bot/index.html
+3722f35db02b6194c2f7585528f65c1a  bot/js/bottle.js
+0f346b603f0ddbf83b1b3a138b986782  bot/js/engine.js
+3e0af0343d41ddf47b624873eb915eec  bot/js/glass.js
+621b0882d12cc4f51dc6de20fb4994dc  bot/js/cups.js
+b5c70b680fe0e5d24347595c84ac3af0  bot/js/data.js
+2e480b6e9ced4600f2d43b9e8ac9408d  bot/js/masters.js
+8574fe602d8cfeaaa347f08824276b8b  bot/js/labels.js
+（app.js、style.css、index.html 和 P2 做完时一样；其余几份从接手起就没动过）
+
+== 从 11:10 以前的备份，在临时副本里把三个脚本重新套一遍，和现在的网站逐字比（12:23 做的）
+bot/js 整个文件夹一字不差，bot/dev/art 也一样。瓶口余量.mjs 差两处，都不是瓶子：开头的说明文字，和 agave: 18.24（写进网站.sh 写进去的）。
+
+== 第三次写（14:00:50，方瓶着色器第三稿换成第四稿）以后重跑，14:01–14:13
+node --check：上面那 7 个文件都过。
+node 核对文件.mjs：两行和上面一字不差。
+和 12:04 写完时比：只有 bot/js/shaders.js 变了 2 行（算颜色的那一句，和上面的注释），别的文件一个没动。
+现在的 md5：f243517b06d68a6d9bf1fc1ba406ea9a  bot/js/shaders.js；app.js、style.css、index.html、bottle.js、engine.js、data.js、masters.js、labels.js 和上面列的一样。
+从 11:10 以前的备份，在临时副本里把三个脚本（第二批-套用脚本.mjs 1 2a、方瓶发黑-套用脚本.mjs）重新套一遍：bot/js 整个文件夹和现在的网站一字不差，bot/dev/art 也一样。
+方瓶改法.js（逐瓶复查工具用的那份）套在最老的着色器上，和网站里的一字不差；再套一次不会改两遍。
+瓶型没动，所以比定义、筛查、余量不用重跑，还是上面那些数。

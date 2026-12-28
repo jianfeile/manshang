@@ -1,0 +1,252 @@
+[
+{
+"id": "w-yellow-tail-cabernet",
+"seq": null,
+"zh": "黄尾袋鼠 赤霞珠",
+"aka": [
+"黄尾袋鼠 加本力"
+],
+"name": "[yellow tail] Cabernet Sauvignon",
+"maker": "[yellow tail]（Casella）",
+"reg": "au-southeastern",
+"where": "澳大利亚 > 东南澳大利亚",
+"grapes": [
+"赤霞珠"
+],
+"grapesFrom": "网页",
+"tier": "平价",
+"cls": "",
+"why": "国内标签上叫“加本力”，就是赤霞珠，京东有卖，标的是半干，带点甜",
+"band": "cn100?",
+"note": "",
+"sure": "查过",
+"sale": "国内在卖",
+"zhFrom": "网页",
+"seen": [
+"https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=黄尾袋鼠（Yellow%20Tail）",
+"https://www.maigoo.com/news/529768.html"
+]
+},
+{
+"id": "w-yellow-tail-merlot",
+"seq": null,
+"zh": "黄尾袋鼠 梅洛",
+"aka": [],
+"name": "[yellow tail] Merlot",
+"maker": "[yellow tail]（Casella）",
+"reg": "au-southeastern",
+"where": "澳大利亚 > 东南澳大利亚",
+"grapes": [
+"梅洛"
+],
+"grapesFrom": "网页",
+"tier": "平价",
+"cls": "",
+"why": "澳洲版和智利版都在卖，便宜的“缤纷系列”梅洛标的是智利版，京东有卖",
+"band": "cn100?",
+"note": "",
+"sure": "查过",
+"sale": "国内在卖",
+"zhFrom": "网页",
+"seen": [
+"https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=黄尾袋鼠（Yellow%20Tail）",
+"https://www.maigoo.com/news/529768.html"
+]
+},
+{
+"id": "w-jacobs-creek-winemakers-selection",
+"seq": null,
+"zh": "杰卡斯 酿酒师臻选 西拉赤霞珠",
+"aka": [
+"酿酒师精选"
+],
+"name": "Jacob's Creek Winemaker's Selection Shiraz Cabernet",
+"maker": "Jacob's Creek",
+"reg": "au-southeastern",
+"where": "澳大利亚 > 东南澳大利亚",
+"grapes": [
+"西拉",
+"赤霞珠"
+],
+"grapesFrom": "网页",
+"tier": "平价",
+"cls": "",
+"why": "买购网标 68 到 129 元，京东有卖",
+"band": "cn100",
+"note": "",
+"sure": "查过",
+"sale": "国内在卖",
+"zhFrom": "网页",
+"seen": [
+"https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=杰卡斯（Jacob's%20Creek）",
+"https://www.maigoo.com/news/557704.html"
+]
+},
+{
+"id": "w-jacobs-creek-aoyi-merlot",
+"seq": null,
+"zh": "杰卡斯 澳意 梅洛",
+"aka": [
+"澳意系列"
+],
+"name": "Jacob's Creek Merlot（澳意系列）",
+"maker": "Jacob's Creek",
+"reg": "au-southeastern",
+"where": "澳大利亚 > 东南澳大利亚",
+"grapes": [
+"梅洛"
+],
+"grapesFrom": "网页",
+"tier": "平价",
+"cls": "",
+"why": "六十多块的梅洛，买购网标 68 元，京东有卖",
+"band": "cn100",
+"note": "",
+"sure": "查过",
+"sale": "国内在卖",
+"zhFrom": "网页",
+"seen": [
+"https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=杰卡斯（Jacob's%20Creek）",
+"https://www.maigoo.com/news/557704.html"
+]
+},
+{
+"id": "w-jacobs-creek-aoyi-shiraz-cabernet",
+"seq": null,
+"zh": "杰卡斯 澳意 西拉加本纳",
+"aka": [],
+"name": "Jacob's Creek Shiraz Cabernet（澳意系列）",
+"maker": "Jacob's Creek",
+"reg": "au-southeastern",
+"where": "澳大利亚 > 东南澳大利亚",
+"grapes": [
+"西拉",
+"赤霞珠"
+],
+"grapesFrom": "网页",
+"tier": "平价",
+"cls": "",
+"why": "八十多块的澳洲常见混酿，“加本纳”就是赤霞珠，买购网标 85 元，京东有卖",
+"band": "cn100",
+"note": "",
+"sure": "查过",
+"sale": "国内在卖",
+"zhFrom": "网页",
+"seen": [
+"https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=杰卡斯（Jacob's%20Creek）",
+"https://www.maigoo.com/news/557704.html",
+"https://www.maigoo.com/brand/product_110774.html"
+]
+},
+{
+"id": "w-yellow-tail-up-shiraz",
+"seq": null,
+"zh": "黄尾袋鼠 UP 跃系列 西拉",
+"aka": [
+"黄尾袋鼠 木塞款"
+],
+"name": "[yellow tail] UP Shiraz",
+"maker": "[yellow tail]（Casella）",
+"reg": "au-southeastern",
+"where": "澳大利亚 > 东南澳大利亚",
+"grapes": [
+"西拉"
+],
+"grapesFrom": "网页",
+"tier": "平价",
+"cls": "",
+"why": "黄尾袋鼠里用木塞、贵一点的那一档，标的是澳大利亚产，买购网标 102 元，京东有卖",
+"band": "cn100",
+"note": "",
+"sure": "查过",
+"sale": "国内在卖",
+"zhFrom": "网页",
+"seen": [
+"https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=黄尾袋鼠（Yellow%20Tail）",
+"https://www.maigoo.com/news/529768.html"
+]
+},
+{
+"id": "w-lindemans-bin-45",
+"seq": null,
+"zh": "利达民 Bin 45 赤霞珠",
+"aka": [],
+"name": "Lindeman's Bin 45 Cabernet Sauvignon",
+"maker": "Lindeman's",
+"reg": "au-southeastern",
+"where": "澳大利亚 > 东南澳大利亚",
+"grapes": [
+"赤霞珠"
+],
+"grapesFrom": "网页",
+"tier": "平价",
+"cls": "",
+"why": "便宜的澳洲赤霞珠，京东有卖，加拿大也有",
+"band": "cn100?",
+"note": "",
+"sure": "查过",
+"sale": "国内在卖",
+"zhFrom": "网页",
+"seen": [
+"https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=LINDEMANS"
+]
+},
+{
+"id": "w-jacobs-creek-aojin-cabernet",
+"seq": null,
+"zh": "杰卡斯 澳金 赤霞珠",
+"aka": [
+"澳金系列"
+],
+"name": "Jacob's Creek Cabernet Sauvignon（澳金系列）",
+"maker": "Jacob's Creek",
+"reg": "au-southeastern",
+"where": "澳大利亚 > 东南澳大利亚",
+"grapes": [
+"赤霞珠"
+],
+"grapesFrom": "网页",
+"tier": "平价",
+"cls": "",
+"why": "杰卡斯在国内一百元出头的赤霞珠，买购网标 109 元",
+"band": "cn100",
+"note": "",
+"sure": "查过",
+"sale": "国内有标价",
+"zhFrom": "网页",
+"seen": [
+"https://www.maigoo.com/news/557704.html",
+"https://www.maigoo.com/brand/product_110774.html"
+]
+},
+{
+"id": "w-penfolds-2",
+"seq": null,
+"zh": "奔富 Bin 2",
+"aka": [
+"奔富 Bin 2 设拉子玛塔罗"
+],
+"name": "Penfolds Bin 2 Shiraz Mataro",
+"maker": "Penfolds",
+"reg": "au-sa",
+"where": "澳大利亚 > 南澳大利亚",
+"grapes": [
+"西拉",
+"慕合怀特"
+],
+"grapesFrom": "网页",
+"tier": "常见",
+"cls": "",
+"why": "国内铺得多的一款奔富，买购网标 6 瓶 1488 元，合 248 元一瓶，京东有卖",
+"band": "",
+"note": "",
+"sure": "查过",
+"sale": "国内在卖",
+"zhFrom": "网页",
+"seen": [
+"https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=奔富（Penfolds）",
+"https://www.penfolds.com/zh-cn/wines/varietals/red-wine",
+"https://www.maigoo.com/news/529767.html"
+]
+}
+]

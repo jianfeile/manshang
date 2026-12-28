@@ -1,0 +1,13 @@
+import { ui } from '../../../工具/逐瓶复查/公用.mjs';
+// 打开一样 → 用法 → 拿掉它 → 放回去；再翻下一样看是不是停在同一章
+const [,, pre, w, h, m, dpr, id = 'campari'] = process.argv;
+const J = k => ({ ev: `const b=document.querySelector('.jump [data-j="${k}"]'); if(b){b.click(); document.activeElement.blur()} return !!b` });
+const steps = [{ wait: 1200 }, { ev: `const b=document.getElementById('goCab'); b.click(); return 1` }, { wait: 1600 }, { ev: `const b=document.querySelector('#yang [data-id="${id}"]'); b.click(); return 1` }, { wait: 1500 }, { shot: `${pre}-a.jpg` }, { wait: 1800 }, { shot: `${pre}-b.jpg` },
+  { ev: `const b=[...document.querySelectorAll('.jump button')].map(x=>x.textContent+':'+x.dataset.j+':'+x.dataset.ks); return b.join(' | ')` },
+  { ev: `const b=[...document.querySelectorAll('.jump button')].find(x=>x.textContent==='用法'); b.click(); document.activeElement.blur(); return 1` }, { wait: 2400 }, { shot: `${pre}-c.jpg` },
+  { ev: `const x=document.querySelector('[data-x]'); x.scrollIntoView({block:'center'}); return x.textContent` }, { wait: 1900 }, { ev: `const x=document.querySelector('[data-x]'); x.click(); document.activeElement.blur(); return 1` }, { wait: 420 }, { shot: `${pre}-d.jpg` }, { wait: 1500 }, { shot: `${pre}-e.jpg` }, { ev: `const o=document.querySelector('[data-x]').nextElementSibling; return o.innerText.replace(/\\n/g,' ')+' ## '+document.getElementById('kCap').textContent+' ## '+document.querySelector('[data-x]').textContent` },
+  { ev: `const x=document.querySelector('[data-x]'); x.click(); document.activeElement.blur(); return 1` }, { wait: 1600 }, { shot: `${pre}-f.jpg` },
+  { ev: `const k=document.getElementById('kRoll'); k.scrollTop=k.scrollHeight; return 1` }, { wait: 1500 }, { shot: `${pre}-g.jpg` }, { ev: `const s=document.querySelector('section[data-k=jie]'); return s?s.innerText.replace(/\\n/g,' '):'没有接着看'` },
+  { ev: `const b=[...document.querySelectorAll('.jump button')].find(x=>x.textContent==='用法'); b.click(); document.activeElement.blur(); return 1` }, { wait: 900 }, { ev: `const b=document.getElementById('kNext'); b.click(); document.activeElement.blur(); return 1` }, { wait: 2400 }, { shot: `${pre}-h.jpg` }, { ev: `const b=document.querySelector('.jump [aria-pressed=true]'); return document.getElementById('kName').textContent+' 停在 '+(b?b.textContent:'最上面')` }];
+const r = await ui({ w: +w, h: +h, mobile: m === '1', dpr: +dpr, url: '/dev/out/' + (process.env.JIE || 'jie') + '/index.html', steps });
+console.log(r.out.map(x => x && (x.error ? '错 ' + x.error : x.ev !== undefined && x.ev !== 1 && x.ev !== true ? x.ev : '')).filter(Boolean).join('\n')); console.log('报错', JSON.stringify(r.logs).slice(0, 800), r.error || '');

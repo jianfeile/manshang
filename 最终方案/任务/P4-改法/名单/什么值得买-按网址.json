@@ -1,0 +1,298 @@
+[
+ {
+  "id": "w-almaviva",
+  "zh": "活灵魂"
+ },
+ {
+  "id": "w-almaviva-epu",
+  "zh": "活灵魂 副牌 EPU"
+ },
+ {
+  "id": "w-aolan-xiaohongmao",
+  "zh": "奥兰小红帽"
+ },
+ {
+  "id": "w-armailhac",
+  "zh": "达玛雅克"
+ },
+ {
+  "id": "w-bad-boy",
+  "zh": "坏男孩"
+ },
+ {
+  "id": "w-bagesi-jiajing-merlot",
+  "zh": "巴格斯 佳境 美乐"
+ },
+ {
+  "id": "w-canaan-mastery-merlot",
+  "zh": "诗百篇 特选 美乐"
+ },
+ {
+  "id": "w-carruades",
+  "zh": "拉菲珍宝"
+ },
+ {
+  "id": "w-casillero-cabernet",
+  "zh": "红魔鬼 赤霞珠"
+ },
+ {
+  "id": "w-casillero-carmenere",
+  "zh": "红魔鬼 佳美娜"
+ },
+ {
+  "id": "w-casillero-merlot",
+  "zh": "红魔鬼 梅洛"
+ },
+ {
+  "id": "w-casillero-shiraz",
+  "zh": "红魔鬼 西拉"
+ },
+ {
+  "id": "w-changyu-afip-a8",
+  "zh": "张裕爱斐堡 A8 赤霞珠"
+ },
+ {
+  "id": "w-changyu-duomingli",
+  "zh": "张裕 多名利 赤霞珠"
+ },
+ {
+  "id": "w-changyu-moser-xv",
+  "zh": "张裕龙谕 龙 12 赤霞珠"
+ },
+ {
+  "id": "w-changyu-noble-dragon",
+  "zh": "张裕 解百纳（特选级）"
+ },
+ {
+  "id": "w-changyu-noble-dragon-n118",
+  "zh": "张裕 解百纳 N118（第八代）"
+ },
+ {
+  "id": "w-clarendelle",
+  "zh": "克兰朵 波尔多红"
+ },
+ {
+  "id": "w-concha-y-toro-diancang-cabernet",
+  "zh": "干露 典藏 赤霞珠"
+ },
+ {
+  "id": "w-concha-y-toro-reserva-cabernet",
+  "zh": "干露 珍藏 赤霞珠"
+ },
+ {
+  "id": "w-don-melchor",
+  "zh": "魔爵"
+ },
+ {
+  "id": "w-dynasty-dry-red",
+  "zh": "王朝 老干红二代"
+ },
+ {
+  "id": "w-frontera-cabernet",
+  "zh": "缘峰 赤霞珠"
+ },
+ {
+  "id": "w-grace-deep-blue",
+  "zh": "怡园 深蓝"
+ },
+ {
+  "id": "w-grace-recalling-the-year",
+  "zh": "怡园 年华"
+ },
+ {
+  "id": "w-grace-tasya-marselan",
+  "zh": "怡园 德熙珍藏 马瑟兰"
+ },
+ {
+  "id": "w-greatwall-classic-3-jiebaina",
+  "zh": "长城 特酿 3 年 解百纳"
+ },
+ {
+  "id": "w-greatwall-classic-6-jiebaina",
+  "zh": "长城 特酿 6 年 解百纳"
+ },
+ {
+  "id": "w-greatwall-five-star",
+  "zh": "长城 五星 赤霞珠"
+ },
+ {
+  "id": "w-helan-hong-classic",
+  "zh": "贺兰红 经典 赤霞珠"
+ },
+ {
+  "id": "w-jiabeilan-estate",
+  "zh": "贺兰晴雪 加贝兰 庄园"
+ },
+ {
+  "id": "w-jiabeilan-reserve",
+  "zh": "贺兰晴雪 加贝兰 珍藏"
+ },
+ {
+  "id": "w-jp-chenet",
+  "zh": "香奈 赤霞珠西拉"
+ },
+ {
+  "id": "w-kanaan-pretty-pony",
+  "zh": "迦南美地 小马驹"
+ },
+ {
+  "id": "w-la-tour-carnet",
+  "zh": "拉图嘉利"
+ },
+ {
+  "id": "w-lafite",
+  "zh": "拉菲古堡"
+ },
+ {
+  "id": "w-lascombes",
+  "zh": "力士金"
+ },
+ {
+  "id": "w-legacy-peak-marselan",
+  "zh": "留世 蘭羽 马瑟兰"
+ },
+ {
+  "id": "w-legende-bordeaux",
+  "zh": "拉菲传奇 波尔多红"
+ },
+ {
+  "id": "w-leoville-las-cases",
+  "zh": "雄狮"
+ },
+ {
+  "id": "w-lilan-lancui-grand-cru",
+  "zh": "立兰 览翠 特级园"
+ },
+ {
+  "id": "w-long-dai",
+  "zh": "瓏岱"
+ },
+ {
+  "id": "w-los-vascos-cabernet",
+  "zh": "巴斯克 赤霞珠"
+ },
+ {
+  "id": "w-los-vascos-le-dix",
+  "zh": "巴斯克 十世"
+ },
+ {
+  "id": "w-marjosse",
+  "zh": "玛久思"
+ },
+ {
+  "id": "w-montes-alpha-cabernet",
+  "zh": "蒙特斯 欧法 赤霞珠"
+ },
+ {
+  "id": "w-montes-alpha-m",
+  "zh": "蒙特斯 欧法 M"
+ },
+ {
+  "id": "w-montes-family-reserve",
+  "zh": "蒙特斯 家族珍藏 赤霞珠佳美娜"
+ },
+ {
+  "id": "w-montes-folly",
+  "zh": "蒙特斯 富乐 西拉"
+ },
+ {
+  "id": "w-montes-purple-angel",
+  "zh": "蒙特斯 紫天使"
+ },
+ {
+  "id": "w-montes-red-angel-cabernet",
+  "zh": "蒙特斯 红天使珍藏 赤霞珠"
+ },
+ {
+  "id": "w-montes-red-angel-merlot",
+  "zh": "蒙特斯 红天使珍藏 梅洛"
+ },
+ {
+  "id": "w-niya-legend-marselan",
+  "zh": "尼雅 传奇 马瑟兰混酿"
+ },
+ {
+  "id": "w-niya-tianshan-cabernet",
+  "zh": "尼雅 天山系列 赤霞珠"
+ },
+ {
+  "id": "w-opus-one",
+  "zh": "作品一号"
+ },
+ {
+  "id": "w-penfolds-389",
+  "zh": "奔富 Bin 389"
+ },
+ {
+  "id": "w-penfolds-407",
+  "zh": "奔富 Bin 407"
+ },
+ {
+  "id": "w-penfolds-grange",
+  "zh": "奔富 葛兰许"
+ },
+ {
+  "id": "w-penfolds-maxs",
+  "zh": "奔富 麦克斯 西拉赤霞珠"
+ },
+ {
+  "id": "w-piccini-chianti",
+  "zh": "彼奇尼 基安蒂"
+ },
+ {
+  "id": "w-pushang-marselan",
+  "zh": "蒲尚 马瑟兰"
+ },
+ {
+  "id": "w-rawsons-retreat",
+  "zh": "奔富 洛神山庄 西拉赤霞珠"
+ },
+ {
+  "id": "w-rongzi-young-black",
+  "zh": "戎子 小戎子 黑标"
+ },
+ {
+  "id": "w-silver-heights-emmas-reserve",
+  "zh": "银色高地 爱玛私家珍藏"
+ },
+ {
+  "id": "w-silver-heights-summit",
+  "zh": "银色高地 阙歌"
+ },
+ {
+  "id": "w-sungod-syrah",
+  "zh": "长城桑干 西拉"
+ },
+ {
+  "id": "w-tiansai-marselan",
+  "zh": "天塞 戈壁天际线 特别珍藏马瑟兰"
+ },
+ {
+  "id": "w-tiansai-t50-syrah",
+  "zh": "天塞 T50 西拉"
+ },
+ {
+  "id": "w-weilong-93-gernischt",
+  "zh": "威龙 93 珍藏 蛇龙珠"
+ },
+ {
+  "id": "w-xige-jade-dove-gernischt",
+  "zh": "西鸽 玉鸽 单一园 蛇龙珠"
+ },
+ {
+  "id": "w-xige-n28",
+  "zh": "西鸽 N28"
+ },
+ {
+  "id": "w-xixia-king-1984",
+  "zh": "西夏王 开元 1984 赤霞珠"
+ },
+ {
+  "id": "w-yellow-tail-chile-merlot",
+  "zh": "黄尾袋鼠 缤纷系列 梅洛（智利版）"
+ },
+ {
+  "id": "w-yellow-tail-shiraz",
+  "zh": "黄尾袋鼠 西拉"
+ }
+]

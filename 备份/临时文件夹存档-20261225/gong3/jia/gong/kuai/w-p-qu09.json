@@ -1,0 +1,1359 @@
+[
+ {
+  "id": "w-shaw-smith-shiraz",
+  "seq": null,
+  "zh": "邵史密斯 西拉",
+  "short": "邵史密斯西拉",
+  "aka": [
+   "Shaw and Smith"
+  ],
+  "name": "Shaw + Smith Shiraz Adelaide Hills",
+  "maker": "Shaw + Smith",
+  "mz": "邵史密斯酒庄",
+  "reg": "au-adelaidehills",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "西拉"
+  ],
+  "abv": "13.5–14.5",
+  "lev": [
+   3,
+   3,
+   3.5,
+   3.5
+  ],
+  "kw": [
+   "紫罗兰",
+   "桂皮",
+   "黑橄榄",
+   "黑莓"
+  ],
+  "depth": 3.5,
+  "shape": "burgundy",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2016,
+  "y1": 2024,
+  "type": "shiraz",
+  "now": {
+   "p": 32.5,
+   "c": "GBP",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "NY Wines（英国酒铺）",
+   "u": "https://www.nywines.co.uk/search?q=shaw+smith+shiraz"
+  },
+  "ps": [
+   {
+    "p": 54,
+    "c": "AUD",
+    "v": 2023,
+    "d": "2026-12-25",
+    "s": "酒庄官网",
+    "u": "https://www.shawandsmith.com/store/2023-shaw-smith-shiraz",
+    "k": "会员价"
+   }
+  ],
+  "text": {
+   "one": "阿德莱德城外山上的西拉，有紫罗兰和黑橄榄味，不走又浓又甜那条路。",
+   "what": [
+    "酒庄在南澳大利亚的阿德莱德山，挨着阿德莱德城，比旁边的巴罗萨凉，酒也没那边浓。瓶上只写西拉、不带园名的，就是这款。",
+    "贵一档的只用一块园子的葡萄，瓶上多写一个园名，比如 Balhannah，价差一倍，下单前看清楚。"
+   ],
+   "money": [
+    "英国酒铺卖 2022 年份 32.5 镑，同一家店里 2021 年份的 Balhannah 单一园要 63.95 镑。酒庄官网上 2023 年份的会员价是 54 澳元。"
+   ],
+   "now": [
+    "2022 年份已经能喝，真正顺下来要到 2029 至 2035 年，别拖过 2039 年。现在开，涩味还有点抓舌头，倒进大杯放一会儿。酒庄说 2023 年份最多能放 15 年。"
+   ],
+   "get": "英国的酒铺有现货。酒庄官网卖到 2023 年份了，还有一升半的大瓶。",
+   "nose": "紫罗兰先出来，后头是桂皮那类烤点心用的香料味，再闻有点黑橄榄。",
+   "mouth": "不厚不薄，果子味新鲜，香料味跟着，涩有一点，抓舌头。",
+   "end": "收得干，嘴里不留甜，剩一点咸鲜的橄榄味。",
+   "cmp": "黄尾袋鼠那瓶西拉软、甜香、像樱桃果酱。这瓶涩和酸都多一点，香草和摩卡味换成了花香、橄榄。",
+   "land": [
+    "山上比平地凉，葡萄一点一点熟，酸还在，香料味和花香也就比果酱味明显。Balhannah 那块园子的西拉拿了有机认证。"
+   ],
+   "food": [
+    [
+     "孜然羊肉",
+     "香料碰香料，羊油也正好让涩味软下来。"
+    ],
+    [
+     "梅菜扣肉",
+     "梅菜咸香，跟黑橄榄那股味接得上。"
+    ],
+    [
+     "酱爆鸭丁",
+     "酱甜，酒里的酸能把它拉回来。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-penfolds-128",
+     "也是凉地西拉，胡椒、孜然味更重"
+    ],
+    [
+     "w-torbreck-woodcutters",
+     "巴罗萨的，更浓，二十多镑"
+    ],
+    [
+     "w-yellow-tail-shiraz",
+     "想要软甜顺口的，选它"
+    ]
+   ],
+   "label": [
+    [
+     "Shaw + Smith",
+     "两个姓中间放个加号，就是酒庄的名字"
+    ],
+    [
+     "Shiraz",
+     "西拉，澳大利亚人的写法，法国写 Syrah"
+    ],
+    [
+     "Adelaide Hills",
+     "阿德莱德山，产区名"
+    ],
+    [
+     "Balhannah Vineyard",
+     "多了这行字的是单一园，另一款酒"
+    ]
+   ],
+   "story": [
+    "酿的时候有两种做法：一种把梗去掉，果子不压破，整粒发酵；一种连梗带果整串放进去。之后进法国橡木桶，多半是用过几年的旧桶，放 12 个月上下。旧桶给的木头味少，所以喝着没什么香草、咖啡味。"
+   ],
+   "src": [
+    [
+     "酒庄官网：2023 年份西拉",
+     "https://www.shawandsmith.com/store/2023-shaw-smith-shiraz"
+    ],
+    [
+     "酒庄官网：西拉一览",
+     "https://www.shawandsmith.com/store/shiraz"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2022 年份单瓶 32.50 镑，有货；2021 年份 Balhannah 单一园 63.95 镑（列表没写容量，按单瓶）",
+    "https://www.nywines.co.uk/search?q=shaw+smith+shiraz"
+   ],
+   [
+    "2023 年份会员价 54 澳元，非会员价要登录才看得到",
+    "https://www.shawandsmith.com/store/2023-shaw-smith-shiraz"
+   ],
+   [
+    "中等酒体，果味新鲜，紫罗兰、烘焙香料、黑橄榄，涩味有咬口，收得干",
+    "https://www.shawandsmith.com/store/2023-shaw-smith-shiraz"
+   ],
+   [
+    "旧法国橡木桶为主，约 12 个月；去梗整粒或整串发酵；Balhannah 西拉有机认证；最多放 15 年",
+    "https://www.shawandsmith.com/store/2023-shaw-smith-shiraz"
+   ],
+   [
+    "官网在卖 2023、2024 年份常规款，2016 年份老酒，另有单一园；2023 年份的半瓶已售罄，2024 年份的半瓶、2023 年份的一升半还挂着",
+    "https://www.shawandsmith.com/store/shiraz"
+   ],
+   [
+    "酒精度官网没写，13.5–14.5 是估的",
+    "https://www.shawandsmith.com/store/2023-shaw-smith-shiraz"
+   ],
+   [
+    "“比巴罗萨凉”按产区一般情况写，轻重酸涩按同类估的",
+    "按同类写的"
+   ]
+  ]
+ },
+ {
+  "id": "w-jasper-hill-georgias-paddock",
+  "seq": null,
+  "zh": "贾斯珀山 乔治娅园 西拉",
+  "short": "贾斯珀山西拉",
+  "aka": [
+   "Georgia's Paddock"
+  ],
+  "name": "Jasper Hill Georgia's Paddock Shiraz",
+  "maker": "Jasper Hill",
+  "mz": "贾斯珀山酒庄",
+  "reg": "au-heathcote",
+  "cls": "",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "西拉"
+  ],
+  "abv": "15.5",
+  "lev": [
+   4.5,
+   3.5,
+   3,
+   5
+  ],
+  "kw": [
+   "红樱桃",
+   "李子",
+   "黑胡椒",
+   "桂皮"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "aus",
+  "screw": 0,
+  "vin": 2025,
+  "y0": 2015,
+  "y1": 2025,
+  "type": "shiraz",
+  "now": {
+   "p": 94.5,
+   "c": "AUD",
+   "v": 2025,
+   "d": "2026-12-25",
+   "s": "JC Fine Wines（澳大利亚酒商）",
+   "u": "https://www.jcfinewines.au/search?q=jasper+hill+georgias+paddock",
+   "k": "标着售罄"
+  },
+  "ps": [
+   {
+    "p": 89,
+    "c": "AUD",
+    "v": 2024,
+    "d": "2026-12-25",
+    "s": "JC Fine Wines（澳大利亚酒商）",
+    "u": "https://www.jcfinewines.au/search?q=jasper+hill+georgias+paddock",
+    "k": "标着售罄"
+   }
+  ],
+  "text": {
+   "one": "1975 年种下的一块西拉园，从不浇水，长在红土上，酒劲冲到 15.5 度。",
+   "what": [
+    "酒庄在维多利亚州中部的西斯寇特，从墨尔本开车一个半钟头。这块园子出的酒，占全庄产量的一半左右。",
+    "同一年还种了另一块，叫 Emily's Paddock，2025 年份里掺了 7% 的品丽珠，官网卖 114 澳元。"
+   ],
+   "money": [
+    "澳大利亚酒商标 94.5 澳元，2025 年份，早一年的 2024 年份 89 澳元。半瓶装要 56，比整瓶的一半还多。",
+    "酒庄官网写的是 47 澳元起，半瓶、整瓶、一升半都在里头，47 是起步价，别当成整瓶的价。"
+   ],
+   "now": [
+    "2025 年份还新。酒庄说现在开也喝得下，可涩味和酒劲都冲，等到 2028 年以后更稳当。2031 到 2036 年喝正合适，过了 2039 年就晚了。"
+   ],
+   "get": "酒庄官网在卖，能挑半瓶。澳大利亚酒商那儿两个新年份都标着售罄。",
+   "nose": "新鲜的红果子在前头，樱桃、李子那一路，跟着是一层一层的香料。",
+   "mouth": "分量足，涩味细细的，摸着像粉笔灰。15.5 度，喉咙会发热。",
+   "end": "香料味留在后头，热乎乎的，配肉才压得住。",
+   "cmp": "奔富 389 有巧克力、椰子那股桶里来的甜香，这瓶没有，果子味更鲜。涩差不多，酒劲还要再大一截。",
+   "land": [
+    "西斯寇特出名就靠底下的土：深，发红，存得住水。酒庄说这是寒武纪的火山岩风化出来的。土里有水，藤不用浇也熬得过夏天。"
+   ],
+   "food": [
+    [
+     "红焖羊肉",
+     "羊肉味重，扛得住这么大的酒劲。"
+    ],
+    [
+     "干锅牛蛙（别配）",
+     "又麻又辣，碰上 15.5 度，嘴里像着火。"
+    ],
+    [
+     "东坡肉",
+     "肥肉裹住舌头，涩和热都缓一缓。"
+    ],
+    [
+     "烤牛肋排",
+     "焦边带点烟熏，跟酒里的香料合得来。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-penfolds-28",
+     "也是南边的浓西拉，国内好买"
+    ],
+    [
+     "w-henschke-mount-edelstone",
+     "更老的藤，带薄荷味，299 澳元"
+    ],
+    [
+     "w-torbreck-woodcutters",
+     "巴罗萨的，没这么厚，二十多镑"
+    ]
+   ],
+   "label": [
+    [
+     "Georgia's Paddock",
+     "乔治娅的地，paddock 是围起来的一块田"
+    ],
+    [
+     "Heathcote",
+     "西斯寇特，产区名"
+    ],
+    [
+     "Diam 30",
+     "瓶塞的型号，软木碎重新压成的塞子"
+    ],
+    [
+     "Shiraz",
+     "西拉"
+    ]
+   ],
+   "story": [
+    "罗恩和埃尔娃·劳顿夫妇 1978 年办起酒庄，头两块园子在这之前三年就种下了。1987 年又添了些西拉，1991 年开始种内比奥罗和歌海娜。他们有个女儿就叫乔治娅。"
+   ],
+   "src": [
+    [
+     "酒庄官网：2025 年份",
+     "https://jasperhill.com.au/wines/p/georgias-paddock-shiraz-2025"
+    ],
+    [
+     "酒庄官网：来历和土",
+     "https://jasperhill.com.au/about"
+    ],
+    [
+     "酒庄官网首页：两块园的酒",
+     "https://www.jasperhill.com.au/"
+    ],
+    [
+     "维基百科（英文）：西斯寇特产区",
+     "https://en.wikipedia.org/wiki/Heathcote_wine_region"
+    ],
+    [
+     "JC Fine Wines：标价",
+     "https://www.jcfinewines.au/search?q=jasper+hill+georgias+paddock"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2025 年份，47 澳元起，750 毫升、1500 毫升、375 毫升三种，没分别标价",
+    "https://jasperhill.com.au/wines/p/georgias-paddock-shiraz-2025"
+   ],
+   [
+    "酒精度 15.5；Diam 30 软木塞；约占酒庄产量一半",
+    "https://jasperhill.com.au/wines/p/georgias-paddock-shiraz-2025"
+   ],
+   [
+    "新鲜红果、一层层香料、粉笔感的单宁，现在就能喝也能放",
+    "https://jasperhill.com.au/wines/p/georgias-paddock-shiraz-2025"
+   ],
+   [
+    "Emily's Paddock 2025 年份 114 澳元，品丽珠 7%",
+    "https://www.jasperhill.com.au/"
+   ],
+   [
+    "1975 年种，1978 年创立，Ron 和 Elva Laughton；不灌溉；离墨尔本一个半小时；寒武纪风化玄武岩；1987、1991 年增种；女儿叫 Georgia（页面没明说园名由她来）",
+    "https://jasperhill.com.au/about"
+   ],
+   [
+    "红而深、存水好的寒武纪土，以西拉出名",
+    "https://en.wikipedia.org/wiki/Heathcote_wine_region"
+   ],
+   [
+    "具体的樱桃、李子、黑胡椒、桂皮，味道按同类写的（官网只说红果和香料）",
+    "https://jasperhill.com.au/wines/p/georgias-paddock-shiraz-2025"
+   ],
+   [
+    "750 毫升：2025 年份 94.50、2024 年份 89 澳元；2025 年份 375 毫升 56、1.5 升 219；都标着 Sold out",
+    "https://www.jcfinewines.au/search?q=jasper+hill+georgias+paddock"
+   ]
+  ]
+ },
+ {
+  "id": "w-kooyong-massale-pinot-noir",
+  "seq": null,
+  "zh": "库勇 玛萨尔 黑皮诺",
+  "short": "库勇 黑皮诺",
+  "aka": [
+   "Kooyong Massale"
+  ],
+  "name": "Kooyong Massale Pinot Noir",
+  "maker": "Kooyong",
+  "mz": "库勇酒庄",
+  "reg": "au-mornington",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "黑皮诺"
+  ],
+  "abv": "13",
+  "lev": [
+   2.5,
+   2,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "黑樱桃",
+   "草莓",
+   "李子",
+   "覆盆子",
+   "桂皮"
+  ],
+  "depth": 2,
+  "shape": "burgundy",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2025,
+  "y0": 2019,
+  "y1": 2025,
+  "type": "light",
+  "now": {
+   "p": 38,
+   "c": "AUD",
+   "v": 2025,
+   "d": "2026-12-25",
+   "s": "酒庄官网",
+   "u": "https://www.portphillipestate.com.au/our-wines/"
+  },
+  "ps": [
+   {
+    "p": 26.95,
+    "c": "GBP",
+    "v": 2024,
+    "d": "2026-12-25",
+    "s": "NY Wines（英国酒铺）",
+    "u": "https://www.nywines.co.uk/search?q=mornington+pinot+noir"
+   }
+  ],
+  "text": {
+   "one": "墨尔本往南，伸进海里的半岛上种的黑皮诺，这是他家价低的一款。",
+   "what": [
+    "库勇在维多利亚州的莫宁顿半岛，出墨尔本往南就到，三面是海。跟菲利普港庄园是一家，两个牌子一起卖。",
+    "葡萄从两块园子来，图荣和巴尔纳林，掺在一起酿。图荣那块 40 公顷，1996 年种的。"
+   ],
+   "money": [
+    "官网卖 38 澳元，再上一档的庄园黑皮诺是 60 澳元。英国的酒铺卖 2024 年份 26.95 镑；同一家店里，他家单一地块 Haven 的 2023 年份要 50.95 镑。"
+   ],
+   "now": [
+    "这款喝的就是新鲜。2025 年份现在开正好，到 2029 年都在好时候，拖过 2031 年草莓味就淡了，剩下泥土味，别特意存。"
+   ],
+   "get": "酒庄官网已经卖到 2025 年份，英国酒铺还是 2024 年份。",
+   "nose": "深色樱桃、熟草莓、李子，再夹点香料和淡淡的花香。",
+   "mouth": "黑皮诺里算饱满的，果汁感足，涩很轻，有酸味，不腻。",
+   "end": "咽下去很滑，草莓味留得不短。",
+   "cmp": "路易亚都的勃艮第黑皮诺也是草莓、覆盆子味。这瓶果子更熟，身子厚一丁点，酸和涩差不多。",
+   "land": [
+    "图荣的园子朝北，在南半球就是朝太阳，高出海面 100 到 120 米。半岛上凉，多晒点太阳，果子才熟得透。土是黏壤土，不积水。"
+   ],
+   "food": [
+    [
+     "北京烤鸭",
+     "鸭皮油，酒里的酸一冲就清爽，草莓味跟甜面酱也合。"
+    ],
+    [
+     "香菇滑鸡",
+     "香菇的土味，正好接黑皮诺的那点泥土气。"
+    ],
+    [
+     "清蒸三文鱼",
+     "涩轻，碰上鱼不会发腥。"
+    ],
+    [
+     "叉烧",
+     "甜咸口，跟熟果子味顺着走。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-tarrawarra-pinot-noir",
+     "墨尔本另一头雅拉谷的，差不多的价"
+    ],
+    [
+     "w-jadot-bourgogne",
+     "法国老家的样子，更轻"
+    ],
+    [
+     "w-oyster-bay-pinot-noir",
+     "新西兰的，更便宜好买"
+    ],
+    [
+     "w-tolpuddle-pinot-noir",
+     "再往南的塔斯马尼亚，贵得多"
+    ]
+   ],
+   "label": [
+    [
+     "Kooyong",
+     "库勇，牌子名"
+    ],
+    [
+     "Massale",
+     "这一款的名字，他家黑皮诺里价低的"
+    ],
+    [
+     "Mornington Peninsula",
+     "莫宁顿半岛，产区名"
+    ],
+    [
+     "Haven",
+     "瓶上有这个词的，是单一地块的贵酒"
+    ]
+   ],
+   "story": [
+    "酿造上不怎么插手：敞口桶里靠葡萄自带的酵母发酵，15 到 18 天，再进法国橡木桶放 10 个月，新桶只占 5%，几乎喝不出木头味。这是官网讲 2019 年份的做法。"
+   ],
+   "src": [
+    [
+     "酒庄官网：Massale 黑皮诺",
+     "https://www.portphillipestate.com.au/product/2022-massale-pinot-noir/"
+    ],
+    [
+     "酒庄官网：酒款和价",
+     "https://www.portphillipestate.com.au/our-wines/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2025 年份 38 澳元，Kooyong 庄园黑皮诺 2025 年份 60 澳元（页面没写容量，按 750 毫升）",
+    "https://www.portphillipestate.com.au/our-wines/"
+   ],
+   [
+    "2024 年份 26.95 镑；Haven 2023 年份 50.95 镑",
+    "https://www.nywines.co.uk/search?q=mornington+pinot+noir"
+   ],
+   [
+    "2025 年份酒精度 13.0；深色樱桃、熟草莓、李子、覆盆子、褐色香料、花香，口感饱满",
+    "https://www.portphillipestate.com.au/product/2022-massale-pinot-noir/"
+   ],
+   [
+    "野生酵母敞口发酵 15–18 天，法国橡木桶 10 个月，新桶 5%，这段标的是 2019 年份",
+    "https://www.portphillipestate.com.au/product/2022-massale-pinot-noir/"
+   ],
+   [
+    "Tuerong 和 Balnarring 两园混酿；Tuerong 40 公顷，1996 年种，朝北，海拔 100–120 米，排水好的黏壤土",
+    "https://www.portphillipestate.com.au/product/2022-massale-pinot-noir/"
+   ],
+   [
+    "网址里写 2022，页面标题是 2025 年份",
+    "https://www.portphillipestate.com.au/product/2022-massale-pinot-noir/"
+   ],
+   [
+    "轻重酸涩按同类估的",
+    "按同类写的"
+   ],
+   [
+    "官网品酒词说收尾长而滑；“两园混酿”那句标的也是 2019 年份",
+    "https://www.portphillipestate.com.au/product/2022-massale-pinot-noir/"
+   ]
+  ]
+ },
+ {
+  "id": "w-mount-langi-cliff-edge-shiraz",
+  "seq": null,
+  "zh": "朗节山 崖边 西拉",
+  "short": "朗节山 崖边",
+  "aka": [
+   "Cliff Edge"
+  ],
+  "name": "Mount Langi Ghiran Cliff Edge Shiraz",
+  "maker": "Mount Langi Ghiran",
+  "mz": "朗节山酒庄",
+  "reg": "au-grampians",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "西拉"
+  ],
+  "abv": "13.5–14.5",
+  "lev": [
+   3.5,
+   3,
+   3.5,
+   3.5
+  ],
+  "kw": [
+   "黑胡椒",
+   "红樱桃",
+   "李子",
+   "甘草"
+  ],
+  "depth": 4,
+  "shape": "burgundy",
+  "look": "aus",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2016,
+  "y1": 2024,
+  "type": "shiraz",
+  "now": {
+   "p": 23.5,
+   "c": "GBP",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "NY Wines（英国酒铺）",
+   "u": "https://www.nywines.co.uk/search?q=mount+langi+ghiran"
+  },
+  "text": {
+   "one": "花岗岩山崖底下的凉地西拉，闻着像刚磨开的黑胡椒，二十多镑。",
+   "what": [
+    "酒庄在维多利亚州西边的格兰屏，园子贴着大分水岭的一面花岗岩崖壁。这地方西拉是招牌，胡椒味是朗节山的记号。",
+    "他家还有一瓶叫 Langi Shiraz，也是西拉，名字容易混。瓶上写着 Cliff Edge 的才是这款。"
+   ],
+   "money": [
+    "英国酒铺卖 2023 年份 23.5 镑，是平常价，没打折。酒庄官网已经换成 2024 年份。他家还有一款 Langi Shiraz，名字像，是另一瓶酒。"
+   ],
+   "now": [
+    "2023 年份 2026 年起能喝，胡椒味冲，涩也还新。想要圆一点，等到 2030 至 2035 年，再晚别过 2038 年。急着开，就提前半小时倒进大杯。"
+   ],
+   "get": "英国的酒铺有，酒庄官网也在卖。",
+   "nose": "黑胡椒一下就窜上来，底下是红樱桃和李子，凑近有点甘草。",
+   "mouth": "身子中等偏厚，滑，涩不粗。果子是鲜的，没有果酱那股甜。",
+   "end": "舌头上留着微微的辛，像刚嚼过一粒胡椒。",
+   "cmp": "吉佳乐世家的罗讷河谷红也有黑胡椒和甘草。这瓶酸亮一点，酒劲小一点，果子偏红，喝着更清爽。",
+   "land": [
+    "这儿凉，葡萄要在藤上挂很久才熟。日子一长，胡椒那样的辛香慢慢攒出来，糖又涨得不快，酒劲就不会太冲。土是老花岗岩风化的。"
+   ],
+   "food": [
+    [
+     "黑椒牛柳",
+     "一个味撞一个味，胡椒对胡椒。"
+    ],
+    [
+     "葱爆羊肉",
+     "葱香、羊膻，都让那点辛味收拾住。"
+    ],
+    [
+     "湖南小炒肉",
+     "微辣没事，别放太狠，酒会显得更冲。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-clonakilla-shiraz-viognier",
+     "也是凉地西拉，更香，轻半格，贵得多"
+    ],
+    [
+     "w-penfolds-128",
+     "库纳瓦拉的，香料味一样重"
+    ],
+    [
+     "w-porcupine-ridge-syrah",
+     "南非的平价西拉，日常喝"
+    ]
+   ],
+   "label": [
+    [
+     "Mount Langi Ghiran",
+     "山名，当地原住民话里是黄尾黑凤头鹦鹉的家"
+    ],
+    [
+     "Cliff Edge",
+     "字面是崖边，酒庄背后就立着一面花岗岩崖壁"
+    ],
+    [
+     "Langi Shiraz",
+     "他家另一款西拉，别拿混"
+    ],
+    [
+     "Shiraz",
+     "西拉"
+    ]
+   ],
+   "story": [
+    "1969 年，意大利来的弗拉廷三兄弟在这儿种下西拉，想在山里造一个自己的威尼托。1980 年收成很糟，他们请来顾问特雷弗·马斯特。六年后马斯特和人合伙把酒庄买了下来，胡椒味的名声就是他做出来的。2002 年又转到拉思伯恩家手里。"
+   ],
+   "src": [
+    [
+     "酒庄官网：我们的来历",
+     "https://www.langi.com.au/pages/our-story"
+    ],
+    [
+     "酒庄官网首页：在卖的酒",
+     "https://www.langi.com.au/"
+    ]
+   ],
+   "serve": {
+    "air": "提前半个小时倒进大杯"
+   }
+  },
+  "fact": [
+   [
+    "Cliff Edge 2023 年份 23.50 镑，正常价，单瓶（没写容量）",
+    "https://www.nywines.co.uk/search?q=mount+langi+ghiran"
+   ],
+   [
+    "官网首页在卖 2022 年份 Langi Shiraz、2024 年份 Cliff Edge",
+    "https://www.langi.com.au/"
+   ],
+   [
+    "1969 年种 Old Block 西拉，Fratin 三兄弟；1980 年请 Trevor Mast；六年后他和 Ian Menzies 买下；2002 年归 Rathbone 家",
+    "https://www.langi.com.au/pages/our-story"
+   ],
+   [
+    "名字是 Djab Wurrung 语，黄尾黑凤头鹦鹉的家",
+    "https://www.langi.com.au/pages/our-story"
+   ],
+   [
+    "花岗岩土，凉，成熟季长，胡椒香料是酒庄的标志",
+    "https://www.langi.com.au/pages/our-story"
+   ],
+   [
+    "Cliff Edge 的单品页报 429 没打开：酒精度 13.5–14.5 是估的，酒标上的产区没核到，官网首页只说酒庄的酒来自格兰屏；“比 Langi Shiraz 低一档”没依据，正文已删",
+    "https://www.langi.com.au/"
+   ],
+   [
+    "味道按同类写的（格兰屏西拉：红樱桃、李子、胡椒）",
+    "味道按同类写的"
+   ]
+  ]
+ },
+ {
+  "id": "w-bannockburn-pinot",
+  "seq": null,
+  "zh": "班诺克本 黑皮诺",
+  "short": "吉朗班诺克本",
+  "aka": [
+   "Bannockburn Vineyards"
+  ],
+  "name": "Bannockburn Vineyards Pinot Noir Geelong",
+  "maker": "Bannockburn Vineyards",
+  "mz": "班诺克本酒庄",
+  "reg": "au-geelong",
+  "cls": "",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "黑皮诺"
+  ],
+  "abv": "12.5–13.5",
+  "lev": [
+   3,
+   2.5,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "草莓",
+   "李子",
+   "蘑菇",
+   "桂皮"
+  ],
+  "depth": 2.5,
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "vin": 2025,
+  "y0": 2014,
+  "y1": 2025,
+  "type": "nz-top",
+  "text": {
+   "one": "墨尔本西南边吉朗的黑皮诺，草莓味底下垫着蘑菇味，得放几年才顺口。",
+   "what": [
+    "酒庄在维多利亚州的吉朗，去大洋路会从这儿过。园子挨着穆拉布尔河谷里的班诺克本镇，酒庄就用了镇名。",
+    "他家有块叫 Serré 的园子，黑皮诺一棵挨一棵种得很密。酒庄说，这是澳大利亚种得这么密的黑皮诺里年头最久的一块。"
+   ],
+   "money": [
+    "名字都带 Bannockburn，其实是几款酒：1314 是另一条线，Serré 是单块密植园的，这瓶是庄园款。官网也是分栏摆的，瓶上没写 1314、也没写 Serré 的才是它。"
+   ],
+   "now": [
+    "2025 年份要等。早于 2028 年开，酸和涩都还硬。2031 到 2036 年正好，到 2039 年就该喝掉了。想马上喝，去酒庄官网找放过几年的老酒。"
+   ],
+   "get": "酒庄官网在卖，另有大瓶和放过几年的老酒。",
+   "nose": "草莓和李子，底下垫着点蘑菇、湿树叶的气味。",
+   "mouth": "不轻不重，酸味明显，涩细细一层。",
+   "end": "果子味退了以后，留一点香料和土味。",
+   "cmp": "比起路易亚都的勃艮第黑皮诺，它身子厚一些，涩也多一点，多了蘑菇味，得放几年才顺。",
+   "land": [
+    "吉朗在海边，凉。1870 年代这一带就有人种酿酒葡萄。黑皮诺皮薄怕热，凉地方熟得慢，草莓味和酸才留得住。"
+   ],
+   "food": [
+    [
+     "小鸡炖蘑菇",
+     "蘑菇对蘑菇，鸡肉也不会盖过它。"
+    ],
+    [
+     "豉汁蒸排骨",
+     "豆豉的咸鲜把果子味衬得更甜。"
+    ],
+    [
+     "红烧鸡翅",
+     "酱汁带点甜，酸味一冲就不腻。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-felton-road-bannockburn",
+     "新西兰那个班诺克本的，也是黑皮诺"
+    ],
+    [
+     "w-tarrawarra-pinot-noir",
+     "雅拉谷的，身子轻一些，酸一样"
+    ],
+    [
+     "w-jadot-bourgogne",
+     "法国的入门黑皮诺，轻，好买"
+    ]
+   ],
+   "label": [
+    [
+     "Bannockburn",
+     "镇名，也是酒庄名"
+    ],
+    [
+     "Geelong",
+     "吉朗，产区名"
+    ],
+    [
+     "Serré",
+     "法语的“紧、密”，那块密植的园子"
+    ],
+    [
+     "1314",
+     "他家另一条线，别拿混"
+    ],
+    [
+     "Museum Release",
+     "酒庄留在自己酒窖里，过几年才拿出来的老酒"
+    ]
+   ],
+   "story": [
+    "斯图尔特·胡珀做生意起家，爱喝酒，1970 年代初在这儿选了地，头一样种的是西拉。那时候澳大利亚酒庄都照着波尔多学，他偏去种黑皮诺和霞多丽。现在庄子归两个女儿萨莉和朱迪，第三代的两个表兄弟在管。酿酒师马特·霍姆斯 2015 年来的。"
+   ],
+   "myth": [
+    [
+     "班诺克本就是新西兰那个产黑皮诺的地方。",
+     "重名。新西兰的在中奥塔哥，是个产区；这个在澳大利亚吉朗，是镇名加酒庄名。看瓶上写没写 Geelong。"
+    ]
+   ],
+   "src": [
+    [
+     "酒庄官网：来历",
+     "https://bannockburnvineyards.com/pages/our-story"
+    ],
+    [
+     "酒庄官网首页",
+     "https://www.bannockburnvineyards.com/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "官网商品页报 429，官网自己的价没查到",
+    "https://www.bannockburnvineyards.com/"
+   ],
+   [
+    "官网分庄园款、单一园、老酒、大瓶几栏",
+    "https://www.bannockburnvineyards.com/"
+   ],
+   [
+    "Stuart Hooper 创办，1970 年代初选地，先种西拉，后种黑皮诺、霞多丽，当时别人以波尔多为参照",
+    "https://bannockburnvineyards.com/pages/our-story"
+   ],
+   [
+    "Serré 园有澳大利亚最老的密植黑皮诺（酒庄说法）；1870 年代起这一带就有葡萄",
+    "https://bannockburnvineyards.com/pages/our-story"
+   ],
+   [
+    "现归 Sally 和 Judy，第三代 Angus Pollard、Nick Harrison 管理；酿酒师 Matt Holmes 2015 年加入",
+    "https://bannockburnvineyards.com/pages/our-story"
+   ],
+   [
+    "酒精度 12.5–13.5 是估的",
+    "估的"
+   ],
+   [
+    "味道按同类写的（吉朗黑皮诺：草莓、李子）",
+    "味道按同类写的"
+   ],
+   [
+    "官网分 Estate、Single Vineyard、1314、Museum Release、Magnums 几栏；首页没有价",
+    "https://www.bannockburnvineyards.com/"
+   ],
+   [
+    "现价没查到；2025 年份是估的",
+    "估的"
+   ]
+  ]
+ },
+ {
+  "id": "w-stonyridge-larose",
+  "seq": null,
+  "zh": "石脊 拉罗斯",
+  "short": "石脊拉罗斯",
+  "aka": [
+   "Larose"
+  ],
+  "name": "Stonyridge Larose",
+  "maker": "Stonyridge Vineyard",
+  "mz": "石脊酒庄",
+  "reg": "nz-waiheke",
+  "cls": "",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "赤霞珠",
+   "梅洛",
+   "品丽珠",
+   "马尔贝克",
+   "小维多"
+  ],
+  "abv": "13–14",
+  "lev": [
+   4,
+   3.5,
+   3.5,
+   3
+  ],
+  "kw": [
+   "黑加仑",
+   "李子",
+   "雪松",
+   "烟草"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2010,
+  "y1": 2024,
+  "type": "nz-bdx",
+  "ps": [],
+  "text": {
+   "one": "奥克兰外海小岛上的红酒，拿波尔多那几种葡萄掺着酿，1987 年份出了名。",
+   "what": [
+    "酒庄在激流岛，从奥克兰坐四十来分钟船就到。拉罗斯是他家的招牌酒，学波尔多的样子，酿好了要放几年才顺口。",
+    "1983 年种上品丽珠和马尔贝克，后来又添了小维多。到 1993 年份，波尔多红酒常用的五种葡萄都凑齐了。"
+   ],
+   "money": [
+    "激流岛的红酒价都不低，小岛就这么点地。拉罗斯还有个单独的俱乐部，按期订。"
+   ],
+   "now": [
+    "2024 年份头三年涩味硬，2027 年以后再说。2030 到 2035 年正好，2038 年之后就走下坡了。急着喝，提前一小时倒进醒酒器，让涩味软一软。"
+   ],
+   "get": "酒庄自己开着网店，新西兰国内和海外分两个入口。",
+   "nose": "黑加仑、李子打头，桶里带来的雪松和烟草味跟在后面。",
+   "mouth": "饱满，涩扎实但不粗，酸够，喝着不闷。",
+   "end": "干，黑果子和烟草味留得久。",
+   "cmp": "跟靓茨伯是一个路子，黑加仑、烟草都有。它轻一点，涩少一大截，酒劲也小，不用放那么多年。",
+   "land": [
+    "园子在朝北的坡上，南半球朝北就是朝太阳。赤霞珠这类葡萄熟得晚，新西兰多数地方嫌凉，这个岛四面是海，够暖，才养得熟。"
+   ],
+   "food": [
+    [
+     "黑椒牛仔骨",
+     "肉香油足，涩味有地方使。"
+    ],
+    [
+     "红酒炖牛腱",
+     "炖得软烂，跟桶里来的烟草味合得来。"
+    ],
+    [
+     "腊味煲仔饭",
+     "腊肠的油和咸，正好让黑加仑味更甜。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-te-mata-coleraine",
+     "同样学波尔多，霍克斯湾的，涩和酸都差不多"
+    ],
+    [
+     "w-mouton-cadet",
+     "真波尔多，便宜，买来就喝"
+    ],
+    [
+     "w-lynch-bages",
+     "波尔多的列级庄，更厚更涩"
+    ]
+   ],
+   "label": [
+    [
+     "Larose",
+     "酒名。波尔多另有一家 Gruaud-Larose，中文叫金玫瑰，别认混"
+    ],
+    [
+     "Waiheke Island",
+     "激流岛，产区名"
+    ],
+    [
+     "Stonyridge",
+     "石头山脊，酒庄名"
+    ],
+    [
+     "Pilgrim",
+     "瓶上写这个的是他家另一款酒"
+    ]
+   ],
+   "story": [
+    "斯蒂芬·怀特 1981 年跑完环球帆船赛，回到新西兰，第二年跟亲友在岛上种下头一批葡萄和橄榄。1984 年他又去了趟波尔多，在一家城堡干完一个采收季，带回小维多的枝条。1985 年有了第一批酒。"
+   ],
+   "src": [
+    [
+     "酒庄官网：历史",
+     "https://www.stonyridge.com/pages/history-of-stonyridge"
+    ],
+    [
+     "酒庄官网首页",
+     "https://www.stonyridge.com/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "官网商店页两次报 429，新西兰、英国几家店都没有，现价没查到，空着；年份 2024 是估的",
+    "https://www.stonyridge.com/"
+   ],
+   [
+    "1981 年环球帆船赛后回国，1982 年种下，1983 年品丽珠和马尔贝克，1984 年去波尔多取小维多枝条，1985 年第一个年份，1987 年份拉罗斯成名",
+    "https://www.stonyridge.com/pages/history-of-stonyridge"
+   ],
+   [
+    "酒庄说 1993 年酿出新世界第一款波尔多五品种混酿",
+    "https://www.stonyridge.com/pages/history-of-stonyridge"
+   ],
+   [
+    "赤霞珠、梅洛是按“五品种”推出来的，官网这一页没点名；各占多少、谁多谁少没查到",
+    "https://www.stonyridge.com/pages/history-of-stonyridge"
+   ],
+   [
+    "朝北的坡",
+    "https://www.stonyridge.com/pages/history-of-stonyridge"
+   ],
+   [
+    "有拉罗斯俱乐部订购页，网店分新西兰和海外",
+    "https://www.stonyridge.com/"
+   ],
+   [
+    "坐船四十分钟、海岛气候、出赤霞珠混酿、价都不低：产区表里查过的",
+    "https://www.nzwine.com/en/regions/auckland/"
+   ],
+   [
+    "酒精度 13–14 是估的",
+    "估的"
+   ],
+   [
+    "味道按同类写的",
+    "味道按同类写的"
+   ]
+  ]
+ },
+ {
+  "id": "w-neudorf-toms-block-pinot",
+  "seq": null,
+  "zh": "诺多夫 汤姆园 黑皮诺",
+  "short": "诺多夫汤姆园",
+  "aka": [
+   "Tom's Block"
+  ],
+  "name": "Neudorf Tom's Block Pinot Noir Moutere",
+  "maker": "Neudorf",
+  "mz": "诺多夫酒庄",
+  "reg": "nz-nelson",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "黑皮诺"
+  ],
+  "abv": "13–14",
+  "lev": [
+   3,
+   2.5,
+   3.5,
+   3
+  ],
+  "kw": [
+   "樱桃",
+   "李子",
+   "干玫瑰",
+   "蘑菇"
+  ],
+  "depth": 2.5,
+  "shape": "burgundy",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2016,
+  "y1": 2024,
+  "type": "nz",
+  "now": {
+   "p": 40.99,
+   "c": "NZD",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "Regional Wines（新西兰酒商）",
+   "u": "https://www.regionalwines.co.nz/search?q=neudorf+pinot+noir",
+   "k": "标价，眼下断货"
+  },
+  "ps": [],
+  "text": {
+   "one": "新西兰南岛顶北头的黑皮诺，长在老冰川留下的黏土上，四十来新西兰元。",
+   "what": [
+    "酒庄在尼尔森往里走的穆特雷丘陵，北边是塔斯曼湾，隔壁就是出长相思的马尔堡。一家人 1978 年办起来的，走有机，白的霞多丽和红的黑皮诺都做。",
+    "酒标上写着 Tom's Block 的才是这款汤姆园，按瓶上的地块名认。"
+   ],
+   "money": [
+    "新西兰一家酒商标 2023 年份 40.99 新西兰元，眼下卖断了。他家的白葡萄酒更贵，单一园霞多丽英国卖到 69.95 镑。"
+   ],
+   "now": [
+    "2023 年份从 2025 年起能喝，2027 到 2030 年更顺，最晚 2033 年喝完。现在开，樱桃味足，涩还有一点。放到 2027、2030 年，会多出蘑菇、干花味。"
+   ],
+   "get": "不好碰上，有的店已经卖断，要买先看酒庄自己的网店。",
+   "nose": "熟樱桃、李子，夹着点干玫瑰花的香。",
+   "mouth": "比一般黑皮诺饱满，涩细细的，酸味清楚，像咬了一口带皮的李子。",
+   "end": "收尾干净，过一会儿有点土味泛上来。",
+   "cmp": "比路易亚都那瓶勃艮第重一点，果子更熟更甜，酸倒是差不多。",
+   "land": [
+    "三面有山挡雨，一年下 962 毫米，晒足 2430 个小时，常常是全国太阳晒得最久的地方，北边又有海湾送凉风。",
+    "土是老冰川化了以后铺下的黏土夹石子，存得住水，夏天不浇也撑得住。黑皮诺一棵藤，酒庄只让它结 1.5 公斤左右的果子。"
+   ],
+   "food": [
+    [
+     "红烧乳鸽",
+     "鸽肉细，有点野味，黑皮诺正拿得住。"
+    ],
+    [
+     "番茄牛腩",
+     "番茄酸，酒也酸，凑一块反而显甜。"
+    ],
+    [
+     "烟熏三文鱼",
+     "油润带烟味，樱桃味给它提个亮。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-cloudy-bay-pinot-noir",
+     "隔壁马尔堡的，草莓味重，牌子好找"
+    ],
+    [
+     "w-villa-maria-private-bin-pinot-noir",
+     "也是马尔堡的，便宜，超市就有"
+    ],
+    [
+     "w-pegasus-bay-pinot-noir",
+     "再往南，更浓，耐放"
+    ]
+   ],
+   "label": [
+    [
+     "Neudorf",
+     "德语的“新村子”，这一带早年来过德国移民"
+    ],
+    [
+     "Tom's Block",
+     "汤姆的那块地，酒款名"
+    ],
+    [
+     "Moutere",
+     "穆特雷，尼尔森里头的丘陵小产地"
+    ],
+    [
+     "Pinot Noir",
+     "黑皮诺，葡萄的名字"
+    ]
+   ],
+   "story": [
+    "1800 年代中期，尼尔森来了一批德国移民，这儿的头一批葡萄就是他们种的，路名、地名里还留着德语。芬恩家到这儿办酒庄已经是 1970 年代末，在整个尼尔森也算早的。"
+   ],
+   "src": [
+    [
+     "酒庄官网：这块地",
+     "https://neudorf.co.nz/pages/place"
+    ],
+    [
+     "酒庄官网首页",
+     "https://www.neudorf.co.nz/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Tom's Block Moutere 2023 年份 40.99 新西兰元，显示售罄（列表没写容量）",
+    "https://www.regionalwines.co.nz/search?q=neudorf+pinot+noir"
+   ],
+   [
+    "Upper Moutere，1978 年创立，家族，有机，做霞多丽和黑皮诺",
+    "https://www.neudorf.co.nz/"
+   ],
+   [
+    "Finn 家；深黏土夹石子，古冰川铺下；年雨 962 毫米；日照 2430 小时；三面环山；塔斯曼湾；旱作；每株约 1.5 公斤",
+    "https://neudorf.co.nz/pages/place"
+   ],
+   [
+    "Home Block 霞多丽 2023 年份 69.95 镑",
+    "https://www.nywines.co.uk/search?q=neudorf"
+   ],
+   [
+    "1800 年代中期德国移民种下第一批葡萄：产区表里查过的",
+    "https://www.nzwine.com/en/regions/nelson/"
+   ],
+   [
+    "酒精度 13–14 是估的；官网黑皮诺页报 429 没看到",
+    "估的"
+   ],
+   [
+    "味道按同类写的（尼尔森山地黑皮诺：更饱满、涩味细熟）",
+    "味道按同类写的"
+   ]
+  ]
+ },
+ {
+  "id": "w-springfield-whole-berry-cabernet",
+  "seq": null,
+  "zh": "斯普林菲尔德 整粒 赤霞珠",
+  "short": "整粒 赤霞珠",
+  "aka": [
+   "Whole Berry"
+  ],
+  "name": "Springfield Estate Whole Berry Cabernet Sauvignon",
+  "maker": "Springfield Estate",
+  "mz": "斯普林菲尔德酒庄",
+  "reg": "za-robertson",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "赤霞珠"
+  ],
+  "abv": "13.5",
+  "lev": [
+   3.5,
+   2.5,
+   3,
+   3
+  ],
+  "kw": [
+   "黑加仑",
+   "李子",
+   "雪松",
+   "香草"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2016,
+  "y1": 2024,
+  "type": "za",
+  "now": {
+   "p": 180,
+   "c": "ZAR",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "酒庄官网",
+   "u": "https://springfieldestate.com/product/whole-berry-cabernet-sauvignon/"
+  },
+  "ps": [],
+  "text": {
+   "one": "葡萄不压破就下缸酿的赤霞珠，比一般赤霞珠软滑，不太涩。",
+   "what": [
+    "酒庄在南非西开普的罗伯逊谷，布里厄河从边上流过，四周是山，比靠海的斯泰伦博斯更往里。那边名气大，这边价钱低。",
+    "Whole Berry 就是整粒的意思，写的是酿法：去了梗，果子不破皮，靠自身重量落进敞口缸，慢慢发酵两三个星期。"
+   ],
+   "money": [
+    "官网一瓶 180 兰特。同一家的波尔多混酿 Work of Time 卖 227 兰特，2018 年份的 Méthode Ancienne 赤霞珠要 428 兰特，这瓶是他家赤霞珠里低的一档。"
+   ],
+   "now": [
+    "2024 年份 2026 年起就能喝，本来就软，不用等。2028 到 2030 年更圆，留到 2033 年就到头了。"
+   ],
+   "get": "酒庄官网直接卖，标的是南非本地价。",
+   "nose": "黑加仑、熟李子，后面有点橡木桶的雪松味。",
+   "mouth": "滑，像丝绒，涩比一般赤霞珠软一截，黑果子味足。",
+   "end": "香草和黑加仑留一会儿，舌头不发干。",
+   "cmp": "红魔鬼赤霞珠也是黑加仑、香草，涩来得快去得快。这瓶再厚一点，涩更少，没那股青椒味。",
+   "land": [
+    "园子里有几块地石头多得吓人，七成是石英岩，另有几块是带石灰的白垩土，河边才是沙壤土。这款长在石头和白垩土上。地硬，种藤都费力气，酒庄却说，藤活得辛苦，果子反倒好。"
+   ],
+   "food": [
+    [
+     "可乐鸡翅",
+     "甜咸口，酒不涩，不会打架。"
+    ],
+    [
+     "土豆炖牛肉",
+     "家常一锅，黑果子味接得住肉汁。"
+    ],
+    [
+     "烤串",
+     "肉边焦香，配它省心，辣椒面少撒点。"
+    ],
+    [
+     "酱肘子",
+     "皮糯油多，酒里那点酸能解。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-kleine-zalze-cabernet",
+     "也是南非赤霞珠，螺旋盖，105 兰特"
+    ],
+    [
+     "w-kanonkop-kadette",
+     "南非混酿，带烟熏味，155 兰特"
+    ],
+    [
+     "w-casillero-cabernet",
+     "智利的，国内更好买"
+    ]
+   ],
+   "label": [
+    [
+     "Whole Berry",
+     "整粒，葡萄没压破就发酵"
+    ],
+    [
+     "Robertson",
+     "罗伯逊，产区名"
+    ],
+    [
+     "Méthode Ancienne",
+     "法语“老办法”，写这个的是他家贵的那款"
+    ],
+    [
+     "Estate",
+     "葡萄自己种、酒自己酿的庄子"
+    ]
+   ],
+   "story": [
+    "布鲁韦尔家祖上是法国的新教徒，1688 年从卢瓦尔河谷来到南非，传到现在是第九代。这块农场 1898 年到了他们手里，一直没换过人家。他们酿酒爱少动手，用葡萄自带的酵母，装瓶前能不过滤就不过滤。"
+   ],
+   "src": [
+    [
+     "酒庄官网：整粒赤霞珠",
+     "https://springfieldestate.com/product/whole-berry-cabernet-sauvignon/"
+    ],
+    [
+     "酒庄官网：这家人和这块地",
+     "https://springfieldestate.com/about/"
+    ],
+    [
+     "酒庄官网：商店",
+     "https://springfieldestate.com/shop/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2024 年份 180 兰特，酒精度 13.5",
+    "https://springfieldestate.com/product/whole-berry-cabernet-sauvignon/"
+   ],
+   [
+    "去梗不压破，靠重力入缸，野生酵母，敞口缸 2–3 周；法国桶（新桶和二次用的）放一年；石头地和白垩土",
+    "https://springfieldestate.com/product/whole-berry-cabernet-sauvignon/"
+   ],
+   [
+    "口感丝滑，单宁较软，有典型赤霞珠味",
+    "https://springfieldestate.com/product/whole-berry-cabernet-sauvignon/"
+   ],
+   [
+    "Work of Time 227 兰特，Méthode Ancienne 赤霞珠 2018 年份 428 兰特",
+    "https://springfieldestate.com/shop/"
+   ],
+   [
+    "胡格诺教徒 1688 年从卢瓦尔来，第九代，1898 年起持有农场，约七成石英岩，河岸沙壤土，少干预、能不过滤就不过滤；地硬难种，藤要挣扎着活才出好果",
+    "https://springfieldestate.com/about/"
+   ],
+   [
+    "黑加仑、李子、雪松、香草，味道按同类写的（官网只说典型赤霞珠味）",
+    "https://springfieldestate.com/product/whole-berry-cabernet-sauvignon/"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,49 @@
+/* 五样柑橘的切面和果皮重画：图案名、尺寸、左半切面右半果皮的摆法都没变 */
+(() => {
+  const A = ART, PI = Math.PI, { cos, sin, sqrt, pow, min, max } = Math;
+  /* 同一个颜色的全透明：渐变往它过渡，中间不会发黑 */
+  const clear = x => `rgba(${[1, 3, 5].map(i => parseInt(x.slice(i, i + 2), 16)).join()},0)`;
+  function citrus(k, o) {
+    A.add(k, 640, 320, (c, w, h) => {
+      const r = A.rnd(o.seed || 5), X = 160, Y = 160, R = 157, n = o.n, R1 = R * o.r1, sp = s => (r() - .5) * s; c.lineCap = 'round';
+      /* 果皮边、油胞、白瓤：皮往瓤里过渡是软的 */
+      A.fill(c, o.rind, 0, 0, 320, h); A.circle(c, X, Y, R, { col: o.rind });
+      for (let i = 0; i < 150; i++) { const a = i / 150 * 2 * PI + sp(.03), q = R * (.982 + sp(.016)); c.globalAlpha = .35; A.circle(c, X + cos(a) * q, Y + sin(a) * q, 1.5, { col: r() > .5 ? o.lite : o.skin }); } c.globalAlpha = 1;
+      { const q0 = R * (o.rp + .012), G = c.createRadialGradient(X, Y, R1 * .8, X, Y, q0) , so = o.soft || .010; G.addColorStop(0, o.mem); G.addColorStop(min(.98, (R1 * 1.0 - R1 * .8) / (q0 - R1 * .8)), o.mem); G.addColorStop(max(.6, min(.99, (R * (o.rp + .012 - so * 1.6) - R1 * .8) / (q0 - R1 * .8))), o.pith); G.addColorStop(1, o.rind); A.circle(c, X, Y, q0, { col: G }); }
+      for (let i = 0; i < 420; i++) { const a = r() * 2 * PI, l = 2 + r() * 5, q = R1 + (R * o.rp - R1 - l - 1) * r(); c.globalAlpha = .10 + .12 * r(); c.strokeStyle = r() > .45 ? '#ffffff' : o.shade; c.lineWidth = .8 + r(); c.beginPath(); c.moveTo(X + cos(a) * q, Y + sin(a) * q); c.lineTo(X + cos(a + sp(.05)) * (q + l), Y + sin(a + sp(.05)) * (q + l)); c.stroke(); } c.globalAlpha = 1;
+      /* 瓣：宽窄不一，圆心略偏。隔膜是细线，每条粗细不同、微微弯，靠芯和靠外圈的地方放宽一点 */
+      const cx = X + sp(7), cy = Y + sp(7), W = Array.from({ length: n }, () => 1 + sp(.42)), S = W.reduce((a, b) => a + b, 0), an = [r() * 2 * PI]; for (const q of W) an.push(an[an.length - 1] + q / S * 2 * PI);
+      const P = (a, q, off = 0) => [cx + q * cos(a) - off * sin(a), cy + q * sin(a) + off * cos(a)], g = o.g || 1.5, core = R * (o.core || .07), gw = W.map(() => g * (.72 + .62 * r())), bd = W.map(() => sp(.050)), wd0 = (i, f) => gw[i % n] * (.80 + 1.1 * pow(1 - f, 3) + .85 * pow(f, 7)), side = (i, q0, q1, s, back) => { for (let k = 0; k <= 9; k++) { const f = (back ? 9 - k : k) / 9; c.lineTo(...P(an[i] + bd[i % n] * sin(PI * f), q0 + (q1 - q0) * f, s * wd0(i, f))); } };
+      for (let i = 0; i < n; i++) {
+        const a0 = an[i], a1 = an[i + 1], am = (a0 + a1) / 2, da = a1 - a0, q1 = R1 * (1 + sp(.018)), q0 = core * (1.05 + .5 * r()), cr = min(13, da * q1 * .2), k0 = (g + cr) / q1;
+        const seg = () => { c.beginPath(); c.moveTo(...P(am, q0 * .9)); c.quadraticCurveTo(...P(a0, q0 * 1.05, wd0(i, 0)), ...P(a0, q0 + 9, wd0(i, 0))); side(i, q0 + 9, q1 - cr, 1); c.quadraticCurveTo(...P(a0, q1, wd0(i, 1)), ...P(a0 + k0, q1)); c.quadraticCurveTo(...P(am, q1 + (1 - cos(da / 2 - k0)) * q1), ...P(a1 - k0, q1)); c.quadraticCurveTo(...P(a1, q1, -wd0(i + 1, 1)), ...P(a1, q1 - cr, -wd0(i + 1, 1))); side(i + 1, q0 + 9, q1 - cr, -1, 1); c.quadraticCurveTo(...P(a1, q0 * 1.05, -wd0(i + 1, 0)), ...P(am, q0 * .9)); c.closePath(); };
+        c.save(); seg(); c.clip(); const G = c.createRadialGradient(cx, cy, 0, cx, cy, q1); G.addColorStop(0, o.pulp2); G.addColorStop(.35, o.pulp); G.addColorStop(.86, o.pulp); G.addColorStop(1, o.pulp3); c.fillStyle = G; c.fillRect(0, 0, 320, h); c.globalAlpha = .10 * r(); c.fillStyle = r() > .5 ? o.lite : o.deep; c.fillRect(0, 0, 320, h); c.globalAlpha = 1;
+        if (o.mott) for (let j = 0; j < 5; j++) { const [x, y] = P(a0 + da * r(), q1 * (.25 + .8 * r())), q = 14 + 26 * r(), M = c.createRadialGradient(x, y, 0, x, y, q), mc = r() > .38 ? o.deep : o.mott; M.addColorStop(0, mc); M.addColorStop(1, clear(mc)); c.globalAlpha = .62; c.fillStyle = M; c.fillRect(x - q, y - q, 2 * q, 2 * q); } c.globalAlpha = 1;
+        /* 果粒：一头圆一头尖的小囊，尖头朝圆心，外圈的压在里圈上面 */
+        const rows = 6; for (let j = 0; j < rows; j++) { const f = (j + 1) / rows, qe = q1 * (.30 + .69 * f), ww = (8.5 + 5.5 * r()) * pow(f, .5) * (o.ves || 1), m = max(2, Math.round(da * qe / ww * 1.08)); for (let i2 = 0; i2 < m; i2++) {
+          const a = a0 + da * ((i2 + .5 + sp(.7)) / m), qh = qe + sp(q1 * .13), l = q1 * (.24 + .20 * r()), wd = ww * (.42 + .2 * r()), t = r(); c.save(); c.translate(...P(a, 0)); c.rotate(a + sp(.10)); c.beginPath(); c.moveTo(qh - l, 0); c.bezierCurveTo(qh - l * .55, -wd * .5, qh - wd * 1.5, -wd, qh - wd * .7, -wd); c.quadraticCurveTo(qh, -wd * .95, qh, 0); c.quadraticCurveTo(qh, wd * .95, qh - wd * .7, wd); c.bezierCurveTo(qh - wd * 1.5, wd, qh - l * .55, wd * .5, qh - l, 0); c.closePath();
+          c.globalAlpha = .34 + .22 * r(); c.fillStyle = A.grad(c, qh - l, 0, qh, 0, t > .52 ? [[0, o.pulp], [.6, o.lite], [1, o.pulp]] : [[0, o.pulp], [.7, o.deep], [1, o.pulp]]); c.fill(); if (o.edge) { c.globalAlpha = .34 * o.edge; c.lineWidth = .9; c.strokeStyle = o.lite; c.stroke(); }
+          if (r() < .28) { c.globalAlpha = (.22 + .22 * r()) * (o.wet || 1); c.fillStyle = o.glint || '#fff'; c.beginPath(); c.ellipse(qh - l * .30, -wd * .38, l * .15, max(.8, wd * .13), 0, 0, 7); c.fill(); } c.restore(); } }
+        /* 隔膜边上透一点光 */
+        c.globalAlpha = .45; c.strokeStyle = o.mem; c.lineWidth = 2.2; seg(); c.stroke(); c.globalAlpha = .22; c.strokeStyle = o.deep; c.lineWidth = 7; seg(); c.stroke(); c.globalAlpha = 1;
+        if (o.seeds && r() < o.seeds) { const [x, y] = P(am + sp(.10), R1 * (.30 + .10 * r())); c.save(); c.translate(x, y); c.rotate(am + sp(.3)); c.scale(1.25, 1.2); c.globalAlpha = .35; A.circle(c, 1.5, 2, 13, { ry: 7, col: o.deep }); c.globalAlpha = 1; c.beginPath(); c.moveTo(-12, 0); c.bezierCurveTo(-6, -7, 5, -8, 11, -3); c.quadraticCurveTo(14, 0, 11, 3); c.bezierCurveTo(5, 8, -6, 7, -12, 0); c.fillStyle = A.grad(c, 0, -7, 0, 7, [[0, '#fbf5dc'], [1, '#d9c896']]); c.fill(); c.globalAlpha = .4; c.strokeStyle = '#a98f52'; c.lineWidth = .8; c.stroke(); c.restore(); }
+        c.restore();
+      }
+      /* 中间的白芯：顺着隔膜伸出去几个角，边不齐 */
+      c.beginPath(); for (let i = 0; i < n; i++) { const am = (an[i] + an[i + 1]) / 2, p = P(an[i], core * (1.25 + .45 * r())), q = P(am, core * (.72 + .2 * r())); i ? c.lineTo(...p) : c.moveTo(...p); c.quadraticCurveTo(...P(an[i] + (am - an[i]) * .5, core * .85), ...q); } c.closePath(); c.fillStyle = o.pith; c.fill(); for (let i = 0; i < 26; i++) { const a = r() * 7, q = core * .8 * r(); c.globalAlpha = .16; A.circle(c, cx + cos(a) * q, cy + sin(a) * q, 1 + r() * 2.2, { col: r() > .4 ? o.shade : '#fff' }); } c.globalAlpha = 1;
+      /* 刚切开有水：左上略亮、右下略暗 */
+      c.save(); c.beginPath(); c.arc(X, Y, R * .985, 0, 7); c.clip(); { const G = c.createLinearGradient(40, 30, 280, 300); G.addColorStop(0, 'rgba(255,255,255,.13)'); G.addColorStop(.45, 'rgba(255,255,255,0)'); G.addColorStop(1, 'rgba(60,20,0,.10)'); c.fillStyle = G; c.fillRect(0, 0, 320, h); } c.restore();
+
+      /* 果皮：底色带一点深浅，油胞是密密一层小凹点。贴图上越靠下一圈越短，点要跟着拉宽 */
+      c.save(); c.beginPath(); c.rect(320, 0, 320, h); c.clip(); c.fillStyle = A.grad(c, 0, 0, 0, h, [[0, o.skin], [.7, o.skin], [1, o.skin2]]); c.fillRect(320, 0, 320, h);
+      for (let i = 0; i < 22; i++) { const x = 320 + r() * 320, y = r() * h, q = 34 + r() * 60, G = c.createRadialGradient(x, y, 0, x, y, q), sc = r() > .5 ? o.skin2 : o.skin3; G.addColorStop(0, sc); G.addColorStop(1, clear(sc)); c.globalAlpha = .34; c.fillStyle = G; c.fillRect(x - q, y - q, 2 * q, 2 * q); }
+      const rw = o.pores || 38; for (let j = 0; j < rw; j++) { const v = (j + .5) / rw, cq = max(.08, cos(v * PI / 2)), m = Math.round(rw * 1.9 * cq) + 2; for (let i = 0; i < m; i++) { const x = 320 + (i + .5 + (j & 1 ? .25 : -.25) + sp(.7)) / m * 320, y = 13 + v * 294 + sp(294 / rw * .7), z = .7 + .6 * r(), rx = 150 / rw / 4.3 / cq * z, ry = 294 / rw * .22 * z; c.globalAlpha = .15 + .10 * r(); A.circle(c, x, y, rx, { ry, col: o.pore }); c.globalAlpha = .13; A.circle(c, x + rx * .5, y + ry * .9, rx * .8, { ry: ry * .6, col: '#fff' }); } }
+      c.globalAlpha = .75; A.fill(c, o.stem || '#8a7a3c', 320, 303, 320, 17); c.globalAlpha = .35; A.fill(c, o.pore, 320, 296, 320, 7); c.globalAlpha = 1; c.restore();
+    });
+  }
+  citrus('lime-fruit', { seed: 11, n: 10, r1: .905, rp: .968, core: .055, g: 1.35, rind: '#4c8a22', pith: '#e9f0cf', mem: '#e4efc2', shade: '#b9cc84', pulp: '#b2d255', pulp2: '#d6e795', pulp3: '#a2c546', lite: '#dfeca6', deep: '#86ad32', skin: '#4f8f24', skin2: '#6ea336', skin3: '#3f7d1e', pore: '#26560f', stem: '#7a7a3a' });
+  citrus('lemon-fruit', { seed: 5, n: 9, r1: .845, rp: .958, core: .06, g: 1.5, seeds: .3, rind: '#efc318', pith: '#fbf7e2', mem: '#fbf6de', shade: '#e6d9a0', pulp: '#fae672', pulp2: '#fdf1a4', pulp3: '#f4da52', lite: '#fff8cc', deep: '#e3bd36', skin: '#f4cb20', skin2: '#f8da48', skin3: '#ecbb12', pore: '#b98a06', stem: '#8f8a3a' });
+  citrus('oj-fruit', { edge: 0, seed: 8, n: 11, r1: .885, rp: .955, core: .075, g: 1.45, rind: '#ef7d14', pith: '#fdf0d6', mem: '#fdeac8', shade: '#ecc48c', pulp: '#fb9c22', pulp2: '#ffbd55', pulp3: '#f69118', lite: '#ffd48c', deep: '#e87c0a', skin: '#f3861c', skin2: '#f89c38', skin3: '#ea760e', pore: '#a84a04', stem: '#8a7a3c' });
+  citrus('grapefruit-fruit', { edge: 0, seed: 3, n: 12, r1: .855, rp: .958, core: .08, g: 1.55, ves: 1.12, rind: '#f0b34c', pith: '#fcf1e2', mem: '#fbe4d6', shade: '#eccab0', pulp: '#ee6f60', pulp2: '#f79c8b', pulp3: '#e65c50', lite: '#fcb4a3', deep: '#d34a42', skin: '#f3ba54', skin2: '#f1a266', skin3: '#eeb044', pore: '#a8691a', stem: '#8a7a3c' });
+  citrus('bloodorange-fruit', { seed: 14, n: 10, r1: .885, rp: .955, core: .07, g: 1.4, mott: '#e2702a', wet: .7, glint: '#ffc9b0', edge: 0.2, rind: '#e2661c', pith: '#fbe6cc', mem: '#f5caa6', shade: '#dfa27c', pulp: '#ac1c2a', pulp2: '#cf4a2e', pulp3: '#8c0e26', lite: '#dc5a3c', deep: '#6a081e', skin: '#e6721f', skin2: '#d24e22', skin3: '#e98630', pore: '#8f3408', stem: '#8a7a3c' });
+})();

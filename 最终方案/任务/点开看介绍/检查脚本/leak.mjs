@@ -1,0 +1,9 @@
+import { ui } from '../../../工具/逐瓶复查/公用.mjs';
+// 来回换场景、来回翻瓶子，看显卡里的贴图和框有没有越积越多
+const go = k => ({ ev: `const b=document.querySelector('.jump [data-j="${k}"]'); if(b) b.click(); return 1` }), num = { ev: `return 'T'+window.__n.T+' F'+window.__n.F+' B'+window.__n.B+' V'+window.__n.V` };
+const steps = [{ wait: 1200 }, { ev: `window.__n={T:0,F:0,B:0,V:0}; const p=WebGL2RenderingContext.prototype; for (const [c,d,k] of [['createTexture','deleteTexture','T'],['createFramebuffer','deleteFramebuffer','F'],['createBuffer','deleteBuffer','B'],['createVertexArray','deleteVertexArray','V']]) { const a=p[c], b=p[d]; p[c]=function(){ window.__n[k]++; return a.apply(this,arguments); }; p[d]=function(x){ if(x) window.__n[k]--; return b.apply(this,arguments); }; } return 1`.replace('window.__n={','const q=1; window.__n={') }, { ev: `const b=document.getElementById('goCab'); b.click(); return 1` }, { wait: 1800 }, { ev: `const b=document.querySelector('#yang [data-id="campari"]'); b.click(); return 1` }, { wait: 2600 }];
+for (let r = 0; r < 4; r++) { for (const k of ['he', 'tiao', 'chen', 'huan', 'wei']) steps.push(go(k), { wait: 1500 }); steps.push(num); }
+for (let r = 0; r < 3; r++) { for (let i = 0; i < 5; i++) steps.push({ ev: `const b=document.getElementById('kNext'); b.click(); return 1` }, { wait: 1500 }); for (let i = 0; i < 5; i++) steps.push({ ev: `const b=document.getElementById('kPrev'); b.click(); return 1` }, { wait: 1500 }); steps.push(num); }
+steps.push({ ev: `const b=document.getElementById('kX'); b.click(); return 1` }, { wait: 1500 }, num);
+const r = await ui({ w: 390, h: 760, mobile: true, dpr: 2, url: '/dev/out/' + (process.env.JIE || 'jie') + '/index.html', steps });
+console.log(JSON.stringify(r.out.filter(x => x && (x.error || x.ev !== undefined)).map(x => x.error || x.ev).filter(x => x !== 1)), JSON.stringify(r.logs).slice(0, 600), r.error || '');

@@ -1,0 +1,11 @@
+{"w":386,"h":630,"mobile":true,"dpr":2,"url":"/dev/out/hong/index.html","timeout":200000,"steps":[
+{"wait":2500},
+{"ev":"const z=1;window.LOG=[];const g=APP.go;window.st=()=>({at:APP.at,lon:+MAP.V.lon.toFixed(2),lat:+MAP.V.lat.toFixed(2),k:+MAP.V.k.toFixed(2),busy:MAP.busy,fly:MAP.flying,hash:location.hash});return st()"},
+{"drag":[200,250,90,230,260]},{"wait":1500},{"ev":"st()"},
+{"drag":[90,240,260,260,300]},{"wait":1500},{"ev":"st()"},
+{"ev":"const z=1;MAP.look({lon:4,lat:44,R:MAP.V.R,now:1});return st()"},{"wait":200},{"shot":"ht-m1.jpg"},
+{"ev":"const z=1;const p=MAP.place(2.5,46.5);return [Math.round(p[0]),Math.round(p[1])]"},
+{"ev":"const z=1;const c=document.getElementById('mTop'),r=c.getBoundingClientRect(),p=MAP.place(2.5,46.5);const f=(t,x,y)=>c.dispatchEvent(new PointerEvent(t,{pointerId:7,pointerType:'touch',isPrimary:true,button:0,clientX:r.left+x,clientY:r.top+y,bubbles:true}));c.setPointerCapture=()=>{};f('pointerdown',p[0],p[1]);f('pointerup',p[0],p[1]);return st()"},
+{"wait":2600},{"ev":"st()"},{"shot":"ht-m2.jpg"},
+{"ev":"document.getElementById('mIn').click()"},{"wait":1500},{"ev":"st()"},
+{"ev":"document.getElementById('mOut').click()"},{"wait":1500},{"ev":"document.getElementById('mOut').click()"},{"wait":1500},{"ev":"document.getElementById('mOut').click()"},{"wait":1500},{"ev":"document.getElementById('mOut').click()"},{"wait":1700},{"ev":"st()"},{"shot":"ht-m3.jpg"}]}

@@ -1,0 +1,210 @@
+[
+{
+"id": "w-castello-di-ama",
+"seq": null,
+"zh": "阿玛城堡 经典基安蒂",
+"aka": [],
+"name": "Castello di Ama Chianti Classico Ama",
+"maker": "Castello di Ama",
+"reg": "it-toscana-cc-gaiole",
+"where": "意大利 > 托斯卡纳 > 经典基安蒂 > 加约莱",
+"grapes": [
+"桑娇维塞"
+],
+"grapesFrom": "产区规定",
+"tier": "代表",
+"cls": "DOCG",
+"why": "高坡上的庄子，经典基安蒂清秀一路的代表。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": []
+},
+{
+"id": "w-ricasoli-brolio",
+"seq": null,
+"zh": "瑞卡索利 布罗里奥 经典基安蒂",
+"aka": [
+"瑞卡索"
+],
+"name": "Barone Ricasoli Brolio Chianti Classico",
+"maker": "Barone Ricasoli",
+"reg": "it-toscana-cc-gaiole",
+"where": "意大利 > 托斯卡纳 > 经典基安蒂 > 加约莱",
+"grapes": [
+"桑娇维塞"
+],
+"grapesFrom": "产区规定",
+"tier": "代表",
+"cls": "DOCG",
+"why": "定下基安蒂配方的那位男爵家，城堡还在，酒二十来欧。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": []
+},
+{
+"id": "w-rocca-delle-macie-chianti-classico",
+"seq": null,
+"zh": "玛奇堡 经典基安蒂",
+"aka": [],
+"name": "Rocca delle Macìe Chianti Classico",
+"maker": "Rocca delle Macìe",
+"reg": "it-toscana-cc-castellina",
+"where": "意大利 > 托斯卡纳 > 经典基安蒂 > 卡斯特利纳",
+"grapes": [
+"桑娇维塞"
+],
+"grapesFrom": "产区规定",
+"tier": "平价",
+"cls": "DOCG",
+"why": "德国网店 13.18 欧，正经黑公鸡标的经典基安蒂里算便宜。",
+"band": "eu5-15",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.vinello.eu/rocca-delle-macie"
+]
+},
+{
+"id": "w-soldera-case-basse",
+"seq": null,
+"zh": "索德拉 卡塞巴塞",
+"aka": [],
+"name": "Soldera Case Basse Sangiovese Toscana",
+"maker": "Case Basse di Gianfranco Soldera",
+"reg": "it-toscana-montalcino",
+"where": "意大利 > 托斯卡纳 > 蒙塔奇诺",
+"grapes": [
+"桑娇维塞"
+],
+"grapesFrom": "网页",
+"tier": "名庄",
+"cls": "IGT",
+"why": "蒙塔奇诺最难买的一家，退出布鲁奈罗协会、改标地区餐酒照样抢。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://en.wikipedia.org/wiki/Brunello_di_Montalcino"
+]
+},
+{
+"id": "w-casanova-di-neri-tenuta-nuova",
+"seq": null,
+"zh": "卡萨诺瓦迪内里 新园 布鲁奈罗",
+"aka": [],
+"name": "Casanova di Neri Brunello di Montalcino Tenuta Nuova",
+"maker": "Casanova di Neri",
+"reg": "it-toscana-brunello",
+"where": "意大利 > 托斯卡纳 > 蒙塔奇诺 > 布鲁奈罗-蒙塔奇诺",
+"grapes": [
+"桑娇维塞"
+],
+"grapesFrom": "产区规定",
+"tier": "名庄",
+"cls": "DOCG",
+"why": "新派布鲁奈罗的代表，果味足，不用等太久。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": []
+},
+{
+"id": "w-banfi-brunello",
+"seq": null,
+"zh": "班菲 布鲁奈罗",
+"aka": [],
+"name": "Castello Banfi Brunello di Montalcino",
+"maker": "Castello Banfi",
+"reg": "it-toscana-brunello",
+"where": "意大利 > 托斯卡纳 > 蒙塔奇诺 > 布鲁奈罗-蒙塔奇诺",
+"grapes": [
+"桑娇维塞"
+],
+"grapesFrom": "网页",
+"tier": "代表",
+"cls": "DOCG",
+"why": "美国进口商家族办的大庄，把布鲁奈罗卖到全世界的就是它。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": [
+"https://en.wikipedia.org/wiki/Brunello_di_Montalcino"
+]
+},
+{
+"id": "w-poggio-di-sotto-brunello",
+"seq": null,
+"zh": "索托丘 布鲁奈罗",
+"aka": [],
+"name": "Poggio di Sotto Brunello di Montalcino",
+"maker": "Poggio di Sotto",
+"reg": "it-toscana-brunello",
+"where": "意大利 > 托斯卡纳 > 蒙塔奇诺 > 布鲁奈罗-蒙塔奇诺",
+"grapes": [
+"桑娇维塞"
+],
+"grapesFrom": "产区规定",
+"tier": "名庄",
+"cls": "DOCG",
+"why": "颜色浅、味道细，老派布鲁奈罗里的抢手货，京东有卖。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://www.jd.com/tupian/12259df906008efb72bcb.html"
+]
+},
+{
+"id": "w-altesino-rosso-di-montalcino",
+"seq": null,
+"zh": "阿特西诺 蒙塔奇诺红",
+"aka": [],
+"name": "Altesino Rosso di Montalcino",
+"maker": "Altesino",
+"reg": "it-toscana-rosso-montalcino",
+"where": "意大利 > 托斯卡纳 > 蒙塔奇诺 > 蒙塔奇诺红",
+"grapes": [
+"桑娇维塞"
+],
+"grapesFrom": "产区规定",
+"tier": "代表",
+"cls": "DOC",
+"why": "布鲁奈罗的弟弟，同一片地、养得短，价是一半往下。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": []
+},
+{
+"id": "w-boscarelli-vino-nobile",
+"seq": null,
+"zh": "博斯卡雷利 蒙特布查诺贵族酒",
+"aka": [],
+"name": "Poderi Boscarelli Vino Nobile di Montepulciano",
+"maker": "Poderi Boscarelli",
+"reg": "it-toscana-montepulciano",
+"where": "意大利 > 托斯卡纳 > 蒙特布查诺",
+"grapes": [
+"桑娇维塞"
+],
+"grapesFrom": "产区规定",
+"tier": "代表",
+"cls": "DOCG",
+"why": "“贵族酒”用的是桑娇维塞，跟阿布鲁佐那种叫蒙特布查诺的葡萄是两回事。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": []
+}
+]

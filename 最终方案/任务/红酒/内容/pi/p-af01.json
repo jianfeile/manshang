@@ -1,0 +1,194 @@
+[
+{
+"id": "w-the-wolftrap",
+"seq": null,
+"zh": "捕狼器 红混酿",
+"aka": [],
+"name": "The Wolftrap Red",
+"maker": "Boekenhoutskloof",
+"reg": "za-westerncape",
+"where": "南非 > 西开普",
+"grapes": [
+"西拉",
+"慕合怀特",
+"维欧尼"
+],
+"grapesFrom": "凭记忆",
+"tier": "平价",
+"cls": "",
+"why": "跟巧克力板一家的便宜款，加拿大有卖；国内没查到在卖",
+"band": "ca",
+"note": "",
+"sure": "查过",
+"sale": "国内没查到在卖",
+"zhFrom": "自译或凭记忆",
+"seen": [
+"https://www.boekenhoutskloof.co.za/"
+]
+},
+{
+"id": "w-porcupine-ridge-syrah",
+"seq": null,
+"zh": "豪猪岭 西拉",
+"aka": [],
+"name": "Porcupine Ridge Syrah",
+"maker": "Boekenhoutskloof",
+"reg": "za-westerncape",
+"where": "南非 > 西开普",
+"grapes": [
+"西拉"
+],
+"grapesFrom": "网页",
+"tier": "平价",
+"cls": "",
+"why": "跟巧克力板一家的便宜西拉，官网在列；国内没查到在卖",
+"band": "",
+"note": "",
+"sure": "查过",
+"sale": "国内没查到在卖",
+"zhFrom": "自译或凭记忆",
+"seen": [
+"https://www.boekenhoutskloof.co.za/"
+]
+},
+{
+"id": "w-kwv-cathedral-cellar-cabernet",
+"seq": null,
+"zh": "KWV 大教堂酒窖 赤霞珠",
+"aka": [],
+"name": "KWV Cathedral Cellar Cabernet Sauvignon",
+"maker": "KWV",
+"reg": "za-westerncape",
+"where": "南非 > 西开普",
+"grapes": [
+"赤霞珠"
+],
+"grapesFrom": "网页",
+"tier": "代表",
+"cls": "",
+"why": "南非老牌大厂的中间档，加拿大有卖；京东有 KWV 别的几款",
+"band": "",
+"note": "",
+"sure": "查过",
+"sale": "国内只看到同厂别的酒",
+"zhFrom": "自译或凭记忆",
+"seen": [
+"https://www.kwv.co.za/"
+]
+},
+{
+"id": "w-roodeberg-classic",
+"seq": null,
+"zh": "路德堡 经典 红混酿",
+"aka": [
+"红山"
+],
+"name": "Roodeberg Classic Red Blend",
+"maker": "Roodeberg（KWV）",
+"reg": "za-westerncape",
+"where": "南非 > 西开普",
+"grapes": [
+"赤霞珠",
+"西拉",
+"梅洛"
+],
+"grapesFrom": "凭记忆",
+"tier": "平价",
+"cls": "",
+"why": "南非的老牌便宜红混酿，官网在列；国内没查到在卖",
+"band": "",
+"note": "",
+"sure": "查过",
+"sale": "国内没查到在卖",
+"zhFrom": "自译或凭记忆",
+"seen": [
+"https://www.roodeberg.com/",
+"https://www.kwv.co.za/"
+]
+},
+{
+"id": "w-kwv-cafe-culture-pinotage",
+"seq": null,
+"zh": "KWV 咖啡皮诺塔吉",
+"aka": [],
+"name": "KWV Café Culture Pinotage",
+"maker": "KWV",
+"reg": "za-westerncape",
+"where": "南非 > 西开普",
+"grapes": [
+"皮诺塔吉"
+],
+"grapesFrom": "网页",
+"tier": "平价",
+"cls": "",
+"why": "故意往咖啡味上做的皮诺塔吉，名字直白好记，京东有卖",
+"band": "cn100?",
+"note": "",
+"sure": "查过",
+"sale": "国内在卖",
+"zhFrom": "网页",
+"seen": [
+"https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=KWV"
+]
+},
+{
+"id": "w-rupert-rothschild-classique",
+"seq": null,
+"zh": "罗伯乐富齐 经典 红混酿",
+"aka": [
+"南非小拉菲"
+],
+"name": "Rupert & Rothschild Classique",
+"maker": "Rupert & Rothschild",
+"reg": "za-westerncape",
+"where": "南非 > 西开普",
+"grapes": [
+"赤霞珠",
+"梅洛"
+],
+"grapesFrom": "网页",
+"tier": "代表",
+"cls": "",
+"why": "国内俗称“南非小拉菲”，京东有卖；跟拉菲古堡不是一瓶酒",
+"band": "",
+"note": "",
+"sure": "查过",
+"sale": "国内在卖",
+"zhFrom": "网页",
+"seen": [
+"https://www.jd.com/tupian/12259440cf5276d4e5467.html?sort_type=sort_good_desc&extAttrValue=expand_name,@210993::19133&electedExtAttrSet=19133,",
+"https://www.rupert-rothschildvignerons.com/wines"
+]
+},
+{
+"id": "w-kanonkop-paul-sauer",
+"seq": null,
+"zh": "炮鸣之地 保罗绍尔",
+"aka": [
+"卡侬科普"
+],
+"name": "Kanonkop Paul Sauer",
+"maker": "Kanonkop",
+"reg": "za-stellenbosch",
+"where": "南非 > 沿海区 > 斯泰伦博斯",
+"grapes": [
+"赤霞珠",
+"品丽珠",
+"梅洛"
+],
+"grapesFrom": "网页",
+"tier": "名庄",
+"cls": "",
+"why": "南非波尔多式混酿的样板，这家 2026 年排在全球受推崇酒庄第 17；国内没查到在卖",
+"band": "",
+"note": "",
+"sure": "查过",
+"sale": "国内没查到在卖",
+"zhFrom": "自译或凭记忆",
+"seen": [
+"https://www.kanonkop.co.za/wines/paul-sauer/",
+"https://www.kanonkop.co.za/",
+"https://www.vinetur.com/en/amp/2026032698211/catena-zapata-wins-worlds-most-admired-wine-brand-for-second-year-in-a-row.html"
+]
+}
+]

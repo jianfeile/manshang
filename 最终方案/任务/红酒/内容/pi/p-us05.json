@@ -1,0 +1,214 @@
+[
+ {
+  "id": "w-ridge-lytton-springs",
+  "seq": null,
+  "zh": "山脊 利顿泉 仙粉黛混酿",
+  "aka": [],
+  "name": "Ridge Lytton Springs",
+  "maker": "Ridge Vineyards",
+  "reg": "us-sonoma-drycreek",
+  "where": "美国 > 加利福尼亚 > 索诺玛县 > 干溪谷",
+  "grapes": [
+   "仙粉黛",
+   "小西拉",
+   "佳丽酿",
+   "紫北塞",
+   "慕合怀特"
+  ],
+  "grapesFrom": "网页",
+  "tier": "代表",
+  "cls": "",
+  "why": "老藤仙粉黛的样板，2023 年份是 Wine Spectator 2025 年度第 3；国内没查到在卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "自译或凭记忆",
+  "seen": [
+   "https://top100.winespectator.com/2025/wine/wine-no-3-california-zinfandel/",
+   "https://www.vinetur.com/en/amp/2026032698211/catena-zapata-wins-worlds-most-admired-wine-brand-for-second-year-in-a-row.html"
+  ]
+ },
+ {
+  "id": "w-silver-oak-alexander-valley",
+  "seq": null,
+  "zh": "银色橡树 亚历山大谷 赤霞珠",
+  "aka": [],
+  "name": "Silver Oak Alexander Valley Cabernet Sauvignon",
+  "maker": "Silver Oak",
+  "reg": "us-sonoma-alexander",
+  "where": "美国 > 加利福尼亚 > 索诺玛县 > 亚历山大谷",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "grapesFrom": "网页",
+  "tier": "代表",
+  "cls": "",
+  "why": "银色橡树在国内买得到的就是这一款，京东有 2020 年份，官网有 2022 年份",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内在卖",
+  "zhFrom": "网页",
+  "seen": [
+   "https://www.jd.com/tupian/12259440cf5276d4e5467.html?sort_type=sort_good_desc&extAttrValue=expand_name,@211030::19133&electedExtAttrSet=19133,",
+   "https://www.silveroak.com/",
+   "https://en.wikipedia.org/wiki/Silver_Oak_Cellars"
+  ]
+ },
+ {
+  "id": "w-jordan-cabernet",
+  "seq": null,
+  "zh": "乔丹 亚历山大谷 赤霞珠",
+  "aka": [],
+  "name": "Jordan Alexander Valley Cabernet Sauvignon",
+  "maker": "Jordan Vineyard & Winery",
+  "reg": "us-sonoma-alexander",
+  "where": "美国 > 加利福尼亚 > 索诺玛县 > 亚历山大谷",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "grapesFrom": "网页",
+  "tier": "代表",
+  "cls": "",
+  "why": "亚历山大谷的老名字；国内没查到在卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "自译或凭记忆",
+  "seen": [
+   "https://en.wikipedia.org/wiki/Jordan_Vineyard_%26_Winery"
+  ]
+ },
+ {
+  "id": "w-beringer-knights-valley",
+  "seq": null,
+  "zh": "贝灵哲 骑士谷 赤霞珠",
+  "aka": [],
+  "name": "Beringer Knights Valley Cabernet Sauvignon",
+  "maker": "Beringer Vineyards",
+  "reg": "us-sonoma-knights",
+  "where": "美国 > 加利福尼亚 > 索诺玛县 > 骑士谷",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "grapesFrom": "网页",
+  "tier": "代表",
+  "cls": "",
+  "why": "骑士谷的代表，官网有 2022 年份；京东有贝灵哲别的几款，这款没看到",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内只看到同厂别的酒",
+  "zhFrom": "自译或凭记忆",
+  "seen": [
+   "https://www.beringer.com/"
+  ]
+ },
+ {
+  "id": "w-ridge-monte-bello",
+  "seq": null,
+  "zh": "山脊 蒙特贝罗",
+  "aka": [],
+  "name": "Ridge Monte Bello",
+  "maker": "Ridge Vineyards",
+  "reg": "us-santacruz",
+  "where": "美国 > 加利福尼亚 > 圣克鲁斯山",
+  "grapes": [
+   "赤霞珠",
+   "梅洛",
+   "小维多",
+   "品丽珠"
+  ],
+  "grapesFrom": "网页",
+  "tier": "名庄",
+  "cls": "",
+  "why": "1971 年份在 1976 年“巴黎审判”里排第 5，官网有 2022 年份；国内没查到在卖",
+  "band": "",
+  "note": "2022 年份是赤霞珠 86%、梅洛 10%、小维多 2%、品丽珠 2%，酒精度 13.8。",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "自译或凭记忆",
+  "seen": [
+   "https://www.ridgewine.com/wines/2022-monte-bello/",
+   "https://en.wikipedia.org/wiki/Judgment_of_Paris_(wine)",
+   "https://www.vinetur.com/en/amp/2026032698211/catena-zapata-wins-worlds-most-admired-wine-brand-for-second-year-in-a-row.html"
+  ]
+ },
+ {
+  "id": "w-j-lohr-seven-oaks",
+  "seq": null,
+  "zh": "杰洛 七橡园 赤霞珠",
+  "aka": [],
+  "name": "J. Lohr Seven Oaks Cabernet Sauvignon",
+  "maker": "J. Lohr",
+  "reg": "us-paso",
+  "where": "美国 > 加利福尼亚 > 帕索罗布尔斯",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "grapesFrom": "网页",
+  "tier": "常见",
+  "cls": "",
+  "why": "帕索罗布尔斯的样板，官网有 2023 年份；国内没查到在卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "自译或凭记忆",
+  "seen": [
+   "https://www.jlohr.com/wines"
+  ]
+ },
+ {
+  "id": "w-domaine-serene-evenstad",
+  "seq": null,
+  "zh": "宁静酒庄 埃文斯塔德珍藏 黑皮诺",
+  "aka": [],
+  "name": "Domaine Serene Evenstad Reserve Pinot Noir",
+  "maker": "Domaine Serene",
+  "reg": "us-willamette",
+  "where": "美国 > 俄勒冈 > 威拉米特谷",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "grapesFrom": "网页",
+  "tier": "名庄",
+  "cls": "",
+  "why": "2010 年份是 Wine Spectator 2013 年度第 3；国内没查到在卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "自译或凭记忆",
+  "seen": [
+   "https://top100.winespectator.com/2013/wine/3-domaine-serene/"
+  ]
+ },
+ {
+  "id": "w-drouhin-oregon-pinot-noir",
+  "seq": null,
+  "zh": "杜鲁安 俄勒冈 邓迪山 黑皮诺",
+  "aka": [],
+  "name": "Domaine Drouhin Oregon Dundee Hills Pinot Noir",
+  "maker": "Domaine Drouhin Oregon",
+  "reg": "us-willamette-dundee",
+  "where": "美国 > 俄勒冈 > 威拉米特谷 > 邓迪山",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "grapesFrom": "网页",
+  "tier": "代表",
+  "cls": "",
+  "why": "勃艮第的杜鲁安在俄勒冈开的酒庄，官网列到 2025 年份；国内没查到在卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "自译或凭记忆",
+  "seen": [
+   "https://www.domainedrouhin.com/our-wines"
+  ]
+ }
+]

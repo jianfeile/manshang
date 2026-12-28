@@ -1,0 +1,1102 @@
+[
+ {
+  "label": "?",
+  "bottles": [
+   {
+    "id": "lime",
+    "product": "酒吧自制现榨青柠汁：小口玻璃瓶配不锈钢酒嘴，手写胶带标，旁边半个青柠",
+    "photoChecked": false,
+    "rounds": 3,
+    "doubt": "自制类，没找实物照片对照；倒酒时酒嘴会和水果一起被拿掉，水流从瓶口出来"
+   },
+   {
+    "id": "lemon",
+    "product": "自制现榨柠檬汁：白瓷塞卡扣瓶，手写胶带标，旁边半个柠檬",
+    "photoChecked": false,
+    "rounds": 3,
+    "doubt": "自制类，没对照片；铁丝扣是简化的一圈，没做铰链，缩小后铁丝很细，边缘有点锯齿"
+   },
+   {
+    "id": "oj",
+    "product": "自制现榨橙汁：宽口玻璃奶瓶配金色压盖，手写胶带标，旁边半个橙子",
+    "photoChecked": false,
+    "rounds": 3,
+    "doubt": "自制类，没对照片"
+   },
+   {
+    "id": "grapefruit",
+    "product": "自制现榨西柚汁：方形冷榨果汁瓶配黑盖，手写胶带标，旁边半个粉西柚",
+    "photoChecked": false,
+    "rounds": 3,
+    "doubt": "自制类，没对照片"
+   },
+   {
+    "id": "bloodorange",
+    "product": "自制现榨血橙汁：梨形玻璃瓶配软木球塞，手写胶带标，旁边半个血橙",
+    "photoChecked": false,
+    "rounds": 3,
+    "doubt": "自制类，没对照片；果汁是亮红色，真血橙汁会更暗、更偏橙一点"
+   },
+   {
+    "id": "yuzu",
+    "product": "Yakami Orchard 矢上果树园 Yuzu Juice 375ml（深棕瓶、金盖、泼彩白标）",
+    "photoChecked": true,
+    "rounds": 3,
+    "doubt": "毛笔字用系统行楷代替，没有真标的手写飞白；泼彩是随机画的，位置只是大致像；背面内容是编排的示意"
+   },
+   {
+    "id": "beet",
+    "product": "Biotta Beetroot 有机甜菜汁 500ml（锥形长颈瓶、金盖、绿字白标）",
+    "photoChecked": true,
+    "rounds": 3,
+    "doubt": "叶子和甜菜是简化插画，真标是照片；颈标底部的手写体一行字偏宽，两头绕到侧面看不全；颈标圆章里的外圈小字是凭印象写的"
+   },
+   {
+    "id": "lychee",
+    "product": "Aroy-D Lychee in Syrup 565g 铁罐",
+    "photoChecked": true,
+    "rounds": 3,
+    "doubt": "荔枝是画的，不如真罐上的照片写实；AROY-D 用粗打字机体代替，字形比真的更方；罐身中段的加强筋没做（对照的那张也看不出）"
+   },
+   {
+    "id": "strawc",
+    "product": "自制澄清草莓汁：实验室蓝盖试剂瓶（白色刻度），手写胶带标，旁边一颗草莓",
+    "photoChecked": false,
+    "rounds": 4,
+    "doubt": "自制类，没对照片，瓶形凭对蓝盖试剂瓶的了解做"
+   },
+   {
+    "id": "espresso",
+    "product": "Bialetti Moka Express 三杯份摩卡壶（八面铝壶身、黑胶木把手和旋钮、小胡子先生图案）",
+    "photoChecked": true,
+    "rounds": 4,
+    "doubt": "真壶抛光更亮，这里偏哑光；小胡子先生是自己画的简化剪影；倒的时候水流从壶口正中出来，不是从壶嘴尖出来；瓶盖关着时看不到咖啡"
+   },
+   {
+    "id": "coconut",
+    "product": "Coco López Cream of Coconut 15oz (425g) 罐",
+    "photoChecked": true,
+    "rounds": 3,
+    "doubt": "小鹦鹉和菠萝是简化卡通画法；飓风杯是画的，没有真罐照片的玻璃质感；侧面和背面内容是示意"
+   },
+   {
+    "id": "coconutm",
+    "product": "Chaokoh Coconut Milk 400ml 罐",
+    "photoChecked": true,
+    "rounds": 3,
+    "doubt": "CHAOKOH 字形用粗打字机体代替，比真的更圆；左上角小人标很小很简化；底部一行泰文小字用横条带过"
+   },
+   {
+    "id": "cream",
+    "product": "Elle & Vire Professionnel Crème Excellence 35% 1L 纸盒（无旋盖的蓝红白版）",
+    "photoChecked": true,
+    "rounds": 3,
+    "doubt": "泡芙是插画，真盒是照片；正面白色在影棚光下显浅灰；倒的时候纸盒没有开口，奶油从盒顶正中出来"
+   },
+   {
+    "id": "egg",
+    "product": "小玻璃碗里的蛋清，旁边半个敲开的白蛋壳",
+    "photoChecked": false,
+    "rounds": 3,
+    "doubt": "自制类，没对照片；蛋清比真的更黄更浑一点，好让人看得见；碗口细边缩小后有点断断续续"
+   },
+   {
+    "id": "wholeegg",
+    "product": "棕壳鸡蛋立在白瓷蛋托里",
+    "photoChecked": false,
+    "rounds": 2,
+    "doubt": "自制类，没对照片；倒的时候鸡蛋会被拿掉，只剩空蛋托在倒"
+   },
+   {
+    "id": "water",
+    "product": "Evian 依云 75cl 玻璃瓶（水滴形长颈、银盖、竖排凸字）",
+    "photoChecked": true,
+    "rounds": 2,
+    "doubt": "真瓶轮廓边缘很淡，这里两侧偏深灰；evian 字体是接近的替代，不是原字形；凸字比照片上略明显"
+   },
+   {
+    "id": "matcha",
+    "product": "丸久小山园 和光 WAKO 抹茶 40g 罐（浅绿盖、白身、浅蓝灰侧面）",
+    "photoChecked": true,
+    "rounds": 3,
+    "doubt": "和光两字用系统行楷，笔势比真的软；盖子绿色比真的略鲜；大图看的是 100g 罐，40g 的比例按缩略图估；没有放茶筅"
+   },
+   {
+    "id": "sweetpot",
+    "product": "自制红薯泥：梅森罐、金色盖、牛皮纸手写标，旁边切开的小红薯",
+    "photoChecked": false,
+    "rounds": 3,
+    "doubt": "自制类，没对照片；罐身凸字用通用的 MASON，没有用具体品牌名"
+   }
+  ],
+  "toolGaps": [
+   "倒酒时水流固定从瓶口正中出来。希望支持自定义出水点（例如 pour: [x, y, z]），摩卡壶的壶嘴、罐子边缘、纸盒角才对得上",
+   "size() 不计算 make、tube、torus 零件的高度，也不管左右偏心。我用 H 和 R 手动补了；带水果和把手的几样偏心，希望能给一个显示中心偏移（例如 cx）",
+   "零件只有不透明材质，做不了玻璃把手、玻璃塞、玻璃盖，也做不了旁边的玻璃小杯；希望零件支持简单的透明玻璃",
+   "细金属丝（半径 0.1 厘米左右）和玻璃口边缘缩小后有锯齿、断断续续"
+  ],
+  "notes": "两个文件都写完了：bot/js/b/jc.js 和 bot/dev/art/jc.js。18 个 id 全部有，没有缺图，也没有没用到的图；node --check 通过；全组分四张图渲染没有报错，没看到悬空零件、破面或镜像文字。转角度和看背面大部分款都做了；去盖倾倒没有逐瓶看：青柠、西柚、血橙没看过，Chaokoh 没单独看（和另两只铁罐同一套写法），草莓和摩卡壶倾倒时只看到画面里的一部分。\n\n看照片的过程：柚子汁和甜菜汁是在必应看的，之后必应一直断开连接，其余 7 款改用 DuckDuckGo 图片搜索，在同一个标签页里看，只看没下载，标签页已关。对照方法是照着照片截图量比例，再和渲染图来回比，没有做成并排拼图。photoChecked 为 false 的 9 款都是自制类或鸡蛋，按要求可以不对照片，是凭常识做的。\n\n给主控的提醒：\n1. 旁边的水果、草莓、红薯、蛋壳，以及蛋托里的鸡蛋，都放在 cap 组里，倒的时候会消失，这样不会跟着瓶子一起转。\n2. 水果用了零件的 make 写法自己铺网格，贴图宽度靠 cm 字段告诉打包程序。\n3. 果汁的液体颜色、浑浊度是我写死在瓶子里的，没有用原料表的颜色。\n4. 酒标上的中文、日文、泰文用的是本机字体，打包成图片时要在这台机器上做。\n5. 摩卡壶把手比设的 R 略宽，两侧还有余量，按 wall.js 的算法不会出格，但没有在真柜子里看过。"
+ },
+ {
+  "label": "?",
+  "bottles": [
+   {
+    "id": "soda",
+    "product": "Schweppes Soda Water 200ml 玻璃瓶（灰色上半身加斜黄带的英国版）",
+    "photoChecked": true,
+    "rounds": 2,
+    "doubt": "Schweppes 花体字用现成字体压窄代替，笔画走势和真标有差别；颈上的皇家徽章是简化图形；瓶身凸点喷泉的点阵只求大致像"
+   },
+   {
+    "id": "tonic",
+    "product": "Fever-Tree Premium Indian Tonic Water 200ml",
+    "photoChecked": true,
+    "rounds": 4,
+    "doubt": "树冠叶子是随机生成的，和真标的树形不完全一样；标签左下角的小字用灰字条代替"
+   },
+   {
+    "id": "gingerbeer",
+    "product": "Bundaberg Ginger Beer 375ml 棕色矮胖瓶",
+    "photoChecked": true,
+    "rounds": 4,
+    "doubt": "BUNDABERG 花体大字是用衬线字体加手画卷尾拼的，不如真标华丽；真瓶的琥珀色中间更透亮；拉环是两根细绳状，比真的单薄"
+   },
+   {
+    "id": "gingerale",
+    "product": "Canada Dry Ginger Ale 12oz 绿色长颈玻璃瓶",
+    "photoChecked": true,
+    "rounds": 4,
+    "doubt": "参考照片只有 300 到 474 像素，盾牌里的加拿大地图底纹看不清，只画了黄白分块；右侧红色小标没做；瓶盖上的图案没做"
+   },
+   {
+    "id": "cola",
+    "product": "可口可乐经典弧形玻璃瓶（白字直接印在玻璃上、红色皇冠盖）",
+    "photoChecked": true,
+    "rounds": 4,
+    "doubt": "花体字是自己写的两个大 C 配花体字库的小写字母，近看和真商标有出入；红盖上没印字；背面直接重复了正面的字"
+   },
+   {
+    "id": "sprite",
+    "product": "雪碧 330ml 绿色凸点玻璃瓶（蓝标蓝盖的旧版）",
+    "photoChecked": true,
+    "rounds": 4,
+    "doubt": "这是已换代的旧包装，现行瓶是透明的，选它是因为更好认；字形用粗斜体代替，水花比真标简单"
+   },
+   {
+    "id": "gfsoda",
+    "product": "Three Cents Pink Grapefruit Soda 200ml",
+    "photoChecked": true,
+    "rounds": 4,
+    "doubt": "牛皮纸标中间的鸽子是自己拼的，远看是只展翅的鸟，近看更像麻雀，这是本组最不像的一处；数字 3 的写法也有差别"
+   },
+   {
+    "id": "sarsa",
+    "product": "Bundaberg Sarsaparilla 375ml（与姜啤同瓶形，黑盖、黑飘带）",
+    "photoChecked": true,
+    "rounds": 3,
+    "doubt": "和姜啤一样，大字花体比真标朴素"
+   },
+   {
+    "id": "rhubsoda",
+    "product": "Fever-Tree Raspberry & Rhubarb Tonic Water 200ml",
+    "photoChecked": true,
+    "rounds": 4,
+    "doubt": "真标粉色部分有点半透明，这里是实色；左下角小字用灰字条代替"
+   },
+   {
+    "id": "cranberry",
+    "product": "Ocean Spray Cranberry Juice Cocktail 64oz 塑料瓶（现行海浪标）",
+    "photoChecked": true,
+    "rounds": 4,
+    "doubt": "真瓶肩部有几道塑料压出来的折面，这里是圆滑的；海浪和蔓越莓是插画感，不是照片感；标上 NEW LOOK 临时促销小旗故意没做"
+   },
+   {
+    "id": "tomato",
+    "product": "Big Tom Spiced Tomato Mix 250ml 玻璃瓶",
+    "photoChecked": true,
+    "rounds": 2,
+    "doubt": "BIG TOM 的粗衬线字比真标略宽；酒色取了几张照片之间的红棕色，参考的那张更偏棕"
+   },
+   {
+    "id": "apple",
+    "product": "Martinelli's Gold Medal Apple Juice 10oz 苹果形玻璃瓶",
+    "photoChecked": true,
+    "rounds": 3,
+    "doubt": "Martinelli's 手写字用了刷体字库，笔画更粗；金色奖章里的细节是简化的；瓶肩凸起的叶子只有线条，没有真瓶的砂面质感"
+   },
+   {
+    "id": "pineapple",
+    "product": "Dole 100% Pineapple Juice 46oz 铁罐（蓝底、大字 pineapple juice 版）",
+    "photoChecked": true,
+    "rounds": 3,
+    "doubt": "罐上的菠萝和果汁是画的，比真罐的照片图案更像插画；绿色非转基因标志没做；罐身没做横向压筋，照片里也看不出"
+   },
+   {
+    "id": "verjus",
+    "product": "Maggie Beer Verjuice 750ml",
+    "photoChecked": true,
+    "rounds": 3,
+    "doubt": "标上的木刻版画鸟简化得比较多，近看像小鸭子；真瓶底部有明显内凹，这里是平底"
+   }
+  ],
+  "toolGaps": [
+   "瓶底内凹（葡萄酒瓶那种凹底）做不出来，酸葡萄汁瓶底只能是平的",
+   "从正面看，背标的颜色是一整块矩形色带（back 参数），透明瓶上会在前标四周露出一圈色框，所以本组几张背标都写了 back: null；希望能按真实标形状和透明度来算",
+   "印在玻璃上的字（print）右半边会随光照发灰，白字不够白，希望 print 有一个更亮的选项"
+  ],
+  "notes": "14 款全部做完，只写了 bot/js/b/sf.js 和 bot/dev/art/sf.js。两个文件 node --check 都通过；用 files=sf 把全组渲染过，没有报错，没看到悬空零件或文字镜像。正面全组看过；转 35 度和背面全组看过一遍，但之后又加了背标、改了几处，没有再全组各角度重看。去盖倾倒看过 11 款，三分钱西柚、班德堡沙士没倾倒看（沙士和姜啤同形，姜啤看过），都乐是铁罐没有瓶盖。\n\n照片来源：前 5 款在必应看的；中途必应开始断开连接，后 9 款改用 DuckDuckGo 图片搜索看，加拿大干姜水两边都看了。只看没有下载。渲染图和照片没有拼成一张并排图，是从照片截图上量像素换算成厘米建模，再对着看的。我开的标签页已关掉。\n\n其他说明：\n- 雪碧选的是绿色凸点瓶加蓝标的旧包装，不是现行透明瓶。\n- 番茄汁选的 Big Tom 是香辣调味款，不是纯番茄汁。\n- 大黄汽水做的是芬味树的树莓大黄汤力水，严格说是汤力水。\n- 背标都是示意性的灰字条加条码，除优鲜沛、三分钱外没看过真背标，不是照真的做。\n- 14 款都没写酒精度。"
+ },
+ {
+  "label": "?",
+  "bottles": [
+   {
+    "id": "svermouth",
+    "product": "Martini Rosso 75cl（圆标加下方小标的那一代，不是最新的拱形标）",
+    "photoChecked": true,
+    "rounds": 4,
+    "doubt": "圆标顶上的都灵公牛徽章是简化剪影，真标是细密版画；瓶身截面按“略方的圆”估的，没有看到俯视照片；瓶底透出的绿色比多数照片稍明显"
+   },
+   {
+    "id": "dvermouth",
+    "product": "Noilly Prat Original Dry 75cl（现行版：深蓝绿横条，米色拱形 Vermouth de France 标）",
+    "photoChecked": true,
+    "rounds": 3,
+    "doubt": "酒庄和橡木桶版画、金色花纹都是简化的，真标线条细密得多；玻璃的黄绿透光没有照片里那么亮"
+   },
+   {
+    "id": "fino",
+    "product": "Tío Pepe Palomino Fino（González Byass）75cl",
+    "photoChecked": true,
+    "rounds": 4,
+    "doubt": "照片里颈部小人是纯金色剪影，所以正面照做金色；穿红外套的彩色小人是我加在背标上的，真瓶背标没查到照片；下方金色圆章在绿玻璃上对比偏弱"
+   },
+   {
+    "id": "oloroso",
+    "product": "Lustau Don Nuño Dry Oloroso 75cl",
+    "photoChecked": true,
+    "rounds": 3,
+    "doubt": "LUSTAU 用近似字体，偏粗；盾徽和卷草简化；缩小后和 PX 很像（真瓶本来也同瓶形，只差标）；照片里的老版标是 20%，和网站的 18% 不一致，标上没写度数"
+   },
+   {
+    "id": "px",
+    "product": "Lustau San Emilio Pedro Ximénez 75cl",
+    "photoChecked": true,
+    "rounds": 3,
+    "doubt": "和 oloroso 共用瓶形、颈套和背标；标底粉色为了和 oloroso 区分，调得比多数照片略粉"
+   },
+   {
+    "id": "marsala",
+    "product": "Florio Marsala Superiore Secco（SS1516，2016 年份版）75cl",
+    "photoChecked": true,
+    "rounds": 3,
+    "doubt": "FLORIO 的宽体衬线字是拉宽的 Bodoni，比真字细节弱；两侧小字压得很窄，远看成一条；背标是我自己编排的"
+   },
+   {
+    "id": "port",
+    "product": "Sandeman Fine Ruby Porto 75cl（现行白标加红条，黄色颈套，黑斗篷人）",
+    "photoChecked": true,
+    "rounds": 3,
+    "doubt": "黑斗篷人是自己画的简化剪影，没有真标的体积感；瓶底签名凸字是参考同厂 Founder's Reserve 的照片加的，Fine Ruby 上未看清；真酒约 19.5%，和网站的 20% 不一致，标上没写度数"
+   },
+   {
+    "id": "bianco",
+    "product": "Martini Bianco 75cl（和 Rosso 同瓶形，银灰标、蓝盖）",
+    "photoChecked": true,
+    "rounds": 4,
+    "doubt": "酒色比照片略黄绿；透过酒能看到背标的浅色块，照片里不明显；公牛徽章简化"
+   },
+   {
+    "id": "cocchi",
+    "product": "Cocchi Americano Bianco 75cl",
+    "photoChecked": true,
+    "rounds": 4,
+    "doubt": "真瓶底有很深的凹底和一圈放射纹，做不出来；AMERICANO 真标是古铜到黑的渐变烫印，这里是单色烫铜；条纹公鸡的轮廓是大致的"
+   },
+   {
+    "id": "quinq",
+    "product": "Dubonnet Rouge 75cl（法国版 14.8%，黑标金线猫加斜红条；不是现在的 D 字新标）",
+    "photoChecked": true,
+    "rounds": 4,
+    "doubt": "金线猫是自己画的，神态比真标简单；用的是较早一版包装，目前市面上也有 D 字版"
+   },
+   {
+    "id": "kijoshu",
+    "product": "华鸠贵酿酒 Hanahato Kijoshu 500ml（金色八角框标的版本）",
+    "photoChecked": true,
+    "rounds": 3,
+    "doubt": "毛笔字用系统的魏碑繁体，字形是“釀”，真标是日文“醸”，笔势也没有真标的飞白；真标书法更洒脱；图中是老版标，新版是深棕底红方块；两版真酒度数没逐一核实，标上没写度数"
+   },
+   {
+    "id": "yuzusake",
+    "product": "柚子想い Yuzu Omoi 500ml（京都山本本家 / 神圣）",
+    "photoChecked": true,
+    "rounds": 3,
+    "doubt": "真标是细的手写字，这里用 Klee 字体代替；瓶盖侧面的小蓝字照片看不清，写的 SHINSEI 是我猜的；度数 10% 只沿用网站数据，没在照片上看到"
+   },
+   {
+    "id": "prosecco",
+    "product": "Mionetto Prosecco DOC Treviso Brut Prestige Collection（橙标）75cl",
+    "photoChecked": true,
+    "rounds": 5,
+    "doubt": "颈部斜纸圈用前后两张标拼成，正侧面能看到两张纸交叉的接缝；铝箔头上的小孔没做；标签右端盾徽很简化"
+   },
+   {
+    "id": "champagne",
+    "product": "Veuve Clicquot 凯歌皇牌（黄牌）Brut 75cl",
+    "photoChecked": true,
+    "rounds": 3,
+    "doubt": "铁丝扣包在金箔里，只做了一圈箍和一个小环，不明显；锚星标和圆章简化，圆章外圈小字是自拟的；Veuve Clicquot 用 Times 粗体近似"
+   },
+   {
+    "id": "lager",
+    "product": "Heineken 330ml 玻璃瓶（长颈单支版）",
+    "photoChecked": true,
+    "rounds": 2,
+    "doubt": "真标外圈是半透明绿，这里是不透明绿；中间几枚奖章只画成灰圆；黑横条两端的立体翻边没做；玻璃上没有水珠"
+   }
+  ],
+  "toolGaps": [
+   "瓶底凹底（punt）：透明酒瓶（可奇、普罗塞克、香槟、雪莉）底部的凸起玻璃穹顶做不出来，希望 body 支持底部内凹，或 inside 支持玻璃材质",
+   "绕一整圈的斜贴标：w:'wrap' 时 skew 不生效，颈部斜纸圈只能用两张标拼，侧面有接缝；希望 wrap 支持倾斜的环",
+   "半透明贴标：有色但透光的标（喜力绿圈）目前只能不透明或只印字",
+   "烫印渐变：foil 只认一个颜色，可奇那种铜到黑的渐变烫印做不了",
+   "kit.js 的 ART.arc 没有横向压缩（fit/sx），弧形字太长时只能换窄字体或调字号",
+   "kit.js 没有沿曲线排字和竖排字；我在 dev/art/wn.js 里自己写了 bend 和 vert，别组需要可以搬到 kit.js"
+  ],
+  "notes": "15 款全部做完，只写了 bot/js/b/wn.js 和 bot/dev/art/wn.js，两个文件都通过 node --check。\n\n看照片：必应图片搜索看了前几款后开始断开连接，其余在 DuckDuckGo 图片搜索里看，15 款都亲眼看过真瓶照片，没有下载图片文件，标签页已关。没有把照片和渲染图拼在同一张图里，是分开看的；另外从照片截图量了 13 种瓶形（马天尼两款、卢士涛两款各共用一种）的轮廓像素，用脚本和模型逐点比，除 marsala 颈根一处差 6%，其余量过的点误差都在 5% 以内。高度是按常见 75cl/50cl/33cl 瓶估的厘米数，没有查官方尺寸。为了算轮廓，在 原临时目录/wn/cmp.js 多放了一个临时脚本，不影响网站。\n\n检查情况：正面全组最终版已渲染，无报错、无镜像文字、无悬空零件。去盖看了 14 款（oloroso 与 px 同瓶形，看的是 px；bianco 是在倾倒图里看的）。倾倒只看了 bianco、kijoshu、champagne 三款。转角和背面看过大部分，px 没单独看侧面和背面；看完背面之后又改过 fino 的整圈黑带、marsala 新加的背标、马天尼的截面和 prosecco 的颈圈，前三样只重看了转 40 度的侧面，prosecco 重看了两个侧面，背面都没有再单独渲染。\n\n所有背标都是自己编排的示意，没有对过真瓶背面。成图在 bot/dev/out/wn-final1.jpg、bot/dev/out/wn-final2.jpg、bot/dev/out/wn-final3.jpg、bot/dev/out/wn-final4.jpg，全组小图在 bot/dev/out/wn-all.jpg。"
+ },
+ {
+  "label": "?",
+  "bottles": [
+   {
+    "id": "syrup",
+    "product": "Monin 莫林纯蔗糖糖浆 Pure Cane Sugar 70cl",
+    "photoChecked": true,
+    "rounds": 3,
+    "doubt": "标签下方的甘蔗是自己画的简化版,像深色竹节加叶子,真标更细、更像水彩;肩部拱形浮雕线条比真瓶粗。"
+   },
+   {
+    "id": "honey",
+    "product": "自制蜂蜜糖浆:摇摆扣玻璃瓶,美纹纸手写 HONEY SYRUP 1:1",
+    "photoChecked": false,
+    "rounds": 1,
+    "doubt": "自制类,没有对照照片,草稿之后只改了一轮。铁丝扣是简化的一圈,没有真扣的铰链细节;开盖后瓶颈上只留一道细箍。"
+   },
+   {
+    "id": "grenadine",
+    "product": "Monin 莫林红石榴糖浆 Grenadine 70cl",
+    "photoChecked": true,
+    "rounds": 3,
+    "doubt": "水果和叶子是平面简化画法,没有真标的水彩层次;果枝那根深色斜杠略硬。"
+   },
+   {
+    "id": "raspberry",
+    "product": "Giffard 吉法覆盆子糖浆 Framboise 1L",
+    "photoChecked": true,
+    "rounds": 3,
+    "doubt": "颈下的竖棱在正面看是一簇放射状黑红细纹,有点碎,不如真瓶的棱柔和;灰色植物底纹的叶片比真标大、种类少。"
+   },
+   {
+    "id": "orgeat",
+    "product": "Liber & Co. 杏仁糖浆 Almond Orgeat 17 fl oz",
+    "photoChecked": true,
+    "rounds": 3,
+    "doubt": "背标内容没见过照片,是自己编排的示意(两栏小字加条码);侧边小字用短横线代替。"
+   },
+   {
+    "id": "agave",
+    "product": "Wholesome 有机蓝龙舌兰糖浆 23.5 oz",
+    "photoChecked": true,
+    "rounds": 4,
+    "doubt": "Wholesome 的手写字用现成字体代替,笔画粗细和真标不同;三个认证标志是示意图形;爱心里的小鸟画得很简;背标没见过照片。"
+   },
+   {
+    "id": "maple",
+    "product": "Canada True 纯枫糖浆 250 ml 小耳朵玻璃瓶",
+    "photoChecked": true,
+    "rounds": 5,
+    "doubt": "糖浆已连调四次颜色,瓶颈和瓶底处仍偏粉棕,没有真品那种透亮的深琥珀;小把手是不透明的米灰色,真瓶是透明玻璃;瓶身棱面做得很弱。"
+   },
+   {
+    "id": "rawhoney",
+    "product": "Langnese 琅尼斯百花蜜 Goldklar 500 g 六角桶形罐",
+    "photoChecked": true,
+    "rounds": 2,
+    "doubt": "第二轮只改了背标透出来的颜色,正面自第一轮照片重做后没再动;蜂巢徽章和花是简化图形。"
+   },
+   {
+    "id": "elderc",
+    "product": "Belvoir 贝尔沃接骨木花糖浆 Elderflower Cordial 500 ml",
+    "photoChecked": true,
+    "rounds": 3,
+    "doubt": "手写字用现成字体代替,没有真标的毛笔飞白;肩部液面处有两块深色折射暗角,比真瓶重。"
+   },
+   {
+    "id": "marmalade",
+    "product": "Bonne Maman 巧婆婆橙子果酱 370 g",
+    "photoChecked": true,
+    "rounds": 2,
+    "doubt": "橙皮丝是印在玻璃表面的图案,不是真的悬在果酱里,线条偏粗偏规则;倒出或液面下降时橙皮丝会留在原处。标签手写体用现成字体代替。"
+   },
+   {
+    "id": "cordial",
+    "product": "Rose's 青柠甜糖液 Lime Juice Cordial 1L",
+    "photoChecked": true,
+    "rounds": 3,
+    "doubt": "藤蔓浮雕是自己编的走向,下面那颗青柠和叶子仍有重叠;ROSE'S 的撇号贴 E 太近,字距不匀;狮子纹章是很小的简化图形。"
+   },
+   {
+    "id": "oliveoil",
+    "product": "Filippo Berio 特级初榨橄榄油 500 ml",
+    "photoChecked": true,
+    "rounds": 3,
+    "doubt": "人像是自己画的简化头像,不像真标的铜版画;瓶底外撇处颜色偏黑;背标没见过照片。"
+   },
+   {
+    "id": "peatea",
+    "product": "冷泡蝶豆花茶:木塞玻璃瓶加纸标(无品牌,自己设计)",
+    "photoChecked": false,
+    "rounds": 3,
+    "doubt": "只看过普通蝶豆花茶的照片来定颜色,没有对应的真瓶。花是印在玻璃表面的图案,不是立体花,倾倒或液面下降后会露在液面以上(tilt=70 的图里能看到);花形近看有点像贝壳。"
+   },
+   {
+    "id": "bloodymix",
+    "product": "Lea & Perrins 伍斯特酱 290 ml",
+    "photoChecked": true,
+    "rounds": 3,
+    "doubt": "酱汁仍是深红褐,真品更接近黑褐;四角人像从正面只能看到边,转到侧面才看得到;交叠在后面的米色签名是现成字体。"
+   },
+   {
+    "id": "saline",
+    "product": "自制 20% 盐水:棕色滴管瓶(20% 指盐浓度,不是酒精度)",
+    "photoChecked": false,
+    "rounds": 1,
+    "doubt": "自制类,没有对照照片,草稿之后只改了一轮。瓶里没有玻璃滴管,开盖后看不到管子。"
+   }
+  ],
+  "toolGaps": [
+   "inside 零件会让整瓶中间变成固定的半透明(约 .42),深色或鲜艳液体在浅底上被严重冲淡。所以蝶豆花和橙皮丝只能改成印在玻璃上的图案。希望液体能保持原来的浓度,只让里面的东西染上液体颜色。",
+   "印在瓶身上的图案不会跟着液面走。希望标签能加一个选项,只在液面以下显示(蝶豆花、橙皮丝需要)。",
+   "inside 零件不能标记为随瓶盖一起取走,滴管瓶的玻璃管因此没做。",
+   "普通零件的平顶贴图会变成放射状,我用 make 自己写了平面圆片绕过。希望直接支持平面顶贴图。",
+   "零件没有透明玻璃材质,枫糖瓶的小把手只能做成不透明的。"
+  ],
+  "notes": "15 款都已写进 bot/js/b/sy1.js 和 bot/dev/art/sy1.js,ROOT 里只写了这两个文件(渲染图在 dev/out/sy1-1.jpg 到 sy1-5.jpg,另有几个临时改稿脚本 sy1_patch*.py 在 scratchpad 根目录,可以删)。\n\nrounds 的算法:初稿不算,只数之后改了几轮,有的一轮只是小改。\n\n检查情况:两个文件最后都通过 node --check;最终版全组 15 瓶正面都渲染过,没有报错,没看到悬空零件或镜像文字。背面、左右侧面也看过,其中 grenadine 没看过 40 度侧面;这些角度是在最后几处小改之前渲染的,背面改动后只重看了 syrup、grenadine、orgeat、agave。开盖:除 raspberry、agave、oliveoil、peatea、bloodymix 只在倾倒图里看过外,其余都看过直立开盖图。倾倒:grenadine、orgeat、rawhoney、elderc、cordial 没有测;syrup 和 marmalade 的倾倒图被画面边缘裁掉大半,等于没看全。\n\n照片对照:12 款品牌产品都在动手重做前看过真瓶大图。后面几轮是对着当时记下的尺寸和特征改的,没有重新打开照片逐张并排比。蜂蜜糖浆、盐水、蝶豆花茶没有真瓶可对。\n\n有一处没按说明做:必应中途打不开,说明写的是这种情况就凭了解来做并注明,我改用了 DuckDuckGo 图片搜索,只看没下载。\n\n酒标文字和图形都是自己重画的,品牌手写字体用系统字体近似。标签上没有写酒精度。没有运行打包程序 bake.html,打包后的清晰度没验证。我自己的标签页 tab-7 已关,别组的没动。"
+ },
+ {
+  "label": "?",
+  "bottles": [
+   {
+    "id": "citron",
+    "product": "Absolut Citron（透明瓶、黄字版）",
+    "photoChecked": true,
+    "rounds": 4,
+    "doubt": "瓶身按要求沿用样品伏特加的身形，比真瓶略矮胖；手写体用系统字体代替，没有真瓶那种连笔；人像圆章是自己画的简化头像；玻璃边缘比照片暗、偏一点青。"
+   },
+   {
+    "id": "rum",
+    "product": "Bacardí Carta Blanca",
+    "photoChecked": true,
+    "rounds": 4,
+    "doubt": "蝙蝠是简化剪影，真标是有灰色层次的写实蝙蝠；下方一排奖章只做了示意；肩上的浮雕小字没做；玻璃略偏薄荷绿。照片上是 37.5 度，和网站的 40 不一致，所以酒标没写度数。"
+   },
+   {
+    "id": "cachaca",
+    "product": "Cachaça 51",
+    "photoChecked": true,
+    "rounds": 3,
+    "doubt": "轮廓和酒标很接近；红飘带的明暗和“Cachaça”字形只是近似。"
+   },
+   {
+    "id": "tequila",
+    "product": "Patrón Silver",
+    "photoChecked": true,
+    "rounds": 3,
+    "doubt": "颈里的软木塞是用贴在瓶外的一圈标签模拟的，近看像外面箍了一圈；丝带偏平、缎面光泽不够；蜜蜂翅膀没有真标细；真瓶手工玻璃的气泡和不平整没做。"
+   },
+   {
+    "id": "aquavit",
+    "product": "Lysholm Linie Aquavit",
+    "photoChecked": true,
+    "rounds": 3,
+    "doubt": "照片是分上下两截看的，没有整瓶并排比过，总高比例可能有小误差；帆船是自己画的简化船；瓶盖颈标上的图案凭印象简化；酒色比照片略亮。"
+   },
+   {
+    "id": "mezcal",
+    "product": "Del Maguey Vida（Clásico 标）",
+    "photoChecked": true,
+    "rounds": 2,
+    "doubt": "整体很接近；瓶底没有真瓶的凹窝；龙舌兰田是规则排列，真标更随意；封套顶部比真瓶更直、更方。最后一次只微调了龙舌兰大小，看过渲染，没有再和照片拼图比。"
+   },
+   {
+    "id": "repo",
+    "product": "Don Julio Reposado",
+    "photoChecked": true,
+    "rounds": 3,
+    "doubt": "真瓶棕玻璃中间透亮、边缘近黑，我的更均匀；酒标没有嵌在凹框里；木塞比照片浅、光泽弱一点；Don Julio 的字形是近似字体。"
+   },
+   {
+    "id": "oldtom",
+    "product": "Hayman's Old Tom Gin",
+    "photoChecked": true,
+    "rounds": 4,
+    "doubt": "颈套的猫图案是自己画的规则重复花纹，真瓶更细更密；正面拱形凹窗只用一条浮雕线表示，没有真的凹进去；酒标没写度数（照片度数和网站的 40 不一致）。"
+   },
+   {
+    "id": "vvodka",
+    "product": "Stoli Vanil（Stolichnaya 旧款标）",
+    "photoChecked": true,
+    "rounds": 4,
+    "doubt": "照片是带 Stolichnaya 横幅的旧款，现在市面上可能是新包装；香草荚和叶子比真标少、更平面；瓶底竖纹仍比真瓶明显。"
+   },
+   {
+    "id": "pisco",
+    "product": "Campo de Encanto（Grand & Noble 标）",
+    "photoChecked": true,
+    "rounds": 4,
+    "doubt": "卷草花纹比真标稀疏简单；Encanto 字体是近似的粗衬线体；瓶身下方的金色签名用手写字体代替，和真迹不一样；封套比照片偏亮红；真瓶底部凹窝没做。"
+   },
+   {
+    "id": "grappa",
+    "product": "Nonino Grappa Il Moscato",
+    "photoChecked": true,
+    "rounds": 4,
+    "doubt": "外圈小字的内容是大意拼成，不是原文；真瓶那一圈是白色磨砂印刷，我做成浅灰半透明圆片才看得清；瓶塞木质段画在瓶口外，真瓶有一截在瓶颈里。"
+   },
+   {
+    "id": "pearbrandy",
+    "product": "Massenez Poire Prisonnière（瓶中整梨）",
+    "photoChecked": true,
+    "rounds": 3,
+    "doubt": "玻璃塞是半透明贴图模拟，没有真玻璃的折射，是 14 瓶里最不像的零件；梨是光滑模型、颜色偏均匀，也没有完全沉到瓶底；金标上“l'Authentique et l'Originale”两端贴近边缘，会被弧面压窄；没做背标，酒标没写度数。"
+   },
+   {
+    "id": "framboise",
+    "product": "Massenez Framboise Sauvage",
+    "photoChecked": true,
+    "rounds": 3,
+    "doubt": "封套上的花体字母是普通 M，不是真标的组合字母；花体字比真标简单；纸色略白。"
+   },
+   {
+    "id": "newmake",
+    "product": "Monkey Shoulder Fresh Monkey",
+    "photoChecked": true,
+    "rounds": 5,
+    "doubt": "三只猴子是用椭球和管子拼的，毛发和脸没有细节，比真瓶略大、颜色略浅；右下角的猴子暗纹和棕榈叶是自己画的示意；真瓶底部的厚玻璃台阶没做。"
+   }
+  ],
+  "toolGaps": [
+   "零件没有真玻璃材质：梨酒的玻璃塞只能用半透明贴图模拟，没有折射和厚度感",
+   "瓶颈里的塞子没法跟着瓶盖一起拿掉（inside 零件开瓶后不隐藏），Patrón 是用 cap:true 的标签绕过去的，看着像箍在外面",
+   "瓶底不能做凹窝（punt）或厚玻璃台阶，梅斯卡尔、皮斯科、Fresh Monkey 都差这一点",
+   "瓶身不能做局部凹面，Hayman's 的拱形凹窗、Don Julio 的酒标凹框只能用浮雕线代替",
+   "浮雕没有单独的强度参数，只能靠画的时候调透明度",
+   "透明玻璃在白底上边缘偏暗、整体略带薄荷绿，已经把 glass 调到接近纯白仍有一点，建议在着色器里统一看一下"
+  ],
+  "notes": "14 款都做完了，只改了 bot/js/b/bs1.js 和 bot/dev/art/bs1.js。\n\n检查结果：最后一次修改后两个文件 node --check 都通过，全组分 4 张图用 files=bs1 渲染，没有报错；14 个 id 齐全，用到的酒标都有对应的画。正面、转 35 度、背面、开瓶倾倒 110 度每瓶都看过一次，没看到悬空零件、镜像文字或酒标翘起。侧面、背面和倾倒图是在最后几处小改之前看的，之后只重看了正面，以及卡莎萨、培恩、梅斯卡尔三瓶的侧面。\n\n照片来源：每款都看过真瓶照片并和渲染图并排比过。中途必应图片开始断开连接，只有 Citron、51、Patrón 来自必应，其余来自 DuckDuckGo 图片搜索。没有保存官方图稿，但浏览器截图留在 原临时目录/bs1w/ 里做对比用，不在网站目录，不需要可以删。\n\n轮数说明：rounds 是初稿之后改了几轮，个别轮只改了玻璃颜色或加背标。\n\n背标：10 款加了简单背标（品名、示意小字、条码），版式是自己编的，没有对照真瓶背面。Citron、朗姆、Patrón、Nonino、梨酒没有单独背标；朗姆的主标是绕瓶一圈的。\n\n度数：只在和网站度数一致时才写。朗姆、Hayman's、皮斯科、梨酒的酒标没写度数，BOT.add 里也没填 abv；利尼的酒标没写，但 abv 填了 41.5。\n\n没守住的一处：有四张侧面和背面图一次渲染了 7 瓶，超过了 2–5 瓶的建议。自己的浏览器标签页已关闭，剩下打开的几个不是我的。"
+ },
+ {
+  "label": "?",
+  "bottles": [
+   {
+    "id": "galliano",
+    "product": "Galliano L'Autentico 42.3%，70cl 高锥柱瓶（现行灰白麻点标）",
+    "photoChecked": true,
+    "rounds": 4,
+    "doubt": "红色大字用 Bodoni 压窄代替，真标的 GALLIANO 笔画更粗、带装饰感；标底那圈金叶画得比真的小。"
+   },
+   {
+    "id": "cacao",
+    "product": "Tempus Fugit Crème de Cacao à la Vanille 24%，鼓颈、肩部凸字的现行瓶",
+    "photoChecked": true,
+    "rounds": 4,
+    "doubt": "真标是油画般的热带丛林和很繁的巴洛克框，这里是简化的叶子和卷纹，天空偏多；瓶颈里的酒偏粉棕，真瓶更偏琥珀黄。"
+   },
+   {
+    "id": "becher",
+    "product": "Becherovka Original 38%，“THE ORIGINAL”大 JB 花押的那版标",
+    "photoChecked": true,
+    "rounds": 2,
+    "doubt": "正面只大改过一轮，第二轮只加了背标。玻璃绿得比较平，真瓶边缘更深；瓶身两侧的凹槽只用凸起线框示意。背标是按常见版式编的，没对过照片。"
+   },
+   {
+    "id": "nonino",
+    "product": "Amaro Nonino Quintessentia 35%，700ml 药瓶形，月桂异形标",
+    "photoChecked": true,
+    "rounds": 4,
+    "doubt": "AMARO NONINO 真标是手工味更重的工艺美术字体，这里用 Marion 近似；真瓶塞是上粗下圆的锥形，这里只能在瓶颈外画一圈，看着是直筒。"
+   },
+   {
+    "id": "montenegro",
+    "product": "Amaro Montenegro 23%，70cl 现行瓶",
+    "photoChecked": true,
+    "rounds": 5,
+    "doubt": "瓶颈空着的那段绿色偏平、像刷了漆，真瓶是透亮的深绿玻璃；徽章和奖牌比真标简单、也偏小；瓶腰凸字签名是自己写的，不是原签名。"
+   },
+   {
+    "id": "fernet",
+    "product": "Fernet-Branca 39%，70cl",
+    "photoChecked": true,
+    "rounds": 3,
+    "doubt": "鹰和地球是自己画的简化版，姿态与真标不同；标上密排小字用短线代替；赭色底纹比真标淡。"
+   },
+   {
+    "id": "underberg",
+    "product": "Underberg 20ml 44%，纸已撕开、露出瓶肩的样子",
+    "photoChecked": true,
+    "rounds": 3,
+    "doubt": "牛皮纸是贴着瓶身的平面，没有真纸的褶皱和翘边；Underberg 花体字用 Luminari 近似，真字更窄更尖。"
+   },
+   {
+    "id": "orangecur",
+    "product": "Pierre Ferrand Dry Curaçao 40%，70cl",
+    "photoChecked": true,
+    "rounds": 4,
+    "doubt": "边框花草和橙花比真标稀疏；绸带卷曲较简单；红色签名改小并挪开，没有像真标那样压在字上。"
+   },
+   {
+    "id": "falernum",
+    "product": "John D. Taylor's Velvet Falernum 11%，750ml 白标版",
+    "photoChecked": true,
+    "rounds": 3,
+    "doubt": "绿色丝绒带的纹理是随机斑点，真标是叶纹；两枚奖牌的图案是示意。"
+   },
+   {
+    "id": "pimento",
+    "product": "St. Elizabeth Allspice Dram 22.5%，375ml 长颈木塞瓶",
+    "photoChecked": true,
+    "rounds": 4,
+    "doubt": "瓶颈里的酒真瓶是亮橙琥珀色，这里偏粉橙；瓶底真瓶会透出橙光，没有做出来。字是照感觉自己写的单线体，不是原字体。"
+   },
+   {
+    "id": "absinthe",
+    "product": "Pernod Absinthe 68%，70cl 现行复古标",
+    "photoChecked": true,
+    "rounds": 4,
+    "doubt": "真瓶底部凹得很深、有一圈亮光，这里是平底；菱形标里的船锚是简化图形；瓶颈签名是近似手写体。"
+   },
+   {
+    "id": "pandanliq",
+    "product": "Kota Pandan Liqueur 18%，700ml",
+    "photoChecked": true,
+    "rounds": 3,
+    "doubt": "斑斓叶是贴在瓶子正面的印刷层，不是泡在酒里，侧看会露馅，从背后看不到叶子；铜色徽记真标是菱形扇叶，这里画成了扇形。"
+   },
+   {
+    "id": "walnut",
+    "product": "Nux Alpina Walnut Liqueur 30%，375ml 长颈木塞瓶",
+    "photoChecked": true,
+    "rounds": 4,
+    "doubt": "手写字用 SignPainter 近似，真标更圆、更复古；瓶身真瓶几乎全黑，这里仍略透红；瓶颈里的酒偏灰紫。"
+   },
+   {
+    "id": "soy",
+    "product": "Kikkoman 龟甲万 150ml 红盖桌上瓶，黄字英文版",
+    "photoChecked": true,
+    "rounds": 3,
+    "doubt": "两个出液嘴做在左右两侧，比真瓶更突出；条形码放在背面，照片里那版在侧面。"
+   },
+   {
+    "id": "orangefl",
+    "product": "Nielsen-Massey Orange Blossom Water 4 fl oz 琥珀色瓶（任务没有指定品牌，这款是我选的）",
+    "photoChecked": true,
+    "rounds": 3,
+    "doubt": "只看过搜索结果里的缩略图，没有打开大图。盾徽比真标粗、偏大，真标是细线雕版；真标上沿是拱形，这里是平的。"
+   },
+   {
+    "id": "zspice",
+    "product": "Seedlip Spice 94，70cl，狐狸由叶子、豆荚、树皮和香料拼成（自己画的）",
+    "photoChecked": true,
+    "rounds": 3,
+    "doubt": "狐狸是自己的画法，偏平面插画，真标是写实的植物拼贴，气质不同；盖上封条的字是自己写的。底部玻璃里有一道深色弧线。"
+   },
+   {
+    "id": "zgarden",
+    "product": "Seedlip Garden 108，70cl，兔子由豌豆荚、叶片和香草拼成（自己画的）",
+    "photoChecked": true,
+    "rounds": 3,
+    "doubt": "同样偏平面插画；兔子的下半身收成一条弯尾，乍看有点像鸟或海马。底部玻璃里也有那道深色弧线。"
+   }
+  ],
+  "toolGaps": [
+   "玻璃颜色只能整瓶一个：蒙特内格罗上半截空瓶颈是深绿、下半截透出棕红，只好加一圈半透明绿色印刷层，看着像刷漆。希望能按高度设玻璃颜色或厚度。",
+   "没有瓶内物体：KOTA 泡在酒里的斑斓叶只能贴在瓶子外面。希望 inside 支持一片带贴图的薄片。",
+   "瓶塞伸进瓶颈的部分做不出来：诺尼诺、KOTA、两支 375ml 都是在瓶颈外画一圈（带 cap:1，倒酒时会一起消失）。希望瓶盖零件能显示在玻璃里面。",
+   "酒的颜色随厚度变化不够自由：瓶颈里容易发粉发灰，真酒是琥珀色。希望能单独指定薄处的颜色。",
+   "瓶底不能做深凹：保乐苦艾、多香果酒瓶底那圈亮光做不出来。",
+   "酒标不能有褶皱或翘边：恩德贝格的牛皮纸只能是平的。",
+   "背标会透过酒液显成一条硬边深色横带，容易被看成液面；我用缩小背标的办法避开，诺尼诺干脆没做背标。",
+   "透明瓶（Seedlip）底部有一道深色弧线，调 foot 只能减轻，去不掉。"
+  ],
+  "notes": "17 款都做完了，id 和度数已用脚本逐个核对，与任务一致。交付文件是 bot/js/b/lq2.js 和 bot/dev/art/lq2.js，两个都通过 node --check。\n\n检查情况：\n- 正面、侧转 35 度、背面、开盖倾斜 110 度都出图看过，没有报错，也没看到悬空零件或镜像文字。\n- 开盖检查时发现加利安奴的玻璃瓶口比银色颈套短，开盖后像还封着，已把瓶颈加长并重新出图确认。\n- 侧面和背面的图是在最后几次小改之前出的，之后主要改了颜色、酒标图案、酱油瓶盖顶和加利安奴瓶颈，没有把全部角度重跑一遍。\n- 诺尼诺没有背标，KOTA 背面是空的。其他背标多是短线代替文字的示意，没有对过真瓶背面照片。\n\n看照片的情况：\n- 必应搜了十来次后开始断开连接，我改用同一个内置浏览器标签页里的 DuckDuckGo 图片搜索，只看，没有下载图片。\n- 最后一轮想重新打开照片时缩略图是空白的，所以对照用的是我之前看照片时浏览器工具自动存下的截图，不是重新搜的。\n- 对照是肉眼并排比，不是测量重合度；瓶形尺寸是从照片像素估的，整体高度没有官方尺寸可核。\n\n酒标都是照版式自己重画的，没有描摹官方图稿；品牌名和产品名按真标写，字体用系统里接近的代替。\n\n网站文件、引擎和别组文件我都没有改。除了上面两个文件，只在 dev/out 里留了 lq2-*.jpg 预览图，在 scratchpad 里留了自己的两个 .bak 备份和三个 lq2_edit*.py 改稿脚本，都可以删。我自己的标签页已关闭。\n\n如果还有时间，最值得再改的是蒙特内格罗的绿瓶颈、KOTA 的叶子和多香果酒瓶颈的颜色，这三处主要受引擎限制。"
+ },
+ {
+  "label": "?",
+  "bottles": [
+   {
+    "id": "buttergin",
+    "product": "自制黄油洗金酒：Kilner 式 1L 方形铁丝扣瓶，白瓷塞红胶圈，牛皮纸标，酒色淡黄",
+    "photoChecked": true,
+    "rounds": 3,
+    "doubt": "转到约 35 度时瓶子两侧偏黑，这是引擎对方瓶折射的表现，正面看不到"
+   },
+   {
+    "id": "cocorum",
+    "product": "自制椰子朗姆：圆锥形铁丝扣瓶，瓶底和酒里有烤椰片，胶带标加麻绳牛皮纸吊牌",
+    "photoChecked": true,
+    "rounds": 4,
+    "doubt": "椰片没对过照片，边缘焦色偏均匀"
+   },
+   {
+    "id": "gingersy",
+    "product": "自制甜姜汁：16oz 挤压瓶，两条胶带加星期圆贴，瓶旁一块切开的鲜姜（倒酒时自动收走）",
+    "photoChecked": true,
+    "rounds": 3,
+    "doubt": "瓶身应是半透明软塑料，现在还是有点像玻璃；姜块没对过照片"
+   },
+   {
+    "id": "rich",
+    "product": "自制浓糖浆 2:1：波士顿圆瓶，黑盖，备料表格标，糖浆近乎无色",
+    "photoChecked": true,
+    "rounds": 2,
+    "doubt": "透明糖浆的瓶子两侧偏灰黑；从背面看标签被放大成一整条色带，都是引擎效果"
+   },
+   {
+    "id": "pandan",
+    "product": "自制斑斓糖浆：Kilner 式细高方扣瓶，瓶里三片斑斓叶（正面两片、背面一片），牛皮纸标",
+    "photoChecked": true,
+    "rounds": 5,
+    "doubt": "瓶形对过照片，叶子没有。糖浆垫了一层不透明的酒色，不如真糖浆通透"
+   },
+   {
+    "id": "whey",
+    "product": "自制乳清糖液：Duran 式 500ml 蓝盖实验室瓶，白刻度，胶带标，奶白浑浊",
+    "photoChecked": true,
+    "rounds": 2,
+    "doubt": "白刻度印在奶白液体上很淡；没有放 Duran 的商标"
+   },
+   {
+    "id": "lemonsh",
+    "product": "自制柠檬糖液：Mason 16oz 罐，银色螺圈盖，Mason 凸字，罐壁贴着柠檬皮",
+    "photoChecked": true,
+    "rounds": 4,
+    "doubt": "柠檬皮两端偏平，没对过照片；凸字叠在柠檬皮上略乱"
+   },
+   {
+    "id": "dillsh",
+    "product": "自制莳萝酸甜汁：圆形铁丝扣瓶，瓶里莳萝枝，牛皮纸横标，浑浊黄绿",
+    "photoChecked": true,
+    "rounds": 4,
+    "doubt": "瓶形对过同类照片，莳萝没有。莳萝是贴着瓶壁的弯曲贴图，凑近看偏平、偏规整"
+   },
+   {
+    "id": "cocosy",
+    "product": "自制盐曲椰子糖浆：法式方瓶，白盖，备料表格标，淡粉色",
+    "photoChecked": false,
+    "rounds": 2,
+    "doubt": "法式方瓶没有搜过照片，按了解做的；液体颜色偏平"
+   },
+   {
+    "id": "colasy",
+    "product": "自制可乐糖浆：Duran 式蓝盖瓶，白刻度，胶带标，深褐近黑",
+    "photoChecked": true,
+    "rounds": 2,
+    "doubt": "没有放 Duran 的商标，其余没看出明显问题"
+   },
+   {
+    "id": "eucal",
+    "product": "自制尤加利糖浆：Weck 式果汁瓶，玻璃盖、橙色胶圈、钢夹，瓶里一枝圆叶尤加利，底部胶带标",
+    "photoChecked": false,
+    "rounds": 4,
+    "doubt": "Weck 瓶和尤加利叶都没搜照片，按了解做的；玻璃盖是半透明贴图，不是真折射"
+   },
+   {
+    "id": "buckw",
+    "product": "自制炒荞麦糖液：大一号波士顿圆瓶，金色盖，牛皮纸标上画了荞麦粒",
+    "photoChecked": true,
+    "rounds": 3,
+    "doubt": "金色盖是自己配的，照片里多为黑盖"
+   },
+   {
+    "id": "spicran",
+    "product": "自制香料蔓越莓酱：Kilner 式方形卡扣罐，橙色胶圈、钢丝扣，深红酱里可见整颗蔓越莓",
+    "photoChecked": true,
+    "rounds": 5,
+    "doubt": "罐壁一圈略发粉，是酒色内芯和玻璃之间的缝；玻璃盖是半透明贴图"
+   },
+   {
+    "id": "spicesy",
+    "product": "自制香料糖浆：法式方瓶，黑盖，肉桂卷和八角贴着玻璃，牛皮纸标",
+    "photoChecked": false,
+    "rounds": 5,
+    "doubt": "法式方瓶、肉桂和八角都没有搜过照片；斜看时瓶边有一道比糖浆浅的边"
+   },
+   {
+    "id": "lavhoney",
+    "product": "自制薰衣草蜂蜜：六角蜜罐，淡紫格子布盖，麻绳蝴蝶结，插三枝薰衣草",
+    "photoChecked": true,
+    "rounds": 4,
+    "doubt": "布盖顶面的格子呈放射状，正面看不明显；照片里的蜜罐多为金属盖加麻绳吊牌，布盖是按任务要求加的"
+   }
+  ],
+  "toolGaps": [
+   "瓶里放了东西（inside）时，瓶身中央固定只有约 42% 不透明，深色或浑浊的酒会发白。我在 pandan、lemonsh、dillsh、spicran、spicesy 里垫了一层不透明的酒色内芯来补。希望能按瓶设置透明度，或让 inside 的物件按酒色染色。",
+   "倒酒时 inside 没有办法隐藏（cap 能收走，inside 不行），所以这 5 瓶倾倒时内芯不跟液面走，瓶颈那段酒色偏淡。希望 inside 零件支持 open 时隐藏。",
+   "缺少透明玻璃零件（玻璃盖、玻璃塞）。现在用半透明贴图代替，没有折射。",
+   "圆形零件顶面贴图会变成放射状，布盖和瓶盖顶上没法正常贴图案。",
+   "浅色透明酒的瓶子从背面看，正面的标会被放大成横贯整瓶的色带；方瓶斜看时两侧偏黑。"
+  ],
+  "notes": "15 样全部做完，只写了两个文件：bot/js/b/sy2.js 和 bot/dev/art/sy2.js。\n\n检查情况：\n- 两个文件都通过 node --check，酒标没有缺图。\n- 正面每瓶都看过。去盖倾倒除 colasy 外都看过；转 35 度看了 8 瓶，转 140 或 180 度看了 11 瓶，每瓶至少看过一个转角。吊牌镜像、肉桂戳出玻璃、薰衣草梗悬空都已修好，最后几张图里没再看到报错、悬空零件或镜像文字。\n- 最后一轮只调了表格标上的日期位置、删了没用到的图，之后只重看了正面。\n- 分组图在 bot/dev/out/sy2-all1.jpg 和 bot/dev/out/sy2-all2.jpg。前一张只加载 sy2，后一张加载了所有组的文件，也没报错。\n\n照片说明：photoChecked 指容器外形看过同类真品照片。看的是必应搜索页的缩略图，凭眼睛对比，没有逐像素量。法式方瓶和 Weck 瓶没看；姜、斑斓叶、莳萝、尤加利、肉桂、八角、椰片这些内容物都没对过照片。\n\n瓶形一共 10 种，任务写的是 5–6 种，为了让相邻的不重样多做了几种。标上有手写英文名和日期，一部分盖了“满上”小红章，没有用任何品牌商标。我自己开的浏览器标签页已关。"
+ },
+ {
+  "label": "?",
+  "bottles": [
+   {
+    "id": "aperol",
+    "product": "Aperol 70cl，约 2020–2024 年那版标（蓝底黄字斜标，下面白绿梯形标写 APERITIVO DAL 1919）",
+    "photoChecked": true,
+    "rounds": 4,
+    "doubt": "搜图时见到更新的一版（瓶肩带竖棱、下标是横带），没有做那一版；真瓶瓶肩有个小圆形浮雕，没做；字形用 Futura 近似"
+   },
+   {
+    "id": "curacao",
+    "product": "Bols Blue Curaçao，白腰带“Bols Amsterdam 1575”那版标，细颈横纹瓶",
+    "photoChecked": true,
+    "rounds": 3,
+    "doubt": "同一只瓶更常见的是藏青腰带大写 BOLS、灰盖、橙色颈标的旧版；还有皮绳方肩的新瓶（照片上约 28.5 度，和站内 21 度对不上）。想要最眼熟的样子可以改成旧版标。Bols 花体用 Snell Roundhand 近似"
+   },
+   {
+    "id": "kahlua",
+    "product": "Kahlúa 16 度，2021 年起的黄色拱形标",
+    "photoChecked": true,
+    "rounds": 4,
+    "doubt": "搜图里还有一版更简洁的标（颈标写 1936、右下红签 ORIGINAL），可能才是最新现行版，没查到上市时间，没做；顶部小人和 KAHLÚA 字形是近似重画"
+   },
+   {
+    "id": "maraschino",
+    "product": "Luxardo Maraschino Originale",
+    "photoChecked": true,
+    "rounds": 4,
+    "doubt": "草编是规则的横带加竖条，不如真瓶手工编得随意；奖章图案是同一枚重复"
+   },
+   {
+    "id": "chartreuse",
+    "product": "Chartreuse Verte 55 度",
+    "photoChecked": true,
+    "rounds": 3,
+    "doubt": "背标只是示意文字线，不是真背标版式；瓶肩背面的浮雕没做"
+   },
+   {
+    "id": "violette",
+    "product": "Rothman & Winter Crème de Violette（没选 Giffard，因为它的 20 度和站内一致）",
+    "photoChecked": true,
+    "rounds": 3,
+    "doubt": "照片里酒液接近黑紫，这里仍偏亮紫一点；三色堇画得比较简"
+   },
+   {
+    "id": "mure",
+    "product": "Giffard Crème de Mûre",
+    "photoChecked": true,
+    "rounds": 4,
+    "doubt": "照片里瓶身近黑、只有瓶颈和瓶底透红，这里整体偏深棕红，瓶颈偏粉；浮雕比真瓶亮"
+   },
+   {
+    "id": "heering",
+    "product": "Heering Cherry Liqueur 24 度",
+    "photoChecked": true,
+    "rounds": 4,
+    "doubt": "两枚王室纹章和瓶肩浮雕是简化图形；瓶盖上的压纹签名没做"
+   },
+   {
+    "id": "italicus",
+    "product": "Italicus Rosolio di Bergamotto",
+    "photoChecked": true,
+    "rounds": 4,
+    "doubt": "真瓶中间透亮、边缘和厚底偏蓝，这里颜色比较均匀；ITALICUS 用 Futura 近似，真字更窄更有装饰味"
+   },
+   {
+    "id": "bitterb",
+    "product": "Luxardo Bitter Bianco（红花新标）",
+    "photoChecked": true,
+    "rounds": 3,
+    "doubt": "搜图里旧版花体 Bitter 标也很多，做的是新标；酒液比新标照片略黄；花纹是自己排的，不是原图花位"
+   },
+   {
+    "id": "suze",
+    "product": "Suze 15 度，1 升瓶那版标（70cl 新瓶照片上是 20 度，没用）",
+    "photoChecked": true,
+    "rounds": 5,
+    "doubt": "Suze 四个字是自己搭的折线字，比真标略粗，字距略紧；瓶身竖排浮雕比真瓶明显"
+   },
+   {
+    "id": "jasminel",
+    "product": "Muyu Jasmine Verte",
+    "photoChecked": true,
+    "rounds": 4,
+    "doubt": "植物插画是自己画的同风格图，线条不如原画细密；标上没有写度数"
+   },
+   {
+    "id": "elder",
+    "product": "St-Germain 20 度",
+    "photoChecked": true,
+    "rounds": 5,
+    "doubt": "瓶身左右两侧折射发灰发暗，真瓶是亮的；真瓶从正面能透过酒看到背标的绿色竖条，这里关掉了，因为渲染出来像两块色块"
+   },
+   {
+    "id": "yvette",
+    "product": "Crème Yvette 27.6 度",
+    "photoChecked": true,
+    "rounds": 3,
+    "doubt": "瓶颈处的酒色偏粉，真瓶更正红；底部厚玻璃偏雾，不够透亮"
+   },
+   {
+    "id": "benedictine",
+    "product": "Bénédictine D.O.M. 40 度",
+    "photoChecked": true,
+    "rounds": 4,
+    "doubt": "火漆章的纹样是近似的盾、冠、狮；斜绸带上的纹章简化成了 D.O.M 字样"
+   }
+  ],
+  "toolGaps": [
+   "多边形截面的透明瓶（elder）两侧折射会出现大片灰暗面，希望能单独调边缘亮度或关掉侧面暗部",
+   "深色酒（mure、yvette）在细瓶颈处会变成偏粉的浅色，希望酒色能分别设“薄处颜色”和“厚处颜色”",
+   "玻璃颜色只能整瓶一种，做不出 italicus 那种中间透亮、边缘和厚底偏蓝的渐变",
+   "从正面透过酒看到的背标只能是一块纯色，希望能直接透出背标的图和轮廓",
+   "草编材质只有细绳纹，没有扁草带编织；maraschino 是用台阶轮廓加竖条标签拼出来的",
+   "瓶盖和瓶身上的标签各算各的，跨过瓶盖的封条（elder）只能拆成两段画"
+  ],
+  "notes": "15 瓶都写完了，只改了两个交付文件：bot/js/b/lq1.js 和 bot/dev/art/lq1.js。两个文件的 node --check 都通过；15 个 id 都能渲染，用到的酒标没有缺的。\n\n检查：最终版正面 15 瓶都出了图（dev/out/lq1-f1.jpg、lq1-f2.jpg、lq1-f3.jpg）。转 35 度、背面和开盖的图，每瓶至少在某一轮出过一次；最后一次改动后，侧面只复查了 6 瓶、背面 6 瓶。倾倒 110 度出了 10 瓶（lq1-v3.jpg、lq1-v4.jpg），其中 aperol 和 kahlua 被画面切掉一半，只看到瓶底；curacao、chartreuse、violette、heering、bitterb 没有单独看过倾倒。看过的图里没有报错、没有悬空零件、没有镜像文字。\n\n照片：每瓶都看过真瓶照片，是搜索结果里的缩略图，小字看不清，所以酒标上的小字和背标多是示意。比例是按照片目测量的，不是官方尺寸。\n\n轮数是按初稿之后的修改次数数的，有几轮只调了颜色或局部。\n\n度数：标上写了度数的都和站内一致，jasminel 标上没写。\n\n版本取舍：aperol、curacao、kahlua、bitterb、suze 市面上不止一版标，选了哪版写在各自的说明里，最该请用户拍板的是 curacao 和 kahlua。\n\n另外在 scratchpad 里留了我自己的辅助脚本（lq1shot.sh、lq1_p*.py）和 dev/out/lq1-*.jpg 预览图，可以删。我开的浏览器标签已关，没有下载图片，没有动别组的文件或进程。"
+ },
+ {
+  "label": "?",
+  "bottles": [
+   {
+    "id": "darkrum",
+    "product": "Goslings Black Seal（高斯林黑海豹朗姆）",
+    "photoChecked": true,
+    "rounds": 2,
+    "doubt": "海豹、木桶是自己画的简化图，没有原标的绘画质感；瓶颈里空的一段酒色比照片略浅。"
+   },
+   {
+    "id": "amberrum",
+    "product": "Appleton Estate Signature（现行白标款）",
+    "photoChecked": true,
+    "rounds": 2,
+    "doubt": "颈标的庄园风景是概括画；软木塞做成比瓶口略大的一圈套在外面，不是真正塞进瓶口里。"
+   },
+   {
+    "id": "bourbon",
+    "product": "Maker's Mark",
+    "photoChecked": true,
+    "rounds": 3,
+    "doubt": "蜡封做成固定造型，去掉瓶盖后红蜡还留在瓶颈上（拆下的只有顶部）。实物约 45 度，和网站的 43 不同，所以标上没写度数。第二轮只对照了第一次看照片时的记录，没重开照片。"
+   },
+   {
+    "id": "rye",
+    "product": "Bulleit 95 Rye",
+    "photoChecked": true,
+    "rounds": 2,
+    "doubt": "标的绿色可能仍比实物稍鲜；背面直接重复了正面标。实物约 45 度，和网站的 43 不同，没写度数。第二轮没重开照片。"
+   },
+   {
+    "id": "islay",
+    "product": "Laphroaig 10",
+    "photoChecked": true,
+    "rounds": 3,
+    "doubt": "徽章只画了三根羽毛加飘带，比原徽简单。实物度数和网站的 43 可能不同（各市场有 40/43），没写度数。"
+   },
+   {
+    "id": "cognac",
+    "product": "Hennessy V.S.O.P",
+    "photoChecked": true,
+    "rounds": 3,
+    "doubt": "手臂握战斧的徽记是简化剪影，比原徽粗；标两侧的葡萄藤花边也较简单。第二轮没重开照片。"
+   },
+   {
+    "id": "spicedrum",
+    "product": "Sailor Jerry Spiced",
+    "photoChecked": true,
+    "rounds": 3,
+    "doubt": "草裙女郎是自己画的复古插画，姿势和线条跟原图不同，近看比整体略偏插画感。第二轮没重开照片。"
+   },
+   {
+    "id": "jamrum",
+    "product": "Smith & Cross Traditional Jamaica Rum（57 度）",
+    "photoChecked": true,
+    "rounds": 2,
+    "doubt": "中间圆环纹样是概括画；软木塞同样是套在瓶口外的做法。"
+   },
+   {
+    "id": "oldgrappa",
+    "product": "Nonino Grappa Riserva AnticaCuvée 5 Years",
+    "photoChecked": true,
+    "rounds": 4,
+    "doubt": "颈标上的 2016 是随意取的年份，小字是通用意大利文说明；瓶身两侧竖排小字很淡；白字在反光处略发灰。"
+   },
+   {
+    "id": "calvados",
+    "product": "Père Magloire V.S.O.P（没做 Boulard）",
+    "photoChecked": true,
+    "rounds": 2,
+    "doubt": "椭圆标里的老人像是简笔画，和原标的版画头像不像同一张脸。"
+   },
+   {
+    "id": "jwhisky",
+    "product": "Hibiki Japanese Harmony（响 和风醇韵）",
+    "photoChecked": true,
+    "rounds": 4,
+    "doubt": "瓶塞实物是透明玻璃，这里只能画出玻璃的明暗，近看偏乳白；24 面的棱线有一部分是印上去的线，不全靠玻璃折光；響字用系统行楷，不是原书法。"
+   },
+   {
+    "id": "malt",
+    "product": "Glenfiddich 12（现行三角瓶鹿头款）",
+    "photoChecked": true,
+    "rounds": 3,
+    "doubt": "鹿头是平的金色印花，实物是瓶身浮雕；玻璃的绿比最亮的照片仍略深。"
+   },
+   {
+    "id": "bitters",
+    "product": "Angostura Aromatic Bitters 200ml",
+    "photoChecked": true,
+    "rounds": 3,
+    "doubt": "奖章改成自画的双人侧面头像，不是原图；密排小字是通用说明文字，不是原文。第二轮没重开照片。"
+   },
+   {
+    "id": "obitters",
+    "product": "Regans' Orange Bitters No. 6",
+    "photoChecked": true,
+    "rounds": 2,
+    "doubt": "颈套徽记原来画偏在一侧，后来改成居中，没再核对实物位置；原标上的签名没有仿，改成了普通文字。实物度数和网站的 35 不同，没写度数。第二轮没重开照片。"
+   },
+   {
+    "id": "peychaud",
+    "product": "Peychaud's Aromatic Cocktail Bitters",
+    "photoChecked": true,
+    "rounds": 3,
+    "doubt": "奖牌和小字是概括画；瓶颈处酒色仍比瓶身浅，略偏粉。第二轮没重开照片。"
+   },
+   {
+    "id": "cbitters",
+    "product": "The Bitter Truth Celery Bitters 200ml",
+    "photoChecked": true,
+    "rounds": 3,
+    "doubt": "两位先生的头像是简化剪影；实物肩颈有几道环形起伏，这里做得较平；中间椭圆里的芹菜叶比原标简单。实物度数和网站的 5 不同，没写度数。"
+   },
+   {
+    "id": "gbitters",
+    "product": "Scrappy's Grapefruit Bitters",
+    "photoChecked": true,
+    "rounds": 3,
+    "doubt": "四角花纹和黑椭圆里的卷草比原标简单；竖封条打开瓶盖后会断成两截（盖上那段随盖拿走）。实物度数和网站的 30 不同，没写度数。"
+   }
+  ],
+  "toolGaps": [
+   "零件没有透明玻璃或透明塑料材质：响的瓶塞只能用画出来的明暗代替，透过瓶口玻璃看见软木塞也做不到。",
+   "放进瓶颈里面的盖子零件会被玻璃挡住，inside 里的东西开盖时又拿不走，所以软木塞只能做成比瓶口略粗的一圈。希望加一种“瓶颈内、随盖移除”的零件。",
+   "部分瓶子的瓶底内圈有很细的黑色锯齿边线（amberrum、bourbon、jwhisky、cognac 等能看到），倾倒时瓶口边缘也有虚线状锯齿，应该是引擎在玻璃边缘的瑕疵，不是瓶子数据的问题。",
+   "瓶身后面的标透过酒液时会出现边缘很硬的暗色方块（响侧看最明显），折射有台阶感，希望柔化。",
+   "蜡封、封条这类开瓶会破坏的东西，目前只能整块留在瓶上或整块跟盖走，没有“开盖后换成另一种样子”的写法。"
+  ],
+  "notes": "17 瓶都做完了，id 没改。只写了两个文件：bot/js/b/bs2.js 和 bot/dev/art/bs2.js，node --check 都通过。渲染图在 bot/dev/out/ 下，最终正面图是 bs2-1.jpg 到 bs2-4.jpg；jamrum 之后又把酒色调亮了一点，最新样子在 bs2-6.jpg。另有一个截图小脚本 原临时目录/bs2shot.sh，可以不管。\n\n检查过：正面、转 35 度、背面、开盖倾倒 110 度，还有约 60–100 像素宽的小图。渲染服务没有报错，没看到悬空零件、镜像字或翘起的标，小图都认得出来。开盖倾倒看的是调整前一版；之后只改了颜色、文字和诺尼诺颈标的宽度，没再重看这个角度。\n\n照片：17 款在动手前都看过真瓶大图。改完后又重开照片对照的有 10 款：darkrum、amberrum、islay、jamrum、oldgrappa、calvados、jwhisky、malt、cbitters、gbitters（多数是搜索结果里的中等尺寸图）。其余 7 款（bourbon、rye、cognac、spicedrum、bitters、obitters、peychaud）是对照第一次的记录改的。rounds 指改完并重新出图的轮数，rye、calvados 的第二轮改动较小。\n\n酒标全部是自己画的，没有下载或描摹原稿；密排小字是我写的通用说明，不是原标文字。度数只在和网站一致时才写：darkrum、amberrum、jamrum、calvados、jwhisky、malt、bitters、peychaud。cognac 和 oldgrappa 也没写度数。\n\n没有在真手机上看过，也没有和别组的瓶子同框看过。浏览器只关了我自己的标签页。"
+ }
+]

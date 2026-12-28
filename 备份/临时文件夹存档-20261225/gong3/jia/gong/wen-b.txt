@@ -1,0 +1,257 @@
+campo-viejo-tempranillo text.money[0] [73]
+   旧 乐购 9.25 镑，阿斯达和 Waitrose 7.5 镑，比价网说平时多半在 9.5 镑上下。看到 7 镑多就是便宜的时候。它家的珍藏，在加拿大 BC 省只贵 2.5 加元。
+   新 乐购 9.25 镑，阿斯达和 Waitrose 7.5 镑，比价网说平时多半在 9.5 镑上下。看到 7 镑多就是便宜的时候。它家的珍藏，在加拿大 BC 省只贵 3 加元。
+   据 RIOJA RESERVA - CAMPO VIEJO | 0.75Lx1 | 19.99 | 14% | 823203 ## RIOJA TEMPRANILLO - CAMPO VIEJO | 0.75Lx1 | 16.99 | 13% | 190629
+campo-viejo-tempranillo fact[1][0] [35]
+   旧 BC 省 2026-09：丹魄 16.99 加元，珍藏 19.49 加元，没写年份
+   新 BC 省 2026-09：丹魄 16.99 加元，珍藏 19.99 加元，没写年份
+   据 RIOJA RESERVA - CAMPO VIEJO | 0.75Lx1 | 19.99 | 14% | 823203
+la-rioja-alta-904 fact[7][0] [66]
+   旧 890 在 BC 省标 455.99 加元，比 904 贵一大截
+   新 BC 省 2026-09 的价目上没有 890，也没有 904，只有 Viña Ardanza 68.99 加元、Viña Alberdi 36.99 加元
+   据 RIOJA RESERVA - LA RIOJA ALTA VINA ARDANZA | 0.75Lx1 | 68.99 | 14.5% | 256180 ## RIOJA RESERVA - LA RIOJA ALTA VINA ALBERDI | 0.75Lx1 | 36.99 | 14.5% | 255901
+kir-yianni-kali-riza text.money[0] [64]
+   旧 加拿大 BC 省标 33.99 加元，税另算，比布塔利的纳乌萨贵 10 加元。葡萄是同一种，差在产地和酒庄。两瓶摆一起喝，倒是个挺好的对照。
+   新 加拿大 BC 省标 33.99 加元，税另算，比布塔利的纳乌萨贵 12 加元。葡萄是同一种，差在产地和酒庄。两瓶摆一起喝，倒是个挺好的对照。
+   据 NAOUSSA - BOUTARI | 0.75Lx1 | 21.99 | 12% | 23218
+kir-yianni-kali-riza text.alt[0][1] [14]
+   旧 老东家的纳乌萨，便宜 10 加元
+   新 老东家的纳乌萨，便宜 12 加元
+   据 NAOUSSA - BOUTARI | 0.75Lx1 | 21.99 | 12% | 23218
+kir-yianni-kali-riza fact[0][0] [34]
+   旧 750 毫升 33.99 加元，没标年份，未税；布塔利纳乌萨 23.99 加元
+   新 750 毫升 33.99 加元，没标年份，未税；布塔利纳乌萨 21.99 加元
+   据 NAOUSSA - BOUTARI | 0.75Lx1 | 21.99 | 12% | 23218
+louis-latour-bourgogne text.money[0] [73]
+   旧 加拿大 2023 年份 39.99 加元，税另算。同一张价目上还有他家的 Bourgogne Gamay，30.99 加元，那瓶是佳美葡萄，便宜在这儿，别拿混。
+   新 加拿大 2023 年份 39.99 加元，税另算。同一张价目上还有他家的 Bourgogne Gamay，28.99 加元，那瓶是佳美葡萄，便宜在这儿，别拿混。
+   据 BOURGOGNE GAMAY - LOUIS LATOUR 2023 | 0.75Lx1 | 28.99 | 13% | 822809
+louis-latour-bourgogne fact[0][0] [46]
+   旧 BC 省价目 2023 年份 39.99 加元；Bourgogne Gamay 2023 年份 30.99 加元
+   新 BC 省价目 2023 年份 39.99 加元；Bourgogne Gamay 2023 年份 28.99 加元
+   据 BOURGOGNE GAMAY - LOUIS LATOUR 2023 | 0.75Lx1 | 28.99 | 13% | 822809
+bouchard-aine-bourgogne fact[3][0] [40]
+   旧 BC 省价目只有他家的 Beaujolais 和奥克黑皮诺，都是 19.99 加元
+   新 BC 省价目只有他家的 Beaujolais 19.99 加元、奥克黑皮诺 17.99 加元
+   据 BEAUJOLAIS - BOUCHARD AINE | 0.75Lx1 | 19.99 | 12% | 147546 ## PAYS D'OC PINOT NOIR - BOUCHARD AINE | 0.75Lx1 | 17.99 | 12.5% | 143420
+jadot-clos-des-ursules text.cmp [45]
+   旧 同是亚都家的黑皮诺，三十多加元那瓶勃艮第入门款轻得像果汁，这瓶厚一档、涩一档，酸倒是一样高。
+   新 同是亚都家的黑皮诺，四十加元那瓶勃艮第入门款轻得像果汁，这瓶厚一档、涩一档，酸倒是一样高。
+   据 BOURGOGNE PINOT NOIR - LOUIS JADOT COUVENT DES JACOBINS | 0.75Lx1 | 39.99 | 13% | 341875
+jadot-clos-des-ursules fact[1][0] [94]
+   旧 Jadot 波玛 Rugiens 2017 年份 145.99，热夫雷 Estournelles St Jacques 165.99，Clos Saint Jacques 329.99 加元；勃艮第入门款 36.99
+   新 Jadot 波玛 Rugiens 2017 年份 145.99，热夫雷 Estournelles St Jacques 165.99，Clos Saint Jacques 329.99 加元；勃艮第入门款 39.99
+   据 BOURGOGNE PINOT NOIR - LOUIS JADOT COUVENT DES JACOBINS | 0.75Lx1 | 39.99 | 13% | 341875
+jadot-clos-des-ursules fact[5][0] [40]
+   旧 2023 年份 Drouhin Clos des Mouches 红 275.99 加元，对比用
+   新 2023 年份 Drouhin Clos des Mouches 红 299.99 加元，对比用
+   据 BEAUNE 1ER CLOS DES MOUCHES ROUGE - JOSEPH DROUHIN 2023 | 0.75Lx1 | 299.99 | 14% | 384057
+la-fiole-du-pape fact[2][0] [53]
+   旧 BC 省 62.99 加元（750 毫升），同系列 Côtes du Rhône La Fiole 20.99 加元，都没标年份
+   新 BC 省 62.99 加元（750 毫升），同系列 Côtes du Rhône La Fiole 23.99 加元，都没标年份
+   据 COTES DU RHONE - LA FIOLE | 0.75Lx1 | 23.99 | 14% | 194498
+masi-campofiorin fact[2][0] [53]
+   旧 BC 省 750 毫升 27.99 加元，375 毫升 14.99 加元，登记名前头写 Veneto Appassimento
+   新 BC 省 750 毫升 27.99 加元，375 毫升 15.99 加元，登记名前头写 Veneto Appassimento
+   据 VENETO APPASSIMENTO - MASI CAMPOFIORIN | 0.375Lx1 | 15.99 | 13% | 94284
+villa-antinori-rosso text.label[4][1] [22]
+   旧 标上多这行字的是同名的另一款，加拿大贵十加元
+   新 标上多这行字的是同名的另一款，加拿大贵 6 加元
+   据 CHIANTI CLASSICO RISERVA - ANTINORI VILLA ANTINORI 2022 | 0.75Lx1 | 39.99 | 14% | 852087
+villa-antinori-rosso fact[2][0] [40]
+   旧 BC 省 2023 年份 33.99 加元；同名的经典基安蒂珍藏 2022 年份 43.99 加元
+   新 BC 省 2023 年份 33.99 加元；同名的经典基安蒂珍藏 2022 年份 39.99 加元
+   据 CHIANTI CLASSICO RISERVA - ANTINORI VILLA ANTINORI 2022 | 0.75Lx1 | 39.99 | 14% | 852087
+santa-carolina-winemakers-cabernet text.money[1] [55]
+   旧 同门的可以参考：加拿大 BC 省，2022 年份的特级珍藏赤霞珠 19.99 加元，El Pacto 系列那款 14.99 加元，都没含税。
+   新 同门的可以参考：加拿大 BC 省，2022 年份的特级珍藏赤霞珠和 El Pacto 系列那款都标 14.99 加元，没含税。
+   据 CABERNET SAUVIGNON - SANTA CAROLINA GRAN RESERVA 2022 | 0.75Lx1 | 14.99 | 14% | 310092 ## CABERNET SAUVIGNON - SANTA CAROLINA PACTO CACHAPOAL 2022 | 0.75Lx1 | 14.99 | 14% | 476799
+santa-carolina-winemakers-cabernet fact[5][0] [58]
+   旧 BC 省：Gran Reserva 2022 赤霞珠 19.99 加元，Pacto Cachapoal 2022 赤霞珠 14.99 加元
+   新 BC 省：Gran Reserva 2022 赤霞珠 14.99 加元，Pacto Cachapoal 2022 赤霞珠 14.99 加元
+   据 CABERNET SAUVIGNON - SANTA CAROLINA GRAN RESERVA 2022 | 0.75Lx1 | 14.99 | 14% | 310092
+catena-alta-malbec fact[5][0] [33]
+   旧 BC 省只有 Catena Alta 赤霞珠 58.99 加元，没有马尔贝克款
+   新 BC 省只有 Catena Alta 赤霞珠 64.99 加元，没有马尔贝克款
+   据 CABERNET SAUVIGNON - CATENA ALTA | 0.75Lx1 | 64.99 | 13.5% | 521831
+bousquet-malbec text.money[1] [36]
+   旧 珍藏那款 2024 年份 22.49 加元，多花三加元半，葡萄写明来自图蓬加托。
+   新 珍藏那款 2024 年份 20.49 加元，多花一加元半，葡萄写明来自图蓬加托。
+   据 MALBEC - DOMAINE BOUSQUET RESERVE TUPUNGATO ORGANIC VEGAN 24 | 0.75Lx1 | 20.49 | 14% | 24455 ## MALBEC - DOMAINE BOUSQUET MENDOZA ORGANIC VEGAN | 0.75Lx1 | 18.99 | 13.5% | 807263
+bousquet-malbec fact[0][0] [115]
+   旧 Domaine Bousquet Mendoza Organic Vegan 马尔贝克 750 毫升 18.99 加元、375 毫升 11.99 加元；Reserve Tupungato 24 年份 22.49 加元；Natural Origins 3 升 39.99 加元
+   新 Domaine Bousquet Mendoza Organic Vegan 马尔贝克 750 毫升 18.99 加元、375 毫升 11.99 加元；Reserve Tupungato 24 年份 20.49 加元；Natural Origins 3 升 39.99 加元
+   据 MALBEC - DOMAINE BOUSQUET RESERVE TUPUNGATO ORGANIC VEGAN 24 | 0.75Lx1 | 20.49 | 14% | 24455
+george-wyndham-bin-555 text.money[0] [68]
+   旧 加拿大 BC 省专卖 15.99 加元，没含税。同一份价目里，麦格根黑牌红 11.99 加元，猎人谷老字号天瑞的平价西拉 19.99 加元，它夹在中间。
+   新 加拿大 BC 省专卖 15.99 加元，没含税。同一份价目里，麦格根黑牌红 12.99 加元，猎人谷老字号天瑞的平价西拉 19.99 加元，它夹在中间。
+   据 AUSTRALIA RED - MCGUIGAN BLACK LABEL | 0.75Lx1 | 12.99 | 12% | 325787
+george-wyndham-bin-555 fact[1][0] [60]
+   旧 同一份价目：McGuigan Black Label 红 11.99，Tyrrell’s Old Winery Shiraz 19.99
+   新 同一份价目：McGuigan Black Label 红 12.99，Tyrrell’s Old Winery Shiraz 19.99
+   据 AUSTRALIA RED - MCGUIGAN BLACK LABEL | 0.75Lx1 | 12.99 | 12% | 325787
+taylors-estate-cabernet text.money[0] [69]
+   旧 英国 Slurp 网店 2021 年份标 14.05 镑，眼下卖光了。同一家的克莱尔谷西拉，也是 2021 年份，在加拿大 BC 省卖 15.99 加元，没含税。
+   新 英国 Slurp 网店 2021 年份标 14.05 镑，眼下卖光了。同一家的克莱尔谷西拉，也是 2021 年份，在加拿大 BC 省卖 19.99 加元，没含税。
+   据 SHIRAZ - WAKEFIELD CLARE VALLEY 2021 | 0.75Lx1 | 19.99 | 14% | 161935
+taylors-estate-cabernet fact[4][0] [49]
+   旧 SHIRAZ - WAKEFIELD CLARE VALLEY 2021，750 毫升，15.99 加元，没含税
+   新 SHIRAZ - WAKEFIELD CLARE VALLEY 2021，750 毫升，19.99 加元，没含税
+   据 SHIRAZ - WAKEFIELD CLARE VALLEY 2021 | 0.75Lx1 | 19.99 | 14% | 161935
+castillo-de-molina-cabernet text.money[0] [72]
+   旧 十个月的法国橡木桶是一笔成本，比黑猫贵点说得过去。1865 是同门高一档的酒，佳美娜在加拿大 BC 省卖 21.99 加元，这瓶要是标到那个价，就买贵了。
+   新 十个月的法国橡木桶是一笔成本，比黑猫贵点说得过去。1865 是同门高一档的酒，佳美娜在加拿大 BC 省卖 26.99 加元，这瓶要是标到那个价，就买贵了。
+   据 CARMENERE - SAN PEDRO 1865 SINGLE VINEYARD MAULE 2020 | 0.75Lx1 | 26.99 | 14.5% | 771394
+castillo-de-molina-cabernet fact[4][0] [23]
+   旧 BC 省 1865 佳美娜 2020 年份 21.99 加元
+   新 BC 省 1865 佳美娜 2020 年份 26.99 加元
+   据 CARMENERE - SAN PEDRO 1865 SINGLE VINEYARD MAULE 2020 | 0.75Lx1 | 26.99 | 14.5% | 771394
+gabbiano-chianti-classico text.money[0] [60]
+   旧 加拿大 BC 省把这家三档都摆齐了：普通基安蒂 14.99 加元，这瓶 22.99，珍藏 31.99，都没算税。一档差八九块。
+   新 加拿大 BC 省把这家三档都摆齐了：普通基安蒂 16.99 加元，这瓶 22.99，珍藏 31.99，都没算税。先差六块，再差九块。
+   据 CHIANTI - GABBIANO CAVALIERE D'ORO | 0.75Lx1 | 16.99 | 12.5% | 25155
+gabbiano-chianti-classico fact[1][0] [75]
+   旧 BC 省 CHIANTI - GABBIANO CAVALIERE D’ORO 14.99；CHIANTI CLASSICO RISERVA - GABBIANO 31.99
+   新 BC 省 CHIANTI - GABBIANO CAVALIERE D’ORO 16.99；CHIANTI CLASSICO RISERVA - GABBIANO 31.99
+   据 CHIANTI - GABBIANO CAVALIERE D'ORO | 0.75Lx1 | 16.99 | 12.5% | 25155
+yering-station text.money[0] [68]
+   旧 2023 年份在英国酒铺卖 25.5 英镑。加拿大专卖店里那瓶 24.99 加元的，写的是 Little Yering，是他家的入门款，别当成同一瓶。
+   新 2023 年份在英国酒铺卖 25.5 英镑。加拿大专卖店里那瓶 22.99 加元的，写的是 Little Yering，是他家的入门款，别当成同一瓶。
+   据 PINOT NOIR - YERING STATION LITTLE YERING | 0.75Lx1 | 22.99 | 13.5% | 616110
+yering-station fact[1][0] [27]
+   旧 Little Yering 黑皮诺 24.99 加元，是另一款
+   新 Little Yering 黑皮诺 22.99 加元，是另一款
+   据 PINOT NOIR - YERING STATION LITTLE YERING | 0.75Lx1 | 22.99 | 13.5% | 616110
+salentein fact[3][0] [62]
+   旧 BC 省有 Salentein Reserve 品丽珠 24.99、Killka 赤霞珠 19.99、Portillo 黑皮诺 14.99 加元
+   新 BC 省有 Salentein Reserve 品丽珠 21.99、Killka 赤霞珠 19.99、Portillo 黑皮诺 17.99 加元
+   据 CABERNET FRANC - BODEGAS SALENTEIN RESERVE | 0.75Lx1 | 21.99 | 14.5% | 444953 ## PINOT NOIR - SALENTEIN PORTILLO UCO VALLEY VEGAN 2021 | 0.75Lx1 | 17.99 | 12.5% | 386631 ## CABERNET SAUVIGNON - BODEGAS SALENTEIN KILLKA | 0.75Lx1 | 19.99 | 13.5% | 163533
+matetic-eq text.money[0] [82]
+   旧 160 公顷园子全按生物动力法种，不用化学农药，2013 年整片拿到认证。同一片海边的蕾妲珍藏黑皮诺，17.99 加元就能在加拿大 BC 省买到，那是平价酒，跟 EQ 不是一档。
+   新 160 公顷园子全按生物动力法种，不用化学农药，2013 年整片拿到认证。同一片海边的蕾妲珍藏黑皮诺，18.99 加元就能在加拿大 BC 省买到，那是平价酒，跟 EQ 不是一档。
+   据 PINOT NOIR - VINA LEYDA RESERVA | 0.75Lx1 | 18.99 | 13% | 138982
+matetic-eq fact[4][0] [27]
+   旧 蕾妲珍藏黑皮诺在 BC 省标 17.99 加元（队里已查好的）
+   新 蕾妲珍藏黑皮诺在 BC 省标 18.99 加元（队里已查好的）
+   据 PINOT NOIR - VINA LEYDA RESERVA | 0.75Lx1 | 18.99 | 13% | 138982
+chapoutier-roussillon-villages text.money[0] [81]
+   旧 2023 年份在 E.Leclerc 标 7.5 欧。莎普蒂尔在这个产区还有一款叫 Bila-Haut，加拿大 BC 省卖 16.99 加元，没含税。两瓶名字不一样，比价先看清酒标。
+   新 2023 年份在 E.Leclerc 标 7.5 欧。莎普蒂尔在这个产区还有一款叫 Bila-Haut，加拿大 BC 省卖 19.99 加元，没含税。两瓶名字不一样，比价先看清酒标。
+   据 ROUSSILLON VILLAGES - CHAPOUTIER BILA HAUT | 0.75Lx1 | 19.99 | 14% | 40790
+chapoutier-roussillon-villages fact[1][0] [57]
+   旧 BC 省 ROUSSILLON VILLAGES - CHAPOUTIER BILA HAUT 0.75 升 16.99 加元，没标年份
+   新 BC 省 ROUSSILLON VILLAGES - CHAPOUTIER BILA HAUT 0.75 升 19.99 加元，没标年份
+   据 ROUSSILLON VILLAGES - CHAPOUTIER BILA HAUT | 0.75Lx1 | 19.99 | 14% | 40790
+rolet-arbois-trousseau fact[0][0] [55]
+   旧 BC 省价目 2023 年份 750 毫升 47.99 加元，未税；同一张单子上有 1997 年份特鲁索 1.5 升 86.99 加元
+   新 BC 省价目 2023 年份 750 毫升 47.99 加元，未税；同一张单子上有 1997 年份特鲁索 1.5 升 115.99 加元
+   据 ARBOIS TROUSSEAU - DOMAINE ROLET 1997 | 1.5Lx1 | 115.99 | 13% | 487697
+santa-rita-120-cabernet text.money[0] [52]
+   旧 加拿大 BC 省 12.99 加元，没算税。同一张价目表上，缘峰 11.99，红魔鬼赤霞珠 14.99，它夹在中间。
+   新 加拿大 BC 省 12.99 加元，没算税。同一张价目表上，缘峰 11.99，红魔鬼赤霞珠 16.99，它夹在中间。
+   据 CABERNET SAUVIGNON - CONCHA Y TORO CASILLERO DEL DIABLO | 0.75Lx1 | 16.99 | 13.5% | 278416
+santa-rita-120-cabernet fact[0][0] [63]
+   旧 BC 省 12.99 加元，750 毫升，13.5 度，甜度代码 0，没标年份；同表缘峰 11.99、红魔鬼赤霞珠 14.99；度数只有这一处
+   新 BC 省 12.99 加元，750 毫升，13.5 度，甜度代码 0，没标年份；同表缘峰 11.99、红魔鬼赤霞珠 16.99；度数只有这一处
+   据 CABERNET SAUVIGNON - CONCHA Y TORO CASILLERO DEL DIABLO | 0.75Lx1 | 16.99 | 13.5% | 278416
+carmen-gran-reserva-cabernet text.money[0] [75]
+   旧 加拿大 BC 省标 19.99 加元，没算税。同一张价目上，圣丽塔 120 是 12.99，蒙特斯欧法 27.99，它夹在当中。同系列还有一款佳美娜，也卖 19.99。
+   新 加拿大 BC 省标 19.99 加元，没算税。同一张价目上，圣丽塔 120 是 12.99，蒙特斯欧法 23.99，它夹在当中。同系列还有一款佳美娜，也卖 19.99。
+   据 CABERNET SAUVIGNON - MONTES ALPHA COLCHAGUA VALLEY | 0.75Lx1 | 23.99 | 14% | 322586
+carmen-gran-reserva-cabernet text.alt[1][1] [15]
+   旧 贵几十块，更软，带烟熏咖啡味
+   新 贵二十来块，更软，带烟熏咖啡味
+   据 CABERNET SAUVIGNON - MONTES ALPHA COLCHAGUA VALLEY | 0.75Lx1 | 23.99 | 14% | 322586 ## CABERNET SAUVIGNON - CARMEN GRAN RESERVA MAIPO | 0.75Lx1 | 19.99 | 13.5% | 358309
+carmen-gran-reserva-cabernet fact[0][0] [81]
+   旧 BC 省 Carmen Gran Reserva Maipo 赤霞珠 19.99 加元，0.75 升，没标年份；同表 120 是 12.99，蒙特斯欧法 27.99，同系列佳美娜 19.99
+   新 BC 省 Carmen Gran Reserva Maipo 赤霞珠 19.99 加元，0.75 升，没标年份；同表 120 是 12.99，蒙特斯欧法 23.99，同系列佳美娜 19.99
+   据 CABERNET SAUVIGNON - MONTES ALPHA COLCHAGUA VALLEY | 0.75Lx1 | 23.99 | 14% | 322586
+spier-signature-merlot text.money[0] [83]
+   旧 加拿大 BC 省 14.99 加元，同庄的 Seaward 赤霞珠要 23.99。英国 Sainsbury’s 有瓶 10 镑的斯皮尔梅洛，标上写 Art Collection，是另一个系列。
+   新 加拿大 BC 省 14.99 加元，同庄的 Seaward 赤霞珠要 20.49。英国 Sainsbury’s 有瓶 10 镑的斯皮尔梅洛，标上写 Art Collection，是另一个系列。
+   据 CABERNET SAUVIGNON - SPIER SEAWARD | 0.75Lx1 | 20.49 | 14.5% | 54836
+spier-signature-merlot fact[0][0] [41]
+   旧 BC 省价目 14.99 加元，750 毫升，没标年份；同表 Seaward 赤霞珠 23.99
+   新 BC 省价目 14.99 加元，750 毫升，没标年份；同表 Seaward 赤霞珠 20.49
+   据 CABERNET SAUVIGNON - SPIER SEAWARD | 0.75Lx1 | 20.49 | 14.5% | 54836
+zuccardi-concreto text.money[0] [67]
+   旧 英国酒铺标 31.95 镑，2024 年份。加拿大 BC 省要 59.99 加元，没含税；同一张价目上，自家的 A 系列是 24.99，差了一倍多。
+   新 英国酒铺标 31.95 镑，2024 年份。加拿大 BC 省要 59.99 加元，没含税；同一张价目上，自家的 A 系列是 19.99，只有它的三分之一。
+   据 ZUCCARDI SERIE A MALBEC | 0.75Lx1 | 19.99 | 14% | 149292
+zuccardi-concreto fact[1][0] [79]
+   旧 BC 省 MALBEC - ZUCCARDI CONCRETO VALLE DE UCO PARAJE ALTAMIRA 0.75 升 59.99 加元，没写年份；SERIE A 24.99
+   新 BC 省 MALBEC - ZUCCARDI CONCRETO VALLE DE UCO PARAJE ALTAMIRA 0.75 升 59.99 加元，没写年份；SERIE A 19.99
+   据 ZUCCARDI SERIE A MALBEC | 0.75Lx1 | 19.99 | 14% | 149292
+courcel-pommard-rugiens text.money[0] [51]
+   旧 BC 省标 445.99 加元，没写年份。他家另一块一级园 Grand Clos des Epenots 2022 年份 309.99，Fremiers 249.99，都是一级，差在地块。
+   新 BC 省标 445.99 加元，没写年份。他家另一块一级园 Fremiers 249.99，也是一级，差在地块。
+   据 POMMARD 1ER FREMIERS - DOMAINE DE COURCEL | 0.75Lx1 | 249.99 | 13% | 442307
+courcel-pommard-rugiens fact[1][0] [48]
+   旧 Grand Clos des Epenots 2022 年份 309.99，Fremiers 249.99，法维莱鲁吉安 2023 年份 265.99、2020 年份 215.99 加元
+   新 Fremiers 249.99，法维莱鲁吉安 2023 年份 265.99、2020 年份 215.99 加元
+   据 POMMARD 1ER FREMIERS - DOMAINE DE COURCEL | 0.75Lx1 | 249.99 | 13% | 442307
+canon text.money[1] [47]
+   旧 2022 年份在加拿大专卖店标 375 加元，2021 年份是 275 加元，年份好坏就差出这么多。
+   新 2022 年份在加拿大专卖店标 375 加元，2018 到 2020 年份都是 275 加元，差出 100 加元。
+   据 ST EMILION - CHATEAU CANON 2022 | 0.75Lx1 | 375 | 13.5% | 372761 ## ST EMILION - CHATEAU CANON 2018 | 0.75Lx1 | 275 | 13% | 142667 ## ST EMILION - CHATEAU CANON 2019 | 0.75Lx1 | 275 | 13% | 40609 ## ST EMILION - CHATEAU CANON 2020 | 0.75Lx1 | 275 | 14.5% | 371738
+canon fact[6][0] [61]
+   旧 BC 省价目：2022 年份 375 加元，2021 年份 275 加元
+   新 BC 省价目：2022 年份 375 加元，2018、2019、2020 年份各 275 加元，2023 年份 300 加元，没有 2021 年份
+   据 ST EMILION - CHATEAU CANON 2022 | 0.75Lx1 | 375 | 13.5% | 372761 ## ST EMILION - CHATEAU CANON 2018 | 0.75Lx1 | 275 | 13% | 142667 ## ST EMILION - CHATEAU CANON 2019 | 0.75Lx1 | 275 | 13% | 40609 ## ST EMILION - CHATEAU CANON 2020 | 0.75Lx1 | 275 | 14.5% | 371738 ## ST EMILION - CHATEAU CANON 2023 | 0.75Lx1 | 300 | 13% | 316276
+eglise-clinet text.get [34]
+   旧 法国的酒行有 2001 到 2014 年份里的六个，加拿大专卖店有 2017、2018。
+   新 法国的酒行有 2001 到 2014 年份里的六个，加拿大专卖店有三个年份。
+   据 CHATEAU L'EGLISE CLINET 2013 | 0.75Lx1 | 350 | 13% | 944561 ## CHATEAU L'EGLISE CLINET 2014 | 0.75Lx1 | 375 | 13% | 155655 ## POMEROL - CHATEAU L'EGLISE CLINET 2018 | 0.75Lx1 | 700 | 13% | 122955
+eglise-clinet fact[4][0] [43]
+   旧 BC 省 2014 年份 375 加元，2017 年份 480，2018 年份 700
+   新 BC 省 2013 年份 350 加元，2014 年份 375，2018 年份 700，没有 2017 年份
+   据 CHATEAU L'EGLISE CLINET 2013 | 0.75Lx1 | 350 | 13% | 944561 ## CHATEAU L'EGLISE CLINET 2014 | 0.75Lx1 | 375 | 13% | 155655 ## POMEROL - CHATEAU L'EGLISE CLINET 2018 | 0.75Lx1 | 700 | 13% | 122955
+belgrave text.get [30]
+   旧 加拿大 BC 省的公家店有四个年份。名字里带 Diane 的是副牌。
+   新 加拿大 BC 省的公家店有五个年份。名字里带 Diane 的是副牌。
+   据 HAUT MEDOC - CHATEAU BELGRAVE 2023 | 0.75Lx1 | 65 | 13% | 311624
+belgrave fact[0][0] [60]
+   旧 BC 省公开价目：2022、2020 年份 70 加元，2018 年份 75 加元，2014 年份 50 加元，没含税
+   新 BC 省公开价目：2023 年份 65 加元，2022、2020 年份 70 加元，2018 年份 75 加元，2014 年份 50 加元，没含税
+   据 HAUT MEDOC - CHATEAU BELGRAVE 2023 | 0.75Lx1 | 65 | 13% | 311624
+kirwan text.get [34]
+   旧 加拿大 BC 省有 2018、2020 到 2022 四个年份，波尔多酒商也有。
+   新 加拿大 BC 省有 2018、2020 到 2023 五个年份，波尔多酒商也有。
+   据 MARGAUX - CHATEAU KIRWAN 2023 | 0.75Lx1 | 100 | 13% | 239965 ## MARGAUX - CHATEAU KIRWAN 2023 | 0.75Lx1 | 100 | 13% | 258649
+kirwan fact[5][0] [43]
+   旧 BC 省 2022 年份 130 加元；另有 2018、2020、2021
+   新 BC 省 2022 年份 130 加元；2023 年份 100 加元；另有 2018、2020、2021
+   据 MARGAUX - CHATEAU KIRWAN 2023 | 0.75Lx1 | 100 | 13% | 239965 ## MARGAUX - CHATEAU KIRWAN 2023 | 0.75Lx1 | 100 | 13% | 258649
+marquis-de-terme text.get [37]
+   旧 加拿大 BC 省的公家店有四个年份。有款朗姆酒也借了它的名字，网上买先看瓶子。
+   新 加拿大 BC 省的公家店有五个年份。有款朗姆酒也借了它的名字，网上买先看瓶子。
+   据 MARGAUX - CHATEAU MARQUIS DE TERME 2023 | 0.75Lx1 | 115 | 13% | 246369 ## MARGAUX - CHATEAU MARQUIS DE TERME 2023 | 0.75Lx1 | 115 | 13% | 299738
+marquis-de-terme fact[0][0] [64]
+   旧 BC 省公开价目：2022 年份 120 加元，2018、2020、2021 年份各 110 加元，750 毫升，没含税
+   新 BC 省公开价目：2023 年份 115 加元，2022 年份 120 加元，2018、2020、2021 年份各 110 加元，750 毫升，没含税
+   据 MARGAUX - CHATEAU MARQUIS DE TERME 2023 | 0.75Lx1 | 115 | 13% | 246369 ## MARGAUX - CHATEAU MARQUIS DE TERME 2023 | 0.75Lx1 | 115 | 13% | 299738
+ferriere text.money[1] [43]
+   旧 加拿大 BC 省从 2017 到 2022 六个年份都有，最便宜 95 加元，最贵 120 加元，没含税。
+   新 加拿大 BC 省从 2017 到 2023 七个年份都有，最便宜 95 加元，最贵 120 加元，没含税。
+   据 MARGAUX - CHATEAU FERRIERE 2023 | 0.75Lx1 | 100 | 13% | 258655
+ferriere fact[5][0] [71]
+   旧 BC 省：2017 年 95，2018 年 110，2019 年 110，2020 年 100，2021 年 100，2022 年 120 加元，未含税
+   新 BC 省：2017 年 95，2018 年 110，2019 年 110，2020 年 100，2021 年 100，2022 年 120 加元，2023 年 100，未含税
+   据 MARGAUX - CHATEAU FERRIERE 2023 | 0.75Lx1 | 100 | 13% | 258655
+mondavi-napa-cabernet fact[1][0] [30]
+   旧 2021 年份 BC 省 59.99 加元，750ml；比例同上；近一半来自奥克维尔；黑李子、黑莓，涩细，收尾带土味
+   新 比例同上；近一半来自奥克维尔；黑李子、黑莓，涩细，收尾带土味
+   据 CABERNET SAUVIGNON - ROBERT MONDAVI NAPA 2019 | 0.75Lx1 | 59.99 | 14.5% | 255513
+luis-pato-baga text.money[0] [49]
+   旧 加拿大专卖店里，2015 年份标 23.99 加元，没加税。放了十一年的酒，比小鹦鹉贵一倍，不算离谱。
+   新 加拿大专卖店里，2015 年份标 23.99 加元，没加税。放了十一年的酒，比小鹦鹉贵一倍多，不算离谱。
+   据 BEIRA ATLANTICO BAGA TOURIGA NACIONAL - LUIS PATO 2015 | 0.75Lx1 | 23.99 | 12% | 188646 ## SETUBAL - JOSE MARIA DA FONSECA PERIQUITA | 0.75Lx1 | 10.47 | 12% | 25262
+viu-manent text.alt[2][1] [14]
+   旧 莫莱谷的佳美娜，二十来加元
+   新 莫莱谷的佳美娜，二十六七加元
+   据 CARMENERE - SAN PEDRO 1865 SINGLE VINEYARD MAULE 2020 | 0.75Lx1 | 26.99 | 14.5% | 771394
+terrunyo-carmenere text.alt[1][1] [14]
+   旧 莫莱谷的佳美娜，二十来加元
+   新 莫莱谷的佳美娜，二十六七加元
+   据 CARMENERE - SAN PEDRO 1865 SINGLE VINEYARD MAULE 2020 | 0.75Lx1 | 26.99 | 14.5% | 771394
+毛病 0 ZI 119 BIE 64

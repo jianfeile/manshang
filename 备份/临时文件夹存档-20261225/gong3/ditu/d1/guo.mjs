@@ -1,0 +1,4 @@
+/* 每个国家打开以后看得见几个城镇（手机大小） */
+import { ui } from '../../../../../最终方案/工具/逐瓶复查/公用.mjs'; const d = process.argv[2] || 'hong-d1';
+const code = `const z=1;const w8=t=>new Promise(r=>setTimeout(r,t));const O=[];const ids=[...MAP.G.nodes.values()].filter(n=>n.level===1).map(n=>n.id);for(const id of ids){APP.go(id,{now:true,force:true});await w8(30);MAP.draw();const V=MAP.V,lim=V.k<45?1:V.k<130?2:V.k<420?3:4;let P=[];if(V.k>7)for(const t of MAP.G.cities){if(t.rank>lim)continue;const p=MAP.place(...MAP.geoOf(t.c));if(p[2]>=.2&&p[0]>0&&p[0]<V.w&&p[1]>0&&p[1]<V.h)P.push(t.zh)}O.push([id,+V.k.toFixed(0),P.length,P.slice(0,4).join('、')])}return O.sort((a,b)=>a[2]-b[2]).map(o=>o.join(' ')).join('\\n')`;
+const r = await ui({ w: 386, h: 492, dpr: 2, mobile: true, url: `/dev/out/${d}/index.html`, timeout: 250000, steps: [{ wait: 2600 }, { ev: code }] }); console.log(r.out?.[1]?.ev || JSON.stringify(r).slice(0, 800));

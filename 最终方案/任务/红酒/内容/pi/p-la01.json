@@ -1,0 +1,210 @@
+[
+{
+"id": "w-yellow-tail-chile-merlot",
+"seq": null,
+"zh": "黄尾袋鼠 缤纷系列 梅洛（智利版）",
+"aka": [
+"智利版黄尾袋鼠"
+],
+"name": "[yellow tail] Merlot（Chile）",
+"maker": "[yellow tail]（Casella）",
+"reg": "cl-central",
+"where": "智利 > 中央山谷",
+"grapes": [
+"梅洛"
+],
+"grapesFrom": "网页",
+"tier": "平价",
+"cls": "",
+"why": "同一只袋鼠，酒是智利产的，买购网标 6 瓶 216 元，京东有卖；跟澳洲版别弄混",
+"band": "cn100",
+"note": "",
+"sure": "查过",
+"sale": "国内在卖",
+"zhFrom": "网页",
+"seen": [
+"https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=黄尾袋鼠（Yellow%20Tail）",
+"https://www.maigoo.com/news/529768.html"
+]
+},
+{
+"id": "w-casillero-carmenere",
+"seq": null,
+"zh": "红魔鬼 佳美娜",
+"aka": [],
+"name": "Casillero del Diablo Carmenère",
+"maker": "Concha y Toro",
+"reg": "cl-central",
+"where": "智利 > 中央山谷",
+"grapes": [
+"佳美娜"
+],
+"grapesFrom": "网页",
+"tier": "平价",
+"cls": "",
+"why": "想花几十块认识佳美娜，这款好找，京东有卖",
+"band": "cn100?",
+"note": "",
+"sure": "查过",
+"sale": "国内在卖",
+"zhFrom": "网页",
+"seen": [
+"https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=红魔鬼"
+]
+},
+{
+"id": "w-casillero-merlot",
+"seq": null,
+"zh": "红魔鬼 梅洛",
+"aka": [],
+"name": "Casillero del Diablo Merlot",
+"maker": "Concha y Toro",
+"reg": "cl-central",
+"where": "智利 > 中央山谷",
+"grapes": [
+"梅洛"
+],
+"grapesFrom": "网页",
+"tier": "平价",
+"cls": "",
+"why": "红魔鬼里软一点的，京东、苏宁自营都有",
+"band": "cn100?",
+"note": "",
+"sure": "查过",
+"sale": "国内在卖",
+"zhFrom": "网页",
+"seen": [
+"https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=红魔鬼",
+"https://search.suning.com/智利红葡萄酒/"
+]
+},
+{
+"id": "w-casillero-shiraz",
+"seq": null,
+"zh": "红魔鬼 西拉",
+"aka": [],
+"name": "Casillero del Diablo Shiraz",
+"maker": "Concha y Toro",
+"reg": "cl-central",
+"where": "智利 > 中央山谷",
+"grapes": [
+"西拉"
+],
+"grapesFrom": "网页",
+"tier": "平价",
+"cls": "",
+"why": "红魔鬼里带点胡椒味的，京东、苏宁自营都有",
+"band": "cn100?",
+"note": "",
+"sure": "查过",
+"sale": "国内在卖",
+"zhFrom": "网页",
+"seen": [
+"https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=红魔鬼",
+"https://search.suning.com/智利红葡萄酒/"
+]
+},
+{
+"id": "w-frontera-cabernet",
+"seq": null,
+"zh": "缘峰 赤霞珠",
+"aka": [],
+"name": "Frontera Cabernet Sauvignon",
+"maker": "Concha y Toro",
+"reg": "cl-central",
+"where": "智利 > 中央山谷",
+"grapes": [
+"赤霞珠"
+],
+"grapesFrom": "网页",
+"tier": "平价",
+"cls": "",
+"why": "干露便宜的一档，标的是半干，带点甜，京东有卖",
+"band": "cn100?",
+"note": "",
+"sure": "查过",
+"sale": "国内在卖",
+"zhFrom": "网页",
+"seen": [
+"https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=干露",
+"https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=红魔鬼"
+]
+},
+{
+"id": "w-concha-y-toro-reserva-cabernet",
+"seq": null,
+"zh": "干露 珍藏 赤霞珠",
+"aka": [],
+"name": "Concha y Toro Reserva Cabernet Sauvignon",
+"maker": "Concha y Toro",
+"reg": "cl-central",
+"where": "智利 > 中央山谷",
+"grapes": [
+"赤霞珠"
+],
+"grapesFrom": "网页",
+"tier": "平价",
+"cls": "",
+"why": "三十块上下的智利赤霞珠，买购网标单瓶 29 元，京东有卖",
+"band": "cn100",
+"note": "",
+"sure": "查过",
+"sale": "国内在卖",
+"zhFrom": "网页",
+"seen": [
+"https://www.maigoo.com/news/601055.html",
+"https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=干露"
+]
+},
+{
+"id": "w-concha-y-toro-diancang-cabernet",
+"seq": null,
+"zh": "干露 典藏 赤霞珠",
+"aka": [],
+"name": "Concha y Toro Gran Reserva Cabernet Sauvignon",
+"maker": "Concha y Toro",
+"reg": "cl-central",
+"where": "智利 > 中央山谷",
+"grapes": [
+"赤霞珠"
+],
+"grapesFrom": "网页",
+"tier": "平价",
+"cls": "",
+"why": "比干露珍藏高一档，买购网标 57.4 元，京东有卖",
+"band": "cn100",
+"note": "",
+"sure": "查过",
+"sale": "国内在卖",
+"zhFrom": "网页",
+"seen": [
+"https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=干露",
+"https://www.maigoo.com/news/601055.html"
+]
+},
+{
+"id": "w-santa-rita-120-cabernet",
+"seq": null,
+"zh": "圣丽塔 120 赤霞珠",
+"aka": [],
+"name": "Santa Rita 120 Cabernet Sauvignon",
+"maker": "Santa Rita",
+"reg": "cl-central",
+"where": "智利 > 中央山谷",
+"grapes": [
+"赤霞珠"
+],
+"grapesFrom": "网页",
+"tier": "平价",
+"cls": "",
+"why": "便宜的智利赤霞珠，国内国外都有卖：京东有，加拿大也有",
+"band": "cn100?",
+"note": "",
+"sure": "查过",
+"sale": "国内在卖",
+"zhFrom": "网页",
+"seen": [
+"https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=SANTA%20RITA"
+]
+}
+]

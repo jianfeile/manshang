@@ -1,0 +1,215 @@
+[
+{
+"id": "w-joseph-phelps-insignia",
+"seq": null,
+"zh": "约瑟夫·菲尔普斯 徽章",
+"aka": [
+"徽章"
+],
+"name": "Joseph Phelps Insignia",
+"maker": "Joseph Phelps Vineyards",
+"reg": "us-napa",
+"where": "美国 > 加利福尼亚 > 纳帕谷",
+"grapes": [
+"赤霞珠",
+"小维多",
+"梅洛"
+],
+"grapesFrom": "凭记忆",
+"tier": "名庄",
+"cls": "",
+"why": "纳帕波尔多式混酿里的老牌名酒，官网在列；国内没查到在卖",
+"band": "",
+"note": "",
+"sure": "查过",
+"sale": "国内没查到在卖",
+"zhFrom": "自译或凭记忆",
+"seen": [
+"https://www.josephphelps.com/wines"
+]
+},
+{
+"id": "w-duckhorn-napa-merlot",
+"seq": null,
+"zh": "杜克霍恩 纳帕谷 梅洛",
+"aka": [],
+"name": "Duckhorn Vineyards Napa Valley Merlot",
+"maker": "Duckhorn Vineyards",
+"reg": "us-napa",
+"where": "美国 > 加利福尼亚 > 纳帕谷",
+"grapes": [
+"梅洛"
+],
+"grapesFrom": "网页",
+"tier": "代表",
+"cls": "",
+"why": "美国梅洛的样板，京东有 2022 年份；同一家的三棕榈园梅洛拿过 Wine Spectator 2017 年度头名",
+"band": "",
+"note": "",
+"sure": "查过",
+"sale": "国内在卖",
+"zhFrom": "网页",
+"seen": [
+"https://www.jd.com/tupian/12259440cf5276d4e5467.html?sort_type=sort_good_desc&extAttrValue=expand_name,@211030::19133&electedExtAttrSet=19133,",
+"https://en.wikipedia.org/wiki/Duckhorn_Vineyards",
+"https://top100.winespectator.com/2017/wine/wine-no-1/"
+]
+},
+{
+"id": "w-paul-hobbs-coombsville",
+"seq": null,
+"zh": "保罗霍布斯 库姆斯维尔 赤霞珠",
+"aka": [],
+"name": "Paul Hobbs Coombsville Cabernet Sauvignon",
+"maker": "Paul Hobbs Winery",
+"reg": "us-napa-coombsville",
+"where": "美国 > 加利福尼亚 > 纳帕谷 > 库姆斯维尔",
+"grapes": [
+"赤霞珠"
+],
+"grapesFrom": "网页",
+"tier": "名庄",
+"cls": "",
+"why": "2023 年份是 Wine Spectator 2026 年度头名，官方页标 120 美元；国内没查到在卖",
+"band": "",
+"note": "",
+"sure": "查过",
+"sale": "国内没查到在卖",
+"zhFrom": "自译或凭记忆",
+"seen": [
+"https://top100.winespectator.com/2026/wine/wine-no-1-napa-cabernet/"
+]
+},
+{
+"id": "w-dominus",
+"seq": null,
+"zh": "多明纳斯",
+"aka": [],
+"name": "Dominus Estate",
+"maker": "Dominus Estate",
+"reg": "us-napa-yountville",
+"where": "美国 > 加利福尼亚 > 纳帕谷 > 扬特维尔",
+"grapes": [
+"赤霞珠",
+"品丽珠",
+"小维多"
+],
+"grapesFrom": "网页",
+"tier": "名庄",
+"cls": "",
+"why": "2018 年份是 Wine Spectator 2021 年度头名，京东自营有 2023 年份",
+"band": "",
+"note": "",
+"sure": "查过",
+"sale": "国内在卖",
+"zhFrom": "自译或凭记忆",
+"seen": [
+"https://www.jd.com/tupian/12259440cf5276d4e5467.html",
+"https://top100.winespectator.com/2021/wine/1-dominus/"
+]
+},
+{
+"id": "w-shafer-hillside-select",
+"seq": null,
+"zh": "谢弗 精选山坡 赤霞珠",
+"aka": [],
+"name": "Shafer Hillside Select Cabernet Sauvignon",
+"maker": "Shafer Vineyards",
+"reg": "us-napa-stagsleap",
+"where": "美国 > 加利福尼亚 > 纳帕谷 > 鹿跃区",
+"grapes": [
+"赤霞珠"
+],
+"grapesFrom": "网页",
+"tier": "名庄",
+"cls": "",
+"why": "鹿跃区的名酒，百分之百赤霞珠，官网有 2023 年份；国内没查到在卖",
+"band": "",
+"note": "",
+"sure": "查过",
+"sale": "国内没查到在卖",
+"zhFrom": "自译或凭记忆",
+"seen": [
+"https://www.shafervineyards.com/wines/hillside-select/"
+]
+},
+{
+"id": "w-far-niente-cabernet",
+"seq": null,
+"zh": "法尼恩特 奥克维尔 赤霞珠",
+"aka": [],
+"name": "Far Niente Oakville Cabernet Sauvignon",
+"maker": "Far Niente",
+"reg": "us-napa-oakville",
+"where": "美国 > 加利福尼亚 > 纳帕谷 > 奥克维尔",
+"grapes": [
+"赤霞珠"
+],
+"grapesFrom": "网页",
+"tier": "名庄",
+"cls": "",
+"why": "奥克维尔的老酒庄，官网有 2022 年份；国内没查到在卖",
+"band": "",
+"note": "",
+"sure": "查过",
+"sale": "国内没查到在卖",
+"zhFrom": "自译或凭记忆",
+"seen": [
+"https://farniente.com/",
+"https://en.wikipedia.org/wiki/Far_Niente_Winery"
+]
+},
+{
+"id": "w-heitz-marthas-vineyard",
+"seq": null,
+"zh": "海茨 玛莎园 赤霞珠",
+"aka": [],
+"name": "Heitz Cellar Martha's Vineyard Cabernet Sauvignon",
+"maker": "Heitz Cellar",
+"reg": "us-napa-oakville",
+"where": "美国 > 加利福尼亚 > 纳帕谷 > 奥克维尔",
+"grapes": [
+"赤霞珠"
+],
+"grapesFrom": "网页",
+"tier": "名庄",
+"cls": "",
+"why": "纳帕单一园的老前辈，1976 年“巴黎审判”也有它，2016 年份是 Wine Spectator 2021 年度第 3；国内没查到在卖",
+"band": "",
+"note": "",
+"sure": "查过",
+"sale": "国内没查到在卖",
+"zhFrom": "自译或凭记忆",
+"seen": [
+"https://top100.winespectator.com/2021/wine/3-heitz/",
+"https://en.wikipedia.org/wiki/Judgment_of_Paris_(wine)"
+]
+},
+{
+"id": "w-screaming-eagle",
+"seq": null,
+"zh": "啸鹰 赤霞珠",
+"aka": [],
+"name": "Screaming Eagle Cabernet Sauvignon",
+"maker": "Screaming Eagle",
+"reg": "us-napa-oakville",
+"where": "美国 > 加利福尼亚 > 纳帕谷 > 奥克维尔",
+"grapes": [
+"赤霞珠",
+"梅洛",
+"品丽珠"
+],
+"grapesFrom": "网页",
+"tier": "名庄",
+"cls": "",
+"why": "讲“膜拜酒”绕不开它，加拿大标到 5000 加元一瓶（不含税），一般人不容易买到",
+"band": "",
+"note": "",
+"sure": "查过",
+"sale": "国内没查到在卖",
+"zhFrom": "自译或凭记忆",
+"seen": [
+"https://en.wikipedia.org/wiki/Screaming_Eagle_Winery_and_Vineyards"
+]
+}
+]

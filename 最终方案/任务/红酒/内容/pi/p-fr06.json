@@ -1,0 +1,259 @@
+[
+{
+"id": "w-pape-clement",
+"seq": null,
+"zh": "黑教皇",
+"aka": [
+"克莱蒙教皇",
+"教皇克莱蒙"
+],
+"name": "Château Pape Clément",
+"maker": "Bernard Magrez",
+"reg": "fr-bordeaux-pessac",
+"where": "法国 > 波尔多 > 格拉夫 > 佩萨克-雷奥良",
+"grapes": [
+"赤霞珠",
+"梅洛"
+],
+"grapesFrom": "记忆",
+"tier": "名庄",
+"cls": "格拉夫列级庄",
+"why": "格拉夫列级庄，波尔多最老的酒庄之一，老东家后来当了教皇。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": [
+"https://en.wikipedia.org/wiki/Classification_of_Graves_wine"
+]
+},
+{
+"id": "w-smith-haut-lafitte",
+"seq": null,
+"zh": "史密斯拉菲特",
+"aka": [
+"诗密拉菲特"
+],
+"name": "Château Smith Haut Lafitte",
+"maker": "Château Smith Haut Lafitte",
+"reg": "fr-bordeaux-pessac",
+"where": "法国 > 波尔多 > 格拉夫 > 佩萨克-雷奥良",
+"grapes": [
+"赤霞珠",
+"梅洛"
+],
+"grapesFrom": "记忆",
+"tier": "名庄",
+"cls": "格拉夫列级庄",
+"why": "格拉夫列级庄，这些年名声涨得最快的一家。",
+"band": "",
+"note": "名字里的 Lafitte 是地名，跟拉菲 Lafite 没关系。",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://en.wikipedia.org/wiki/Classification_of_Graves_wine",
+"https://www.jd.com/tupian/12259df906008efb72bcb.html"
+]
+},
+{
+"id": "w-haut-bailly",
+"seq": null,
+"zh": "高柏丽",
+"aka": [
+"奥巴里"
+],
+"name": "Château Haut-Bailly",
+"maker": "Château Haut-Bailly",
+"reg": "fr-bordeaux-pessac",
+"where": "法国 > 波尔多 > 格拉夫 > 佩萨克-雷奥良",
+"grapes": [
+"赤霞珠",
+"梅洛"
+],
+"grapesFrom": "记忆",
+"tier": "名庄",
+"cls": "格拉夫列级庄",
+"why": "格拉夫列级庄，路子细，这一带红酒的样板。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": [
+"https://en.wikipedia.org/wiki/Classification_of_Graves_wine"
+]
+},
+{
+"id": "w-domaine-de-chevalier",
+"seq": null,
+"zh": "骑士",
+"aka": [
+"骑士酒庄",
+"骑士庄园"
+],
+"name": "Domaine de Chevalier",
+"maker": "Domaine de Chevalier",
+"reg": "fr-bordeaux-pessac",
+"where": "法国 > 波尔多 > 格拉夫 > 佩萨克-雷奥良",
+"grapes": [
+"赤霞珠",
+"梅洛"
+],
+"grapesFrom": "记忆",
+"tier": "代表",
+"cls": "格拉夫列级庄",
+"why": "格拉夫列级庄，红白都列了级，国内叫“骑士”。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://en.wikipedia.org/wiki/Classification_of_Graves_wine",
+"https://www.jd.com/tupian/12259b8c29fc8f6da9639.html",
+"https://www.jd.com/tupian/12259df906008efb72bcb.html"
+]
+},
+{
+"id": "w-carbonnieux",
+"seq": null,
+"zh": "卡尔邦女爵",
+"aka": [
+"卡尔邦尼"
+],
+"name": "Château Carbonnieux",
+"maker": "Château Carbonnieux",
+"reg": "fr-bordeaux-pessac",
+"where": "法国 > 波尔多 > 格拉夫 > 佩萨克-雷奥良",
+"grapes": [
+"赤霞珠",
+"梅洛"
+],
+"grapesFrom": "记忆",
+"tier": "代表",
+"cls": "格拉夫列级庄",
+"why": "格拉夫列级庄，红白都列了级，列级里价钱靠下、好买。",
+"band": "",
+"note": "价：E.Leclerc 2026-12-25 标 29.95 欧（2023 年份）。中文名取自京东上它的干白，红的是同一家。",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://en.wikipedia.org/wiki/Classification_of_Graves_wine",
+"https://www.e.leclerc/cat/vins-de-bordeaux?page=4"
+]
+},
+{
+"id": "w-clarence-de-haut-brion",
+"seq": null,
+"zh": "侯伯王副牌",
+"aka": [
+"小侯伯王"
+],
+"name": "Le Clarence de Haut-Brion",
+"maker": "Château Haut-Brion",
+"reg": "fr-bordeaux-pessac",
+"where": "法国 > 波尔多 > 格拉夫 > 佩萨克-雷奥良",
+"grapes": [
+"梅洛",
+"赤霞珠"
+],
+"grapesFrom": "记忆",
+"tier": "代表",
+"cls": "侯伯王的副牌",
+"why": "侯伯王的副牌，一级庄副牌里算好上手的。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://www.jd.com/tupian/122596d1e74fb4918a0bb.html"
+]
+},
+{
+"id": "w-pavie",
+"seq": null,
+"zh": "柏菲",
+"aka": [
+"帕菲",
+"柏菲庄"
+],
+"name": "Château Pavie",
+"maker": "Château Pavie",
+"reg": "fr-bordeaux-saint-emilion-gc",
+"where": "法国 > 波尔多 > 利布尔讷（右岸） > 圣埃美隆特级园",
+"grapes": [
+"梅洛",
+"品丽珠",
+"赤霞珠"
+],
+"grapesFrom": "记忆",
+"tier": "名庄",
+"cls": "圣埃美隆 2022 一级 A",
+"why": "现在圣埃美隆一级 A 只剩两家，它是一家；浓、壮。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://en.wikipedia.org/wiki/Classification_of_Saint-%C3%89milion_wine",
+"https://www.jd.com/tupian/122596fb597b06ca4e36b.html",
+"https://www.jd.com/tupian/12259df906008efb72bcb.html"
+]
+},
+{
+"id": "w-ausone",
+"seq": null,
+"zh": "欧颂",
+"aka": [
+"奥松"
+],
+"name": "Château Ausone",
+"maker": "Château Ausone",
+"reg": "fr-bordeaux-saint-emilion-gc",
+"where": "法国 > 波尔多 > 利布尔讷（右岸） > 圣埃美隆特级园",
+"grapes": [
+"品丽珠",
+"梅洛"
+],
+"grapesFrom": "网页",
+"tier": "名庄",
+"cls": "",
+"why": "老的圣埃美隆一级 A，园子只有 7 公顷，2022 年那次评级没参加。",
+"band": "",
+"note": "现在没有官方级别：没参加 2022 年评级。",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": [
+"https://en.wikipedia.org/wiki/Classification_of_Saint-%C3%89milion_wine",
+"https://en.wikipedia.org/wiki/Ch%C3%A2teau_Ausone"
+]
+},
+{
+"id": "w-angelus",
+"seq": null,
+"zh": "金钟",
+"aka": [
+"金钟庄",
+"安哲鲁"
+],
+"name": "Château Angélus",
+"maker": "Château Angélus",
+"reg": "fr-bordeaux-saint-emilion-gc",
+"where": "法国 > 波尔多 > 利布尔讷（右岸） > 圣埃美隆特级园",
+"grapes": [
+"梅洛",
+"品丽珠"
+],
+"grapesFrom": "记忆",
+"tier": "名庄",
+"cls": "",
+"why": "老的圣埃美隆一级 A，2021 年退出；酒标上一口金钟，国内认的人多。",
+"band": "",
+"note": "现在没有官方级别：2021 年退出圣埃美隆评级。",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://en.wikipedia.org/wiki/Classification_of_Saint-%C3%89milion_wine",
+"https://www.jd.com/tupian/122596d1e74fb4918a0bb.html",
+"https://www.jd.com/tupian/12259df906008efb72bcb.html"
+]
+}
+]

@@ -1,0 +1,1680 @@
+[
+ {
+  "id": "w-yellow-tail-cabernet",
+  "seq": null,
+  "zh": "黄尾袋鼠 赤霞珠",
+  "short": "黄尾赤霞珠",
+  "aka": [
+   "黄尾袋鼠 加本力",
+   "黄尾袋鼠 加本力苏维翁",
+   "Yellow Tail 赤霞珠"
+  ],
+  "name": "[yellow tail] Cabernet Sauvignon",
+  "maker": "Casella Family Brands",
+  "mz": "卡塞拉酒庄",
+  "reg": "au-southeastern",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "shape": "bordeaux",
+  "look": "aus",
+  "type": "au-basic",
+  "geo": [
+   -34.25,
+   146.171
+  ],
+  "gr": [
+   "赤霞珠"
+  ],
+  "abv": "13.5",
+  "lev": [
+   3,
+   2.5,
+   2.5,
+   3
+  ],
+  "kw": [
+   "黑加仑",
+   "摩卡",
+   "甜香料"
+  ],
+  "depth": 4,
+  "screw": 1,
+  "nv": 1,
+  "sweet": 1,
+  "now": {
+   "p": 8.5,
+   "c": "GBP",
+   "d": "2026-12-25",
+   "s": "英国莫里森 Morrisons（比价网 Trolley 上看到的）",
+   "u": "https://www.trolley.co.uk/product/yellow-tail-cabernet-sauvignon/MYH800"
+  },
+  "ps": [
+   {
+    "p": 13.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "tx": 0,
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   }
+  ],
+  "text": {
+   "one": "小袋鼠牌子的赤霞珠，国内标签上叫“加本力”，微甜，不太涩。",
+   "what": [
+    "卡塞拉家在澳大利亚做的日常酒，跟那瓶西拉是同门。赤霞珠本来偏涩，它每升留了 8 克糖，把涩盖住一些，所以京东上标的是“半干型”。"
+   ],
+   "money": [
+    "英国莫里森超市 8.5 镑，加拿大 BC 省税前 13.99 加元。国内旗舰店把它跟西拉、魄丽各 2 支凑成一组，标着澳洲进口，卖 258 元。"
+   ],
+   "now": [
+    "多半不标年份，是好几年的酒兑在一起，出厂时就调到能喝的样子了。买回来就能开。搁上三年五载，黑加仑味先跑，剩下一股闷闷的甜。"
+   ],
+   "get": "京东单瓶、整箱都有。标题写“智利进口”的是另一版，别点错。",
+   "nose": "黑加仑果汁的味道冲在前头，后面跟着摩卡和一点甜香料。",
+   "mouth": "滑，果汁感足。涩只在牙龈上蹭一下，舌尖能尝出一丝甜。",
+   "end": "留一点摩卡味，几秒钟就没了。",
+   "cmp": "喝过红魔鬼赤霞珠的话，这瓶更软更甜，青椒味淡，酸也低些。想要清爽的选红魔鬼，怕涩的选它。",
+   "land": [
+    "酒庄在新南威尔士州内陆，那一带叫 Riverina，一年大概只下 375 毫米雨，1912 年起靠河水灌溉。天热、水又管够，赤霞珠熟得透，青涩味就少。"
+   ],
+   "food": [
+    [
+     "糖醋排骨",
+     "酒里那点甜跟糖醋汁对得上，不会显酸。"
+    ],
+    [
+     "孜然羊肉",
+     "孜然冲，它的甜香料味接得住。"
+    ],
+    [
+     "黑椒牛柳",
+     "黑胡椒一辣，果味反倒更明显。"
+    ],
+    [
+     "周日烤肉",
+     "官网自己推荐的配法，肉汁把涩冲掉。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-yellow-tail-shiraz",
+     "同牌子，红樱桃味多，涩更少"
+    ],
+    [
+     "w-casillero-cabernet",
+     "智利赤霞珠，不甜，青椒味明显"
+    ],
+    [
+     "w-yellow-tail-merlot",
+     "同牌子的梅洛，李子味，更圆"
+    ],
+    [
+     "w-jacobs-creek-aojin-cabernet",
+     "也是澳洲赤霞珠，标的是干红"
+    ]
+   ],
+   "label": [
+    [
+     "Cabernet Sauvignon",
+     "赤霞珠。黄尾音译成“加本力”，杰卡斯写“加本纳”"
+    ],
+    [
+     "[yellow tail]",
+     "黄尾巴，小写加方括号是牌子的写法"
+    ],
+    [
+     "Crafted by the Casella Family",
+     "卡塞拉家酿的，有年份的话就印在这行上头"
+    ],
+    [
+     "半干型",
+     "酒里留了点糖，不是全干的"
+    ]
+   ],
+   "story": [
+    "Filippo 和 Maria 夫妇从西西里搬来，1965 年买了地，起先只种葡萄卖给当地酒厂，1969 年才有自家酒庄。黄尾要等到 2001 年，头一站卖的是美国。"
+   ],
+   "src": [
+    [
+     "黄尾官网（赤霞珠）",
+     "https://www.yellowtailwine.com/wine/cabernet-sauvignon/"
+    ],
+    [
+     "黄尾官网（常见问题：含糖、年份）",
+     "https://www.yellowtailwine.com/en-au/faqs/"
+    ],
+    [
+     "Trolley（英国超市比价）",
+     "https://www.trolley.co.uk/product/yellow-tail-cabernet-sauvignon/MYH800"
+    ],
+    [
+     "维基百科：卡塞拉",
+     "https://en.wikipedia.org/wiki/Casella_Family_Brands"
+    ],
+    [
+     "维基百科：Riverina",
+     "https://en.wikipedia.org/wiki/Riverina"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "酒精度 13.5；黑加仑、甜摩卡、香料，口感滑；配周日烤肉；产地澳大利亚",
+    "https://www.yellowtailwine.com/wine/cabernet-sauvignon/"
+   ],
+   [
+    "赤霞珠每 100 毫升含糖 0.8 克；没标年份的是几个年份兑的，年份印在 Crafted by the Casella Family 上方",
+    "https://www.yellowtailwine.com/en-au/faqs/"
+   ],
+   [
+    "莫里森 8.50 镑；这一页没写瓶子大小，同一家的梅洛 75cl 也是 8.50 镑，按 75cl 算",
+    "https://www.trolley.co.uk/product/yellow-tail-cabernet-sauvignon/MYH800"
+   ],
+   [
+    "BC 省 2026-09：13.99 加元，0.75 升",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "国内：京东列有“澳大利亚进口 加本力 半干型 750ml 单支”，也有“缤纷系列 加本力 智利进口”，页面没显示价",
+    "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=%E9%BB%84%E5%B0%BE%E8%A2%8B%E9%BC%A0%EF%BC%88Yellow%20Tail%EF%BC%89"
+   ],
+   [
+    "买购网：官方旗舰店“西拉梅洛加本力 750ml”链接里，西拉澳洲版单支 58.6 元；赤霞珠单支价没查到；“缤纷系列西拉加本力苏维翁魄丽红葡萄酒各2支组合装 澳洲进口红酒”258 元",
+    "https://www.maigoo.com/news/529768.html"
+   ],
+   [
+    "1965 年买地种葡萄卖给当地酒厂，1969 年建庄，2001 年开始在美国卖黄尾",
+    "https://en.wikipedia.org/wiki/Casella_Family_Brands"
+   ],
+   [
+    "Riverina 年降雨 375 毫米；马兰比季灌区 1912 年建",
+    "https://en.wikipedia.org/wiki/Riverina"
+   ],
+   [
+    "酒庄在 Riverina 的 Yenda，坐标照 w-03 里西拉那款抄的；螺旋盖按同牌子西拉写的",
+    "https://en.wikipedia.org/wiki/Yenda,_New_South_Wales"
+   ]
+  ]
+ },
+ {
+  "id": "w-yellow-tail-merlot",
+  "seq": null,
+  "zh": "黄尾袋鼠 梅洛",
+  "short": "黄尾梅洛",
+  "aka": [
+   "黄尾袋鼠 美乐",
+   "Yellow Tail 梅洛"
+  ],
+  "name": "[yellow tail] Merlot",
+  "maker": "Casella Family Brands",
+  "mz": "卡塞拉酒庄",
+  "reg": "au-southeastern",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "shape": "bordeaux",
+  "look": "aus",
+  "type": "au-basic",
+  "geo": [
+   -34.25,
+   146.171
+  ],
+  "gr": [
+   "梅洛"
+  ],
+  "abv": "13.5",
+  "lev": [
+   3,
+   2,
+   2.5,
+   3
+  ],
+  "kw": [
+   "李子",
+   "桑葚",
+   "香草",
+   "甜香料"
+  ],
+  "depth": 3.5,
+  "screw": 1,
+  "nv": 1,
+  "sweet": 1,
+  "now": {
+   "p": 8.5,
+   "c": "GBP",
+   "d": "2026-12-25",
+   "s": "英国乐购 Tesco（比价网 Trolley 上看到的）",
+   "u": "https://www.trolley.co.uk/product/yellow-tail-merlot/SPZ500"
+  },
+  "ps": [
+   {
+    "p": 7.5,
+    "c": "GBP",
+    "d": "2026-12-25",
+    "s": "英国阿斯达 Asda（比价网 Trolley 上看到的）",
+    "k": "促销价",
+    "u": "https://www.trolley.co.uk/product/yellow-tail-merlot/SPZ500"
+   },
+   {
+    "p": 13.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "tx": 0,
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   }
+  ],
+  "text": {
+   "one": "黄尾里偏圆的一瓶，李子和桑葚味，头一回喝红酒也喝得惯。",
+   "what": [
+    "梅洛这种葡萄涩少，天生就软。卡塞拉家照着这个脾气做，每升留 8 克糖，尝得出一点甜。",
+    "国内有两版：京东上标“澳大利亚进口”的是这一瓶；“缤纷系列”的梅洛写着智利产，要另算。"
+   ],
+   "money": [
+    "英国几家超市都卖 8.5 镑，阿斯达促销到 7.5 镑。国内智利版 6 瓶 216 元，合 36 元一瓶。旗舰店“世界系列”6 支 235 元，标题没写哪国产，先问清再买。"
+   ],
+   "now": [
+    "标上找不到年份很正常，它是几个年份兑出来的，到手就能喝。别往柜子里囤，放久了只会丢果味。天热先冰二十分钟，甜味不腻。"
+   ],
+   "get": "京东有单瓶也有 6 瓶装。产地那一栏写澳大利亚，才是这一版。",
+   "nose": "熟李子、桑葚，还有香草味，像刚切开的水果蛋糕。",
+   "mouth": "圆，软，像喝没加冰的李子汁，涩几乎不冒头。",
+   "end": "淡淡的甜香料味，咽下去就散。",
+   "cmp": "木桐嘉棣也好入口，可它是干的，樱桃味带酸。黄尾梅洛少了那股酸劲，多一口甜，涩更薄。",
+   "land": [
+    "酒庄所在的 Riverina 雨少、日头足，靠水渠浇地，梅洛容易熟透，李子味就甜。这一带 1913 年才种下头一批葡萄，现在新南威尔士州的酿酒葡萄，55% 长在这儿。"
+   ],
+   "food": [
+    [
+     "番茄炒蛋盖饭",
+     "番茄酸、蛋软，它不抢，正好垫着。"
+    ],
+    [
+     "叉烧",
+     "蜜汁的甜跟它是一路的。"
+    ],
+    [
+     "红烧茄子",
+     "油多酱浓，软酒配软菜。"
+    ],
+    [
+     "火腿、奶酪拼盘",
+     "官网推荐配意大利冷盘，咸的一衬，李子味更甜。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-yellow-tail-chile-merlot",
+     "同名的智利版，6 瓶摊下来 36 元一瓶"
+    ],
+    [
+     "w-jacobs-creek-aoyi-merlot",
+     "也是澳洲梅洛，写明干红，不甜"
+    ],
+    [
+     "w-mouton-cadet",
+     "波尔多的，干，酸一点，配饭清爽"
+    ],
+    [
+     "w-yellow-tail-cabernet",
+     "同牌子，黑加仑味，涩多一点"
+    ]
+   ],
+   "label": [
+    [
+     "Merlot",
+     "梅洛，也有人译成美乐"
+    ],
+    [
+     "South Eastern Australia",
+     "东南澳，一大片跨州的产区名"
+    ],
+    [
+     "半干型",
+     "中文标上的甜度，介于干红和甜酒中间"
+    ],
+    [
+     "原产国",
+     "看这一行，才知道是澳洲版还是智利版"
+    ]
+   ],
+   "story": [
+    "这只袋鼠不光印在红酒上。2016 年 2 月，酒庄在美国卖起了黄尾牌的拉格啤酒。葡萄酒那头也没落下：2022 年 11 月，澳大利亚出口的葡萄酒里，大约 17% 是黄尾。"
+   ],
+   "src": [
+    [
+     "黄尾官网（梅洛）",
+     "https://www.yellowtailwine.com/wine/merlot/"
+    ],
+    [
+     "Trolley（英国超市比价）",
+     "https://www.trolley.co.uk/product/yellow-tail-merlot/SPZ500"
+    ],
+    [
+     "买购网（国内标价）",
+     "https://www.maigoo.com/news/529768.html"
+    ],
+    [
+     "维基百科：卡塞拉",
+     "https://en.wikipedia.org/wiki/Casella_Family_Brands"
+    ],
+    [
+     "维基百科：Riverina",
+     "https://en.wikipedia.org/wiki/Riverina"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "酒精度 13.5；熟李子、桑葚、香草、圣诞蛋糕似的甜香料，口感软滑；配意大利冷盘",
+    "https://www.yellowtailwine.com/wine/merlot/"
+   ],
+   [
+    "梅洛每 100 毫升含糖 0.8 克；没标年份的是几个年份兑的",
+    "https://www.yellowtailwine.com/en-au/faqs/"
+   ],
+   [
+    "75cl：乐购、莫里森、塞恩斯伯里、Waitrose 8.50 镑，阿斯达 7.50 镑（原价 8.50）；产地澳大利亚",
+    "https://www.trolley.co.uk/product/yellow-tail-merlot/SPZ500"
+   ],
+   [
+    "官方旗舰店“世界梅洛红葡萄酒 6 支”235 元，合 39.17 元，没写产地；京东上同叫“世界系列”的西拉标着智利进口，所以这个价没放进 ps；自营旗舰店“缤纷系列梅洛智利版”6 瓶 216 元，合 36 元",
+    "https://www.maigoo.com/news/529768.html"
+   ],
+   [
+    "BC 省 2026-09：13.99 加元，0.75 升",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "京东列有“澳大利亚进口 梅洛 半干型 750ml 单瓶”和“缤纷系列 梅洛 智利原瓶进口”，没显示价",
+    "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=%E9%BB%84%E5%B0%BE%E8%A2%8B%E9%BC%A0%EF%BC%88Yellow%20Tail%EF%BC%89"
+   ],
+   [
+    "2016 年 2 月在美国卖拉格啤酒；2022 年 11 月约占澳大利亚出口葡萄酒 17%",
+    "https://en.wikipedia.org/wiki/Casella_Family_Brands"
+   ],
+   [
+    "1913 年春 Hanwood 种下头一批，1916 年头一次采收；占新州酿酒葡萄 55%；出口超过一半",
+    "https://en.wikipedia.org/wiki/Riverina"
+   ],
+   [
+    "坐标、螺旋盖照 w-03 里西拉那款写的",
+    "https://en.wikipedia.org/wiki/Yenda,_New_South_Wales"
+   ]
+  ]
+ },
+ {
+  "id": "w-jacobs-creek-winemakers-selection",
+  "seq": null,
+  "zh": "杰卡斯 酿酒师臻选 西拉赤霞珠",
+  "short": "杰卡斯臻选",
+  "aka": [
+   "杰卡斯 酿酒师精选",
+   "杰卡斯 酿酒师臻选 西拉加本纳",
+   "杰卡斯 酿酒师 设拉子赤霞珠"
+  ],
+  "name": "Jacob's Creek Winemaker's Selection Shiraz Cabernet",
+  "maker": "Jacob's Creek",
+  "mz": "杰卡斯",
+  "reg": "au-southeastern",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "shape": "bordeaux",
+  "look": "aus",
+  "type": "au-basic",
+  "screw": 1,
+  "vin": 2024,
+  "y0": 2020,
+  "y1": 2025,
+  "geo": [
+   -34.58,
+   138.928
+  ],
+  "gr": [
+   "西拉",
+   "赤霞珠"
+  ],
+  "abv": "13–14",
+  "lev": [
+   3,
+   2.5,
+   3,
+   3
+  ],
+  "kw": [
+   "李子",
+   "黑莓",
+   "黑胡椒",
+   "摩卡"
+  ],
+  "depth": 4,
+  "now": {
+   "p": 68,
+   "c": "CNY",
+   "d": "2026-12-25",
+   "s": "京东杰卡斯自营旗舰店（买购网上看到的）",
+   "u": "https://www.maigoo.com/news/557704.html"
+  },
+  "ps": [
+   {
+    "p": 129,
+    "c": "CNY",
+    "d": "2026-12-25",
+    "s": "杰卡斯葡萄酒旗舰店（买购网上看到的）",
+    "u": "https://www.maigoo.com/news/557704.html"
+   },
+   {
+    "p": 86.33,
+    "c": "CNY",
+    "d": "2026-12-25",
+    "s": "杰卡斯葡萄酒旗舰店（买购网上看到的）",
+    "k": "整箱折单瓶",
+    "u": "https://www.maigoo.com/news/557704.html"
+   }
+  ],
+  "text": {
+   "one": "国内货架上常见的杰卡斯，西拉搭赤霞珠，自营店六十多块。",
+   "what": [
+    "杰卡斯是巴罗萨谷起家的老牌子，这个系列在国内铺得开。西拉给李子味和胡椒味，赤霞珠添一点涩。",
+    "“臻选”“精选”两种写法都有人卖，京东的标题还注明“新老版本随机混发”，收到的标跟图片不一样，先别急着退。"
+   ],
+   "money": [
+    "同一款酒，自营旗舰店单瓶 68 元，另一家旗舰店单瓶挂 129 元，6 瓶 518 元，合 86 元。差出快一倍，下单前多看一家。"
+   ],
+   "now": [
+    "这种酒装瓶就是给人马上喝的，2024 年份正在好时候，留到 2028 年就到头了，再放也放不出别的味道。"
+   ],
+   "get": "京东自营就有单瓶，要整箱去旗舰店。",
+   "nose": "李子和黑莓，晃两下有黑胡椒，隐约一点摩卡。",
+   "mouth": "不厚不薄，涩软，酸能托住果味，吃口菜再喝正合适。",
+   "end": "胡椒味点一下，干干净净地走。",
+   "cmp": "张裕解百纳是青椒、樱桃的路子，这瓶换成李子加胡椒，颜色深一点，酒劲大一截。涩和酸差不了多少。",
+   "land": [
+    "牌子得名的那条溪在巴罗萨谷，可瓶里的葡萄不一定是溪边长的。同牌子的平价款，标上写的是“东南澳”，好几处的葡萄兑在一起，为的是年年一个味。"
+   ],
+   "food": [
+    [
+     "回锅肉",
+     "豆瓣酱咸香，酒里的胡椒味跟得上。"
+    ],
+    [
+     "京酱肉丝",
+     "甜面酱配熟果子，吃着顺。"
+    ],
+    [
+     "烤羊肉串",
+     "孜然和西拉本来就合得来。"
+    ],
+    [
+     "牛肉披萨",
+     "芝士一裹，涩味就摸不着了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-jacobs-creek",
+     "经典款，同样两种葡萄，国外好找"
+    ],
+    [
+     "w-rawsons-retreat",
+     "也是西拉加赤霞珠，便宜十几块"
+    ],
+    [
+     "w-jacobs-creek-aoyi-shiraz-cabernet",
+     "自家澳意系列，标价高十几块"
+    ],
+    [
+     "w-penfolds-389",
+     "想喝厚的、涩的，往上走是它"
+    ]
+   ],
+   "label": [
+    [
+     "Winemaker's Selection",
+     "酿酒师挑的，是系列名，没有官方标准"
+    ],
+    [
+     "Shiraz Cabernet",
+     "西拉加赤霞珠，国内译成“西拉加本纳”"
+    ],
+    [
+     "干红",
+     "糖很少，喝着不甜"
+    ]
+   ],
+   "story": [
+    "1976 年，瓶子上头一回出现“杰卡斯”这个名字，里头装的是 1973 年份的西拉、赤霞珠加马尔贝克。你手里这瓶没了马尔贝克，西拉和赤霞珠还在。"
+   ],
+   "src": [
+    [
+     "买购网（杰卡斯标价）",
+     "https://www.maigoo.com/news/557704.html"
+    ],
+    [
+     "京东（杰卡斯商品名）",
+     "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=%E6%9D%B0%E5%8D%A1%E6%96%AF%EF%BC%88Jacob%27s%20Creek%EF%BC%89"
+    ],
+    [
+     "维基百科：杰卡斯",
+     "https://en.wikipedia.org/wiki/Jacob%27s_Creek_(wine)"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "酿酒师臻选西拉加本纳 750ml 单支：京东自营旗舰店 68 元，杰卡斯葡萄酒旗舰店 129 元；6 瓶装 518 元，合 86.33 元",
+    "https://www.maigoo.com/news/557704.html"
+   ],
+   [
+    "京东标题“酿酒师精选设拉子赤霞珠红葡萄酒 750mL 单支红酒新老版本随机混发”；跟“臻选”是不是一款没有明文，按名单算一款",
+    "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=%E6%9D%B0%E5%8D%A1%E6%96%AF%EF%BC%88Jacob%27s%20Creek%EF%BC%89"
+   ],
+   [
+    "酒精度没查到，13–14 是估的，照同牌子梅洛在新加坡标的 13.7 推",
+    "https://coldstorage.com.sg/product/jacobs-creek-australia-merlot-750ml"
+   ],
+   [
+    "味道按同类写的，参照同牌子经典款西拉赤霞珠",
+    "同类"
+   ],
+   [
+    "1976 年头一次用 Jacob’s Creek 的标，1973 年份西拉、赤霞珠、马尔贝克",
+    "https://en.wikipedia.org/wiki/Jacob%27s_Creek_(wine)"
+   ],
+   [
+    "同牌子梅洛标上的产区是 South Eastern Australia；臻选系列自己的产区没查到",
+    "https://coldstorage.com.sg/product/jacobs-creek-australia-merlot-750ml"
+   ],
+   [
+    "葡萄比例没查到",
+    "没查到"
+   ],
+   [
+    "年份几处商品页都没写，2024 和 2020 到 2025 是估的；螺旋盖按澳大利亚同类平价酒写的",
+    "没查到"
+   ]
+  ]
+ },
+ {
+  "id": "w-jacobs-creek-aoyi-merlot",
+  "seq": null,
+  "zh": "杰卡斯 澳意 梅洛",
+  "short": "杰卡斯澳意梅洛",
+  "aka": [
+   "杰卡斯 澳意系列 梅洛",
+   "杰卡斯 美乐"
+  ],
+  "name": "Jacob's Creek Merlot（澳意系列）",
+  "maker": "Jacob's Creek",
+  "mz": "杰卡斯",
+  "reg": "au-southeastern",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "shape": "bordeaux",
+  "look": "aus",
+  "type": "au-basic",
+  "screw": 1,
+  "vin": 2024,
+  "y0": 2020,
+  "y1": 2025,
+  "geo": [
+   -34.58,
+   138.928
+  ],
+  "gr": [
+   "梅洛"
+  ],
+  "abv": "13–14",
+  "lev": [
+   2.5,
+   2,
+   3,
+   3
+  ],
+  "kw": [
+   "黑樱桃",
+   "李子",
+   "香草"
+  ],
+  "depth": 3,
+  "now": {
+   "p": 68,
+   "c": "CNY",
+   "d": "2026-12-25",
+   "s": "京东杰卡斯自营旗舰店（买购网上看到的）",
+   "u": "https://www.maigoo.com/news/557704.html"
+  },
+  "ps": [
+   {
+    "p": 80.6,
+    "c": "CNY",
+    "d": "2026-12-25",
+    "s": "京东杰卡斯葡萄酒旗舰店（买购网上看到的）",
+    "u": "https://www.maigoo.com/news/557704.html"
+   },
+   {
+    "p": 82.83,
+    "c": "CNY",
+    "d": "2026-12-25",
+    "s": "京东杰卡斯葡萄酒旗舰店（买购网上看到的）",
+    "k": "整箱折单瓶",
+    "u": "https://www.maigoo.com/news/557704.html"
+   }
+  ],
+  "text": {
+   "one": "六十多块的澳洲梅洛，标着干红，怕涩又怕甜的人可以试。",
+   "what": [
+    "“澳意”是杰卡斯在国内用的系列名，除了这瓶梅洛，还有西拉加本纳和霞多丽。葡萄只写了梅洛一种，要的就是软。黄尾的梅洛留了糖，这瓶不留甜头。"
+   ],
+   "money": [
+    "自营旗舰店单瓶 68 元。另一家旗舰店单瓶 80.6 元，6 瓶倒要 497 元，合 83 元一瓶，整箱反而贵，买之前自己除一下。"
+   ],
+   "now": [
+    "梅洛涩少，存着也变不出什么，趁果子味鲜喝。2024 年份现在开正好，到 2027 年都好喝，2028 年前喝光。夏天冰一刻钟再倒。"
+   ],
+   "get": "京东自营单瓶、6 支装都在卖，过节常打“送礼”的标题，酒是同一款。",
+   "nose": "黑樱桃和李子，靠近了有一丝香草。",
+   "mouth": "软，水灵，像咬开一颗熟过头的李子，涩轻轻带过。",
+   "end": "樱桃味留一小会儿，嘴里不发干。",
+   "cmp": "拿路易亚都的黑皮诺对着喝：两瓶都不涩，黑皮诺更酸更透亮，这瓶颜色深，果子更熟，喝着更圆。",
+   "land": [
+    "同牌子在新加坡卖的梅洛，标上写的是东南澳，不限哪个村、哪座山。梅洛熟得早，在澳大利亚的太阳底下很快就甜够了，所以没有生青味，涩也软。"
+   ],
+   "food": [
+    [
+     "红烧肉",
+     "肥肉软，酒也软，李子味还能解点腻。"
+    ],
+    [
+     "香菇滑鸡",
+     "鸡肉嫩，挑不涩的酒才不打架。"
+    ],
+    [
+     "番茄牛腩",
+     "番茄的酸有它的果味接着。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-yellow-tail-merlot",
+     "也是澳洲梅洛，留了糖，更甜"
+    ],
+    [
+     "w-mouton-cadet",
+     "波尔多的，酸一点，樱桃味"
+    ],
+    [
+     "w-jacobs-creek-aoyi-shiraz-cabernet",
+     "同系列，多点胡椒味，也多点涩"
+    ]
+   ],
+   "label": [
+    [
+     "Merlot",
+     "梅洛，葡萄名"
+    ],
+    [
+     "Jacob's Creek",
+     "杰卡斯溪，巴罗萨谷里一条小溪"
+    ],
+    [
+     "澳意系列",
+     "国内用的中文系列名，不是产区"
+    ],
+    [
+     "干红",
+     "不甜的红酒，跟“半干”两码事"
+    ]
+   ],
+   "story": [
+    "杰卡斯 2002 年在酒庄开了访客中心，同时埋下一只时间胶囊，说好 2027 年挖出来。算下来，正好埋 25 年。"
+   ],
+   "src": [
+    [
+     "买购网（杰卡斯标价）",
+     "https://www.maigoo.com/news/557704.html"
+    ],
+    [
+     "京东（杰卡斯商品名）",
+     "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=%E6%9D%B0%E5%8D%A1%E6%96%AF%EF%BC%88Jacob%27s%20Creek%EF%BC%89"
+    ],
+    [
+     "Cold Storage（新加坡超市，同牌子梅洛）",
+     "https://coldstorage.com.sg/product/jacobs-creek-australia-merlot-750ml"
+    ],
+    [
+     "维基百科：杰卡斯",
+     "https://en.wikipedia.org/wiki/Jacob%27s_Creek_(wine)"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "澳意系列梅洛干红 750mL 单支：京东自营旗舰店 68 元；杰卡斯葡萄酒旗舰店 80.6 元，6 瓶 497 元，合 82.83 元",
+    "https://www.maigoo.com/news/557704.html"
+   ],
+   [
+    "京东列有澳意系列梅洛单支和六支装",
+    "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=%E6%9D%B0%E5%8D%A1%E6%96%AF%EF%BC%88Jacob%27s%20Creek%EF%BC%89"
+   ],
+   [
+    "新加坡卖的 Jacob’s Creek Merlot：13.7 度，黑樱桃、李子、淡香草，软，中等身子，产区东南澳；没写是不是澳意系列，味道照它写，算同类；价没写进来",
+    "https://coldstorage.com.sg/product/jacobs-creek-australia-merlot-750ml"
+   ],
+   [
+    "酒精度 13–14 是估的，照上面 13.7 推",
+    "https://coldstorage.com.sg/product/jacobs-creek-australia-merlot-750ml"
+   ],
+   [
+    "2002 年开访客中心，埋下计划 2027 年开启的时间胶囊",
+    "https://en.wikipedia.org/wiki/Jacob%27s_Creek_(wine)"
+   ],
+   [
+    "澳意系列还有西拉加本纳、霞多丽",
+    "https://www.maigoo.com/news/557704.html"
+   ],
+   [
+    "年份几处商品页都没写，2024 和 2020 到 2025 是估的；螺旋盖按澳大利亚同类平价酒写的",
+    "没查到"
+   ]
+  ]
+ },
+ {
+  "id": "w-jacobs-creek-aoyi-shiraz-cabernet",
+  "seq": null,
+  "zh": "杰卡斯 澳意 西拉加本纳",
+  "short": "澳意西拉加本纳",
+  "aka": [
+   "杰卡斯 澳意系列 西拉赤霞珠",
+   "杰卡斯 澳意 设拉子赤霞珠"
+  ],
+  "name": "Jacob's Creek Shiraz Cabernet（澳意系列）",
+  "maker": "Jacob's Creek",
+  "mz": "杰卡斯",
+  "reg": "au-southeastern",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "shape": "bordeaux",
+  "look": "aus",
+  "type": "au-basic",
+  "screw": 1,
+  "vin": 2024,
+  "y0": 2020,
+  "y1": 2025,
+  "geo": [
+   -34.58,
+   138.928
+  ],
+  "gr": [
+   "西拉",
+   "赤霞珠"
+  ],
+  "abv": "13–14",
+  "lev": [
+   3,
+   2.5,
+   3,
+   3
+  ],
+  "kw": [
+   "黑莓",
+   "李子",
+   "胡椒",
+   "香料"
+  ],
+  "depth": 4,
+  "now": {
+   "p": 85,
+   "c": "CNY",
+   "d": "2026-12-25",
+   "s": "京东杰卡斯葡萄酒旗舰店（买购网上看到的）",
+   "u": "https://www.maigoo.com/news/557704.html"
+  },
+  "ps": [],
+  "text": {
+   "one": "名字绕口，拆开就是西拉加赤霞珠，八十多块，不甜。",
+   "what": [
+    "“加本纳”是 Cabernet 的音译，指赤霞珠。西拉写在前头，按澳大利亚的规矩，说明它放得多。牌子是杰卡斯，“澳意”是国内用的系列名，不是地名。"
+   ],
+   "money": [
+    "旗舰店单瓶 85 元。自家“酿酒师臻选”也是这两种葡萄，自营店只要 68 元，图省钱可以直接买那瓶。"
+   ],
+   "now": [
+    "手里要是 2024 年份，2027 年底前开都合适，过了 2028 年就别留了。涩本来就少，不用倒出来醒，边吃边喝，杯子里自己会散开。"
+   ],
+   "get": "京东有单瓶和 6 瓶装，旗舰店发货。超市里碰上，先看中文背标写的系列。",
+   "nose": "黑莓、李子打头，胡椒味跟在后面，像刚磨的。",
+   "mouth": "果味是熟的，中等厚，涩像温吞的红茶，抿一下就过去了。",
+   "end": "一点香料的辛味，喝完想夹一筷子肉。",
+   "cmp": "跟黄尾袋鼠西拉对比，这瓶掺了赤霞珠，又按干红做，甜头少，涩多一点，胡椒味清楚一点。",
+   "land": [
+    "1847 年头一片葡萄种在杰卡斯溪边上，溪在巴罗萨谷。这瓶只标“澳洲”，没说是哪个山谷，喝的是大太阳晒熟的黑莓、李子味。"
+   ],
+   "food": [
+    [
+     "水煮牛肉",
+     "麻辣里头，熟果味能让嘴歇一歇。"
+    ],
+    [
+     "炭烤羊排",
+     "羊油重，胡椒味正好提一提。"
+    ],
+    [
+     "酱爆鸡丁",
+     "酱甜肉嫩，它不会盖过去。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-jacobs-creek-winemakers-selection",
+     "自家另一个系列，同样葡萄，便宜些"
+    ],
+    [
+     "w-yellow-tail-shiraz",
+     "单用西拉，带甜，更软"
+    ],
+    [
+     "w-penfolds-koonunga-hill",
+     "奔富的西拉赤霞珠，价高一档"
+    ],
+    [
+     "w-guigal-cotes-du-rhone",
+     "法国南边的，也有胡椒味，更厚"
+    ]
+   ],
+   "label": [
+    [
+     "Shiraz Cabernet",
+     "西拉加赤霞珠，放得多的写前头"
+    ],
+    [
+     "加本纳",
+     "赤霞珠的音译，黄尾那边译成“加本力”"
+    ],
+    [
+     "澳意系列",
+     "国内的系列名，还有梅洛和霞多丽"
+    ],
+    [
+     "原瓶进口",
+     "在国外装好瓶再运来的"
+    ]
+   ],
+   "story": [
+    "杰卡斯是靠出口做大的。1993 年拿过澳大利亚的年度出口商奖，维基百科说它卖到六十多个国家，八成左右的生意在国外，英国、新西兰和亚洲都是大主顾。"
+   ],
+   "src": [
+    [
+     "买购网（杰卡斯标价）",
+     "https://www.maigoo.com/news/557704.html"
+    ],
+    [
+     "京东（杰卡斯商品名）",
+     "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=%E6%9D%B0%E5%8D%A1%E6%96%AF%EF%BC%88Jacob%27s%20Creek%EF%BC%89"
+    ],
+    [
+     "维基百科：杰卡斯",
+     "https://en.wikipedia.org/wiki/Jacob%27s_Creek_(wine)"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "澳意系列西拉加本纳 750ml 1 瓶 85 元，杰卡斯葡萄酒旗舰店（京东标识）；酿酒师臻选西拉加本纳自营 68 元",
+    "https://www.maigoo.com/news/557704.html"
+   ],
+   [
+    "京东列有澳意系列西拉加本纳单瓶和 750ml×6",
+    "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=%E6%9D%B0%E5%8D%A1%E6%96%AF%EF%BC%88Jacob%27s%20Creek%EF%BC%89"
+   ],
+   [
+    "酒精度没查到，13–14 是估的，照同牌子梅洛 13.7 推",
+    "https://coldstorage.com.sg/product/jacobs-creek-australia-merlot-750ml"
+   ],
+   [
+    "味道按同类写的，参照同牌子经典款西拉赤霞珠",
+    "同类"
+   ],
+   [
+    "比例没查到",
+    "没查到"
+   ],
+   [
+    "1847 年溪边种下头一批葡萄；1993 年年度出口商；60 多个国家；约 80% 销售来自 50 多个出口市场；英国、新西兰、亚洲领先",
+    "https://en.wikipedia.org/wiki/Jacob%27s_Creek_(wine)"
+   ],
+   [
+    "年份几处商品页都没写，2024 和 2020 到 2025 是估的；螺旋盖按澳大利亚同类平价酒写的",
+    "没查到"
+   ]
+  ]
+ },
+ {
+  "id": "w-yellow-tail-up-shiraz",
+  "seq": null,
+  "zh": "黄尾袋鼠 UP 跃系列 西拉",
+  "short": "黄尾 UP 西拉",
+  "aka": [
+   "黄尾袋鼠 木塞款",
+   "黄尾袋鼠 跃系列"
+  ],
+  "name": "[yellow tail] UP Shiraz",
+  "maker": "Casella Family Brands",
+  "mz": "卡塞拉酒庄",
+  "reg": "au-southeastern",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "shape": "bordeaux",
+  "look": "aus",
+  "type": "au-basic",
+  "geo": [
+   -34.25,
+   146.171
+  ],
+  "gr": [
+   "西拉"
+  ],
+  "abv": "13.5–14.5",
+  "lev": [
+   3.5,
+   2.5,
+   2.5,
+   3.5
+  ],
+  "kw": [
+   "李子",
+   "黑莓",
+   "香草",
+   "黑胡椒"
+  ],
+  "depth": 4,
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2020,
+  "y1": 2025,
+  "now": {
+   "p": 102,
+   "c": "CNY",
+   "d": "2026-12-25",
+   "s": "京东黄尾袋鼠自营旗舰店（买购网上看到的）",
+   "k": "澳洲进口",
+   "u": "https://www.maigoo.com/news/529768.html"
+  },
+  "ps": [],
+  "text": {
+   "one": "黄尾往上走的一档，换了木塞，一百来块，送人比普通款体面。",
+   "what": [
+    "卡塞拉家的“跃系列”，商品名里写着“品质升级木塞封存”。普通黄尾是拧盖的，这瓶改用软木塞。葡萄还是西拉，标明澳洲进口，跟智利产的“缤纷系列”西拉别弄混。"
+   ],
+   "money": [
+    "自营旗舰店单瓶 102 元，同牌子的澳洲版普通西拉是 58.6 元。多出来的四十多块，看得见的是木塞和包装，酒里差多少，商家没细说。"
+   ],
+   "now": [
+    "木塞容易让人想存着，这个价位的西拉用不着。2024 年份现在就在好喝的时候，最晚留到 2028 年。放过头了，果子味会越来越淡。"
+   ],
+   "get": "京东自营有单瓶，送人还有西拉配混酿的双支礼盒。",
+   "nose": "熟李子、黑莓，加一点香草的甜香。",
+   "mouth": "比普通黄尾厚一点，涩也多一点，满口还是熟果子。",
+   "end": "一点黑胡椒味收尾，不长。",
+   "cmp": "吉佳乐世家的罗讷河谷红也有西拉，那瓶偏辛、偏干。这瓶走熟果子的路子，入口更软，酸更低。",
+   "land": [
+    "卡塞拉的老家 Riverina 夏天热，当地小镇 Hillston 一月（南半球的盛夏）白天平均最高 33 °C。西拉在这种天里熟得透，所以酒里多是熟李子、黑莓的味道。"
+   ],
+   "food": [
+    [
+     "酱大骨",
+     "酱香重，它比普通黄尾厚，压得住。"
+    ],
+    [
+     "辣子鸡",
+     "别冰太过，果味能缓一缓辣。"
+    ],
+    [
+     "烤牛肋条",
+     "焦边和胡椒味是一家的。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-yellow-tail-shiraz",
+     "普通款，拧盖，便宜四十来块"
+    ],
+    [
+     "w-jacobs-creek-double-barrel-shiraz",
+     "也是澳洲西拉，产自巴罗萨"
+    ],
+    [
+     "w-peter-lehmann-barossan",
+     "巴罗萨西拉，卡塞拉家自己的庄"
+    ],
+    [
+     "w-guigal-cotes-du-rhone",
+     "法国路子，辛一些，配饭好使"
+    ]
+   ],
+   "label": [
+    [
+     "UP",
+     "中文叫“跃系列”，比普通黄尾高一档"
+    ],
+    [
+     "木塞封存",
+     "要用开瓶器，普通款一拧就开"
+    ],
+    [
+     "Shiraz",
+     "西拉，也写成设拉子"
+    ],
+    [
+     "澳洲进口",
+     "智利产的那几个系列不会写这四个字"
+    ]
+   ],
+   "story": [
+    "卡塞拉靠黄尾做大，后来陆续收了些老酒庄，2016 年 7 月从保乐力加手里买下了路斯格兰的 Morris。2022 年 11 月又反过来，把 35 处产业、大约 7,000 公顷地卖给了一家加拿大养老金机构。"
+   ],
+   "src": [
+    [
+     "买购网（国内标价）",
+     "https://www.maigoo.com/news/529768.html"
+    ],
+    [
+     "京东（跃系列的商品名）",
+     "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=%E9%BB%84%E5%B0%BE%E8%A2%8B%E9%BC%A0%EF%BC%88Yellow%20Tail%EF%BC%89"
+    ],
+    [
+     "维基百科：卡塞拉",
+     "https://en.wikipedia.org/wiki/Casella_Family_Brands"
+    ],
+    [
+     "维基百科：Riverina",
+     "https://en.wikipedia.org/wiki/Riverina"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "自营旗舰店“UP【品质升级木塞封存】跃系列西拉 750ml 单瓶 澳洲进口”102 元；普通西拉澳洲版单支 58.6 元",
+    "https://www.maigoo.com/news/529768.html"
+   ],
+   [
+    "京东列有 UP 跃系列西拉 750ml，还有“西拉红×1+混酿红×1”双支手提礼盒",
+    "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=%E9%BB%84%E5%B0%BE%E8%A2%8B%E9%BC%A0%EF%BC%88Yellow%20Tail%EF%BC%89"
+   ],
+   [
+    "度数没查到，13.5–14.5 是照同牌子西拉 13.5 和澳洲同价位西拉估的",
+    "估的"
+   ],
+   [
+    "味道按同类写的，没查到这一款的描述",
+    "同类"
+   ],
+   [
+    "年份没查到，2024 和 2020 到 2025 是估的",
+    "估的"
+   ],
+   [
+    "2016 年 7 月从 Pernod Ricard Winemakers 收购 Morris of Rutherglen；2022 年 11 月卖约 7,000 公顷、35 处产业给加拿大 PSP；Peter Lehmann（2014 年）见于参考文献标题",
+    "https://en.wikipedia.org/wiki/Casella_Family_Brands"
+   ],
+   [
+    "Hillston 一月日均最高 33.2 °C",
+    "https://en.wikipedia.org/wiki/Riverina"
+   ]
+  ]
+ },
+ {
+  "id": "w-lindemans-bin-45",
+  "seq": null,
+  "zh": "利达民 Bin 45 赤霞珠",
+  "short": "利达民 45",
+  "aka": [
+   "利达民 45 号",
+   "林德曼 Bin 45"
+  ],
+  "name": "Lindeman's Bin 45 Cabernet Sauvignon",
+  "maker": "Lindeman's",
+  "mz": "利达民",
+  "reg": "au-southeastern",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "赤霞珠"
+  ],
+  "abv": "12.5",
+  "lev": [
+   3,
+   3,
+   3,
+   2
+  ],
+  "kw": [
+   "黑加仑",
+   "黑莓",
+   "巧克力",
+   "薄荷"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "aus",
+  "screw": 1,
+  "vin": 2024,
+  "y0": 2020,
+  "y1": 2025,
+  "type": "au-basic",
+  "now": {
+   "p": 3.99,
+   "c": "USD",
+   "d": "2026-12-25",
+   "s": "ABC Fine Wine & Spirits（美国佛州连锁）",
+   "tx": 0,
+   "u": "https://abcfws.com/lindemans-bin-45-cabernet-sauvignon/578105"
+  },
+  "ps": [
+   {
+    "p": 11.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "tx": 0,
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   }
+  ],
+  "text": {
+   "one": "利达民编号系列里的赤霞珠，不甜，酒劲不大，带点薄荷凉味。",
+   "what": [
+    "利达民 1843 年就在猎人谷种葡萄了，Bin 系列是它的日常酒，一个号码一种葡萄，45 号归赤霞珠。酒精度 12.5，在动不动 14 度的澳洲红酒里算轻的。"
+   ],
+   "money": [
+    "美国佛罗里达的连锁酒铺只标 3.99 美元，加拿大 BC 省要 11.99 加元，都是没含税的 750 毫升。两边差出一倍多，3.99 算是低的，别拿它当行情。"
+   ],
+   "now": [
+    "2024 年份正是喝它的时候，最晚留到 2028 年，再往后果味就淡了。开瓶倒上就能喝，天热放冰箱门上冰一刻钟，薄荷味会更清楚。"
+   ],
+   "get": "国内难找，京东上利达民见得到的是霞多丽。美国、加拿大的店里有。",
+   "nose": "黑加仑、深色莓果，夹着一丝薄荷和巧克力。",
+   "mouth": "一点不甜，不厚不薄，涩能觉出来，可不扎。",
+   "end": "薄荷的凉味飘一下，巧克力味垫底。",
+   "cmp": "跟红魔鬼赤霞珠是一个段位：都不甜，涩和酸差不多。红魔鬼青椒味重，它换成薄荷，酒劲再小一点。",
+   "land": [
+    "老葡萄园在猎人谷的 Gresford，16 公顷，早没了。现在的葡萄园在南澳的巴罗萨、库纳瓦拉、帕史维，还有维多利亚州内陆的 Karadoc。库纳瓦拉的赤霞珠，薄荷味是出了名的。"
+   ],
+   "food": [
+    [
+     "青椒肉丝",
+     "赤霞珠自己也带点青椒味，一碰就对上。"
+    ],
+    [
+     "葱爆羊肉",
+     "羊肉有点膻，薄荷凉味正好清口。"
+    ],
+    [
+     "牛肉汉堡",
+     "肉饼的油配它刚好，不用讲究。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-casillero-cabernet",
+     "智利的赤霞珠，国内到处有"
+    ],
+    [
+     "w-yellow-tail-cabernet",
+     "也是东南澳，留了糖，更软"
+    ],
+    [
+     "w-wolf-blass-yellow-cabernet",
+     "南澳的赤霞珠，国内好找些"
+    ],
+    [
+     "w-wynns-black-label",
+     "库纳瓦拉的赤霞珠，正经往上走一步"
+    ]
+   ],
+   "label": [
+    [
+     "Bin 45",
+     "酒窖格子的编号，后来当了酒名"
+    ],
+    [
+     "Lindeman’s",
+     "创始人林德曼医生的姓"
+    ],
+    [
+     "Cabernet Sauvignon",
+     "赤霞珠"
+    ],
+    [
+     "South Eastern Australia",
+     "东南澳，可以跨州兑酒的大产区"
+    ]
+   ],
+   "story": [
+    "创始人 Henry John Lindeman 是位医生。1843 年，他在猎人谷的帕特森河边种下葡萄，给园子起名 Cawarra。京东上那款利达民“卡瓦拉”霞多丽，用的就是这个园子的名字。",
+    "同一个系列里，名气大的是 65 号霞多丽。1993 年，澳大利亚出口的白葡萄酒里数它卖得多。"
+   ],
+   "src": [
+    [
+     "ABC Fine Wine（价、度数、味道）",
+     "https://abcfws.com/lindemans-bin-45-cabernet-sauvignon/578105"
+    ],
+    [
+     "维基百科：利达民",
+     "https://en.wikipedia.org/wiki/Lindeman's"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "750 毫升 3.99 美元，标着有货；酒精度 12.5；深色浆果、黑加仑，淡淡的巧克力和薄荷；中等到饱满；甜度标 Very Dry",
+    "https://abcfws.com/lindemans-bin-45-cabernet-sauvignon/578105"
+   ],
+   [
+    "BC 省 2026-09：11.99 加元，0.75 升",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "1843 年 Henry John Lindeman 医生在 Gresford 的 Cawarra 种葡萄，40 英亩（16 公顷），原来的园子已不存在；现在的园子在巴罗萨、库纳瓦拉、帕史维和 Karadoc；1993 年 Bin 65 是澳大利亚出口第一的白葡萄酒",
+    "https://en.wikipedia.org/wiki/Lindeman's"
+   ],
+   [
+    "名单说京东有卖：打开那一页，利达民只有一款卡瓦拉霞多丽，没有 Bin 45",
+    "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=LINDEMANS"
+   ],
+   [
+    "国内标价没查到；利达民官网两个页面都打开了，没有度数和味道",
+    "没查到"
+   ],
+   [
+    "年份几处都没写，2024 和 2020 到 2025 是估的；螺旋盖按同类写的",
+    "估的"
+   ],
+   [
+    "“库纳瓦拉赤霞珠常有薄荷味”“Bin 是酒窖格子编号”是按同类一般说法写的",
+    "同类"
+   ]
+  ]
+ },
+ {
+  "id": "w-jacobs-creek-aojin-cabernet",
+  "seq": null,
+  "zh": "杰卡斯 澳金 赤霞珠",
+  "short": "杰卡斯澳金",
+  "aka": [
+   "杰卡斯 澳金系列 赤霞珠",
+   "杰卡斯 澳金 加本纳"
+  ],
+  "name": "Jacob's Creek Cabernet Sauvignon（澳金系列）",
+  "maker": "Jacob's Creek",
+  "mz": "杰卡斯",
+  "reg": "au-southeastern",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "shape": "bordeaux",
+  "look": "aus",
+  "type": "au-basic",
+  "screw": 1,
+  "vin": 2024,
+  "y0": 2020,
+  "y1": 2025,
+  "geo": [
+   -34.58,
+   138.928
+  ],
+  "gr": [
+   "赤霞珠"
+  ],
+  "abv": "12.5–14",
+  "lev": [
+   3.5,
+   3,
+   3,
+   3
+  ],
+  "kw": [
+   "黑加仑",
+   "黑莓",
+   "薄荷",
+   "雪松"
+  ],
+  "depth": 4,
+  "now": {
+   "p": 109,
+   "c": "CNY",
+   "d": "2026-12-25",
+   "s": "京东杰卡斯葡萄酒旗舰店（买购网上看到的）",
+   "u": "https://www.maigoo.com/news/557704.html"
+  },
+  "ps": [],
+  "text": {
+   "one": "杰卡斯里一百出头的赤霞珠，比自家六十多块的几款涩一点、厚一点。",
+   "what": [
+    "只标赤霞珠一种葡萄，黑加仑味更直接，涩也明显些。“澳金”是国内用的系列名，同系列还有一款梅洛，别拿错。"
+   ],
+   "money": [
+    "旗舰店单瓶 109 元。同系列的梅洛，两瓶装 258 元，合 129 元一瓶，6 瓶装 734 元，合 122 元。按这个标价，赤霞珠倒是便宜的那个。"
+   ],
+   "now": [
+    "赤霞珠比梅洛经放，可这个价位也就放三四年。2024 年份现在喝刚好，拖过 2028 年，黑加仑味就淡了。嫌涩，倒出来搁半小时。"
+   ],
+   "get": "卖的店不多，杰卡斯葡萄酒旗舰店有单瓶。",
+   "nose": "黑加仑、黑莓，澳洲赤霞珠常有的那点薄荷味，再加一点木头香。",
+   "mouth": "熟黑果的味道，涩细滑，比梅洛明显一点，酸不抢。",
+   "end": "像嚼过黑加仑的皮，嘴里微微发紧。",
+   "cmp": "蒙特斯欧法赤霞珠比它稠，咖啡、烟熏味也重。澳金薄一点，酒劲小一点，喝的主要是果子味。",
+   "land": [
+    "赤霞珠皮厚、熟得晚，天不够热就一股青椒味。澳大利亚日头足，熟透不难，所以这瓶闻着多是黑加仑，青椒味少。"
+   ],
+   "food": [
+    [
+     "煎牛排",
+     "肉汁把涩泡软，黑加仑味就出来了。"
+    ],
+    [
+     "萝卜炖牛腩",
+     "炖得烂，汤头厚，它顶得住。"
+    ],
+    [
+     "卤鸭腿",
+     "卤味咸香，薄荷味清一清口。"
+    ],
+    [
+     "硬一点的奶酪",
+     "奶味裹住涩，越嚼越香。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-casillero-cabernet",
+     "智利的，便宜，青椒味多"
+    ],
+    [
+     "w-montes-alpha-cabernet",
+     "更厚更浓，有咖啡味"
+    ],
+    [
+     "w-yellow-tail-cabernet",
+     "澳洲的，留了糖，更软"
+    ],
+    [
+     "w-wolf-blass-yellow-cabernet",
+     "南澳赤霞珠，另一个大牌子"
+    ]
+   ],
+   "label": [
+    [
+     "Cabernet Sauvignon",
+     "赤霞珠，有时译成加本纳"
+    ],
+    [
+     "澳金系列",
+     "国内用的系列名，不是产区，也不是等级"
+    ],
+    [
+     "干红",
+     "不甜的红酒"
+    ],
+    [
+     "Jacob's Creek",
+     "溪流的名字，1976 年起当酒牌子用"
+    ]
+   ],
+   "story": [
+    "看网球的多半见过这牌子。2006 年起它赞助澳大利亚网球公开赛，2012 到 2014 年请阿加西拍电视广告，2015 年换成德约科维奇。再早几年，它赞助的是自行车赛，2005 年才停。"
+   ],
+   "src": [
+    [
+     "买购网（杰卡斯标价）",
+     "https://www.maigoo.com/news/557704.html"
+    ],
+    [
+     "ABC Fine Wine（同牌子经典款赤霞珠）",
+     "https://abcfws.com/jacobs-creek-classic-cabernet-sauvignon-red-wine/478405"
+    ],
+    [
+     "维基百科：杰卡斯",
+     "https://en.wikipedia.org/wiki/Jacob%27s_Creek_(wine)"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "澳金系列赤霞珠 750ml×1 瓶 109 元，杰卡斯葡萄酒旗舰店（京东标识）；澳金梅洛 2 瓶 258 元、6 瓶 734 元",
+    "https://www.maigoo.com/news/557704.html"
+   ],
+   [
+    "酒精度没查到，12.5–14 是估的：同牌子经典款赤霞珠在美国标 12.5，梅洛在新加坡标 13.7",
+    "https://abcfws.com/jacobs-creek-classic-cabernet-sauvignon-red-wine/478405"
+   ],
+   [
+    "同牌子经典款赤霞珠：深色果味、涩细滑、中等身子、干型；澳金的味道参照它，按同类写的",
+    "https://abcfws.com/jacobs-creek-classic-cabernet-sauvignon-red-wine/478405"
+   ],
+   [
+    "京东那一页的杰卡斯商品里没见到澳金系列",
+    "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=%E6%9D%B0%E5%8D%A1%E6%96%AF%EF%BC%88Jacob%27s%20Creek%EF%BC%89"
+   ],
+   [
+    "2006 年起赞助澳网；2012–2014 年阿加西；2015 年起德约科维奇；2005 年结束对 Tour Down Under（自行车赛）的赞助；1976 年头一次用这个名字",
+    "https://en.wikipedia.org/wiki/Jacob%27s_Creek_(wine)"
+   ],
+   [
+    "年份几处商品页都没写，2024 和 2020 到 2025 是估的；螺旋盖按澳大利亚同类平价酒写的",
+    "没查到"
+   ]
+  ]
+ },
+ {
+  "id": "w-penfolds-2",
+  "seq": null,
+  "zh": "奔富 Bin 2",
+  "short": "奔富 Bin 2",
+  "aka": [
+   "奔富 Bin 2 设拉子玛塔罗",
+   "奔富 2",
+   "奔富 BIN2"
+  ],
+  "name": "Penfolds Bin 2 Shiraz Mataro",
+  "maker": "Penfolds",
+  "mz": "奔富",
+  "reg": "au-sa",
+  "cls": "",
+  "rk": [],
+  "tier": "常见",
+  "gr": [
+   "西拉",
+   "慕合怀特"
+  ],
+  "pct": [
+   86,
+   14
+  ],
+  "pctv": "2019 年份",
+  "abv": "14.5",
+  "lev": [
+   4,
+   3,
+   3,
+   4
+  ],
+  "kw": [
+   "桑葚",
+   "黑李子",
+   "橄榄",
+   "咸肉",
+   "无花果"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "aus",
+  "screw": 1,
+  "vin": 2019,
+  "y0": 2015,
+  "y1": 2023,
+  "type": "shiraz",
+  "win": [
+   2,
+   8
+  ],
+  "winb": "酒庄",
+  "now": {
+   "p": 310,
+   "c": "CNY",
+   "d": "2026-12-25",
+   "s": "奔富官方旗舰店（买购网上看到的）",
+   "k": "行货",
+   "u": "https://www.maigoo.com/news/529767.html"
+  },
+  "ps": [
+   {
+    "p": 248,
+    "c": "CNY",
+    "d": "2026-12-25",
+    "s": "奔富官方旗舰店（买购网上看到的）",
+    "k": "整箱折单瓶",
+    "u": "https://www.maigoo.com/news/529767.html"
+   }
+  ],
+  "text": {
+   "one": "奔富带编号的酒里价低的一款，西拉掺玛塔罗，果味底下藏着咸鲜。",
+   "what": [
+    "2019 年份西拉 86%，玛塔罗 14%。玛塔罗就是慕合怀特，涩重，带点肉味，掺一点进去，就不光是甜熟的果子。酒在新旧橡木桶里放了 9 个月，法国桶、美国桶都有。"
+   ],
+   "money": [
+    "官方旗舰店的行货，单瓶链接标 310 元；同一家的 6 瓶装 1,488 元，两瓶装 496 元，合下来都是 248 元。一回买两瓶，每瓶省 60 块上下。"
+   ],
+   "now": [
+    "酒庄给 2019 年份写的是喝到 2027 年，最顺口的几年已经过去，手里有就趁早开。买更新的年份，从标上那年往后数八年当期限。放过头，桑葚味退了，只剩咸肉和皮革味。"
+   ],
+   "get": "官方旗舰店有单瓶、双支和整箱。跟 Bin 8 配的双支礼盒，京东 10 月卖过 438 元。",
+   "nose": "桑葚、黑李子，底下有腌牛肉和橄榄拌番茄的咸香。",
+   "mouth": "滑，涩很细，喝着喝着冒出新鲜无花果的味道。",
+   "end": "咸鲜味收尾，14.5 度的热劲慢慢上来。",
+   "cmp": "比奔富 389 轻一档，涩也松，没那么多椰子、巧克力的木头味。想知道奔富什么路数，又不想一上来就厚重，先开它。",
+   "land": [
+    "酒庄讲 2019 年的天气，提到四个地方：巴罗萨谷、麦克拉伦谷、拉顿布里、帕史维，都在南澳。前两个热，出熟果子；后两个靠南，凉一些，酸留得住。"
+   ],
+   "food": [
+    [
+     "潮汕牛肉丸",
+     "肉香配沙茶，正接上它的咸鲜。"
+    ],
+    [
+     "黑椒羊排",
+     "羊味重，玛塔罗那点野味不怕它。"
+    ],
+    [
+     "梅菜扣肉",
+     "梅菜咸里带甜，跟橄榄味像一家的。"
+    ],
+    [
+     "腊肠煲仔饭",
+     "腊味油润，熟果子在旁边解腻。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-penfolds-koonunga-hill",
+     "自家更便宜的，西拉加赤霞珠"
+    ],
+    [
+     "w-penfolds-8",
+     "编号挨得近，换成赤霞珠来搭"
+    ],
+    [
+     "w-penfolds-389",
+     "涩和厚都往上加，能放二十年"
+    ],
+    [
+     "w-guigal-cotes-du-rhone",
+     "法国罗讷的，胡椒味多，便宜不少"
+    ]
+   ],
+   "label": [
+    [
+     "Bin 2",
+     "编号，不是等级，也不是第二名"
+    ],
+    [
+     "Shiraz Mataro",
+     "西拉加玛塔罗，多的写前头"
+    ],
+    [
+     "Mataro",
+     "慕合怀特的旧名，可能来自西班牙小城马塔罗"
+    ],
+    [
+     "Australian Release",
+     "官网上标的，说明是澳大利亚版"
+    ]
+   ],
+   "story": [
+    "Bin 2 是 1960 年推出的，那会儿走的路子叫“澳大利亚勃艮第”，借了个法国地名，瓶里可没有勃艮第的黑皮诺。1970 年代澳大利亚人改喝白葡萄酒，它在本地就停产了。",
+    "玛塔罗也倒过霉。1980 年代澳大利亚政府出钱拔葡萄藤，不少老藤给刨了；到 90 年代，它跟西拉、歌海娜掺着酿的酒受欢迎，才缓过来。"
+   ],
+   "src": [
+    [
+     "奔富官网（2019 年份）",
+     "https://www.penfolds.com/zh-cn/bin-2-shiraz-mataro-2019-8045273.html"
+    ],
+    [
+     "买购网（奔富标价）",
+     "https://www.maigoo.com/news/529767.html"
+    ],
+    [
+     "什么值得买（双支礼盒）",
+     "https://wiki.smzdm.com/p/eg5y09y/"
+    ],
+    [
+     "维基百科：慕合怀特",
+     "https://en.wikipedia.org/wiki/Mourv%C3%A8dre"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2019 年份：设拉子 86%、马塔罗 14%，14.5 度，法国和美国橡木桶（新旧都有）9 个月，螺旋盖，适饮“现在至 2027”；桑葚、黑李子、腌牛肉、橄榄番茄酱、榅桲酱、白无花果，涩细滑",
+    "https://www.penfolds.com/zh-cn/bin-2-shiraz-mataro-2019-8045273.html"
+   ],
+   [
+    "1960 年头一次推出，1970 年代因为白葡萄酒流行在澳大利亚停产，原来是 Australian Burgundy 风格；天气部分提到巴罗萨谷、麦克拉伦谷、拉顿布里、帕史维",
+    "https://www.penfolds.com/zh-cn/bin-2-shiraz-mataro-2019-8045273.html"
+   ],
+   [
+    "适饮头一个数 2 是按上市时间推的，第 8 年是酒庄写的 2027",
+    "https://www.penfolds.com/zh-cn/bin-2-shiraz-mataro-2019-8045273.html"
+   ],
+   [
+    "官方旗舰店“BIN2 红酒正品行货”310 元，没写规格；同店礼盒 620 元、整箱 1,860 元，都是 310 的整倍数，按单瓶算。另有 6 支 1,488 元、双支 496 元，都合 248 元",
+    "https://www.maigoo.com/news/529767.html"
+   ],
+   [
+    "Bin 2 加 Bin 8 双支礼盒，京东 10 月 17 日 438 元",
+    "https://wiki.smzdm.com/p/eg5y09y/"
+   ],
+   [
+    "官网中文页、英国页列的都是 2019 年份；更新的年份没查到，y1 写 2023、y0 写 2015 是估的",
+    "https://www.penfolds.com/zh-cn/wines/varietals/red-wine"
+   ],
+   [
+    "Mataro 可能来自加泰罗尼亚的 Mataró；1980 年代政府拔藤；1990 年代因 GSM 混酿重新受看重；涩重，有野味",
+    "https://en.wikipedia.org/wiki/Mourv%C3%A8dre"
+   ],
+   [
+    "Bin 389 是 1960 年代推出的",
+    "https://en.wikipedia.org/wiki/Penfolds"
+   ]
+  ]
+ }
+]

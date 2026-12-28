@@ -1,0 +1,2093 @@
+[
+ {
+  "id": "w-clarendon-hills",
+  "seq": null,
+  "zh": "克拉伦登山 莉安德拉 西拉",
+  "short": "克拉伦登山",
+  "aka": [
+   "克拉伦敦山",
+   "克拉伦登山酒庄",
+   "Liandra"
+  ],
+  "name": "Clarendon Hills Liandra Syrah",
+  "maker": "Clarendon Hills",
+  "mz": "克拉伦登山",
+  "reg": "au-mclaren",
+  "cls": "",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "西拉"
+  ],
+  "abv": "14–14.5",
+  "lev": [
+   4,
+   3,
+   3.5,
+   3.5
+  ],
+  "kw": [
+   "李子",
+   "烟熏",
+   "皮革",
+   "红茶"
+  ],
+  "depth": 4,
+  "shape": "burgundy",
+  "look": "aus",
+  "screw": 0,
+  "vin": 2020,
+  "y0": 2008,
+  "y1": 2020,
+  "type": "shiraz",
+  "now": {
+   "p": 65,
+   "c": "AUD",
+   "v": 2020,
+   "d": "2026-12-25",
+   "s": "酒庄官网",
+   "u": "https://clarendonhills.com.au/product/2020-clarendon-hills-liandra-syrah/"
+  },
+  "text": {
+   "one": "一瓶只装一块地的西拉，65 澳元，闻着有花香和煎培根味。",
+   "what": [
+    "酒庄在阿德莱德以南四十来公里的克拉伦登。它的招牌做法是一瓶只用一块园子、一种葡萄，光西拉就分出八款。",
+    "莉安德拉是其中一块园子的名字。头牌星光园在拍卖行兰顿的榜上排第二档，那张榜专排澳大利亚的酒，莉安德拉没上榜。"
+   ],
+   "money": [
+    "官网 2020 年份 65 澳元。星光园同一年份 500 澳元，两块园子都在布莱维特泉这一片，差价抵得上六瓶多莉安德拉。"
+   ],
+   "now": [
+    "2020 年份开了就能喝，再等一两年更顺，2027 到 2032 年正是时候，别留过 2035 年。装瓶时没过滤，瓶底有渣不稀奇，先把瓶子立半天，再慢慢倒。"
+   ],
+   "get": "酒庄官网有卖。同家好几款西拉，认准 Liandra 这个词。",
+   "nose": "花香先出来，接着是煎培根的油香、皮革和烤肉味。",
+   "mouth": "滑，李子里带点橘子的酸味，涩软，有红茶和茴香的味道。",
+   "end": "茴香和茶味留在后头，不发甜。",
+   "cmp": "吉佳乐世家的罗讷河谷红也有这股咸鲜气。莉安德拉再厚半档，酸也多一点，没那么多胡椒味，多了培根和红茶。",
+   "land": [
+    "园子在布莱维特泉，海拔 230 米，坡朝南到东南。澳大利亚在南半球，朝南晒得少，果子不容易熟过头。沙土里混着铁矿石和石英，存不住水。"
+   ],
+   "food": [
+    [
+     "培根卷芦笋",
+     "它自己就有培根味，凑到一块儿更香。"
+    ],
+    [
+     "烧鹅",
+     "皮脆油多，李子味正好顶替酸梅酱。"
+    ],
+    [
+     "茶树菇炒牛肉",
+     "菌子和茶香都跟酒里那点红茶味对路。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-darenberg-dead-arm",
+     "同在麦克拉伦谷，更涩更壮"
+    ],
+    [
+     "w-two-hands-angels-share",
+     "同产区，更便宜，涩也轻"
+    ],
+    [
+     "w-guigal-cotes-du-rhone",
+     "法国的，也有咸鲜味，好买得多"
+    ]
+   ],
+   "label": [
+    [
+     "Liandra",
+     "莉安德拉，园子的名字"
+    ],
+    [
+     "Syrah",
+     "西拉。澳大利亚多半写 Shiraz，它用法国的写法"
+    ],
+    [
+     "Clarendon Hills",
+     "克拉伦登山，酒庄名，取自克拉伦登这个地方"
+    ]
+   ],
+   "story": [
+    "1990 年，罗曼·布拉塔修克开了这家酒庄，同年在布莱维特泉找到了后来叫星光园的那块老西拉。一块地装一瓶，那时候在当地还少见。"
+   ],
+   "src": [
+    [
+     "酒庄官网：莉安德拉 2020",
+     "https://clarendonhills.com.au/product/2020-clarendon-hills-liandra-syrah/"
+    ],
+    [
+     "酒庄官网：来历和各款标价",
+     "https://www.clarendonhills.com.au/"
+    ],
+    [
+     "维基百科：克拉伦登山",
+     "https://en.wikipedia.org/wiki/Clarendon_Hills_(wine)"
+    ],
+    [
+     "兰顿第八版名单",
+     "https://www.jcfinewines.au/blogs/news/introducing-the-8th-edition-of-langtons-classification"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "莉安德拉 2020 年份 65 澳元；页面没写瓶子大小，按 750 毫升算",
+    "https://clarendonhills.com.au/product/2020-clarendon-hills-liandra-syrah/"
+   ],
+   [
+    "布莱维特泉，海拔 230 米，朝南至东南，沙质土混铁矿石、石英、页岩；法国桶 18 个月，1 到 5 年的桶；不下胶不过滤；花香、培根、皮革、烤肉、山红橘、李子、红茶、茴香。树龄同一页写了 50 年和 25 年两种，正文没用",
+    "https://clarendonhills.com.au/product/2020-clarendon-hills-liandra-syrah/"
+   ],
+   [
+    "1990 年 Roman Bratasiuk 创立，同年找到 Astralis 园；Astralis 2020 年份 500 澳元",
+    "https://www.clarendonhills.com.au/"
+   ],
+   [
+    "离阿德莱德约 40 公里；只做单一园、单一葡萄，当时少见；八款西拉",
+    "https://en.wikipedia.org/wiki/Clarendon_Hills_(wine)"
+   ],
+   [
+    "Astralis 在兰顿第八版第二档；莉安德拉不在榜上",
+    "https://www.jcfinewines.au/blogs/news/introducing-the-8th-edition-of-langtons-classification"
+   ],
+   [
+    "酒精度 14–14.5 是估的，官网没写",
+    ""
+   ],
+   [
+    "y0 写 2008 年份是照官网还在卖的星光园老年份估的",
+    "https://www.clarendonhills.com.au/"
+   ],
+   [
+    "中文名“莉安德拉”“星光园”是自译，国内通行叫法没查到",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-mollydooker-boxer",
+  "seq": null,
+  "zh": "左撇子 拳击手 西拉",
+  "short": "左撇子拳击手",
+  "aka": [
+   "莫里杜克",
+   "莫利杜克",
+   "Mollydooker"
+  ],
+  "name": "Mollydooker The Boxer Shiraz",
+  "maker": "Mollydooker",
+  "mz": "左撇子酒庄",
+  "reg": "au-sa",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "西拉"
+  ],
+  "abv": "15.5–16",
+  "lev": [
+   4.5,
+   2.5,
+   2.5,
+   5
+  ],
+  "kw": [
+   "李子",
+   "摩卡",
+   "甘草",
+   "烤木头"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "aus",
+  "screw": 1,
+  "vin": 2025,
+  "y0": 2016,
+  "y1": 2025,
+  "type": "shiraz",
+  "now": {
+   "p": 33,
+   "c": "AUD",
+   "v": 2025,
+   "d": "2026-12-25",
+   "s": "酒庄官网",
+   "u": "https://mollydookerwines.com.au/shop-wines/the-boxer-2025/"
+  },
+  "ps": [
+   {
+    "p": 28.99,
+    "c": "USD",
+    "d": "2026-12-25",
+    "s": "ABC Fine Wine & Spirits（美国佛州连锁）",
+    "u": "https://abcfws.com/mollydooker-the-boxer-shiraz/712605",
+    "tx": 0
+   },
+   {
+    "p": 35.99,
+    "c": "CAD",
+    "v": 2019,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "15.5 度的浓西拉，两个左撇子开的酒庄，喝之前还得盖上盖子使劲摇。",
+   "what": [
+    "酒庄在麦克拉伦谷，拳击手是它家的一款西拉。葡萄来自麦克拉伦谷和兰好乐溪两处，都在南澳。",
+    "发酵和存放都用美国橡木桶，新桶占 36%，剩下的用过一两年。美国桶给的是摩卡和烤木头味。"
+   ],
+   "money": [
+    "官网 2025 年份 33 澳元，美国店里 28.99 美元，没含税。自家往上还有 66、96、235 澳元的西拉，这瓶是起步价。"
+   ],
+   "now": [
+    "2025 年份才出来，酒庄自己的意思是摇一摇就能开。按这类酒的常情，2028 年起酒劲才不那么冲，2031 到 2036 年喝着顺，再往后，过了 2039 年果子味就散了。"
+   ],
+   "get": "美国、加拿大的酒类店里见得到，官网也卖，还有 3 升、6 升的大瓶。",
+   "nose": "新鲜李子、摩卡，再来一股甘草味。",
+   "mouth": "稠，软，满口熟李子，涩不多，烤木头味垫在下面。",
+   "end": "热。酒劲从喉咙一路暖下去，留着摩卡味。",
+   "cmp": "像把黄尾袋鼠的西拉熬浓了：同样是熟果子配摩卡，涩只多一点，身子厚了一大截，酒劲从 13.5 度窜到 15.5 度。",
+   "land": [
+    "兰好乐溪也在阿德莱德南边那一带，两地的西拉兑到一块儿。葡萄熟得越透，糖越多，酿出来酒劲就越大，这瓶是往足里熟的。"
+   ],
+   "food": [
+    [
+     "烤肋排",
+     "刷了甜酱的，跟熟李子味一个方向。"
+    ],
+    [
+     "孜然羊肉串",
+     "酒劲这么冲，要油和香料才压得住。"
+    ],
+    [
+     "黑椒牛柳",
+     "胡椒呛，酒里的果子甜能缓一缓。"
+    ],
+    [
+     "清蒸海鲜（别配）",
+     "酒劲和木头味一上来，鲜味就没了。"
+    ]
+   ],
+   "serve": {
+    "air": "酒庄教的：先倒出一点，让酒面降到瓶颈一半，盖紧倒过来猛摇 5 秒，开盖放气，再来一遍"
+   },
+   "alt": [
+    [
+     "w-two-hands-angels-share",
+     "麦克拉伦谷的，也软，度数低些"
+    ],
+    [
+     "w-yellow-tail-shiraz",
+     "同样熟果子配摩卡，轻得多"
+    ],
+    [
+     "w-torbreck-woodcutters",
+     "巴罗萨的，胡椒味多，木头味少"
+    ]
+   ],
+   "label": [
+    [
+     "The Boxer",
+     "拳击手。画上那位两只手戴的都是左手拳套"
+    ],
+    [
+     "Mollydooker",
+     "澳大利亚老俚语，左撇子拳击手"
+    ],
+    [
+     "Shiraz",
+     "西拉"
+    ]
+   ],
+   "story": [
+    "萨拉和斯帕基·马奎斯都是左撇子，2005 年做出头一个年份，庄名 Mollydooker 就是左撇子的俚语。2017 年起酒庄由萨拉掌管。酿的时候他们往酒里充氮气，好少放二氧化硫，可氮气会把味道压扁，所以才想出摇瓶子放气这一招。"
+   ],
+   "myth": [
+    [
+     "摇一摇就是醒酒。",
+     "酒庄说是两码事：醒酒是让酒碰空气，摇是把氮气赶出来。他们只建议年份五年以内的红酒这么干，老酒别摇。"
+    ]
+   ],
+   "src": [
+    [
+     "酒庄官网：拳击手 2025",
+     "https://mollydookerwines.com.au/shop-wines/the-boxer-2025/"
+    ],
+    [
+     "酒庄官网：来历和摇瓶法",
+     "https://mollydookerwines.com.au/about/"
+    ],
+    [
+     "酒庄官网：各款标价",
+     "https://mollydookerwines.com.au/shop-wines/"
+    ],
+    [
+     "ABC（美国酒类店）",
+     "https://abcfws.com/mollydooker-the-boxer-shiraz/712605"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2025 年份 33 澳元；15.5 度；麦克拉伦谷和兰好乐溪；桶中发酵，100% 美国橡木，新桶 36%、一年桶 42%、两年桶 21%；李子、摩卡、甘草；名字是左撇子拳击手的俚语，两只左手拳套",
+    "https://mollydookerwines.com.au/shop-wines/the-boxer-2025/"
+   ],
+   [
+    "别的西拉 66、96、235 澳元；梅洛、赤霞珠同为 33 澳元；有 3 升、6 升大瓶",
+    "https://mollydookerwines.com.au/shop-wines/"
+   ],
+   [
+    "萨拉和斯帕基·马奎斯，都是左撇子；2005 年头一个年份；2017 年萨拉接手；充氮气少用亚硫酸盐；摇瓶法，红酒五年内",
+    "https://mollydookerwines.com.au/about/"
+   ],
+   [
+    "美国 28.99 美元，750 毫升，没标年份，标 16 度",
+    "https://abcfws.com/mollydooker-the-boxer-shiraz/712605"
+   ],
+   [
+    "BC 省 2019 年份 35.99 加元，0.75 升",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "酒标两地混酿，产区挂南澳大利亚；螺旋盖按摇瓶法里说的开盖、盖回推的",
+    "https://mollydookerwines.com.au/about/"
+   ],
+   [
+    "y0 是估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-elderton",
+  "seq": null,
+  "zh": "艾尔德顿 巴罗萨西拉",
+  "short": "艾尔德顿西拉",
+  "aka": [
+   "埃尔顿",
+   "艾尔顿",
+   "艾德顿"
+  ],
+  "name": "Elderton Barossa Shiraz",
+  "maker": "Elderton",
+  "mz": "艾尔德顿",
+  "reg": "au-barossa",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "西拉"
+  ],
+  "abv": "14–14.5",
+  "lev": [
+   4,
+   3,
+   3,
+   4
+  ],
+  "kw": [
+   "红果子",
+   "丁香",
+   "野味",
+   "李子"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "aus",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2016,
+  "y1": 2024,
+  "type": "shiraz",
+  "now": {
+   "p": 40,
+   "c": "AUD",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "酒庄官网",
+   "u": "https://www.eldertonwines.com.au/"
+  },
+  "text": {
+   "one": "巴罗萨老庄子的西拉，红果子味里夹着肉香和丁香。",
+   "what": [
+    "艾尔德顿在巴罗萨谷的努里乌特帕，自家园子挨着北帕拉河，1894 年就种上了葡萄。",
+    "这瓶是它 40 澳元一档的西拉。头牌叫指挥官，用的就是那批 1890 年代的老藤，2015 年份要 300 澳元。"
+   ],
+   "money": [
+    "官网 2024 年份 40 澳元。旁边的伊顿谷西拉叫六重，同一年份 125 澳元，瓶子上也写着 Shiraz，付钱前看清是哪一款。"
+   ],
+   "now": [
+    "2024 年份偏早，2027 年起开着顺些，2031 到 2036 年涩和酒劲都软了，2039 年以前总要开掉。急着开，先倒进大杯晾上一阵。"
+   ],
+   "get": "官网首页就摆着。国内碰到的话，先认 Elderton 这个词，中文译法好几种。",
+   "nose": "红果子打头，后面有股野味似的肉香，带点丁香。",
+   "mouth": "果子熟，汁水多，涩有一点，酸不冒头。",
+   "end": "收得顺，舌头上剩一点丁香味。",
+   "cmp": "比奔富 Bin 389 轻半档，涩也少半档，酒劲倒是一样。389 有黑巧克力和椰子味，它是红果子配丁香。",
+   "land": [
+    "巴罗萨谷夏天又暖又干，葡萄长的那几个月只下 220 毫米左右的雨。努里乌特帕就在谷里，园子贴着河岸。"
+   ],
+   "food": [
+    [
+     "红烧牛尾",
+     "胶质黏嘴，正要一口有果子味的酒来冲。"
+    ],
+    [
+     "葱姜炒羊肉",
+     "羊味重，淡酒镇不住。"
+    ],
+    [
+     "酱肉包子",
+     "酱肉里的大料味，跟酒里的丁香一个路子。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-peter-lehmann-barossan",
+     "同产区，便宜些，开了就能喝"
+    ],
+    [
+     "w-torbreck-woodcutters",
+     "也是巴罗萨西拉，胡椒味重"
+    ],
+    [
+     "w-penfolds-28",
+     "奔富的纯西拉，更厚更涩"
+    ]
+   ],
+   "label": [
+    [
+     "Elderton",
+     "艾尔德顿，取自老东家的中间名"
+    ],
+    [
+     "Barossa",
+     "巴罗萨，南澳的产区"
+    ],
+    [
+     "Shiraz",
+     "西拉"
+    ],
+    [
+     "Command",
+     "指挥官，自家头牌西拉，别跟这瓶弄混"
+    ]
+   ],
+   "story": [
+    "1916 年，塞缪尔·艾尔德顿·托利买下这片地，拿自己的中间名起了庄名。到 1970 年代，园子荒了。1979 年，阿什米德夫妇从中东回来，卖家说：买下老宅，周围 72 英亩老藤白送。1982 年头一批酒出来，2003 年两个儿子接班。"
+   ],
+   "src": [
+    [
+     "酒庄官网：在卖的酒",
+     "https://www.eldertonwines.com.au/"
+    ],
+    [
+     "酒庄官网：来历",
+     "https://eldertonwines.com.au/pages/about-elderton-wines"
+    ],
+    [
+     "维基百科：艾尔德顿",
+     "https://en.wikipedia.org/wiki/Elderton_Wines"
+    ],
+    [
+     "澳大利亚葡萄酒协会：巴罗萨谷",
+     "https://www.australianwine.com/our-places/south-australia/barossa-valley-wine-region"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2024 巴罗萨西拉 40 澳元；2024 Sixfold 西拉 125（伊顿谷是照商品链接里的 eden-valley 写的）；2015 Command 300。首页没写瓶子大小，按 750 毫升算",
+    "https://www.eldertonwines.com.au/"
+   ],
+   [
+    "1894 年 Scholz 家种下；1916 年 Samuel Elderton Tolley 买下并起名；1975 年前后荒废；72 英亩老藤随老宅相送；1982 年头一批酒；2003 年第二代接手",
+    "https://eldertonwines.com.au/pages/about-elderton-wines"
+   ],
+   [
+    "1979 年 Ashmead 夫妇从中东回来创办；Command 用约 1894 年的单一园老藤",
+    "https://en.wikipedia.org/wiki/Elderton_Wines"
+   ],
+   [
+    "巴罗萨西拉多有黑莓、黑加仑、李子、樱桃味；生长季雨量 220 毫米",
+    "https://www.australianwine.com/our-places/south-australia/barossa-valley-wine-region"
+   ],
+   [
+    "官网首页给 2024 巴罗萨西拉的短评：红果子、野味似的肉香、一点丁香、收尾顺；李子和涩、酸按同类写",
+    "https://www.eldertonwines.com.au/"
+   ],
+   [
+    "酒精度 14–14.5 是估的；y0 是估的；Command、Sixfold 的中文名是自己译的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-rockford-basket",
+  "seq": null,
+  "zh": "洛克福德 筐式压榨 西拉",
+  "short": "洛克福德西拉",
+  "aka": [
+   "石滩",
+   "洛克福",
+   "Basket Press"
+  ],
+  "name": "Rockford Basket Press Shiraz",
+  "maker": "Rockford",
+  "mz": "洛克福德",
+  "reg": "au-barossa",
+  "cls": "兰顿第一档",
+  "rk": [
+   [
+    "langton",
+    1
+   ]
+  ],
+  "tier": "名庄",
+  "gr": [
+   "西拉"
+  ],
+  "abv": "14–14.5",
+  "lev": [
+   4.5,
+   3.5,
+   3.5,
+   4
+  ],
+  "kw": [
+   "黑莓",
+   "李子",
+   "甘草",
+   "皮革"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "aus",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 1992,
+  "y1": 2023,
+  "type": "shiraz-top",
+  "now": {
+   "p": 239,
+   "c": "AUD",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "JC Fine Wines（澳大利亚酒商）",
+   "k": "标着售完",
+   "u": "https://www.jcfinewines.au/search?q=rockford+basket+press"
+  },
+  "ps": [
+   {
+    "p": 249,
+    "c": "AUD",
+    "v": 2019,
+    "d": "2026-12-25",
+    "s": "JC Fine Wines（澳大利亚酒商）",
+    "k": "促销价，标着售完",
+    "u": "https://www.jcfinewines.au/search?q=rockford+basket+press"
+   },
+   {
+    "p": 319,
+    "c": "AUD",
+    "v": 2010,
+    "d": "2026-12-25",
+    "s": "JC Fine Wines（澳大利亚酒商）",
+    "k": "促销价，标着售完",
+    "u": "https://www.jcfinewines.au/search?q=rockford+basket+press"
+   },
+   {
+    "p": 305,
+    "c": "AUD",
+    "v": 2001,
+    "d": "2026-12-25",
+    "s": "JC Fine Wines（澳大利亚酒商）",
+    "k": "促销起价",
+    "u": "https://www.jcfinewines.au/search?q=rockford+basket+press"
+   }
+  ],
+  "text": {
+   "one": "拿压榨机当名字的西拉，官网连价都不标，要买得打电话去问。",
+   "what": [
+    "名字说的是一种老式压榨机：碎葡萄装进大筐，上头一块板子慢慢往下压，汁从缝里流出来。机械压榨里，数它出现得早。",
+    "拍卖行兰顿 2023 年重排澳大利亚的酒，第一档只收了 21 款，它在里头，跟奔富葛兰许、翰斯科神恩山坐一排。"
+   ],
+   "money": [
+    "澳大利亚一家酒商给 2023 年份标 239 澳元，2019 年份 249，2010 年份 319，2001 年份 305 起。隔了二十多年，差价不到一百。"
+   ],
+   "now": [
+    "2023 年份还太早，等到 2030 年再说，2035 到 2042 年喝正对，2048 年是头。想现在就喝，找 2010 年前后的，开瓶前先把瓶子立一夜，再慢慢倒。"
+   ],
+   "get": "酒庄只收电话和邮件，先问有没有货。澳大利亚那家酒商的货也差不多卖空了。",
+   "nose": "黑莓、熟李子，放老了会有皮革和甘草味。",
+   "mouth": "厚，但酸够，不腻。涩明显，年轻时嘴里发紧。",
+   "end": "甘草味留得久，过一阵才散。",
+   "cmp": "跟靓茨伯一样厚，酸和酒劲也一样，涩少一档。靓茨伯是黑加仑和烟草，它是黑莓和李子。",
+   "land": [
+    "酒庄在塔南达边上的克朗多夫路 131 号，院子中间是一座 1850 年代的老谷仓，品酒的地方就在这几间旧房子里。同一条路上还有做九教皇的查尔斯梅尔顿。"
+   ],
+   "food": [
+    [
+     "烤羊腿",
+     "外焦里嫩，涩味正好用来解油。"
+    ],
+    [
+     "酱肘子",
+     "肉皮又黏又咸，这瓶酸够，吃完嘴里不腻。"
+    ],
+    [
+     "干锅牛蛙（别配）",
+     "麻辣一上来，涩和酒劲都更冲。"
+    ],
+    [
+     "老火慢炖牛腱",
+     "炖得越烂，越衬得出它的甘草味。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-torbreck-runrig",
+     "也在兰顿第一档，更厚更涩"
+    ],
+    [
+     "w-peter-lehmann-stonewell",
+     "同产区的头牌，便宜得多"
+    ],
+    [
+     "w-penfolds-st-henri",
+     "也走老派路子，135 澳元"
+    ]
+   ],
+   "label": [
+    [
+     "Basket Press",
+     "筐式压榨机"
+    ],
+    [
+     "Rockford",
+     "洛克福德，酒庄名"
+    ],
+    [
+     "Shiraz",
+     "西拉"
+    ],
+    [
+     "Barossa Valley",
+     "巴罗萨谷，南澳的产区"
+    ]
+   ],
+   "story": [
+    "这家的酒在兰顿榜上占了三个位子：这瓶在第一档，一款带气泡的黑西拉和一款叫靶场的赤霞珠在第二档。兰顿看的是二手市场，没人转手的酒排不进去。"
+   ],
+   "src": [
+    [
+     "酒庄官网：怎么买",
+     "https://www.rockfordwines.com.au/how-to-purchase"
+    ],
+    [
+     "酒庄官网：老谷仓",
+     "https://www.rockfordwines.com.au/visit-us"
+    ],
+    [
+     "兰顿第八版名单",
+     "https://www.jcfinewines.au/blogs/news/introducing-the-8th-edition-of-langtons-classification"
+    ],
+    [
+     "维基百科：压榨机",
+     "https://en.wikipedia.org/wiki/Wine_press"
+    ],
+    [
+     "JC Fine Wines：各年份标价",
+     "https://www.jcfinewines.au/search?q=rockford+basket+press"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2023 年份 239 澳元，2019 年份 249，2010 年份 319，2001 年份 305 起，750 毫升；除 2001 外都标售完",
+    "https://www.jcfinewines.au/search?q=rockford+basket+press"
+   ],
+   [
+    "兰顿第八版第一档；Sparkling Black Shiraz、Rifle Range Cabernet 在第二档",
+    "https://www.jcfinewines.au/blogs/news/introducing-the-8th-edition-of-langtons-classification"
+   ],
+   [
+    "官网不列价，打电话或写邮件买",
+    "https://www.rockfordwines.com.au/how-to-purchase"
+   ],
+   [
+    "克朗多夫路 131 号，1850 年代谷仓",
+    "https://www.rockfordwines.com.au/visit-us"
+   ],
+   [
+    "筐式压榨：板子往下压，汁从缝里流；是最早的一种机械压榨。同页说样子近万年没变，这个数靠不住，正文不用",
+    "https://en.wikipedia.org/wiki/Wine_press"
+   ],
+   [
+    "兰顿看二级市场，至少十个年份",
+    "https://en.wikipedia.org/wiki/Langton%27s_Classification_of_Australian_Wine"
+   ],
+   [
+    "查尔斯梅尔顿在克朗多夫路 194 号",
+    "https://charlesmeltonwines.com.au/about/"
+   ],
+   [
+    "味道按同类写的",
+    "https://www.australianwine.com/our-places/south-australia/barossa-valley-wine-region"
+   ],
+   [
+    "酒精度 14–14.5 是估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-kalleske",
+  "seq": null,
+  "zh": "卡拉斯科 格林诺克 西拉",
+  "short": "卡拉斯科西拉",
+  "aka": [
+   "凯利丝珂",
+   "卡莱斯克",
+   "Greenock"
+  ],
+  "name": "Kalleske Greenock Shiraz",
+  "maker": "Kalleske",
+  "mz": "卡拉斯科",
+  "reg": "au-barossa",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "西拉"
+  ],
+  "abv": "14–14.5",
+  "lev": [
+   4.5,
+   3.5,
+   3,
+   4
+  ],
+  "kw": [
+   "黑莓",
+   "李子",
+   "烤木头",
+   "甘草"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "aus",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2015,
+  "y1": 2024,
+  "type": "shiraz",
+  "text": {
+   "one": "巴罗萨第七代种葡萄的人家，拿自家一块地的西拉单独装瓶。",
+   "what": [
+    "卡拉斯科一家 1853 年起在巴罗萨的格林诺克边上种地，酿酒的是特洛伊，销售归他兄弟托尼。120 英亩葡萄园，合 730 亩，1998 年拿到有机和生物动力法认证。",
+    "格林诺克是他们家附近的村名，酒就拿它来叫。这瓶只用一块园子的西拉，没掺别处的。"
+   ],
+   "money": [
+    "同门的西拉别弄混：叫爱德华的那款，藤种在 1905 到 1973 年间；叫约翰·格奥尔格的那款，藤是 1875 年的。藤越老，结的果子越少，拿那两瓶的价来比这瓶，会比错。"
+   ],
+   "now": [
+    "酒庄现在推的是 2024 年份。2027 年起能开，2031 到 2036 年烤木头味会融进果子里，存到 2039 年就该开完了。"
+   ],
+   "get": "酒庄有网店。同门好几款西拉，酒标上找 Greenock。",
+   "nose": "一股黑色果子的香，跟着是烤木头味。",
+   "mouth": "劲头足，熟透的黑果子铺满嘴，涩不少，可是不糙。",
+   "end": "烤木头味收尾，嘴里有点干。",
+   "cmp": "蒙特斯欧法稠得像全脂牛奶，这瓶还要稠，涩也明显些。味道换了：没有黑加仑和咖啡，是黑莓、李子和烤木头。",
+   "land": [
+    "园子上面是沙壤土，往下是红黏土。沙土透水，黏土在底下替根存着水，夏天干得厉害的时候，藤还喝得到。"
+   ],
+   "food": [
+    [
+     "蜜汁烤肋排",
+     "甜口的焦皮，对得上它的烤木头味。"
+    ],
+    [
+     "红焖牛肉",
+     "汤汁浓，酒也得浓。"
+    ],
+    [
+     "烟熏豆干",
+     "烟味碰烟味，不吃肉也能配。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-penfolds-150",
+     "只用巴罗萨一小片的西拉，更涩"
+    ],
+    [
+     "w-peter-lehmann-barossan",
+     "同产区，轻一点，开了就能喝"
+    ],
+    [
+     "w-torbreck-woodcutters",
+     "胡椒味多，木头味不抢"
+    ]
+   ],
+   "label": [
+    [
+     "Greenock",
+     "格林诺克，巴罗萨谷里的村子"
+    ],
+    [
+     "Kalleske",
+     "卡拉斯科，一家人的姓"
+    ],
+    [
+     "Certified Organic",
+     "有机认证，他们家 1998 年拿到"
+    ]
+   ],
+   "story": [
+    "1838 年，约翰·格奥尔格·卡拉斯科带着一家人，坐乔治王子号到了南澳。家里的葡萄卖给奔富一百多年，好几回进了奔富的招牌酒葛兰许。2002 年，特洛伊和兄弟托尼才在自家地里盖了酒厂，2004 年头一瓶写着自家姓的酒上市。"
+   ],
+   "src": [
+    [
+     "酒庄官网：来历",
+     "https://www.kalleske.com/pages/our-story"
+    ],
+    [
+     "酒庄官网：各款酒",
+     "https://www.kalleske.com/pages/our-wine-range"
+    ],
+    [
+     "酒庄官网首页",
+     "https://www.kalleske.com/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "格林诺克西拉 2024 年份；单一园，沙壤土下面是红黏土；黑果子、烤木头，涩细而熟。约翰·格奥尔格 1875 年的藤；爱德华 1905–1973 年的藤",
+    "https://www.kalleske.com/pages/our-wine-range"
+   ],
+   [
+    "1838 年乘 Prince George 号到南澳；1853 年建农场；1998 年有机和生物动力法认证；2002 年建厂；2004 年头一瓶；供奔富一百多年，有的进了葛兰许；120 英亩",
+    "https://www.kalleske.com/pages/our-story"
+   ],
+   [
+    "特洛伊是第七代，和兄弟托尼 2002 年建厂",
+    "https://www.kalleske.com/"
+   ],
+   [
+    "酒精度 14–14.5 是估的；y0 是估的",
+    ""
+   ],
+   [
+    "黑莓、李子两个词味道按同类写的",
+    "https://www.australianwine.com/our-places/south-australia/barossa-valley-wine-region"
+   ],
+   [
+    "现价没查到：官网店铺页报 429",
+    "https://www.kalleske.com/"
+   ]
+  ]
+ },
+ {
+  "id": "w-charles-melton-nine",
+  "seq": null,
+  "zh": "查尔斯梅尔顿 九教皇",
+  "short": "九教皇",
+  "aka": [
+   "查尔斯梅尔顿",
+   "九位教皇",
+   "Nine Popes"
+  ],
+  "name": "Charles Melton Nine Popes",
+  "maker": "Charles Melton Wines",
+  "mz": "查尔斯梅尔顿",
+  "reg": "au-barossa",
+  "cls": "兰顿第二档",
+  "rk": [
+   [
+    "langton",
+    2
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "歌海娜",
+   "西拉",
+   "慕合怀特"
+  ],
+  "abv": "14.5",
+  "lev": [
+   4,
+   3,
+   3,
+   4
+  ],
+  "kw": [
+   "黑莓",
+   "甘草",
+   "茴香",
+   "雪松"
+  ],
+  "depth": 3,
+  "shape": "burgundy",
+  "look": "aus",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2010,
+  "y1": 2022,
+  "type": "shiraz-top",
+  "now": {
+   "p": 110.9,
+   "c": "AUD",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "酒庄官网",
+   "u": "https://charlesmeltonwines.com.au/product/2022-nine-popes/"
+  },
+  "ps": [
+   {
+    "p": 233,
+    "c": "AUD",
+    "v": 2015,
+    "d": "2026-12-25",
+    "s": "酒庄官网",
+    "k": "酒庄存的老酒",
+    "u": "https://charlesmeltonwines.com.au/product/2015-nine-popes-museum-release/"
+   }
+  ],
+  "text": {
+   "one": "巴罗萨出名的是西拉，这瓶却是三样葡萄兑的，歌海娜打头。",
+   "what": [
+    "歌海娜、西拉、慕合怀特，三样兑一瓶，法国教皇新堡也爱用这几样。2015 年份歌海娜占一半，西拉 48%，慕合怀特只有 2%。",
+    "拍卖行兰顿那张澳大利亚酒榜 2023 年只剩两档，它在第二档，跟同产区的奔富 798、彼得利蒙石井一档。"
+   ],
+   "money": [
+    "官网 2022 年份 110.9 澳元，比自家的赤霞珠贵四十多。酒庄替你存了十年的 2015 年份卖 233 澳元，正好能看出等十年要多花多少。"
+   ],
+   "now": [
+    "2022 年份酒庄说能放 25 年以上。照一般的情形，2030 年才算能开，2036 到 2045 年喝正当时，2052 年前收尾。放老了，草药和薰衣草味会冒出来。"
+   ],
+   "get": "酒庄官网有卖，新年份和存了十年的老年份都有。",
+   "nose": "先是歌海娜的麝香味，再是黑莓、甘草、茴香，新桶带点雪松。",
+   "mouth": "入口圆，中间有股果子甜，涩是细的，不扎嘴。",
+   "end": "香料味拖得长，微微发辣。",
+   "cmp": "葡萄和吉佳乐世家的罗讷河谷红是一家子，甘草味都有。九教皇再厚半档，颜色反而浅，果子甜也更明显。",
+   "land": [
+    "酒庄在巴罗萨的克朗多夫，自己有 50 英亩地，合 300 亩，不少藤过了 80 岁。一英亩常常只收一吨葡萄，藤老果少，味道就浓。"
+   ],
+   "food": [
+    [
+     "香草烤鸡",
+     "草药香跟歌海娜是老搭档。"
+    ],
+    [
+     "新疆手抓饭",
+     "羊肉、胡萝卜都带甜，酒里的果子甜接得上。"
+    ],
+    [
+     "五香酱鸭",
+     "甘草、茴香，卤料里有的它也有。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-penfolds-138",
+     "同样三种葡萄，也在巴罗萨，便宜近一半"
+    ],
+    [
+     "w-guigal-cotes-du-rhone",
+     "法国的，葡萄也是这几样，更便宜"
+    ],
+    [
+     "w-torbreck-woodcutters",
+     "同产区，换成纯西拉，颜色更深，酒劲更大"
+    ]
+   ],
+   "label": [
+    [
+     "Nine Popes",
+     "九个教皇，这瓶酒的名字"
+    ],
+    [
+     "Grenache",
+     "歌海娜，配方里占得多的那样"
+    ],
+    [
+     "Mataro",
+     "玛塔罗，慕合怀特在澳大利亚的叫法"
+    ],
+    [
+     "Museum Release",
+     "酒庄自己存了多年才放出来的老酒"
+    ]
+   ],
+   "story": [
+    "查尔斯·梅尔顿早先在彼得利蒙酒庄做事。1986 年，他和妻子弗吉尼亚自己开了酒庄。九教皇的头一个年份是 1988 年，比酒庄只晚两年。"
+   ],
+   "src": [
+    [
+     "酒庄官网：2022 年份",
+     "https://charlesmeltonwines.com.au/product/2022-nine-popes/"
+    ],
+    [
+     "酒庄官网：2015 年份",
+     "https://charlesmeltonwines.com.au/product/2015-nine-popes-museum-release/"
+    ],
+    [
+     "酒庄官网：葡萄园和酿法",
+     "https://charlesmeltonwines.com.au/about/"
+    ],
+    [
+     "维基百科：查尔斯梅尔顿",
+     "https://en.wikipedia.org/wiki/Charles_Melton_Wines"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "1986 年与妻子弗吉尼亚创立，先前在彼得利蒙；九教皇头一个年份 1988",
+    "https://en.wikipedia.org/wiki/Charles_Melton_Wines"
+   ],
+   [
+    "2022 年份 110.9 澳元，14.5 度；歌海娜、西拉、玛塔罗，没给比例；麝香、黑果、甘草、茴香、新雪松木；能放 25 年以上",
+    "https://charlesmeltonwines.com.au/product/2022-nine-popes/"
+   ],
+   [
+    "2015 年份 233 澳元；歌海娜 50%、西拉 48%、玛塔罗 2%；14.5 度；草药和薰衣草味",
+    "https://charlesmeltonwines.com.au/product/2015-nine-popes-museum-release/"
+   ],
+   [
+    "兰顿第八版第二档，写作 Nine Popes Shiraz Grenache Mourvèdre",
+    "https://www.jcfinewines.au/blogs/news/introducing-the-8th-edition-of-langtons-classification"
+   ],
+   [
+    "克朗多夫；自有 50 英亩；不少藤过 80 岁；常常一英亩一吨；每年 25% 新桶",
+    "https://charlesmeltonwines.com.au/about/"
+   ],
+   [
+    "2022 赤霞珠 64.9 澳元",
+    "https://charlesmeltonwines.com.au/product-category/red/"
+   ],
+   [
+    "官网页面没写瓶子大小，按 750 毫升算；y0 是估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-turkey-flat",
+  "seq": null,
+  "zh": "火鸡平地 西拉",
+  "short": "火鸡平地西拉",
+  "aka": [
+   "特奇弗莱特",
+   "火鸡岗"
+  ],
+  "name": "Turkey Flat Shiraz",
+  "maker": "Turkey Flat Vineyards",
+  "mz": "火鸡平地",
+  "reg": "au-barossa",
+  "cls": "兰顿第二档",
+  "rk": [
+   [
+    "langton",
+    2
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "西拉"
+  ],
+  "abv": "14–14.5",
+  "lev": [
+   4,
+   3,
+   3.5,
+   4
+  ],
+  "kw": [
+   "黑莓",
+   "樱桃",
+   "李子",
+   "黑胡椒"
+  ],
+  "depth": 4,
+  "shape": "burgundy",
+  "look": "aus",
+  "screw": 0,
+  "vin": 2020,
+  "y0": 2010,
+  "y1": 2022,
+  "type": "shiraz",
+  "now": {
+   "p": 36.95,
+   "c": "GBP",
+   "v": 2020,
+   "d": "2026-12-25",
+   "s": "NY Wines（英国酒铺）",
+   "u": "https://www.nywines.co.uk/search?q=barossa+shiraz"
+  },
+  "text": {
+   "one": "塔南达溪边一家老酒庄的西拉，黑果子味，带点胡椒，酸也够。",
+   "what": [
+    "酒庄在巴罗萨谷，舒尔茨家守了一百六十年，现在当家的是第四代克里斯蒂·舒尔茨。",
+    "拍卖行兰顿隔几年给澳大利亚的酒排一回榜，2023 年只设两档，这瓶在第二档。"
+   ],
+   "money": [
+    "英国酒铺 2020 年份 36.95 镑。同家还有一款肉铺街区 Butchers Block，2022 年份 20.95 镑，便宜四成多，也标着西拉。想先认认门，从那瓶开始。"
+   ],
+   "now": [
+    "2020 年份现在就能喝，倒进大杯晾半个小时更香。想更顺，留到 2027 到 2032 年。再往后果子味会淡，2035 年是个头。"
+   ],
+   "get": "英国酒铺里有；酒庄官网也开着店。",
+   "nose": "黑莓、樱桃，带一点黑胡椒。",
+   "mouth": "果子熟，涩不重，有酸味提神，不腻。",
+   "end": "胡椒味停一会儿，不发甜。",
+   "cmp": "涩、酸、酒劲都跟瑞格尔侯爵珍藏差不多，身子厚半档。侯爵一半是木头和桂皮味，它一路都是黑果子。",
+   "land": [
+    "1840 年代初，普鲁士来的移民在贝萨尼和朗美两处落脚，酒庄的地在塔南达溪边。头一批种下的西拉没挪过窝，如今还在自家园子里。"
+   ],
+   "food": [
+    [
+     "小炒黄牛肉",
+     "牛肉香辣，油也多，酒里的酸能解腻。"
+    ],
+    [
+     "萝卜炖羊排",
+     "汤清肉甜，不会盖住它的樱桃味。"
+    ],
+    [
+     "孜然烤蘑菇",
+     "焦香加香料，胡椒味正好接上。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-guigal-cotes-du-rhone",
+     "法国的，也有黑莓和胡椒，好买得多"
+    ],
+    [
+     "w-torbreck-woodcutters",
+     "同产区，酒劲再大半档"
+    ],
+    [
+     "w-penfolds-138",
+     "巴罗萨三样葡萄混酿，红果子味多"
+    ]
+   ],
+   "label": [
+    [
+     "Turkey Flat",
+     "火鸡平地，其实说的是一种大野鸟"
+    ],
+    [
+     "Butchers Block",
+     "肉铺街区，同家便宜一档的酒"
+    ],
+    [
+     "Shiraz",
+     "西拉"
+    ]
+   ],
+   "story": [
+    "1847 年，约翰·菲德勒在溪边种下头一批西拉。1851 年有个记者来看，园子里数出 72 种葡萄。1865 年，屠户戈特利布·舒尔茨买下这块地，在葡萄藤中间开起肉铺。后来肉铺改成牛奶场，藤没砍。那间青石肉铺，现在是品酒的地方。"
+   ],
+   "myth": [
+    [
+     "火鸡平地，以前是养火鸡的。",
+     "酒庄说，庄名来自当年移民在溪边平地上看见的一种大野鸟。那是澳大利亚本地的平原鸨，跟火鸡不是一回事。"
+    ]
+   ],
+   "src": [
+    [
+     "酒庄官网：来历",
+     "https://turkeyflat.com.au/pages/history"
+    ],
+    [
+     "NY Wines：巴罗萨西拉",
+     "https://www.nywines.co.uk/search?q=barossa+shiraz"
+    ],
+    [
+     "兰顿第八版名单",
+     "https://www.jcfinewines.au/blogs/news/introducing-the-8th-edition-of-langtons-classification"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "西拉 2020 年份 36.95 镑；Butchers Block Shiraz 2022 年份 20.95 镑；页面没写瓶子大小，按 750 毫升算",
+    "https://www.nywines.co.uk/search?q=barossa+shiraz"
+   ],
+   [
+    "1847 年菲德勒种西拉；1851 年记者记下 72 种葡萄；1865 年屠户 Gottlieb Ernst Schulz 买下；青石肉铺改成品酒室；名字来自平原鸨；第四代 Christie Schulz",
+    "https://turkeyflat.com.au/pages/history"
+   ],
+   [
+    "兰顿第八版第二档，写作 Shiraz, Barossa Valley",
+    "https://www.jcfinewines.au/blogs/news/introducing-the-8th-edition-of-langtons-classification"
+   ],
+   [
+    "味道按同类写的",
+    "https://www.australianwine.com/our-places/south-australia/barossa-valley-wine-region"
+   ],
+   [
+    "酒精度 14–14.5 是估的；y0 是估的；y1 照同家肉铺街区 2022 年份写",
+    "https://www.nywines.co.uk/search?q=barossa+shiraz"
+   ]
+  ]
+ },
+ {
+  "id": "w-langmeil",
+  "seq": null,
+  "zh": "朗美 谷底 西拉",
+  "short": "朗美谷底西拉",
+  "aka": [
+   "兰迈",
+   "朗梅尔",
+   "Valley Floor"
+  ],
+  "name": "Langmeil Valley Floor Shiraz",
+  "maker": "Langmeil Winery",
+  "mz": "朗美酒庄",
+  "reg": "au-barossa",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "西拉"
+  ],
+  "abv": "14–14.5",
+  "lev": [
+   4,
+   3,
+   3,
+   4
+  ],
+  "kw": [
+   "李子",
+   "黑莓",
+   "樱桃",
+   "甘草"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "aus",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2016,
+  "y1": 2024,
+  "type": "shiraz",
+  "now": {
+   "p": 36.99,
+   "c": "CAD",
+   "d": "2026-09",
+   "s": "加拿大 BC 省专卖",
+   "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+   "tx": 0
+  },
+  "text": {
+   "one": "巴罗萨谷二十多户人家种的西拉，兑成一瓶。",
+   "what": [
+    "朗美在巴罗萨谷，出名的是一小块老西拉，才一英亩，据说是 1843 年种的。酒庄说，全世界还活着的西拉园里，数它年头久。",
+    "谷底这瓶用的不是那块地，葡萄是向谷里的种植户收的。"
+   ],
+   "money": [
+    "加拿大 BC 省卖 36.99 加元，没含税。老西拉单独装的那瓶叫自由，2023 年份酒庄卖 199 澳元。一小块地出不了多少酒，价就下不来。"
+   ],
+   "now": [
+    "手上要是 2024 年份的，现在早了点。2027 年起开，2031 到 2036 年合适，2039 年以前喝掉。瓶上的年份要是更早，就照着往前挪。"
+   ],
+   "get": "加拿大 BC 省的公家店价目上有它。认 Valley Floor 两个词。",
+   "nose": "熟李子、樱桃，往后有点甘草。",
+   "mouth": "软和，满嘴熟果子，涩和酸都不出头。",
+   "end": "甜果子味先走，留一点甘草。",
+   "cmp": "喝惯红魔鬼赤霞珠的人会觉得它更厚、更暖：涩和酸一样，轻重多一档，酒劲多一档半，青椒味没有了。",
+   "land": [
+    "巴罗萨最早分成三十个小村子和教区，土有黏有沙。种葡萄的人家散在各村，有的地方熟得透，有的地方酸留得多，兑到一起就匀了。"
+   ],
+   "food": [
+    [
+     "梅菜扣肉",
+     "肉肥菜甜，要一口厚酒来接。"
+    ],
+    [
+     "土豆烧牛肉",
+     "土豆吸饱肉汁，配涩味轻点的酒刚好。"
+    ],
+    [
+     "芝士焗通心粉",
+     "奶味重，李子味能把它提起来。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-torbreck-woodcutters",
+     "胡椒味多，酒劲再大半档"
+    ],
+    [
+     "w-peter-lehmann-barossan",
+     "同样是收农户的葡萄，更平价"
+    ],
+    [
+     "w-two-hands-angels-share",
+     "麦克拉伦谷的西拉，涩更轻"
+    ]
+   ],
+   "label": [
+    [
+     "Valley Floor",
+     "谷底，指巴罗萨谷地里的各家园子"
+    ],
+    [
+     "Langmeil",
+     "朗美，当年移民落脚的村名"
+    ],
+    [
+     "The Freedom 1843",
+     "自由，自家用 1843 年老藤装的那瓶"
+    ],
+    [
+     "Shiraz",
+     "西拉"
+    ]
+   ],
+   "story": [
+    "酒庄认为老藤是克里斯蒂安·奥里希特种的，他躲开普鲁士的战乱和迫害来到这儿。他们后来还救过别的藤：320 棵 1860 年以前种的西拉眼看要进推土机，2006 年他们整棵挖出来，搬到自家南岸，活了九成五。那块园子叫孤儿岸。"
+   ],
+   "src": [
+    [
+     "酒庄官网：各块园子",
+     "https://www.langmeilwinery.com.au/pages/vineyards"
+    ],
+    [
+     "酒庄官网首页",
+     "https://www.langmeilwinery.com.au/"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "谷底西拉 36.99 加元，0.75 升，没标年份",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "谷底西拉由二十多户人家供果，分布在巴罗萨 30 个老村子和教区；1843 年园子一英亩，酒庄称是现存最老的西拉园；320 棵 1860 年前的西拉 2006 年搬到南岸，成活 95%",
+    "https://www.langmeilwinery.com.au/pages/vineyards"
+   ],
+   [
+    "自由 1843 西拉 2023 年份 199 澳元，750 毫升；克里斯蒂安·奥里希特 1843 年种",
+    "https://www.langmeilwinery.com.au/"
+   ],
+   [
+    "朗美是当年移民落脚的地方，和贝萨尼并列",
+    "https://turkeyflat.com.au/pages/history"
+   ],
+   [
+    "年份是估的；y0 是估的；酒精度 14–14.5 是估的",
+    ""
+   ],
+   [
+    "味道按同类写的",
+    "https://www.australianwine.com/our-places/south-australia/barossa-valley-wine-region"
+   ]
+  ]
+ },
+ {
+  "id": "w-st-hallett",
+  "seq": null,
+  "zh": "圣哈雷特 信念 西拉",
+  "short": "圣哈雷特信念",
+  "aka": [
+   "圣哈利特",
+   "圣海利特",
+   "Faith"
+  ],
+  "name": "St Hallett Faith Shiraz",
+  "maker": "St Hallett",
+  "mz": "圣哈雷特",
+  "reg": "au-barossa",
+  "cls": "",
+  "rk": [],
+  "tier": "常见",
+  "gr": [
+   "西拉"
+  ],
+  "abv": "14–14.5",
+  "lev": [
+   4,
+   2.5,
+   3,
+   3.5
+  ],
+  "kw": [
+   "李子",
+   "黑莓",
+   "樱桃",
+   "香草"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "aus",
+  "screw": 1,
+  "vin": 2024,
+  "y0": 2018,
+  "y1": 2024,
+  "type": "au-basic",
+  "now": {
+   "p": 13.5,
+   "c": "GBP",
+   "d": "2026-12-25",
+   "s": "Tesco（英国超市，比价网 Trolley 上看到的）",
+   "u": "https://trolley.co.uk/product/st-hallett-barossa-faith-shiraz/HER413"
+  },
+  "text": {
+   "one": "英国超市货架上的巴罗萨西拉，十三镑半，买来就能开。",
+   "what": [
+    "圣哈雷特是巴罗萨的老庄子，1944 年由林德纳家办起来。它不全靠自家园子，长期跟巴罗萨谷、伊顿谷的种植户收葡萄。",
+    "信念是它家的平价西拉，进得了英国的大超市。"
+   ],
+   "money": [
+    "英国 Tesco 卖 13.5 镑，平时多半是 13 镑，眼下贵了半镑，不急就等等。同一家超市自己贴牌的巴罗萨西拉 12.5 镑。"
+   ],
+   "now": [
+    "2024 年份现在就在好时候，别存。2027 年前喝掉味道正新鲜，拖过 2028 年，果子味就走得差不多了。"
+   ],
+   "get": "英国 Tesco 在卖，买菜时顺手就能带上。",
+   "nose": "熟李子、黑莓，闻着甜丝丝的，有点香草。",
+   "mouth": "圆，顺，涩很轻。超市有买家说它喝着滑，身子又足。",
+   "end": "短一点，樱桃味一下就过去。",
+   "cmp": "平时喝木桐嘉棣，想换个厚点的，可以试它：涩和酸一样，厚一档，酒劲也大一档，酸樱桃变成熟李子。",
+   "land": [
+    "给它供葡萄的有两处。巴罗萨谷地势低，热，果子又熟又甜；伊顿谷在东边山上，凉一些，酸留得住。两边的葡萄兑着用，果味和酸就都有了。"
+   ],
+   "food": [
+    [
+     "番茄牛腩",
+     "番茄的酸甜跟李子味合得来。"
+    ],
+    [
+     "汉堡和薯条",
+     "肉饼油，薯条咸，酒的果子味甜，喝一口正好换换嘴。"
+    ],
+    [
+     "麻婆豆腐（别配）",
+     "又麻又辣，会把酒劲烧起来。"
+    ],
+    [
+     "回锅肉",
+     "肥瘦相间，涩轻的酒配着顺口。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-peter-lehmann-barossan",
+     "同产区、差不多的路子，涩多一点"
+    ],
+    [
+     "w-jacobs-creek-double-barrel-shiraz",
+     "香草和烤木头味更重"
+    ],
+    [
+     "w-yellow-tail-shiraz",
+     "更便宜，轻一档，微甜"
+    ]
+   ],
+   "label": [
+    [
+     "Faith",
+     "信念，这款酒的名字"
+    ],
+    [
+     "St Hallett",
+     "圣哈雷特，酒庄名"
+    ],
+    [
+     "Barossa",
+     "巴罗萨，南澳的产区"
+    ]
+   ],
+   "story": [
+    "林德纳家 1838 年从西里西亚搬到巴罗萨，那地方如今多半在波兰。过了一百多年，1944 年才开了酒庄。酒庄说自己早就明白老藤得留着，手里有的园子过了一百岁。如今挂的是 Vinarchy 公司的名，库纳瓦拉的嘉诺也是。"
+   ],
+   "src": [
+    [
+     "酒庄官网：来历",
+     "https://sthallett.com.au/pages/about-us"
+    ],
+    [
+     "Trolley（英国比价网）",
+     "https://trolley.co.uk/product/st-hallett-barossa-faith-shiraz/HER413"
+    ],
+    [
+     "澳大利亚葡萄酒协会：巴罗萨谷",
+     "https://www.australianwine.com/our-places/south-australia/barossa-valley-wine-region"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Tesco 13.5 镑，75cl，没标年份；平时 13 镑，高点 13.5；Tesco Finest 巴罗萨西拉 12.5 镑；一位买家说滑、身子足",
+    "https://trolley.co.uk/product/st-hallett-barossa-faith-shiraz/HER413"
+   ],
+   [
+    "林德纳家 1838 年从西里西亚到巴罗萨，1944 年创办；收巴罗萨谷、伊顿谷的葡萄，有的园子过百年；页脚写 Vinarchy Australia Limited",
+    "https://sthallett.com.au/pages/about-us"
+   ],
+   [
+    "嘉诺官网页脚也写 Vinarchy Australia Limited",
+    "https://www.katnookestate.com.au/pages/our-story"
+   ],
+   [
+    "味道按同类写的",
+    "https://www.australianwine.com/our-places/south-australia/barossa-valley-wine-region"
+   ],
+   [
+    "年份是估的；y0 是估的；酒精度 14–14.5 是估的；螺旋盖是按澳洲平价酒的习惯估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-glaetzer",
+  "seq": null,
+  "zh": "格莱佐 阿蒙拉 西拉",
+  "short": "格莱佐阿蒙拉",
+  "aka": [
+   "格拉策",
+   "格莱策",
+   "Amon-Ra"
+  ],
+  "name": "Glaetzer Amon-Ra Shiraz",
+  "maker": "Glaetzer Wines",
+  "mz": "格莱佐",
+  "reg": "au-barossa",
+  "cls": "",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "西拉"
+  ],
+  "abv": "14.5–15",
+  "lev": [
+   5,
+   4,
+   3,
+   4.5
+  ],
+  "kw": [
+   "黑莓",
+   "李子",
+   "黑巧克力",
+   "甘草"
+  ],
+  "depth": 5,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2021,
+  "y0": 2010,
+  "y1": 2021,
+  "type": "shiraz-top",
+  "now": {
+   "p": 56.95,
+   "c": "GBP",
+   "v": 2021,
+   "d": "2026-12-25",
+   "s": "NY Wines（英国酒铺）",
+   "u": "https://www.nywines.co.uk/search?q=glaetzer"
+  },
+  "ps": [
+   {
+    "p": 54.95,
+    "c": "GBP",
+    "v": 2021,
+    "d": "2026-12-25",
+    "s": "Secret Bottle Shop（英国酒铺）",
+    "k": "标着缺货",
+    "u": "https://www.secretbottleshop.co.uk/search?q=glaetzer"
+   }
+  ],
+  "text": {
+   "one": "拿古埃及太阳神当名字的巴罗萨西拉，又黑又浓，得放几年。",
+   "what": [
+    "格莱佐是家族的姓，酒庄做的是巴罗萨西拉。阿蒙拉是它家高价的一档，底下还有一款便宜些的，叫主教。"
+   ],
+   "money": [
+    "英国两家酒铺，2021 年份一家 56.95 镑，一家 54.95 镑，后一家缺货。主教同年份 30.95 镑，也卖完了。",
+    "同一家还有一瓶“拉之眼”，名字像，加拿大 BC 省标 600 加元，比阿蒙拉高出好几倍，别看花眼。"
+   ],
+   "now": [
+    "2021 年份的涩还没化开，最少等到 2028 年。2034 到 2042 年顺口，2049 年是头。现在非要开，早两个小时倒出来，配着肥肉。"
+   ],
+   "get": "英国的小酒铺里找得到，网上搜 Amon-Ra，中间那道横杠有时不写。",
+   "nose": "熟透的黑莓、李子，底下是黑巧克力。",
+   "mouth": "浓，稠，涩抓着舌头，酒劲一直在。",
+   "end": "甘草和可可味拖得长，喉咙热乎乎的。",
+   "cmp": "奔富 Bin 389 已经算厚的了，阿蒙拉样样都再重一点，只有酸差不多。黑巧克力味两瓶都有，椰子味它没有。",
+   "land": [
+    "巴罗萨的盛夏是一月，平均 21 度多，雨又少，西拉的皮晒得厚，颜色和涩都在皮里。做这种黑到不透光的酒，要的就是这层皮。"
+   ],
+   "food": [
+    [
+     "烤牛肋条",
+     "肥油多，涩再重也化得开。"
+    ],
+    [
+     "东坡肉",
+     "酱油和冰糖收的汁，跟黑巧克力味很近。"
+    ],
+    [
+     "清蒸鲈鱼（别配）",
+     "鱼肉太嫩，顶不住这么重的涩。"
+    ],
+    [
+     "陈年硬奶酪",
+     "咸，干，越嚼越衬出它的果子甜。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-penfolds-rwt-798",
+     "也是巴罗萨西拉，多点花香，更贵"
+    ],
+    [
+     "w-peter-lehmann-stonewell",
+     "价差不多，稍轻，眼下就能喝"
+    ],
+    [
+     "w-torbreck-woodcutters",
+     "同产区，便宜一半，涩也轻"
+    ]
+   ],
+   "label": [
+    [
+     "Amon-Ra",
+     "阿蒙拉，古埃及的神"
+    ],
+    [
+     "Glaetzer",
+     "格莱佐，家族的姓"
+    ],
+    [
+     "Shiraz",
+     "西拉"
+    ]
+   ],
+   "story": [
+    "阿蒙原先只是底比斯一座城的神，名字的意思是“看不见的那位”。公元前十六世纪，底比斯人赶走了外族，阿蒙跟着出了名，和太阳神拉合成一位，成了阿蒙拉，众神里的头一号。今天去卢克索，看的卡纳克神庙就是给他修的。"
+   ],
+   "src": [
+    [
+     "NY Wines：格莱佐各款",
+     "https://www.nywines.co.uk/search?q=glaetzer"
+    ],
+    [
+     "Secret Bottle Shop：格莱佐",
+     "https://www.secretbottleshop.co.uk/search?q=glaetzer"
+    ],
+    [
+     "维基百科：阿蒙",
+     "https://en.wikipedia.org/wiki/Amun"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "阿蒙拉 2021 年份 56.95 镑，有货；主教 2021 年份 30.95 镑，售完；页面没写瓶子大小，按 750 毫升算",
+    "https://www.nywines.co.uk/search?q=glaetzer"
+   ],
+   [
+    "2021 年份 54.95 镑，75cl，缺货",
+    "https://www.secretbottleshop.co.uk/search?q=glaetzer"
+   ],
+   [
+    "拉之眼 600 加元，0.75 升",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "阿蒙与拉合成阿蒙拉，公元前 16 世纪起；名字意为看不见的；卡纳克神庙",
+    "https://en.wikipedia.org/wiki/Amun"
+   ],
+   [
+    "巴罗萨 1 月平均约 21.4 度，生长季雨少",
+    "https://en.wikipedia.org/wiki/Barossa_Valley_(wine)"
+   ],
+   [
+    "味道按同类写的",
+    "https://www.australianwine.com/our-places/south-australia/barossa-valley-wine-region"
+   ],
+   [
+    "产区照名单写的巴罗萨谷，酒庄官网两次没打开，没查到酒庄自己的说法",
+    ""
+   ],
+   [
+    "酒精度 14.5–15 是估的；y0 是估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-katnook-cabernet",
+  "seq": null,
+  "zh": "嘉诺 酒庄 赤霞珠",
+  "short": "嘉诺赤霞珠",
+  "aka": [
+   "卡特诺克",
+   "嘉诺酒庄"
+  ],
+  "name": "Katnook Estate Cabernet Sauvignon",
+  "maker": "Katnook Estate",
+  "mz": "嘉诺酒庄",
+  "reg": "au-coonawarra",
+  "cls": "兰顿第二档",
+  "rk": [
+   [
+    "langton",
+    2
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "赤霞珠"
+  ],
+  "abv": "13.5–14",
+  "lev": [
+   4,
+   3.5,
+   3.5,
+   3
+  ],
+  "kw": [
+   "黑莓",
+   "黑樱桃",
+   "薄荷",
+   "雪松"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "aus",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2012,
+  "y1": 2024,
+  "type": "coonawarra",
+  "text": {
+   "one": "一座剪羊毛棚里起家的库纳瓦拉赤霞珠，带薄荷凉味，涩和酸都够。",
+   "what": [
+    "嘉诺的地，就是当年约翰·里多克的产业。里多克是在库纳瓦拉种下头一批葡萄的人，同在库纳瓦拉的酝思，头牌酒用的就是他的名字。",
+    "澳大利亚的名酒榜叫兰顿分级，2023 年那版里，这款赤霞珠在第二档，跟酝思黑牌同档。"
+   ],
+   "money": [
+    "官网把酒庄这一档单列成 Estate Wines 一组，从那一组里找，不会拿错。"
+   ],
+   "now": [
+    "2024 年份 2027 年起能开，2032 到 2036 年正好，2041 年前开掉。早开的话涩发紧，先倒进醒酒器等等它。"
+   ],
+   "get": "官网开着店。店里要是同时摆着西拉，认准 Cabernet Sauvignon。",
+   "nose": "黑莓、黑樱桃，一股清凉的薄荷。",
+   "mouth": "不甜，涩明显，酸也够，喝着爽口。",
+   "end": "薄荷的凉意留到最后，带点木头香。",
+   "cmp": "张裕解百纳要是你的日常，这瓶厚一档，涩一档，酒劲也大一档，酸只高半档，青椒味换成了薄荷。",
+   "land": [
+    "库纳瓦拉地势平，海拔只有五十到一百来米，天上常常有云，晚上凉，夏天也热不到哪儿去。赤霞珠熟得不急，酸和薄荷味都在。"
+   ],
+   "food": [
+    [
+     "黑椒羊排",
+     "薄荷配羊肉，不用另外蘸酱。"
+    ],
+    [
+     "砂锅牛腩煲",
+     "涩要有肉，才显得顺。"
+    ],
+    [
+     "葱油鸡",
+     "鸡皮有油，这酒不算太重，盖不掉鸡味。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-wynns-black-label",
+     "同产区同档的赤霞珠，45 澳元"
+    ],
+    [
+     "w-cape-mentelle-cabernet",
+     "西澳的赤霞珠，更涩一点"
+    ],
+    [
+     "w-casillero-cabernet",
+     "平价赤霞珠，轻一档"
+    ]
+   ],
+   "label": [
+    [
+     "Katnook Estate",
+     "嘉诺酒庄"
+    ],
+    [
+     "Coonawarra",
+     "库纳瓦拉，南澳东南角的产区"
+    ],
+    [
+     "Cabernet Sauvignon",
+     "赤霞珠"
+    ]
+   ],
+   "story": [
+    "1867 年，苏格兰人里多克来到佩诺拉买地。他种了 140 英亩葡萄，头一年的酒在苗圃棚子里做，1896 年才搬进剪羊毛棚，那棚子现在还立着。后来这里改回农场，1971 年重新种上藤，1980 年头一批上市的酒，还是在那里头酿的。"
+   ],
+   "src": [
+    [
+     "酒庄官网：来历",
+     "https://www.katnookestate.com.au/pages/our-story"
+    ],
+    [
+     "兰顿第八版名单",
+     "https://www.jcfinewines.au/blogs/news/introducing-the-8th-edition-of-langtons-classification"
+    ],
+    [
+     "维基百科：库纳瓦拉产区",
+     "https://en.wikipedia.org/wiki/Coonawarra_wine_region"
+    ],
+    [
+     "澳大利亚葡萄酒协会：库纳瓦拉",
+     "https://www.australianwine.com/our-places/south-australia/coonawarra-wine-region"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "1867 年里多克到佩诺拉；种 140 英亩；1895 年头一年在苗圃棚子，1896 年第二年在羊毛棚；1971 年重新种藤；1980 年头一批商业酒在羊毛棚酿",
+    "https://www.katnookestate.com.au/pages/our-story"
+   ],
+   [
+    "兰顿第八版第二档，Cabernet Sauvignon, Coonawarra",
+    "https://www.jcfinewines.au/blogs/news/introducing-the-8th-edition-of-langtons-classification"
+   ],
+   [
+    "里多克 1890 年种下头一批葡萄",
+    "https://en.wikipedia.org/wiki/Coonawarra_wine_region"
+   ],
+   [
+    "满 150 澳元免运费；有 Estate Wines 一组",
+    "https://www.katnookestate.com.au/"
+   ],
+   [
+    "库纳瓦拉赤霞珠有黑莓、黑樱桃、薄荷味；海拔 51–127 米；云多、夜里凉",
+    "https://www.australianwine.com/our-places/south-australia/coonawarra-wine-region"
+   ],
+   [
+    "现价没查到：官网价格不显示、店铺页 429，英国、加拿大、新西兰几家店没有",
+    ""
+   ],
+   [
+    "味道按同类写的",
+    "https://www.australianwine.com/our-places/south-australia/coonawarra-wine-region"
+   ],
+   [
+    "年份是估的；y0 是估的；酒精度 13.5–14 是估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-majella-cabernet",
+  "seq": null,
+  "zh": "玛杰拉 赤霞珠",
+  "short": "玛杰拉赤霞珠",
+  "aka": [
+   "马杰拉",
+   "玛吉拉"
+  ],
+  "name": "Majella Coonawarra Cabernet Sauvignon",
+  "maker": "Majella",
+  "mz": "玛杰拉",
+  "reg": "au-coonawarra",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "赤霞珠"
+  ],
+  "abv": "14–14.5",
+  "lev": [
+   4,
+   3.5,
+   3.5,
+   3.5
+  ],
+  "kw": [
+   "黑莓",
+   "黑樱桃",
+   "薄荷",
+   "黑加仑"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "aus",
+  "screw": 0,
+  "vin": 2021,
+  "y0": 1996,
+  "y1": 2022,
+  "type": "coonawarra",
+  "now": {
+   "p": 24.99,
+   "c": "GBP",
+   "v": 2021,
+   "d": "2026-12-25",
+   "s": "NY Wines（英国酒铺）",
+   "u": "https://www.nywines.co.uk/search?q=majella+coonawarra"
+  },
+  "ps": [
+   {
+    "p": 34.99,
+    "c": "AUD",
+    "v": 2022,
+    "d": "2026-12-25",
+    "s": "JC Fine Wines（澳大利亚酒商）",
+    "k": "标着售完",
+    "u": "https://www.jcfinewines.au/search?q=majella+cabernet"
+   }
+  ],
+  "text": {
+   "one": "养美利奴羊的人家种的赤霞珠，羊到今天还在养，酒卖 25 镑。",
+   "what": [
+    "玛杰拉是林恩家的地，在库纳瓦拉，葡萄园大约 60 公顷。这瓶是它家的赤霞珠，名字里带着产区。",
+    "上了兰顿分级（澳大利亚的名酒榜）的是它家另一瓶 Malleea，赤霞珠兑西拉，在第二档。这瓶没上榜，价也低得多。"
+   ],
+   "money": [
+    "英国酒铺 2021 年份 24.99 镑，有货。澳大利亚一家酒商 2022 年份标 34.99 澳元，已经卖完。Malleea 的 2018 年份在同一家店标 89.99 澳元。"
+   ],
+   "now": [
+    "2021 年份已经过了最涩的时候，现在开也行，2029 到 2033 年更顺，2038 年前喝光它。手上是 2022 年份的，都往后推一年。"
+   ],
+   "get": "英国有现货。想喝老的，官网留着 1996 到 2022 年份的品酒单，可以对着挑。",
+   "nose": "黑莓、黑樱桃，后面有薄荷和黑加仑。",
+   "mouth": "果子味足，酸也够，涩明显，不粗。",
+   "end": "薄荷味慢慢散掉，嘴里是干净的。",
+   "cmp": "红魔鬼赤霞珠往上走一层：厚一档，涩和酸各多半档，酒劲也大一档。青椒味没了，换成薄荷。",
+   "land": [
+    "库纳瓦拉早先的当家葡萄是西拉，1950 年代以后才轮到赤霞珠。玛杰拉也是这么过来的，先种西拉，1989 年起加种的多半是赤霞珠。这里夜里凉，葡萄熟得慢，才留得住薄荷味。"
+   ],
+   "food": [
+    [
+     "手把羊肉",
+     "养羊的人家做的酒，配羊肉顺理成章。"
+    ],
+    [
+     "青椒炒肉丝",
+     "薄荷和青椒都是清凉的草味，合得来。"
+    ],
+    [
+     "牛肉锅贴",
+     "底子煎得焦，蘸醋吃，酸对酸。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-wynns-black-label",
+     "买过他家葡萄的邻居，45 澳元"
+    ],
+    [
+     "w-wynns-john-riddoch",
+     "库纳瓦拉的头牌之一，175 澳元"
+    ],
+    [
+     "w-penfolds-407",
+     "好几个产区兑的赤霞珠，更厚更涩"
+    ]
+   ],
+   "label": [
+    [
+     "Majella",
+     "玛杰拉，林恩家这片地的名字"
+    ],
+    [
+     "Coonawarra",
+     "库纳瓦拉，南澳东南角的产区"
+    ],
+    [
+     "Cabernet Sauvignon",
+     "赤霞珠"
+    ],
+    [
+     "The Malleea",
+     "自家上了兰顿榜的那瓶混酿"
+    ]
+   ],
+   "story": [
+    "林恩家到这一带开过杂货店，后来改放羊。1960 年，乔治·林恩从叔叔手里买下玛杰拉这块地，剪羊毛过日子。1968 年试着种了 6 英亩西拉，原先谈好的买主黄了，1980 年头一批果子卖给了酝思。1996 年底，自己的酒厂才盖好。"
+   ],
+   "src": [
+    [
+     "酒庄官网：来历",
+     "https://www.majellawines.com.au/about-us/history"
+    ],
+    [
+     "酒庄官网：各年份品酒单目录",
+     "https://www.majellawines.com.au/resources/tasting-notes"
+    ],
+    [
+     "NY Wines：玛杰拉各款",
+     "https://www.nywines.co.uk/search?q=majella+coonawarra"
+    ],
+    [
+     "兰顿第八版名单",
+     "https://www.jcfinewines.au/blogs/news/introducing-the-8th-edition-of-langtons-classification"
+    ],
+    [
+     "澳大利亚葡萄酒协会：库纳瓦拉",
+     "https://www.australianwine.com/our-places/south-australia/coonawarra-wine-region"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2021 年份 24.99 镑，有货；页面没写瓶子大小，按 750 毫升算",
+    "https://www.nywines.co.uk/search?q=majella+coonawarra"
+   ],
+   [
+    "2022 年份 34.99 澳元，750 毫升，售完；Malleea 2018 年份 89.99 澳元（促销价）",
+    "https://www.jcfinewines.au/search?q=majella+cabernet"
+   ],
+   [
+    "四代人在佩诺拉一带，先开店后放牧；1960 年乔治从叔叔弗兰克手里买地；1968 年 6 英亩西拉；1989 年起扩种，以赤霞珠为主；1980 年头一批葡萄卖给酝思；1996 年底酒厂完工；约 60 公顷；现在还有 1,500 只美利奴",
+    "https://www.majellawines.com.au/about-us/history"
+   ],
+   [
+    "兰顿第八版第二档的是 The Malleea Cabernet Shiraz",
+    "https://www.jcfinewines.au/blogs/news/introducing-the-8th-edition-of-langtons-classification"
+   ],
+   [
+    "赤霞珠品酒单 1996 到 2022 年份",
+    "https://www.majellawines.com.au/resources/tasting-notes"
+   ],
+   [
+    "库纳瓦拉到 1950 年代西拉为主，后来换成赤霞珠；黑莓、黑樱桃、薄荷",
+    "https://www.australianwine.com/our-places/south-australia/coonawarra-wine-region"
+   ],
+   [
+    "味道按同类写的",
+    "https://www.australianwine.com/our-places/south-australia/coonawarra-wine-region"
+   ],
+   [
+    "酒精度 14–14.5 是估的",
+    ""
+   ]
+  ]
+ }
+]

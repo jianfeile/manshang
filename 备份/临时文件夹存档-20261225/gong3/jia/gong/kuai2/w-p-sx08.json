@@ -1,0 +1,1957 @@
+[
+ {
+  "id": "w-condello-predappio",
+  "seq": null,
+  "zh": "基娅拉康德洛 普雷达皮奥 桑娇维塞",
+  "short": "康德洛桑娇维塞",
+  "aka": [
+   "康德洛",
+   "普雷达皮奥桑娇维塞"
+  ],
+  "name": "Chiara Condello Romagna Sangiovese Predappio",
+  "maker": "Chiara Condello",
+  "mz": "基娅拉康德洛酒庄",
+  "reg": "it-romagna-sangiovese",
+  "cls": "DOC 普雷达皮奥",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "桑娇维塞"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "酒庄说的，每年都这样",
+  "abv": "13.5",
+  "lev": [
+   3,
+   3,
+   3.5,
+   3
+  ],
+  "kw": [
+   "玫瑰",
+   "酸樱桃",
+   "覆盆子",
+   "薄荷"
+  ],
+  "depth": 3,
+  "shape": "bordeaux",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2018,
+  "y1": 2023,
+  "type": "chianti-cl",
+  "now": {
+   "p": 20.9,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "Bernabei（意大利网店）",
+   "u": "https://www.bernabei.it/romagna-sangiovese-predappio-doc-chiara-condello"
+  },
+  "text": {
+   "one": "罗马涅山坡上的桑娇维塞，隔壁就是托斯卡纳，喝着有花香。",
+   "what": [
+    "酒庄在普雷达皮奥，罗马涅的一片丘陵。这儿的主角跟基安蒂一样，叫桑娇维塞，只是名气让托斯卡纳占了去。",
+    "普雷达皮奥是能单独写上酒标的小地方。这瓶只用桑娇维塞，不掺别的，带着皮泡 15 到 25 天，再放进大橡木桶和钢罐里养几个月。"
+   ],
+   "money": [
+    "意大利网店标 20.9 欧，2023 年份。同一家店里，罗马涅别的桑娇维塞有 13 欧上下的。这瓶是小酒庄的，田里的活全靠手工。"
+   ],
+   "now": [
+    "现在想喝 2023 年份的，开就是了。觉得涩有点扎，就等到 2027 年，之后三年都顺口，最晚别过 2032 年。"
+   ],
+   "get": "小酒庄，找意大利网店，认准瓶上的 Predappio。",
+   "nose": "玫瑰、牡丹先出来，跟着是酸樱桃糖浆和覆盆子，后头一点薄荷味。",
+   "mouth": "不厚不薄，酸得清爽，涩有一点，两边脸颊会收一下。",
+   "end": "樱桃的酸味留着，还有一点薄荷似的凉。",
+   "cmp": "鲁芬诺公爵珍藏也靠桑娇维塞，轻重、涩、酸、酒劲每样都比它多半格。那瓶有烟草、黑巧克力味，这瓶是花香和薄荷。",
+   "land": [
+    "葡萄种在 150 到 300 米高的坡上，挨着树林。土里夹着一种叫 Spungone 的石头，三百万年前这里是海底，石头就是那时攒下的。",
+    "土瘦，又是石灰又是黏土，藤长不疯。田里按有机的办法种，硫和铜用得很少。"
+   ],
+   "food": [
+    [
+     "肉酱宽面",
+     "罗马涅人自己的家常菜，酸能把肉酱的油化开。"
+    ],
+    [
+     "番茄牛腩",
+     "番茄酸，酒也酸，谁也不压谁。"
+    ],
+    [
+     "京酱肉丝",
+     "酱是甜咸口的，樱桃味顺着就接上了。"
+    ],
+    [
+     "烤羊肉串",
+     "有点涩，正好收住羊油。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-ruffino-chianti",
+     "也是桑娇维塞，涩少半格，十来欧"
+    ],
+    [
+     "w-castello-di-ama",
+     "经典基安蒂，酸再多半格"
+    ],
+    [
+     "w-cesari-liano",
+     "同一个大区，厚半格，多一股香草味"
+    ]
+   ],
+   "label": [
+    [
+     "Romagna Sangiovese",
+     "罗马涅的桑娇维塞，产区名"
+    ],
+    [
+     "Predappio",
+     "普雷达皮奥，小地名，比只写罗马涅的更细"
+    ],
+    [
+     "Chiara Condello",
+     "庄主的名字，也是酒名"
+    ]
+   ],
+   "story": [
+    "庄主就叫基娅拉·康德洛，酒也用她的名字。普雷达皮奥种葡萄有几百年了，她说想给这块地一个“有点革命性”的做法，田里、酒窖里都靠手工。",
+    "她还有一款叫 Le Lucciole，一年 4000 瓶，酒标请艺术家弗兰切斯卡·巴拉里尼画，每年讲一个不同的故事。"
+   ],
+   "src": [
+    [
+     "康德洛官网：酒庄",
+     "https://www.chiaracondello.com/it/progetto.html"
+    ],
+    [
+     "康德洛官网：酒款",
+     "https://www.chiaracondello.com/it/vini.html"
+    ],
+    [
+     "Bernabei：标价、口味",
+     "https://www.bernabei.it/romagna-sangiovese-predappio-doc-chiara-condello"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Bernabei 标价 20.9 欧，2023 年份，750 毫升，没写促销",
+    "https://www.bernabei.it/romagna-sangiovese-predappio-doc-chiara-condello"
+   ],
+   [
+    "酒精度 13.5；桑娇维塞 100%",
+    "https://www.bernabei.it/romagna-sangiovese-predappio-doc-chiara-condello"
+   ],
+   [
+    "玫瑰、牡丹、酸樱桃糖浆、覆盆子、桉树和薄荷的凉；清新，涩适中，中等身子；写“现在可喝”，有买家说涩偏利、宜再放两三年",
+    "https://www.bernabei.it/romagna-sangiovese-predappio-doc-chiara-condello"
+   ],
+   [
+    "名为 Chiara Condello 的这款：桑娇维塞 100%，自然发酵，泡皮 15–25 天，斯拉沃尼亚橡木桶加钢罐；Le Lucciole 4000 瓶，酒标由 Francesca Ballarini 设计",
+    "https://www.chiaracondello.com/it/vini.html"
+   ],
+   [
+    "海拔 150–300 米，挨着林子；Spungone 是上新世的石头，约 300 万年前这里是海；石灰黏土、贫瘠；有机种植",
+    "https://www.chiaracondello.com/it/progetto.html"
+   ],
+   [
+    "同店罗马涅别的桑娇维塞：Condé Superiore 13.9 欧，Le Papesse 13 欧（促销）",
+    "https://www.bernabei.it/catalogsearch/result/?q=romagna+sangiovese"
+   ],
+   [
+    "y0 是估的，老年份没逐个查",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-poliziano-rosso",
+  "seq": null,
+  "zh": "波利齐亚诺 蒙特布查诺红",
+  "short": "波利齐亚诺红",
+  "aka": [
+   "波利西亚诺"
+  ],
+  "name": "Poliziano Rosso di Montepulciano",
+  "maker": "Poliziano",
+  "mz": "波利齐亚诺酒庄",
+  "reg": "it-toscana-rosso-montepulciano",
+  "cls": "DOC",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "桑娇维塞",
+   "梅洛"
+  ],
+  "pct": [
+   80,
+   20
+  ],
+  "pctv": "酒庄说的，每年都这样",
+  "abv": "14",
+  "lev": [
+   3,
+   2.5,
+   3.5,
+   3.5
+  ],
+  "kw": [
+   "樱桃",
+   "覆盆子",
+   "花香",
+   "香料"
+  ],
+  "depth": 3,
+  "shape": "bordeaux",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2025,
+  "y0": 2019,
+  "y1": 2025,
+  "type": "chianti",
+  "now": {
+   "p": 9.9,
+   "c": "EUR",
+   "v": 2025,
+   "d": "2026-12-25",
+   "s": "Bernabei（意大利网店）",
+   "u": "https://www.bernabei.it/rosso-di-montepulciano-poliziano-2023",
+   "k": "促销价"
+  },
+  "text": {
+   "one": "托斯卡纳山城蒙特布查诺的年轻款，早装瓶、早开卖，十来欧。",
+   "what": [
+    "蒙特布查诺在托斯卡纳南边，出名的是贵族酒 Vino Nobile，那种要放满两年才能卖。这瓶写的是 Rosso，收成第二年春天就能上架。",
+    "桑娇维塞八成，剩下两成是梅洛，掺进去让酒圆一点。放八个月左右，两到四成在木桶里，其余在钢罐。"
+   ],
+   "money": [
+    "意大利网店打折卖 9.9 欧，2025 年份。打折前那三十天里，低的时候也要 12.6 欧。同城博斯卡雷利的贵族酒要 25 欧，想先认认这个地方，从它开始省一半多。"
+   ],
+   "now": [
+    "2025 年份刚上市，买来就能开。店里建议两三年内喝，2026 到 2029 年果子味正足，2030 年前别剩着。"
+   ],
+   "get": "意大利网店常有。认准 Rosso di 这两个词，别拿成贵族酒。",
+   "nose": "熟樱桃、覆盆子，有点花香，再带一点香料。",
+   "mouth": "果子味一进嘴就有，涩是软的，酸够提神，酒有 14 度，咽下去会热一下。",
+   "end": "收尾还是樱桃，不苦。",
+   "cmp": "跟木桐嘉棣差不多厚，涩也一样，酸多半格，酒劲多出一格。那瓶是酸樱桃，它的樱桃更熟，花香也多一点。",
+   "land": [
+    "山城两边各一条河谷，葡萄种在 250 到 600 米的坡上。夏天热而干，晒得够，所以酒有 14 度；地势高，酸又保住了。"
+   ],
+   "food": [
+    [
+     "肉末烧豆腐",
+     "料简单，年轻带果味的酒不会抢。"
+    ],
+    [
+     "意大利面配香肠",
+     "香肠的油靠它的酸来解。"
+    ],
+    [
+     "叉烧",
+     "外头那层蜜汁跟熟樱桃是一路的甜香。"
+    ],
+    [
+     "半硬奶酪",
+     "奶酪咸香，能把樱桃味衬出来。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-boscarelli-vino-nobile",
+     "同城的贵族酒，更涩更酸，二十多欧"
+    ],
+    [
+     "w-altesino-rosso-di-montalcino",
+     "蒙塔奇诺那边的年轻款，酸多半格，涩也多半格"
+    ],
+    [
+     "w-mouton-cadet",
+     "一样厚，酒劲小一格，国内好找"
+    ]
+   ],
+   "label": [
+    [
+     "Rosso di Montepulciano",
+     "蒙特布查诺红，产区名，这里指城，不指葡萄"
+    ],
+    [
+     "Denominazione di Origine Controllata",
+     "DOC，法定产区"
+    ],
+    [
+     "Poliziano",
+     "酒庄名"
+    ]
+   ],
+   "story": [
+    "1989 年，蒙特布查诺红有了自己的法定产区。从那以后，贵族酒之外，酒庄多了一款不用久等就能卖的。",
+    "波利齐亚诺在这儿做了六十多年酒。手里有块叫 Asinone 的地，12 公顷，里头 7 公顷的藤过了五十岁。"
+   ],
+   "myth": [
+    [
+     "酒名里有 Montepulciano，用的就是蒙特布查诺葡萄。",
+     "这儿说的是城名，酒用桑娇维塞。那种葡萄多种在阿布鲁佐，写作 Montepulciano d’Abruzzo。"
+    ]
+   ],
+   "src": [
+    [
+     "波利齐亚诺官网：这款酒",
+     "https://carlettipoliziano.com/en//vino-rosso-di-montepulciano/"
+    ],
+    [
+     "波利齐亚诺官网",
+     "https://www.carlettipoliziano.com/en/"
+    ],
+    [
+     "维基百科：蒙特布查诺的酒",
+     "https://en.wikipedia.org/wiki/Rosso_di_Montepulciano"
+    ],
+    [
+     "Bernabei：标价、口味",
+     "https://www.bernabei.it/rosso-di-montepulciano-poliziano-2023"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Bernabei 促销价 9.9 欧，2025 年份，750 毫升；30 天内低价 12.6 欧（网址里写 2023，以标题 2025 为准）",
+    "https://www.bernabei.it/rosso-di-montepulciano-poliziano-2023"
+   ],
+   [
+    "酒精度 14；桑娇维塞 80%、梅洛 20%；钢罐 8 个月，两成多进大木桶；建议两三年内喝",
+    "https://www.bernabei.it/rosso-di-montepulciano-poliziano-2023"
+   ],
+   [
+    "官网：桑娇维塞 80%、梅洛 20%；约 8 个月，20%–40% 在木桶；1989 年 DOC",
+    "https://carlettipoliziano.com/en//vino-rosso-di-montepulciano/"
+   ],
+   [
+    "酒庄六十多年；Asinone 12 公顷，其中 7 公顷藤龄过 50 年",
+    "https://www.carlettipoliziano.com/en/"
+   ],
+   [
+    "贵族酒要陈 2 年；跟阿布鲁佐的蒙特布查诺葡萄没关系",
+    "https://en.wikipedia.org/wiki/Rosso_di_Montepulciano"
+   ],
+   [
+    "收成第二年 3 月 1 日起可卖（产区资料 r-03 里已核）",
+    "https://italianwinecentral.com/denomination/rosso-di-montepulciano-doc/"
+   ],
+   [
+    "250 到 600 米，两条河谷之间（产区资料 r-03 里已核）",
+    "https://www.quattrocalici.it/denominazioni/vino-nobile-di-montepulciano-docg/"
+   ],
+   [
+    "y0 是估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-caprai-sagrantino",
+  "seq": null,
+  "zh": "卡普拉伊 科莱皮亚诺 萨格兰蒂诺",
+  "short": "卡普拉伊",
+  "aka": [
+   "科莱皮亚诺",
+   "卡普莱"
+  ],
+  "name": "Arnaldo Caprai Collepiano Montefalco Sagrantino",
+  "maker": "Arnaldo Caprai",
+  "mz": "卡普拉伊酒庄",
+  "reg": "it-umbria-sagrantino",
+  "cls": "DOCG",
+  "rk": [
+   [
+    "docg",
+    1
+   ]
+  ],
+  "tier": "名庄",
+  "gr": [
+   "萨格兰蒂诺"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "酒庄说的，每年都这样",
+  "abv": "15.5",
+  "lev": [
+   5,
+   5,
+   3.5,
+   5
+  ],
+  "kw": [
+   "熟浆果",
+   "香料",
+   "野草药"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2010,
+  "y1": 2022,
+  "type": "it-south-top",
+  "now": {
+   "p": 22.5,
+   "c": "EUR",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "Bernabei（意大利网店）",
+   "u": "https://www.bernabei.it/sagrantino-di-montefalco-collepiano-arnaldo-caprai",
+   "k": "促销价"
+  },
+  "text": {
+   "one": "涩得出了名的一种葡萄，只在意大利中部一座小城周围成片种。",
+   "what": [
+    "萨格兰蒂诺是红葡萄名，老家在翁布里亚的蒙特法尔科。它的涩味物质比赤霞珠高出一倍上下，头一回喝的人多半会吓一跳。",
+    "卡普拉伊是把它带出名的酒庄。科莱皮亚诺只用这一种葡萄，在法国橡木桶里放 22 个月，装瓶后再放至少半年。"
+   ],
+   "money": [
+    "意大利网店打折卖 22.5 欧，2022 年份，前三十天的低价是 26 欧。同一家还有一款 25 Anni，要 55 欧。头一回试萨格兰蒂诺，买这瓶就够了。"
+   ],
+   "now": [
+    "2022 年份刚能开，涩还很冲，一定要配肉。2031 到 2037 年会顺得多，最晚放到 2042 年。酒庄说得短一点：能放 10 到 15 年。"
+   ],
+   "get": "意大利网店好找，酒标上认 Collepiano 这个词。",
+   "nose": "熟透的浆果，香料，还有一股凉凉的草药气。",
+   "mouth": "又浓又重，涩像嚼了一大口浓茶叶，舌头发干，15.5 度的酒劲也不小。",
+   "end": "涩和果味一起留着，很久才退。",
+   "cmp": "靓茨伯已经算涩的了，它还要重半格、涩半格，酒劲多一格，酸倒是一样。那瓶是黑加仑和烟草，这瓶是熟浆果加草药。",
+   "land": [
+    "这种葡萄几乎都长在翁布里亚的丘陵上。2000 年一共才 351 公顷，十年后涨到 994 公顷，做它的酒庄有五十来家。"
+   ],
+   "food": [
+    [
+     "红烧羊排",
+     "肉和油越足，涩就越收敛。"
+    ],
+    [
+     "酱牛肉",
+     "咸香、有嚼头，这么重的酒也盖不过它。"
+    ],
+    [
+     "东坡肉",
+     "肥肉油多，涩正好把油刮掉。"
+    ],
+    [
+     "清蒸鱼（别配）",
+     "鱼一碰上这么涩的酒，满嘴发苦发腥。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-lungarotti-rubesco-monticchio",
+     "也在翁布里亚，涩少一格半"
+    ],
+    [
+     "w-mastroberardino-radici-taurasi",
+     "也很涩，酸更高，酒劲小一截"
+    ],
+    [
+     "w-lynch-bages",
+     "波尔多的涩酒，比它少半格"
+    ]
+   ],
+   "label": [
+    [
+     "Montefalco Sagrantino",
+     "产区名，后一个词是葡萄"
+    ],
+    [
+     "DOCG",
+     "意大利管得严的那一级产区，它 1992 年拿到"
+    ],
+    [
+     "Collepiano",
+     "科莱皮亚诺，这款酒的名字"
+    ],
+    [
+     "Arnaldo Caprai",
+     "酒庄名，也是创始人的名字"
+    ]
+   ],
+   "story": [
+    "1971 年，做纺织生意的阿纳尔多·卡普拉伊在蒙特法尔科买下 42 公顷地，其中只有 4 公顷种着葡萄。1986 年儿子马可接手，跟研究机构一起琢磨怎么种、怎么酿。",
+    "1990 年代初，他家的 25 Anni 让各国写酒评的人注意到这个没什么人知道的小产区。现在酒庄管着 160 公顷葡萄园。"
+   ],
+   "myth": [
+    [
+     "萨格兰蒂诺从来就是这么干、这么涩的酒。",
+     "早先多半是把葡萄晾干了做甜酒，1970 年代以后，不甜的才成了主流。"
+    ]
+   ],
+   "src": [
+    [
+     "卡普拉伊官网：科莱皮亚诺",
+     "https://www.arnaldocaprai.it/en/wine/collepiano/"
+    ],
+    [
+     "卡普拉伊官网：历史",
+     "https://www.arnaldocaprai.it/en/history/"
+    ],
+    [
+     "维基百科：萨格兰蒂诺",
+     "https://en.wikipedia.org/wiki/Sagrantino"
+    ],
+    [
+     "Bernabei：标价、口味",
+     "https://www.bernabei.it/sagrantino-di-montefalco-collepiano-arnaldo-caprai"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Bernabei 促销价 22.5 欧，2022 年份，750 毫升；30 天内低价 26 欧；25 Anni 2022 年份 55 欧",
+    "https://www.bernabei.it/catalogsearch/result/?q=arnaldo+caprai"
+   ],
+   [
+    "酒精度 15.5；萨格兰蒂诺 100%；小橡木桶 22 个月",
+    "https://www.bernabei.it/sagrantino-di-montefalco-collepiano-arnaldo-caprai"
+   ],
+   [
+    "熟浆果、香料、清凉的香草植物；浓、有结构",
+    "https://www.bernabei.it/sagrantino-di-montefalco-collepiano-arnaldo-caprai"
+   ],
+   [
+    "法国橡木桶 22 个月，瓶中至少 6 个月；能放 10–15 年；首个年份 1979",
+    "https://www.arnaldocaprai.it/en/wine/collepiano/"
+   ],
+   [
+    "1971 年买 42 公顷，4 公顷有葡萄；1986 年 Marco 接手；1990 年代初 25 Anni 引来国外注意；现 160 公顷",
+    "https://www.arnaldocaprai.it/en/history/"
+   ],
+   [
+    "涩味物质约为赤霞珠、内比奥罗的两倍；种植面积 351 公顷（2000）到 994 公顷（2010），那一页没写明是全世界还是产区，只说几乎都在翁布里亚；约 50 家；1970 年代后转干型；1992 年 DOCG",
+    "https://en.wikipedia.org/wiki/Sagrantino"
+   ],
+   [
+    "y0 是估的；适饮按类型算，酒庄说的 10–15 年没指明年份，所以没写 win",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-antonelli-montefalco-rosso",
+  "seq": null,
+  "zh": "安东内利 蒙特法尔科红",
+  "short": "安东内利红",
+  "aka": [
+   "安东内利圣马可"
+  ],
+  "name": "Antonelli San Marco Montefalco Rosso",
+  "maker": "Antonelli San Marco",
+  "mz": "安东内利酒庄",
+  "reg": "it-umbria-montefalco",
+  "cls": "DOC",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "桑娇维塞",
+   "萨格兰蒂诺",
+   "蒙特布查诺"
+  ],
+  "pct": [
+   70,
+   15,
+   15
+  ],
+  "pctv": "酒庄说的大概",
+  "abv": "13.5–14.5",
+  "lev": [
+   3.5,
+   3,
+   3.5,
+   3
+  ],
+  "kw": [
+   "樱桃",
+   "野莓",
+   "香料"
+  ],
+  "depth": 3.5,
+  "shape": "bordeaux",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2017,
+  "y1": 2024,
+  "type": "it-mid",
+  "now": {
+   "p": 10.9,
+   "c": "EUR",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "Bernabei（意大利网店）",
+   "u": "https://www.bernabei.it/montefalco-rosso-antonelli-san-marco"
+  },
+  "text": {
+   "one": "翁布里亚山城蒙特法尔科的红，桑娇维塞打底，有点涩，不吓人。",
+   "what": [
+    "蒙特法尔科出两种红。一种全用萨格兰蒂诺，涩得厉害；这种叫 Rosso，桑娇维塞占七成，萨格兰蒂诺只放 15%，喝着松快得多。",
+    "安东内利家把几种葡萄分开发酵，掺好以后在大橡木桶里养九个月以上，再进水泥罐里静一阵。"
+   ],
+   "money": [
+    "意大利网店 10.9 欧，2024 年份。同一家店里，卡普拉伊家的蒙特法尔科红 10.2 欧，差不多。全用萨格兰蒂诺的要贵出一截。"
+   ],
+   "now": [
+    "2024 年份现在开就挺好，店里劝两三年内喝。愿意放的，2027 到 2031 年更圆，搁到 2034 年就到头了。酒庄也说它能在瓶里放好些年。"
+   ],
+   "get": "意大利网店有。认准 Rosso 这个词，写着 Sagrantino 的更涩更贵。",
+   "nose": "樱桃、野浆果，香气很直，凑近有一点香料。",
+   "mouth": "中等偏厚，涩有一层，吃得消，酸让人想再夹一筷子菜。",
+   "end": "樱桃味慢慢淡掉，嘴里干干净净，不腻。",
+   "cmp": "轻重、涩、酸都跟瑞格尔侯爵珍藏一个样，那瓶酒劲大一格。它没有那么重的木头味，喝的主要是樱桃。",
+   "land": [
+    "葡萄园在 300 到 400 米的山坡上，朝南和西南，太阳从中午晒到傍晚。地势高，桑娇维塞那点清爽的酸就留得住。"
+   ],
+   "food": [
+    [
+     "红烩牛肉",
+     "汁多肉烂，它的酸能把番茄味提起来。"
+    ],
+    [
+     "蘑菇烩饭",
+     "烩饭是酒庄推荐的，放点蘑菇，鲜味跟野莓合得来。"
+    ],
+    [
+     "回锅肉",
+     "肥瘦相间，有点涩才不腻。"
+    ],
+    [
+     "烤鸡腿",
+     "皮焦肉嫩，用不着更重的酒。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-lungarotti-rubesco-monticchio",
+     "也在翁布里亚，更重，酸和涩都多半格"
+    ],
+    [
+     "w-ruffino-ducale",
+     "一样厚，涩和酸都再多半格"
+    ],
+    [
+     "w-zonin-montepulciano-dabruzzo",
+     "便宜三欧，软，酸少一格"
+    ]
+   ],
+   "label": [
+    [
+     "Montefalco Rosso",
+     "蒙特法尔科红，后一个词就是“红”"
+    ],
+    [
+     "Antonelli",
+     "安东内利，庄主家的姓"
+    ],
+    [
+     "San Marco",
+     "圣马可，酒庄所在的那个小地方"
+    ]
+   ],
+   "story": [
+    "安东内利家 1883 年买下这片庄园，到现在一百四十多年，瓶上印的还是这家的姓。地有 190 公顷，2009 年全部改成有机种植。"
+   ],
+   "src": [
+    [
+     "安东内利官网：蒙特法尔科红",
+     "https://www.antonellisanmarco.it/en/wines/montefalco-rosso/"
+    ],
+    [
+     "安东内利官网",
+     "https://www.antonellisanmarco.it/en/"
+    ],
+    [
+     "Bernabei：标价、口味",
+     "https://www.bernabei.it/montefalco-rosso-antonelli-san-marco"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Bernabei 标价 10.9 欧，2024 年份，750 毫升，没写促销",
+    "https://www.bernabei.it/montefalco-rosso-antonelli-san-marco"
+   ],
+   [
+    "酒精度 13.5（2024，店页）；14.5（2022，官网）",
+    "https://www.bernabei.it/montefalco-rosso-antonelli-san-marco"
+   ],
+   [
+    "官网比例：桑娇维塞 70%，“typical red grape from Montefalco”15%（即萨格兰蒂诺，官网没直接写名字），别的红葡萄 15%",
+    "https://www.antonellisanmarco.it/en/wines/montefalco-rosso/"
+   ],
+   [
+    "店页比例：桑娇维塞 70%、蒙特布查诺 15%、本地葡萄 15%",
+    "https://www.bernabei.it/montefalco-rosso-antonelli-san-marco"
+   ],
+   [
+    "泡皮两三周，大橡木桶至少 9 个月，再进水泥罐；300–400 米，朝南、西南；能瓶储多年；配浓味面食、红肉",
+    "https://www.antonellisanmarco.it/en/wines/montefalco-rosso/"
+   ],
+   [
+    "店页写大木桶 12 个月、水泥罐 6 个月；樱桃和浆果，涩软；建议两三年内喝",
+    "https://www.bernabei.it/montefalco-rosso-antonelli-san-marco"
+   ],
+   [
+    "1883 年 Antonelli 家买下；190 公顷；2009 年完成有机转换",
+    "https://www.antonellisanmarco.it/en/"
+   ],
+   [
+    "同店卡普拉伊的 Montefalco Rosso 2023 年份 10.2 欧（见 bernabei.it 搜 arnaldo caprai 那一页）；官网推荐配馄饨、烩饭、宽面、红肉、陈年奶酪，没提蘑菇；香料那一点味道按同类写的；y0 是估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-braccesca-bramasole",
+  "seq": null,
+  "zh": "拉布拉切斯卡 布拉马索莱 西拉",
+  "short": "布拉马索莱西拉",
+  "aka": [
+   "布拉马索莱",
+   "安东尼世家 布拉马索莱"
+  ],
+  "name": "La Braccesca Bramasole Cortona Syrah",
+  "maker": "La Braccesca (Marchesi Antinori)",
+  "mz": "拉布拉切斯卡（安东尼世家）",
+  "reg": "it-toscana-cortona",
+  "cls": "DOC",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "西拉"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2022 年份",
+  "abv": "14.5",
+  "lev": [
+   4,
+   3,
+   3.5,
+   4
+  ],
+  "kw": [
+   "李子",
+   "紫罗兰",
+   "甘草",
+   "香草",
+   "可可"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2012,
+  "y1": 2022,
+  "type": "supertuscan",
+  "now": {
+   "p": 43,
+   "c": "EUR",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "Bernabei（意大利网店）",
+   "u": "https://www.bernabei.it/cortona-doc-syrah-bramasole-la-braccesca"
+  },
+  "text": {
+   "one": "托斯卡纳少见的纯西拉，安东尼世家在科尔托纳种出来的。",
+   "what": [
+    "科尔托纳在托斯卡纳东边，属阿雷佐省，跟蒙特布查诺挨着。托斯卡纳到处种桑娇维塞，偏它靠西拉出名，酒标写了西拉的，西拉至少要占八成半。",
+    "拉布拉切斯卡是安东尼世家的庄园，就在这两个地方交界。布拉马索莱挑的是园里晒太阳多的那几片，不掺别的葡萄。"
+   ],
+   "money": [
+    "意大利网店标 43 欧，2022 年份。只想尝尝西拉，不用花这么多，黄尾袋鼠几十块钱就有。这瓶贵在专挑好地块，又在小橡木桶里养了一年多。"
+   ],
+   "now": [
+    "2022 年份现在能开，倒出来放一个小时。2029 到 2034 年最舒展，最晚到 2039 年。那年夏天又热又干，果子熟得透，经得住放。"
+   ],
+   "get": "意大利网店有货，认准 Bramasole 这个名字。",
+   "nose": "李子、紫罗兰打头，后面有甘草、香草，还有一点可可。",
+   "mouth": "厚，滑，涩很细，酸也清爽，所以喝着不腻。",
+   "end": "香草和紫罗兰的味道留得挺久。",
+   "cmp": "都是西拉，黄尾袋鼠是软的，这瓶轻重、涩、酸、酒劲样样高一格，樱桃果酱味换成了李子和紫罗兰，咽下去也留得久。",
+   "land": [
+    "拉布拉切斯卡有 508 公顷，三百多公顷是葡萄园，土是黏壤土。2022 年 8 月白天热、夜里凉，9 月 10 日就把西拉收了回来。"
+   ],
+   "food": [
+    [
+     "孜然羊排",
+     "西拉跟孜然、胡椒是老搭档。"
+    ],
+    [
+     "酱爆鸭丁",
+     "酱香重、鸭肉肥，厚一点的酒才压得住。"
+    ],
+    [
+     "牛肋排",
+     "烤出焦边，跟它的可可味接得上。"
+    ],
+    [
+     "陈年奶酪",
+     "咸而硬，涩味会显得软。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-yellow-tail-shiraz",
+     "也是西拉，便宜，软，什么都低一格"
+    ],
+    [
+     "w-guigal-cotes-du-rhone",
+     "法国罗讷的，轻半格，八欧上下"
+    ],
+    [
+     "w-penfolds-389",
+     "澳洲的厚路子，重和涩都多半格"
+    ]
+   ],
+   "label": [
+    [
+     "Bramasole",
+     "布拉马索莱，这款酒的名字"
+    ],
+    [
+     "Cortona",
+     "科尔托纳，产区名"
+    ],
+    [
+     "La Braccesca",
+     "庄园名，来自从前的布拉奇伯爵家"
+    ],
+    [
+     "Syrah",
+     "西拉，葡萄名，澳洲写作 Shiraz"
+    ]
+   ],
+   "story": [
+    "庄园从前归布拉奇伯爵家，拉布拉切斯卡这个名字就是从他家姓来的，酒标上那只穿铠甲、握剑的胳膊也是他家的纹章。",
+    "1999 年科尔托纳才有自己的法定产区，2000 年安东尼家就出了头一个布拉马索莱，跟产区差不多同岁。"
+   ],
+   "src": [
+    [
+     "安东尼世家官网：布拉马索莱",
+     "https://www.antinori.it/en/vino/bramasole-en/"
+    ],
+    [
+     "维基百科：科尔托纳产区",
+     "https://it.wikipedia.org/wiki/Cortona_(vino)"
+    ],
+    [
+     "Bernabei：标价、口味",
+     "https://www.bernabei.it/cortona-doc-syrah-bramasole-la-braccesca"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Bernabei 标价 43 欧，2022 年份，750 毫升，没写促销",
+    "https://www.bernabei.it/cortona-doc-syrah-bramasole-la-braccesca"
+   ],
+   [
+    "酒精度 14.5；西拉 100%；小橡木桶 18 个月（官网写法国橡木桶约 12 个月，正文只写一年多）",
+    "https://www.bernabei.it/cortona-doc-syrah-bramasole-la-braccesca"
+   ],
+   [
+    "李子、紫罗兰、甘草、香草、可可；饱满柔顺，涩细，酸清爽，收尾香草和紫罗兰",
+    "https://www.antinori.it/en/vino/bramasole-en/"
+   ],
+   [
+    "首个年份 2000；名字来自 Bracci 伯爵的农场，纹章是穿铠甲握剑的手臂；在蒙特布查诺和科尔托纳交界；508 公顷，葡萄园 334 或 340 公顷；黏壤土",
+    "https://www.antinori.it/en/vino/bramasole-en/"
+   ],
+   [
+    "2022 年：夏天热干，6 月底冰雹略减产，8 月昼夜温差大，9 月 10 日采收西拉",
+    "https://www.antinori.it/en/vino/bramasole-en/"
+   ],
+   [
+    "阿雷佐省；1999 年 9 月 1 日 DOC；标西拉要至少 85%",
+    "https://it.wikipedia.org/wiki/Cortona_(vino)"
+   ],
+   [
+    "y0 是估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-ioria-torre-del-piano",
+  "seq": null,
+  "zh": "约里亚农庄 平原塔 切萨内赛",
+  "short": "约里亚平原塔",
+  "aka": [
+   "Torre del Piano",
+   "卡萨莱德拉约里亚"
+  ],
+  "name": "Casale della Ioria Torre del Piano Cesanese del Piglio Superiore",
+  "maker": "Casale della Ioria",
+  "mz": "约里亚农庄",
+  "reg": "it-lazio-piglio",
+  "cls": "DOCG",
+  "rk": [
+   [
+    "docg",
+    1
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "切萨内赛"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "酒庄说的，每年都这样",
+  "abv": "14",
+  "lev": [
+   3.5,
+   3,
+   3.5,
+   3.5
+  ],
+  "kw": [
+   "黑加仑",
+   "甘草",
+   "可可",
+   "花香"
+  ],
+  "depth": 3.5,
+  "shape": "bordeaux",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2016,
+  "y1": 2024,
+  "type": "it-mid",
+  "now": {
+   "p": 18.9,
+   "c": "EUR",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "Bernabei（意大利网店）",
+   "u": "https://www.bernabei.it/cesanese-del-piglio-docg-torre-del-piano-casale-della-ioria"
+  },
+  "text": {
+   "one": "罗马东南边山坡上的红酒，只用一种本地葡萄，叫切萨内赛。",
+   "what": [
+    "产地皮利奥在拉齐奥，也就是罗马所在的大区。2008 年它评上了 DOCG，意大利管得严的那一级产区，靠的就是切萨内赛。",
+    "约里亚农庄在阿库托，夹在阿纳尼和帕利亚诺两个镇子当中。平原塔挑好的果串来酿，不掺别的葡萄，再进小橡木桶。"
+   ],
+   "money": [
+    "意大利网店标 18.9 欧，2024 年份。同一家酒庄的 Campo Novo 卖 9.6 欧，也是切萨内赛，只想试试味道，买它更划算。"
+   ],
+   "now": [
+    "2024 年份现在能喝，酸还很新鲜。放到 2027 至 2031 年更圆，过了 2034 年就别留了。"
+   ],
+   "get": "去意大利网店按葡萄名 Cesanese 搜，能找到一排。",
+   "nose": "黑加仑那类小浆果，甘草、可可，凑近有淡淡的花香。",
+   "mouth": "身子够厚，涩不冒头，酸是清爽的那种，不闷。",
+   "end": "果子和甘草味留得挺久。",
+   "cmp": "喝过张裕解百纳的，会觉得它更有分量：轻重、涩、酸都多半格，酒劲高出一大截。青椒味没有，换成甘草和可可。",
+   "land": [
+    "园子在 335 米高的坡上，底下是火山土，葡萄是 1986 年种的，到 2026 年整四十年。"
+   ],
+   "food": [
+    [
+     "番茄培根面",
+     "罗马的家常面，番茄酸、培根咸，都接得住。"
+    ],
+    [
+     "梅菜扣肉",
+     "梅菜咸香，肥肉要靠酸来解。"
+    ],
+    [
+     "烤乳猪",
+     "皮脆肉嫩，酒不会盖过肉味。"
+    ],
+    [
+     "羊肉泡馍",
+     "羊汤里香料足，酒里的甘草味不会显得怪。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-cotarella-montiano",
+     "同在拉齐奥，厚一格，酸低，贵不少"
+    ],
+    [
+     "w-terre-nere-etna-rosso",
+     "也长在火山土上，身子轻一格，酸更高"
+    ],
+    [
+     "w-librandi-ciro-rosso",
+     "也是意大利本地葡萄，颜色浅，酒劲小"
+    ]
+   ],
+   "label": [
+    [
+     "Cesanese del Piglio",
+     "皮利奥的切萨内赛，葡萄名加地名"
+    ],
+    [
+     "Superiore",
+     "比普通款高一档"
+    ],
+    [
+     "Torre del Piano",
+     "字面是“平原上的塔”，这款酒的名字"
+    ]
+   ],
+   "story": [
+    "皮利奥种葡萄的规矩写得早：1479 年镇上颁的法令里，就有好几条管葡萄和酒。1838 年，苏比亚科修道院的账本上记着收切萨内赛。",
+    "1942 年，那不勒斯农学院的年鉴说，这一带的葡萄数切萨内赛种得多，罗马人爱喝。1973 年它成了法定产区，2008 年再升一级。"
+   ],
+   "src": [
+    [
+     "约里亚农庄官网：平原塔",
+     "https://www.casaledellaioria.com/index.php/it/prodotti/torre-della-ioria"
+    ],
+    [
+     "约里亚农庄官网",
+     "https://www.casaledellaioria.com/"
+    ],
+    [
+     "维基百科：皮利奥-切萨内赛",
+     "https://it.wikipedia.org/wiki/Cesanese_del_Piglio"
+    ],
+    [
+     "Bernabei：标价、口味",
+     "https://www.bernabei.it/cesanese-del-piglio-docg-torre-del-piano-casale-della-ioria"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Bernabei 标价 18.9 欧，2024 年份，750 毫升，没写促销；同庄 Campo Novo 2025 年份 9.6 欧",
+    "https://www.bernabei.it/catalogsearch/result/?q=cesanese+del+piglio"
+   ],
+   [
+    "酒精度 14；切萨内赛 100%；橡木桶约 12 个月",
+    "https://www.bernabei.it/cesanese-del-piglio-docg-torre-del-piano-casale-della-ioria"
+   ],
+   [
+    "黑醋栗等小浆果、甘草、可可、香料、淡花香；饱满，涩融合，酸清爽，收尾长",
+    "https://www.bernabei.it/cesanese-del-piglio-docg-torre-del-piano-casale-della-ioria"
+   ],
+   [
+    "官网：阿菲莱切萨内赛 100%，挑好果串，小橡木桶 8 个月；火山土，335 米，1986 年种；官网叫 Superiore Riserva，店页只写 Superiore",
+    "https://www.casaledellaioria.com/index.php/it/prodotti/torre-della-ioria"
+   ],
+   [
+    "在阿库托，阿纳尼和帕利亚诺之间",
+    "https://www.casaledellaioria.com/"
+   ],
+   [
+    "五个村；1973 年 DOC，2008 年 DOCG；1479 年法令；1838 年苏比亚科修道院账本；1942 年年鉴说罗马人爱喝",
+    "https://it.wikipedia.org/wiki/Cesanese_del_Piglio"
+   ],
+   [
+    "y0 是估的，按官网提过的 2016 年份写",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-monaci-aiace",
+  "seq": null,
+  "zh": "莫纳奇城堡 埃阿斯 萨利切-萨伦蒂诺珍藏",
+  "short": "莫纳奇埃阿斯",
+  "aka": [
+   "Aiace",
+   "莫纳奇"
+  ],
+  "name": "Castello Monaci Aiace Salice Salentino Riserva",
+  "maker": "Castello Monaci",
+  "mz": "莫纳奇城堡酒庄",
+  "reg": "it-puglia-salice",
+  "cls": "DOC 珍藏",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "黑曼罗",
+   "黑玛尔维萨"
+  ],
+  "pct": [
+   80,
+   20
+  ],
+  "pctv": "2021 年份",
+  "abv": "15",
+  "lev": [
+   4.5,
+   3,
+   3,
+   5
+  ],
+  "kw": [
+   "熟李子",
+   "酸樱桃",
+   "香草",
+   "可可"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2021,
+  "y0": 2015,
+  "y1": 2021,
+  "type": "it-mid",
+  "now": {
+   "p": 16.9,
+   "c": "EUR",
+   "v": 2021,
+   "d": "2026-12-25",
+   "s": "Bernabei（意大利网店）",
+   "u": "https://www.bernabei.it/salice-salentino-riserva-doc-aiace-2020-castello-monaci"
+  },
+  "text": {
+   "one": "意大利靴子跟上的浓红，黑曼罗打底，15 度。",
+   "what": [
+    "萨利切-萨伦蒂诺在普利亚大区的南头，跨着莱切、布林迪西两个省。这儿的主角叫黑曼罗，颜色深，带一点苦。",
+    "莫纳奇城堡就在萨利切镇外，210 公顷。这瓶是它的珍藏，黑曼罗八成，黑玛尔维萨两成，在桶里待了两年。"
+   ],
+   "money": [
+    "意大利网店标 16.9 欧，2021 年份。同庄的普通款 Liante 要 9.5 欧。多花的钱换来两年桶陈：先小橡木桶一年，再大桶一年，装瓶后又搁半年。"
+   ],
+   "now": [
+    "2021 年份已经在桶里、瓶里待够了，到 2028 年都正好喝，最晚留到 2031 年。15 度的酒，稍微冰一下再倒，不冲鼻子。"
+   ],
+   "get": "意大利网店找 Castello Monaci，瓶上要有 Riserva。",
+   "nose": "熟透的红浆果、李子、酸樱桃，桶里带出来的香草和可可跟在后头。",
+   "mouth": "又浓又暖，涩是软的，喝两口脸就热了。",
+   "end": "可可味慢慢散，酒的热劲在喉咙里多待一会儿。",
+   "cmp": "厚薄和酸都跟奔富 Bin 389 相同，涩少半格，酒劲反倒高一格。那瓶有椰子和黑橄榄味，这瓶是熟李子配可可。",
+   "land": [
+    "普利亚又长又平，大半圈是海，夏天能热过 40℃，葡萄晒得透，糖足，酒劲自然高。海风一直吹，才没把葡萄烤干。"
+   ],
+   "food": [
+    [
+     "红烧肉",
+     "甜咸口、油多，浓酒才不显单薄。"
+    ],
+    [
+     "炖牛腱",
+     "炖到软烂，涩少的酒喝着更顺。"
+    ],
+    [
+     "照烧鸡腿",
+     "酱汁带甜，跟熟李子味搭得上。"
+    ],
+    [
+     "川味火锅（别配）",
+     "15 度碰上麻辣，嘴里只剩烧。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-san-marzano-sessantanni",
+     "也在普利亚，一样厚，涩少半格"
+    ],
+    [
+     "w-tormaresca-neprica",
+     "轻一格，十来欧，一样是热乎的南方味"
+    ],
+    [
+     "w-varvaglione-papale",
+     "便宜些，软，烤木头味足"
+    ]
+   ],
+   "label": [
+    [
+     "Salice Salentino",
+     "萨利切-萨伦蒂诺，产区名"
+    ],
+    [
+     "Riserva",
+     "珍藏，比普通款多放一阵才卖"
+    ],
+    [
+     "Aiace",
+     "埃阿斯，希腊神话里的英雄"
+    ],
+    [
+     "Castello Monaci",
+     "字面是“修士的城堡”，酒庄名"
+    ]
+   ],
+   "story": [
+    "萨利切-萨伦蒂诺能有自己的法定产区，据说参议员阿尔坎杰洛·德·卡斯特里斯出了大力，他家也开酒庄。",
+    "莫纳奇城堡现在归意大利酒业集团，官网说这块地跟葡萄打了六百年交道。酿酒师莱昂纳多·塞尔吉奥从 2001 年干到现在。"
+   ],
+   "src": [
+    [
+     "意大利酒业集团：莫纳奇城堡",
+     "https://www.gruppoitalianovini.it/it/brand/castello-monaci"
+    ],
+    [
+     "维基百科：萨利切-萨伦蒂诺",
+     "https://it.wikipedia.org/wiki/Salice_Salentino_(vino)"
+    ],
+    [
+     "维基百科：黑曼罗",
+     "https://en.wikipedia.org/wiki/Negroamaro"
+    ],
+    [
+     "Bernabei：标价、口味",
+     "https://www.bernabei.it/salice-salentino-riserva-doc-aiace-2020-castello-monaci"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Bernabei 标价 16.9 欧，2021 年份，750 毫升，没写促销（网址里写 2020，以标题 2021 为准）；同庄 Liante 2023 年份 9.5 欧",
+    "https://www.bernabei.it/catalogsearch/result/?q=salice+salentino"
+   ],
+   [
+    "酒精度 15；黑曼罗 80%、黑玛尔维萨 20%；小橡木桶 12 个月、大桶 12 个月、瓶中 6 个月",
+    "https://www.bernabei.it/salice-salentino-riserva-doc-aiace-2020-castello-monaci"
+   ],
+   [
+    "熟红浆果、李子、酸樱桃、香草、可可；有力，涩软",
+    "https://www.bernabei.it/salice-salentino-riserva-doc-aiace-2020-castello-monaci"
+   ],
+   [
+    "在萨利切-萨伦蒂诺，210 公顷；“600 年”；现任酿酒师 2001 年起；属意大利酒业集团（GIV）",
+    "https://www.gruppoitalianovini.it/it/brand/castello-monaci"
+   ],
+   [
+    "莱切、布林迪西两省；产区定名归功于参议员 Arcangelo de Castris 和他的 Leone de Castris 酒庄（维基页面标了缺来源）",
+    "https://it.wikipedia.org/wiki/Salice_Salentino_(vino)"
+   ],
+   [
+    "黑曼罗几乎只在普利亚，颜色深，带土味的苦",
+    "https://en.wikipedia.org/wiki/Negroamaro"
+   ],
+   [
+    "普利亚地平、三面近海，夏天能过 40℃（产区资料 r-03 里已核）",
+    "https://en.wikipedia.org/wiki/Apulia"
+   ],
+   [
+    "y0 是估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-altemura-negroamaro",
+  "seq": null,
+  "zh": "阿尔特穆拉庄 萨伦托黑曼罗",
+  "short": "阿尔特穆拉",
+  "aka": [
+   "Masseria Altemura"
+  ],
+  "name": "Masseria Altemura Salento Negroamaro",
+  "maker": "Masseria Altemura",
+  "mz": "阿尔特穆拉庄",
+  "reg": "it-puglia-salento",
+  "cls": "IGT",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "黑曼罗"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2024 年份",
+  "abv": "13.5",
+  "lev": [
+   3.5,
+   2.5,
+   3,
+   3
+  ],
+  "kw": [
+   "樱桃",
+   "李子",
+   "香料"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2019,
+  "y1": 2024,
+  "type": "it-south",
+  "now": {
+   "p": 10.8,
+   "c": "EUR",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "Bernabei（意大利网店）",
+   "u": "https://www.bernabei.it/salento-negroamaro-masseria-altemura"
+  },
+  "text": {
+   "one": "十来欧的纯黑曼罗，想认认这种葡萄，从它开始正合适。",
+   "what": [
+    "萨伦托是意大利靴子跟那块半岛，黑曼罗的老家，别的大区几乎不种。旁边名气大的曼杜里亚种普里米蒂沃，喝着甜润；黑曼罗要干一点，还带点苦。",
+    "阿尔特穆拉庄在布林迪西省的圣苏珊娜塔镇。多数酒庄拿黑曼罗跟别的葡萄掺，这瓶没掺，在大橡木桶里放了 12 个月。"
+   ],
+   "money": [
+    "意大利网店标 10.8 欧，2024 年份。同一家店里还有款萨伦托黑曼罗 7.9 欧，2023 年份的。这瓶贵三欧。"
+   ],
+   "now": [
+    "买 2024 年份，到手就能开，店里说两三年内喝。过了 2027 年樱桃味就慢慢淡，别留到 2029 年以后。"
+   ],
+   "get": "意大利网店搜酒庄名 Masseria Altemura，看清写着 Negroamaro。",
+   "nose": "樱桃、李子这些熟红果子，混着一点香料。",
+   "mouth": "温温的，圆，涩只有软软一层，不扎舌头。",
+   "end": "不算短，最后有一点黑巧克力似的苦。",
+   "cmp": "喝惯红魔鬼赤霞珠的，换它很容易：厚半格，涩少半格，酸一样，酒劲多半格。没有青椒味，多了熟李子。",
+   "land": [
+    "这一带葡萄大多种在平地上，晒得足，颜色深。从前南边的酒常整车往北拉，给别人的酒添颜色；1990 年代起才认真装自己的瓶。"
+   ],
+   "food": [
+    [
+     "番茄肉酱面",
+     "普利亚人就这么吃，肉酱炖得越久越合。"
+    ],
+    [
+     "鱼香茄子",
+     "茄子吸油，酱里带酸甜，涩少的红才搭。"
+    ],
+    [
+     "卤味拼盘",
+     "咸香的冷切肉，配圆一点的酒很舒服。"
+    ],
+    [
+     "土豆烧牛肉",
+     "牛肉炖出来的浓汁，跟熟李子味很搭。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-tormaresca-neprica",
+     "普里米蒂沃做的，一样厚，酒劲高一格"
+    ],
+    [
+     "w-doppio-passo-primitivo",
+     "也是普里米蒂沃，涩更少，便宜两欧"
+    ],
+    [
+     "w-casillero-cabernet",
+     "国内到处有，涩多半格"
+    ]
+   ],
+   "label": [
+    [
+     "Negroamaro",
+     "黑曼罗，葡萄名"
+    ],
+    [
+     "Salento IGT",
+     "萨伦托的地区酒，规矩比 DOC 松一些"
+    ],
+    [
+     "Masseria",
+     "普利亚的老式大农庄"
+    ]
+   ],
+   "story": [
+    "黑曼罗的意大利文是 Negroamaro。前半截是“黑”，后半截有两种说法：一种说是意大利语的“苦”，一种说是希腊语的“黑”，那就等于连说两遍黑。",
+    "普利亚的酒，古罗马的书里就提过，说的是塔兰托一带。罗马衰落以后，酿酒的手艺靠修道院留了下来。"
+   ],
+   "src": [
+    [
+     "维基百科：黑曼罗",
+     "https://en.wikipedia.org/wiki/Negroamaro"
+    ],
+    [
+     "Bernabei：标价、口味",
+     "https://www.bernabei.it/salento-negroamaro-masseria-altemura"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Bernabei 标价 10.8 欧，2024 年份，750 毫升，没写促销；同类 Vigneti Reale Norie 2023 年份 7.9 欧",
+    "https://www.bernabei.it/catalogsearch/result/?q=negroamaro+salento"
+   ],
+   [
+    "酒精度 13.5；黑曼罗 100%；级别 Salento IGT；斯拉沃尼亚大橡木桶 12 个月；钢罐发酵，泡皮约 10 天",
+    "https://www.bernabei.it/salento-negroamaro-masseria-altemura"
+   ],
+   [
+    "樱桃、李子、香料；温润饱满，涩软；建议两三年内喝；配普利亚肉酱、冷切肉",
+    "https://www.bernabei.it/salento-negroamaro-masseria-altemura"
+   ],
+   [
+    "酒庄在布林迪西省 Torre Santa Susanna",
+    "https://www.bernabei.it/salento-negroamaro-masseria-altemura"
+   ],
+   [
+    "黑曼罗几乎只在普利亚；名字两种说法；颜色深、带苦；混酿更常见；古罗马提过塔兰托的 mera tarantina",
+    "https://en.wikipedia.org/wiki/Negroamaro"
+   ],
+   [
+    "酒庄官网证书有问题没打开；y0 是估的",
+    ""
+   ],
+   [
+    "葡萄园近七成在平原；从前多当散装酒卖到北边，1990 年代才转向（产区资料 r-03 里已核）",
+    "https://www.quattrocalici.it/regione/puglia/"
+   ],
+   [
+    "收尾“黑巧克力似的苦”按同类写的，出自产区资料 r-03",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-rivera-il-falcone",
+  "seq": null,
+  "zh": "里维拉 猎鹰 蒙特堡珍藏",
+  "short": "里维拉猎鹰",
+  "aka": [
+   "Il Falcone",
+   "猎鹰"
+  ],
+  "name": "Rivera Il Falcone Castel del Monte Rosso Riserva",
+  "maker": "Rivera",
+  "mz": "里维拉酒庄",
+  "reg": "it-puglia-castel-riserva",
+  "cls": "DOCG 珍藏",
+  "rk": [
+   [
+    "docg",
+    1
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "黑特洛伊"
+  ],
+  "pct": [
+   70
+  ],
+  "pctv": "酒庄说的大概，另外三成是当地别的葡萄",
+  "abv": "13.5",
+  "lev": [
+   4,
+   3.5,
+   3.5,
+   3
+  ],
+  "kw": [
+   "干玫瑰",
+   "李子酱",
+   "紫罗兰",
+   "甜香料"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2020,
+  "y0": 2012,
+  "y1": 2020,
+  "type": "supertuscan",
+  "now": {
+   "p": 16.9,
+   "c": "EUR",
+   "v": 2020,
+   "d": "2026-12-25",
+   "s": "Bernabei（意大利网店）",
+   "u": "https://www.bernabei.it/castel-del-monte-rosso-riserva-docg-il-falcone-2019-rivera"
+  },
+  "text": {
+   "one": "普利亚北边的珍藏红，能放上几年，闻着有干玫瑰味。",
+   "what": [
+    "普利亚的酒多半甜熟，买来就喝。北边的蒙特堡不一样，主角是本地葡萄黑特洛伊，涩和酸都足一些，能放。",
+    "里维拉归德科拉托一家。猎鹰是它的珍藏，黑特洛伊七成，剩下的是当地别的葡萄，级别是 DOCG，在意大利算规矩最严的。"
+   ],
+   "money": [
+    "意大利网店标 16.9 欧，2020 年份。同一家的普通蒙特堡红 Rupicolo 是 7.8 欧。猎鹰贵一倍，多了橡木桶里一年多，再加瓶里一年。"
+   ],
+   "now": [
+    "2020 年份已经可以喝，2026 到 2031 年正顺，最晚留到 2035 年。瓶底要是有点渣，倒慢些就行。"
+   ],
+   "get": "意大利网店有。认瓶上的 Il Falcone，Rupicolo 是便宜那款。",
+   "nose": "干玫瑰、紫罗兰，像果酱一样的李子，后面有甜香料。",
+   "mouth": "有厚度，涩很明显，却不扎嘴，酸也够，喝着不闷。",
+   "end": "留着香料味，慢慢才散。",
+   "cmp": "拿蒙特斯欧法赤霞珠比，厚薄相同，它的涩和酸各多半格，酒劲反而少半格。那瓶是咖啡、黑加仑，这瓶是干玫瑰和李子酱。",
+   "land": [
+    "蒙特堡这块地围着一座八角形的古堡，产区就借了它的名字。普利亚又长又平，葡萄一路换：北边种黑特洛伊，中间是普里米蒂沃，最南的半岛才是黑曼罗。"
+   ],
+   "food": [
+    [
+     "红酒炖牛肉",
+     "炖得久的红肉，软烂多汁，涩就不显了。"
+    ],
+    [
+     "啤酒鸭",
+     "带点药香的炖鸭，跟甜香料味合得来。"
+    ],
+    [
+     "熏肉拼盘",
+     "又咸又香，涩能让嘴里清爽。"
+    ],
+    [
+     "烤羊腿",
+     "羊肉膻，紫罗兰、玫瑰那股香正好压一压。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-feudi-san-gregorio-rubrato",
+     "南边另一种本地葡萄，轻一格，十来欧"
+    ],
+    [
+     "w-mastroberardino-radici-taurasi",
+     "涩和酸都再多一格，要多等几年"
+    ],
+    [
+     "w-san-marzano-sessantanni",
+     "普利亚南边的甜熟路子，涩少一格"
+    ]
+   ],
+   "label": [
+    [
+     "Il Falcone",
+     "猎鹰，这款酒的名字"
+    ],
+    [
+     "Castel del Monte",
+     "蒙特堡，产区名，字面是“山上的城堡”"
+    ],
+    [
+     "Rosso Riserva",
+     "珍藏红"
+    ],
+    [
+     "Nero di Troia",
+     "黑特洛伊，葡萄名"
+    ]
+   ],
+   "story": [
+    "这片庄园从前是里维拉家的，祖上给神圣罗马皇帝腓特烈二世当队长，皇帝赏了地。1921 年朱塞佩·德科拉托把它买下来，里维拉这个名字留了下来。",
+    "1940 年代末，他的小儿子塞巴斯蒂亚诺在老酒窖里开了这家酒庄。现在管事的是第四代，也有一个塞巴斯蒂亚诺，跟兄弟马可搭档。"
+   ],
+   "src": [
+    [
+     "里维拉官网：猎鹰",
+     "https://rivera.it/en/prodotto/il-falcone/"
+    ],
+    [
+     "里维拉官网：家族",
+     "https://rivera.it/en/family/"
+    ],
+    [
+     "Bernabei：标价、口味",
+     "https://www.bernabei.it/castel-del-monte-rosso-riserva-docg-il-falcone-2019-rivera"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Bernabei 标价 16.9 欧，2020 年份，750 毫升，没写促销（网址里写 2019，以标题 2020 为准）；Rupicolo 2023 年份 7.8 欧",
+    "https://www.bernabei.it/catalogsearch/result/?q=castel+del+monte"
+   ],
+   [
+    "酒精度 13.5；黑特洛伊 70%、当地葡萄 30%；店页写橡木桶 14 个月、瓶中 12 个月",
+    "https://www.bernabei.it/castel-del-monte-rosso-riserva-docg-il-falcone-2019-rivera"
+   ],
+   [
+    "干玫瑰、李子酱、甜香料；结构好，涩融合，收尾带香料",
+    "https://www.bernabei.it/castel-del-monte-rosso-riserva-docg-il-falcone-2019-rivera"
+   ],
+   [
+    "官网：黑特洛伊约 70%，法国橡木桶至少 16 个月，瓶中一年；紫罗兰香；很能放；配红肉、野味、熟奶酪；级别 Castel del Monte Rosso Riserva DOCG",
+    "https://rivera.it/en/prodotto/il-falcone/"
+   ],
+   [
+    "1921 年 Giuseppe de Corato 买下庄园；1940 年代末 Sebastiano 建酒庄；第四代 Sebastiano 和 Marco；Rivera 家祖上是腓特烈二世的队长",
+    "https://rivera.it/en/family/"
+   ],
+   [
+    "蒙特堡围着一座八角古堡，种黑特洛伊（产区资料 r-03 里已核）",
+    "https://www.quattrocalici.it/regione/puglia/"
+   ],
+   [
+    "“三成里有蒙特布查诺”没查到，所以没写进 gr；y0 是估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-planeta-cerasuolo-vittoria",
+  "seq": null,
+  "zh": "普拉内塔 维多利亚-切拉索罗",
+  "short": "普拉内塔樱桃红",
+  "aka": [
+   "切拉索罗",
+   "樱桃红"
+  ],
+  "name": "Planeta Cerasuolo di Vittoria",
+  "maker": "Planeta",
+  "mz": "普拉内塔酒庄",
+  "reg": "it-sicilia-cerasuolo",
+  "cls": "DOCG",
+  "rk": [
+   [
+    "docg",
+    1
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "黑达沃拉",
+   "弗莱帕托"
+  ],
+  "pct": [
+   60,
+   40
+  ],
+  "pctv": "酒庄说的，每年都这样",
+  "abv": "13",
+  "lev": [
+   2.5,
+   2,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "樱桃",
+   "桑葚",
+   "石榴",
+   "花椒"
+  ],
+  "depth": 2.5,
+  "shape": "bordeaux",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2025,
+  "y0": 2019,
+  "y1": 2025,
+  "type": "it-south",
+  "now": {
+   "p": 12.4,
+   "c": "EUR",
+   "v": 2025,
+   "d": "2026-12-25",
+   "s": "Bernabei（意大利网店）",
+   "u": "https://www.bernabei.it/cerasuolo-di-vittoria-planeta"
+  },
+  "text": {
+   "one": "西西里清爽的一路：两种本地葡萄混酿，名字就叫“樱桃红”。",
+   "what": [
+    "说起西西里红，多半想到黑达沃拉，浓、熟。维多利亚在岛的东南角，拿六成黑达沃拉配四成弗莱帕托，后一种颜色浅、几乎不涩，酒一下就轻了。",
+    "DOCG 是意大利管得严的那一级产区，西西里就这一个，2005 年评上的。普拉内塔这瓶不进木桶，只在钢罐里放几个月，图个新鲜。"
+   ],
+   "money": [
+    "意大利网店标 12.4 欧，2025 年份。在那家店里，别家的维多利亚-切拉索罗是 13.5 到 18 欧，它还便宜一点。"
+   ],
+   "now": [
+    "2025 年份喝的就是新鲜，现在开正合适，到 2028 年都好喝。2030 年是头，久了樱桃味就没了。夏天冰半个小时再倒。"
+   ],
+   "get": "意大利网店常有，瓶上要写全 Cerasuolo di Vittoria。",
+   "nose": "樱桃、桑葚、石榴，再闻有檀香，还有一点花椒。",
+   "mouth": "轻快，汁水多，酸让人咽口水，涩几乎不碍事。",
+   "end": "收尾圆圆的，留着桑葚味。",
+   "cmp": "想找路易亚都勃艮第黑皮诺那种轻，可以试它：涩、酸、酒劲都一样，只厚半格。那瓶是草莓，这瓶是樱桃加花椒。",
+   "land": [
+    "葡萄园在阿卡特村的多里利，夹在大海和伊布利山中间，海拔只有七八十米。土是松散的红沙，往下九十厘米有一层凝灰岩，能存住水。"
+   ],
+   "food": [
+    [
+     "金枪鱼排",
+     "煎得外焦里嫩的鱼，这么轻的红也配得上。"
+    ],
+    [
+     "番茄炒蛋",
+     "酸对酸，涩又少，不发苦。"
+    ],
+    [
+     "宫保鸡丁",
+     "花生、花椒、糖醋口，跟它的花椒味接得上。"
+    ],
+    [
+     "盐水鸭",
+     "冷盘，酒也冰一下，清清爽爽。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-planeta-la-segreta",
+     "同一家的，厚半格，李子味，十欧出头"
+    ],
+    [
+     "w-jadot-bourgogne",
+     "法国黑皮诺，更轻半格，也更贵"
+    ],
+    [
+     "w-terre-nere-etna-rosso",
+     "西西里火山上的，一样厚，更涩更酸"
+    ]
+   ],
+   "label": [
+    [
+     "Cerasuolo",
+     "樱桃红，西西里话里 cerasa 就是樱桃"
+    ],
+    [
+     "Vittoria",
+     "维多利亚，产地那座城"
+    ],
+    [
+     "Nero d’Avola e Frappato",
+     "黑达沃拉和弗莱帕托，两种葡萄"
+    ]
+   ],
+   "story": [
+    "1607 年，女伯爵维多利亚·科隆纳在这儿建了座新城，用自己的名字，又把地分给来落户的人，让他们种葡萄。",
+    "1973 年这种混酿有了法定产区。普拉内塔 2001 年收了头一季，用的地叫多里利，田里按有机的办法种，拿昆虫治虫子。"
+   ],
+   "myth": [
+    [
+     "写着 Cerasuolo 的都是一种酒。",
+     "阿布鲁佐也有叫 Cerasuolo 的，那是桃红。这瓶后头跟着 di Vittoria，是红的。"
+    ]
+   ],
+   "src": [
+    [
+     "普拉内塔官网：这款酒",
+     "https://planeta.it/en/wine/cerasuolo-di-vittoria/"
+    ],
+    [
+     "维基百科：维多利亚-切拉索罗",
+     "https://en.wikipedia.org/wiki/Cerasuolo_di_Vittoria"
+    ],
+    [
+     "Bernabei：标价、口味",
+     "https://www.bernabei.it/cerasuolo-di-vittoria-planeta"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Bernabei 标价 12.4 欧，2025 年份，750 毫升，没写促销；同页 Nicosia 13.5 欧、Donnafugata Floramundi 18 欧",
+    "https://www.bernabei.it/catalogsearch/result/?q=cerasuolo+di+vittoria"
+   ],
+   [
+    "酒精度 13；黑达沃拉 60%、弗莱帕托 40%；钢罐几个月；樱桃、覆盆子、淡花香；建议两三年内喝",
+    "https://www.bernabei.it/cerasuolo-di-vittoria-planeta"
+   ],
+   [
+    "官网：60/40；70–80 米；红沙土，90 厘米处凝灰岩；草莓、桑葚、石榴、檀香、芫荽、花椒；桑葚收尾；首个年份 2001",
+    "https://planeta.it/en/wine/cerasuolo-di-vittoria/"
+   ],
+   [
+    "阿卡特村多里利；大海和伊布利山之间；cerasa 是樱桃；有机种植、天敌治虫",
+    "https://planeta.it/en/wine/cerasuolo-di-vittoria/"
+   ],
+   [
+    "1973 年 DOC，2005 年 DOCG，西西里只有这一个；黑达沃拉 50%–70%，其余弗莱帕托",
+    "https://en.wikipedia.org/wiki/Cerasuolo_di_Vittoria"
+   ],
+   [
+    "1607 年女伯爵 Vittoria Colonna 建城、分地（产区资料 r-03 里已核）",
+    "https://www.quattrocalici.it/denominazioni/cerasuolo-di-vittoria-docg/"
+   ],
+   [
+    "Xtrawine 有 2024 年份 12.5 欧，已售罄",
+    "https://www.xtrawine.com/search?q=cerasuolo+di+vittoria"
+   ],
+   [
+    "y0 是估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-santadi-rocca-rubia",
+  "seq": null,
+  "zh": "桑塔迪 红岩 佳丽酿珍藏",
+  "short": "桑塔迪红岩",
+  "aka": [
+   "Rocca Rubia"
+  ],
+  "name": "Santadi Rocca Rubia Carignano del Sulcis Riserva",
+  "maker": "Cantina di Santadi",
+  "mz": "桑塔迪酒庄",
+  "reg": "it-sardegna-sulcis",
+  "cls": "DOC 珍藏",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "佳丽酿"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2022 年份",
+  "abv": "14.5",
+  "lev": [
+   4,
+   3,
+   3,
+   4
+  ],
+  "kw": [
+   "熟红果",
+   "甜香料",
+   "野草药"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2013,
+  "y1": 2023,
+  "type": "it-mid",
+  "now": {
+   "p": 20,
+   "c": "EUR",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "Bernabei（意大利网店）",
+   "u": "https://www.bernabei.it/carignano-del-sulcis-doc-rocca-rubia-riserva-2022-cantina-santadi"
+  },
+  "text": {
+   "one": "撒丁岛西南角的佳丽酿珍藏，喝着又暖又厚，涩却是软的。",
+   "what": [
+    "佳丽酿在法国南部常拿来掺着用，很少单独出名。苏尔奇斯偏拿它当主角，红的里头它至少占八成半。",
+    "葡萄藤多半接在美国藤的根上，防一种叫根瘤蚜的虫，这瓶用的藤没接过，长在自己的根上。酒庄在桑塔迪镇，珍藏款只用佳丽酿，小橡木桶里放 10 个月。"
+   ],
+   "money": [
+    "意大利网店标 20 欧，2022 年份。同一家的 Terre Brune 要 50 欧，也是佳丽酿；便宜的 Grotta Rossa 12 欧。红岩夹在当中。"
+   ],
+   "now": [
+    "2022 年份正好，到 2029 年都在好时候，2032 年以后就别指望了。倒进大杯子，等上半个小时。"
+   ],
+   "get": "意大利网店有，2023 年份也已经上市。",
+   "nose": "熟红果，甜香料，还有一股晒热了的草丛味。",
+   "mouth": "厚实，涩是软的。酒有 14.5 度，咽下去热乎乎的。",
+   "end": "香料味慢慢退，很顺。",
+   "cmp": "跟吉佳乐世家的罗讷河谷红像亲戚：涩、酸、酒劲一个样，它只厚半格。那瓶是黑胡椒、黑莓，它是红果子加草药。",
+   "land": [
+    "苏尔奇斯靠海，地是沙子。撒丁岛夏天几乎不下雨，西北风又干又凉，断断续续刮一年，葡萄很少生病，晒得足，酒就浓。"
+   ],
+   "food": [
+    [
+     "烤乳猪",
+     "撒丁岛人自己就这么配，皮脆油多。"
+    ],
+    [
+     "新疆大盘鸡",
+     "香料多、土豆绵，酒里的甜香料跟得上。"
+    ],
+    [
+     "红焖羊肉",
+     "带膻味的肉，草药味能拢住。"
+    ],
+    [
+     "羊奶酪",
+     "撒丁岛的老搭配，越咸越合。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-sella-mosca-cannonau",
+     "同一座岛，每样都低半格，便宜五欧多"
+    ],
+    [
+     "w-guigal-cotes-du-rhone",
+     "法国的暖和路子，轻半格，八欧上下"
+    ],
+    [
+     "w-montes-alpha-cabernet",
+     "厚、涩、酸都一样，换成黑加仑味"
+    ]
+   ],
+   "label": [
+    [
+     "Carignano del Sulcis",
+     "苏尔奇斯的佳丽酿，葡萄名加地名"
+    ],
+    [
+     "Riserva",
+     "珍藏，比普通款多放一阵"
+    ],
+    [
+     "Rocca Rubia",
+     "这款酒的名字，红岩"
+    ],
+    [
+     "Cantina di Santadi",
+     "桑塔迪镇的酒庄"
+    ]
+   ],
+   "story": [
+    "1977 年，苏尔奇斯的佳丽酿有了法定产区，规矩里写明藤要剪成小矮树。",
+    "酒庄门口那条街叫贾科莫·塔基斯街。塔基斯是位酿酒师，北边的圣莱昂纳多、西西里的“一千零一夜”这两款酒都有他一份功劳。"
+   ],
+   "src": [
+    [
+     "维基百科：苏尔奇斯-佳丽酿",
+     "https://it.wikipedia.org/wiki/Carignano_del_Sulcis"
+    ],
+    [
+     "Xtrawine：别的年份",
+     "https://www.xtrawine.com/search?q=rocca+rubia"
+    ],
+    [
+     "Bernabei：标价、口味",
+     "https://www.bernabei.it/carignano-del-sulcis-doc-rocca-rubia-riserva-2022-cantina-santadi"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Bernabei 标价 20 欧，2022 年份，750 毫升，没写促销；Grotta Rossa 2023 年份 12 欧、Terre Brune 2020 年份 50 欧",
+    "https://www.bernabei.it/catalogsearch/result/?q=santadi"
+   ],
+   [
+    "酒精度 14.5；佳丽酿 100%；小橡木桶 10 个月；没嫁接的矮树藤；熟红果、甜香料、草药；温润，涩软；配乳猪、羊奶酪",
+    "https://www.bernabei.it/carignano-del-sulcis-doc-rocca-rubia-riserva-2022-cantina-santadi"
+   ],
+   [
+    "酒庄地址是 Via Giacomo Tachis",
+    "https://www.bernabei.it/carignano-del-sulcis-doc-rocca-rubia-riserva-2022-cantina-santadi"
+   ],
+   [
+    "塔基斯做过圣莱昂纳多（w-p-it03 里已核）",
+    "https://www.sanleonardo.it/la-storia"
+   ],
+   [
+    "塔基斯参与一千零一夜（w-p-it08 里已核）",
+    "https://www.donnafugata.it/en/roots/"
+   ],
+   [
+    "Xtrawine 有 2023 年份 19.5 欧，已售罄",
+    "https://www.xtrawine.com/search?q=rocca+rubia"
+   ],
+   [
+    "1977 年 6 月 1 日 DOC；红的可掺最多 15% 别的；藤要剪成 alberello 矮树",
+    "https://it.wikipedia.org/wiki/Carignano_del_Sulcis"
+   ],
+   [
+    "苏尔奇斯海边沙地（产区资料 r-03 里已核）",
+    "https://www.quattrocalici.it/vitigni/carignano/"
+   ],
+   [
+    "撒丁岛夏天几乎不下雨，西北风干而凉（r-03 里已核）",
+    "https://en.wikipedia.org/wiki/Sardinia"
+   ],
+   [
+    "酒庄官网没读成；y0 是估的；葡萄藤多半嫁接防根瘤蚜是常识，没查到单独网页",
+    ""
+   ]
+  ]
+ }
+]

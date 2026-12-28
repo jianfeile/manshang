@@ -1,0 +1,5 @@
+/* 在真页面里问一句：node wen.mjs <副本> <页> <宽x高[t]> <场景（同 pai.mjs）> '<表达式：w 是页面的 window，$ 按 id 取>' */
+import { ui } from '../../../../../最终方案/工具/逐瓶复查/公用.mjs'; import { readFileSync } from 'fs';
+const [, , D, PG, WH, SCN, EXP] = process.argv, T = /t$/.test(WH), [w, h] = WH.replace('t', '').split('x').map(Number), src = readFileSync(new URL('./pai.mjs', import.meta.url), 'utf8'), lib = src.slice(src.indexOf('function lib(o)'), src.indexOf('\nconst steps'));
+const r = await ui({ url: `/dev/out/${D}/css/style.css`, mobile: T, w, h, dpr: 1, timeout: 200000, steps: [{ ev: 'return (localStorage.clear(), 1)' }, { ev: `return (${lib})(${JSON.stringify({ w, h, names: [SCN], url: `/dev/out/${D}/${PG}.html` })})` }, { ev: 'return await GO()' }, { ev: 'return await DO(0)' }, { wait: 400 }, { ev: `return await (async (w, $) => (${EXP}))(F[0].contentWindow, id => F[0].contentWindow.document.getElementById(id))` }, { ev: 'return (localStorage.clear(), 1)' }] });
+console.log(JSON.stringify(r.out[5].ev ?? r.out[5], null, 1)); if (r.logs.filter(x => !/favicon/.test(x)).length) console.log(r.logs);

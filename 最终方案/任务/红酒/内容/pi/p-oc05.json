@@ -1,0 +1,241 @@
+[
+ {
+  "id": "w-jim-barry-armagh",
+  "seq": null,
+  "zh": "金百利 阿玛 西拉",
+  "aka": [],
+  "name": "Jim Barry The Armagh Shiraz",
+  "maker": "Jim Barry",
+  "reg": "au-clare",
+  "where": "澳大利亚 > 南澳大利亚 > 克莱尔谷",
+  "grapes": [
+   "西拉"
+  ],
+  "grapesFrom": "网页",
+  "tier": "名庄",
+  "cls": "Langton's Classified（第八版，2023）",
+  "why": "克莱尔谷西拉的代表；京东有这家别的酒，这款没看到",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内只看到同厂别的酒",
+  "zhFrom": "自译或凭记忆",
+  "seen": [
+   "https://www.jcfinewines.au/blogs/news/introducing-the-8th-edition-of-langtons-classification",
+   "https://en.wikipedia.org/wiki/Langton%27s_Classification_of_Australian_Wine"
+  ]
+ },
+ {
+  "id": "w-tarrawarra-pinot-noir",
+  "seq": null,
+  "zh": "泰拉若拉 黑皮诺",
+  "aka": [
+   "塔拉瓦拉"
+  ],
+  "name": "TarraWarra Estate Pinot Noir",
+  "maker": "TarraWarra Estate",
+  "reg": "au-yarra",
+  "where": "澳大利亚 > 维多利亚 > 雅拉谷",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "grapesFrom": "网页",
+  "tier": "代表",
+  "cls": "",
+  "why": "给维多利亚的雅拉谷留一个位置，官网有 2025 年份；国内没查到在卖",
+  "band": "",
+  "note": "任务里写的“泰拉若拉”没查到官方中文名，按读音认成 TarraWarra。",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "自译或凭记忆",
+  "seen": [
+   "https://www.tarrawarra.com.au/"
+  ]
+ },
+ {
+  "id": "w-brokenwood-graveyard",
+  "seq": null,
+  "zh": "恋木传奇 墓园 西拉",
+  "aka": [],
+  "name": "Brokenwood Graveyard Vineyard Shiraz",
+  "maker": "Brokenwood",
+  "reg": "au-hunter",
+  "where": "澳大利亚 > 新南威尔士 > 猎人谷",
+  "grapes": [
+   "西拉"
+  ],
+  "grapesFrom": "网页",
+  "tier": "名庄",
+  "cls": "Langton's 1st Classified（第八版，2023）",
+  "why": "猎人谷西拉的样板；国内没查到在卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "自译或凭记忆",
+  "seen": [
+   "https://www.jcfinewines.au/blogs/news/introducing-the-8th-edition-of-langtons-classification",
+   "https://en.wikipedia.org/wiki/Langton%27s_Classification_of_Australian_Wine"
+  ]
+ },
+ {
+  "id": "w-clonakilla-shiraz-viognier",
+  "seq": null,
+  "zh": "五克拉 西拉维欧尼",
+  "aka": [
+   "克罗纳基拉"
+  ],
+  "name": "Clonakilla Shiraz Viognier",
+  "maker": "Clonakilla",
+  "reg": "au-canberra",
+  "where": "澳大利亚 > 新南威尔士 > 堪培拉区",
+  "grapes": [
+   "西拉",
+   "维欧尼"
+  ],
+  "grapesFrom": "网页",
+  "tier": "名庄",
+  "cls": "Langton's Classified（第八版，2023）",
+  "why": "堪培拉边上的酒庄，学罗讷河谷北边的做法，把西拉和白葡萄维欧尼一起酿；国内没查到在卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "自译或凭记忆",
+  "seen": [
+   "https://www.jcfinewines.au/blogs/news/introducing-the-8th-edition-of-langtons-classification",
+   "https://en.wikipedia.org/wiki/Langton%27s_Classification_of_Australian_Wine"
+  ]
+ },
+ {
+  "id": "w-leeuwin-art-series-cabernet",
+  "seq": null,
+  "zh": "露纹 艺术系列 赤霞珠",
+  "aka": [],
+  "name": "Leeuwin Estate Art Series Cabernet Sauvignon",
+  "maker": "Leeuwin Estate",
+  "reg": "au-margaret",
+  "where": "澳大利亚 > 西澳大利亚 > 玛格丽特河",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "grapesFrom": "网页",
+  "tier": "名庄",
+  "cls": "Langton's Classified（第八版，2023）",
+  "why": "玛格丽特河的老牌名庄，京东有这家的赤霞珠 2022，没写是不是艺术系列",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内有这家的酒，没写明是不是这款",
+  "zhFrom": "自译或凭记忆",
+  "seen": [
+   "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=LEEUWIN",
+   "https://www.jcfinewines.au/blogs/news/introducing-the-8th-edition-of-langtons-classification",
+   "https://en.wikipedia.org/wiki/Leeuwin_Estate"
+  ]
+ },
+ {
+  "id": "w-cape-mentelle-cabernet",
+  "seq": null,
+  "zh": "曼达岬 赤霞珠",
+  "aka": [],
+  "name": "Cape Mentelle Cabernet Sauvignon",
+  "maker": "Cape Mentelle",
+  "reg": "au-margaret",
+  "where": "澳大利亚 > 西澳大利亚 > 玛格丽特河",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "grapesFrom": "网页",
+  "tier": "代表",
+  "cls": "Langton's Classified（第八版，2023）",
+  "why": "玛格丽特河的名庄，赤霞珠是它的招牌；国内没查到在卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "自译或凭记忆",
+  "seen": [
+   "https://www.jcfinewines.au/blogs/news/introducing-the-8th-edition-of-langtons-classification",
+   "https://en.wikipedia.org/wiki/Cape_Mentelle_Vineyards"
+  ]
+ },
+ {
+  "id": "w-moss-wood-cabernet",
+  "seq": null,
+  "zh": "慕丝森林 赤霞珠",
+  "aka": [],
+  "name": "Moss Wood Cabernet Sauvignon",
+  "maker": "Moss Wood",
+  "reg": "au-margaret",
+  "where": "澳大利亚 > 西澳大利亚 > 玛格丽特河",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "grapesFrom": "网页",
+  "tier": "名庄",
+  "cls": "Langton's Classified（第八版，2023）",
+  "why": "玛格丽特河赤霞珠的老名字，官网有 2023 年份；国内没查到在卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "自译或凭记忆",
+  "seen": [
+   "https://www.mosswood.com.au/",
+   "https://www.jcfinewines.au/blogs/news/introducing-the-8th-edition-of-langtons-classification"
+  ]
+ },
+ {
+  "id": "w-cullen-diana-madeline",
+  "seq": null,
+  "zh": "库伦 戴安娜·玛德琳",
+  "aka": [],
+  "name": "Cullen Diana Madeline",
+  "maker": "Cullen",
+  "reg": "au-margaret",
+  "where": "澳大利亚 > 西澳大利亚 > 玛格丽特河",
+  "grapes": [
+   "赤霞珠",
+   "梅洛"
+  ],
+  "grapesFrom": "网页",
+  "tier": "名庄",
+  "cls": "Langton's 1st Classified（第八版，2023）",
+  "why": "玛格丽特河波尔多式混酿的样板；国内没查到在卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "自译或凭记忆",
+  "seen": [
+   "https://www.jcfinewines.au/blogs/news/introducing-the-8th-edition-of-langtons-classification",
+   "https://en.wikipedia.org/wiki/Langton%27s_Classification_of_Australian_Wine"
+  ]
+ },
+ {
+  "id": "w-vasse-felix-cabernet",
+  "seq": null,
+  "zh": "菲历士 赤霞珠",
+  "aka": [],
+  "name": "Vasse Felix Cabernet Sauvignon",
+  "maker": "Vasse Felix",
+  "reg": "au-margaret",
+  "where": "澳大利亚 > 西澳大利亚 > 玛格丽特河",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "grapesFrom": "网页",
+  "tier": "代表",
+  "cls": "",
+  "why": "玛格丽特河的老酒庄，官网把赤霞珠摆在头一个；国内没查到在卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "自译或凭记忆",
+  "seen": [
+   "https://www.vassefelix.com.au/"
+  ]
+ }
+]

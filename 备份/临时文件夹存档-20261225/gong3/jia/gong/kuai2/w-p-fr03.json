@@ -1,0 +1,1879 @@
+[
+ {
+  "id": "w-pichon-comtesse",
+  "seq": null,
+  "zh": "碧尚女爵",
+  "short": "碧尚女爵",
+  "aka": [
+   "女爵古堡",
+   "拉朗德女爵",
+   "碧尚拉朗德"
+  ],
+  "name": "Château Pichon Longueville Comtesse de Lalande",
+  "maker": "Château Pichon Comtesse",
+  "mz": "碧尚女爵酒庄",
+  "reg": "fr-bordeaux-pauillac",
+  "cls": "1855 二级庄",
+  "rk": [
+   [
+    "1855",
+    2
+   ]
+  ],
+  "tier": "名庄",
+  "gr": [
+   "赤霞珠",
+   "梅洛",
+   "品丽珠"
+  ],
+  "pct": [
+   77,
+   17,
+   6
+  ],
+  "pctv": "2020 年份",
+  "abv": "14",
+  "lev": [
+   4,
+   3.5,
+   3.5,
+   3.5
+  ],
+  "kw": [
+   "黑莓",
+   "黑加仑",
+   "牡丹",
+   "雪松"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0,
+  "vin": 2020,
+  "y0": 1995,
+  "y1": 2022,
+  "type": "bdx-gcc",
+  "win": [
+   7,
+   40
+  ],
+  "winb": "La Cave du Château（法国酒行）",
+  "now": {
+   "p": 251,
+   "c": "EUR",
+   "v": 2020,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=pichon+comtesse"
+  },
+  "ps": [
+   {
+    "p": 298,
+    "c": "EUR",
+    "v": 2022,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=pichon+comtesse"
+   },
+   {
+    "p": 237,
+    "c": "EUR",
+    "v": 2021,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=pichon+comtesse"
+   },
+   {
+    "p": 390,
+    "c": "CAD",
+    "v": 2020,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "geo": [
+   45.176,
+   -0.749
+  ],
+  "text": {
+   "one": "姐弟分家分出来的二级庄，三姐妹这一份。黑果子味里夹着花香。",
+   "what": [
+    "在波亚克村的南头，有 11 公顷地已经伸进隔壁的圣朱利安村。1855 年那次排名，它是二级。",
+    "老名声是梅洛放得多，喝着软。这些年改了路子，赤霞珠一般占七成到七成五，2020 年份到了 77%，梅洛只剩 17%。"
+   ],
+   "money": [
+    "2020 年份在法国卖 251 欧。年份挑得好，能省不少：2021 年份 237 欧，2011 年份 170 欧，赶上 2016 年份就要 429 欧。",
+    "店里还有一款 Réserve de la Comtesse，那是副牌。58 到 92 欧一瓶，下单前先看清是不是它。"
+   ],
+   "now": [
+    "2020 年份还差一口气，酒行说 2027 年起能开，一直喝到 2060 年。想喝它放开的样子，等到 2035 年往后。手痒非要现在开，提前两个小时打开瓶子。"
+   ],
+   "get": "法国那家 2004 到 2022 断断续续都有。在国内买，记得说“女爵”，别拿成男爵。",
+   "nose": "黑莓、黑加仑先出来，跟着是牡丹那种粉粉的花香，底下垫着雪松木头。",
+   "mouth": "果子包在外头，涩味藏在里头，舌头上滑过去才觉得有点收。酒劲 14 度，不辣口。",
+   "end": "花香先走，木头味和一点黑果皮的涩留到后面。",
+   "cmp": "同村的靓茨伯嚼着有劲，这瓶要松一些，涩少一截，身子也瘦一点。酸差不多，多出来的是花香。",
+   "land": [
+    "加龙河带来的石子盖在黏土上。石子漏水，赤霞珠熟得快；黏土存得住水，梅洛待得舒服。两样地都有，酒才又有劲又不硬。"
+   ],
+   "food": [
+    [
+     "清蒸羊肉蘸椒盐",
+     "羊肉的膻甜它接得住，调料别太重，花香才闻得见。"
+    ],
+    [
+     "香菇焖鸡",
+     "香菇的鲜和雪松味走得近。"
+    ],
+    [
+     "烤鸭胸",
+     "鸭油一润，涩味就软了。"
+    ],
+    [
+     "麻辣火锅（别配）",
+     "14 度的酒碰上辣，嘴里更烧。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-pichon-baron",
+     "兄弟那一半，更厚也更涩"
+    ],
+    [
+     "w-beychevelle",
+     "也走软和路子，一百二十来欧"
+    ],
+    [
+     "w-lynch-bages",
+     "同村五级庄，更涩更有劲"
+    ]
+   ],
+   "label": [
+    [
+     "Comtesse de Lalande",
+     "拉朗德伯爵夫人，三姐妹里接管庄子的那位"
+    ],
+    [
+     "Pichon Longueville",
+     "娘家的姓，两家碧尚都写"
+    ],
+    [
+     "Réserve de la Comtesse",
+     "有这几个词的是副牌"
+    ],
+    [
+     "Grand Cru Classé en 1855",
+     "1855 年排过名的庄"
+    ]
+   ],
+   "story": [
+    "老男爵约瑟夫 1849 年去世，第二年分家产：儿子拉乌尔拿一份，三个女儿拿一份。伯爵夫人维尔日妮接了女儿这份，请波尔多建筑师迪福盖了城堡。",
+    "1925 年，米亚勒兄弟买下它。后来当家的是这家的女儿梅·埃利亚娜，2007 年前后，她把庄子卖给了做香槟的路易王妃。"
+   ],
+   "src": [
+    [
+     "La Cave du Château：2020 年份",
+     "https://www.lacaveduchateau.com/chateau-pichon-comtesse-2020-rouge-vpicopauirc20b7ccu1.html"
+    ],
+    [
+     "La Cave du Château：各年份价钱",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=pichon+comtesse"
+    ],
+    [
+     "维基百科（法文）：碧尚女爵",
+     "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_Pichon_Longueville_Comtesse_de_Lalande"
+    ],
+    [
+     "维基百科（英文）：碧尚女爵",
+     "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Pichon_Longueville_Comtesse_de_Lalande"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2020 年份 750 毫升含税 251 欧，2021 年份 237，2022 年份 298，2016 年份 429，2011 年份 170，最老单瓶 2004 年份 209 欧",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=pichon+comtesse"
+   ],
+   [
+    "2020 年份赤霞珠 77%、梅洛 17%、品丽珠 6%；酒精度 14；适饮 2027 到 2060 年；提前两小时开瓶；黑莓、黑加仑、牡丹、雪松",
+    "https://www.lacaveduchateau.com/chateau-pichon-comtesse-2020-rouge-vpicopauirc20b7ccu1.html"
+   ],
+   [
+    "BC 省 2020 年份 390 加元、2022 年份 500 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "1855 年分级二级庄",
+    "https://en.wikipedia.org/wiki/Bordeaux_Wine_Official_Classification_of_1855"
+   ],
+   [
+    "过去梅洛多，近年赤霞珠 70% 到 75%；1925 年米亚勒兄弟买入；梅·埃利亚娜后来当家；2006 年卖出多数股份给路易王妃的东家",
+    "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Pichon_Longueville_Comtesse_de_Lalande"
+   ],
+   [
+    "1849 年约瑟夫去世，1850 年分家；维尔日妮（1794–1882）请迪福盖城堡；2007 年卖给路易王妃；11 公顷在圣朱利安；加龙河石子盖黏土；副牌 Réserve de la Comtesse。卖出年份跟英文版差一年，正文写“2007 年前后”",
+    "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_Pichon_Longueville_Comtesse_de_Lalande"
+   ],
+   [
+    "入口的感觉按黑果、花香和葡萄比例写，一部分是按同类写的",
+    "味道有一部分按同类写的"
+   ],
+   [
+    "y0 写 1995，是店里见到的大瓶年份",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=pichon+comtesse"
+   ]
+  ]
+ },
+ {
+  "id": "w-pontet-canet",
+  "seq": null,
+  "zh": "庞特卡奈",
+  "short": "庞特卡奈",
+  "aka": [
+   "庞特卡内",
+   "庞特卡奈古堡"
+  ],
+  "name": "Château Pontet-Canet",
+  "maker": "Château Pontet-Canet",
+  "mz": "庞特卡奈酒庄",
+  "reg": "fr-bordeaux-pauillac",
+  "cls": "1855 五级庄",
+  "rk": [
+   [
+    "1855",
+    5
+   ]
+  ],
+  "tier": "名庄",
+  "gr": [
+   "赤霞珠",
+   "梅洛",
+   "品丽珠",
+   "小维多"
+  ],
+  "pct": [
+   60,
+   32,
+   4,
+   4
+  ],
+  "pctv": "2020 年份",
+  "abv": "13.5–14.5",
+  "lev": [
+   4.5,
+   4,
+   3.5,
+   3.5
+  ],
+  "kw": [
+   "黑加仑",
+   "黑莓",
+   "雪松",
+   "甘草"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0,
+  "vin": 2020,
+  "y0": 2006,
+  "y1": 2022,
+  "type": "bdx-gcc",
+  "now": {
+   "p": 139,
+   "c": "EUR",
+   "v": 2020,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=pontet+canet"
+  },
+  "ps": [
+   {
+    "p": 126,
+    "c": "EUR",
+    "v": 2021,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=pontet+canet"
+   },
+   {
+    "p": 195,
+    "c": "EUR",
+    "v": 2019,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=pontet+canet"
+   },
+   {
+    "p": 290,
+    "c": "CAD",
+    "v": 2020,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "rel": {
+   "p": 106,
+   "c": "EUR",
+   "v": 2020,
+   "d": "2021",
+   "u": "https://www.bordoverview.com/?wine=Pontet-Canet"
+  },
+  "geo": [
+   45.208,
+   -0.771
+  ],
+  "text": {
+   "one": "用马犁地的五级庄，81 公顷按生物动力法种。果味足，涩味也足。",
+   "what": [
+    "一座大庄子，往北不到一公里就是木桐，1855 年排在五级。2020 年份六成是赤霞珠，三成多是梅洛。",
+    "生物动力法是有机种植再加一套规矩，不用化学农药，看着月亮的时辰下地。它 2010 年拿到认证，2014 年又添了 Demeter 一家的。"
+   ],
+   "money": [
+    "2020 年份五年涨了三成，从刚上市时的均价 106 欧到如今的 139 欧。隔壁年份跳得厉害：2019 年份上市才 83 欧，现在要 195 欧。",
+    "想省钱看 2021 年份，126 欧，那年凉，酒瘦一点。2010 年份就别想省了，345 欧。"
+   ],
+   "now": [
+    "2020 年份现在开也喝得了，可涩味还重，得提前三个小时开瓶。酒行让等到 2031 年再说，那以后八九年是它状态足的时候。眼下就想开，去找 2012、2014 年份。"
+   ],
+   "get": "法国的酒行里，2010 到 2021 年份只缺 2013，2006 年份也还有。",
+   "nose": "一股熟黑加仑和黑莓，过一阵冒出甘草和雪松。",
+   "mouth": "满口黑果，涩味又细又密，像含着一片没泡开的茶叶。有点酸，喝着不闷。",
+   "end": "涩先退，黑果和甘草味慢慢往回返。",
+   "cmp": "奔富 389 的果子更甜，还带椰子味，它没有。厚度差不多，它涩一点、酸一点，喝着干爽。",
+   "land": [
+    "葡萄种在鼓起来的石子坡上，坡高能到 30 米，底下是黏土和石灰岩。光主园就有 50 公顷，连成一整片。",
+    "犁地用马，图的是不把土压实。土松，雨水和根都下得去。"
+   ],
+   "serve": {
+    "air": "年轻的提前三个小时开瓶；过了十五年的先站一夜，慢慢倒，把渣留在瓶底，别再久醒"
+   },
+   "food": [
+    [
+     "孜然烤羊腿",
+     "孜然冲，它的黑果味也冲，谁也不吃亏。"
+    ],
+    [
+     "红焖牛尾",
+     "胶质糊住舌头，涩就不刮嘴了。"
+    ],
+    [
+     "东坡肉",
+     "肥肉化开，要靠它的涩来收。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-lynch-bages",
+     "也是五级，烟草味重，更涩一点"
+    ],
+    [
+     "w-grand-puy-lacoste",
+     "同级别，九十几欧，老派"
+    ],
+    [
+     "w-montes-alpha-cabernet",
+     "智利的，浓，买来就能开"
+    ]
+   ],
+   "label": [
+    [
+     "Pontet",
+     "蓬泰，18 世纪头一个主人的姓"
+    ],
+    [
+     "Demeter",
+     "给生物动力法发认证的一家机构"
+    ],
+    [
+     "Les Hauts de Pontet",
+     "副牌，别当成正牌"
+    ],
+    [
+     "Pauillac",
+     "村名，拉菲木桐都在这儿"
+    ]
+   ],
+   "story": [
+    "18 世纪初，管国王马厩的让·弗朗索瓦·德·蓬泰在这儿种下葡萄。1865 年，酒商克鲁斯买走。1973 年波尔多闹出掺假案，牵连到克鲁斯家，两年后庄子易手。",
+    "接手的是做干邑生意的居伊·特斯隆，现在管事的是同一家的阿尔弗雷德。诗人普雷韦尔还把这个酒名写进过一首诗。"
+   ],
+   "src": [
+    [
+     "La Cave du Château：2020 年份",
+     "https://www.lacaveduchateau.com/chateau-pontet-canet-2020-rouge-vpocapauirc20b7ccu1.html"
+    ],
+    [
+     "庞特卡奈官网",
+     "https://www.pontet-canet.com/"
+    ],
+    [
+     "维基百科（法文）：庞特卡奈",
+     "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_Pontet-Canet"
+    ],
+    [
+     "维基百科（英文）：庞特卡奈",
+     "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Pontet-Canet"
+    ],
+    [
+     "Bordoverview：历年上市价",
+     "https://www.bordoverview.com/?wine=Pontet-Canet"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "750 毫升含税：2020 年份 139 欧，2021 年份 126，2019 年份 195，2010 年份 345",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=pontet+canet"
+   ],
+   [
+    "上市均价：2020 年份 106 欧，2019 年份 83 欧（发售年按次年推）",
+    "https://www.bordoverview.com/?wine=Pontet-Canet"
+   ],
+   [
+    "2020 年份赤霞珠 60%、梅洛 32%、品丽珠 4%、小维多 4%；2031 年起适饮；提前 3 小时开瓶；81 公顷；用马耕地免得压实土；阿尔弗雷德·特斯隆是主人",
+    "https://www.lacaveduchateau.com/chateau-pontet-canet-2020-rouge-vpocapauirc20b7ccu1.html"
+   ],
+   [
+    "2010 年有机和 Biodyvin 认证，2014 年 Demeter；主园 50 公顷一整片；石子坡（croupes）高到 30 米，原文没说是海拔；底下黏土石灰质；蓬泰是国王大马厩总管；1865 年克鲁斯买入；普雷韦尔提到过它",
+    "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_Pontet-Canet"
+   ],
+   [
+    "1973 年掺假案，1975 年卖出，买主是干邑商居伊·特斯隆；副牌 Les Hauts de Pontet",
+    "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Pontet-Canet"
+   ],
+   [
+    "往北不到一公里是木桐，照两家的坐标算的",
+    "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_Pontet-Canet"
+   ],
+   [
+    "官网写 81 公顷、生物动力的做法",
+    "https://www.pontet-canet.com/"
+   ],
+   [
+    "1855 年分级五级庄",
+    "https://en.wikipedia.org/wiki/Bordeaux_Wine_Official_Classification_of_1855"
+   ],
+   [
+    "BC 省 2020 年份 290 加元、2022 年份 290 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "酒精度 13.5–14.5 是估的，几页都没写",
+    "估的"
+   ],
+   [
+    "味道按同类写的，酒行没有品酒描述",
+    "同类"
+   ]
+  ]
+ },
+ {
+  "id": "w-duhart-milon",
+  "seq": null,
+  "zh": "杜哈米隆",
+  "short": "杜哈米隆",
+  "aka": [
+   "都夏美隆",
+   "杜哈米隆古堡"
+  ],
+  "name": "Château Duhart-Milon",
+  "maker": "Château Duhart-Milon",
+  "mz": "杜哈米隆酒庄（拉菲集团）",
+  "reg": "fr-bordeaux-pauillac",
+  "cls": "1855 四级庄",
+  "rk": [
+   [
+    "1855",
+    4
+   ]
+  ],
+  "tier": "名庄",
+  "gr": [
+   "赤霞珠",
+   "梅洛"
+  ],
+  "pct": [
+   72,
+   28
+  ],
+  "pctv": "2020 年份",
+  "abv": "12.5–13",
+  "lev": [
+   4,
+   4,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "黑加仑",
+   "雪松",
+   "烤木头",
+   "烟草"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0,
+  "vin": 2020,
+  "y0": 1995,
+  "y1": 2022,
+  "type": "bdx-gcc",
+  "win": [
+   9,
+   20
+  ],
+  "winb": "La Cave du Château（法国酒行）",
+  "now": {
+   "p": 102,
+   "c": "EUR",
+   "v": 2020,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=duhart+milon"
+  },
+  "ps": [
+   {
+    "p": 102,
+    "c": "EUR",
+    "v": 2021,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=duhart+milon"
+   },
+   {
+    "p": 131,
+    "c": "EUR",
+    "v": 2019,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=duhart+milon"
+   },
+   {
+    "p": 180,
+    "c": "CAD",
+    "v": 2020,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "rel": {
+   "p": 80,
+   "c": "EUR",
+   "v": 2020,
+   "d": "2021",
+   "u": "https://www.bordoverview.com/?wine=Duhart-Milon"
+  },
+  "geo": [
+   45.219,
+   -0.785
+  ],
+  "text": {
+   "one": "跟拉菲同一个东家、地也挨着的四级庄。烤木头味明显，酒劲不大。",
+   "what": [
+    "拉菲集团 1962 年把它买了下来。葡萄只用两种，2020 年份赤霞珠 72%，剩下的全是梅洛。",
+    "它自己排在 1855 年的四级，是另一座酒庄，不算拉菲的副牌。拉菲的副牌叫 Carruades，国内说的小拉菲是那一款。"
+   ],
+   "money": [
+    "2020 年份上市 80 欧，眼下法国卖 102 欧。2021 年份也是 102 欧，2019 年份 131 欧。",
+    "真正的小拉菲要三百欧上下。有人拿它当“小拉菲”、照那个价卖给你，就买贵了。"
+   ],
+   "now": [
+    "酒行给 2020 年份划的是 2029 到 2040 年。现在开，喝到的多半是木头味和涩，果味还出不来。等到 2032 年上下，味道才合得到一块儿。"
+   ],
+   "get": "法国那家只剩 2019 到 2021 三年。京东上“都夏美隆”“杜哈米隆”两个名字都有人用。",
+   "nose": "先是烤过的木桶味，像刚出炉的面包边。黑加仑和烟草躲在后头。",
+   "mouth": "不甜，也不软。涩味细，可是多，贴在牙床上不走。酒劲轻，不烧喉咙。",
+   "end": "走的时候干干净净，剩点雪松和茶水的涩。",
+   "cmp": "红魔鬼赤霞珠也有黑加仑味，果子熟，好亲近。这瓶涩多一大截，也厚，头一口会嫌它板着脸。",
+   "land": [
+    "Milon 是拉菲旁边的一个小坡。石子里混着风刮来的沙，再往下是石灰岩。这种地存不住水，赤霞珠待得住，难怪酒里七成多都是它。"
+   ],
+   "food": [
+    [
+     "葱爆羊肉",
+     "葱香重，跟桶里那股烤味合拍。"
+    ],
+    [
+     "干煸牛肉丝",
+     "越嚼越香的肉，配得上它的涩。"
+    ],
+    [
+     "煎小羊排",
+     "撒点盐就行，让酒去管调味。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-carruades",
+     "真正的小拉菲，好开，贵不少"
+    ],
+    [
+     "w-legende-bordeaux",
+     "同一集团，八九十块一瓶"
+    ],
+    [
+     "w-grand-puy-lacoste",
+     "价钱差不多，果味更足"
+    ]
+   ],
+   "label": [
+    [
+     "Duhart",
+     "杜哈，传说里那位船长的姓"
+    ],
+    [
+     "Milon",
+     "米隆，酒庄边上的小坡"
+    ],
+    [
+     "Domaines Barons de Rothschild",
+     "罗斯柴尔德男爵集团，拉菲也归它"
+    ],
+    [
+     "Moulin de Duhart",
+     "杜哈的副牌"
+    ]
+   ],
+   "story": [
+    "路易十五那会儿，传说有个姓杜哈的私掠船长，就是拿了国王执照去抢敌国商船的人，上岸后住在波亚克。他的房子后来画上了酒标。",
+    "1830 年代，卡斯泰雅家把两块园子并到一起，1937 年又卖了。二十五年换了五个主人，地越卖越少，拉菲来买时只剩 17 公顷，如今又有 76 公顷了。"
+   ],
+   "src": [
+    [
+     "La Cave du Château：2020 年份",
+     "https://www.lacaveduchateau.com/chateau-duhart-milon-2020-rouge-vdumipauirc20b7ccu1.html"
+    ],
+    [
+     "维基百科（法文）：杜哈米隆",
+     "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_Duhart-Milon"
+    ],
+    [
+     "维基百科（英文）：杜哈米隆",
+     "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Duhart-Milon"
+    ],
+    [
+     "Bordoverview：历年上市价",
+     "https://www.bordoverview.com/?wine=Duhart-Milon"
+    ],
+    [
+     "Chateaunet（波尔多酒商）：2016 年份",
+     "https://www.chateaunet.com/chateau-duhart-milon-1115999-chateau-duhart-milon-pauillac-rouge-2016-075"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "750 毫升含税：2020 年份 102 欧，2021 年份 102，2019 年份 131，只有这三年",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=duhart+milon"
+   ],
+   [
+    "2020 年份上市均价 80 欧（发售年按次年推）",
+    "https://www.bordoverview.com/?wine=Duhart-Milon"
+   ],
+   [
+    "2020 年份赤霞珠 72%、梅洛 28%；酒精度 12.5；适饮 2029 到 2040 年；木头味、烤味、细单宁",
+    "https://www.lacaveduchateau.com/chateau-duhart-milon-2020-rouge-vdumipauirc20b7ccu1.html"
+   ],
+   [
+    "2016 年份酒精度 13；单宁密",
+    "https://www.chateaunet.com/chateau-duhart-milon-1115999-chateau-duhart-milon-pauillac-rouge-2016-075"
+   ],
+   [
+    "1962 年拉菲集团买下时剩 17 公顷，现在 76 公顷；1830 年代卡斯泰雅合并；1937 年卖出，换过五任；Milon 是小坡；石子混风积沙，底下石灰岩",
+    "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_Duhart-Milon"
+   ],
+   [
+    "挨着拉菲古堡；船长的房子画在酒标上；25 年五个主人；副牌 Moulin de Duhart",
+    "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Duhart-Milon"
+   ],
+   [
+    "1855 年分级四级庄",
+    "https://en.wikipedia.org/wiki/Bordeaux_Wine_Official_Classification_of_1855"
+   ],
+   [
+    "BC 省 2020 年份 180 加元、2022 年份 190 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "小拉菲（Carruades）2022 年份 306 欧，队里查好的",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=lafite+rothschild"
+   ],
+   [
+    "黑加仑、雪松、烟草是按同类写的，酒行只写了木头味、烤味、细单宁",
+    "同类"
+   ],
+   [
+    "京东商品页上叫都夏美隆、杜哈米隆，是名单里别人看到的",
+    "https://www.jd.com/tupian/1225914f2738b1ca18a87.html"
+   ]
+  ]
+ },
+ {
+  "id": "w-grand-puy-lacoste",
+  "seq": null,
+  "zh": "拉古斯",
+  "short": "拉古斯",
+  "aka": [
+   "大宝拉古斯"
+  ],
+  "name": "Château Grand-Puy-Lacoste",
+  "maker": "Château Grand-Puy-Lacoste",
+  "mz": "拉古斯酒庄",
+  "reg": "fr-bordeaux-pauillac",
+  "cls": "1855 五级庄",
+  "rk": [
+   [
+    "1855",
+    5
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "赤霞珠",
+   "梅洛",
+   "品丽珠"
+  ],
+  "pct": [
+   75,
+   20,
+   5
+  ],
+  "pctv": "2020 年份",
+  "abv": "13.5",
+  "lev": [
+   4,
+   4,
+   3.5,
+   3
+  ],
+  "kw": [
+   "黑加仑",
+   "樱桃",
+   "雪松",
+   "烟草"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0,
+  "vin": 2020,
+  "y0": 2005,
+  "y1": 2023,
+  "type": "bdx-gcc",
+  "now": {
+   "p": 97,
+   "c": "EUR",
+   "v": 2020,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=grand+puy+lacoste"
+  },
+  "ps": [
+   {
+    "p": 92,
+    "c": "EUR",
+    "v": 2017,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=grand+puy+lacoste"
+   },
+   {
+    "p": 121,
+    "c": "EUR",
+    "v": 2018,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=grand+puy+lacoste"
+   },
+   {
+    "p": 180,
+    "c": "CAD",
+    "v": 2020,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "rel": {
+   "p": 72,
+   "c": "EUR",
+   "v": 2020,
+   "d": "2021",
+   "u": "https://www.bordoverview.com/?wine=Grand-Puy-Lacoste"
+  },
+  "geo": [
+   45.19,
+   -0.769
+  ],
+  "text": {
+   "one": "不到一百欧的波亚克五级庄，黑果、雪松、烟草，这个村常见的味道都在。",
+   "what": [
+    "城堡在中间，葡萄园一整块围着它转，走出门就是葡萄藤。藤平均 40 岁上下，2020 年份赤霞珠占四分之三。"
+   ],
+   "money": [
+    "2020 年份开卖时 72 欧，这会儿法国标 97 欧，涨了三成多。2017 年份 92 欧，2012 年份 86 欧，已经放了十几年的反倒便宜。",
+    "多花二三十欧能买到 2018 年份，那年热，酒更浓。"
+   ],
+   "now": [
+    "酒行的话是至少放十年，才看得出本事。2020 年份照这么算，2031 年往后正当时。等不了就买 2012 年份，现在喝正合适。"
+   ],
+   "get": "一年约 19 万 5000 瓶，量不小，在法国不用抢。",
+   "nose": "黑加仑和樱桃很清楚，跟着是雪松盒子、烟丝，还有一撮香料。",
+   "mouth": "酒色深，进嘴挺有力气。果子是熟的，可不甜腻，涩得明显。",
+   "end": "烟草和木头味收尾，隔一会儿还能咂摸出樱桃。",
+   "cmp": "蒙特斯欧法赤霞珠像一杯浓果汁，先给你甜头。它没那么甜，涩和酸都多一点，香味要等杯子里转几圈。",
+   "land": [
+    "石子铺得深，雨水一路漏下去，留不住。每公顷种一万棵，挤得厉害，藤只好把根往下扎，果子结得少，味就集中。"
+   ],
+   "food": [
+    [
+     "土豆烧牛肉",
+     "肉烂汤浓，跟它那股烟草味合得来。"
+    ],
+    [
+     "酱爆鸭丁",
+     "酱香盖得住木头味的那点苦。"
+    ],
+    [
+     "炖野兔",
+     "酒行推荐配野味，兔子肉瘦，靠酒添汁水。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-lynch-bages",
+     "一个村的五级庄，更浓，贵一些"
+    ],
+    [
+     "w-armailhac",
+     "也是五级，59 欧，果味大方"
+    ],
+    [
+     "w-talbot",
+     "邻村圣朱利安的老牌子"
+    ]
+   ],
+   "label": [
+    [
+     "Lacoste",
+     "拉科斯特，18 世纪主人的姓"
+    ],
+    [
+     "Grand-Puy",
+     "原先那座大庄园的名字，后来拆开了"
+    ],
+    [
+     "Lacoste-Borie",
+     "副牌，带着现在东家的姓"
+    ],
+    [
+     "Appellation Pauillac Contrôlée",
+     "波亚克法定产区"
+    ]
+   ],
+   "story": [
+    "16 世纪这里是大庄园 Grand-Puy 的一块，18 世纪归了拉科斯特家，名字就这么接在了后头。1978 年起由博里家打理，现在是弗朗索瓦·格扎维埃带着女儿埃米琳一起管。"
+   ],
+   "src": [
+    [
+     "La Cave du Château：2020 年份",
+     "https://www.lacaveduchateau.com/chateau-grand-puy-lacoste-2020-rouge-vgrpupauirc20b7ccu1.html"
+    ],
+    [
+     "La Cave du Château：各年份价钱",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=grand+puy+lacoste"
+    ],
+    [
+     "维基百科（法文）：拉古斯",
+     "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_Grand-Puy-Lacoste"
+    ],
+    [
+     "Bordoverview：历年上市价",
+     "https://www.bordoverview.com/?wine=Grand-Puy-Lacoste"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "750 毫升含税：2020 年份 97 欧，2018 年份 121，2017 年份 92，2012 年份 86",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=grand+puy+lacoste"
+   ],
+   [
+    "2020 年份上市均价 72 欧（发售年按次年推）",
+    "https://www.bordoverview.com/?wine=Grand-Puy-Lacoste"
+   ],
+   [
+    "2020 年份赤霞珠 75%、梅洛 20%、品丽珠 5%；酒精度 13.5；至少放十年；黑果、樱桃、雪松、烟草、香料；配野味；藤约 40 年，每公顷一万棵；一整块地围着城堡",
+    "https://www.lacaveduchateau.com/chateau-grand-puy-lacoste-2020-rouge-vgrpupauirc20b7ccu1.html"
+   ],
+   [
+    "16 世纪属于 Grand-Puy，18 世纪归拉科斯特家，1978 年起博里家，现由弗朗索瓦·格扎维埃和女儿埃米琳管",
+    "https://www.lacaveduchateau.com/chateau-grand-puy-lacoste-2020-rouge-vgrpupauirc20b7ccu1.html"
+   ],
+   [
+    "石子台地，约 195,000 瓶一年，副牌 Lacoste-Borie",
+    "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_Grand-Puy-Lacoste"
+   ],
+   [
+    "1855 年分级五级庄",
+    "https://en.wikipedia.org/wiki/Bordeaux_Wine_Official_Classification_of_1855"
+   ],
+   [
+    "BC 省 2020 年份 180 加元、2022 年份 190 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "2023 年份、2005 年份市面上都有",
+    "https://www.chateaunet.com/catalogsearch/result/?q=grand+puy+lacoste"
+   ]
+  ]
+ },
+ {
+  "id": "w-armailhac",
+  "seq": null,
+  "zh": "达玛雅克",
+  "short": "达玛雅克",
+  "aka": [
+   "达马雅克",
+   "单公仔"
+  ],
+  "name": "Château d’Armailhac",
+  "maker": "Château d’Armailhac",
+  "mz": "达玛雅克酒庄（木桐家的）",
+  "reg": "fr-bordeaux-pauillac",
+  "cls": "1855 五级庄",
+  "rk": [
+   [
+    "1855",
+    5
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "赤霞珠",
+   "梅洛",
+   "品丽珠",
+   "小维多"
+  ],
+  "pct": [
+   59,
+   30,
+   8,
+   3
+  ],
+  "pctv": "2020 年份",
+  "abv": "13–14.5",
+  "lev": [
+   3.5,
+   3.5,
+   3.5,
+   3.5
+  ],
+  "kw": [
+   "黑加仑",
+   "酸樱桃",
+   "雪松",
+   "铅笔芯"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0,
+  "vin": 2020,
+  "y0": 2000,
+  "y1": 2023,
+  "type": "bdx-gcc",
+  "win": [
+   8,
+   20
+  ],
+  "winb": "La Cave du Château（法国酒行）",
+  "now": {
+   "p": 59,
+   "c": "EUR",
+   "v": 2020,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=armailhac"
+  },
+  "ps": [
+   {
+    "p": 395.2,
+    "c": "CNY",
+    "v": 2020,
+    "d": "2026-12-02",
+    "s": "天猫国际官方直营（什么值得买上看到的）",
+    "u": "https://www.smzdm.com/sou/4851/p4/",
+    "k": "爆料价"
+   },
+   {
+    "p": 59,
+    "c": "EUR",
+    "v": 2021,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=armailhac"
+   },
+   {
+    "p": 85,
+    "c": "EUR",
+    "v": 2019,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=armailhac"
+   },
+   {
+    "p": 120,
+    "c": "CAD",
+    "v": 2020,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "rel": {
+   "p": 47,
+   "c": "EUR",
+   "v": 2020,
+   "d": "2021",
+   "u": "https://www.bordoverview.com/?wine=Armailhac"
+  },
+  "geo": [
+   45.211,
+   -0.77
+  ],
+  "text": {
+   "one": "木桐隔壁的五级庄，也归木桐家。酒标上印着个小人像，59 欧。",
+   "what": [
+    "跟木桐是一个老板，两家的园子紧挨着。2020 年份用了四种葡萄，赤霞珠近六成，梅洛三成，剩下一成是品丽珠和小维多。"
+   ],
+   "money": [
+    "2020 年份上市均价 47 欧，现在 59 欧。只早一年的 2019 年份就要 85 欧，不挑年份的话，买 2020 年份能省 26 欧。",
+    "12 月初天猫国际有人贴出 395.2 元，也是 2020 年份。没标容量和瓶数，下单前问清楚是不是一整瓶。"
+   ],
+   "now": [
+    "2020 年份还得忍一忍，酒行说 2028 到 2040 年喝。最顺的时候大概从 2031 年算起。要当晚就开，挑 2014、2016 年份。"
+   ],
+   "get": "国内有卖。除了“达玛雅克”，搜“单公仔”也能搜到。",
+   "nose": "酸樱桃和黑加仑，鲜亮。往下有雪松、烟丝、铅笔芯。",
+   "mouth": "果味给得大方，涩有一点，不碍事。酒商说它在波亚克里算容易亲近的。",
+   "end": "留一点香料味和樱桃核的微苦，不拖泥带水。",
+   "cmp": "木桐嘉棣也是这家公司的，轻快，涩味薄。达玛雅克厚一点，涩多一截，酸也多一点，还闻得到雪松。",
+   "land": [
+    "深石子里夹着黏土，底下是石灰岩。黏土凉，存水，梅洛喜欢，所以园里近四成种了它，酒的果味也就软一些。藤平均 40 岁。"
+   ],
+   "food": [
+    [
+     "京酱肉丝",
+     "甜面酱的甜，把它的樱桃味也带出来。"
+    ],
+    [
+     "梅菜扣肉",
+     "梅菜咸香，肉肥，正好使得上它的酸。"
+    ],
+    [
+     "烤鸡腿",
+     "涩不重，家常烤鸡也接得上。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-mouton",
+     "同一个老板的一级庄，贵十几倍"
+    ],
+    [
+     "w-petit-mouton",
+     "木桐的副牌，香，价钱高几倍"
+    ],
+    [
+     "w-mouton-cadet",
+     "同公司，十来欧，随手开"
+    ],
+    [
+     "w-grand-puy-lacoste",
+     "更结实，九十几欧"
+    ]
+   ],
+   "label": [
+    [
+     "d’Armailhac",
+     "达玛雅克，早先主人的姓"
+    ],
+    [
+     "小人像",
+     "照着木桐博物馆里一尊叫“秋”的小雕像印的"
+    ],
+    [
+     "Baron Philippe de Rothschild",
+     "东家，木桐和木桐嘉棣也是它"
+    ],
+    [
+     "Grand Cru Classé",
+     "列级庄，它在五级"
+    ]
+   ],
+   "story": [
+    "1680 年的册子上就有达玛雅克兄弟的名字。1844 年家里欠了债，女主人把一块叫 Carruades 的地卖给了拉菲，如今拉菲的副牌就用这个名。",
+    "1933 年，木桐的菲利普男爵买下它，1956 年起改叫 Mouton Baron Philippe。后来把 Baron 换成 Baronne，纪念去世的妻子。1989 年女儿改回了老名字。"
+   ],
+   "src": [
+    [
+     "La Cave du Château：2020 年份",
+     "https://www.lacaveduchateau.com/chateau-d-039-armailhac-2020-rouge-varmapauirc20b7ccu1.html"
+    ],
+    [
+     "维基百科（法文）：达玛雅克",
+     "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_d'Armailhac"
+    ],
+    [
+     "Chateaunet（波尔多酒商）：2018 年份",
+     "https://www.chateaunet.com/chateau-d-039-armailhac-1125938-chateau-d-039-armailhac-pauillac-rouge-2018-075"
+    ],
+    [
+     "Bordoverview：历年上市价",
+     "https://www.bordoverview.com/?wine=Armailhac"
+    ],
+    [
+     "什么值得买：天猫国际的价",
+     "https://www.smzdm.com/sou/4851/p4/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "750 毫升含税：2020 年份 59 欧，2021 年份 59，2019 年份 85，2014 年份 96",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=armailhac"
+   ],
+   [
+    "天猫国际官方直营 2020 年份 395.2 元，2026-12-02 贴出来的，标题叫“单公仔”，标题没写容量瓶数",
+    "https://www.smzdm.com/sou/4851/p4/"
+   ],
+   [
+    "2020 年份上市均价 47 欧（发售年按次年推）",
+    "https://www.bordoverview.com/?wine=Armailhac"
+   ],
+   [
+    "2020 年份赤霞珠 59%、梅洛 30%、品丽珠 8%、小维多 3%；适饮 2028 到 2040 年；黑果、酸樱桃、黑加仑、雪松、烟草、石墨；石子、黏土、石灰岩；藤约 40 年；1956、1975、1989 年改名",
+    "https://www.lacaveduchateau.com/chateau-d-039-armailhac-2020-rouge-varmapauirc20b7ccu1.html"
+   ],
+   [
+    "2018 年份酒精度 14.5；容易亲近",
+    "https://www.chateaunet.com/chateau-d-039-armailhac-1125938-chateau-d-039-armailhac-pauillac-rouge-2018-075"
+   ],
+   [
+    "酒精度低的那头 13 是估的",
+    "估的"
+   ],
+   [
+    "1680 年登记簿有兄弟俩的名字；1844 年把 Carruades 卖给拉菲；1933 年菲利普男爵买下；北边挨着木桐；酒标印小雕像 Automne II，原件在木桐的博物馆",
+    "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_d'Armailhac"
+   ],
+   [
+    "1855 年分级五级庄",
+    "https://en.wikipedia.org/wiki/Bordeaux_Wine_Official_Classification_of_1855"
+   ],
+   [
+    "BC 省 2020 年份 120 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ]
+  ]
+ },
+ {
+  "id": "w-forts-de-latour",
+  "seq": null,
+  "zh": "小拉图",
+  "short": "小拉图",
+  "aka": [
+   "拉图副牌",
+   "拉图堡垒"
+  ],
+  "name": "Les Forts de Latour",
+  "maker": "Château Latour",
+  "mz": "拉图酒庄",
+  "reg": "fr-bordeaux-pauillac",
+  "cls": "拉图的副牌",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "赤霞珠",
+   "梅洛",
+   "小维多"
+  ],
+  "abv": "13–14",
+  "lev": [
+   4,
+   4,
+   3.5,
+   3
+  ],
+  "kw": [
+   "红樱桃",
+   "黑加仑",
+   "雪松",
+   "烟草"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0,
+  "vin": 2015,
+  "y0": 2010,
+  "y1": 2020,
+  "type": "bdx-2-top",
+  "win": [
+   7,
+   15
+  ],
+  "winb": "La Cave du Château（法国酒行）",
+  "now": {
+   "p": 350,
+   "c": "EUR",
+   "v": 2015,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=forts+de+latour"
+  },
+  "ps": [
+   {
+    "p": 290,
+    "c": "EUR",
+    "v": 2014,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=forts+de+latour"
+   },
+   {
+    "p": 350,
+    "c": "EUR",
+    "v": 2010,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=forts+de+latour"
+   },
+   {
+    "p": 550,
+    "c": "CAD",
+    "v": 2015,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "geo": [
+   45.177,
+   -0.744
+  ],
+  "text": {
+   "one": "拉图的副牌，酒窖里压上几年才上架，不用像正牌那样苦等。",
+   "what": [
+    "正牌拉图只用城堡边上那块老园子。老园子四周的地，加上后来买进的几块，葡萄就进了这一瓶。赤霞珠打底，梅洛占两成半到三成，比正牌多。"
+   ],
+   "money": [
+    "2015 年份 350 欧，2014 年份 290 欧。贵在两样：名字里有拉图，酒窖还替你存了好些年。",
+    "2010 年份也是 350 欧，多放了五年，价钱一样。正牌贵得多，2015 年份要 975 欧，这瓶三分之一出头。"
+   ],
+   "now": [
+    "2015 年份正在好时候，酒行写的是 2022 到 2030 年，别再往后留。刚放出来的 2020 年份还小，可以存一存。"
+   ],
+   "get": "京东有人卖 2020 年份，叫“拉图堡垒”。法国那家只剩 2010、2014、2015。",
+   "nose": "红樱桃在前，黑加仑、雪松在后。放到这岁数，会带点烟叶子味。",
+   "mouth": "喝着还是硬朗的，涩味抓一下舌头就松开。果味收着，不往外冲。",
+   "end": "最后是雪松的木头味，咽完还停一阵。",
+   "cmp": "张裕解百纳圆乎乎的，涩得淡，空口也喝得下。小拉图厚得多，也涩得多，得有块肉陪着。",
+   "land": [
+    "后来买进的园子有小巴塔耶、皮纳达、圣安娜几处。梅洛这种葡萄皮薄，涩味少，掺得多一些，酒就不用等上二十年。"
+   ],
+   "food": [
+    [
+     "酱肘子",
+     "冷切蘸蒜泥，肉皮的胶把涩抹平。"
+    ],
+    [
+     "黑椒牛柳",
+     "胡椒味和它的雪松接得上。"
+    ],
+    [
+     "卤水鹅",
+     "卤香厚，十来年的酒不怕。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-latour",
+     "正牌，更硬，价钱近三倍"
+    ],
+    [
+     "w-carruades",
+     "拉菲的副牌，轻一点，没那么涩"
+    ],
+    [
+     "w-lynch-bages",
+     "不沾一级庄的名，一样扎实"
+    ]
+   ],
+   "label": [
+    [
+     "Les Forts",
+     "堡垒，拉图 14 世纪真有过一座塔"
+    ],
+    [
+     "Latour",
+     "拉图，正牌的名字也写着它"
+    ],
+    [
+     "Pauillac de Château Latour",
+     "这是更下一档的第三款，别混"
+    ],
+    [
+     "Mis en bouteille au château",
+     "酒庄自己装的瓶"
+    ]
+   ],
+   "story": [
+    "1963 年英国资本接手拉图，1966 年分出这款副牌。1993 年，法国人皮诺的公司又把酒庄买了回来。",
+    "拉图自己的酒要等能喝了才放。2020 年份的小拉图，到 2026 年 3 月才开始接预订。"
+   ],
+   "src": [
+    [
+     "La Cave du Château：2015 年份",
+     "https://www.lacaveduchateau.com/chateau-latour-les-forts-de-latour-2015-rouge-vlatopaflrc15b7ccu1.html"
+    ],
+    [
+     "La Cave du Château：各年份价钱",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=forts+de+latour"
+    ],
+    [
+     "苏富比：2020 年份放出来的消息",
+     "https://wine.sothebys.com/blogs/news/new-release-chateau-latour-2019-and-forts-de-latour-2020"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "750 毫升含税：2015 年份 350 欧，2014 年份 290，2010 年份 350，只有这三年",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=forts+de+latour"
+   ],
+   [
+    "梅洛约占 25% 到 30%；品种还有赤霞珠、小维多；适饮 2022 到 2030 年；香味写的是红色果子；葡萄来自围园四周和小巴塔耶、皮纳达、圣安娜；1966 年创立；1962 年英国资本、1993 年皮诺",
+    "https://www.lacaveduchateau.com/chateau-latour-les-forts-de-latour-2015-rouge-vlatopaflrc15b7ccu1.html"
+   ],
+   [
+    "2020 年份 2026 年 3 月 17 日的文章说刚放出来，接预售，初夏到货",
+    "https://wine.sothebys.com/blogs/news/new-release-chateau-latour-2019-and-forts-de-latour-2020"
+   ],
+   [
+    "正牌拉图 2015 年份 975 欧，队里查好的",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=chateau+latour"
+   ],
+   [
+    "拉图 2012 年起没有期酒上市价，队里查好的",
+    "https://www.bordoverview.com/?wine=Latour"
+   ],
+   [
+    "京东标题：拉图堡垒干红 2020 年 750ml 小拉图，页面没显示价",
+    "https://www.jd.com/tupian/122596d1e74fb4918a0bb.html"
+   ],
+   [
+    "BC 省 2015 年份 550 加元，2019 年份 500 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "酒精度 13–14 是估的，照着正牌 13.3–14.1 写",
+    "估的"
+   ],
+   [
+    "除了红色果子，黑加仑、雪松、烟草按同类写的",
+    "同类"
+   ]
+  ]
+ },
+ {
+  "id": "w-petit-mouton",
+  "seq": null,
+  "zh": "小木桐",
+  "short": "小木桐",
+  "aka": [
+   "木桐副牌"
+  ],
+  "name": "Le Petit Mouton de Mouton Rothschild",
+  "maker": "Château Mouton Rothschild",
+  "mz": "木桐酒庄",
+  "reg": "fr-bordeaux-pauillac",
+  "cls": "木桐的副牌",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "赤霞珠",
+   "梅洛",
+   "品丽珠",
+   "小维多"
+  ],
+  "pct": [
+   71,
+   19,
+   7,
+   3
+  ],
+  "pctv": "2022 年份",
+  "abv": "13–14",
+  "lev": [
+   4,
+   3.5,
+   3,
+   3.5
+  ],
+  "kw": [
+   "樱桃",
+   "甘草",
+   "黑加仑",
+   "烤木头"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2004,
+  "y1": 2024,
+  "type": "bdx-2-top",
+  "now": {
+   "p": 297,
+   "c": "EUR",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=petit+mouton"
+  },
+  "ps": [
+   {
+    "p": 211,
+    "c": "EUR",
+    "v": 2023,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=petit+mouton"
+   },
+   {
+    "p": 324,
+    "c": "EUR",
+    "v": 2021,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=petit+mouton"
+   },
+   {
+    "p": 486,
+    "c": "EUR",
+    "v": 2019,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=petit+mouton"
+   },
+   {
+    "p": 550,
+    "c": "CAD",
+    "v": 2022,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "geo": [
+   45.215,
+   -0.768
+  ],
+  "text": {
+   "one": "木桐用年轻的藤做的副牌，樱桃和甘草味，果味很冲。",
+   "what": [
+    "葡萄全来自木桐自己的园子，挑的是年纪小的藤。2022 年份赤霞珠七成，梅洛近两成，品丽珠和小维多补一点。"
+   ],
+   "money": [
+    "2022 年份 297 欧，2023 年份 211 欧，只晚一年就便宜 86 欧。2019 年份高到 486 欧，比不少二级庄还贵。",
+    "自己喝，211 欧的 2023 年份就够。2019 年份那种价，留给非要那一年的人。"
+   ],
+   "now": [
+    "它比一般的副牌耐放：伦敦酒商 Berry Bros 给 2016 年份写的是 2028 年才开始喝。2022 年份又热又干，味道浓，更不用急。非要现在开，提前两个小时倒出来。"
+   ],
+   "get": "京东上搜“小木桐”，2021 到 2024 年份都有人挂。瓶上得有 Petit 这个词。",
+   "nose": "樱桃打头，甘草跟着，还有烤桶的焦香。鼻子一凑近就有，不用等。",
+   "mouth": "浓，又带着鲜劲。涩味细得像可可粉，化得快。酸不高。",
+   "end": "甘草的甜味赖在舌根，烤木头味最后走。",
+   "cmp": "奔富 389 比它还浓，带椰子甜。小木桐瘦一点，涩差不多，香味里多的是甘草和樱桃，喝着没那么撑。",
+   "land": [
+    "木桐的园子是一片石子小包，坡缓，水走得快。年轻的藤根还浅，结的葡萄没老藤那么浓，做出来的酒果味直，也不用等太久。"
+   ],
+   "food": [
+    [
+     "叉烧",
+     "蜜汁的焦甜，跟烤桶味是一路。"
+    ],
+    [
+     "酱焖排骨",
+     "酱香浓，骨头边的油正好化掉涩味。"
+    ],
+    [
+     "铁板牛仔骨",
+     "油滋滋的，它的涩刚好够用。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-mouton",
+     "正牌，画家画标，价钱三倍"
+    ],
+    [
+     "w-armailhac",
+     "同一家，59 欧，朴素些"
+    ],
+    [
+     "w-almaviva",
+     "木桐在智利合开的，更厚"
+    ],
+    [
+     "w-carruades",
+     "拉菲的副牌，价钱差不多"
+    ]
+   ],
+   "label": [
+    [
+     "Petit Mouton",
+     "小木桐，本是园里一座小楼的名字"
+    ],
+    [
+     "Jean Carlu",
+     "给酒标画画的那位海报画家"
+    ],
+    [
+     "Mouton Rothschild",
+     "正牌也写，前头没有 Petit 才是正牌"
+    ],
+    [
+     "Pauillac",
+     "波亚克，木桐所在的村子"
+    ]
+   ],
+   "story": [
+    "1993 年头一回做，标上老老实实写着“木桐的第二款酒”。第二年改叫小木桐，用的是园里一座 1885 年盖的小楼的名字，菲利普的女儿菲丽嫔住过那儿。",
+    "酒标借了海报画家让·卡吕 1927 年的一幅画。正牌那边是每年另请一位画家。"
+   ],
+   "myth": [
+    [
+     "小木桐就是木桐嘉棣。",
+     "嘉棣从整个波尔多收葡萄，十来欧，标上写 Bordeaux。小木桐只用木桐自家的园子，标上写 Pauillac。"
+    ]
+   ],
+   "src": [
+    [
+     "木桐官网：小木桐",
+     "https://www.chateau-mouton-rothschild.com/wines/le-petit-mouton-de-mouton-rothschild"
+    ],
+    [
+     "La Cave du Château：2022 年份",
+     "https://www.lacaveduchateau.com/le-petit-mouton-de-mouton-rothschild-2022-rouge-vmoropemorc22b7ccu1.html"
+    ],
+    [
+     "La Cave du Château：各年份价钱",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=petit+mouton"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "750 毫升含税：2022 年份 297 欧，2023 年份 211，2021 年份 324，2019 年份 486",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=petit+mouton"
+   ],
+   [
+    "2022 年份赤霞珠 71%、梅洛 19%、品丽珠 7%、小维多 3%；樱桃、甘草，浓又鲜，用橡木桶；名字来自 1885 年的房子，菲丽嫔住过",
+    "https://www.lacaveduchateau.com/le-petit-mouton-de-mouton-rothschild-2022-rouge-vmoropemorc22b7ccu1.html"
+   ],
+   [
+    "头一个年份 1993，当时叫 Le Second Vin de Mouton Rothschild，1994 年起叫现在的名；用较年轻的藤；酒标来自让·卡吕 1927 年的画",
+    "https://www.chateau-mouton-rothschild.com/wines/le-petit-mouton-de-mouton-rothschild"
+   ],
+   [
+    "京东有 2021 到 2024 年份的标题，页面没显示价",
+    "https://www.jd.com/jiage/122596b2eeb96c2b693fc.html"
+   ],
+   [
+    "BC 省 2022 年份 550 加元、2019 年份 580 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "Bordoverview 上按 Petit-Mouton 没找到上市价",
+    "https://www.bordoverview.com/?wine=Petit-Mouton"
+   ],
+   [
+    "酒精度 13–14 是估的，照着正牌的范围写",
+    "估的"
+   ],
+   [
+    "黑加仑、烤木头和入口的感觉有一部分按同类写的",
+    "同类"
+   ]
+  ]
+ },
+ {
+  "id": "w-leoville-las-cases",
+  "seq": null,
+  "zh": "雄狮",
+  "short": "雄狮",
+  "aka": [
+   "雄狮庄园",
+   "拉卡斯"
+  ],
+  "name": "Château Léoville-Las Cases",
+  "maker": "Château Léoville-Las Cases",
+  "mz": "雄狮酒庄",
+  "reg": "fr-bordeaux-saint-julien",
+  "cls": "1855 二级庄",
+  "rk": [
+   [
+    "1855",
+    2
+   ]
+  ],
+  "tier": "名庄",
+  "gr": [
+   "赤霞珠",
+   "梅洛",
+   "品丽珠"
+  ],
+  "pct": [
+   79,
+   11,
+   10
+  ],
+  "pctv": "2019 年份",
+  "abv": "13.5",
+  "lev": [
+   4.5,
+   4.5,
+   3.5,
+   3
+  ],
+  "kw": [
+   "黑莓",
+   "雪松",
+   "铅笔芯",
+   "烟草"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0,
+  "vin": 2019,
+  "y0": 1986,
+  "y1": 2023,
+  "type": "bdx-top",
+  "now": {
+   "p": 323,
+   "c": "EUR",
+   "v": 2019,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=leoville+las+cases"
+  },
+  "ps": [
+   {
+    "p": 1643.78,
+    "c": "CNY",
+    "v": 2018,
+    "d": "2026-11-29",
+    "s": "天猫超市（什么值得买上看到的）",
+    "u": "https://www.smzdm.com/sou/4851/p4/",
+    "k": "会员券后价"
+   },
+   {
+    "p": 306,
+    "c": "EUR",
+    "v": 2018,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=leoville+las+cases"
+   },
+   {
+    "p": 235,
+    "c": "EUR",
+    "v": 2023,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=leoville+las+cases"
+   },
+   {
+    "p": 550,
+    "c": "CAD",
+    "v": 2019,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "rel": {
+   "p": 195,
+   "c": "EUR",
+   "v": 2019,
+   "d": "2020",
+   "u": "https://www.bordoverview.com/?wine=Leoville-Las-Cases"
+  },
+  "geo": [
+   45.163,
+   -0.741
+  ],
+  "text": {
+   "one": "圣朱利安的二级庄，酒标上有头狮子。味道浓，涩得厉害，得等。",
+   "what": [
+    "圣朱利安村北头的庄，1855 年定在二级。正牌主要靠一块 50 公顷、四面有墙的围园，叫 Grand Clos。2019 年份赤霞珠将近八成。",
+    "旧时的雷奥维尔大庄园拆成了三家，它分到五分之三。另外两家是巴顿和波菲，名字前头也都有 Léoville。"
+   ],
+   "money": [
+    "2019 年份上市 195 欧，那年普遍定得低，现在涨到 323 欧。2022 年份更狠，455 欧。想少花点，2023 年份 235 欧。",
+    "11 月底天猫超市有 2018 年份，会员用完券 1643.78 元，法国同一年份是 306 欧。"
+   ],
+   "now": [
+    "2019 年份照它的脾气 2032 年起才算能喝，2041 年往后才舒展。酒行说得早，2024 年起就能动，真要早开就倒出来晾两个小时。波尔多酒商说 2015 年份现在到 2040 年都行。"
+   ],
+   "get": "法国有十几个单瓶年份，最老到 1996。国内认准“雄狮庄园正牌”这几个字。",
+   "nose": "熟透的黑莓，削铅笔的味道，烟丝。越晾，雪松越明显。",
+   "mouth": "头一下是滑的，绒布似的，后劲全在涩上，一层层压过来，嘴里被填满。",
+   "end": "黑果和石墨味走得极慢，说几句话的工夫还在。",
+   "cmp": "靓茨伯已经够结实了，它一样厚、一样涩，酒劲小一点。差在香味：靓茨伯是烤木头，它偏雪松和铅笔芯。",
+   "land": [
+    "围园顶在村子北边，过了朱亚克小溪就是拉图，两家的地几乎连着。园里大半是赤霞珠，20 世纪 50 年代大补种过一回，藤平均 30 岁上下。"
+   ],
+   "food": [
+    [
+     "手抓羊肉",
+     "大块带肥，蘸盐吃，把它的硬劲磨圆。"
+    ],
+    [
+     "红酒炖牛脸肉",
+     "炖到筋都化了，浓对浓。"
+    ],
+    [
+     "腊味煲仔饭",
+     "腊肠的油渗进米里，涩味有东西可咬。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-leoville-barton",
+     "老雷奥维尔拆出来的另一家"
+    ],
+    [
+     "w-leoville-poyferre",
+     "三家里剩下的那一家"
+    ],
+    [
+     "w-ducru-beaucaillou",
+     "同村的二级庄，换一家尝尝"
+    ],
+    [
+     "w-latour",
+     "小溪对面的一级庄"
+    ]
+   ],
+   "label": [
+    [
+     "Léoville",
+     "雷奥维尔，拆开前的老庄园名，三家都有"
+    ],
+    [
+     "Las Cases",
+     "拉斯卡斯侯爵的姓"
+    ],
+    [
+     "狮子和门",
+     "围园的入口，真有狮子守着"
+    ],
+    [
+     "Clos du Marquis",
+     "1902 年起的另一款酒，不是正牌"
+    ],
+    [
+     "Le Petit Lion",
+     "小狮子，2007 年起的副牌"
+    ]
+   ],
+   "story": [
+    "大革命过后，庄园在 1826 到 1840 年间一分为三。德隆家接手有大半个世纪了，现在的主人是让·于贝尔·德隆。",
+    "有部法国老喜剧片，片名直译是《鸡翅还是鸡腿》，德菲内斯演美食评论家，片中点到了它的 1953 年份。"
+   ],
+   "src": [
+    [
+     "La Cave du Château：2019 年份",
+     "https://www.lacaveduchateau.com/chateau-leoville-las-cases-2019-rouge-vlecasajurc19b7ccu1.html"
+    ],
+    [
+     "Chateaunet（波尔多酒商）：2015 年份",
+     "https://www.chateaunet.com/chateau-leoville-las-cases-1112554-chateau-leoville-las-cases-saint-julien-rouge-2015-075"
+    ],
+    [
+     "维基百科（法文）：雄狮",
+     "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_L%C3%A9oville_Las_Cases"
+    ],
+    [
+     "维基百科（英文）：雄狮",
+     "https://en.wikipedia.org/wiki/Ch%C3%A2teau_L%C3%A9oville-Las_Cases"
+    ],
+    [
+     "Bordoverview：历年上市价",
+     "https://www.bordoverview.com/?wine=Leoville-Las-Cases"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "750 毫升含税：2019 年份 323 欧，2018 年份 306，2022 年份 455，2023 年份 235，最老单瓶 1996 年份 446",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=leoville+las+cases"
+   ],
+   [
+    "2019 年份上市均价 195 欧，2018 年份 252，2020 年份 280（发售年按次年推）",
+    "https://www.bordoverview.com/?wine=Leoville-Las-Cases"
+   ],
+   [
+    "天猫超市 2018 年份 750 毫升 1643.78 元，88VIP 用券，2026-11-29 贴出来的",
+    "https://www.smzdm.com/sou/4851/p4/"
+   ],
+   [
+    "2019 年份赤霞珠 79%、梅洛 11%、品丽珠 10%；2024 年起适饮；黑果、烟草",
+    "https://www.lacaveduchateau.com/chateau-leoville-las-cases-2019-rouge-vlecasajurc19b7ccu1.html"
+   ],
+   [
+    "2015 年份酒精度 13.5；现在到 2040 年都能开；熟黑果、香料、雪松、石墨；入口丰满丝绒似的，收尾很长",
+    "https://www.chateaunet.com/chateau-leoville-las-cases-1112554-chateau-leoville-las-cases-saint-julien-rouge-2015-075"
+   ],
+   [
+    "1826 到 1840 年分成三家，它占约五分之三；围园 50 公顷有围墙；狮子守门，印在标上；2007 年起副牌 Petit Lion；1902 年 Clos du Marquis；电影里的 1953 年份",
+    "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_L%C3%A9oville_Las_Cases"
+   ],
+   [
+    "围园在村子北边界，隔着朱亚克小溪跟拉图相望；德隆家 20 世纪中起拥有（法文版说 19 世纪起就在打理，正文只写“大半个世纪”）；20 世纪 50 年代大规模重种，藤平均约 30 年",
+    "https://en.wikipedia.org/wiki/Ch%C3%A2teau_L%C3%A9oville-Las_Cases"
+   ],
+   [
+    "1855 年分级二级庄",
+    "https://en.wikipedia.org/wiki/Bordeaux_Wine_Official_Classification_of_1855"
+   ],
+   [
+    "BC 省 2019 年份 550 加元、2022 年份 800 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "1986 年份大瓶在售，y0 照它写",
+    "https://www.chateaunet.com/catalogsearch/result/?q=leoville+las+cases"
+   ]
+  ]
+ }
+]

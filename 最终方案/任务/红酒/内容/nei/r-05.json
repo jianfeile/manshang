@@ -1,0 +1,1633 @@
+[
+ {
+  "id": "us",
+  "say": [
+   [
+    "这是个什么地方",
+    "葡萄酒大半出在西海岸那三个州。太平洋的凉风和雾往岸上灌，灌得到的地方葡萄熟得慢，酸留得住；隔一道山，又干又晒，果子就甜熟。挑美国酒，先看它离海多远。"
+   ],
+   [
+    "怎么分",
+    "加州最大，热的凉的都有。俄勒冈在它北边，凉，黑皮诺的地盘。华盛顿州再往北，反倒晒得更足，赤霞珠、梅洛厚实。东边的纽约州，手指湖的雷司令（白葡萄）出名，长岛做波尔多路子的红酒，品丽珠拿手。"
+   ],
+   [
+    "酒喝起来",
+    "跟法国酒比，果味更熟更冲，像果酱，常带一股烤木桶的香草味；涩味软，不配菜空口喝也顺。代价是酒劲大，咽下去喉咙发热，碰上清蒸鱼这种清淡菜，一口就把菜盖住了。"
+   ],
+   [
+    "酒标怎么认",
+    "AVA 是官方划的产区，标了它，至少 85% 的葡萄出自那里。标葡萄名，那种至少占 75%。Estate Bottled 是酒庄自己种的。Reserve 别太当真，有家大厂的霞多丽（白葡萄酒）瓶瓶都写。"
+   ],
+   [
+    "从哪种喝起",
+    "先找加州赤霞珠，标上只写 California 的就行：果味足，涩得轻，不懂酒也喝得明白。喝顺了想更厚，往纳帕走；嫌浓，拐去俄勒冈喝黑皮诺。"
+   ],
+   [
+    "有意思的事",
+    "禁酒那些年，有厂家把葡萄汁浓缩成砖来卖，叫 Vine-Glo，1929 年上市。推销员会特意叮嘱：兑好水，千万别在柜子里放 21 天。放了会怎样？成酒。1931 年法院一判，停了产。"
+   ]
+  ],
+  "src": [
+   [
+    "美国酒标管理局（TTB）",
+    "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/labeling-wine/wine-labeling-appellation-of-origin"
+   ],
+   [
+    "维基百科：Vine-Glo",
+    "https://en.wikipedia.org/wiki/Vine-Glo"
+   ],
+   [
+    "维基百科：纽约州葡萄酒",
+    "https://en.wikipedia.org/wiki/New_York_wine"
+   ]
+  ],
+  "fact": [
+   [
+    "标 AVA，至少 85% 的葡萄出自那里；Estate Bottled 的葡萄全部来自酒庄自有或自管的地",
+    "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/labeling-wine/wine-labeling-appellation-of-origin"
+   ],
+   [
+    "标葡萄名，至少 75% 是那种葡萄",
+    "https://www.law.cornell.edu/cfr/text/27/4.23"
+   ],
+   [
+    "葡萄浓缩砖 Vine-Glo 1929 年开卖，推销员提醒别在柜子里放 21 天；1931 年 10 月法院判决，11 月停产",
+    "https://en.wikipedia.org/wiki/Vine-Glo"
+   ],
+   [
+    "肯道杰克逊（Kendall-Jackson）的霞多丽每一瓶都标 Vintner’s Reserve",
+    "https://en.wikipedia.org/wiki/Reserve_wine"
+   ],
+   [
+    "纽约州：手指湖、长岛为主，长岛做波尔多式红酒，品丽珠是招牌",
+    "https://en.wikipedia.org/wiki/New_York_wine"
+   ]
+  ]
+ },
+ {
+  "id": "us-ca",
+  "say": [
+   [
+    "这是个什么地方",
+    "西边贴着太平洋，东边是大山。旧金山湾像个缺口，凉风和雾从那儿灌进来。翻过海岸那道山，是又平又热的中央谷地，全州近四分之三的酿酒葡萄长在那儿，做大桶酒、盒装酒的大厂也多在那儿。"
+   ],
+   [
+    "怎么分",
+    "北海岸在旧金山北边，纳帕、索诺玛都在里头。中央海岸从旧金山湾一路往南到圣巴巴拉，靠海的凉，往里的热。洛代在内陆，老藤多。谢拉山麓是当年淘金的山脚，仙粉黛种得最多。中央谷地走量，图个便宜顺口。"
+   ],
+   [
+    "酒喝起来",
+    "赤霞珠黑得透，黑加仑味很满，比智利的厚，比波尔多的软。仙粉黛像熟黑莓撒了黑胡椒，闻着甜，喝着多半不甜。海边的黑皮诺清瘦得多，颜色也浅。"
+   ],
+   [
+    "酒标怎么认",
+    "标 California，葡萄得全是加州的，联邦只要 75%。写到县、写到小产区的，来路更清楚。Central Coast 靠海，Central Valley 在内陆，只差一个词，别看混。"
+   ],
+   [
+    "从哪种喝起",
+    "想认加州自己的味，喝红的仙粉黛。赤霞珠哪国都有，仙粉黛才是这儿的脸面：1998 年以前，它在加州种得比赤霞珠还多。配烤排骨、红烧肉，那股胡椒味压得住油。"
+   ],
+   [
+    "有意思的事",
+    "粉红色的甜酒“白仙粉黛”，是歪打正着来的。1975 年，舒特家族（Sutter Home）有一批酒发酵到一半停了，糖没变完。酿酒师鲍勃·特林切罗搁了两个礼拜，一尝挺好，就这么装瓶卖了。"
+   ]
+  ],
+  "known": "全美国的葡萄酒，约八成出在这一个州。",
+  "src": [
+   [
+    "加州葡萄酒协会",
+    "https://wineinstitute.org/our-industry/statistics/california-us-wine-production/"
+   ],
+   [
+    "维基百科：加州葡萄酒",
+    "https://en.wikipedia.org/wiki/California_wine"
+   ],
+   [
+    "维基百科：仙粉黛",
+    "https://en.wikipedia.org/wiki/Zinfandel"
+   ]
+  ],
+  "fact": [
+   [
+    "加州平均占全美葡萄酒产量的 81% 左右",
+    "https://wineinstitute.org/our-industry/statistics/california-us-wine-production/"
+   ],
+   [
+    "标 California 的酒，葡萄必须 100% 是加州的",
+    "https://www.law.cornell.edu/regulations/california/17-CCR-17015"
+   ],
+   [
+    "中央谷地出近 75% 的加州酿酒葡萄；1998 年以前，仙粉黛是加州种得最多的红葡萄",
+    "https://en.wikipedia.org/wiki/California_wine"
+   ],
+   [
+    "1975 年 Sutter Home 的酒发酵停住，鲍勃·特林切罗放了两周，尝过之后照样卖，就是白仙粉黛",
+    "https://en.wikipedia.org/wiki/Zinfandel"
+   ],
+   [
+    "标州名、县名，联邦规定至少 75% 的葡萄出自那里",
+    "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/labeling-wine/wine-labeling-appellation-of-origin"
+   ]
+  ]
+ },
+ {
+  "id": "us-napa",
+  "say": [
+   [
+    "这是个什么地方",
+    "旧金山往北，夹在两道山中间的一条谷。南头挨着海湾，凉；越往北越热，北头的卡利斯托加夏天能过 38 度。夏天清早满谷是雾，上午散了才晒，葡萄白天熟、夜里歇。"
+   ],
+   [
+    "酒喝起来",
+    "葡萄品种跟波尔多差不多，熟得多，涩味裹在果味里，年轻时开也不难受。谷里还分平地和山上：平地的圆，甜润；山上土薄、果子小，颜色黑得像墨，劲头也硬，得多放几年。"
+   ],
+   [
+    "酒标怎么认",
+    "加州法律规定，标了纳帕里头的小产区，就得把 Napa Valley 也写上。单写 Napa Valley 的，葡萄可以来自谷里好几处。连牌子名带 Napa 也管：酒不是这儿的，不许用。"
+   ],
+   [
+    "从哪种喝起",
+    "名庄先放一放。找标着 Napa Valley 的梅洛，或者大酒庄的赤霞珠，放过三五年的：熟果味都在，涩味退了一截。新年份的赤霞珠开早了，满嘴木桶味。"
+   ],
+   [
+    "有意思的事",
+    "离旧金山这么近，谷里却没盖满房子。1968 年，酒农和当地说得上话的人推着县里划了块农业保护区，先是 9000 多公顷，后来加到 1.2 万多，地就这么留给了葡萄。"
+   ]
+  ],
+  "known": "加州头一个法定产区，1981 年划的；葡萄只占全州的 4%，名气却盖过全州。",
+  "src": [
+   [
+    "纳帕谷酒商协会",
+    "https://napavintners.com/napa_valley/"
+   ],
+   [
+    "加州法规：纳帕的酒标",
+    "https://california.public.law/codes/business_and_professions_code_section_25240"
+   ],
+   [
+    "维基百科：纳帕县",
+    "https://en.wikipedia.org/wiki/Napa_County,_California"
+   ]
+  ],
+  "fact": [
+   [
+    "卡利斯托加夏天可以超过 100℉（38℃）；南头靠海湾凉、北头热",
+    "https://napavintners.com/napa_valley/appellations.asp"
+   ],
+   [
+    "标纳帕县内的小产区，必须同时标 Napa Valley",
+    "https://california.public.law/codes/business_and_professions_code_section_25240"
+   ],
+   [
+    "牌子名里用 Napa，酒必须够格标纳帕县产地",
+    "https://california.public.law/codes/business_and_professions_code_section_25241"
+   ],
+   [
+    "1968 年设农业保护区，从约 2.3 万英亩（约 9300 公顷）加到 3 万多英亩（1.2 万多公顷）",
+    "https://en.wikipedia.org/wiki/Napa_County,_California"
+   ],
+   [
+    "加州头一个 AVA，1981 年设；葡萄产量只占加州酿酒葡萄的 4%",
+    "https://napavintners.com/napa_valley/"
+   ]
+  ]
+ },
+ {
+  "id": "us-napa-oakville",
+  "say": [
+   [
+    "这是个什么地方",
+    "纳帕市往西北 16 公里，在谷的当腰。盛夏常到 34、35 度，可夜里和清早有雾压着，退得下来。西边山脚是石子地；东边是火山土，对着下午的太阳，晒得更狠。"
+   ],
+   [
+    "酒喝起来",
+    "在纳帕里算中间派：没有山上的酒那么硬，也不像鹿跃区那么滑。头一口全是熟透的黑加仑，嘴里满满当当，咽下去涩味才上来。配一块带肥边的牛排，接得住它。"
+   ],
+   [
+    "酒标怎么认",
+    "Oakville 底下要是还有个园子名，是告诉你葡萄从哪片地来。见得多的是 To Kalon（喀龙园），希腊话里“最美”的意思，1868 年克拉布种下的，蒙大菲和作品一号都用过它的葡萄。"
+   ],
+   [
+    "从哪种喝起",
+    "这里的酒大多做得厚，别拿刚上市的开。找放过几年的赤霞珠；或者混了梅洛、品丽珠的，软一些，头一回喝更容易喝出好在哪儿。"
+   ],
+   [
+    "有意思的事",
+    "作品一号（Opus One）是木桐的菲利普男爵和蒙大菲合开的，1980 年才宣布，头一个年份却是 1979。它起先叫 Napamedoc，纳帕加梅多克，听着像药名。用到 1982 年，改了。"
+   ]
+  ],
+  "src": [
+   [
+    "纳帕谷酒商协会",
+    "https://napavintners.com/napa_valley/appellations.asp"
+   ],
+   [
+    "维基百科：奥克维尔",
+    "https://en.wikipedia.org/wiki/Oakville_AVA"
+   ],
+   [
+    "维基百科：作品一号",
+    "https://en.wikipedia.org/wiki/Opus_One_Winery"
+   ]
+  ],
+  "fact": [
+   [
+    "奥克维尔在纳帕市西北约 10 英里（约 16 公里）；1868 年克拉布种下 To Kalon，名字是希腊语“最美”",
+    "https://en.wikipedia.org/wiki/Oakville_AVA"
+   ],
+   [
+    "盛夏常见 94–96℉（约 34–35.5℃），夜里和清早有雾；西边砾石冲积土，东边火山土多、下午更热",
+    "https://napavintners.com/napa_valley/appellations.asp"
+   ],
+   [
+    "作品一号由菲利普男爵和蒙大菲合办，1980 年宣布，头一个年份 1979 用了 To Kalon 的葡萄，1982 年以前叫 Napamedoc",
+    "https://en.wikipedia.org/wiki/Opus_One_Winery"
+   ]
+  ]
+ },
+ {
+  "id": "us-napa-rutherford",
+  "say": [
+   [
+    "这是个什么地方",
+    "挨在奥克维尔北边，谷底一块平地。雾到这儿已经薄了，白天比奥克维尔热一点；太阳一落山，气温马上掉。土是山上冲下来的沙子和石子，铺得很深。西边让山影早早盖住，还要凉些。"
+   ],
+   [
+    "酒喝起来",
+    "当地人管它的涩叫 Rutherford dust，卢瑟福的尘土：细细一层，像舌头上沾了可可粉，不扎嘴。比奥克维尔少点甜熟，多点干土味。BV 酒庄自己也说，这跟地里的灰没直接关系。"
+   ],
+   [
+    "酒标怎么认",
+    "产区那一行写 Rutherford，才是这儿的。Rutherford Hill 是家酒庄，别当成小产区。标上两个大字母 BV，是 Beaulieu Vineyard 的缩写，本地的老牌子。"
+   ],
+   [
+    "从哪种喝起",
+    "找标着 Rutherford 的赤霞珠，放过几年的，那层细粉似的涩味才尝得清楚。买到年轻的，先倒出来晾上一阵子。配酱牛肉、烤羊排，正好接住它那点干土味。"
+   ],
+   [
+    "有意思的事",
+    "1900 年，德拉图尔夫妇在这儿买了 4 英亩地，合 24 亩。据说太太脱口一句“多美的地方”，法语 beau lieu，就成了 BV 的名字。后来禁酒，别家关门，它给全国教堂供弥撒酒，反倒越做越大。"
+   ]
+  ],
+  "one": "赤霞珠圆厚，黑樱桃、李子味，咽下去带点干爽的泥土气。",
+  "src": [
+   [
+    "卢瑟福酒农会",
+    "https://www.rutherforddust.org/about-2/"
+   ],
+   [
+    "BV 酒庄：Rutherford Dust",
+    "https://www.bvwines.com/pages/rutherford-dust"
+   ],
+   [
+    "维基百科：BV 酒庄",
+    "https://en.wikipedia.org/wiki/Beaulieu_Vineyard"
+   ]
+  ],
+  "fact": [
+   [
+    "夏天太阳落山后气温马上能掉 12℉；土以砾石、沙和壤土为主",
+    "https://www.rutherforddust.org/about-2/"
+   ],
+   [
+    "BV 说 Rutherford dust 不能直接归到地里的土，酒常被形容成可可粉似的软涩",
+    "https://www.bvwines.com/pages/rutherford-dust"
+   ],
+   [
+    "1900 年德拉图尔夫妇买下 4 英亩，名字据说来自太太那句 Quel beau lieu（这一页写明是传说）；1920 年禁酒后给全国教堂供弥撒酒",
+    "https://en.wikipedia.org/wiki/Beaulieu_Vineyard"
+   ],
+   [
+    "Rutherford Hill 是酒庄名（1976 年由 Jaeger 家买下后改的）",
+    "https://www.napawineproject.com/rutherford/"
+   ],
+   [
+    "比奥克维尔、鹿跃区略热，只稍受晨雾影响，西边台地下午日照少、偏凉",
+    "https://napavintners.com/napa_valley/appellations.asp"
+   ]
+  ]
+ },
+ {
+  "id": "us-napa-stagsleap",
+  "say": [
+   [
+    "这是个什么地方",
+    "扬特维尔正东，纳帕市往北 11 公里，是谷里最小的一块。东边立着光秃秃的石崖，白天晒得烫手，热气往葡萄园里扑；下午海湾的风从南边灌上来，又像开了空调。"
+   ],
+   [
+    "酒喝起来",
+    "拿它跟山上的豪厄尔山、春山摆一起，一口就分得出：那边扒嘴，这边滑。黑樱桃味很满，涩味像细绒布。同样年轻的纳帕赤霞珠，它往往先好喝起来。"
+   ],
+   [
+    "酒标怎么认",
+    "产区写作 Stags Leap District，一个撇号都没有，带 District 才是说地方。1989 年才正式划界，那以前的老酒，标上找不到这几个字。"
+   ],
+   [
+    "从哪种喝起",
+    "想喝纳帕赤霞珠又怕涩，就从这一块开始。挑酒庄的基础款，不用买印着园子名的；倒出来放半个钟头，配红烧牛腩、煎羊排都接得住。"
+   ],
+   [
+    "容易弄混的",
+    "两家酒庄只差一个撇号：巴黎盲品出名的是 Stag’s Leap Wine Cellars，另一家叫 Stags’ Leap Winery。为名字打过官司，1986 年法院判都能用，撇号各放各的。"
+   ],
+   [
+    "有意思的事",
+    "官司打完，两位庄主倒成了朋友。1985 年的赤霞珠，他们各拿一份兑在一起，起名 Accord，就是谈拢了。地名则是瓦波人的老故事：一头雄鹿被猎人追急了，纵身一跃，跑了。"
+   ]
+  ],
+  "known": "1976 年巴黎盲品，红酒排在头一个的鹿跃酒窖，就在这里。",
+  "src": [
+   [
+    "鹿跃区酒农会",
+    "https://stagsleapdistrict.com/"
+   ],
+   [
+    "维基百科：鹿跃区",
+    "https://en.wikipedia.org/wiki/Stags_Leap_District_AVA"
+   ],
+   [
+    "维基百科：鹿跃酒窖",
+    "https://en.wikipedia.org/wiki/Stag's_Leap_Wine_Cellars"
+   ]
+  ],
+  "fact": [
+   [
+    "扬特维尔正东、纳帕市北约 7 英里（约 11 公里）；1989 年 1 月 26 日设立；地名来自瓦波人雄鹿跳崖躲猎人的传说",
+    "https://en.wikipedia.org/wiki/Stags_Leap_District_AVA"
+   ],
+   [
+    "纳帕谷里最小的小产区",
+    "https://stagsleapdistrict.com/"
+   ],
+   [
+    "1986 年法院判两家酒庄都能用这个名字，撇号位置不同；两家合酿 1985 年份的 Accord",
+    "https://en.wikipedia.org/wiki/Stag's_Leap_Wine_Cellars"
+   ],
+   [
+    "1976 年巴黎盲品红酒头名是 Stag’s Leap Wine Cellars 1973",
+    "https://en.wikipedia.org/wiki/Judgment_of_Paris_(wine)"
+   ],
+   [
+    "下午的海风压住裸岩晒出的热气",
+    "https://napavintners.com/napa_valley/appellations.asp"
+   ]
+  ]
+ },
+ {
+  "id": "us-sonoma",
+  "say": [
+   [
+    "这是个什么地方",
+    "跟纳帕隔一道马亚卡马斯山，西边直接对着太平洋。海边又凉又多雨，雾能顺着俄罗斯河爬进来；东头的索诺玛谷有山挡着，就干爽暖和。光看“索诺玛”三个字，猜不出一瓶酒是清是浓。"
+   ],
+   [
+    "酒喝起来",
+    "拿赤霞珠跟纳帕比最清楚：亚历山大谷的也厚，可更松快，不用等那么久。干溪谷的仙粉黛是本地招牌，黑莓、胡椒、酒劲全摆在明面上，头一口就知道喝的是什么。"
+   ],
+   [
+    "酒标怎么认",
+    "黑皮诺找 Russian River，仙粉黛找 Dry Creek，赤霞珠找 Alexander。光写 Sonoma County 的，是全县兑出来的。2014 年起，写小地名的也得把县名带上。"
+   ],
+   [
+    "从哪种喝起",
+    "先喝仙粉黛，挑标着 Dry Creek Valley 的，配红烧排骨、孜然羊肉，它的胡椒味正好接上。喝惯了再往海边走，试黑皮诺。"
+   ],
+   [
+    "有意思的事",
+    "1861 年，匈牙利人哈拉斯蒂替加州去欧洲找葡萄，带回 10 万多根枝条，州里却不肯掏钱，他自己贴钱分了出去。1869 年他在尼加拉瓜的河里失踪，有人说让鳄鱼拖走了，到今天也没个准话。"
+   ]
+  ],
+  "src": [
+   [
+    "索诺玛县酒商协会",
+    "https://sonomawine.com/appellations/"
+   ],
+   [
+    "加州法规：索诺玛的酒标",
+    "https://california.public.law/codes/business_and_professions_code_section_25246"
+   ],
+   [
+    "维基百科：哈拉斯蒂",
+    "https://en.wikipedia.org/wiki/Agoston_Haraszthy"
+   ]
+  ],
+  "fact": [
+   [
+    "索诺玛海岸比县里别处凉、雨多；索诺玛谷有索诺玛山挡住海上来的湿冷；干溪谷仙粉黛有名，亚历山大谷赤霞珠有名",
+    "https://sonomawine.com/appellations/"
+   ],
+   [
+    "2014 年 1 月 1 日起装瓶的，标县内小产区就得同时标 Sonoma County",
+    "https://california.public.law/codes/business_and_professions_code_section_25246"
+   ],
+   [
+    "1861 年哈拉斯蒂受州长委派去欧洲，带回 10 万多根枝条、350 多个品种，州议会不肯付钱，自费分发；1869 年 7 月 6 日在尼加拉瓜的河里失踪，死因没有定论",
+    "https://en.wikipedia.org/wiki/Agoston_Haraszthy"
+   ],
+   [
+    "纳帕谷西边、北边是马亚卡马斯山",
+    "https://en.wikipedia.org/wiki/Napa_Valley_AVA"
+   ]
+  ]
+ },
+ {
+  "id": "us-sonoma-russian",
+  "say": [
+   [
+    "这是个什么地方",
+    "从圣罗莎城边到希尔兹堡，俄罗斯河在当中穿过。夜里，雾从南边的佩塔卢马风口涌进来，气温比白天能低二十来度，第二天太阳高了才散。葡萄熟得慢，皮薄的黑皮诺也不会晒蔫。"
+   ],
+   [
+    "酒喝起来",
+    "比勃艮第的熟、软，好懂，头一回喝黑皮诺的人多半先喜欢上它。仙粉黛也有，跟干溪谷的两样：那边像果酱，这边偏酸，红果子味，带点香料。"
+   ],
+   [
+    "酒标怎么认",
+    "老派清淡，新派厚得快赶上西拉，标上可不写自己是哪派。有个笨办法，看酒精度，数字越大，多半越厚。写 Green Valley 的是里头雾更重的一角，起泡酒也从那儿出。"
+   ],
+   [
+    "从哪种喝起",
+    "先喝只写 Russian River Valley 的黑皮诺，印着园子名的往后放。进冰箱冰一小会儿，配烤鸭、烧鹅，酸能解腻。"
+   ],
+   [
+    "有意思的事",
+    "名字真跟俄国人有关。1812 年，俄美公司的库斯科夫在河口北边建了罗斯堡，沿河探过路；1841 年俄国人撤了，河名留了下来。他们自己管它叫 Slavyanka，“斯拉夫女人”。"
+   ]
+  ],
+  "src": [
+   [
+    "索诺玛县酒商协会",
+    "https://sonomawine.com/appellations/"
+   ],
+   [
+    "维基百科：俄罗斯河谷",
+    "https://en.wikipedia.org/wiki/Russian_River_Valley_AVA"
+   ],
+   [
+    "维基百科：俄罗斯河",
+    "https://en.wikipedia.org/wiki/Russian_River_(California)"
+   ]
+  ],
+  "fact": [
+   [
+    "雾从佩塔卢马风口进来，夜里气温能比白天低 35–40℉（约 19–22℃）；仙粉黛比干溪谷的更酸、偏红果；老派黑皮诺色浅酸亮，新派近乎西拉；绿谷的葡萄做起泡酒",
+    "https://en.wikipedia.org/wiki/Russian_River_Valley_AVA"
+   ],
+   [
+    "俄美公司的库斯科夫探过这条河，在河口西北建罗斯堡，1812 年建、1841 年弃；俄国人叫它 Slavyanka，意思是斯拉夫女人",
+    "https://en.wikipedia.org/wiki/Russian_River_(California)"
+   ],
+   [
+    "绿谷雾重，土是 Goldridge，黑皮诺出名",
+    "https://sonomawine.com/appellations/"
+   ]
+  ]
+ },
+ {
+  "id": "us-paso",
+  "say": [
+   [
+    "这是个什么地方",
+    "洛杉矶和旧金山正中间，名字是西班牙话“橡树隘口”。离海不远，可隔着圣卢西亚山，海风进来得少：8 月白天平均 33 度，夜里能掉到 11 度，差着二十多度，酸才没跑光。"
+   ],
+   [
+    "酒喝起来",
+    "赤霞珠比纳帕的软，黑樱桃、巧克力味，买回来就能开。西拉掺歌海娜的那一路浓得多，熟黑莓、甘草味，酒劲也大，一杯能喝半天。"
+   ],
+   [
+    "酒标怎么认",
+    "2014 年，这里又分出 11 个小产区。记两个就够：Willow Creek、Templeton Gap，都在西边山坡上，凉一截，酒也紧一点。剩下九个见得少，不认得也不耽误喝。"
+   ],
+   [
+    "从哪种喝起",
+    "先喝赤霞珠，这儿种得最多，快占四成，好找，也不容易买错。喝过再试西拉兑歌海娜的，那是另一张脸，配大盘鸡都压得住。"
+   ],
+   [
+    "有意思的事",
+    "波兰钢琴家帕德雷夫斯基 1913 年在这附近买了 800 多公顷地。1919 年他回国当了总理，干了不到一年又下来，后来就在这片地上种起仙粉黛和小西拉，拉到隔壁酒庄去酿。"
+   ]
+  ],
+  "known": "教皇新堡名庄博卡斯特尔的东家，1989 年挑中这里买地，种老家的那几样葡萄。",
+  "src": [
+   [
+    "帕索罗布尔斯酒农联盟",
+    "https://pasowine.com/paso-robles/varieties-produced/"
+   ],
+   [
+    "帕索罗布尔斯酒农联盟：11 个小产区",
+    "https://pasowine.com/paso-robles/ava/"
+   ],
+   [
+    "维基百科：帕德雷夫斯基",
+    "https://en.wikipedia.org/wiki/Ignacy_Jan_Paderewski"
+   ]
+  ],
+  "fact": [
+   [
+    "在洛杉矶和旧金山中间，名字意思是“橡树隘口”；8 月平均最高 33.4℃、最低 11.4℃",
+    "https://en.wikipedia.org/wiki/Paso_Robles,_California"
+   ],
+   [
+    "赤霞珠占种植面积 39%",
+    "https://pasowine.com/paso-robles/varieties-produced/"
+   ],
+   [
+    "2014 年 10 月分出 11 个小产区",
+    "https://en.wikipedia.org/wiki/Paso_Robles_AVA"
+   ],
+   [
+    "博卡斯特尔的佩兰家和 Robert Haas 1989 年买下这里的地，建 Tablas Creek",
+    "https://en.wikipedia.org/wiki/Tablas_Creek_Vineyard"
+   ],
+   [
+    "帕德雷夫斯基 1913 年买下 2000 英亩（约 809 公顷），1919 年当波兰总理，约十年后种小西拉和仙粉黛，在邻近酒庄酿",
+    "https://en.wikipedia.org/wiki/Ignacy_Jan_Paderewski"
+   ]
+  ]
+ },
+ {
+  "id": "us-santabarbara",
+  "say": [
+   [
+    "这是个什么地方",
+    "洛杉矶西北边。加州的山多半南北走，这儿的偏偏横过来，谷口正对太平洋，像个敞开的漏斗，雾和冷风一路灌到底。地方明明靠南，夏天倒凉，圣玛丽亚谷平均才 24 度上下。"
+   ],
+   [
+    "酒喝起来",
+    "黑皮诺比俄罗斯河谷的更酸、更有咬劲，红果子味。西拉也值得找：巴拉德峡谷白天晒，夜里能降二十来度，黑莓味足，酸还撑着，喝着不腻。"
+   ],
+   [
+    "酒标怎么认",
+    "找小地名：Sta. Rita Hills 靠海，买黑皮诺就找它；Ballard Canyon 是西拉的地方；Happy Canyon 最靠里，热，赤霞珠多。光写县名的，靠海还是靠里，标上看不出来。"
+   ],
+   [
+    "从哪种喝起",
+    "先喝圣玛丽亚谷的黑皮诺。这个谷 1981 年就划了界，做黑皮诺的年头长，路子稳。配盐水鸭、煎三文鱼都行，别配太辣的。"
+   ],
+   [
+    "容易弄混的",
+    "Sta. Rita Hills 的 Sta. 可没印错。智利有家大酒庄也叫 Santa Rita（圣丽塔），嫌撞名提了抗议，2006 年起，这边就把 Santa 缩成了 Sta.。"
+   ],
+   [
+    "有意思的事",
+    "《杯酒人生》里，男主角一路夸黑皮诺，骂梅洛。2004 年电影上映以后，美国西部的梅洛销量跌了 2%，黑皮诺涨了 16%。一张嘴，比多少广告都管用。"
+   ]
+  ],
+  "src": [
+   [
+    "圣巴巴拉酒商协会",
+    "https://sbcountywines.com/facts-figures/"
+   ],
+   [
+    "维基百科：圣丽塔山",
+    "https://en.wikipedia.org/wiki/Sta._Rita_Hills_AVA"
+   ],
+   [
+    "维基百科：《杯酒人生》",
+    "https://en.wikipedia.org/wiki/Sideways"
+   ]
+  ],
+  "fact": [
+   [
+    "山脉东西走，对气候影响很大；种得最多的是霞多丽、黑皮诺",
+    "https://sbcountywines.com/facts-figures/"
+   ],
+   [
+    "圣玛丽亚谷夏天平均约 75℉（24℃），漏斗形谷口朝西对着太平洋；1981 年 8 月 5 日设立",
+    "https://en.wikipedia.org/wiki/Santa_Maria_Valley_AVA"
+   ],
+   [
+    "巴拉德峡谷以西拉为主，昼夜能差约 40℉（22℃）",
+    "https://en.wikipedia.org/wiki/Ballard_Canyon_AVA"
+   ],
+   [
+    "因为智利圣丽塔酒庄抗议，2006 年起把 Santa Rita Hills 改写成 Sta. Rita Hills",
+    "https://en.wikipedia.org/wiki/Sta._Rita_Hills_AVA"
+   ],
+   [
+    "电影 2004 年 10 月上映后，美国西部梅洛销量跌 2%，黑皮诺涨 16%",
+    "https://en.wikipedia.org/wiki/Sideways"
+   ]
+  ]
+ },
+ {
+  "id": "us-lodi",
+  "say": [
+   [
+    "这是个什么地方",
+    "萨克拉门托往南 56 公里，中央谷地的北头。照说该热得冒烟，好在旧金山湾的风能从河口钻进来，傍晚就凉快。沙土地，啃葡萄根的小虫子活不好，老藤才没被挖掉。"
+   ],
+   [
+    "酒喝起来",
+    "跟干溪谷的仙粉黛比，这边胡椒味淡，汁水更足，像熟透的李子。仙粉黛有个怪脾气，一串里头青的和晒成干的能挤在一块儿，所以酒里常常又有鲜果子味，又有葡萄干味。"
+   ],
+   [
+    "酒标怎么认",
+    "Old Vine（老藤）没有法律定义，多老算老，酒庄自己说。标上写明哪年种的，才算有数。LODI RULES 是当地的种植认证，2005 年起有外人来查地，跟好不好喝是两码事。"
+   ],
+   [
+    "从哪种喝起",
+    "怕涩、爱熟果味的，头一瓶就挑洛代的老藤仙粉黛，配烤排骨、宫保鸡丁。酒劲不小，看着软，后劲在后头，倒小半杯慢慢来。"
+   ],
+   [
+    "有意思的事",
+    "洛代有片神索，是种颜色浅、喝着轻的红葡萄。园子叫 Bechthold，1886 年种下的，那会儿还是光绪年间，到今天还在结果。当地人说，全世界没有比它更老的神索了。"
+   ]
+  ],
+  "src": [
+   [
+    "洛代旅游局",
+    "https://visitlodi.com/blog/discover-lodi-california-for-wine-lovers/"
+   ],
+   [
+    "洛代酒农会：LODI RULES",
+    "https://lodigrowers.com/certification/"
+   ],
+   [
+    "维基百科：莫凯勒米河",
+    "https://en.wikipedia.org/wiki/Mokelumne_River_AVA"
+   ]
+  ],
+  "fact": [
+   [
+    "在萨克拉门托以南 35 英里（约 56 公里）",
+    "https://visitlodi.com/"
+   ],
+   [
+    "Bechthold 园的神索 1886 年种，当地旅游局说是全世界最老的神索园",
+    "https://visitlodi.com/blog/discover-lodi-california-for-wine-lovers/"
+   ],
+   [
+    "沙壤土，老藤不用嫁接；海湾的风从卡奎内斯海峡吹进来",
+    "https://en.wikipedia.org/wiki/Mokelumne_River_AVA"
+   ],
+   [
+    "LODI RULES 2005 年开始，自愿参加，每年有独立审核员下地查",
+    "https://lodigrowers.com/certification/"
+   ],
+   [
+    "“老藤”没有法律定义",
+    "https://en.wikipedia.org/wiki/Old_vine"
+   ]
+  ]
+ },
+ {
+  "id": "us-or",
+  "say": [
+   [
+    "这是个什么地方",
+    "加州北边的邻居，靠着太平洋。1100 多家酒庄（2022 年），大半挤在西北角，波特兰城外开车就到。起步晚，禁酒令以后，1961 年才又有人正经种酿酒葡萄，老酒庄也就六十来岁。"
+   ],
+   [
+    "怎么分",
+    "威拉米特谷在北，凉，黑皮诺。往南是安普夸谷，禁酒令以后头一家酒庄就开在这儿。再往南是罗格谷，又热又干，种赤霞珠、西拉。东北角的密尔顿-弗里沃特岩石区跟华盛顿州连着，满地棒球大的石头，西拉带股咸鲜味。"
+   ],
+   [
+    "酒喝起来",
+    "黑皮诺站在加州和勃艮第中间：比加州的酸，酒劲小；比勃艮第的果味熟，没那么端着。喝惯浓红酒的人头一口会嫌它淡，第二口才咂摸出味来，别急着下结论。"
+   ],
+   [
+    "酒标怎么认",
+    "这个州比联邦严得多：写 Oregon，葡萄得全是本州的；写小产区，95%；写黑皮诺，90%，别的州多半 75% 就行。规矩是 1977 年定的，还是酒农自己提出来的。"
+   ],
+   [
+    "从哪种喝起",
+    "平时嫌红酒涩的，从这儿的黑皮诺喝起，省心。标着 Oregon 或 Willamette Valley 的普通款就够看出门道，配烤鸡、香菇炒肉片。"
+   ],
+   [
+    "有意思的事",
+    "巴黎那场盲品之后，勃艮第酒商罗贝尔·杜鲁安在自己家又比了一回，Eyrie 酒庄 1975 年的黑皮诺还是只差一点点，输给他家 1959 年的香波-慕西尼。他后来干脆到俄勒冈买了地，自己也酿。"
+   ]
+  ],
+  "known": "1979 年巴黎的一场盲品，没什么人听过的俄勒冈黑皮诺挤进了前十。",
+  "src": [
+   [
+    "俄勒冈葡萄酒局",
+    "https://www.oregonwine.org/discover/oregon-wine-history/"
+   ],
+   [
+    "俄勒冈州法规：葡萄酒标签",
+    "https://oregon.public.law/rules/oar_845-010-0920"
+   ],
+   [
+    "维基百科：Eyrie 酒庄",
+    "https://en.wikipedia.org/wiki/The_Eyrie_Vineyards"
+   ]
+  ],
+  "fact": [
+   [
+    "1961 年 HillCrest 在安普夸谷重新起步；1977 年酒农自己提议了全国最严的标签规矩；1979 年巴黎盲品 Eyrie 1975 年黑皮诺进前十",
+    "https://www.oregonwine.org/discover/oregon-wine-history/"
+   ],
+   [
+    "写 Oregon 要 100% 本州葡萄，写小产区 95%",
+    "https://oregon.public.law/rules/oar_845-010-0920"
+   ],
+   [
+    "写葡萄名要 90%（18 个例外品种 75%）",
+    "https://oregon.public.law/rules/oar_845-010-0915"
+   ],
+   [
+    "2022 年全州 1116 家酒庄",
+    "https://en.wikipedia.org/wiki/Oregon_wine"
+   ],
+   [
+    "杜鲁安在自家办的重赛里，Eyrie 1975 只差一点输给 Drouhin 1959 香波-慕西尼；后来他在俄勒冈买地建庄",
+    "https://en.wikipedia.org/wiki/The_Eyrie_Vineyards"
+   ],
+   [
+    "密尔顿-弗里沃特岩石区整个在俄勒冈，属沃拉沃拉谷；地上铺满棒球大的玄武岩石头；西拉多偏咸鲜",
+    "https://en.wikipedia.org/wiki/The_Rocks_District_of_Milton-Freewater_AVA"
+   ]
+  ]
+ },
+ {
+  "id": "us-willamette",
+  "say": [
+   [
+    "这是个什么地方",
+    "从波特兰边上往南铺开，长 240 公里。西边的海岸山挡住太平洋的冷雨，东边的喀斯喀特山挡住荒漠的热气。夏天暖，傍晚就凉，怕热的黑皮诺在这儿正好熟到点上。"
+   ],
+   [
+    "酒喝起来",
+    "比平时喝的赤霞珠轻得多，隔着酒杯能看见手指。涩味很淡，酸从头撑到尾，咽下去干干净净。白切鸡、菌子锅都跟它亲；麻辣的一上桌，它就没声了。"
+   ],
+   [
+    "酒标怎么认",
+    "葡萄种在坡上，谷底的地不合适，所以小产区好些叫 Hills。Dundee Hills 是红色火山土，种得最密；Eola-Amity Hills 土薄，对着海风的缺口，更酸。"
+   ],
+   [
+    "从哪种喝起",
+    "先挑标着 Dundee Hills 的：那儿种葡萄比谷里别处早，做法稳当，拿它当尺子，再去比别的小产区。买近三五年的，别放太久，图的就是那口鲜。"
+   ],
+   [
+    "有意思的事",
+    "大卫·莱特在加州大学学酿酒，教授劝他别去俄勒冈。他不听，1965 年带着枝条来，种下这个谷头一批黑皮诺。园子高处有窝鹰，他就给酒庄起名 Eyrie，鹰巢。"
+   ]
+  ],
+  "known": "俄勒冈黑皮诺的大本营，底下还分 11 个小产区。",
+  "src": [
+   [
+    "威拉米特谷酒农会",
+    "https://www.willamettewines.com/about-the-valley/ava-overviews/"
+   ],
+   [
+    "俄勒冈葡萄酒局",
+    "https://www.oregonwine.org/regions/willamette-valley/"
+   ],
+   [
+    "维基百科：大卫·莱特",
+    "https://en.wikipedia.org/wiki/David_Lett"
+   ]
+  ],
+  "fact": [
+   [
+    "谷长 150 英里（约 240 公里）；海岸山脉挡住太平洋的湿冷，喀斯喀特山挡住东边的干热",
+    "https://www.oregonwine.org/regions/willamette-valley/"
+   ],
+   [
+    "底下有 11 个小产区；邓迪山是谷里最早种葡萄的地方，也种得最密；谷底的冲积土不适合种好葡萄，葡萄园多在坡上；丝带岭是海洋沉积土",
+    "https://www.willamettewines.com/about-the-valley/ava-overviews/"
+   ],
+   [
+    "邓迪山约八成是火山玄武岩来的红土",
+    "https://en.wikipedia.org/wiki/Dundee_Hills_AVA"
+   ],
+   [
+    "大卫·莱特 1964 年从加州大学戴维斯分校毕业，不听教授劝，1965 年在威拉米特谷种下头一批黑皮诺；酒庄名取自园子高处的鹰巢",
+    "https://en.wikipedia.org/wiki/David_Lett"
+   ],
+   [
+    "伊奥拉-阿米蒂山土薄，下午有太平洋的风从范杜泽走廊灌进来，葡萄酸度留得高",
+    "https://en.wikipedia.org/wiki/Eola-Amity_Hills_AVA"
+   ]
+  ]
+ },
+ {
+  "id": "us-wa",
+  "say": [
+   [
+    "这是个什么地方",
+    "喀斯喀特山把全州切成两半。西边挨着海，多雨；云翻不过山，东边成了半荒漠，一年才 200 毫米左右的雨，不引水浇什么都种不活，葡萄偏偏都种在这边。夏天能晒 17 个钟头，夜里又凉得快。"
+   ],
+   [
+    "酒喝起来",
+    "果子有加州那么熟，涩和酸又像法国酒那样立着，夹在两家中间。梅洛最能看出差别：加州的软和，这儿的有筋骨，还带点泥土味。"
+   ],
+   [
+    "酒标怎么认",
+    "写 Washington 的，95% 得是本州葡萄。常见的 Columbia Valley 圈进了全州 99% 的葡萄园，等于没细分。写 Red Mountain（红山）的才有性格：干、风大，酒浓。"
+   ],
+   [
+    "从哪种喝起",
+    "先喝 Columbia Valley 的梅洛，拿来跟加州的比，一口就明白这个州的路子。喜欢再重些的，换红山的赤霞珠，配炖牛腱子。"
+   ],
+   [
+    "有意思的事",
+    "1937 年，沃尔特·克洛尔进了普罗瑟的农业试验站，往后近四十年，他在那儿试种了 300 多种葡萄，看哪些在这儿活得下去。后来州议会专门认他是“华盛顿葡萄酒之父”。"
+   ]
+  ],
+  "known": "是美国西北角那个州，不是首都华盛顿；全国产酒，它排在前三。",
+  "src": [
+   [
+    "华盛顿州葡萄酒协会",
+    "https://www.washingtonwine.org/fast-facts/"
+   ],
+   [
+    "维基百科：华盛顿州葡萄酒",
+    "https://en.wikipedia.org/wiki/Washington_wine"
+   ],
+   [
+    "维基百科：沃尔特·克洛尔",
+    "https://en.wikipedia.org/wiki/Walter_Clore"
+   ]
+  ],
+  "fact": [
+   [
+    "99.9% 的酿酒葡萄种在东半边；年雨约 200 毫米，不浇水种不了；梅洛比加州的有土味、有骨架",
+    "https://en.wikipedia.org/wiki/Washington_wine"
+   ],
+   [
+    "州葡萄酒协会：全美产酒第二多的州，夏天日照最多 17 小时（2026 年 8 月的数）；维基百科写第三",
+    "https://www.washingtonwine.org/fast-facts/"
+   ],
+   [
+    "写 Washington 要 95% 本州葡萄",
+    "https://en.wikipedia.org/wiki/American_wine"
+   ],
+   [
+    "哥伦比亚谷占全州葡萄园的 99%",
+    "https://en.wikipedia.org/wiki/Columbia_Valley_AVA"
+   ],
+   [
+    "沃尔特·克洛尔 1937 年进普罗瑟试验站，到 1974 年试了 312 个品种，州议会认他为“华盛顿葡萄酒之父”",
+    "https://en.wikipedia.org/wiki/Walter_Clore"
+   ]
+  ]
+ },
+ {
+  "id": "cl",
+  "say": [
+   [
+    "这是个什么地方",
+    "窄窄一长条，东边是安第斯山，西边是太平洋。海里有股从南极来的冷水（洪堡寒流），风是凉的；夜里山上的冷空气又沉下来。高山、沙漠、大海围得严，啃葡萄根的根瘤蚜到现在也没进来。"
+   ],
+   [
+    "怎么分",
+    "从北往南：科金博挨着沙漠，干；阿空加瓜大区有靠海的凉谷；中央山谷最大，红酒多；再往南又凉又湿，有好些派斯葡萄的老藤。也有横着分的：标上写 Costa 的靠海，写 Andes 的靠山，写 Entre Cordilleras 的夹在中间，热一些。"
+   ],
+   [
+    "酒喝起来",
+    "跟波尔多比，果味直接，涩味软，开瓶就能喝，不用伺候。跟隔壁阿根廷比，酸高一点，多一股草叶的凉气，没那么甜润。便宜的也很少出岔子。"
+   ],
+   [
+    "酒标怎么认",
+    "Reserva 这一串真有规定，门槛可不高：Reserva，酒精度比最低线高 0.5 度就行；Gran Reserva 高 1 度，还得碰过橡木。放几年没说，跟西班牙的 Reserva 是两码事。"
+   ],
+   [
+    "从哪种喝起",
+    "先喝佳美娜，全世界数智利种得多，涩得又轻。配青椒肉丝、回锅肉，它自己就带点青椒味，搭在一块儿很顺。"
+   ],
+   [
+    "有意思的事",
+    "认出佳美娜的是法国学者布尔西科。在那以前，它跟梅洛混着采，可它晚熟两三个礼拜，总有一样没赶上时候。中国也有过这么一出：张裕 1892 年引来的蛇龙珠，后来验了 DNA，也是佳美娜。"
+   ]
+  ],
+  "src": [
+   [
+    "智利葡萄酒协会",
+    "https://www.winesofchile.org/winegrowing-regions/"
+   ],
+   [
+    "智利农业部 464 号法令",
+    "https://iura.cl/dto-464-minagri/8"
+   ],
+   [
+    "维基百科：佳美娜",
+    "https://en.wikipedia.org/wiki/Carm%C3%A9n%C3%A8re"
+   ]
+  ],
+  "fact": [
+   [
+    "Reserva 酒精度比法定最低高 0.5 度，用不用橡木都行；Gran Reserva 高 1 度且要用过橡木；没规定放几年",
+    "https://iura.cl/dto-464-minagri/8"
+   ],
+   [
+    "Costa、Entre Cordilleras、Andes 可以印在酒标上，至少 85% 的葡萄出自那里",
+    "https://www.wipo.int/wipolex/es/text/489584"
+   ],
+   [
+    "1994 年布尔西科认出佳美娜；以前和梅洛混采，可能占到总量的一半；梅洛早熟两三周",
+    "https://en.wikipedia.org/wiki/Carm%C3%A9n%C3%A8re"
+   ],
+   [
+    "没有根瘤蚜；东有安第斯山、西有太平洋和洪堡寒流",
+    "https://en.wikipedia.org/wiki/Chilean_wine"
+   ],
+   [
+    "蛇龙珠 1892 年由张裕从法国引进；DNA 跟佳美娜完全相同（这一页写 2011 年验的）",
+    "https://zh.wikipedia.org/wiki/蛇龙珠"
+   ]
+  ]
+ },
+ {
+  "id": "cl-central",
+  "say": [
+   [
+    "这是个什么地方",
+    "一长条平地，夹在海岸山和安第斯山中间，从首都一直往南铺，最南头的莫莱离首都 250 公里。几条河从雪山上下来，横着穿过去，好些产区就跟着河起名。夏天又干又热，雨都攒到冬天下。"
+   ],
+   [
+    "怎么分",
+    "从北往南：迈坡谷贴着首都，赤霞珠硬气；卡恰波阿尔谷八成是红的，佳美娜拿手；科尔查瓜谷的酒厚；库里科谷白葡萄也多，长相思种得比赤霞珠还多一点；最南的莫莱谷地方最大，老藤也多。"
+   ],
+   [
+    "酒喝起来",
+    "几处兑出来的，图个年年差不多：黑果子味，一点点青草气，涩味不重。配家常菜够用，炒牛肉、烧茄子都行。真想喝出脾气，得往下挑到哪个谷。"
+   ],
+   [
+    "酒标怎么认",
+    "Valle Central 是西班牙文，一个意思。想知道葡萄更准的来处，看底下有没有 Maipo、Rapel、Curicó、Maule 这几个名字，写了哪个，至少 75% 的葡萄出自那儿。"
+   ],
+   [
+    "从哪种喝起",
+    "平时吃饭，拿一瓶标着 Central Valley 的赤霞珠就行。想弄清几个谷差在哪儿，挑同一家酒庄的迈坡和科尔查瓜，两瓶挨着喝，比看书快。"
+   ],
+   [
+    "容易弄混的",
+    "美国加州也有个 Central Valley，中文叫中央谷地，也是大平原，也出便宜酒。看酒标上的国名，写 Chile 的才是这一个。"
+   ]
+  ],
+  "src": [
+   [
+    "智利葡萄酒协会：产区图",
+    "https://www.winesofchile.org/wine-regions-map/"
+   ],
+   [
+    "智利农业部 464 号法令",
+    "https://iura.cl/dto-464-minagri/1"
+   ],
+   [
+    "维基百科：智利葡萄酒",
+    "https://en.wikipedia.org/wiki/Chilean_wine"
+   ]
+  ],
+  "fact": [
+   [
+    "中央山谷分迈坡、拉佩尔、库里科、莫莱四块，拉佩尔又分卡恰波阿尔和科尔查瓜",
+    "https://iura.cl/dto-464-minagri/1"
+   ],
+   [
+    "标产地，至少 75% 的葡萄出自那里",
+    "https://iura.cl/dto-464-minagri/3"
+   ],
+   [
+    "库里科谷长相思 4570 公顷、赤霞珠 4461 公顷；卡恰波阿尔谷红葡萄约占八成（页面没写是哪一年）",
+    "https://www.winesofchile.org/wine-regions-map/"
+   ],
+   [
+    "莫莱谷在圣地亚哥以南 250 公里",
+    "https://en.wikipedia.org/wiki/Chilean_wine"
+   ]
+  ]
+ },
+ {
+  "id": "cl-maipo",
+  "say": [
+   [
+    "这是个什么地方",
+    "东头爬上安第斯山脚，400 到 800 米高，石头地，夜里凉得快；中间一段平，又热又干，全靠滴灌。一年才 300 来毫米雨，大多下在冬天，葡萄熟的时候几乎见不着雨。"
+   ],
+   [
+    "酒喝起来",
+    "跟科尔查瓜比，它瘦一点、挺一点，涩味像有根脊梁骨撑着，后头还带点干土味。山脚下的更明显，平地上的软和些。跟波尔多比，果子熟，早几年开也行。"
+   ],
+   [
+    "酒标怎么认",
+    "多数只写 Maipo Valley，葡萄是山脚的还是平地的，看不出来。写了 Puente Alto（上普恩特）的要留心，那是山脚下一小块，干露的魔爵就从那儿出。"
+   ],
+   [
+    "从哪种喝起",
+    "先喝标着 Maipo 的赤霞珠，挑 Gran Reserva 那一档，薄荷味和那股挺劲都有了。配黑椒牛柳、烤羊腿，别配清淡的鱼。"
+   ],
+   [
+    "有意思的事",
+    "“红魔鬼”这个牌子就是从这儿来的。干露酒庄 1883 年建在皮尔克，酒窖里的好酒老让人偷，老板放出话，说下头住着魔鬼，没人敢再去。1966 年，酒庄拿这个故事起了酒名。"
+   ]
+  ],
+  "one": "赤霞珠当家：黑加仑带一股薄荷清凉，涩味立得住，又不粗。",
+  "src": [
+   [
+    "智利葡萄酒协会：产区图",
+    "https://www.winesofchile.org/wine-regions-map/"
+   ],
+   [
+    "维基百科：迈坡谷",
+    "https://en.wikipedia.org/wiki/Maipo_Valley"
+   ],
+   [
+    "红魔鬼官网",
+    "https://casillerodeldiablo.com/en/the-legend/"
+   ]
+  ],
+  "fact": [
+   [
+    "上迈坡在 400 到 800 米；中迈坡最热最干，靠滴灌；年雨约 315 毫米",
+    "https://en.wikipedia.org/wiki/Maipo_Valley"
+   ],
+   [
+    "赤霞珠：迈坡 5517 公顷，科尔查瓜 11928 公顷（页面没写是哪一年）",
+    "https://www.winesofchile.org/wine-regions-map/"
+   ],
+   [
+    "干露 1883 年在皮尔克创办；魔爵 1987 年头一个年份，葡萄出自上普恩特",
+    "https://conchaytoro.com/en/our-history/"
+   ],
+   [
+    "酒窖丢酒，老板说里头住着魔鬼，就是“红魔鬼”的来历",
+    "https://casillerodeldiablo.com/en/the-legend/"
+   ],
+   [
+    "“红魔鬼”这个牌子 1966 年推出",
+    "https://en.wikipedia.org/wiki/Concha_y_Toro_Winery"
+   ]
+  ]
+ },
+ {
+  "id": "cl-colchagua",
+  "say": [
+   [
+    "这是个什么地方",
+    "首都往南 150 公里上下，廷吉里里卡河的谷地。白天热，海风顺着河谷钻进来，碰上山上下来的冷风，傍晚就凉了。二十来年前这儿还多半是庄稼地，如今酿的绝大多数是红酒。"
+   ],
+   [
+    "酒喝起来",
+    "比迈坡的厚、软，薄荷味没了，换成熟李子和黑巧克力。佳美娜在这儿熟得透，青椒味很淡；西拉也浓，黑加仑、李子味，带点香料。喜欢滑溜溜那一路的，从这儿找。"
+   ],
+   [
+    "酒标怎么认",
+    "Rapel 是大名，科尔查瓜和北边的卡恰波阿尔谷都在里头，写它的，两边的葡萄都能兑。Apalta（阿帕塔）是小名，谷里一小块地，蒙特斯的富乐西拉就出在那儿。"
+   ],
+   [
+    "从哪种喝起",
+    "从佳美娜开始：全国数这儿种得最多，有 3600 多公顷，挑起来容易。怕生青气的人，喝这儿的正合适。配酱牛肉、梅菜扣肉。"
+   ],
+   [
+    "有意思的事",
+    "科尔查瓜，马普切话是“蝌蚪多的地方”。1996 年，几家酒庄搭伙开了条酒乡路线，全国头一条，老远的人才专程往这片蝌蚪塘跑。"
+   ]
+  ],
+  "src": [
+   [
+    "智利葡萄酒协会：产区图",
+    "https://www.winesofchile.org/wine-regions-map/"
+   ],
+   [
+    "南美葡萄酒指南：西拉",
+    "https://southamericawineguide.com/blogs/articles/the-ultimate-guide-to-syrah-in-south-america"
+   ],
+   [
+    "科尔查瓜酒乡路线",
+    "https://rutadelvino.cl/"
+   ]
+  ],
+  "fact": [
+   [
+    "佳美娜 3657 公顷，全国最多；二十年里从农田变成大产区；绝大多数是红酒（页面没写是哪一年）",
+    "https://www.winesofchile.org/wine-regions-map/"
+   ],
+   [
+    "在首都以南约 150 公里，廷吉里里卡河；名字在马普切语里是“蝌蚪多的地方”",
+    "https://es.wikipedia.org/wiki/Valle_de_Colchagua"
+   ],
+   [
+    "酒乡路线 1996 年开办，全国最早",
+    "https://rutadelvino.cl/"
+   ],
+   [
+    "拉佩尔谷分卡恰波阿尔和科尔查瓜；阿帕塔是可以标的小地名",
+    "https://iura.cl/dto-464-minagri/1"
+   ],
+   [
+    "蒙特斯富乐（Montes Folly）出自阿帕塔，黑加仑、李子、香料味",
+    "https://southamericawineguide.com/blogs/articles/the-ultimate-guide-to-syrah-in-south-america"
+   ]
+  ]
+ },
+ {
+  "id": "cl-maule",
+  "say": [
+   [
+    "这是个什么地方",
+    "中央山谷的最南头。雨比北边多，一年 700 来毫米，是迈坡的两倍还多，老藤不浇水也活得下去。海风进不来，夜里靠安第斯山的冷风降温，葡萄熟得不急。"
+   ],
+   [
+    "酒喝起来",
+    "佳丽酿这种葡萄天生又酸又涩，这儿的藤好些 50 到 80 岁，结得少，酒反倒沉得住，酸还在，涩也不扎嘴。派斯是另一头：颜色浅，轻，红果子加泥土味，稍微冰一下好喝。"
+   ],
+   [
+    "酒标怎么认",
+    "VIGNO 是一群酿佳丽酿的人 2010 年抱团立的牌子，标了它，就是莫莱的佳丽酿。Secano Interior 说的是不浇地的旱田，法律只许派斯和神索用这几个字。"
+   ],
+   [
+    "从哪种喝起",
+    "想认这个谷，先喝佳丽酿，配红烧肉、烤羊排，它的酸能把油刮干净。天热想轻松点，换派斯，像喝淡一点的山楂汁。"
+   ],
+   [
+    "有意思的事",
+    "派斯在智利种了几百年，后来嫌它土，1985 年还有 3 万多公顷，如今只剩 1 万上下。2007 年，勃艮第长大的路易-安托万·卢伊特偏来找它的百年老藤酿酒，桃乐丝家也拿它做粉红起泡酒。"
+   ]
+  ],
+  "known": "智利种葡萄最多的谷地，全国的佳丽酿约八成在这里。",
+  "src": [
+   [
+    "智利葡萄酒协会：产区图",
+    "https://www.winesofchile.org/wine-regions-map/"
+   ],
+   [
+    "南美葡萄酒指南：派斯",
+    "https://southamericawineguide.com/blogs/articles/ultimate-guide-to-pais-pipeno-criolla-wines-in-chile"
+   ],
+   [
+    "智利农业部 464 号法令",
+    "https://iura.cl/dto-464-minagri/3-bis"
+   ]
+  ],
+  "fact": [
+   [
+    "2022 年莫莱谷有佳丽酿 722 公顷，占全国 80%；VIGNO 2010 年成立；有的藤 50 到 80 岁",
+    "https://es.wikipedia.org/wiki/Cari%C3%B1ena_(uva)"
+   ],
+   [
+    "Secano Interior 只许派斯、神索用，葡萄要出自不浇地的旱田",
+    "https://iura.cl/dto-464-minagri/3-bis"
+   ],
+   [
+    "派斯 1985 年 3 万多公顷，如今约 1 万；酒是红果、野花、泥土味；卢伊特 2007 年开始用百年老藤派斯酿酒；桃乐丝做派斯起泡酒",
+    "https://southamericawineguide.com/blogs/articles/ultimate-guide-to-pais-pipeno-criolla-wines-in-chile"
+   ],
+   [
+    "年雨约 735 毫米",
+    "https://en.wikipedia.org/wiki/Maule_Valley"
+   ],
+   [
+    "没有海风，夜里有安第斯山来的冷风",
+    "https://www.winesofchile.org/wine-regions-map/"
+   ]
+  ]
+ },
+ {
+  "id": "ar",
+  "say": [
+   [
+    "这是个什么地方",
+    "葡萄园贴着安第斯山的东坡，从北到南一长串。云让山挡住了，一年难得下到 250 毫米雨，不浇水什么都长不了。旱也有旱的好，虫子和霉都少；怕的是从山上刮下来的干热风，当地叫 Zonda。"
+   ],
+   [
+    "怎么分",
+    "门多萨占大头，马尔贝克看它。往北是圣胡安，更热更干，西拉多；再往北到萨尔塔，葡萄种在高山上，丹娜、赤霞珠浓。往南到巴塔哥尼亚的内乌肯、里奥内格罗，天凉下来了，黑皮诺、马尔贝克都种。"
+   ],
+   [
+    "酒喝起来",
+    "马尔贝克老家在法国卡奥尔，那边的又黑又涩；搬到这儿晒足了太阳，就软下来了，汁水也足。跟智利赤霞珠比，它更圆，没有那股草叶味。红葡萄里伯纳达种得第二多，颜色也深，樱桃味里带点茴香。"
+   ],
+   [
+    "酒标怎么认",
+    "Reserva 在这儿得养够日子：红酒 12 个月，Gran Reserva 18 个月，葡萄都得多用些。可没说非进橡木桶。写 Roble（橡木）的，泡木片也算；写 Barrica 的，才真进过桶。"
+   ],
+   [
+    "从哪种喝起",
+    "头一瓶喝马尔贝克，产区只写 Mendoza 的就行，怕涩的人多半也喝得惯。烤羊排、羊肉串、酱排骨，带油带烟火气的都接得住。"
+   ],
+   [
+    "有意思的事",
+    "马尔贝克是请来的。1853 年，后来当了总统的萨米恩托找来法国人普热，让他带一批新葡萄藤，好把本地的酒做像样，马尔贝克就在里头。那天是 4 月 17 日，2011 年起成了世界马尔贝克日。"
+   ]
+  ],
+  "known": "葡萄园多在海拔 600 到 1100 米，欧洲很少有种过 900 米的。",
+  "src": [
+   [
+    "阿根廷国家葡萄酒管理局：酒标",
+    "https://www.argentina.gob.ar/inv/consultas-inv/etiquetado-de-productos-vitivinicolas"
+   ],
+   [
+    "维基百科：阿根廷葡萄酒",
+    "https://en.wikipedia.org/wiki/Argentine_wine"
+   ],
+   [
+    "维基百科：世界马尔贝克日",
+    "https://en.wikipedia.org/wiki/World_Malbec_Day"
+   ]
+  ],
+  "fact": [
+   [
+    "Reserva 红酒至少养 12 个月，Gran Reserva 18 个月，都要多用葡萄，没要求橡木；Roble 可以是木片，Barrica 必须是橡木桶",
+    "https://www.argentina.gob.ar/inv/consultas-inv/etiquetado-de-productos-vitivinicolas"
+   ],
+   [
+    "门多萨的葡萄园平均在海拔 600 到 1100 米，欧洲的很少高过 900 米；年雨很少超过 250 毫米，靠雪水灌溉，有冰雹和 Zonda 干热风；圣胡安比门多萨更热更干；巴塔哥尼亚凉得多，种黑皮诺、马尔贝克",
+    "https://en.wikipedia.org/wiki/Argentine_wine"
+   ],
+   [
+    "卡奥尔的马尔贝克涩得多；到了阿根廷更软、涩味更熟",
+    "https://en.wikipedia.org/wiki/Malbec"
+   ],
+   [
+    "伯纳达 18759 公顷，红葡萄里排第二，带黑加仑、茴香、樱桃味",
+    "https://en.wikipedia.org/wiki/Douce_noir"
+   ],
+   [
+    "1853 年 4 月 17 日萨米恩托请普热引进新葡萄藤，里头有马尔贝克；2011 年定为世界马尔贝克日",
+    "https://en.wikipedia.org/wiki/World_Malbec_Day"
+   ]
+  ]
+ },
+ {
+  "id": "ar-mendoza",
+  "say": [
+   [
+    "这是个什么地方",
+    "从布宜诺斯艾利斯往西 1000 公里，再翻过安第斯山就是智利首都。看着绿油油，底子是荒漠，雨跟银川差不多，水顺着老沟渠引进来，有的 16 世纪就挖了。夏天怕冰雹，当地人管它叫“石头”。"
+   ],
+   [
+    "怎么分",
+    "一层层往山上走。东部地势低，热，出全省近一半的酒，多是日常喝的；卢汉德库约、迈普挨着市区，酒厚而软；优克谷在西南，又高又凉，酒酸亮；圣拉斐尔在南边，离得远，单独一块。"
+   ],
+   [
+    "酒喝起来",
+    "厚起来跟澳大利亚西拉差不多，可少了黑胡椒的冲劲，涩味顺着滑下去，不挂牙。同是马尔贝克，平地的熟、软，几口就看透了；山上的酸亮，涩味细，经得起慢慢喝。"
+   ],
+   [
+    "酒标怎么认",
+    "只写 Mendoza 的，东部平地的葡萄也能兑；要靠山的，找 Luján de Cuyo、Valle de Uco。标着海拔的，数字越大越凉。迈普是 Maipú，智利的迈坡是 Maipo，别看混。"
+   ],
+   [
+    "从哪种喝起",
+    "头一瓶还是马尔贝克，挑年份新的，开瓶就能喝。喝顺了往山上走：想要厚，挑卢汉德库约；想要清爽，挑优克谷。配铁板牛肉、烤五花肉，油一多它更顺。"
+   ],
+   [
+    "有意思的事",
+    "门多萨市的街边都是露天水沟，引水浇着 10 万棵行道树，走路得看着点脚下。每年 3 月初过葡萄节，各县先选出自己的姑娘，再凑到一起评一位女王。"
+   ]
+  ],
+  "src": [
+   [
+    "维基百科：门多萨葡萄酒",
+    "https://en.wikipedia.org/wiki/Mendoza_wine"
+   ],
+   [
+    "维基百科：门多萨市",
+    "https://en.wikipedia.org/wiki/Mendoza,_Argentina"
+   ],
+   [
+    "南美葡萄酒指南：门多萨东部",
+    "https://southamericawineguide.com/blogs/articles/eastern-mendoza-the-criolla-revolution"
+   ]
+  ],
+  "fact": [
+   [
+    "门多萨市离布宜诺斯艾利斯 1037 公里、离智利首都 380 公里；年雨 223.2 毫米；街边水沟 acequias，约 10 万棵行道树；3 月初葡萄节，各县选出的女王一起参选（这一页写 17 个县，西语维基“Fiesta Nacional de la Vendimia”列了 18 个，正文没写数）",
+    "https://en.wikipedia.org/wiki/Mendoza,_Argentina"
+   ],
+   [
+    "有的灌溉沟渠 16 世纪就有；夏天的冰雹当地叫 La Piedra",
+    "https://en.wikipedia.org/wiki/Mendoza_wine"
+   ],
+   [
+    "门多萨东部 6 万多公顷，出全省近一半的酒",
+    "https://southamericawineguide.com/blogs/articles/eastern-mendoza-the-criolla-revolution"
+   ],
+   [
+    "银川年平均降水 180–200 毫米左右",
+    "https://zh.wikipedia.org/wiki/银川市"
+   ],
+   [
+    "东部的圣马丁平均海拔 668 米，夏天能到 43℃",
+    "https://es.wikipedia.org/wiki/San_Mart%C3%ADn_(Mendoza)"
+   ]
+  ]
+ },
+ {
+  "id": "ar-lujan",
+  "say": [
+   [
+    "这是个什么地方",
+    "就在门多萨市边上，算大门多萨的一部分。城一年年往外长，葡萄园被房子挤着：最靠山的拉斯孔普埃尔塔斯只剩 400 来公顷，里头还留着 1914 年种下的马尔贝克，没嫁接过的老藤。"
+   ],
+   [
+    "酒喝起来",
+    "跟优克谷比，它更厚、更暖，酸退到后头，多一点可可和木桶味；跟门多萨东部那些日常酒比，又浓出一大截。爱喝纳帕赤霞珠那种满口劲头的，换到这儿会很习惯。"
+   ],
+   [
+    "酒标怎么认",
+    "光写 Luján de Cuyo，只说葡萄出自这里。多印了 DOC 三个字母，规矩就严了：藤至少 10 年，每公顷最多收 1 万公斤，酒至少养 18 个月，还要过一轮试饮。2023 年有 13 家在做。"
+   ],
+   [
+    "从哪种喝起",
+    "先喝不带 DOC 的马尔贝克，开瓶就顺口。记住那个味，再开一瓶带 DOC 的，看看多养这一年半差在哪儿。配煎牛排、葱爆羊肉。"
+   ],
+   [
+    "有意思的事",
+    "这个 DOC 是酒农自己张罗的：1989 年起的头，1991 年国际葡萄与葡萄酒组织认了，阿根廷自家的管理局到 2005 年才正式登记，前后十六年。名单里有诺顿、风之语、台阶这些牌子。"
+   ]
+  ],
+  "one": "800 到 1100 米，马尔贝克颜色深，李子味带紫罗兰香，涩味熟软，不扎嘴。",
+  "known": "阿根廷头一个法定产区，老藤马尔贝克也多。",
+  "src": [
+   [
+    "门多萨省政府",
+    "https://www.mendoza.gov.ar/prensa/encuentro-anual-de-las-bodegas-nucleadas-en-denominacion-de-origen-controlada-lujan-de-cuyo/"
+   ],
+   [
+    "安第斯报（Los Andes）",
+    "https://www.losandes.com.ar/economia/roberto-de-la-mota-tener-una-doc-habla-de-la-madurez-de-un-pais-vitivinicola/"
+   ],
+   [
+    "南美葡萄酒指南：拉斯孔普埃尔塔斯",
+    "https://southamericawineguide.com/blogs/articles/guide-to-las-compuertas-wine-region"
+   ]
+  ],
+  "fact": [
+   [
+    "DOC 要求：藤至少 10 年、每公顷最多 1 万公斤、至少养 18 个月、过一轮试饮；1989 年一群酒农发起，1991 年国际葡萄与葡萄酒组织（OIV）认可",
+    "https://www.losandes.com.ar/economia/roberto-de-la-mota-tener-una-doc-habla-de-la-madurez-de-un-pais-vitivinicola/"
+   ],
+   [
+    "2023 年 11 月 DOC 有 13 家，含诺顿、风之语（Trivento）、台阶（Terrazas）、Luigi Bosca",
+    "https://www.mendoza.gov.ar/prensa/encuentro-anual-de-las-bodegas-nucleadas-en-denominacion-de-origen-controlada-lujan-de-cuyo/"
+   ],
+   [
+    "2005 年 7 月国家葡萄酒管理局 C.15/2005 号决议正式承认、登记",
+    "https://www.argentina.gob.ar/normativa/nacional/norma-108306/texto"
+   ],
+   [
+    "拉斯孔普埃尔塔斯只剩约 400 公顷，被城市盖房挤占；有 1914 年种的未嫁接马尔贝克",
+    "https://southamericawineguide.com/blogs/articles/guide-to-las-compuertas-wine-region"
+   ],
+   [
+    "葡萄园在海拔 800 到 1100 米；马尔贝克在这儿长得特别好",
+    "https://en.wikipedia.org/wiki/Mendoza_wine"
+   ]
+  ]
+ },
+ {
+  "id": "ar-uco",
+  "say": [
+   [
+    "这是个什么地方",
+    "门多萨市往西南，安第斯山脚下的一条高谷，最高的葡萄园快有黄山顶那么高。一年 250 多个晴天，太阳一落，气温能掉 15 度上下，葡萄白天长颜色，夜里存酸。"
+   ],
+   [
+    "酒喝起来",
+    "同样是马尔贝克，卢汉德库约的像李子酱，这儿的像刚摘下来的李子，带点花香。涩味细细的，像粉笔灰抹在牙上。酸撑得住，喝到后头也不腻。"
+   ],
+   [
+    "酒标怎么认",
+    "Valle de Uco 是大名。底下的 Gualtallary（瓜塔雅里）高、凉，酒清瘦些；Los Chacayes 石头多，涩得扎实。写 Viñedo único 有规定：葡萄得出自同一块园子。"
+   ],
+   [
+    "从哪种喝起",
+    "喝过普通的门多萨马尔贝克，嫌它太甜熟，就换这儿的。品丽珠也值得试，阿根廷新种的品丽珠大半在这个谷，带点青草香和黑胡椒味，配手抓羊肉。"
+   ],
+   [
+    "有意思的事",
+    "1992 年，卡帝娜酒庄的尼古拉斯·卡帝娜把葡萄种到了瓜塔雅里，1450 米，那地方天气太极端，以前没人种。园子用小女儿的名字，叫 Adrianna。后来别家一个个跟着上了山。"
+   ]
+  ],
+  "one": "900 到 1700 米的高谷，颜色深、香气冲，果味润，酸度比平地亮。",
+  "known": "从前是种果树的山谷，如今门多萨近两成的葡萄园在这里。",
+  "src": [
+   [
+    "维基百科（西班牙文）：优克谷",
+    "https://es.wikipedia.org/wiki/Valle_de_Uco"
+   ],
+   [
+    "维基百科：卡帝娜酒庄",
+    "https://en.wikipedia.org/wiki/Bodega_Catena_Zapata"
+   ],
+   [
+    "南美葡萄酒指南：洛斯查卡耶斯",
+    "https://southamericawineguide.com/blogs/articles/uco-valley-los-chacayes-video-guide"
+   ]
+  ],
+  "fact": [
+   [
+    "海拔 900 到 1700 米；昼夜差约 15℃；一年 250 多个晴天；从前主要种果树；占门多萨葡萄园 18%",
+    "https://es.wikipedia.org/wiki/Valle_de_Uco"
+   ],
+   [
+    "黄山最高的莲花峰 1864 米",
+    "https://zh.wikipedia.org/wiki/黄山"
+   ],
+   [
+    "1992 年尼古拉斯·卡帝娜在瓜塔雅里 1450 米处种下 Adrianna 园，用小女儿的名字；那儿气候极端，以前不种葡萄；后来别家也往同样的高处种",
+    "https://en.wikipedia.org/wiki/Bodega_Catena_Zapata"
+   ],
+   [
+    "阿根廷新种的品丽珠，优克谷占大头",
+    "https://southamericawineguide.com/blogs/articles/the-ultimate-guide-to-cabernet-franc-wines-in-south-america"
+   ],
+   [
+    "Viñedo único 只有葡萄全出自一块园子才能标",
+    "https://www.argentina.gob.ar/inv/consultas-inv/etiquetado-de-productos-vitivinicolas"
+   ]
+  ]
+ },
+ {
+  "id": "ar-salta",
+  "say": [
+   [
+    "这是个什么地方",
+    "阿根廷西北角的高山谷地，再往北就是玻利维亚。酒镇叫卡法亚特，夏天中午能到 38 度，夜里掉到 12 度，葡萄的甜和酸都攒得足。科洛梅酒庄最高的一片种在 3111 米，比拉萨城只低 500 来米。"
+   ],
+   [
+    "酒喝起来",
+    "比门多萨的更黑、更冲，酸和涩都往上走，后头有股烤辣椒似的辛香。丹娜和赤霞珠兑在一起的，脾气更硬。空口喝费劲，配炖羊肉、酱骨头才舒服。"
+   ],
+   [
+    "酒标怎么认",
+    "认 Salta、Cafayate（卡法亚特）两个词。也有写 Valles Calchaquíes 的，那是一条 500 多公里的长谷，从萨尔塔一直伸到图库曼和卡塔马卡，三个省都能用。"
+   ],
+   [
+    "从哪种喝起",
+    "先喝卡法亚特的马尔贝克，跟门多萨的摆在一块儿比，看看高出几百米差在哪儿。开瓶先倒出来晾一晾，它性子急，刚开时冲鼻子。"
+   ],
+   [
+    "容易弄混的",
+    "这儿最出名的其实是种白葡萄，叫托伦特斯（Torrontés），香得像平时吃的玫瑰香葡萄。标上写着它的是白的，别当红酒买回家。论辈分，它是麝香葡萄和派斯的孩子。"
+   ],
+   [
+    "有意思的事",
+    "科洛梅酒庄 1831 年就有了，藏在深山里。2009 年，庄主在酒庄开了座美术馆，只放美国艺术家詹姆斯·特瑞尔用光做的作品，房子也请他自己设计。"
+   ]
+  ],
+  "one": "1600 到 3000 多米的高山葡萄园，紫外线强，红酒颜色深、浓、果味冲。",
+  "src": [
+   [
+    "维基百科：阿根廷葡萄酒",
+    "https://en.wikipedia.org/wiki/Argentine_wine"
+   ],
+   [
+    "科洛梅酒庄",
+    "https://www.bodegacolome.com/en/"
+   ],
+   [
+    "维基百科（西班牙文）：卡尔查基谷地",
+    "https://es.wikipedia.org/wiki/Valles_Calchaqu%C3%ADes"
+   ]
+  ],
+  "fact": [
+   [
+    "卡法亚特多在海拔 1660 米上下，夏天白天可到 38℃，夜里低到 12℃",
+    "https://en.wikipedia.org/wiki/Argentine_wine"
+   ],
+   [
+    "科洛梅酒庄 1831 年建，葡萄园在 2300 到 3111 米",
+    "https://www.bodegacolome.com/en/"
+   ],
+   [
+    "拉萨城区海拔 3663.5 米",
+    "https://zh.wikipedia.org/wiki/拉萨市"
+   ],
+   [
+    "卡尔查基谷地南北 520 公里，跨萨尔塔、图库曼、卡塔马卡三省；托伦特斯是亚历山大麝香和派斯（Listán Prieto）的后代",
+    "https://es.wikipedia.org/wiki/Valles_Calchaqu%C3%ADes"
+   ],
+   [
+    "2009 年 4 月 22 日特瑞尔美术馆在科洛梅开门，庄主赫斯请他自己设计",
+    "https://en.wikipedia.org/wiki/James_Turrell"
+   ]
+  ]
+ },
+ {
+  "id": "uy",
+  "say": [
+   [
+    "这是个什么地方",
+    "夹在阿根廷和巴西中间的小国，挨着大西洋，没什么高山。跟邻居不一样，这儿雨多：卡内洛内斯一年 1000 毫米上下，跟南京差不多，葡萄不用浇水。夏天有海风压着，酒就没那么甜熟。"
+   ],
+   [
+    "怎么分",
+    "全国六成的酒出在卡内洛内斯，挨着首都蒙得维的亚，丹娜多。往东的马尔多纳多靠大西洋，凉，石头地，葡萄熟得慢；往西的科洛尼亚在河口边上，温和；北边的里韦拉贴着巴西，又干又晒，红沙土，赤霞珠也熟得透。"
+   ],
+   [
+    "酒喝起来",
+    "跟阿根廷的马尔贝克比，丹娜更黑、更涩、更酸，果味没那么甜。涩得像一杯浓普洱，吃一口带油的羊排再喝，就顺了。掺了梅洛的软得多，当地常这么兑。"
+   ],
+   [
+    "酒标怎么认",
+    "看 VCP 三个字母，优质酒的意思：得用正经的酿酒葡萄，瓶子不超过 750 毫升。VC 是普通餐酒，大罐、盒装的多，好些是粉红色。标上写 Tannat 的，就是丹娜。"
+   ],
+   [
+    "从哪种喝起",
+    "先喝丹娜兑梅洛的，知道是什么味了，再喝纯丹娜。别一开瓶就喝，倒出来晾一会儿。非得配肉：牛腩、羊排、酱肘子，越肥越合适。"
+   ],
+   [
+    "有意思的事",
+    "丹娜在这儿还有个名字，叫 Harriague。1840 年，巴斯克人帕斯卡尔·哈里亚格来到乌拉圭，在北边的萨尔托落脚，到 1870 年前后才拿丹娜酿出好酒。当地人干脆用他的姓叫这种葡萄。"
+   ]
+  ],
+  "known": "丹娜占全国葡萄园的四分之一多，当地人拿它当招牌。",
+  "src": [
+   [
+    "乌拉圭国家葡萄酒协会：丹娜",
+    "https://www.vinosdeluruguay.com/tannat/"
+   ],
+   [
+    "乌拉圭国家葡萄酒协会：产区",
+    "https://www.inavi.com.uy/regiones/"
+   ],
+   [
+    "维基百科：乌拉圭葡萄酒",
+    "https://en.wikipedia.org/wiki/Uruguayan_wine"
+   ]
+  ],
+  "fact": [
+   [
+    "丹娜占全国葡萄园 26.5%（官方页面没写是哪一年）；哈里亚格 1840 年到，在萨尔托落脚，约 1870 年做成",
+    "https://www.vinosdeluruguay.com/tannat/"
+   ],
+   [
+    "卡内洛内斯出全国 60% 的酒；马尔多纳多靠海、气温低、熟得慢；里韦拉更干更晒、红沙土",
+    "https://www.inavi.com.uy/regiones/"
+   ],
+   [
+    "VCP 必须用酿酒葡萄、瓶子不超过 750 毫升；VC 多是大瓶、盒装，好些是桃红；哈里亚格是巴斯克人",
+    "https://en.wikipedia.org/wiki/Uruguayan_wine"
+   ],
+   [
+    "卡内洛内斯年雨约 1000 毫米",
+    "https://southamericawineguide.com/blogs/articles/uruguay-wine-regions-guide"
+   ],
+   [
+    "南京年平均降水量 1144 毫米（同一页的表里写 1062 毫米）",
+    "https://zh.wikipedia.org/wiki/南京市"
+   ]
+  ]
+ },
+ {
+  "id": "ca",
+  "say": [
+   [
+    "这是个什么地方",
+    "酿酒葡萄主要挤在两头。西边是奥肯那根谷，南北 250 公里，夏天白天能到 40 度，夜里又凉；东边是安大略湖边上，大湖像个暖水袋，冬天给岸上兜着点热气，葡萄藤才熬得过去。"
+   ],
+   [
+    "怎么分",
+    "不列颠哥伦比亚在西边，葡萄园大多在奥肯那根谷，梅洛、黑皮诺、西拉都有，浓一些；安大略在东边，酒占全国约三分之二，多在尼亚加拉半岛，佳美、黑皮诺、品丽珠，轻一些。魁北克、新斯科舍也种，量小。"
+   ],
+   [
+    "酒喝起来",
+    "尼亚加拉的品丽珠像山楂加一点青椒，轻，酸得提神。奥肯那根的梅洛是另一路，黑樱桃、李子、巧克力味，涩味扎实，跟南边挨着的华盛顿州有几分像。"
+   ],
+   [
+    "酒标怎么认",
+    "认 VQA 三个字母：葡萄全是本省的。再写了产区，奥肯那根谷 95%、尼亚加拉半岛 85% 的葡萄得出自当地。写着 International blend 的，里头兑了外国酒。"
+   ],
+   [
+    "从哪种喝起",
+    "想喝浓的，找奥肯那根谷的梅洛；想喝清爽的，找尼亚加拉的佳美，冰一冰配烤鸡。2024 年份多看一眼：那年年初大冻，西边好些葡萄园绝收，有的酒是拿美国葡萄酿的，标上会写明。"
+   ],
+   [
+    "有意思的事",
+    "加拿大的冰酒是撞出来的。1972 年，奥肯那根有个德国移民叫沃尔特·海恩勒，一场早霜把葡萄冻在了藤上，他索性压汁酿酒，总共才得了 40 升。如今要叫 Icewine，得等到零下 8 度才许采。"
+   ]
+  ],
+  "src": [
+   [
+    "安大略 VQA",
+    "https://vqaontario.ca/vqa-wine-program/wine-categories-and-labelling/"
+   ],
+   [
+    "不列颠哥伦比亚葡萄酒协会",
+    "https://winebc.com/bc-wines-101/"
+   ],
+   [
+    "维基百科：冰酒",
+    "https://en.wikipedia.org/wiki/Ice_wine"
+   ]
+  ],
+  "fact": [
+   [
+    "安大略 VQA 要 100% 本省葡萄，写 Niagara Peninsula 要 85% 以上",
+    "https://vqaontario.ca/vqa-wine-program/wine-categories-and-labelling/"
+   ],
+   [
+    "BC VQA 要 100% 本省葡萄，写产区 95%；2024 年初大冻，许多葡萄园绝收，有的酒庄当年用华盛顿州、俄勒冈、安大略的葡萄，不能标 BC VQA，要写明葡萄来处",
+    "https://winebc.com/bc-wines-101/"
+   ],
+   [
+    "奥肯那根谷南北 250 公里，白天可到 40℃，夜里凉",
+    "https://winebc.com/discover-bc-wine-country/okanagan-valley/"
+   ],
+   [
+    "1972 年沃尔特·海恩勒在奥肯那根赶上早霜，做出 40 升冰酒；法律要求零下 8℃ 以下采",
+    "https://en.wikipedia.org/wiki/Ice_wine"
+   ],
+   [
+    "安大略约占全国产量的三分之二；International blend 是兑了进口酒的标法",
+    "https://en.wikipedia.org/wiki/Canadian_wine"
+   ]
+  ]
+ }
+]

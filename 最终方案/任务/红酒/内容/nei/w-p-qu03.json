@@ -1,0 +1,1740 @@
+[
+ {
+  "id": "w-chivite-gran-feudo",
+  "seq": null,
+  "zh": "希维特 大封地 珍藏",
+  "short": "大封地珍藏",
+  "aka": [
+   "大封地"
+  ],
+  "name": "Gran Feudo Reserva",
+  "maker": "Bodegas Gran Feudo",
+  "mz": "大封地酒庄",
+  "reg": "es-navarra",
+  "cls": "珍藏",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "丹魄",
+   "赤霞珠",
+   "梅洛"
+  ],
+  "abv": "14",
+  "lev": [
+   3.5,
+   3,
+   3,
+   3.5
+  ],
+  "kw": [
+   "熟红果",
+   "香料",
+   "烤木头"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "esp",
+  "screw": 0,
+  "vin": 2021,
+  "y0": 2014,
+  "y1": 2021,
+  "type": "rioja-crianza",
+  "now": {
+   "p": 10.1,
+   "c": "EUR",
+   "v": 2021,
+   "d": "2026-12-25",
+   "s": "Vinissimus（西班牙网店）",
+   "u": "https://www.vinissimus.fr/fr/vin/gran-feudo-reserva/"
+  },
+  "geo": [
+   42.08,
+   -1.803
+  ],
+  "text": {
+   "one": "里奥哈隔壁纳瓦拉的珍藏酒，十欧出头，在木桶里放过 18 个月。",
+   "what": [
+    "纳瓦拉在西班牙北边，北头靠着比利牛斯山，西边就是里奥哈。这瓶拿丹魄打底，掺了赤霞珠和梅洛。酒庄在靠南的辛特鲁埃尼戈镇，是希维特家族建的。"
+   ],
+   "money": [
+    "2021 年份卖 10.1 欧。同一家店里，里奥哈的瑞格尔侯爵珍藏要 19.45 欧。两边挨着，又都拿丹魄打底，里奥哈名气大，就贵出一截。"
+   ],
+   "now": [
+    "2021 年份现在开正合适，2027 年以前果味还满。再往后木头味会盖过果子，2029 年前得喝完。想留着过十年的，别挑这一瓶。"
+   ],
+   "get": "欧洲的网店买得到 2021 年份，想要大瓶的，还有 2014 年份的 1.5 升装。",
+   "nose": "熟透的红果子，加上香料和烤过的木头味，挺冲，不用凑近就闻得到。",
+   "mouth": "入口有劲，果味和木头味一块儿来，涩得明显，倒不刮嘴。",
+   "end": "果子先走，剩下烤木头和香料味，能留一会儿。",
+   "cmp": "喝过瑞格尔侯爵珍藏的会觉得眼熟，厚薄和涩一样，木头味都明显。它颜色深一点，酸低一点，酒劲也小一点。",
+   "land": [
+    "这一带夏天又长又热，还干，冬天很冷。葡萄晒得熟，酒就有 14 度，颜色也深。纳瓦拉分成五块，靠南的下河岸那块最大，酒庄也最多。"
+   ],
+   "food": [
+    [
+     "红烧排骨",
+     "酱色里那点甜，跟桶里出来的香料味合拍。"
+    ],
+    [
+     "孜然羊肉",
+     "孜然够冲，清淡的酒一碰就没味了，它压得住。"
+    ],
+    [
+     "腊肠煲仔饭",
+     "腊肠又咸又油，喝一口，嘴里就清爽了。"
+    ],
+    [
+     "清蒸鱼（别配）",
+     "木头味重，鱼的鲜味全没了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-riscal-reserva",
+     "里奥哈的，更酸一点，价钱快翻倍"
+    ],
+    [
+     "w-ramon-bilbao-crianza",
+     "也是进过桶的丹魄，里奥哈的"
+    ],
+    [
+     "w-enate-tempranillo",
+     "东边阿拉贡的丹魄，路子相近"
+    ]
+   ],
+   "label": [
+    [
+     "Gran Feudo",
+     "大封地，这个牌子的名字"
+    ],
+    [
+     "Reserva",
+     "珍藏，在酒庄里放够年头才拿出来卖"
+    ],
+    [
+     "Navarra",
+     "纳瓦拉，产区名"
+    ],
+    [
+     "2021",
+     "葡萄采收的那一年"
+    ]
+   ],
+   "story": [
+    "希维特家说自己从 1647 年就种葡萄、酿酒。1872 年，克劳迪奥·希维特盖了一座酒窖，取名 La Cascajera，今天的酒庄就是从它长起来的。",
+    "纳瓦拉早先只靠桃红酒出名，红酒给人记住是后来的事。1933 年，这里头一回有了产区的规章。"
+   ],
+   "src": [
+    [
+     "Vinissimus：大封地 珍藏",
+     "https://www.vinissimus.fr/fr/vin/gran-feudo-reserva/"
+    ],
+    [
+     "Vinissimus：酒庄介绍",
+     "https://www.vinissimus.fr/fr/domaine/bodegas-gran-feudo/"
+    ],
+    [
+     "希维特官网",
+     "https://www.chivite.com/"
+    ],
+    [
+     "维基百科：纳瓦拉产区",
+     "https://en.wikipedia.org/wiki/Navarra_(DO)"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2021 年份 0.75 升 10.10 欧；14 度；丹魄、赤霞珠、梅洛，没给比例；法国和美国橡木桶 18 个月；2014 年份 1.5 升大瓶 20.30 欧",
+    "https://www.vinissimus.fr/fr/vin/gran-feudo-reserva/"
+   ],
+   [
+    "颜色深宝石红；熟果、香料、烘烤、橡木味；有力，余味持久",
+    "https://www.vinissimus.fr/fr/vin/gran-feudo-reserva/"
+   ],
+   [
+    "同一家店瑞格尔侯爵珍藏 2021 年份 0.75 升 19.45 欧",
+    "https://www.vinissimus.fr/fr/vin/marques-de-riscal-reserva/"
+   ],
+   [
+    "在辛特鲁埃尼戈，希维特家族；1872 年 Claudio Chivite Francés 建 La Cascajera 酒窖",
+    "https://www.vinissimus.fr/fr/domaine/bodegas-gran-feudo/"
+   ],
+   [
+    "希维特家称从 1647 年起种葡萄酿酒；官网现在不列大封地这个系列",
+    "https://www.chivite.com/"
+   ],
+   [
+    "纳瓦拉五个分区，下河岸最大、酒庄最多；夏天长而热、干，冬天冷；过去只以桃红出名；1933 年首个规章",
+    "https://en.wikipedia.org/wiki/Navarra_(DO)"
+   ]
+  ]
+ },
+ {
+  "id": "w-santa-cruz-de-artazu",
+  "seq": null,
+  "zh": "阿塔苏 圣十字",
+  "short": "阿塔苏圣十字",
+  "aka": [
+   "圣十字歌海娜"
+  ],
+  "name": "Santa Cruz de Artazu",
+  "maker": "Artazu (Artadi)",
+  "mz": "阿塔苏酒庄（阿塔迪）",
+  "reg": "es-navarra",
+  "cls": "",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "歌海娜"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2023 年份",
+  "abv": "14",
+  "lev": [
+   4,
+   3.5,
+   3.5,
+   3.5
+  ],
+  "kw": [
+   "黑莓",
+   "香料",
+   "焦糖",
+   "咸味"
+  ],
+  "depth": 3.5,
+  "shape": "burgundy",
+  "look": "esp",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2012,
+  "y1": 2023,
+  "type": "es-top",
+  "now": {
+   "p": 39.6,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "Vinissimus（西班牙网店）",
+   "u": "https://www.vinissimus.fr/fr/vin/santa-cruz-de-artazu/"
+  },
+  "geo": [
+   42.692,
+   -1.84
+  ],
+  "text": {
+   "one": "一百来口人的小村里，拿九十到一百岁的歌海娜老藤酿的。",
+   "what": [
+    "阿塔苏是纳瓦拉中部的村子，离办奔牛节的潘普洛纳 29 公里。里奥哈那边的名家阿塔迪，20 世纪 90 年代来这儿建了酒庄。这一款全用歌海娜，不掺别的。"
+   ],
+   "money": [
+    "2023 年份 39.6 欧。同一个产区，大封地珍藏十欧出头就有。它贵在藤老：一棵老藤结不了几串，酒自然出得少。"
+   ],
+   "now": [
+    "2023 年份别急着动，2026 年只是刚能喝，2030 到 2039 年最舒服，放到 2046 年上下也行。现在就想尝，提前一小时倒出来，让它松一松，不然又紧又涩。"
+   ],
+   "get": "专卖西班牙酒的网店有 2023 年份，一瓶也卖。",
+   "nose": "新鲜的黑色果子，汁水感很足，撒了一点香料，木桶味不重。",
+   "mouth": "厚，滑，像绸子滑过舌头。果子中间藏着一丝咸，还有点焦糖味。",
+   "end": "咸味和焦糖味最后走，嘴里不腻。",
+   "cmp": "都有歌海娜，吉佳乐世家的罗讷河谷红圆一些、胡椒味重。它更厚也更涩，酸高半档，多一丝咸味。",
+   "land": [
+    "一篇讲 2018 年份的酒评说，藤种在海拔 450 到 600 米的白石灰地上。歌海娜在热地方容易酿得又甜又闷，这里高，夜里凉，酸留得住。"
+   ],
+   "food": [
+    [
+     "手抓羊肉",
+     "只蘸盐的羊肉，配它那点咸味刚刚好。"
+    ],
+    [
+     "栗子烧鸡",
+     "栗子粉糯带甜，接得上它的焦糖味。"
+    ],
+    [
+     "菌菇炖牛肉",
+     "菌子鲜、牛肉厚，酒也厚，谁也盖不住谁。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-borsao-garnacha",
+     "也是歌海娜，便宜得多，果味更简单"
+    ],
+    [
+     "w-guigal-cotes-du-rhone",
+     "法国那边的混酿，平时喝合适"
+    ],
+    [
+     "w-palacios-camins-del-priorat",
+     "普里奥拉托的，轻半格，酒劲更足"
+    ]
+   ],
+   "label": [
+    [
+     "Santa Cruz",
+     "圣十字"
+    ],
+    [
+     "Artazu",
+     "阿塔苏，村名，也是酒庄名"
+    ],
+    [
+     "Garnacha",
+     "歌海娜，西班牙写法，法国写 Grenache"
+    ],
+    [
+     "Navarra",
+     "纳瓦拉，产区名"
+    ]
+   ],
+   "story": [
+    "村外走一刻钟有座圣十字小教堂，16 世纪盖的，跟这瓶酒同名。村里 2025 年登记的人口是 125 个。",
+    "老东家阿塔迪 1985 年起步，本来是几户种葡萄的人合伙办的合作社。胡安·卡洛斯·洛佩斯·德拉卡列领着它，90 年代做出了名堂。"
+   ],
+   "src": [
+    [
+     "Vinissimus：圣十字",
+     "https://www.vinissimus.fr/fr/vin/santa-cruz-de-artazu/"
+    ],
+    [
+     "Vinissimus：阿塔迪介绍",
+     "https://www.vinissimus.fr/fr/domaine/artadi/"
+    ],
+    [
+     "维基百科（西班牙文）：阿塔苏村",
+     "https://es.wikipedia.org/wiki/Artazu"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2023 年份 0.75 升 39.60 欧；歌海娜 100%；14 度",
+    "https://www.vinissimus.fr/fr/vin/santa-cruz-de-artazu/"
+   ],
+   [
+    "黑色水果、轻微香料、木桶得当；丝滑，轻微咸味和焦糖味，2023 年份店家描述",
+    "https://www.vinissimus.fr/fr/vin/santa-cruz-de-artazu/"
+   ],
+   [
+    "讲 2018 年份的酒评：藤龄 90 到 100 年，白色石灰岩土，海拔 450 到 600 米，500 升法国桶 9 个月",
+    "https://www.vinissimus.fr/fr/vin/santa-cruz-de-artazu/"
+   ],
+   [
+    "阿塔迪 1985 年由种植者合伙创办，90 年代由 Juan Carlos López de Lacalle 带起来；Artazu 是 90 年代在纳瓦拉建的",
+    "https://www.vinissimus.fr/fr/domaine/artadi/"
+   ],
+   [
+    "村子离潘普洛纳约 29 公里；2025 年 125 人；圣十字小教堂 16 世纪建，步行一刻钟。酒名是不是从小教堂来的没查到",
+    "https://es.wikipedia.org/wiki/Artazu"
+   ],
+   [
+    "涩、酸的高低没有酒庄数据",
+    "味道有一部分按同类写的"
+   ]
+  ]
+ },
+ {
+  "id": "w-guimaro-tinto",
+  "seq": null,
+  "zh": "吉马罗 红",
+  "short": "吉马罗 红",
+  "aka": [
+   "吉马罗 门西亚"
+  ],
+  "name": "Guímaro Tinto",
+  "maker": "Guímaro",
+  "mz": "吉马罗酒庄",
+  "reg": "es-galicia-sacra",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "门西亚",
+   "Caiño Tinto",
+   "索松"
+  ],
+  "abv": "13",
+  "lev": [
+   3,
+   2.5,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "樱桃",
+   "黑莓",
+   "李子"
+  ],
+  "depth": 3,
+  "shape": "burgundy",
+  "look": "esp",
+  "screw": 0,
+  "vin": 2025,
+  "y0": 2019,
+  "y1": 2025,
+  "type": "bierzo",
+  "now": {
+   "p": 11.6,
+   "c": "EUR",
+   "v": 2025,
+   "d": "2026-12-25",
+   "s": "Vinissimus（西班牙网店）",
+   "u": "https://www.vinissimus.fr/fr/vin/guimaro/"
+  },
+  "geo": [
+   42.441,
+   -7.576
+  ],
+  "text": {
+   "one": "西班牙西北角，河谷陡坡上手工收的门西亚，清爽，樱桃味足。",
+   "what": [
+    "萨克拉河岸在加利西亚，就在葡萄牙北边。印象里西班牙又热又干，这里一年能下 700 到 900 毫米的雨。主角是当地的门西亚，配一点卡伊诺和索松。酒庄在索伯镇。"
+   ],
+   "money": [
+    "2025 年份 11.6 欧。坡陡得机器上不去，剪枝、采收全靠人，这样的活儿卖这个价，不算贵。"
+   ],
+   "now": [
+    "2025 年份刚装瓶不久，开了就能喝，果子最鲜。2027 到 2029 年更顺口，拖到 2031 年就到头了。它靠的就是新鲜，放久了只会变淡。"
+   ],
+   "get": "做西班牙酒的网店就有，2025 年份已经上架。",
+   "nose": "熟樱桃、李子，再来几颗黑莓，没什么木桶味。",
+   "mouth": "不厚不薄，果肉感足，涩味软，像果汁里兑了一点茶。",
+   "end": "酸酸的樱桃味，走得利索。",
+   "cmp": "酸度跟路易亚都的勃艮第黑皮诺一样，都提神。它厚一档，涩多一点点，颜色也深，果子偏樱桃和黑莓。",
+   "land": [
+    "米尼奥河和锡尔河把山切成深谷，葡萄种在两边的石头台阶上，有的坡接近 45 度。有些地块只能从河边进去，收下来的葡萄用升降机往上吊。"
+   ],
+   "food": [
+    [
+     "白切鸡",
+     "鸡肉味道淡，酒也不重，谁也不压谁。"
+    ],
+    [
+     "葱油拌面",
+     "葱香有点焦，樱桃的酸正好醒口。"
+    ],
+    [
+     "蒜香烤章鱼",
+     "加利西亚人自己就爱吃章鱼，涩味轻，不发腥。"
+    ],
+    [
+     "火锅涮肉",
+     "这酒 14 度左右喝，凉凉的，正好给嘴里降温。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-petalos-del-bierzo",
+     "隔壁别尔索的门西亚，酒劲大一格"
+    ],
+    [
+     "w-jadot-bourgogne",
+     "也清爽，换成法国黑皮诺"
+    ],
+    [
+     "w-monte-velho",
+     "葡萄牙的平价红，更圆更熟"
+    ]
+   ],
+   "label": [
+    [
+     "Guímaro",
+     "吉马罗，酒庄名"
+    ],
+    [
+     "Ribeira Sacra",
+     "萨克拉河岸，字面是“神圣的河岸”"
+    ],
+    [
+     "Mencía",
+     "门西亚，葡萄名"
+    ],
+    [
+     "Tinto",
+     "红葡萄酒"
+    ],
+    [
+     "2025",
+     "葡萄采收的那一年"
+    ]
+   ],
+   "story": [
+    "一般都说葡萄是罗马人带来的。6 到 12 世纪，河谷里修了许多修道院，修士接着开坡种藤，酿来主要自己喝。",
+    "这里 1996 年才拿到法定产区的身份。酒庄的酿法也不花哨：酒跟酵母沉下来的酒泥一起待六个月就装瓶，用桶也只用旧的。"
+   ],
+   "src": [
+    [
+     "Vinissimus：吉马罗",
+     "https://www.vinissimus.fr/fr/vin/guimaro/"
+    ],
+    [
+     "Vinissimus：酒庄地址",
+     "https://www.vinissimus.fr/fr/domaine/guimaro/"
+    ],
+    [
+     "维基百科：萨克拉河岸",
+     "https://en.wikipedia.org/wiki/Ribeira_Sacra_(DO)"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2025 年份 0.75 升 11.60 欧；13 度；门西亚、Caiño tinto、Sousón，页面只写了一个 85%，没分清是谁的，所以不写比例",
+    "https://www.vinissimus.fr/fr/vin/guimaro/"
+   ],
+   [
+    "带酒泥六个月后装瓶，只用旧桶；熟樱桃、李子、黑莓，有肉感，单宁柔和、中等；建议 14 度喝",
+    "https://www.vinissimus.fr/fr/vin/guimaro/"
+   ],
+   [
+    "酒庄地址在 Sober 的 Brosmos",
+    "https://www.vinissimus.fr/fr/domaine/guimaro/"
+   ],
+   [
+    "坡度有的接近 100%（就是 45 度），梯田，手工，有升降机，有的地块只能从河边进；米尼奥河谷花岗岩，锡尔河谷黏土和板岩",
+    "https://en.wikipedia.org/wiki/Ribeira_Sacra_(DO)"
+   ],
+   [
+    "罗马人引入；6 到 12 世纪修道院扩种，主要自用；1996 年成为法定产区；年降雨米尼奥河谷约 900 毫米、锡尔河谷约 700 毫米",
+    "https://en.wikipedia.org/wiki/Ribeira_Sacra_(DO)"
+   ],
+   [
+    "坐标是索伯镇，不是酒庄门口",
+    "https://nominatim.openstreetmap.org/search?q=Sober,+Lugo&format=json&limit=2"
+   ],
+   [
+    "葡萄比例和酸的高低页面没给数",
+    "味道有一部分按同类写的"
+   ]
+  ]
+ },
+ {
+  "id": "w-comando-g-bruja",
+  "seq": null,
+  "zh": "G 突击队 罗萨斯女巫",
+  "short": "罗萨斯女巫",
+  "aka": [
+   "G 突击队",
+   "女巫歌海娜"
+  ],
+  "name": "Comando G La Bruja de Rozas",
+  "maker": "Comando G",
+  "mz": "G 突击队",
+  "reg": "es-madrid-san-martin",
+  "cls": "",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "歌海娜"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2025 年份",
+  "abv": "14",
+  "lev": [
+   2.5,
+   2.5,
+   3.5,
+   3.5
+  ],
+  "kw": [
+   "红果",
+   "青草",
+   "湿泥土",
+   "香料"
+  ],
+  "depth": 2,
+  "shape": "burgundy",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2025,
+  "y0": 2018,
+  "y1": 2025,
+  "type": "etna",
+  "now": {
+   "p": 74.9,
+   "c": "EUR",
+   "v": 2025,
+   "d": "2026-12-25",
+   "s": "Vinissimus（西班牙网店）",
+   "u": "https://www.vinissimus.fr/fr/vin/la-bruja-de-rozas/",
+   "ml": 1500,
+   "k": "1.5 升大瓶"
+  },
+  "text": {
+   "one": "马德里城外山里的歌海娜，两个发小酿的，有 14 度，喝着却轻。",
+   "what": [
+    "出了马德里往西，是格雷多斯山。罗萨斯是山边的村子，酒标写的产区是“马德里葡萄酒”。这款全用歌海娜，来自三块 50 到 90 年的老园子。"
+   ],
+   "money": [
+    "店里现在挂的是 1.5 升大瓶，2025 年份 74.9 欧，一瓶顶两瓶，折成平常的大小是 37 欧上下。",
+    "放在这家里算便宜的。同村带 1er（一级）字样的那款，2024 年份要 78.5 欧；La Mujer Cañón 是 124.45 欧。"
+   ],
+   "now": [
+    "2025 年份太新，2027 年才开始能喝，2028 到 2031 年正当时，别留过 2033 年。有一篇酒评说，2021 年份放到第八年会很出彩。"
+   ],
+   "get": "眼下挂出来的是 1.5 升大瓶，平常的小瓶得另外找。",
+   "nose": "细细的红果子香，带点青草和湿泥土味，香料只有一点点。",
+   "mouth": "入口凉爽，像山里早上的空气。身子轻，酒劲在后面才上来，涩味细细一层。",
+   "end": "一点土味和香料，清清爽爽就收了。",
+   "cmp": "想象一下路易亚都的勃艮第黑皮诺：酸一样高，也轻，颜色也浅。它厚半档、涩半档，酒劲大一截，青草味更明显。",
+   "land": [
+    "葡萄园在海拔 800 到 900 米，底下是花岗岩。白天晒得熟，夜里降得下来，歌海娜就没有常见的那股果酱甜。花岗岩碎成的沙地又瘦又漏水，葡萄长不肥，酒也就轻。"
+   ],
+   "food": [
+    [
+     "盐水鸭",
+     "咸香、肉嫩，酒轻，不会抢。"
+    ],
+    [
+     "番茄炖牛腩",
+     "番茄酸，酒也酸，喝着不会发涩。"
+    ],
+    [
+     "小炒黄牛肉",
+     "香菜和芹菜，配它的青草味。"
+    ],
+    [
+     "韩式烤五花肉",
+     "肥肉多，凉一点的酒正好解腻。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-borsao-garnacha",
+     "平价歌海娜，果子更熟更甜"
+    ],
+    [
+     "w-jadot-bourgogne",
+     "好买，路子接近，酒劲小"
+    ],
+    [
+     "w-petalos-del-bierzo",
+     "西北边的门西亚，也清爽"
+    ]
+   ],
+   "label": [
+    [
+     "La Bruja",
+     "女巫"
+    ],
+    [
+     "Rozas",
+     "罗萨斯，村名"
+    ],
+    [
+     "Comando G",
+     "G 突击队，酒庄名"
+    ],
+    [
+     "Vinos de Madrid",
+     "马德里葡萄酒，法定产区名"
+    ],
+    [
+     "Magnum",
+     "1.5 升大瓶，顶两瓶"
+    ]
+   ],
+   "story": [
+    "达尼·兰迪和费尔南多·加西亚从小就认识，学完酿酒回到格雷多斯老家，2008 年一起做了这个牌子。葡萄手工采，连着梗一起发酵，靠葡萄皮上自带的酵母。",
+    "马德里也产酒，好多人头一回听说。这个法定产区 1990 年设的，最西边挨着山的一片叫圣马丁。"
+   ],
+   "src": [
+    [
+     "Vinissimus：罗萨斯女巫",
+     "https://www.vinissimus.fr/fr/vin/la-bruja-de-rozas/"
+    ],
+    [
+     "Vinissimus：马德里产区价目",
+     "https://www.vinissimus.fr/fr/region/espagne/vinos-de-madrid/"
+    ],
+    [
+     "European Cellars（美国进口商）：酒庄介绍",
+     "https://www.europeancellars.com/producer/comando-g/"
+    ],
+    [
+     "维基百科（西班牙文）：马德里葡萄酒",
+     "https://es.wikipedia.org/wiki/Vinos_de_Madrid"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2025 年份 1.5 升大瓶 74.90 欧；歌海娜 100%；14 度；海拔 800 到 900 米，花岗岩；三块园子藤龄 50 到 90 年。没查到 750 毫升的价",
+    "https://www.vinissimus.fr/fr/vin/la-bruja-de-rozas/"
+   ],
+   [
+    "草本、泥土、柔和香料，清爽有力，像勃艮第，可以当开胃酒；有酒评说 2021 年份到第八年会很出色",
+    "https://www.vinissimus.fr/fr/vin/la-bruja-de-rozas/"
+   ],
+   [
+    "Rozas 1er 2024 年份 78.50 欧，La Mujer Cañón 2024 年份 124.45 欧",
+    "https://www.vinissimus.fr/fr/region/espagne/vinos-de-madrid/"
+   ],
+   [
+    "Dani Landi 和 Fernando García 是童年朋友，2008 年创立；手工采收、整串发酵、自然酵母（说的是整个酒庄）",
+    "https://www.europeancellars.com/producer/comando-g/"
+   ],
+   [
+    "Rozas de Puerto Real 属于圣马丁分区；分区土壤以花岗岩为底；产区 1990 年设立",
+    "https://es.wikipedia.org/wiki/Vinos_de_Madrid"
+   ],
+   [
+    "罗萨斯村是照酒名 Rozas 推的；红果子味是按歌海娜补的",
+    "味道有一部分按同类写的"
+   ]
+  ]
+ },
+ {
+  "id": "w-habla-del-silencio",
+  "seq": null,
+  "zh": "哈布拉 寂静之语",
+  "short": "寂静之语",
+  "aka": [
+   "哈布拉",
+   "哈布拉 寂静"
+  ],
+  "name": "Habla del Silencio",
+  "maker": "Bodegas Habla",
+  "mz": "哈布拉酒庄",
+  "reg": "es-extremadura",
+  "cls": "",
+  "rk": [],
+  "tier": "常见",
+  "gr": [
+   "西拉",
+   "赤霞珠",
+   "丹魄"
+  ],
+  "pct": [
+   50,
+   30,
+   20
+  ],
+  "pctv": "2024 年份",
+  "abv": "14",
+  "lev": [
+   3.5,
+   2.5,
+   3,
+   3.5
+  ],
+  "kw": [
+   "樱桃",
+   "覆盆子",
+   "摩卡",
+   "迷迭香"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2017,
+  "y1": 2024,
+  "type": "es-basic",
+  "now": {
+   "p": 12.55,
+   "c": "EUR",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "Vinissimus（西班牙网店）",
+   "u": "https://www.vinissimus.fr/fr/vin/habla-del-silencio/"
+  },
+  "geo": [
+   39.465,
+   -5.879
+  ],
+  "text": {
+   "one": "西班牙西边挨着葡萄牙的地方来的，一半西拉，熟、圆、好入口。",
+   "what": [
+    "埃斯特雷马杜拉紧靠葡萄牙，从中部去里斯本方向的高速就打这儿过，酒倒没几个人知道。哈布拉在特鲁希略镇，1999 年才建。2024 年份一半是西拉，另一半是赤霞珠和丹魄。"
+   ],
+   "money": [
+    "2024 年份 12.55 欧。葡萄在法国橡木桶里放 6 个月，时间短，成本就低，价钱也跟着低。"
+   ],
+   "now": [
+    "2024 年份拎回家当晚就能开，2027 年以前都合适，2028 年是头了。它做出来就是趁新鲜喝的，存着不会变得更好。"
+   ],
+   "get": "欧洲网店里容易碰到，2024 年份有现货，不用抢。",
+   "nose": "樱桃、覆盆子、红醋栗，后面跟着摩卡咖啡，还有一小撮迷迭香。",
+   "mouth": "满口熟果子味，圆，不扎嘴，还算清爽，涩味很快就过去。",
+   "end": "咖啡和香料味收尾，长短适中。",
+   "cmp": "爱喝黄尾袋鼠西拉的，可以试试它：果子也熟，厚、涩、酸都高半档，多了迷迭香那点草香，没那么像果酱。",
+   "land": [
+    "园子底下是一层层的板岩，薄片似的，水漏得快，根得往石头缝里钻。这一带夏天热，葡萄熟得透，酒就有 14 度。"
+   ],
+   "food": [
+    [
+     "新疆大盘鸡",
+     "土豆和鸡都入味，酒不涩，跟辣味不打架。"
+    ],
+    [
+     "披萨",
+     "芝士多的那种，酒里那点酸能解腻。"
+    ],
+    [
+     "铁板黑椒牛柳",
+     "西拉自己带点胡椒味，碰上黑椒正好。"
+    ],
+    [
+     "酱肘子",
+     "凉切也行，果味给肥肉添点甜。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-yellow-tail-shiraz",
+     "更便宜更甜软，超市就有"
+    ],
+    [
+     "w-casa-albali",
+     "拉曼恰的丹魄加西拉，也平价"
+    ],
+    [
+     "w-castillo-de-madax-jumilla",
+     "东南边胡米亚的，涩多半格"
+    ]
+   ],
+   "label": [
+    [
+     "Habla",
+     "西班牙语“说话”，也是酒庄名"
+    ],
+    [
+     "del Silencio",
+     "“寂静的”，连起来是“说说寂静”"
+    ],
+    [
+     "Extremadura",
+     "埃斯特雷马杜拉，大区名"
+    ],
+    [
+     "2024",
+     "葡萄采收的那一年"
+    ]
+   ],
+   "story": [
+    "老板是何塞·西万托斯和胡安·蒂拉多。他们家另有一路酒不起名，只编号：2005 年头一批出了一、二、三号，2006 年接着四号、五号。",
+    "镇子比酒庄有名。征服印加的皮萨罗就是特鲁希略人，广场上立着他骑马的大铜像，是个美国雕塑家做的。"
+   ],
+   "src": [
+    [
+     "Vinissimus：寂静之语",
+     "https://www.vinissimus.fr/fr/vin/habla-del-silencio/"
+    ],
+    [
+     "Vinissimus：酒庄介绍",
+     "https://www.vinissimus.fr/fr/domaine/bodegas-habla/"
+    ],
+    [
+     "维基百科：特鲁希略",
+     "https://en.wikipedia.org/wiki/Trujillo,_C%C3%A1ceres"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2024 年份 0.75 升 12.55 欧；西拉 50%、赤霞珠 30%、丹魄 20%；14 度；法国桶 6 个月；板岩土",
+    "https://www.vinissimus.fr/fr/vin/habla-del-silencio/"
+   ],
+   [
+    "樱桃、红醋栗、覆盆子、摩卡、迷迭香、肉豆蔻；饱满、清爽、圆润",
+    "https://www.vinissimus.fr/fr/vin/habla-del-silencio/"
+   ],
+   [
+    "1999 年建，在特鲁希略，老板 José Civantos 和 Juan Tirado；编号酒 2005 年份 Nº 1 到 3，2006 年份 Nº 4、5",
+    "https://www.vinissimus.fr/fr/domaine/bodegas-habla/"
+   ],
+   [
+    "皮萨罗是特鲁希略人，广场骑马像由美国雕塑家 Charles Rumsey 做；A-5 公路通葡萄牙边境",
+    "https://en.wikipedia.org/wiki/Trujillo,_C%C3%A1ceres"
+   ],
+   [
+    "酒庄官网打开是空的，坐标写的是特鲁希略镇",
+    "https://en.wikipedia.org/wiki/Trujillo,_C%C3%A1ceres"
+   ]
+  ]
+ },
+ {
+  "id": "w-melonera-payoya-negra",
+  "seq": null,
+  "zh": "瓜田庄园 黑帕约亚",
+  "short": "黑帕约亚",
+  "aka": [
+   "黑山羊"
+  ],
+  "name": "Payoya Negra",
+  "maker": "Finca La Melonera",
+  "mz": "瓜田庄园",
+  "reg": "es-andalucia-malaga",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "歌海娜",
+   "西拉",
+   "Tintilla de Rota"
+  ],
+  "pct": [
+   40,
+   28,
+   25
+  ],
+  "pctv": "2023 年份，剩下的没公开",
+  "abv": "14.5",
+  "lev": [
+   4,
+   3,
+   3,
+   4
+  ],
+  "kw": [
+   "熟果子",
+   "香料",
+   "皮革",
+   "甘草"
+  ],
+  "depth": 4,
+  "shape": "burgundy",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2019,
+  "y1": 2023,
+  "type": "rioja-crianza",
+  "now": {
+   "p": 21.25,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "Vinissimus（西班牙网店）",
+   "u": "https://www.vinissimus.fr/fr/vin/payoya-negra/"
+  },
+  "text": {
+   "one": "西班牙南边隆达山里的红，用上了本地老葡萄，酒标上是只黑山羊。",
+   "what": [
+    "隆达就是悬崖上架着大桥的那座旅游城，属于安达卢西亚。这个大区的名酒是雪莉，山里的红没几个人喝过。这款拿歌海娜和西拉搭架子，再加四分之一的本地葡萄廷蒂亚。"
+   ],
+   "money": [
+    "2023 年份 21.25 欧。同一家的 La Encina del Inglés 是 14.9 欧，只用歌海娜和西拉，没有廷蒂亚。想尝本地味，就得多花这六欧。"
+   ],
+   "now": [
+    "2023 年份现在喝正好，能一直好到 2029 年，再留两年也还行。刚倒出来有点闷，倒进大杯晃一晃，等几分钟，果子就出来了。"
+   ],
+   "get": "山里的小庄子，得找专卖西班牙酒的网店。",
+   "nose": "熟果子和香料，底下有泥土、皮革，还有一点奶油似的酸香。",
+   "mouth": "浓，汁水多，涩味圆，不扎嘴。14.5 度，咽下去胸口发热。",
+   "end": "甘草味，有点甜，留得挺久。",
+   "cmp": "跟奔富 Bin 389 酒劲一样大，厚和涩都少半档。那瓶是椰子、巧克力，这瓶是泥土和皮革。",
+   "land": [
+    "葡萄园在海拔 650 到 940 米。安达卢西亚的平原夏天烤人，爬到这个高度就凉快了，熟是熟透了，酸也没丢光。"
+   ],
+   "food": [
+    [
+     "烤羊腿",
+     "羊肉的膻，配它的皮革味反倒顺。"
+    ],
+    [
+     "山羊奶酪",
+     "酒名就是产奶的羊，配着吃应景。"
+    ],
+    [
+     "豆豉排骨",
+     "豆豉咸鲜，酒里果味足，压得住。"
+    ],
+    [
+     "潮州卤鹅",
+     "卤水里有甘草、八角，跟这酒咽下去的味道对得上。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-guigal-cotes-du-rhone",
+     "也有歌海娜和西拉，平价好买"
+    ],
+    [
+     "w-borsao-garnacha",
+     "只想喝歌海娜的，从它试起"
+    ],
+    [
+     "w-penfolds-389",
+     "想要更浓更厚的，走澳洲"
+    ]
+   ],
+   "label": [
+    [
+     "Payoya Negra",
+     "黑帕约亚，当地一种山羊的名字"
+    ],
+    [
+     "Finca La Melonera",
+     "庄园名，也是当地一种老葡萄的名字"
+    ],
+    [
+     "Sierras de Málaga",
+     "马拉加山脉，产区名"
+    ],
+    [
+     "Tintilla de Rota",
+     "罗塔的廷蒂亚，南边的本地葡萄"
+    ]
+   ],
+   "story": [
+    "帕约亚山羊就养在隆达和格拉萨莱马的山里，奶拿来做奶酪，如今数量少到被西班牙官方列为濒危。酒庄把它画上了酒标。",
+    "庄园从 2003 年开始找回当地原有的老葡萄，2006 年成立酒庄。除了廷蒂亚，找回来的还有布拉斯科、罗梅和梅洛内拉，最后这种跟庄园同名。"
+   ],
+   "src": [
+    [
+     "Vinissimus：黑帕约亚",
+     "https://www.vinissimus.fr/fr/vin/payoya-negra/"
+    ],
+    [
+     "瓜田庄园官网",
+     "https://www.lamelonera.com/"
+    ],
+    [
+     "Vinissimus：酒庄介绍",
+     "https://www.vinissimus.fr/fr/domaine/finca-la-melonera/"
+    ],
+    [
+     "维基百科（西班牙文）：帕约亚山羊",
+     "https://es.wikipedia.org/wiki/Cabra_payoya"
+    ]
+   ],
+   "serve": {
+    "air": "倒进大杯晃一晃，等几分钟"
+   }
+  },
+  "fact": [
+   [
+    "2023 年份 0.75 升 21.25 欧；14.5 度；歌海娜 40%、西拉 28%、Tintilla de Rota 25%，还有一种没公开名字（同一页品鉴文字里西拉写的是 30%）",
+    "https://www.vinissimus.fr/fr/vin/payoya-negra/"
+   ],
+   [
+    "熟果、香料、泥土、奶油和乳酸感、皮革；多汁，单宁圆，甘草味；名字和酒标来自帕约亚黑山羊",
+    "https://www.vinissimus.fr/fr/vin/payoya-negra/"
+   ],
+   [
+    "La Encina del Inglés 2025 年份 14.90 欧，歌海娜和西拉",
+    "https://www.vinissimus.fr/fr/domaine/finca-la-melonera/"
+   ],
+   [
+    "在隆达，海拔 650 到 940 米，2003 年起恢复本土品种：Tintilla、Blasco、Romé、Melonera",
+    "https://www.lamelonera.com/"
+   ],
+   [
+    "酒庄 2006 年成立",
+    "https://www.vinissimus.fr/fr/domaine/finca-la-melonera/"
+   ],
+   [
+    "帕约亚山羊产自格拉萨莱马和隆达山区，列为濒危",
+    "https://es.wikipedia.org/wiki/Cabra_payoya"
+   ],
+   [
+    "自有葡萄园页面写 9.52；葡萄有歌海娜、西拉、Tintilla de Rota 等",
+    "https://www.vinissimus.fr/fr/domaine/finca-la-melonera/"
+   ]
+  ]
+ },
+ {
+  "id": "w-anima-negra-an2",
+  "seq": null,
+  "zh": "黑色灵魂 AN/2",
+  "short": "黑色灵魂",
+  "aka": [
+   "黑灵魂",
+   "AN2"
+  ],
+  "name": "Ànima Negra ÀN/2",
+  "maker": "Ànima Negra",
+  "mz": "黑色灵魂酒庄",
+  "reg": "es-baleares",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "卡耶特",
+   "Fogoneu",
+   "赤霞珠"
+  ],
+  "pct": [
+   60,
+   20,
+   20
+  ],
+  "pctv": "2024 年份",
+  "abv": "14",
+  "lev": [
+   3,
+   2.5,
+   3.5,
+   3.5
+  ],
+  "kw": [
+   "樱桃",
+   "草莓",
+   "烟熏",
+   "胡椒"
+  ],
+  "depth": 3,
+  "shape": "burgundy",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2016,
+  "y1": 2024,
+  "type": "etna",
+  "now": {
+   "p": 21.4,
+   "c": "EUR",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "Vinissimus（西班牙网店）",
+   "u": "https://www.vinissimus.fr/fr/vin/anima-negra-an-2/"
+  },
+  "ps": [
+   {
+    "p": 45.4,
+    "c": "EUR",
+    "v": 2023,
+    "d": "2026-12-25",
+    "s": "Vinissimus（西班牙网店）",
+    "u": "https://www.vinissimus.fr/fr/vin/anima-negra-an-2/",
+    "ml": 1500,
+    "k": "1.5 升大瓶"
+   }
+  ],
+  "geo": [
+   39.473,
+   3.148
+  ],
+  "text": {
+   "one": "度假岛马略卡产的红，六成是岛上才有的卡耶特，有点野。",
+   "what": [
+    "马略卡在巴塞罗那对面的地中海里，欧洲人去晒太阳的岛。酒庄在东南边的费拉尼奇镇。卡耶特是岛上的老葡萄，再配同乡福戈内乌和两成赤霞珠，桶里放一年。"
+   ],
+   "money": [
+    "2024 年份 21.4 欧。自家的正牌叫 ÀN，2023 年份 42.85 欧，正好是它的两倍，跟名字里那个“/2”对上了。"
+   ],
+   "now": [
+    "2024 年份刚能喝，2027 到 2030 年会更顺，搁到 2032 年也就差不多了。现在开也行，倒出来等半小时，烟熏味会淡一点。"
+   ],
+   "get": "专做西班牙酒的网店有货，也有 1.5 升大瓶。",
+   "nose": "熟樱桃、草莓，一点烟熏，加上晒干的野草香，像海边的灌木丛。",
+   "mouth": "不轻不重，酸提神，胡椒味跟着来，最后有一丝苦，不讨厌。",
+   "end": "烤过的木头和干草味，不长不短。",
+   "cmp": "瑞格尔侯爵珍藏也进过桶。这瓶的身子和涩都轻半档，酸一样高，木头味少，多的是草莓、野草和胡椒。",
+   "land": [
+    "岛上的地是红的，里头氧化铁多，铁锈就是这个颜色。卡耶特酿的酒颜色不算深，看着是樱桃红。"
+   ],
+   "food": [
+    [
+     "烤乳猪",
+     "皮脆油多，酸一冲就不腻。"
+    ],
+    [
+     "海鲜饭",
+     "带虾带肉的那种，酒不重，虾味盖不掉，肉也配得上。"
+    ],
+    [
+     "干煸四季豆",
+     "焦香对上烟熏味，出乎意料地合。"
+    ],
+    [
+     "口水鸡（别配）",
+     "红油太辣，会把那一丝苦放大。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-petalos-del-bierzo",
+     "也是本地葡萄，没有烟熏味，好买"
+    ],
+    [
+     "w-luis-pato-baga",
+     "葡萄牙的本地葡萄，更酸更涩"
+    ],
+    [
+     "w-riscal-reserva",
+     "想规矩点，就喝里奥哈"
+    ]
+   ],
+   "label": [
+    [
+     "ÀN/2",
+     "酒名，价钱是正牌 ÀN 的一半"
+    ],
+    [
+     "Ànima Negra",
+     "马略卡话的“黑色灵魂”"
+    ],
+    [
+     "Callet",
+     "卡耶特，岛上的葡萄"
+    ],
+    [
+     "Mallorca",
+     "马略卡，岛名"
+    ]
+   ],
+   "story": [
+    "酒庄 1994 年起步。米克尔·安赫尔·塞尔达和佩雷·奥夫拉多尔花了好多年琢磨卡耶特这一种葡萄，酒庄的几款红都围着它转。"
+   ],
+   "src": [
+    [
+     "Vinissimus：ÀN/2",
+     "https://www.vinissimus.fr/fr/vin/anima-negra-an-2/"
+    ],
+    [
+     "黑色灵魂官网：酒款",
+     "https://www.annegra.com/es/nuestros-vinos-annegra"
+    ],
+    [
+     "黑色灵魂官网",
+     "https://www.annegra.com/"
+    ],
+    [
+     "Vinissimus：马略卡价目",
+     "https://www.vinissimus.fr/fr/region/espagne/mallorca/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2024 年份 0.75 升 21.40 欧，2023 年份 1.5 升 45.40 欧；14 度；卡耶特 60%、Fogoneu 20%、赤霞珠 20%；法国和美国桶 12 个月；氧化铁多的土",
+    "https://www.vinissimus.fr/fr/vin/anima-negra-an-2/"
+   ],
+   [
+    "樱桃红、中等深浅；熟樱桃、草莓、淡淡烟熏、灌木丛、胡椒，酸好，轻微苦",
+    "https://www.vinissimus.fr/fr/vin/anima-negra-an-2/"
+   ],
+   [
+    "ÀN 2023 年份 42.85 欧",
+    "https://www.vinissimus.fr/fr/region/espagne/mallorca/"
+   ],
+   [
+    "1994 年起步，地址在费拉尼奇",
+    "https://www.annegra.com/"
+   ],
+   [
+    "Miquel Àngel Cerdá 和 Pere Obrador 多年研究卡耶特",
+    "https://www.annegra.com/es/nuestros-vinos-annegra"
+   ],
+   [
+    "坐标是费拉尼奇镇",
+    "https://nominatim.openstreetmap.org/search?q=Felanitx&format=json&limit=2"
+   ]
+  ]
+ },
+ {
+  "id": "w-suertes-7-fuentes",
+  "seq": null,
+  "zh": "侯爵之运 七泉",
+  "short": "七泉",
+  "aka": [
+   "7 Fuentes",
+   "侯爵份地 七泉"
+  ],
+  "name": "Suertes del Marqués 7 Fuentes",
+  "maker": "Suertes del Marqués",
+  "mz": "侯爵之运酒庄",
+  "reg": "es-canarias-orotava",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "黑丽诗丹",
+   "Castellana Negra"
+  ],
+  "pct": [
+   90,
+   10
+  ],
+  "pctv": "2021 年份",
+  "abv": "13.5",
+  "lev": [
+   2.5,
+   2,
+   3.5,
+   3
+  ],
+  "kw": [
+   "红醋栗",
+   "西瓜",
+   "火山灰"
+  ],
+  "depth": 2,
+  "shape": "burgundy",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2021,
+  "y0": 2015,
+  "y1": 2021,
+  "type": "etna",
+  "now": {
+   "p": 14.6,
+   "c": "EUR",
+   "v": 2021,
+   "d": "2026-12-25",
+   "s": "Vinissimus（西班牙网店）",
+   "u": "https://www.vinissimus.fr/fr/vin/suertes-del-marques-7-fuentes/"
+  },
+  "geo": [
+   28.377,
+   -16.543
+  ],
+  "text": {
+   "one": "离非洲比离西班牙近的火山岛上来的，颜色浅，闻着有火山灰味。",
+   "what": [
+    "加那利群岛归西班牙管，人却在非洲西边的大西洋里。酒庄在最大的特内里费岛，奥罗塔瓦谷，守着火山。九成是当地的黑丽诗丹，藤从 10 年到 180 年的都有。"
+   ],
+   "money": [
+    "2021 年份 14.6 欧。藤有的上百岁，又得从大西洋的岛上运过来，这个价不高。桶只用了四成，其余在水泥罐里放，也省钱。"
+   ],
+   "now": [
+    "2021 年份现在喝正好，2027 年以前开都行，拖到 2029 年就晚了。它本来就轻，越放，西瓜味和鲜劲丢得越快。"
+   ],
+   "get": "一般酒铺难碰上，得去专做西班牙酒的网店。",
+   "nose": "红醋栗、红果子，居然有点西瓜味，接着一股火山灰，像刚划过的火柴。",
+   "mouth": "偏薄，鲜，酸劲明显，有一点点咸，几乎不涩。",
+   "end": "烟灰似的味道最后才散，头一回喝会愣一下。",
+   "cmp": "颜色跟路易亚都的勃艮第黑皮诺一样浅，涩和酸也一样，酒劲高半档。那瓶是草莓、甘草，它是西瓜加火山灰。",
+   "land": [
+    "葡萄从海拔 230 米一路种到 800 米，脚下是火山土掺着沙和黏土。黑乎乎的火山土漏水快，酒就轻、就鲜，那股烟灰味也常有人算在它头上。"
+   ],
+   "food": [
+    [
+     "三文鱼刺身",
+     "难得有红酒配生鱼不腥，记得冰一下。"
+    ],
+    [
+     "烟熏豆干",
+     "烟味碰烟味，越嚼越香。"
+    ],
+    [
+     "椒盐虾",
+     "咸香干爽，它轻，酸能提鲜。"
+    ],
+    [
+     "凉拌牛肉",
+     "拌了醋的也不怕，它自己就酸。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-jadot-bourgogne",
+     "同样浅、轻，没有烟灰味"
+    ],
+    [
+     "w-petalos-del-bierzo",
+     "没有火山灰味，果子多"
+    ],
+    [
+     "w-guigal-cotes-du-rhone",
+     "嫌它薄的，换这瓶厚的"
+    ]
+   ],
+   "label": [
+    [
+     "7 Fuentes",
+     "七泉，这款酒的名字"
+    ],
+    [
+     "Suertes del Marqués",
+     "酒庄名，字面是“侯爵的份地”"
+    ],
+    [
+     "Listán Negro",
+     "黑丽诗丹，葡萄名"
+    ],
+    [
+     "Valle de La Orotava",
+     "奥罗塔瓦谷，法定产区名"
+    ],
+    [
+     "Islas Canarias",
+     "加那利群岛"
+    ]
+   ],
+   "story": [
+    "奥罗塔瓦谷 1995 年成了法定产区，地方不大，2010 年统计才 632 公顷葡萄。藤有 180 年的，意思是法国闹虫灾、欧洲葡萄大片死掉之前，它们就长在这儿了。"
+   ],
+   "src": [
+    [
+     "Vinissimus：七泉",
+     "https://www.vinissimus.fr/fr/vin/suertes-del-marques-7-fuentes/"
+    ],
+    [
+     "维基百科（西班牙文）：奥罗塔瓦谷",
+     "https://es.wikipedia.org/wiki/Valle_de_La_Orotava_(vino)"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2021 年份 0.75 升 14.60 欧；黑丽诗丹 90%、Castellana negra 10%；13.5 度",
+    "https://www.vinissimus.fr/fr/vin/suertes-del-marques-7-fuentes/"
+   ],
+   [
+    "8 个月，60% 在水泥罐、40% 在法国桶；沙质和黏质壤土、火山土；海拔 230 到 800 米；藤龄 10 到 180 年",
+    "https://www.vinissimus.fr/fr/vin/suertes-del-marques-7-fuentes/"
+   ],
+   [
+    "颜色浅，红色水果、西瓜、醋栗、火山灰味，清新",
+    "https://www.vinissimus.fr/fr/vin/suertes-del-marques-7-fuentes/"
+   ],
+   [
+    "1995 年成为法定产区；2010 年 632 公顷；火山土",
+    "https://es.wikipedia.org/wiki/Valle_de_La_Orotava_(vino)"
+   ],
+   [
+    "酒庄坐标",
+    "https://nominatim.openstreetmap.org/search?q=Suertes+del+Marqu%C3%A9s+La+Orotava&format=json&limit=2"
+   ],
+   [
+    "有一点咸、几乎不涩",
+    "味道有一部分按同类写的"
+   ]
+  ]
+ },
+ {
+  "id": "w-valle-pradinhos",
+  "seq": null,
+  "zh": "普拉迪纽斯谷 珍藏红",
+  "short": "普拉迪纽斯谷",
+  "aka": [
+   "普拉迪纽斯谷 红"
+  ],
+  "name": "Valle Pradinhos Reserva Tinto",
+  "maker": "Casal de Valle Pradinhos",
+  "mz": "普拉迪纽斯谷庄园",
+  "reg": "pt-trasosmontes",
+  "cls": "珍藏",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "国家杜丽佳",
+   "赤霞珠",
+   "品丽珠",
+   "特林加岱拉",
+   "紫北塞",
+   "罗丽红"
+  ],
+  "abv": "14",
+  "lev": [
+   4,
+   3,
+   3.5,
+   3.5
+  ],
+  "kw": [
+   "黑莓",
+   "红莓",
+   "花香",
+   "香料"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "esp",
+  "screw": 0,
+  "vin": 2021,
+  "y0": 2011,
+  "y1": 2023,
+  "type": "douro-top",
+  "text": {
+   "one": "葡萄牙东北角山里的老庄园，本地葡萄和赤霞珠混着酿，耐放。",
+   "what": [
+    "后山，意思就是“山的后头”，在杜罗河谷再往北，快到西班牙了。庄园有 450 公顷，在马塞杜-迪卡瓦莱鲁什镇。六种葡萄混在一起，有葡萄牙的国家杜丽佳，也有赤霞珠和品丽珠。"
+   ],
+   "money": [
+    "2021 年份在法国和美国橡木桶里放了 14 个月，2022 年份加到 16 个月，新的那瓶在桶里待得更久。园里也种白葡萄，下单前认准 Tinto，那才是红的。"
+   ],
+   "now": [
+    "2021 年份已经能喝了，2030 到 2037 年最顺，酒庄说可以放到 2042 年。现在开也行，边上摆块肉更好入口。"
+   ],
+   "get": "酒庄官网上列着 2011 到 2023 年份的酒。",
+   "nose": "林子里的野果，黑的红的都有，带点花香，香料味淡淡的。",
+   "mouth": "厚，满口果子味，涩味细，滑溜溜的，不刮嘴。",
+   "end": "果味慢慢淡下去，留得住。",
+   "cmp": "厚薄、涩味、酒劲都跟蒙特斯欧法赤霞珠一样，酸高半档，咖啡、烟熏味少，花香多。",
+   "land": [
+    "土是页岩碎出来的，掺着黏土和石英。页岩存不住雨水，黏土能留一点，藤旱不死，也长不旺，果子小，味道就浓。"
+   ],
+   "food": [
+    [
+     "葱爆羊肉",
+     "葱甜肉嫩，涩味正好把油收走。"
+    ],
+    [
+     "梅菜扣肉",
+     "肥肉给它解腻，梅菜咸香，它也压得住。"
+    ],
+    [
+     "香菇炖土鸡",
+     "林子里的菌子，配林子里的野果味。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-roquette-cazes",
+     "杜罗河谷的，法国人合伙，分量一样"
+    ],
+    [
+     "w-esporao-reserva",
+     "南边阿连特茹的珍藏，更熟更圆"
+    ],
+    [
+     "w-altano-douro",
+     "杜罗的平价红，先试试葡萄牙味"
+    ]
+   ],
+   "label": [
+    [
+     "Valle Pradinhos",
+     "普拉迪纽斯谷，酒庄名"
+    ],
+    [
+     "Reserva",
+     "珍藏，比普通款多放了些日子"
+    ],
+    [
+     "Tinto",
+     "红葡萄酒"
+    ],
+    [
+     "Trás-os-Montes",
+     "后山，直译“群山背后”"
+    ],
+    [
+     "Touriga Nacional",
+     "国家杜丽佳，葡萄牙的当家葡萄"
+    ]
+   ],
+   "story": [
+    "1913 年，马诺埃尔·平托·德阿泽维多建了这座庄园，一直没出过这家人的手。1994 年起管事的是他的曾孙女玛丽亚·安东尼娅，她的女儿也在接班。",
+    "园里除了本地葡萄，还种着雷司令和琼瑶浆，那是德国、阿尔萨斯那边的白葡萄，在葡萄牙的山里算稀罕。"
+   ],
+   "src": [
+    [
+     "酒庄官网：2021 年份",
+     "https://vallepradinhos.pt/valle-pradinhos-reserva-2021"
+    ],
+    [
+     "酒庄官网：2022 年份",
+     "https://vallepradinhos.pt/valle-pradinhos-tinto-reserva-2022"
+    ],
+    [
+     "酒庄官网：历史",
+     "https://www.vallepradinhos.pt/historia"
+    ],
+    [
+     "酒庄官网：酒款",
+     "https://www.vallepradinhos.pt/gama"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2021 年份 14 度；Touriga Nacional、Cabernet Sauvignon、Cabernet Franc、Tinta Amarela、Alicante Bouschet、Tinta Roriz，没给比例；法国和美国桶 14 个月；可以放到 2042 年",
+    "https://vallepradinhos.pt/valle-pradinhos-reserva-2021"
+   ],
+   [
+    "酒体饱满（原文 encorpado），单宁细滑，红黑野果、花香、香料",
+    "https://vallepradinhos.pt/valle-pradinhos-reserva-2021"
+   ],
+   [
+    "页岩土，掺中等黏土和石英；在 Macedo de Cavaleiros；2022 年份桶里 16 个月",
+    "https://vallepradinhos.pt/valle-pradinhos-tinto-reserva-2022"
+   ],
+   [
+    "1913 年建；创始人 Manoel Pinto de Azevedo；曾孙女 Maria Antónia 1994 年接手；450 公顷；种有雷司令、琼瑶浆",
+    "https://www.vallepradinhos.pt/historia"
+   ],
+   [
+    "现在介绍到 2023 年份，最老 2011 年份",
+    "https://www.vallepradinhos.pt/gama"
+   ],
+   [
+    "五六家葡萄牙店打不开或搜不到，现价没查到",
+    "没查到"
+   ],
+   [
+    "Tinta Amarela 就是特林加岱拉，照葡萄表归的",
+    "按葡萄别名估的"
+   ]
+  ]
+ },
+ {
+  "id": "w-alorna-tinto",
+  "seq": null,
+  "zh": "阿洛娜庄园 红",
+  "short": "阿洛娜庄园",
+  "aka": [
+   "阿洛娜 年份红"
+  ],
+  "name": "Quinta da Alorna Colheita Tinto",
+  "maker": "Quinta da Alorna",
+  "mz": "阿洛娜庄园",
+  "reg": "pt-tejo",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "西拉",
+   "紫北塞",
+   "卡斯特劳",
+   "罗丽红"
+  ],
+  "abv": "13",
+  "lev": [
+   3,
+   2.5,
+   3,
+   2.5
+  ],
+  "kw": [
+   "熟红果",
+   "巧克力",
+   "香料"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "esp",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2018,
+  "y1": 2024,
+  "type": "pt-basic",
+  "now": {
+   "p": 4.99,
+   "c": "EUR",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "酒庄官网",
+   "u": "https://alorna.pt/produto/colheita-tinto-2024/"
+  },
+  "geo": [
+   39.201,
+   -8.64
+  ],
+  "text": {
+   "one": "里斯本上游、特茹河边的三百年老庄，五欧不到的日常红。",
+   "what": [
+    "特茹河从里斯本入海，往上游走，河南岸就是阿尔梅林镇。庄园大得很，光林子就约 1900 公顷，葡萄只占一小块。这款四种葡萄混酿，有外来的西拉，也有本地的卡斯特劳。"
+   ],
+   "money": [
+    "2024 年份酒庄自己的网店卖 4.99 欧，含税。往上还有 8.99 欧的珍藏，30 欧的特级珍藏礼盒。"
+   ],
+   "now": [
+    "2024 年份买回来就开，2028 年以前都好喝，存到 2029 年就太老了。它好喝就好在果味新鲜，买来别囤。"
+   ],
+   "get": "酒庄自己的网店直接卖，2024 年份在架上。",
+   "nose": "熟红果子，一点巧克力，像咬开一颗酒心糖，香料味很轻。",
+   "mouth": "果味满，口感偏浓，涩味圆圆的，13 度，不冲。",
+   "end": "甜甜的果味收得快，接着吃菜正好。",
+   "cmp": "跟木桐嘉棣分量一样，厚薄、涩、酸、酒劲都差不多。它颜色深，果子更熟，还有点巧克力味。",
+   "land": [
+    "河边的平地隔一阵就淹一回，土肥，酒庄拿来种白葡萄。再往南的荒地满是沙子和石头，土瘦，藤长得慢，红葡萄、白葡萄都能种，果子味道更浓。"
+   ],
+   "food": [
+    [
+     "烤串",
+     "酒庄自己也推荐配烧烤，烤焦的肉香配它的熟果味。"
+    ],
+    [
+     "广式腊肠",
+     "跟葡萄牙的熏肠一个路数，咸甜油香。"
+    ],
+    [
+     "宫保鸡丁",
+     "菜里带点甜，酒里果子也熟，辣味就没那么冲。"
+    ],
+    [
+     "肉酱意面",
+     "肉酱浓，酒的果味也足，不会被盖掉。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-casa-santos-lima",
+     "里斯本的平价红，也果味足"
+    ],
+    [
+     "w-periquita",
+     "卡斯特劳唱主角，塞图巴尔的"
+    ],
+    [
+     "w-monte-velho",
+     "阿连特茹的，更圆一点"
+    ]
+   ],
+   "label": [
+    [
+     "Quinta da Alorna",
+     "阿洛娜庄园，quinta 是庄园"
+    ],
+    [
+     "Colheita",
+     "采收，这里指当年的普通款"
+    ],
+    [
+     "Tinto",
+     "红葡萄酒"
+    ],
+    [
+     "Tejo",
+     "特茹，河名，也是产区名"
+    ]
+   ],
+   "story": [
+    "1723 年这里还叫纳拜斯谷。主人佩德罗·德阿尔梅达在印度果阿附近打下了阿洛娜要塞，国王若昂五世封他做阿洛娜侯爵，庄园也跟着有了今天的名字。",
+    "他的孙女莱昂诺尔是第四代侯爵夫人，也是诗人，笔名阿尔西佩。后来她的两个女儿把庄园卖给一家伯爵，伯爵的后人又拿去拍卖，牙医曼努埃尔·卡罗萨买了下来，如今还在他后人手里。"
+   ],
+   "src": [
+    [
+     "阿洛娜官网：年份红 2024",
+     "https://alorna.pt/produto/colheita-tinto-2024/"
+    ],
+    [
+     "阿洛娜官网：网店",
+     "https://alorna.pt/loja/"
+    ],
+    [
+     "阿洛娜官网：庄园",
+     "https://alorna.pt/quinta/"
+    ],
+    [
+     "阿洛娜官网：来历",
+     "https://alorna.pt/quem-somos/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2024 年份 750 毫升 4.99 欧含税；13 度；Syrah、Alicante Bouschet、Castelão、Tinta Roriz，没给比例；配烧烤、熏肠",
+    "https://alorna.pt/produto/colheita-tinto-2024/"
+   ],
+   [
+    "深宝石红；熟红果、巧克力、淡香料；单宁圆润",
+    "https://alorna.pt/produto/colheita-tinto-2024/"
+   ],
+   [
+    "珍藏 2023 年份 8.99 欧，特级珍藏 2021 年份礼盒 30 欧",
+    "https://alorna.pt/loja/"
+   ],
+   [
+    "在特茹河南岸阿尔梅林；林地约 1900 公顷，葡萄园 160 或 180 公顷（页面两处不一样）；平原会淹水，适合白葡萄；荒地沙质多石，红白都适合",
+    "https://alorna.pt/quinta/"
+   ],
+   [
+    "1723 年叫 Vale de Nabais；Pedro de Almeida、阿洛娜要塞、若昂五世封侯爵；孙女 Leonor 即诗人 Alcipe；后由侯爵夫人两个女儿卖给 Junqueira 伯爵，再拍卖给牙医兼商人 Manuel Caroça。庄园名字跟着侯爵封号来，是按上下文推的",
+    "https://alorna.pt/quem-somos/"
+   ]
+  ]
+ }
+]

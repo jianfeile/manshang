@@ -1,0 +1,219 @@
+[
+{
+"id": "w-la-conseillante",
+"seq": null,
+"zh": "康赛扬",
+"aka": [],
+"name": "Château La Conseillante",
+"maker": "Château La Conseillante",
+"reg": "fr-bordeaux-pomerol",
+"where": "法国 > 波尔多 > 利布尔讷（右岸） > 波美侯",
+"grapes": [
+"梅洛",
+"品丽珠"
+],
+"grapesFrom": "记忆",
+"tier": "名庄",
+"cls": "",
+"why": "夹在柏图斯和白马中间的老庄，波美侯细腻一路的代表。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": []
+},
+{
+"id": "w-vieux-chateau-certan",
+"seq": null,
+"zh": "老色丹",
+"aka": [
+"老塞丹"
+],
+"name": "Vieux Château Certan",
+"maker": "Vieux Château Certan",
+"reg": "fr-bordeaux-pomerol",
+"where": "法国 > 波尔多 > 利布尔讷（右岸） > 波美侯",
+"grapes": [
+"梅洛",
+"品丽珠",
+"赤霞珠"
+],
+"grapesFrom": "记忆",
+"tier": "名庄",
+"cls": "",
+"why": "波美侯里品丽珠放得多的一家，老派、耐放，懂行的人爱。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": []
+},
+{
+"id": "w-la-fleur-petrus",
+"seq": null,
+"zh": "帕图斯之花",
+"aka": [
+"柏图斯之花"
+],
+"name": "Château La Fleur-Pétrus",
+"maker": "Château La Fleur-Pétrus",
+"reg": "fr-bordeaux-pomerol",
+"where": "法国 > 波尔多 > 利布尔讷（右岸） > 波美侯",
+"grapes": [
+"梅洛",
+"品丽珠"
+],
+"grapesFrom": "记忆",
+"tier": "名庄",
+"cls": "",
+"why": "挨着柏图斯的园子，京东上叫“帕图斯之花”，有卖。",
+"band": "",
+"note": "不是柏图斯的副牌，柏图斯不出副牌。",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://www.jd.com/tupian/122596d1e74fb4918a0bb.html",
+"https://www.jd.com/tupian/12259df906008efb72bcb.html"
+]
+},
+{
+"id": "w-gazin",
+"seq": null,
+"zh": "嘉仙",
+"aka": [
+"嘉仙庄园"
+],
+"name": "Château Gazin",
+"maker": "Château Gazin",
+"reg": "fr-bordeaux-pomerol",
+"where": "法国 > 波尔多 > 利布尔讷（右岸） > 波美侯",
+"grapes": [
+"梅洛",
+"赤霞珠"
+],
+"grapesFrom": "记忆",
+"tier": "代表",
+"cls": "",
+"why": "波美侯里个头大、好买的老庄，想喝这一带又嫌贵的先看它。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": []
+},
+{
+"id": "w-faiveley-bourgogne",
+"seq": null,
+"zh": "法维莱 勃艮第黑皮诺",
+"aka": [],
+"name": "Joseph Faiveley Bourgogne Pinot Noir",
+"maker": "Joseph Faiveley",
+"reg": "fr-bourgogne-aoc",
+"where": "法国 > 勃艮第 > 勃艮第 AOC（大区级）",
+"grapes": [
+"黑皮诺"
+],
+"grapesFrom": "网页",
+"tier": "常见",
+"cls": "大区级",
+"why": "老酒商的大区级黑皮诺，入门常见款。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": []
+},
+{
+"id": "w-louis-latour-bourgogne",
+"seq": null,
+"zh": "路易拉图 勃艮第黑皮诺",
+"aka": [],
+"name": "Louis Latour Bourgogne Pinot Noir",
+"maker": "Maison Louis Latour",
+"reg": "fr-bourgogne-aoc",
+"where": "法国 > 勃艮第 > 勃艮第 AOC（大区级）",
+"grapes": [
+"黑皮诺"
+],
+"grapesFrom": "网页",
+"tier": "常见",
+"cls": "大区级",
+"why": "大区级里铺货最广的几个牌子之一；牌子 2026 年“全球最受敬佩”第 43 名。",
+"band": "",
+"note": "跟波尔多一级庄拉图是两家。",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": [
+"https://winenews.it/?p=586228"
+]
+},
+{
+"id": "w-drouhin-bourgogne",
+"seq": null,
+"zh": "杜鲁安 勃艮第黑皮诺",
+"aka": [],
+"name": "Joseph Drouhin Bourgogne Pinot Noir",
+"maker": "Maison Joseph Drouhin",
+"reg": "fr-bourgogne-aoc",
+"where": "法国 > 勃艮第 > 勃艮第 AOC（大区级）",
+"grapes": [
+"黑皮诺"
+],
+"grapesFrom": "网页",
+"tier": "常见",
+"cls": "大区级",
+"why": "大区级常见款，果味干净，头一回喝勃艮第可以从它起步。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": []
+},
+{
+"id": "w-bouchard-bourgogne",
+"seq": null,
+"zh": "宝尚 勃艮第黑皮诺",
+"aka": [],
+"name": "Bouchard Père & Fils Bourgogne Pinot Noir",
+"maker": "Bouchard Père & Fils",
+"reg": "fr-bourgogne-aoc",
+"where": "法国 > 勃艮第 > 勃艮第 AOC（大区级）",
+"grapes": [
+"黑皮诺"
+],
+"grapesFrom": "网页",
+"tier": "常见",
+"cls": "大区级",
+"why": "老酒商的大区级黑皮诺，跟路易亚都、杜鲁安那几款摆一起挑。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": []
+},
+{
+"id": "w-bouchard-aine-bourgogne",
+"seq": null,
+"zh": "布夏尔长子 勃艮第黑皮诺",
+"aka": [],
+"name": "Bouchard Aîné & Fils Bourgogne Pinot Noir",
+"maker": "Bouchard Aîné & Fils",
+"reg": "fr-bourgogne-aoc",
+"where": "法国 > 勃艮第 > 勃艮第 AOC（大区级）",
+"grapes": [
+"黑皮诺"
+],
+"grapesFrom": "网页",
+"tier": "平价",
+"cls": "大区级",
+"why": "法国超市红酒第一页就有它，十来欧；跟宝尚（Bouchard Père & Fils）名字差一个词，是两家。",
+"band": "eu5-15",
+"note": "价：E.Leclerc 2026-12-25 标 10.95 欧（2025 年份）。两家没关系这一句是凭记忆。",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.e.leclerc/cat/vins-rouges",
+"https://www.e.leclerc/cat/vins-de-bourgogne"
+]
+}
+]

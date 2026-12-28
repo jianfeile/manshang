@@ -1,0 +1,767 @@
+
+## fr 254 对上名字的 207
+  fr-bordeaux | Bordeaux km45 => PDO-FR-A0821 Bordeaux 离11 半径47 494镇
+? fr-bordeaux-aoc | Bordeaux / Bordeaux Supérieur km45 => PDO-FR-A0306 Bordeaux supérieur 离43 半径47 494镇 ;; PDO-FR-A0821 Bordeaux 离43 半径47 494镇
+  fr-bordeaux-medoc | Médoc km35 => PDO-FR-A0730 Médoc 离16 半径23 50镇
+  fr-bordeaux-haut-medoc | Haut-Médoc km25 => PDO-FR-A0710 Haut-Médoc 离9 半径17 28镇
+  fr-bordeaux-saint-estephe | Saint-Estèphe km4 => PDO-FR-A0178 Saint-Estèphe 离2 半径3 1镇
+  fr-bordeaux-pauillac | Pauillac km5 => PDO-FR-A0713 Pauillac 离2 半径5 4镇
+  fr-bordeaux-saint-julien | Saint-Julien km3 => PDO-FR-A0500 Saint-Julien 离8 半径8 3镇
+  fr-bordeaux-margaux | Margaux km6 => PDO-FR-A0329 Margaux 离3 半径5 4镇
+  fr-bordeaux-listrac | Listrac-Médoc km4 => PDO-FR-A0276 Listrac-Médoc 离3 半径4 1镇
+  fr-bordeaux-moulis | Moulis-en-Médoc km3 => PDO-FR-A0731 Moulis / Moulis-en-Médoc 离3 半径6 5镇
+  fr-bordeaux-graves | Graves km25 => PDO-FR-A1012 Graves 离14 半径17 42镇
+  fr-bordeaux-pessac | Pessac-Léognan km9 => PDO-FR-A0162 Pessac-Léognan 离5 半径9 10镇
+  fr-bordeaux-saint-emilion | Saint-Émilion km7 => PDO-FR-A0988 Saint-Emilion 离1 半径6 9镇
+  fr-bordeaux-saint-emilion-gc | Saint-Émilion Grand Cru km7 => PDO-FR-A0993 Saint-Emilion Grand Cru 离1 半径6 9镇
+  fr-bordeaux-montagne | Montagne-Saint-Émilion km4 => PDO-FR-A0990 Montagne-Saint-Emilion 离0 半径3 1镇
+  fr-bordeaux-lussac | Lussac-Saint-Émilion km4 => PDO-FR-A1200 Lussac Saint-Emilion 离2 半径3 1镇
+  fr-bordeaux-puisseguin | Puisseguin-Saint-Émilion km4 => PDO-FR-A0992 Puisseguin Saint-Emilion 离1 半径2 1镇
+  fr-bordeaux-saint-georges | Saint-Georges-Saint-Émilion km2 => PDO-FR-A0991 Saint-Georges-Saint-Emilion 离2 半径3 1镇
+  fr-bordeaux-pomerol | Pomerol km3 => PDO-FR-A0273 Pomerol 离3 半径3 2镇
+  fr-bordeaux-lalande | Lalande-de-Pomerol km4 => PDO-FR-A0171 Lalande-de-Pomerol 离1 半径2 2镇
+  fr-bordeaux-fronsac | Fronsac km4 => PDO-FR-A1103 Fronsac 离3 半径4 7镇
+  fr-bordeaux-canon-fronsac | Canon-Fronsac km2 => PDO-FR-A0924 Canon Fronsac 离2 半径3 2镇
+? fr-bordeaux-cotes | Côtes de Bordeaux km45 => PDO-FR-A0987 Côtes de Bordeaux 离28 半径20 110镇
+  fr-bordeaux-bourg | Côtes de Bourg km9 => PDO-FR-A0828 Bourg / Côtes de Bourg / Bourgeais 离2 半径6 15镇
+  fr-bordeaux-e2m | Entre-Deux-Mers km30 => PDO-FR-A0406 Entre-deux-Mers 离12 半径19 132镇
+  fr-bordeaux-vayres | Graves de Vayres km4 => PDO-FR-A0927 Graves de Vayres 离1 半径3 2镇
+  fr-bourgogne | Bourgogne km70 => PDO-FR-A0650 Bourgogne 离28 半径34 339镇
+  fr-bourgogne-aoc | Bourgogne km60 => PDO-FR-A0650 Bourgogne 离23 半径34 339镇
+  fr-bourgogne-irancy | Irancy km4 => PDO-FR-A0591 Irancy 离4 半径4 3镇
+  fr-bourgogne-marsannay | Marsannay km4 => PDO-FR-A0175 Marsannay 离1 半径3 3镇
+  fr-bourgogne-fixin | Fixin km3 => PDO-FR-A0642 Fixin 离1 半径2 2镇
+  fr-bourgogne-gevrey | Gevrey-Chambertin km4 => PDO-FR-A0168 Gevrey-Chambertin 离1 半径3 2镇
+  fr-bourgogne-morey | Morey-Saint-Denis km2 => PDO-FR-A0913 Morey-Saint-Denis 离0 半径2 1镇
+  fr-bourgogne-chambolle | Chambolle-Musigny km2 => PDO-FR-A1016 Chambolle-Musigny 离1 半径2 1镇
+  fr-bourgogne-vougeot | Vougeot km2 => PDO-FR-A0176 Vougeot 离0 半径1 1镇
+  fr-bourgogne-vosne | Vosne-Romanée km3 => PDO-FR-A0504 Vosne-Romanée 离2 半径2 2镇
+  fr-bourgogne-nsg | Nuits-Saint-Georges km4 => PDO-FR-A0579 Nuits-Saint-Georges 离1 半径3 2镇
+  fr-bourgogne-nuits-villages | Côte de Nuits-Villages km6 => PDO-FR-A0409 Côte de Nuits-Villages / Vins fins de la 离6 半径4 5镇
+  fr-bourgogne-chambertin | Chambertin km1 => PDO-FR-A0313 Chambertin 离2 半径3 1镇
+  fr-bourgogne-clos-de-beze | Chambertin-Clos de Bèze km1 => PDO-FR-A0311 Chambertin-Clos de Bèze 离1 半径3 1镇
+  fr-bourgogne-chapelle-chambertin | Chapelle-Chambertin km1 => PDO-FR-A0316 Chapelle-Chambertin 离1 半径3 1镇
+  fr-bourgogne-charmes-chambertin | Charmes-Chambertin km1 => PDO-FR-A0560 Charmes-Chambertin 离1 半径3 1镇
+  fr-bourgogne-mazoyeres-chambertin | Mazoyères-Chambertin km1 => PDO-FR-A0317 Mazoyères-Chambertin 离2 半径3 1镇
+  fr-bourgogne-griotte-chambertin | Griotte-Chambertin km1 => PDO-FR-A0562 Griotte-Chambertin 离1 半径3 1镇
+  fr-bourgogne-latricieres-chambertin | Latricières-Chambertin km1 => PDO-FR-A0564 Latricières-Chambertin 离2 半径3 1镇
+  fr-bourgogne-mazis-chambertin | Mazis-Chambertin km1 => PDO-FR-A0315 Mazis-Chambertin 离1 半径3 1镇
+  fr-bourgogne-ruchottes-chambertin | Ruchottes-Chambertin km1 => PDO-FR-A0559 Ruchottes-Chambertin 离1 半径3 1镇
+  fr-bourgogne-clos-de-la-roche | Clos de la Roche km1 => PDO-FR-A0580 Clos de la Roche 离0 半径2 1镇
+  fr-bourgogne-clos-saint-denis | Clos Saint-Denis km1 => PDO-FR-A0323 Clos Saint-Denis 离0 半径2 1镇
+  fr-bourgogne-clos-des-lambrays | Clos des Lambrays km1 => PDO-FR-A0324 Clos des Lambrays 离0 半径2 1镇
+  fr-bourgogne-clos-de-tart | Clos de Tart km1 => PDO-FR-A0491 Clos de Tart 离0 半径2 1镇
+  fr-bourgogne-bonnes-mares | Bonnes-Mares km1 => PDO-FR-A0490 Bonnes-Mares 离0 半径2 2镇
+  fr-bourgogne-musigny | Musigny km1 => PDO-FR-A0582 Musigny 离1 半径2 1镇
+  fr-bourgogne-clos-de-vougeot | Clos de Vougeot km1 => PDO-FR-A0310 Clos de Vougeot / Clos Vougeot 离0 半径1 1镇
+  fr-bourgogne-echezeaux | Échezeaux km1 => PDO-FR-A0321 Echezeaux 离3 半径2 1镇
+  fr-bourgogne-grands-echezeaux | Grands Échezeaux km1 => PDO-FR-A0583 Grands-Echezeaux 离3 半径2 1镇
+  fr-bourgogne-richebourg | Richebourg km1 => PDO-FR-A0388 Richebourg 离1 半径1 1镇
+  fr-bourgogne-romanee-saint-vivant | Romanée-Saint-Vivant km1 => PDO-FR-A0309 Romanée-Saint-Vivant 离0 半径1 1镇
+  fr-bourgogne-la-romanee | La Romanée km1 => PDO-FR-A0314 La Romanée 离1 半径1 1镇
+  fr-bourgogne-romanee-conti | Romanée-Conti km1 => PDO-FR-A0584 Romanée-Conti 离0 半径1 1镇
+  fr-bourgogne-la-tache | La Tâche km1 => PDO-FR-A0322 La Tâche 离0 半径1 1镇
+  fr-bourgogne-la-grande-rue | La Grande Rue km1 => PDO-FR-A0581 La Grande Rue 离0 半径1 1镇
+  fr-bourgogne-beaune-cote | Côte de Beaune km15 => PDO-FR-A0592 Côte de Beaune 离6 半径3 框外 1镇
+  fr-bourgogne-corton | Corton km2 => PDO-FR-A0319 Corton 离2 半径3 3镇
+  fr-bourgogne-ladoix | Ladoix km3 => PDO-FR-A0590 Ladoix 离2 半径3 1镇
+  fr-bourgogne-pernand | Pernand-Vergelesses km3 => PDO-FR-A0643 Pernand-Vergelesses 离0 半径1 1镇
+  fr-bourgogne-aloxe | Aloxe-Corton km2 => PDO-FR-A0932 Aloxe-Corton 离3 半径3 3镇
+  fr-bourgogne-savigny | Savigny-lès-Beaune km3 => PDO-FR-A0660 Savigny-lès-Beaune 离2 半径3 1镇
+  fr-bourgogne-chorey | Chorey-lès-Beaune km2 => PDO-FR-A0659 Chorey-lès-Beaune 离0 半径1 1镇
+  fr-bourgogne-beaune | Beaune km4 => PDO-FR-A1022 Beaune 离0 半径3 1镇
+  fr-bourgogne-pommard | Pommard km2 => PDO-FR-A0193 Pommard 离0 半径2 1镇
+  fr-bourgogne-volnay | Volnay km2 => PDO-FR-A0198 Volnay 离3 半径3 2镇
+  fr-bourgogne-monthelie | Monthelie km2 => PDO-FR-A0654 Monthélie 离1 半径1 1镇
+  fr-bourgogne-auxey | Auxey-Duresses km2 => PDO-FR-A0647 Auxey-Duresses 离1 半径2 1镇
+  fr-bourgogne-saint-romain | Saint-Romain km2 => PDO-FR-A0167 Saint-Romain 离1 半径3 1镇
+  fr-bourgogne-blagny | Blagny km1 => PDO-FR-A1023 Blagny 离2 半径3 2镇
+  fr-bourgogne-chassagne | Chassagne-Montrachet km3 => PDO-FR-A1021 Chassagne-Montrachet 离1 半径1 1镇
+  fr-bourgogne-saint-aubin | Saint-Aubin km2 => PDO-FR-A0822 Saint-Aubin 离0 半径2 1镇
+  fr-bourgogne-santenay | Santenay km3 => PDO-FR-A0589 Santenay 离0 半径2 2镇
+  fr-bourgogne-maranges | Maranges km3 => PDO-FR-A0718 Maranges 离1 半径2 3镇
+  fr-bourgogne-beaune-villages | Côte de Beaune-Villages km15 => PDO-FR-A0401 Côte de Beaune-Villages 离4 半径7 16镇
+  fr-bourgogne-rully | Rully km4 => PDO-FR-A0937 Rully 离2 半径3 2镇
+  fr-bourgogne-mercurey | Mercurey km5 => PDO-FR-A0404 Mercurey 离1 半径2 2镇
+  fr-bourgogne-givry | Givry km4 => PDO-FR-A0578 Givry 离1 半径4 3镇
+  fr-bourgogne-macon | Mâcon (Mâconnais) km25 => PDO-FR-A0649 Mâcon 离19 半径17 89镇
+  fr-beaujolais | Beaujolais km25 => PDO-FR-A0934 Beaujolais 离9 半径17 87镇
+  fr-beaujolais-aoc | Beaujolais km18 => PDO-FR-A0934 Beaujolais 离13 半径17 87镇
+  fr-beaujolais-saint-amour | Saint-Amour km2 => PDO-FR-A1028 Saint-Amour 离1 半径1 1镇
+  fr-beaujolais-julienas | Juliénas km3 => PDO-FR-A1025 Juliénas 离2 半径3 4镇
+  fr-beaujolais-chenas | Chénas km2 => PDO-FR-A1029 Chénas 离2 半径3 2镇
+  fr-beaujolais-moulin-a-vent | Moulin-à-Vent km3 => PDO-FR-A0933 Moulin-à-Vent 离1 半径2 2镇
+  fr-beaujolais-fleurie | Fleurie km3 => PDO-FR-A0930 Fleurie 离0 半径2 1镇
+  fr-beaujolais-chiroubles | Chiroubles km2 => PDO-FR-A0911 Chiroubles 离1 半径2 1镇
+  fr-beaujolais-morgon | Morgon km4 => PDO-FR-A1024 Morgon 离1 半径2 1镇
+  fr-beaujolais-regnie | Régnié km3 => PDO-FR-A0912 Régnié 离1 半径2 2镇
+  fr-beaujolais-brouilly | Brouilly km5 => PDO-FR-A0935 Brouilly 离1 半径5 6镇
+  fr-beaujolais-cote-de-brouilly | Côte de Brouilly km2 => PDO-FR-A1027 Côte de Brouilly 离3 半径4 4镇
+  fr-beaujolais-lyonnais | Coteaux du Lyonnais km15 => PDO-FR-A0202 Coteaux du Lyonnais 离11 半径13 48镇
+  fr-rhone-cdr | Côtes du Rhône km60 => PDO-FR-A0325 Côtes du Rhône 离10 半径30 171镇
+  fr-rhone-cdr-villages | Côtes du Rhône Villages km45 => PDO-FR-A0664 Côtes du Rhône Villages 离10 半径24 95镇
+  fr-rhone-cote-rotie | Côte-Rôtie km6 => PDO-FR-A0199 Côte Rôtie 离2 半径3 3镇
+? fr-rhone-saint-joseph | Saint-Joseph km25 => PDO-FR-A0200 Saint-Joseph 离17 半径8 26镇
+  fr-rhone-hermitage | Hermitage km3 => PDO-FR-A1002 Hermitage / Ermitage / L'Hermitage / L'E 离2 半径2 3镇
+  fr-rhone-crozes-hermitage | Crozes-Hermitage km10 => PDO-FR-A0389 Crozes-Hermitage / Crozes-Ermitage 离3 半径6 11镇
+  fr-rhone-cornas | Cornas km2 => PDO-FR-A0697 Cornas 离1 半径2 1镇
+  fr-rhone-diois | Châtillon-en-Diois km10 => PDO-FR-A0177 Châtillon-en-Diois 离2 半径9 11镇
+  fr-rhone-chateauneuf | Châteauneuf-du-Pape km7 => PDO-FR-A0144 Châteauneuf-du-Pape 离3 半径8 5镇
+  fr-rhone-gigondas | Gigondas km4 => PDO-FR-A0143 Gigondas 离1 半径3 1镇
+  fr-rhone-vacqueyras | Vacqueyras km4 => PDO-FR-A0151 Vacqueyras 离4 半径4 2镇
+  fr-rhone-beaumes | Beaumes de Venise km4 => PDO-FR-A0724 Beaumes de Venise 离2 半径3 4镇
+  fr-rhone-rasteau | Rasteau km4 => PDO-FR-A0720 Rasteau 离1 半径2 1镇
+  fr-rhone-cairanne | Cairanne km4 => PDO-FR-02175 Cairanne 离0 半径3 1镇
+  fr-rhone-vinsobres | Vinsobres km4 => PDO-FR-A0690 Vinsobres 离1 半径3 1镇
+  fr-rhone-lirac | Lirac km5 => PDO-FR-A0331 Lirac 离3 半径4 4镇
+  fr-rhone-ventoux | Ventoux km22 => PDO-FR-A0399 Ventoux 离12 半径20 51镇
+  fr-rhone-luberon | Luberon km22 => PDO-FR-A0920 Luberon 离10 半径17 36镇
+  fr-rhone-nimes | Costières de Nîmes km20 => PDO-FR-A0161 Costières de Nîmes 离12 半径17 24镇
+  fr-rhone-grignan | Grignan-les-Adhémar km15 => PDO-FR-A0929 Grignan-les-Adhémar 离7 半径11 21镇
+  fr-rhone-vivarais | Côtes du Vivarais km15 => PDO-FR-A0390 Côtes du Vivarais 离9 半径11 14镇
+  fr-languedoc | Languedoc km80 => PDO-FR-A0922 Languedoc 离19 半径54 527镇
+  fr-languedoc-aoc | Languedoc km80 => PDO-FR-A0922 Languedoc 离40 半径54 527镇
+  fr-languedoc-larzac | Terrasses du Larzac km17 => PDO-FR-02084 Terrasses du Larzac 离9 半径14 32镇
+  fr-languedoc-faugeres | Faugères km8 => PDO-FR-A0996 Faugères 离3 半径6 7镇
+  fr-languedoc-saint-chinian | Saint-Chinian km12 => PDO-FR-A0203 Saint-Chinian 离5 半径12 20镇
+  fr-languedoc-la-clape | La Clape km9 => PDO-FR-02113 La Clape 离4 半径10 6镇
+  fr-languedoc-minervois | Minervois km20 => PDO-FR-A0330 Minervois 离7 半径16 60镇
+  fr-languedoc-la-liviniere | Minervois-La Livinière km6 => PDO-FR-A0667 Minervois-la-Livinière 离2 半径7 6镇
+  fr-languedoc-corbieres | Corbières km28 => PDO-FR-A0671 Corbières 离17 半径25 86镇
+  fr-languedoc-boutenac | Corbières-Boutenac km7 => PDO-FR-A0670 Corbières-Boutenac 离2 半径8 10镇
+  fr-languedoc-fitou | Fitou km14 => PDO-FR-A0195 Fitou 离10 半径9 9镇
+  fr-languedoc-cabardes | Cabardès km9 => PDO-FR-A1011 Cabardès 离9 半径9 18镇
+  fr-languedoc-malepere | Malepère km9 => PDO-FR-A0196 Malepère 离6 半径12 39镇
+  fr-languedoc-limoux | Limoux km12 => PDO-FR-A0921 Limoux 离4 半径12 40镇
+  fr-roussillon-cdr | Côtes du Roussillon km28 => PDO-FR-A0919 Côtes du Roussillon 离12 半径25 115镇
+  fr-roussillon-villages | Côtes du Roussillon Villages km20 => PDO-FR-A0999 Côtes du Roussillon Villages 离4 半径15 32镇
+  fr-roussillon-collioure | Collioure km7 => PDO-FR-A1049 Collioure 离6 半径5 4镇
+  fr-roussillon-banyuls | Banyuls km7 => PDO-FR-A0672 Banyuls 离2 半径5 4镇
+  fr-roussillon-maury | Maury km7 => PDO-FR-A0719 Maury 离2 半径7 4镇
+  fr-provence-cdp | Côtes de Provence km45 => PDO-FR-A0392 Côtes de Provence 离16 半径33 84镇
+  fr-provence-aix | Coteaux d'Aix-en-Provence km32 => PDO-FR-A0159 Coteaux d'Aix-en-Provence 离20 半径25 49镇
+  fr-provence-varois | Coteaux Varois en Provence km18 => PDO-FR-A0725 Coteaux Varois en Provence 离8 半径18 28镇
+  fr-provence-bandol | Bandol km9 => PDO-FR-A0485 Bandol 离7 半径9 8镇
+  fr-provence-baux | Les Baux-de-Provence km10 => PDO-FR-A0272 Les Baux de Provence 离2 半径9 7镇
+  fr-provence-cassis | Cassis km3 => PDO-FR-A0396 Cassis 离1 半径3 1镇
+  fr-provence-palette | Palette km2 => PDO-FR-A0185 Palette 离8 半径8 3镇
+  fr-provence-bellet | Bellet km3 => PDO-FR-A0663 Bellet / Vin de Bellet 离5 半径5 1镇
+  fr-provence-pierrevert | Pierrevert km12 => PDO-FR-A0918 Pierrevert 离7 半径10 11镇
+  fr-corse | Corse km70 => PDO-FR-A0145 Corse / Vin de Corse 离22 半径41 182镇
+  fr-corse-aoc | Corse (Vin de Corse) km65 => PDO-FR-A0145 Corse / Vin de Corse 离33 半径41 182镇
+  fr-corse-patrimonio | Patrimonio km7 => PDO-FR-A0157 Patrimonio 离8 半径9 7镇
+  fr-corse-ajaccio | Ajaccio km20 => PDO-FR-A0156 Ajaccio 离7 半径18 36镇
+  fr-sudouest-cahors | Cahors km20 => PDO-FR-A0302 Cahors 离14 半径15 42镇
+  fr-sudouest-bergerac | Bergerac km22 => PDO-FR-A0190 Bergerac 离6 半径20 87镇
+  fr-sudouest-pecharmant | Pécharmant km5 => PDO-FR-A0823 Pécharmant 离4 半径5 4镇
+  fr-sudouest-montravel | Montravel km10 => PDO-FR-A0923 Montravel 离7 半径9 15镇
+  fr-sudouest-duras | Côtes de Duras km12 => PDO-FR-A0165 Côtes de Duras 离6 半径8 15镇
+  fr-sudouest-marmandais | Côtes du Marmandais km14 => PDO-FR-A0683 Côtes du Marmandais 离2 半径11 27镇
+  fr-sudouest-buzet | Buzet km17 => PDO-FR-A0148 Buzet 离5 半径13 27镇
+  fr-sudouest-brulhois | Brulhois km15 => PDO-FR-A0984 Brulhois 离6 半径11 22镇
+  fr-sudouest-saint-sardos | Saint-Sardos km12 => PDO-FR-A0408 Saint-Sardos 离4 半径11 23镇
+  fr-sudouest-fronton | Fronton km11 => PDO-FR-A0595 Fronton 离1 半径10 20镇
+  fr-sudouest-gaillac | Gaillac km20 => PDO-FR-A0502 Gaillac 离3 半径20 71镇
+  fr-sudouest-quercy | Coteaux du Quercy km16 => PDO-FR-A0499 Coteaux du Quercy 离7 半径18 32镇
+  fr-sudouest-marcillac | Marcillac km9 => PDO-FR-A0818 Marcillac 离2 半径11 11镇
+  fr-sudouest-entraygues | Entraygues-Le Fel km7 => PDO-FR-A0986 Entraygues - Le Fel 离2 半径8 8镇
+  fr-sudouest-estaing | Estaing km5 => PDO-FR-A1000 Estaing 离2 半径5 3镇
+  fr-sudouest-millau | Côtes de Millau km12 => PDO-FR-A0596 Côtes de Millau 离6 半径14 17镇
+  fr-sudouest-madiran | Madiran km14 => PDO-FR-A0687 Madiran 离4 半径10 37镇
+  fr-sudouest-saint-mont | Saint-Mont km18 => PDO-FR-A0711 Saint-Mont 离15 半径13 42镇
+  fr-sudouest-tursan | Tursan km14 => PDO-FR-A0734 Tursan 离4 半径11 35镇
+? fr-sudouest-bearn | Béarn km22 => PDO-FR-A0597 Béarn 离38 半径18 82镇
+  fr-sudouest-irouleguy | Irouléguy km9 => PDO-FR-A0708 Irouléguy 离7 半径10 15镇
+  fr-loire-fiefs | Fiefs Vendéens km30 => PDO-FR-A0733 Fiefs Vendéens 离9 半径13 18镇
+  fr-loire-ancenis | Coteaux d'Ancenis km18 => PDO-FR-A0928 Coteaux d'Ancenis 离2 半径17 15镇
+  fr-loire-anjou | Anjou km30 => PDO-FR-A0820 Anjou 离27 半径32 88镇
+  fr-loire-anjou-villages | Anjou-Villages (Brissac) km22 => PDO-FR-A0493 Anjou Villages 离15 半径23 26镇
+  fr-loire-saumur | Saumur km18 => PDO-FR-A0260 Saumur 离12 半径15 33镇
+  fr-loire-saumur-champigny | Saumur-Champigny km8 => PDO-FR-A0147 Saumur-Champigny 离4 半径7 7镇
+  fr-loire-haut-poitou | Haut-Poitou km18 => PDO-FR-A0726 Haut-Poitou 离5 半径14 24镇
+  fr-loire-touraine-region | Touraine km55 => PDO-FR-A0501 Touraine 离17 半径32 138镇
+  fr-loire-touraine | Touraine km45 => PDO-FR-A0501 Touraine 离14 半径32 138镇
+  fr-loire-chinon | Chinon km15 => PDO-FR-A0395 Chinon 离3 半径12 26镇
+  fr-loire-bourgueil | Bourgueil km8 => PDO-FR-A0729 Bourgueil 离2 半径8 7镇
+  fr-loire-saint-nicolas | Saint-Nicolas-de-Bourgueil km6 => PDO-FR-A0585 Saint-Nicolas-de-Bourgueil 离1 半径3 1镇
+  fr-loire-cheverny | Cheverny km16 => PDO-FR-A0164 Cheverny 离5 半径13 23镇
+  fr-loire-valencay | Valençay km14 => PDO-FR-A0320 Valençay 离4 半径12 12镇
+  fr-loire-loir | Coteaux du Loir km15 => PDO-FR-A0299 Coteaux du Loir 离8 半径11 16镇
+  fr-loire-vendomois | Coteaux du Vendômois km14 => PDO-FR-A0166 Coteaux du Vendômois 离14 半径12 26镇
+  fr-loire-sancerre | Sancerre km11 => PDO-FR-A0194 Sancerre 离4 半径9 14镇
+  fr-loire-menetou | Menetou-Salon km9 => PDO-FR-A0300 Menetou-Salon 离4 半径8 10镇
+  fr-loire-reuilly | Reuilly km8 => PDO-FR-A0727 Reuilly 离1 半径6 6镇
+? fr-loire-giennois | Coteaux du Giennois km17 => PDO-FR-A0394 Coteaux du Giennois 离24 半径11 14镇
+? fr-loire-orleans | Orléans / Orléans-Cléry km12 => PDO-FR-A0303 Orléans 离7 半径9 13镇 ;; PDO-FR-A0400 Orléans-Cléry 离5 半径6 5镇
+  fr-loire-chateaumeillant | Châteaumeillant km8 => PDO-FR-A0154 Châteaumeillant 离5 半径7 7镇
+? fr-alsace | Alsace km45 => PDO-FR-A1101 Alsace / Vin d'Alsace 离25 半径20 115镇
+  fr-champagne | Champagne km50 => PDO-FR-A1359 Champagne 离30 半径34 312镇
+? fr-champagne-coteaux | Coteaux Champenois km50 => PDO-FR-A1364 Coteaux champenois 离54 半径34 312镇
+  fr-jura-arbois | Arbois km10 => PDO-FR-A0994 Arbois 离4 半径1 框外 1镇
+  fr-jura-cotes | Côtes du Jura km28 => PDO-FR-A0155 Côtes du Jura 离11 半径16 96镇
+? fr-savoie-vin | Vin de Savoie km40 => PDO-FR-A0681 Vin de Savoie / Savoie 离34 半径15 54镇
+  fr-savoie-bugey | Bugey km22 => PDO-FR-A0174 Bugey 离17 半径16 62镇
+  fr-auvergne-cotes | Côtes d'Auvergne km25 => PDO-FR-A0925 Côtes d'Auvergne 离7 半径13 52镇
+  fr-auvergne-saint-pourcain | Saint-Pourçain km13 => PDO-FR-A0586 Saint-Pourçain 离7 半径10 19镇
+  fr-auvergne-roannaise | Côte Roannaise km11 => PDO-FR-A0201 Côte Roannaise 离6 半径8 14镇
+  fr-auvergne-forez | Côtes du Forez km10 => PDO-FR-A0172 Côtes du Forez 离6 半径8 17镇
+  fr-lorraine-toul | Côtes de Toul km9 => PDO-FR-A0709 Côtes de Toul 离6 半径5 8镇
+  fr-lorraine-moselle | Moselle km25 => PDO-FR-A0669 Moselle 离5 半径7 18镇
+
+## it 177 对上名字的 134
+  it-piemonte | Piemonte km90 => PDO-IT-A1224 Piemonte 离12 半径62 685镇
+  it-piemonte-barolo | Barolo km9 => PDO-IT-A1389 Barolo 离3 半径8 11镇
+  it-piemonte-barolo-barolo | Barolo (comune) km2 => PDO-IT-A1389 Barolo 离3 半径8 11镇
+  it-piemonte-barolo-verduno | Verduno km2 => PDO-IT-A1244 Verduno Pelaverga / Verduno 离1 半径4 3镇
+  it-piemonte-barbaresco | Barbaresco km6 => PDO-IT-A1399 Barbaresco 离3 半径5 4镇
+  it-piemonte-barbaresco-barbaresco | Barbaresco (comune) km2 => PDO-IT-A1399 Barbaresco 离3 半径5 4镇
+  it-piemonte-langhe | Langhe km22 => PDO-IT-A1189 Langhe 离11 半径21 93镇
+  it-piemonte-nebbiolo-alba | Nebbiolo d'Alba km15 => PDO-IT-A1213 Nebbiolo d'Alba 离3 半径13 32镇
+  it-piemonte-barbera-alba | Barbera d'Alba km18 => PDO-IT-A1068 Barbera d'Alba 离2 半径16 53镇
+  it-piemonte-dolcetto-alba | Dolcetto d'Alba km16 => PDO-IT-A1142 Dolcetto d'Alba 离3 半径13 36镇
+  it-piemonte-diano | Dolcetto di Diano d'Alba km4 => PDO-IT-A1324 Dolcetto di Diano d'Alba / Diano d'Alba 离1 半径2 1镇
+  it-piemonte-dogliani | Dogliani km9 => PDO-IT-A1330 Dogliani 离9 半径11 21镇
+  it-piemonte-ovada | Dolcetto di Ovada Superiore km10 => PDO-IT-A1319 Dolcetto di Ovada Superiore / Ovada 离3 半径11 22镇
+  it-piemonte-roero | Roero km11 => PDO-IT-A1261 Roero 离4 半径9 19镇
+  it-piemonte-barbera-asti | Barbera d'Asti km28 => PDO-IT-A1398 Barbera d'Asti 离6 半径27 166镇
+  it-piemonte-nizza | Nizza km9 => PDO-IT-01896 Nizza 离1 半径8 18镇
+  it-piemonte-monferrato | Barbera del Monferrato Superiore km24 => PDO-IT-A1397 Barbera del Monferrato Superiore 离31 半径31 213镇
+  it-piemonte-grignolino | Grignolino d'Asti km14 => PDO-IT-A1186 Grignolino d'Asti 离9 半径14 35镇
+  it-piemonte-ruche | Ruchè di Castagnole Monferrato km6 => PDO-IT-A1258 Ruchè di Castagnole Monferrato 离1 半径5 7镇
+? it-piemonte-freisa | Freisa d'Asti km14 => PDO-IT-A1180 Freisa d'Asti 离15 半径4 框外 2镇
+  it-piemonte-brachetto | Brachetto d'Acqui / Acqui km13 => PDO-IT-A1382 Brachetto d'Acqui / Acqui 离7 半径11 26镇
+  it-piemonte-alfieri | Terre Alfieri km8 => PDO-IT-A1241 Terre Alfieri 离1 半径7 11镇
+  it-piemonte-verduno-pelaverga | Verduno Pelaverga km3 => PDO-IT-A1244 Verduno Pelaverga / Verduno 离1 半径4 3镇
+  it-piemonte-gattinara | Gattinara km5 => PDO-IT-A1311 Gattinara 离2 半径3 1镇
+  it-piemonte-ghemme | Ghemme km5 => PDO-IT-A1263 Ghemme 离1 半径4 2镇
+  it-piemonte-boca | Boca km5 => PDO-IT-A1074 Boca 离3 半径4 5镇
+  it-piemonte-lessona | Lessona km3 => PDO-IT-A1191 Lessona 离2 半径2 1镇
+  it-piemonte-bramaterra | Bramaterra km7 => PDO-IT-A1075 Bramaterra 离4 半径6 7镇
+  it-piemonte-carema | Carema km2 => PDO-IT-A1084 Carema 离2 半径2 1镇
+  it-aosta | Valle d'Aosta / Vallée d'Aoste km32 => PDO-IT-A0296 Valle d'Aosta / Vallée d'Aoste 离3 半径19 38镇
+  it-lombardia-valtellina | Valtellina km20 => PDO-IT-A1323 Valtellina rosso / Rosso di Valtellina 离1 半径14 17镇
+  it-lombardia-valtellina-superiore | Valtellina Superiore km14 => PDO-IT-A1036 Valtellina Superiore 离4 半径13 16镇
+? it-lombardia-sforzato | Sforzato (Sfursat) di Valtellina km14 => PDO-IT-A1035 Sforzato di Valtellina / Sfursat di Valt 离13 半径9 6镇
+  it-lombardia-valtellina-rosso | Rosso di Valtellina km14 => PDO-IT-A1323 Valtellina rosso / Rosso di Valtellina 离8 半径14 17镇
+  it-lombardia-oltrepo | Oltrepò Pavese km18 => PDO-IT-A0971 Oltrepò Pavese 离12 半径13 41镇
+  it-lombardia-bonarda | Bonarda dell'Oltrepò Pavese km16 => PDO-IT-A0973 Bonarda dell'Oltrepò Pavese 离12 半径13 41镇
+  it-lombardia-scanzo | Moscato di Scanzo km2 => PDO-IT-A0949 Scanzo / Moscato di Scanzo 离2 半径2 1镇
+  it-trentino | Trentino km28 => PDO-IT-A0754 Trentino 离12 半径28 70镇
+  it-trentino-teroldego | Teroldego Rotaliano km6 => PDO-IT-A0749 Teroldego Rotaliano 离2 半径4 3镇
+  it-altoadige | Alto Adige / Südtirol km30 => PDO-IT-A0293 Alto Adige / dell'Alto Adige / Südtirol  离9 半径25 50镇
+  it-altoadige-caldaro | Lago di Caldaro / Kalterersee km10 => PDO-IT-A0294 Lago di Caldaro / Kalterersee / Caldaro  离9 半径11 19镇
+  it-veneto-valpolicella | Valpolicella km18 => PDO-IT-A0442 Valpolicella 离8 半径14 19镇
+  it-veneto-amarone | Amarone della Valpolicella km16 => PDO-IT-A0435 Amarone della Valpolicella 离8 半径14 19镇
+  it-veneto-recioto | Recioto della Valpolicella km16 => PDO-IT-A0441 Recioto della Valpolicella 离8 半径14 19镇
+? it-veneto-ripasso | Valpolicella Ripasso km16 => PDO-IT-A0446 Valpolicella Ripasso 离17 半径14 19镇
+  it-veneto-valpolicella-doc | Valpolicella DOC km18 => PDO-IT-A0442 Valpolicella 离11 半径14 19镇
+  it-veneto-bardolino | Bardolino km11 => PDO-IT-A0436 Bardolino 离7 半径13 16镇
+  it-veneto-bardolino-superiore | Bardolino Superiore km11 => PDO-IT-A0437 Bardolino Superiore 离6 半径11 14镇
+  it-veneto-friularo | Bagnoli Friularo / Friularo di Bagnoli km9 => PDO-IT-A0467 Bagnoli Friularo / Friularo di Bagnoli 离6 半径10 14镇
+  it-veneto-conegliano | Colli di Conegliano km12 => PDO-IT-A0453 Colli di Conegliano 离7 半径13 20镇
+  it-veneto-montello | Montello Rosso km10 => PDO-IT-A0461 Montello Rosso / Montello 离6 半径12 18镇
+  it-veneto-piave | Piave km25 => PDO-IT-A0464 Piave 离11 半径25 62镇
+  it-veneto-malanotte | Piave Malanotte / Malanotte del Piave km20 => PDO-IT-A0463 Piave Malanotte / Malanotte del Piave 离11 半径25 62镇
+  it-veneto-euganei | Colli Euganei km11 => PDO-IT-A0454 Colli Euganei 离4 半径11 17镇
+  it-veneto-berici | Colli Berici km12 => PDO-IT-A0450 Colli Berici 离4 半径14 26镇
+  it-friuli | Friuli-Venezia Giulia km50 => PDO-IT-02176 Friuli / Friuli Venezia Giulia / Furlani 离9 半径37 156镇
+  it-friuli-orientali | Friuli Colli Orientali km18 => PDO-IT-A0953 Friuli Colli Orientali 离6 半径13 19镇
+  it-friuli-collio | Collio Goriziano / Collio km11 => PDO-IT-A0908 Collio Goriziano / Collio 离5 半径6 8镇
+  it-friuli-carso | Carso / Kras km12 => PDO-IT-A0910 Carso / Carso - Kras 离5 半径10 12镇
+  it-friuli-grave | Friuli Grave km28 => PDO-IT-A0954 Friuli Grave 离8 半径30 93镇
+  it-liguria-dolceacqua | Rossese di Dolceacqua km7 => PDO-IT-A0358 Rossese di Dolceacqua / Dolceacqua 离4 半径9 14镇
+  it-liguria-pornassio | Pornassio / Ormeasco di Pornassio km8 => PDO-IT-A0356 Pornassio / Ormeasco di Pornassio 离2 半径10 13镇
+  it-emilia-sorbara | Lambrusco di Sorbara km9 => PDO-IT-A0332 Lambrusco di Sorbara 离5 半径15 11镇
+  it-emilia-grasparossa | Lambrusco Grasparossa di Castelvetro km9 => PDO-IT-A0337 Lambrusco Grasparossa di Castelvetro 离6 半径15 14镇
+  it-emilia-salamino | Lambrusco Salamino di Santa Croce km11 => PDO-IT-A0342 Lambrusco Salamino di Santa Croce 离11 半径17 13镇
+  it-emilia-reggiano | Reggiano km18 => PDO-IT-A0351 Reggiano 离1 半径22 35镇
+? it-emilia-gutturnio | Gutturnio km16 => PDO-IT-A0327 Gutturnio 离22 半径17 17镇
+  it-emilia-bolognesi | Colli Bolognesi km16 => PDO-IT-A0289 Colli Bolognesi 离8 半径17 11镇
+  it-toscana-chianti | Chianti km50 => PDO-IT-A1228 Chianti 离17 半径49 91镇
+  it-toscana-cc | Chianti Classico km20 => PDO-IT-A1235 Chianti Classico 离5 半径48 76镇
+  it-toscana-brunello | Brunello di Montalcino km9 => PDO-IT-A1199 Brunello di Montalcino 离3 半径10 1镇
+  it-toscana-rosso-montalcino | Rosso di Montalcino km9 => PDO-IT-A1456 Rosso di Montalcino 离3 半径10 1镇
+  it-toscana-montepulciano | Vino Nobile di Montepulciano km9 => PDO-IT-A1308 Vino Nobile di Montepulciano 离5 半径7 1镇
+  it-toscana-rosso-montepulciano | Rosso di Montepulciano km9 => PDO-IT-A1458 Rosso di Montepulciano 离5 半径7 1镇
+  it-toscana-bolgheri | Bolgheri km9 => PDO-IT-A1348 Bolgheri 离1 半径7 1镇
+  it-toscana-sassicaia | Bolgheri Sassicaia km2 => PDO-IT-A1671 Bolgheri Sassicaia 离1 半径7 1镇
+  it-toscana-carmignano | Carmignano km6 => PDO-IT-A1220 Carmignano 离1 半径4 2镇
+  it-toscana-morellino | Morellino di Scansano km18 => PDO-IT-A1260 Morellino di Scansano 离3 半径24 7镇
+  it-toscana-montecucco | Montecucco Sangiovese km16 => PDO-IT-A1246 Montecucco Sangiovese 离1 半径16 7镇
+  it-toscana-suvereto | Suvereto km7 => PDO-IT-A1266 Suvereto 离3 半径5 1镇
+  it-toscana-cornia | Rosso della Val di Cornia km13 => PDO-IT-A1262 Val di Cornia Rosso / Rosso della Val di 离3 半径12 6镇
+  it-toscana-elba | Elba Aleatico Passito km12 => PDO-IT-A1237 Elba Aleatico Passito / Aleatico Passito 离8 半径9 7镇
+  it-toscana-maremma | Maremma Toscana km38 => PDO-IT-A1413 Maremma toscana 离11 半径38 28镇
+  it-toscana-cortona | Cortona km10 => PDO-IT-A1518 Cortona 离2 半径10 1镇
+  it-toscana-pomino | Pomino km5 => PDO-IT-A1453 Pomino 离5 半径4 框外 1镇
+  it-umbria-sagrantino | Montefalco Sagrantino km11 => PDO-IT-A0833 Montefalco Sagrantino 离10 半径10 5镇
+  it-umbria-montefalco | Montefalco Rosso km11 => PDO-IT-A0845 Montefalco 离3 半径10 5镇
+  it-umbria-torgiano | Torgiano Rosso Riserva km5 => PDO-IT-A0834 Torgiano Rosso Riserva 离2 半径3 1镇
+? it-marche-conero | Conero km10 => PDO-IT-A0428 Rosso Cònero 离9 半径10 7镇 ;; PDO-IT-A0449 Cònero 离10 半径8 6镇
+? it-marche-rosso-conero | Rosso Conero km12 => PDO-IT-A0428 Rosso Cònero 离5 半径10 7镇 ;; PDO-IT-A0449 Cònero 离7 半径8 6镇
+  it-marche-offida | Offida Rosso km14 => PDO-IT-A0477 Offida 离1 半径15 25镇
+? it-marche-piceno | Rosso Piceno km42 => PDO-IT-A0427 Rosso Piceno / Piceno 离50 半径38 137镇
+  it-marche-lacrima | Lacrima di Morro d'Alba km8 => PDO-IT-A0431 Lacrima di Morro / Lacrima di Morro d'Al 离4 半径9 6镇
+  it-marche-serrapetrona | Vernaccia di Serrapetrona km5 => PDO-IT-A0445 Vernaccia di Serrapetrona 离8 半径9 3镇
+  it-lazio-piglio | Cesanese del Piglio km9 => PDO-IT-A0680 Cesanese del Piglio / Piglio 离7 半径9 5镇
+  it-lazio-olevano | Cesanese di Olevano Romano km6 => PDO-IT-A0699 Cesanese di Olevano Romano / Olevano Rom 离4 半径4 2镇
+  it-abruzzo | Abruzzo km50 => PDO-IT-A0880 Abruzzo 离7 半径41 190镇
+  it-abruzzo-montepulciano | Montepulciano d'Abruzzo km48 => PDO-IT-A0723 Montepulciano d’Abruzzo 离13 半径40 174镇
+  it-abruzzo-tullum | Tullum / Terre Tollesi km4 => PDO-IT-A0742 Terre Tollesi / Tullum 离0 半径2 1镇
+  it-molise | Molise km32 => PDO-IT-A0575 Molise / del Molise 离4 半径37 132镇
+  it-molise-tintilia | Tintilia del Molise km28 => PDO-IT-A0677 Tintilia del Molise 离17 半径29 76镇
+  it-molise-biferno | Biferno km16 => PDO-IT-A0674 Biferno 离23 半径23 42镇
+  it-campania-taurasi | Taurasi km12 => PDO-IT-A0237 Taurasi 离2 半径9 17镇
+  it-campania-taburno | Aglianico del Taburno km11 => PDO-IT-A0277 Aglianico del Taburno 离5 半径11 13镇
+  it-campania-irpinia | Irpinia km24 => PDO-IT-A0279 Irpinia 离25 半径30 118镇
+  it-campania-sannio | Sannio km25 => PDO-IT-A0281 Sannio 离12 半径26 78镇
+  it-campania-falerno | Falerno del Massico km11 => PDO-IT-A0249 Falerno del Massico 离11 半径11 5镇
+  it-campania-vesuvio | Vesuvio / Lacryma Christi km9 => PDO-IT-A0252 Vesuvio 离1 半径8 15镇
+  it-campania-flegrei | Campi Flegrei km9 => PDO-IT-A0239 Campi Flegrei 离3 半径5 6镇
+  it-campania-cilento | Cilento km28 => PDO-IT-A0243 Cilento 离1 半径22 58镇
+  it-puglia-manduria | Primitivo di Manduria km22 => PDO-IT-A0565 Primitivo di Manduria 离10 半径18 19镇
+  it-puglia-manduria-dolce | Primitivo di Manduria Dolce Naturale km22 => PDO-IT-A0535 Primitivo di Manduria Dolce Naturale 离10 半径18 19镇
+  it-puglia-salice | Salice Salentino km14 => PDO-IT-A0567 Salice Salentino 离5 半径10 7镇
+  it-puglia-gioia | Gioia del Colle km22 => PDO-IT-A0549 Gioia del Colle 离7 半径21 15镇
+  it-puglia-brindisi | Brindisi km16 => PDO-IT-A0543 Brindisi 离8 半径12 2镇
+  it-puglia-castel | Castel del Monte km25 => PDO-IT-A0545 Castel del Monte 离14 半径23 11镇
+  it-puglia-castel-riserva | Castel del Monte Rosso Riserva km22 => PDO-IT-A0539 Castel del Monte Rosso Riserva 离15 半径22 10镇
+  it-puglia-castel-troia | Castel del Monte Nero di Troia Riserva km22 => PDO-IT-A0538 Castel del Monte Nero di Troia Riserva 离7 半径22 10镇
+  it-basilicata-vulture | Aglianico del Vulture km18 => PDO-IT-A0222 Aglianico del Vulture 离15 半径21 15镇
+  it-basilicata-vulture-sup | Aglianico del Vulture Superiore km16 => PDO-IT-A0527 Aglianico del Vulture Superiore 离15 半径21 15镇
+  it-basilicata-matera | Matera km28 => PDO-IT-A0533 Matera 离25 半径33 31镇
+  it-calabria-ciro | Cirò km13 => PDO-IT-A0610 Cirò 离2 半径8 4镇
+  it-calabria-savuto | Savuto km13 => PDO-IT-A0620 Savuto 离3 半径12 20镇
+  it-sicilia | Sicilia km125 => PDO-IT-A0801 Sicilia 离11 半径90 390镇
+  it-sicilia-doc | Sicilia DOC km120 => PDO-IT-A0801 Sicilia 离31 半径90 390镇
+  it-sicilia-etna | Etna km18 => PDO-IT-A0780 Etna 离20 半径19 20镇
+  it-sicilia-cerasuolo | Cerasuolo di Vittoria km16 => PDO-IT-A0773 Cerasuolo di Vittoria 离18 半径28 14镇
+  it-sicilia-vittoria | Vittoria km18 => PDO-IT-A0803 Vittoria 离20 半径28 14镇
+  it-sicilia-noto | Noto km14 => PDO-IT-A0790 Noto 离4 半径15 4镇
+  it-sicilia-faro | Faro km9 => PDO-IT-A0781 Faro 离4 半径8 1镇
+  it-sardegna-cannonau | Cannonau di Sardegna km55 => PDO-IT-A1099 Cannonau di Sardegna 离17 半径43 75镇
+  it-sardegna-sulcis | Carignano del Sulcis km20 => PDO-IT-A1172 Carignano del Sulcis 离9 半径19 17镇
+  it-sardegna-monica | Monica di Sardegna km70 => PDO-IT-A1158 Monica di Sardegna 离96 半径88 377镇
+  it-sardegna-mandrolisai | Mandrolisai km11 => PDO-IT-A1171 Mandrolisai 离5 半径11 7镇
+
+## es 107 对上名字的 84
+  es-rioja | Rioja km50 => PDO-ES-A0117 Rioja 离11 半径34 141镇
+  es-navarra | Navarra km38 => PDO-ES-A0127 Navarra 离7 半径39 129镇
+  es-navarra-irache | Prado de Irache km2 => PDO-ES-A0182 Prado de Irache 离1 半径2 1镇
+  es-navarra-otazu | Pago de Otazu km2 => PDO-ES-A0184 Pago de Otazu 离4 半径5 2镇
+  es-navarra-arinzano | Pago de Arínzano km2 => PDO-ES-A0183 Pago de Arínzano 离2 半径3 1镇
+  es-aragon-borja | Campo de Borja km18 => PDO-ES-A0180 Campo de Borja 离3 半径14 18镇
+  es-aragon-carinena | Cariñena km20 => PDO-ES-A0043 Cariñena 离6 半径16 14镇
+  es-aragon-calatayud | Calatayud km25 => PDO-ES-A0247 Calatayud 离9 半径24 46镇
+  es-aragon-somontano | Somontano km20 => PDO-ES-A0534 Somontano 离10 半径26 43镇
+  es-catalunya | Catalunya km85 => PDO-ES-A1549 Cataluña / Catalunya 离8 半径65 424镇
+  es-catalunya-priorat | Priorat (Priorato) km11 => PDO-ES-A1560 Priorat / Priorato 离3 半径8 11镇
+  es-catalunya-montsant | Montsant km14 => PDO-ES-A1550 Montsant 离5 半径14 17镇
+  es-catalunya-penedes | Penedès km18 => PDO-ES-A1551 Penedès 离3 半径22 61镇
+  es-catalunya-do | Catalunya DO km85 => PDO-ES-A1549 Cataluña / Catalunya 离18 半径65 424镇
+  es-catalunya-terra-alta | Terra Alta km14 => PDO-ES-A1556 Terra Alta 离6 半径15 12镇
+  es-catalunya-tarragona | Tarragona km20 => PDO-ES-A1555 Tarragona 离15 半径25 74镇
+  es-catalunya-conca | Conca de Barberà km13 => PDO-ES-A1422 Conca de Barberà 离4 半径12 15镇
+  es-catalunya-segre | Costers del Segre km35 => PDO-ES-A1523 Costers del Segre 离31 半径33 65镇
+  es-catalunya-emporda | Empordà km22 => PDO-ES-A1548 Empordà 离15 半径20 55镇
+  es-catalunya-bages | Pla de Bages km14 => PDO-ES-A1557 Pla de Bages 离11 半径19 27镇
+  es-catalunya-alella | Alella km7 => PDO-ES-A1423 Alella 离10 半径11 31镇
+  es-cyl-ribera | Ribera del Duero km50 => PDO-ES-A0626 Ribera del Duero 离4 半径31 81镇
+  es-cyl-toro | Toro km18 => PDO-ES-A0886 Toro 离9 半径16 15镇
+  es-cyl-cigales | Cigales km13 => PDO-ES-A0622 Cigales 离2 半径16 13镇
+  es-cyl-bierzo | Bierzo km17 => PDO-ES-A0615 Bierzo 离10 半径27 31镇
+  es-cyl-leon | León (Tierra de León) km28 => PDO-ES-A0882 León 离4 半径34 88镇
+  es-cyl-arlanza | Arlanza km22 => PDO-ES-A0613 Arlanza 离31 半径26 53镇
+  es-cyl-arribes | Arribes km28 => PDO-ES-A0614 Arribes 离9 半径24 34镇
+  es-cyl-zamora | Tierra del Vino de Zamora km20 => PDO-ES-A0634 Tierra del Vino de Zamora 离14 半径24 56镇
+  es-cyl-cebreros | Cebreros km20 => PDO-ES-02348 Cebreros 离20 半径23 35镇
+  es-cyl-salamanca | Sierra de Salamanca km12 => PDO-ES-A0631 Sierra de Salamanca 离7 半径13 26镇
+  es-cyl-valtiendas | Valtiendas km9 => PDO-ES-A0747 Valtiendas 离5 半径12 16镇
+  es-cyl-benavente | Valles de Benavente km18 => PDO-ES-A0646 Valles de Benavente 离11 半径23 61镇
+  es-cyl-rueda | Rueda km17 => PDO-ES-A0889 Rueda 离16 半径31 68镇
+  es-galicia-sacra | Ribeira Sacra km24 => PDO-ES-A1128 Ribeira Sacra 离1 半径28 20镇
+? es-galicia-valdeorras | Valdeorras km14 => PDO-ES-A1132 Valdeorras 离683 半径45 框外 104镇
+  es-galicia-monterrei | Monterrei km11 => PDO-ES-A1114 Monterrei 离4 半径15 6镇
+  es-galicia-ribeiro | Ribeiro km12 => PDO-ES-A1123 Ribeiro 离9 半径13 14镇
+  es-galicia-rias | Rías Baixas km25 => PDO-ES-A1119 Rías Baixas 离25 半径27 34镇
+  es-asturias-cangas | Cangas (Asturias) km18 => PDO-ES-A0119 Cangas 离7 半径28 8镇
+  es-vasco-txakoli | Bizkaiko Txakolina (Euskadi) km25 => PDO-ES-A0746 Bizkaiko Txakolina / Chacolí de Bizkaia  离21 半径27 112镇
+  es-clm-mancha | La Mancha km85 => PDO-ES-A0045 La Mancha 离14 半径91 190镇
+  es-clm-valdepenas | Valdepeñas km24 => PDO-ES-A0051 Valdepeñas 离10 半径28 10镇
+  es-clm-manchuela | Manchuela km35 => PDO-ES-A0046 Manchuela 离6 半径41 70镇
+  es-clm-mentrida | Méntrida km30 => PDO-ES-A0047 Méntrida 离26 半径32 68镇
+  es-clm-almansa | Almansa km18 => PDO-ES-A0044 Almansa 离26 半径25 8镇
+  es-clm-ucles | Uclés km22 => PDO-ES-A0050 Uclés 离7 半径28 24镇
+? es-clm-jucar | Ribera del Júcar km18 => PDO-ES-A0049 Ribera del Júcar 离21 半径11 框外 7镇
+  es-clm-mondejar | Mondéjar km14 => PDO-ES-A0048 Mondéjar 离15 半径18 21镇
+  es-clm-valdepusa | Dominio de Valdepusa km2 => PDO-ES-A0052 Dominio de Valdepusa 离3 半径5 1镇
+  es-clm-elez | Finca Élez km2 => PDO-ES-A0053 Finca Élez 离5 半径13 1镇
+  es-clm-carrizal | Dehesa del Carrizal km2 => PDO-ES-A0054 Dehesa del Carrizal 离14 半径14 1镇
+  es-clm-guardia | Campo de la Guardia km2 => PDO-ES-A0055 Campo de La Guardia 离5 半径8 1镇
+  es-clm-florentino | Pago Florentino km2 => PDO-ES-A0057 Pago Florentino 离12 半径11 1镇
+  es-clm-blanco | Casa del Blanco km2 => PDO-ES-A0060 Casa del Blanco 离3 半径12 1镇
+  es-clm-vallegarcia | Vallegarcía km2 => PDO-ES-02085 Vallegarcía 离12 半径14 1镇
+  es-clm-vicario | El Vicario km2 => PDO-ES-N1634 El Vicario 离5 半径10 1镇
+  es-madrid | Vinos de Madrid km45 => PDO-ES-A1525 Vinos de Madrid 离6 半径33 71镇
+  es-extremadura-guadiana | Ribera del Guadiana km60 => PDO-ES-A1295 Ribera del Guadiana 离26 半径69 121镇
+  es-murcia-jumilla | Jumilla km32 => PDO-ES-A0109 Jumilla 离15 半径28 7镇
+  es-murcia-yecla | Yecla km14 => PDO-ES-A0606 Yecla 离3 半径14 1镇
+  es-murcia-bullas | Bullas km20 => PDO-ES-A0536 Bullas 离13 半径42 11镇
+  es-valencia-utiel | Utiel-Requena km25 => PDO-ES-A0874 Utiel-Requena 离10 半径24 9镇
+  es-valencia-do | Valencia km45 => PDO-ES-A0872 Valencia 离46 半径54 131镇
+  es-valencia-alicante | Alicante km32 => PDO-ES-A1526 Alicante 离17 半径44 100镇
+  es-valencia-terrerazo | El Terrerazo km2 => PDO-ES-A0940 El Terrerazo 离5 半径9 1镇
+  es-valencia-balagueses | Los Balagueses km2 => PDO-ES-A0941 Los Balagueses 离10 半径16 1镇
+  es-valencia-chozas | Chozas Carrascal km2 => PDO-ES-N1637 Chozas Carrascal 离13 半径16 1镇
+  es-valencia-vera | Vera de Estenas km2 => PDO-ES-N1665 Vera de Estenas 离6 半径9 1镇
+? es-andalucia-malaga | Sierras de Málaga km28 => PDO-ES-A1480 Sierras de Málaga 离50 半径40 67镇
+  es-andalucia-granada | Granada km40 => PDO-ES-A1475 Granada 离12 半径63 168镇
+  es-baleares-binissalem | Binissalem km11 => PDO-ES-A1056 Binissalem 离3 半径7 5镇
+  es-baleares-llevant | Pla i Llevant km18 => PDO-ES-A1038 Pla i Llevant 离9 半径25 19镇
+  es-canarias | Islas Canarias km190 => PDO-ES-A1511 Islas Canarias 离33 半径49 88镇
+  es-canarias-tacoronte | Tacoronte-Acentejo km12 => PDO-ES-A0115 Tacoronte-Acentejo 离9 半径12 9镇
+  es-canarias-orotava | Valle de la Orotava km7 => PDO-ES-A1040 Valle de la Orotava 离8 半径9 3镇
+  es-canarias-ycoden | Ycoden-Daute-Isora km14 => PDO-ES-A0114 Ycoden-Daute-Isora 离8 半径12 9镇
+  es-canarias-guimar | Valle de Güímar km9 => PDO-ES-A0980 Valle de Güímar 离2 半径8 3镇
+  es-canarias-abona | Abona km16 => PDO-ES-A0975 Abona 离11 半径15 7镇
+? es-canarias-lapalma | La Palma km18 => PDO-ES-A0510 La Palma 离22 半径15 14镇
+  es-canarias-lanzarote | Lanzarote km18 => PDO-ES-A0113 Lanzarote 离4 半径16 7镇
+  es-canarias-gran | Gran Canaria km18 => PDO-ES-A0112 Gran Canaria 离13 半径22 21镇
+  es-canarias-hierro | El Hierro km9 => PDO-ES-A1250 El Hierro 离1 半径9 3镇
+  es-canarias-gomera | La Gomera km9 => PDO-ES-A0111 La Gomera 离8 半径11 6镇
+
+## pt 33 对上名字的 16
+  pt-douro | Douro km40 => PDO-PT-A1539 Douro 离19 半径29 135镇
+? pt-porto | Porto km40 => PDO-PT-A1540 Porto / Port / vinho do Porto / Port Win 离38 半径29 135镇
+  pt-dao | Dão km35 => PDO-PT-A1534 Dão 离18 半径35 196镇
+  pt-bairrada | Bairrada km18 => PDO-PT-A1537 Bairrada 离5 半径19 49镇
+  pt-minho | Vinho Verde km45 => PDO-PT-A1545 Vinho Verde 离37 半径52 804镇
+  pt-trasosmontes | Trás-os-Montes km40 => PDO-PT-A1466 Trás-os-Montes 离37 半径34 130镇
+  pt-tavora | Távora-Varosa km14 => PDO-PT-A1541 Távora-Varosa 离4 半径12 39镇
+? pt-beira | Beira Interior km45 => PDO-PT-A1546 Beira Interior 离67 半径51 200镇
+  pt-lisboa-alenquer | Alenquer km11 => PDO-PT-A1468 Alenquer 离5 半径10 11镇
+  pt-lisboa-torres | Torres Vedras km13 => PDO-PT-A1465 Torres Vedras 离2 半径13 19镇
+  pt-lisboa-obidos | Óbidos km12 => PDO-PT-A1469 Óbidos 离9 半径12 18镇
+  pt-lisboa-arruda | Arruda km8 => PDO-PT-A1471 Arruda 离1 半径7 7镇
+  pt-lisboa-colares | Colares km4 => PDO-PT-A1461 Colares 离6 半径8 3镇
+  pt-setubal-palmela | Palmela km16 => PDO-PT-A1460 Palmela 离8 半径19 15镇
+  pt-alentejo | Alentejo km80 => PDO-PT-A1542 Alentejo 离27 半径54 85镇
+  pt-madeira | Madeira km20 => PDO-PT-A0038 Madeira / Vinho da Madeira / Madère / Vi 离12 半径16 53镇
+
+## de 21 对上名字的 13
+  de-ahr | Ahr km14 => PDO-DE-A0867 Ahr 离3 半径7 7镇
+? de-baden | Baden km90 => PDO-DE-A1264 Baden 离79 半径65 400镇
+  de-wurttemberg | Württemberg km45 => PDO-DE-A1276 Württemberg 离18 半径59 375镇
+  de-pfalz | Pfalz km40 => PDO-DE-A1272 Pfalz 离2 半径23 142镇
+  de-rheinhessen | Rheinhessen km30 => PDO-DE-A1274 Rheinhessen 离8 半径21 133镇
+? de-rheingau | Rheingau km18 => PDO-DE-A1273 Rheingau 离24 半径14 11镇
+  de-nahe | Nahe km22 => PDO-DE-A1271 Nahe 离9 半径16 91镇
+  de-franken | Franken km50 => PDO-DE-A1267 Franken 离10 半径35 141镇
+  de-mosel | Mosel km60 => PDO-DE-A1270 Mosel 离10 半径23 131镇
+  de-mittelrhein | Mittelrhein km35 => PDO-DE-A1269 Mittelrhein 离19 半径17 51镇
+? de-bergstrasse | Hessische Bergstraße km10 => PDO-DE-A1268 Hessische Bergstraße 离15 半径10 10镇
+  de-saale | Saale-Unstrut km22 => PDO-DE-A1275 Saale-Unstrut 离17 半径32 51镇
+  de-sachsen | Sachsen km22 => PDO-DE-A1277 Sachsen 离8 半径33 55镇
+
+## at 15 对上名字的 13
+  at-burgenland | Burgenland km60 => PDO-AT-A0207 Burgenland 离4 半径36 172镇
+  at-burgenland-mittel | Mittelburgenland km11 => PDO-AT-A0214 Mittelburgenland 离10 半径15 28镇
+  at-burgenland-eisenberg | Eisenberg km16 => PDO-AT-A0215 Eisenberg 离13 半径22 72镇
+  at-burgenland-leitha | Leithaberg km16 => PDO-AT-A0216 Leithaberg 离8 半径14 28镇
+  at-burgenland-neusiedl | Neusiedlersee km20 => PDO-AT-A0219 Neusiedlersee 离2 半径18 28镇
+  at-carnuntum | Carnuntum km15 => PDO-AT-A0217 Carnuntum 离3 半径15 33镇
+  at-thermen | Thermenregion km16 => PDO-AT-A0229 Thermenregion 离23 半径32 130镇
+  at-weinviertel | Weinviertel km45 => PDO-AT-A0206 Weinviertel 离25 半径40 143镇
+  at-wagram | Wagram km18 => PDO-AT-A0233 Wagram 离12 半径16 23镇
+  at-kamptal | Kamptal km11 => PDO-AT-A0209 Kamptal 离3 半径8 6镇
+  at-kremstal | Kremstal km11 => PDO-AT-A0208 Kremstal 离0 半径7 8镇
+  at-wien | Wien km11 => PDO-AT-A0235 Wien 离0 半径11 1镇
+  at-steiermark | Steiermark km50 => PDO-AT-A0225 Steiermark 离75 半径72 286镇
+
+## gr 28 对上名字的 17
+  gr-macedonia-naoussa | Νάουσα / Naoussa km12 => PDO-GR-A1610 Νάουσα 离3 半径11 12镇
+  gr-macedonia-amyndeon | Αμύνταιο / Amyndeon km12 => PDO-GR-A1395 Αμύνταιο 离2 半径10 16镇
+  gr-macedonia-goumenissa | Γουμένισσα / Goumenissa km10 => PDO-GR-A1251 Γουμένισσα 离7 半径11 6镇
+  gr-macedonia-meliton | Πλαγιές Μελίτωνα / Slopes of Meliton km8 => PDO-GR-A1096 Πλαγιές Μελίτωνα 离5 半径6 1镇
+  gr-thessaly-rapsani | Ραψάνη / Rapsani km8 => PDO-GR-A0116 Ραψάνη 离3 半径6 3镇
+? gr-thessaly-messenikola | Μεσενικόλα / Messenikola km12 => PDO-GR-A1253 Μεσενικόλα 离13 半径4 框外 3镇
+  gr-peloponnese-nemea | Νεμέα / Nemea km14 => PDO-GR-A1573 Νεμέα 离8 半径11 17镇
+  gr-peloponnese-mavrodaphne | Μαυροδάφνη Πατρών / Mavrodaphne of Patras km18 => PDO-GR-A1048 Μαυροδάφνη Πατρών 离12 半径14 54镇
+  gr-crete-peza | Πεζά / Peza km7 => PDO-GR-A1401 Πεζά 离2 半径6 15镇
+  gr-crete-archanes | Αρχάνες / Archanes km6 => PDO-GR-A1340 Αρχάνες 离3 半径6 7镇
+  gr-crete-dafnes | Δαφνές / Dafnes km6 => PDO-GR-A1390 Δαφνές 离9 半径9 20镇
+  gr-crete-sitia | Σητεία / Sitia km16 => PDO-GR-A1613 Σητεία 离8 半径10 18镇
+  gr-crete-candia | Χάνδακας / Handakas-Candia km16 => PDO-GR-A1615 Χάνδακας - Candia 离19 半径18 84镇
+  gr-aegean-paros | Πάρος / Paros km10 => PDO-GR-A1570 Πάρος 离4 半径9 8镇
+  gr-aegean-rhodes | Ρόδος / Rhodes km28 => PDO-GR-A1612 Ρόδος 离9 半径12 13镇
+  gr-aegean-lemnos | Λήμνος / Lemnos km16 => PDO-GR-A1614 Λήμνος 离2 半径12 32镇
+  gr-aegean-santorini | Σαντορίνη / Santorini km8 => PDO-GR-A1065 Σαντορίνη 离2 半径5 14镇
+
+## hu 13 对上名字的 12
+? hu-villany | Villány km16 => PDO-HU-A1381 Villány / Villányi 离13 半径9 17镇
+  hu-szekszard | Szekszárd km14 => PDO-HU-A1349 Szekszárd / Szekszárdi 离7 半径14 15镇
+  hu-eger | Eger km16 => PDO-HU-A1328 Eger / Egri 离2 半径13 19镇
+  hu-sopron | Sopron km14 => PDO-HU-A1504 Sopron / Soproni 离15 半径13 18镇
+  hu-balatonboglar | Balatonboglár km22 => PDO-HU-A1378 Balatonboglár / Balatonboglári 离14 半径20 42镇
+  hu-tolna | Tolna km22 => PDO-HU-A1353 Tolna / Tolnai 离24 半径26 54镇
+  hu-pecs | Pécs km16 => PDO-HU-A1385 Pécs 离10 半径16 33镇
+  hu-hajos | Hajós–Baja km18 => PDO-HU-A1388 Hajós-Baja 离19 半径19 17镇
+  hu-kunsag | Kunság km45 => PDO-HU-A1332 Kunság / Kunsági 离32 半径51 111镇
+? hu-csongrad | Csongrád km25 => PDO-HU-A1383 Csongrád / Csongrádi 离37 半径25 19镇
+? hu-matra | Mátra km20 => PDO-HU-A1368 Mátra / Mátrai 离29 半径23 36镇
+  hu-bukk | Bükk km18 => PDO-HU-A1500 Bükk / Bükki 离8 半径18 24镇
+
+## ro 20 对上名字的 13
+? ro-muntenia-dealumare | Dealu Mare km28 => PDO-RO-A1062 Dealu Mare 离16 半径16 18镇 ;; PDO-RO-A1067 Dealu Mare 离16 半径16 18镇 ;; PDO-RO-A1079 Dealu Mare 离15 半径17 20镇 ;; PDO-RO-A1336 Dealu Mare 离16 半径16 18镇
+  ro-muntenia-stefanesti | Ștefănești km14 => PDO-RO-A1309 Ştefăneşti 离9 半径11 6镇
+  ro-oltenia-dragasani | Drăgășani km18 => PDO-RO-A0286 Drăgăşani 离6 半径12 11镇
+  ro-oltenia-samburesti | Sâmburești km10 => PDO-RO-A0282 Sâmbureşti 离4 半径5 2镇
+  ro-oltenia-segarcea | Segarcea km14 => PDO-RO-A1214 Segarcea 离4 半径8 3镇
+  ro-oltenia-mehedinti | Mehedinți km22 => PDO-RO-A1072 Mehedinţi 离11 半径21 20镇
+  ro-moldova-nicoresti | Nicorești km10 => PDO-RO-A0133 Nicoreşti 离13 半径12 8镇
+? ro-moldova-vrancea | Vrancea (Cotești, Odobești, Panciu) km25 => PDO-RO-A1093 Panciu 离35 半径12 框外 6镇 ;; PDO-RO-A1193 Panciu 离35 半径12 框外 6镇 ;; PDO-RO-A1577 Coteşti 离10 半径13 13镇 ;; PDO-RO-A1584 Panciu 离36 半径14 框外 9镇 ;; PDO-RO-A1586 Odobeşti 离17 半径8 框外 4镇
+  ro-moldova-iasi | Iași km20 => PDO-RO-A0139 Iaşi 离8 半径15 13镇
+? ro-dobrogea-murfatlar | Murfatlar km14 => PDO-RO-A0030 Murfatlar 离16 半径20 14镇 ;; PDO-RO-A0624 Murfatlar 离16 半径20 14镇
+? ro-banat | Banat km55 => PDO-RO-A0028 Banat 离49 半径17 7镇
+  ro-banat-recas | Recaș km14 => PDO-RO-A0027 Recaş 离1 半径9 1镇
+  ro-crisana-minis | Miniș km14 => PDO-RO-A0029 Miniş 离15 半径17 9镇
+
+## bg 11 对上名字的 7
+  bg-danube-suhindol | Сухиндол / Suhindol km10 => PDO-BG-A1018 Сухиндол 离12 半径16 2镇
+  bg-black-sea | Черноморски район km70 => PDO-BG-A1392 Черноморски район 离68 半径77 47镇
+  bg-thrace-asenovgrad | Асеновград / Asenovgrad km12 => PDO-BG-A0877 Асеновград 离16 半径21 3镇
+  bg-thrace-sakar | Сакар / Sakar km22 => PDO-BG-A0013 Сакар 离15 半径15 1镇
+  bg-thrace-sliven | Сливен / Sliven km20 => PDO-BG-A1190 Сливен 离8 半径33 4镇
+  bg-struma | Долината на Струма km28 => PDO-BG-A1473 Долината на Струма 离45 半径55 22镇
+? bg-struma-melnik | Мелник / Melnik km8 => PDO-BG-A1472 Мелник 离24 半径14 1镇
+
+## si 11 对上名字的 7
+  si-primorska-brda | Goriška Brda km9 => PDO-SI-A0270 Goriška Brda 离13 半径11 2镇
+  si-primorska-vipava | Vipavska dolina km18 => PDO-SI-A0448 Vipavska dolina 离9 半径20 9镇
+  si-primorska-kras | Kras km14 => PDO-SI-A0616 Kras 离9 半径11 3镇
+  si-primorska-istra | Slovenska Istra km13 => PDO-SI-A0609 Slovenska Istra 离6 半径16 10镇
+  si-posavje-dolenjska | Dolenjska km20 => PDO-SI-A0871 Dolenjska 离11 半径29 22镇
+  si-posavje-bela | Bela krajina km14 => PDO-SI-A0878 Bela krajina 离12 半径14 3镇
+  si-posavje-bizeljsko | Bizeljsko–Sremič km14 => PDO-SI-A0772 Bizeljsko Sremič 离16 半径19 7镇
+
+## hr 14 对上名字的 5
+  hr-dalmatia-peljesac-dingac | Dingač km3 => PDO-HR-A1649 Dingač 离11 半径6 1镇
+  hr-plesivica | Plešivica km15 => PDO-HR-A1654 Plešivica 离7 半径19 11镇
+  hr-zagorje | Zagorje–Međimurje km30 => PDO-HR-A1662 Zagorje – Međimurje 离25 半径33 94镇
+  hr-slavonia | Slavonija km45 => PDO-HR-A1660 Slavonija 离13 半径50 73镇
+  hr-podunavlje | Hrvatsko Podunavlje km35 => PDO-HR-A1655 Hrvatsko Podunavlje 离40 半径41 60镇
+
+## cz 7 对上名字的 6
+  cz-morava | Morava km60 => PDO-CZ-A0899 Morava 离6 半径37 301镇
+  cz-morava-pavlovice | Velkopavlovická km16 => PDO-CZ-A0896 Velkopavlovická 离17 半径18 70镇
+  cz-morava-slovacko | Slovácká km25 => PDO-CZ-A0890 Slovácká 离9 半径22 117镇
+  cz-morava-znojmo | Znojemská km25 => PDO-CZ-A0892 Znojemská 离17 半径19 89镇
+  cz-morava-mikulov | Mikulovská km15 => PDO-CZ-A0897 Mikulovská 离6 半径13 30镇
+  cz-cechy | Čechy km50 => PDO-CZ-A0888 Čechy 离18 半径22 67镇
+
+## sk 6 对上名字的 5
+  sk-male-karpaty | Malokarpatská km28 => PDO-SK-A1360 Malokarpatská / Malokarpatské / Malokarp 离23 半径29 143镇
+  sk-juzne | Južnoslovenská km45 => PDO-SK-A1356 Južnoslovenská / Južnoslovenské / Južnos 离30 半径31 120镇
+  sk-nitra | Nitrianska km28 => PDO-SK-A1357 Nitrianska / Nitrianske / Nitriansky 离19 半径32 192镇
+  sk-stred | Stredoslovenská km35 => PDO-SK-A1355 Stredoslovenská / Stredoslovenský / Stre 离11 半径25 133镇
+? sk-vychod | Východoslovenská km30 => PDO-SK-A1354 Východoslovenská / Východoslovenský / Vý 离33 半径22 99镇
+
+## cy 6 对上名字的 5
+  cy-commandaria | Κουμανδαρία / Commandaria km10 => PDO-CY-A1622 Κουμανδαρία 离4 半径7 14镇
+? cy-krasochoria | Κρασοχώρια Λεμεσού / Krasochoria Lemesou km11 => PDO-CY-A1623 Κρασοχώρια Λεμεσού - Αφάμης 离2 半径4 4镇 ;; PDO-CY-A1624 Κρασοχώρια Λεμεσού - Λαόνα 离2 半径3 3镇 ;; PDO-CY-A1628 Κρασοχώρια Λεμεσού 离3 半径9 22镇
+  cy-pitsilia | Πιτσιλιά / Pitsilia km12 => PDO-CY-A1627 Πιτσιλιά 离5 半径11 32镇
+  cy-vouni | Βουνί Παναγιάς–Αμπελίτης / Vouni Panayia–Ampelitis km9 => PDO-CY-A1625 Βουνί Παναγιάς – Αμπελίτης 离1 半径5 4镇
+  cy-laona | Λαόνα Ακάμα / Laona Akamas km10 => PDO-CY-A1626 Λαόνα Ακάμα 离7 半径6 6镇
+
+## lu 1 对上名字的 0
+
+## mt 1 对上名字的 1
+  mt | Malta km18 => PDO-MT-A1630 Malta 离7 半径9 54镇
+
+## gb 4 对上名字的 0
+
+## 名字没对上的
+fr | 法国 | France | 级 1 | 国家
+fr-bordeaux-libournais | 利布尔讷（右岸） | Libournais | 级 3 | 大区
+fr-bordeaux-blaye | 布莱 | Blaye Côtes de Bordeaux | 级 4 | AOC
+fr-bordeaux-cadillac | 卡迪亚克 | Cadillac Côtes de Bordeaux | 级 4 | AOC
+fr-bordeaux-castillon | 卡斯蒂永 | Castillon Côtes de Bordeaux | 级 4 | AOC
+fr-bordeaux-francs | 弗朗 | Francs Côtes de Bordeaux | 级 4 | AOC
+fr-bordeaux-sainte-foy | 圣富瓦 | Sainte-Foy Côtes de Bordeaux | 级 4 | AOC
+fr-bourgogne-yonne | 约讷（欧塞尔一带） | Grand Auxerrois (Yonne) | 级 3 | 大区
+fr-bourgogne-epineuil | 埃皮讷伊 | Bourgogne Épineuil | 级 4 | AOC
+fr-bourgogne-nuits | 夜丘 | Côte de Nuits | 级 3 | 大区
+fr-bourgogne-hautes-nuits | 上夜丘 | Bourgogne Hautes-Côtes de Nuits | 级 3 | AOC
+fr-bourgogne-hautes-beaune | 上伯恩丘 | Bourgogne Hautes-Côtes de Beaune | 级 3 | AOC
+fr-bourgogne-chalonnaise | 夏隆内丘 | Côte Chalonnaise | 级 3 | 大区
+fr-beaujolais-villages | 博若莱村庄 | Beaujolais-Villages | 级 3 | AOC
+fr-beaujolais-crus | 博若莱特级村 | Crus du Beaujolais | 级 3 | AOC
+fr-rhone | 罗讷河谷 | Vallée du Rhône | 级 2 | 大区
+fr-rhone-nord | 北罗讷 | Rhône septentrional | 级 3 | 大区
+fr-rhone-sud | 南罗讷 | Rhône méridional | 级 3 | 大区
+fr-rhone-laudun | 洛丹 | Laudun | 级 4 | AOC
+fr-rhone-uzes | 于泽斯公国 | Duché d'Uzès | 级 4 | AOC
+fr-languedoc-paysdoc | 奥克地区餐酒 | Pays d'Oc | 级 3 | IGP
+fr-languedoc-pezenas | 佩泽纳斯 | Languedoc Pézenas | 级 4 | AOC（指定村镇）
+fr-languedoc-gres-montpellier | 蒙彼利埃砂岩 | Grès de Montpellier | 级 4 | AOC
+fr-languedoc-montpeyroux | 蒙佩鲁 | Montpeyroux | 级 4 | AOC（指定村镇）
+fr-languedoc-pic-saint-loup | 圣卢峰 | Pic Saint-Loup | 级 3 | AOC
+fr-roussillon | 鲁西永 | Roussillon | 级 2 | 大区
+fr-provence | 普罗旺斯 | Provence | 级 2 | 大区
+fr-corse-calvi | 卡尔维 | Corse Calvi | 级 4 | AOC（指定村镇）
+fr-corse-sartene | 萨尔泰讷 | Corse Sartène | 级 4 | AOC（指定村镇）
+fr-corse-figari | 菲加里 | Corse Figari | 级 4 | AOC（指定村镇）
+fr-corse-porto-vecchio | 韦基奥港 | Corse Porto-Vecchio | 级 4 | AOC（指定村镇）
+fr-corse-cap-corse | 科西嘉角丘 | Corse Coteaux du Cap Corse | 级 4 | AOC（指定村镇）
+fr-sudouest | 西南产区 | Sud-Ouest | 级 2 | 大区
+fr-sudouest-correze | 科雷兹 | Corrèze | 级 3 | AOC
+fr-loire | 卢瓦尔河谷 | Vallée de la Loire | 级 2 | 大区
+fr-loire-nantais | 南特一带 | Pays Nantais | 级 3 | 大区
+fr-loire-anjou-saumur | 安茹-索米尔 | Anjou-Saumur | 级 3 | 大区
+fr-loire-centre | 中央产区 | Centre-Loire | 级 3 | 大区
+fr-alsace-pinot | 阿尔萨斯黑皮诺 | Alsace Pinot Noir | 级 3 | AOC
+fr-alsace-ottrott | 奥特罗特 | Alsace Ottrott (Rouge d'Ottrott) | 级 4 | AOC（指定村镇）
+fr-alsace-gc | 阿尔萨斯特级园（红） | Alsace Grand Cru (Hengst, Kirchberg de Barr, Vorbourg) | 级 3 | AOC（特级园）
+fr-champagne-bouzy | 布济 | Bouzy Rouge | 级 4 | AOC（指定村镇）
+fr-jura | 汝拉 | Jura | 级 2 | 大区
+fr-savoie | 萨瓦 | Savoie et Bugey | 级 2 | 大区
+fr-savoie-arbin | 阿尔班 | Vin de Savoie Arbin | 级 4 | AOC（指定村镇）
+fr-auvergne | 奥弗涅 | Auvergne | 级 2 | 大区
+fr-lorraine | 洛林 | Lorraine | 级 2 | 大区
+it | 意大利 | Italia | 级 1 | 国家
+it-piemonte-barolo-lamorra | 拉莫拉 | La Morra | 级 4 | DOCG（村）
+it-piemonte-barolo-castiglione | 卡斯蒂廖内-法列托 | Castiglione Falletto | 级 4 | DOCG（村）
+it-piemonte-barolo-serralunga | 塞拉伦加-阿尔巴 | Serralunga d'Alba | 级 4 | DOCG（村）
+it-piemonte-barolo-monforte | 蒙福特-阿尔巴 | Monforte d'Alba | 级 4 | DOCG（村）
+it-piemonte-barolo-novello | 诺韦洛 | Novello | 级 4 | DOCG（村）
+it-piemonte-barbaresco-neive | 内韦 | Neive | 级 4 | DOCG（村）
+it-piemonte-barbaresco-treiso | 特雷伊索 | Treiso | 级 4 | DOCG（村）
+it-aosta-torrette | 托雷特 | Torrette | 级 3 | DOC（小产区）
+it-aosta-donnas | 唐纳斯 | Donnas | 级 3 | DOC（小产区）
+it-aosta-enfer | 阿维耶地狱 | Enfer d'Arvier | 级 3 | DOC（小产区）
+it-lombardia | 伦巴第 | Lombardia | 级 2 | 大区
+it-trentino-aa | 特伦蒂诺-上阿迪杰 | Trentino-Alto Adige | 级 2 | 大区
+it-altoadige-maddalena | 圣玛达莱娜 | Santa Maddalena / St. Magdalener | 级 4 | DOC（小产区）
+it-veneto | 威尼托 | Veneto | 级 2 | 大区
+it-liguria | 利古里亚 | Liguria | 级 2 | 大区
+it-emilia-romagna | 艾米利亚-罗马涅 | Emilia-Romagna | 级 2 | 大区
+it-emilia-lambrusco | 蓝布鲁斯科 | Lambrusco | 级 3 | DOC（微泡红）
+it-romagna-sangiovese | 罗马涅桑娇维塞 | Romagna Sangiovese | 级 3 | DOC
+it-toscana | 托斯卡纳 | Toscana | 级 2 | 大区
+it-toscana-igt | 托斯卡纳 IGT（超级托斯卡纳） | Toscana IGT | 级 3 | IGT
+it-toscana-chianti-rufina | 基安蒂-鲁菲娜 | Chianti Rufina | 级 4 | DOCG（小产区）
+it-toscana-chianti-senesi | 基安蒂-锡耶纳丘 | Chianti Colli Senesi | 级 4 | DOCG（小产区）
+it-toscana-chianti-pisane | 基安蒂-比萨丘 | Chianti Colline Pisane | 级 4 | DOCG（小产区）
+it-toscana-cc-greve | 格雷韦 | Greve in Chianti | 级 4 | DOCG（村）
+it-toscana-cc-panzano | 潘扎诺 | Panzano | 级 4 | DOCG（村）
+it-toscana-cc-radda | 拉达 | Radda in Chianti | 级 4 | DOCG（村）
+it-toscana-cc-gaiole | 加约莱 | Gaiole in Chianti | 级 4 | DOCG（村）
+it-toscana-cc-castellina | 卡斯特利纳 | Castellina in Chianti | 级 4 | DOCG（村）
+it-toscana-cc-berardenga | 卡斯特尔诺沃-贝拉登加 | Castelnuovo Berardenga | 级 4 | DOCG（村）
+it-toscana-montalcino | 蒙塔奇诺 | Montalcino | 级 3 | 大区
+it-umbria | 翁布里亚 | Umbria | 级 2 | 大区
+it-marche | 马尔凯 | Marche | 级 2 | 大区
+it-lazio | 拉齐奥 | Lazio | 级 2 | 大区
+it-abruzzo-teramane | 泰拉莫丘 | Colline Teramane Montepulciano d'Abruzzo | 级 3 | DOCG
+it-abruzzo-casauria | 卡萨乌里亚 | Casauria (Terre di Casauria) | 级 3 | DOCG
+it-campania | 坎帕尼亚 | Campania | 级 2 | 大区
+it-puglia | 普利亚 | Puglia | 级 2 | 大区
+it-puglia-salento | 萨伦托 IGT | Salento IGT | 级 3 | IGT
+it-basilicata | 巴西利卡塔 | Basilicata | 级 2 | 大区
+it-calabria | 卡拉布里亚 | Calabria | 级 2 | 大区
+it-calabria-ciro-classico | 经典奇罗 | Cirò Classico | 级 4 | DOCG
+it-sardegna | 撒丁岛 | Sardegna | 级 2 | 大区
+es | 西班牙 | España | 级 1 | 国家
+es-rioja-alta | 上里奥哈 | Rioja Alta | 级 3 | DOCa（小产区）
+es-rioja-alavesa | 里奥哈阿拉维萨 | Rioja Alavesa | 级 3 | DOCa（小产区）
+es-rioja-oriental | 东里奥哈 | Rioja Oriental (Rioja Baja) | 级 3 | DOCa（小产区）
+es-navarra-bolandin | 博兰丁园 | Pago de Bolandín | 级 3 | VP
+es-aragon | 阿拉贡 | Aragón | 级 2 | 大区
+es-aragon-ayles | 艾莱斯园 | Pago Aylés | 级 3 | VP
+es-cyl | 卡斯蒂利亚-莱昂 | Castilla y León | 级 2 | 大区
+es-cyl-abadia | 雷图埃塔修道院园 | Abadía Retuerta | 级 3 | VP
+es-cyl-vt | 卡斯蒂利亚-莱昂地区餐酒 | Vino de la Tierra de Castilla y León | 级 3 | VT（地区餐酒）
+es-galicia | 加利西亚 | Galicia | 级 2 | 大区
+es-clm | 卡斯蒂利亚-拉曼恰 | Castilla-La Mancha | 级 2 | 大区
+es-clm-guijoso | 吉霍索园 | Pago Guijoso | 级 3 | VP
+es-clm-calzadilla | 卡尔萨迪利亚园 | Pago Calzadilla | 级 3 | VP
+es-clm-jaraba | 哈拉瓦园 | Pago de La Jaraba | 级 3 | VP
+es-clm-cerrillos | 塞里约斯园 | Pago Los Cerrillos | 级 3 | VP
+es-clm-vt | 卡斯蒂利亚地区餐酒 | Vino de la Tierra de Castilla | 级 3 | VT（地区餐酒）
+es-madrid-san-martin | 圣马丁-德瓦尔德伊格莱西亚斯 | San Martín de Valdeiglesias | 级 3 | DO（小产区）
+es-extremadura | 埃斯特雷马杜拉 | Extremadura | 级 2 | 大区
+es-murcia | 穆尔西亚 | Región de Murcia | 级 2 | 大区
+es-valencia | 瓦伦西亚大区 | Comunitat Valenciana | 级 2 | 大区
+es-andalucia | 安达卢西亚 | Andalucía | 级 2 | 大区
+es-baleares | 巴利阿里群岛 | Illes Balears | 级 2 | 大区
+pt | 葡萄牙 | Portugal | 级 1 | 国家
+pt-douro-baixo | 下科尔戈 | Baixo Corgo | 级 3 | DOC（小产区）
+pt-douro-cima | 上科尔戈 | Cima Corgo | 级 3 | DOC（小产区）
+pt-douro-superior | 上杜罗 | Douro Superior | 级 3 | DOC（小产区）
+pt-lisboa | 里斯本 | Lisboa | 级 2 | 大区
+pt-tejo | 特茹 | Tejo | 级 2 | DOC
+pt-setubal | 塞图巴尔半岛 | Península de Setúbal | 级 2 | 大区
+pt-alentejo-portalegre | 波塔莱格雷 | Portalegre | 级 3 | DOC（小产区）
+pt-alentejo-borba | 博尔巴 | Borba | 级 3 | DOC（小产区）
+pt-alentejo-evora | 埃武拉 | Évora | 级 3 | DOC（小产区）
+pt-alentejo-redondo | 雷东多 | Redondo | 级 3 | DOC（小产区）
+pt-alentejo-reguengos | 雷根戈斯 | Reguengos | 级 3 | DOC（小产区）
+pt-alentejo-vidigueira | 维迪盖拉 | Vidigueira | 级 3 | DOC（小产区）
+pt-alentejo-granja | 格兰雅-阿马雷莱雅 | Granja-Amareleja | 级 3 | DOC（小产区）
+pt-alentejo-moura | 莫拉 | Moura | 级 3 | DOC（小产区）
+pt-algarve | 阿尔加维 | Algarve | 级 2 | 大区
+pt-acores | 亚速尔群岛 | Açores | 级 2 | IGP
+de | 德国 | Deutschland | 级 1 | 国家
+de-baden-kaiserstuhl | 凯撒施图尔 | Kaiserstuhl | 级 3 | Bereich
+de-baden-ortenau | 奥特瑙 | Ortenau | 级 3 | Bereich
+de-baden-breisgau | 布赖斯高 | Breisgau | 级 3 | Bereich
+de-baden-bodensee | 博登湖 | Bodensee | 级 3 | Bereich
+de-rheinhessen-ingelheim | 英格尔海姆 | Ingelheim | 级 3 | 村镇
+de-rheingau-assmannshausen | 阿斯曼豪森 | Assmannshausen | 级 3 | 村镇
+de-franken-klingenberg | 克林根贝格 | Klingenberg am Main | 级 3 | 村镇
+at | 奥地利 | Österreich | 级 1 | 国家
+at-burgenland-rosalia | 罗莎莉亚 | Rosalia | 级 3 | DAC
+lu | 卢森堡 | Luxembourg | 级 1 | 国家
+hu | 匈牙利 | Magyarország | 级 1 | 国家
+cz | 捷克 | Česko | 级 1 | 国家
+sk | 斯洛伐克 | Slovensko | 级 1 | 国家
+ro | 罗马尼亚 | România | 级 1 | 国家
+ro-muntenia | 蒙特尼亚 | Muntenia | 级 2 | 大区
+ro-oltenia | 奥尔特尼亚 | Oltenia | 级 2 | 大区
+ro-moldova | 罗马尼亚摩尔达维亚 | Moldova (RO) | 级 2 | 大区
+ro-dobrogea | 多布罗加 | Dobrogea | 级 2 | 大区
+ro-crisana | 克里沙纳 | Crișana și Maramureș | 级 2 | 大区
+ro-transilvania | 特兰西瓦尼亚 | Transilvania | 级 2 | 大区
+bg | 保加利亚 | България | 级 1 | 国家
+bg-danube | 多瑙河平原 | Дунавска равнина | 级 2 | 大区
+bg-rose | 玫瑰谷 | Розова долина | 级 2 | 大区
+bg-thrace | 色雷斯低地 | Тракийска низина | 级 2 | 大区
+gr | 希腊 | Ελλάδα | 级 1 | 国家
+gr-macedonia | 希腊马其顿 | Μακεδονία / Macedonia | 级 2 | 大区
+gr-macedonia-drama | 德拉马 | Δράμα / Drama | 级 3 | PGI
+gr-thrace | 希腊色雷斯 | Θράκη / Thrace | 级 2 | 大区
+gr-thessaly | 色萨利 | Θεσσαλία / Thessaly | 级 2 | 大区
+gr-epirus | 伊庇鲁斯 | Ήπειρος / Epirus | 级 2 | 大区
+gr-central | 希腊中部 | Στερεά Ελλάδα / Central Greece | 级 2 | 大区
+gr-peloponnese | 伯罗奔尼撒 | Πελοπόννησος / Peloponnese | 级 2 | 大区
+gr-ionian | 爱奥尼亚群岛 | Ιόνια Νησιά / Ionian Islands | 级 2 | 大区
+gr-crete | 克里特 | Κρήτη / Crete | 级 2 | 大区
+gr-aegean | 爱琴海诸岛 | Νησιά Αιγαίου / Aegean Islands | 级 2 | 大区
+cy | 塞浦路斯 | Κύπρος | 级 1 | 国家
+hr | 克罗地亚 | Hrvatska | 级 1 | 国家
+hr-dalmatia | 达尔马提亚 | Dalmacija | 级 2 | 大区
+hr-dalmatia-peljesac | 佩列沙茨半岛 | Pelješac | 级 3 | 产区
+hr-dalmatia-peljesac-postup | 波斯图普 | Postup | 级 4 | 名园（PDO）
+hr-dalmatia-hvar | 赫瓦尔岛 | Hvar | 级 3 | 产区
+hr-dalmatia-brac | 布拉奇岛 | Brač | 级 3 | 产区
+hr-dalmatia-vis | 维斯岛 | Vis | 级 3 | 产区
+hr-dalmatia-primosten | 普里莫什滕 | Primošten / Šibenik | 级 3 | PDO
+hr-istria | 伊斯特拉 | Istra | 级 2 | 大区
+si | 斯洛文尼亚 | Slovenija | 级 1 | 国家
+si-primorska | 滨海地区 | Primorska | 级 2 | 大区
+si-posavje | 萨瓦河下游 | Posavje | 级 2 | 大区
+si-podravje | 德拉瓦河流域 | Podravje | 级 2 | 大区
+gb | 英国 | United Kingdom | 级 1 | 国家
+gb-kent | 肯特 | Kent | 级 2 | 产区
+gb-sussex | 萨塞克斯 | Sussex | 级 2 | PDO
+gb-essex | 埃塞克斯 | Essex (Crouch Valley) | 级 2 | 产区

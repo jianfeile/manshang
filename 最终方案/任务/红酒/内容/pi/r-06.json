@@ -1,0 +1,478 @@
+[
+{
+"id": "au",
+"zh": "澳大利亚",
+"name": "Australia",
+"up": "",
+"rank": "国家",
+"big": 1,
+"kids": "南澳大利亚、维多利亚、新南威尔士、西澳大利亚、塔斯马尼亚、昆士兰",
+"reds": [
+"西拉",
+"赤霞珠",
+"梅洛",
+"黑皮诺"
+],
+"one": "西拉当家：黑莓、李子加胡椒味，熟厚甜润；南边凉的地方更清瘦。",
+"known": "奔富就是这里的，葛兰许是它的招牌酒。",
+"src": [
+"https://en.wikipedia.org/wiki/Australian_wine",
+"https://www.wineaustralia.com/labelling/register-of-protected-gis-and-other-terms/geographical-indications"
+]
+},
+{
+"id": "au-sa",
+"zh": "南澳大利亚",
+"name": "South Australia",
+"up": "澳大利亚",
+"rank": "州",
+"big": 1,
+"kids": "巴罗萨谷、伊顿谷、麦克拉伦谷、库纳瓦拉、克莱尔谷、阿德莱德山、阿德莱德平原、金钱溪、袋鼠岛、兰好乐溪、本逊山、甘比尔山、帕史维、河地",
+"reds": [
+"西拉",
+"赤霞珠",
+"歌海娜",
+"黑皮诺"
+],
+"one": "澳洲红酒的大本营：巴罗萨西拉浓厚甜润，库纳瓦拉赤霞珠结实带薄荷味。",
+"known": "澳洲叫得响的红酒产区，一大半在这个州。",
+"src": [
+"https://www.wineaustralia.com/labelling/register-of-protected-gis-and-other-terms/geographical-indications",
+"https://www.australianwine.com/our-places/south-australia/barossa-valley-wine-region",
+"https://www.australianwine.com/our-places/south-australia/coonawarra-wine-region",
+"https://www.australianwine.com/our-places/south-australia/adelaide-hills-wine-region"
+]
+},
+{
+"id": "au-barossa",
+"zh": "巴罗萨谷",
+"name": "Barossa Valley",
+"up": "南澳大利亚 < 澳大利亚",
+"rank": "GI",
+"big": 0,
+"kids": "",
+"reds": [
+"西拉",
+"赤霞珠",
+"歌海娜"
+],
+"one": "西拉浓厚：黑莓、黑加仑、李子味，酒身重、甜润，酒劲足。",
+"known": "有世界上最老的一批葡萄藤，离阿德莱德一小时。",
+"src": [
+"https://www.australianwine.com/our-places/south-australia/barossa-valley-wine-region",
+"https://www.wineaustralia.com/labelling/register-of-protected-gis-and-other-terms/geographical-indications"
+]
+},
+{
+"id": "au-mclaren",
+"zh": "麦克拉伦谷",
+"name": "McLaren Vale",
+"up": "南澳大利亚 < 澳大利亚",
+"rank": "GI",
+"big": 0,
+"kids": "",
+"reds": [
+"西拉",
+"赤霞珠",
+"歌海娜"
+],
+"one": "西拉像丝绒，浆果味浓；歌海娜轻一些，带香料味，好配菜。",
+"known": "南澳酿酒的发源地，开车到阿德莱德四十五分钟。",
+"src": [
+"https://www.australianwine.com/our-places/south-australia/mclaren-vale-wine-region",
+"https://www.wineaustralia.com/labelling/register-of-protected-gis-and-other-terms/geographical-indications"
+]
+},
+{
+"id": "au-coonawarra",
+"zh": "库纳瓦拉",
+"name": "Coonawarra",
+"up": "南澳大利亚 < 澳大利亚",
+"rank": "GI",
+"big": 0,
+"kids": "",
+"reds": [
+"赤霞珠",
+"西拉",
+"梅洛"
+],
+"one": "赤霞珠有劲又厚：黑莓、黑樱桃味，带清楚的薄荷味，能放好多年。",
+"known": "靠一条红土带（terra rossa）出了名。",
+"src": [
+"https://www.australianwine.com/our-places/south-australia/coonawarra-wine-region",
+"https://www.wineaustralia.com/labelling/register-of-protected-gis-and-other-terms/geographical-indications"
+]
+},
+{
+"id": "au-vic",
+"zh": "维多利亚",
+"name": "Victoria",
+"up": "澳大利亚",
+"rank": "州",
+"big": 1,
+"kids": "雅拉谷、莫宁顿半岛、吉朗、马斯顿山区、山伯利、西斯寇特、班迪戈、高宝谷、格兰屏、宝丽丝、亨地、路斯格兰、国王谷、比曲尔斯",
+"reds": [
+"西拉",
+"黑皮诺",
+"赤霞珠"
+],
+"one": "南边靠海凉，黑皮诺清秀；往北往内陆暖，西拉深浓，带胡椒、薄荷味。",
+"known": "墨尔本开车一小时，四面都有产区。",
+"src": [
+"https://www.wineaustralia.com/labelling/register-of-protected-gis-and-other-terms/geographical-indications",
+"https://www.australianwine.com/our-places/victoria/yarra-valley-wine-region",
+"https://www.australianwine.com/our-places/victoria/heathcote-wine-region"
+]
+},
+{
+"id": "au-yarra",
+"zh": "雅拉谷",
+"name": "Yarra Valley",
+"up": "维多利亚 < 澳大利亚",
+"rank": "GI",
+"big": 0,
+"kids": "",
+"reds": [
+"黑皮诺",
+"西拉",
+"赤霞珠"
+],
+"one": "黑皮诺草莓、樱桃、李子味，好配菜；赤霞珠比热地方的轻一些。",
+"known": "维多利亚酿酒的起点，离墨尔本一小时。",
+"src": [
+"https://www.australianwine.com/our-places/victoria/yarra-valley-wine-region",
+"https://www.wineaustralia.com/labelling/register-of-protected-gis-and-other-terms/geographical-indications"
+]
+},
+{
+"id": "au-heathcote",
+"zh": "西斯寇特",
+"name": "Heathcote",
+"up": "维多利亚 < 澳大利亚",
+"rank": "GI",
+"big": 0,
+"kids": "",
+"reds": [
+"西拉",
+"赤霞珠"
+],
+"one": "西拉颜色深黑、味道又深又厚，能放好多年；赤霞珠偶尔带桉树味。",
+"known": "澳洲顶尖西拉的产地之一。",
+"src": [
+"https://www.australianwine.com/our-places/victoria/heathcote-wine-region",
+"https://www.wineaustralia.com/labelling/register-of-protected-gis-and-other-terms/geographical-indications"
+]
+},
+{
+"id": "au-hunter",
+"zh": "猎人谷",
+"name": "Hunter Valley",
+"up": "新南威尔士 < 澳大利亚",
+"rank": "GI",
+"big": 0,
+"kids": "",
+"reds": [
+"西拉"
+],
+"one": "西拉不像别处那么猛，咸鲜好配菜，莓果味放久了变成泥土味。",
+"known": "澳洲酿酒的老家，悉尼往北开车两小时。",
+"src": [
+"https://www.australianwine.com/our-places/new-south-wales/hunter-valley-wine-region",
+"https://www.wineaustralia.com/labelling/register-of-protected-gis-and-other-terms/geographical-indications"
+]
+},
+{
+"id": "au-margaret",
+"zh": "玛格丽特河",
+"name": "Margaret River",
+"up": "西澳大利亚 < 澳大利亚",
+"rank": "GI",
+"big": 0,
+"kids": "",
+"reds": [
+"赤霞珠"
+],
+"one": "赤霞珠有劲又斯文，黑加仑、雪松、草本味，能放几十年。",
+"known": "三面环海，西澳名气最大的产区，一百五十多家酒庄。",
+"src": [
+"https://www.australianwine.com/our-places/western-australia/margaret-river-wine-region",
+"https://www.wineaustralia.com/labelling/register-of-protected-gis-and-other-terms/geographical-indications"
+]
+},
+{
+"id": "au-tas",
+"zh": "塔斯马尼亚",
+"name": "Tasmania",
+"up": "澳大利亚",
+"rank": "州",
+"big": 0,
+"kids": "",
+"reds": [
+"黑皮诺"
+],
+"one": "澳洲最南的大岛，凉，黑皮诺香气细、味道含蓄，草莓、樱桃味。",
+"known": "四成以上做成了气泡酒。",
+"src": [
+"https://www.wineaustralia.com/labelling/register-of-protected-gis-and-other-terms/geographical-indications",
+"https://www.australianwine.com/our-places/tasmania/tasmania-wine-region"
+]
+},
+{
+"id": "nz",
+"zh": "新西兰",
+"name": "New Zealand",
+"up": "",
+"rank": "国家",
+"big": 1,
+"kids": "北地、奥克兰、怀卡托-丰盛湾、吉斯本、霍克斯湾、怀拉拉帕、尼尔森、马尔堡、北坎特伯雷、怀塔基谷、中奥塔哥",
+"reds": [
+"黑皮诺",
+"梅洛",
+"西拉",
+"赤霞珠"
+],
+"one": "黑皮诺当家：樱桃、李子味，酸度亮、涩味细；北岛暖处也出浓的西拉、梅洛。",
+"known": "长相思白葡萄酒更出名，红的看黑皮诺。",
+"src": [
+"https://en.wikipedia.org/wiki/New_Zealand_wine",
+"https://www.nzwine.com/en/regions/",
+"https://www.nzwine.com/en/regions/auckland/",
+"https://www.nzwine.com/en/regions/hawkesbay/"
+]
+},
+{
+"id": "nz-centralotago",
+"zh": "中奥塔哥",
+"name": "Central Otago",
+"up": "新西兰",
+"rank": "GI",
+"big": 1,
+"kids": "吉布斯顿、班诺克本、克伦威尔-皮萨、本迪戈、瓦纳卡、亚历山德拉",
+"reds": [
+"黑皮诺"
+],
+"one": "黑皮诺果味丰润、口感像丝绸，骨架紧、味道浓，酸也亮。",
+"known": "世界上最靠南的大产区之一，雪山湖边种葡萄。",
+"src": [
+"https://www.nzwine.com/en/regions/centralotago/",
+"https://en.wikipedia.org/wiki/Central_Otago_wine_region",
+"https://en.wikipedia.org/wiki/New_Zealand_wine"
+]
+},
+{
+"id": "nz-marlborough",
+"zh": "马尔堡",
+"name": "Marlborough",
+"up": "新西兰",
+"rank": "GI",
+"big": 0,
+"kids": "怀劳谷、南部谷地、阿沃特雷谷",
+"reds": [
+"黑皮诺"
+],
+"one": "黑皮诺中等酒身，黑樱桃、李子加一点香料，涩味细。",
+"known": "全世界最有名的长相思产地，新西兰酒多半出在这里。",
+"src": [
+"https://www.nzwine.com/en/regions/marlborough/",
+"https://en.wikipedia.org/wiki/New_Zealand_wine"
+]
+},
+{
+"id": "nz-hawkesbay",
+"zh": "霍克斯湾",
+"name": "Hawke's Bay",
+"up": "新西兰",
+"rank": "GI",
+"big": 1,
+"kids": "吉布利特砾石区、布里奇帕三角区、特玛塔、中霍克斯湾",
+"reds": [
+"梅洛",
+"西拉",
+"赤霞珠",
+"黑皮诺"
+],
+"one": "波尔多式混酿最拿手，赤霞珠骨架硬、深色果子味；西拉香、带绵长香料味。",
+"known": "全国第二大产区，要喝浓一点的新西兰红酒就找它。",
+"src": [
+"https://www.nzwine.com/en/regions/hawkesbay/",
+"https://en.wikipedia.org/wiki/Hawke%27s_Bay_wine_region",
+"https://en.wikipedia.org/wiki/Gimblett_Gravels"
+]
+},
+{
+"id": "nz-martinborough",
+"zh": "马丁堡",
+"name": "Martinborough",
+"up": "怀拉拉帕 < 新西兰",
+"rank": "GI",
+"big": 0,
+"kids": "",
+"reds": [
+"黑皮诺"
+],
+"one": "又凉又干，黑皮诺偏深色果子味，底下带咸鲜气，味道厚、有层次。",
+"known": "离首都六十多公里的小镇，黑皮诺全世界有名。",
+"src": [
+"https://en.wikipedia.org/wiki/Martinborough,_New_Zealand",
+"https://en.wikipedia.org/wiki/New_Zealand_wine",
+"https://www.nzwine.com/en/regions/wairarapa/",
+"https://en.wikipedia.org/wiki/Pinot_noir"
+]
+},
+{
+"id": "za",
+"zh": "南非",
+"name": "South Africa",
+"up": "",
+"rank": "国家",
+"big": 1,
+"kids": "沿海区、开普南海岸、布里厄河谷、奥勒芬兹河、塞德堡、小卡鲁、北开普",
+"reds": [
+"赤霞珠",
+"西拉",
+"皮诺塔吉",
+"梅洛"
+],
+"one": "赤霞珠、西拉酒身厚，近年越做越软；本地皮诺塔吉有烟熏、黑莓、泥土味。",
+"known": "皮诺塔吉是 1924 年在这里用黑皮诺和神索配出来的。",
+"src": [
+"https://www.wosa.co.za/The-Industry/Winegrowing-Areas/Winelands-of-South-Africa/",
+"https://en.wikipedia.org/wiki/South_African_wine",
+"https://en.wikipedia.org/wiki/Pinotage",
+"https://en.wikipedia.org/wiki/Stellenbosch_(wine)"
+]
+},
+{
+"id": "za-stellenbosch",
+"zh": "斯泰伦博斯",
+"name": "Stellenbosch",
+"up": "沿海区 < 南非",
+"rank": "区",
+"big": 0,
+"kids": "西蒙斯贝格-斯泰伦博斯、班胡克、琼克斯胡克谷、波特拉里、波卡德拉山",
+"reds": [
+"赤霞珠",
+"西拉",
+"皮诺塔吉",
+"梅洛"
+],
+"one": "赤霞珠和混酿最出名，黑果子味厚、骨架结实，如今做得更软更丰满。",
+"known": "南非红酒的头牌，皮诺塔吉也是从这里出来的。",
+"src": [
+"https://www.wosa.co.za/The-Industry/Winegrowing-Areas/Winelands-of-South-Africa/",
+"https://en.wikipedia.org/wiki/Stellenbosch_(wine)",
+"https://visitwinelands.co.za/stellenbosch-wine-route/"
+]
+},
+{
+"id": "za-swartland",
+"zh": "黑地",
+"name": "Swartland",
+"up": "沿海区 < 南非",
+"rank": "区",
+"big": 0,
+"kids": "",
+"reds": [
+"西拉",
+"皮诺塔吉",
+"赤霞珠"
+],
+"one": "不浇水的老藤，红酒向来壮实、酒身满；新派的西拉混酿更自然鲜活。",
+"known": "近十几年南非最时髦的产区，自然酒多。",
+"src": [
+"https://www.wosa.co.za/The-Industry/Winegrowing-Areas/Winelands-of-South-Africa/",
+"https://en.wikipedia.org/wiki/Swartland",
+"https://visitwinelands.co.za/swartland-wine-olive-route/"
+]
+},
+{
+"id": "lb",
+"zh": "黎巴嫩",
+"name": "Lebanon",
+"up": "",
+"rank": "国家",
+"big": 1,
+"kids": "贝卡谷地、巴特伦、黎巴嫩山、杰津",
+"reds": [
+"赤霞珠",
+"西拉",
+"神索",
+"佳丽酿"
+],
+"one": "赤霞珠、西拉混酿为主，颜色深、味道多层、带香料味，骨架好，能放。",
+"known": "酿酒有五千年，睦纱酒庄 1979 年在英国一下子出了名。",
+"src": [
+"https://en.wikipedia.org/wiki/Lebanese_wine",
+"https://en.wikipedia.org/wiki/Chateau_Musar",
+"https://fr.wikipedia.org/wiki/Viticulture_au_Liban"
+]
+},
+{
+"id": "tr",
+"zh": "土耳其",
+"name": "Türkiye",
+"up": "",
+"rank": "国家",
+"big": 1,
+"kids": "马尔马拉-色雷斯、爱琴海沿岸、中安纳托利亚、埃拉泽、迪亚巴克尔、埃尔马勒",
+"reds": [
+"奥古斯阁主",
+"宝佳斯科",
+"卡莱吉克卡拉斯",
+"梅洛"
+],
+"one": "本地红各有脾气：一个酸爽多果，一个涩得辣嗓子，常混着酿。",
+"known": "葡萄面积全球第五，多半直接吃或晒成干，酿酒的少。",
+"src": [
+"https://en.wikipedia.org/wiki/Turkish_wine",
+"https://de.wikipedia.org/wiki/Weinbau_in_der_T%C3%BCrkei",
+"https://en.wikipedia.org/wiki/%C3%96k%C3%BCzg%C3%B6z%C3%BC",
+"https://en.wikipedia.org/wiki/Bo%C4%9Fazkere"
+]
+},
+{
+"id": "ro",
+"zh": "罗马尼亚",
+"name": "România",
+"up": "",
+"rank": "国家",
+"big": 1,
+"kids": "蒙特尼亚、奥尔特尼亚、罗马尼亚摩尔达维亚、多布罗加、巴纳特、克里沙纳、特兰西瓦尼亚",
+"reds": [
+"黑姑娘",
+"梅洛",
+"赤霞珠",
+"黑巴贝萨卡"
+],
+"one": "招牌“黑姑娘”深宝石色，黑加仑味，干的甜的都有，越放越圆。",
+"known": "论产量，在欧洲排第六。",
+"src": [
+"https://winesofromania.com/regiuni-viticole/",
+"https://de.wikipedia.org/wiki/Weinbau_in_Rum%C3%A4nien",
+"https://en.wikipedia.org/wiki/Romanian_wine",
+"https://en.wikipedia.org/wiki/Feteasc%C4%83_neagr%C4%83"
+]
+},
+{
+"id": "md",
+"zh": "摩尔多瓦",
+"name": "Moldova",
+"up": "",
+"rank": "国家",
+"big": 1,
+"kids": "科德鲁、斯特凡大公、图拉真墙",
+"reds": [
+"梅洛",
+"赤霞珠",
+"黑姑娘",
+"黑巴贝萨卡"
+],
+"one": "果味熟，酸度够，价钱低；本地葡萄带黑加仑、酸樱桃味。",
+"known": "有座酒窖藏酒一百五十万瓶，是吉尼斯世界纪录。",
+"src": [
+"https://en.wikipedia.org/wiki/Moldovan_wine",
+"https://wineofmoldova.com/en/wine-regions/",
+"https://en.wikipedia.org/wiki/Feteasc%C4%83_neagr%C4%83"
+]
+}
+]

@@ -1,0 +1,194 @@
+[
+{
+"id": "w-fontanafredda-barolo",
+"seq": null,
+"zh": "冷泉酒庄 塞拉伦加巴罗洛",
+"aka": [],
+"name": "Fontanafredda Barolo Serralunga d’Alba",
+"maker": "Fontanafredda",
+"reg": "it-piemonte-barolo-serralunga",
+"where": "意大利 > 皮埃蒙特 > 巴罗洛 > 塞拉伦加-阿尔巴",
+"grapes": [
+"内比奥罗"
+],
+"grapesFrom": "产区规定",
+"tier": "常见",
+"cls": "DOCG",
+"why": "从前意大利国王的庄子，产量大，超市里常见的巴罗洛。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.vinello.eu/fontanafredda"
+]
+},
+{
+"id": "w-aldo-conterno-bussia",
+"seq": null,
+"zh": "阿尔多孔特诺 布西娅",
+"aka": [
+"阿多孔特诺"
+],
+"name": "Poderi Aldo Conterno Barolo Bussia",
+"maker": "Poderi Aldo Conterno",
+"reg": "it-piemonte-barolo-monforte",
+"where": "意大利 > 皮埃蒙特 > 巴罗洛 > 蒙福特-阿尔巴",
+"grapes": [
+"内比奥罗"
+],
+"grapesFrom": "产区规定",
+"tier": "名庄",
+"cls": "DOCG",
+"why": "跟蒙弗蒂诺那家是亲兄弟分出来的，京东上能买到布西娅园。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://www.jd.com/hprm/12259b6783ae41f59afa1.html"
+]
+},
+{
+"id": "w-giacosa-barbaresco-asili",
+"seq": null,
+"zh": "嘉科萨 阿斯莉园",
+"aka": [
+"贾科萨"
+],
+"name": "Bruno Giacosa Barbaresco Asili",
+"maker": "Bruno Giacosa",
+"reg": "it-piemonte-barbaresco-barbaresco",
+"where": "意大利 > 皮埃蒙特 > 巴巴莱斯科 > 巴巴莱斯科村",
+"grapes": [
+"内比奥罗"
+],
+"grapesFrom": "产区规定",
+"tier": "名庄",
+"cls": "DOCG",
+"why": "巴巴莱斯科最有名的一块坡，法国连锁酒铺和京东都摆着。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://www.jd.com/hprm/12259b6783ae41f59afa1.html"
+]
+},
+{
+"id": "w-produttori-del-barbaresco",
+"seq": null,
+"zh": "巴巴莱斯科酒农合作社",
+"aka": [],
+"name": "Produttori del Barbaresco Barbaresco",
+"maker": "Produttori del Barbaresco",
+"reg": "it-piemonte-barbaresco-barbaresco",
+"where": "意大利 > 皮埃蒙特 > 巴巴莱斯科 > 巴巴莱斯科村",
+"grapes": [
+"内比奥罗"
+],
+"grapesFrom": "产区规定",
+"tier": "代表",
+"cls": "DOCG",
+"why": "五十来户酒农合办，行里公认性价比最高的巴巴莱斯科。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": []
+},
+{
+"id": "w-ceretto-bernardot",
+"seq": null,
+"zh": "赛拉图 贝纳多特 巴巴莱斯科",
+"aka": [],
+"name": "Ceretto Barbaresco Bernardot",
+"maker": "Ceretto",
+"reg": "it-piemonte-barbaresco-treiso",
+"where": "意大利 > 皮埃蒙特 > 巴巴莱斯科 > 特雷伊索",
+"grapes": [
+"内比奥罗"
+],
+"grapesFrom": "产区规定",
+"tier": "代表",
+"cls": "DOCG",
+"why": "阿尔巴的大户，京东上能买到这块单一园。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://www.jd.com/hprm/12259b6783ae41f59afa1.html"
+]
+},
+{
+"id": "w-san-silvestro-barbera",
+"seq": null,
+"zh": "圣西尔维斯特罗 阿尔巴巴贝拉",
+"aka": [],
+"name": "San Silvestro Barbera d’Alba Superiore",
+"maker": "Cantine San Silvestro",
+"reg": "it-piemonte-barbera-alba",
+"where": "意大利 > 皮埃蒙特 > 阿尔巴巴贝拉",
+"grapes": [
+"巴贝拉"
+],
+"grapesFrom": "网页",
+"tier": "平价",
+"cls": "DOC",
+"why": "荷兰连锁店 12 欧，酸亮、不涩，配披萨番茄面正好。",
+"band": "eu5-15、cn100?",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.gall.nl/wijn/rode-wijn/italie/"
+]
+},
+{
+"id": "w-fontanafredda-barbera",
+"seq": null,
+"zh": "冷泉酒庄 阿尔巴巴贝拉",
+"aka": [],
+"name": "Fontanafredda Barbera d’Alba",
+"maker": "Fontanafredda",
+"reg": "it-piemonte-barbera-alba",
+"where": "意大利 > 皮埃蒙特 > 阿尔巴巴贝拉",
+"grapes": [
+"巴贝拉"
+],
+"grapesFrom": "网页",
+"tier": "平价",
+"cls": "DOC",
+"why": "跟上面的巴罗洛一家，德国网店 10.58 欧，天天喝的那种。",
+"band": "eu5-15、cn100?",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.vinello.eu/fontanafredda"
+]
+},
+{
+"id": "w-chionetti-dogliani",
+"seq": null,
+"zh": "奇奥内蒂 多利亚尼 圣路易园",
+"aka": [],
+"name": "Chionetti Dogliani San Luigi",
+"maker": "Quinto Chionetti",
+"reg": "it-piemonte-dogliani",
+"where": "意大利 > 皮埃蒙特 > 多利亚尼",
+"grapes": [
+"多姿桃"
+],
+"grapesFrom": "网页",
+"tier": "代表",
+"cls": "DOCG",
+"why": "专做多姿桃的老户，黑樱桃味、微苦，皮埃蒙特人的家常酒。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": []
+}
+]

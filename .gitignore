@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+*.pyc
+node_modules/
+.claude/*
+!.claude/launch.json
+# 试拍的图和临时副本不进仓库，只留这几份
+bot/dev/out/*
+!bot/dev/out/yu/
+!bot/dev/out/yc2/
+!bot/dev/out/yc/
+!bot/dev/out/jie/
+!bot/dev/out/duo2/
+!bot/dev/out/biao/

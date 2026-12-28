@@ -1,0 +1,65 @@
+564|Rum
+565|Whisky
+566|Brandy
+567|Sparkling wine
+568|Alcohol-free
+569|Orange slice
+570|Blood orange slice
+571|Lime slice
+572|Lemon slice
+573|Grapefruit slice
+574|Pineapple slice
+575|Cherry
+576|Green olive
+577|Three coffee beans
+578|Mint sprig
+579|Orange twist
+580|Lemon twist
+581|Blackberry
+582|Crystallised ginger
+583|Grated nutmeg
+584|Small red chilli
+585|Lime twist
+586|Grapefruit twist
+587|Build in the glass
+588|Stir and strain
+589|Shake and strain
+590|Muddle, then build
+591|Blend with ice
+592|Basil
+593|Fresh raspberries
+594|Lorenzo Antinori
+595|Antinori
+596|Co-founder of Bar Leone in Hong Kong, number one on The World’s 50 Best Bars two years running, in 2025 and 2026.
+597|Monica Berg
+598|Berg
+599|Co-founder of Tayēr + Elementary in London. International Bartender of the Year at the 2019 Spirited Awards, and a past number one on the Bar World 100.
+600|Simone Caporale
+601|Caporale
+602|Co-founder of Sips in Barcelona. International Bartender of the Year at the 2014 Spirited Awards. Sips was number one on The World’s 50 Best Bars in 2023.
+603|Shingo Gokan
+604|Founder of The SG Club in Tokyo and Speak Low in Shanghai. Won the Bacardí Legacy cocktail competition in 2012.
+605|Agostino Perrone
+606|Perrone
+607|Director of mixology at the Connaught Bar in London, ranked first in the world two years running, in 2020 and 2021.
+608|Ryan Chetiyawardana
+609|Better known as Mr Lyan, and runs Lyaness in London. International Bartender of the Year at the 2015 Spirited Awards, and number one on the Bar World 100 in 2019.
+610|Erik Lorincz
+611|Lorincz
+612|Founder of Kwãnt in London and former head bartender of the American Bar at the Savoy. World Class global champion in 2010.
+613|Nico de Soto
+614|De Soto
+615|Co-founder of Danico in Paris and Mace in New York. Danico was number 26 on The World’s 50 Best Bars in 2026.
+616|Sam Ross
+617|Ross
+618|Co-founder of Attaboy in New York and creator of the Penicillin and the Paper Plane. Attaboy topped the first North America’s 50 Best Bars list in 2022.
+619|Salvatore Calabrese
+620|Calabrese
+621|Known as The Maestro. Designs the drinks at the Donovan Bar in London with a team, and created the Breakfast Martini and the Spicy Fifty.
+622|Rocks glass
+623|Highball glass
+624|Wine glass
+625|Coupe
+626|Martini glass
+627|Champagne flute
+628|Mixing glass

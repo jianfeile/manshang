@@ -1,0 +1,12 @@
+// 用假画布把每款从 1945 到 2025 每个年份都画一遍，看有没有报错、有没有算出 NaN
+import fs from 'node:fs'; import vm from 'node:vm';
+const F = process.argv[2]; let bad = 0, calls = 0; const chk = (n, a) => { calls++; for (const v of a) if (typeof v === 'number' && !Number.isFinite(v)) { bad++; if (bad < 20) console.log('坏数', n, a, now); } }; let now = '';
+class Path2D { constructor() { return new Proxy(this, { get: (t, k) => typeof k === 'string' && k !== 'then' ? (...a) => chk('P.' + k, a) : undefined }); } }
+class CanvasRenderingContext2D { get letterSpacing() { return ''; } set letterSpacing(v) {} }
+const ctx = () => { const st = { font: '10px x' }; let depth = 0; const p = new Proxy(st, { get: (t, k) => { if (k === '__d') return depth; if (k === 'measureText') return s => ({ width: String(s).length * 5 }); if (k === 'save') return () => { depth++; }; if (k === 'restore') return () => { depth--; }; if (typeof k === 'string' && k.startsWith('create')) return (...a) => { chk(k, a); return { addColorStop: (...b) => chk('stop', b), setTransform() {} }; }; if (k in t) return t[k]; return (...a) => chk(String(k), a); }, set: (t, k, v) => { if (typeof v === 'number') chk('=' + String(k), [v]); t[k] = v; return true; } }); return p; };
+const Z = {}; const TAG = { Z, zhen: (id, o) => { Z[id] = o; } }; const U = new Proxy({}, { get: (t, k) => k === 'rnd' ? () => () => .5 : (...a) => { chk('U.' + String(k), a.slice(1)); return 20; } });
+class DOMMatrix { constructor(a) { if (a && a.length) chk('DOMMatrix', a); return new Proxy(this, { get: (t, k) => typeof k === 'string' ? (...a) => { chk('M.' + k, a); return new DOMMatrix(); } : undefined }); } }
+vm.runInNewContext(fs.readFileSync(F, 'utf8'), { TAG, DOMMatrix, Path2D, CanvasRenderingContext2D, console, Math, Map, Set });
+const ids = Object.keys(Z); console.log(ids.length, '款');
+for (const id of ids) { const z = Z[id]; let err = 0; for (const y of ['', ...Array.from({ length: 81 }, (_, i) => 1945 + i)]) for (const d of [{ w: z.w, y: z.y, draw: z.draw }, ...(z.more || [])]) { now = id + ' ' + y; const c = ctx(); try { d.draw(c, d.w * 40, (d.y[1] - d.y[0]) * 40, { name: 'X', maker: 'Y', app: 'Z', vin: String(y), zh: '中' }, U); } catch (e) { if (!err++) console.log('报错', now, e.message); } if (c.__d) { if (!err++) console.log('save/restore 不成对', now, c.__d); } } console.log(id, err ? '有错' : '好', '标宽', z.w, '高', +(z.y[1] - z.y[0]).toFixed(2), '把握', z.bawo, '来源', (z.src || []).length, 'shuo', z.shuo.length, '字'); }
+console.log('坏数', bad, '画了', calls, '笔');

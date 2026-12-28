@@ -1,0 +1,1332 @@
+[
+ {
+  "id": "cn",
+  "say": [
+   [
+    "这是个什么地方",
+    "从山东海边到新疆戈壁，再到云南的雪山底下，都有人种酿酒葡萄。北方的难处在冬天：常冷到零下 15 度的地方，入冬前得把藤埋进土里，开春再挖出来。山东和西南的山谷省了这道工。"
+   ],
+   [
+    "怎么分",
+    "宁夏：4 万公顷，酒庄密。新疆：2 万公顷，又旱又晒。山东：1.7 万公顷，海边，雨多。甘肃：1 万公顷，偏凉。河北：8700 公顷，山里一块，海边一块。云南、四川：雪山峡谷里的小块地。东北：拿冻葡萄做冰酒。山西、陕西、京津也有几片。面积是 2023 年的数。"
+   ],
+   [
+    "酒喝起来",
+    "赤霞珠种得比谁都多，酒常带一股青椒味。蛇龙珠这股味更重，喝过智利佳美娜的会觉得眼熟：后来验了 DNA，两个就是一种葡萄。马瑟兰是另一路，颜色黑，香，涩倒是软的。"
+   ],
+   [
+    "酒标怎么认",
+    "酒标上写了年份、葡萄、产地，就得合国家标准。“珍藏”“特选”没查到统一规定，各家写各家的。给酒庄分级的只有宁夏。烟台、昌黎、沙城、贺兰山东麓、河西走廊是地理标志，产地名受保护。"
+   ],
+   [
+    "从哪种喝起",
+    "先拿一瓶马瑟兰：法国人配的葡萄，倒在中国种开了，味道认得出来，又不扎嘴。再换一瓶宁夏的赤霞珠，看看西北的太阳晒出来是什么样。年份挑近五六年的，别专找老的。"
+   ],
+   [
+    "有意思的事",
+    "有点年纪的人可能记得那种便宜的甜红酒。1984 年定的头一份葡萄酒标准里，葡萄汁占到三成就能算数，行里叫“半汁葡萄酒”。一直到 2004 年 7 月 1 日，才不许再做、不许再卖。"
+   ]
+  ],
+  "one": "西北的红酒颜色深、果子熟、涩得有劲；山东、河北靠海的轻一些、清秀些。",
+  "src": [
+   [
+    "Decanter 中文网：中国产区",
+    "https://www.decanterchina.com/zh/%E8%91%A1%E8%90%84%E9%85%92%E4%BA%A7%E5%8C%BA/%E4%B8%AD%E5%9B%BD/"
+   ],
+   [
+    "Horticulturae 期刊：中国葡萄酒的法规",
+    "https://www.mdpi.com/2311-7524/8/5/432/htm"
+   ],
+   [
+    "The China Vine：中国的葡萄",
+    "https://thechinavine.pages.dev/ch04_grapes-of-china/01_opening/"
+   ]
+  ],
+  "fact": [
+   [
+    "2023 年酿酒葡萄面积：宁夏贺兰山东麓约 4 万公顷，新疆约 2 万，山东约 1.7 万，甘肃约 1 万，河北约 8700；埋土线是历年极端最低气温平均零下 15 度那条线；山东和西南河谷冬天不用埋",
+    "https://www.decanterchina.com/zh/%E8%91%A1%E8%90%84%E9%85%92%E4%BA%A7%E5%8C%BA/%E4%B8%AD%E5%9B%BD/"
+   ],
+   [
+    "1984 年头一份标准里葡萄汁只要 30%–70%；2004 年 7 月 1 日起半汁葡萄酒停产停售；标签上的年份、品种、产地要合 GB 15037；全国只有宁夏出过酒庄分级办法；贺兰山东麓、烟台、昌黎、沙城、河西走廊等的地理标志公告",
+    "https://www.mdpi.com/2311-7524/8/5/432/htm"
+   ],
+   [
+    "赤霞珠是国内种得多的头一样；蛇龙珠就是佳美娜，西北农林科技大学李华团队 2012 年用 DNA 定下来（中文维基“蛇龙珠”写 2011 年瑞士学者验的，正文没写年份）",
+    "https://thechinavine.pages.dev/ch04_grapes-of-china/01_opening/"
+   ],
+   [
+    "国产葡萄酒常带青椒味",
+    "https://winefolly.com/deep-dive/a-primer-to-chinese-wine-regional-guide-with-maps/"
+   ],
+   [
+    "马瑟兰酿的酒香、颜色深、涩软",
+    "https://www.decanterchina.com/en/columns/demeis-view-wine-communication-from-a-chinese-winemaker/marselan-the-future-signature-grape-of-china"
+   ]
+  ]
+ },
+ {
+  "id": "cn-helan",
+  "say": [
+   [
+    "这是个什么地方",
+    "银川往西看得见的那道山，主峰 3500 多米，挡着背后的沙漠。葡萄种在山脚到黄河之间，海拔 1000 来米，雨少，靠引黄河水浇。冬天藤上盖 30 厘米厚的土，一埋一挖，一百棵里每年要折掉五棵。"
+   ],
+   [
+    "怎么分",
+    "从北往南数。石嘴山：园子少。金山：碎石滩，暖，熟得早。银川西夏：酒庄扎堆。永宁：地平，好浇水，大公司爱来。青铜峡：山的南头，石头多，风大。红寺堡：海拔 1200 米，凉，酒清秀、酸高，春天怕霜。"
+   ],
+   [
+    "酒喝起来",
+    "前些年的通病是果酱味里夹着一股没熟的青草味，现在少见了。不少酒庄这几年减了新木桶，往轻里酿。话是这么说，14 度往上还是家常便饭，跟波尔多比，更暖、更满口。"
+   ],
+   [
+    "酒标怎么认",
+    "“贺兰山东麓”是 2003 年批的地理标志。宁夏还给酒庄排五级，两年评一回，从五级一级级往上爬，级别能印上酒标。2021 年那回 57 家，二级 9 家，一级空着。评的是整个酒庄，哪瓶好得另说。"
+   ],
+   [
+    "从哪种喝起",
+    "先找赤霞珠掺梅洛的，宁夏人做这个手熟。挑各家的普通款，别一上来就买“珍藏”，那种木桶味重，涩也硬，得放几年才顺。喝顺了再试马瑟兰、黑皮诺。"
+   ],
+   [
+    "容易弄混的",
+    "名字带“贺兰”的有好几家，各是各的。贺兰晴雪做加贝兰，“贺兰山”是法国保乐力加开的，还有贺兰神、贺兰芳华。下单前把酒庄全名看完。"
+   ]
+  ],
+  "one": "果子熟透，颜色深，酒厚；夜里冷，酸留得住，喝着不闷，涩也不粗。",
+  "known": "2011 年在北京，跟波尔多遮着瓶子比，前五名里宁夏占了四个。",
+  "src": [
+   [
+    "Decanter 中文网：宁夏产区档案",
+    "https://www.decanterchina.com/zh/%E8%A1%8C%E4%B8%9A%E6%96%B0%E9%97%BB/Decanter%E7%89%B9%E5%86%99/%E5%AE%81%E5%A4%8F%E4%BA%A7%E5%8C%BA2024-%E7%BE%A4%E6%98%9F%E7%9A%84%E6%95%85%E4%B9%A1-%E4%BA%A7%E5%8C%BA%E6%A1%A3%E6%A1%88-decanter%E6%9D%82%E5%BF%978%E6%9C%88%E5%88%8A"
+   ],
+   [
+    "The China Vine：宁夏",
+    "https://thechinavine.pages.dev/ch05_ningxia/01_terroir/"
+   ],
+   [
+    "澎湃新闻：2021 年列级酒庄名单",
+    "https://m.thepaper.cn/newsDetail_forward_14672105"
+   ]
+  ],
+  "fact": [
+   [
+    "主峰 3500 多米；埋土 30 厘米，每埋一回折掉约 5% 的藤；红寺堡约 1200 米；列级酒庄的级别会写在酒标上",
+    "https://thechinavine.pages.dev/ch05_ningxia/01_terroir/"
+   ],
+   [
+    "园子在海拔 1000 到 1200 米；“果酱夹青生”已经少见，许多酒庄减少新桶、往轻里做；举的几款多在 14 度上下；红寺堡、青铜峡比北边凉",
+    "https://www.decanterchina.com/zh/%E8%A1%8C%E4%B8%9A%E6%96%B0%E9%97%BB/Decanter%E7%89%B9%E5%86%99/%E5%AE%81%E5%A4%8F%E4%BA%A7%E5%8C%BA2024-%E7%BE%A4%E6%98%9F%E7%9A%84%E6%95%85%E4%B9%A1-%E4%BA%A7%E5%8C%BA%E6%A1%A3%E6%A1%88-decanter%E6%9D%82%E5%BF%978%E6%9C%88%E5%88%8A"
+   ],
+   [
+    "2021 年 9 月 26 日公布 57 家：二级 9、三级 15、四级 18、五级 15，没列一级；两年一评，逐级往上升；名单里有贺兰晴雪、保乐力加贺兰山、贺兰神、贺兰芳华田园",
+    "https://m.thepaper.cn/newsDetail_forward_14672105"
+   ],
+   [
+    "2003 年 4 月 11 日成为地理标志",
+    "https://www.mdpi.com/2311-7524/8/5/432/htm"
+   ],
+   [
+    "2011 年 12 月 14 日北京“波尔多对宁夏”品酒会，盲品，两边各出五款，前五名宁夏占四个",
+    "https://en.wikipedia.org/wiki/Wine_in_China"
+   ]
+  ]
+ },
+ {
+  "id": "cn-helan-yinchuan",
+  "say": [
+   [
+    "这是个什么地方",
+    "银川城西、贺兰山脚下，镇北堡到西夏王陵一线。宁夏近一半的酒庄落在银川，可一家离一家 10 到 30 公里，没有公交，想串着看，得自己开车。"
+   ],
+   [
+    "酒喝起来",
+    "赤霞珠是黑李子、黑莓味，木桶放得久的还有咖啡、巧克力味，14 度往上。也有走轻的：蓝赛酒庄拿黑皮诺酿的“盈川红”，山楂、干玫瑰味，才 12.5 度。"
+   ],
+   [
+    "酒标怎么认",
+    "正面只写“贺兰山东麓”，得靠酒庄名认。2021 年评级，贺兰晴雪、志辉源石、留世都在二级。加贝兰是牌子，做它的酒庄叫贺兰晴雪，别当成两家。"
+   ],
+   [
+    "从哪种喝起",
+    "先喝只写“加贝兰”、后头不带“珍藏”的那瓶：赤霞珠掺了梅洛和品丽珠，黑加仑、李子味，中等厚，比全用赤霞珠的好入口。喝顺口了再上“珍藏”，多一层咖啡、牛奶巧克力味。"
+   ],
+   [
+    "有意思的事",
+    "留世的葡萄地离西夏王陵只有几百米。庄主刘忠敏是盖房子的，人家拿一片荒地抵工程款，讲明只许种葡萄。1997 年种下，十多年卖不上价，家里说好要拔，孩子妈没答应。8.9 公顷老藤如今还在。"
+   ]
+  ],
+  "one": "赤霞珠常掺点梅洛，果子熟，酒厚，涩磨得细，喝着不冲。",
+  "src": [
+   [
+    "Decanter 中文网：宁夏产区档案",
+    "https://www.decanterchina.com/zh/%E8%A1%8C%E4%B8%9A%E6%96%B0%E9%97%BB/Decanter%E7%89%B9%E5%86%99/%E5%AE%81%E5%A4%8F%E4%BA%A7%E5%8C%BA2024-%E7%BE%A4%E6%98%9F%E7%9A%84%E6%95%85%E4%B9%A1-%E4%BA%A7%E5%8C%BA%E6%A1%A3%E6%A1%88-decanter%E6%9D%82%E5%BF%978%E6%9C%88%E5%88%8A"
+   ],
+   [
+    "The China Vine：留世酒庄",
+    "https://thechinavine.pages.dev/ch05_ningxia/05_legacy-peak/"
+   ],
+   [
+    "澎湃新闻：2021 年列级酒庄名单",
+    "https://m.thepaper.cn/newsDetail_forward_14672105"
+   ]
+  ],
+  "fact": [
+   [
+    "宁夏近半数酒庄在银川，是核心产地",
+    "https://www.decanterchina.com/zh/%E8%91%A1%E8%90%84%E9%85%92%E4%BA%A7%E5%8C%BA/%E4%B8%AD%E5%9B%BD/"
+   ],
+   [
+    "蓝赛“盈川红”黑皮诺 2021：山楂、干玫瑰，12.5 度；加贝兰珍藏 2018：咖啡、黑李子、牛奶巧克力，14.3 度",
+    "https://www.decanterchina.com/zh/%E8%A1%8C%E4%B8%9A%E6%96%B0%E9%97%BB/Decanter%E7%89%B9%E5%86%99/%E5%AE%81%E5%A4%8F%E4%BA%A7%E5%8C%BA2024-%E7%BE%A4%E6%98%9F%E7%9A%84%E6%95%85%E4%B9%A1-%E4%BA%A7%E5%8C%BA%E6%A1%A3%E6%A1%88-decanter%E6%9D%82%E5%BF%978%E6%9C%88%E5%88%8A"
+   ],
+   [
+    "2021 年二级庄 9 家，有志辉源石、贺兰晴雪、留世",
+    "https://m.thepaper.cn/newsDetail_forward_14672105"
+   ],
+   [
+    "不带后缀的加贝兰 2017 年份：赤霞珠 80%、梅洛 12%、品丽珠 8%，中等酒体",
+    "https://wiki.smzdm.com/p/01zomdj/"
+   ],
+   [
+    "刘忠敏拿荒地抵工程款，只许种葡萄；1997 年种下，十多年卖不上价；刘海的母亲拦下拔藤；离西夏陵几百米；8.9 公顷一棵没拔",
+    "https://thechinavine.pages.dev/ch05_ningxia/05_legacy-peak/"
+   ]
+  ]
+ },
+ {
+  "id": "cn-helan-qingtongxia",
+  "say": [
+   [
+    "这是个什么地方",
+    "贺兰山到这儿就到头了，没了山挡着，风特别大。风大也有好处，春天的霜冻少。葡萄多种在甘城子、鸽子山的戈壁上，地里净是石头，水一浇就漏下去了。"
+   ],
+   [
+    "酒喝起来",
+    "同样是蛇龙珠，烟台的轻，这儿的 14 度上下，颜色黑，黑李子、蓝莓味很足，青椒味退到后头。涩比赤霞珠软，酒劲可不小。"
+   ],
+   [
+    "酒标怎么认",
+    "正面多半还是写“贺兰山东麓”，背标产地落到青铜峡的才是这儿。2021 年评级，西鸽、御马、华昊、维加妮在四级，皇蔻在五级。都还在往上爬，别光盯着数字。"
+   ],
+   [
+    "从哪种喝起",
+    "先找单写“蛇龙珠”的，喝一回就记得住。怕青椒味，就找西拉掺赤霞珠的，皇蔻有一款，蓝莓、酸樱桃味，带点薄荷，咽下去是暖的。"
+   ],
+   [
+    "有意思的事",
+    "西鸽的庄主张言志在波尔多学过酿酒，一边做葡萄酒买卖，一边从 2017 年起在这儿盖酒庄。他租下 1000 公顷 1990 年代种的葡萄园，如今一共管着 2133 公顷，差不多 3000 个足球场那么大。"
+   ]
+  ],
+  "one": "老藤蛇龙珠是招牌，黑果子味浓，带点甜椒香；别的红酒也比北边厚实。",
+  "src": [
+   [
+    "Decanter 中文网：宁夏产区档案",
+    "https://www.decanterchina.com/zh/%E8%A1%8C%E4%B8%9A%E6%96%B0%E9%97%BB/Decanter%E7%89%B9%E5%86%99/%E5%AE%81%E5%A4%8F%E4%BA%A7%E5%8C%BA2024-%E7%BE%A4%E6%98%9F%E7%9A%84%E6%95%85%E4%B9%A1-%E4%BA%A7%E5%8C%BA%E6%A1%A3%E6%A1%88-decanter%E6%9D%82%E5%BF%978%E6%9C%88%E5%88%8A"
+   ],
+   [
+    "The China Vine：宁夏",
+    "https://thechinavine.pages.dev/ch05_ningxia/01_terroir/"
+   ]
+  ],
+  "fact": [
+   [
+    "西鸽的特色是蛇龙珠；青铜峡“X”蛇龙珠 2019：黑李子、蓝莓、彩椒，14 度；青铜峡、红寺堡比北边凉",
+    "https://www.decanterchina.com/zh/%E8%A1%8C%E4%B8%9A%E6%96%B0%E9%97%BB/Decanter%E7%89%B9%E5%86%99/%E5%AE%81%E5%A4%8F%E4%BA%A7%E5%8C%BA2024-%E7%BE%A4%E6%98%9F%E7%9A%84%E6%95%85%E4%B9%A1-%E4%BA%A7%E5%8C%BA%E6%A1%A3%E6%A1%88-decanter%E6%9D%82%E5%BF%978%E6%9C%88%E5%88%8A"
+   ],
+   [
+    "甘城子风大，晚春霜冻的风险小",
+    "https://www.decanterchina.com/en/columns/demeis-view-wine-communication-from-a-chinese-winemaker/exclusive-2016-chinese-wine-region-harvest-report-part-i"
+   ],
+   [
+    "2021 年四级有西鸽、御马、华昊、维加妮，五级有皇蔻",
+    "https://m.thepaper.cn/newsDetail_forward_14672105"
+   ],
+   [
+    "皇蔻 Shuangjiao 西拉赤霞珠 2022：蓝莓、酸樱桃、香草、薄荷，收口暖",
+    "https://www.decanterchina.com/en/wine-reviews/2024-dwwa-award-winning-chinese-wines-gold-and-silver-i-92-points-and-above/"
+   ],
+   [
+    "西鸽庄主张言志在波尔多学过酿酒，做葡萄酒贸易，2017 年起建酒庄；租下青铜峡 1000 公顷 1990 年代种的葡萄园，如今管 2133 公顷（一个标准足球场约 0.71 公顷，合近 3000 个）",
+    "https://www.decanterchina.com/zh/%E8%A1%8C%E4%B8%9A%E6%96%B0%E9%97%BB/Decanter%E7%89%B9%E5%86%99/%E5%AE%81%E5%A4%8F%E4%BA%A7%E5%8C%BA2024-%E7%BE%A4%E6%98%9F%E7%9A%84%E6%95%85%E4%B9%A1-%E4%BA%A7%E5%8C%BA%E6%A1%A3%E6%A1%88-decanter%E6%9D%82%E5%BF%978%E6%9C%88%E5%88%8A"
+   ]
+  ]
+ },
+ {
+  "id": "cn-xinjiang",
+  "say": [
+   [
+    "这是个什么地方",
+    "葡萄种在天山两边的戈壁、盆地里，雨少得可以不算，喝的是山上化下来的雪水，拿细管子一滴滴喂。吐鲁番老辈人的办法是坎儿井，在地底下挖沟引水，如今还有 190 条在用。"
+   ],
+   [
+    "怎么分",
+    "天山北麓：16 万亩，种得比哪块都多，大酒厂、散装酒都在这儿。焉耆：挨着博斯腾湖，酒浓，马瑟兰、西拉有看头。和硕：焉耆隔壁，有些酒庄红葡萄收得晚，酒像李子酱。吐鲁番、哈密：热得能晒葡萄干，多做甜酒。伊犁：400 毫米雨，新疆数它湿润，葡萄品种也杂。"
+   ],
+   [
+    "酒喝起来",
+    "14、15 度很常见，酸偏低。葡萄酒大师邢威说过，在这儿让葡萄攒够糖不难，难的是味道也跟着熟。没做好的，喝着只剩酒劲；做好了，像乌梅、果脯，又厚又软。"
+   ],
+   [
+    "酒标怎么认",
+    "这儿有好些酒长年散着卖到外省，装进别人家的瓶子，你喝过也未必知道。想喝明白的，背标上找焉耆、玛纳斯、和硕、吐鲁番、伊犁这些小地名，写得越细越好认。"
+   ],
+   [
+    "从哪种喝起",
+    "先试马瑟兰或西拉，晒得这么狠，它俩比赤霞珠讨巧：涩软，果味满。喝之前放冰箱里二三十分钟，酒劲就没那么冲鼻子。"
+   ],
+   [
+    "有意思的事",
+    "吐鲁番的洋海古墓里挖出过一截葡萄藤，1.15 米长，好端端的。测出来是公元前 300 年前后的东西，跟如今酿酒的葡萄是同一种。"
+   ]
+  ],
+  "known": "2000 多年前就种葡萄，如今赤霞珠占了六成。",
+  "src": [
+   [
+    "The China Vine：新疆",
+    "https://thechinavine.pages.dev/ch06_xinjiang/01_terroir/"
+   ],
+   [
+    "Decanter 中文网：中国产区",
+    "https://www.decanterchina.com/zh/%E8%91%A1%E8%90%84%E9%85%92%E4%BA%A7%E5%8C%BA/%E4%B8%AD%E5%9B%BD/"
+   ],
+   [
+    "Decanter 李德美专栏",
+    "https://www.decanterchina.com/en/columns/demeis-view-wine-communication-from-a-chinese-winemaker/chinese-wine-regions-part-2"
+   ]
+  ],
+  "fact": [
+   [
+    "约六成酿酒葡萄是赤霞珠；2300 年前就种葡萄；天山北麓 16 万亩；焉耆年雨 80 毫米，伊犁 400 多毫米；度数能到 14–15；190 条坎儿井还在用；洋海墓葡萄藤 1.15 米，碳十四测出约公元前 300 年；邢威的话",
+    "https://thechinavine.pages.dev/ch06_xinjiang/01_terroir/"
+   ],
+   [
+    "伊犁是新疆最湿润、品种最多的一块；吐哈主要出甜酒",
+    "https://www.decanterchina.com/zh/%E8%91%A1%E8%90%84%E9%85%92%E4%BA%A7%E5%8C%BA/%E4%B8%AD%E5%9B%BD/"
+   ],
+   [
+    "新疆长期把散装原酒卖给外省的公司",
+    "https://www.decanterchina.com/en/columns/demeis-view-wine-communication-from-a-chinese-winemaker/chinese-wine-regions-part-2"
+   ],
+   [
+    "2017 年和硕有些酒庄把红葡萄留到很晚才收，糖分高",
+    "https://www.decanterchina.com/en/columns/demeis-view-wine-communication-from-a-chinese-winemaker/chinese-wine-regions-2017-vintage-report-xinjiang-yunnan-shanxi-gansu-and-northeast-china"
+   ],
+   [
+    "和硕 Bodega Refine 赤霞珠 2017：像波特酒，熟李子、黑加仑酱",
+    "https://www.decanterchina.com/en/wine-reviews/2022-dwwa-award-winning-chinese-wines-silver/"
+   ]
+  ]
+ },
+ {
+  "id": "cn-yanqi",
+  "say": [
+   [
+    "这是个什么地方",
+    "天山南边的一个盆地，北面是山，南面是博斯腾湖，湖面有 1600 平方公里。一年的雨不到 80 毫米，葡萄几乎不发霉，种有机的省心。冬天狠的时候到过零下 30.7 度。"
+   ],
+   [
+    "酒喝起来",
+    "西拉是黑果子味，撒了黑胡椒，后头带点烟熏。马瑟兰软一些，乌梅、紫罗兰味，有的还有咖啡味。两样都稠，14 度往上。"
+   ],
+   [
+    "酒标怎么认",
+    "“焉耆”念“烟其”，有的瓶子只写拼音 Yanqi。天塞的酒常标 T 加数字：T50 全是西拉，T95 全是马瑟兰。写中国酒的网站 China Vine 说，数字记的是试配了多少回，别当年份看。"
+   ],
+   [
+    "从哪种喝起",
+    "先喝马瑟兰，涩软，香，头一回喝不别扭。不怕胡椒味的，再找西拉，配撒了孜然的羊肉串正对味。"
+   ],
+   [
+    "有意思的事",
+    "乡都酒庄的李瑞琴是山东人，1972 年来焉耆，那年 21 岁。她开过砖厂，垮了，欠下 20 多万。47 岁上跑到戈壁滩种葡萄，2002 年办起酒庄，后来一直种到 4 万亩。"
+   ]
+  ],
+  "one": "一年日照 3000 来个小时，红酒又浓又黑、果味密实；马瑟兰做得匀称。",
+  "src": [
+   [
+    "The China Vine：新疆",
+    "https://thechinavine.pages.dev/ch06_xinjiang/01_terroir/"
+   ],
+   [
+    "The China Vine：天塞",
+    "https://thechinavine.pages.dev/ch06_xinjiang/04_tiansai/"
+   ],
+   [
+    "Decanter 中文网：中国产区",
+    "https://www.decanterchina.com/zh/%E8%91%A1%E8%90%84%E9%85%92%E4%BA%A7%E5%8C%BA/%E4%B8%AD%E5%9B%BD/"
+   ]
+  ],
+  "fact": [
+   [
+    "年雨不到 80 毫米，利于有机种植；南边是博斯腾湖，1600 平方公里",
+    "https://www.decanterchina.com/zh/%E8%91%A1%E8%90%84%E9%85%92%E4%BA%A7%E5%8C%BA/%E4%B8%AD%E5%9B%BD/"
+   ],
+   [
+    "一年日照约 3000 小时；冬天最低记录零下 30.7 度；霜霉、灰霉几乎没有",
+    "https://thechinavine.pages.dev/ch06_xinjiang/01_terroir/"
+   ],
+   [
+    "T50 全用西拉、T95 全用马瑟兰；数字是试配的次数；西拉黑果、胡椒、烟熏",
+    "https://thechinavine.pages.dev/ch06_xinjiang/04_tiansai/"
+   ],
+   [
+    "李瑞琴山东人，1972 年 21 岁来焉耆；砖厂 1988 年垮，欠 20 多万；1998 年种葡萄，2002 年建乡都酒庄；4 万亩",
+    "https://thechinavine.pages.dev/ch06_xinjiang/07_other-estates/"
+   ],
+   [
+    "中菲桶陈马瑟兰 2018：咖啡、黑樱桃、紫罗兰",
+    "https://www.decanterchina.com/en/wine-reviews/2022-dwwa-award-winning-chinese-wines-silver/"
+   ]
+  ]
+ },
+ {
+  "id": "cn-tianshan",
+  "say": [
+   [
+    "这是个什么地方",
+    "天山北坡脚下细长的一条，昌吉、玛纳斯、石河子都在上头，海拔 450 到 1000 米。北纬 44 度，国内做干红的地方没有比它更靠北的。一年 110 到 200 毫米雨，比天山南边多些。"
+   ],
+   [
+    "酒喝起来",
+    "赤霞珠像黑加仑、树莓，带点香草味，暖，涩得紧实，酒劲常在 14 度往上。也有人往轻里试，早早把葡萄摘了，做度数低一点的。"
+   ],
+   [
+    "酒标怎么认",
+    "“天山北麓”范围大，几个县市都算。再细一层写“玛纳斯”，好些瓶子直接印它。只写“新疆”的，看不出葡萄是哪个县的，挑的时候往后放。"
+   ],
+   [
+    "从哪种喝起",
+    "从单写赤霞珠的普通款喝起，年份要近。果味直来直去，开瓶就能喝，配大盘鸡、椒麻鸡都压得住。"
+   ],
+   [
+    "容易弄混的",
+    "“尼雅”原是南疆民丰县的一处古城遗址，“五星出东方利中国”那块织锦就是那儿挖出来的。酒厂借了这个名，葡萄种在天山北边的玛纳斯，中间隔着一整片大沙漠。"
+   ],
+   [
+    "有意思的事",
+    "石河子有座张裕巴保男爵酒庄，记的是张裕头一个酿酒师。这个巴保是奥匈帝国人，100 多年前分三趟从欧洲往烟台运葡萄苗，一共 124 种。"
+   ]
+  ],
+  "src": [
+   [
+    "Decanter 中文网：中国产区",
+    "https://www.decanterchina.com/zh/%E8%91%A1%E8%90%84%E9%85%92%E4%BA%A7%E5%8C%BA/%E4%B8%AD%E5%9B%BD/"
+   ],
+   [
+    "The China Vine：新疆的酒庄",
+    "https://thechinavine.pages.dev/ch06_xinjiang/07_other-estates/"
+   ],
+   [
+    "维基百科：尼雅遗址",
+    "https://zh.wikipedia.org/wiki/%E5%B0%BC%E9%9B%85%E9%81%97%E5%9D%80"
+   ]
+  ],
+  "fact": [
+   [
+    "海拔 450–1000 米，年雨 110–200 毫米，北纬约 44 度，中国纬度最高的干型葡萄酒产区",
+    "https://www.decanterchina.com/zh/%E8%91%A1%E8%90%84%E9%85%92%E4%BA%A7%E5%8C%BA/%E4%B8%AD%E5%9B%BD/"
+   ],
+   [
+    "尼雅酒庄的名字来自民丰县的尼雅遗址（精绝国），葡萄园在玛纳斯和伊犁",
+    "https://thechinavine.pages.dev/ch06_xinjiang/07_other-estates/"
+   ],
+   [
+    "尼雅遗址在民丰县，1995 年 10 月出土“五星出东方利中国”织锦",
+    "https://zh.wikipedia.org/wiki/%E5%B0%BC%E9%9B%85%E9%81%97%E5%9D%80"
+   ],
+   [
+    "巴保男爵酒庄在石河子，名字取自张裕头一位酿酒师",
+    "https://en.wikipedia.org/wiki/Changyu"
+   ],
+   [
+    "巴保是奥匈帝国人，分三批从欧洲运来 124 种葡萄",
+    "https://thechinavine.pages.dev/ch07_shandong/02_changyu/"
+   ]
+  ]
+ },
+ {
+  "id": "cn-shandong",
+  "say": [
+   [
+    "这是个什么地方",
+    "一条伸进海里的半岛，有海水暖着，冬天藤不用埋土。难在夏天：一年六七百毫米雨，六七成挤在 6 到 8 月，又闷又潮，葡萄爱烂。"
+   ],
+   [
+    "怎么分",
+    "烟台：老厂多，喝红的主要看这儿，蓬莱也算在里头。青岛：白的卖得好，红的看莱西，那儿有葡萄种在老采石场上，底下是石灰石，酒比海边的结实。"
+   ],
+   [
+    "酒喝起来",
+    "拿马瑟兰比就清楚：山东的颜色浅一层，身子轻，花香里夹着薄荷、草叶味，宁夏的又黑又厚。品丽珠在这儿比赤霞珠稳当，果串松，淋了雨不容易烂。"
+   ],
+   [
+    "酒标怎么认",
+    "先看哪一年，再看牌子。2022 年台风“梅花”三天倒下 285 毫米雨，那年就难；2019 年也来了台风，酒倒不差。还有，厂在山东，葡萄未必是山东的，产地看背标。"
+   ],
+   [
+    "从哪种喝起",
+    "头一回喝，找品丽珠，或者赤霞珠掺了品丽珠的：身子轻，涩不重，雨多的年份也比光用赤霞珠的靠得住。喜欢花香，再试马瑟兰。"
+   ]
+  ],
+  "src": [
+   [
+    "The China Vine：山东",
+    "https://thechinavine.pages.dev/ch07_shandong/01_terroir/"
+   ],
+   [
+    "Decanter 中文网：中国产区",
+    "https://www.decanterchina.com/zh/%E8%91%A1%E8%90%84%E9%85%92%E4%BA%A7%E5%8C%BA/%E4%B8%AD%E5%9B%BD/"
+   ]
+  ],
+  "fact": [
+   [
+    "蓬莱年雨 618–750 毫米，65%–70% 落在 6–8 月；2022 年台风梅花三天 285 毫米；2019 年台风利奇马，年份仍然不错",
+    "https://thechinavine.pages.dev/ch07_shandong/01_terroir/"
+   ],
+   [
+    "冬天不用埋土；年雨约 600 毫米，集中在夏天；青岛的白葡萄酒市场反响好",
+    "https://www.decanterchina.com/zh/%E8%91%A1%E8%90%84%E9%85%92%E4%BA%A7%E5%8C%BA/%E4%B8%AD%E5%9B%BD/"
+   ],
+   [
+    "品丽珠在潮湿的山东比赤霞珠表现好；山东的马瑟兰颜色、酒身都比宁夏轻；莱西九顶庄园建在旧采石场上，底下是石灰岩",
+    "https://thechinavine.pages.dev/ch07_shandong/01_terroir/"
+   ]
+  ]
+ },
+ {
+  "id": "cn-yantai",
+  "say": [
+   [
+    "这是个什么地方",
+    "山东半岛北边的海港。海水凉得慢，秋天拖得长，赤霞珠能挂到 10 月中下旬才摘。蓬莱那些坡地从前多种花生，改种葡萄，得先花三年左右把土养回来。"
+   ],
+   [
+    "酒喝起来",
+    "蛇龙珠像黑加仑，撒了点黑胡椒，后头一丝甘草味、薄荷凉。喝惯了宁夏、新疆的会觉得它淡；可拿来配鲅鱼饺子、配家常菜，淡倒成了好处。"
+   ],
+   [
+    "酒标怎么认",
+    "“烟台葡萄酒”是地理标志，“蓬莱”“丘山谷”是更小的地名。丘山谷是蓬莱城南的一条山沟，瓏岱等七家酒庄挤在里头。解百纳瓶上的 N268、N398 是张裕自己起的款名，跟产区没关系。"
+   ],
+   [
+    "从哪种喝起",
+    "先喝蛇龙珠，12 度多，不累人，张裕的特选级解百纳就是它，超市里有。喝着对路，再去找蓬莱小酒庄掺了品丽珠、马瑟兰的。"
+   ],
+   [
+    "容易弄混的",
+    "解百纳是牌子，不是葡萄。张裕 1931 年拿蛇龙珠酿出来，1937 年注册。后来打过一场商标官司，2011 年讲和，牌子归张裕，长城、王朝也能接着用，里头是什么葡萄，各看各的背标。"
+   ],
+   [
+    "有意思的事",
+    "1912 年 8 月，孙中山到张裕看了一圈，写下“品重醴泉”四个字，夸酒像甜泉水一样干净。这幅字 1978 年捐给烟台市博物馆，如今是国家一级文物。"
+   ]
+  ],
+  "one": "红酒中等偏轻：蛇龙珠带点青椒味，涩软；赤霞珠也不重，好入口。",
+  "src": [
+   [
+    "The China Vine：张裕",
+    "https://thechinavine.pages.dev/ch07_shandong/02_changyu/"
+   ],
+   [
+    "The China Vine：山东",
+    "https://thechinavine.pages.dev/ch07_shandong/01_terroir/"
+   ],
+   [
+    "维基百科：张裕",
+    "https://en.wikipedia.org/wiki/Changyu"
+   ]
+  ],
+  "fact": [
+   [
+    "赤霞珠 10 月中下旬采；不少地从前种花生，改土约三年；丘山谷有七家酒庄，瓏岱在里头",
+    "https://thechinavine.pages.dev/ch07_shandong/01_terroir/"
+   ],
+   [
+    "解百纳 1931 年用蛇龙珠酿成，1937 年 6 月 28 日注册；2011 年和解后牌子归张裕，长城、王朝等可以接着用",
+    "https://thechinavine.pages.dev/ch07_shandong/02_changyu/"
+   ],
+   [
+    "孙中山 1912 年 8 月 21 日参观后题“品重醴泉”，1978 年捐给烟台市博物馆，国家一级文物",
+    "https://thechinavine.pages.dev/ch07_shandong/02_changyu/"
+   ],
+   [
+    "特选级解百纳用蛇龙珠，12.5 度",
+    "https://wiki.smzdm.com/p/jxypjy5/"
+   ],
+   [
+    "张裕卡斯特特选蛇龙珠 2018：黑加仑、黑胡椒、甘草，尾巴带薄荷",
+    "https://www.decanterchina.com/en/wine-reviews/2022-dwwa-award-winning-chinese-wines-bronze-ii/"
+   ]
+  ]
+ },
+ {
+  "id": "cn-hebei",
+  "say": [
+   [
+    "这是个什么地方",
+    "葡萄园分在两头，中间隔着北京。一头在西北的山窝里，叫怀来；一头在渤海边上，叫昌黎，两头开车要三个半小时。雨差得多：怀来一年不到 400 毫米，昌黎六七百。"
+   ],
+   [
+    "酒喝起来",
+    "拿马瑟兰比：河北的多在 13.5 到 14.5 度，宁夏有几款到了 15 度往上。度数低一点，喝着没那么烧，酸也显得清楚些。"
+   ],
+   [
+    "酒标怎么认",
+    "“河北”两个字看不出味道，得往下找地名：写“沙城”“怀来”的在山里，写“昌黎”“碣石山”的在海边。两边各有各的地理标志。"
+   ],
+   [
+    "从哪种喝起",
+    "爱喝浓的，从怀来的赤霞珠开始，比如长城的“五星”，烟草、咖啡味，不难买。怕涩的，找昌黎的马瑟兰。"
+   ],
+   [
+    "容易弄混的",
+    "“长城”有好几个厂。怀来沙城一个，昌黎的华夏长城是 1988 年建的，宁夏、山东也有。瓶子上全写长城，味道差得远，得看背标的产地。"
+   ]
+  ],
+  "one": "怀来干爽、日照多，红酒果味清楚、涩得结实；昌黎靠海，柔和一些。",
+  "src": [
+   [
+    "The China Vine：河北",
+    "https://thechinavine.pages.dev/ch08_hebei/01_terroir/"
+   ],
+   [
+    "The China Vine：河北的酒庄",
+    "https://thechinavine.pages.dev/ch08_hebei/06_other-estates/"
+   ],
+   [
+    "Decanter 中文网：中国产区",
+    "https://www.decanterchina.com/zh/%E8%91%A1%E8%90%84%E9%85%92%E4%BA%A7%E5%8C%BA/%E4%B8%AD%E5%9B%BD/"
+   ]
+  ],
+  "fact": [
+   [
+    "怀来年雨约 400 毫米，碣石山 700 毫米以上",
+    "https://www.decanterchina.com/zh/%E8%91%A1%E8%90%84%E9%85%92%E4%BA%A7%E5%8C%BA/%E4%B8%AD%E5%9B%BD/"
+   ],
+   [
+    "怀来年雨约 370 毫米，昌黎约 638 毫米",
+    "https://thechinavine.pages.dev/ch08_hebei/01_terroir/"
+   ],
+   [
+    "怀来开车到昌黎约三个半小时",
+    "https://thechinavine.pages.dev/ch13_wine-routes/01_wine-routes/"
+   ],
+   [
+    "华夏长城是长城在昌黎的厂，1988 年建",
+    "https://thechinavine.pages.dev/ch08_hebei/06_other-estates/"
+   ],
+   [
+    "列出来的马瑟兰，怀来 13.5–14.5 度，昌黎一带 14–14.5 度，宁夏 14–15.5 度",
+    "https://www.decanterchina.com/zh/%E8%91%A1%E8%90%84%E9%85%92%E5%AD%A6%E4%B9%A0/%E8%91%A1%E8%90%84%E9%85%92%E5%B8%B8%E8%AF%86/%E9%A9%AC%E7%91%9F%E5%85%B0%E5%A4%A7%E4%BA%8B%E8%AE%B0-%E4%B8%AD%E5%9B%BD-%E6%BD%9C%E5%8A%9B%E7%89%B9%E8%89%B2%E5%93%81%E7%A7%8D-%E4%BB%8E%E4%BD%95%E8%80%8C%E6%9D%A5-%E9%A3%8E%E5%91%B3%E5%A6%82%E4%BD%95-4%E5%A4%A7%E4%BA%A7%E5%9C%B025%E6%AC%BE%E4%BE%9B%E4%BD%A0%E5%B0%9D%E8%AF%95-%E6%9D%8E%E5%BE%B7%E7%BE%8E"
+   ]
+  ]
+ },
+ {
+  "id": "cn-huailai",
+  "say": [
+   [
+    "这是个什么地方",
+    "北京西北，过了八达岭就到。燕山把海上来的潮气挡在外头，天干，太阳一年有 3000 多个小时。边上的官厅水库水面大，春天让葡萄晚发芽，躲得过霜；秋天又能多挂些日子。"
+   ],
+   [
+    "酒喝起来",
+    "赤霞珠有黑加仑、烟草味。别光盯着它：西拉是黑莓、胡椒、薄荷，喝着清爽；品丽珠像酸樱桃，有股铅笔芯味；连西班牙的丹魄也有人种，诗百篇就出了一款。"
+   ],
+   [
+    "酒标怎么认",
+    "“沙城”和“怀来”说的是一处，沙城是县城所在的镇。官方的地理标志叫“沙城葡萄酒”，2002 年批的。瓶上写“延怀河谷”的，是把隔壁延庆也算进来了。"
+   ],
+   [
+    "从哪种喝起",
+    "先找马瑟兰：2001 年从法国引来，头一块地才 2.75 公顷，2003 年酿出头一批酒，这儿的人摸它摸得久。喜欢了，再试西拉、品丽珠。赤霞珠涩重，早一个钟头开瓶。"
+   ],
+   [
+    "有意思的事",
+    "怀来有个牌子叫“诗百篇”，取自杜甫写李白的“李白斗酒诗百篇”，英文名成了 Chapter & Verse，章节和诗句。做它的迦南酒业，2010 年把中法庄园也接了过来。"
+   ]
+  ],
+  "one": "赤霞珠、梅洛果味足，涩和酸都撑得住；马瑟兰黑，花香重，涩得软。",
+  "known": "中国最早的马瑟兰种在这里，离北京高铁 40 分钟。",
+  "src": [
+   [
+    "The China Vine：河北",
+    "https://thechinavine.pages.dev/ch08_hebei/01_terroir/"
+   ],
+   [
+    "The China Vine：河北的酒庄",
+    "https://thechinavine.pages.dev/ch08_hebei/06_other-estates/"
+   ],
+   [
+    "Decanter 2022 年获奖中国酒名单",
+    "https://www.decanterchina.com/en/wine-reviews/2022-dwwa-award-winning-chinese-wines-silver/"
+   ]
+  ],
+  "fact": [
+   [
+    "离北京 120 公里，高铁 40 分钟；日照 3072 小时；官厅水库推迟发芽、拖长秋天",
+    "https://thechinavine.pages.dev/ch08_hebei/01_terroir/"
+   ],
+   [
+    "紫晶庄园离八达岭长城 18 公里；诗百篇的名字来自杜甫写李白的诗",
+    "https://thechinavine.pages.dev/ch08_hebei/06_other-estates/"
+   ],
+   [
+    "沙城葡萄酒 2002 年 12 月 9 日成为地理标志",
+    "https://www.mdpi.com/2311-7524/8/5/432/htm"
+   ],
+   [
+    "中法庄园 2010 年归迦南",
+    "https://thechinavine.pages.dev/ch08_hebei/03_domaine-franco-chinois/"
+   ],
+   [
+    "马瑟兰 2001 年引进，头一块地 2.75 公顷，2003 年头一个年份",
+    "https://www.decanterchina.com/en/columns/demeis-view-wine-communication-from-a-chinese-winemaker/marselan-the-future-signature-grape-of-china"
+   ]
+  ]
+ },
+ {
+  "id": "cn-changli",
+  "say": [
+   [
+    "这是个什么地方",
+    "渤海边上的一个县，离北京 300 公里。背后的碣石山 695 米高，当地人认它就是曹操“东临碣石”的那座。山挡住冬天的西北风，坡上的土掺着沙砾，下了雨渗得快。"
+   ],
+   [
+    "酒喝起来",
+    "马瑟兰是李子、樱桃味，带点泥土气，不厚不薄，喝着清爽。放桶久的，多出咖啡豆、甜香料味。黑皮诺也有人种，淡，熟得早。"
+   ],
+   [
+    "酒标怎么认",
+    "“昌黎葡萄酒”2002 年 8 月就成了地理标志，比烟台还早三个礼拜。有的酒庄写“碣石山产区”，说的是同一片。华夏长城、茅台葡萄酒的厂也在这儿，看背标才知道。"
+   ],
+   [
+    "从哪种喝起",
+    "先找朗格斯、金士这几家的马瑟兰，软，香，好入口。这儿就怕秋天下雨：2016、2017 两年，葡萄快熟时都淋着了，老年份别抢。"
+   ],
+   [
+    "有意思的事",
+    "朗格斯酒庄是做水晶的施华洛世奇家族办的。1998 年，奥地利人格诺特·朗格斯把中国的葡萄产区转了个遍，挑中昌黎，2001 年盖好。2018 年 5 月这家人撤了，酒庄换了东家，酿酒师没走。"
+   ]
+  ],
+  "known": "1983 年，新中国头一瓶干红出在这里。",
+  "src": [
+   [
+    "The China Vine：河北",
+    "https://thechinavine.pages.dev/ch08_hebei/01_terroir/"
+   ],
+   [
+    "The China Vine：朗格斯",
+    "https://thechinavine.pages.dev/ch08_hebei/05_chateau-langues/"
+   ],
+   [
+    "Horticulturae 期刊：中国葡萄酒的法规",
+    "https://www.mdpi.com/2311-7524/8/5/432/htm"
+   ]
+  ],
+  "fact": [
+   [
+    "碣石山 695 米，挡西北风；离北京约 300 公里；曹操写碣石的地方；1983 年头一瓶干红",
+    "https://thechinavine.pages.dev/ch08_hebei/01_terroir/"
+   ],
+   [
+    "昌黎葡萄酒 2002 年 8 月 6 日公告，烟台葡萄酒 2002 年 8 月 28 日公告",
+    "https://www.mdpi.com/2311-7524/8/5/432/htm"
+   ],
+   [
+    "2016 年成熟期多雨，葡萄质量低于平常",
+    "https://www.decanterchina.com/en/columns/demeis-view-wine-communication-from-a-chinese-winemaker/exclusive-2016-chinese-wine-region-harvest-report-part-i"
+   ],
+   [
+    "2017 年 10 月初几场雨，影响了葡萄质量",
+    "https://www.decanterchina.com/en/columns/demeis-view-wine-communication-from-a-chinese-winemaker/chinese-wine-regions-2017-vintage-report-shandong-hebei-beijing-and-ningxia"
+   ],
+   [
+    "格诺特·朗格斯·施华洛世奇 1998 年走遍各产区，2001 年主楼建成，2018 年 5 月退出，总酿酒师留任",
+    "https://thechinavine.pages.dev/ch08_hebei/05_chateau-langues/"
+   ]
+  ]
+ },
+ {
+  "id": "cn-beijing",
+  "say": [
+   [
+    "这是个什么地方",
+    "葡萄园都在城外的山脚下，地紧，酒庄个个不大。房山夏天雨多，2017 年从 7 月底下到 8 月中，好几片葡萄都生了病。延庆跟怀来挨着，天气也一个样，干爽些。"
+   ],
+   [
+    "酒喝起来",
+    "房山两家就不一样：波龙堡拿梅洛打底，13 度上下，像樱桃、李子，带点紫罗兰香，喝着轻快；莱恩堡的赤霞珠快到 15 度，黑加仑味重，有皮革、烟熏味，厚一截。"
+   ],
+   [
+    "酒标怎么认",
+    "看两行字：酒厂地址，葡萄产地。两行都落在房山、延庆、密云的，才算北京种、北京酿。老牌子龙徽就不算：葡萄基地在怀来，2018 年连酿酒也搬过去了。"
+   ],
+   [
+    "从哪种喝起",
+    "产量小，店里难碰上，去郊区玩的时候到酒庄尝了再买。要网购，先找波龙堡的有机红，或者莱恩堡的赤霞珠。"
+   ],
+   [
+    "有意思的事",
+    "1910 年，天主教修士沈蕴璞在北京马尾沟教堂的地下室开了个酒窖，酿酒给教会用，后来成了龙徽。《中国商报》2004 年写过，国产酒标年份，是从龙徽 1996 年的“怀来珍藏”开的头。"
+   ]
+  ],
+  "one": "赤霞珠、梅洛当家，樱桃、黑加仑味，有轻有重，喝着都还清爽，涩也细。",
+  "src": [
+   [
+    "Decanter 中文网：中国产区",
+    "https://www.decanterchina.com/zh/%E8%91%A1%E8%90%84%E9%85%92%E4%BA%A7%E5%8C%BA/%E4%B8%AD%E5%9B%BD/"
+   ],
+   [
+    "维基百科：北京龙徽",
+    "https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E9%BE%99%E5%BE%BD%E9%85%BF%E9%85%92%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8"
+   ],
+   [
+    "Decanter 李德美专栏",
+    "https://www.decanterchina.com/en/columns/demeis-view-wine-communication-from-a-chinese-winemaker/chinese-wine-regions-2017-vintage-report-shandong-hebei-beijing-and-ningxia"
+   ]
+  ],
+  "fact": [
+   [
+    "酒庄集中在延庆、房山、密云，多是小酒庄，土地紧张；延庆跟怀来是同一个气候区",
+    "https://www.decanterchina.com/zh/%E8%91%A1%E8%90%84%E9%85%92%E4%BA%A7%E5%8C%BA/%E4%B8%AD%E5%9B%BD/"
+   ],
+   [
+    "1910 年沈蕴璞在马尾沟教堂地下室建酒窖；1987 年在怀来设葡萄基地；1996 年“怀来珍藏”标年份（引 2004 年《中国商报》）；2018 年生产搬到怀来",
+    "https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E9%BE%99%E5%BE%BD%E9%85%BF%E9%85%92%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8"
+   ],
+   [
+    "房山 2017 年 7 月底到 8 月中下雨，好几处葡萄园生病",
+    "https://www.decanterchina.com/en/columns/demeis-view-wine-communication-from-a-chinese-winemaker/chinese-wine-regions-2017-vintage-report-shandong-hebei-beijing-and-ningxia"
+   ],
+   [
+    "波龙堡有机混酿 2018：梅洛 68%、赤霞珠 30.5%、马瑟兰 1.5%，13 度；樱桃、李子、紫罗兰，中等厚，清爽",
+    "https://www.decanterchina.com/en/wine-reviews/2022-dwwa-award-winning-chinese-wines-bronze-ii/chateau-bolongbao-organic-prestige-fangshan-beijing-china-2018"
+   ],
+   [
+    "莱恩堡星系列赤霞珠 2020：14.8 度；黑加仑、李子、皮革、烟熏，厚，清爽",
+    "https://www.decanterchina.com/en/wine-reviews/2022-dwwa-award-winning-chinese-wines-bronze-iii/chateau-lion-xing-series-cabernet-sauvignon-fangshan-beijing-china-2020"
+   ]
+  ]
+ },
+ {
+  "id": "cn-shanxi",
+  "say": [
+   [
+    "这是个什么地方",
+    "黄土坡上的葡萄园，土厚几十米。一块在太谷，太原往南 40 公里，海拔 800 来米；一块在乡宁，挨着黄河，海拔 1100 米。一年 450 到 570 毫米雨，比宁夏润得多。"
+   ],
+   [
+    "酒喝起来",
+    "怡园走的是圆熟的路子。乡宁的戎子不一样：小戎子黑标像蓝莓、黑樱桃，带咖啡和番茄叶子味，汁水多，好入口；蓝标涩得硬一些，有雪松、香草味。"
+   ],
+   [
+    "酒标怎么认",
+    "怡园的瓶子要翻过来看产地，它在宁夏也有葡萄园：2018 年的“德熙珍藏”品丽珠标的是宁夏，2019 年的“深蓝”两省葡萄都有。戎子单有一个地理标志，叫“戎子酒庄葡萄酒”。"
+   ],
+   [
+    "从哪种喝起",
+    "怕涩的，从怡园梅洛打头、几种葡萄兑着酿的喝起；想喝汁水多的，找小戎子黑标。蓝标涩重，留着配平遥牛肉。"
+   ],
+   [
+    "容易弄混的",
+    "山西写 Shanxi，陕西写 Shaanxi，只多一个 a。陕西也出红酒，张裕的瑞那城堡就在那儿。看英文酒标，数一数有几个 a。"
+   ],
+   [
+    "有意思的事",
+    "马可·波罗 13 世纪路过，说太原一带出好葡萄酒。700 年后，香港商人陈进强看上了太谷的黄土坡；2002 年，女儿陈芳辞了高盛的工作回来接手，就是如今的怡园。"
+   ]
+  ],
+  "one": "梅洛打头，掺赤霞珠、品丽珠，熟李子味，圆、顺口，涩不扎嘴，酒劲不小。",
+  "src": [
+   [
+    "The China Vine：山西",
+    "https://thechinavine.pages.dev/ch11_emerging-regions/02_shanxi/"
+   ],
+   [
+    "Decanter 2026 年获奖中国酒名单",
+    "https://www.decanterchina.com/en/wine-reviews/2026-dwwa-award-winning-chinese-wines-silver-90-91-points"
+   ],
+   [
+    "Horticulturae 期刊：中国葡萄酒的法规",
+    "https://www.mdpi.com/2311-7524/8/5/432/htm"
+   ]
+  ],
+  "fact": [
+   [
+    "太谷在太原南 40 公里，海拔约 800 米，年雨约 450 毫米，黄土几十米厚；乡宁海拔 1100 米，年雨 570 毫米；怡园在青铜峡另有基地；陈进强 1997 年选定太谷，女儿陈芳 2002 年离开高盛接手",
+    "https://thechinavine.pages.dev/ch11_emerging-regions/02_shanxi/"
+   ],
+   [
+    "小戎子黑标 2023：咖啡、番茄叶、蓝莓；黑标 2020：甘草、黑樱桃；蓝标 2018：雪松、香草，涩味结实",
+    "https://www.decanterchina.com/en/wine-reviews/2026-dwwa-award-winning-chinese-wines-silver-90-91-points"
+   ],
+   [
+    "怡园深蓝 2019：产地标山西和宁夏；梅洛 70%、赤霞珠 28%、品丽珠 2%，15 度；李子、甘草、黑巧克力，口感像丝绒",
+    "https://www.decanterchina.com/en/wine-reviews/2022-dwwa-award-winning-chinese-wines-silver/grace-vineyard-deep-blue-china-2019"
+   ],
+   [
+    "德熙珍藏品丽珠 2018 标的是宁夏贺兰山东麓",
+    "https://www.decanterchina.com/zh/%E5%90%8D%E5%AE%B6%E4%B8%93%E6%A0%8F/%E5%BA%84%E5%B8%83%E5%BF%A0%E4%B8%93%E6%A0%8F-%E5%9D%90%E5%BF%98/%E5%93%81%E5%91%B3%E4%B8%AD%E5%9B%BD%E8%91%A1%E8%90%84%E9%85%92%E7%9A%84%E5%A4%9A%E6%A0%B7%E6%80%A7-%E5%85%AD%E4%BA%A7%E5%8C%BA14%E6%AC%BE%E9%AB%98%E5%88%86%E9%85%92%E6%8E%A8%E8%8D%90"
+   ],
+   [
+    "马可·波罗说过太原一带的葡萄酒好",
+    "https://de.wikipedia.org/wiki/Weinbau_in_China"
+   ]
+  ]
+ },
+ {
+  "id": "cn-gansu",
+  "say": [
+   [
+    "这是个什么地方",
+    "祁连山和沙漠中间的一条长廊，东西 1000 公里，窄的地方只有几十公里。葡萄园在海拔 1400 到 1600 米，一年才 100 毫米雨，浇地靠祁连山化下来的雪水。干成这样，葡萄几乎不得霉病。"
+   ],
+   [
+    "酒喝起来",
+    "黑皮诺年轻时像草莓，带丁香、薄荷味，涩很轻；莫高有款老藤的，放到第七年，出来的是蘑菇、皮革味。张掖的赤霞珠是黑加仑、甘草味，汁水足。"
+   ],
+   [
+    "酒标怎么认",
+    "“河西走廊葡萄酒”是地理标志，2012 年批的。底下分武威、张掖、嘉峪关几处，在背标上找。认酒庄也行：莫高在武威，国风、祁连在张掖，紫轩在嘉峪关。"
+   ],
+   [
+    "从哪种喝起",
+    "先喝武威的黑皮诺，冰箱里放半小时再开，配手抓羊肉，涩不抢味。想喝浓的，再找张掖的赤霞珠。"
+   ],
+   [
+    "容易弄混的",
+    "莫高的酒不是敦煌产的。酒厂 1983 年建在武威，名字借的是敦煌莫高窟，两地隔着大半条走廊。"
+   ],
+   [
+    "有意思的事",
+    "2017 年，这儿收葡萄是跟雪抢时间。10 月 6 日张掖开摘赤霞珠，正碰上下雪；9 日武威也下了。那年武威的藤 4 月才从土里挖出来，到下雪前后只过了半年。"
+   ]
+  ],
+  "src": [
+   [
+    "The China Vine：甘肃",
+    "https://thechinavine.pages.dev/ch10_gansu/01_terroir/"
+   ],
+   [
+    "Decanter 李德美专栏：2017 年份",
+    "https://www.decanterchina.com/en/columns/demeis-view-wine-communication-from-a-chinese-winemaker/chinese-wine-regions-2017-vintage-report-xinjiang-yunnan-shanxi-gansu-and-northeast-china"
+   ],
+   [
+    "Horticulturae 期刊：中国葡萄酒的法规",
+    "https://www.mdpi.com/2311-7524/8/5/432/htm"
+   ]
+  ],
+  "fact": [
+   [
+    "走廊长约 1000 公里，窄处几十公里；海拔 1400–1600 米，年雨约 100 毫米，水全来自祁连山；霉病几乎没有；莫高 1983 年建基地，名字来自敦煌莫高窟；国风、祁连在张掖，紫轩在嘉峪关",
+    "https://thechinavine.pages.dev/ch10_gansu/01_terroir/"
+   ],
+   [
+    "河西走廊葡萄酒 2012 年 7 月 31 日成为地理标志",
+    "https://www.mdpi.com/2311-7524/8/5/432/htm"
+   ],
+   [
+    "2017 年张掖 10 月 6 日开采赤霞珠，碰上雪；武威 4 月 5 日到 25 日出土，10 月 9 日下雪",
+    "https://www.decanterchina.com/en/columns/demeis-view-wine-communication-from-a-chinese-winemaker/chinese-wine-regions-2017-vintage-report-xinjiang-yunnan-shanxi-gansu-and-northeast-china"
+   ],
+   [
+    "凉州汉韵精选黑皮诺 2019（武威）：薄荷、熟草莓、丁香，涩味柔",
+    "https://www.decanterchina.com/en/wine-reviews/2022-dwwa-award-winning-chinese-wines-bronze-ii/"
+   ],
+   [
+    "莫高 30 年老藤黑皮诺 2019：皮革、蘑菇、野覆盆子",
+    "https://www.decanterchina.com/en/wine-reviews/2026-dwwa-award-winning-chinese-wines-bronze-88-89-points"
+   ]
+  ]
+ },
+ {
+  "id": "cn-dongbei",
+  "say": [
+   [
+    "这是个什么地方",
+    "吉林、辽宁东边的山里。冬天太冷，一般酿酒葡萄扛不住，当地靠两样东西：山上野生的山葡萄，枝条冻到零下 40 度都没事；再就是等葡萄在架上冻硬了才收，拿来做冰酒。"
+   ],
+   [
+    "怎么分",
+    "通化：山葡萄酒的老家，老厂在这儿。集安：种“北冰红”，做颜色深红的冰酒。桓仁：在辽宁，种威代尔，做金黄色的白冰酒。"
+   ],
+   [
+    "酒喝起来",
+    "红冰酒像化开的冰糖葫芦：山楂、橘子皮、甘草味，甜归甜，酸也冲，所以不腻。不做成甜的山葡萄酒就野了，颜色黑紫，又酸又涩，头一口能把人喝得眯起眼。"
+   ],
+   [
+    "酒标怎么认",
+    "“山葡萄酒”用的是本地野葡萄那一类，糖不够，酿的时候要另外加糖。“冰酒”得葡萄自己在外头冻到零下七八度再摘、再榨，跟喝之前冰一冰没关系。"
+   ],
+   [
+    "从哪种喝起",
+    "先买小瓶的北冰红冰酒，冻凉了，饭后当甜点喝一小杯，配柿饼、核桃都行。想要更甜、更香的，换桓仁的白冰酒。"
+   ],
+   [
+    "有意思的事",
+    "“北冰红”是中国农科院特产研究所配出来的葡萄，2008 年才通过审定。它有山葡萄的血统，在集安过冬不用埋土，冻过再榨，出来的汁是红的。别国的冰酒差不多全是白的。"
+   ]
+  ],
+  "src": [
+   [
+    "The China Vine：东北冰酒",
+    "https://thechinavine.pages.dev/ch11_emerging-regions/01_northeast-ice-wine/"
+   ],
+   [
+    "Decanter 中文网：中国产区",
+    "https://www.decanterchina.com/zh/%E8%91%A1%E8%90%84%E9%85%92%E4%BA%A7%E5%8C%BA/%E4%B8%AD%E5%9B%BD/"
+   ],
+   [
+    "Decanter 中文网：冰酒怎么酿",
+    "https://www.decanterchina.com/zh/%E8%91%A1%E8%90%84%E9%85%92%E5%AD%A6%E4%B9%A0/%E8%91%A1%E8%90%84%E9%85%92%E5%B8%B8%E8%AF%86/%E4%B8%AD%E5%9B%BD%E5%86%B0%E9%85%92%E6%98%AF%E6%80%8E%E4%B9%88%E5%9C%A8%E8%87%AA%E7%84%B6%E6%9D%A1%E4%BB%B6%E4%B8%8B%E9%85%BF%E9%80%A0%E7%9A%84-%E9%97%AE%E9%97%AEdecanter"
+   ]
+  ],
+  "fact": [
+   [
+    "山葡萄枝条能扛零下 40 度；冰酒要在零下 8 度以下自然冻 24 小时以上再采、再榨；北冰红由中国农科院特产研究所育成，2008 年审定，集安过冬不用埋土；别处的冰酒几乎都是白的",
+    "https://thechinavine.pages.dev/ch11_emerging-regions/01_northeast-ice-wine/"
+   ],
+   [
+    "山葡萄酸和色素很高、糖常不够，酿的时候要加糖",
+    "https://www.decanterchina.com/zh/%E8%91%A1%E8%90%84%E9%85%92%E4%BA%A7%E5%8C%BA/%E4%B8%AD%E5%9B%BD/"
+   ],
+   [
+    "桓仁要等气温稳定在零下 7 度以下才采冰葡萄",
+    "https://www.decanterchina.com/zh/%E8%91%A1%E8%90%84%E9%85%92%E5%AD%A6%E4%B9%A0/%E8%91%A1%E8%90%84%E9%85%92%E5%B8%B8%E8%AF%86/%E4%B8%AD%E5%9B%BD%E5%86%B0%E9%85%92%E6%98%AF%E6%80%8E%E4%B9%88%E5%9C%A8%E8%87%AA%E7%84%B6%E6%9D%A1%E4%BB%B6%E4%B8%8B%E9%85%BF%E9%80%A0%E7%9A%84-%E9%97%AE%E9%97%AEdecanter"
+   ],
+   [
+    "通化雅士北冰红冰酒 2019：甘草、橘子皮、糖山楂，甜，酸很活",
+    "https://www.decanterchina.com/en/wine-reviews/2022-dwwa-award-winning-chinese-wines-silver/"
+   ]
+  ]
+ },
+ {
+  "id": "cn-huanren",
+  "say": [
+   [
+    "这是个什么地方",
+    "辽宁东边的山里，沈阳开车过去四个钟头。葡萄园围着桓龙湖，12 月中旬能冷到零下 8 度以下，凌晨 4 点天没亮就下地摘。葡萄里的水冻成冰，榨的时候留在皮里，流出来的汁又浓又甜。"
+   ],
+   [
+    "酒喝起来",
+    "杏脯、蜂蜜、菠萝、橘子酱，稠得挂杯。甜是真甜，好在酸也高，咽下去不糊嗓子。度数不高，10 到 12 度。"
+   ],
+   [
+    "酒标怎么认",
+    "认“桓仁冰酒”，2006 年底批的地理标志，也在中国和欧盟互相保护的名单里。“威代尔 Vidal”是葡萄名，2016 年时这儿九成种的是它。张裕黄金冰谷的金钻、黑钻，是厂家自己排的档。"
+   ],
+   [
+    "从哪种喝起",
+    "先买 375 毫升的小瓶，够五六个人饭后各来一小杯。冰透了再倒，配水果、坚果，别配比它还甜的点心，一比酒就酸了。"
+   ],
+   [
+    "有意思的事",
+    "这儿冬天太冷，藤不埋就冻死，埋了葡萄又没法在枝上冻。桓仁人就在 11 月先把带果的枝子剪下来，挂在铁丝上等冻，藤照样埋土。中国农大的战吉宬 2017 年说，他们比过，品质跟连着藤冻的一样。"
+   ]
+  ],
+  "known": "一年出 1500 吨上下的冰酒，据说占了全世界一半还多。",
+  "src": [
+   [
+    "The China Vine：东北冰酒",
+    "https://thechinavine.pages.dev/ch11_emerging-regions/01_northeast-ice-wine/"
+   ],
+   [
+    "Decanter 中文网：冰酒怎么酿",
+    "https://www.decanterchina.com/zh/%E8%91%A1%E8%90%84%E9%85%92%E5%AD%A6%E4%B9%A0/%E8%91%A1%E8%90%84%E9%85%92%E5%B8%B8%E8%AF%86/%E4%B8%AD%E5%9B%BD%E5%86%B0%E9%85%92%E6%98%AF%E6%80%8E%E4%B9%88%E5%9C%A8%E8%87%AA%E7%84%B6%E6%9D%A1%E4%BB%B6%E4%B8%8B%E9%85%BF%E9%80%A0%E7%9A%84-%E9%97%AE%E9%97%AEdecanter"
+   ],
+   [
+    "维基百科：中国地理标志产品",
+    "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%9C%B0%E7%90%86%E6%A0%87%E5%BF%97%E4%BA%A7%E5%93%81%E4%BF%9D%E6%8A%A4%E5%88%97%E8%A1%A8"
+   ]
+  ],
+  "fact": [
+   [
+    "桓仁冰酒一年约 1500 吨，占全球一半以上；12 月中旬凌晨 4 点、零下 8 度以下采",
+    "https://thechinavine.pages.dev/ch11_emerging-regions/01_northeast-ice-wine/"
+   ],
+   [
+    "11 月封土前剪下带果枝条，挂在拉线上冻，藤埋土；试验里品质和连藤冻的一样（战吉宬，2017 年 5 月 25 日）",
+    "https://www.decanterchina.com/zh/%E8%91%A1%E8%90%84%E9%85%92%E5%AD%A6%E4%B9%A0/%E8%91%A1%E8%90%84%E9%85%92%E5%B8%B8%E8%AF%86/%E4%B8%AD%E5%9B%BD%E5%86%B0%E9%85%92%E6%98%AF%E6%80%8E%E4%B9%88%E5%9C%A8%E8%87%AA%E7%84%B6%E6%9D%A1%E4%BB%B6%E4%B8%8B%E9%85%BF%E9%80%A0%E7%9A%84-%E9%97%AE%E9%97%AEdecanter"
+   ],
+   [
+    "威代尔占桓仁酿酒葡萄的九成（2016 年）",
+    "https://www.decanterchina.com/en/columns/demeis-view-wine-communication-from-a-chinese-winemaker/exclusive-2016-chinese-wine-region-harvest-report-part-ii"
+   ],
+   [
+    "桓仁冰酒在中欧地理标志协定的名单里",
+    "https://zh.wikipedia.org/wiki/%E4%B8%AD%E6%AC%A7%E5%9C%B0%E7%90%86%E6%A0%87%E5%BF%97%E5%8D%8F%E5%AE%9A"
+   ],
+   [
+    "黄金冰谷黑钻冰酒 10.5 度（375 毫升）；蔡龙麟冰酒 12 度，菠萝、蜂蜜",
+    "https://www.decanterchina.com/zh/%E5%90%8D%E5%AE%B6%E4%B8%93%E6%A0%8F/%E5%BA%84%E5%B8%83%E5%BF%A0%E4%B8%93%E6%A0%8F-%E5%9D%90%E5%BF%98/%E5%93%81%E5%91%B3%E4%B8%AD%E5%9B%BD%E8%91%A1%E8%90%84%E9%85%92%E7%9A%84%E5%A4%9A%E6%A0%B7%E6%80%A7-%E5%85%AD%E4%BA%A7%E5%8C%BA14%E6%AC%BE%E9%AB%98%E5%88%86%E9%85%92%E6%8E%A8%E8%8D%90"
+   ]
+  ]
+ },
+ {
+  "id": "cn-yunnan",
+  "say": [
+   [
+    "这是个什么地方",
+    "一个省两副样子。北头是雪山峡谷，2600 米高的地里，赤霞珠要挂到 11 月初才摘；南头的弥勒暖和，玫瑰蜜 7 月就下来了。两头冬天都不用埋土。"
+   ],
+   [
+    "酒喝起来",
+    "玫瑰蜜像干玫瑰、熟樱桃，汁水多，酸比想的足，配过桥米线、汽锅鸡不打架。北边的赤霞珠是黑莓、桑葚味，后头带点皮革、雪茄盒味，劲儿大得多。"
+   ],
+   [
+    "酒标怎么认",
+    "“玫瑰蜜”“水晶”都是葡萄名，里头没加蜜。“海拔 1800”这样的字样是香格里拉酒业的，说的是葡萄种多高，别当年份看。还有一种叫“法国野”，也是葡萄名。"
+   ],
+   [
+    "从哪种喝起",
+    "头一回喝，从弥勒“云南红”的玫瑰蜜开始，冰一冰再开。喝惯了国外赤霞珠的，往北找德钦、香格里拉的，涩重，配黄焖鸡这种油厚的菜。"
+   ],
+   [
+    "有意思的事",
+    "2008 年，云南红的总经理单树民接受采访，说自己手里主要就两种葡萄，没有赤霞珠，也没有梅洛，像“颜料不够的画家”。"
+   ]
+  ],
+  "src": [
+   [
+    "Decanter 李德美专栏：2016 年份",
+    "https://www.decanterchina.com/en/columns/demeis-view-wine-communication-from-a-chinese-winemaker/exclusive-2016-chinese-wine-region-harvest-report-part-ii"
+   ],
+   [
+    "Grape Wall of China：云南红",
+    "https://www.grapewallofchina.com/2008/02/25/the-shangri-la-series-yunnan-red-wine-company-gm-shan-shumin/"
+   ],
+   [
+    "Grape Wall of China：香格里拉行",
+    "https://www.grapewallofchina.com/2023/12/08/wines-and-vines-with-altitude-touring-shangri-la/"
+   ]
+  ],
+  "fact": [
+   [
+    "2016 年德钦 2600 米的赤霞珠 11 月初才采；弥勒的玫瑰蜜 7 月 4 日开采；弥勒的品种有玫瑰蜜、法国野、水晶；都不埋土",
+    "https://www.decanterchina.com/en/columns/demeis-view-wine-communication-from-a-chinese-winemaker/exclusive-2016-chinese-wine-region-harvest-report-part-ii"
+   ],
+   [
+    "单树民：主要种水晶和玫瑰蜜两种，“像颜料不够的画家”；红葡萄一般 7 月 10 到 15 日开采",
+    "https://www.grapewallofchina.com/2008/02/25/the-shangri-la-series-yunnan-red-wine-company-gm-shan-shumin/"
+   ],
+   [
+    "宝庄玫瑰蜜 2018：干玫瑰、熟樱桃，汁水多，酸比预想的高",
+    "https://www.grapewallofchina.com/2023/12/08/wines-and-vines-with-altitude-touring-shangri-la/"
+   ],
+   [
+    "香格里拉高原海拔 1800 干红 2018：赤霞珠 100%，13.5 度",
+    "https://www.decanterchina.com/en/wine-reviews/2022-dwwa-award-winning-chinese-wines-bronze-ii/shangri-la-winery-altiwine-1800-plateau-yunnan-china-2018"
+   ],
+   [
+    "德钦赤霞珠 2020：黑莓、皮革、雪茄盒，有力",
+    "https://www.decanterchina.com/en/wine-reviews/2026-dwwa-award-winning-chinese-wines-silver-90-91-points"
+   ]
+  ]
+ },
+ {
+  "id": "cn-shangrila",
+  "say": [
+   [
+    "这是个什么地方",
+    "名字叫香格里拉，葡萄园大多在德钦，从香格里拉城里开车还要 5 个钟头。澜沧江边的陡坡上东一块西一块，加起来才 500 公顷，十来家酒庄分着种，多数一年只做几千瓶。"
+   ],
+   [
+    "酒喝起来",
+    "高处紫外线强，是波尔多的两倍多，葡萄皮长得厚，酒的颜色就深，涩得有劲。从开花到采收要 150 到 160 天，比宁夏多熬二三十天。年轻的闻着像蓝莓，带点番茄叶子味，酸高，不发腻。"
+   ],
+   [
+    "酒标怎么认",
+    "没有分级，也没有统一规矩，认的是村名：阿东、朔日、斯农、西当、江坡、明永。“香格里拉”既是产区名，又是一家酒厂的名字，后头带“酒业”的才是那家厂。"
+   ],
+   [
+    "从哪种喝起",
+    "先拿香格里拉酒业的赤霞珠试，它家收的葡萄多，好找。一年几千瓶的小酒庄，等喝顺了再说。早一个钟头开瓶，倒出来晾着，涩味会松开些。"
+   ],
+   [
+    "容易弄混的",
+    "茨中教堂留下的那种老葡萄，常被叫成玫瑰蜜。霄岭的酿酒师冯健说认错了，它叫 Baco Noir，是法国人拿北美野葡萄配出来的。"
+   ],
+   [
+    "有意思的事",
+    "奔富也来这儿找过葡萄。2023 年 8 月它出了一款 CWT 521，八成多是这儿四个村的赤霞珠，剩下的是宁夏马瑟兰。5 说的是五处产地，21 是年份。"
+   ]
+  ],
+  "one": "2200 到 2600 米的雪山峡谷，赤霞珠颜色深，涩得细而紧，酸足。",
+  "src": [
+   [
+    "The China Vine：香格里拉",
+    "https://thechinavine.pages.dev/ch09_yunnan/01_opening/"
+   ],
+   [
+    "The China Vine：香格里拉的酒庄",
+    "https://thechinavine.pages.dev/ch09_yunnan/11_other-estates/"
+   ],
+   [
+    "Grape Wall of China：冯健访谈",
+    "https://www.grapewallofchina.com/2025/12/04/on-cloud-wine-feng-jian-high-altitude-grand-crunnan/"
+   ]
+  ],
+  "fact": [
+   [
+    "主要种在海拔 2200 到 2600 米；约 500 公顷，10 到 15 家酒庄，多数一年几千瓶；紫外线是波尔多的两倍多；开花到采收 150–160 天，宁夏约 130 天；没有分级、没有统一标准；敖云的四个村是阿东、朔日、斯农、西当",
+    "https://thechinavine.pages.dev/ch09_yunnan/01_opening/"
+   ],
+   [
+    "奔富 CWT 521，2023 年 8 月上市，82% 香格里拉四个村的赤霞珠，18% 宁夏马瑟兰；5 是五处来源，21 是年份",
+    "https://thechinavine.pages.dev/ch09_yunnan/11_other-estates/"
+   ],
+   [
+    "Baco Noir 有时被误认成玫瑰蜜；霄岭接手了茨中教堂的这片地",
+    "https://www.grapewallofchina.com/2025/12/04/on-cloud-wine-feng-jian-high-altitude-grand-crunnan/"
+   ],
+   [
+    "Baco Noir 是法国人弗朗索瓦·巴科拿白福尔和北美河岸葡萄配的",
+    "https://en.wikipedia.org/wiki/Baco_noir"
+   ],
+   [
+    "香格里拉城到德钦开车约 5 小时",
+    "https://thechinavine.pages.dev/ch13_wine-routes/01_wine-routes/"
+   ],
+   [
+    "江坡村的葡萄种在 2800 米；明永是奔富用的四个村之一",
+    "https://thechinavine.pages.dev/ch09_yunnan/11_other-estates/"
+   ],
+   [
+    "德钦“奇迹珍藏”2024（银奖）：蓝莓一类的果子、桑葚、番茄叶、烤面包味，鲜活",
+    "https://www.decanterchina.com/en/wine-reviews/2026-dwwa-award-winning-chinese-wines-silver-90-91-points"
+   ],
+   [
+    "敖云：酸很高，涩细而紧，不甜，木桶味不过头（写书的人自己的品酒记录）",
+    "https://thechinavine.pages.dev/ch09_yunnan/03_aoyun/"
+   ]
+  ]
+ },
+ {
+  "id": "cn-sichuan",
+  "say": [
+   [
+    "这是个什么地方",
+    "川西的大山沟里，岷江、大渡河、金沙江边上零散都有，20 来家酒庄，6 万多亩。路难走，成都到得荣开车要 12 个钟头。写中国酒的网站 China Vine 说，它眼下更像个概念，算不上成熟产区。"
+   ],
+   [
+    "酒喝起来",
+    "甘孜的赤霞珠有胡椒、青椒、薄荷味，身子厚，涩得像泡过头的茶；西昌的熟一些，像蓝莓，带木头味，喝着清爽。攀枝花还种玫瑰蜜，跟云南弥勒一样。"
+   ],
+   [
+    "酒标怎么认",
+    "没有自己的分级，得认县名：小金、得荣、乡城、西昌。小金的酿酒葡萄 2025 年 9 月才有了地理标志，管的是葡萄，瓶上的酒还不能算。"
+   ],
+   [
+    "从哪种喝起",
+    "先找攀西的，就是西昌、攀枝花那一带，地势低些，暖和，葡萄熟得透，好入口。甘孜的开瓶后倒出来，晾一个钟头再喝。"
+   ],
+   [
+    "有意思的事",
+    "2016 年，攀枝花 8 月 1 日就开摘赤霞珠，小金等到 10 月 25 日才动手。同一个省、同一种葡萄，差了快三个月。"
+   ]
+  ],
+  "known": "葡萄园爬得高，川西有的种到海拔 3200 米。",
+  "src": [
+   [
+    "The China Vine：四川、西藏、乌海",
+    "https://thechinavine.pages.dev/ch11_emerging-regions/03_frontier-and-extreme/"
+   ],
+   [
+    "Decanter 李德美专栏：2016 年份",
+    "https://www.decanterchina.com/en/columns/demeis-view-wine-communication-from-a-chinese-winemaker/exclusive-2016-chinese-wine-region-harvest-report-part-ii"
+   ],
+   [
+    "维基百科：中国地理标志产品",
+    "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%9C%B0%E7%90%86%E6%A0%87%E5%BF%97%E4%BA%A7%E5%93%81%E4%BF%9D%E6%8A%A4%E5%88%97%E8%A1%A8"
+   ]
+  ],
+  "fact": [
+   [
+    "海拔 1500–3200 米，约 20 家，约 62680 亩；成都到得荣开车 12 小时；“更像个概念”",
+    "https://thechinavine.pages.dev/ch11_emerging-regions/03_frontier-and-extreme/"
+   ],
+   [
+    "2016 年攀枝花 8 月 1 日、小金 10 月 25 日开采赤霞珠；攀枝花种玫瑰蜜",
+    "https://www.decanterchina.com/en/columns/demeis-view-wine-communication-from-a-chinese-winemaker/exclusive-2016-chinese-wine-region-harvest-report-part-ii"
+   ],
+   [
+    "小金酿酒葡萄 2025 年 9 月 23 日成为地理标志",
+    "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%9C%B0%E7%90%86%E6%A0%87%E5%BF%97%E4%BA%A7%E5%93%81%E4%BF%9D%E6%8A%A4%E5%88%97%E8%A1%A8"
+   ],
+   [
+    "亚丁红圣洁亚丁赤霞珠 2020（甘孜）：胡椒、青椒、薄荷，饱满",
+    "https://www.decanterchina.com/en/wine-reviews/2022-dwwa-award-winning-chinese-wines-bronze-ii/"
+   ],
+   [
+    "西昌正大月亮谷赤霞珠 2017：熟蓝莓一类、木头味，清爽",
+    "https://www.decanterchina.com/en/wine-reviews/2022-dwwa-award-winning-chinese-wines-silver/"
+   ]
+  ]
+ },
+ {
+  "id": "jp",
+  "say": [
+   [
+    "这是个什么地方",
+    "夏天又湿又热，还来台风，葡萄容易烂。老办法是搭棚架，让果子吊在离地一米五到两米的地方，底下好过风。做酒的地方多半躲在山围着的盆地里，要么往北，去凉快的北海道。"
+   ],
+   [
+    "怎么分",
+    "山梨：富士山边的盆地，贝利A 种得多，2023 年全国数它做得多。北海道：凉，种奥地利来的茨威格，酒轻、酸亮。长野：园子多在海拔 500 米以上，雨少，红的颜色深、涩得结实。山形：凉，酸清爽。大阪：老产区，多用鲜食葡萄酿。新潟：量小，还在种贝利A。"
+   ],
+   [
+    "酒喝起来",
+    "贝利A 的爹是玫瑰香，天津茶淀种的就是它，妈是美国来的鲜食葡萄，所以闻着有股水果糖味。早年多做成甜的，如今多是清淡、不甜的，买来当年就能喝。也有厂家兑点梅洛、赤霞珠，喝着厚些。"
+   ],
+   [
+    "酒标怎么认",
+    "认“日本ワイン”这五个字：葡萄全是日本种的，酒也在日本酿，2018 年 10 月 30 日起有规定。只写“国内製造”的，可以拿进口的浓缩葡萄汁做。写了地名的，那地方的葡萄得占 85% 以上。"
+   ],
+   [
+    "从哪种喝起",
+    "先喝山梨的贝利A，冰箱里放一会儿再开，配照烧鸡、红烧肉这类带甜口的酱油菜正好。嫌轻的，换长野的梅洛。"
+   ],
+   [
+    "有意思的事",
+    "二战时军方催着各地做葡萄酒，图的不是喝：酿酒时桶壁上结的那层酒石，能做成一种晶体，拿去当声呐的零件。那几年葡萄酒产量一下子涨了上去。"
+   ]
+  ],
+  "src": [
+   [
+    "维基百科：日本葡萄酒",
+    "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%81%AE%E3%83%AF%E3%82%A4%E3%83%B3"
+   ],
+   [
+    "维基百科：贝利A麝香",
+    "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%B9%E3%82%AB%E3%83%83%E3%83%88%E3%83%BB%E3%83%99%E3%83%BC%E3%83%AA%E3%83%BCA"
+   ],
+   [
+    "日本国税厅：北海道",
+    "https://www.nta.go.jp/english/taxes/liquor_administration/02_07.htm"
+   ]
+  ],
+  "fact": [
+   [
+    "日本ワイン只用日本产葡萄、在日本酿，2018 年 10 月 30 日起施行；写地名要 85% 以上；国内製造ワイン没有这条，常用进口浓缩汁；二战时因酒石酸做的晶体能当声呐零件而大量增产；2023 年山梨 4278 千升居首",
+    "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%81%AE%E3%83%AF%E3%82%A4%E3%83%B3"
+   ],
+   [
+    "母本是美国系鲜食葡萄 Bailey，父本是玫瑰香（Muscat Hamburg）；早年多做甜酒，后来多是轻的、不甜的、趁早喝的，也有兑梅洛、赤霞珠的",
+    "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%B9%E3%82%AB%E3%83%83%E3%83%88%E3%83%BB%E3%83%99%E3%83%BC%E3%83%AA%E3%83%BCA"
+   ],
+   [
+    "天津茶淀的玫瑰香就是 Muscat Hamburg",
+    "https://www.decanterchina.com/zh/%E8%91%A1%E8%90%84%E9%85%92%E4%BA%A7%E5%8C%BA/%E4%B8%AD%E5%9B%BD/"
+   ],
+   [
+    "棚架让果子离地 1.5–2 米，好通风",
+    "https://en.wikipedia.org/wiki/Japanese_wine"
+   ],
+   [
+    "长野的园子多在海拔 500 米以上，年雨约 1000 毫米，红酒颜色深、涩得结实",
+    "https://www.nta.go.jp/english/taxes/liquor_administration/02_16.htm"
+   ]
+  ]
+ }
+]

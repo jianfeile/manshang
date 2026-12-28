@@ -1,0 +1,1300 @@
+[
+ {
+  "seq": null,
+  "aka": [],
+  "cls": "",
+  "rk": [],
+  "shape": "bordeaux",
+  "look": "esp",
+  "screw": 0,
+  "id": "w-grao-vasco-dao",
+  "zh": "格朗瓦斯科 杜奥红",
+  "short": "格朗瓦斯科",
+  "name": "Grão Vasco Dão",
+  "maker": "Sogrape",
+  "mz": "索格拉普",
+  "reg": "pt-dao",
+  "tier": "平价",
+  "gr": [],
+  "abv": "12.5–13.5",
+  "lev": [
+   2.5,
+   2.5,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "红果",
+   "黑莓",
+   "花香"
+  ],
+  "depth": 3,
+  "vin": 2024,
+  "y0": 2018,
+  "y1": 2024,
+  "type": "pt-basic",
+  "now": {
+   "p": 11.99,
+   "c": "CAD",
+   "d": "2026-09",
+   "s": "加拿大 BC 省专卖",
+   "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+   "tx": 0
+  },
+  "text": {
+   "one": "拿老画家的外号当酒名，葡萄牙中部山窝里的便宜红酒。",
+   "what": [
+    "索格拉普家的牌子，酒标上印着那位画家的画，产在葡萄牙中部的杜奥。当地的看家葡萄叫国家杜丽佳，产区规定它至少占总产量的两成，杜奥红酒常带的花香，有它一份。"
+   ],
+   "money": [
+    "加拿大专卖店标 11.99 加元，还没加税。",
+    "同一张价目表上，小鹦鹉 11.47 加元，跟它差不多；路易帕托的巴加要 23.99 加元，贵一倍。"
+   ],
+   "now": [
+    "瓶上写 2024 年份的，2025 到 2028 年开正合适，别拖过 2029 年。这个价位喝的是新鲜果子味，搁在柜子里等，等来的只是味道变淡。"
+   ],
+   "get": "加拿大 BC 省的专卖店有。挑的时候看瓶上年份，越近越好。",
+   "nose": "杜奥红酒常见的那种花香，下面压着红果子和黑莓。",
+   "mouth": "不厚，酸味清楚，涩味薄薄的，适合边吃边喝。",
+   "end": "收得干净，剩一点酸，叫人想再夹一筷子菜。",
+   "cmp": "喝过路易亚都的勃艮第黑皮诺，就好估计它：酸差不多，颜色深一些，身子重半级，涩味也多一点点。",
+   "land": [
+    "杜奥是一片高原，三面有花岗岩大山，把大西洋的风雨挡在外头，夏天又长又暖又干。藤种在花岗岩上头的沙土里，水漏得快，葡萄不会吸得水汪汪的。"
+   ],
+   "food": [
+    [
+     "糖醋排骨",
+     "排骨是酸甜口，酒也有酸，不会显得寡。"
+    ],
+    [
+     "青椒肉丝",
+     "炒得清爽的肉菜，用不着更重的酒。"
+    ],
+    [
+     "腊肉炒蒜薹",
+     "腊肉咸香带油，喝一口就利索了。"
+    ],
+    [
+     "煎猪排",
+     "猪排不腥，它这点涩刚好够用。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-altano-douro",
+     "往北到杜罗河谷，也是日常价"
+    ],
+    [
+     "w-periquita",
+     "靠海的沙地酒，果味更软"
+    ],
+    [
+     "w-jadot-bourgogne",
+     "想再轻一点，换黑皮诺"
+    ]
+   ],
+   "label": [
+    [
+     "Grão Vasco",
+     "伟大的瓦斯科，一位画家的外号"
+    ],
+    [
+     "Dão",
+     "杜奥，产区名"
+    ],
+    [
+     "Tinto",
+     "红葡萄酒"
+    ],
+    [
+     "DOC",
+     "法定产区，葡萄和做法都有规定"
+    ]
+   ],
+   "story": [
+    "瓦斯科·费尔南德斯大约生在 1475 年，在维塞乌给主教和修道院画画，1529 年前后画的《圣彼得》很有名。17 世纪起，人们叫他 Grão Vasco。维塞乌的国家博物馆，用的也是这个名字。",
+    "杜奥走过弯路：1940 年代起，葡萄只许交给合作社酿，没人竞争，有些合作社就酿得很差。1979 年这条规矩才废掉。"
+   ],
+   "src": [
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ],
+    [
+     "维基百科：杜奥产区",
+     "https://en.wikipedia.org/wiki/D%C3%A3o_DOC"
+    ],
+    [
+     "维基百科：画家瓦斯科·费尔南德斯",
+     "https://en.wikipedia.org/wiki/Vasco_Fernandes_(artist)"
+    ],
+    [
+     "葡萄牙语维基百科：索格拉普",
+     "https://pt.wikipedia.org/wiki/Sogrape"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "750 毫升 11.99 加元，没标年份，不含税；同表小鹦鹉 11.47 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "杜奥法规要求国家杜丽佳至少占产量的 20%；三面花岗岩山，高原，花岗岩上的沙土，夏天长、暖、干",
+    "https://en.wikipedia.org/wiki/D%C3%A3o_DOC"
+   ],
+   [
+    "1940 年代起合作社独占葡萄，1979 年废除",
+    "https://en.wikipedia.org/wiki/D%C3%A3o_DOC"
+   ],
+   [
+    "画家约 1475 到约 1542 年；17 世纪起被叫 Grão Vasco；《圣彼得》约 1529 年；维塞乌有同名国家博物馆",
+    "https://en.wikipedia.org/wiki/Vasco_Fernandes_(artist)"
+   ],
+   [
+    "有一个系列的葡萄牙酒以 Grão Vasco 为名，酒标用的是这位画家的代表作（没说是哪一幅）",
+    "https://en.wikipedia.org/wiki/Vasco_Fernandes_(artist)"
+   ],
+   [
+    "这一款用哪几种葡萄没查到，gr 空着；名单里写的国家杜丽佳、罗丽红是凭记忆的",
+    "没查到"
+   ],
+   [
+    "Grão Vasco 是索格拉普名下的牌子（葡萄牙语维基列了它，英语维基没列）",
+    "https://pt.wikipedia.org/wiki/Sogrape"
+   ],
+   [
+    "酒精度是估的，年份 2024 和滑条两头也是估的",
+    "估的"
+   ],
+   [
+    "味道按同类写的：杜奥红有花香、红黑果味，出自队里产区表，这次没重开；英语维基说杜奥红往往很涩，这瓶按平价新派写，涩度是估的",
+    "同类"
+   ]
+  ]
+ },
+ {
+  "seq": null,
+  "aka": [],
+  "cls": "",
+  "rk": [],
+  "shape": "bordeaux",
+  "look": "esp",
+  "screw": 0,
+  "id": "w-luis-pato-baga",
+  "zh": "路易帕托 巴加",
+  "short": "路易帕托 巴加",
+  "name": "Luis Pato Baga Touriga Nacional",
+  "maker": "Luis Pato",
+  "mz": "路易帕托酒庄",
+  "reg": "pt-bairrada",
+  "tier": "代表",
+  "gr": [
+   "巴加",
+   "国家杜丽佳"
+  ],
+  "abv": "12.5–13.5",
+  "lev": [
+   3.5,
+   4,
+   4.5,
+   2.5
+  ],
+  "kw": [
+   "黑莓",
+   "黑加仑",
+   "焦油"
+  ],
+  "depth": 4,
+  "vin": 2015,
+  "y0": 2010,
+  "y1": 2022,
+  "type": "douro",
+  "now": {
+   "p": 23.99,
+   "c": "CAD",
+   "v": 2015,
+   "d": "2026-09",
+   "s": "加拿大 BC 省专卖",
+   "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+   "tx": 0
+  },
+  "text": {
+   "one": "巴加是又酸又涩的葡萄，路易帕托拿它跟国家杜丽佳混着酿。",
+   "what": [
+    "葡萄园在百拉达，葡萄牙靠大西洋的一条窄长产区。路易帕托家有 55 公顷，只种葡萄牙自己的品种，巴加是当家的。",
+    "酒标上的产区写的是 Beira Atlântico，比百拉达大一圈，把百拉达也包在里头。"
+   ],
+   "money": [
+    "加拿大专卖店里，2015 年份标 23.99 加元，没加税。放了十一年的酒，比小鹦鹉贵一倍，不算离谱。",
+    "他家还有几款只用一块园子的葡萄，名字里带 Vinha，跟这瓶别弄混。"
+   ],
+   "now": [
+    "2015 年份 2017 年就能开，2020 到 2025 年状态正好，现在该抓紧，2028 年是头。买到更新的年份，先放够五年，太早开，酸和涩一起冲上来。"
+   ],
+   "get": "加拿大 BC 省的专卖店有 2015 年份，找别的年份得去葡萄牙酒专卖店问。",
+   "nose": "黑莓、黑加仑，再往后有股焦油味，像夏天新铺的马路。",
+   "mouth": "酸先冲出来，像咬了口生山楂，涩味紧跟着，舌头发紧。",
+   "end": "涩味留得久，嘴里发干，酸味最后才散。",
+   "cmp": "鲁芬诺公爵珍藏已经算酸的了，它还要再酸半级，涩也重一点。两瓶差不多厚，它的酒劲倒轻一些，果子偏黑。",
+   "land": [
+    "海风吹着，百拉达不冷不热，雨水多。当地红酒的主力就是巴加。他家的园子在半山坡，土是黏土混着石灰质。"
+   ],
+   "food": [
+    [
+     "烤乳猪",
+     "皮脆油厚，它的酸和涩专治这个。"
+    ],
+    [
+     "梅菜扣肉",
+     "肥肉入口就化，酒把油带走，不腻。"
+    ],
+    [
+     "锅包肉",
+     "外头酸甜，里头是炸肉，两边的酸接得上。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-ruffino-ducale",
+     "也是酸的，涩轻一点，好找得多"
+    ],
+    [
+     "w-roquette-cazes",
+     "杜罗河谷的，酸低些，涩也轻"
+    ],
+    [
+     "w-periquita",
+     "也是葡萄牙老品种，软，价钱低一半"
+    ]
+   ],
+   "label": [
+    [
+     "Baga",
+     "巴加，葡萄名，葡萄牙语里是浆果"
+    ],
+    [
+     "Touriga Nacional",
+     "国家杜丽佳，掺进来的另一种葡萄"
+    ],
+    [
+     "Beira Atlântico",
+     "大产区名，百拉达在它里头"
+    ],
+    [
+     "Pato",
+     "他家的姓，葡萄牙语里也是鸭子"
+    ]
+   ],
+   "story": [
+    "路易·帕托 1980 年做出头一款酒，全用巴加，量很少。1985 年他把葡萄梗去掉再酿，又头一回用上法国新橡木桶。梗也是涩的，去掉就少一层涩。",
+    "1999 年，他自己决定退出百拉达法定产区，酒标改写大产区的名字。2005 年又跟女儿菲莉帕一起，用冷冻葡萄的办法做了款酒，叫 FLP。"
+   ],
+   "src": [
+    [
+     "酒庄官网：关于我们",
+     "https://luispato.com/sobre-nos/"
+    ],
+    [
+     "酒庄官网首页",
+     "https://www.luispato.com/"
+    ],
+    [
+     "维基百科：百拉达产区",
+     "https://en.wikipedia.org/wiki/Bairrada_DOC"
+    ],
+    [
+     "Wine Folly：巴加葡萄",
+     "https://winefolly.com/grapes/baga/"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2015 年份 750 毫升 23.99 加元，不含税；品名里写着 Beira Atlântico、Baga、Touriga Nacional",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "1980 年头一款酒，巴加单酿，产量极少；1985 年去梗、用法国新橡木桶；1995 年头一批单一园；1999 年退出百拉达 DOC，改写 Regional Beiras；2005 年和女儿做 FLP；半山坡，黏土石灰质土",
+    "https://luispato.com/sobre-nos/"
+   ],
+   [
+    "家里有 55 公顷，只种葡萄牙品种",
+    "https://www.luispato.com/"
+   ],
+   [
+    "百拉达是沿海窄长产区，属于更大的 Beira Atlântico；温和多雨；巴加很酸很涩",
+    "https://en.wikipedia.org/wiki/Bairrada_DOC"
+   ],
+   [
+    "巴加涩重、酸高，酒身中等偏厚，酒精度 11.5–13.5，黑莓、黑加仑、焦油味，能放十年以上",
+    "https://winefolly.com/grapes/baga/"
+   ],
+   [
+    "当地红酒以巴加为主；大西洋影响，雨多，气温温和；有黏土石灰质土。“地名来自黏土”这页没有，英语维基说的是来自一个摩尔人家族，已从正文删掉",
+    "https://www.winesofportugal.com/en/discover/wine-regions/bairrada/"
+   ],
+   [
+    "单一园酒有 Vinha Barrosa、Vinha Pan、Vinha Barrio",
+    "https://luispato.com/os-vinhos/"
+   ],
+   [
+    "酒精度是估的，官网上没找到这一款；两种葡萄的比例没查到",
+    "估的"
+   ],
+   [
+    "味道按同类写的；滑条两头的年份是估的",
+    "同类"
+   ]
+  ]
+ },
+ {
+  "seq": null,
+  "aka": [
+   "桑托斯利玛"
+  ],
+  "cls": "",
+  "rk": [],
+  "shape": "bordeaux",
+  "look": "esp",
+  "screw": 0,
+  "id": "w-casa-santos-lima",
+  "zh": "桑托斯利玛 麦穗红",
+  "short": "麦穗红",
+  "name": "Casa Santos Lima Espiga Tinto",
+  "maker": "Casa Santos Lima",
+  "mz": "桑托斯利玛酒庄",
+  "reg": "pt-lisboa",
+  "tier": "平价",
+  "gr": [
+   "国家杜丽佳",
+   "西拉",
+   "罗丽红",
+   "卡斯特劳",
+   "紫北塞"
+  ],
+  "abv": "13",
+  "lev": [
+   3,
+   2.5,
+   3,
+   2.5
+  ],
+  "kw": [
+   "黑莓",
+   "紫罗兰",
+   "香草",
+   "湿泥土"
+  ],
+  "depth": 3.5,
+  "sweet": 1,
+  "vin": 2024,
+  "y0": 2017,
+  "y1": 2024,
+  "type": "pt-basic",
+  "now": {
+   "p": 6.78,
+   "c": "EUR",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "Vinello（德国网店）",
+   "u": "https://www.vinello.eu/espiga-tinto-vr-lisboa-quinta-da-boavista"
+  },
+  "text": {
+   "one": "不到七欧的里斯本红酒，五种葡萄混着酿，喝着带一丝甜头。",
+   "what": [
+    "酒名 Espiga 是“穗子”，酒庄叫桑托斯利玛，做的酒约九成卖到国外，去了将近五十个国家。",
+    "国家杜丽佳、西拉、罗丽红、卡斯特劳、紫北塞，本地的和外来的都有，酿好在小橡木桶里放过一阵，酒精 13 度。"
+   ],
+   "money": [
+    "德国网店 2024 年份卖 6.78 欧，含税，运费另算。",
+    "自家还有几款也便宜：Quid Pro Quo 6.98 欧，Palha-Canas 8.62 欧。名字各起各的，看酒庄名才知道是一家。"
+   ],
+   "now": [
+    "2024 年份买来就开，2025 到 2028 年喝着正好，2029 年前收尾。卖酒的说从采收起能存 7 年，存得住是一回事，果子味早就淡了。"
+   ],
+   "get": "德国网店按单瓶卖，但一单至少要凑够 25 欧。",
+   "nose": "黑莓打头，有点紫罗兰的花香，后面是香草和雨后树林的泥土味。",
+   "mouth": "滑，果味足，每升留着 7.4 克糖，所以涩味不明显。",
+   "end": "不长不短，末尾带点香料味。",
+   "cmp": "拿黄尾袋鼠西拉当尺子：一样不厚不薄，它的涩和酸各多半级，酒劲低一点，没那么像果酱。",
+   "land": [
+    "里斯本产区从首都出发，顺着大西洋往北铺，一直接到百拉达。论产量，葡萄牙没有哪个产区比它多。"
+   ],
+   "food": [
+    [
+     "鱼香肉丝",
+     "这菜有甜有辣，酒里那点糖正好接上。"
+    ],
+    [
+     "可乐鸡翅",
+     "甜对甜，酒不会显得发酸。"
+    ],
+    [
+     "披萨",
+     "番茄酱本来就酸里带甜，跟它一个路子。"
+    ],
+    [
+     "照烧鸡腿饭",
+     "酱汁又甜又咸，配不带甜的酒容易发苦。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-yellow-tail-shiraz",
+     "更软，更像果酱，超市里就有"
+    ],
+    [
+     "w-periquita",
+     "河对岸沙地来的，糖少，更干"
+    ],
+    [
+     "w-noval-passa",
+     "杜罗河谷的，度数高，更有劲"
+    ]
+   ],
+   "label": [
+    [
+     "Espiga",
+     "穗子，这款酒的名字"
+    ],
+    [
+     "Lisboa",
+     "里斯本，产区名，跟首都同名"
+    ],
+    [
+     "Vinho Regional",
+     "大产区餐酒，规矩比 DOC 松，能用外来葡萄"
+    ],
+    [
+     "Casa Santos Lima",
+     "酒庄名，直译是桑托斯·利玛家"
+    ]
+   ],
+   "story": [
+    "1900 年前后，若阿金·桑托斯·利玛已经是做酒、出口酒的大户。1990 年，他的孙女和曾孙把公司重新开起来，大部分葡萄藤也重种了。",
+    "产区名也改过。原来叫 Estremadura，跟西班牙的 Extremadura 只差一个字母，老让人弄混，2009 年干脆换成首都的名字。"
+   ],
+   "src": [
+    [
+     "Vinello（德国网店）：单品页",
+     "https://www.vinello.eu/espiga-tinto-vr-lisboa-quinta-da-boavista"
+    ],
+    [
+     "Vinello：桑托斯利玛的酒",
+     "https://www.vinello.eu/casa-santos-lima"
+    ],
+    [
+     "酒庄官网",
+     "https://www.casasantoslima.com/en/"
+    ],
+    [
+     "维基百科：里斯本产区",
+     "https://en.wikipedia.org/wiki/Lisboa_VR"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2024 年份 750 毫升单瓶含税 6.78 欧，运费另算",
+    "https://www.vinello.eu/espiga-tinto-vr-lisboa-quinta-da-boavista"
+   ],
+   [
+    "酒精度 13，残糖每升 7.4 克，酸每升 5.6 克；店里归在干型",
+    "https://www.vinello.eu/espiga-tinto-vr-lisboa-quinta-da-boavista"
+   ],
+   [
+    "葡萄 Touriga Nacional、Syrah、Tinta Roriz、Castelão、Alicante Bouschet，没有比例；小橡木桶",
+    "https://www.vinello.eu/espiga-tinto-vr-lisboa-quinta-da-boavista"
+   ],
+   [
+    "黑莓、紫罗兰、香草、林地味，丝滑，收尾中等、带香料味（spicy，指香料，不是辣）；从采收起能放 7 年（比程序算的长）",
+    "https://www.vinello.eu/espiga-tinto-vr-lisboa-quinta-da-boavista"
+   ],
+   [
+    "Quid Pro Quo 6.98 欧、Palha-Canas 8.62 欧；最低订单 25 欧",
+    "https://www.vinello.eu/casa-santos-lima"
+   ],
+   [
+    "约九成出口到近五十个国家；创始人 Joaquim Santos Lima；1990 年孙女和曾孙重新启动、重种大部分藤",
+    "https://www.casasantoslima.com/en/"
+   ],
+   [
+    "2009 年由 Estremadura 改名；按产量是葡萄牙最大；从里斯本沿海到百拉达",
+    "https://en.wikipedia.org/wiki/Lisboa_VR"
+   ],
+   [
+    "单品页把酒庄写成在阿连特茹，酒名写的是 Lisboa VR，按酒名归里斯本",
+    "https://www.vinello.eu/espiga-tinto-vr-lisboa-quinta-da-boavista"
+   ],
+   [
+    "滑条开头 2017 是估的",
+    "估的"
+   ]
+  ]
+ },
+ {
+  "seq": null,
+  "aka": [],
+  "cls": "",
+  "rk": [],
+  "shape": "bordeaux",
+  "look": "esp",
+  "screw": 0,
+  "id": "w-periquita",
+  "zh": "小鹦鹉",
+  "short": "小鹦鹉",
+  "name": "Periquita Tinto",
+  "maker": "José Maria da Fonseca",
+  "mz": "丰塞卡酒庄",
+  "reg": "pt-setubal",
+  "tier": "平价",
+  "gr": [
+   "卡斯特劳",
+   "特林加岱拉",
+   "紫北塞"
+  ],
+  "abv": "13",
+  "lev": [
+   3,
+   2.5,
+   3,
+   2.5
+  ],
+  "kw": [
+   "黑莓",
+   "越橘",
+   "李子",
+   "香草"
+  ],
+  "depth": 3.5,
+  "vin": 2024,
+  "y0": 2017,
+  "y1": 2024,
+  "type": "pt-basic",
+  "now": {
+   "p": 7.98,
+   "c": "EUR",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "Vinello（德国网店）",
+   "u": "https://www.vinello.eu/periquita-tinto-setubal-vr-jose-maria-da-fonseca"
+  },
+  "ps": [
+   {
+    "p": 11.47,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "1850 年就有的老牌子，名字叫小鹦鹉，现在八欧不到。",
+   "what": [
+    "丰塞卡酒庄的日常红酒，产地在里斯本隔河对岸的塞图巴尔半岛。用的是当地的卡斯特劳，加上特林加岱拉和紫北塞，在小橡木桶里放 6 个月左右。"
+   ],
+   "money": [
+    "德国网店 2024 年份 7.98 欧，含税。加拿大专卖店 11.47 加元，没加税。",
+    "名字后头带 Reserva 的是另一款，贵三四欧；写 Novo 的 5.98 欧，可那是一升装。"
+   ],
+   "now": [
+    "店家说从采收起能放 5 年左右，2024 年份就是到 2029 年。2025 到 2028 年喝最顺，回家放凉一点就能开。"
+   ],
+   "get": "德国、加拿大都有卖。同牌子还有 3 升盒装，装的是另外两款，别买混。",
+   "nose": "黑莓、李子和酸酸的越橘，橡木桶留了点香草味。",
+   "mouth": "圆，软，涩味不扎嘴，满口是果子味。",
+   "end": "不长不短，李子味慢慢散掉。",
+   "cmp": "跟木桐嘉棣的轻重、涩、酸都在一条线上。区别在果子：木桐嘉棣是酸樱桃、覆盆子，它偏黑莓和李子。",
+   "land": [
+    "半岛上一大片是平的，沙子又细又深，夏天又热又干。卡斯特劳到别处常常平平淡淡，种在这种暖和的沙地里才有滋味。靠海那道阿拉比达山是另一副样子，石灰岩，凉快些。"
+   ],
+   "food": [
+    [
+     "红烧鸡块",
+     "酱油味不重不轻，果味压得住。"
+    ],
+    [
+     "葱油拌面加卤蛋",
+     "简单一顿，开它不心疼。"
+    ],
+    [
+     "烤香肠",
+     "肉肠油香，配黑莓味很顺。"
+    ],
+    [
+     "土豆炖牛肉",
+     "土豆吸满肉汁，软对软。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-mouton-cadet",
+     "轻重一样，换成波尔多的红果味"
+    ],
+    [
+     "w-casa-santos-lima",
+     "里斯本那边的，更便宜，带点甜"
+    ],
+    [
+     "w-esporao-reserva",
+     "往南走，厚一大截，能放"
+    ]
+   ],
+   "label": [
+    [
+     "Periquita",
+     "小鹦鹉，牌子名，也是卡斯特劳的别名"
+    ],
+    [
+     "José Maria da Fonseca",
+     "酒庄名，就是创始人的名字"
+    ],
+    [
+     "Península de Setúbal",
+     "塞图巴尔半岛，产区名"
+    ],
+    [
+     "Original",
+     "平常这一款，跟 Reserva 分开"
+    ]
+   ],
+   "story": [
+    "丰塞卡 1834 年开张，现在是第七代人在管。小鹦鹉晚了十六年，葡萄最早来自自家一块叫 Cova da Periquita 的园子。那时候酒大多是散着卖的，它装进瓶子里卖，算新鲜事。"
+   ],
+   "myth": [
+    [
+     "Periquita 是一种葡萄，写这个名字就是单一品种酒。",
+     "葡萄牙确实管卡斯特劳叫 Periquita，可这个牌子现在是三种葡萄混酿。"
+    ]
+   ],
+   "src": [
+    [
+     "Vinello（德国网店）：单品页",
+     "https://www.vinello.eu/periquita-tinto-setubal-vr-jose-maria-da-fonseca"
+    ],
+    [
+     "Vinello：丰塞卡的酒",
+     "https://www.vinello.eu/jose-maria-da-fonseca"
+    ],
+    [
+     "维基百科：丰塞卡酒庄",
+     "https://en.wikipedia.org/wiki/Jos%C3%A9_Maria_da_Fonseca"
+    ],
+    [
+     "葡萄牙葡萄酒协会：塞图巴尔半岛",
+     "https://www.winesofportugal.com/en/discover/wine-regions/peninsula-de-setubal/"
+    ],
+    [
+     "维基百科：Periquita",
+     "https://en.wikipedia.org/wiki/Periquita"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2024 年份 750 毫升单瓶含税 7.98 欧（核过两遍；同店列表页写 7.18，取单品页）",
+    "https://www.vinello.eu/periquita-tinto-setubal-vr-jose-maria-da-fonseca"
+   ],
+   [
+    "加拿大 11.47 加元，不含税，没标年份",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "酒精度 13；葡萄 Castelão、Trincadeira Preta、Alicante Bouschet，没有比例，也没说谁为主；小橡木桶约 6 个月；能放约 5 年",
+    "https://www.vinello.eu/periquita-tinto-setubal-vr-jose-maria-da-fonseca"
+   ],
+   [
+    "黑莓、越橘、李子、香草；饱满柔顺，收尾中等",
+    "https://www.vinello.eu/periquita-tinto-setubal-vr-jose-maria-da-fonseca"
+   ],
+   [
+    "Reserva 11.48 欧；Novo 1 升 5.98 欧；3 升盒装是 Fruity & Crisp 和 Reserva 两款，跟这瓶不是同一款",
+    "https://www.vinello.eu/jose-maria-da-fonseca"
+   ],
+   [
+    "1834 年创立，第七代；1850 年推出，最初用卡斯特劳，来自 Cova da Periquita，当时少见地装瓶卖",
+    "https://en.wikipedia.org/wiki/Jos%C3%A9_Maria_da_Fonseca"
+   ],
+   [
+    "卡斯特劳在葡萄牙也叫 Periquita",
+    "https://en.wikipedia.org/wiki/Periquita"
+   ],
+   [
+    "平原是细而深的沙土，阿拉比达山是石灰岩、气候偏大西洋；卡斯特劳在暖沙地里表现好",
+    "https://www.winesofportugal.com/en/discover/wine-regions/peninsula-de-setubal/"
+   ],
+   [
+    "滑条开头 2017 是估的",
+    "估的"
+   ]
+  ]
+ },
+ {
+  "seq": null,
+  "aka": [],
+  "cls": "",
+  "rk": [],
+  "shape": "bordeaux",
+  "look": "esp",
+  "screw": 0,
+  "id": "w-esporao-reserva",
+  "zh": "埃斯波朗 珍藏红",
+  "short": "埃斯波朗珍藏",
+  "name": "Esporão Reserva Tinto",
+  "maker": "Herdade do Esporão",
+  "mz": "埃斯波朗酒庄",
+  "reg": "pt-alentejo-reguengos",
+  "tier": "代表",
+  "gr": [
+   "紫北塞",
+   "罗丽红",
+   "特林加岱拉",
+   "赤霞珠",
+   "西拉",
+   "国家杜丽佳"
+  ],
+  "abv": "14–14.5",
+  "lev": [
+   4,
+   3,
+   3,
+   4
+  ],
+  "kw": [
+   "黑莓",
+   "黑加仑",
+   "薄荷",
+   "巧克力",
+   "香草"
+  ],
+  "depth": 4.5,
+  "vin": 2023,
+  "y0": 2012,
+  "y1": 2023,
+  "type": "douro",
+  "now": {
+   "p": 18.88,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "Vinello（德国网店）",
+   "u": "https://www.vinello.eu/reserva-tinto-alentejo-doc-esporo"
+  },
+  "text": {
+   "one": "葡萄牙南部出的厚红酒，七种葡萄混酿，黑莓里透着薄荷凉。",
+   "what": [
+    "酒庄在阿连特茹的雷根戈斯镇，靠近西班牙，光葡萄园就有 441 公顷。",
+    "除了紫北塞、罗丽红、特林加岱拉这些当地常见的，还用了赤霞珠和西拉，前后七种。酿好后分在水泥罐、不锈钢罐和小橡木桶里放 20 个月，装瓶后再存一阵才卖。"
+   ],
+   "money": [
+    "德国网店 2023 年份 18.88 欧，含税。装瓶前先放 20 个月，压货压这么久，便宜不下来。",
+    "嫌贵，同一家的老山 10.98 欧，买来就能喝。"
+   ],
+   "now": [
+    "2023 年份已经能开，先倒出来晾一个小时。想喝它顺的时候，等 2028 到 2033 年，最晚 2036 年。店家说得更久，从采收起能放 15 年。"
+   ],
+   "get": "德国网店有单瓶，软木塞封口。",
+   "nose": "黑莓、黑加仑，中间窜出一股桉树和薄荷的凉气，底下是巧克力。",
+   "mouth": "浓，圆，14 度多的酒劲暖暖的，好在有果酸，不发闷。",
+   "end": "拖得长，香草和巧克力味最后才走。",
+   "cmp": "跟蒙特斯欧法赤霞珠是一个块头，涩和酸也差不多，酒劲多半级。那瓶偏咖啡、烟熏，它偏薄荷、巧克力。",
+   "land": [
+    "夏天真热：一年有二十多天过 35 度，可白天和夜里能差 20 度，葡萄晚上歇得过来，酸才留得住。",
+    "庄园里数得出七种土，1840 公顷里有一千公顷左右是树林，另外还种着 93 公顷橄榄。"
+   ],
+   "food": [
+    [
+     "孜然羊肉",
+     "孜然够冲，酒也够厚，谁也不输谁。"
+    ],
+    [
+     "黑椒牛柳",
+     "黑椒辣，黑莓味甜，正好压一压。"
+    ],
+    [
+     "酱大骨",
+     "骨头边的肉肥瘦都有，涩味用得上。"
+    ],
+    [
+     "硬奶酪",
+     "咸香压住酒劲，巧克力味更明显。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-monte-velho",
+     "同一家的日常款，便宜八欧，不用等"
+    ],
+    [
+     "w-montes-alpha-cabernet",
+     "智利的，一样厚，国内好买"
+    ],
+    [
+     "w-roquette-cazes",
+     "杜罗河谷的，酒劲轻半级"
+    ],
+    [
+     "w-riscal-reserva",
+     "西班牙的，木头味更重，酸高一点"
+    ]
+   ],
+   "label": [
+    [
+     "Reserva",
+     "珍藏，比日常款高一档"
+    ],
+    [
+     "Alentejo DOC",
+     "阿连特茹法定产区"
+    ],
+    [
+     "Herdade",
+     "大庄园，葡萄牙南部的叫法"
+    ],
+    [
+     "Tinto",
+     "红的；同名还有白的，Branco"
+    ]
+   ],
+   "story": [
+    "庄园的地界 1267 年就划定了，到今天没挪过。1997 年开门迎客。2010 年起，葡萄园开始改成有机种法，到 2019 年才全部改完，拿到认证。"
+   ],
+   "src": [
+    [
+     "Vinello（德国网店）：单品页",
+     "https://www.vinello.eu/reserva-tinto-alentejo-doc-esporo"
+    ],
+    [
+     "Vinello：埃斯波朗的酒",
+     "https://www.vinello.eu/esporao"
+    ],
+    [
+     "酒庄官网：阿连特茹庄园",
+     "https://esporao.com/en/origins/alentejo"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2023 年份 750 毫升单瓶含税 18.88 欧，运费另算；软木塞",
+    "https://www.vinello.eu/reserva-tinto-alentejo-doc-esporo"
+   ],
+   [
+    "酒精度正文写 14.5，参数表写 14",
+    "https://www.vinello.eu/reserva-tinto-alentejo-doc-esporo"
+   ],
+   [
+    "七种葡萄：Alicante Bouschet、Aragonez、Cabernet Sauvignon、Syrah、Touriga Franca、Touriga Nacional、Trincadeira；没有比例，页面是按字母排的，gr 的先后是估的，法国杜丽佳没排进六种",
+    "https://www.vinello.eu/reserva-tinto-alentejo-doc-esporo"
+   ],
+   [
+    "酒泥上放 20 个月，水泥罐、不锈钢罐、225 升小橡木桶都用（页面没说在桶里几个月），再瓶陈；从采收起能放 15 年",
+    "https://www.vinello.eu/reserva-tinto-alentejo-doc-esporo"
+   ],
+   [
+    "黑莓、黑加仑、桉树、薄荷、巧克力、香草；浓、圆，酸清新，收尾长",
+    "https://www.vinello.eu/reserva-tinto-alentejo-doc-esporo"
+   ],
+   [
+    "老山 10.98 欧",
+    "https://www.vinello.eu/esporao"
+   ],
+   [
+    "庄园 1840 公顷，葡萄园 441，橄榄 93，树林约 1000；七种土；一年超过 20 天高于 35 度，昼夜差可到 20 度",
+    "https://esporao.com/en/origins/alentejo"
+   ],
+   [
+    "地界自 1267 年未变；1997 年起对外开放；葡萄园 2010 年开始转有机，2019 年全部完成认证；在 Reguengos de Monsaraz",
+    "https://esporao.com/en/origins/alentejo"
+   ],
+   [
+    "名单里“每年换画家画酒标”没找到出处，没写",
+    "没查到"
+   ],
+   [
+    "滑条开头 2012 是估的",
+    "估的"
+   ]
+  ]
+ },
+ {
+  "seq": null,
+  "aka": [],
+  "cls": "",
+  "rk": [],
+  "shape": "bordeaux",
+  "look": "esp",
+  "screw": 0,
+  "id": "w-monte-velho",
+  "zh": "老山 阿连特茹红",
+  "short": "老山",
+  "name": "Monte Velho Tinto",
+  "maker": "Herdade do Esporão",
+  "mz": "埃斯波朗酒庄",
+  "reg": "pt-alentejo",
+  "tier": "平价",
+  "gr": [
+   "罗丽红",
+   "特林加岱拉",
+   "国家杜丽佳",
+   "西拉"
+  ],
+  "abv": "14",
+  "lev": [
+   3.5,
+   2.5,
+   3,
+   3.5
+  ],
+  "kw": [
+   "李子",
+   "酸樱桃",
+   "黑莓",
+   "烤木头"
+  ],
+  "depth": 4,
+  "vin": 2022,
+  "y0": 2016,
+  "y1": 2023,
+  "type": "pt-basic",
+  "now": {
+   "p": 10.98,
+   "c": "EUR",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "Vinello（德国网店）",
+   "u": "https://www.vinello.eu/monte-velho-tinto-reserva-esporao",
+   "k": "店名带 Reserva"
+  },
+  "ps": [
+   {
+    "p": 14.38,
+    "c": "EUR",
+    "d": "2026-12-25",
+    "s": "Vinello（德国网店）",
+    "u": "https://www.vinello.eu/esporao",
+    "ml": 1500,
+    "k": "1.5 升大瓶"
+   }
+  ],
+  "text": {
+   "one": "埃斯波朗家的日常款，软，暖，十来欧，开了就能倒。",
+   "what": [
+    "罗丽红、特林加岱拉、国家杜丽佳、西拉混着酿。一大部分酒进橡木桶，剩下的留在不锈钢罐里，最后兑到一块，所以有点木头香，果子味也没丢。"
+   ],
+   "money": [
+    "德国网店 2022 年份 10.98 欧，含税。商品名里多写了个 Reserva，跟平常的老山是不是同一瓶，下单前看一眼瓶子。",
+    "1.5 升的大瓶 14.38 欧，折成平常一瓶才 7 欧出头，人多的饭局划算些。"
+   ],
+   "now": [
+    "2022 年份的好时候是 2023 到 2026 年，到 2027 年就该收尾。手里有就别留了，新买挑更近的年份。"
+   ],
+   "get": "德国网店有平常瓶，也有 1.5 升大瓶。",
+   "nose": "李子、黑莓，带点酸樱桃，凑近了有烤木头味。",
+   "mouth": "丝绒似的，涩味软，14 度，咽下去喉咙是热的。",
+   "end": "甜李子味先走，暖意留得久些。",
+   "cmp": "身子跟吉佳乐世家的罗讷河谷红一样厚，涩少一点，酒劲也低半级。那瓶偏黑胡椒、甘草，它更像熟李子。",
+   "land": [
+    "阿连特茹占了葡萄牙差不多三分之一的地，人却没多少，太阳又足，葡萄熟得透，酒就软和。软木塞也大量产在这儿，你手里那个塞子没准就是。"
+   ],
+   "food": [
+    [
+     "回锅肉",
+     "豆瓣酱香辣，果味软，辣味不会更冲。"
+    ],
+    [
+     "烤羊肉串",
+     "炭火味重，酒也够厚，不会被盖过去。"
+    ],
+    [
+     "肉酱意面",
+     "番茄肉酱酸甜，熟李子味跟得上。"
+    ],
+    [
+     "炸鸡",
+     "皮脆油多，它那点涩正好刮刮油。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-esporao-reserva",
+     "同一家的珍藏，浓得多，能放十来年"
+    ],
+    [
+     "w-guigal-cotes-du-rhone",
+     "法国南边的，涩多一点，胡椒味更重"
+    ],
+    [
+     "w-porca-de-murca",
+     "杜罗河谷的，也是日常价"
+    ]
+   ],
+   "label": [
+    [
+     "Monte Velho",
+     "字面是老山，阿连特茹人也管农庄叫 monte"
+    ],
+    [
+     "Alentejo",
+     "阿连特茹，产区名"
+    ],
+    [
+     "Esporão",
+     "酒庄名"
+    ],
+    [
+     "Tinto",
+     "红葡萄酒"
+    ]
+   ],
+   "story": [
+    "阿连特茹以前分成好几个小产区，各卖各的，2003 年才并到一个名字底下。2005 年，美国教授格雷戈里·琼斯比了 27 个产区，说天气变热，日子最难过的是这里。"
+   ],
+   "src": [
+    [
+     "Vinello（德国网店）：单品页",
+     "https://www.vinello.eu/monte-velho-tinto-reserva-esporao"
+    ],
+    [
+     "Vinello：埃斯波朗的酒",
+     "https://www.vinello.eu/esporao"
+    ],
+    [
+     "维基百科：阿连特茹葡萄酒",
+     "https://en.wikipedia.org/wiki/Alentejo_wine"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2022 年份 750 毫升单瓶含税 10.98 欧；商品名是 Monte Velho Tinto Reserva，是不是平常那款没弄清",
+    "https://www.vinello.eu/monte-velho-tinto-reserva-esporao"
+   ],
+   [
+    "酒精度 14；葡萄 Aragonez、Syrah、Touriga Nacional、Trincadeira，没有比例；大部分进橡木桶，其余不锈钢罐，再调配；法定产区写 Alentejo DOC；软木塞；能放几年，没给年数",
+    "https://www.vinello.eu/monte-velho-tinto-reserva-esporao"
+   ],
+   [
+    "1.5 升大瓶（名字里没有 Reserva）14.38 欧，折 750 毫升 7.19 欧",
+    "https://www.vinello.eu/esporao"
+   ],
+   [
+    "口感丝绒似的，涩软，酒身饱满；李子、酸樱桃、烤木头，还提到黑莓、黑胡椒、丁香",
+    "https://www.vinello.eu/monte-velho-tinto-reserva-esporao"
+   ],
+   [
+    "“暖”、收尾按同类写的（队里产区表查过的，这次没重开）",
+    "https://www.winesofportugal.com/en/discover/wine-regions/alentejo/"
+   ],
+   [
+    "阿连特茹约占国土三分之一，人少，大量产软木；2003 年各小产区并入 Alentejo DOC；2005 年南俄勒冈大学 Gregory V. Jones 在 27 个产区里把它列为受气候挑战最大的",
+    "https://en.wikipedia.org/wiki/Alentejo_wine"
+   ],
+   [
+    "滑条两头 2016、2023 是估的",
+    "估的"
+   ]
+  ]
+ },
+ {
+  "seq": null,
+  "aka": [],
+  "cls": "",
+  "rk": [],
+  "shape": "bordeaux",
+  "look": "esp",
+  "screw": 0,
+  "id": "w-pera-manca",
+  "zh": "佩拉曼卡 红",
+  "short": "佩拉曼卡",
+  "name": "Pêra-Manca Tinto",
+  "maker": "Fundação Eugénio de Almeida (Cartuxa)",
+  "mz": "卡尔图夏酒庄",
+  "reg": "pt-alentejo-evora",
+  "tier": "名庄",
+  "gr": [],
+  "abv": "14–15",
+  "lev": [
+   4,
+   3.5,
+   3.5,
+   4
+  ],
+  "kw": [
+   "黑莓",
+   "李子",
+   "香料"
+  ],
+  "depth": 4,
+  "vin": 2019,
+  "y0": 1990,
+  "y1": 2019,
+  "type": "douro-top",
+  "now": {
+   "p": 339.95,
+   "c": "GBP",
+   "v": 2019,
+   "d": "2026-12-25",
+   "s": "Secret Bottle Shop（英国酒铺）",
+   "u": "https://www.secretbottleshop.co.uk/search?q=pera+manca",
+   "k": "剩 3 瓶"
+  },
+  "text": {
+   "one": "葡萄牙一家基金会酿的红酒，1990 年头一回做，瓶子还能上网验真假。",
+   "what": [
+    "产在埃武拉，阿连特茹的一座古城。酿它的卡尔图夏酒庄，归埃乌热尼奥·德阿尔梅达基金会。",
+    "酒庄出好几个系列，佩拉曼卡这个名字，只留给自家看得最重的酒。"
+   ],
+   "money": [
+    "英国酒铺 2019 年份的红酒 339.95 镑，同名的白酒 72.95 镑，差着四倍多。问价先说清哪一年、红的还是白的。",
+    "酒庄的网上商店卖同门的卡尔图夏和 EA，没有这一瓶，也就没有官方标价能比。"
+   ],
+   "now": [
+    "官网现在摆的是 2019 年份，已经能喝，再放放更好，2028 到 2035 年开合适，最晚放到 2040 年。年轻时开，先倒进醒酒器晾一两个小时。"
+   ],
+   "get": "英国酒铺有现货。收到瓶子，先上佩拉曼卡俱乐部的网站验一下。",
+   "nose": "熟透的黑莓、李子，加一点香料，埃武拉的红酒多是这个路子。",
+   "mouth": "身子饱满，涩味结实，酒劲足，果子是熟的。",
+   "end": "暖，黑果味跟着涩一起慢慢退。",
+   "cmp": "瑞格尔侯爵珍藏也是伊比利亚半岛的酒，酸和酒劲差不多。它再厚一点、涩一点，黑果子多，少些香草和松针。",
+   "land": [
+    "埃武拉是阿连特茹八个小产区里的一个。整座老城是世界遗产，城外就是晒得滚烫的平原，葡萄不愁熟。"
+   ],
+   "food": [
+    [
+     "红烧羊肉",
+     "膻味和油都重，这酒扛得动。"
+    ],
+    [
+     "葱烧牛蹄筋",
+     "胶质黏嘴，涩味一过就清爽。"
+    ],
+    [
+     "烤牛排",
+     "肉里有油，酒的涩味就软下来了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-esporao-reserva",
+     "同是阿连特茹，不到二十欧，买得着"
+    ],
+    [
+     "w-barca-velha",
+     "杜罗河谷那边的名酒，也是等年头的"
+    ],
+    [
+     "w-vale-meao",
+     "也在杜罗河谷，名气大，有劲"
+    ],
+    [
+     "w-monte-velho",
+     "先花十来欧，认认这片地方的味道"
+    ]
+   ],
+   "label": [
+    [
+     "Pêra-Manca",
+     "酒名，pêra 在葡萄牙语里是梨"
+    ],
+    [
+     "Tinto",
+     "红的；写 Branco 是白的，两样价钱别混"
+    ],
+    [
+     "Évora",
+     "埃武拉，小产区名"
+    ],
+    [
+     "Cartuxa",
+     "酒庄名，卡尔特会修道院的意思"
+    ]
+   ],
+   "story": [
+    "办基金会的人叫瓦斯科·马里亚，1913 年生在里斯本，家里在埃武拉一带有大片地产。基金会用的是他家的姓，酒庄挣的钱，拿去养基金会做的事。"
+   ],
+   "src": [
+    [
+     "酒庄官网：佩拉曼卡红",
+     "https://www.cartuxa.pt/en/wine-portfolio/pera-manca-red-doc-alentejo/"
+    ],
+    [
+     "酒庄官网：历史",
+     "https://www.cartuxa.pt/en/history/"
+    ],
+    [
+     "酒庄网上商店",
+     "https://www.cartuxa.pt/en/shop/"
+    ],
+    [
+     "酒庄官网首页（验瓶入口）",
+     "https://www.cartuxa.pt/en/"
+    ],
+    [
+     "维基百科：阿连特茹葡萄酒",
+     "https://en.wikipedia.org/wiki/Alentejo_wine"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "1990 年基金会首次酿造；名字留给酒庄看得最重的酒；产区 DOC Alentejo – Évora",
+    "https://www.cartuxa.pt/en/wines/pera-manca-red/"
+   ],
+   [
+    "官网正文写 2019 年份，页面标题写 2015，取正文",
+    "https://www.cartuxa.pt/en/wine-portfolio/pera-manca-red-doc-alentejo/"
+   ],
+   [
+    "官网有 Pêra-Manca 俱乐部和 Authenticate bottle（验瓶）入口",
+    "https://www.cartuxa.pt/en/"
+   ],
+   [
+    "商店里 Cartuxa 7 款、EA 13 款，没有 Pêra-Manca 分类",
+    "https://www.cartuxa.pt/en/shop/"
+   ],
+   [
+    "Vasco Maria 1913 年生于里斯本，家族在埃武拉一带有大片产业；基金会由他创办、靠酒庄这类经营养着，见官网首页",
+    "https://www.cartuxa.pt/en/history/"
+   ],
+   [
+    "埃武拉是阿连特茹八个子产区之一，从北到南第四",
+    "https://en.wikipedia.org/wiki/Alentejo_wine"
+   ],
+   [
+    "老城是世界遗产（队里产区表查过的）",
+    "https://en.wikipedia.org/wiki/%C3%89vora"
+   ],
+   [
+    "别处没查到：BC 省价目、伦敦 Hedonism、El Petit Celler 都没有，两家葡萄牙店打不开",
+    "没查到"
+   ],
+   [
+    "葡萄没查到，gr 空着；名单里的特林加岱拉、罗丽红是凭记忆的",
+    "没查到"
+   ],
+   [
+    "酒精度是估的；味道按同类写的",
+    "估的"
+   ],
+   [
+    "“只在好年份出”“南部价钱排头”“巴西人爱收”都没找到出处，没写",
+    "没查到"
+   ],
+   [
+    "Secret Bottle Shop：Cartuxa Pera-Manca Tinto 2019 年份 339.95 镑，75 厘升，剩 3 瓶；标题写 2019、网址写 2015，照标题写；白的 2022 年份 72.95 镑",
+    "https://www.secretbottleshop.co.uk/search?q=pera+manca"
+   ],
+   [
+    "Cotswold Port 标价一样，也写剩 3 瓶，像是同一批货，没另外算一家",
+    "https://www.cotswoldport.co.uk/search?q=pera+manca"
+   ]
+  ]
+ }
+]

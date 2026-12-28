@@ -1,0 +1,2272 @@
+[
+ {
+  "id": "w-angerville-volnay",
+  "seq": null,
+  "zh": "安吉维尔侯爵 沃尔奈 公爵园",
+  "short": "安吉维尔公爵园",
+  "aka": [
+   "当杰维尔",
+   "昂热维尔",
+   "安杰维勒侯爵",
+   "Clos des Ducs"
+  ],
+  "name": "Domaine Marquis d’Angerville Volnay 1er Cru Clos des Ducs",
+  "maker": "Domaine Marquis d’Angerville",
+  "mz": "安吉维尔侯爵酒庄",
+  "reg": "fr-bourgogne-volnay",
+  "cls": "一级园",
+  "rk": [
+   [
+    "burg",
+    2
+   ]
+  ],
+  "tier": "名庄",
+  "gr": [
+   "黑皮诺"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "单一品种",
+  "abv": "13–13.5",
+  "lev": [
+   3,
+   2.5,
+   3.5,
+   3
+  ],
+  "kw": [
+   "黑樱桃",
+   "香料",
+   "紫罗兰"
+  ],
+  "depth": 2.5,
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2005,
+  "y1": 2023,
+  "type": "burg-1er",
+  "win": [
+   3,
+   19
+  ],
+  "winb": "La Cave du Château（法国酒行）",
+  "now": {
+   "p": 290,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=volnay"
+  },
+  "text": {
+   "one": "中世纪归勃艮第公爵，后来归了侯爵。沃尔奈村的公爵园，一瓶近三百欧。",
+   "what": [
+    "沃尔奈在伯恩南边，村里没有特级园，最高就到一级。公爵园是其中一块，2.15 公顷，1804 年起在这家人手里。",
+    "只用黑皮诺，梗全部去掉，在木桶里养一年半左右。新桶平均只占两成，木头味不重。"
+   ],
+   "money": [
+    "三块一级园三个价：公爵园 290 欧，Champans 177 欧，Fremiet 147 欧，都是法国的酒行卖的 2023 年份。",
+    "看酒标别只认庄名，差价全在园子名那一行。"
+   ],
+   "now": [
+    "2023 年份 2026 年刚能开，2030 到 2037 年喝正好，能存到 2042 年。有酒评人连着尝过两块园，说公爵园比 Champans 要等得久。"
+   ],
+   "get": "法国的酒行零卖，公爵园还有 1.5 升的大瓶装。官网能查到勃艮第哪几家店在卖。",
+   "nose": "黑樱桃打头，带一点香料，花香藏在后面，倒进大杯里才慢慢出来。",
+   "mouth": "不厚，涩得细，酸把果味撑得很清楚。",
+   "end": "樱桃味先走，香料味留在后头，嘴里干干净净。",
+   "cmp": "靓茨伯是满口的黑加仑和烟草，涩得要嚼。公爵园轻一大截，涩少了两格，酸倒一样，喝的是樱桃和香料。",
+   "land": [
+    "坡朝东南，土浅，石头多。石头白天晒热了，晚上慢慢把热还给葡萄；雨水顺坡走，根只好往深处钻。"
+   ],
+   "food": [
+    [
+     "盐焗鸡",
+     "咸香不辣，盖不住它的花香。"
+    ],
+    [
+     "葱烧海参",
+     "软糯带鲜，细一点的涩刚好。"
+    ],
+    [
+     "煎鹅肝",
+     "油厚，靠那股酸解开。"
+    ],
+    [
+     "牛肝菌炒饭",
+     "菌子鲜，配放过几年的老年份更合。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-bouchard-volnay-caillerets",
+     "同村一级园，价低一半还多，身子更轻"
+    ],
+    [
+     "w-drouhin-clos-des-mouches",
+     "北边伯恩的一级园，酒劲大一点"
+    ],
+    [
+     "w-bize-savigny",
+     "村级，涩更少，五十欧以内"
+    ]
+   ],
+   "label": [
+    [
+     "Clos des Ducs",
+     "公爵们的围墙园子"
+    ],
+    [
+     "Volnay 1er Cru",
+     "沃尔奈村的一级园"
+    ],
+    [
+     "Marquis",
+     "侯爵，是这家人的爵位"
+    ],
+    [
+     "Mis en bouteille au domaine",
+     "在自家酒庄装的瓶"
+    ]
+   ],
+   "story": [
+    "1507 年，国王派人来沃尔奈清点公爵留下的地。村里正闹瘟疫，那人不敢进村，叫 38 个村民代写。村民怕得罪新主子，没敢写“公爵园”，只说是“石头底下”那块地。单子上记的大小，跟今天的 2.15 公顷差不多。",
+    "20 世纪初，侯爵塞姆接手，跟造假的酒商打官司。酒商不再收他的酒，他只好自己装瓶、自己卖，成了勃艮第最早这么干的人之一。1935 年，他又和亨利·古日一起给勃艮第的地排了等级，大体用到现在。"
+   ],
+   "src": [
+    [
+     "安吉维尔侯爵官网：来历",
+     "https://www.domainedangerville.fr/notre-histoire/"
+    ],
+    [
+     "安吉维尔侯爵官网：种地和酿酒",
+     "https://www.domainedangerville.fr/notre-philosophie/"
+    ],
+    [
+     "安吉维尔侯爵官网：有哪些酒",
+     "https://www.domainedangerville.fr/nos-vins-new/"
+    ],
+    [
+     "La Cave du Château：标价",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=volnay"
+    ],
+    [
+     "Burgundy Report：2020 年份对比",
+     "https://www.burgundy-report.com/burgundy-report-extra/12-2021/angerville-2020/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2023 年份 750 毫升 290 欧含税；同页 Champans 2023 年份 177 欧、Fremiet 2023 年份 147 欧、公爵园 2022 年份 1.5 升 586 欧",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=volnay"
+   ],
+   [
+    "公爵园约 52 乌弗雷、2.15 公顷；1804 年 du Mesnil 男爵买下；1507 年清点的事、38 个村民、assises Sous Roiches、52 乌弗雷半",
+    "https://www.domainedangerville.fr/notre-histoire/"
+   ],
+   [
+    "塞姆侯爵 1888 年 15 岁受赠，1906 年起重种；告造假的酒商；最早自己装瓶的之一；1935 年与 Henri Gouges 排定等级",
+    "https://www.domainedangerville.fr/notre-histoire/"
+   ],
+   [
+    "全部去梗，泡皮 15–18 天，一级园新桶平均 20%，木桶约 18 个月；2006 到 2009 年转生物动力",
+    "https://www.domainedangerville.fr/notre-philosophie/"
+   ],
+   [
+    "全庄约 16.5 公顷，沃尔奈一级园 11.5 公顷；坡朝东南，多石、土浅",
+    "https://www.domainedangerville.fr/nos-vins-new/"
+   ],
+   [
+    "2023 年份适饮 2026–2042，黑樱桃、香料；配煎鹅肝、牛肉鞑靼、蘑菇",
+    "https://www.lacaveduchateau.com/domaine-marquis-d-039-angerville-clos-des-ducs-2023-rouge-vmaanvocdrc23b7ccu1.html"
+   ],
+   [
+    "2020 年份：公爵园比 Champans 要等更久",
+    "https://www.burgundy-report.com/burgundy-report-extra/12-2021/angerville-2020/"
+   ],
+   [
+    "沃尔奈没有特级园，29 块一级园",
+    "https://en.wikipedia.org/wiki/Volnay_wine"
+   ],
+   [
+    "酒精度是估的，官网和店页没写",
+    ""
+   ],
+   [
+    "花香按同类写的，2020 年份的酒评提到花和果子",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-lafarge-volnay",
+  "seq": null,
+  "zh": "拉法吉 沃尔奈",
+  "short": "拉法吉 沃尔奈",
+  "aka": [
+   "拉法热",
+   "米歇尔拉法吉",
+   "拉法格"
+  ],
+  "name": "Domaine Michel Lafarge Volnay",
+  "maker": "Domaine Michel Lafarge",
+  "mz": "米歇尔拉法吉酒庄",
+  "reg": "fr-bourgogne-volnay",
+  "cls": "村级",
+  "rk": [
+   [
+    "burg",
+    3
+   ]
+  ],
+  "tier": "名庄",
+  "gr": [
+   "黑皮诺"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "单一品种",
+  "abv": "12.5–13.5",
+  "lev": [
+   2.5,
+   2.5,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "樱桃",
+   "覆盆子",
+   "鲜花",
+   "香料"
+  ],
+  "depth": 2.5,
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2009,
+  "y1": 2023,
+  "type": "burg-vil",
+  "now": {
+   "p": 67,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=volnay"
+  },
+  "text": {
+   "one": "沃尔奈的老派人家，不拿木桶味做文章。六十多欧的村级酒，也能放十几年。",
+   "what": [
+    "拉法吉一家住在沃尔奈村里，现在管事的是弗雷德里克。这瓶是村级酒，把村子各处的葡萄混在一起，不写哪块地。",
+    "1999 年起，他家按生物动力法种地，不用化学药，农活跟着月亮的日子走。"
+   ],
+   "money": [
+    "他家的大区级勃艮第红 34 欧，这瓶村级 67 欧，再往上，一级园 Clos des Chênes 要 169 欧。都是法国的酒行的 2023 年份。"
+   ],
+   "now": [
+    "2023 年份现在喝，果子新鲜，可是涩和酸还没合到一块儿。2028 年起顺口，2032 到 2035 年喝最合适，最晚放到 2038 年。卖酒的说 2025 年就能开，那是图果味的喝法。"
+   ],
+   "get": "产量看天，2012 年只收了平常的两成。法国的酒行零卖。",
+   "nose": "樱桃、覆盆子，夹着花香和一点香料，没有烤木头味。",
+   "mouth": "果汁多，口感细。年轻时有点紧，酸走在前面。",
+   "end": "果味收得利落，香料慢半拍才到。",
+   "cmp": "比路易亚都那瓶勃艮第黑皮诺厚半格、涩半格，酸一样。亚都是草莓、李子，它更偏樱桃，花香也多。",
+   "land": [
+    "沃尔奈的酒向来比隔壁波玛轻，涩也少。村里最早熟的一块地就在他家：0.6 公顷，被房子挡住了北风。那块单独装瓶，不进这款村级酒。"
+   ],
+   "food": [
+    [
+     "烤鸡",
+     "皮脆肉嫩，卖酒的店也推荐这么配。"
+    ],
+    [
+     "家常豆腐",
+     "豆香淡，正好让樱桃味露出来。"
+    ],
+    [
+     "香煎小牛排",
+     "瘦肉配轻一点的涩，不会柴。"
+    ],
+    [
+     "地三鲜（少放油）",
+     "茄子、土豆绵软，酸能提一提。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-drouhin-cote-de-beaune-villages",
+     "轻重、涩、酸都一样，不专指一个村"
+    ],
+    [
+     "w-joblot-givry-preface",
+     "不到四十欧，樱桃味里带甘草"
+    ],
+    [
+     "w-dampt-irancy",
+     "更酸，法国超市十几欧"
+    ]
+   ],
+   "label": [
+    [
+     "Volnay",
+     "只写村名，就是村级"
+    ],
+    [
+     "Vendanges Sélectionnées",
+     "他家另一款村级酒，四块地的葡萄混的，别拿错"
+    ],
+    [
+     "Domaine",
+     "自己有地、自己酿的酒庄"
+    ],
+    [
+     "Appellation Volnay Contrôlée",
+     "法定产区沃尔奈"
+    ]
+   ],
+   "story": [
+    "2020 年，他家从 8 月 22 日开始摘葡萄，前后摘了快一个月，自己说从没拖过这么久。熟一块摘一块，急不来。",
+    "有人在 2017 年开过一瓶他家 1993 年份的精选村级酒：闻着甜，有点像酱油，底下是深色李子，口感滑得像丝绸，还带一丝皮革味。村级酒放了 24 年，没散架。"
+   ],
+   "src": [
+    [
+     "La Cave du Château：标价",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=volnay"
+    ],
+    [
+     "La Cave du Château：这款酒",
+     "https://www.lacaveduchateau.com/domaine-michel-lafarge-2023-rouge-vlafavolnrc23b7ccu1.html"
+    ],
+    [
+     "Burgundy Report：2014 年份拜访",
+     "https://www.burgundy-report.com/burgundy-report-extra/02-2016/michel-lafarge/"
+    ],
+    [
+     "Burgundy Report：2020 年份拜访",
+     "https://www.burgundy-report.com/burgundy-report-extra/12-2021/michel-lafarge-2020/"
+    ],
+    [
+     "Burgundy Report：1993 年份开瓶",
+     "https://www.burgundy-report.com/2017/12/1993-lafarge-volnay/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2023 年份村级 750 毫升 67 欧含税；同页 Clos des Chênes 2023 年份 169 欧、Clos du Château des Ducs 2023 年份 178 欧",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=volnay"
+   ],
+   [
+    "1999 年起生物动力；樱桃、覆盆子、花、香料；不靠木桶修饰；2025 年起可喝；配烤鸡、牛排、烤蔬菜；同庄大区级勃艮第红 2023 年份 34 欧",
+    "https://www.lacaveduchateau.com/domaine-michel-lafarge-2023-rouge-vlafavolnrc23b7ccu1.html"
+   ],
+   [
+    "村级酒由村里各处葡萄混成；Vendanges Sélectionnées 混 4 块不同的地；2012 年产量只有平常的 20%；Clos du Château des Ducs 0.6 公顷，房子挡北风，熟得早",
+    "https://www.burgundy-report.com/burgundy-report-extra/02-2016/michel-lafarge/"
+   ],
+   [
+    "2020 年 8 月 22 日开摘，近一个月，是他家最长的一次；村级酒香气紧、口感活，要放",
+    "https://www.burgundy-report.com/burgundy-report-extra/12-2021/michel-lafarge-2020/"
+   ],
+   [
+    "1993 年份 Vendanges Sélectionnées，2017 年 12 月的开瓶笔记",
+    "https://www.burgundy-report.com/2017/12/1993-lafarge-volnay/"
+   ],
+   [
+    "沃尔奈比波玛轻、涩少",
+    "https://en.wikipedia.org/wiki/Volnay_wine"
+   ],
+   [
+    "酒精度是估的，店页没写；酒庄官网只有地址，没有资料",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-montille",
+  "seq": null,
+  "zh": "蒙蒂耶 沃尔奈 米当园",
+  "short": "蒙蒂耶 沃尔奈",
+  "aka": [
+   "德蒙蒂",
+   "蒙蒂酒庄",
+   "德蒙蒂耶",
+   "Les Mitans"
+  ],
+  "name": "Domaine de Montille Volnay 1er Cru Les Mitans",
+  "maker": "Domaine de Montille",
+  "mz": "蒙蒂耶酒庄",
+  "reg": "fr-bourgogne-volnay",
+  "cls": "一级园",
+  "rk": [
+   [
+    "burg",
+    2
+   ]
+  ],
+  "tier": "名庄",
+  "gr": [
+   "黑皮诺"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "单一品种",
+  "abv": "12.5",
+  "lev": [
+   2.5,
+   3,
+   3.5,
+   2
+  ],
+  "kw": [
+   "草莓",
+   "青草",
+   "干玫瑰",
+   "香料"
+  ],
+  "depth": 2,
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "vin": 2020,
+  "y0": 2010,
+  "y1": 2023,
+  "type": "burg-1er",
+  "now": {
+   "p": 1340,
+   "c": "HKD",
+   "v": 2020,
+   "d": "2026-12-25",
+   "s": "Lyndhurst（香港酒商）",
+   "u": "https://lyndhurstwine.com/search?q=montille"
+  },
+  "text": {
+   "one": "沃尔奈的一级园，葡萄连梗一起下缸，草莓味里带着青草香。",
+   "what": [
+    "蒙蒂耶家在沃尔奈和波玛都有一级园。米当园只有 0.72 公顷，全是黑皮诺。",
+    "同村的安吉维尔把梗全去掉，他家留着：红酒最少留三分之一，米当园写的是九成。梗会添一点涩，也添草香。"
+   ],
+   "money": [
+    "香港酒商 2020 年份标 1340 港元。想先尝尝他家的路子，同店伯恩一级园 Les Aigrots 2020 年份 550 港元，一半都不到。"
+   ],
+   "now": [
+    "2020 年份 2024 年就能开，2030 到 2035 年最顺，再晚也别过 2041 年。早喝，梗带来的草味会冲一点；放几年，它会变成香料味。2023 年份更得等，酒评人贾斯珀·莫里斯说 2029 年再开。"
+   ],
+   "get": "香港酒商在卖，他家波玛和伯恩的酒也有。法国有的酒行只在门店卖，网上下不了单。",
+   "nose": "草莓、花，再加一把切碎的草叶子，凉丝丝的。这说的是 2023 年份，别的年份会差一点。",
+   "mouth": "滑，带香料味，涩比一般沃尔奈多一点点。酸来得快。",
+   "end": "收得细，草莓味和草香一起退。",
+   "cmp": "涩跟吉佳乐世家罗讷河谷红一样，身子薄一格，酒劲少两格。吉佳乐是黑莓和黑胡椒，它是草莓和青草。",
+   "land": [
+    "这块地一头高一头低：上头是碎石灰石，中间露出岩石，底下是厚黏土。一小块地三种土，混着酿成一瓶。"
+   ],
+   "food": [
+    [
+     "香菜拌牛肉",
+     "草香对草香，牛肉又不油。"
+    ],
+    [
+     "新疆大盘鸡（少辣）",
+     "土豆吸了汁，香料味接得上。"
+    ],
+    [
+     "烤乳鸽",
+     "皮香肉细，涩多一点也不怕。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-bouchard-volnay-caillerets",
+     "同村一级园，涩少半格，桂皮味多"
+    ],
+    [
+     "w-dujac-morey",
+     "夜丘名家的村级酒，身子厚半格"
+    ],
+    [
+     "w-jadot-clos-des-ursules",
+     "伯恩一级园，涩一样，带皮革味"
+    ]
+   ],
+   "label": [
+    [
+     "Les Mitans",
+     "地块名，“中间”的意思，地在半山腰"
+    ],
+    [
+     "Domaine de Montille",
+     "自家地里种的葡萄"
+    ],
+    [
+     "Maison de Montille",
+     "他家另一个牌子，跟写 Domaine 的分开卖，别混了"
+    ],
+    [
+     "1er Cru",
+     "一级园"
+    ]
+   ],
+   "story": [
+    "1947 年，17 岁的于贝尔接下家里的地，那时剩下不到 3 公顷。他学了法律，1953 年开始当律师，酒庄是另一头的活儿。2004 年的纪录片《Mondovino》拍了他和沃尔奈的葡萄园，他在片里说话很直。",
+    "儿子艾蒂安 1983 年头一回跟着他酿酒，1995 年开始一起管事，把地改成有机种植。2012 年买下皮里尼-蒙哈榭城堡，一下多了 15 公顷左右的白葡萄。2017 年，他又跑去日本北海道和美国加州开新园子。"
+   ],
+   "src": [
+    [
+     "蒙蒂耶官网：来历",
+     "https://www.demontille.com/fr_FR/le-domaine"
+    ],
+    [
+     "蒙蒂耶官网：米当园",
+     "https://www.demontille.com/fr_FR/wine/volnay-1er-cru-les-mitans"
+    ],
+    [
+     "蒙蒂耶官网：怎么酿",
+     "https://www.demontille.com/fr_FR/la-vinification"
+    ],
+    [
+     "Lyndhurst：标价",
+     "https://lyndhurstwine.com/search?q=montille"
+    ],
+    [
+     "维基百科：Mondovino",
+     "https://en.wikipedia.org/wiki/Mondovino"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2020 年份米当园 750 毫升 1340 港元；同页 Beaune 1er Cru Les Aigrots 2020 年份 550 港元",
+    "https://lyndhurstwine.com/search?q=montille"
+   ],
+   [
+    "米当园 0.72 公顷；上头碎石灰石、中间岩石、下头深黏土；整串 90%，新桶 25%；花香、柔滑、香料；2023 年份草莓、细草叶（herbes fines）、酸，适饮 2029–2035（贾斯珀·莫里斯）",
+    "https://www.demontille.com/fr_FR/wine/volnay-1er-cru-les-mitans"
+   ],
+   [
+    "红酒整串比例每年每款定，从三分之一到 100%；新桶 5% 到 45%",
+    "https://www.demontille.com/fr_FR/la-vinification"
+   ],
+   [
+    "1947 年于贝尔 17 岁接手，只剩不到 3 公顷；1953 年起当律师；演过 Mondovino；1983 年艾蒂安头一回跟着酿，1995 年任共同管理人、转有机；2012 年买下 Château de Puligny-Montrachet，多约 15 公顷白葡萄；2017 年北海道和加州项目",
+    "https://www.demontille.com/fr_FR/le-domaine"
+   ],
+   [
+    "Mondovino 2004 年，导演 Jonathan Nossiter，拍摄地有蒙蒂耶在沃尔奈的 Taillepieds 园",
+    "https://en.wikipedia.org/wiki/Mondovino"
+   ],
+   [
+    "法国酒行 La Cave du Château 的蒙蒂耶红酒只在店里卖，网上没标价",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=montille"
+   ],
+   [
+    "酒单上波玛 Pomone 标 Maison de Montille，跟 Domaine de Montille 分开列",
+    "https://www.demontille.com/fr_FR/les-vins"
+   ],
+   [
+    "酒精度 12.5，官网米当园这一页写的，页面当时停在 2023 年份；地块名 Mitans 来自“milieu”（中间），在半山腰、朝东",
+    "https://www.demontille.com/fr_FR/wine/volnay-1er-cru-les-mitans"
+   ],
+   [
+    "干玫瑰、香料按同类写的；早喝草味冲、放久变香料，是整串发酵黑皮诺的一般样子，味道按同类写的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-pousse-dor",
+  "seq": null,
+  "zh": "金芽庄 沃尔奈 布斯多园",
+  "short": "金芽庄布斯多园",
+  "aka": [
+   "普斯多",
+   "普斯金庄",
+   "Clos de la Bousse d’Or"
+  ],
+  "name": "Domaine de la Pousse d’Or Volnay 1er Cru Clos de la Bousse d’Or Monopole",
+  "maker": "Domaine de la Pousse d’Or",
+  "mz": "金芽庄",
+  "reg": "fr-bourgogne-volnay",
+  "cls": "一级园 独家园",
+  "rk": [
+   [
+    "burg",
+    2
+   ]
+  ],
+  "tier": "名庄",
+  "gr": [
+   "黑皮诺"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "单一品种",
+  "abv": "13–13.5",
+  "lev": [
+   3,
+   3,
+   3.5,
+   3
+  ],
+  "kw": [
+   "黑樱桃",
+   "李子",
+   "干玫瑰",
+   "甘草"
+  ],
+  "depth": 2.5,
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2008,
+  "y1": 2023,
+  "type": "burg-1er",
+  "now": {
+   "p": 940,
+   "c": "HKD",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "Lyndhurst（香港酒商）",
+   "u": "https://lyndhurstwine.com/search?q=pousse+d%27or"
+  },
+  "ps": [
+   {
+    "p": 940,
+    "c": "HKD",
+    "v": 2021,
+    "d": "2026-12-25",
+    "s": "Lyndhurst（香港酒商）",
+    "u": "https://lyndhurstwine.com/search?q=pousse+d%27or"
+   }
+  ],
+  "text": {
+   "one": "沃尔奈一级园，只归一家。庄名 Pousse，地名 Bousse，差个字母。",
+   "what": [
+    "金芽庄在沃尔奈村，有 17 公顷左右的地，散在勃艮第好几个村。沃尔奈有三块地只归它一家，布斯多园是其中一块，2.14 公顷，一级园，只种黑皮诺。"
+   ],
+   "money": [
+    "2022 和 2021 年份一个价，香港酒商都标 940 港元。另一块独家园 60 Ouvrées 2022 年份 980 港元，En Caillerets 830 港元。"
+   ],
+   "now": [
+    "2022 年份 2026 年起可以开，好喝的一段在 2033 到 2039 年，存到 2045 年也行。酒评人尝过还没装瓶的 2017 年份，说它涩味收着，得给点耐心。"
+   ],
+   "get": "官网说要的人多，酒按配额分。香港酒商在卖 2021、2022 两个年份。",
+   "nose": "颜色偏深，刚开瓶有点闷，晃一晃才出来黑樱桃和李子味。",
+   "mouth": "果味足，铺满一嘴。比他家别的沃尔奈豪放些，没那么细巧。",
+   "end": "劲儿不猛，味道倒是留得长。",
+   "cmp": "奔富 389 厚一格半，满口桑葚和黑巧克力。布斯多园涩只少半格，酸反而高，喝着轻快得多。",
+   "land": [
+    "1855 年给勃艮第的地分等，布斯多园进了头一等；1861 年再分，整块还在头等里。",
+    "他家给自己定了规矩，一公顷地只酿四千六百来瓶。2017 年本来能酿出七千多瓶，也照这个数来。"
+   ],
+   "food": [
+    [
+     "京酱肉丝",
+     "酱甜肉嫩，李子味跟得上。"
+    ],
+    [
+     "红烧鸽子",
+     "鸽子肉味重，它果味足，压得住。"
+    ],
+    [
+     "香菇焖鸡",
+     "菌香浓，甘草味搭得住。"
+    ],
+    [
+     "烤茄盒",
+     "外酥里软，酸能把油带走。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-bouchard-volnay-caillerets",
+     "同村一级园，更轻，涩少半格"
+    ],
+    [
+     "w-jadot-clos-des-ursules",
+     "伯恩的独家园，轻重、涩、酸都一样"
+    ],
+    [
+     "w-louis-latour-corton-grancey",
+     "科尔登特级园，厚薄差不多"
+    ]
+   ],
+   "label": [
+    [
+     "Monopole",
+     "独家园，整块地只归一家"
+    ],
+    [
+     "Clos de la Bousse d’Or",
+     "地块名，B 打头"
+    ],
+    [
+     "Pousse d’Or",
+     "酒庄名，P 打头，意思是“金芽”"
+    ],
+    [
+     "Amphora",
+     "陶罐里养的那一款，跟普通款分开卖"
+    ]
+   ],
+   "story": [
+    "以前当家的是热拉尔·波特。有位专写勃艮第的作者说，1965 年波特装上挑葡萄的分选台，在当地算头一个。他过世后，1997 年来了帕特里克·朗当热，工程师出身，爱琢磨，2015 年前后试着拿陶罐养酒。2018 年，儿子伯努瓦接了班。",
+    "名字到底是 P 还是 B，还真有人写了本书来问，2001 年出的，书名就叫《Pousse d’or 还是 Bousse d’or》。"
+   ],
+   "src": [
+    [
+     "金芽庄官网",
+     "https://lapoussedor.fr/"
+    ],
+    [
+     "金芽庄官网：沃尔奈各园",
+     "https://lapoussedor.fr/volnay-nine-vintages-tasted-blind/"
+    ],
+    [
+     "Burgundy Report：老庄主",
+     "https://www.burgundy-report.com/2023/04/rip-patrick-landanger-of-the-domaine-de-la-pousse-dor/"
+    ],
+    [
+     "Burgundy Report：2017 年份",
+     "https://www.burgundy-report.com/burgundy-report-extra/11-2018/la-pousse-dor-2017/"
+    ],
+    [
+     "Lyndhurst：标价",
+     "https://lyndhurstwine.com/search?q=pousse+d%27or"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2022 年份和 2021 年份各 940 港元，750 毫升；同页 60 Ouvrées 2022 年份 980、En Caillerets 2022 年份 830",
+    "https://lyndhurstwine.com/search?q=pousse+d%27or"
+   ],
+   [
+    "约 17 公顷，7 块特级园、11 块一级园，沃尔奈三块独家园（Bousse d’Or、60 Ouvrées、Audignac）；按配额卖",
+    "https://lapoussedor.fr/"
+   ],
+   [
+    "布斯多园 2.14 公顷，酒庄因它得名",
+    "https://lapoussedor.fr/volnay-nine-vintages-tasted-blind/"
+   ],
+   [
+    "朗当热工程师出身，1997 年接 Gérard Potel 的班，2015 年前后试陶罐",
+    "https://www.burgundy-report.com/2023/04/rip-patrick-landanger-of-the-domaine-de-la-pousse-dor/"
+   ],
+   [
+    "伯努瓦 2013 年起帮忙，2018 年接手",
+    "https://lapoussedor.fr/story/"
+   ],
+   [
+    "伯努瓦·朗当热说，产量定在每公顷 35 百升，2017 年本可到 55；2017 年份布斯多园涩收着、要耐心",
+    "https://www.burgundy-report.com/burgundy-report-extra/11-2018/la-pousse-dor-2017/"
+   ],
+   [
+    "2019 年份：颜色偏深，略闷，开阔大气，收尾宽而长、力度不强",
+    "https://www.burgundy-report.com/burgundy-report-extra/11-2020/la-pousse-dor-2019/"
+   ],
+   [
+    "1965 年 Père Potel 在勃艮第率先装分选台",
+    "https://www.burgundy-report.com/burgundy-report-extra/07-2003/profile-maison-nicolas-potel-nuits-st-georges/"
+   ],
+   [
+    "布斯多园 1855 年列头等、1861 年整块列头等；2001 年 Laure Gasparotto 的书名",
+    "https://fr.wikipedia.org/wiki/Volnay_(AOC)"
+   ],
+   [
+    "黑樱桃、李子、甘草、干玫瑰味道按同类写的；酒精度是估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-comte-armand-epeneaux",
+  "seq": null,
+  "zh": "阿曼伯爵 埃佩诺园",
+  "short": "阿曼 埃佩诺园",
+  "aka": [
+   "阿尔芒伯爵",
+   "阿曼德伯爵",
+   "Clos des Epeneaux"
+  ],
+  "name": "Domaine du Comte Armand Pommard 1er Cru Clos des Epeneaux Monopole",
+  "maker": "Domaine du Comte Armand",
+  "mz": "阿曼伯爵酒庄",
+  "reg": "fr-bourgogne-pommard",
+  "cls": "一级园 独家园",
+  "rk": [
+   [
+    "burg",
+    2
+   ]
+  ],
+  "tier": "名庄",
+  "gr": [
+   "黑皮诺"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "单一品种",
+  "abv": "13–14",
+  "lev": [
+   3.5,
+   4,
+   3.5,
+   3
+  ],
+  "kw": [
+   "黑樱桃",
+   "黑莓",
+   "香料",
+   "甘草"
+  ],
+  "depth": 3.5,
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 1999,
+  "y1": 2022,
+  "type": "burg-1er",
+  "now": {
+   "p": 215,
+   "c": "EUR",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=comte+armand"
+  },
+  "ps": [
+   {
+    "p": 188,
+    "c": "EUR",
+    "v": 2020,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=comte+armand"
+   }
+  ],
+  "text": {
+   "one": "波玛村里一圈石墙围着五公顷，整块归一家。酒有劲，涩得明显。",
+   "what": [
+    "园子约 5.2 公顷，夹在大、小埃佩诺两块地中间。一级园，只种黑皮诺，一年出两万瓶出头。",
+    "园子里的藤分四拨，按年纪和土深浅分开酿，最后再挑着混。木桶里待 22 个月。"
+   ],
+   "money": [
+    "年份差两年，价差 27 欧：2020 年份 188 欧，2022 年份 215 欧，法国的酒行都在卖。隔壁沃尔奈，他家也有一块一级园 Fremiets，2022 年份 151 欧。"
+   ],
+   "now": [
+    "2022 年份 2026 年能开，可是涩味还重。2033 到 2039 年是好时候，2045 年还喝得动。酒庄自己劝人等上十到十五年；以前的酿酒师勒鲁也说，十年后才看得出这块地。"
+   ],
+   "get": "法国的酒行架上，2020、2022 两个年份都有。",
+   "nose": "黑果子多，红果子少，木头味很淡，后面跟着香料。",
+   "mouth": "劲儿大，涩从头跟到尾，可是不粗糙。",
+   "end": "香料味留得久，牙床上还有点紧。",
+   "cmp": "爱鲁芬诺公爵珍藏那股涩的，可以试它：身子一样厚，涩再多半格，酸低半格，果子从红樱桃变成黑的。",
+   "land": [
+    "墙里的土不一样厚：上半截挖二三十厘米就碰到石头，下半截有六十到八十厘米。藤从 30 岁到 80 岁都有，一公顷挤着种一万两千棵。"
+   ],
+   "food": [
+    [
+     "勃艮第炖牛肉",
+     "家里做成红酒炖牛腩也行，肉烂汁浓。"
+    ],
+    [
+     "酱肘子",
+     "皮上的胶把涩裹住了。"
+    ],
+    [
+     "烤羊腿",
+     "肉味冲，它也有劲。"
+    ],
+    [
+     "清炒时蔬（别配）",
+     "菜太素，喝着只剩涩。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-courcel-pommard-rugiens",
+     "波玛另一块名园，轻重和涩都一样"
+    ],
+    [
+     "w-gelin-fixin",
+     "村级，涩少一格，带黑胡椒味"
+    ],
+    [
+     "w-ponsot-clos-de-la-roche",
+     "夜丘特级园，厚薄一样，涩少一格"
+    ]
+   ],
+   "label": [
+    [
+     "Clos des Epeneaux",
+     "有围墙的埃佩诺园"
+    ],
+    [
+     "Monopole",
+     "整块地只有这一家"
+    ],
+    [
+     "Pommard Premier Cru",
+     "波玛村一级园"
+    ],
+    [
+     "Epenots",
+     "同一个地名的另一种拼法，别家用"
+    ]
+   ],
+   "story": [
+    "1800 年前后，尼古拉·马雷把埃佩诺的几片地买到一起，砌了墙，竣工的收据写着 1805 年，酒庄还留着。女儿嫁给阿曼伯爵，这块地做了嫁妆，1828 年归进伯爵家。",
+    "1985 年，加拿大小伙帕斯卡·马尔尚接了 71 岁老管家的班，把名声做了起来，后来换过本杰明·勒鲁、保罗·齐内蒂。2025 年份，是简·艾尔头一回在这儿酿。"
+   ],
+   "src": [
+    [
+     "阿曼伯爵官网：埃佩诺园",
+     "https://www.domaine-comte-armand.com/le-clos-des-epeneaux/"
+    ],
+    [
+     "阿曼伯爵官网：这款酒",
+     "https://www.domaine-comte-armand.com/appellations/pommard-premier-cru-clos-des-epeneaux/"
+    ],
+    [
+     "阿曼伯爵官网：怎么酿、怎么放",
+     "https://www.domaine-comte-armand.com/vinification-et-conservation/"
+    ],
+    [
+     "Burgundy Report：酒庄介绍",
+     "https://www.burgundy-report.com/burgundy-report-extra/03-2005/profile-comte-armand-domaine-du-clos-des-epeneaux-pommard/"
+    ],
+    [
+     "La Cave du Château：标价",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=comte+armand"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2022 年份 215 欧、2020 年份 188 欧，750 毫升含税；同页沃尔奈 Les Fremiets 2022 年份 151 欧",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=comte+armand"
+   ],
+   [
+    "5.23 公顷，独家园，在大小埃佩诺之间；分 4 个单元酿；上部土 20–30 厘米、下部 60–80 厘米；藤 30–80 年；每公顷 12000 株",
+    "https://www.domaine-comte-armand.com/le-clos-des-epeneaux/"
+   ],
+   [
+    "22 个月，40% 新桶；年产约 20000 到 22500 瓶；有力又细，带香料味",
+    "https://www.domaine-comte-armand.com/appellations/pommard-premier-cru-clos-des-epeneaux/"
+   ],
+   [
+    "全部去梗不压破；要等 10 到 15 年",
+    "https://www.domaine-comte-armand.com/vinification-et-conservation/"
+   ],
+   [
+    "Nicolas Marey 在 18 世纪末到 19 世纪初拼成；1828 年进伯爵家",
+    "https://www.domaine-comte-armand.com/histoire-et-philosophie/"
+   ],
+   [
+    "围墙 1805 年竣工的收据还在；嫁妆；1985 年 Pascal Marchand 接 71 岁的 Philibert Rossignol；之后 Benjamin Leroux，说 10 年后才看得出全貌",
+    "https://www.burgundy-report.com/burgundy-report-extra/03-2005/profile-comte-armand-domaine-du-clos-des-epeneaux-pommard/"
+   ],
+   [
+    "2025 年份是 Jane Eyre 在这儿的头一个年份；2017 到 2024 年份的拜访都是 Paul Zinetti 接待（搜索页摘要）",
+    "https://www.burgundy-report.com/?s=comte+armand+epeneaux"
+   ],
+   [
+    "2022 年份：木头味淡，红果黑果；配牛排、勃艮第炖牛肉、猪里脊",
+    "https://www.lacaveduchateau.com/domaine-du-comte-armand-clos-des-epeneaux-monopole-2022-rouge-vcoarpocerc22b7ccu1.html"
+   ],
+   [
+    "酒精度是估的，官网和店页没写",
+    ""
+   ],
+   [
+    "黑樱桃、甘草味道按同类写的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-chandon-briailles-pernand",
+  "seq": null,
+  "zh": "尚东-布里艾 佩尔南 韦热莱斯岛",
+  "short": "尚东-布里艾",
+  "aka": [
+   "香东布里亚",
+   "尚东布里亚耶",
+   "Île des Vergelesses"
+  ],
+  "name": "Domaine Chandon de Briailles Pernand-Vergelesses 1er Cru Île des Vergelesses Rouge",
+  "maker": "Domaine Chandon de Briailles",
+  "mz": "尚东-布里艾酒庄",
+  "reg": "fr-bourgogne-pernand",
+  "cls": "一级园",
+  "rk": [
+   [
+    "burg",
+    2
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "黑皮诺"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "单一品种",
+  "abv": "12.5–13.5",
+  "lev": [
+   3,
+   3,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "红樱桃",
+   "香料",
+   "海苔"
+  ],
+  "depth": 2,
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2010,
+  "y1": 2023,
+  "type": "burg-1er",
+  "now": {
+   "p": 139,
+   "c": "EUR",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=chandon+de+briailles"
+  },
+  "text": {
+   "one": "四匹马耕出来的酒，喝到最后有点咸。产地佩尔南，是科尔登山边上的小村。",
+   "what": [
+    "酒庄 1834 年起就是一家人的，14 公顷上下，在科尔登山周围三个村。韦热莱斯岛是佩尔南的一级园，他家在里面有 2.1 公顷，最老的藤 1949 年种下。"
+   ],
+   "money": [
+    "村级萨维尼 Aux Fourneaux 89 欧，一级园 Les Lavières 115 欧，这瓶 139 欧，再上去特级园科尔登 310 欧。都是法国的酒行的 2022 年份。"
+   ],
+   "now": [
+    "2022 年份 2026 年刚到能喝的时候，梗味和涩都还明显。2033 到 2039 年香料味全出来，往后可以留到 2045 年。等不及的，早点开瓶，倒进大杯里放一个小时。"
+   ],
+   "get": "加拿大 BC 省专卖和法国的酒行都进他家的酒，别的地方得碰运气。",
+   "nose": "香料先出来，红樱桃在后，还有一丝海边的味道。",
+   "mouth": "有劲，不甜，果子味底下有股石头味。",
+   "end": "咸咸的，像舔了一下海苔，清爽，想再夹一口菜。",
+   "cmp": "涩和酸跟瑞格尔侯爵珍藏一样，身子薄半格，酒劲小得多，也没有那股香草味。",
+   "land": [
+    "地在半山腰，脸朝东，早上先晒到太阳。底下的石灰岩跟科尔登山是一路的，上头盖着带铁的黏土。坡够陡，雨水存不住。"
+   ],
+   "food": [
+    [
+     "盐水鸭",
+     "咸对咸，鸭油又被酸收住。"
+    ],
+    [
+     "葱油拌面",
+     "葱香重，酒里的香料味不会输。"
+    ],
+    [
+     "烤秋刀鱼",
+     "鱼油多，又带海味，跟它的咸劲儿对路。"
+    ],
+    [
+     "孜然羊肉",
+     "孜然味重，酒自己也带香料味。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-bize-savigny",
+     "隔壁村，软和些，五十欧以内"
+    ],
+    [
+     "w-latour-aloxe-corton",
+     "科尔登山边上的村级酒，涩少半格"
+    ],
+    [
+     "w-tollot-beaut-chorey",
+     "绍黑村的村级酒，轻，好入口"
+    ]
+   ],
+   "label": [
+    [
+     "Pernand-Vergelesses",
+     "佩尔南-韦热莱斯，村名"
+    ],
+    [
+     "Île",
+     "岛"
+    ],
+    [
+     "Demeter",
+     "生物动力法的认证标志"
+    ],
+    [
+     "1er Cru",
+     "一级园"
+    ]
+   ],
+   "story": [
+    "1980 年代初，娜迪娜·德尼古莱来管酒庄，1989 年起不再用化学合成的药。2001 年，儿子弗朗索瓦和女儿克洛德接手，2005 年改做生物动力法，2011 年拿到认证。",
+    "他们把最后一台拖拉机卖了，翻土全靠四匹马，名字叫迪瓦、埃皮、法兰多拉、吉普茜。葡萄整串下缸，发酵时不放二氧化硫，酒庄有的款装瓶时才加一丁点。"
+   ],
+   "src": [
+    [
+     "尚东-布里艾官网：酒庄",
+     "https://www.chandondebriailles.com/fr_FR/domaine"
+    ],
+    [
+     "尚东-布里艾官网：韦热莱斯岛",
+     "https://www.chandondebriailles.com/fr_FR/vin/pernand-vergelesses-ile-des-vergelesses-rouge"
+    ],
+    [
+     "尚东-布里艾官网：各款",
+     "https://www.chandondebriailles.com/fr_FR/vins"
+    ],
+    [
+     "La Cave du Château：标价",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=chandon+de+briailles"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2022 年份 750 毫升 139 欧含税；同页 Savigny Les Lavières 115 欧、Aux Fourneaux 89 欧，Corton Les Maréchaudes 310 欧，都是 2022 年份",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=chandon+de+briailles"
+   ],
+   [
+    "1834 年起归这家；13.7 或 14 公顷，三个村；Nadine 1980 年代初来管，1989 年停用化学合成药；2001 年 François 和 Claude 接手；2005 年生物动力，2011 年 Demeter 认证",
+    "https://www.chandondebriailles.com/fr_FR/domaine"
+   ],
+   [
+    "除霜冻冰雹年外整串酿；发酵和桶养不加二氧化硫；桶 14–20 个月，新桶 0–15%；翻土只用四匹马 Diva、Epi、Farandole、Gipsy，最后一台拖拉机卖了，打药用轻型履带车",
+    "https://www.chandondebriailles.com/fr_FR/domaine"
+   ],
+   [
+    "2.10 公顷，藤种于 1949 到 1990 年；半坡朝东；黏土石灰质，底下岩层跟科尔登山相近；100% 整串",
+    "https://www.chandondebriailles.com/fr_FR/vin/pernand-vergelesses-ile-des-vergelesses-rouge"
+   ],
+   [
+    "含铁黏土；香料香，有力，收尾有矿物味、咸味、碘味，清爽",
+    "https://www.chandondebriailles.com/fr_FR/vins"
+   ],
+   [
+    "BC 省价目里有好几条韦热莱斯岛，都没标年份，价不一样，所以没采用",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "酒精度是估的，官网和店页没写",
+    ""
+   ],
+   [
+    "红樱桃味道按同类写的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-claire-naudin-ladoix",
+  "seq": null,
+  "zh": "克莱尔诺丹 拉都瓦 科尔维园",
+  "short": "诺丹 拉都瓦",
+  "aka": [
+   "克莱尔诺丹",
+   "诺丹-费朗",
+   "La Corvée"
+  ],
+  "name": "Claire Naudin Ladoix 1er Cru La Corvée Rouge",
+  "maker": "Domaine Naudin-Ferrand (Claire Naudin)",
+  "mz": "诺丹-费朗酒庄",
+  "reg": "fr-bourgogne-ladoix",
+  "cls": "一级园",
+  "rk": [
+   [
+    "burg",
+    2
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "黑皮诺"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "单一品种",
+  "abv": "12.5–13.5",
+  "lev": [
+   2.5,
+   2.5,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "红樱桃",
+   "紫罗兰",
+   "烤面包",
+   "红醋栗"
+  ],
+  "depth": 2.5,
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2018,
+  "y1": 2023,
+  "type": "burg-1er",
+  "win": [
+   2,
+   12
+  ],
+  "winb": "La Cave du Château（法国酒行）",
+  "now": {
+   "p": 86,
+   "c": "EUR",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=ladoix"
+  },
+  "ps": [
+   {
+    "p": 86,
+    "c": "EUR",
+    "v": 2023,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=ladoix"
+   }
+  ],
+  "text": {
+   "one": "学农艺的女庄主，发酵时一点二氧化硫都不加，酿出一瓶紫罗兰味的拉都瓦。",
+   "what": [
+    "克莱尔·诺丹的酒庄在马尼村，夹在夜-圣乔治和伯恩中间。科尔维园是拉都瓦的一级园，全园 7 公顷左右，在比松小村上头的坡上。这瓶全用黑皮诺。"
+   ],
+   "money": [
+    "她的上伯恩丘红 2024 年份才 25 欧，照平常法子酿，可以先拿来试试合不合口味。这瓶 2022、2023 年份都是 86 欧，法国的酒行的价。"
+   ],
+   "now": [
+    "店里给 2022 年份的日子是 2024 到 2034 年。现在能喝，2027 到 2031 年香气最开。这类少加硫的酒怕热，买回来别搁厨房，也别往十年以外放。"
+   ],
+   "get": "拉都瓦出名的少，铺子里白的也混着卖，认准 Rouge。",
+   "nose": "紫罗兰、红果子，带一点烤面包皮的味道。",
+   "mouth": "涩很细，酸清清楚楚，喝着轻巧。",
+   "end": "花香收尾，红醋栗那种酸留一小会儿。",
+   "cmp": "木桐嘉棣是酸樱桃配甜香料。这瓶薄半格，酸多半格，涩一样，果子味外面裹着一层花香。",
+   "land": [
+    "拉都瓦这名字，是从老法语里的“泉眼”变来的，村子就围着泉水长起来。全村种着一百来公顷，三分之二是红葡萄，红的常带樱桃和黑加仑味。"
+   ],
+   "food": [
+    [
+     "烤牛肉",
+     "卖酒的店就这么推荐，切薄片吃。"
+    ],
+    [
+     "茶香虾仁",
+     "清淡带香，花香不会被盖掉。"
+    ],
+    [
+     "番茄牛腩",
+     "番茄的酸跟酒的酸碰得上。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-latour-aloxe-corton",
+     "邻村的村级酒，厚一点，黑莓味多"
+    ],
+    [
+     "w-tollot-beaut-chorey",
+     "轻松的村级酒，新鲜樱桃味"
+    ],
+    [
+     "w-drouhin-cote-de-beaune-villages",
+     "厚薄涩酸都一样，好找些"
+    ]
+   ],
+   "label": [
+    [
+     "La Corvée",
+     "地块名，法文原意是给领主白干的活"
+    ],
+    [
+     "Ladoix 1er Cru",
+     "拉都瓦村一级园"
+    ],
+    [
+     "Rouge",
+     "红。拉都瓦白的也不少，看清这个词"
+    ]
+   ],
+   "story": [
+    "1991 年，克莱尔拿到农艺工程师文凭回了家，1994 年接手酒庄。1999 年她头一回酿不加二氧化硫的红酒，这款拉都瓦就归在她“自然酒”那一栏里。",
+    "她不去认证有机，说要留着用药的自由，可是一年到头盯着虫子和病叶数，数到一定的数才打药。"
+   ],
+   "src": [
+    [
+     "诺丹-费朗官网：酒庄",
+     "https://naudin-ferrand.fr/le-domaine-2/"
+    ],
+    [
+     "诺丹-费朗官网：有哪些酒",
+     "https://naudin-ferrand.fr/nos-vins/"
+    ],
+    [
+     "La Cave du Château：这款酒",
+     "https://www.lacaveduchateau.com/claire-naudin-la-corvee-2022-rouge-vnafelalcrc22b7ccu1.html"
+    ],
+    [
+     "La Cave du Château：标价",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=ladoix"
+    ],
+    [
+     "法文维基百科：Ladoix",
+     "https://fr.wikipedia.org/wiki/Ladoix_(AOC)"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2022 和 2023 年份各 86 欧，750 毫升含税",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=ladoix"
+   ],
+   [
+    "她的上伯恩丘红 2024 年份 25 欧",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=hautes+cotes+de+beaune"
+   ],
+   [
+    "拉都瓦一级园，全黑皮诺；红果、紫罗兰、烤面包、涩细；2024–2034 年喝；配烤牛肉；装瓶时少量加硫",
+    "https://www.lacaveduchateau.com/claire-naudin-la-corvee-2022-rouge-vnafelalcrc22b7ccu1.html"
+   ],
+   [
+    "La Corvée 带星号，归“发酵不加亚硫酸盐的自然酒”；上伯恩丘红（Classique）不带星号",
+    "https://naudin-ferrand.fr/nos-vins/"
+   ],
+   [
+    "Claire 1991 年农艺工程师毕业回家，1994 年接手；1999 年首次酿不加硫的红酒；按需打药、数虫害；不愿认证有机；在 Magny-les-Villers",
+    "https://naudin-ferrand.fr/le-domaine-2/"
+   ],
+   [
+    "Ladoix 来自古法语 la douix，泉水；1937 年成为法定产区；106 公顷里约 70 公顷黑皮诺；La Corvée 约 7 公顷，在 Buisson 村上方",
+    "https://fr.wikipedia.org/wiki/Ladoix_(AOC)"
+   ],
+   [
+    "酒精度是估的，网页没写（技术单是 PDF，没打开）",
+    ""
+   ],
+   [
+    "红醋栗、酸味道按同类写的；“少加硫的酒怕热”是这类酒的一般说法，按同类写的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-hubert-lignier-monthelie",
+  "seq": null,
+  "zh": "于贝尔利涅 蒙蝶利 上村园",
+  "short": "利涅 蒙蝶利",
+  "aka": [
+   "于贝尔利尼耶",
+   "利尼耶",
+   "Sur la Velle"
+  ],
+  "name": "Domaine Hubert Lignier Monthelie 1er Cru Sur la Velle",
+  "maker": "Domaine Hubert Lignier",
+  "mz": "于贝尔利涅酒庄",
+  "reg": "fr-bourgogne-monthelie",
+  "cls": "一级园",
+  "rk": [
+   [
+    "burg",
+    2
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "黑皮诺"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "单一品种",
+  "abv": "12.5–13.5",
+  "lev": [
+   2.5,
+   2.5,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "牡丹",
+   "紫罗兰",
+   "樱桃",
+   "黑加仑"
+  ],
+  "depth": 2.5,
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2020,
+  "y1": 2023,
+  "type": "burg-1er",
+  "now": {
+   "p": 79,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=monthelie"
+  },
+  "ps": [
+   {
+    "p": 76,
+    "c": "EUR",
+    "v": 2022,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=monthelie"
+   }
+  ],
+  "text": {
+   "one": "夜丘莫雷村的老酒庄，2020 年跑到蒙蝶利买了一小块一级园。",
+   "what": [
+    "蒙蝶利是沃尔奈隔壁的小村，十瓶里八瓶多是红的。利涅家的本行在莫雷-圣丹尼，这块蒙蝶利只有 0.35 公顷，也就半个足球场，藤却有 40 到 60 岁。"
+   ],
+   "money": [
+    "法国的酒行 2023 年份标 79 欧，2022 年份 76 欧。同店也有写村名的蒙蝶利：皮埃尔·布瓦松的 2021 年份，58 欧。"
+   ],
+   "now": [
+    "2027 年以前先别动 2023 年份，好喝的几年是 2033 到 2038，留到 2044 年也还行。店里说 2025 年就可以开，那时候花香足，涩还没化开。"
+   ],
+   "get": "地小，瓶数有限。蒙蝶利在店里往往就那么几款，按村名搜最快。",
+   "nose": "先是花，牡丹、紫罗兰那一路，樱桃和黑加仑在底下。",
+   "mouth": "果味密实，涩是滑的，抿着像绸子。",
+   "end": "花香拖得长，酸收尾，不腻。",
+   "cmp": "跟张裕解百纳一样不怎么涩，只是没有那股青椒味。身子薄半格，酸高半格，喝着更像咬了一口带花香的樱桃。",
+   "land": [
+    "土不厚，黏土里掺着石头，藤吃不饱，果子就结得少而浓。整个蒙蝶利 139 公顷，一级园占 41 公顷，这块 1861 年分等时排在二等。"
+   ],
+   "food": [
+    [
+     "桂花鸭",
+     "花香遇花香，鸭肉的油也有酸来管。"
+    ],
+    [
+     "清炒虾仁",
+     "鲜甜清淡，刚好让花香露头。"
+    ],
+    [
+     "芋头蒸排骨",
+     "粉糯的芋头配滑的涩，嘴里不打架。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-bouchard-volnay-caillerets",
+     "隔壁沃尔奈一级园，涩酸一样，酒劲多半格"
+    ],
+    [
+     "w-ponsot-clos-de-la-roche",
+     "利涅老家莫雷的特级园，厚一格，贵得多"
+    ],
+    [
+     "w-jadot-santenay-clos-de-malte",
+     "南边桑特奈的村级酒，法国超市就有"
+    ]
+   ],
+   "label": [
+    [
+     "Monthelie",
+     "蒙蝶利，村名，有的写成 Monthélie"
+    ],
+    [
+     "Sur la Velle",
+     "地块名，蒙蝶利 15 块一级园里的一块"
+    ],
+    [
+     "AB",
+     "法国的有机认证，酒庄 2019 年拿到"
+    ]
+   ],
+   "story": [
+    "雅克·利涅本来是给别人的酒庄当工头的。1885 年前后，根瘤蚜虫把葡萄园毁了，他买下几块，后来跟儿子一起重种。1959 年于贝尔接手，1973 年开始自己装瓶。",
+    "于贝尔的儿子罗曼 1992 年来帮忙，可惜 34 岁就走了。2004 年洛朗回家，如今酒庄有 11 公顷，蒙蝶利是他手上添的。"
+   ],
+   "src": [
+    [
+     "于贝尔利涅官网：蒙蝶利",
+     "https://hubert-lignier.com/fr/vins/monthelie-1er-cru-sur-la-velle"
+    ],
+    [
+     "于贝尔利涅官网：来历",
+     "https://hubert-lignier.com/fr/domaine-hubert-lignier-morey-saint-denis"
+    ],
+    [
+     "La Cave du Château：标价",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=monthelie"
+    ],
+    [
+     "法文维基百科：Monthelie",
+     "https://fr.wikipedia.org/wiki/Monthelie_(AOC)"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2023 年份 79 欧、2022 年份 76 欧，750 毫升含税；同页 Pierre Boisson 蒙蝶利 2021 年份 58 欧",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=monthelie"
+   ],
+   [
+    "0.35 公顷，2020 年买的；黏土带石头、土薄；藤 40–60 年；花香，密度好，涩滑，收尾长",
+    "https://hubert-lignier.com/fr/vins/monthelie-1er-cru-sur-la-velle"
+   ],
+   [
+    "Jacques Lignier 1885 年当工头，买下被根瘤蚜毁掉的地，儿子 Jules 帮着重种；1992 年 Romain 加入；1959 年 Hubert 接手；1973 年自己装瓶；Romain 34 岁去世；2004 年 Laurent 加入；2019 年 AB 有机认证；2020 年 11 公顷；木桶约 20 个月，新桶 20–30%",
+    "https://hubert-lignier.com/fr/domaine-hubert-lignier-morey-saint-denis"
+   ],
+   [
+    "2023 年份 2025 年起可喝；Laurent 在沃尔奈和蒙蝶利添地",
+    "https://www.lacaveduchateau.com/domaine-hubert-lignier-sur-la-velle-2023-rouge-vlignmosvrc23b7ccu1.html"
+   ],
+   [
+    "蒙蝶利 139 公顷，一级园 41 公顷、15 块；红的约 83%；Sur la Velle 1861 年列二等；红酒樱桃、黑加仑、牡丹、紫罗兰，丝滑",
+    "https://fr.wikipedia.org/wiki/Monthelie_(AOC)"
+   ],
+   [
+    "酒精度是估的，官网和店页没写（技术单是 PDF，没打开）",
+    ""
+   ],
+   [
+    "中文园名“上村园”是自译，估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-comte-armand-auxey",
+  "seq": null,
+  "zh": "阿曼伯爵 欧克塞-迪雷斯",
+  "short": "阿曼 欧克塞",
+  "aka": [
+   "阿尔芒伯爵 欧克塞",
+   "奥克塞-迪雷斯",
+   "Les Argillas"
+  ],
+  "name": "Domaine du Comte Armand Auxey-Duresses Rouge",
+  "maker": "Domaine du Comte Armand",
+  "mz": "阿曼伯爵酒庄",
+  "reg": "fr-bourgogne-auxey",
+  "cls": "村级",
+  "rk": [
+   [
+    "burg",
+    3
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "黑皮诺"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "单一品种",
+  "abv": "12.5–13.5",
+  "lev": [
+   2.5,
+   2.5,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "红莓果",
+   "樱桃",
+   "覆盆子"
+  ],
+  "depth": 2.5,
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "vin": 2020,
+  "y0": 2015,
+  "y1": 2022,
+  "type": "burg-vil",
+  "now": {
+   "p": 47,
+   "c": "EUR",
+   "v": 2020,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=auxey"
+  },
+  "text": {
+   "one": "波玛名庄的小酒：半公顷不到，一年两千来瓶，价是招牌酒的四分之一。",
+   "what": [
+    "欧克塞-迪雷斯在默尔索西边的山谷里，名气小。阿曼伯爵的招牌是波玛的埃佩诺园，这瓶来自欧克塞一块叫 Les Argillas 的地，0.49 公顷，村级。"
+   ],
+   "money": [
+    "都拿 2020 年份比：埃佩诺园 188 欧，这瓶 47 欧，法国的酒行的价。它家的欧克塞还有一级园，2020 年份 72 欧，2022 年份 81 欧。"
+   ],
+   "now": [
+    "2020 年份 2025 年起就顺口了，2029 到 2032 年喝着正好，2035 年是头。酒庄自己说，这款一般早喝，想放的话十年左右也放心。"
+   ],
+   "get": "瓶数少，不常碰到。认准 Rouge，这个村白酒也多。",
+   "nose": "一把红色小果子，刚洗干净的那种味道。",
+   "mouth": "讨喜，圆，涩软，不用费劲。",
+   "end": "收得短，酸酸甜甜，像刚吃完一把覆盆子。",
+   "cmp": "黄尾袋鼠西拉甜熟、酸低，它正相反：酸高一格，果子是鲜的，身子薄半格，涩反倒多半格。",
+   "land": [
+    "这块坡正对南边，藤四十来岁。土里石灰特别多，能被藤吃进去的石灰有三成，酒庄说伯恩丘没几处比得上。"
+   ],
+   "food": [
+    [
+     "宫保鸡丁（少辣）",
+     "酸甜口对酸甜口，花生还添香。"
+    ],
+    [
+     "腊味煲仔饭",
+     "腊肠油香，靠它的酸清口。"
+    ],
+    [
+     "番茄炒蛋",
+     "家里最省事的一样，番茄的酸不输它。"
+    ],
+    [
+     "火腿奶酪拼盘",
+     "下酒随手摆，咸香配红果子。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-tollot-beaut-chorey",
+     "也是适合早喝的村级酒，更轻"
+    ],
+    [
+     "w-joblot-givry-preface",
+     "南边日夫里的，厚薄涩酸都一样，便宜十欧"
+    ],
+    [
+     "w-bize-savigny",
+     "价钱差不多，涩少半格"
+    ]
+   ],
+   "label": [
+    [
+     "Auxey-Duresses",
+     "欧克塞-迪雷斯，村名"
+    ],
+    [
+     "Comte Armand",
+     "阿曼伯爵，酒庄名"
+    ],
+    [
+     "Rouge",
+     "红。这个村四成是白酒，看清再拿"
+    ]
+   ],
+   "story": [
+    "1850 年，伯爵家不要波玛别的地了，只留埃佩诺园，一守就是一百四十多年。1994 年才想到往外走，先在沃尔奈添了葡萄园，接着到了欧克塞，如今一共 9 公顷。",
+    "酒在木桶里待 18 个月，新桶两成。他们酿酒按月亮走，28 天算一轮。"
+   ],
+   "src": [
+    [
+     "阿曼伯爵官网：欧克塞村级",
+     "https://www.domaine-comte-armand.com/appellations/auxey-duresses-village/"
+    ],
+    [
+     "阿曼伯爵官网：来历",
+     "https://www.domaine-comte-armand.com/histoire-et-philosophie/"
+    ],
+    [
+     "阿曼伯爵官网：怎么酿",
+     "https://www.domaine-comte-armand.com/vinification-et-conservation/"
+    ],
+    [
+     "La Cave du Château：标价",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=auxey"
+    ],
+    [
+     "法文维基百科：Auxey-Duresses",
+     "https://fr.wikipedia.org/wiki/Auxey-Duresses_(AOC)"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "村级 2020 年份 47 欧；一级园 2020 年份 72 欧、2022 年份 81 欧，都是 750 毫升含税",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=auxey"
+   ],
+   [
+    "埃佩诺园 2020 年份 188 欧",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=comte+armand"
+   ],
+   [
+    "Les Argillas，0.4895 公顷，年产 2250 瓶；朝正南；活性石灰约 30%；藤约 40 年；木桶 18 个月，新桶 20%；小果子味；一般早喝，也能放十年左右",
+    "https://www.domaine-comte-armand.com/appellations/auxey-duresses-village/"
+   ],
+   [
+    "1828 年埃佩诺园归伯爵家；1994 年起添沃尔奈，后添欧克塞；共 9 公顷",
+    "https://www.domaine-comte-armand.com/histoire-et-philosophie/"
+   ],
+   [
+    "1850 年 Jean-François Armand 处理掉波玛别的葡萄园，只留 Clos des Epeneaux",
+    "https://www.burgundy-report.com/burgundy-report-extra/03-2005/profile-comte-armand-domaine-du-clos-des-epeneaux-pommard/"
+   ],
+   [
+    "2001 年份起桶养按 28 天月相周期",
+    "https://www.domaine-comte-armand.com/vinification-et-conservation/"
+   ],
+   [
+    "2020 年份：村级，红果，讨喜，2023 年起可喝",
+    "https://www.lacaveduchateau.com/domaine-du-comte-armand-2020-rouge-vcoarauxvrc20b7ccu1.html"
+   ],
+   [
+    "欧克塞红的约六成、白的四成",
+    "https://fr.wikipedia.org/wiki/Auxey-Duresses_(AOC)"
+   ],
+   [
+    "酒精度是估的，官网和店页没写",
+    ""
+   ],
+   [
+    "樱桃、覆盆子味道按同类写的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-buisson-saint-romain",
+  "seq": null,
+  "zh": "布伊松 圣罗曼 岩下园",
+  "short": "布伊松 圣罗曼",
+  "aka": [
+   "比松",
+   "亨利与吉尔布伊松",
+   "Sous Roche"
+  ],
+  "name": "Domaine Henri & Gilles Buisson Saint-Romain Sous Roche Rouge",
+  "maker": "Domaine Henri & Gilles Buisson",
+  "mz": "布伊松酒庄",
+  "reg": "fr-bourgogne-saint-romain",
+  "cls": "村级",
+  "rk": [
+   [
+    "burg",
+    3
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "黑皮诺"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "单一品种",
+  "abv": "13",
+  "lev": [
+   2,
+   2,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "红醋栗",
+   "野草莓",
+   "樱桃",
+   "香料"
+  ],
+  "depth": 2,
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2017,
+  "y1": 2024,
+  "type": "burg-basic",
+  "now": {
+   "p": 91.99,
+   "c": "CAD",
+   "d": "2026-09",
+   "s": "加拿大 BC 省专卖",
+   "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+   "tx": 0,
+   "k": "没标年份"
+  },
+  "text": {
+   "one": "海拔 380 米的黑皮诺，凉快地方长的，图的就是那口清爽。",
+   "what": [
+    "圣罗曼在伯恩丘靠里的高处，村里没有一级园，三分之二是白酒。布伊松家 1758 年起在村里种葡萄，岩下园有 3 公顷，村级，藤 60 岁。"
+   ],
+   "money": [
+    "加拿大 BC 省专卖标 91.99 加元，没写年份，也没算税。同一家店里，托佩诺-梅尔家的圣罗曼 2023 年份 89.99 加元，差不多。"
+   ],
+   "now": [
+    "酒庄说趁年轻喝，再放四五年，会多出香料和熟果子味。拿 2024 年份算，2026 年就能开，2028 到 2030 年正好喝，2033 年以后就过了。"
+   ],
+   "get": "BC 省专卖有卖，酒庄也有自己的网上铺子。",
+   "nose": "红醋栗、野草莓，凉凉的，像山里早上的味道。",
+   "mouth": "轻，酸脆，涩薄薄一层，咽着不费事。",
+   "end": "果味留得不短，后面带一丝香料。",
+   "cmp": "轻重、涩、酸、酒劲都跟路易亚都的勃艮第黑皮诺一样，差在味道：亚都有李子和甘草，它是红醋栗、野草莓。",
+   "land": [
+    "葡萄园在朝着村子的坡上。地势越高越凉，果子熟得慢，酸就留得住。脚下是泥灰岩，土里带石灰。"
+   ],
+   "food": [
+    [
+     "凉拌鸡丝",
+     "冰箱里放一会儿的酒配凉菜，夏天正好。"
+    ],
+    [
+     "葱油鸡",
+     "葱香轻，樱桃味不会被压住。"
+    ],
+    [
+     "蒜蓉粉丝蒸扇贝",
+     "酸能提鲜，涩又少，碰海鲜不发苦。"
+    ],
+    [
+     "烤鸭卷饼",
+     "甜面酱配红果子，鸭皮的油被酸化掉。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-drouhin-bourgogne",
+     "大区级，涩更少，好买"
+    ],
+    [
+     "w-antonin-rodet-rully-rouge",
+     "一样轻、一样酸，法国超市十几欧"
+    ],
+    [
+     "w-bichot-hautes-cotes-de-nuits",
+     "也是高坡上的，带玫瑰味"
+    ]
+   ],
+   "label": [
+    [
+     "Sous Roche",
+     "岩石下面，地块名"
+    ],
+    [
+     "Saint-Romain",
+     "圣罗曼，村名"
+    ],
+    [
+     "Henri & Gilles",
+     "祖父和父亲的名字"
+    ]
+   ],
+   "story": [
+    "亨利·布伊松 1947 年单干，从 5 公顷起家，巧的是圣罗曼那年刚成为法定产区。六七十年代，他就在琢磨有机种植。孙子弗兰克和弗雷德里克 2008 年接手，第二年拿到有机认证，2018 年全改成生物动力法。"
+   ],
+   "serve": {
+    "c": "14"
+   },
+   "src": [
+    [
+     "布伊松官网：岩下园",
+     "https://www.domaine-buisson.com/les-vins-rouges/saint-romain-sous-roche/"
+    ],
+    [
+     "布伊松官网：来历",
+     "https://www.domaine-buisson.com/le-domaine/"
+    ],
+    [
+     "法文维基百科：Saint-Romain",
+     "https://fr.wikipedia.org/wiki/Saint-Romain_(AOC)"
+    ],
+    [
+     "加拿大 BC 省价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "SAINT ROMAIN - BUISSON SOUS ROCHE 0.75 升 91.99 加元；SAINT ROMAIN - TAUPENOT MERME 2023 89.99 加元，没含税",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "3 公顷，380 米，坡朝村子；泥灰岩、钙质土；藤 60 年；手摘，全黑皮诺；13%；清新、红色小果、有深度；趁年轻喝，放四五年更偏香料和熟果；14 度喝",
+    "https://www.domaine-buisson.com/les-vins-rouges/saint-romain-sous-roche/"
+   ],
+   [
+    "1758 年起在圣罗曼；1947 年 Henri 自立，5 公顷起；2000 年 14 公顷；2008 年 Franck 和 Frédérick 接手；2009 年有机认证；2018 年全面生物动力；现近 20 公顷",
+    "https://www.domaine-buisson.com/le-domaine/"
+   ],
+   [
+    "圣罗曼 1947 年成为法定产区；没有一级园；白约 67%、红约 33%",
+    "https://fr.wikipedia.org/wiki/Saint-Romain_(AOC)"
+   ],
+   [
+    "年份是估的：价目和官网都没标年份，按 2024 写",
+    ""
+   ],
+   [
+    "红醋栗、野草莓味道按同类写的，官网只说红色小果子",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-bachelet-monnot-maranges",
+  "seq": null,
+  "zh": "巴舍莱-莫诺 马朗日 弗西耶园",
+  "short": "莫诺 马朗日",
+  "aka": [
+   "巴什莱莫诺",
+   "巴舍莱莫诺",
+   "La Fussière"
+  ],
+  "name": "Domaine Bachelet-Monnot Maranges 1er Cru La Fussière Rouge",
+  "maker": "Domaine Bachelet-Monnot",
+  "mz": "巴舍莱-莫诺酒庄",
+  "reg": "fr-bourgogne-maranges",
+  "cls": "一级园",
+  "rk": [
+   [
+    "burg",
+    2
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "黑皮诺"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "单一品种",
+  "abv": "12.5–13.5",
+  "lev": [
+   3,
+   3,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "红莓果",
+   "黑莓",
+   "香料"
+  ],
+  "depth": 3,
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2015,
+  "y1": 2023,
+  "type": "burg-1er",
+  "win": [
+   2,
+   12
+  ],
+  "winb": "La Cave du Château（法国酒行）",
+  "now": {
+   "p": 45,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=maranges"
+  },
+  "text": {
+   "one": "伯恩丘最南头的一级园，四十五欧。两兄弟酿的，颜色深，喝着扎实。",
+   "what": [
+    "马朗日由三个村拼成，九成是红酒。弗西耶是一级园，有四十来公顷，不止一家在酿。巴舍莱-莫诺是马克和亚历山大两兄弟的，2005 年从父母手里接过来。"
+   ],
+   "money": [
+    "同一块园、同一年份，他家 45 欧，西蒙·科兰的 62 欧，都在法国的酒行卖。想更省，博纳尔多家的村级马朗日 2022 年份 28 欧。"
+   ],
+   "now": [
+    "卖酒的店给 2023 年份定的是 2025 到 2035 年。现在能开，偏涩；2028 到 2032 年喝着舒坦。留过 2035 年，果味就薄了。"
+   ],
+   "get": "法国的酒行里马朗日有好几家可挑，他家另一块地 Clos de la Boutière 也在卖。",
+   "nose": "红果子、黑果子搅在一块儿，带点香料。",
+   "mouth": "比伯恩丘一般的红酒扎实，有点涩，可是不硬。",
+   "end": "黑莓味慢慢退，嘴里有点干。",
+   "cmp": "红魔鬼赤霞珠身子跟它一样，涩和酒劲也一样，酸少半格。红魔鬼是黑加仑、青椒加咖啡，它没有烤木头和青椒味。",
+   "land": [
+    "马朗日 1989 年才有自己的名字，在那以前三个村各卖各的。这里的红酒颜色深，经得起放，涩倒只是中等。"
+   ],
+   "food": [
+    [
+     "红烧肉",
+     "肥瘦都有，油多，涩就不显了。"
+    ],
+    [
+     "干锅菜花（带五花肉）",
+     "油香锅气重，太轻的红酒撑不住。"
+    ],
+    [
+     "烧烤羊排",
+     "炭火味配黑果子。"
+    ],
+    [
+     "酱牛肉",
+     "冷切也行，酒里的香料味正好当蘸料。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-jadot-santenay-clos-de-malte",
+     "北边隔壁桑特奈，村级，涩少半格"
+    ],
+    [
+     "w-fontaine-gagnard-chassagne-rouge",
+     "一样厚一样涩，红果子味更多"
+    ],
+    [
+     "w-gelin-fixin",
+     "夜丘那头的村级酒，带黑胡椒味"
+    ]
+   ],
+   "label": [
+    [
+     "Maranges Premier Cru",
+     "马朗日一级园"
+    ],
+    [
+     "La Fussière",
+     "地块名"
+    ],
+    [
+     "Bachelet-Monnot",
+     "巴舍莱和莫诺，两个姓连在一起"
+    ]
+   ],
+   "story": [
+    "兄弟俩的手艺一半是爸妈教的，一半是在外头学的：默尔索的米歇尔·布泽罗家、罗讷河谷的蒙特耶家，都待过。接手以后一路往北买地，现在有 20 公顷上下。",
+    "酒养在 350 升左右的旧木桶里，桶大又旧，木头味就少。哪天装瓶，要翻玛丽亚·图恩那本看月亮种地的日历，挑标着“花日”的日子。"
+   ],
+   "src": [
+    [
+     "La Cave du Château：这款酒",
+     "https://www.lacaveduchateau.com/domaine-bachelet-monnot-la-fussiere-2023-rouge-vbamomafurc23b7ccu1.html"
+    ],
+    [
+     "La Cave du Château：标价",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=maranges"
+    ],
+    [
+     "法文维基百科：Maranges",
+     "https://fr.wikipedia.org/wiki/Maranges_(AOC)"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "弗西耶 2023 年份 750 毫升 45 欧含税；同页 Simon Colin 同园 2023 年份 62 欧，Bonnardot 村级 Sur le Bois 2022 年份 28 欧",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=maranges"
+   ],
+   [
+    "Marc 和 Alexandre 2005 年接手；先在 Michel Bouzereau 和罗第丘 Monteillet 学过；约 20 公顷，往北买地；约 350 升旧木桶；按 Maria Thun 历在花日装瓶；红果、黑果、香料；2025–2035 年喝",
+    "https://www.lacaveduchateau.com/domaine-bachelet-monnot-la-fussiere-2023-rouge-vbamomafurc23b7ccu1.html"
+   ],
+   [
+    "马朗日三个村；1989 年用这个名字成为法定产区，1937 年是三个村分开的；约 229 公顷，红约 91%；弗西耶约 40.9 公顷；红酒色深、耐放、涩中等",
+    "https://fr.wikipedia.org/wiki/Maranges_(AOC)"
+   ],
+   [
+    "马朗日在伯恩丘最南端",
+    "https://www.chevrot.fr/vins/nos-vins-rouges/appellation/7-maranges-sur-le-chene"
+   ],
+   [
+    "一级园共 7 块",
+    "https://en.wikipedia.org/wiki/Maranges_wine"
+   ],
+   [
+    "酒精度是估的，店页没写；没找到打得开的酒庄官网",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-nicolas-potel-hautes-beaune",
+  "seq": null,
+  "zh": "尼古拉波特 上伯恩丘",
+  "short": "波特 上伯恩丘",
+  "aka": [
+   "尼古拉·波特",
+   "尼古拉波泰尔",
+   "Nicolas Potel"
+  ],
+  "name": "Nicolas Potel Bourgogne Hautes-Côtes de Beaune Rouge",
+  "maker": "Maison Nicolas Potel",
+  "mz": "尼古拉波特酒商",
+  "reg": "fr-bourgogne-hautes-beaune",
+  "cls": "大区级",
+  "rk": [
+   [
+    "burg",
+    4
+   ]
+  ],
+  "tier": "平价",
+  "gr": [
+   "黑皮诺"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "单一品种",
+  "abv": "12.5",
+  "lev": [
+   2,
+   2,
+   3.5,
+   2
+  ],
+  "kw": [
+   "樱桃",
+   "红莓果",
+   "甘草",
+   "香料"
+  ],
+  "depth": 2.5,
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2020,
+  "y1": 2023,
+  "type": "burg-basic",
+  "now": {
+   "p": 15.95,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "E.Leclerc（法国超市）",
+   "u": "https://www.e.leclerc/fp/nicolas-potel-2023-bourgogne-hautes-cotes-de-beaune-aop-rouge-75-cl-3477600301146"
+  },
+  "text": {
+   "one": "法国超市里十几欧的上伯恩丘。瓶上印着尼古拉·波特，酒早就不归他酿了。",
+   "what": [
+    "上伯恩丘是伯恩丘西边高处的 13 个村，酒标上写“勃艮第”再加这一串地名。这瓶是酒商出的酒，黑皮诺，12.5 度。"
+   ],
+   "money": [
+    "E.Leclerc 2023 年份卖 15.95 欧。同一个货架上，布夏尔长子的上伯恩丘 2025 年份 11.95 欧，Reine Pédauque 的 14.13 欧，差价不大。"
+   ],
+   "now": [
+    "2023 年份早就能开了，2027 到 2030 年正是时候，2033 年以前要喝掉。超市给的日子更紧，说三年内喝，想稳妥就早点开。"
+   ],
+   "get": "法国超市就有，不用抢。",
+   "nose": "樱桃、红莓果，加一点甘草和香料。",
+   "mouth": "圆，轻，红果子味直来直去。",
+   "end": "走得快，留一点甘草味。",
+   "cmp": "路易亚都的勃艮第黑皮诺跟它一样轻、一样酸，酒劲多半格。亚都带草莓、李子，它是樱桃打头。",
+   "land": [
+    "1961 年，这 13 个村才准把“上伯恩丘”写上酒标。2024 年报上来的有 977 公顷。名字里带“上”，说的是地势高，跟档次没关系。"
+   ],
+   "food": [
+    [
+     "烤串",
+     "超市的建议就是配烧烤，少放辣。"
+    ],
+    [
+     "回锅肉（少辣）",
+     "肥肉片的油，它的酸能清掉。"
+    ],
+    [
+     "炸酱面",
+     "酱咸，来一口果味正好换换嘴。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-bichot-hautes-cotes-de-nuits",
+     "北边的上夜丘，带玫瑰和紫罗兰味"
+    ],
+    [
+     "w-bouchard-aine-bourgogne",
+     "更便宜，十来欧，黑莓味"
+    ],
+    [
+     "w-antonin-rodet-rully-rouge",
+     "多花两欧，买到村级"
+    ]
+   ],
+   "label": [
+    [
+     "Hautes-Côtes de Beaune",
+     "上伯恩丘，伯恩丘上头的高坡"
+    ],
+    [
+     "Nicolas Potel",
+     "人名，也是牌子名"
+    ],
+    [
+     "Bourgogne",
+     "勃艮第，大区级的酒都写它"
+    ]
+   ],
+   "story": [
+    "尼古拉在沃尔奈的金芽庄长大。父亲突然去世，庄子的股东要套现，他只好离开，从 1997 年份起自己买葡萄酿酒，做到一年上百款。",
+    "2007 年份是他亲手酿的最后一批。之后公司请他走人，名字留在了瓶子上，他另起炉灶，新牌子叫 Roche de Bellene。"
+   ],
+   "src": [
+    [
+     "E.Leclerc：标价和口味",
+     "https://www.e.leclerc/fp/nicolas-potel-2023-bourgogne-hautes-cotes-de-beaune-aop-rouge-75-cl-3477600301146"
+    ],
+    [
+     "Burgundy Report：这家酒商",
+     "https://www.burgundy-report.com/burgundy-report-extra/07-2003/profile-maison-nicolas-potel-nuits-st-georges/"
+    ],
+    [
+     "Burgundy Report：名字的事",
+     "https://www.burgundy-report.com/2012/05/a-double-potel-collection-bellenum-plus-hurt-feelings/"
+    ],
+    [
+     "法文维基百科：Bourgogne",
+     "https://fr.wikipedia.org/wiki/Bourgogne_(AOC)"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2023 年份 750 毫升 15.95 欧；12.5 度；黑皮诺；香料、甘草、红黑浆果、樱桃，圆润；3 年内喝；配烧烤",
+    "https://www.e.leclerc/fp/nicolas-potel-2023-bourgogne-hautes-cotes-de-beaune-aop-rouge-75-cl-3477600301146"
+   ],
+   [
+    "同页布夏尔长子 2025 年份 11.95 欧，Reine Pédauque 2025 年份 14.13 欧",
+    "https://www.e.leclerc/recherche?q=hautes+cotes+de+beaune+rouge"
+   ],
+   [
+    "父亲意外去世，Pousse d’Or 的股东团要变现，他离开；1997 年份起做酒商；2001 年超过 100 款",
+    "https://www.burgundy-report.com/burgundy-report-extra/07-2003/profile-maison-nicolas-potel-nuits-st-georges/"
+   ],
+   [
+    "到 2007 年份为止是他酿的，之后被要求离开以他名字命名的公司；另做 Maison Roche de Bellene",
+    "https://www.burgundy-report.com/2012/05/a-double-potel-collection-bellenum-plus-hurt-feelings/"
+   ],
+   [
+    "父亲热拉尔·波特管过金芽庄，1997 年由朗当热接手",
+    "https://www.burgundy-report.com/2023/04/rip-patrick-landanger-of-the-domaine-de-la-pousse-dor/"
+   ],
+   [
+    "上伯恩丘 1961 年起准许标在酒标上，13 个村，2024 年申报 977 公顷",
+    "https://fr.wikipedia.org/wiki/Bourgogne_(AOC)"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,254 @@
+[
+{
+"id": "w-lascombes",
+"seq": null,
+"zh": "力士金",
+"aka": [
+"力士金庄园"
+],
+"name": "Château Lascombes",
+"maker": "Château Lascombes",
+"reg": "fr-bordeaux-margaux",
+"where": "法国 > 波尔多 > 梅多克 > 玛歌",
+"grapes": [
+"赤霞珠",
+"梅洛"
+],
+"grapesFrom": "记忆",
+"tier": "代表",
+"cls": "1855 二级庄",
+"why": "1855 二级庄，国内卖得多：2026 年 12 月什么值得买上到手四百来块。",
+"band": "",
+"note": "价：E.Leclerc 2026-12-25 标 72.10 欧（2023 年份）。",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://en.wikipedia.org/wiki/Bordeaux_Wine_Official_Classification_of_1855",
+"https://www.e.leclerc/cat/vins-de-bordeaux?page=5",
+"https://www.jd.com/tupian/12259df906008efb72bcb.html",
+"https://www.smzdm.com/sou/4851/"
+]
+},
+{
+"id": "w-giscours",
+"seq": null,
+"zh": "美人鱼",
+"aka": [
+"美人鱼庄园"
+],
+"name": "Château Giscours",
+"maker": "Château Giscours",
+"reg": "fr-bordeaux-margaux",
+"where": "法国 > 波尔多 > 梅多克 > 玛歌",
+"grapes": [
+"赤霞珠",
+"梅洛"
+],
+"grapesFrom": "记忆",
+"tier": "代表",
+"cls": "1855 三级庄",
+"why": "1855 三级庄，国内叫“美人鱼”，玛歌村里最好认的名字之一。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://en.wikipedia.org/wiki/Bordeaux_Wine_Official_Classification_of_1855",
+"https://www.jd.com/tupian/122596d1e74fb4918a0bb.html",
+"https://www.jd.com/tupian/12259df906008efb72bcb.html"
+]
+},
+{
+"id": "w-issan",
+"seq": null,
+"zh": "迪仙",
+"aka": [
+"迪桑",
+"迪仙庄园"
+],
+"name": "Château d’Issan",
+"maker": "Château d’Issan",
+"reg": "fr-bordeaux-margaux",
+"where": "法国 > 波尔多 > 梅多克 > 玛歌",
+"grapes": [
+"赤霞珠",
+"梅洛"
+],
+"grapesFrom": "记忆",
+"tier": "代表",
+"cls": "1855 三级庄",
+"why": "1855 三级庄，带护城河的老城堡，国内叫“迪仙”。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://en.wikipedia.org/wiki/Bordeaux_Wine_Official_Classification_of_1855",
+"https://www.jd.com/tupian/122596fb597b06ca4e36b.html"
+]
+},
+{
+"id": "w-pavillon-rouge",
+"seq": null,
+"zh": "玛歌红亭",
+"aka": [
+"红亭",
+"小玛歌"
+],
+"name": "Pavillon Rouge du Château Margaux",
+"maker": "Château Margaux",
+"reg": "fr-bordeaux-margaux",
+"where": "法国 > 波尔多 > 梅多克 > 玛歌",
+"grapes": [
+"赤霞珠",
+"梅洛"
+],
+"grapesFrom": "记忆",
+"tier": "代表",
+"cls": "玛歌的副牌",
+"why": "玛歌酒庄的副牌，京东上叫“红亭”。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://www.jd.com/tupian/122596d1e74fb4918a0bb.html",
+"https://www.jd.com/tupian/12259df906008efb72bcb.html"
+]
+},
+{
+"id": "w-maucaillou",
+"seq": null,
+"zh": "莫卡尤城堡",
+"aka": [],
+"name": "Château Maucaillou",
+"maker": "Château Maucaillou",
+"reg": "fr-bordeaux-moulis",
+"where": "法国 > 波尔多 > 梅多克 > 慕利斯",
+"grapes": [
+"赤霞珠",
+"梅洛"
+],
+"grapesFrom": "记忆",
+"tier": "代表",
+"cls": "",
+"why": "慕利斯村的庄，法国超市 E.Leclerc 上三个年份连着副牌 N°2 一起摆，二十欧上下。",
+"band": "",
+"note": "价：E.Leclerc 2026-12-25 标 19.90 欧（2023 年份）、22.95 欧（2021 年份）。店里 11.50 欧那款标的是上梅多克，是它家的便宜款，别混。",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.e.leclerc/cat/vins-de-bordeaux?page=2",
+"https://www.e.leclerc/cat/vins-de-bordeaux?page=3",
+"https://www.e.leclerc/cat/vins-rouges?page=3",
+"https://www.e.leclerc/cat/grande-cave"
+]
+},
+{
+"id": "w-chasse-spleen",
+"seq": null,
+"zh": "忘忧堡",
+"aka": [],
+"name": "Château Chasse-Spleen",
+"maker": "Château Chasse-Spleen",
+"reg": "fr-bordeaux-moulis",
+"where": "法国 > 波尔多 > 梅多克 > 慕利斯",
+"grapes": [
+"赤霞珠",
+"梅洛"
+],
+"grapesFrom": "记忆",
+"tier": "代表",
+"cls": "",
+"why": "名字的意思是“赶走忧愁”；2003 年评过特等中级庄，后来没再参加。",
+"band": "",
+"note": "2025 年中级庄特等名单上没有它。中文名取自国内一篇讲它副牌的旧文。",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://en.wikipedia.org/wiki/Cru_Bourgeois"
+]
+},
+{
+"id": "w-poujeaux",
+"seq": null,
+"zh": "宝捷",
+"aka": [
+"宝捷庄园"
+],
+"name": "Château Poujeaux",
+"maker": "Château Poujeaux",
+"reg": "fr-bordeaux-moulis",
+"where": "法国 > 波尔多 > 梅多克 > 慕利斯",
+"grapes": [
+"赤霞珠",
+"梅洛"
+],
+"grapesFrom": "记忆",
+"tier": "代表",
+"cls": "",
+"why": "慕利斯村的老庄，2003 年评过特等中级庄，常年被当性价比的例子。",
+"band": "",
+"note": "价：E.Leclerc 2026-12-25 标 22.50 欧（2023 年份）。2025 年中级庄特等名单上没有它。",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": [
+"https://en.wikipedia.org/wiki/Cru_Bourgeois",
+"https://www.e.leclerc/cat/vins-de-bordeaux"
+]
+},
+{
+"id": "w-ferrande",
+"seq": null,
+"zh": "费朗德城堡",
+"aka": [],
+"name": "Château Ferrande Rouge",
+"maker": "Castel",
+"reg": "fr-bordeaux-graves",
+"where": "法国 > 波尔多 > 格拉夫",
+"grapes": [
+"梅洛",
+"赤霞珠"
+],
+"grapesFrom": "记忆",
+"tier": "平价",
+"cls": "",
+"why": "卡斯特集团在格拉夫的庄，便宜喝到格拉夫红的路子。",
+"band": "eu5-15、cn100?",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://en.wikipedia.org/wiki/Castel_Group"
+]
+},
+{
+"id": "w-la-mission-haut-brion",
+"seq": null,
+"zh": "美讯侯伯王",
+"aka": [
+"美讯",
+"修道院侯伯王"
+],
+"name": "Château La Mission Haut-Brion",
+"maker": "Domaine Clarence Dillon",
+"reg": "fr-bordeaux-pessac",
+"where": "法国 > 波尔多 > 格拉夫 > 佩萨克-雷奥良",
+"grapes": [
+"赤霞珠",
+"梅洛",
+"品丽珠"
+],
+"grapesFrom": "记忆",
+"tier": "名庄",
+"cls": "格拉夫列级庄",
+"why": "格拉夫列级庄，侯伯王对门、同一家人的，水准紧跟一级庄。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": [
+"https://en.wikipedia.org/wiki/Classification_of_Graves_wine"
+]
+}
+]

@@ -1,0 +1,6 @@
+{"w":386,"h":630,"mobile":true,"dpr":2,"url":"/dev/out/hong/index.html","timeout":240000,"steps":[
+{"wait":3000},{"ev":"const z=1;document.querySelector('#sift').scrollIntoView();return 1"},{"wait":1500},{"shot":"ht-p1.jpg"},
+{"ev":"const z=1;document.getElementById('cur').click();await new Promise(r=>setTimeout(r,300));return [document.getElementById('cnt').textContent,document.querySelector('#grid .card .f').textContent]"},{"wait":900},{"shot":"ht-p2.jpg"},
+{"ev":"const z=1;document.getElementById('cur').click();return 1"},
+{"ev":"const z=1;APP.go('fr',{now:true});scrollTo(0,0);return 1"},{"wait":900},{"shot":"ht-p3.jpg"},
+{"ev":"const z=1;document.querySelector('#sift').scrollIntoView();return 1"},{"wait":1500},{"shot":"ht-p4.jpg"}]}

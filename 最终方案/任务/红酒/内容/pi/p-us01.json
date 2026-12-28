@@ -1,0 +1,224 @@
+[
+{
+"id": "w-the-prisoner",
+"seq": null,
+"zh": "囚徒 红混酿",
+"aka": [],
+"name": "The Prisoner Red Blend",
+"maker": "The Prisoner Wine Company",
+"reg": "us-ca",
+"where": "美国 > 加利福尼亚",
+"grapes": [
+"仙粉黛",
+"赤霞珠",
+"小西拉",
+"西拉",
+"夏波诺"
+],
+"grapesFrom": "网页",
+"tier": "代表",
+"cls": "",
+"why": "拿仙粉黛打底的混酿，名字好记，京东有 2021 年份",
+"band": "",
+"note": "",
+"sure": "查过",
+"sale": "国内在卖",
+"zhFrom": "网页",
+"seen": [
+"https://www.jd.com/tupian/12259440cf5276d4e5467.html?sort_type=sort_good_desc&extAttrValue=expand_name,@211030::19133&electedExtAttrSet=19133,",
+"https://www.theprisonerwinecompany.com/"
+]
+},
+{
+"id": "w-barefoot-cabernet",
+"seq": null,
+"zh": "赤足 赤霞珠",
+"aka": [
+"贝尔富特"
+],
+"name": "Barefoot Cabernet Sauvignon",
+"maker": "Barefoot（E. & J. Gallo）",
+"reg": "us-ca",
+"where": "美国 > 加利福尼亚",
+"grapes": [
+"赤霞珠"
+],
+"grapesFrom": "网页",
+"tier": "平价",
+"cls": "",
+"why": "2022 年卖了约 1800 万箱的平价牌子；国内没查到在卖",
+"band": "",
+"note": "",
+"sure": "查过",
+"sale": "国内没查到在卖",
+"zhFrom": "自译或凭记忆",
+"seen": [
+"https://en.wikipedia.org/wiki/Barefoot_Wine",
+"https://www.barefootwine.com/",
+"https://www.zippia.com/advice/largest-wine-brands/",
+"https://sg.finance.yahoo.com/news/20-best-selling-wine-brands-152705198.html"
+]
+},
+{
+"id": "w-josh-cabernet",
+"seq": null,
+"zh": "乔西 赤霞珠",
+"aka": [],
+"name": "Josh Cellars Cabernet Sauvignon",
+"maker": "Josh Cellars",
+"reg": "us-ca",
+"where": "美国 > 加利福尼亚",
+"grapes": [
+"赤霞珠"
+],
+"grapesFrom": "网页",
+"tier": "平价",
+"cls": "",
+"why": "这几年在美国卖得很快的牌子，一瓶十几美元；国内没查到在卖",
+"band": "ca",
+"note": "",
+"sure": "查过",
+"sale": "国内没查到在卖",
+"zhFrom": "自译或凭记忆",
+"seen": [
+"https://en.wikipedia.org/wiki/Josh_Cellars",
+"https://sg.finance.yahoo.com/news/20-best-selling-wine-brands-152705198.html"
+]
+},
+{
+"id": "w-apothic-red",
+"seq": null,
+"zh": "亚皮思 红混酿",
+"aka": [],
+"name": "Apothic Red",
+"maker": "Apothic（E. & J. Gallo）",
+"reg": "us-ca",
+"where": "美国 > 加利福尼亚",
+"grapes": [
+"仙粉黛",
+"西拉",
+"赤霞珠",
+"梅洛"
+],
+"grapesFrom": "凭记忆",
+"tier": "平价",
+"cls": "",
+"why": "2021 年在美国销量前二十，好入口的红混酿；国内没查到在卖",
+"band": "ca",
+"note": "",
+"sure": "查过",
+"sale": "国内没查到在卖",
+"zhFrom": "自译或凭记忆",
+"seen": [
+"https://www.apothic.com/",
+"https://sg.finance.yahoo.com/news/20-best-selling-wine-brands-152705198.html"
+]
+},
+{
+"id": "w-bogle-old-vine-zinfandel",
+"seq": null,
+"zh": "博格 老藤仙粉黛",
+"aka": [],
+"name": "Bogle Old Vine Zinfandel",
+"maker": "Bogle Vineyards",
+"reg": "us-ca",
+"where": "美国 > 加利福尼亚",
+"grapes": [
+"仙粉黛"
+],
+"grapesFrom": "网页",
+"tier": "平价",
+"cls": "",
+"why": "便宜的仙粉黛入门，在美国受欢迎的 30 个牌子里；国内没查到在卖",
+"band": "",
+"note": "",
+"sure": "查过",
+"sale": "国内没查到在卖",
+"zhFrom": "自译或凭记忆",
+"seen": [
+"https://www.boglewinery.com/our-wines/",
+"https://finance.yahoo.com/news/30-most-popular-wine-brands-164859853.html"
+]
+},
+{
+"id": "w-woodbridge-cabernet",
+"seq": null,
+"zh": "木桥 赤霞珠",
+"aka": [],
+"name": "Woodbridge by Robert Mondavi Cabernet Sauvignon",
+"maker": "Woodbridge",
+"reg": "us-ca",
+"where": "美国 > 加利福尼亚",
+"grapes": [
+"赤霞珠"
+],
+"grapesFrom": "网页",
+"tier": "平价",
+"cls": "",
+"why": "蒙大菲 1979 年起头的平价牌子，2021 年在美国卖了九百多万箱；国内没查到在卖",
+"band": "ca",
+"note": "",
+"sure": "查过",
+"sale": "国内没查到在卖",
+"zhFrom": "自译或凭记忆",
+"seen": [
+"https://www.woodbridgewines.com/",
+"https://sg.finance.yahoo.com/news/20-best-selling-wine-brands-152705198.html"
+]
+},
+{
+"id": "w-menage-a-trois-red",
+"seq": null,
+"zh": "三人行 红混酿",
+"aka": [],
+"name": "Ménage à Trois California Red Blend",
+"maker": "Ménage à Trois",
+"reg": "us-ca",
+"where": "美国 > 加利福尼亚",
+"grapes": [
+"仙粉黛",
+"梅洛",
+"赤霞珠"
+],
+"grapesFrom": "凭记忆",
+"tier": "平价",
+"cls": "",
+"why": "在美国受欢迎的 30 个牌子里，圆润好入口；国内没查到在卖",
+"band": "ca",
+"note": "",
+"sure": "查过",
+"sale": "国内没查到在卖",
+"zhFrom": "自译或凭记忆",
+"seen": [
+"https://www.menageatroiswines.com/",
+"https://finance.yahoo.com/news/30-most-popular-wine-brands-164859853.html"
+]
+},
+{
+"id": "w-sutter-home-cabernet",
+"seq": null,
+"zh": "舒特家族 赤霞珠",
+"aka": [],
+"name": "Sutter Home Cabernet Sauvignon",
+"maker": "Sutter Home",
+"reg": "us-ca",
+"where": "美国 > 加利福尼亚",
+"grapes": [
+"赤霞珠"
+],
+"grapesFrom": "网页",
+"tier": "平价",
+"cls": "",
+"why": "2022 年卖了约 1020 万箱的平价牌子；国内没查到在卖",
+"band": "",
+"note": "",
+"sure": "查过",
+"sale": "国内没查到在卖",
+"zhFrom": "自译或凭记忆",
+"seen": [
+"https://www.sutterhome.com/wines/cabernet-sauvignon",
+"https://www.zippia.com/advice/largest-wine-brands/",
+"https://sg.finance.yahoo.com/news/20-best-selling-wine-brands-152705198.html"
+]
+}
+]

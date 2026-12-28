@@ -1,0 +1,410 @@
+shou：99 样，99 屏，3750 条字，12 秒
+dan：132 样，204 屏，26209 条字，17 秒
+pei：98 样，627 屏，26784 条字，23 秒
+ping：150 样，1769 屏，158786 条字，36 秒
+tai：98 样，2644 屏，100841 条字，34 秒
+zi：70 样，949 屏，39265 条字，24 秒
+xie：9 样，127 屏，9321 条字，20 秒
+tu：14 样，14 屏，238 条字，25 秒
+{
+ "页": "yu-zhu/fr",
+ "屏幕": "360x740t",
+ "几屏": 6433,
+ "几条字": 365194,
+ "没走完的": [],
+ "出错": [],
+ "漏网的汉字": [],
+ "漏网几处": 0,
+ "画布上的汉字": [],
+ "没译的": [
+  "〔名词表〕Tonic",
+  "〔名词表〕Vermouth doux",
+  "〔名词表〕Vermouth sec",
+  "〔名词表〕Bourbon",
+  "〔名词表〕Eau gazeuse",
+  "〔名词表〕Gin",
+  "〔名词表〕Campari",
+  "〔名词表〕Verre old fashioned",
+  "〔名词表〕Tequila",
+  "〔名词表〕Rhum blanc",
+  "〔名词表〕Sirop de framboise",
+  "〔名词表〕Champagne",
+  "〔名词表〕Crème de mûre",
+  "〔名词表〕Cognac",
+  "〔名词表〕Cachaça",
+  "〔名词表〕Marmelade d’orange",
+  "〔名词表〕Jus de citron",
+  "〔名词表〕Jus de citron vert",
+  "〔名词表〕Sirop de sucre",
+  "〔名词表〕Triple sec",
+  "〔名词表〕Verre highball",
+  "〔名词表〕Grenadine",
+  "〔名词表〕Cola",
+  "〔名词表〕Soda au pamplemousse",
+  "〔名词表〕Marasquin",
+  "〔名词表〕Jus de yuzu",
+  "〔名词表〕Sirop de pandan",
+  "〔名词表〕Menthe",
+  "〔名词表〕Calvados",
+  "〔名词表〕Espresso",
+  "〔名词表〕Rhum brun",
+  "〔名词表〕Jus d’orange",
+  "〔名词表〕Marsala sec",
+  "〔名词表〕Lager",
+  "〔名词表〕Sherbet au citron",
+  "〔名词表〕Seedlip Spice 94",
+  "〔名词表〕Liqueur de sureau",
+  "〔名词表〕Crème Yvette",
+  "〔名词表〕Xérès fino",
+  "〔名词表〕Amaro Nonino",
+  "〔名词表〕Fernet-Branca",
+  "〔名词表〕Bitters",
+  "〔名词表〕Blanc d’œuf",
+  "〔名词表〕Verre à martini",
+  "〔名词表〕Verre à vin",
+  "〔名词表〕Coupe",
+  "〔名词表〕Sel",
+  "〔名词表〕Vodka citron",
+  "〔名词表〕Jus de cranberry",
+  "〔名词表〕Ginger beer",
+  "〔名词表〕Flûte",
+  "〔名词表〕Citron vert",
+  "〔名词表〕Gingembre",
+  "〔名词表〕Whisky d’Islay",
+  "〔名词表〕Muscade râpée",
+  "〔名词表〕Eau de fleur d’oranger",
+  "〔名词表〕Eau-de-vie de framboise",
+  "〔名词表〕Vodka",
+  "〔名词表〕Aquavit",
+  "〔名词表〕Quinquina blanc",
+  "〔名词表〕Cordial au petit-lait",
+  "〔名词表〕Framboises",
+  "〔名词表〕Rhum ambré",
+  "〔名词表〕Xérès Pedro Ximénez",
+  "〔名词表〕Matcha",
+  "〔名词表〕Sel au shiso",
+  "〔名词表〕Shiso vert",
+  "〔名词表〕Cacao en poudre",
+  "〔名词表〕Graines de fenouil écrasées",
+  "〔名词表〕Jus de tomate",
+  "〔名词表〕Sauce Bloody Mary",
+  "〔名词表〕Soda à la salsepareille",
+  "〔名词表〕Sel et poivre",
+  "〔名词表〕Sirop de cola",
+  "〔名词表〕Basilic",
+  "〔名词表〕Coriandre",
+  "〔名词表〕Jus d’ananas",
+  "〔名词表〕Soda à la rhubarbe",
+  "〔名词表〕Absinthe",
+  "〔名词表〕Lait de coco",
+  "〔名词表〕Œuf entier",
+  "〔名词表〕Aperol",
+  "〔名词表〕Concombre",
+  "〔名词表〕Rhum fort de Jamaïque",
+  "〔名词表〕Sirop d’orgeat",
+  "〔名词表〕Curaçao orange",
+  "〔名词表〕Underberg",
+  "〔名词表〕Piment rouge",
+  "〔名词表〕Liqueur de café",
+  "〔名词表〕Tequila reposado",
+  "〔名词表〕Mezcal",
+  "〔名词表〕Whiskey de seigle",
+  "〔名词表〕Whisky écossais",
+  "〔名词表〕Gin Old Tom",
+  "〔名词表〕Gin au beurre",
+  "〔名词表〕Vermouth bianco",
+  "〔名词表〕Vodka vanille",
+  "〔名词表〕Rhum épicé",
+  "〔名词表〕Rhum coco",
+  "〔名词表〕Pisco",
+  "〔名词表〕Grappa",
+  "〔名词表〕Grappa vieillie",
+  "〔名词表〕Eau-de-vie de poire",
+  "〔名词表〕Whisky japonais",
+  "〔名词表〕Whisky single malt",
+  "〔名词表〕Whisky non vieilli",
+  "〔名词表〕Curaçao bleu",
+  "〔名词表〕Chartreuse verte",
+  "〔名词表〕Crème de violette",
+  "〔名词表〕Liqueur de cerise",
+  "〔名词表〕Liqueur de bergamote",
+  "〔名词表〕Bitter blanc",
+  "〔名词表〕Suze",
+  "〔名词表〕Liqueur de jasmin",
+  "〔名词表〕Sirop de sureau",
+  "〔名词表〕Bénédictine",
+  "〔名词表〕Galliano",
+  "〔名词表〕Crème de cacao",
+  "〔名词表〕Becherovka",
+  "〔名词表〕Amaro Montenegro",
+  "〔名词表〕Falernum",
+  "〔名词表〕Pimento dram",
+  "〔名词表〕Liqueur de pandan",
+  "〔名词表〕Liqueur de noix",
+  "〔名词表〕Porto ruby",
+  "〔名词表〕Xérès oloroso",
+  "〔名词表〕Quinquina rouge",
+  "〔名词表〕Saké kijoshu",
+  "〔名词表〕Saké au yuzu",
+  "〔名词表〕Bitters à l’orange",
+  "〔名词表〕Bitters Peychaud",
+  "〔名词表〕Bitters au céleri",
+  "〔名词表〕Bitters au pamplemousse",
+  "〔名词表〕Prosecco",
+  "〔名词表〕Jus de pamplemousse",
+  "〔名词表〕Jus d’orange sanguine",
+  "〔名词表〕Jus de betterave",
+  "〔名词表〕Jus de litchi",
+  "〔名词表〕Jus de pomme",
+  "〔名词表〕Jus de fraise clarifié",
+  "〔名词表〕Verjus",
+  "〔名词表〕Sirop de miel",
+  "〔名词表〕Jus de gingembre sucré",
+  "〔名词表〕Sirop d’agave",
+  "〔名词表〕Sirop de sucre riche",
+  "〔名词表〕Sirop d’érable",
+  "〔名词表〕miel",
+  "〔名词表〕Cordial",
+  "〔名词表〕Sherbet à l’aneth",
+  "〔名词表〕Sirop coco et shio koji",
+  "〔名词表〕Sirop d’eucalyptus",
+  "〔名词表〕Cordial au sarrasin",
+  "〔名词表〕Sauce cranberry épicée",
+  "〔名词表〕Sirop aux épices",
+  "〔名词表〕Sirop miel-lavande",
+  "〔名词表〕Ginger ale",
+  "〔名词表〕Limonade",
+  "〔名词表〕Crème de coco",
+  "〔名词表〕Crème liquide",
+  "〔名词表〕Eau glacée",
+  "〔名词表〕Huile d’olive",
+  "〔名词表〕Purée de patate douce",
+  "〔名词表〕Infusion de pois bleu",
+  "〔名词表〕Seedlip Garden 108",
+  "〔名词表〕Solution saline",
+  "〔名词表〕Sauce soja",
+  "〔名词表〕Tranche d’orange",
+  "〔名词表〕Cerise",
+  "〔名词表〕Tranche de citron vert",
+  "〔名词表〕Brin de menthe",
+  "〔名词表〕Trois grains de café",
+  "〔名词表〕Zeste d’orange",
+  "〔名词表〕Zeste de citron",
+  "〔名词表〕Olive verte",
+  "〔名词表〕Tranche d’ananas",
+  "〔名词表〕Mûre",
+  "〔名词表〕Tranche de citron",
+  "〔名词表〕Gingembre confit",
+  "〔名词表〕Zeste de citron vert",
+  "〔名词表〕Zeste de pamplemousse",
+  "〔名词表〕Petit piment rouge"
+ ],
+ "格子柜里截掉的名字": [],
+ "撑破的": {
+  "#hero>header>div.end>button.snd 页头压到左边那个 #goWine": {
+   "n": 102,
+   "li": [
+    "整页｜Son activé",
+    "写 存好了｜Son activé"
+   ]
+  },
+  "#hero>header>div.end>div.yu 页头压到左边那个 #hero>header>div.end>button.snd": {
+   "n": 102,
+   "li": [
+    "整页｜FR 中文 Français English",
+    "写 存好了｜FR 中文 Français English"
+   ]
+  },
+  "tbody>tr>td>button.who 按钮两行": {
+   "n": 6,
+   "li": [
+    "家里有 2 配方｜Sirop de sucre",
+    "家里有 2 配方｜Jus de citron vert",
+    "配方 ggg｜Bitters au pamplemousse"
+   ]
+  },
+  "#auto 按钮两行": {
+   "n": 2256,
+   "li": [
+    "调 negroni 第 1 步｜Tout mettre",
+    "调 negroni 第 1 步 过 3｜Faire à ma place"
+   ]
+  },
+  "#mark>b 出屏": {
+   "n": 1000,
+   "li": [
+    "调 negroni 第 1 步 过 3｜30 ml",
+    "调 mojito 第 1 步｜10 ml",
+    "调 mojito 第 1 步 过 2｜20 ml",
+    "调 mojito 第 4 步 过 2｜45 ml",
+    "调 espresso-martini 第 1 步｜50 ml",
+    "调 aperol-spritz 第 2 步｜90 ml"
+   ]
+  },
+  "#result>div.big>b.demo 横着放不下": {
+   "n": 39,
+   "li": [
+    "调完 negroni｜Démo"
+   ]
+  },
+  "#result>div.big>b 横着放不下": {
+   "n": 78,
+   "li": [
+    "调完 tequila-sunrise｜0",
+    "调完 mojito｜86",
+    "调完 blue-lagoon｜90",
+    "调完 whiskey-sour｜6",
+    "调完 cosmopolitan｜91",
+    "调完 cuba-libre｜88"
+   ]
+  },
+  "#skip 按钮两行": {
+   "n": 239,
+   "li": [
+    "调 mojito 第 1 步 松手｜Laisser comme ça"
+   ]
+  },
+  "#mark>b.l 出屏": {
+   "n": 164,
+   "li": [
+    "调 mojito 第 5 步 过 2｜100 ml",
+    "调 gin-tonic 第 3 步｜120 ml",
+    "调 last-word 第 1 步｜22,5 ml",
+    "调 mai-tai 第 6 步｜7,5 ml",
+    "调 bramble 第 3 步｜12,5 ml",
+    "调 shirley-temple 第 3 步｜165 ml"
+   ]
+  },
+  "#result>div.big>b 压到 #result>div.big>p": {
+   "n": 56,
+   "li": [
+    "调完 mojito｜86",
+    "调完 blue-lagoon｜90",
+    "调完 cuba-libre｜88",
+    "调完 manhattan｜87",
+    "调完 dark-n-stormy｜70",
+    "调完 shirley-temple｜89"
+   ]
+  },
+  "#hold 横着放不下": {
+   "n": 206,
+   "li": [
+    "调 espresso-martini 第 6 步｜Maintenir pour secouer"
+   ]
+  },
+  "#hold 字出了按钮": {
+   "n": 206,
+   "li": [
+    "调 espresso-martini 第 6 步｜Maintenir pour secouer"
+   ]
+  },
+  "#note>span>span 压到 #sRead": {
+   "n": 138,
+   "li": [
+    "调 old-fashioned 第 1 步｜Lourd, le sirop",
+    "调 old-fashioned 第 1 步｜file au fond",
+    "调 old-fashioned 第 2 步｜Un rien suffit",
+    "调 old-fashioned 第 3 步 过 2｜Sans trembler",
+    "调 old-fashioned 第 5 步｜Dos de cuillère",
+    "调 old-fashioned 第 5 步｜contre le verre"
+   ]
+  },
+  "#note>span>span 压到 #sRead>small": {
+   "n": 86,
+   "li": [
+    "调 old-fashioned 第 1 步｜file au fond",
+    "调 old-fashioned 第 2 步｜Un rien suffit",
+    "调 old-fashioned 第 3 步 过 2｜Sans trembler",
+    "调 old-fashioned 第 5 步｜contre le verre",
+    "调 mai-tai 第 9 步 过 1｜moins d’eau",
+    "调 mai-tai 第 9 步 过 3｜Sans la glace"
+   ]
+  },
+  "#result>div.bars>div>span 横着放不下": {
+   "n": 5,
+   "li": [
+    "调完 paloma｜Soda au pamplemousse",
+    "调完 sea-breeze｜Jus de pamplemousse"
+   ]
+  },
+  "#rNext 按钮两行": {
+   "n": 12,
+   "li": [
+    "调完 dark-n-stormy｜Ensuite : Attaboy’s Dark ’n’ Stormy",
+    "调完 yuzu-negroni｜Ensuite : The Connaught Martini",
+    "调完 montana-daiquiri｜Ensuite : Strawberry Compressed",
+    "调完 tiki-pirus｜Ensuite : Sherbet & Lemon Drop",
+    "调完 kemuri｜Ensuite : Smoke and Mirrors No.1"
+   ]
+  },
+  "#bar>header>div.end>button.snd 页头压到左边那个 #bar>header>div.mid": {
+   "n": 9,
+   "li": [
+    "调 best-daiquiri 第 1 步｜Son activé"
+   ]
+  },
+  "#shelf>button 字出了按钮": {
+   "n": 38,
+   "li": [
+    "自由调｜Eau-de-vie de framboise",
+    "自由调 类 利口酒｜Liqueur de bergamote",
+    "自由调 整屏 29｜Eau de fleur d’oranger",
+    "自由调 整屏 40｜Bitters au pamplemousse",
+    "自由调 整屏 53｜Rhum fort de Jamaïque"
+   ]
+  },
+  "#shelf>button>span 压到 #fAll": {
+   "n": 66,
+   "li": [
+    "自由调｜Rhum ambré",
+    "自由调 类 利口酒｜Marasquin",
+    "自由调 类 葡萄酒和清酒｜Marsala sec",
+    "自由调 类 果汁｜Jus de pamplemousse",
+    "自由调 类 糖浆｜Jus de gingembre sucré",
+    "自由调 类 气泡｜Ginger ale"
+   ]
+  },
+  "div.all>div>button>span 比外框宽": {
+   "n": 1,
+   "li": [
+    "全部原料 苦精｜Bitters au pamplemousse"
+   ]
+  },
+  "#dBody>div.all>div>button 字出了按钮": {
+   "n": 6,
+   "li": [
+    "全部原料 苦精｜Bitters au pamplemousse 30 %",
+    "全部原料 果汁｜Jus de pamplemousse",
+    "全部原料 气泡｜Soda au pamplemousse"
+   ]
+  }
+ },
+ "搜到几杯": {
+  "gin": 29,
+  "Gin": 29,
+  "citron": 61,
+  "lemon": 28,
+  "menthe": 4,
+  "mint": 0,
+  "sel": 10,
+  "salt": 0,
+  "maitres": 63,
+  "maîtres": 63,
+  "masters": 0,
+  "negroni": 2,
+  "Négroni": 2,
+  "vodka": 13,
+  "whisky": 20,
+  "whiskey": 11,
+  "rhum": 19,
+  "rum": 19,
+  "tequila": 6,
+  "cognac": 4,
+  "brandy": 10,
+  "bitters": 20,
+  "orange": 23,
+  "cafe": 3,
+  "café": 3,
+  "coffee": 3,
+  "blanc d’œuf": 8,
+  "blanc d'oeu

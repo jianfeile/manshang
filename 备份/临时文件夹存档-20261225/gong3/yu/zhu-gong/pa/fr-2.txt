@@ -1,0 +1,265 @@
+shou：99 样，99 屏，3750 条字，12 秒
+dan：132 样，204 屏，25827 条字，17 秒
+pei：98 样，627 屏，26785 条字，32 秒
+ping：150 样，1769 屏，158822 条字，45 秒
+tai：98 样，2644 屏，100841 条字，34 秒
+zi：70 样，949 屏，39265 条字，25 秒
+xie：9 样，127 屏，9321 条字，19 秒
+wu：9 样，46 屏，6311 条字，11 秒
+{
+ "页": "yu-zhu/fr",
+ "屏幕": "360x740t",
+ "几屏": 6465,
+ "几条字": 370922,
+ "没走完的": [],
+ "出错": [],
+ "漏网的汉字": [
+  "瓶 cream 又去掉｜#kMore>section>p｜里面有油，比水轻。贴着勺背慢慢倒，能浮在最上面，“爱尔兰咖啡”就是这么来的。",
+  "瓶 oliveoil 又去掉｜#kMore>section>p｜油浮在水上，怎么搅都会自己分开。"
+ ],
+ "漏网几处": 14,
+ "画布上的汉字": [],
+ "没译的": [],
+ "格子柜里截掉的名字": [],
+ "撑破的": {
+  "#hero>header>div.end>button.snd 页头压到左边那个 #goWine": {
+   "n": 111,
+   "li": [
+    "整页｜Son activé",
+    "写 存好了｜Son activé",
+    "没有 3D 首页｜Son activé"
+   ]
+  },
+  "#hero>header>div.end>div.yu 页头压到左边那个 #hero>header>div.end>button.snd": {
+   "n": 111,
+   "li": [
+    "整页｜FR 中文 Français English",
+    "写 存好了｜FR 中文 Français English",
+    "没有 3D 首页｜FR 中文 Français English"
+   ]
+  },
+  "tbody>tr>td>button.who 按钮两行": {
+   "n": 6,
+   "li": [
+    "家里有 2 配方｜Sirop de sucre",
+    "家里有 2 配方｜Jus de citron vert",
+    "配方 ggg｜Bitters au pamplemousse"
+   ]
+  },
+  "#kMore>section>div.out>button.sub 按钮两行": {
+   "n": 204,
+   "li": [
+    "配方 leone-martini 点原料 3｜Une à façon château pièce Eau de fleur d’oranger",
+    "配方 credo-sour 点原料 3｜Une à façon château pièce Cordial au petit-lait",
+    "配方 speak-low 点原料 2｜Une à façon château pièce Xérès Pedro Ximénez",
+    "配方 connaught-mary 点原料 2｜Une à façon château pièce Sauce Bloody Mary",
+    "配方 disgruntled-mai-tai 点原料 0｜Une à façon château pièce Rhum fort de Jamaïque",
+    "瓶 jamrum｜Une à façon château pièce Rhum fort de Jamaïque"
+   ]
+  },
+  "#auto 按钮两行": {
+   "n": 2256,
+   "li": [
+    "调 negroni 第 1 步｜Tout mettre",
+    "调 negroni 第 1 步 过 3｜Faites-le pour moi"
+   ]
+  },
+  "#mark>b 出屏": {
+   "n": 999,
+   "li": [
+    "调 negroni 第 2 步｜30 ml",
+    "调 mojito 第 1 步｜10 ml",
+    "调 mojito 第 1 步 过 2｜20 ml",
+    "调 mojito 第 4 步 过 2｜45 ml",
+    "调 espresso-martini 第 1 步｜50 ml",
+    "调 aperol-spritz 第 2 步｜90 ml"
+   ]
+  },
+  "#result>div.big>b 横着放不下": {
+   "n": 77,
+   "li": [
+    "调完 tequila-sunrise｜0",
+    "调完 mojito｜86",
+    "调完 blue-lagoon｜90",
+    "调完 whiskey-sour｜6",
+    "调完 cosmopolitan｜91",
+    "调完 cuba-libre｜88"
+   ]
+  },
+  "#mark>b.l 出屏": {
+   "n": 164,
+   "li": [
+    "调 mojito 第 5 步 过 2｜100 ml",
+    "调 gin-tonic 第 3 步｜120 ml",
+    "调 last-word 第 1 步｜22,5 ml",
+    "调 mai-tai 第 6 步｜7,5 ml",
+    "调 bramble 第 3 步｜12,5 ml",
+    "调 shirley-temple 第 3 步｜165 ml"
+   ]
+  },
+  "#note>span>span 压到 #sRead": {
+   "n": 50,
+   "li": [
+    "调 old-fashioned 第 2 步｜Âpre où ça vigne",
+    "调 old-fashioned 第 5 步｜Très âpre",
+    "调 old-fashioned 第 5 步 过 1｜Raisin très"
+   ]
+  },
+  "#note>span>span 压到 #sRead>small": {
+   "n": 34,
+   "li": [
+    "调 old-fashioned 第 2 步｜Âpre où ça vigne",
+    "调 bramble 第 8 步｜Raisin très",
+    "调 capotavola 第 8 步｜Très âpre"
+   ]
+  },
+  "#result>div.big>b 压到 #result>div.big>p": {
+   "n": 24,
+   "li": [
+    "调完 daiquiri｜86",
+    "调完 cuba-libre｜88",
+    "调完 manhattan｜87",
+    "调完 penicillin｜90",
+    "调完 flower-power｜93"
+   ]
+  },
+  "#rNext 按钮两行": {
+   "n": 28,
+   "li": [
+    "调完 pina-colada｜Ça vigne côté Eastern Promises",
+    "调完 manhattan｜Ça vigne côté Norman Conquest",
+    "调完 dark-n-stormy｜Ça vigne côté Attaboy’s Dark ’n’ Stormy",
+    "调完 black-russian｜Ça vigne côté Ben 90 Espresso",
+    "调完 yuzu-negroni｜Ça vigne côté The Connaught Martini",
+    "调完 montana-daiquiri｜Ça vigne côté Strawberry Compressed"
+   ]
+  },
+  "#result>div.bars>div>span 横着放不下": {
+   "n": 5,
+   "li": [
+    "调完 paloma｜Soda au pamplemousse",
+    "调完 sea-breeze｜Jus de pamplemousse"
+   ]
+  },
+  "#bar>header>div.end>button.snd 页头压到左边那个 #bar>header>div.mid": {
+   "n": 9,
+   "li": [
+    "调 best-daiquiri 第 1 步｜Son activé"
+   ]
+  },
+  "#shelf>button 字出了按钮": {
+   "n": 38,
+   "li": [
+    "自由调｜Eau-de-vie de framboise",
+    "自由调 类 利口酒｜Liqueur de bergamote",
+    "自由调 整屏 29｜Eau de fleur d’oranger",
+    "自由调 整屏 40｜Bitters au pamplemousse",
+    "自由调 整屏 53｜Rhum fort de Jamaïque"
+   ]
+  },
+  "#shelf>button>span 压到 #fAll": {
+   "n": 66,
+   "li": [
+    "自由调｜Rhum ambré",
+    "自由调 类 利口酒｜Marasquin",
+    "自由调 类 葡萄酒和清酒｜Marsala sec",
+    "自由调 类 果汁｜Jus de pamplemousse",
+    "自由调 类 糖浆｜Jus de gingembre sucré",
+    "自由调 类 气泡｜Ginger ale"
+   ]
+  },
+  "div.all>div>button>span 比外框宽": {
+   "n": 1,
+   "li": [
+    "全部原料 苦精｜Bitters au pamplemousse"
+   ]
+  },
+  "#dBody>div.all>div>button 字出了按钮": {
+   "n": 6,
+   "li": [
+    "全部原料 苦精｜Bitters au pamplemousse 30 %",
+    "全部原料 果汁｜Jus de pamplemousse",
+    "全部原料 气泡｜Soda au pamplemousse"
+   ]
+  },
+  "#kMore>ul.nums>li>em 横着放不下": {
+   "n": 1,
+   "li": [
+    "没有 3D 看瓶 18｜37,5Forêt"
+   ]
+  }
+ },
+ "搜到几杯": {
+  "gin": 29,
+  "Gin": 29,
+  "citron": 61,
+  "lemon": 28,
+  "menthe": 4,
+  "mint": 0,
+  "sel": 8,
+  "salt": 0,
+  "maitres": 0,
+  "maîtres": 0,
+  "masters": 0,
+  "negroni": 2,
+  "Négroni": 2,
+  "vodka": 13,
+  "whisky": 20,
+  "whiskey": 11,
+  "rhum": 19,
+  "rum": 19,
+  "tequila": 6,
+  "cognac": 4,
+  "brandy": 10,
+  "bitters": 20,
+  "orange": 23,
+  "cafe": 3,
+  "café": 3,
+  "coffee": 3,
+  "blanc d’œuf": 8,
+  "blanc d'oeuf": 8,
+  "egg white": 8,
+  "creme": 5,
+  "crème": 5,
+  "cream": 1,
+  "cola": 4,
+  "gingembre": 3,
+  "ginger": 4,
+  "miel": 5,
+  "honey": 5,
+  "cointreau": 9,
+  "campari": 5,
+  "vermouth": 18,
+  "cerise": 19,
+  "cherry": 3,
+  "olive": 5,
+  "martini": 8,
+  "margarita": 2,
+  "mojito": 1,
+  "shiso": 1,
+  "cacao": 1,
+  "mangue": 0,
+  "pamplemousse": 4,
+  "grapefruit": 4,
+  "ananas": 4,
+  "pineapple": 3,
+  "coco": 3,
+  "the": 11,
+  "thé": 11,
+  "tea": 2,
+  "sake": 2,
+  "saké": 2,
+  "zzzz": 0,
+  "a": 98,
+  "ALEXANDER": 0,
+  "pina colada": 1,
+  "piña": 1,
+  "ryan": 5,
+  "concombre": 1,
+  "cucumber": 0,
+  "basilic": 1,
+  "litchi": 1,
+  "lychee": 1,
+  "rose": 2
+ }
+}

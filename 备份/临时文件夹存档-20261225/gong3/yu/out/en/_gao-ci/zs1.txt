@@ -1,0 +1,145 @@
+1|Gin
+4|Vodka
+6|Lemon vodka
+8|White rum
+10|Dark rum
+12|Amber rum
+14|Cachaça
+15|Tequila
+17|Bourbon
+18|Rye whiskey
+19|Scotch whisky
+21|Islay whisky
+23|Cognac
+25|Campari
+28|Aperol
+30|Sweet vermouth
+33|Dry vermouth
+35|Triple sec
+37|Blue curaçao
+39|Coffee liqueur
+41|Maraschino
+43|Green Chartreuse
+45|Crème de violette
+47|Crème de mûre
+49|Angostura bitters
+51|Prosecco
+54|Champagne
+56|Soda water
+58|Tonic water
+60|Ginger beer
+62|Ginger ale
+64|Cola
+66|Lemonade
+68|Grapefruit soda
+70|Lime juice
+71|Lemon juice
+73|Orange juice
+75|Cranberry juice
+77|Pineapple juice
+79|Grapefruit juice
+81|Sugar syrup
+83|Honey syrup
+85|Grenadine
+87|Raspberry syrup
+89|Orgeat
+91|Espresso
+94|Coconut cream
+96|Cream
+98|Egg white
+100|Aquavit
+102|Mezcal
+104|Reposado tequila
+106|Old Tom gin
+108|Butter-washed gin
+110|Vanilla vodka
+112|Spiced rum
+114|Coconut-infused rum
+116|Overproof Jamaican rum
+118|Pisco
+119|Grappa
+120|Aged grappa
+121|Apple brandy
+123|Pear eau-de-vie
+124|Raspberry eau-de-vie
+126|Japanese whisky
+128|Single malt whisky
+130|New make spirit
+131|Cherry liqueur
+132|Fino sherry
+133|Oloroso sherry
+134|Dry Marsala
+135|PX sherry
+137|Ruby port
+138|Bianco vermouth
+140|Cocchi Americano
+142|Dubonnet
+143|Bergamot liqueur
+145|Bitter bianco
+147|Suze
+148|Jasmine liqueur
+149|Elderflower liqueur
+151|Crème Yvette
+153|Bénédictine
+155|Galliano
+157|Crème de cacao
+158|Becherovka
+160|Amaro Nonino
+162|Amaro Montenegro
+163|Fernet-Branca
+165|Underberg
+166|Orange curaçao
+167|Falernum
+169|Allspice dram
+171|Absinthe
+173|Pandan liqueur
+175|Walnut liqueur
+176|Kijoshu sake
+178|Yuzu sake
+180|Orange bitters
+181|Peychaud’s bitters
+182|Celery bitters
+184|Grapefruit bitters
+185|Yuzu juice
+187|Blood orange juice
+188|Tomato juice
+190|Beetroot juice
+191|Lychee juice
+193|Apple juice
+195|Clear strawberry juice
+197|Verjus
+199|Sweet ginger juice
+201|Agave syrup
+202|Rich sugar syrup
+204|Maple syrup
+205|Honey
+207|Pandan syrup
+209|Sweet-and-sour cordial
+211|Whey cordial
+213|Lemon sherbet
+215|Dill & rocket sherbet
+217|Koji coconut syrup
+219|Cola syrup
+221|Eucalyptus syrup
+223|Buckwheat cordial
+225|Spiced cranberry sauce
+227|Spiced syrup
+229|Orange marmalade
+231|Elderflower cordial
+233|Lavender honey syrup
+235|Lager
+237|Sarsaparilla soda
+239|Rhubarb soda
+240|Ice-cold water
+242|Whole egg
+244|Coconut milk
+246|Olive oil
+248|Matcha
+250|Sweet potato purée
+252|Bloody Mary mix
+254|Butterfly pea tea
+256|Seedlip Spice 94
+258|Seedlip Garden 108
+259|Saline solution
+261|Orange flower water
+263|Soy sauce

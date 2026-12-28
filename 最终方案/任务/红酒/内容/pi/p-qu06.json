@@ -1,0 +1,194 @@
+[
+ {
+  "id": "w-douloufakis-dafnios",
+  "seq": null,
+  "zh": "杜卢法基斯 达夫尼奥斯 红",
+  "aka": [],
+  "name": "Douloufakis Dafnios Red",
+  "maker": "Douloufakis Winery",
+  "reg": "gr-crete",
+  "where": "希腊 > 克里特",
+  "grapes": [
+   "利亚提科"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "克里特岛",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-dougos-rapsani",
+  "seq": null,
+  "zh": "杜戈斯 拉普萨尼",
+  "aka": [],
+  "name": "Dougos Rapsani PDO",
+  "maker": "Dougos Winery",
+  "reg": "gr-thessaly",
+  "where": "希腊 > 色萨利",
+  "grapes": [
+   "黑喜诺",
+   "克拉萨托"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "奥林匹斯山脚下",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-zambartas-maratheftiko",
+  "seq": null,
+  "zh": "赞巴塔斯 玛拉思迪克",
+  "aka": [],
+  "name": "Zambartas Maratheftiko",
+  "maker": "Zambartas Wineries",
+  "reg": "cy",
+  "where": "塞浦路斯",
+  "grapes": [
+   "马拉斯迪科"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "塞浦路斯",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-aleksandrovic-prokupac",
+  "seq": null,
+  "zh": "亚历山德罗维奇 普罗库帕茨",
+  "aka": [],
+  "name": "Aleksandrović Prokupac",
+  "maker": "Vinarija Aleksandrović",
+  "reg": "rs-sumadija",
+  "where": "塞尔维亚 > 舒马迪亚",
+  "grapes": [
+   "普罗库帕茨"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "塞尔维亚",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-tvrdos-vranac",
+  "seq": null,
+  "zh": "特夫尔多什修道院 威尔娜",
+  "aka": [],
+  "name": "Tvrdoš Vranac",
+  "maker": "Manastir Tvrdoš",
+  "reg": "ba-trebinje",
+  "where": "波黑 > 特雷比涅",
+  "grapes": [
+   "威尔娜"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "修道士做的",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-kavaklidere-kalecik-karasi",
+  "seq": null,
+  "zh": "卡瓦克勒代雷 特选 卡莱吉克卡拉斯",
+  "aka": [],
+  "name": "Kavaklıdere Prestige Kalecik Karası",
+  "maker": "Kavaklıdere",
+  "reg": "tr-anatolia",
+  "where": "土耳其 > 中安纳托利亚",
+  "grapes": [
+   "奥古斯阁主",
+   "宝佳斯科"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "土耳其最常见的红；归哪个产区以产区表为准",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-khvanchkara",
+  "seq": null,
+  "zh": "布盖乌利 赫万奇卡拉",
+  "aka": [],
+  "name": "Bugeuli Khvanchkara",
+  "maker": "Bugeuli",
+  "reg": "ge-racha",
+  "where": "格鲁吉亚 > 拉恰-列其呼米",
+  "grapes": [
+   "亚历山德鲁利"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "格鲁吉亚半甜红，传说斯大林爱喝，核一下来历",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-zorah-karasi",
+  "seq": null,
+  "zh": "佐拉 卡拉西 阿列尼",
+  "aka": [],
+  "name": "Zorah Karasi Areni Noir",
+  "maker": "Zorah Wines",
+  "reg": "am-vayots",
+  "where": "亚美尼亚 > 瓦约茨佐尔",
+  "grapes": [
+   "黑阿雷尼"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "亚美尼亚，陶罐酿的",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-mars-hosaka-bailey-a",
+  "seq": null,
+  "zh": "玛尔斯山梨 穗坂 贝利A麝香",
+  "aka": [],
+  "name": "Mars Hosaka Muscat Bailey A Cold Maceration",
+  "maker": "Mars Yamanashi Winery",
+  "reg": "jp-yamanashi",
+  "where": "日本 > 山梨",
+  "grapes": [
+   "贝利A麝香"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "日本自己的红葡萄",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-monsoon-valley-shiraz",
+  "seq": null,
+  "zh": "季风谷 西拉",
+  "aka": [],
+  "name": "Monsoon Valley Premium Shiraz",
+  "maker": "Siam Winery",
+  "reg": "th-khaoyai",
+  "where": "泰国 > 考艾",
+  "grapes": [
+   "西拉"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "泰国也酿红酒",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ }
+]

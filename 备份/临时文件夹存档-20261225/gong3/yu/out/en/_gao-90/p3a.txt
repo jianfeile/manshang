@@ -1,0 +1,81 @@
+us-napa-atlas.one	High up, with cold nights, so the acidity holds. Cabernet is taut, Zinfandel rich but never cloying.
+us-napa-sthelena.one	A shade hotter than its neighbours, so Cabernet ripens fully: thick blackcurrant, firm tannin.
+us-napa-springmtn.one	Slopes from 120 to 640~m, with cool days and mild nights. Deep fruit, and the firm tannin of mountain wine.
+us-napa-diamond.one	Cool volcanic slopes give hard, tannic, big-boned Cabernet. It’s closed when young and opens with time.
+us-napa-calistoga.one	Hot days give deep colour and a lot of fruit; cool nights hold the acidity. Powerful stuff.
+us-napa-calistoga.known	Home of Chateau Montelena, whose white won the Judgement of Paris blind tasting.
+us-napa-chiles.one	A small valley in the eastern hills, 250 to 300~m up. Cold nights keep the reds tight and fresh.
+us-sonoma-russian.known	A name to know in American Pinot Noir.
+us-sonoma-knights.one	One of Sonoma’s warmest corners. Hot afternoons and cool evenings give rich, shapely, firmly tannic Cabernet.
+us-sonoma-fortross.one	From 280~m up, above the summer fog and in the sun. The Pinot Noir is darker, with more structure.
+us-sonoma-valley.one	Cool air off the bay tempers the summer. Cabernet and Merlot ripen slowly: lots of fruit, acidity intact.
+us-sonoma-moon.one	The red volcanic soil won’t hold water. Cabernet and Syrah come out intense, with hardish tannin.
+us-sonoma-rockpile.one	Rocky ridges above 300~m. The Zinfandel is burly, intense and concentrated, yet kept in check.
+us-sonoma-bennett.one	A long, cool season gives concentrated Merlot that hangs on to its freshness.
+us-mendocino-anderson.one	Foggy, with big day-to-night swings; one of California’s coolest. Pinot is layered, sharp, full of red berries.
+us-lake-redhills.one	Red volcanic hills make dark, tannic Cabernet, full of blackcurrant and black fruit. It will keep.
+us-monterey-slh.known	Pinot Noir takes up half the vineyard land.
+us-centralcoast-harlan.one	Limestone hills, cooler than the land around, picked late. Lightish Pinot: red cherry, not much tannin.
+us-paso-templeton.one	Sea air pours through a gap in the hills, so it’s cool and picked late. Bordeaux blends and Syrah, strong yet fresh.
+us-sb-santamaria.known	Well known in California for Pinot Noir.
+us-sb-starita.one	Wind and fog slip in through a gap in the hills. The Pinot is fragrant: red cherry, strawberry, light tannin.
+us-sb-ballard.one	The Syrah is dark and concentrated yet still crisp, and the Grenache is good too.
+us-sb-happy.one	The hottest corner, at the far end of the valley. Bordeaux grapes ripen fully into rich, soft reds.
+us-sierra-eldorado.one	Mountain reds with depth and substance. Fruit and acidity are well matched, and nothing tastes green.
+us-southcoast-temecula.one	Granite sand gives clean, clear flavours: black-fruited Cabernet and soft, ripe, easy Merlot.
+us-or-umpqua.one	Crisp Pinot Noir in the cool north, ripe but fresh Tempranillo and Syrah in the hot south.
+us-or-rocks.one	Cobbles everywhere. The Syrah is floral but above all savoury: meat, olives, a long finish.
+us-or-applegate.one	Velvety and solid, with bold fruit and a stony touch. The models are Bordeaux and the Rhône.
+us-willamette-dundee.one	Red volcanic soil gives poised Pinot Noir: pure fruit, bright acidity, depth without weight.
+us-willamette-yamhill.one	Old seabed that drains fast. The Pinot is slightly less acidic, with hints of coffee, cocoa and cedar.
+us-willamette-eola.one	Sea wind chills the evenings. The Pinot is sharp and tightly built, darkish in flavour, a little angular. It keeps.
+us-willamette-chehalem.one	Three kinds of soil. The Pinot is clearly structured: strawberry and cherry in cool years, darker in hot ones.
+us-willamette-ribbon.one	A small ridge of marine soil, mostly unirrigated. The Pinot is fragrant, bright and structured, faintly salty.
+us-willamette-laurelwood.one	Fine wind-blown loess over volcanic rock. The Pinot is pale, with red cherry, strawberry and light tannin.
+us-willamette-mcminnville.one	The soil is thin and holds no water. Pinot Noir has dark fruit, spice, earth, a stony edge and firm tannin.
+us-willamette-vanduzer.one	Where the sea wind gets in: cool, and windiest of all. The Pinot has dark fruit, tea and earth, juicy yet taut.
+us-willamette-tualatin.one	Loess slopes in the valley’s north-west corner, for pale Pinot with red cherry, strawberry and light tannin.
+us-willamette-pisgah.one	One small, sheltered hill of old marine clay. It’s cool, so the Pinot is light: red cherry, little tannin.
+us-willamette-longtom.one	Sheltered and poor-soiled, at the valley’s south end. Small berries give denser Pinot with more tannin.
+us-columbia.one	Near-desert under irrigation: long sun, cool nights. The reds are full of blackberry, clearly tannic, fresh enough.
+us-wa-wallawalla.one	Hot days, cool nights. Syrah has blackberry, mint, black pepper and real tannin; Cabernet has heft.
+us-wa-rattlesnake.one	Mild slopes on the north side of the Yakima Valley. Round Merlot and Cabernet, thick with fruit.
+us-ny-fingerlakes.one	Long lakes dug by glaciers keep off the cold. Cabernet Franc and Pinot Noir are lean and tart, all red berries.
+us-va-monticello.one	Warmish foothills of the Blue Ridge. Cabernet Franc has red berries and green pepper; Petit Verdot is dark and hard.
+us-va-middleburg.one	Rolling slopes, mostly Bordeaux blends: medium-bodied, half fruit and half herbs.
+us-id-snake.one	Dry inland country watered by the river. Hot days and cold nights bring bright fruit and plenty of acidity.
+ca-bc.one	Long, hot summers inland make rich, powerful reds; those from the islands off the coast are lean and tart.
+ca-on.one	The Great Lakes take the edge off the cold. Medium-bodied: red-berried, herbal Cabernet Franc, crisp Pinot Noir.
+ca-qc.one	Winters only hardy hybrids can survive. The reds are sharp, pale or dark, with cherry and black fruit.
+ca-bc-okanagan.one	Long, hot summers in the south make rich, heavy reds, and cool nights keep their natural acidity.
+ca-bc-vancouver.one	Island weather makes delicate reds, light and bright, mostly from the drier valleys on the east side.
+ca-bc-naramata.one	Slopes on the lake’s east shore. Merlot and Pinot Noir have layers to them, so you don’t get bored.
+ca-on-niagara.one	Caught between two Great Lakes, with wide day-to-night swings. Cabernet Franc is red-berried and herbal.
+mx-coahuila.one	High desert, hot by day and cool by night. Ripe, medium to full-bodied reds in the Bordeaux style.
+mx-chihuahua.one	A northern plateau of mostly small wineries. Bordeaux grapes lead, in ripe, full-bodied reds with some spice.
+mx-bc-guadalupe.one	Hot days, then the sea wind cools the nights. Often Bordeaux-style blends, ripe and full-bodied, with spice.
+cl-elqui.one	Fierce sun at altitude, cold nights. The Syrah is markedly spicy and layered, with lovely acidity.
+cl-choapa.one	Chile at its narrowest. Stony ground below the mountains grows a very little Syrah, full of character.
+cl-peumo.known	Back when Carménère passed for Merlot, it went by the name “Merlot Peumal”.
+cl-biobio.one	Cool and windy, with plenty of rain. Pinot Noir is lean and tart, and getting better.
+cl-itata.one	Old Cinsault and País make light, juicy reds: fresh red fruit, hardly any tannin, better lightly chilled.
+cl-osorno.one	On the cold, rainy edge of the Lake District. Delicate, crisp Pinot Noir, low in alcohol.
+ar.one	Malbec country: dark and velvety, with plum and violets and no hard edge of tannin. Goes with steak.
+ar-larioja.one	Hot, so the reds are ripe, full and good value, mostly for every day. White Torrontés is better known.
+ar-salta.one	Vines at 1,600 to over 3,000~m under fierce UV light. The reds are dark and concentrated, the fruit intense.
+ar-jujuy.one	A narrow gorge above 2,000~m. There’s little Malbec, juicy and lively: bold red fruit, mountain herbs, cocoa.
+ar-patagonia.one	Cool and dry, lots of wind. Crisp Pinot Noir and Merlot; Cabernet Franc with red fruit, pepper and gentle tannin.
+ar-lujan-vistalba.one	Malbec grown at almost 1,000~m, full of fruit: plum, a scent of violets, ripe tannin, a soft feel.
+ar-uco-tupungato.one	The north end of the Uco Valley, around 1,200~m. Malbec and Merlot are ripe and structured, with enough acidity.
+ar-uco-sanpablo.one	Cool and damp at 1,400 to 1,600~m. Delicate reds, low in alcohol but very fresh, with a whiff of wild woods.
+ar-uco-chacayes.one	Boulders everywhere. Malbec smells of violets and red fruit, with bright acidity and a hard grip of tannin.
+ar-uco-altamira.one	Limestone-rich river soils at 1,100~m make floral Malbec with dark fruit, silky tannin and fresh acidity.
+ar-sanjuan-pedernal.one	A cold limestone valley at 1,400~m. Malbec has flowers, wild herbs and fresh acidity, and can age.
+ar-sanjuan-pedernal.known	San Juan’s premium wines are made here.
+ar-rionegro.one	Cool and windy. Old-vine Malbec has red and black fruit, spice, a little earth, fine tannin and good balance.
+ar-lapampa.one	New vineyards along the Río Colorado. It’s cool and slow to ripen; Malbec and Merlot are clean and fresh enough.
+ar-ba-medanos.one	Near the sea. Dark but fresh reds, very aromatic and gentle to drink.
+uy-rivera.one	Red sand hills on the Brazilian border. Tannat has stewed plum, clove, a peppery bite, hard bones. It lasts.
+br.one	The damp, cool south makes crisp, medium-bodied reds, Merlot above all. Up in the tropics the fruit is sweet and ripe.
+br-sc.one	Brazil at its coldest, 900 to 1,400~m up. The reds ripen slowly, sharp and delicately scented.
+br-altosmontes.one	A corner of the Serra Gaúcha, cool and wet. Crisp, dry, medium-bodied reds with firm acidity.

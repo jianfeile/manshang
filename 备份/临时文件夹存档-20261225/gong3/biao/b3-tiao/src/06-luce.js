@@ -1,0 +1,28 @@
+  /* ---------- 麓鹊：米白纸，正中一颗砖红的太阳、十二道火苗，金黄的 LUCE 写在日头里，每个字母当中一道红线 ---------- */
+  TAG.zhen('w-luce', {
+    w: 9, y: [4.4, 14.6], glass: '#1a2214', cap: { col: '#4a1712', mat: 'satin' }, foil: '#d9a02c', back: '#ebe4d4', fonts: [],
+    draw(c, w, h, L, U) {
+      const ink = '#3b2116', br = '#a63a22', dp = '#7a2411', au = '#dca32d', x = w / 2, y = 163; U.paper(c, w, h, '#f7f1e4', .7);
+      c.save(); c.translate(x, y); const R = 84, N = 30;
+      /* 十二道火苗：长短、弯法各不一样，先外圈砖红的边，再金黄的身子，里头几道暗金的筋 */
+      const LEN = [60, 50, 57, 48, 62, 51, 58, 49, 60, 53, 61, 50], BEND = [.088, -.075, .1, .08, -.088, .096, -.08, .088, .075, -.096, .088, -.085], fl = i => { const a = i * PI / 6 - PI / 2, p = [], b = BEND[i]; for (let k = 0; k <= N; k++) { const t = k / N, r = Q(R - 16, R + LEN[i], t), q = a + b * sin(t * PI * 1.85) * (.25 + .75 * t); p.push([cos(q) * r, sin(q) * r]); } return p; }, wd = t => 19.5 * pow(1 - t, .92) * (.86 + .14 * cos(t * PI * 2.4));
+      const off = (p, s) => p.map((z, k) => { const n = p[min(N, k + 1)], m = p[max(0, k - 1)], dx = n[0] - m[0], dy = n[1] - m[1], l = hypot(dx, dy) || 1, v = wd(k / N) * s; return [z[0] - dy / l * v, z[1] + dx / l * v]; });
+      const F = LEN.map((_, i) => fl(i)); for (const p of F) brush(c, p, t => wd(t) + 1.1 * min(1, (1 - t) * 9), dp);
+      F.forEach((p, i) => { const a = i * PI / 6 - PI / 2, r1 = R + LEN[i]; brush(c, p, t => max(0, wd(t) - .3), lg(c, cos(a) * R, sin(a) * R, cos(a) * r1, sin(a) * r1, '#c67f14', '#e3ab2c', '#f6d773')); for (const s of [-.68, -.4, -.14, .14, .4, .68]) { const q = off(p, s), n = round(26 - abs(s) * 13); brush(c, q.slice(4, n), t => .55 * sin(PI * (.12 + t * .84)), s < 0 ? '#9c4a12' : '#b4681a'); } brush(c, off(p, -.86).slice(4, 26), t => .5 * sin(PI * t), '#fdeeb2'); });
+      /* 圆盘：砖红底，细细的光芒线，边上一圈金、一圈小点 */
+      c.beginPath(); c.arc(0, 0, R + 1.4, 0, T2); c.fillStyle = dp; c.fill(); c.beginPath(); c.arc(0, 0, R, 0, T2); c.fillStyle = lg(c, -R, -R, R, R, '#f3d272', '#c98a1c', '#f0c95e', '#b87514'); c.fill(); c.beginPath(); c.arc(0, 0, R - 3.4, 0, T2); c.fillStyle = dp; c.fill(); c.beginPath(); c.arc(0, 0, R - 4.2, 0, T2); c.fillStyle = rg(c, -14, -20, 8, R * 1.15, '#bd4a2f', br, '#8a2c17'); c.fill();
+      c.beginPath(); for (let i = 0; i < 144; i++) { const a = i / 144 * T2, r = i % 3 ? 47 : 38; c.moveTo(cos(a) * (R - 10), sin(a) * (R - 10)); c.lineTo(cos(a) * r, sin(a) * r); } c.lineWidth = .5; c.strokeStyle = 'rgba(235,178,72,.42)'; c.stroke(); for (const r of [R - 5.4, R - 9.6]) { c.beginPath(); c.arc(0, 0, r, 0, T2); c.lineWidth = .7; c.strokeStyle = '#e0a63a'; c.stroke(); } c.fillStyle = '#f0c55a'; c.beginPath(); for (let i = 0; i < 72; i++) { const a = i / 72 * T2, r = R - 7.5; c.moveTo(cos(a) * r + .95, sin(a) * r); c.arc(cos(a) * r, sin(a) * r, .95, 0, T2); } c.fill();
+      /* 四个字母：照着骨架一笔一笔描，笔头微微张开；当中一道砖红细线跟着走 */
+      const H = 25, arc = (X, Y, rx, ry, a0, a1, n = 30) => { const o = []; for (let i = 0; i <= n; i++) { const a = Q(a0, a1, i / n); o.push([X + cos(a) * rx, Y + sin(a) * ry]); } return o; }, sg = (a, b, n = 12) => { const o = []; for (let i = 0; i <= n; i++) o.push([Q(a[0], b[0], i / n), Q(a[1], b[1], i / n)]); return o; };
+      const u = arc(-29, 9, 13.4, 16, PI, 0), ce = arc(19, 0, 18.6, 25.2, -.86, -T2 + .86, 40), LT = [[sg([-71, -H], [-71, H]), 1, 1], [sg([-71, H - 4.2], [-52, H - 4.2]), 0, 1.25], [[...sg([-42.4, -H], [-42.4, 8]), ...u.slice(1), ...sg([-15.6, 8], [-15.6, -H]).slice(1)], 1, 1], [ce, 1.1, 1.1], [sg([49.6, -H], [49.6, H]), 1, 1], [sg([49.6, -H + 4.2], [69.6, -H + 4.2]), 0, 1.25], [sg([49.6, 0], [65.6, 0]), 0, 1.25], [sg([49.6, H - 4.2], [70.6, H - 4.2]), 0, 1.25]];
+      const wl = (k, a, b, e = 0) => t => (k + e) * (1 + .42 * a * pow(max(0, 1 - t * 5), 2) + .42 * b * pow(max(0, 1 - (1 - t) * 5), 2)); c.save(); c.translate(.6, 0); c.scale(.925, .96);
+      for (const [p, a, b] of LT) brush(c, p, wl(a ? 4.9 : 4, a, b, 1.7), dp); const gd = lg(c, 0, -H, 0, H, '#fbe79a', '#f0c247', '#dd9f27', '#f1c75c'); for (const [p, a, b] of LT) brush(c, p, wl(a ? 4.9 : 4, a, b), gd);
+      const th = p => { c.beginPath(); p.forEach((q, i) => i ? c.lineTo(...q) : c.moveTo(...q)); c.lineWidth = 1.6; c.lineCap = c.lineJoin = 'round'; c.strokeStyle = '#a23a20'; c.stroke(); }; th([[-71, -H + 5], [-71, H - 4.2], [-56, H - 4.2]]); th([[-42.4, -H + 5], [-42.4, 8], ...u.slice(1), [-15.6, 8], [-15.6, -H + 5]]); th(ce.slice(3, -3)); th([[66.2, -H + 4.2], [49.6, -H + 4.2], [49.6, H - 4.2], [67, H - 4.2]]); th([[49.6, 0], [62, 0]]);
+      c.beginPath(); c.arc(21, 0, 5.2, 0, T2); c.fillStyle = dp; c.fill(); c.beginPath(); c.arc(21, 0, 3.9, 0, T2); c.fillStyle = '#f3cb5c'; c.fill(); c.restore(); c.restore();
+      U.t(c, L.vin, x, h - 76, 'cin', 25, { w: 500, tr: .16, col: ink }); U.rule(c, x - 24, x + 24, h - 65, .8, au);
+      U.t(c, 'TOSCANA', x, h - 46, 'cin', 13, { w: 600, tr: .26, col: ink }); U.t(c, 'INDICAZIONE GEOGRAFICA TIPICA', x, h - 34, 'gar', 8.8, { w: 600, tr: .18, col: ink }); U.t(c, 'TENUTA LUCE · MONTALCINO · ITALIA', x, h - 18, 'gar', 7.8, { w: 600, tr: .16, col: ink }); U.t(c, '750 ml ℮', 24, h - 18, 'gar', 7.8, { w: 600, a: 'l', col: ink }); U.t(c, '14% vol', w - 24, h - 18, 'gar', 7.8, { w: 600, a: 'r', col: ink });
+    },
+    bawo: 6,
+    shuo: '砖红的太阳、金黄的十二道火苗、日头当中黄色的 LUCE、字母里一道砖红的细线、C 里一个黄点，照商标登记和介绍文字画的，有把握。火苗怎么弯、字母的胖瘦、纸的颜色、底下几行字怎么排、瓶帽颜色，是猜的。',
+    src: [['美国商标登记 79332779（LUCE）', 'https://www.trademarkelite.com/trademark/trademark-detail/79332779/LUCE'], ['美国商标登记 79333317（麓鹊的太阳）', 'https://tsdr.uspto.gov/statusview/sn79333317'], ['Bound by Wine：麓鹊的太阳从哪儿来', 'https://boundbywine.com/blogs/vineyard-spotlight/tenuta-luce-della-vite']],
+  });

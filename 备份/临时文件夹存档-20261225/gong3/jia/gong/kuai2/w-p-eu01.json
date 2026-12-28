@@ -1,0 +1,1524 @@
+[
+ {
+  "id": "w-meyer-naekel-spaetburgunder",
+  "seq": null,
+  "zh": "迈耶奈克 黑皮诺",
+  "short": "迈耶奈克",
+  "aka": [
+   "Meyer-Naekel"
+  ],
+  "name": "Meyer-Näkel Spätburgunder trocken",
+  "maker": "Weingut Meyer-Näkel",
+  "mz": "迈耶奈克酒庄",
+  "reg": "de-ahr",
+  "cls": "VDP 庄园级",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "黑皮诺"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "酒庄只用这一种",
+  "abv": "13–13.5",
+  "lev": [
+   2.5,
+   2.5,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "樱桃",
+   "黑莓",
+   "草莓",
+   "杜松子"
+  ],
+  "depth": 2.5,
+  "shape": "burgundy",
+  "look": "ger",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2016,
+  "y1": 2023,
+  "type": "spatburgunder",
+  "now": {
+   "p": 25.68,
+   "c": "EUR",
+   "d": "2026-12-25",
+   "s": "Vinello（德国网店）",
+   "u": "https://www.vinello.eu/weingut-meyer-naekel",
+   "k": "目录价，暂时缺货"
+  },
+  "ps": [],
+  "text": {
+   "one": "德国阿尔河谷的黑皮诺，不厚，酸活泼，闻着有杜松子的凉气。",
+   "what": [
+    "德瑙村的一家庄，现在是梅克和多尔特两姐妹当家。这是她家的入门酒，瓶上写 Gutswein：几块自家地的葡萄合着做，不标园子名。",
+    "Spätburgunder 就是黑皮诺，德国人自己的叫法。2023 年份在旧的波尔多小桶里，带着酵母泥养了 12 个月。"
+   ],
+   "money": [
+    "德国网店 Vinello 标 25.68 欧，眼下断货，得等补。同样是名庄的入门黑皮诺，莱茵高雷斯家那瓶 19 欧，这瓶贵出六欧多。",
+    "往上走，“蓝板岩”（Blauschiefer）三十多欧，标了园名的特级园 82.68 欧起。没喝过她家的，先拿这瓶试口味。"
+   ],
+   "now": [
+    "2023 年份 2025 年起就能开，2029 到 2033 年最顺口，最晚放到 2037 年。现在开也行，提前半小时倒出来，香味出来得快些。放老了，樱桃味会退，蘑菇、落叶那类味道上来。"
+   ],
+   "get": "德国网店时有时无，酒庄自己的网上商店也挂着 2023 年份。",
+   "nose": "樱桃打头，后面是黑莓、草莓。凑近了有点杜松子的凉气，像刚掰断的松枝。",
+   "mouth": "不厚，可也不寡淡。酸挺活泼，涩味很细，像抿了口放温的绿茶。",
+   "end": "果子味先退，剩一丝香草和木头味，嘴里干干净净。",
+   "cmp": "路易亚都的勃艮第黑皮诺更轻一点。这瓶多半分厚、多半分涩，酸差不多，杜松子那股凉味是亚都没有的。",
+   "land": [
+    "葡萄长在风化的板岩和灰色硬砂岩上。这种深色石头白天晒得发烫，夜里慢慢放热，靠北的山谷里，黑皮诺才熟得透。凉夜又把酸留住了。"
+   ],
+   "food": [
+    [
+     "烤鸭",
+     "鸭皮油，靠它的酸来解，樱桃味跟甜面酱也合。"
+    ],
+    [
+     "小鸡炖蘑菇",
+     "蘑菇的土味，跟旧木桶味是一路。"
+    ],
+    [
+     "葱爆羊肉",
+     "肉薄，火候快，轻一点的红酒跟得上。"
+    ],
+    [
+     "水煮鱼（别配）",
+     "又麻又辣，这点细香全盖没了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-markus-molitor-haus-klosterberg",
+     "也是德国黑皮诺，更轻，酒庄卖 15.80 欧"
+    ],
+    [
+     "w-balthasar-ress-spaetburgunder",
+     "莱茵高的，不锈钢罐里发酵，便宜六欧多"
+    ],
+    [
+     "w-jadot-bourgogne",
+     "勃艮第的样板，好买得多"
+    ],
+    [
+     "w-cloudy-bay-pinot-noir",
+     "新西兰的，果味更熟"
+    ]
+   ],
+   "label": [
+    [
+     "Spätburgunder",
+     "黑皮诺，德国的叫法"
+    ],
+    [
+     "VDP.Gutswein",
+     "名庄协会 VDP 里的入门一档，用自家地的葡萄"
+    ],
+    [
+     "trocken",
+     "干型，喝着不甜"
+    ],
+    [
+     "Ahr",
+     "阿尔，产区名，也是河的名字"
+    ],
+    [
+     "Weingut",
+     "酒庄"
+    ]
+   ],
+   "story": [
+    "维尔纳·奈克 1953 年生在德瑙，大学念的是体育和数学，本来要去中学教书。1982 年他接过父母的庄，地只有 2 公顷上下，转头做起了进橡木桶的干红。2025 年 9 月他去世，72 岁。",
+    "酒庄遭过一场洪水，2020 年份的酒只剩下九桶，本来都当是冲没了。这九桶装了瓶，名字就叫“丢了的桶”（Lost Barrels）。"
+   ],
+   "src": [
+    [
+     "酒庄官网：2023 年份",
+     "https://www.meyer-naekel.de/2023-spaetburgunder-vdp.gutswein"
+    ],
+    [
+     "酒庄官网首页（两姐妹、洪水里的桶）",
+     "https://www.meyer-naekel.de/"
+    ],
+    [
+     "德文维基百科：迈耶奈克酒庄",
+     "https://de.wikipedia.org/wiki/Weingut_Meyer-N%C3%A4kel"
+    ],
+    [
+     "Vinello（德国网店）：这家的酒",
+     "https://www.vinello.eu/weingut-meyer-naekel"
+    ],
+    [
+     "Vinello：单品页",
+     "https://www.vinello.eu/spaetburgunder-qualitaetswein-trocken-meyer-naekel"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "目录页标 25.68 欧含税，没写年份；Blauschiefer 31.98 和 36.58 两个数；特级园 82.68 到 125.38 欧；庄在 Dernau，女儿 Meike 和 Dörte",
+    "https://www.vinello.eu/weingut-meyer-naekel"
+   ],
+   [
+    "单品页规格写 2023 年份（标题写 2019）、0.75 升、软木塞、13.5 度，价格栏 9999 欧是占位的数，页面写明缺货；配脆皮鸭、蘑菇烩饭；闻着有黑莓、酸樱桃、香草",
+    "https://www.vinello.eu/spaetburgunder-qualitaetswein-trocken-meyer-naekel"
+   ],
+   [
+    "2023 年份酒精度 13.0，总酸 5.2 克，残糖 0.1 克；风化板岩和灰砂岩；旧波尔多桶带酵母泥 12 个月；樱桃、黑莓、草莓、接骨木果、杜松子，涩细、酸活泼",
+    "https://www.meyer-naekel.de/2023-spaetburgunder-vdp.gutswein"
+   ],
+   [
+    "酒庄网上商店挂着 2023 Spätburgunder VDP.GUTSWEIN",
+    "https://www.meyer-naekel.de/shop/"
+   ],
+   [
+    "Werner Näkel 1953 年生，学体育和数学想当中学教师，1982 年接手约 2 公顷，2025 年 9 月去世，72 岁",
+    "https://de.wikipedia.org/wiki/Weingut_Meyer-N%C3%A4kel"
+   ],
+   [
+    "两姐妹当家；Lost Barrels：2020 年份只剩九桶，原以为被洪水冲走了",
+    "https://www.meyer-naekel.de/"
+   ],
+   [
+    "y0 是估的；石头存热、夜里凉按产区一般情形写",
+    "估的"
+   ]
+  ]
+ },
+ {
+  "id": "w-knipser-gaudenz",
+  "seq": null,
+  "zh": "克尼普瑟 高登兹 混酿红",
+  "short": "克尼普瑟高登兹",
+  "aka": [],
+  "name": "Knipser Cuvée Gaudenz trocken",
+  "maker": "Weingut Knipser",
+  "mz": "克尼普瑟酒庄",
+  "reg": "de-pfalz",
+  "cls": "",
+  "rk": [],
+  "tier": "常见",
+  "gr": [
+   "赤霞珠",
+   "丹菲特"
+  ],
+  "abv": "12.5–13.5",
+  "lev": [
+   3.5,
+   3,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "黑加仑",
+   "酸樱桃",
+   "薄荷",
+   "烤木头",
+   "巧克力"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "ger",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2016,
+  "y1": 2023,
+  "type": "chile-mid",
+  "now": {
+   "p": 11.58,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "Vinello（德国网店）",
+   "u": "https://www.vinello.eu/cuvee-gaudenz-trocken-knipser"
+  },
+  "ps": [],
+  "text": {
+   "one": "赤霞珠掺了德国本地的丹菲特，在旧木桶里睡足 18 个月，才十来欧。",
+   "what": [
+    "法尔兹的克尼普瑟家做的。赤霞珠大家熟，丹菲特是德国自己的葡萄，颜色深，果汁多，国内很少见。",
+    "波尔多也拿赤霞珠做混酿，搭的多半是梅洛。这家换成本地的丹菲特，喝着就不是波尔多那个样子。"
+   ],
+   "money": [
+    "Vinello 卖 11.58 欧，2023 年份。放了 18 个月木桶还能是这个价，多半是因为用旧桶，家里地也多：大约 80 公顷，一年出 40 万瓶。"
+   ],
+   "now": [
+    "2023 年份现在开也行，2027 到 2030 年都在好时候，2032 年前喝完。德国网店说能存 8 年，也就是到 2031 年。这个价的酒不用囤，放久了果味淡掉，木头味就露出来了。"
+   ],
+   "get": "德国网店 Vinello 有卖，日常酒，不用抢。",
+   "nose": "黑加仑和酸樱桃在前，后头冒出一股薄荷、桉树的凉味，还有烤过的木头。",
+   "mouth": "果子是黑的，酸却不低，一点甜头都没有。涩味磨得圆了，有股黑巧克力的苦香。",
+   "end": "凉凉的薄荷味拖着一点香草，嘴里发干，想夹口肉。",
+   "cmp": "喝过红魔鬼赤霞珠的，会觉得这瓶厚半分、酸半分，果子没那么熟。涩差不多，青椒味没了，换成薄荷。",
+   "land": [
+    "法尔兹在德国西南，算国内暖和的地方，赤霞珠这种晚熟的葡萄也敢种。这家的地是石灰岩和石灰泥灰岩，酒里那点酸劲就靠它撑着。"
+   ],
+   "food": [
+    [
+     "土豆炖牛肉",
+     "汤汁厚，土豆吸油，酸劲一冲就清爽。"
+    ],
+    [
+     "酱猪蹄",
+     "胶质糊嘴，正要这点涩来刮一刮。"
+    ],
+    [
+     "孜然羊肉",
+     "孜然和它的凉味一热一冷，合得来。"
+    ],
+    [
+     "野猪肉、鹿肉",
+     "德国网店推荐的。野味膻，酸和涩都压得住。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-markus-schneider-ursprung",
+     "同产区，更软更圆，拧开就能喝"
+    ],
+    [
+     "w-mouton-cadet",
+     "波尔多的平价混酿，涩更少"
+    ],
+    [
+     "w-casillero-cabernet",
+     "果子更熟，到处买得到"
+    ],
+    [
+     "w-markowitsch-carnuntum",
+     "奥地利的混酿，轻一截，樱桃味"
+    ]
+   ],
+   "label": [
+    [
+     "Cuvée",
+     "几种葡萄合着做的酒"
+    ],
+    [
+     "Gaudenz",
+     "这款酒的名字"
+    ],
+    [
+     "trocken",
+     "干型。这瓶每升只剩半克糖"
+    ],
+    [
+     "Pfalz",
+     "法尔兹，产区名"
+    ],
+    [
+     "Knipser",
+     "家族的姓，也是酒庄名"
+    ]
+   ],
+   "story": [
+    "克尼普瑟家祖上是从南蒂罗尔过来的，1876 年有了这个庄。1993 年进了名庄协会 VDP。现在是福尔克和维尔纳兄弟俩，加上斯特凡一起当家，酒窖归维尔纳和斯特凡管。斯特凡是维尔纳的儿子。"
+   ],
+   "src": [
+    [
+     "Vinello（德国网店）：高登兹",
+     "https://www.vinello.eu/cuvee-gaudenz-trocken-knipser"
+    ],
+    [
+     "德文维基百科：克尼普瑟酒庄",
+     "https://de.wikipedia.org/wiki/Weingut_Knipser"
+    ],
+    [
+     "克尼普瑟官网",
+     "https://www.weingut-knipser.de/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2023 年份 0.75 升单瓶含税 11.58 欧，软木塞",
+    "https://www.vinello.eu/cuvee-gaudenz-trocken-knipser"
+   ],
+   [
+    "葡萄写的是赤霞珠和丹菲特，没给比例；名单里凭记忆写的梅洛、品丽珠，这一页没有",
+    "https://www.vinello.eu/cuvee-gaudenz-trocken-knipser"
+   ],
+   [
+    "酒精度同一页有 12.5 和 13.5 两个数，写成范围",
+    "https://www.vinello.eu/cuvee-gaudenz-trocken-knipser"
+   ],
+   [
+    "旧的 225 升法国小桶 18 个月；残糖约 0.5 克；总酸 5.4 到 6 克；店里标从年份起能存 8 年",
+    "https://www.vinello.eu/cuvee-gaudenz-trocken-knipser"
+   ],
+   [
+    "黑莓、酸樱桃、黑加仑、桉树、烤木头、薄荷、巧克力、香草；配野猪、鹿肉",
+    "https://www.vinello.eu/cuvee-gaudenz-trocken-knipser"
+   ],
+   [
+    "1876 年，祖上来自南蒂罗尔，1993 年进 VDP，约 80 公顷，一年约 40 万瓶，Volker 和 Werner 兄弟加 Stephan 当家，Werner 和 Stephan 管酒窖；石灰岩、石灰泥灰岩",
+    "https://de.wikipedia.org/wiki/Weingut_Knipser"
+   ],
+   [
+    "官网写 1876 年起的传统",
+    "https://www.weingut-knipser.de/"
+   ],
+   [
+    "y0 是估的",
+    "估的"
+   ]
+  ]
+ },
+ {
+  "id": "w-markus-schneider-ursprung",
+  "seq": null,
+  "zh": "马库斯施耐德 起源",
+  "short": "施耐德起源",
+  "aka": [
+   "Ursprung"
+  ],
+  "name": "Markus Schneider Ursprung Rotwein trocken",
+  "maker": "Weingut Markus Schneider",
+  "mz": "马库斯·施耐德酒庄",
+  "reg": "de-pfalz",
+  "cls": "",
+  "rk": [],
+  "tier": "新锐",
+  "gr": [
+   "葡萄牙人",
+   "赤霞珠",
+   "梅洛"
+  ],
+  "abv": "13.5",
+  "lev": [
+   3,
+   2.5,
+   2.5,
+   3
+  ],
+  "kw": [
+   "黑莓",
+   "黑加仑",
+   "巧克力",
+   "香草"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 1,
+  "vin": 2023,
+  "y0": 2018,
+  "y1": 2023,
+  "type": "plain",
+  "now": {
+   "p": 10.48,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "Vinello（德国网店）",
+   "u": "https://www.vinello.eu/ursprung-trocken-markus-schneider"
+  },
+  "ps": [],
+  "text": {
+   "one": "十欧出头的德国混酿红，拧开就喝，黑莓味足，软乎乎的，新手不会皱眉。",
+   "what": [
+    "三种葡萄合着做：一种叫“葡萄牙人”，名字唬人，其实是中欧常见的红葡萄，汁多、不涩；另两种是赤霞珠和梅洛。",
+    "做好以后在法国橡木小桶里放了 12 个月左右，用螺旋盖封瓶。Ursprung 是“起源”。"
+   ],
+   "money": [
+    "Vinello 上 10.48 欧一瓶，2023 年份。1.5 升的大瓶 23.98 欧，比买两小瓶还贵三欧，图的是桌上好看。"
+   ],
+   "now": [
+    "买来就喝。2023 年份 2024 到 2026 年果味正足，2027 年前喝掉。德国网店标的是能存 4 年，也正好到 2027 年。它就靠那股鲜果子味，别往后拖。"
+   ],
+   "get": "德国网店 Vinello 有卖，小瓶、1.5 升大瓶都有。",
+   "nose": "黑莓、黑加仑，像刚打开的果酱瓶。跟着是巧克力和香草，那是木桶给的。",
+   "mouth": "滑，圆，一升里留了 6 克左右的糖，尝不出甜，只觉得果味更胖。涩只在末了露一下。",
+   "end": "巧克力味散得不快不慢，带一点薄荷的凉。",
+   "cmp": "爱喝黄尾袋鼠西拉的，这瓶换过来不费劲：一样厚，一样顺口。只是黑果子多过红果子，涩也多出半分。",
+   "land": [
+    "埃勒施塔特村在法尔兹森林东边，一片起伏的平地，暖和，能种果树。这种地方葡萄熟得足，做出来的红酒果味甜润，不尖。"
+   ],
+   "food": [
+    [
+     "红烧排骨",
+     "酱汁带甜，果味胖的酒不会被压瘪。"
+    ],
+    [
+     "京酱肉丝",
+     "甜面酱的甜，碰上太干的酒会发苦，它没事。"
+    ],
+    [
+     "意大利肉酱面、披萨",
+     "德国网店也这么配，番茄加肉都接得住。"
+    ],
+    [
+     "孜然烤串",
+     "撒了辣椒面也不怕，涩少，不会越喝越辣。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-knipser-gaudenz",
+     "同产区，酸更高，更干，木桶放得更久"
+    ],
+    [
+     "w-yellow-tail-shiraz",
+     "也是顺口路子，国内好买"
+    ],
+    [
+     "w-pfaffl-zweigelt",
+     "奥地利的，更轻，樱桃味更鲜"
+    ]
+   ],
+   "label": [
+    [
+     "Ursprung",
+     "起源，这款酒的名字"
+    ],
+    [
+     "Rotwein",
+     "红葡萄酒"
+    ],
+    [
+     "trocken",
+     "干型。德国规矩里，留几克糖也算干型"
+    ],
+    [
+     "Pfalz",
+     "法尔兹，产区名"
+    ]
+   ],
+   "story": [
+    "1725 年，还不到二十岁的约翰·雅各布·施耐德一路帮工，走到了埃勒施塔特。他当裁缝，跟妻子埃娃顺手种几棵果树和葡萄，酒只给自家喝。",
+    "传到克劳斯手里，家里成了像样的果园，葡萄地也多了。马库斯 1975 年生，1994 年开了这家酒庄，也是不到二十岁。"
+   ],
+   "src": [
+    [
+     "酒庄官网：家族历史",
+     "https://weingutschneider.de/geschichte/"
+    ],
+    [
+     "Vinello（德国网店）：起源",
+     "https://www.vinello.eu/ursprung-trocken-markus-schneider"
+    ],
+    [
+     "Vinello：施耐德的酒",
+     "https://www.vinello.eu/weingut-markus-schneider"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2023 年份 0.75 升单瓶含税 10.48 欧",
+    "https://www.vinello.eu/ursprung-trocken-markus-schneider"
+   ],
+   [
+    "1.5 升大瓶 23.98 欧；庄在 Ellerstadt",
+    "https://www.vinello.eu/weingut-markus-schneider"
+   ],
+   [
+    "葡萄：葡萄牙人、赤霞珠、梅洛，没给比例，按店里写的顺序排",
+    "https://www.vinello.eu/ursprung-trocken-markus-schneider"
+   ],
+   [
+    "13.5 度，残糖约 6.1 克，法国橡木小桶约 12 个月，螺旋盖",
+    "https://www.vinello.eu/ursprung-trocken-markus-schneider"
+   ],
+   [
+    "店里一处标能存 4 年，另一处说能放十年以上，两处对不上",
+    "https://www.vinello.eu/ursprung-trocken-markus-schneider"
+   ],
+   [
+    "黑莓、酸樱桃、黑加仑、桉树、薄荷、巧克力、香草；配意面、披萨、烧烤",
+    "https://www.vinello.eu/ursprung-trocken-markus-schneider"
+   ],
+   [
+    "Johann Jakob Schneider 1706 年生，1725 年到 Ellerstadt，当裁缝，妻子 Eva；村子在普法尔茨森林东边温暖起伏的平地上；Klaus 1952 年生，扩果园；Markus 1975 年生，1994 年创庄",
+    "https://weingutschneider.de/geschichte/"
+   ],
+   [
+    "y0 是估的；村子的气候按产区一般情形写",
+    "估的"
+   ]
+  ]
+ },
+ {
+  "id": "w-balthasar-ress-spaetburgunder",
+  "seq": null,
+  "zh": "巴塔萨雷斯 莱茵高黑皮诺",
+  "short": "雷斯黑皮诺",
+  "aka": [
+   "巴尔塔萨·雷斯"
+  ],
+  "name": "Balthasar Ress Rheingau Pinot Noir trocken",
+  "maker": "Weingut Balthasar Ress",
+  "mz": "巴塔萨·雷斯酒庄",
+  "reg": "de-rheingau",
+  "cls": "VDP 庄园级",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "黑皮诺"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "酒庄只标这一种",
+  "abv": "13",
+  "lev": [
+   2.5,
+   2,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "酸樱桃",
+   "红苹果",
+   "烟草",
+   "可可"
+  ],
+  "depth": 2,
+  "shape": "burgundy",
+  "look": "ger",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2017,
+  "y1": 2023,
+  "type": "burg-basic",
+  "now": {
+   "p": 19,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "酒庄官网",
+   "u": "https://shop.balthasar-ress.de/alle-weine/vdp.gutswein/268/2023-rheingau-pinot-noir-trocken"
+  },
+  "ps": [
+   {
+    "p": 48.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "莱茵高出了名是喝白的，这家拿不锈钢罐做了瓶清亮的黑皮诺。",
+   "what": [
+    "哈滕海姆村的雷斯家做的。黑皮诺在控温的不锈钢罐里发酵，温度压得住，新鲜果味就跑得少。葡萄是有机种的，有欧盟认证。",
+    "酒标上写的是 Pinot Noir，没用德国话的 Spätburgunder，说的是同一种葡萄。"
+   ],
+   "money": [
+    "酒庄自己卖 19 欧，2023 年份。漂洋过海就不是这个数了，加拿大 BC 省专卖标 48.99 加元，还没加税。",
+    "往上还有四款：24 欧的“von unserm”，32 欧的阿斯曼豪森村，55 欧的单一园，80 欧的叫“鱼子酱”（Caviar）。"
+   ],
+   "now": [
+    "2023 年份从 2025 年起能喝，2027 到 2029 年正好，拖到 2032 年就到头了。喝的就是那股樱桃味，等久了一淡，剩不下多少东西，趁新鲜。"
+   ],
+   "get": "酒庄网上商店有现货，加拿大 BC 省的专卖店也进过。",
+   "nose": "酸樱桃、红苹果皮，还有干烟叶的味道，像拆开一包没点的烟丝。",
+   "mouth": "入口是红皮梨和醋栗，夹一点蓝莓，酸很清爽。涩味轻，几乎是滑过去的。",
+   "end": "一点可可的苦，收得利索，不拖泥带水。",
+   "cmp": "比路易亚都那瓶勃艮第稍稍饱满一点，涩和酸都在一个档上。亚都有甘草味，它换成了红苹果和烟叶。",
+   "land": [
+    "莱茵河一路往北，到这里拐弯往西流，北岸就成了整片朝南的坡，太阳晒得足。好位置多半给了雷司令，黑皮诺是少数派。",
+    "2019 年 8 月，雷斯家的地过了 50 公顷，全按有机的法子种。莱茵高归黑森州管，酒庄说州里的有机酒庄数它地多。"
+   ],
+   "food": [
+    [
+     "白切鸡",
+     "肉淡，蘸姜葱，轻红酒不会盖过去。"
+    ],
+    [
+     "清蒸鲈鱼",
+     "涩少，不容易勾出腥味，敢配鱼的红酒不多。"
+    ],
+    [
+     "番茄牛腩",
+     "番茄的酸跟它的酸凑一块，谁也不显得尖。"
+    ],
+    [
+     "盐焗猪手",
+     "咸香带油，酸樱桃味一冲，嘴里就不腻了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-meyer-naekel-spaetburgunder",
+     "阿尔的，在旧木桶里放过一年，多一股杜松子味"
+    ],
+    [
+     "w-markus-molitor-haus-klosterberg",
+     "摩泽尔的，更轻，再便宜几欧"
+    ],
+    [
+     "w-jadot-bourgogne",
+     "法国的黑皮诺，国内好找"
+    ]
+   ],
+   "label": [
+    [
+     "Rheingau",
+     "莱茵高，产区名"
+    ],
+    [
+     "Pinot Noir",
+     "黑皮诺，德国也叫 Spätburgunder"
+    ],
+    [
+     "VDP.Gutswein",
+     "名庄协会 VDP 的入门一档"
+    ],
+    [
+     "trocken",
+     "干型，这瓶每升只剩 0.1 克糖"
+    ],
+    [
+     "Bio",
+     "有机，这瓶有欧盟的有机认证"
+    ]
+   ],
+   "story": [
+    "1870 年，巴塔萨·雷斯在哈滕海姆的大街上开了家客栈，用自己的姓当招牌，叫雷斯客栈。到 1947 年，家里的葡萄地也才 3 公顷上下。",
+    "1978 年，斯特凡·雷斯一口气接下两处别人的园子，家底翻了一倍，到了 15 公顷。"
+   ],
+   "src": [
+    [
+     "酒庄网店：2023 年份",
+     "https://shop.balthasar-ress.de/alle-weine/vdp.gutswein/268/2023-rheingau-pinot-noir-trocken"
+    ],
+    [
+     "酒庄网店：全部红酒",
+     "https://shop.balthasar-ress.de/alle-weine/rotwein/"
+    ],
+    [
+     "酒庄官网：历史",
+     "https://www.balthasar-ress.de/unsere-historie"
+    ],
+    [
+     "酒庄官网：1870 年的客栈",
+     "https://www.balthasar-ress.de/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2023 年份 0.75 升单瓶含税 19 欧",
+    "https://shop.balthasar-ress.de/alle-weine/vdp.gutswein/268/2023-rheingau-pinot-noir-trocken"
+   ],
+   [
+    "BC 省价目 RHEINGAU PINOT NOIR TROCKEN - BALTHASAR RESS，0.75 升，48.99 加元，没标年份",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "13 度，总酸 5.0 克，残糖 0.1 克，控温不锈钢罐发酵，页面没说这款进没进木桶",
+    "https://shop.balthasar-ress.de/alle-weine/vdp.gutswein/268/2023-rheingau-pinot-noir-trocken"
+   ],
+   [
+    "浅樱桃红；酸樱桃、红苹果、烟叶；嘴里红梨、醋栗（没说红的黑的）、蓝莓、可可，涩软、酸清爽；欧盟有机认证 Öko-DE-039",
+    "https://shop.balthasar-ress.de/alle-weine/vdp.gutswein/268/2023-rheingau-pinot-noir-trocken"
+   ],
+   [
+    "另外四款红的 24、32、55、80 欧",
+    "https://shop.balthasar-ress.de/alle-weine/rotwein/"
+   ],
+   [
+    "1870 年 Balthasar Ress 在 Hattenheim 开 Gasthof Ress",
+    "https://www.balthasar-ress.de/"
+   ],
+   [
+    "1947 年约 3 公顷，1978 年 Stefan Ress 接下两处，从 7 公顷到 15 公顷，2019 年 8 月过 50 公顷，黑森州头号大的有机酒庄；2020 年推出 2019 年份的首款有机认证酒",
+    "https://www.balthasar-ress.de/unsere-historie"
+   ],
+   [
+    "瓶塞没查到；y0 是估的",
+    "估的"
+   ]
+  ]
+ },
+ {
+  "id": "w-markus-molitor-haus-klosterberg",
+  "seq": null,
+  "zh": "马库斯莫利托 修道院山 黑皮诺",
+  "short": "莫利托黑皮诺",
+  "aka": [
+   "莫利托",
+   "Haus Klosterberg"
+  ],
+  "name": "Markus Molitor Pinot Noir Haus Klosterberg",
+  "maker": "Markus Molitor",
+  "mz": "马库斯·莫利托酒庄",
+  "reg": "de-mosel",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "黑皮诺"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "酒庄只标这一种",
+  "abv": "12.5",
+  "lev": [
+   2,
+   2,
+   3.5,
+   2
+  ],
+  "kw": [
+   "樱桃",
+   "覆盆子",
+   "丁香"
+  ],
+  "depth": 2,
+  "shape": "burgundy",
+  "look": "ger",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2016,
+  "y1": 2023,
+  "type": "burg-basic",
+  "now": {
+   "p": 15.8,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "酒庄官网",
+   "u": "https://www.markusmolitor.com/rotwein/25171-2023"
+  },
+  "ps": [],
+  "text": {
+   "one": "做雷司令出名的人，腾出一小块地种黑皮诺，这是里头入门的一瓶。",
+   "what": [
+    "摩泽尔的莫利托家，九成的地是雷司令，红的只有一点点。这瓶拿摩泽尔几处老牌葡萄园的黑皮诺做，带皮发酵三个半星期，再放进橡木桶里养。",
+    "认瓶子看封帽：他家白帽、绿帽、金帽都是别的酒，红帽才是黑皮诺。"
+   ],
+   "money": [
+    "酒庄官网 15.80 欧，含税，2023 年份。德国几瓶入门黑皮诺里它算便宜的：莱茵高雷斯家 19 欧，阿尔的迈耶奈克 25.68 欧。",
+    "下单当心，还有一款名字几乎一样的桃红，多个 Rosé，封帽是白的。"
+   ],
+   "now": [
+    "2023 年份早开也能喝，2027 到 2029 年随便哪天开，2032 年前收尾。酒庄建议 15 度喝，夏天先进冰箱一会儿。放过头，果味没了，就只剩酸。"
+   ],
+   "get": "直接在酒庄的网上商店下单，认准红帽。",
+   "nose": "樱桃和覆盆子，带一点丁香似的香料味。香气不冲，得把鼻子凑近。",
+   "mouth": "轻，12.5 度，咽下去不烧。酸走在前头，涩味薄，像泡第三道的红茶。",
+   "end": "很快就清了，留一点点木头和酸梅似的味。",
+   "cmp": "路易亚都的勃艮第黑皮诺，轻重、涩、酸都跟它差不多。它酒劲再小一点，香料味多些，果子少些。",
+   "land": [
+    "摩泽尔的河弯来弯去，两岸是陡坡，地上全是板岩碎片。地方偏凉，葡萄熟得慢，酒精高不起来，酸倒是足，红酒也长成了清瘦的样子。"
+   ],
+   "food": [
+    [
+     "炸猪排",
+     "官网也推荐炸小牛排，酸能解炸物的油。"
+    ],
+    [
+     "鸭胸肉",
+     "煎到粉红，切片拌沙拉，酒庄自己的配法。"
+    ],
+    [
+     "香菇炒青菜",
+     "素菜它也陪得住，涩少，不会跟菜打架。"
+    ],
+    [
+     "红烧肉（别配）",
+     "太浓太油，这瓶身子单薄，顶不住。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-balthasar-ress-spaetburgunder",
+     "莱茵高的，饱满一点，19 欧"
+    ],
+    [
+     "w-meyer-naekel-spaetburgunder",
+     "阿尔的，更厚些，贵将近十欧"
+    ],
+    [
+     "w-jadot-bourgogne",
+     "口味相近，国内好买"
+    ],
+    [
+     "w-jadot-combe-aux-jacques",
+     "佳美做的，果味更多，更活泼"
+    ]
+   ],
+   "label": [
+    [
+     "Haus Klosterberg",
+     "“修道院山之家”，酒庄那栋楼就在 Klosterberg 坡上"
+    ],
+    [
+     "Pinot Noir",
+     "黑皮诺"
+    ],
+    [
+     "Qualitätswein",
+     "德国的法定质量等级，日常酒多半写它"
+    ],
+    [
+     "Mosel",
+     "摩泽尔，河名，也是产区名"
+    ],
+    [
+     "rote Kapsel",
+     "红色封帽，黑皮诺的记号"
+    ]
+   ],
+   "story": [
+    "马库斯·莫利托 1964 年生，二十岁那年从父亲手里接过酒庄，是家里第八代。接手后他买下韦伦村 Klosterberg 坡上一栋 19 世纪末的老酒庄楼。如今地有 65 公顷上下。"
+   ],
+   "src": [
+    [
+     "酒庄官网：2023 年份",
+     "https://www.markusmolitor.com/rotwein/25171-2023"
+    ],
+    [
+     "酒庄官网：封帽颜色",
+     "https://www.markusmolitor.com/farbcode"
+    ],
+    [
+     "酒庄官网：理念和来历",
+     "https://www.markusmolitor.com/philosophie"
+    ],
+    [
+     "德文维基百科：马库斯·莫利托",
+     "https://de.wikipedia.org/wiki/Markus_Molitor"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2023 年份红帽，0.75 升，15.80 欧含税",
+    "https://www.markusmolitor.com/rotwein/25171-2023"
+   ],
+   [
+    "12.5 度，干型，带皮自然发酵三周半，之后橡木桶养，没写多久，建议 15 度喝；配鸭胸、炸小牛排、素菜",
+    "https://www.markusmolitor.com/rotwein/25171-2023"
+   ],
+   [
+    "封帽白、绿、金、红各管一类，红的是黑皮诺",
+    "https://www.markusmolitor.com/farbcode"
+   ],
+   [
+    "另有同名桃红，白帽，2025 年份",
+    "https://www.markusmolitor.com/"
+   ],
+   [
+    "1964 年生，1984 年接手后买下 Wehlener Klosterberg 的楼，楼是 19 世纪末的；65 公顷，雷司令占 90%",
+    "https://de.wikipedia.org/wiki/Markus_Molitor"
+   ],
+   [
+    "第八代；地下是板岩",
+    "https://www.markusmolitor.com/philosophie"
+   ],
+   [
+    "樱桃、覆盆子、丁香：酒庄只说有果香和香料味，味道按同类写的",
+    "味道按同类写的"
+   ],
+   [
+    "瓶塞没查到；y0 是估的",
+    "估的"
+   ]
+  ]
+ },
+ {
+  "id": "w-kollwentz-blaufraenkisch",
+  "seq": null,
+  "zh": "科尔文茨 石灰岩 蓝佛朗克",
+  "short": "科尔文茨",
+  "aka": [
+   "Leithakalk"
+  ],
+  "name": "Kollwentz Blaufränkisch Leithakalk",
+  "maker": "Weingut Kollwentz",
+  "mz": "科尔文茨酒庄",
+  "reg": "at-burgenland-leitha",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "蓝佛朗克"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2023 年份",
+  "abv": "13.5",
+  "lev": [
+   3.5,
+   3.5,
+   3.5,
+   3
+  ],
+  "kw": [
+   "黑樱桃",
+   "李子",
+   "蓝莓",
+   "紫罗兰",
+   "湿泥土"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "ger",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2015,
+  "y1": 2023,
+  "type": "central",
+  "now": {
+   "p": 27,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "酒庄官网",
+   "u": "https://www.kollwentz.at/produkt/blaufraenkisch-leithakalk/"
+  },
+  "ps": [
+   {
+    "p": 32.78,
+    "c": "EUR",
+    "v": 2023,
+    "d": "2026-12-25",
+    "s": "Vinello（德国网店）",
+    "u": "https://www.vinello.eu/blaufraenkisch-leithakalk-burgenland-kollwentz"
+   }
+  ],
+  "text": {
+   "one": "奥地利的蓝佛朗克，深紫红，黑樱桃味，涩得明显，放一两年再开更顺口。",
+   "what": [
+    "大赫夫莱因村的科尔文茨家，25 公顷地。蓝佛朗克是中欧的红葡萄，酸高、有劲，奥地利种得多，国内很少碰到。",
+    "葡萄来自 Point 和 Setz 两块坡地，产量压得低，酒在法国小橡木桶里放了 24 个月。"
+   ],
+   "money": [
+    "酒庄官网 27 欧，德国网店 32.78 欧，都是 2023 年份。人在奥地利就直接找酒庄，省下五欧多，运费另算。",
+    "贵在哪儿也看得明白：小木桶要占两年，每公顷地只出 5000 来瓶。"
+   ],
+   "now": [
+    "2023 年份能开了，可涩还硬，2028 到 2031 年才舒坦，过了 2034 年就别留了。等不及就先倒进大杯子，放上一个钟头。放几年，果味往李子干上走，涩也圆了。"
+   ],
+   "get": "酒庄官网和德国网店 Vinello 都在卖 2023 年份。",
+   "nose": "黑樱桃、李子，夹着紫罗兰花香。再闻有雨后树林里的湿泥土味。",
+   "mouth": "颜色深，进嘴有分量，蓝莓和黑樱桃很满。涩味有劲，抓牙床，酸在中间提着。",
+   "end": "留得久，黑果子味慢慢退，最后是一点香草。",
+   "cmp": "瑞格尔侯爵珍藏跟它一样厚、一样酸，可是涩软些，木头味占一半。这瓶黑果子和花香更抢，涩更硬。",
+   "land": [
+    "Leithakalk 直译是“莱塔的石灰”。莱塔山是一道不高的山梁，地里是砂质黏土，石灰多。园子朝南、朝东南，海拔 190 到 212 米，离新锡德尔湖不远，太阳足，酸还留得住。"
+   ],
+   "food": [
+    [
+     "红焖羊肉",
+     "羊肉的膻和油，正需要硬一点的涩来收。"
+    ],
+    [
+     "黑椒牛柳",
+     "黑椒冲，它也有劲，两边谁都不怕谁。"
+    ],
+    [
+     "红酒炖牛肉",
+     "店里推荐的，肉炖烂了，涩就化开了。"
+    ],
+    [
+     "东坡肉",
+     "肥的多，酸和涩一起上，才不腻。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-markowitsch-carnuntum",
+     "也用了蓝佛朗克，软得多，不到一半的价"
+    ],
+    [
+     "w-pfaffl-zweigelt",
+     "奥地利的日常红，樱桃味，八欧多"
+    ],
+    [
+     "w-riscal-reserva",
+     "一样厚、一样酸，涩更软，好买"
+    ]
+   ],
+   "label": [
+    [
+     "Blaufränkisch",
+     "蓝佛朗克，葡萄名"
+    ],
+    [
+     "Leithakalk",
+     "莱塔山的石灰，说的是地"
+    ],
+    [
+     "Burgenland",
+     "布尔根兰，奥地利东边的州"
+    ],
+    [
+     "Kollwentz-Römerhof",
+     "酒庄全名，后半截是“罗马人的院子”"
+    ]
+   ],
+   "story": [
+    "安东·科尔文茨 1940 年生，家里第八代庄稼人，1966 年跟妻子玛格丽特接过酒庄。有十多年，布尔根兰只有他一个人使劲推干型的白酒，后来又试着用法国新橡木桶。现在管酒的是儿子安迪。安东快八十岁那阵，还下地开拖拉机。"
+   ],
+   "src": [
+    [
+     "酒庄官网：石灰岩蓝佛朗克",
+     "https://www.kollwentz.at/produkt/blaufraenkisch-leithakalk/"
+    ],
+    [
+     "酒庄官网：安东·科尔文茨",
+     "https://www.kollwentz.at/anton-kollwentz/"
+    ],
+    [
+     "酒庄官网首页",
+     "https://www.kollwentz.at/"
+    ],
+    [
+     "Vinello（德国网店）：单品页",
+     "https://www.vinello.eu/blaufraenkisch-leithakalk-burgenland-kollwentz"
+    ],
+    [
+     "Vinello：科尔文茨",
+     "https://www.vinello.eu/kollwentz"
+    ]
+   ],
+   "serve": {
+    "air": "倒进大杯子，放上一个钟头"
+   }
+  },
+  "fact": [
+   [
+    "2023 年份 0.75 升酒庄价 27 欧含税",
+    "https://www.kollwentz.at/produkt/blaufraenkisch-leithakalk/"
+   ],
+   [
+    "2023 年份 0.75 升 32.78 欧含税，13.5 度，软木塞，100% 蓝佛朗克",
+    "https://www.vinello.eu/blaufraenkisch-leithakalk-burgenland-kollwentz"
+   ],
+   [
+    "砂质黏土，石灰多；Point 和 Setz 两块园，南坡、东南坡，190 到 212 米；每公顷 40 百升；法国小橡木桶 24 个月；深紫红，涩强而熟",
+    "https://www.kollwentz.at/produkt/blaufraenkisch-leithakalk/"
+   ],
+   [
+    "黑莓、酸樱桃、紫罗兰、香草、林地；李子、蓝莓、黑樱桃；配勃艮第炖牛肉",
+    "https://www.vinello.eu/blaufraenkisch-leithakalk-burgenland-kollwentz"
+   ],
+   [
+    "每公顷 40 百升折 5333 瓶（自己算的：4000 升除以 0.75）",
+    "https://www.kollwentz.at/produkt/blaufraenkisch-leithakalk/"
+   ],
+   [
+    "25 公顷；Großhöflein",
+    "https://www.kollwentz.at/"
+   ],
+   [
+    "Anton 1940 年生，第八代，1966 年与 Margarete 接手；提倡干型酒；试新法国橡木桶；偏爱蓝佛朗克",
+    "https://www.kollwentz.at/anton-kollwentz/"
+   ],
+   [
+    "Andi 现在当家；父亲近 80 岁还开拖拉机",
+    "https://www.vinello.eu/kollwentz"
+   ],
+   [
+    "产区名单写布尔根兰，园子在莱塔山坡上，改到莱塔山这一级；酒标写 Burgenland",
+    "https://www.kollwentz.at/produkt/blaufraenkisch-leithakalk/"
+   ],
+   [
+    "y0 是估的",
+    "估的"
+   ]
+  ]
+ },
+ {
+  "id": "w-markowitsch-carnuntum",
+  "seq": null,
+  "zh": "马科维奇 卡农图姆 混酿红",
+  "short": "马科维奇混酿",
+  "aka": [
+   "Carnuntum Rot"
+  ],
+  "name": "Markowitsch Carnuntum Cuvée",
+  "maker": "Weingut Gerhard Markowitsch",
+  "mz": "马科维奇酒庄",
+  "reg": "at-carnuntum",
+  "cls": "",
+  "rk": [],
+  "tier": "常见",
+  "gr": [
+   "茨威格",
+   "蓝佛朗克",
+   "黑皮诺"
+  ],
+  "abv": "13",
+  "lev": [
+   2.5,
+   2,
+   3,
+   2.5
+  ],
+  "kw": [
+   "酸樱桃",
+   "草莓",
+   "甘草",
+   "黑胡椒"
+  ],
+  "depth": 3,
+  "shape": "bordeaux",
+  "look": "ger",
+  "screw": 1,
+  "vin": 2025,
+  "y0": 2017,
+  "y1": 2025,
+  "type": "light",
+  "now": {
+   "p": 12.78,
+   "c": "EUR",
+   "d": "2026-12-25",
+   "s": "Vinello（德国网店）",
+   "u": "https://www.vinello.eu/carnuntum-cuvee-dem-carnuntum-weingut-markowitsch"
+  },
+  "ps": [
+   {
+    "p": 10,
+    "c": "EUR",
+    "v": 2025,
+    "d": "2026-12-25",
+    "s": "酒庄官网",
+    "u": "https://www.markowitsch.at/wein/carnuntum-rot-2024/",
+    "k": "官网叫 Carnuntum Rot"
+   }
+  ],
+  "text": {
+   "one": "维也纳往东、多瑙河南岸的一瓶混酿红，樱桃味，天热可以冰一冰再喝。",
+   "what": [
+    "格特勒斯布伦村的格哈德·马科维奇做的，茨威格、蓝佛朗克、黑皮诺三种合着来。前两种是奥地利的家常红葡萄，黑皮诺是法国来的。",
+    "酒在大木桶和用过的小桶里待几个月，沾一点烤香就装瓶，用的是螺旋盖。"
+   ],
+   "money": [
+    "德国网店 12.78 欧。酒庄官网现在卖的那瓶叫 Carnuntum Rot，2025 年份 10 欧，介绍跟老年份的 Carnuntum Cuvée 对得上，多半是同一款改了名。"
+   ],
+   "now": [
+    "2025 年份已经能喝，2026 到 2029 年味道正合适，2031 年前喝完。德国网店说能存 5 年，照它算是 2030 年。这酒喝的是鲜，别压箱底。"
+   ],
+   "get": "酒庄网上商店和德国网店都摆着，平常货，不用抢。",
+   "nose": "樱桃很冲，夹着草莓、甘草，再有一点胡椒和烤面包边的香。",
+   "mouth": "汁水多，不厚，涩味像咬了一口带皮的葡萄，一下就过去了。",
+   "end": "不长，胡椒味最后跳一下，嘴里是清的。",
+   "cmp": "跟张裕解百纳比，这瓶轻半分，涩也少半分，酸差不多。解百纳有股青椒味，这瓶没有，樱桃更鲜。",
+   "land": [
+    "这里一年有 300 来天刮风，风从阿尔卑斯和喀尔巴阡两道山当中的口子灌进来。七八月白天常常逼近 40 度，夜里凉，所以果子熟了，酸还在。",
+    "地是碎石、黄土、黏土、石灰岩混着，雨水一年不到 400 毫米，庄里照样不浇水。"
+   ],
+   "food": [
+    [
+     "火腿、香肠拼盘",
+     "酒庄说，冰凉了配生火腿。"
+    ],
+    [
+     "蘑菇炒肉片",
+     "蘑菇的鲜跟它的甘草味接得上。"
+    ],
+    [
+     "口水鸡",
+     "微辣可以，酒里没什么涩，不会火上浇油。"
+    ],
+    [
+     "铁板牛仔骨",
+     "这时别冰太狠，回温一点，香料味才出来。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-pfaffl-zweigelt",
+     "单用茨威格，更简单，再便宜四欧多"
+    ],
+    [
+     "w-kollwentz-blaufraenkisch",
+     "单用蓝佛朗克，厚，涩，要等"
+    ],
+    [
+     "w-duboeuf-beaujolais-villages",
+     "法国的，也轻，也适合冰一冰"
+    ],
+    [
+     "w-mouton-cadet",
+     "想要稳当的波尔多口味，选它"
+    ]
+   ],
+   "label": [
+    [
+     "Carnuntum",
+     "卡农图姆，产区名，借了古罗马城的名字"
+    ],
+    [
+     "Cuvée",
+     "几种葡萄合着做"
+    ],
+    [
+     "Rot",
+     "红。官网现在的叫法"
+    ],
+    [
+     "Göttlesbrunn",
+     "酒庄所在的村"
+    ],
+    [
+     "Stelvin",
+     "螺旋盖的牌子，拧开就行"
+    ]
+   ],
+   "story": [
+    "卡农图姆原是罗马人的城，管着多瑙河边一个行省。酒庄说，公元 2 世纪这里就在酿酒了。葡萄酒产区正式用上这个名字，却要等到 1993 年。",
+    "马科维奇家从 2015 年改做有机种植，父母和约翰娜、海伦妮两姐妹一起管。"
+   ],
+   "src": [
+    [
+     "酒庄官网：Carnuntum Rot",
+     "https://www.markowitsch.at/wein/carnuntum-rot-2024/"
+    ],
+    [
+     "酒庄官网：Carnuntum Cuvée 2017 年份",
+     "https://www.markowitsch.at/wein/carnuntum-cuvee/"
+    ],
+    [
+     "酒庄官网：产区来历",
+     "https://www.markowitsch.at/ursprung/"
+    ],
+    [
+     "酒庄官网首页",
+     "https://www.markowitsch.at/"
+    ],
+    [
+     "Vinello（德国网店）：单品页",
+     "https://www.vinello.eu/carnuntum-cuvee-dem-carnuntum-weingut-markowitsch"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "0.75 升单瓶含税 12.78 欧，2024、2025 两个年份可选，没写这个价是哪一年的",
+    "https://www.vinello.eu/carnuntum-cuvee-dem-carnuntum-weingut-markowitsch"
+   ],
+   [
+    "酒庄店 Carnuntum Rot 2025 年份 750 毫升 10 欧，13.0 度",
+    "https://www.markowitsch.at/wein/carnuntum-rot-2024/"
+   ],
+   [
+    "是同一款改名属于推断：往年份的链接写着 carnuntum-cuvee，两页介绍一样，官网没明说",
+    "https://www.markowitsch.at/wein/carnuntum-rot-2024/"
+   ],
+   [
+    "确认是红的；葡萄：蓝佛朗克、黑皮诺、茨威格，没给比例；名单漏了黑皮诺；谁多谁少是估的",
+    "https://www.vinello.eu/carnuntum-cuvee-dem-carnuntum-weingut-markowitsch"
+   ],
+   [
+    "13.0 度，螺旋盖，部分在 225 升和 3000 升木桶里几个月；草莓、酸樱桃、甘草、胡椒；店里标能存 5 年",
+    "https://www.vinello.eu/carnuntum-cuvee-dem-carnuntum-weingut-markowitsch"
+   ],
+   [
+    "2017 年份 13.3 度；大木桶和旧小桶；樱桃、香料、烤香；冰了配火腿或蘑菇面，回温配烤肉",
+    "https://www.markowitsch.at/wein/carnuntum-cuvee/"
+   ],
+   [
+    "一年约 300 天有风，夏天近 40 度，年降水不到 400（页面写的是升，按每平方米算即毫米），不灌溉；1993 年得名；2015 年起有机；公元 2 世纪罗马人在此酿酒",
+    "https://www.markowitsch.at/ursprung/"
+   ],
+   [
+    "Gerhard Markowitsch，Göttlesbrunn",
+    "https://www.vinello.eu/weingut-markowitsch"
+   ],
+   [
+    "父母和 Johanna、Helene 姐妹一起管",
+    "https://www.markowitsch.at/"
+   ],
+   [
+    "y0 按官网能看到的 2017 年份",
+    "https://www.markowitsch.at/wein/carnuntum-cuvee/"
+   ]
+  ]
+ },
+ {
+  "id": "w-pfaffl-zweigelt",
+  "seq": null,
+  "zh": "普法夫尔 自家 茨威格",
+  "short": "普法夫尔茨威格",
+  "aka": [
+   "Vom Haus"
+  ],
+  "name": "Pfaffl Vom Haus Zweigelt",
+  "maker": "Weingut R. & A. Pfaffl",
+  "mz": "普法夫尔酒庄",
+  "reg": "at-weinviertel",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "茨威格"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2025 年份",
+  "abv": "13",
+  "lev": [
+   2.5,
+   2,
+   3,
+   2.5
+  ],
+  "kw": [
+   "樱桃",
+   "酸樱桃",
+   "巧克力",
+   "香草"
+  ],
+  "depth": 3.5,
+  "shape": "bordeaux",
+  "look": "ger",
+  "screw": 1,
+  "vin": 2025,
+  "y0": 2019,
+  "y1": 2025,
+  "type": "zweigelt",
+  "now": {
+   "p": 8.28,
+   "c": "EUR",
+   "v": 2025,
+   "d": "2026-12-25",
+   "s": "Vinello（德国网店）",
+   "u": "https://www.vinello.eu/vom-haus-zweigelt-weingut-pfaffl"
+  },
+  "ps": [],
+  "text": {
+   "one": "八欧多的奥地利日常红，满口樱桃汁，配披萨、配家常菜都不费脑子。",
+   "what": [
+    "单用茨威格一种葡萄。它是奥地利人拿圣罗兰和蓝佛朗克配出来的，樱桃味重，涩味少。",
+    "一部分酒在钢罐里保住鲜劲，一部分进小橡木桶，最后兑到一起。“Vom Haus”是“自家的”，好比饭馆的招牌家常菜。"
+   ],
+   "money": [
+    "8.28 欧，2025 年份，德国网店的价。有一部分只过钢罐，省下木桶钱，采收第二年就上架，价自然不高。买的时候挑年份近的。"
+   ],
+   "now": [
+    "2025 年份现在就开，2026 到 2028 年樱桃味正鲜，2029 年前喝完，店里也说能存 4 年。再往后放，果汁味一散，就只剩一杯淡红酒了。"
+   ],
+   "get": "德国网店 Vinello 就有。拧盖的，带出门不用找开瓶器。",
+   "nose": "刚洗好的樱桃，甜的酸的都有，背后藏一点巧克力和香草。",
+   "mouth": "汁水多，像咬破一颗大樱桃。涩味软得像绒布，酸不尖。",
+   "end": "中等长，樱桃味退了，剩一点可可粉的香。",
+   "cmp": "黄尾袋鼠西拉比它厚，也更像果酱；它像鲜榨的，酸高半分，涩一样少。想喝清爽点的，选它。",
+   "land": [
+    "威非尔特在维也纳北边，名字拆开就是“葡萄酒区”，整片缓坡，干，风大。白葡萄占大头，红的挑暖和的坡种，做出来清爽，不会浓得发闷。"
+   ],
+   "food": [
+    [
+     "番茄肉酱面",
+     "番茄的酸有了伴，肉的油也解了。"
+    ],
+    [
+     "炸鸡排",
+     "德国网店拿它配维也纳炸肉排，道理一样。"
+    ],
+    [
+     "回锅肉",
+     "豆瓣酱咸辣，樱桃的甜香能缓一缓。"
+    ],
+    [
+     "京式肉饼",
+     "饼里油多，樱桃那点酸正好解腻。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-markowitsch-carnuntum",
+     "茨威格掺了别的，香料味多点"
+    ],
+    [
+     "w-duboeuf-beaujolais-villages",
+     "法国那边的同路人，果味足，不涩"
+    ],
+    [
+     "w-yellow-tail-shiraz",
+     "更厚更甜润，超市就有"
+    ],
+    [
+     "w-kollwentz-blaufraenkisch",
+     "想试认真的奥地利红，上这瓶"
+    ]
+   ],
+   "label": [
+    [
+     "Zweigelt",
+     "茨威格，葡萄名"
+    ],
+    [
+     "Vom Haus",
+     "自家的，这个系列的名字"
+    ],
+    [
+     "R. & A. Pfaffl",
+     "老庄主罗曼和妻子阿德尔海德的首字母，海蒂是她的小名"
+    ],
+    [
+     "Weinviertel",
+     "威非尔特，酒庄在的产区"
+    ],
+    [
+     "trocken",
+     "干型"
+    ]
+   ],
+   "story": [
+    "1978 年，罗曼和海蒂结婚，接过父母的农场，葡萄地只有 0.75 公顷，第二年开了家自酿小酒馆。1983 年他头一回装瓶，一共 200 瓶，他父亲说他疯了。结果酒拿了州里的金奖，很快卖光。",
+    "2011 年，罗曼六十岁生日那天，酒庄交给了儿女。到 2024 年，地有 158 公顷。"
+   ],
+   "src": [
+    [
+     "酒庄官网：自家茨威格",
+     "https://pfaffl.at/hauszw/"
+    ],
+    [
+     "酒庄官网：历史",
+     "https://pfaffl.at/so-war-das/"
+    ],
+    [
+     "Vinello（德国网店）：单品页",
+     "https://www.vinello.eu/vom-haus-zweigelt-weingut-pfaffl"
+    ],
+    [
+     "Vinello：普法夫尔",
+     "https://www.vinello.eu/weingut-pfaffl"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2025 年份 0.75 升单瓶含税 8.28 欧",
+    "https://www.vinello.eu/vom-haus-zweigelt-weingut-pfaffl"
+   ],
+   [
+    "100% 茨威格，13.0 度，总酸 5.3 克，残糖约 2.7 克，螺旋盖；部分不锈钢罐，部分小橡木桶；店里标能存 4 年",
+    "https://www.vinello.eu/vom-haus-zweigelt-weingut-pfaffl"
+   ],
+   [
+    "深宝石红；酸樱桃、巧克力、香草，多汁、涩细、余味中等；配肉酱面、炸肉排、肉饼",
+    "https://www.vinello.eu/vom-haus-zweigelt-weingut-pfaffl"
+   ],
+   [
+    "官网：多汁的樱桃和酸樱桃，裹着丝绒似的涩；配家常菜、披萨",
+    "https://pfaffl.at/hauszw/"
+   ],
+   [
+    "1978 年 0.75 公顷，1979 年开 Heurigen，1983 年 200 瓶得州金奖，父亲觉得他疯了，2011 年 60 岁生日交班，2024 年 158 公顷",
+    "https://pfaffl.at/so-war-das/"
+   ],
+   [
+    "Roman 和 Adelheid（小名 Heidi），子女 Roman Josef 和 Heidemarie",
+    "https://www.vinello.eu/weingut-pfaffl"
+   ],
+   [
+    "y0 是估的；茨威格的来历、产区样子按同类写",
+    "估的"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,48 @@
+# tequila ['龙舌兰', '龙舌兰酒', '特基拉', '特基拉酒', '特吉拉'] | Tequila | es-MX Tequila 特-基-拉（重音在“基”，只当参考）
+数 ["40 度：对。培恩美国、英国官网和 Difford's 都写 40 度。依据 https://www.patrontequila.com/products/patron-silver.html 、 https://patrontequila.com/en-gb/products/patron-silver.html 、 https://www.diffordsguide.com/beer-wine-spirits/204/patron-silver-tequila", "糖 0：对。官网说糖是 0 克，Difford's 写每升 0 克。依据 https://www.patrontequila.com/faqs.html 、 https://www.diffordsguide.com/beer-wine-spirits/204/patron-silver-tequila", "“没陈过的银龙舌兰”：对。依据 https://www.patrontequila.com/faqs.html 、 https://www.crt.org.mx/nuestro-tequila/", "苦 0.5/5：没有公开的尺子能核。官方和两家评酒都没说它苦，突出的是胡椒那样的辣，给这么低说得过去。依据 https://www.patrontequila.com/products/patron-silver.html 、 https://www.diffordsguide.com/beer-wine-spirits/204/patron-silver-tequila 、 https://uproxx.com/life/every-patron-tequila-ranked-2023", "替代写“梅斯卡尔，会多出烟熏味”：靠谱。建议补一句“最好跟银龙舌兰掺着用，或挑烟味轻的”。依据 https://vinepair.com/cocktail-recipe/mezcal-margarita-recipe 、 https://vinepair.com/articles/wa-bartenders-best-mezcal-for-margaritas/ 、 https://www.diffordsguide.com/encyclopedia/2505/cocktails/20-best-mezcal-cocktails"]
+没查到 ['墨西哥标准 NOM-006 的原文没读到：政府公报网站连不上，监管委员会的 PDF 抓回来是乱码。法规内容用的是监管委员会官网的说明。', '中国给 Tequila 定的正式中文名没查到：质检总局 2014 年第 116 号公告和国标 GB/T 17204 的原文都没打开，“特其拉”这个写法也没找到能打开的出处。', '“银樽”这个叫法没有官方出处；“培恩”只在中文维基的百加得条目里见到，没找到培恩的中文官网。', '蒸两遍还是三遍，官网和两家评酒网站对不上，没能再核。', '除了梅斯卡尔，没找到可靠来源推荐的别的替代。', '没找到专门讲喝龙舌兰酒过敏的权威说法。', '搜索额度中途用完，有几条只有一处来源，都标了。', '过程说明：抓网页时工具自动存了两份 PDF 的副本（NOM-006 英文版、墨西哥消费者保护局的检测报告），不是我要下的，没打开，也没引用。另有两次搜索词带了公开人物的名字，不合规矩，两次都因额度用完没搜成。']
+0 【叫什么】(只有一处) 中文多叫龙舌兰或龙舌兰酒，也音译成特基拉、特吉拉。 ｜ 严格说，龙舌兰酒是一大家子，特基拉（Tequila）是里面最出名的一种。两个网址都是中文维基。 ｜ zh.wikipedia.org/wiki/龍舌蘭酒 zh.wikipedia.org/wiki/特基拉
+1 【是什么】(官方说的) 墨西哥的烈酒，拿蓝色龙舌兰的芯发酵，再蒸馏出来。 ｜ 只认蓝色龙舌兰这一个品种。它不是仙人掌，是多肉植物（Difford's），跟芦笋同一科（维基）。 ｜ crt.org.mx/nuestro-tequila/ crt.org.mx/en/our-tequila/
+2 【是什么】(官方说的) 只能在墨西哥五个州的 181 个市镇里做。 ｜ 1974 年立的原产地保护，是墨西哥头一个。五个州：哈利斯科、瓜纳华托、米却肯、纳亚里特、塔毛利帕斯。 ｜ crt.org.mx/tequila-denominacion-de-origen/ diffordsguide.com/g/1084/tequila/what-to-know
+3 【是什么】(官方说的) 银龙舌兰就是没陈过的，蒸出来只加水调度数。 ｜ Difford's 说银的也可以在桶里歇不到 60 天；培恩说自家 Silver 没陈过。 ｜ crt.org.mx/nuestro-tequila/ patrontequila.com/products/patron-silver.html
+4 【从哪来】(两处独立来源) 老家是哈利斯科州特基拉镇一带，酒名就是镇名。 ｜ 那一带的龙舌兰田和老酒厂，2006 年进了世界遗产名录。 ｜ en.wikipedia.org/wiki/Tequila diffordsguide.com/g/1084/tequila/what-to-know
+5 【从哪来】(两处独立来源) 培恩（Patrón）1989 年上市，创办人是克劳利和德乔里亚。 ｜ 两人原名 Martin Crowley、John Paul DeJoria。2018 年起全归百加得。“培恩”这个中文名见中文维基的百加得条目。 ｜ patrontequila.com/stories/history-of-tequila.html diffordsguide.com/producers/604/hacienda-patron-nom-1492/history
+6 【从哪来】(官方说的) 现在全在哈利斯科州自家的培恩庄园酒厂做。 ｜ 早年请 Siete Leguas 酒厂做，2002 年搬进自家酒厂；Difford's 另有一处写酒厂 2006 年建成。 ｜ patrontequila.com/our-story.html patrontequila.com/faqs.html
+7 【怎么做的】(两处独立来源) 第一步：挑长了五年以上的龙舌兰，砍掉尖叶子，只留中间的芯。 ｜ 五年是培恩说的，砍叶子见 Difford's。一个芯常有 40 到 90 公斤（维基）。 ｜ patrontequila.com/our-story/tequila-guide.html diffordsguide.com/g/1084/tequila/how-is-tequila-made
+8 【怎么做的】(官方说的) 第二步：芯剁开进砖窑，蒸一阵歇一阵，一共 79 小时。 ｜ 生的芯尝不出甜，里面的菊粉烤过才变成糖。Tasting Table 说烤好的芯味道像葡萄干。 ｜ patrontequila.com/our-story/tequila-guide.html tastingtable.com/1792801/how-tequila-is-made-explained/
+9 【怎么做的】(官方说的) 第三步：分两路榨汁，一路用滚筒碾，一路用两吨重的火山石磨。 ｜ Tasting Table 说石磨的多带泥土、矿物味，滚筒的更清亮、偏柑橘。 ｜ patrontequila.com/our-story/tequila-guide.html diffordsguide.com/beer-wine-spirits/204/patron-silver-tequila
+10 【怎么做的】(官方说的) 第四步：两路分开放进小松木桶，发酵三天。 ｜ 去过酒厂的 Tasting Table 作者说，松木桶里至少 72 小时，厂里也有不锈钢罐。 ｜ patrontequila.com/our-story/tequila-guide.html tastingtable.com/1792801/how-tequila-is-made-explained/
+11 【怎么做的】(说法不一) 第五步：用小铜壶分开蒸两遍（也有说三遍），兑到一起加水装瓶。 ｜ 官网写两遍，Difford's 和 Uproxx 都写三遍；规矩是至少两遍。银樽不进木桶。 ｜ patrontequila.com/our-story/tequila-guide.html diffordsguide.com/beer-wine-spirits/204/patron-silver-tequila
+12 【度数和糖】(官方说的) 官方标 40 度，糖写的是 0。 ｜ Difford's 也写 40 度、每升 0 克糖。 ｜ patrontequila.com/products/patron-silver.html patrontequila.com/faqs.html
+13 【度数和糖】(官方说的) 官方说只用龙舌兰、水和酵母，不加糖也不加色素。 ｜ 每 44 毫升约 98 大卡；官方说不含麸质。 ｜ patrontequila.com/faqs.html patrontequila.com/products/patron-silver.html
+14 【度数和糖】(官方说的) 墨西哥许 35 到 55 度，美国规定最低 40 度。 ｜ Difford's 说欧洲最低 37.5 度，墨西哥本地常见 35 到 38 度。 ｜ crt.org.mx/nuestro-tequila/ law.cornell.edu/cfr/text/27/5.148
+15 【什么味道】(官方说的) 官方说闻着有烤龙舌兰、蜜瓜、香茅和柑橘皮的香。 ｜  ｜ patrontequila.com/products/patron-silver.html patrontequila.com/en-gb/products/patron-silver.html
+16 【什么味道】(说法不一) 有人闻到芒果皮和青柠皮，也有人闻到松脂和湿水泥。 ｜ 前一个是 Uproxx，后一个是 Difford's；两家都闻到了柑橘和白胡椒。 ｜ uproxx.com/life/every-patron-tequila-ranked-2023 diffordsguide.com/beer-wine-spirits/204/patron-silver-tequila
+17 【什么味道】(两处独立来源) 喝进去先有点甜，接着是胡椒那样的辣劲。 ｜ Uproxx 说甜味像芒果和菠萝；Difford's 说的是矿物、草药和黑胡椒。 ｜ patrontequila.com/products/patron-silver.html uproxx.com/life/every-patron-tequila-ranked-2023
+18 【什么味道】(两处独立来源) 咽下去干净，嘴里留一点胡椒味。 ｜ Uproxx 说收得快，像喝完矿泉水；Difford's 还觉得有肉桂和一点白巧克力。 ｜ patrontequila.com/products/patron-silver.html uproxx.com/life/every-patron-tequila-ranked-2023
+19 【怎么喝】(两处独立来源) 墨西哥人多是常温纯喝，用约 60 毫升的小直杯。 ｜ 培恩也说常温最能喝出味道。盐加青柠一口闷，多是墨西哥以外的喝法（维基）。 ｜ diffordsguide.com/g/1084/tequila/traditional-serves en.wikipedia.org/wiki/Tequila
+20 【怎么喝】(两处独立来源) 旁边配一小杯桑格丽塔：橙汁、青柠汁、石榴汁加辣椒，没酒精。 ｜ 一口酒，一口它，换着喝。 ｜ diffordsguide.com/g/1084/tequila/traditional-serves en.wikipedia.org/wiki/Sangrita
+21 【怎么喝】(官方说的) 最省事：银樽 60 毫升加苏打水 90 毫升，高杯满冰，放块青柠。 ｜  ｜ patrontequila.com/cocktails/patron-silver/silver-soda.html
+22 【怎么喝】(官方说的) 玛格丽特：酒 50、橙味利口酒 20、青柠汁 15 毫升，加冰摇。 ｜ 国际调酒师协会的配方，滤进冰过的杯子，杯口可沾半圈盐。培恩自家的是 45、30、22.5 毫升，再加 7.5 毫升糖浆。 ｜ iba-world.com/margarita/ patrontequila.com/cocktails/patron-silver/patron-perfect-margarita.htm
+23 【怎么喝】(官方说的) 帕洛玛：酒 50、青柠汁 5 毫升、一撮盐，加西柚汽水 100 毫升。 ｜ 国际调酒师协会的配方，用粉色西柚汽水，高杯加冰，放片青柠。 ｜ iba-world.com/paloma/
+24 【调酒里干什么】(官方说的) 给酒带来泥土和胡椒味，跟青柠、西柚、橙子都合。 ｜  ｜ patrontequila.com/stories/what-mixes-well-with-tequila.html
+25 【调酒里干什么】(两处独立来源) 常见的错：拿瓶装汁代替鲜榨青柠，味道会发闷。 ｜  ｜ patrontequila.com/stories/how-to-make-a-margarita.html campari.com/our-cocktails/pink-margarita/
+26 【调酒里干什么】(官方说的) 做龙舌兰日出，石榴糖浆最后倒，倒完别搅，颜色才分层。 ｜ 国际调酒师协会的比例：酒 45、橙汁 90、石榴糖浆 15 毫升。 ｜ iba-world.com/tequila-sunrise/ en.wikipedia.org/wiki/Tequila_sunrise
+27 【怎么挑】(两处独立来源) 认准瓶上的“100% agave”，没写就是掺了别的糖。 ｜ 没写 100% 的，龙舌兰的糖最少只要占 51%。培恩全是 100% 的。 ｜ diffordsguide.com/g/1084/tequila/classifications crt.org.mx/en/our-tequila/
+28 【怎么挑】(两处独立来源) 瓶上要有 NOM 加四位数，那是酒厂编号，培恩是 1492。 ｜  ｜ patrontequila.com/faqs.html diffordsguide.com/beer-wine-spirits/204/patron-silver-tequila
+29 【怎么挑】(官方说的) 银的没陈，Reposado 至少陈两个月，Añejo 至少一年。 ｜ Extra Añejo 至少三年。标 Gold 的常是没陈过、加焦糖色调黄的。Cristalino 是陈过再滤成透明的。 ｜ crt.org.mx/nuestro-tequila/ diffordsguide.com/g/1084/tequila/classifications
+30 【怎么放】(官方说的) 立着放在阴凉避光处，15 到 20 摄氏度最好，不用进冰箱。 ｜ 立着是免得酒一直泡着软木塞。 ｜ patrontequila.com/stories/how-to-store-tequila.html en.wikipedia.org/wiki/Tequila
+31 【怎么放】(官方说的) 别放冷冻室：冻不坏，但甜香会变淡。 ｜ 想喝凉的，加冰搅一搅再滤出来。 ｜ patrontequila.com/global-en/faqs.html patrontequila.com/stories/how-to-store-tequila.html
+32 【怎么放】(说法不一) 没开的几乎放不坏，开了一两年内喝完最好。 ｜ 培恩说开瓶后一年内最好，VinePair 和维基说一到两年。 ｜ patrontequila.com/faqs.html vinepair.com/articles/how-to-tell-spirits-are-expired-explainer/
+33 【怎么放】(两处独立来源) 发酸、有怪味，或浑了摇不开，就别喝了。 ｜ 发酸、怪味是培恩说的，浑了摇不开是 VinePair 说的。 ｜ patrontequila.com/faqs.html vinepair.com/articles/how-to-tell-spirits-are-expired-explainer/
+34 【别搞混】(两处独立来源) 梅斯卡尔能用几十种龙舌兰，芯埋在土坑里烤，常带烟熏味。 ｜ 瓶里泡虫的是部分梅斯卡尔，特基拉里不许放虫（维基）。 ｜ patrontequila.com/stories/tequila-vs-mezcal.html en.wikipedia.org/wiki/Mezcal
+35 【没有它怎么办】(两处独立来源) 可以用梅斯卡尔顶，会多一层烟熏味。 ｜  ｜ vinepair.com/cocktail-recipe/mezcal-margarita-recipe diffordsguide.com/encyclopedia/2505/cocktails/20-best-mezcal-cocktails
+36 【没有它怎么办】(只有一处) 最好两种掺着用，别全换，免得烟味盖过别的。 ｜ 两篇都是 VinePair。另一篇里调酒师说，全换的话挑烟味轻的。 ｜ vinepair.com/cocktail-recipe/mezcal-margarita-recipe vinepair.com/articles/wa-bartenders-best-mezcal-for-margaritas/
+37 【喝之前】(两处独立来源) 吃头孢期间和停药后至少七天，别碰酒。 ｜ 原文点名的是头孢哌酮、头孢曲松这类。甲硝唑停药后至少等 48 小时，替硝唑 72 小时（英国国民保健署）。安眠药、降压药、降糖药也别配酒。 ｜ chinanews.com/life/2026/03-10/10584692.shtml chinanews.com/life/2025/01-24/10359065.shtml
+38 【喝之前】(官方说的) 怀孕和备孕时一口都别喝，没有安全的量。 ｜  ｜ cdc.gov/alcohol-pregnancy/about/index.html who.int/zh/news-room/fact-sheets/detail/alcohol
+39 【喝之前】(官方说的) 中国法律不许把酒卖给未成年人。 ｜ 《未成年人保护法》第五十九条；第十七条还说家长不能放任孩子喝酒。 ｜ zh.wikisource.org/wiki/中华人民共和国未成年人保护法_(2020年)
+40 【喝之前】(官方说的) 帕洛玛里的西柚会影响一些降脂药、降压药，先问医生。 ｜  ｜ fda.gov/consumers/consumer-updates/grapefruit-juice-and-some-drugs-don
+41 【有意思的事】(两处独立来源) 100% 龙舌兰做的，2013 年才获准进中国，之前卡在甲醇标准。 ｜ 2013 年 8 月 30 日头一批 7 万多瓶从墨西哥发出。2014 年 11 月中国又承认了它的原产地保护。 ｜ portales.sre.gob.mx/saladeprensa/lista-de-consulados/shanghai/3040-con gob.mx/se/prensa/the-government-of-china-recognizes-the-designation-of
+42 【有意思的事】(两处独立来源) 墨西哥科学家拿龙舌兰酒做出钻石薄膜，还得了搞笑诺贝尔奖。 ｜ 2009 年的化学奖。 ｜ arxiv.org/abs/0806.1485 en.wikipedia.org/wiki/List_of_Ig_Nobel_Prize_winners
+43 【有意思的事】(两处独立来源) 1972 年滚石乐队巡演一路点龙舌兰日出，把它带红了。 ｜ 头一回喝到，是在加州索萨利托的 Trident 餐厅。 ｜ marinlocalnews.com/tequila-sunrise-a-drink-with-big-marin-history/ en.wikipedia.org/wiki/Tequila_sunrise
+44 【搭什么吃】(官方说的) 官方说配清爽的：酸橘汁腌鱼、虾、烤鱼塔可、牛油果酱。 ｜  ｜ patrontequila.com/stories/2016-01/skip-the-wine-tequila-dinner-pairing

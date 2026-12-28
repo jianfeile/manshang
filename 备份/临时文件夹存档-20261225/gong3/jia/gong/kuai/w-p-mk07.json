@@ -1,0 +1,2005 @@
+[
+ {
+  "id": "w-babich-marlborough-pinot-noir",
+  "seq": null,
+  "zh": "百祺 马尔堡 黑皮诺",
+  "short": "百祺黑皮诺",
+  "aka": [
+   "巴比奇",
+   "巴比赤",
+   "Babich"
+  ],
+  "name": "Babich Marlborough Pinot Noir",
+  "maker": "Babich Wines",
+  "mz": "百祺酒庄",
+  "reg": "nz-marlborough",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "黑皮诺"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "单一葡萄",
+  "abv": "13",
+  "lev": [
+   2.5,
+   2,
+   3,
+   2.5
+  ],
+  "kw": [
+   "樱桃",
+   "话梅",
+   "草莓",
+   "桂皮",
+   "蘑菇"
+  ],
+  "depth": 2,
+  "shape": "burgundy",
+  "look": "aus",
+  "screw": 0,
+  "vin": 2025,
+  "y0": 2019,
+  "y1": 2025,
+  "type": "plain",
+  "now": {
+   "p": 27.99,
+   "c": "CAD",
+   "d": "2026-09",
+   "s": "加拿大 BC 省专卖",
+   "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+   "tx": 0,
+   "k": "没标年份"
+  },
+  "text": {
+   "one": "新西兰酿了一百多年酒的老家族，日常喝的那款黑皮诺，果子里带点蘑菇味。",
+   "what": [
+    "百祺是家族姓氏，酒庄到现在还在自家人手里。他家黑皮诺分好几档，这是最简单的一档，酒标上只写马尔堡，不写具体哪块园子。",
+    "葡萄多半来自马尔堡的怀霍派谷，发酵完连皮再泡一阵，然后进橡木桶，至少放四个月。"
+   ],
+   "money": [
+    "加拿大 BC 省的专卖店标 27.99 加元，没含税。同一张价目上，蚝湾的黑皮诺是 24.99，石伦的 21.99，它在日常款里算贵的那头。"
+   ],
+   "now": [
+    "酒庄眼下卖的就是 2025 年份，开了就能喝。2026 到 2028 年果子味正鲜，2029 年还没喝就别留了。放久了草莓味先走，剩下一股干叶子味。"
+   ],
+   "get": "加拿大 BC 省有。标上多出 Reserve、Organic 的是同家别的款。",
+   "nose": "樱桃、话梅、草莓，底下有桂皮和一点蘑菇的土味，酒庄说还有可乐味。",
+   "mouth": "中等偏轻，软，涩很细，舌头两边有一点紧。",
+   "end": "覆盆子和蔓越莓的酸甜，带一丝青草气。",
+   "cmp": "平时喝木桐嘉棣的，换这瓶会觉得轻了半格，涩也少半格，酸和酒劲一样。果子都偏红，它多一层土味。",
+   "land": [
+    "马尔堡在新西兰南岛的东北头。怀劳谷北边南边都有山，挡着坏天气，夏天秋天晴，夜里海风一吹又凉下来。黑皮诺皮薄怕热，这种白天晒、晚上凉的地方正对它的脾气。"
+   ],
+   "food": [
+    [
+     "孜然羊肉",
+     "酒庄拿烟熏红椒羊肩配它，孜然味也差不多冲。"
+    ],
+    [
+     "小鸡炖蘑菇",
+     "蘑菇对蘑菇，酒里那点土味就有了伴。"
+    ],
+    [
+     "鸭血粉丝汤",
+     "汤鲜料碎，涩重的酒会抢，它不会。"
+    ],
+    [
+     "麻辣火锅（别配）",
+     "牛油和辣椒一上来，草莓味就没影了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-oyster-bay-pinot-noir",
+     "便宜几块，果味更直，少一点土味"
+    ],
+    [
+     "w-villa-maria-private-bin-pinot-noir",
+     "酸多半格，红果子味更尖"
+    ],
+    [
+     "w-cono-sur-bicicleta-pinot-noir",
+     "智利的，更轻，预算紧就选它"
+    ]
+   ],
+   "label": [
+    [
+     "Babich",
+     "百祺，创始人的姓"
+    ],
+    [
+     "Marlborough",
+     "马尔堡，新西兰南岛的产区"
+    ],
+    [
+     "Pinot Noir",
+     "黑皮诺，葡萄名"
+    ],
+    [
+     "Family Reserve",
+     "家族珍藏，同一家更高一档的，别拿混"
+    ]
+   ],
+   "story": [
+    "1912 年，约瑟普·百祺在新西兰的荒僻地方种下葡萄，周围的人觉得他疯了。1916 年起，这家人开始酿酒。满一百年时，他们攒了一百个小故事放在官网上。"
+   ],
+   "src": [
+    [
+     "百祺官网：这款酒",
+     "https://www.babichwines.com/product/marlborough-pinot-noir/"
+    ],
+    [
+     "百祺官网：来历",
+     "https://www.babichwines.com/our-story/"
+    ],
+    [
+     "百祺官网：各档黑皮诺",
+     "https://www.babichwines.com/wines/our-range/?attr=pa_varietals&val=Pinot%20Noir"
+    ],
+    [
+     "维基百科：马尔堡",
+     "https://en.wikipedia.org/wiki/Marlborough_wine_region"
+    ],
+    [
+     "加拿大 BC 省价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "BC 省价目 27.99 加元，750 毫升，没标年份；同表蚝湾马尔堡黑皮诺 24.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "酒精度 13.0；官网摆的是 2025 年份，另有 2024、2023 的资料",
+    "https://www.babichwines.com/product/marlborough-pinot-noir/"
+   ],
+   [
+    "葡萄主要来自怀霍派谷；发酵后带皮再浸一段，橡木桶至少四个月",
+    "https://www.babichwines.com/product/marlborough-pinot-noir/"
+   ],
+   [
+    "樱桃、梅干、草莓、可乐、肉桂、香草、蘑菇；中等偏轻，涩细；覆盆子、蔓越莓收尾；配烟熏红椒羊肩、鹿肉丸子",
+    "https://www.babichwines.com/product/marlborough-pinot-noir/"
+   ],
+   [
+    "1912 年 Josip Babich 种葡萄，1916 年家族开始酿酒，百年时做了“100 Years – 100 Stories”",
+    "https://www.babichwines.com/our-story/"
+   ],
+   [
+    "黑皮诺共五款：马尔堡、有机、黑标、家族珍藏、酿酒师珍藏",
+    "https://www.babichwines.com/wines/our-range/?attr=pa_varietals&val=Pinot%20Noir"
+   ],
+   [
+    "中文名“百祺”没查到官方写法，是凭国内通行叫法写的",
+    ""
+   ],
+   [
+    "百年小故事是哪一年做的，官网没写；y0 是估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-whitehaven-pinot-noir",
+  "seq": null,
+  "zh": "怀特黑文 黑皮诺",
+  "short": "怀特黑文黑皮诺",
+  "aka": [
+   "白港",
+   "白色港湾",
+   "Whitehaven"
+  ],
+  "name": "Whitehaven Marlborough Pinot Noir",
+  "maker": "Whitehaven",
+  "mz": "怀特黑文酒庄",
+  "reg": "nz-marlborough",
+  "cls": "",
+  "rk": [],
+  "tier": "常见",
+  "gr": [
+   "黑皮诺"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "单一葡萄",
+  "abv": "13–14",
+  "lev": [
+   2.5,
+   2,
+   3,
+   3
+  ],
+  "kw": [
+   "樱桃",
+   "李子",
+   "覆盆子",
+   "甜香料"
+  ],
+  "depth": 2.5,
+  "shape": "burgundy",
+  "look": "aus",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2017,
+  "y1": 2023,
+  "type": "light",
+  "now": {
+   "p": 39,
+   "c": "NZD",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "酒庄官网",
+   "u": "https://whitehaven.co.nz/pages/whitehaven-wines",
+   "k": "起价"
+  },
+  "ps": [
+   {
+    "p": 24.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0,
+    "k": "价目上写着 2018"
+   }
+  ],
+  "text": {
+   "one": "马尔堡一家家庭酒庄的日常款黑皮诺，樱桃和熟李子味，入口软，涩很少。",
+   "what": [
+    "葡萄种在马尔堡，酿酒、装瓶也都在当地。黑皮诺有两档，这款是平常那档，贵的那款标上多写一个 Greg。"
+   ],
+   "money": [
+    "酒庄自己卖 39 新西兰元起，2023 年份；Greg 那款 60 起。加拿大 BC 省的价目上是 24.99 加元，写的是 2018 年份，那么老的就别挑了。"
+   ],
+   "now": [
+    "2023 年份眼下正顺口，2027 年以前开都合适，拖到 2029 年果味就薄了。它喝的就是新鲜果子味，买一瓶喝一瓶，别成箱囤。"
+   ],
+   "get": "酒庄官网和加拿大 BC 省有。Whitehaven 这个词，桃红酒的标上也有，别拿错。",
+   "nose": "樱桃和李子，晃一晃有覆盆子，带一点烤木头的甜香。",
+   "mouth": "入口软，汁水足，涩很少，酸得清爽。",
+   "end": "留一点红果子味，很快就淡了。",
+   "cmp": "跟路易亚都那瓶勃艮第比，它厚半格、酒劲多半格，酸反倒少半格。果子熟一些，喝着更软和。",
+   "land": [
+    "马尔堡雨水不多，中心小镇布伦海姆一年 700 毫米出头，夏天常干得厉害，刚栽的小藤要靠人浇。产区里怀劳谷那一带，土是河水冲来的砾石，下完雨很快漏干。"
+   ],
+   "food": [
+    [
+     "啤酒鸭",
+     "鸭肉带点肥，酸能把油收走。"
+    ],
+    [
+     "葱烧海参",
+     "葱油香，海参滑，涩少的红不会串味。"
+    ],
+    [
+     "照烧鸡腿饭",
+     "酱汁发甜，跟熟李子味搭得上。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-kim-crawford-pinot-noir",
+     "也是南岛的，便宜些，酒劲小半格"
+    ],
+    [
+     "w-cloudy-bay-pinot-noir",
+     "同一个产区，贵一截，酸也多半格"
+    ],
+    [
+     "w-jadot-bourgogne",
+     "法国的，更轻更酸"
+    ]
+   ],
+   "label": [
+    [
+     "Whitehaven",
+     "酒庄名，White 是主人家的姓，haven 是避风港"
+    ],
+    [
+     "Marlborough",
+     "马尔堡，产区名"
+    ],
+    [
+     "Greg",
+     "男主人的名字，写着它的是更贵的那款"
+    ],
+    [
+     "Rosé",
+     "桃红酒，看见这个词就不是红的"
+    ]
+   ],
+   "story": [
+    "格雷格·怀特和苏·怀特辞了公司的工作，开着一条 48 英尺的帆船“Chanticleer”出海。女儿萨曼莎生下来头六个月就住在船上。后来为了躲太平洋的飓风季，一家人停进了马尔堡峡湾。",
+    "停下来就不想走了。1994 年，夫妻俩在岸上办起酒庄，拿自家的姓和“避风港”拼了个名字。格雷格已经去世，现在是苏在管。"
+   ],
+   "src": [
+    [
+     "怀特黑文官网：来历",
+     "https://whitehaven.co.nz/pages/inspired-by-a-dream"
+    ],
+    [
+     "怀特黑文官网：酒款和价钱",
+     "https://whitehaven.co.nz/pages/whitehaven-wines"
+    ],
+    [
+     "维基百科：马尔堡",
+     "https://en.wikipedia.org/wiki/Marlborough_wine_region"
+    ],
+    [
+     "加拿大 BC 省价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "官网 2023 年份马尔堡黑皮诺 39 新西兰元起；2020 年份 Greg 黑皮诺 60 起；另有两款黑皮诺桃红",
+    "https://whitehaven.co.nz/pages/whitehaven-wines"
+   ],
+   [
+    "BC 省价目 24.99 加元，品名里写着 2018，750 毫升",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "1994 年 Greg 和 Sue White 创办，Greg 已去世，Sue 在管",
+    "https://whitehaven.co.nz/pages/inspired-by-a-dream"
+   ],
+   [
+    "48 英尺帆船 Chanticleer，女儿 Samantha 头六个月在船上，躲飓风季到了马尔堡峡湾",
+    "https://whitehaven.co.nz/pages/inspired-by-a-dream"
+   ],
+   [
+    "在马尔堡种、酿、装瓶",
+    "https://whitehaven.co.nz/pages/whitehaven-wines"
+   ],
+   [
+    "怀劳谷土壤是排水好的冲积砾石；可能很干，幼藤要浇水；布伦海姆全年雨量约 711 毫米（各月相加）",
+    "https://en.wikipedia.org/wiki/Marlborough_wine_region"
+   ],
+   [
+    "味道按同类写的，官网那页没写口味",
+    ""
+   ],
+   [
+    "酒精度是估的，官网没写，BC 省价目写 14；y0 也是估的",
+    ""
+   ],
+   [
+    "中文名没查到官方写法，照音译写",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-stoneleigh-pinot-noir",
+  "seq": null,
+  "zh": "石伦 黑皮诺",
+  "short": "石伦 黑皮诺",
+  "aka": [
+   "斯通利",
+   "石头利"
+  ],
+  "name": "Stoneleigh Classic Marlborough Pinot Noir",
+  "maker": "Stoneleigh",
+  "mz": "石伦酒庄",
+  "reg": "nz-marlborough",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "黑皮诺"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "单一葡萄",
+  "abv": "13–14",
+  "lev": [
+   2.5,
+   2,
+   3,
+   3
+  ],
+  "kw": [
+   "红樱桃",
+   "李子",
+   "草莓",
+   "甜香料"
+  ],
+  "depth": 2,
+  "shape": "burgundy",
+  "look": "aus",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2018,
+  "y1": 2024,
+  "type": "plain",
+  "now": {
+   "p": 21.99,
+   "c": "CAD",
+   "d": "2026-09",
+   "s": "加拿大 BC 省专卖",
+   "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+   "tx": 0,
+   "k": "价目上写着 2018"
+  },
+  "text": {
+   "one": "新西兰的便宜黑皮诺，轻快，红樱桃味。",
+   "what": [
+    "石伦是马尔堡的牌子，光黑皮诺就排了五款：经典、有机、野谷、纬度、拉保拉。这页说的是经典款，最基础的那款，喝个清爽。"
+   ],
+   "money": [
+    "加拿大 BC 省标 21.99 加元，在那张单子上的马尔堡黑皮诺里算便宜的，比怀特黑文少三块，比百祺少六块。单子上还挂着 2018 年份，付钱前看一眼瓶上写的哪年，要近两三年的。"
+   ],
+   "now": [
+    "2024 年份趁 2027 年底以前喝，滋味最足，2028 年收底。这一档的黑皮诺没多少涩味撑着，搁久了颜色发黄，果子味也散了。"
+   ],
+   "get": "在 BC 省专卖店能碰上。同牌子摆得最多的是长相思，那是白的。",
+   "nose": "红樱桃、李子，有点草莓，凑近了是淡淡的甜香料。",
+   "mouth": "轻快，酸甜都不过头，涩像泡第三遍的茶。",
+   "end": "短，干净，剩一口樱桃味。",
+   "cmp": "黄尾袋鼠西拉喝着像果酱，它像鲜果子：轻半格，酸多半格，涩和酒劲倒是一样。",
+   "land": [
+    "石伦说的石头地叫拉保拉，土里到处是石头。白天石头晒得发烫，夜里再把热慢慢放出来，烘着上头的葡萄，官网管它们叫“太阳石”。经典款的葡萄是不是都出自那儿，官网没说。"
+   ],
+   "food": [
+    [
+     "盐水鸭",
+     "味道淡，肉细，轻一点的红正合适。"
+    ],
+    [
+     "腊味炒饭",
+     "腊肠带甜，跟酒里的红樱桃味合得来。"
+    ],
+    [
+     "煎三文鱼",
+     "涩少，碰上鱼油不会发腥。"
+    ],
+    [
+     "烤蘑菇",
+     "蘑菇烤出的汁水咸鲜，衬得果子味更甜。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-oyster-bay-pinot-noir",
+     "差不多的路子，国内好找"
+    ],
+    [
+     "w-villa-maria-private-bin-pinot-noir",
+     "酸多半格，酒劲小半格"
+    ],
+    [
+     "w-cono-sur-bicicleta-pinot-noir",
+     "智利的，涩更少，价钱也低"
+    ]
+   ],
+   "label": [
+    [
+     "Stoneleigh",
+     "牌子名，stone 就是石头"
+    ],
+    [
+     "Classic",
+     "经典款，最基础的一档"
+    ],
+    [
+     "Rapaura",
+     "拉保拉，石头地的地名，写着它的是另一款"
+    ],
+    [
+     "Lighter",
+     "低酒精的那一路，目前是白的和桃红，不是这瓶"
+    ]
+   ],
+   "story": [
+    "马尔堡成片种葡萄，是 1973 年才有的事，打头的是当时新西兰的大厂蒙大拿，那家后来改名布兰卡特。石伦的官网，如今挂在一家叫 Vinarchy 的公司名下。"
+   ],
+   "src": [
+    [
+     "石伦官网",
+     "https://stoneleigh.com/"
+    ],
+    [
+     "石伦官网：酒款",
+     "https://stoneleigh.com/pages/our-wines"
+    ],
+    [
+     "维基百科：马尔堡",
+     "https://en.wikipedia.org/wiki/Marlborough_wine_region"
+    ],
+    [
+     "加拿大 BC 省价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "BC 省价目 21.99 加元，品名里写着 2018，750 毫升；同表怀特黑文 24.99、百祺 27.99、Allan Scott Aroha Bay 19.99",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "黑皮诺五款：Classic、Wild Valley、Latitude、Rapaura Series、Organic；经典款写的是清新爽脆",
+    "https://stoneleigh.com/pages/our-wines"
+   ],
+   [
+    "布满石块的 Rapaura 土，葡萄由 sunstones 催熟",
+    "https://stoneleigh.com/"
+   ],
+   [
+    "1973 年 Montana 在马尔堡头一回大规模种葡萄；怀劳谷以排水好的冲积砾石为主",
+    "https://en.wikipedia.org/wiki/Marlborough_wine_region"
+   ],
+   [
+    "酒款页页脚版权写 VINARCHY；石头白天吸热、夜里放热",
+    "https://stoneleigh.com/pages/our-wines"
+   ],
+   [
+    "BC 省价目里 Lighter 有长相思和桃红",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "味道按同类写的，官网只有一句笼统的话",
+    ""
+   ],
+   [
+    "酒精度是估的，BC 省价目写 14；年份是估的，BC 省价目写的是 2018",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-nederburg-cabernet",
+  "seq": null,
+  "zh": "尼德堡 赤霞珠",
+  "short": "尼德堡赤霞珠",
+  "aka": [
+   "内德堡",
+   "尼德堡 1791 赤霞珠"
+  ],
+  "name": "Nederburg 1791 Cabernet Sauvignon",
+  "maker": "Nederburg",
+  "mz": "尼德堡酒庄",
+  "reg": "za-westerncape",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "赤霞珠"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "单一葡萄",
+  "abv": "13.5",
+  "lev": [
+   3.5,
+   3,
+   3,
+   3
+  ],
+  "kw": [
+   "黑莓",
+   "黑加仑",
+   "薄荷",
+   "巧克力",
+   "香草"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 1,
+  "vin": 2025,
+  "y0": 2019,
+  "y1": 2025,
+  "type": "za-basic",
+  "now": {
+   "p": 7.58,
+   "c": "EUR",
+   "d": "2026-12-25",
+   "s": "Vinello（德国网店）",
+   "u": "https://www.vinello.eu/varietals-cabernet-sauvignon-nederburg",
+   "k": "标 2024/2025"
+  },
+  "text": {
+   "one": "南非两百多年的老庄子出的七欧多赤霞珠，黑莓味里透着薄荷凉，喝着顺口。",
+   "what": [
+    "尼德堡在南非名气大，酒从便宜到贵一大串。这瓶在下面那头，葡萄从西开普各处收来，单用赤霞珠，进小橡木桶。",
+    "每升留了 8 克多糖，比一般干红多。尝不出明显的甜，只觉得滑，不刮舌头。"
+   ],
+   "money": [
+    "德国网店标 7.58 欧，同系列的西拉、梅洛也是这个价。往上一档叫 Manor House，9.98 欧。英国 Waitrose 卖 11 镑的 Double Barrel 是混酿。"
+   ],
+   "now": [
+    "2025 年份拧开就能喝，2026 到 2029 年都在状态里，到 2030 年该收尾了。它是买来就喝的酒，别专门给它腾地方存。"
+   ],
+   "get": "欧洲网店有，有时断货。认准 1791 和 Cabernet Sauvignon。",
+   "nose": "黑莓、黑加仑，跟着一股桉树叶和薄荷的凉气，再是巧克力。",
+   "mouth": "果味浓，带一点点甜，涩来一下就退。",
+   "end": "不长不短，香草和酸樱桃。",
+   "cmp": "红魔鬼赤霞珠带点青椒，它没有，换成了薄荷。涩和酸打平，它厚半格，酒劲也多半格。",
+   "land": [
+    "西开普是南非很大的一个产区名，斯泰伦博斯、帕尔、黑地全在里头。标上写它，葡萄就可以从好几处收，所以价钱压得下来。"
+   ],
+   "food": [
+    [
+     "黑椒牛排",
+     "薄荷凉气碰上黑胡椒，一凉一辣。"
+    ],
+    [
+     "红烧排骨",
+     "排骨带糖色，酒也有一丝甜，不会显酸。"
+    ],
+    [
+     "汉堡",
+     "肉饼、芝士都咸，喝口黑莓味的酒，嘴里就不咸了。"
+    ],
+    [
+     "白灼虾（别配）",
+     "虾太淡，木桶味一压，只剩腥。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-kleine-zalze-cabernet",
+     "也是南非的，更干，有铅笔芯味"
+    ],
+    [
+     "w-casillero-cabernet",
+     "智利的，轻半格，国内好找"
+    ],
+    [
+     "w-kwv-cathedral-cellar-cabernet",
+     "更厚更涩，贵一些"
+    ]
+   ],
+   "label": [
+    [
+     "Nederburg",
+     "庄园名，取自当年一位荷兰官员的姓"
+    ],
+    [
+     "1791",
+     "拿到这块地的年份"
+    ],
+    [
+     "Cabernet Sauvignon",
+     "赤霞珠，葡萄名"
+    ],
+    [
+     "The Manor House",
+     "庄园大宅，高一档的系列"
+    ]
+   ],
+   "story": [
+    "1791 年，菲利普斯·沃尔法特从荷兰东印度公司手里拿到一块农场，用当时管开普的官员尼德堡的姓给它起了名。",
+    "1975 年，庄园草坪上办了头一场葡萄酒拍卖，一办就是几十年。撑起拍卖的是酿酒师君特·布罗泽尔酿的几款限量酒。如今这牌子在一家啤酒商手里。"
+   ],
+   "src": [
+    [
+     "Vinello：这款酒",
+     "https://www.vinello.eu/varietals-cabernet-sauvignon-nederburg"
+    ],
+    [
+     "Vinello：尼德堡各款",
+     "https://www.vinello.eu/nederburg"
+    ],
+    [
+     "Winemag（南非）：尼德堡的来历",
+     "https://winemag.co.za/wine/opinion/melvyn-minnaar-the-defeat-of-nederburg/"
+    ],
+    [
+     "Trolley：Double Barrel",
+     "https://trolley.co.uk/product/nederburg-double-barrel-reserve-red-blend/KHR663"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Vinello 7.58 欧，750 毫升，含税，年份可选 2024 或 2025；页面标题写 1791 Cabernet Sauvignon，可能缺货",
+    "https://www.vinello.eu/varietals-cabernet-sauvignon-nederburg"
+   ],
+   [
+    "酒精度 13.5；残糖 8.4 克每升，酸 5.6 克每升；225 升小桶；Stelvin 螺旋盖；产区西开普",
+    "https://www.vinello.eu/varietals-cabernet-sauvignon-nederburg"
+   ],
+   [
+    "黑莓、黑加仑、酸樱桃、桉树、薄荷、巧克力、香草；余味中等",
+    "https://www.vinello.eu/varietals-cabernet-sauvignon-nederburg"
+   ],
+   [
+    "同系列皮诺塔吉、西拉、梅洛都是 7.58 欧，Manor House 赤霞珠 9.98 欧",
+    "https://www.vinello.eu/nederburg"
+   ],
+   [
+    "Double Barrel Reserve 红混酿，Waitrose 11 镑",
+    "https://trolley.co.uk/product/nederburg-double-barrel-reserve-red-blend/KHR663"
+   ],
+   [
+    "1791 年 Philippus Bernardus Wolvaart 得地，以 Cornelis Nederburgh 命名；1975 年头一场拍卖；Günter Brözel；现由啤酒商掌管",
+    "https://winemag.co.za/wine/opinion/melvyn-minnaar-the-defeat-of-nederburg/"
+   ],
+   [
+    "y0 是估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-goats-do-roam-red",
+  "seq": null,
+  "zh": "山羊漫步 红",
+  "short": "山羊漫步",
+  "aka": [
+   "羊群漫步",
+   "山羊罗姆",
+   "Goats do Roam"
+  ],
+  "name": "Goats do Roam Red",
+  "maker": "Fairview",
+  "mz": "锦绣酒庄",
+  "reg": "za-coastal",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "西拉",
+   "歌海娜",
+   "神索",
+   "慕合怀特"
+  ],
+  "abv": "13.5–14.5",
+  "lev": [
+   3.5,
+   2.5,
+   3,
+   3.5
+  ],
+  "kw": [
+   "红李子",
+   "红莓果",
+   "干草药",
+   "黑胡椒"
+  ],
+  "depth": 3.5,
+  "shape": "rhone",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2025,
+  "y0": 2018,
+  "y1": 2025,
+  "type": "za-basic",
+  "now": {
+   "p": 85,
+   "c": "ZAR",
+   "v": 2025,
+   "d": "2026-12-25",
+   "s": "酒庄官网网店（南非）",
+   "u": "https://fairviewmarketplace.co.za/product/goats-do-roam-red"
+  },
+  "ps": [
+   {
+    "p": 60.83,
+    "c": "ZAR",
+    "v": 2025,
+    "d": "2026-12-25",
+    "s": "酒庄官网网店（南非）",
+    "u": "https://fairviewmarketplace.co.za/category/goats-do-roam",
+    "k": "整箱促销折单瓶"
+   }
+  ],
+  "text": {
+   "one": "把法国“罗讷丘”念歪了当名字的南非红，西拉打头，软和，带胡椒味。",
+   "what": [
+    "锦绣酒庄养羊，也做羊奶酪，酒名直译是“山羊真的到处逛”。用英文快念一遍，听着就像 Côtes du Rhône，也就是法国的罗讷丘。",
+    "葡萄也照罗讷那套来：西拉最多，掺歌海娜、神索、慕合怀特。一部分在钢罐里养，一部分进用过的旧桶。"
+   ],
+   "money": [
+    "酒庄自己的网店卖 85 兰特一瓶，六瓶一箱正打折，365 兰特，摊下来一瓶才 60 出头。同庄的普里莫皮诺塔吉要 580，一瓶抵得上六七瓶山羊。"
+   ],
+   "now": [
+    "2025 年份买回家当天就能开，2026 到 2029 年喝都合适，2031 年前喝光。旧桶没给它多少木头味，喝的就是红果子和胡椒。"
+   ],
+   "get": "酒庄网店论瓶论箱都卖，还有 3 升盒装。想搜就打全称 Goats do Roam。",
+   "nose": "红李子、红莓果，再来一把晒干的草药，后头有胡椒。",
+   "mouth": "滑，果味在前，涩是软的，胡椒在舌尖上点一下。",
+   "end": "清爽，微微有点辣。",
+   "cmp": "它学的就是吉佳乐世家那一路。两瓶一样厚、一样酸，它涩少半格，酒劲小半格，果子偏红。",
+   "land": [
+    "标上写的沿海区是一大片，斯泰伦博斯、帕尔、黑地都算，葡萄能换着地方挑。罗讷那几样葡萄都爱晒太阳，歌海娜和神索还耐旱，在南非种得惯。"
+   ],
+   "food": [
+    [
+     "烤羊肉串",
+     "酒庄就推荐配火烤的肉，孜然和胡椒也投缘。"
+    ],
+    [
+     "羊蝎子",
+     "慢炖的羊肉软烂，配涩轻的酒不抢味。"
+    ],
+    [
+     "山羊奶酪",
+     "这庄子又养羊又酿酒，照着自家的吃。"
+    ],
+    [
+     "酸菜鱼（别配）",
+     "酸汤加花椒，酒里的胡椒会变得呛人。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-guigal-cotes-du-rhone",
+     "被它开玩笑的正主，更涩，酒劲更大"
+    ],
+    [
+     "w-the-wolftrap",
+     "也是南非的混酿，轻半格，带花香"
+    ],
+    [
+     "w-porcupine-ridge-syrah",
+     "单用西拉，胡椒味更清楚"
+    ]
+   ],
+   "label": [
+    [
+     "Goats do Roam",
+     "山羊到处逛，谐音法国的 Côtes du Rhône"
+    ],
+    [
+     "Coastal Region",
+     "沿海区，南非的大产区名"
+    ],
+    [
+     "Goat-Roti",
+     "同一个玩笑的另一款，谐音罗第丘"
+    ],
+    [
+     "Sweet Red",
+     "甜红，是另外一瓶，别拿错"
+    ]
+   ],
+   "story": [
+    "1937 年，查尔斯·巴克买下锦绣庄园。1980 年，儿子西里尔养起一群奶山羊。孙子也叫查尔斯，拿羊开起了酒名的玩笑。",
+    "法国管产区名的机构 INAO 不乐意，说这名字跟罗讷丘太像，出来抗议。查尔斯说自家羊本来就到处逛，还把一群山羊赶到法国大使馆外头。2004 年英国《Decanter》报道这事，标题说山羊照逛不误。"
+   ],
+   "myth": [
+    [
+     "有人说这名字跟法国打过官司。",
+     "有据可查的是法国那边抗议过，没见哪家法院判过。酒名到今天也没改。"
+    ]
+   ],
+   "src": [
+    [
+     "锦绣网店：这款酒",
+     "https://fairviewmarketplace.co.za/product/goats-do-roam-red"
+    ],
+    [
+     "锦绣网店：山羊系列",
+     "https://fairviewmarketplace.co.za/category/goats-do-roam"
+    ],
+    [
+     "锦绣官网：巴克家",
+     "https://www.fairview.co.za/back-family/"
+    ],
+    [
+     "维基百科：Goats do Roam",
+     "https://en.wikipedia.org/wiki/Goats_do_Roam"
+    ],
+    [
+     "锦绣网店：普里莫",
+     "https://fairviewmarketplace.co.za/product/fairview-primo-pinotage"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "酒庄网店 2025 年份 85 兰特一瓶",
+    "https://fairviewmarketplace.co.za/product/goats-do-roam-red"
+   ],
+   [
+    "六瓶一箱 365 兰特，原价 510，折一瓶 60.83；还有甜红、Goat-Roti",
+    "https://fairviewmarketplace.co.za/category/goats-do-roam"
+   ],
+   [
+    "西拉为主，配歌海娜、神索、慕合怀特，没写比例；钢罐加旧橡木桶；沿海区",
+    "https://fairviewmarketplace.co.za/product/goats-do-roam-red"
+   ],
+   [
+    "红莓果、红李子、干草药、胡椒和辛香，顺滑，涩软，收尾清爽；配火烤肉、慢炖羊肉、奶酪",
+    "https://fairviewmarketplace.co.za/product/goats-do-roam-red"
+   ],
+   [
+    "INAO 因名字太像 Côtes du Rhône 抗议，Charles Back 在法国大使馆外放了一群羊；页面没提官司，参考文献里有 Decanter 2004 年 2 月 17 日的报道",
+    "https://en.wikipedia.org/wiki/Goats_do_Roam"
+   ],
+   [
+    "1937 年 Charles Back I 买庄园，1978 年 Charles Back II 回来干活，1980 年 Cyril Back 养奶山羊",
+    "https://www.fairview.co.za/back-family/"
+   ],
+   [
+    "普里莫皮诺塔吉 580 兰特，2024 年份",
+    "https://fairviewmarketplace.co.za/product/fairview-primo-pinotage"
+   ],
+   [
+    "酒精度是估的，网店没写；y0 是估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-spier-signature-merlot",
+  "seq": null,
+  "zh": "斯皮尔 签名系列 梅洛",
+  "short": "斯皮尔 梅洛",
+  "aka": [
+   "施皮尔",
+   "斯比尔",
+   "Spier"
+  ],
+  "name": "Spier Signature Merlot",
+  "maker": "Spier",
+  "mz": "斯皮尔酒庄",
+  "reg": "za-westerncape",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "梅洛"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "单一葡萄",
+  "abv": "13.5–14.5",
+  "lev": [
+   3,
+   2.5,
+   3,
+   3
+  ],
+  "kw": [
+   "李子",
+   "黑樱桃",
+   "巧克力",
+   "香草"
+  ],
+  "depth": 3.5,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2018,
+  "y1": 2024,
+  "type": "za-basic",
+  "now": {
+   "p": 14.99,
+   "c": "CAD",
+   "d": "2026-09",
+   "s": "加拿大 BC 省专卖",
+   "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+   "tx": 0,
+   "k": "没标年份"
+  },
+  "text": {
+   "one": "南非老庄园出的便宜梅洛，熟李子味，软，十来块加元，开了就能喝。",
+   "what": [
+    "斯皮尔在斯泰伦博斯，庄园里有酒店，有画廊，酒只是一部分。签名系列是超市里就能买着的那种，梅洛、皮诺塔吉、赤霞珠、西拉各有一瓶。"
+   ],
+   "money": [
+    "加拿大 BC 省 14.99 加元，同庄的 Seaward 赤霞珠要 23.99。英国 Sainsbury’s 有瓶 10 镑的斯皮尔梅洛，标上写 Art Collection，是另一个系列。"
+   ],
+   "now": [
+    "现在卖的 2024 年份正是好喝的时候，这个劲头能到 2028 年，再多撑一年就到头了。梅洛本来就软，用不着放着等它变软。"
+   ],
+   "get": "BC 省有，酒庄说南非的超市和网上都卖。国内碰到的先看是哪个系列。",
+   "nose": "李子、黑樱桃，还有一点巧克力。",
+   "mouth": "软，不扎嘴，满口熟果子，涩轻轻带过。",
+   "end": "香草和李子，咽下去就差不多散了。",
+   "cmp": "红魔鬼赤霞珠有青椒和咖啡味，它换成李子和巧克力。一样厚、一样酸，涩少半格，酒劲多半格。",
+   "land": [
+    "南非人爱把梅洛种在凉快些的坡上，这葡萄怕干，热过头果子会蔫。2008 年全国种了 6600 多公顷，红葡萄里排第三。"
+   ],
+   "food": [
+    [
+     "糖醋里脊",
+     "外皮酸甜，这酒喝着像再添了一勺李子酱。"
+    ],
+    [
+     "土豆炖鸡",
+     "家常炖菜不重，涩轻的酒陪着正好。"
+    ],
+    [
+     "茄汁意面",
+     "番茄的酸和它的酸差不多高，不打架。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-casillero-merlot",
+     "智利的，涩更少，带太妃糖味"
+    ],
+    [
+     "w-montes-classic-merlot",
+     "智利的，更厚，酸少半格"
+    ],
+    [
+     "w-kwv-cafe-culture-pinotage",
+     "也是南非的，咖啡味冲得多"
+    ]
+   ],
+   "label": [
+    [
+     "Spier",
+     "庄园名"
+    ],
+    [
+     "Signature",
+     "签名系列"
+    ],
+    [
+     "Merlot",
+     "梅洛，葡萄名"
+    ],
+    [
+     "Seaward",
+     "同庄贵一档的系列，看见它就不是这瓶"
+    ]
+   ],
+   "story": [
+    "1692 年庄园就在了，南非还在酿酒的庄子里，这么老的没几家。1993 年，恩托芬家买下来，往后三十多年忙着养地：把土养肥，沿河种回本地的野花野草。2025 年 3 月，酒店和画廊翻修了一年，重新开门。"
+   ],
+   "src": [
+    [
+     "斯皮尔官网：来历",
+     "https://www.spier.co.za/our-story/"
+    ],
+    [
+     "斯皮尔官网",
+     "https://www.spier.co.za/"
+    ],
+    [
+     "斯皮尔官网：酒款",
+     "https://www.spier.co.za/wine"
+    ],
+    [
+     "维基百科：梅洛",
+     "https://en.wikipedia.org/wiki/Merlot"
+    ],
+    [
+     "加拿大 BC 省价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "BC 省价目 14.99 加元，750 毫升，没标年份；同表 Seaward 赤霞珠 23.99",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "签名系列红的有西拉、赤霞珠、皮诺塔吉、梅洛；梅洛现在是 2024 年份",
+    "https://www.spier.co.za/wine"
+   ],
+   [
+    "Sainsbury’s 卖 Spier Art Collection Merlot，10 镑，75 厘升",
+    "https://trolley.co.uk/product/spier-art-collection-merlot-red-wine/VYO516"
+   ],
+   [
+    "1692 年建庄；1993 年 Enthoven 家买下",
+    "https://www.spier.co.za/our-story/"
+   ],
+   [
+    "三十多年生态修复，沿 Eerste 河种 fynbos",
+    "https://www.spier.co.za/"
+   ],
+   [
+    "酒店和画廊翻修一年，2025 年 3 月重开；在斯泰伦博斯",
+    "https://en.wikipedia.org/wiki/Spier_Wine_Farm"
+   ],
+   [
+    "南非梅洛 2008 年约 6614 公顷，第三大红葡萄，多种在凉快地块，常带巧克力味",
+    "https://en.wikipedia.org/wiki/Merlot"
+   ],
+   [
+    "味道按同类写的，酒庄的口味说明只有 PDF，没打开",
+    ""
+   ],
+   [
+    "签名系列在庄园、零售店、超市和网上都卖",
+    "https://www.spier.co.za/wine/signature"
+   ],
+   [
+    "酒精度是估的，BC 省价目写 13.5；产区照西开普写，酒标没核到；y0 是估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-mulderbosch-faithful-hound",
+  "seq": null,
+  "zh": "穆尔德博斯 忠犬",
+  "short": "忠犬",
+  "aka": [
+   "穆德博世",
+   "忠诚猎犬",
+   "Faithful Hound"
+  ],
+  "name": "Mulderbosch Faithful Hound",
+  "maker": "Mulderbosch",
+  "mz": "穆尔德博斯酒庄",
+  "reg": "za-stellenbosch",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "品丽珠",
+   "梅洛",
+   "赤霞珠",
+   "小维多",
+   "马尔贝克"
+  ],
+  "pct": [
+   44,
+   26,
+   15,
+   11,
+   4
+  ],
+  "pctv": "2023 年份",
+  "abv": "13.5",
+  "lev": [
+   4,
+   3,
+   3.5,
+   3
+  ],
+  "kw": [
+   "覆盆子",
+   "紫罗兰",
+   "月桂叶",
+   "铅笔芯"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2015,
+  "y1": 2023,
+  "type": "za",
+  "now": {
+   "p": 185,
+   "c": "ZAR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "酒庄官网网店（南非）",
+   "u": "https://mulderbosch.co.za/product/mulderbosch-faithful-hound/",
+   "k": "整箱折单瓶"
+  },
+  "text": {
+   "one": "南非人照波尔多的老法子，把五种葡萄兑到一块儿，品丽珠当家，名叫“忠犬”。",
+   "what": [
+    "这瓶用的五种葡萄全是波尔多的老面孔，比例却反着来：波尔多常拿赤霞珠或梅洛打头，它让品丽珠占了 44%。"
+   ],
+   "money": [
+    "酒庄网店论箱卖，六瓶 1110 兰特，摊下来一瓶 185。在南非比平价的“山羊漫步”贵一倍多，离那些名庄又差得远，算中间的价。"
+   ],
+   "now": [
+    "2023 年份能喝了，可还没到最舒服的时候。2027 到 2029 年涩会软下来，最晚 2032 年。急着开就早点倒出来透透气。"
+   ],
+   "get": "酒庄网店只送南非国内，别国得找代理。白葡萄酒也有叫忠犬的，下单看颜色。",
+   "nose": "野覆盆子、揉碎的紫罗兰、新鲜月桂叶，底下有泥土和铅笔芯味。",
+   "mouth": "汁水多，先是红果子，再是黑果子，涩细，酸爽口。",
+   "end": "果子味和木头味一块儿淡下去，留一点叶子香。",
+   "cmp": "蒙特斯欧法是稠的、烤过的味道，这瓶鲜得多：厚和涩一样，酸多半格，酒劲反而小半格，有花香。",
+   "land": [
+    "酒庄窝在斯泰伦博斯的一条山沟里。品丽珠比赤霞珠熟得早，晒得太狠会没了那股叶子香，凉一点的坡更合适。"
+   ],
+   "food": [
+    [
+     "迷迭香烤羊排",
+     "月桂叶对迷迭香，草木味是一路的。"
+    ],
+    [
+     "青椒肉丝",
+     "品丽珠自带一点叶子味，碰上青椒顺得很。"
+    ],
+    [
+     "卤牛腱",
+     "肉有嚼头，香料足，果酸能提一提。"
+    ],
+    [
+     "老豆腐炖肉",
+     "豆腐吸了肉汤，软乎乎的，正好垫着涩味。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-kanonkop-kadette",
+     "炮鸣之地的混酿，薄半格，带烟熏味"
+    ],
+    [
+     "w-rupert-rothschild-classique",
+     "也是波尔多路子，薄半格，酸少"
+    ],
+    [
+     "w-montes-alpha-cabernet",
+     "智利的，咖啡烟草味，国内好买"
+    ]
+   ],
+   "label": [
+    [
+     "Faithful Hound",
+     "忠心的猎狗"
+    ],
+    [
+     "Mulderbosch",
+     "酒庄名"
+    ],
+    [
+     "Stellenbosch",
+     "斯泰伦博斯，南非的名产区"
+    ],
+    [
+     "Cabernet Franc",
+     "品丽珠，这一瓶里最多的葡萄"
+    ]
+   ],
+   "story": [
+    "1989 年，医生拉里·雅各布斯和酿酒师迈克·多布罗维奇办起穆尔德博斯，1992 年出了头一批酒。2018 年底，旧金山一家公司牵头，把庄子买了下来。2020 年起，酿酒换成了亨利·科策。",
+    "忠犬也有白的：2015 年，2013 年份的白忠犬在南非一场比赛里拿了头名，奖品是一只新橡木桶。"
+   ],
+   "src": [
+    [
+     "穆尔德博斯官网：忠犬",
+     "https://mulderbosch.co.za/product/mulderbosch-faithful-hound/"
+    ],
+    [
+     "穆尔德博斯官网：酒款",
+     "https://mulderbosch.co.za/wines/"
+    ],
+    [
+     "穆尔德博斯官网：来历",
+     "https://mulderbosch.co.za/about/"
+    ],
+    [
+     "穆尔德博斯官网：买酒",
+     "https://mulderbosch.co.za/buy-online/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2023 年份六瓶一箱 1110 兰特含税，折一瓶 185",
+    "https://mulderbosch.co.za/buy-online/"
+   ],
+   [
+    "品丽珠 44%、梅洛 26%、赤霞珠 15%、小维多 11%、马尔贝克 4%；酒精度 13.5",
+    "https://mulderbosch.co.za/product/mulderbosch-faithful-hound/"
+   ],
+   [
+    "野覆盆子、紫罗兰、月桂叶、泥土、石墨；多汁，涩细，酸清爽",
+    "https://mulderbosch.co.za/wines/"
+   ],
+   [
+    "1989 年 Larry Jacobs 和 Mike Dobrovic 创办，头一个年份 1992 年",
+    "https://mulderbosch.co.za/about/"
+   ],
+   [
+    "Larry Jacobs 是医生；2018 年底被旧金山 Third Leaf Partners 牵头的投资人买下；2020 年 Henry Kotze 接任；2015 年白混酿比赛 Faithful Hound 2013 得头名，奖一只 225 升橡木桶",
+    "https://winemag.co.za/?s=mulderbosch"
+   ],
+   [
+    "酒庄在 Stellenbosch Kloof",
+    "https://mulderbosch.co.za/"
+   ],
+   [
+    "产区照斯泰伦博斯写，酒标没核到；狗的来历官网没写，没查到",
+    ""
+   ],
+   [
+    "y0 是估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-cricova-rara-neagra",
+  "seq": null,
+  "zh": "克里科瓦 地下城 黑巴贝斯卡",
+  "short": "克里科瓦地下城",
+  "aka": [
+   "克利科瓦",
+   "稀有黑",
+   "Rara Neagra"
+  ],
+  "name": "Cricova Orașul Subteran Rară Neagră",
+  "maker": "Cricova",
+  "mz": "克里科瓦酒厂",
+  "reg": "md-valul",
+  "cls": "",
+  "rk": [],
+  "tier": "常见",
+  "gr": [
+   "黑巴贝斯卡"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "单一葡萄",
+  "abv": "12.5",
+  "lev": [
+   2.5,
+   2.5,
+   3.5,
+   2
+  ],
+  "kw": [
+   "酸樱桃",
+   "红莓果",
+   "香草",
+   "松露"
+  ],
+  "depth": 2.5,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2018,
+  "y1": 2023,
+  "type": "light",
+  "now": {
+   "p": 109.99,
+   "c": "MDL",
+   "d": "2026-12-25",
+   "s": "酒厂官网（摩尔多瓦）",
+   "u": "https://cricova.md/ro/product-category/orasul-subteran/",
+   "k": "没标年份"
+  },
+  "text": {
+   "one": "酒窖是 120 公里长的地道，摩尔多瓦的轻口红酒，酸酸的樱桃味。",
+   "what": [
+    "克里科瓦是摩尔多瓦的老酒厂，这个系列叫“地下城”，说的就是自家那座酒窖。",
+    "用的葡萄在摩尔多瓦叫 Rară Neagră，大名是黑巴贝斯卡，意思差不多是“老太太的黑葡萄”。这瓶只用它一样，做成干红。"
+   ],
+   "money": [
+    "酒厂官网标 109.99 摩尔多瓦列伊一瓶。同系列另一款用黑姑娘的，一样价。它家的赤霞珠要高一档，原价 136.99，眼下打折，也落到 109.99。"
+   ],
+   "now": [
+    "2022 年份眼下正合适，2027 年起果子味会一点点淡下去，到 2028 年就该见底了。冰到十四五度，比放在屋里直接喝要精神。"
+   ],
+   "get": "酒厂官网有。这家更出名的是气泡酒，买红的认准 Rară Neagră。",
+   "nose": "树林里的红莓果，带香草，酒厂还写了松露。",
+   "mouth": "顺，滑，酸先冒头，涩有一点，不扎嘴。",
+   "end": "酸樱桃味，留得不久。",
+   "cmp": "喜欢路易亚都那种轻酸口的，可以试它：酸一样，它厚半格，涩多半格，酒劲小半格，颜色也深不了多少。",
+   "land": [
+    "图拉真墙是摩尔多瓦南边的产区。黑巴贝斯卡酸重、颜色不深，酿出来多半是轻的。它 14 世纪就有记载，18 世纪摩尔多瓦名庄普卡里的酒靠它出的名，全世界种得最多的地方是罗马尼亚。"
+   ],
+   "food": [
+    [
+     "红烧兔肉",
+     "酒厂推荐烤兔肉，红烧的一样，肉瘦怕涩，它涩得轻。"
+    ],
+    [
+     "冷切酱肉拼盘",
+     "咸肉片配轻酸的红，一口一口吃不累。"
+    ],
+    [
+     "番茄鸡蛋面",
+     "番茄酸，酒也酸，汤面吃完嘴里清爽。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-radacini-feteasca-neagra",
+     "也是摩尔多瓦的，厚一格，黑李子味"
+    ],
+    [
+     "w-jadot-bourgogne",
+     "轻酸的老样板，国内好买"
+    ],
+    [
+     "w-purcari-negru",
+     "同国名庄，厚得多，也贵得多"
+    ]
+   ],
+   "label": [
+    [
+     "Orașul Subteran",
+     "地下城，系列名"
+    ],
+    [
+     "Rară Neagră",
+     "葡萄名，字面是“稀有的黑”"
+    ],
+    [
+     "Valul lui Traian",
+     "图拉真墙，葡萄的产地"
+    ],
+    [
+     "Vin sec roșu",
+     "干红"
+    ]
+   ],
+   "story": [
+    "从 15 世纪起，人们在这儿挖石灰岩去盖基希讷乌，挖出一大片坑道。1950 年代，坑道改成了酒库，酒厂说最深的地方有 60 米，路名就用酒名来起。窖里存着大约 130 万瓶，有 1902 年的，也有二战缴来的戈林的藏酒。",
+    "有个传说：1966 年，宇航员加加林进了酒窖，两天后才让人搀着出来。"
+   ],
+   "src": [
+    [
+     "克里科瓦官网：地下城系列",
+     "https://cricova.md/ro/product-category/orasul-subteran/"
+    ],
+    [
+     "克里科瓦官网：Prestige 系列",
+     "https://cricova.md/ro/product-category/prestige/"
+    ],
+    [
+     "维基百科：克里科瓦",
+     "https://en.wikipedia.org/wiki/Cricova_(winery)"
+    ],
+    [
+     "维基百科：黑巴贝斯卡",
+     "https://en.wikipedia.org/wiki/B%C4%83beasc%C4%83_neagr%C4%83"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "官网 Rară Neagră 109.99 列伊，同系列 Fetească Neagră 也是 109.99；页面没写瓶子大小",
+    "https://cricova.md/ro/product-category/orasul-subteran/"
+   ],
+   [
+    "酒精度 12.5；葡萄来自 Valul lui Traian；香草、松露、林果；顺滑，涩适中；配烤兔肉、拼盘肉；12–15 度喝",
+    "https://cricova.md/ro/product-category/orasul-subteran/"
+   ],
+   [
+    "Prestige 赤霞珠 109.99 列伊，原价 136.99",
+    "https://cricova.md/ro/product-category/prestige/"
+   ],
+   [
+    "坑道约 120 公里，最深约 100 米（官网写 60 米）；15 世纪起挖石灰岩；1950 年代改酒库；约 130 万瓶；加加林的传说；没提能开汽车",
+    "https://en.wikipedia.org/wiki/Cricova_(winery)"
+   ],
+   [
+    "Rară neagră 是黑巴贝斯卡的别名，名字大意是“老太太的黑”；14 世纪有记载；普卡里 18 世纪因它出名；罗马尼亚种得最多；轻，酸樱桃",
+    "https://en.wikipedia.org/wiki/B%C4%83beasc%C4%83_neagr%C4%83"
+   ],
+   [
+    "年份是估的：官网没标，只有图片文件名里有 2022；y0、y1 也是估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-marani-saperavi-cabernet",
+  "seq": null,
+  "zh": "玛拉尼 萨别拉维赤霞珠",
+  "short": "玛拉尼 混酿",
+  "aka": [
+   "马拉尼",
+   "特拉维酒窖",
+   "Telavi Wine Cellar"
+  ],
+  "name": "Marani Saperavi-Cabernet",
+  "maker": "Telavi Wine Cellar",
+  "mz": "特拉维酒窖",
+  "reg": "ge-kakheti",
+  "cls": "",
+  "rk": [],
+  "tier": "常见",
+  "gr": [
+   "萨别拉维",
+   "赤霞珠"
+  ],
+  "pct": [
+   50,
+   50
+  ],
+  "pctv": "酒厂写的配比",
+  "abv": "13",
+  "lev": [
+   3.5,
+   3,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "黑莓",
+   "桑葚",
+   "黑加仑",
+   "甜香料"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2017,
+  "y1": 2024,
+  "type": "georgia",
+  "text": {
+   "one": "格鲁吉亚的本地葡萄和法国赤霞珠对半兑，酸归酸，黑果子味很足。",
+   "what": [
+    "玛拉尼是牌子名，后头的酒厂叫特拉维酒窖，在格鲁吉亚东边的卡赫季。一半是当地的萨别拉维，一半是赤霞珠，都来自酒厂自己的孔多利葡萄园。做成干的，不甜。"
+   ],
+   "money": [
+    "同一个牌子底下酒多，看标上的葡萄名就分得开。只写 Saperavi 的是单用萨别拉维，写 Kindzmarauli 的是半甜的，那些酒的价安不到这瓶头上。"
+   ],
+   "now": [
+    "这酒喝的是新鲜。2024 年份眼下已经能开，2028 到 2030 年黑果子味和酸凑得正好，过了 2033 年就别指望了。再老的年份，果子味会先淡下去。"
+   ],
+   "get": "这牌子有几十款，干的甜的都有，要对准 Saperavi-Cabernet。",
+   "nose": "黑莓、桑葚，赤霞珠那一半带来黑加仑，后头有点甜香料。",
+   "mouth": "颜色深得染舌头，酸挺直接，涩中等，果子撑得满。",
+   "end": "黑果子的酸味留着，像刚吃完一把桑葚。",
+   "cmp": "瑞格尔侯爵珍藏有一股木桶的香草味，这瓶没有，全是黑果子。厚、涩、酸都一样，酒劲小了一格半。",
+   "land": [
+    "孔多利葡萄园有 300 多公顷，在阿拉扎尼河右岸，海拔 350 到 450 米。土是河水冲来的，混着很多碎石，底下是石灰岩。"
+   ],
+   "food": [
+    [
+     "羊肉饺子",
+     "羊肉带膻，黑果子的酸能盖一盖。"
+    ],
+    [
+     "锅包肉",
+     "外酥里嫩带醋香，它的酸接得上。"
+    ],
+    [
+     "腊肉炒蒜薹",
+     "咸香油亮，黑果子味解腻。"
+    ],
+    [
+     "核桃鸡丁",
+     "核桃的油香跟涩味抵一抵，两头都顺。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-teliani-saperavi",
+     "单用萨别拉维，更厚，带烟熏"
+    ],
+    [
+     "w-teliani-kindzmarauli",
+     "也是卡赫季的，半甜，涩少"
+    ],
+    [
+     "w-mukhrani-saperavi",
+     "更厚，更酸也更涩"
+    ]
+   ],
+   "label": [
+    [
+     "Marani",
+     "玛拉尼，牌子名"
+    ],
+    [
+     "Saperavi",
+     "萨别拉维，格鲁吉亚的红葡萄"
+    ],
+    [
+     "Dry",
+     "干的，不甜"
+    ],
+    [
+     "Kondoli Vineyards",
+     "孔多利葡萄园，葡萄从这儿来"
+    ],
+    [
+     "Kindzmarauli",
+     "同牌子的半甜红，跟这瓶是两回事"
+    ]
+   ],
+   "story": [
+    "特拉维酒窖 1915 年建在特拉维城边上。葡萄园的名声比酒厂早得多：1745 年，格鲁吉亚史学家瓦胡什蒂写《格鲁吉亚的生活》，就提过孔多利出好酒。"
+   ],
+   "src": [
+    [
+     "玛拉尼官网：这款酒",
+     "https://www.marani.ge/our-wines/marani-saperavi-cabernet"
+    ],
+    [
+     "玛拉尼官网：葡萄园",
+     "https://www.marani.ge/vineyards"
+    ],
+    [
+     "玛拉尼官网：来历",
+     "https://www.marani.ge/history"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "萨别拉维 50%、赤霞珠 50%，酒精度 13，干型，原料来自 Kondoli",
+    "https://www.marani.ge/our-wines/marani-saperavi-cabernet"
+   ],
+   [
+    "Kondoli 300 多公顷，海拔 350–450 米，阿拉扎尼河右岸，冲积土多碎石，下面石灰岩；1745 年 Vakhushti 书里提过",
+    "https://www.marani.ge/vineyards"
+   ],
+   [
+    "1915 年建在特拉维城边",
+    "https://www.marani.ge/history"
+   ],
+   [
+    "味道按同类写的，官网那页没写口味",
+    ""
+   ],
+   [
+    "y0、y1 是估的",
+    ""
+   ],
+   [
+    "现价没查到；没有哪家标出在卖的年份，2024 年份是估的",
+    "估的"
+   ]
+  ]
+ },
+ {
+  "id": "w-kavaklidere-selection",
+  "seq": null,
+  "zh": "卡瓦克勒代雷 精选 红",
+  "short": "卡瓦克精选",
+  "aka": [
+   "卡瓦克利德雷",
+   "塞莱克雄",
+   "Kavaklidere Selection"
+  ],
+  "name": "Kavaklıdere Selection Öküzgözü-Boğazkere",
+  "maker": "Kavaklıdere",
+  "mz": "卡瓦克勒代雷酒厂",
+  "reg": "tr",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "奥古斯阁主",
+   "宝佳斯科"
+  ],
+  "abv": "13–14",
+  "lev": [
+   4,
+   3.5,
+   3.5,
+   3
+  ],
+  "kw": [
+   "黑桑葚",
+   "酸樱桃",
+   "无花果",
+   "香料",
+   "皮革"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2014,
+  "y1": 2022,
+  "type": "levant",
+  "now": {
+   "p": 1537,
+   "c": "TRY",
+   "d": "2026-12-25",
+   "s": "零售价（土耳其 Haber Gazetesi 报道）",
+   "u": "https://www.habergazetesi.com.tr/sarap-fiyatlari",
+   "k": "2026 年 10 月报道价"
+  },
+  "text": {
+   "one": "“牛眼”配“烧喉咙”，两种土耳其东部葡萄兑成的一瓶，酸和涩都给得足。",
+   "what": [
+    "两样葡萄的名字都有意思：奥古斯阁主是“牛眼”，果粒又大又圆；宝佳斯科是“烧喉咙”，说的是它涩。前头那个出果味和酸，后头那个出涩和颜色，土耳其人老爱拿它俩搭。",
+    "精选是这家厂的老系列，红的这瓶兑的就是这一对，酒标上把两样葡萄的名字都写出来了。"
+   ],
+   "money": [
+    "土耳其的报道列了一张单子，精选 750 毫升 1537 里拉，半升装 1120，大瓶 2750。同厂用单一葡萄的安西拉系列 654，日常的 Yakut 650，它贵出一倍多。"
+   ],
+   "now": [
+    "2022 年份开着喝不算错，只是宝佳斯科的涩还顶在前头。放到 2029 年往后，果子和涩才混得匀，能一直喝到 2038 年。"
+   ],
+   "get": "去土耳其旅行时带一瓶最省事。精选也有白的，标上写 Narince-Emir，别拿错。",
+   "nose": "黑桑葚、酸樱桃，慢慢出来无花果干、香料和一点皮子味。",
+   "mouth": "先酸后涩，满口黑果子，涩味扒在舌头上。",
+   "end": "香料味留得久，嘴里发干，想吃口肉。",
+   "cmp": "鲁芬诺公爵珍藏是酸冲在前头。这瓶酸少半格，涩一样，多厚了半格，酒劲小半格，黑果子味更重。",
+   "land": [
+    "牛眼多种在东边的埃拉泽，一千米上下的高原；烧喉咙长在再往东南的迪亚巴克尔，挨着底格里斯河。一个高而凉，一个热而干，所以一个酸、一个涩。"
+   ],
+   "food": [
+    [
+     "烤羊腿",
+     "羊油厚，涩味就没那么显了。"
+    ],
+    [
+     "红焖牛尾",
+     "胶多肉烂，酸能把那层腻劲化开。"
+    ],
+    [
+     "茄子肉末煲",
+     "土耳其菜里茄子配肉末是常见搭法。"
+    ],
+    [
+     "清炒时蔬（别配）",
+     "没油没肉，喝着又酸又涩。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-buzbag",
+     "也是这两样葡萄，便宜一大截，薄半格"
+    ],
+    [
+     "w-doluca-tugra-okuzgozu",
+     "只用牛眼，涩少，更酸"
+    ],
+    [
+     "w-kavaklidere-kalecik-karasi",
+     "同厂的，草莓味，轻一格"
+    ]
+   ],
+   "label": [
+    [
+     "Selection",
+     "精选，系列名"
+    ],
+    [
+     "Öküzgözü",
+     "奥古斯阁主，“牛眼”"
+    ],
+    [
+     "Boğazkere",
+     "宝佳斯科，“烧喉咙”"
+    ],
+    [
+     "Kavaklıdere",
+     "酒厂名，也是安卡拉一个区的名字"
+    ]
+   ],
+   "story": [
+    "1929 年，塞夫达和杰纳普·安德夫妇在安卡拉的卡瓦克勒代雷区办了厂，那时候沿街长着杨树，土耳其话里杨树就叫 kavak。1973 年，两口子的名字又用来办了一个音乐基金会。",
+    "1980 年代末，酒厂搬到阿克尤尔特。1988 年开始做精选，为的是庆祝建厂六十年。2008 年起，厂里请了波尔多的顾问团队帮忙。"
+   ],
+   "src": [
+    [
+     "卡瓦克勒代雷官网：来历",
+     "https://kavaklidere.com/tarihce/"
+    ],
+    [
+     "卡瓦克勒代雷官网：酒款",
+     "https://kavaklidere.com/urunler/"
+    ],
+    [
+     "Haber Gazetesi：土耳其酒价",
+     "https://www.habergazetesi.com.tr/sarap-fiyatlari"
+    ],
+    [
+     "维基百科：宝佳斯科",
+     "https://en.wikipedia.org/wiki/Bo%C4%9Fazkere"
+    ],
+    [
+     "维基百科：奥古斯阁主",
+     "https://en.wikipedia.org/wiki/%C3%96k%C3%BCzg%C3%B6z%C3%BC"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "精选 75 厘升 1537 里拉，50 厘升 1120，150 厘升 2750；白的精选是 Narince-Emir；Ancyra 单一葡萄 654；Yakut 650；文章 2026 年 10 月 12 日更新",
+    "https://www.habergazetesi.com.tr/sarap-fiyatlari"
+   ],
+   [
+    "官网现在摆的是 2022 年份",
+    "https://kavaklidere.com/urunler/"
+   ],
+   [
+    "1929 年 Sevda 和 Cenap And 创办；1930 年代区里多杨树；1973 年办音乐基金会；1988 年开始做 Selection，为建厂六十年；Akyurt 厂页面标题写 1988、正文写 1987；2008 年起请 Derenoncourt 顾问",
+    "https://kavaklidere.com/tarihce/"
+   ],
+   [
+    "Boğazkere 意思是烧喉咙，涩重，黑果、无花果、香料、皮革，主产迪亚巴克尔，常跟 Öküzgözü 混",
+    "https://en.wikipedia.org/wiki/Bo%C4%9Fazkere"
+   ],
+   [
+    "Öküzgözü 意思是牛眼，酸高，涩中等，黑桑葚、酸樱桃，主产埃拉泽，海拔约 1000–1200 米",
+    "https://en.wikipedia.org/wiki/%C3%96k%C3%BCzg%C3%B6z%C3%BC"
+   ],
+   [
+    "两样葡萄的比例没查到，按酒标上的先后排",
+    ""
+   ],
+   [
+    "酒精度是估的；味道按同类写的；y0 是估的",
+    ""
+   ],
+   [
+    "产区挂在土耳其这一级：葡萄来自东部两处，酒标上的产地没查到",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-massaya-gold-reserve",
+  "seq": null,
+  "zh": "马萨雅 金标珍藏",
+  "short": "马萨雅 金标",
+  "aka": [
+   "玛萨雅",
+   "马沙亚",
+   "Massaya Reserve"
+  ],
+  "name": "Massaya Gold Reserve",
+  "maker": "Massaya",
+  "mz": "马萨雅酒庄",
+  "reg": "lb-bekaa",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "赤霞珠",
+   "西拉",
+   "慕合怀特"
+  ],
+  "abv": "13.5–14.5",
+  "lev": [
+   4,
+   3.5,
+   3,
+   3.5
+  ],
+  "kw": [
+   "黑莓",
+   "丁香",
+   "烤面包",
+   "香料"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2021,
+  "y0": 2012,
+  "y1": 2022,
+  "type": "levant",
+  "text": {
+   "one": "黎巴嫩两兄弟跟两家法国名庄的人合伙酿的，三样葡萄，厚，带丁香和烤面包味。",
+   "what": [
+    "马萨雅在贝卡谷地的塔奈勒，离有罗马神庙的巴勒贝克 38 公里。金标是它家最重的一款红，赤霞珠、西拉、慕合怀特兑在一起，进法国橡木桶。"
+   ],
+   "money": [
+    "同庄的科隆比耶是趁年轻喝的日常酒，只想尝尝黎巴嫩什么味，买它就行。金标要等、要醒，当天买当天喝有点亏。"
+   ],
+   "now": [
+    "照 2021 年份算，今天开也行，只是还嫩。2028 到 2033 年丁香和果子味会合得更好，再放到 2037 年也还行。酒庄建议先倒进醒酒器，这话在头几年最管用。"
+   ],
+   "get": "黎巴嫩的超市和酒庄自己的店有，官网不标价。标上找 Gold Reserve。",
+   "nose": "烤面包、丁香，黑莓藏在后面。",
+   "mouth": "厚，满口都是，涩不扎嘴，香料味一层盖一层。",
+   "end": "丁香和木头味，走得慢。",
+   "cmp": "奔富 Bin 389 是椰子加黑巧克力，它换成丁香。涩、酸相同，薄半格，酒劲也小半格。",
+   "land": [
+    "贝卡谷地夹在黎巴嫩山和东边另一条山脉中间，谷底平均就有一千米高。雨雪都落在冬天，夏天又暖又干，葡萄熟得透。黎巴嫩的葡萄酒大半出自这条谷。"
+   ],
+   "food": [
+    [
+     "烤羊排",
+     "羊油一化，涩就收了，丁香味反倒出来。"
+    ],
+    [
+     "五香牛肉",
+     "卤料里就有丁香，跟酒里那味对上了。"
+    ],
+    [
+     "红烧狮子头",
+     "肥瘦相间，这点涩能把油兜住。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-vieux-telegraphe",
+     "合伙的法国那家自己的酒，更厚，酒劲大"
+    ],
+    [
+     "w-chateau-kefraya",
+     "同一条谷里的，一样厚，樱桃和桂皮味"
+    ],
+    [
+     "w-ksara-reserve-du-couvent",
+     "同一条谷里的，薄半格，涩也轻些"
+    ]
+   ],
+   "label": [
+    [
+     "Massaya",
+     "酒庄名，意思是黄昏"
+    ],
+    [
+     "Gold Reserve",
+     "金标珍藏，官网有时只写 Reserve"
+    ],
+    [
+     "Bekaa",
+     "贝卡谷地"
+    ],
+    [
+     "Le Colombier",
+     "科隆比耶，同庄的日常款，别拿混"
+    ],
+    [
+     "Arak",
+     "茴香烈酒，它家也卖，蓝瓶子，不是红酒"
+    ]
+   ],
+   "story": [
+    "黎巴嫩打内战那些年，戈恩家在塔奈勒的乡下房子荒了，叫几户人家占着住。萨米和拉姆齐两兄弟回来收拾，先靠一款蓝瓶子的茴香烈酒打开了销路。",
+    "1998 年开始酿葡萄酒，拉来两家法国人入伙：一家是教皇新堡“老电报”的布吕尼耶，一家是从前白马庄的埃布拉尔。"
+   ],
+   "src": [
+    [
+     "马萨雅官网：酒款",
+     "https://www.massaya.com/english/wines-and-arak/wines"
+    ],
+    [
+     "马萨雅官网：来历",
+     "https://www.massaya.com/english/about-us/office-and-field-teams"
+    ],
+    [
+     "马萨雅官网：金标",
+     "https://www.massaya.com/english/shop/lebanon?pid=241"
+    ],
+    [
+     "维基百科：马萨雅",
+     "https://en.wikipedia.org/wiki/Massaya"
+    ],
+    [
+     "维基百科：贝卡谷地",
+     "https://en.wikipedia.org/wiki/Beqaa_Valley"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Gold Reserve：赤霞珠、西拉、慕合怀特，法国橡木桶，没写比例；1999 年起的年份酒庄都有存；黎巴嫩超市和酒庄在 Faqra、Tanaïl 的店能买",
+    "https://www.massaya.com/english/shop/lebanon?pid=241"
+   ],
+   [
+    "Reserve：酒体厚，烤面包、丁香、香料，很能放，建议醒酒；Le Colombier：日常喝，趁年轻",
+    "https://www.massaya.com/english/wines-and-arak/wines"
+   ],
+   [
+    "1998 年创办，Sami 和 Ramzi Ghosn；合伙的有 Dominique Hebrard 和 Vieux Télégraphe 的 Brunier 家；内战中老宅荒废被人占住；茴香酒靠蓝瓶子打开市场；Massaya 意思是黄昏",
+    "https://www.massaya.com/english/about-us/office-and-field-teams"
+   ],
+   [
+    "Hebrard 家从前在 Château Cheval Blanc；庄子在塔奈勒，离巴勒贝克 38 公里",
+    "https://en.wikipedia.org/wiki/Massaya"
+   ],
+   [
+    "贝卡谷地平均海拔约 1000 米，夹在黎巴嫩山和反黎巴嫩山脉之间，冬湿夏干，出黎巴嫩大部分葡萄酒",
+    "https://en.wikipedia.org/wiki/Beqaa_Valley"
+   ],
+   [
+    "现价没查到，官网没标价，几家网店都没有",
+    ""
+   ],
+   [
+    "果味按同类写的，官网只写了烤面包、丁香和香料",
+    ""
+   ],
+   [
+    "酒精度是估的；年份是估的",
+    ""
+   ]
+  ]
+ }
+]

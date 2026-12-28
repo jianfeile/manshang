@@ -1,0 +1,222 @@
+[
+ {
+  "id": "w-masciarelli-montepulciano",
+  "seq": null,
+  "zh": "马夏雷利 阿布鲁佐蒙特布查诺",
+  "aka": [
+   "玛莎蕾丽"
+  ],
+  "name": "Masciarelli Montepulciano d’Abruzzo",
+  "maker": "Masciarelli",
+  "reg": "it-abruzzo-montepulciano",
+  "where": "意大利 > 阿布鲁佐 > 阿布鲁佐-蒙特布查诺",
+  "grapes": [
+   "蒙特布查诺"
+  ],
+  "tier": "常见",
+  "cls": "",
+  "why": "阿布鲁佐的代表人物",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-zaccagnini-tralcetto",
+  "seq": null,
+  "zh": "扎卡尼尼 小树枝",
+  "aka": [
+   "扎卡尼尼",
+   "Tralcetto"
+  ],
+  "name": "Zaccagnini Il Vino dal Tralcetto Montepulciano d’Abruzzo",
+  "maker": "Cantina Zaccagnini",
+  "reg": "it-abruzzo-montepulciano",
+  "where": "意大利 > 阿布鲁佐 > 阿布鲁佐-蒙特布查诺",
+  "grapes": [
+   "蒙特布查诺"
+  ],
+  "tier": "常见",
+  "cls": "",
+  "why": "瓶颈上绑着一小截葡萄枝",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-carpineto-farnito-cabernet",
+  "seq": null,
+  "zh": "卡皮内托 法尼托 赤霞珠",
+  "aka": [
+   "卡皮内托",
+   "Farnito"
+  ],
+  "name": "Carpineto Farnito Cabernet Sauvignon Toscana",
+  "maker": "Carpineto",
+  "reg": "it-toscana-igt",
+  "where": "意大利 > 托斯卡纳 > 托斯卡纳 IGT（超级托斯卡纳）",
+  "grapes": [
+   "桑娇维塞",
+   "赤霞珠"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "便宜的“小超托”",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-gabbiano-chianti-classico",
+  "seq": null,
+  "zh": "佳碧诺 经典基安蒂",
+  "aka": [
+   "加比亚诺",
+   "加比亚诺城堡"
+  ],
+  "name": "Castello di Gabbiano Chianti Classico",
+  "maker": "Castello di Gabbiano",
+  "reg": "it-toscana-cc",
+  "where": "意大利 > 托斯卡纳 > 经典基安蒂",
+  "grapes": [
+   "桑娇维塞"
+  ],
+  "tier": "常见",
+  "cls": "",
+  "why": "骑士标，美国卖得多",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-leonardo-vitruviano-chianti",
+  "seq": null,
+  "zh": "达芬奇酒庄 维特鲁威 基安蒂",
+  "aka": [
+   "列奥纳多",
+   "达芬奇",
+   "Leonardo"
+  ],
+  "name": "Leonardo da Vinci Vitruviano Chianti",
+  "maker": "Cantine Leonardo da Vinci",
+  "reg": "it-toscana-chianti",
+  "where": "意大利 > 托斯卡纳 > 基安蒂",
+  "grapes": [
+   "桑娇维塞"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "达芬奇老家的合作社，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-bolla-valpolicella",
+  "seq": null,
+  "zh": "宝娜 瓦坡里切拉",
+  "aka": [
+   "波拉",
+   "博拉"
+  ],
+  "name": "Bolla Valpolicella Classico",
+  "maker": "Bolla",
+  "reg": "it-veneto-valpolicella-doc",
+  "where": "意大利 > 威尼托 > 瓦坡里切拉 > 瓦坡里切拉 DOC",
+  "grapes": [
+   "科维纳"
+  ],
+  "tier": "常见",
+  "cls": "",
+  "why": "维罗纳的老牌子",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-el-coto-crianza",
+  "seq": null,
+  "zh": "埃尔科托 陈酿",
+  "aka": [
+   "鹿牌"
+  ],
+  "name": "El Coto Crianza",
+  "maker": "El Coto de Rioja",
+  "reg": "es-rioja",
+  "where": "西班牙 > 里奥哈",
+  "grapes": [
+   "丹魄"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "标上一头鹿，西班牙卖得最多的里奥哈之一，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-beronia-reserva",
+  "seq": null,
+  "zh": "贝隆尼亚 珍藏",
+  "aka": [
+   "贝罗尼亚"
+  ],
+  "name": "Beronia Reserva",
+  "maker": "Bodegas Beronia",
+  "reg": "es-rioja-alta",
+  "where": "西班牙 > 里奥哈 > 上里奥哈",
+  "grapes": [
+   "丹魄"
+  ],
+  "tier": "常见",
+  "cls": "",
+  "why": "雪莉大户冈萨雷斯比亚斯家的",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-raimat-abadia",
+  "seq": null,
+  "zh": "兰玛 修道院 红",
+  "aka": [
+   "瑞美",
+   "Abadia"
+  ],
+  "name": "Raimat Abadia",
+  "maker": "Raimat",
+  "reg": "es-catalunya-segre",
+  "where": "西班牙 > 加泰罗尼亚 > 塞格雷河岸",
+  "grapes": [
+   "赤霞珠",
+   "丹魄"
+  ],
+  "tier": "常见",
+  "cls": "",
+  "why": "菲斯奈对手科多纽家的，一大片盐碱地改出来的园子，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-castillo-de-almansa-reserva",
+  "seq": null,
+  "zh": "阿尔曼萨城堡 珍藏",
+  "aka": [
+   "皮克拉斯"
+  ],
+  "name": "Castillo de Almansa Reserva",
+  "maker": "Bodegas Piqueras",
+  "reg": "es-clm-almansa",
+  "where": "西班牙 > 卡斯蒂利亚-拉曼恰 > 阿尔曼萨",
+  "grapes": [
+   "莫纳斯特雷尔",
+   "丹魄"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "便宜的珍藏，国内也有卖",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ }
+]

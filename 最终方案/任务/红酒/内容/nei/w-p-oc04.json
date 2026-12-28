@@ -1,0 +1,1819 @@
+[
+ {
+  "id": "w-yalumba-signature",
+  "seq": null,
+  "zh": "御兰堡 署名 赤霞珠西拉",
+  "short": "御兰堡署名",
+  "aka": [
+   "巴罗萨标志",
+   "署名赤霞珠设拉子",
+   "御兰堡 Signature"
+  ],
+  "name": "Yalumba The Signature Cabernet Sauvignon Shiraz",
+  "maker": "Yalumba",
+  "mz": "御兰堡",
+  "reg": "au-barossa",
+  "cls": "兰顿第二档",
+  "rk": [
+   [
+    "langton",
+    2
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "赤霞珠",
+   "西拉"
+  ],
+  "abv": "14.5",
+  "lev": [
+   4.5,
+   3.5,
+   3,
+   4
+  ],
+  "kw": [
+   "黑加仑",
+   "李子",
+   "黑巧克力",
+   "雪松"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "aus",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 1996,
+  "y1": 2023,
+  "type": "shiraz-top",
+  "now": {
+   "p": 63,
+   "c": "AUD",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "JC Fine Wines（澳大利亚酒商）",
+   "k": "促销价，标着售罄",
+   "u": "https://www.jcfinewines.au/search?q=yalumba+signature"
+  },
+  "ps": [
+   {
+    "p": 84,
+    "c": "AUD",
+    "v": 2016,
+    "d": "2026-12-25",
+    "s": "JC Fine Wines（澳大利亚酒商）",
+    "k": "促销价，标着售罄",
+    "u": "https://www.jcfinewines.au/search?q=yalumba+signature"
+   },
+   {
+    "p": 166,
+    "c": "AUD",
+    "v": 1996,
+    "d": "2026-12-25",
+    "s": "JC Fine Wines（澳大利亚酒商）",
+    "k": "标着售罄",
+    "u": "https://www.jcfinewines.au/search?q=yalumba+signature"
+   }
+  ],
+  "text": {
+   "one": "赤霞珠兑西拉，澳大利亚人自己爱用的配法，这瓶又浓又涩，得放几年再开。",
+   "what": [
+    "御兰堡在巴罗萨谷。法国人习惯拿赤霞珠兑梅洛，这瓶兑的是西拉：赤霞珠管涩味、管耐放，西拉往里添果味。",
+    "兰顿公司给澳大利亚酒排档次，一共两档，2023 年那版里它在第二档，整张榜正好 100 款。"
+   ],
+   "money": [
+    "澳洲网店的 2023 年份原标 74 澳元，折后 63。老瓶子另算：2016 年份 84 澳元，1996 年份要 166。",
+    "同一款还有大瓶：1.5 升的 160 多澳元，6 升的 700 上下，比价时先看容量。"
+   ],
+   "now": [
+    "2023 年份得等，2030 年才算能喝，2035 到 2042 年是好时候，过了 2048 年就别留了。现在就想尝，挑老一点的，2016 年份的店里还有标价。"
+   ],
+   "get": "京东上有 750 毫升的，也有 375 毫升的小瓶，一个人喝正好。",
+   "nose": "黑加仑和熟李子在前，后面有黑巧克力，带一点雪松木头味。",
+   "mouth": "前半口是赤霞珠的硬，后半口西拉把它填满了，涩得明显，酸不高。",
+   "end": "巧克力的苦味留在舌根，酒劲慢慢热上来。",
+   "cmp": "奔富 389 也是这两种葡萄兑的，厚薄和涩都差不多。389 有股椰子似的桶味，这瓶没那么冲，黑加仑更靠前。",
+   "land": [
+    "巴罗萨在阿德莱德东北 56 公里，谷底很热，葡萄生长的那半年只下 160 毫米左右的雨，不少园子得靠浇水。果子熟得透，酒就黑、就厚，14.5 度也是这么来的。"
+   ],
+   "food": [
+    [
+     "酱牛肉",
+     "瘦肉紧实，咸酱一裹，涩味就退下去。"
+    ],
+    [
+     "红烧羊排",
+     "羊油足，压得住 14.5 度的酒劲。"
+    ],
+    [
+     "黑椒牛仔骨",
+     "黑胡椒跟西拉的味道是一路的。"
+    ],
+    [
+     "清蒸鱼（别配）",
+     "鱼肉太嫩，一口酒下去只剩酒味。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-penfolds-389",
+     "同样的配法，桶味更重，更出名"
+    ],
+    [
+     "w-penfolds-8",
+     "奔富的西拉赤霞珠，45 澳元"
+    ],
+    [
+     "w-wynns-black-label",
+     "只要赤霞珠，库纳瓦拉的，瘦一些"
+    ],
+    [
+     "w-jacobs-creek",
+     "同样两种葡萄，便宜的日常版"
+    ]
+   ],
+   "label": [
+    [
+     "The Signature",
+     "签名，中文译成“署名”"
+    ],
+    [
+     "Cabernet Sauvignon & Shiraz",
+     "赤霞珠和西拉，写在前面的放得多"
+    ],
+    [
+     "Barossa",
+     "巴罗萨，国内也有店把这款叫“巴罗萨标志”"
+    ],
+    [
+     "Yalumba",
+     "御兰堡，原住民的话"
+    ]
+   ],
+   "story": [
+    "塞缪尔·史密斯在英国多塞特郡酿啤酒，1847 年带着家人搬到澳大利亚，1849 年和儿子种下头一片葡萄。酒庄的名字是从原住民的话里挑的，意思是“周围所有的土地”。"
+   ],
+   "src": [
+    [
+     "维基百科：御兰堡",
+     "https://en.wikipedia.org/wiki/Yalumba"
+    ],
+    [
+     "兰顿第八版名单",
+     "https://www.jcfinewines.au/blogs/news/introducing-the-8th-edition-of-langtons-classification"
+    ],
+    [
+     "JC Fine Wines（各年份标价）",
+     "https://www.jcfinewines.au/search?q=yalumba+signature"
+    ],
+    [
+     "京东（御兰堡在售的几款）",
+     "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=YALUMBA"
+    ],
+    [
+     "维基百科：巴罗萨谷",
+     "https://en.wikipedia.org/wiki/Barossa_Valley_(wine)"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2023 年份 750 毫升原价 74、现价 63 澳元；2016 年份原价 100、现价 84；1996 年份 166；1.5 升的 162 到 165，6 升的 699 到 725；搜索页上都标着售罄",
+    "https://www.jcfinewines.au/search?q=yalumba+signature"
+   ],
+   [
+    "兰顿 2023 年第八版：第一档 21 款，第二档（Classified）79 款，署名在第二档",
+    "https://www.jcfinewines.au/blogs/news/introducing-the-8th-edition-of-langtons-classification"
+   ],
+   [
+    "京东商品名：2021 年份木塞 750 毫升；“巴罗萨标志加本力设拉子 750 毫升 14.5 度”；另有 375 毫升装。没标价",
+    "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=YALUMBA"
+   ],
+   [
+    "1849 年史密斯父子种下头一片葡萄；塞缪尔·史密斯是酿啤酒的，1847 年从多塞特郡来；名字意思是周围所有的土地",
+    "https://en.wikipedia.org/wiki/Yalumba"
+   ],
+   [
+    "巴罗萨离阿德莱德约 56 公里，谷底很热，生长季降雨约 160 毫米，通常要浇水",
+    "https://en.wikipedia.org/wiki/Barossa_Valley_(wine)"
+   ],
+   [
+    "赤霞珠和西拉的比例没查到",
+    "没查到"
+   ],
+   [
+    "味道按同类写的（巴罗萨的赤霞珠兑西拉）",
+    "同类"
+   ],
+   [
+    "适饮期按类型算的，没查到酒庄说法",
+    "没查到"
+   ]
+  ]
+ },
+ {
+  "id": "w-henschke-hill-of-grace",
+  "seq": null,
+  "zh": "翰斯科 神恩山 西拉",
+  "short": "神恩山",
+  "aka": [
+   "神恩山",
+   "翰斯科神恩山"
+  ],
+  "name": "Henschke Hill of Grace Shiraz",
+  "maker": "Henschke",
+  "mz": "翰斯科",
+  "reg": "au-eden",
+  "cls": "兰顿第一档",
+  "rk": [
+   [
+    "langton",
+    1
+   ]
+  ],
+  "tier": "名庄",
+  "gr": [
+   "西拉"
+  ],
+  "abv": "14–14.5",
+  "lev": [
+   4.5,
+   3.5,
+   3.5,
+   4
+  ],
+  "kw": [
+   "黑莓",
+   "李子",
+   "黑胡椒",
+   "八角",
+   "雪松"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "aus",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2005,
+  "y1": 2022,
+  "type": "shiraz-top",
+  "now": {
+   "p": 1099,
+   "c": "AUD",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "JC Fine Wines（澳大利亚酒商）",
+   "k": "促销价，标着售罄",
+   "u": "https://www.jcfinewines.au/search?q=henschke"
+  },
+  "ps": [
+   {
+    "p": 1250,
+    "c": "AUD",
+    "v": 2012,
+    "d": "2026-12-25",
+    "s": "JC Fine Wines（澳大利亚酒商）",
+    "k": "标着售罄",
+    "u": "https://www.jcfinewines.au/search?q=henschke"
+   },
+   {
+    "p": 1350,
+    "c": "AUD",
+    "v": 2005,
+    "d": "2026-12-25",
+    "s": "JC Fine Wines（澳大利亚酒商）",
+    "k": "促销价，标着售罄",
+    "u": "https://www.jcfinewines.au/search?q=henschke"
+   }
+  ],
+  "text": {
+   "one": "一块小园子里的西拉，老藤是 1860 年前后种下的，跟奔富葛兰许齐名。",
+   "what": [
+    "翰斯科是伊顿谷的一家，1868 年酿出头一批酒，到现在还是自家人在管。这块园子一共 8 公顷，西拉只占一半，分成 8 小块，用来做这瓶酒的是年纪大的那 6 块。",
+    "澳大利亚有份叫兰顿的分级榜，只分两档，2023 年那版第一档才 21 款，它在里头。"
+   ],
+   "money": [
+    "澳洲网店里 2022 年份标 1099 澳元，原价 1250。2012 年份 1250，2005 年份 1350，老十七年也没贵出多少。",
+    "贵在两样：地就那么几小块，多一瓶也做不出来；藤老，结的果子又少。"
+   ],
+   "now": [
+    "2022 年份还得放，到 2030 年再动它，2036 到 2045 年那段合适。酒庄也说这一年的能放 30 年往上。急着开，挑 2012 年份那样的老瓶。"
+   ],
+   "get": "澳洲那家店几个年份都标着售罄。真要找，得盯着新年份放出来。",
+   "nose": "黑莓、熟李子，接着是八角、黑胡椒，凑近了有点雪松木头香。",
+   "mouth": "厚，可是不腻，酸把它撑起来了。涩很细，密密地铺在舌头上。",
+   "end": "香料味拖着走，最后剩一点干草药的清凉。",
+   "cmp": "黄尾袋鼠也是西拉，软甜，喝的是樱桃果酱。它厚出一大截，涩和酸都多，甜味退到后头，香料出来了。",
+   "land": [
+    "园子在海拔 400 米的地方，比热乎乎的巴罗萨谷底凉，所以果子熟了，酸还留着。",
+    "上面是河水冲来的沙壤土，底下是黏土，能存住水。最老的那批，酒庄管它们叫“老祖父”，过了 155 岁。"
+   ],
+   "food": [
+    [
+     "烤羊腿",
+     "抹点孜然，羊肉的味道撑得起它。"
+    ],
+    [
+     "八角炖牛腱",
+     "炖肉里的八角，酒里也闻得到。"
+    ],
+    [
+     "腊味煲仔饭",
+     "腊肠的油和咸，正好让酸去解。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-henschke-mount-edelstone",
+     "同一家、同样高的山上，价钱不到三成"
+    ],
+    [
+     "w-penfolds-grange",
+     "几处葡萄兑的西拉，路子正相反"
+    ],
+    [
+     "w-penfolds-st-henri",
+     "也耐放，135 澳元，木头味很少"
+    ],
+    [
+     "w-torbreck-woodcutters",
+     "巴罗萨西拉，先尝个大概"
+    ]
+   ],
+   "label": [
+    [
+     "Hill of Grace",
+     "神恩山，边上那座教堂的名字译成英文"
+    ],
+    [
+     "Shiraz",
+     "西拉在澳大利亚的写法"
+    ],
+    [
+     "Eden Valley",
+     "伊顿谷，在巴罗萨谷东边的山上"
+    ],
+    [
+     "Henschke",
+     "翰斯科，家族的姓"
+    ]
+   ],
+   "story": [
+    "藤是尼古劳斯·斯坦尼茨基种下的。1860 年，村里人在边上盖了座路德宗教堂，取名 Gnadenberg，是西里西亚老家的地名。1891 年，保罗·戈特哈德·翰斯科买下这块地。",
+    "1958 年，西里尔·翰斯科头一回把它单独装瓶，那时候最老的藤已经快一百岁了。1979 年他去世，儿子斯蒂芬和儿媳普鲁接了班。"
+   ],
+   "src": [
+    [
+     "酒庄官网：神恩山葡萄园",
+     "https://www.henschke.com.au/pages/hill-of-grace-vineyard"
+    ],
+    [
+     "酒庄官网：各年份能放多久",
+     "https://www.henschke.com.au/pages/vintage-charts"
+    ],
+    [
+     "JC Fine Wines（几个年份的标价）",
+     "https://www.jcfinewines.au/search?q=henschke"
+    ],
+    [
+     "维基百科：翰斯科",
+     "https://en.wikipedia.org/wiki/Henschke"
+    ],
+    [
+     "兰顿第八版名单",
+     "https://www.jcfinewines.au/blogs/news/introducing-the-8th-edition-of-langtons-classification"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2022 年份 750 毫升原价 1250、现价 1099 澳元；2012 年份 1250；2005 年份原价 1500、现价 1350；搜索页上都标着售罄",
+    "https://www.jcfinewines.au/search?q=henschke"
+   ],
+   [
+    "兰顿第八版第一档，第一档共 21 款",
+    "https://www.jcfinewines.au/blogs/news/introducing-the-8th-edition-of-langtons-classification"
+   ],
+   [
+    "园子 8 公顷，西拉约 4 公顷分 8 块，用最老的 6 块；海拔 400 米；冲积沙壤土盖在黏土上；约 1860 年斯坦尼茨基种；最老的藤叫 Grandfathers，过 155 岁；1891 年保罗·戈特哈德买下；1958 年西里尔做头一个年份；Gnadenberg 教堂 1860 年建",
+    "https://www.henschke.com.au/pages/hill-of-grace-vineyard"
+   ],
+   [
+    "2022 年份能放 30 年以上",
+    "https://www.henschke.com.au/pages/vintage-charts"
+   ],
+   [
+    "1868 年头一个年份；1979 年西里尔去世，斯蒂芬和普鲁接手",
+    "https://en.wikipedia.org/wiki/Henschke"
+   ],
+   [
+    "酒精度没查到，14–14.5 是按伊顿谷西拉估的",
+    "估的"
+   ],
+   [
+    "味道按同类写的（伊顿谷西拉）",
+    "同类"
+   ],
+   [
+    "中文名是名单里带来的，自译，国内没查到在卖",
+    "没查到"
+   ]
+  ]
+ },
+ {
+  "id": "w-henschke-mount-edelstone",
+  "seq": null,
+  "zh": "翰斯科 宝石山 西拉",
+  "short": "宝石山",
+  "aka": [
+   "翰斯科宝石山"
+  ],
+  "name": "Henschke Mount Edelstone Shiraz",
+  "maker": "Henschke",
+  "mz": "翰斯科",
+  "reg": "au-eden",
+  "cls": "兰顿第一档",
+  "rk": [
+   [
+    "langton",
+    1
+   ]
+  ],
+  "tier": "名庄",
+  "gr": [
+   "西拉"
+  ],
+  "abv": "14–14.5",
+  "lev": [
+   4.5,
+   3.5,
+   3.5,
+   4
+  ],
+  "kw": [
+   "蓝莓",
+   "黑莓",
+   "黑胡椒",
+   "薄荷"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "aus",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2016,
+  "y1": 2022,
+  "type": "shiraz-top",
+  "now": {
+   "p": 299,
+   "c": "AUD",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "JC Fine Wines（澳大利亚酒商）",
+   "k": "促销价，标着售罄",
+   "u": "https://www.jcfinewines.au/search?q=henschke"
+  },
+  "ps": [
+   {
+    "p": 263,
+    "c": "AUD",
+    "v": 2021,
+    "d": "2026-12-25",
+    "s": "JC Fine Wines（澳大利亚酒商）",
+    "k": "促销价，标着售罄",
+    "u": "https://www.jcfinewines.au/search?q=henschke"
+   }
+  ],
+  "text": {
+   "one": "神恩山的同门，一样是老藤西拉，价钱不到人家三成。",
+   "what": [
+    "还是翰斯科家的，跟神恩山一样只用一块地的葡萄，一样是伊顿谷的西拉。兰顿是专给澳大利亚酒排的榜，2023 年那版里两瓶都在第一档。",
+    "这块地大得多，16 公顷，是神恩山西拉的四倍，所以瓶数多些，价也下得来。"
+   ],
+   "money": [
+    "2022 年份在澳洲网店折后 299 澳元，原标 350；2021 年份 263，原标 300。都是带礼盒的。",
+    "同店同一年的神恩山要 1099 澳元。想知道这家的西拉是什么路子，从这瓶进门省一大笔。"
+   ],
+   "now": [
+    "2022 年份眼下还涩，2030 年开头一瓶试试，2036 到 2045 年喝才舒服。酒庄的年份表写着能放 30 年以上，2018、2019 年份也是一样的说法。"
+   ],
+   "get": "澳洲网店 2021、2022 两个年份都标着售罄，出新年份时早点下手。",
+   "nose": "蓝莓、黑莓，一股现磨黑胡椒，还飘着点薄荷似的清凉。",
+   "mouth": "果子味集中，酸爽利，涩细密，喝到一半才觉出它有多厚。",
+   "end": "胡椒味最后才走，还剩一点薄荷凉。",
+   "cmp": "吉佳乐世家的罗讷河谷红也有黑莓和黑胡椒。它厚一截，涩和酸都多一点，酒劲差不多，得多放几年。",
+   "land": [
+    "这片园子在 400 米高的山上，比谷底凉快。面上的沙壤土很深，往下是夹着砾石的红黏土，再往下是一层层的粉砂岩。果子熟得不急，胡椒和薄荷味才留得住。"
+   ],
+   "food": [
+    [
+     "黑椒牛柳",
+     "酒里本来就有黑胡椒，接得很顺。"
+    ],
+    [
+     "烤羊肉串",
+     "撒了孜然和辣椒面，它扛得住。"
+    ],
+    [
+     "香菇焖鸡腿",
+     "菌菇的土香把果味衬得更清楚。"
+    ],
+    [
+     "手撕腊兔",
+     "越嚼越咸香，配一小口就够。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-henschke-hill-of-grace",
+     "同门的头牌，藤更老，价钱是它的三倍多"
+    ],
+    [
+     "w-penfolds-128",
+     "凉地方的西拉，也带胡椒，75 澳元"
+    ],
+    [
+     "w-peter-lehmann-stonewell",
+     "巴罗萨名家的西拉，更涩，酸低一点"
+    ],
+    [
+     "w-clonakilla-shiraz-viognier",
+     "堪培拉的西拉，更轻更香"
+    ]
+   ],
+   "label": [
+    [
+     "Mount Edelstone",
+     "宝石山，Edelstein 是德语的宝石"
+    ],
+    [
+     "Shiraz",
+     "西拉"
+    ],
+    [
+     "Eden Valley",
+     "伊顿谷"
+    ]
+   ],
+   "story": [
+    "1912 年，罗纳德·安格斯种下这片西拉。1952 年，翰斯科用这儿的葡萄单独装了一批瓶，比神恩山还早六年。",
+    "那会儿地还是别人的。过了 22 年，到 1974 年，西里尔·翰斯科才从科林·安格斯手里把园子买下来。"
+   ],
+   "src": [
+    [
+     "酒庄官网：宝石山葡萄园",
+     "https://www.henschke.com.au/pages/mount-edelstone-vineyard"
+    ],
+    [
+     "酒庄官网：各年份能放多久",
+     "https://www.henschke.com.au/pages/vintage-charts"
+    ],
+    [
+     "JC Fine Wines（标价）",
+     "https://www.jcfinewines.au/search?q=henschke"
+    ],
+    [
+     "兰顿第八版名单",
+     "https://www.jcfinewines.au/blogs/news/introducing-the-8th-edition-of-langtons-classification"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2022 年份礼盒 750 毫升原价 350、现价 299 澳元；2021 年份原价 300、现价 263；搜索页上都标着售罄",
+    "https://www.jcfinewines.au/search?q=henschke"
+   ],
+   [
+    "兰顿第八版第一档",
+    "https://www.jcfinewines.au/blogs/news/introducing-the-8th-edition-of-langtons-classification"
+   ],
+   [
+    "16 公顷，海拔 400 米；深沙壤土、砾石红黏土、层状粉砂岩；1912 年罗纳德·安格斯种；德语 Edelstein 是宝石；1952 年头一个年份；1974 年从科林·安格斯手里买下",
+    "https://www.henschke.com.au/pages/mount-edelstone-vineyard"
+   ],
+   [
+    "2018、2019、2022 年份都写能放 30 年以上",
+    "https://www.henschke.com.au/pages/vintage-charts"
+   ],
+   [
+    "神恩山西拉约 4 公顷，1958 年头一个年份",
+    "https://www.henschke.com.au/pages/hill-of-grace-vineyard"
+   ],
+   [
+    "酒精度没查到，14–14.5 是按伊顿谷西拉估的",
+    "估的"
+   ],
+   [
+    "味道按同类写的（伊顿谷西拉）",
+    "同类"
+   ],
+   [
+    "中文名是名单里带来的，自译，国内没查到在卖",
+    "没查到"
+   ]
+  ]
+ },
+ {
+  "id": "w-darenberg-dead-arm",
+  "seq": null,
+  "zh": "黛伦堡 枯藤 西拉",
+  "short": "黛伦堡枯藤",
+  "aka": [],
+  "name": "d'Arenberg The Dead Arm Shiraz",
+  "maker": "d'Arenberg",
+  "mz": "黛伦堡",
+  "reg": "au-mclaren",
+  "cls": "兰顿第二档",
+  "rk": [
+   [
+    "langton",
+    2
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "西拉"
+  ],
+  "abv": "14–14.5",
+  "lev": [
+   4.5,
+   4,
+   3.5,
+   4
+  ],
+  "kw": [
+   "李子",
+   "黑莓",
+   "甘草",
+   "湿泥土"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "aus",
+  "screw": 0,
+  "vin": 2020,
+  "y0": 2010,
+  "y1": 2020,
+  "type": "shiraz-top",
+  "now": {
+   "p": 78,
+   "c": "AUD",
+   "v": 2020,
+   "d": "2026-12-25",
+   "s": "酒庄官网",
+   "u": "https://www.darenberg.com.au/icons/"
+  },
+  "text": {
+   "one": "拿生了病、枯掉半边的老西拉藤酿的，名字吓人，酒很浓。",
+   "what": [
+    "黛伦堡在麦克拉伦谷，这是它家名气大的一款。有种真菌会让葡萄藤一边慢慢枯死，像断了条胳膊，英文就叫 dead arm。",
+    "剩下那半边结的果子少，味道却特别浓，这瓶用的就是它们。澳大利亚的兰顿分级一共两档，2023 年那版把它排在第二档。"
+   ],
+   "money": [
+    "官网 2020 年份卖 78 澳元，加入它家会员是 66.3。跟赤霞珠做的 The Coppermine Road 同价，两瓶是一档的。",
+    "病藤结得少，同一块地出的酒就少，摊到每瓶上自然便宜不了。"
+   ],
+   "now": [
+    "2020 年份就差一口气，到 2027 年才算能喝，2033 到 2041 年那段正好，2048 年前喝掉。忍不住要开，早点倒出来晾着，土味和涩会散开些。"
+   ],
+   "get": "酒庄官网有货，六瓶装 468 澳元，单买、整箱一个价。",
+   "nose": "李子、黑莓，一股甘草味，底下是雨后翻过的泥土。",
+   "mouth": "厚，果味很实，涩得明显，咽下去舌头两边还发干。",
+   "end": "甘草和香料味留着，好一会儿才散。",
+   "cmp": "喝过吉佳乐世家那瓶罗讷河谷红的，把甘草、黑莓记住，再加厚、加涩、加上一层泥土味，差不多就是它。",
+   "land": [
+    "麦克拉伦谷在阿德莱德南边 38 公里，西头挨着海，很少下霜。冬天下雨，夏天又暖又干，西拉在这儿熟得透，当地压榨的葡萄六成是它。"
+   ],
+   "food": [
+    [
+     "红焖羊肉",
+     "连皮带筋，胶多油多，能接住涩味。"
+    ],
+    [
+     "酱大骨",
+     "啃骨头的浓酱味，跟它的土味合拍。"
+    ],
+    [
+     "卤猪肝",
+     "有点铁腥气，浓酒正好盖过去。"
+    ],
+    [
+     "炭烤牛排",
+     "外头焦一点，甘草味会更明显。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-two-hands-angels-share",
+     "同一个谷，果味直给，32 澳元"
+    ],
+    [
+     "w-torbreck-woodcutters",
+     "巴罗萨的西拉，好懂，不用等"
+    ],
+    [
+     "w-penfolds-28",
+     "南澳几处兑的西拉，50 澳元"
+    ],
+    [
+     "w-guigal-cotes-du-rhone",
+     "甘草、黑莓味也有，便宜好买"
+    ]
+   ],
+   "label": [
+    [
+     "The Dead Arm",
+     "枯死的胳膊，说的是藤的病"
+    ],
+    [
+     "McLaren Vale",
+     "麦克拉伦谷"
+    ],
+    [
+     "Shiraz",
+     "西拉"
+    ],
+    [
+     "d'Arenberg",
+     "黛伦堡，酒庄名"
+    ]
+   ],
+   "story": [
+    "酒庄 1912 年起家，奥斯本家管到了第四代，现在掌事的是切斯特·奥斯本。他自己设计了一栋魔方样子的五层楼，2017 年盖在葡萄园里，有餐厅，也有美术馆。",
+    "踩葡萄还用脚。这瓶在法国小桶里发完酵，就跟沉底的酵母渣一块儿待着，兑酒之前不换桶。"
+   ],
+   "src": [
+    [
+     "酒庄官网：2020 年份",
+     "https://www.darenberg.com.au/2020-the-dead-arm-shiraz"
+    ],
+    [
+     "酒庄官网：同档的几款和价",
+     "https://www.darenberg.com.au/icons/"
+    ],
+    [
+     "维基百科：黛伦堡",
+     "https://en.wikipedia.org/wiki/D%27Arenberg"
+    ],
+    [
+     "维基百科：麦克拉伦谷",
+     "https://en.wikipedia.org/wiki/McLaren_Vale_wine_region"
+    ],
+    [
+     "兰顿第八版名单",
+     "https://www.jcfinewines.au/blogs/news/introducing-the-8th-edition-of-langtons-classification"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2020 年份单瓶 78 澳元，会员 66.30；六瓶 468；The Coppermine Road 也是 78",
+    "https://www.darenberg.com.au/icons/"
+   ],
+   [
+    "李子、黑莓、甘草、香料、泥土味；新旧法国小桶，桶里发酵后带酒泥，兑酒前不倒桶；真菌 Eutypa lata 让藤一边枯死，另一边果少味浓",
+    "https://www.darenberg.com.au/2020-the-dead-arm-shiraz"
+   ],
+   [
+    "1912 年；奥斯本家第四代，切斯特·奥斯本；魔方楼五层，2017 年建成，有餐厅和美术馆",
+    "https://en.wikipedia.org/wiki/D%27Arenberg"
+   ],
+   [
+    "兰顿第八版第二档",
+    "https://www.jcfinewines.au/blogs/news/introducing-the-8th-edition-of-langtons-classification"
+   ],
+   [
+    "离阿德莱德约 38 公里，沿海，少霜少旱；西拉约占压榨量 60%",
+    "https://en.wikipedia.org/wiki/McLaren_Vale_wine_region"
+   ],
+   [
+    "所有红葡萄发酵时都用脚踩",
+    "https://www.darenberg.com.au/the-wine/"
+   ],
+   [
+    "酒精度没查到，14–14.5 是按同类估的",
+    "估的"
+   ],
+   [
+    "适饮期没查到酒庄说法，按类型算的",
+    "没查到"
+   ],
+   [
+    "中文名“黛伦堡”是名单里带来的，没在国内网页上核到",
+    "没查到"
+   ]
+  ]
+ },
+ {
+  "id": "w-two-hands-angels-share",
+  "seq": null,
+  "zh": "双掌 天使之选 西拉",
+  "short": "天使之选",
+  "aka": [
+   "双掌天使之选",
+   "天使的份额"
+  ],
+  "name": "Two Hands Angels' Share Shiraz",
+  "maker": "Two Hands",
+  "mz": "双掌",
+  "reg": "au-mclaren",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "西拉"
+  ],
+  "abv": "14–14.5",
+  "lev": [
+   4,
+   2.5,
+   3,
+   4
+  ],
+  "kw": [
+   "黑莓",
+   "李子",
+   "巧克力",
+   "香草"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "aus",
+  "screw": 0,
+  "vin": 2025,
+  "y0": 2018,
+  "y1": 2025,
+  "type": "shiraz",
+  "now": {
+   "p": 32,
+   "c": "AUD",
+   "v": 2025,
+   "d": "2026-12-25",
+   "s": "酒庄官网",
+   "u": "https://twohandswines.com/pages/picture-series"
+  },
+  "text": {
+   "one": "麦克拉伦谷的西拉，果子熟、涩味软，名字和酒标都爱开玩笑。",
+   "what": [
+    "双掌酒庄有个“图画系列”，酒标用老式拍立得那样的照片，京东上能见到的还有性感野兽、昨日英雄、男孩督爷。系列里西拉不止一款，天使之选的葡萄全来自麦克拉伦谷。"
+   ],
+   "money": [
+    "官网 2025 年份 32 澳元一瓶。同一个谷里，黛伦堡的枯藤要 78 澳元，这瓶不到一半。"
+   ],
+   "now": [
+    "2025 年份还嫩，果味冲，酒劲也冲。照这类酒的脾气，等到 2028 年再开，2031 到 2036 年正合适，别留过 2039 年。店里要是有早两三年的，先拿早的。"
+   ],
+   "get": "京东有店把它跟几个兄弟款挂在一个链接里，下单前看清选的是哪一款。",
+   "nose": "黑莓酱、熟李子，带点巧克力和香草，不用使劲闻。",
+   "mouth": "饱满，果味甜熟，涩软，像含了块化开的夹心巧克力。",
+   "end": "酒劲暖暖地上来，嘴里剩一点香草甜香。",
+   "cmp": "黄尾袋鼠也是这种软甜的西拉。它厚一圈，黑莓味更浓，酒劲也大，涩只多一点点。",
+   "land": [
+    "谷的西边贴着圣文森特湾，海岸线有 30 公里长，冬天的雨攒够了，夏天就又干又暖。土也杂，红土、沙土、一晒就裂的黑黏土都有。"
+   ],
+   "food": [
+    [
+     "糖醋里脊",
+     "酱汁带甜，酒里的果子味接得上。"
+    ],
+    [
+     "蜜汁叉烧",
+     "焦糖边和巧克力味凑得到一块儿。"
+    ],
+    [
+     "芝士汉堡",
+     "肉饼多油，涩不重也够用。"
+    ],
+    [
+     "白灼虾（别配）",
+     "虾味清，会被它整个盖掉。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-darenberg-dead-arm",
+     "同一个谷，更黑更涩，耐放得多"
+    ],
+    [
+     "w-yellow-tail-shiraz",
+     "一样软甜，薄一点，便宜一大截"
+    ],
+    [
+     "w-peter-lehmann-barossan",
+     "巴罗萨的平价西拉，换个地方"
+    ],
+    [
+     "w-penfolds-28",
+     "涩明显些，更压得住大肉"
+    ]
+   ],
+   "label": [
+    [
+     "Angels' Share",
+     "字面是天使的那一份，中文名译成了“之选”"
+    ],
+    [
+     "Two Hands",
+     "两只手，酒庄译作双掌"
+    ],
+    [
+     "McLaren Vale",
+     "麦克拉伦谷"
+    ],
+    [
+     "Shiraz",
+     "西拉"
+    ]
+   ],
+   "story": [
+    "酒在橡木桶里放着，会从木头缝里慢慢跑掉一些，酿酒的人管这叫“天使的那一份”，当是让天使喝走了。这个系列的名字都是酒庄里一位叫迈克尔的想的，每个名字还配一段小故事。"
+   ],
+   "src": [
+    [
+     "双掌官网：图画系列",
+     "https://twohandswines.com/pages/picture-series"
+    ],
+    [
+     "维基百科：天使的份额",
+     "https://en.wikipedia.org/wiki/Angel%27s_share"
+    ],
+    [
+     "维基百科：麦克拉伦谷",
+     "https://en.wikipedia.org/wiki/McLaren_Vale_wine_region"
+    ],
+    [
+     "京东（双掌几款的商品页）",
+     "https://www.jd.com/tupian/12259440cf5276d4e5467.html?sort_type=sort_good_desc&extAttrValue=expand_name,@211042::19133&electedExtAttrSet=19133,"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2025 年份 32 澳元，麦克拉伦谷西拉，单品名 2025 Angels’ Share McLaren Vale Shiraz；系列说法是严肃的酒配不正经的标签；配图是老式宝丽来风格；同系列还有 Fields of Joy、Gnarly Dudes 两款西拉；Michael 起名",
+    "https://twohandswines.com/pages/picture-series"
+   ],
+   [
+    "京东商品名里有“双掌酒庄 欢乐田野 性感野兽 昨日英雄 天使之选 男孩督爷”，标的是 2023 年份性感野兽；没标价",
+    "https://www.jd.com/tupian/12259440cf5276d4e5467.html?sort_type=sort_good_desc&extAttrValue=expand_name,@211042::19133&electedExtAttrSet=19133,"
+   ],
+   [
+    "angels’ share 是桶里陈年时蒸发掉的那部分酒",
+    "https://en.wikipedia.org/wiki/Angel%27s_share"
+   ],
+   [
+    "西边沿圣文森特湾海岸约 30 公里；冬天下雨，夏天暖干；红棕土、红土、沙土、龟裂黏土",
+    "https://en.wikipedia.org/wiki/McLaren_Vale_wine_region"
+   ],
+   [
+    "枯藤 2020 年份 78 澳元",
+    "https://www.darenberg.com.au/icons/"
+   ],
+   [
+    "官网单品页一直打不开，酒精度没查到，14–14.5 是按同类估的",
+    "估的"
+   ],
+   [
+    "味道按同类写的（麦克拉伦谷熟果型西拉）",
+    "同类"
+   ],
+   [
+    "兰顿第八版名单里没有它",
+    "https://www.jcfinewines.au/blogs/news/introducing-the-8th-edition-of-langtons-classification"
+   ]
+  ]
+ },
+ {
+  "id": "w-nineteen-crimes-cabernet",
+  "seq": null,
+  "zh": "19 宗罪 赤霞珠",
+  "short": "19 宗罪",
+  "aka": [
+   "十九宗罪",
+   "19 Crimes"
+  ],
+  "name": "19 Crimes Cabernet Sauvignon",
+  "maker": "19 Crimes",
+  "mz": "19 宗罪",
+  "reg": "au-limestone",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "赤霞珠"
+  ],
+  "abv": "13.5",
+  "lev": [
+   3.5,
+   2.5,
+   3,
+   3
+  ],
+  "kw": [
+   "黑莓",
+   "甘草",
+   "香草"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "aus",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2019,
+  "y1": 2024,
+  "type": "au-basic",
+  "now": {
+   "p": 8.99,
+   "c": "USD",
+   "d": "2026-12-25",
+   "s": "ABC Fine Wine & Spirits（美国佛州连锁）",
+   "k": "促销价",
+   "tx": 0,
+   "u": "https://abcfws.com/19-crimes-cabernet-sauvignon/800455"
+  },
+  "ps": [
+   {
+    "p": 19.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "tx": 0,
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   }
+  ],
+  "text": {
+   "one": "拿流放犯当招牌的澳洲赤霞珠，十美元上下，在美国卖得很火。",
+   "what": [
+    "富邑集团 2012 年做出来的牌子，跟库纳瓦拉的酝思是一个东家。走便宜、好懂的路子，这瓶标上只写赤霞珠一种葡萄。",
+    "产地各国写得不一样：加拿大卖的写石灰岩海岸，在南澳东南角；英国网店写的是澳大利亚东南部，范围大得多。"
+   ],
+   "money": [
+    "美国连锁酒铺原价 9.99 美元，促销 8.99，没含税。加拿大 BC 省的专卖店要 19.99 加元。",
+    "同一个牌子的西拉混酿、加州混酿，在 BC 省也是 19.99 加元，挑的时候看清 Cabernet Sauvignon 这个词。"
+   ],
+   "now": [
+    "买来就喝，别存。拿 2024 年份说，2025 到 2027 年最顺口，到 2028 年就该喝光了。放久了，那点果子和香草味先没，剩下的就寡了。"
+   ],
+   "get": "美国、加拿大、英国的超市和酒铺常见。",
+   "nose": "深色果子，一股甘草糖味，后头是香草。",
+   "mouth": "果味熟，涩轻，香草的甜味盖在上面，店家标的是干型。",
+   "end": "甘草味短短一截，咽下去就差不多了。",
+   "cmp": "红魔鬼赤霞珠有股青椒味，涩也多一点。这瓶没那么青，香草和甘草味重，喝着更甜软。",
+   "land": [
+    "石灰岩海岸在南澳最东南，库纳瓦拉也在这一片，靠海，比北边的巴罗萨凉。同是这一片的赤霞珠，酝思黑牌标 45 澳元，差在地块和挑果子上。"
+   ],
+   "food": [
+    [
+     "番茄肉酱面",
+     "酸甜的酱配软甜的酒，不打架。"
+    ],
+    [
+     "烤肠",
+     "油香、咸，喝一口正好解腻。"
+    ],
+    [
+     "红烧鸡翅",
+     "酱汁带糖，跟香草味合得来。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-yellow-tail-cabernet",
+     "也是澳洲平价赤霞珠，国内好买"
+    ],
+    [
+     "w-casillero-cabernet",
+     "智利的，涩和青椒味多一点"
+    ],
+    [
+     "w-wolf-blass-yellow-cabernet",
+     "南澳赤霞珠，14 澳元，更规矩"
+    ],
+    [
+     "w-lindemans-bin-45",
+     "再便宜一档的澳洲赤霞珠"
+    ]
+   ],
+   "label": [
+    [
+     "19 Crimes",
+     "当年犯了会被流放的 19 种罪，软木塞上印着其中一种"
+    ],
+    [
+     "Cabernet Sauvignon",
+     "赤霞珠"
+    ],
+    [
+     "Limestone Coast",
+     "石灰岩海岸，南澳东南角，有的国家卖的才写"
+    ],
+    [
+     "South Eastern Australia",
+     "澳大利亚东南部，几个州的葡萄都能用"
+    ]
+   ],
+   "story": [
+    "从 1788 年头一支船队到悉尼，到 1868 年最后一条船靠岸，英国往澳大利亚送了 16 万多名犯人，八成是小偷。有个巧处：南澳从来不收犯人，偏偏酒里的葡萄有南澳的。",
+    "2020 年，美国说唱歌手史努比·狗狗跟它合出了一款加州红，把自己的脸印上了酒标。2021 年，这牌子一年卖了 238.8 万箱。"
+   ],
+   "src": [
+    [
+     "ABC Fine Wine（美国连锁酒铺）",
+     "https://abcfws.com/19-crimes-cabernet-sauvignon/800455"
+    ],
+    [
+     "雅虎财经：美国受欢迎的 30 个葡萄酒牌子",
+     "https://finance.yahoo.com/news/30-most-popular-wine-brands-164859853.html"
+    ],
+    [
+     "维基百科：澳大利亚的流放犯",
+     "https://en.wikipedia.org/wiki/Convicts_in_Australia"
+    ],
+    [
+     "维基百科：史努比·狗狗（19 Crimes 转到这儿）",
+     "https://en.wikipedia.org/wiki/19_Crimes"
+    ],
+    [
+     "维基百科：富邑集团",
+     "https://en.wikipedia.org/wiki/Treasury_Wine_Estates"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "750 毫升 8.99 美元，原价 9.99；酒精度 13.5；干型，甘草、深色水果、香草；页面没标年份",
+    "https://abcfws.com/19-crimes-cabernet-sauvignon/800455"
+   ],
+   [
+    "加拿大 BC 省 CABERNET SAUVIGNON - 19 CRIMES LIMESTONE COAST 750 毫升 19.99 加元；同牌子的 SHIRAZ DURIF、CALIFORNIA RED BLEND 也是 19.99",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "产地写澳大利亚东南部；Waitrose 9 镑（没标瓶子大小，所以没放进价钱）",
+    "https://www.trolley.co.uk/product/19-crimes-cabernet-sauvignon/MDL595"
+   ],
+   [
+    "2012 年由富邑集团创立；2021 年卖 238.8 万箱（9 升一箱），美国榜上第 27 位",
+    "https://finance.yahoo.com/news/30-most-popular-wine-brands-164859853.html"
+   ],
+   [
+    "富邑旗下有 19 Crimes 和 Wynns，19 Crimes 的产区写澳大利亚东南部",
+    "https://en.wikipedia.org/wiki/Treasury_Wine_Estates"
+   ],
+   [
+    "1788 年头一支船队到悉尼，1868 年 1 月 10 日末一条船到西澳；约 16.2 万到 16.4 万人；小偷约占 80%；南澳不收犯人",
+    "https://en.wikipedia.org/wiki/Convicts_in_Australia"
+   ],
+   [
+    "2020 年初跟 Snoop Dogg 合出 Snoop Cali Red，标上有他的脸",
+    "https://en.wikipedia.org/wiki/19_Crimes"
+   ],
+   [
+    "酿成的年份是估的，店里都没标年份，按 2024 年份算",
+    "估的"
+   ],
+   [
+    "19 宗罪指能判流放的 19 种罪，一共 19 种软木塞，每个塞子印一种；首页没逐条列出是哪些",
+    "https://19crimes.com/"
+   ]
+  ]
+ },
+ {
+  "id": "w-penfolds-128",
+  "seq": null,
+  "zh": "奔富 Bin 128",
+  "short": "奔富 128",
+  "aka": [
+   "奔富 128",
+   "奔富 Bin128 设拉子"
+  ],
+  "name": "Penfolds Bin 128 Coonawarra Shiraz",
+  "maker": "Penfolds",
+  "mz": "奔富",
+  "reg": "au-coonawarra",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "西拉"
+  ],
+  "abv": "14.5",
+  "lev": [
+   3.5,
+   3.5,
+   3.5,
+   4
+  ],
+  "kw": [
+   "桑葚",
+   "白胡椒",
+   "孜然",
+   "陈皮",
+   "桂皮"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "aus",
+  "screw": 1,
+  "vin": 2024,
+  "y0": 2010,
+  "y1": 2024,
+  "type": "shiraz",
+  "win": [
+   2,
+   21
+  ],
+  "winb": "奔富官网",
+  "now": {
+   "p": 75,
+   "c": "AUD",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "奔富官网（澳大利亚）",
+   "u": "https://www.penfolds.com/en-au/bin-128-coonawarra-shiraz-2024-8110585.html"
+  },
+  "ps": [
+   {
+    "p": 50,
+    "c": "EUR",
+    "v": 2024,
+    "d": "2026",
+    "s": "奔富建议零售价（The World of Fine Wine 报道）",
+    "k": "建议价",
+    "u": "https://worldoffinewine.com/news-features/2026-penfolds-collection"
+   },
+   {
+    "p": 43,
+    "c": "GBP",
+    "v": 2024,
+    "d": "2026",
+    "s": "奔富建议零售价（The World of Fine Wine 报道）",
+    "k": "建议价",
+    "u": "https://worldoffinewine.com/news-features/2026-penfolds-collection"
+   },
+   {
+    "p": 49.99,
+    "c": "CAD",
+    "v": 2019,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "tx": 0,
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   }
+  ],
+  "text": {
+   "one": "奔富的凉地西拉，不厚不甜，胡椒、孜然这类香料味重。",
+   "what": [
+    "奔富好多酒是几个产区的葡萄兑出来的，这瓶从头到尾只用库纳瓦拉的西拉。2024 年份用法国桶养了 12 个月，新桶只占 12%，木头味很淡。"
+   ],
+   "money": [
+    "澳洲官网 75 澳元，2022 和 2024 年份一个价。欧元区建议价 50 欧，英国 43 镑。",
+    "比 Bin 28 贵 25 澳元。两瓶都是西拉，差在一个只用一处的葡萄，一个用了五处。"
+   ],
+   "now": [
+    "2024 年份买回家当晚开也行，酒庄说能放到 2045 年。刚上市这阵涩还有点糙，2031 到 2039 年喝会细得多。心急的话，倒进醒酒器晾一个小时。"
+   ],
+   "get": "京东自营有卖。网上搜的时候看清 128，跟 28、138 只差一个数字。",
+   "nose": "鸢尾花、桑葚，孜然和胡椒味很明显，再闻有桂皮和陈皮。",
+   "mouth": "不算厚，红甘草配着深色果子，涩带点颗粒，酸清爽，夹着咸鲜的肉味。",
+   "end": "收得利落，白胡椒和一点铁锈味留在最后。",
+   "cmp": "奔富 389 是满口熟果子，还有巧克力、椰子味。128 瘦一圈，酸更亮，甜味少了，换成孜然、胡椒。",
+   "land": [
+    "库纳瓦拉在南澳最东南，靠海，比巴罗萨凉。西拉在这儿熟得慢，胡椒味就留住了。",
+    "2024 年份赶上霜：头年 10 月下旬冻了好几回，低处的地减了产；到 3 月初一场高温才催熟。"
+   ],
+   "food": [
+    [
+     "孜然羊排",
+     "闻着就有孜然，像是照着它做的。"
+    ],
+    [
+     "新疆大盘鸡",
+     "香料多，辣得不凶，酒不会发苦。"
+    ],
+    [
+     "陈皮牛肉",
+     "酒里也有股干橙子皮味。"
+    ],
+    [
+     "腊排骨",
+     "咸鲜对咸鲜，吃着越来越香。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-penfolds-28",
+     "暖地方的西拉，果酱味足，50 澳元"
+    ],
+    [
+     "w-clonakilla-shiraz-viognier",
+     "堪培拉的凉地西拉，更香更细"
+    ],
+    [
+     "w-guigal-cotes-du-rhone",
+     "胡椒味也重，便宜好买"
+    ],
+    [
+     "w-wynns-black-label",
+     "同一片红土上的赤霞珠"
+    ]
+   ],
+   "label": [
+    [
+     "Bin 128",
+     "编号，跟年份、度数都没关系"
+    ],
+    [
+     "Coonawarra",
+     "库纳瓦拉，葡萄只来自这儿"
+    ],
+    [
+     "Shiraz",
+     "西拉，国内也译设拉子"
+    ],
+    [
+     "Vintage 2024",
+     "2024 年采收"
+    ]
+   ],
+   "story": [
+    "头一批是 1962 年份。奔富已经有一瓶暖地方的西拉 Bin 28，厚、熟、果味冲，这瓶就是照着它的反面做的：换到凉地方，看西拉香起来是什么样。"
+   ],
+   "src": [
+    [
+     "奔富官网：2024 年份",
+     "https://www.penfolds.com/en-au/bin-128-coonawarra-shiraz-2024-8110585.html"
+    ],
+    [
+     "奔富官网：Bin 128 来历",
+     "https://www.penfolds.com/en-au/wines/collections/bin-128"
+    ],
+    [
+     "The World of Fine Wine（2026 年新酒）",
+     "https://worldoffinewine.com/news-features/2026-penfolds-collection"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2024 年份 750 毫升 75 澳元；酒精度 14.5；品种只写西拉，没写比例；法国桶 12 个月，新桶 12%；螺旋盖；现在到 2045 年喝；鸢尾花、胡椒、孜然、桑葚、桂皮、干橙皮、咸鲜肉味、铁味",
+    "https://www.penfolds.com/en-au/bin-128-coonawarra-shiraz-2024-8110585.html"
+   ],
+   [
+    "2022 年份也是 75 澳元；1962 年头一个年份；设计成 Bin 28 的凉地对照款",
+    "https://www.penfolds.com/en-au/wines/collections/bin-128"
+   ],
+   [
+    "2024 年份建议价 43 镑、50 欧；中等身子，涩多、略粗；至少能放 20 年",
+    "https://worldoffinewine.com/news-features/2026-penfolds-collection"
+   ],
+   [
+    "加拿大 BC 省 2019 年份 49.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "Bin 28 2024 年份 50 澳元，南澳五个产区兑的（队里已查好的）",
+    "https://www.penfolds.com/en-au/bin-28-shiraz-2024-8118166.html"
+   ],
+   [
+    "2023 年 10 月下旬多次霜冻，低处减产；2024 年 3 月初高温",
+    "https://www.penfolds.com/en-au/bin-128-coonawarra-shiraz-2024-8110585.html"
+   ],
+   [
+    "名单里记着京东自营在卖",
+    "https://www.jd.com/tupian/12259440cf5276d4e5467.html"
+   ],
+   [
+    "兰顿第八版名单里没有它",
+    "https://www.jcfinewines.au/blogs/news/introducing-the-8th-edition-of-langtons-classification"
+   ]
+  ]
+ },
+ {
+  "id": "w-wynns-black-label",
+  "seq": null,
+  "zh": "酝思 黑牌 赤霞珠",
+  "short": "酝思黑牌",
+  "aka": [
+   "酝思黑标",
+   "酝思库纳瓦拉黑牌"
+  ],
+  "name": "Wynns Coonawarra Estate Black Label Cabernet Sauvignon",
+  "maker": "Wynns Coonawarra Estate",
+  "mz": "酝思",
+  "reg": "au-coonawarra",
+  "cls": "兰顿第二档",
+  "rk": [
+   [
+    "langton",
+    2
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "赤霞珠"
+  ],
+  "abv": "13.4",
+  "lev": [
+   3.5,
+   3.5,
+   3.5,
+   3
+  ],
+  "kw": [
+   "黑樱桃",
+   "薄荷",
+   "紫罗兰",
+   "苹果"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "aus",
+  "screw": 1,
+  "vin": 2024,
+  "y0": 2010,
+  "y1": 2024,
+  "type": "coonawarra",
+  "win": [
+   2,
+   31
+  ],
+  "winb": "酒庄",
+  "now": {
+   "p": 45,
+   "c": "AUD",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "酒庄官网",
+   "u": "https://www.wynns.com.au/en-au/black-label-cabernet-sauvignon-2024-8123182.html"
+  },
+  "ps": [
+   {
+    "p": 45,
+    "c": "AUD",
+    "v": 2022,
+    "d": "2026-12-25",
+    "s": "酒庄官网",
+    "u": "https://www.wynns.com.au/en-au/wine/black-label/"
+   },
+   {
+    "p": 40.99,
+    "c": "CAD",
+    "v": 2023,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "tx": 0,
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   }
+  ],
+  "text": {
+   "one": "库纳瓦拉赤霞珠的入门样板，45 澳元，刚买来能喝，也放得住。",
+   "what": [
+    "酝思在库纳瓦拉的红土地上，黑牌只挑自家赤霞珠里 20% 到 25% 的好果子，藤平均 30 岁往上。",
+    "兰顿分级专排澳大利亚的酒，就两档。2023 年重排，黑牌归在第二档。同档的奔富 407 要 130 澳元，它只要三分之一的钱。"
+   ],
+   "money": [
+    "官网 2024、2022、2021 年份都是 45 澳元，带礼盒的也不加钱。加拿大 BC 省的 2023 年份 40.99 加元，没含税。",
+    "叫黑牌的不止这一款：西拉、赤霞珠兑西拉也有黑牌，也卖 45 澳元。要赤霞珠，就看清 Cabernet Sauvignon 后面没跟着 Shiraz。"
+   ],
+   "now": [
+    "2024 年份刚出来，拧开就能喝，酒庄说放到 2055 年往后都行。年轻时喝的是薄荷和鲜果子，想喝顺的，等到 2033 到 2046 年。螺旋盖，存着不用躺倒。"
+   ],
+   "get": "京东上有 2021 年份的。酒庄官网还卖着 2021、2022 年份，想喝老一点的可以挑。",
+   "nose": "黑樱桃、熟苹果，飘着薰衣草和紫罗兰的香气。",
+   "mouth": "中等厚，红果子打底，一股薄荷凉，涩很细，木头味几乎不露头。",
+   "end": "薄荷的凉气最后才散，嘴里清清爽爽。",
+   "cmp": "蒙特斯欧法稠，咖啡、烟熏味重。黑牌瘦一点，度数也低，涩和酸稍多，喝着有股薄荷凉。",
+   "land": [
+    "阿德莱德往东南走三百多公里，有一条红土带，长 15 公里、宽 2 公里，下头垫着石灰岩，两边都是洼地。库纳瓦拉的名气就靠这一窄条。"
+   ],
+   "food": [
+    [
+     "迷迭香烤羊腿",
+     "草香碰上薄荷味，是老搭档。"
+    ],
+    [
+     "清炖牛腩",
+     "汤清肉香，13.4 度的酒不抢味。"
+    ],
+    [
+     "孜然土豆",
+     "不吃肉的时候，靠焦香也撑得住。"
+    ],
+    [
+     "葱爆羊肉",
+     "葱的甜味把涩味衬得软一点。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-wynns-john-riddoch",
+     "同一家挑更细的那瓶，175 澳元"
+    ],
+    [
+     "w-casillero-cabernet",
+     "平价赤霞珠，先试试爱不爱喝"
+    ],
+    [
+     "w-cape-mentelle-cabernet",
+     "西澳玛格丽特河的赤霞珠"
+    ],
+    [
+     "w-penfolds-407",
+     "几个产区兑的，更厚更涩"
+    ]
+   ],
+   "label": [
+    [
+     "Black Label",
+     "黑牌，酝思这一档的名字"
+    ],
+    [
+     "Coonawarra Estate",
+     "库纳瓦拉酒庄"
+    ],
+    [
+     "Cabernet Sauvignon",
+     "赤霞珠"
+    ],
+    [
+     "Wynns",
+     "酝思，来自温恩这个姓"
+    ]
+   ],
+   "story": [
+    "1951 年，塞缪尔·温恩和大卫·温恩买下一家叫科莫姆城堡的老酒庄，换上了自家的姓。三年后的 1954 年份，就是黑牌赤霞珠的头一批。"
+   ],
+   "src": [
+    [
+     "酒庄官网：2024 年份",
+     "https://www.wynns.com.au/en-au/black-label-cabernet-sauvignon-2024-8123182.html"
+    ],
+    [
+     "酒庄官网：黑牌各年份",
+     "https://www.wynns.com.au/en-au/wine/black-label/"
+    ],
+    [
+     "维基百科：酝思",
+     "https://en.wikipedia.org/wiki/Wynns_Coonawarra_Estate"
+    ],
+    [
+     "维基百科：库纳瓦拉产区",
+     "https://en.wikipedia.org/wiki/Coonawarra_wine_region"
+    ],
+    [
+     "兰顿第八版名单",
+     "https://www.jcfinewines.au/blogs/news/introducing-the-8th-edition-of-langtons-classification"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2024 年份 750 毫升 45 澳元；酒精度 13.4；只用红土园里 20% 到 25% 的赤霞珠；黑樱桃、红苹果、薰衣草、紫罗兰、薄荷；现在到 2055 年往后；1954 年头一个年份；螺旋盖",
+    "https://www.wynns.com.au/en-au/black-label-cabernet-sauvignon-2024-8123182.html"
+   ],
+   [
+    "2022、2021 年份也是 45 澳元，礼盒同价；藤龄平均 30 年以上；黑牌的西拉、赤霞珠西拉也是 45 澳元",
+    "https://www.wynns.com.au/en-au/wine/black-label/"
+   ],
+   [
+    "加拿大 BC 省 2023 年份 40.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "兰顿第八版第二档，名单上写 WYNNS COONAWARRA ESTATE Cabernet Sauvignon，没写 Black Label 两个词",
+    "https://www.jcfinewines.au/blogs/news/introducing-the-8th-edition-of-langtons-classification"
+   ],
+   [
+    "1951 年大卫和塞缪尔·温恩买下，原名 Chateau Comaum",
+    "https://en.wikipedia.org/wiki/Wynns_Coonawarra_Estate"
+   ],
+   [
+    "红土带约 15×2 公里，浅层石灰岩脊，两侧是沼泽地",
+    "https://en.wikipedia.org/wiki/Coonawarra_wine_region"
+   ],
+   [
+    "离阿德莱德约 331 公里",
+    "https://en.wikipedia.org/wiki/Coonawarra,_South_Australia"
+   ],
+   [
+    "京东商品名：黑牌赤霞珠 2021 年 750 毫升，没标价",
+    "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=WYNNS"
+   ],
+   [
+    "奔富 407 的 2024 年份 130 澳元（队里已查好的）",
+    "https://www.penfolds.com/en-au/bin-407-cabernet-sauvignon-2024-8125106.html"
+   ]
+  ]
+ },
+ {
+  "id": "w-wynns-john-riddoch",
+  "seq": null,
+  "zh": "酝思 约翰·里多克 赤霞珠",
+  "short": "约翰·里多克",
+  "aka": [
+   "酝思约翰里多克",
+   "里多克"
+  ],
+  "name": "Wynns John Riddoch Limited Release Cabernet Sauvignon",
+  "maker": "Wynns Coonawarra Estate",
+  "mz": "酝思",
+  "reg": "au-coonawarra",
+  "cls": "兰顿第一档",
+  "rk": [
+   [
+    "langton",
+    1
+   ]
+  ],
+  "tier": "名庄",
+  "gr": [
+   "赤霞珠"
+  ],
+  "abv": "13.5",
+  "lev": [
+   3.5,
+   3.5,
+   3.5,
+   3
+  ],
+  "kw": [
+   "黑樱桃",
+   "薄荷",
+   "红莓"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "aus",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2010,
+  "y1": 2022,
+  "type": "shiraz-top",
+  "win": [
+   4,
+   33
+  ],
+  "winb": "酒庄",
+  "now": {
+   "p": 175,
+   "c": "AUD",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "酒庄官网",
+   "u": "https://www.wynns.com.au/en-au/john-riddoch-cabernet-sauvignon-2022-gift-box-8122213.html"
+  },
+  "ps": [
+   {
+    "p": 175,
+    "c": "AUD",
+    "v": 2021,
+    "d": "2026-12-25",
+    "s": "酒庄官网",
+    "k": "礼盒",
+    "u": "https://www.wynns.com.au/en-au/wine/john-riddoch/"
+   },
+   {
+    "p": 375,
+    "c": "AUD",
+    "v": 2021,
+    "d": "2026-12-25",
+    "s": "酒庄官网",
+    "ml": 1500,
+    "k": "大瓶",
+    "u": "https://www.wynns.com.au/en-au/wine/john-riddoch/"
+   }
+  ],
+  "text": {
+   "one": "酝思的头牌，一百斤赤霞珠里挑不出一斤给它，却做得不厚不重。",
+   "what": [
+    "跟黑牌是一家，挑得更狠：黑牌用两成多的果子，它只取尖儿上那一点。名字纪念的是在库纳瓦拉头一个种葡萄的人。",
+    "兰顿给澳大利亚的酒排了张榜，2023 年那版第一档总共 21 款，库纳瓦拉只有它一瓶。"
+   ],
+   "money": [
+    "官网 175 澳元，2021、2022 年份同价，是黑牌的近四倍。1.5 升的大瓶 375 澳元，比买两小瓶还多花 25。",
+    "差价买的是挑果子的功夫。两瓶葡萄一样、产地一样，头回喝这家，先从黑牌开始也不亏。"
+   ],
+   "now": [
+    "酒庄说 2022 年份现在就能喝，能放到 2055 年往后。真要讲究，等到 2033 至 2046 年，樱桃味会慢慢变成烟草、雪松。软木塞的，躺着存。"
+   ],
+   "get": "酒庄官网两个年份都有，瓶子装在礼盒里，送人省得再包。",
+   "nose": "新鲜的深色樱桃，香得集中，带一丝薄荷。",
+   "mouth": "草莓、红莓一路铺到底，涩很细，喝着轻巧，不压舌头。",
+   "end": "果味留得久，没有甜腻，舌头上是干净的。",
+   "cmp": "靓茨伯也是耐放的赤霞珠，厚，涩得嚼得出来。这瓶身子轻一圈，涩软，果子味鲜，不用硬扛。",
+   "land": [
+    "离海只有 60 公里，云多，1 月是最热的时候，平均也才 19 度出头，跟波尔多有点像。果子慢慢熟，糖分不冲，所以酒只有 13.5 度。"
+   ],
+   "food": [
+    [
+     "北京烤鸭",
+     "鸭皮的油，这点细涩正好擦掉。"
+    ],
+    [
+     "香煎小羊排",
+     "少放料，留出地方给樱桃味。"
+    ],
+    [
+     "蘑菇炖小鸡",
+     "汤汁鲜，酒轻，谁也不压谁。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-wynns-black-label",
+     "同一家，45 澳元，风味是一路的"
+    ],
+    [
+     "w-penfolds-707",
+     "赤霞珠名家，厚重得多，全用新桶"
+    ],
+    [
+     "w-cullen-diana-madeline",
+     "西澳的名家，也走细的路子"
+    ],
+    [
+     "w-moss-wood-cabernet",
+     "玛格丽特河的赤霞珠名家"
+    ]
+   ],
+   "label": [
+    [
+     "John Riddoch",
+     "约翰·里多克，酒庄的创始人"
+    ],
+    [
+     "Limited Release",
+     "限量放出来的"
+    ],
+    [
+     "Coonawarra",
+     "库纳瓦拉"
+    ],
+    [
+     "Cabernet Sauvignon",
+     "赤霞珠"
+    ]
+   ],
+   "story": [
+    "里多克 1827 年生在苏格兰，1851 年跟家人到了澳大利亚，先去淘金，挣了钱回来开杂货店，顺带卖酒。1861 年他买下一座牧场，养羊养牛。",
+    "到 1890 年，他在自己的地里种下库纳瓦拉头一批葡萄，第二年建起酒庄，1901 年去世。用他名字的这瓶酒，1982 年份才有。"
+   ],
+   "src": [
+    [
+     "酒庄官网：2022 年份",
+     "https://www.wynns.com.au/en-au/john-riddoch-cabernet-sauvignon-2022-gift-box-8122213.html"
+    ],
+    [
+     "酒庄官网：约翰·里多克各年份",
+     "https://www.wynns.com.au/en-au/wine/john-riddoch/"
+    ],
+    [
+     "维基百科：约翰·里多克",
+     "https://en.wikipedia.org/wiki/John_Riddoch"
+    ],
+    [
+     "维基百科：库纳瓦拉产区",
+     "https://en.wikipedia.org/wiki/Coonawarra_wine_region"
+    ],
+    [
+     "兰顿第八版名单",
+     "https://www.jcfinewines.au/blogs/news/introducing-the-8th-edition-of-langtons-classification"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2022 年份 750 毫升 175 澳元；酒精度 13.5；深色樱桃、薄荷、红色软果；中等身子；用不到 1% 的赤霞珠；1982 年头一个年份；软木塞；现在到 2055 年往后",
+    "https://www.wynns.com.au/en-au/john-riddoch-cabernet-sauvignon-2022-gift-box-8122213.html"
+   ],
+   [
+    "2021 年份礼盒 175 澳元；1.5 升大瓶 375 澳元",
+    "https://www.wynns.com.au/en-au/wine/john-riddoch/"
+   ],
+   [
+    "兰顿第八版第一档，共 21 款；这一档里库纳瓦拉的只有它",
+    "https://www.jcfinewines.au/blogs/news/introducing-the-8th-edition-of-langtons-classification"
+   ],
+   [
+    "1827 年生于苏格兰，1851 年到维多利亚，淘金、开杂货店卖酒，1861 年买下牧场，1901 年去世",
+    "https://en.wikipedia.org/wiki/John_Riddoch"
+   ],
+   [
+    "1891 年建酒庄；今天的酝思是 1951 年温恩家买下后改的名",
+    "https://en.wikipedia.org/wiki/Wynns_Coonawarra_Estate"
+   ],
+   [
+    "1890 年头一回种葡萄；离海约 60 公里，云多，1 月约 19.1 度，气候像波尔多",
+    "https://en.wikipedia.org/wiki/Coonawarra_wine_region"
+   ],
+   [
+    "老了以后出烟草、雪松味，是按同类写的",
+    "同类"
+   ],
+   [
+    "中文名是名单里带来的，自译，国内没查到在卖",
+    "没查到"
+   ]
+  ]
+ }
+]

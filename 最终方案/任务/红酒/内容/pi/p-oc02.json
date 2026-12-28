@@ -1,0 +1,267 @@
+[
+ {
+  "id": "w-penfolds-8",
+  "seq": null,
+  "zh": "奔富 Bin 8",
+  "aka": [
+   "奔富 Bin 8 设拉子赤霞珠"
+  ],
+  "name": "Penfolds Bin 8 Cabernet Shiraz",
+  "maker": "Penfolds",
+  "reg": "au-sa",
+  "where": "澳大利亚 > 南澳大利亚",
+  "grapes": [
+   "赤霞珠",
+   "西拉"
+  ],
+  "grapesFrom": "网页",
+  "tier": "常见",
+  "cls": "",
+  "why": "Bin 系列里门槛低的一款，京东、苏宁自营都有",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内在卖",
+  "zhFrom": "网页",
+  "seen": [
+   "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=奔富（Penfolds）",
+   "https://search.suning.com/澳大利亚红葡萄酒/",
+   "https://www.jd.com/tupian/12259440cf5276d4e5467.html?sort_type=sort_good_desc&extAttrValue=expand_name,@211042::19133&electedExtAttrSet=19133,"
+  ]
+ },
+ {
+  "id": "w-penfolds-28",
+  "seq": null,
+  "zh": "奔富 Bin 28",
+  "aka": [
+   "奔富 28",
+   "卡琳娜"
+  ],
+  "name": "Penfolds Bin 28 Kalimna Shiraz",
+  "maker": "Penfolds",
+  "reg": "au-sa",
+  "where": "澳大利亚 > 南澳大利亚",
+  "grapes": [
+   "西拉"
+  ],
+  "grapesFrom": "网页",
+  "tier": "代表",
+  "cls": "",
+  "why": "奔富西拉的样板，买购网标 360 元，京东有卖，加拿大也有",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内在卖",
+  "zhFrom": "网页",
+  "seen": [
+   "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=奔富（Penfolds）",
+   "https://www.penfolds.com/zh-cn/wines/penfolds-collection-2026",
+   "https://www.maigoo.com/news/529767.html"
+  ]
+ },
+ {
+  "id": "w-penfolds-407",
+  "seq": null,
+  "zh": "奔富 Bin 407",
+  "aka": [
+   "奔富 407"
+  ],
+  "name": "Penfolds Bin 407 Cabernet Sauvignon",
+  "maker": "Penfolds",
+  "reg": "au-sa",
+  "where": "澳大利亚 > 南澳大利亚",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "grapesFrom": "网页",
+  "tier": "代表",
+  "cls": "Langton's Classified（第八版，2023）",
+  "why": "奔富赤霞珠里还买得着的一档，京东、苏宁自营都有",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内在卖",
+  "zhFrom": "网页",
+  "seen": [
+   "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=奔富（Penfolds）",
+   "https://search.suning.com/澳大利亚红葡萄酒/",
+   "https://www.penfolds.com/zh-cn/wines/penfolds-collection-2026",
+   "https://www.jcfinewines.au/blogs/news/introducing-the-8th-edition-of-langtons-classification"
+  ]
+ },
+ {
+  "id": "w-penfolds-707",
+  "seq": null,
+  "zh": "奔富 Bin 707",
+  "aka": [
+   "奔富 707"
+  ],
+  "name": "Penfolds Bin 707 Cabernet Sauvignon",
+  "maker": "Penfolds",
+  "reg": "au-sa",
+  "where": "澳大利亚 > 南澳大利亚",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "grapesFrom": "网页",
+  "tier": "名庄",
+  "cls": "Langton's 1st Classified（第八版，2023）",
+  "why": "奔富赤霞珠的头牌，京东有卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内在卖",
+  "zhFrom": "网页",
+  "seen": [
+   "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=奔富（Penfolds）",
+   "https://www.penfolds.com/zh-cn/wines/penfolds-collection-2026",
+   "https://www.jcfinewines.au/blogs/news/introducing-the-8th-edition-of-langtons-classification"
+  ]
+ },
+ {
+  "id": "w-penfolds-st-henri",
+  "seq": null,
+  "zh": "奔富 圣亨利 设拉子",
+  "aka": [
+   "圣亨利"
+  ],
+  "name": "Penfolds St Henri Shiraz",
+  "maker": "Penfolds",
+  "reg": "au-sa",
+  "where": "澳大利亚 > 南澳大利亚",
+  "grapes": [
+   "西拉"
+  ],
+  "grapesFrom": "网页",
+  "tier": "名庄",
+  "cls": "Langton's Classified（第八版，2023）",
+  "why": "奔富里名气大的老款西拉，京东有卖，加拿大有 2020 年份",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内在卖",
+  "zhFrom": "网页",
+  "seen": [
+   "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=奔富（Penfolds）",
+   "https://www.penfolds.com/zh-cn/wines/penfolds-collection-2026",
+   "https://www.jcfinewines.au/blogs/news/introducing-the-8th-edition-of-langtons-classification"
+  ]
+ },
+ {
+  "id": "w-penfolds-koonunga-hill",
+  "seq": null,
+  "zh": "奔富 蔻兰山 设拉子赤霞珠",
+  "aka": [
+   "蔻兰山",
+   "寇兰山"
+  ],
+  "name": "Penfolds Koonunga Hill Shiraz Cabernet",
+  "maker": "Penfolds",
+  "reg": "au-sa",
+  "where": "澳大利亚 > 南澳大利亚",
+  "grapes": [
+   "西拉",
+   "赤霞珠"
+  ],
+  "grapesFrom": "网页",
+  "tier": "常见",
+  "cls": "",
+  "why": "印着奔富名字、不到两百块一瓶的日常款，买购网标 6 瓶 948 到 1185 元，京东有卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内在卖",
+  "zhFrom": "网页",
+  "seen": [
+   "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=奔富（Penfolds）",
+   "https://www.penfolds.com/zh-cn/wines/ranges/koonunga-hill",
+   "https://www.maigoo.com/news/529767.html",
+   "https://www.maigoo.com/brand/product_63941.html"
+  ]
+ },
+ {
+  "id": "w-penfolds-maxs",
+  "seq": null,
+  "zh": "奔富 麦克斯 设拉子赤霞珠",
+  "aka": [
+   "麦克斯"
+  ],
+  "name": "Penfolds Max's Shiraz Cabernet",
+  "maker": "Penfolds",
+  "reg": "au-sa",
+  "where": "澳大利亚 > 南澳大利亚",
+  "grapes": [
+   "西拉",
+   "赤霞珠"
+  ],
+  "grapesFrom": "网页",
+  "tier": "常见",
+  "cls": "",
+  "why": "比蔻兰山高、比 Bin 系列低的一档，京东有卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内在卖",
+  "zhFrom": "网页",
+  "seen": [
+   "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=奔富（Penfolds）",
+   "https://www.penfolds.com/zh-cn/wines/maxs"
+  ]
+ },
+ {
+  "id": "w-wolf-blass-yellow-cabernet",
+  "seq": null,
+  "zh": "纷赋 黄牌 赤霞珠",
+  "aka": [
+   "禾富 黄牌 赤霞珠"
+  ],
+  "name": "Wolf Blass Yellow Label Cabernet Sauvignon",
+  "maker": "Wolf Blass",
+  "reg": "au-sa",
+  "where": "澳大利亚 > 南澳大利亚",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "grapesFrom": "网页",
+  "tier": "平价",
+  "cls": "",
+  "why": "纷赋进了买购网 2026 年进口红酒榜；京东只剩 2018 年的灰牌和金牌，黄牌是在加拿大看到有卖",
+  "band": "ca",
+  "note": "纷赋、禾富是同一个牌子前后两个中文名（凭记忆，买购网那一页没提禾富）。",
+  "sure": "查过",
+  "sale": "国内只看到同厂别的酒",
+  "zhFrom": "自译或凭记忆",
+  "seen": [
+   "https://www.maigoo.com/brand/128564.html",
+   "https://www.maigoo.com/maigoo/6956jkhj_index.html"
+  ]
+ },
+ {
+  "id": "w-auswan-consul-30",
+  "seq": null,
+  "zh": "天鹅庄 领事30 赤霞珠",
+  "aka": [
+   "天鹅庄 外交家30"
+  ],
+  "name": "Auswan Creek Consul 30 Cabernet Sauvignon",
+  "maker": "Auswan Creek",
+  "reg": "au-sa",
+  "where": "澳大利亚 > 南澳大利亚",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "grapesFrom": "网页",
+  "tier": "平价",
+  "cls": "",
+  "why": "国内铺货多的澳洲牌子，京东有卖；买购网上叫“外交家30”，整箱标 363 元",
+  "band": "cn100",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内在卖",
+  "zhFrom": "网页",
+  "seen": [
+   "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=天鹅庄",
+   "https://www.maigoo.com/brand/product_4138884.html"
+  ]
+ }
+]

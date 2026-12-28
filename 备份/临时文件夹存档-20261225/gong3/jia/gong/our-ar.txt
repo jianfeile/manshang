@@ -1,0 +1,44 @@
+N el-esteco-chanar-punco | El Esteco Chañar Punco
+O la-riojana-raza-tintas | Raza Argentina Blend de Tintas <La Riojana>
+O norton-reserva-malbec | Norton Reserva Malbec <Bodega Norton>
+O weinert | Weinert Single Vineyard Malbec <Bodega y Cavas de Weinert>
+O bramare-malbec | Viña Cobos Bramare Malbec Luján de Cuyo
+O decero-cabernet | Finca Decero Signature Cabernet Sauvignon
+B pascual-toso-estate-malbec | Pascual Toso Estate Malbec
+O achaval-ferrer | Achaval-Ferrer Malbec Mendoza
+B alamos-malbec | Alamos Malbec
+O argento-estate-malbec | Argento Estate Collection Organic Malbec <Bodega Argento>
+B catena-argentino | Catena Zapata Malbec Argentino <Bodega Catena Zapata>
+B nicolas-catena-zapata | Nicolás Catena Zapata <Bodega Catena Zapata>
+O catena-alta-malbec | Catena Alta Malbec <Bodega Catena Zapata>
+B catena-malbec | Catena High Mountain Vines Malbec <Bodega Catena Zapata>
+N norton-porteno-malbec | Norton Porteño Malbec <Bodega Norton>
+O caro | Caro <Bodegas Caro>
+O cheval-des-andes | Cheval des Andes
+B bousquet-malbec | Domaine Bousquet Organic Malbec
+O flichman | Finca Flichman Reserva Malbec
+O kaiken-malbec | Kaiken Malbec
+B luigi-bosca-malbec | Luigi Bosca Malbec
+O nieto-don-nicanor | Nieto Senetiner Don Nicanor Malbec
+O susana-balbo | Susana Balbo Crios Malbec <Susana Balbo Wines>
+O terrazas-reserva-malbec | Terrazas de los Andes Reserva Malbec
+O trapiche-oak-cask-malbec | Trapiche Oak Cask Malbec
+B trapiche-iscay | Trapiche Iscay Malbec Cabernet Franc
+N trapiche-melodias-malbec | Trapiche Melodías Malbec
+B trivento-reserve-malbec | Trivento Reserve Malbec
+O saurus-malbec | Saurus Malbec <Familia Schroeder>
+O chacra-barda | Chacra Barda Pinot Noir <Bodega Chacra>
+O noemia-a-lisa | Bodega Noemía A Lisa <Bodega Noemía de Patagonia>
+O humberto-canale-malbec | Humberto Canale Estate 1909 Malbec
+O colome-estate | Colomé Estate Malbec <Bodega Colomé>
+B don-david-malbec | Don David Reserve Malbec <El Esteco（Michel Torino）>
+N las-moras-shiraz | Finca Las Moras Black Label Syrah
+B elsa-bianchi-malbec | Elsa Bianchi Malbec <Bodegas Bianchi>
+O salentein | Salentein Reserve Malbec <Bodegas Salentein>
+B clos-de-los-siete | Clos de los Siete
+B dona-paula | Doña Paula Estate Malbec
+O rutini-malbec | Rutini Malbec <Rutini Wines>
+B zuccardi-serie-a-malbec | Zuccardi Serie A Malbec
+B zuccardi-concreto | Zuccardi Concreto Malbec
+O gran-enemigo-gualtallary | Gran Enemigo Gualtallary Single Vineyard Cabernet Franc
+B masi-passo-doble | Masi Tupungato Passo Doble Malbec Corvina

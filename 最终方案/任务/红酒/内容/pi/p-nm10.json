@@ -1,0 +1,293 @@
+[
+ {
+  "id": "w-colgin",
+  "seq": null,
+  "zh": "寇金 九号园",
+  "aka": [
+   "科尔金",
+   "寇金酒庄",
+   "Colgin",
+   "IX Estate"
+  ],
+  "name": "Colgin IX Estate Napa Valley Red Wine",
+  "maker": "Colgin Cellars",
+  "reg": "us-napa",
+  "where": "美国 > 加利福尼亚 > 纳帕谷",
+  "grapes": [
+   "赤霞珠",
+   "梅洛",
+   "品丽珠"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "酒标上曾经印着口红唇印，要核；产区看挑的那款挂",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-bryant-family",
+  "seq": null,
+  "zh": "布莱恩特家族 赤霞珠",
+  "aka": [
+   "布赖恩特",
+   "布莱恩特",
+   "Bryant Family",
+   "Bryant Estate"
+  ],
+  "name": "Bryant Family Vineyard Cabernet Sauvignon",
+  "maker": "Bryant Family Vineyard",
+  "reg": "us-napa",
+  "where": "美国 > 加利福尼亚 > 纳帕谷 > 圣海伦娜",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "普里查德山；产区看酒标挂",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-bond",
+  "seq": null,
+  "zh": "邦德 奎拉",
+  "aka": [
+   "邦德酒庄",
+   "邦德",
+   "BOND",
+   "Quella"
+  ],
+  "name": "BOND Quella Napa Valley Red Wine",
+  "maker": "BOND Estates",
+  "reg": "us-napa",
+  "where": "美国 > 加利福尼亚 > 纳帕谷",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "贺兰酒庄那家人的，按地块各装各的，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-schrader",
+  "seq": null,
+  "zh": "施拉德 RBS 赤霞珠",
+  "aka": [
+   "旭德",
+   "施拉德",
+   "Schrader",
+   "Schrader Cellars"
+  ],
+  "name": "Schrader Cellars RBS Beckstoffer To Kalon Vineyard Cabernet Sauvignon",
+  "maker": "Schrader Cellars",
+  "reg": "us-napa-oakville",
+  "where": "美国 > 加利福尼亚 > 纳帕谷 > 奥克维尔",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "老东家卖给了星座集团，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-hundred-acre",
+  "seq": null,
+  "zh": "百亩 凯莉摩根园 赤霞珠",
+  "aka": [
+   "百英亩",
+   "百亩酒庄",
+   "Hundred Acre"
+  ],
+  "name": "Hundred Acre Kayli Morgan Vineyard Cabernet Sauvignon",
+  "maker": "Hundred Acre",
+  "reg": "us-napa",
+  "where": "美国 > 加利福尼亚 > 纳帕谷",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "产区看挑的那款挂",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-abreu",
+  "seq": null,
+  "zh": "阿布鲁 托雷维洛斯",
+  "aka": [
+   "亚伯鲁",
+   "阿布鲁酒庄",
+   "Abreu",
+   "Thorevilos"
+  ],
+  "name": "Abreu Vineyards Thorevilos Napa Valley",
+  "maker": "Abreu Vineyards",
+  "reg": "us-napa",
+  "where": "美国 > 加利福尼亚 > 纳帕谷 > 圣海伦娜",
+  "grapes": [
+   "赤霞珠",
+   "品丽珠"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "替纳帕半数名庄种过葡萄的人，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-eisele",
+  "seq": null,
+  "zh": "艾瑟尔园 赤霞珠",
+  "aka": [
+   "爱斯乐",
+   "阿劳霍",
+   "Araujo",
+   "Eisele Vineyard"
+  ],
+  "name": "Eisele Vineyard Cabernet Sauvignon",
+  "maker": "Eisele Vineyard Estate",
+  "reg": "us-napa-calistoga",
+  "where": "美国 > 加利福尼亚 > 纳帕谷 > 卡利斯托加",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "原来叫阿劳霍，2013 年卖给了拉图东家，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-dalla-valle-maya",
+  "seq": null,
+  "zh": "达拉瓦勒 玛雅",
+  "aka": [
+   "达拉维勒",
+   "达拉瓦莱",
+   "玛雅",
+   "Maya"
+  ],
+  "name": "Dalla Valle Vineyards Maya Proprietary Red",
+  "maker": "Dalla Valle Vineyards",
+  "reg": "us-napa-oakville",
+  "where": "美国 > 加利福尼亚 > 纳帕谷 > 奥克维尔",
+  "grapes": [
+   "赤霞珠",
+   "品丽珠"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "名字是庄主女儿的，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-scarecrow",
+  "seq": null,
+  "zh": "稻草人 赤霞珠",
+  "aka": [
+   "史卡克罗",
+   "稻草人酒庄",
+   "Scarecrow"
+  ],
+  "name": "Scarecrow Cabernet Sauvignon",
+  "maker": "Scarecrow",
+  "reg": "us-napa-rutherford",
+  "where": "美国 > 加利福尼亚 > 纳帕谷 > 卢瑟福",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "《绿野仙踪》制片人留下的老园子，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-continuum",
+  "seq": null,
+  "zh": "延续",
+  "aka": [
+   "康田努",
+   "康缇努姆",
+   "延续酒庄",
+   "Continuum"
+  ],
+  "name": "Continuum Napa Valley Proprietary Red",
+  "maker": "Continuum Estate",
+  "reg": "us-napa",
+  "where": "美国 > 加利福尼亚 > 纳帕谷",
+  "grapes": [
+   "赤霞珠",
+   "品丽珠",
+   "小味儿多"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "蒙大维家卖掉老庄以后重新开的，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-diamond-creek",
+  "seq": null,
+  "zh": "钻石溪 火山坡 赤霞珠",
+  "aka": [
+   "钻石溪谷",
+   "钻石溪酒庄",
+   "火山山",
+   "Volcanic Hill"
+  ],
+  "name": "Diamond Creek Volcanic Hill Cabernet Sauvignon",
+  "maker": "Diamond Creek Vineyards",
+  "reg": "us-napa-diamond",
+  "where": "美国 > 加利福尼亚 > 纳帕谷 > 钻石山",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "加州头一个按地块分装的，后来归了路易王妃，要核；这一片还没有酒",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-corison",
+  "seq": null,
+  "zh": "科里森 纳帕谷 赤霞珠",
+  "aka": [
+   "柯瑞森",
+   "科里森酒庄",
+   "Corison"
+  ],
+  "name": "Corison Napa Valley Cabernet Sauvignon",
+  "maker": "Corison Winery",
+  "reg": "us-napa",
+  "where": "美国 > 加利福尼亚 > 纳帕谷 > 圣海伦娜",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "酒劲一直压得不高的纳帕，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ }
+]

@@ -1,0 +1,155 @@
+{
+ "_说明": "P4.14 用。2026-12-25 照当时的网站写的，路径从 bot/ 起，每条是 [原文, 新文]，原文在那份文件里正好出现一次；语法过，没在浏览器里跑过，用以前先逐条核：先看新文在不在，在就是早就有了，跳过（shaders 第 5 条、wall 第 6 条的新文里包着原文，只看原文会插两遍）；再看原文还在不在。前五份是网站的公用代码，补上红酒要的几处；后三份是红酒页改成引用 ../js/。套完要跟着改两处脚本：写进网站.mjs 拷文件的名单（hong/js/ 里不再有那七份）、自检那一段.js 里红酒页该有哪些文件。glass、bottle 改了以后，首页 62 个状态的回归要重跑。",
+ "js/engine.js": [
+  [
+   "c = body.cup;\n    cam = eye;",
+   "c = body.cup, at = body.cupAt || [0, 0];\n    cam = eye;"
+  ],
+  [
+   "...(c ? [0, 0, Math.max(2.2, c.g.Rout(.1)), .8] : z4)",
+   "...(c ? [...at, Math.max(2.2, c.g.Rout(.1)), .8] : z4)"
+  ],
+  [
+   "c.pos = [0, 0]; c.hide = false; E.stream = null; drawCup(c);",
+   "c.pos = at; c.hide = false; E.stream = body.stream || null; drawCup(c);"
+  ],
+  [
+   "uEye: o.eye, uOut: o.out });",
+   "uEye: o.eye, uOut: o.out, uMe: o.me, uTwo: o.two, uTwoC: o.twoC });"
+  ]
+ ],
+ "js/shaders.js": [
+  [
+   "uniform vec4 uOrg,uGeo,uEye,uOut; uniform sampler2D uLab,uCells;",
+   "uniform vec4 uOrg,uGeo,uEye,uOut,uTwo; uniform vec2 uMe; uniform vec3 uTwoC; uniform sampler2D uLab,uCells; vec4 gT;"
+  ],
+  [
+   "if(a.w>.01){ vec2 w=vec2(h.x-ow*.5,(h.z-b.w)); float R=a.z;",
+   "if(a.w>.01) for(int j=0;j<2;j++){ vec2 T=j==0?gT.xy:gT.zw; float R=T.y; if(R<=0.) continue; vec3 bc=j==0?b.rgb:uTwoC; vec2 w=vec2(h.x-ow*.5-T.x,(h.z-b.w));"
+  ],
+  [
+   "c=mix(c,c*(b.rgb*1.5+.10)+b.rgb*.05,ca*ca*.55*a.w*lit);",
+   "c=mix(c,c*(bc*1.5+.10)+bc*.05,ca*ca*.55*a.w*lit);"
+  ],
+  [
+   "vec2 g2=vec2((h.x-ow*.5)/(R*1.7),(h.y)/(oh*.62));",
+   "vec2 g2=vec2(w.x/(R*1.7),(h.y)/(oh*.62));"
+  ],
+  [
+   "vec2 ey=vec2(uEye.x-uOrg.x-id.x*pit.x-th*.5,",
+   "gT=id==uMe?uTwo:vec4(0.,a.z,0.,0.); vec2 ey=vec2(uEye.x-uOrg.x-id.x*pit.x-th*.5,"
+  ]
+ ],
+ "js/wall.js": [
+  [
+   "const tint = b.cup ? b.cup.tint() : b.tint || [0, 0, 0];",
+   "const tint = b.cup && !b.tools ? b.cup.tint() : b.tint || [0, 0, 0]; if (me) P.map = { X, Y, s, ez, ex: eyeL[0], ey: eyeL[1], p: F / (F + zc), EX, EY };"
+  ],
+  [
+   "spin, relabel:",
+   "spin, turnTo(a) { P.rot = a; force = true; }, poke() { force = true; }, spot(x, y, z) { const m = P.map; if (!m) return null; const k = m.ez / (m.ez - z), u = m.X + (m.ex + (x - m.ex) * k) * m.s, v = m.Y - (m.ey + (y - m.ey) * k) * m.s; return [m.EX + (u - m.EX) * m.p, m.EY + (v - m.EY) * m.p]; }, relabel:"
+  ],
+  [
+   "(ah - (wide ? 70 : 18)) /",
+   "((P.panel.fit || ah) - (wide ? 70 : 18)) /"
+  ],
+  [
+   "const live = b.cup && (me || i === hover) && !calm && !O.paused();",
+   "const live = b.cup && !b.still && (me || i === hover) && !calm && !O.paused();"
+  ],
+  [
+   "const { q, W, H, Z, ox, oy, F, EX, EY } = M, D = L.D * Z,",
+   "const { q, W, H, Z, ox, oy, F, EX, EY } = M, me = M.k > 0 && items[P.i], two = me && me.body && me.body.two, sq = two && P.map ? P.map.s * q : 0, D = L.D * Z,"
+  ],
+  [
+   "out: [(L.x0 && L.side) * Z * q, L.crown * Z * q, L.base * Z * q, 0],",
+   "out: [(L.x0 && L.side) * Z * q, L.crown * Z * q, L.base * Z * q, 0], me: sq ? [P.i % L.cols, P.i / L.cols | 0] : [-9, -9], two: sq ? two.slice(0, 4).map(v => v * sq) : [0, 0, 0, 0], twoC: sq ? two[4] : [0, 0, 0],"
+  ],
+  [
+   "    if (!narrow) cols = Math.min(",
+   "    if (!narrow && !opt.full) cols = Math.min("
+  ],
+  [
+   "Math.max(Math.ceil(n / cols), narrow ? 2 : 1)",
+   "Math.max(Math.ceil(n / cols), narrow && !opt.full ? 2 : 1)"
+  ],
+  [
+   "    items.forEach((it, i) => { const X =",
+   "    items.forEach((it, i) => { if (it.blank) return; const X ="
+  ],
+  [
+   "if (!it) { d[o] = .35 * (1 - .5 * k); d[o + 1] = d[o + 3] = 0; continue; }",
+   "if (!it || it.blank) { d[o] = .35 * (1 - .5 * k); d[o + 1] = d[o + 3] = 0; continue; }"
+  ],
+  [
+   "  /* 层板上的字：",
+   "  /* 现在这个宽度，一排放得下几格 */\n  function cols() { const W = O.W(), narrow = W < 560, gut = narrow ? 0 : Math.max(24, parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--g')) || 24), full = Math.min(W - gut * 2, 1500), room = full - (narrow ? 7 : 11) * 2; return Math.max(2, Math.round(room / (narrow ? 93 : 130))); }\n  /* 层板上的字："
+  ],
+  [
+   "window.WALL = { init, set, touch, layout,",
+   "window.WALL = { init, set, touch, layout, cols,"
+  ]
+ ],
+ "js/bottle.js": [
+  [
+   "  const SHEET = []; let wake",
+   "  /* 酒标上的字变了（换年份、字体载到了）：把画好的扔掉，下次用到再画 */\n  function refresh(id) { for (const [k, L] of LIVE) if (!id || k === id) { if (art && L.tex) for (const q in L.tex) K.gl().deleteTexture(L.tex[q].t); if (art) { L.tex = null; L.hi = 0; } } }\n  const SHEET = []; let wake"
+  ],
+  [
+   "LIVE, lower, get cap()",
+   "LIVE, lower, refresh, get cap()"
+  ]
+ ],
+ "js/glass.js": [
+  [
+   "  for (const id in RAW) {\n    const g = RAW[id], outer = chaikin(",
+   "  const add = (id, g) => {\n    const outer = chaikin("
+  ],
+  [
+   "    };\n  }\n  Object.defineProperty(GLASS, 'smooth', { value: chaikin });",
+   "    };\n  };\n  for (const id in RAW) add(id, RAW[id]);\n  Object.defineProperty(GLASS, 'smooth', { value: chaikin });\n  /* 别的页面自己要的杯子（红酒页两只），在 E.setup 以前叫它添；写进上面那张表的话，首页也会多建两只，取字体的网址也跟着变 */\n  Object.defineProperty(GLASS, 'add', { value: add });"
+  ]
+ ],
+ "hong/index.html": [
+  [
+   "<script src=\"js/glass.js\"></script>",
+   "<script src=\"../js/glass.js\"></script>"
+  ],
+  [
+   "<script src=\"js/liquid.js\"></script>",
+   "<script src=\"../js/liquid.js\"></script>"
+  ],
+  [
+   "<script src=\"js/shaders.js\"></script>",
+   "<script src=\"../js/shaders.js\"></script>"
+  ],
+  [
+   "<script src=\"js/bottle.js\"></script>",
+   "<script src=\"../js/bottle.js\"></script>"
+  ],
+  [
+   "<script src=\"js/engine.js\"></script>",
+   "<script src=\"../js/engine.js\"></script>"
+  ],
+  [
+   "<script src=\"js/audio.js\"></script>",
+   "<script src=\"../js/audio.js\"></script>"
+  ],
+  [
+   "<script src=\"js/wall.js\"></script>",
+   "<script src=\"../js/wall.js\"></script>"
+  ]
+ ],
+ "hong/js/jiu.js": [
+  [
+   "window.JIU = (() => {\n",
+   "window.JIU = (() => {\n  /* 两只红酒杯：尺寸就是真杯子的，不再缩放。写在这里不写进公用的 glass.js，首页就不用多建两只 */\n  const foot = (t, r) => [[0, 0], [r, 0], [r, .06], [r - .3, .12], [1.2, .26], [.40, .7], [.24, 1.8], [.195, t * .6], [.24, t - .9]];\n  GLASS.add('bordeaux', { zh: '波尔多杯', stem: 9.6, outer: [...foot(9.6, 4.0), [.6, 9.5], [1.9, 10.1], [3.6, 11.4], [4.6, 13.4], [4.75, 15.4], [4.45, 18.2], [3.75, 20.6], [3.3, 22.5]], inner: [[0, 9.85], [1.0, 9.92], [2.1, 10.4], [3.52, 11.55], [4.5, 13.4], [4.66, 15.4], [4.37, 18.2], [3.68, 20.6], [3.23, 22.5]], ribs: [0, 0, 0, 0] });\n  GLASS.add('burgundy', { zh: '勃艮第杯', stem: 9.4, outer: [...foot(9.4, 4.2), [.6, 9.3], [2.1, 9.85], [4.1, 11.1], [5.2, 13.0], [5.4, 14.8], [5.0, 17.2], [4.1, 19.6], [3.55, 21.4]], inner: [[0, 9.65], [1.1, 9.72], [2.3, 10.15], [4.02, 11.25], [5.1, 13.0], [5.31, 14.8], [4.92, 17.2], [4.03, 19.6], [3.48, 21.4]], ribs: [0, 0, 0, 0] });\n"
+  ]
+ ],
+ "hong/js/hong.js": [
+  [
+   "BOT.max = touch ? 48 : 110;",
+   "BOT.cap = touch ? 56 : 110;"
+  ]
+ ]
+}

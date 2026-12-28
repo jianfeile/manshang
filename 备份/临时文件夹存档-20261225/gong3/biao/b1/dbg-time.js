@@ -1,0 +1,1 @@
+  { const d0 = TAG.draw; TAG.draw = k => { d0(k); let t = performance.now(); const c = d0(k); c.getContext('2d').getImageData(0, 0, 1, 1); const a = performance.now() - t; t = performance.now(); d0(k.slice(0, -1)).getContext('2d').getImageData(0, 0, 1, 1); ERR.push(k + ' 大 ' + Math.round(a) + ' 小 ' + Math.round(performance.now() - t)); return c; }; }

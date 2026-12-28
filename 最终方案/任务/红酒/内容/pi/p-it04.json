@@ -1,0 +1,205 @@
+[
+{
+"id": "w-bertani-amarone",
+"seq": null,
+"zh": "贝塔尼 阿玛罗尼",
+"aka": [],
+"name": "Bertani Amarone della Valpolicella Classico",
+"maker": "Bertani",
+"reg": "it-veneto-amarone",
+"where": "意大利 > 威尼托 > 瓦坡里切拉 > 阿玛罗尼",
+"grapes": [
+"科维纳",
+"科维诺尼",
+"罗蒂内拉"
+],
+"grapesFrom": "记忆",
+"tier": "名庄",
+"cls": "DOCG",
+"why": "老年份多，1967 年的现在还有得卖，看阿玛罗尼能放多久就看它。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": []
+},
+{
+"id": "w-tommasi-amarone",
+"seq": null,
+"zh": "托马斯 阿玛罗尼",
+"aka": [],
+"name": "Tommasi Amarone della Valpolicella Classico",
+"maker": "Tommasi",
+"reg": "it-veneto-amarone",
+"where": "意大利 > 威尼托 > 瓦坡里切拉 > 阿玛罗尼",
+"grapes": [
+"科维纳",
+"科维诺尼",
+"罗蒂内拉"
+],
+"grapesFrom": "记忆",
+"tier": "代表",
+"cls": "DOCG",
+"why": "好找的牌子，国内苏宁有这家的酒。",
+"band": "",
+"note": "苏宁上看到的是这家的瓦坡里切拉，中文庄名取自那里。",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://search.suning.com/意大利红葡萄酒/"
+]
+},
+{
+"id": "w-zonin-ripasso",
+"seq": null,
+"zh": "卓林 里帕索",
+"aka": [],
+"name": "Zonin Valpolicella Ripasso Superiore",
+"maker": "Zonin 1821",
+"reg": "it-veneto-ripasso",
+"where": "意大利 > 威尼托 > 瓦坡里切拉 > 瓦坡里切拉里帕索",
+"grapes": [
+"科维纳",
+"科维诺尼",
+"罗蒂内拉"
+],
+"grapesFrom": "记忆",
+"tier": "平价",
+"cls": "DOC",
+"why": "里帕索就是“小阿玛罗尼”，德国网店 10.48 欧；国内跟着桃乐丝的店卖。",
+"band": "eu5-15、cn100?",
+"note": "京东上看到的是这家的基安蒂和瓦坡里切拉，中文牌名取自那里。",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://www.vinello.eu/zonin",
+"https://www.jd.com/jiage/122592b63027aac7d973f.html"
+]
+},
+{
+"id": "w-zenato-bardolino",
+"seq": null,
+"zh": "泽纳托 巴多利诺",
+"aka": [],
+"name": "Zenato Bardolino",
+"maker": "Zenato",
+"reg": "it-veneto-bardolino",
+"where": "意大利 > 威尼托 > 巴多利诺",
+"grapes": [
+"科维纳",
+"罗蒂内拉"
+],
+"grapesFrom": "记忆",
+"tier": "平价",
+"cls": "DOC",
+"why": "加尔达湖边的轻红，德国网店 7.98 欧，冰一下也好喝。",
+"band": "eu5-15、cn100?",
+"note": "",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": [
+"https://www.vinello.eu/zenato"
+]
+},
+{
+"id": "w-solaia",
+"seq": null,
+"zh": "索拉雅",
+"aka": [
+"索拉娅"
+],
+"name": "Solaia",
+"maker": "Marchesi Antinori",
+"reg": "it-toscana-igt",
+"where": "意大利 > 托斯卡纳 > 托斯卡纳 IGT（超级托斯卡纳）",
+"grapes": [
+"赤霞珠",
+"桑娇维塞",
+"品丽珠"
+],
+"grapesFrom": "记忆",
+"tier": "名庄",
+"cls": "IGT",
+"why": "跟天娜同一座山，赤霞珠为主，安东尼世家最贵的一瓶。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://www.jd.com/tupian/122596d1e74fb4918a0bb.html",
+"https://www.jd.com/tupian/12259df906008efb72bcb.html"
+]
+},
+{
+"id": "w-masseto",
+"seq": null,
+"zh": "马赛多",
+"aka": [
+"玛赛托"
+],
+"name": "Masseto",
+"maker": "Masseto (Frescobaldi)",
+"reg": "it-toscana-igt",
+"where": "意大利 > 托斯卡纳 > 托斯卡纳 IGT（超级托斯卡纳）",
+"grapes": [
+"梅洛"
+],
+"grapesFrom": "记忆",
+"tier": "名庄",
+"cls": "IGT",
+"why": "意大利最贵的梅洛，常被叫作“意大利的柏图斯”。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": []
+},
+{
+"id": "w-guidalberto",
+"seq": null,
+"zh": "西施佳雅副牌",
+"aka": [
+"小西施佳雅"
+],
+"name": "Guidalberto",
+"maker": "Tenuta San Guido",
+"reg": "it-toscana-igt",
+"where": "意大利 > 托斯卡纳 > 托斯卡纳 IGT（超级托斯卡纳）",
+"grapes": [
+"赤霞珠",
+"梅洛"
+],
+"grapesFrom": "记忆",
+"tier": "代表",
+"cls": "IGT",
+"why": "西施佳雅那家的二号酒，价是正牌的零头。",
+"band": "",
+"note": "酒庄自己不叫它副牌，国内习惯这么喊。",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": []
+},
+{
+"id": "w-luce",
+"seq": null,
+"zh": "麓鹊",
+"aka": [],
+"name": "Luce",
+"maker": "Tenuta Luce (Frescobaldi)",
+"reg": "it-toscana-igt",
+"where": "意大利 > 托斯卡纳 > 托斯卡纳 IGT（超级托斯卡纳）",
+"grapes": [
+"桑娇维塞",
+"梅洛"
+],
+"grapesFrom": "记忆",
+"tier": "名庄",
+"cls": "IGT",
+"why": "标上一个太阳，蒙塔奇诺山上桑娇维塞兑梅洛的头一家。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": []
+}
+]

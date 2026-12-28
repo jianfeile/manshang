@@ -1,0 +1,323 @@
+## mouton-cadet 木桐嘉棣 红 vin 2024 w-02.json
+    now 0 {'p': 9.2, 'c': 'EUR', 'v': 2024, 'k': '圣诞档'} E.Leclerc（法国超市）
+    ps 0 {'p': 8.95, 'c': 'EUR', 'v': 2023} E.Leclerc（法国超市）
+    ps 1 {'p': 16.99, 'c': 'CAD', 'tx': 0} BC
+    ps 2 {'p': 115, 'c': 'CNY', 'k': '参考价'} 京东自营旗舰店（买购网上看到的）
+        fact[2][0] | BC 省 16.99 加元，没标年份，酒精度 13.5
+## jadot-bourgogne 路易亚都 勃艮第黑皮诺 vin 2023 w-02.json
+    now 0 {'p': 229, 'c': 'DKK', 'v': 2023} Rasch Vin（丹麦酒铺）
+    ps 0 {'p': 36.99, 'c': 'CAD', 'tx': 0} BC
+    ps 1 {'p': 18, 'c': 'EUR', 'v': 2019, 'k': '已卖完'} Cave Ruthène（法国的酒铺）
+        fact[1][0] | BC 省 36.99 加元，没标年份，酒精度 13
+## drouhin-clos-des-mouches 杜鲁安 伯恩一级园 Clos des Mouches 红 vin 2023 w-02.json
+    now 0 {'p': 193.98, 'c': 'EUR', 'v': 2023} Vinello（德国网店）
+    ps 0 {'p': 275.99, 'c': 'CAD', 'v': 2023, 'tx': 0} BC
+        text.money[0] | 德国网店 Vinello 的 2023 年份 193.98 欧。加拿大同一年份没算税就要 275.99 加元，折一百八十欧，哪边都不便宜。
+        fact[1][0] | BC 省 2023 年份 275.99 加元，酒精度 14
+        fact[7][0] | 275.99 加元按 1 欧 1.536 加元折约 180 欧（自己折的，估）
+## beaucastel 博卡斯特尔 教皇新堡 vin 2023 w-02.json
+    now 0 {'p': 108.98, 'c': 'EUR'} Vinello（德国网店）
+    ps 0 {'p': 105.99, 'c': 'CAD', 'v': 2020, 'tx': 0} BC
+        text.money[0] | 德国网店 Vinello 卖 108.98 欧。加拿大的 2020 年份反倒便宜，105.99 加元，没算税，折不到七十欧。
+        fact[1][0] | BC 省 2020 年份 105.99 加元，酒精度 14.5；按 1 欧 1.536 加元折约 69 欧
+## riscal-reserva 瑞格尔侯爵 珍藏 vin 2022 w-03.json
+    now 0 {'p': 18.9, 'c': 'EUR', 'v': 2022} 酒庄官方网店
+    ps 0 {'p': 19.8, 'c': 'EUR', 'v': 2022} Vinissimus（西班牙网店）
+    ps 1 {'p': 22.7, 'c': 'EUR', 'v': 2022} El Petit Celler（西班牙酒商）
+    ps 2 {'p': 17.5, 'c': 'GBP'} 英国乐购 Tesco（比价网 Trolley 上看到的）
+    ps 3 {'p': 34.99, 'c': 'CAD', 'v': 2016, 'tx': 0} BC
+        fact[8][0] | BC 省 2026-09：2016 年份 34.99 加元，14 度
+## yellow-tail-shiraz 黄尾袋鼠 西拉 vin None w-03.json
+    now 0 {'p': 58.6, 'c': 'CNY', 'k': '澳洲版'} 京东黄尾袋鼠官方旗舰店（买购网上看到的）
+    ps 0 {'p': 37, 'c': 'CNY', 'v': 2023, 'k': '智利产'} 京东（什么值得买上看到的）
+    ps 1 {'p': 7.5, 'c': 'GBP'} 英国 Waitrose（比价网 Trolley 上看到的）
+    ps 2 {'p': 11.99, 'c': 'CAD', 'tx': 0} BC
+        fact[3][0] | BC 省 2026-09：11.99 加元，13.5 度
+## casillero-cabernet 红魔鬼 赤霞珠 vin 2024 w-04.json
+    now 0 {'p': 8.35, 'c': 'EUR'} E.Leclerc（法国超市）
+    ps 0 {'p': 75, 'c': 'CNY'} 京东（什么值得买上看到的）
+    ps 1 {'p': 8.5, 'c': 'GBP'} 英国乐购 Tesco（比价网 Trolley 上看到的）
+    ps 2 {'p': 14.99, 'c': 'CAD', 'tx': 0} BC
+        fact[2][0] | BC 省 14.99 加元，13.5 度
+## montes-alpha-cabernet 蒙特斯 欧法 赤霞珠 vin 2023 w-04.json
+    now 0 {'p': 15.88, 'c': 'EUR', 'v': 2023} Vinello（德国网店）
+    ps 0 {'p': 158, 'c': 'CNY'} 京东（什么值得买上看到的）
+    ps 1 {'p': 169, 'c': 'CNY'} 天猫国际（什么值得买上看到的）
+    ps 2 {'p': 27.99, 'c': 'CAD', 'tx': 0} BC
+        fact[1][0] | BC 省 27.99 加元，14 度，没标年份
+## catena-argentino 卡帝娜 阿根廷马尔贝克 vin 2023 w-04.json
+    now 0 {'p': 91.85, 'c': 'EUR', 'v': 2023} Vinissimus（西班牙网店）
+    ps 0 {'p': 149.99, 'c': 'CAD', 'v': 2022, 'tx': 0} BC
+        text.money[0] | 2023 年份，一家西班牙酒商的法国站含税卖 91.85 欧，折 656 元。加拿大 BC 省 2022 年份标 149.99 加元，没算税就折到 700 元上下。
+        fact[1][0] | BC 省 2022 年份 149.99 加元，14 度
+## the-wolftrap 捕狼器 红混酿 vin 2025 w-p-af01.json
+    now 0 {'p': 13.49, 'c': 'CAD', 'tx': 0} BC
+        text.money[0] | 加拿大 BC 省专卖标 13.49 加元，没算税。南非的酒刊写 2021 年份时，当地一瓶 60 兰特。
+        fact[1][0] | BC 省价目 750 毫升 13.49 加元，没标年份
+## the-chocolate-block 巧克力板 vin 2023 w-p-af02.json
+    now 0 {'p': 27.95, 'c': 'GBP', 'k': '标 2024/2025'} Secret Bottle Shop（英国酒铺）
+    ps 0 {'p': 38.99, 'c': 'CAD', 'v': 2019, 'tx': 0} BC
+        text.money[1] | 加拿大 BC 省的 2019 年份标 38.99 加元，没含税。
+        fact[1][0] | BC 省 2019 年份 0.75 升 38.99 加元，名字里写 SWARTLAND
+## boyd-cantenac 贝卡塔纳 vin 2022 w-p-bx01.json
+    now 0 {'p': 110, 'c': 'CAD', 'v': 2022, 'tx': 0} BC
+    ps 0 {'p': 57, 'c': 'EUR', 'k': '起价'} 酒庄官网
+    ps 1 {'p': 120, 'c': 'CAD', 'v': 2021, 'tx': 0} BC
+    ps 2 {'p': 110, 'c': 'CAD', 'v': 2018, 'tx': 0} BC
+        text.money[0] | 2022 年份在加拿大 BC 省标 110 加元，没含税。2021 年份的年景不如它，反倒要 120 加元。
+        text.alt[0][1] | 也带康特纳三个字的二级庄，涩轻些，120 欧
+        fact[0][0] | BC 省：2022 年份 110 加元，2021 年份 120 加元，2018 年份 110 加元，750 毫升，未含税
+## camensac 卡门萨克 vin 2020 w-p-bx02.json
+    now 0 {'p': 70, 'c': 'CAD', 'v': 2020, 'tx': 0} BC
+    ps 0 {'p': 70, 'c': 'CAD', 'v': 2021, 'tx': 0} BC
+    ps 1 {'p': 75, 'c': 'CAD', 'v': 2019, 'tx': 0} BC
+        text.money[0] | 刚上市时，2020、2021 年份均价都是 29 欧，2019 年份 25 欧。如今在加拿大 BC 省，前两个年份卖 70 加元，2019 年份 75 加元，没含税。
+        fact[0][0] | BC 省公开价目：2020、2021 年份 70 加元，2019 年份 75 加元，没含税
+## siran 西航 vin 2023 w-p-bx02.json
+    now 0 {'p': 39, 'c': 'EUR', 'v': 2023, 'k': '起价'} 酒庄官网网店
+    ps 0 {'p': 85, 'c': 'CAD', 'v': 2022, 'tx': 0} BC
+    ps 1 {'p': 60, 'c': 'CAD', 'v': 2021, 'tx': 0} BC
+        text.what[0] | 2023 年份梅洛 49%，赤霞珠 41%，小维多 10%。每年的配方变得厉害：2021 年份赤霞珠用到 60%，梅洛不到三成；到了 2022 年份，梅洛又占了 53%。
+        text.money[1] | 加拿大 BC 省，2022 年份 85 加元，2021 年份 60 加元，没含税。2022 是热年份，酒饱满；2021 春天有霜、夏天又凉，酒轻些，也便宜 25 加元。
+        fact[1][0] | BC 省公开价目：2022 年份 85 加元，2021 年份 60 加元，没含税
+        fact[3][0] | 2023 年份梅洛 49%、赤霞珠 41%、小维多 10%，适饮 5–20 年，浓密、年轻时就迷人；2021 年份赤霞珠 60%、梅洛 28%，适饮 5–10 年；2022 年份梅洛 53%、赤霞珠 36%；2020、2019 年份梅洛都是 47%，2018 年份赤霞珠 45%、梅洛 44%
+## olivier 奥莉薇 vin 2020 w-p-bx04.json
+    now 0 {'p': 18.5, 'c': 'EUR', 'v': 2020} E.Leclerc（法国超市）
+    ps 0 {'p': 55, 'c': 'CAD', 'v': 2020, 'tx': 0} BC
+    ps 1 {'p': 55, 'c': 'CAD', 'v': 2021, 'tx': 0} BC
+        text.money[0] | 2020 年份当年上市 28 欧，现在法国超市 E.Leclerc 标 18.5 欧，放了几年反倒便宜了。加拿大 BC 省同一年份要 55 加元，在那边买就不划算。
+        fact[2][0] | BC 省价目 2020、2021 年份各 55 加元
+## clinet 克里奈 vin 2021 w-p-bx05.json
+    now 0 {'p': 113, 'c': 'EUR', 'v': 2021} La Cave du Château（法国酒行）
+    ps 0 {'p': 128, 'c': 'EUR', 'v': 2022, 'k': '按升价折'} Chateaunet（波尔多酒商）
+    ps 1 {'p': 131, 'c': 'EUR', 'v': 2020} La Cave du Château（法国酒行）
+    ps 2 {'p': 63, 'c': 'EUR', 'v': 2025, 'k': '期酒，还没装瓶'} La Cave du Château（法国酒行）
+    ps 3 {'p': 220, 'c': 'CAD', 'v': 2021, 'tx': 0} BC
+        fact[5][0] | BC 省 2021 年份 220 加元
+## gloria 歌丽雅 vin 2021 w-p-bx06.json
+    now 0 {'p': 51, 'c': 'EUR', 'v': 2021} La Cave du Château（法国酒行）
+    ps 0 {'p': 55, 'c': 'EUR', 'v': 2018} La Cave du Château（法国酒行）
+    ps 1 {'p': 110, 'c': 'CAD', 'v': 2022, 'tx': 0} BC
+    ps 2 {'p': 75, 'c': 'CAD', 'v': 2021, 'tx': 0} BC
+        fact[0][0] | La Cave du Château 75 cl 含税：2021 年份 51 欧，2018 年份 55 欧，2017 年份 47 欧，2014 年份 48 欧
+        fact[2][0] | BC 省 2022 年份 110 加元，2021 年份 75 加元
+## pey-la-tour 佩拉图 vin 2023 w-p-bx07.json
+    now 0 {'p': 26.99, 'c': 'CAD', 'tx': 0, 'k': '没标年份'} BC
+        text.money[0] | 加拿大 BC 省两款都有：Réserve 26.99 加元，普通款 20.99 加元，都没含税。法国超市里普通款 2023 年份 7 欧。两款标长得像，付钱前找 Réserve 这个词。
+        fact[0][0] | Réserve 26.99 加元，普通款 20.99 加元，都是 750 毫升，没标年份
+## cvne-imperial CVNE 帝国 特级珍藏 vin 2017 w-p-es01.json
+    now 0 {'p': 64.95, 'c': 'GBP', 'v': 2017} Secret Bottle Shop（英国酒铺）
+    ps 0 {'p': 63.95, 'c': 'GBP', 'v': 2016} NY Wines（英国酒铺）
+    ps 1 {'p': 40, 'c': 'GBP', 'v': 2019, 'k': '保税整箱折单瓶', 'tx': 0} NY Wines（英国酒铺）
+    ps 2 {'p': 115.99, 'c': 'CAD', 'tx': 0, 'v': 2017} BC
+        fact[2][0] | BC 省 2026-09：2017 年份 115.99 加元
+## muga-reserva 慕佳 珍藏 vin 2022 w-p-es01.json
+    now 0 {'p': 24.18, 'c': 'EUR', 'v': 2022} Vinello（德国网店）
+    ps 0 {'p': 38.99, 'c': 'CAD', 'tx': 0, 'v': 2021} BC
+        fact[2][0] | BC 省 2026-09：2021 年份 38.99 加元；特选 56.99 加元；Prado Enea 特级珍藏 2015 年份 105.99 加元
+## boutari-naoussa 布塔利 纳乌萨 vin 2023 w-p-eu02.json
+    now 0 {'p': 23.99, 'c': 'CAD', 'tx': 0} BC
+        text.money[0] | 加拿大 BC 省的专卖店标 23.99 加元，还没加税。常有人拿黑喜诺跟意大利的巴罗洛比，都是酸高涩重、放得住的路子。想先尝尝，从这瓶起步花不了多少。
+        fact[0][0] | 750 毫升 23.99 加元，没标年份，未税
+## louis-bernard-cotes-du-rhone 路易贝尔纳 罗讷河谷红 vin 2025 w-p-fr13.json
+    now 0 {'p': 6.99, 'c': 'EUR', 'v': 2025} Gall & Gall（荷兰连锁酒铺）
+    ps 0 {'p': 19.99, 'c': 'CAD', 'tx': 0} BC
+        text.money[1] | 漂到加拿大就成了 19.99 加元，还没算税。买它图的是便宜，隔着海买就不划算了。
+        fact[4][0] | BC 省 19.99 加元，没标年份
+## jamet-cote-rotie 雅梅 罗第丘 vin 2022 w-p-fr13.json
+    now 0 {'p': 95.83, 'c': 'GBP', 'v': 2022, 'tx': 0, 'k': '英国保税价'} Farr Vintners（伦敦酒商）
+    ps 0 {'p': 91.67, 'c': 'GBP', 'v': 2023, 'tx': 0, 'k': '英国保税价'} Farr Vintners（伦敦酒商）
+    ps 1 {'p': 125, 'c': 'GBP', 'v': 2019, 'tx': 0, 'k': '英国保税价'} Farr Vintners（伦敦酒商）
+    ps 2 {'p': 209.99, 'c': 'CAD', 'v': 2021, 'tx': 0} BC
+        text.money[1] | 加拿大 BC 省 2021 年份标 209.99 加元，税也另算。
+        fact[4][0] | BC 省 2021 年份 209.99 加元，2018 年份 199.99 加元
+## la-vieille-ferme 老农庄 vin 2025 w-p-fr14.json
+    now 0 {'p': 4.58, 'c': 'EUR', 'v': 2025} E.Leclerc（法国超市）
+    ps 0 {'p': 7.68, 'c': 'EUR', 'k': '没标年份'} Vinello（德国网店）
+    ps 1 {'p': 12.99, 'c': 'CAD', 'tx': 0, 'k': '标旺度的旧版'} BC
+        text.money[0] | 法国超市 4.58 欧，德国网店 7.68 欧，都含税。加拿大 BC 省 12.99 加元，没算税，还是标旺度的那一版。不用买木桶，也不用压着等几年，成本就低。
+        fact[3][0] | BC 省 12.99 加元，写着 VENTOUX，没标年份
+## cedre-cahors 雪松城堡 卡奥尔 vin 2025 w-p-fr17.json
+    now 0 {'p': 17, 'c': 'EUR', 'v': 2025} 酒庄官网
+    ps 0 {'p': 37.99, 'c': 'CAD', 'tx': 0} BC
+        text.money[0] | 酒庄自己的网店卖 17 欧，2025 年份。同一页还有 1.5 升的大瓶，39.50 欧，别看串了。加拿大 BC 省要 37.99 加元，税还没算进去。
+        fact[1][0] | BC 省 CHATEAU DU CEDRE EXTRA LIBRE 0.75 升 37.99 加元，没标年份
+## prunotto-barolo 普鲁诺托 巴罗洛 vin 2022 w-p-it01.json
+    now 0 {'p': 36.9, 'c': 'EUR', 'v': 2022} Bernabei（意大利网店）
+    ps 0 {'p': 85.99, 'c': 'CAD', 'v': 2019, 'tx': 0} BC
+    ps 1 {'p': 55.99, 'c': 'USD', 'tx': 0} ABC Fine Wine & Spirits（美国佛州连锁）
+        text.money[0] | 意大利网店 Bernabei 上，2022 年份 36.9 欧。出了意大利就贵些：美国 ABC 酒铺 55.99 美元，没写年份；加拿大 BC 省的 2019 年份 85.99 加元，都没含税。
+        text.money[1] | 他家单块园子的珍藏布西娅，BC 省的 2012 年份要 325.99 加元，别拿错。
+        fact[1][0] | 2019 年份 0.75 升 85.99 加元；Riserva Bussia Vigna Colonnello 2012 年份 325.99 加元，都不含税
+## allegrini-amarone 阿莱格里尼 阿玛罗尼 vin 2021 w-p-it03.json
+    now 0 {'p': 68, 'c': 'EUR', 'v': 2021} Bernabei（意大利网店）
+    ps 0 {'p': 94.99, 'c': 'CAD', 'v': 2020, 'tx': 0} BC
+        text.money[0] | 2021 年份意大利网店 68 欧，加拿大 2020 年份 94.99 加元，税另算。夹在马西的 34 欧和琨塔莱利的 290 欧中间。
+        fact[2][0] | BC 省 2020 年份 94.99 加元
+## nipozzano-riserva 花思蝶 尼波扎诺 鲁菲娜基安蒂珍藏 vin 2023 w-p-it05.json
+    now 0 {'p': 12.5, 'c': 'EUR', 'v': 2023} Bernabei（意大利网店）
+    ps 0 {'p': 24.99, 'c': 'CAD', 'tx': 0} BC
+        text.money[0] | 意大利网店 2023 年份 12.50 欧，不是打折价。加拿大 BC 省标 24.99 加元，没含税。
+        fact[2][0] | BC 省 24.99 加元，没标年份
+## castello-di-ama 阿玛城堡 经典基安蒂 vin 2024 w-p-it06.json
+    now 0 {'p': 44.99, 'c': 'CAD', 'tx': 0} BC
+        text.money[0] | 加拿大专卖店 44.99 加元，税另算，没标年份。同一家店里，他家高两级的特选级 San Lorenzo 是 65.99 加元。那两款单一园就贵了，意大利网店 188 欧起。
+        fact[0][0] | BC 省同店 San Lorenzo 特选级 65.99 加元，0.75 升，没标年份（核对时在接口里看到）；阿玛官网：几乎全部桑娇维塞；2010 年份起加入，同年引入 Gran Selezione；藤平均 10–12 岁，手工采；果味足、圆
+        fact[2][0] | BC 省 44.99 加元，0.75 升，没标年份
+## rocca-delle-macie-chianti-classico 玛奇堡 经典基安蒂 vin 2023 w-p-it06.json
+    now 0 {'p': 13.18, 'c': 'EUR'} Vinello（德国网店）
+    ps 0 {'p': 21.99, 'c': 'CAD', 'v': 2022, 'tx': 0} BC
+        text.money[0] | 德国网店 13.18 欧，含税，运费另算，2023 和 2024 两个年份都在卖。加拿大 2022 年份 21.99 加元，税另算。
+        fact[4][0] | BC 省 2022 年份 21.99 加元
+## altesino-rosso-di-montalcino 阿特西诺 蒙塔奇诺红 vin 2024 w-p-it06.json
+    now 0 {'p': 31.99, 'c': 'CAD', 'tx': 0} BC
+        text.money[0] | 加拿大专卖店 31.99 加元，税另算，没标年份。同店他家 2020 年份的布鲁奈罗 68.99 加元，弟弟连一半都不到。差价多半差在时间上：布鲁奈罗收完葡萄要等 50 个月才上市。
+        fact[0][0] | BC 省 Altesino Rosso di Montalcino 31.99 加元，0.75 升，没标年份；Altesino 布鲁奈罗 2020 年份 68.99 加元
+## boscarelli-vino-nobile 博斯卡雷利 蒙特布查诺贵族酒 vin 2023 w-p-it06.json
+    now 0 {'p': 25, 'c': 'EUR', 'v': 2023, 'k': '没写含不含税'} 酒庄官网商城
+    ps 0 {'p': 47.99, 'c': 'CAD', 'tx': 0} BC
+        text.money[0] | 官网 2023 年份标 25 欧，含不含税没注明。加拿大 47.99 加元，税另算，没标年份。
+        fact[4][0] | BC 省 47.99 加元，没标年份
+## casillero-carmenere 红魔鬼 佳美娜 vin 2024 w-p-la01.json
+    now 0 {'p': 43.67, 'c': 'CNY', 'k': '整箱折单瓶'} 京东（什么值得买上看到的）
+    ps 0 {'p': 7.75, 'c': 'EUR', 'v': 2020} E.Leclerc（法国超市）
+    ps 1 {'p': 16.99, 'c': 'CAD', 'tx': 0} BC
+        text.money[0] | 京东 6 瓶一箱 262 元起，折 43.7 元一瓶。法国超市卖 7.75 欧，加拿大 BC 省 16.99 加元，比同牌子的赤霞珠贵 2 加元。
+        fact[2][0] | BC 省 16.99 加元，13.5 度，条码跟法国那瓶一样；同表赤霞珠 14.99 加元
+## cono-sur-bicicleta-pinot-noir 柯诺苏 自行车 黑皮诺 vin 2024 w-p-la02.json
+    now 0 {'p': 7.5, 'c': 'GBP'} 英国莫里森 Morrisons（比价网 Trolley 上看到的）
+    ps 0 {'p': 6.9, 'c': 'GBP'} 英国阿斯达 Asda（比价网 Trolley 上看到的）
+    ps 1 {'p': 7.75, 'c': 'GBP'} 英国乐购 Tesco（比价网 Trolley 上看到的）
+    ps 2 {'p': 12.99, 'c': 'CAD', 'tx': 0} BC
+        fact[1][0] | BC 省 12.99 加元，0.75 升，没标年份
+## leyda-reserva-pinot-noir 蕾妲 珍藏 黑皮诺 vin 2024 w-p-la02.json
+    now 0 {'p': 17.99, 'c': 'CAD', 'tx': 0} BC
+        text.one | 智利海边凉地方出的黑皮诺，在加拿大不到 18 加元，身子轻，酸得清爽。
+        text.money[0] | 加拿大 BC 省标 17.99 加元，没含税。柯诺苏自行车黑皮诺在那儿是 12.99 加元，这瓶贵 5 加元，产地从一大片山谷缩到了海边一小块。
+        text.money[1] | 同样写莱达谷的黑皮诺，另一家 Undurraga 的标 19.99 加元，比它还贵 2 加元。
+        text.alt[0][1] | 便宜 5 加元，果子更熟
+        fact[0][0] | BC 省：PINOT NOIR - VINA LEYDA RESERVA 0.75 升 17.99 加元，没标年份；柯诺苏自行车 12.99；Undurraga Sibaris 莱达谷 19.99
+## san-pedro-1865-carmenere 圣醅罗 1865 佳美娜 vin 2020 w-p-la04.json
+    now 0 {'p': 21.99, 'c': 'CAD', 'v': 2020, 'tx': 0} BC
+        text.money[0] | 加拿大 BC 省的 2020 年份标 21.99 加元，还没加税，比当地卖的蒙特斯欧法赤霞珠便宜 6 加元。买的时候看清葡萄，同一个系列里还有赤霞珠和长相思。
+        fact[0][0] | “CARMENERE - SAN PEDRO 1865 SINGLE VINEYARD MAULE 2020”，750 毫升，21.99 加元；同表蒙特斯欧法赤霞珠 27.99
+## nicolas-catena-zapata 卡帝娜 尼古拉斯 vin 2020 w-p-la05.json
+    now 0 {'p': 118.25, 'c': 'EUR', 'v': 2020} Vinissimus（西班牙网店）
+    ps 0 {'p': 154.99, 'c': 'CAD', 'v': 2020, 'tx': 0} BC
+        text.money[0] | 2020 年份，西班牙酒商标 118.25 欧，加拿大 BC 省标 154.99 加元，没算税。在欧洲，它是自家入门马尔贝克价钱的七倍多；在加拿大，跟“阿根廷马尔贝克”几乎同价。
+        fact[1][0] | BC 省 2020 年份 154.99 加元，名字写 CABERNET SAUVIGNON MALBEC
+        fact[5][0] | 自家阿根廷马尔贝克 2023 年份 91.85 欧、BC 省 2022 年份 149.99 加元，队里已查好的
+## alamos-malbec 阿拉莫斯 马尔贝克 vin 2023 w-p-la05.json
+    now 0 {'p': 15.99, 'c': 'CAD', 'tx': 0} BC
+    ps 0 {'p': 10.99, 'c': 'USD', 'tx': 0, 'k': '折前标价'} ABC Fine Wine & Spirits（美国佛州连锁）
+        text.money[0] | 加拿大 BC 省标 15.99 加元，美国佛州的连锁店标 10.99 美元，都没算税。它在 BC 省比高山园那瓶卡帝娜便宜 12 加元，跟翠帝的 Reserve 马尔贝克比，又贵 3 加元。
+        text.alt[1][1] | 多花十来加元，花香和酸都清楚
+        fact[0][0] | BC 省 MALBEC - ALAMOS MENDOZA 0.75 升 15.99 加元，没标年份；卡帝娜高山园 27.99 加元；翠帝 Reserve 马尔贝克 12.99 加元
+## trivento-reserve-malbec 风之语 珍酿 马尔贝克 vin 2024 w-p-la05.json
+    now 0 {'p': 9, 'c': 'GBP'} 英国乐购 Tesco（比价网 Trolley 上看到的）
+    ps 0 {'p': 7.5, 'c': 'GBP'} 英国阿斯达 Asda（比价网 Trolley 上看到的）
+    ps 1 {'p': 17.99, 'c': 'CAD', 'tx': 0} BC
+        text.money[1] | 加拿大 BC 省的价是 17.99 加元，没算税。那边的 Golden Reserve 要 27.99 加元，是高一档的另一瓶。
+        fact[1][0] | BC 省 Reserve 17.99 加元；Golden Reserve 2022 年份 27.99 加元
+## luigi-bosca-malbec 路易吉博斯卡 马尔贝克 vin 2025 w-p-la06.json
+    now 0 {'p': 22.95, 'c': 'GBP', 'v': 2025} Secret Bottle Shop（英国酒铺）
+    ps 0 {'p': 26.99, 'c': 'CAD', 'v': 2024, 'tx': 0} BC
+        text.money[0] | 英国酒铺 2025 年份卖 22.95 镑。加拿大 BC 省 2024 年份标 26.99 加元，没算税。
+        text.money[1] | 同一张价目上，布斯克的有机马尔贝克 18.99 加元，比它便宜 8 加元。只想先尝尝这种葡萄是什么味，买那瓶就够。
+        fact[1][0] | 2024 年份 750 毫升标 26.99 加元
+## zuccardi-serie-a-malbec 朱卡迪 A 系列 马尔贝克 vin 2025 w-p-la07.json
+    now 0 {'p': 14.95, 'c': 'EUR', 'v': 2025} Vinissimus（西班牙网店）
+    ps 0 {'p': 24.99, 'c': 'CAD', 'tx': 0} BC
+        text.money[0] | 2025 年份在西班牙酒商的法国站卖 14.95 欧，加拿大的专卖店标 24.99 加元，税另算。它家单用阿尔塔米拉一个村葡萄的 Concreto，在加拿大要 59.99 加元。
+        fact[2][0] | BC 省 0.75 升 24.99 加元，没标年份；Concreto Paraje Altamira 59.99 加元
+## garzon-balasto 加尔松 巴拉斯托 vin 2018 w-p-la07.json
+    now 0 {'p': 680, 'c': 'HKD', 'v': 2018} Lyndhurst（香港酒商）
+    ps 0 {'p': 129.99, 'c': 'CAD', 'tx': 0} BC
+        text.money[0] | 香港酒商 2018 年份标 680 港币，是自家珍藏丹娜的四倍。加拿大的专卖店标 129.99 加元，税另算。
+        fact[1][0] | BC 省 0.75 升 129.99 加元，没标年份
+## gato-negro-cabernet 黑猫 赤霞珠 vin 2024 w-p-mk04.json
+    now 0 {'p': 10.99, 'c': 'CAD', 'tx': 0} BC
+    ps 0 {'p': 99, 'c': 'MXN', 'k': '促销价'} Chedraui（墨西哥连锁超市）
+        text.money[0] | 加拿大 BC 省卖 10.99 加元，没含税。同一张价目上，1.5 升的大瓶 17.99 加元，聚餐买大瓶，折下来一瓶省 2 加元。
+        fact[0][0] | BC 省：SAN PEDRO GATO NEGRO 赤霞珠 0.75 升 10.99 加元，1.5 升 17.99 加元，没标年份
+## bolla-valpolicella 宝娜 瓦坡里切拉 vin 2024 w-p-mk06.json
+    now 0 {'p': 15.99, 'c': 'CAD', 'tx': 0} BC
+        text.money[0] | 加拿大 BC 省 15.99 加元，没算税。同一个牌子的阿玛罗尼要贵得多，意大利网店上 Rhetico 2019 年份 31 欧，Le Origini 珍藏 37 欧。
+        fact[0][0] | BC 省 VALPOLICELLA CLASSICO - BOLLA 0.75 升 15.99 加元
+## babich-marlborough-pinot-noir 百祺 马尔堡 黑皮诺 vin 2025 w-p-mk07.json
+    now 0 {'p': 27.99, 'c': 'CAD', 'tx': 0, 'k': '没标年份'} BC
+        text.money[0] | 加拿大 BC 省的专卖店标 27.99 加元，没含税。同一张价目上，蚝湾的黑皮诺是 24.99，石伦的 21.99，它在日常款里算贵的那头。
+        fact[0][0] | BC 省价目 27.99 加元，750 毫升，没标年份；同表蚝湾马尔堡黑皮诺 24.99 加元
+## whitehaven-pinot-noir 怀特黑文 黑皮诺 vin 2023 w-p-mk07.json
+    now 0 {'p': 39, 'c': 'NZD', 'v': 2023, 'k': '起价'} 酒庄官网
+    ps 0 {'p': 24.99, 'c': 'CAD', 'tx': 0, 'k': '价目上写着 2018'} BC
+        text.money[0] | 酒庄自己卖 39 新西兰元起，2023 年份；Greg 那款 60 起。加拿大 BC 省的价目上是 24.99 加元，写的是 2018 年份，那么老的就别挑了。
+        fact[1][0] | BC 省价目 24.99 加元，品名里写着 2018，750 毫升
+## stoneleigh-pinot-noir 石伦 黑皮诺 vin 2024 w-p-mk07.json
+    now 0 {'p': 21.99, 'c': 'CAD', 'tx': 0, 'k': '价目上写着 2018'} BC
+        text.money[0] | 加拿大 BC 省标 21.99 加元，在那张单子上的马尔堡黑皮诺里算便宜的，比怀特黑文少三块，比百祺少六块。单子上还挂着 2018 年份，付钱前看一眼瓶上写的哪年，要近两三年的。
+        fact[0][0] | BC 省价目 21.99 加元，品名里写着 2018，750 毫升；同表怀特黑文 24.99、百祺 27.99、Allan Scott Aroha Bay 19.99
+## mollydooker-boxer 左撇子 拳击手 西拉 vin 2025 w-p-nm12.json
+    now 0 {'p': 33, 'c': 'AUD', 'v': 2025} 酒庄官网
+    ps 0 {'p': 28.99, 'c': 'USD', 'tx': 0} ABC Fine Wine & Spirits（美国佛州连锁）
+    ps 1 {'p': 35.99, 'c': 'CAD', 'v': 2019, 'tx': 0} BC
+        fact[4][0] | BC 省 2019 年份 35.99 加元，0.75 升
+## dona-paula 宝拉夫人 庄园 马尔贝克 vin 2024 w-p-nm14.json
+    now 0 {'p': 14.99, 'c': 'CAD', 'tx': 0} BC
+        text.money[0] | 加拿大 BC 省标 14.99 加元，没含税。它家另一款 Los Cardos 也卖 14.99，两瓶摆一块儿，拿写 Estate 的。单一园那瓶 24.99。
+        fact[0][0] | BC 省 MALBEC - DONA PAULA ESTATE MENDOZA UCO VALLEY 14.99 加元；Los Cardos 14.99；Single Vineyard 24.99，都是 0.75 升
+## altair-sideral 圣醅罗 星辰 vin 2020 w-p-nm20.json
+    now 0 {'p': 39.99, 'c': 'CAD', 'v': 2020, 'tx': 0} BC
+        text.money[0] | 加拿大 BC 省标 39.99 加元，2020 年份，没算税。同一张价目上，自家的 1865 佳美娜是 21.99 加元，它差不多贵出一倍。
+        fact[0][0] | “SIDERAL - ALTAIR RAPEL VALLEY 2020”，0.75 升，39.99 加元；同表 1865 佳美娜 2020 是 21.99
+## yellow-tail-merlot 黄尾袋鼠 梅洛 vin None w-p-oc01.json
+    now 0 {'p': 8.5, 'c': 'GBP'} 英国乐购 Tesco（比价网 Trolley 上看到的）
+    ps 0 {'p': 7.5, 'c': 'GBP', 'k': '促销价'} 英国阿斯达 Asda（比价网 Trolley 上看到的）
+    ps 1 {'p': 13.99, 'c': 'CAD', 'tx': 0} BC
+        fact[4][0] | BC 省 2026-09：13.99 加元，0.75 升
+## lindemans-bin-45 利达民 Bin 45 赤霞珠 vin 2024 w-p-oc01.json
+    now 0 {'p': 3.99, 'c': 'USD', 'tx': 0} ABC Fine Wine & Spirits（美国佛州连锁）
+    ps 0 {'p': 11.99, 'c': 'CAD', 'tx': 0} BC
+        text.money[0] | 美国佛罗里达的连锁酒铺只标 3.99 美元，加拿大 BC 省要 11.99 加元，都是没含税的 750 毫升。两边差出一倍多，3.99 算是低的，别拿它当行情。
+        fact[1][0] | BC 省 2026-09：11.99 加元，0.75 升
+## penfolds-128 奔富 Bin 128 vin 2024 w-p-oc04.json
+    now 0 {'p': 75, 'c': 'AUD', 'v': 2024} 奔富官网（澳大利亚）
+    ps 0 {'p': 50, 'c': 'EUR', 'v': 2024, 'k': '建议价'} 奔富建议零售价（The World of Fine Wine 报道）
+    ps 1 {'p': 43, 'c': 'GBP', 'v': 2024, 'k': '建议价'} 奔富建议零售价（The World of Fine Wine 报道）
+    ps 2 {'p': 49.99, 'c': 'CAD', 'v': 2019, 'tx': 0} BC
+        fact[3][0] | 加拿大 BC 省 2019 年份 49.99 加元
+## grao-vasco-dao 格朗瓦斯科 杜奥红 vin 2024 w-p-pt02.json
+    now 0 {'p': 11.99, 'c': 'CAD', 'tx': 0} BC
+        text.money[0] | 加拿大专卖店标 11.99 加元，还没加税。
+        text.money[1] | 同一张价目表上，小鹦鹉 11.47 加元，跟它差不多；路易帕托的巴加要 23.99 加元，贵一倍。
+        fact[0][0] | 750 毫升 11.99 加元，没标年份，不含税；同表小鹦鹉 11.47 加元
+## periquita 小鹦鹉 vin 2024 w-p-pt02.json
+    now 0 {'p': 7.98, 'c': 'EUR', 'v': 2024} Vinello（德国网店）
+    ps 0 {'p': 11.47, 'c': 'CAD', 'tx': 0} BC
+        text.money[0] | 德国网店 2024 年份 7.98 欧，含税。加拿大专卖店 11.47 加元，没加税。
+        fact[1][0] | 加拿大 11.47 加元，不含税，没标年份
+## pascual-toso-estate-malbec 帕斯夸尔托索 庄园 马尔贝克 vin 2024 w-p-sx14.json
+    now 0 {'p': 13.99, 'c': 'CAD', 'tx': 0} BC
+        text.money[0] | 加拿大 BC 省标 13.99 加元，没含税。同一张价目上，卡帝娜的高山葡萄园马尔贝克要 27.99，刚好贵一倍。
+        fact[0][0] | BC 省价目 MALBEC - PASCUAL TOSO ESTATE BOTTLED，0.75 升 13.99 加元，没写年份；卡帝娜 HIGH MOUNTAIN VINES 27.99
+## elsa-bianchi-malbec 比安奇 艾尔莎 马尔贝克 vin 2024 w-p-sx14.json
+    now 0 {'p': 15.99, 'c': 'CAD', 'tx': 0} BC
+        text.money[0] | 加拿大 BC 省标 15.99 加元，没含税。跟同一张价目上的阿拉莫斯马尔贝克一个价。
+        fact[0][0] | BC 省 MALBEC - ELSA BIANCHI，0.75 升 15.99 加元，没写年份；ALAMOS 同价，见阿拉莫斯那条
+## mission-hill-oculus 使命山 奥酷乐 vin 2020 w-p-us06.json
+    now 0 {'p': 225.99, 'c': 'CAD', 'v': 2020, 'tx': 0} BC
+    ps 0 {'p': 225.99, 'c': 'CAD', 'v': 2019, 'tx': 0} BC
+    ps 1 {'p': 185.99, 'c': 'CAD', 'v': 2018, 'tx': 0} BC
+        text.money[0] | 2004 年份卖 70 加元，2013 年份 125，2020 年份 2024 年上市时 185，现在 BC 省专卖标 225.99，没含税。
+        text.money[1] | 2018 年份还是 185.99 加元，比新的便宜 40，还多放了两年，两瓶并排摆着就拿老的。
+        fact[0][0] | 2020、2019 年份各 225.99 加元，2018 年份 185.99 加元，750 毫升，没含税
+        fact[1][0] | 2020 年份上市价 185 加元；梅洛 49%、赤霞珠 24%、品丽珠 22%、小维多 5%；法国桶 19 个月；黑加仑、香料、深色樱桃、巧克力，涩长而顺；第 23 个年份；1998 年起以奥索尤斯葡萄为主，2005 年除外
+        fact[2][0] | 2004 年份 70 加元，2013 年份 125 加元；1997 年头一个年份 500 箱；2007 年份能放 10 到 15 年，2014 年份约 15 年
+## black-hills-nota-bene 黑山 诺塔贝内 vin 2022 w-p-us06.json
+    now 0 {'p': 69.99, 'c': 'CAD', 'v': 2022, 'tx': 0} BC
+        text.money[0] | 2022 年份上市 70 加元，现在 BC 省专卖 69.99，没含税，两年没涨。同一个谷里的奥酷乐，价钱是它的三倍多。
+        text.story[1] | 2007 年，三百五十来人凑钱用 1130 万加元买下酒庄，里头有演员杰森·普里斯特利。2017 年又卖给了加拿大的大酒商安德鲁·佩勒。
+        fact[0][0] | 2022 年份 69.99 加元，750 毫升，没含税
+        fact[1][0] | 2022 年份标价 70（作者是 BC 省的，按加元算）；梅洛 46%、赤霞珠 36%、品丽珠 18%；法国桶 18 个月，47% 新桶；4262 箱；黑加仑、深色樱桃、红醋栗、李子；放几天更圆；2022 年 11 月底到 12 月初急冻，2023 年全谷产量少近五成，园子在重种
+        fact[5][0] | 1996 年两对夫妻买地，1999 年种，2001 年在铁皮棚里开卖；2007 年 1130 万加元，约 350 名投资人，有杰森·普里斯特利；2017 年卖给 Andrew Peller；在奥利弗镇黑鼠尾草路
+62 59

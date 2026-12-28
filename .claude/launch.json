@@ -1,0 +1,29 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "manshang-dev",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["bot/dev/shotd.mjs"],
+      "port": 18790
+    },
+    {
+      "name": "manshang-dev-2",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["最终方案/工具/第二个渲染服务.mjs"],
+      "port": 18791
+    },
+    {
+      "name": "manshang-dev-3",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["最终方案/工具/第二个渲染服务.mjs", "18792"],
+      "port": 18792
+    },
+    {
+      "name": "manshang-dev-4",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["最终方案/工具/第二个渲染服务.mjs", "18793"],
+      "port": 18793
+    }
+  ]
+}

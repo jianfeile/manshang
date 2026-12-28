@@ -1,0 +1,1574 @@
+[
+ {
+  "id": "w-egri-bikaver",
+  "seq": null,
+  "zh": "圣安德烈 埃格尔公牛血",
+  "short": "埃格尔公牛血",
+  "aka": [
+   "埃格尔比卡维尔",
+   "匈牙利公牛血"
+  ],
+  "name": "St. Andrea Egri Bikavér",
+  "maker": "St. Andrea",
+  "mz": "圣安德烈酒庄",
+  "reg": "hu-eger",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "蓝佛朗克"
+  ],
+  "abv": "13–14.5",
+  "lev": [
+   3,
+   3,
+   3.5,
+   3
+  ],
+  "kw": [
+   "黑樱桃",
+   "黑莓",
+   "甜香料"
+  ],
+  "depth": 3.5,
+  "shape": "bordeaux",
+  "look": "ger",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2017,
+  "y1": 2024,
+  "type": "central",
+  "now": {
+   "p": 18.9,
+   "c": "GBP",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "Best of Hungary（英国网店，专卖匈牙利货）",
+   "u": "https://bestofhungary.co.uk/search?q=bikaver",
+   "k": "Áldás 那款"
+  },
+  "text": {
+   "one": "匈牙利的混酿红，名字吓人，里头没有牛血，是好几种葡萄混着做的。",
+   "what": [
+    "“公牛血”是一种酒的名字，好多家都能做，这瓶出自埃格萨洛克村的圣安德烈。庄主叫勒林茨·捷尔吉，45 公顷地，做公牛血的葡萄一块地一块地分开收。",
+    "能用的葡萄有 13 种，蓝佛朗克当主角，哪一种都不许独大。梅洛、品丽珠、西拉、卡达卡都可以往里掺。"
+   ],
+   "money": [
+    "圣安德烈的公牛血有好几款。入门的 Áldás，英国网店 2024 年份 18.9 镑；往上是 Merengő，32.5 镑；再往上两款 Grand Superior，38.5 和 48 镑。",
+    "入门这款也够 Superior 档：葡萄至少混 5 种，木桶里待满 12 个月，装瓶后再放 6 个月才许卖。同一家店，别家的公牛血有 14.9 镑的。"
+   ],
+   "now": [
+    "2024 年份刚能开，果味冲，涩还有点糙。想喝顺的等到 2029 年，到 2032 年都合适，2035 年前喝掉。放久了，樱桃味会往果干、香料上走。"
+   ],
+   "get": "英国专卖匈牙利货的网店有。报全名 St. Andrea，光说公牛血容易拿错。",
+   "nose": "黑樱桃、深色莓子，还有一股辛香料味。",
+   "mouth": "酸挺提神，涩有一点，不厚也不薄，香料味跟着果子一块儿出来。",
+   "end": "辛辣的香料味留在后头，嘴里收得干净。",
+   "cmp": "厚薄跟红魔鬼赤霞珠一个样，涩也差不多，酸要高半分。红魔鬼有青椒和香草味，它没有，多的是香料味。",
+   "land": [
+    "埃格尔在匈牙利北边，布克山替它挡着冷风。一年平均才 10.5 度，雨也少，春天来得晚，红葡萄得种在朝南、朝西南的坡上才熟得透。底下多是火山灰压成的凝灰岩。"
+   ],
+   "food": [
+    [
+     "土豆烧牛肉",
+     "匈牙利人也爱炖牛肉，咱们的家常版一样合适。"
+    ],
+    [
+     "孜然羊肉",
+     "香料碰香料，酸又能解膻。"
+    ],
+    [
+     "红烧排骨",
+     "酱汁带甜，它的酸正好往回拉。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-tuzko-kekfrankos",
+     "同国的，只用蓝佛朗克，更轻"
+    ],
+    [
+     "w-kollwentz-blaufraenkisch",
+     "奥地利的蓝佛朗克，更厚更涩"
+    ],
+    [
+     "w-sangre-de-toro",
+     "西班牙的公牛血，两样酒，别拿错"
+    ]
+   ],
+   "label": [
+    [
+     "Egri Bikavér",
+     "埃格尔的公牛血，bika 是公牛，vér 是血"
+    ],
+    [
+     "Superior",
+     "高一档，2004 年才有这一档"
+    ],
+    [
+     "Grand Superior",
+     "再高一档"
+    ],
+    [
+     "St. Andrea",
+     "酒庄名，不是产区"
+    ]
+   ],
+   "story": [
+    "公牛血早先不专指埃格尔的酒，塞克萨德和别处的浓红酒也这么叫。现在这种混法，跟埃格尔的酒农格勒贝尔·耶内有关。1912 年记下来的一份配方里，有卡达卡、蓝佛朗克、赤霞珠和梅洛。",
+    "到了 1970、1980 年代，大厂成批地做，酒越做越淡。1990 年代中期起，才慢慢做回颜色深、味道浓的老样子。"
+   ],
+   "myth": [
+    [
+     "公牛血这名字，是 1552 年埃格尔守城战留下来的。",
+     "这故事跟小说家加尔多尼写的守城战缠在一起。可这个酒名到 19 世纪初才有记录，差了两百多年。"
+    ]
+   ],
+   "src": [
+    [
+     "维基百科（英文）：埃格尔公牛血",
+     "https://en.wikipedia.org/wiki/Egri_Bikav%C3%A9r"
+    ],
+    [
+     "维基百科（匈牙利文）：埃格尔产区",
+     "https://hu.wikipedia.org/wiki/Egri_borvid%C3%A9k"
+    ],
+    [
+     "维基百科（英文）：蓝佛朗克",
+     "https://en.wikipedia.org/wiki/Blaufr%C3%A4nkisch"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "St. Andrea 在埃格萨洛克（Egerszalók），45 公顷，庄主 Lőrincz György，按田块挑的黑皮诺和公牛血",
+    "https://hu.wikipedia.org/wiki/Egri_borvid%C3%A9k"
+   ],
+   [
+    "布克山挡冷风，年均 10.5 度，年雨量 550 到 600 毫米，春天晚，红葡萄种朝南、西南坡，母岩是流纹凝灰岩",
+    "https://hu.wikipedia.org/wiki/Egri_borvid%C3%A9k"
+   ],
+   [
+    "13 种许可葡萄里至少用三种，蓝佛朗克为主，没有一种能独大；Superior 2004 年起，至少用 5 种，木桶 12 个月加瓶中 6 个月；1990 年代中期起又做回深浓的风格",
+    "https://en.wikipedia.org/wiki/Egri_Bikav%C3%A9r"
+   ],
+   [
+    "名字 19 世纪初才有记录；Grőber Jenő；1912 年的配方；1970、1980 年代工业化变淡；1552 年的传说来自加尔多尼",
+    "https://en.wikipedia.org/wiki/Egri_Bikav%C3%A9r"
+   ],
+   [
+    "味道按同类写的：蓝佛朗克有黑樱桃、深色莓子、香料，酸好、涩中等",
+    "https://en.wikipedia.org/wiki/Blaufr%C3%A4nkisch"
+   ],
+   [
+    "酒精度没查到，13–14.5 是按这类酒估的",
+    ""
+   ],
+   [
+    "年份照英国网店在卖的 Áldás 2024 写；这一瓶具体的混酿比例没查到，gr 只写了主角",
+    ""
+   ],
+   [
+    "别处没查到：德国、英国几家店和匈牙利一家店都没有这瓶，BC 省价目里也没有",
+    ""
+   ],
+   [
+    "Best of Hungary：St. Andrea Egri Bikavér Superior “Áldás” 2024 年份 18.90 镑；Superior “Merengő” 2022 年份 32.50 镑；Grand Superior “Hangács” 38.50 镑、“Nagy-Eged” 48.00 镑，都是 2022 年份；Bolyki 的公牛血 2022 年份 14.90 镑。瓶子大小没写，照每升价倒推是 750 毫升",
+    "https://bestofhungary.co.uk/search?q=bikaver"
+   ]
+  ]
+ },
+ {
+  "id": "w-tuzko-kekfrankos",
+  "seq": null,
+  "zh": "安东尼世家 图兹科 蓝佛朗克",
+  "short": "图兹科蓝佛朗克",
+  "aka": [
+   "火石酒庄"
+  ],
+  "name": "Tűzkő Kékfrankos",
+  "maker": "Tűzkő (Antinori)",
+  "mz": "图兹科酒庄",
+  "reg": "hu-tolna",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "蓝佛朗克"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "店里说只用这一种",
+  "abv": "13",
+  "lev": [
+   2.5,
+   2,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "黑莓",
+   "葡萄干",
+   "可可",
+   "桂皮"
+  ],
+  "depth": 3.5,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 1,
+  "vin": 2023,
+  "y0": 2019,
+  "y1": 2023,
+  "type": "plain",
+  "now": {
+   "p": 8.98,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "Vinello（德国网店）",
+   "u": "https://www.vinello.eu/kekfrankos-trocken-tuezkoe-antinori"
+  },
+  "text": {
+   "one": "意大利安东尼家在匈牙利合作的庄，不到 9 欧，没进木桶，黑莓味，拧开就喝。",
+   "what": [
+    "酒庄在匈牙利南边的巴塔阿帕蒂村，170 公顷。跟它搭伙的安东尼家，在托斯卡纳做酒，国内知道的天娜就是他家的。",
+    "只用蓝佛朗克一种葡萄，在不锈钢罐里养，所以没有香草、烤面包那些木头味，喝的就是果子。"
+   ],
+   "money": [
+    "2023 年份德国网店卖 8.98 欧。买木桶是一大笔钱，它不用，所以做得到这个价。"
+   ],
+   "now": [
+    "2023 年份眼下正鲜，买来就开，最晚拖到 2027 年。它图的就是新鲜果味，存久了果味先掉，剩下一口酸。"
+   ],
+   "get": "德国网店单瓶就卖，不用抢。国内先问问卖安东尼家酒的进口商。",
+   "nose": "黑莓打头，后头有葡萄干，再闻有点可可粉和桂皮。",
+   "mouth": "滑溜溜的，涩很少，酸把果味托得挺亮，不腻。",
+   "end": "不长，留一点桂皮味，正好接下一口菜。",
+   "cmp": "比路易亚都的勃艮第黑皮诺厚半分，酸和涩一般多。那瓶是草莓、覆盆子的红果味，这瓶颜色深，偏黑莓。",
+   "land": [
+    "Tűzkő 是火石，地里翻得出这种石头，庄名就这么来的。葡萄种在黄土上。蓝佛朗克在匈牙利到处都是，种了八千多公顷，这儿不算稀奇。"
+   ],
+   "food": [
+    [
+     "回锅肉",
+     "肥肉的油让酸一冲，不腻口。"
+    ],
+    [
+     "番茄牛腩",
+     "番茄酸，酒也酸，谁也不显得尖。"
+    ],
+    [
+     "腊肠披萨",
+     "随便吃的东西，配瓶随便开的酒。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-pfaffl-zweigelt",
+     "奥地利的，樱桃味更鲜，也是八欧多"
+    ],
+    [
+     "w-egri-bikaver",
+     "匈牙利北边的混酿，更重一些"
+    ],
+    [
+     "w-mouton-cadet",
+     "想换波尔多的，涩多一点点"
+    ]
+   ],
+   "label": [
+    [
+     "Kékfrankos",
+     "蓝佛朗克的匈牙利叫法，kék 是蓝"
+    ],
+    [
+     "Tűzkő",
+     "火石，酒庄的名字"
+    ],
+    [
+     "Száraz",
+     "干型，就是不甜"
+    ],
+    [
+     "Tolna",
+     "托尔瑙，产区名"
+    ]
+   ],
+   "story": [
+    "店里说，这处庄园从 1799 年算起，长年归贵族阿波尼家管，村里那座老酒窖也是 18 世纪留下来的。1990 年代初跟意大利的安东尼家搭上了手，如今管事的两位里，一位就是皮耶罗·安东尼。"
+   ],
+   "myth": [
+    [
+     "Kékfrankos 是匈牙利独有的葡萄。",
+     "奥地利叫 Blaufränkisch，德国叫 Lemberger，美国也有人种，都是同一种，换了个名字。"
+    ]
+   ],
+   "src": [
+    [
+     "Vinello：这一款",
+     "https://www.vinello.eu/kekfrankos-trocken-tuezkoe-antinori"
+    ],
+    [
+     "Vinello：图兹科酒庄",
+     "https://www.vinello.eu/tuezkoe-antinori"
+    ],
+    [
+     "维基百科（英文）：蓝佛朗克",
+     "https://en.wikipedia.org/wiki/Blaufr%C3%A4nkisch"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2023 年份，0.75 升含税 8.98 欧，每升 11.97 欧，没标打折",
+    "https://www.vinello.eu/kekfrankos-trocken-tuezkoe-antinori"
+   ],
+   [
+    "酒精度 13，螺旋盖，不锈钢罐，黑莓、葡萄干、可可、桂皮，口感丝滑",
+    "https://www.vinello.eu/kekfrankos-trocken-tuezkoe-antinori"
+   ],
+   [
+    "170 公顷，巴塔阿帕蒂村，托尔瑙产区，黄土；庄名来自火石；1990 年代初起跟安东尼家合作；1799 年；阿波尼家；管理人列的是 Jacopo Mazzei 和 Piero Antinori",
+    "https://www.vinello.eu/tuezkoe-antinori"
+   ],
+   [
+    "匈牙利种了 8000 多公顷蓝佛朗克；德国叫 Lemberger",
+    "https://en.wikipedia.org/wiki/Blaufr%C3%A4nkisch"
+   ],
+   [
+    "y0 是估的，店里只见到 2023 年份",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-stirbey-negru-de-dragasani",
+  "seq": null,
+  "zh": "斯蒂尔贝亲王 德勒格沙尼黑",
+  "short": "德勒格沙尼黑",
+  "aka": [
+   "斯特尔贝亲王",
+   "黑德勒格沙尼"
+  ],
+  "name": "Prince Știrbey Negru de Drăgășani",
+  "maker": "Prince Știrbey",
+  "mz": "斯蒂尔贝亲王酒庄",
+  "reg": "ro-oltenia-dragasani",
+  "cls": "",
+  "rk": [],
+  "tier": "新锐",
+  "gr": [
+   "德勒格沙尼黑"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "店里说只用这一种",
+  "abv": "15",
+  "lev": [
+   3,
+   2.5,
+   3.5,
+   5
+  ],
+  "kw": [
+   "覆盆子",
+   "丁香",
+   "黑胡椒",
+   "桂皮"
+  ],
+  "depth": 3.5,
+  "shape": "burgundy",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2020,
+  "y0": 2018,
+  "y1": 2020,
+  "type": "central",
+  "now": {
+   "p": 26.38,
+   "c": "EUR",
+   "v": 2020,
+   "d": "2026-12-25",
+   "s": "Vinello（德国网店）",
+   "u": "https://www.vinello.eu/negru-de-dragasani-sec-prince-stirbey"
+  },
+  "text": {
+   "one": "罗马尼亚亲王世家的庄，只用本地葡萄，覆盆子加丁香味，软，可有 15 度。",
+   "what": [
+    "Negru de Drăgășani，直译是“德勒格沙尼的黑”，既是葡萄名，也说明了老家在哪儿。这一瓶只用它，没掺赤霞珠、梅洛这些外来的。",
+    "进没进木桶，两边说法不一样：酒庄讲 2018 年份，说没进过；德国网店说 2020 年份在钢罐和大木桶里放了 21 个月。"
+   ],
+   "money": [
+    "2020 年份德国网店卖 26.38 欧，是同一家店里雷卡什黑姑娘的三倍多。冲着没尝过的葡萄去，买一瓶就够，别成箱搬。"
+   ],
+   "now": [
+    "2020 年份已经喝得舒服，2025 到 2028 年都在好时候，别拖过 2031 年。酒庄说喝之前稍微冰一下，十五六度最合适，热了酒劲就冲鼻子。"
+   ],
+   "get": "德国网店有货，单瓶就卖。酒庄官网也有自己的商店。",
+   "nose": "覆盆子先出来，跟着是丁香、胡椒、桂皮，像刚打开的五香粉罐子。",
+   "mouth": "进口又滑又鲜，涩很细，不压舌头，咽的时候才觉出 15 度的热。",
+   "end": "香料味留在喉咙口，暖暖的，要过一会儿才散。",
+   "cmp": "都是香料味重的酒，吉佳乐的罗讷河谷红更厚、更偏黑果，涩也多半分。这瓶是红果子，酸亮一些，酒劲反倒更大。",
+   "land": [
+    "德勒格沙尼在罗马尼亚南部的奥尔特尼亚。能做到 15 度，说明葡萄摘的时候熟得很透：糖多，发酵出来酒劲就大。难得的是酸没跟着掉光。"
+   ],
+   "food": [
+    [
+     "孜然羊肉串",
+     "丁香、胡椒的味儿跟孜然接得上。"
+    ],
+    [
+     "叉烧",
+     "叉烧带甜，酒里的红果子味接得上。"
+    ],
+    [
+     "麻辣火锅（别配）",
+     "酒劲大，碰上辣椒，嘴里火上浇油。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-recas-feteasca-neagra",
+     "也是罗马尼亚本地葡萄，8 欧就能试"
+    ],
+    [
+     "w-guigal-cotes-du-rhone",
+     "同样有胡椒味，好买得多"
+    ],
+    [
+     "w-purcari-negru",
+     "邻国的，掺了赤霞珠，更厚更涩"
+    ]
+   ],
+   "label": [
+    [
+     "Prince Știrbey",
+     "斯蒂尔贝亲王，酒庄的名字"
+    ],
+    [
+     "Negru de Drăgășani",
+     "葡萄名，字面是“德勒格沙尼的黑”"
+    ],
+    [
+     "Sec",
+     "干型，不甜"
+    ],
+    [
+     "Rezervă",
+     "珍藏款，另一瓶酒，橡木桶里至少放一年"
+    ]
+   ],
+   "story": [
+    "斯蒂尔贝家在德勒格沙尼有过一片葡萄园，前后三百多年。1999 年，男爵夫人伊莱娜·克里普-科斯蒂内斯库和丈夫雅各布找到祖上这片园子，把它重新做了起来。"
+   ],
+   "src": [
+    [
+     "斯蒂尔贝酒庄官网",
+     "https://www.stirbey.com/"
+    ],
+    [
+     "斯蒂尔贝官网：酒款介绍",
+     "https://stirbey.com/vinuri"
+    ],
+    [
+     "Vinello：这一款",
+     "https://www.vinello.eu/negru-de-dragasani-sec-prince-stirbey"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2020 年份，0.75 升含税 26.38 欧，每升 35.17 欧",
+    "https://www.vinello.eu/negru-de-dragasani-sec-prince-stirbey"
+   ],
+   [
+    "酒精度 15，软木塞，单一品种，钢罐和大木桶 21 个月；覆盆子、丁香、胡椒、桂皮，口感轻滑清爽",
+    "https://www.vinello.eu/negru-de-dragasani-sec-prince-stirbey"
+   ],
+   [
+    "酒庄说非珍藏的没进木桶（说的是 2018 年份），珍藏款橡木桶至少一年；果味、香料味浓，丝滑，建议 15 到 16 度喝；提到 2018 年份",
+    "https://stirbey.com/vinuri"
+   ],
+   [
+    "家族拥有葡萄园 300 多年，1999 年 Ileana Kripp-Costinescu 和丈夫 Jakob 找到庄园重新做",
+    "https://www.stirbey.com/"
+   ],
+   [
+    "同店罗马尼亚黑姑娘 7.98 欧",
+    "https://www.vinello.eu/solevari-feteasca-neagra-cramele-recas"
+   ],
+   [
+    "名单说“快没了的本地葡萄”，没查到出处，正文没写；y0、y1 照见到的 2018、2020 写",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-recas-feteasca-neagra",
+  "seq": null,
+  "zh": "雷卡什 黑姑娘",
+  "short": "雷卡什黑姑娘",
+  "aka": [
+   "雷卡什 黑菲特斯卡",
+   "索莱瓦里 黑姑娘"
+  ],
+  "name": "Cramele Recaș Solevari Fetească Neagră",
+  "maker": "Cramele Recaș",
+  "mz": "雷卡什酒庄",
+  "reg": "ro-banat-recas",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "黑姑娘"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "店里说只用这一种",
+  "abv": "14",
+  "lev": [
+   3.5,
+   2.5,
+   3,
+   3.5
+  ],
+  "kw": [
+   "熟黑果",
+   "酸樱桃",
+   "烟草",
+   "香草"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 1,
+  "vin": 2021,
+  "y0": 2018,
+  "y1": 2021,
+  "type": "central",
+  "now": {
+   "p": 7.98,
+   "c": "EUR",
+   "v": 2021,
+   "d": "2026-12-25",
+   "s": "Vinello（德国网店）",
+   "u": "https://www.vinello.eu/solevari-feteasca-neagra-cramele-recas"
+  },
+  "ps": [
+   {
+    "p": 14.48,
+    "c": "EUR",
+    "d": "2026-12-25",
+    "s": "Vinello（德国网店）",
+    "u": "https://www.vinello.eu/cramele-recas",
+    "k": "同庄另一款黑姑娘"
+   }
+  ],
+  "text": {
+   "one": "不到 8 欧的罗马尼亚本地红，葡萄叫“黑姑娘”，熟果子味，带点桶里的香草。",
+   "what": [
+    "雷卡什是罗马尼亚西边的大庄，1200 公顷葡萄。“黑姑娘”是罗马尼亚语 Fetească Neagră 的直译，罗马尼亚和摩尔多瓦的老品种。",
+    "Solevari 是它家的一个系列，在小橡木桶里放过，瓶口用螺旋盖。"
+   ],
+   "money": [
+    "德国网店 7.98 欧一瓶。同一家庄还有一款光写 Feteasca Neagra 的，14.48 欧，下单前对一下瓶上有没有 Solevari。"
+   ],
+   "now": [
+    "2021 年份正好喝，2026 到 2029 年果味和木桶味合得拢，再晚也别过 2032 年。8 欧的酒，不用特意存。"
+   ],
+   "get": "德国网店零买就行，螺旋盖，路上不怕漏。",
+   "nose": "熟透的黑果子打底，有酸樱桃、覆盆子，再闻是烟草、香料和一丝香草。",
+   "mouth": "挺饱满，涩软，果子熟得像带甜味，其实酒里没什么糖。",
+   "end": "香草和果子味一块儿留着，过一会儿才退。",
+   "cmp": "黄尾袋鼠西拉你要是喝过，这瓶路子近：都是熟果子加香草。它厚半分，涩也多半分，酸提得高一点，没那么像果酱。",
+   "land": [
+    "雷卡什在巴纳特，挨着匈牙利和塞尔维亚，离蒂米什瓦拉不远。1447 年就有文书提到这里的葡萄园。店里说，这事跟当年的大人物匈雅提·亚诺什有关，罗马尼亚人叫他扬库。"
+   ],
+   "food": [
+    [
+     "糖醋排骨",
+     "酒里熟果子味重，不怕菜甜。"
+    ],
+    [
+     "酱爆鸡丁",
+     "甜面酱的咸甜跟香草味不打架。"
+    ],
+    [
+     "烤肠",
+     "油、盐、烟熏，配这种软和的红最省心。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-radacini-feteasca-neagra",
+     "同一种葡萄，摩尔多瓦产，酒劲小一点"
+    ],
+    [
+     "w-yellow-tail-shiraz",
+     "好买，果酱味更足"
+    ],
+    [
+     "w-stirbey-negru-de-dragasani",
+     "罗马尼亚另一种本地葡萄，26 欧"
+    ]
+   ],
+   "label": [
+    [
+     "Cramele Recaș",
+     "雷卡什酒庄，crame 就是酒窖"
+    ],
+    [
+     "Fetească Neagră",
+     "葡萄名，黑姑娘"
+    ],
+    [
+     "Solevari",
+     "系列名"
+    ],
+    [
+     "Barrique",
+     "小橡木桶"
+    ]
+   ],
+   "story": [
+    "现在的公司是 1991 年注册的。酿酒的有两位，哈特利·史密瑟斯和诺拉·伊里亚特。另有一个系列叫“匈雅提城堡”，用的就是扬库的名号。"
+   ],
+   "src": [
+    [
+     "Vinello：这一款",
+     "https://www.vinello.eu/solevari-feteasca-neagra-cramele-recas"
+    ],
+    [
+     "Vinello：雷卡什酒庄",
+     "https://www.vinello.eu/cramele-recas"
+    ],
+    [
+     "维基百科（英文）：黑姑娘",
+     "https://en.wikipedia.org/wiki/Feteasc%C4%83_neagr%C4%83"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2021 年份，0.75 升含税 7.98 欧，每升 10.64 欧",
+    "https://www.vinello.eu/solevari-feteasca-neagra-cramele-recas"
+   ],
+   [
+    "酒精度 14，单一品种，小橡木桶，螺旋盖；深宝石红，熟黑果、覆盆子、蔓越莓、酸樱桃、烟草、香料、香草，饱满，涩软，留得长",
+    "https://www.vinello.eu/solevari-feteasca-neagra-cramele-recas"
+   ],
+   [
+    "同庄另一款黑姑娘 14.48 欧；1200 公顷；公司 1991 年；1447 年头一次有葡萄园记载，跟 Iancu de Hunedoara 有关；酿酒师 Hartley Smithers 和 Nora Iriarte",
+    "https://www.vinello.eu/cramele-recas"
+   ],
+   [
+    "黑姑娘直译 Black Maiden，老品种，出自摩尔达维亚一带，有黑加仑味",
+    "https://en.wikipedia.org/wiki/Feteasc%C4%83_neagr%C4%83"
+   ],
+   [
+    "y0 是估的，店里只见到 2021 年份",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-radacini-feteasca-neagra",
+  "seq": null,
+  "zh": "拉达奇尼 花 黑姑娘",
+  "short": "拉达奇尼黑姑娘",
+  "aka": [
+   "拉德奇尼",
+   "拉达奇尼 菲奥里"
+  ],
+  "name": "Radacini Fiori Fetească Neagră",
+  "maker": "Radacini",
+  "mz": "拉达奇尼酒庄",
+  "reg": "md-codru",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "黑姑娘"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2019 年份",
+  "abv": "13",
+  "lev": [
+   3.5,
+   2.5,
+   3,
+   2.5
+  ],
+  "kw": [
+   "黑李子",
+   "黑加仑",
+   "石榴",
+   "烟草"
+  ],
+  "depth": 3.5,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2019,
+  "y0": 2019,
+  "y1": 2023,
+  "type": "central",
+  "now": {
+   "p": 7.68,
+   "c": "EUR",
+   "v": 2019,
+   "d": "2026-12-25",
+   "s": "Vinello（德国网店）",
+   "u": "https://www.vinello.eu/fiori-feteasca-neagra-radacini"
+  },
+  "text": {
+   "one": "摩尔多瓦的便宜红，黑李子加一点石榴的酸甜，七欧多，13 度，喝着不累。",
+   "what": [
+    "拉达奇尼的总部在摩尔多瓦南边的奇米什利亚，几片园子分在好几个地方，这瓶写的是中部的科德鲁。2019 年份是百分之百的黑姑娘，在法国橡木桶里放过。"
+   ],
+   "money": [
+    "2019 年份单瓶 7.68 欧，一次买 24 瓶减 6%。同一家店还有一款掺了西拉的 Fiori，名字几乎一样，看清再下单。"
+   ],
+   "now": [
+    "2019 年份眼下味道正好，2027 年底以前开最合适，过了 2030 年就别指望了。便宜酒放不出花来，买一两瓶，早点喝完。"
+   ],
+   "get": "德国网店就有，搜的时候把 Fiori 一起打上。",
+   "nose": "黑李子和黑加仑，晃一晃有石榴，还有一丝没点着的烟草。",
+   "mouth": "滑，有点厚度，涩像绒布，石榴似的那点酸让它不闷。",
+   "end": "烟草味淡淡地留一下，走得快。",
+   "cmp": "拿张裕解百纳来比最合适：它厚半分，涩和酸一样多，酒劲多一点点。解百纳有青椒味，它换成了石榴和李子。",
+   "land": [
+    "园子夏天热，冬天不太冷，黑海离得近，气温不会忽高忽低。土是黏土混石灰岩：黏土让酒有点厚度，石灰岩让它留住酸。"
+   ],
+   "food": [
+    [
+     "京酱肉丝",
+     "酱甜，果味也甜，顺着来。"
+    ],
+    [
+     "红烧茄子",
+     "油多味浓，又没有大块肉，配涩不重的红刚好。"
+    ],
+    [
+     "烤鸡腿",
+     "皮焦肉嫩，这点涩够用了。"
+    ],
+    [
+     "清蒸鱼（别配）",
+     "清蒸的鱼味淡，红酒一涩，鲜味就变成腥味。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-recas-feteasca-neagra",
+     "同一种葡萄，罗马尼亚的，酒劲大一点"
+    ],
+    [
+     "w-purcari-negru",
+     "摩尔多瓦名气大的那瓶，混酿"
+    ],
+    [
+     "w-changyu-noble-dragon",
+     "轻一点，楼下就能买"
+    ]
+   ],
+   "label": [
+    [
+     "Radacini",
+     "罗马尼亚语的“根”，酒庄名"
+    ],
+    [
+     "Fiori",
+     "意大利语的“花”，系列名"
+    ],
+    [
+     "Fetească Neagră",
+     "黑姑娘，葡萄名"
+    ],
+    [
+     "Codru",
+     "科德鲁，摩尔多瓦中部的产区"
+    ]
+   ],
+   "story": [
+    "给庄子起名“根”，说的是跟脚下这块地连着。黑姑娘两边都种，老家在从前的摩尔达维亚，如今那块地一部分归罗马尼亚，一部分归摩尔多瓦。"
+   ],
+   "src": [
+    [
+     "Vinello：这一款",
+     "https://www.vinello.eu/fiori-feteasca-neagra-radacini"
+    ],
+    [
+     "Vinello：拉达奇尼酒庄",
+     "https://www.vinello.eu/radacini"
+    ],
+    [
+     "维基百科（英文）：黑姑娘",
+     "https://en.wikipedia.org/wiki/Feteasc%C4%83_neagr%C4%83"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2019 年份，0.75 升含税 7.68 欧，每升 10.24 欧（单品页），买 24 瓶减 6%",
+    "https://www.vinello.eu/fiori-feteasca-neagra-radacini"
+   ],
+   [
+    "酒庄列表页标 6.91 欧，跟单品页差一成，没说明原因；另有一款 Fiori Feteasca Neagra Syrah",
+    "https://www.vinello.eu/radacini"
+   ],
+   [
+    "酒精度 13，100% 黑姑娘，法国橡木桶，软木塞，产区写 Codru；黑李子、黑加仑、石榴、烟草，口感丝滑，店里说酒体饱满、涩像丝绒",
+    "https://www.vinello.eu/fiori-feteasca-neagra-radacini"
+   ],
+   [
+    "总部在奇米什利亚；园子在 Budai、Peresecina、Recea、Cimislia、Albota；夏热冬温，近黑海；黏土混石灰岩；名字是“根”",
+    "https://www.vinello.eu/radacini"
+   ],
+   [
+    "黑姑娘出自摩尔达维亚一带，跨罗马尼亚和摩尔多瓦",
+    "https://en.wikipedia.org/wiki/Feteasc%C4%83_neagr%C4%83"
+   ],
+   [
+    "y1 是估的，店里只见到 2019 年份",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-purcari-negru",
+  "seq": null,
+  "zh": "普卡里 黑普卡里",
+  "short": "黑普卡里",
+  "aka": [
+   "普嘉利",
+   "普尔卡里"
+  ],
+  "name": "Negru de Purcari",
+  "maker": "Château Purcari",
+  "mz": "普卡里酒庄",
+  "reg": "md-stefan-purcari",
+  "cls": "",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "赤霞珠",
+   "萨别拉维",
+   "黑巴贝斯卡"
+  ],
+  "pct": [
+   55,
+   40,
+   5
+  ],
+  "pctv": "2022 年份，网店写的。维基百科写的是 70、25、5",
+  "abv": "13.5–14.5",
+  "lev": [
+   4,
+   3.5,
+   3.5,
+   3.5
+  ],
+  "kw": [
+   "黑加仑",
+   "李子干",
+   "烟草",
+   "雪松"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2015,
+  "y1": 2022,
+  "type": "central",
+  "now": {
+   "p": 21.44,
+   "c": "EUR",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "8Wines（欧洲网店）",
+   "u": "https://8wines.com/wines/chateau-purcari-negru-de-purcari-2022",
+   "k": "打折价，原标 29.71"
+  },
+  "ps": [
+   {
+    "p": 19.62,
+    "c": "EUR",
+    "v": 2021,
+    "d": "2026-12-25",
+    "s": "8Wines（欧洲网店）",
+    "u": "https://8wines.com/wines/chateau-purcari-negru-de-purcari-2021",
+    "k": "打折价，暂缺货"
+   }
+  ],
+  "text": {
+   "one": "摩尔多瓦的老招牌，赤霞珠打底，掺了本地葡萄，1878 年在巴黎拿过奖。",
+   "what": [
+    "普卡里在摩尔多瓦东南角，靠着德涅斯特河。配方年年变，赤霞珠占五成半到七成，格鲁吉亚来的萨别拉维两成半到四成，剩下半成是黑巴贝斯卡，当地写作 Rară Neagră。",
+    "三样各管一摊：赤霞珠管厚和涩，萨别拉维上颜色，黑巴贝斯卡添一点酸。"
+   ],
+   "money": [
+    "欧洲一家网店，2022 年份打完折 21.44 欧，原标 29.71 欧。它家只用一种葡萄的赤霞珠，德国网店卖 27.58 欧，梅洛 20.68 欧。",
+    "酒要在法国小橡木桶里睡 18 个月，光这一项就便宜不了。不打折的话，它比同门那两款都贵。"
+   ],
+   "now": [
+    "2022 年份能开了，倒进大杯放半个钟头。2027 到 2030 年涩和果味才合得到一块儿，最晚留到 2033 年。放老了，黑果子会变成李子干，烟草味也出来。"
+   ],
+   "get": "欧洲的网店有货，德国网店摆的是这个牌子别的款。国内得找专做东欧酒的店。",
+   "nose": "黑加仑、李子干，底下是木桶带来的烟草和雪松。",
+   "mouth": "颜色深，进口厚实，涩抓得住舌头，酸不低，所以不腻。",
+   "end": "木头和黑果子味留得久，牙龈上有点干。",
+   "cmp": "喝过蒙特斯欧法赤霞珠的好懂：一样厚，这瓶涩和酸都多半分，咖啡味少些，偏黑果和烟草，没那么甜润。",
+   "land": [
+    "葡萄园海拔 120 到 160 米，离黑海只有 60 公里上下。瑞士来的植物学家塔尔当看过这里的地，说像波尔多和勃艮第。这瓶拿赤霞珠当主角，倒也对得上。"
+   ],
+   "food": [
+    [
+     "红烧羊肉",
+     "羊肉的肥和膻，要这么厚的酒来压。"
+    ],
+    [
+     "酱大骨",
+     "贴骨肉筋道，嚼着嚼着涩就化了。"
+    ],
+    [
+     "黑椒牛柳",
+     "胡椒碰上木桶味，香到一块儿去。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-mukhrani-saperavi",
+     "想单喝萨别拉维，去格鲁吉亚找这瓶"
+    ],
+    [
+     "w-montes-alpha-cabernet",
+     "一样厚，好买，国内到处有"
+    ],
+    [
+     "w-radacini-feteasca-neagra",
+     "摩尔多瓦的便宜款，涩少一大截"
+    ]
+   ],
+   "label": [
+    [
+     "Negru de Purcari",
+     "“普卡里的黑”，酒名"
+    ],
+    [
+     "Rară Neagră",
+     "黑巴贝斯卡在摩尔多瓦的叫法"
+    ],
+    [
+     "Saperavi",
+     "萨别拉维，果肉都带红的葡萄"
+    ],
+    [
+     "1827",
+     "酒庄拿到沙皇批文的那一年"
+    ]
+   ],
+   "story": [
+    "1827 年，沙皇尼古拉一世下令，在普卡里办起比萨拉比亚头一家专门的酒庄。1878 年巴黎世博会，评委蒙着喝，以为是波尔多，揭开一看，来自德涅斯特河边一个村子。",
+    "后来配方断了。1950 年代，皮缅·库普恰把它重新拼了出来。苏联一散，酒庄又停了十来年，2003 年前后，维克多·博斯坦的公司接手重建。酒庄说，维多利亚女王和沙皇尼古拉二世的桌上都摆过它家的酒。"
+   ],
+   "src": [
+    [
+     "普卡里官网：历史",
+     "https://purcariwineries.com/istoria/"
+    ],
+    [
+     "维基百科（英文）：普卡里酒庄",
+     "https://en.wikipedia.org/wiki/Purcari_(winery)"
+    ],
+    [
+     "Vinello：普卡里酒庄",
+     "https://www.vinello.eu/chateau-purcari"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "大约赤霞珠 70%、萨别拉维 25%、Rară Neagră 5%，法国小橡木桶 18 个月",
+    "https://en.wikipedia.org/wiki/Purcari_(winery)"
+   ],
+   [
+    "1878 年巴黎拿奖，评委以为是波尔多；园子海拔 120 到 160 米，离黑海约 60 公里；苏联散了以后停产约十年，2003 年重建",
+    "https://en.wikipedia.org/wiki/Purcari_(winery)"
+   ],
+   [
+    "1827 年尼古拉一世的批文；1878 年头一款在国际上得奖的摩尔多瓦酒；1950 年代 Pimen Cupcea 重配；Victor Bostan 的集团 2000 年代初重建；Tardent 说风土像波尔多、勃艮第；三位君主的说法",
+    "https://purcariwineries.com/istoria/"
+   ],
+   [
+    "同庄赤霞珠 27.58 欧、梅洛 20.68 欧；这家店没有黑普卡里",
+    "https://www.vinello.eu/chateau-purcari"
+   ],
+   [
+    "味道按同类写的：赤霞珠加萨别拉维、桶里 18 个月的样子",
+    ""
+   ],
+   [
+    "酒精度 13.5–14.5 是估的；8Wines 写 2021、2022 年份都是 14",
+    "https://8wines.com/wines/chateau-purcari-negru-de-purcari-2022"
+   ],
+   [
+    "年份照 8Wines 在卖的 2022 写，跟“桶里 18 个月”也对得上",
+    "https://8wines.com/wines/chateau-purcari-negru-de-purcari-2022"
+   ],
+   [
+    "别处没查到：德国、英国几家店和 BC 省价目都没有这瓶",
+    ""
+   ],
+   [
+    "8Wines 2022 年份 21.44 欧，含税，750 毫升，原标 29.71 欧，能加购；比例写赤霞珠 55%、萨别拉维 40%、Rară Neagră 5%，跟维基百科的 70/25/5 对不上，正文没改",
+    "https://8wines.com/wines/chateau-purcari-negru-de-purcari-2022"
+   ],
+   [
+    "8Wines 2021 年份 19.62 欧，含税，原标 28.00 欧，缺货；比例也写 55/40/5",
+    "https://8wines.com/wines/chateau-purcari-negru-de-purcari-2021"
+   ]
+  ]
+ },
+ {
+  "id": "w-boutari-naoussa",
+  "seq": null,
+  "zh": "布塔利 纳乌萨",
+  "short": "布塔利纳乌萨",
+  "aka": [
+   "布塔里 纳乌萨",
+   "布塔利 黑喜诺"
+  ],
+  "name": "Boutari Naoussa",
+  "maker": "Boutari",
+  "mz": "布塔利酒庄",
+  "reg": "gr-macedonia-naoussa",
+  "cls": "PDO 纳乌萨",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "黑喜诺"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2023 年份，产区规定只许用它",
+  "abv": "13",
+  "lev": [
+   3.5,
+   3.5,
+   4,
+   2.5
+  ],
+  "kw": [
+   "黑莓",
+   "李子",
+   "番茄干",
+   "桂皮"
+  ],
+  "depth": 3,
+  "shape": "bordeaux",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2015,
+  "y1": 2023,
+  "type": "greece",
+  "now": {
+   "p": 23.99,
+   "c": "CAD",
+   "d": "2026-09",
+   "s": "加拿大 BC 省专卖",
+   "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+   "tx": 0
+  },
+  "text": {
+   "one": "希腊北边的老牌子，葡萄名意思是“酸黑”，番茄干味，酸很足，涩倒不凶。",
+   "what": [
+    "布塔利 1879 年就开张了，纳乌萨是它的老本行。酒庄说，希腊头一批装瓶上市的法定产区红酒里就有它。葡萄全是黑喜诺，在法国橡木桶里放 12 个月。"
+   ],
+   "money": [
+    "加拿大 BC 省的专卖店标 23.99 加元，还没加税。常有人拿黑喜诺跟意大利的巴罗洛比，都是酸高涩重、放得住的路子。想先尝尝，从这瓶起步花不了多少。"
+   ],
+   "now": [
+    "2023 年份开早了，2027 年起才算能喝，2031 到 2036 年最顺，最多留到 2040 年。非要现在开，先倒出来放一个钟头，再配上肉，酸就没那么冲。"
+   ],
+   "get": "加拿大 BC 省能买到。认准瓶上的 Naoussa，它家别的酒也不少。",
+   "nose": "红莓子、黑莓、李子，最特别的是晒干的番茄味，再加点桂皮。",
+   "mouth": "酸先到，像咬了口山楂，果味挺满，涩跟在后头，酒庄说是软的。",
+   "end": "涩慢慢软下去，留下木头和桂皮味。",
+   "cmp": "跟鲁芬诺公爵珍藏像得很：一样厚，一样涩，一样酸，都有李子味。这瓶酒劲小一些，多一股番茄干的咸鲜。",
+   "land": [
+    "纳乌萨贴着韦尔米奥山的东坡，城区就在海拔 330 到 480 米。山把北边、西边的冷风挡住了，黑喜诺才熟得透。这种葡萄天生酸高、涩多，做得好的能放很多年。"
+   ],
+   "food": [
+    [
+     "番茄炖牛腩",
+     "番茄对番茄，酸也合得上，这道最该试。"
+    ],
+    [
+     "干炒牛河",
+     "油大，锅气重，酸一口就清了。"
+    ],
+    [
+     "西红柿肉酱面",
+     "酒庄自己也说配意面。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-kir-yianni-kali-riza",
+     "同一家人分出去做的，产地更高更凉"
+    ],
+    [
+     "w-skouras-nemea",
+     "希腊南边的圣乔治，软得多"
+    ],
+    [
+     "w-ruffino-ducale",
+     "酸一样足，国内好买"
+    ]
+   ],
+   "label": [
+    [
+     "Νάουσα / Naoussa",
+     "纳乌萨，产区名"
+    ],
+    [
+     "Ξινόμαυρο / Xinomavro",
+     "黑喜诺，xino 是酸，mavro 是黑"
+    ],
+    [
+     "ΠΟΠ / PDO",
+     "法定产区，纳乌萨 1971 年定的"
+    ],
+    [
+     "Boutari 1879",
+     "布塔利，1879 年开的"
+    ]
+   ],
+   "story": [
+    "纳乌萨城里有座葡萄酒博物馆，开在哈齐马卢西街 17 号，1908 年的老房子，房主就是布塔利家。",
+    "纳乌萨 1971 年定了规矩：要写这个名字，只能用黑喜诺，一颗别的都不许掺。那会儿布塔利家的扬尼斯刚进家里的公司两年。"
+   ],
+   "src": [
+    [
+     "布塔利官网：纳乌萨",
+     "https://boutari.gr/en/wine/naoussa-boutari/"
+    ],
+    [
+     "布塔利官网",
+     "https://boutari.gr/en/"
+    ],
+    [
+     "维基百科（英文）：黑喜诺",
+     "https://en.wikipedia.org/wiki/Xinomavro"
+    ],
+    [
+     "维基百科（英文）：纳乌萨",
+     "https://en.wikipedia.org/wiki/Naousa,_Imathia"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "750 毫升 23.99 加元，没标年份，未税",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "2023 年份酒精度 13，黑喜诺，法国橡木桶 12 个月；深红，红莓、黑莓、李子、番茄干、桂皮、木头，酒庄说身子厚、涩软；配红肉、意面、半硬奶酪；较早装瓶上市的希腊法定产区红",
+    "https://boutari.gr/en/wine/naoussa-boutari/"
+   ],
+   [
+    "1879 年起；2022 年份 2025 年得过银奖",
+    "https://boutari.gr/en/"
+   ],
+   [
+    "名字是“酸黑”；高涩、酸偏高，耐放，常被拿来跟巴罗洛比；纳乌萨 PDO 1971 年，100% 黑喜诺",
+    "https://en.wikipedia.org/wiki/Xinomavro"
+   ],
+   [
+    "城在韦尔米奥山东麓，330 到 480 米，挡北风西风；博物馆在 1908 年的房子里，归布塔利家",
+    "https://en.wikipedia.org/wiki/Naousa,_Imathia"
+   ],
+   [
+    "Yiannis Boutaris 1969 年进家里公司",
+    "https://en.wikipedia.org/wiki/Yiannis_Boutaris"
+   ],
+   [
+    "y0 是估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-kir-yianni-kali-riza",
+  "seq": null,
+  "zh": "基尔雅尼 卡利里扎 黑喜诺",
+  "short": "卡利里扎黑喜诺",
+  "aka": [
+   "基尔雅尼 老藤 黑喜诺",
+   "基里亚尼"
+  ],
+  "name": "Kir-Yianni Kali Riza Amyndeon Xinomavro",
+  "maker": "Ktima Kir-Yianni",
+  "mz": "基尔雅尼酒庄",
+  "reg": "gr-macedonia-amyndeon",
+  "cls": "PDO 阿敏德奥",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "黑喜诺"
+  ],
+  "abv": "13–14.5",
+  "lev": [
+   3.5,
+   4,
+   4,
+   3
+  ],
+  "kw": [
+   "番茄干",
+   "草莓",
+   "甘草",
+   "甜香料"
+  ],
+  "depth": 3,
+  "shape": "burgundy",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2016,
+  "y1": 2022,
+  "type": "greece",
+  "now": {
+   "p": 33.99,
+   "c": "CAD",
+   "d": "2026-09",
+   "s": "加拿大 BC 省专卖",
+   "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+   "tx": 0
+  },
+  "text": {
+   "one": "希腊北部高原上的黑喜诺，番茄干加草莓味，酸得利落，涩得明显。",
+   "what": [
+    "Kir-Yianni 就是“扬尼斯先生”，说的是扬尼斯·布塔里斯，布塔利家的人。他的园子有两处，一处在纳乌萨那边的扬纳科霍里，一处在山背后的阿敏德奥，这瓶是阿敏德奥的。"
+   ],
+   "money": [
+    "加拿大 BC 省标 33.99 加元，税另算，比布塔利的纳乌萨贵 10 加元。葡萄是同一种，差在产地和酒庄。两瓶摆一起喝，倒是个挺好的对照。"
+   ],
+   "now": [
+    "2022 年份能开了，可涩和酸都还冲。2030 到 2035 年开最合适，放到 2039 年就到头了。现在开，就倒进醒酒器等一个钟头。"
+   ],
+   "get": "加拿大 BC 省有卖。同一个庄还拿黑喜诺做起泡酒，看清 Kali Riza 再买。",
+   "nose": "草莓、番茄干，加上甘草和一点甜香料。",
+   "mouth": "酸尖尖的，涩跟着上来，中间夹着草莓那样的红果子味。",
+   "end": "甘草味拖在后头，嘴里发干，想吃口肉。",
+   "cmp": "跟瑞格尔侯爵珍藏比，轻重没差，涩多一分，酸高半分。那瓶香草、木头味重，它是番茄干和草莓，更咸鲜。",
+   "land": [
+    "阿敏德奥是块高原，附近的园子在海拔 620 到 710 米，纳乌萨城才 330 到 480 米。夜里凉，果子慢慢熟，酸留得住，红果子味也更鲜。"
+   ],
+   "food": [
+    [
+     "番茄炖羊肉",
+     "酸压膻，番茄味又接得上。"
+    ],
+    [
+     "东北锅包肉",
+     "酸甜口配酸的酒，炸过的肉也不显油。"
+    ],
+    [
+     "烤羊腿",
+     "肉汁一浇，涩就松了。"
+    ],
+    [
+     "红烧带鱼（别配）",
+     "涩这么重，碰上海鱼容易出铁腥味。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-boutari-naoussa",
+     "老东家的纳乌萨，便宜 10 加元"
+    ],
+    [
+     "w-alpha-estate-xinomavro",
+     "同一片高原，1919 年的老藤，更浓"
+    ],
+    [
+     "w-riscal-reserva",
+     "嫌它太涩太酸，换这瓶"
+    ]
+   ],
+   "label": [
+    [
+     "Kir-Yianni",
+     "扬尼斯先生，kir 是老派的尊称"
+    ],
+    [
+     "Καλή Ρίζα / Kali Riza",
+     "希腊语，字面是“好的根”"
+    ],
+    [
+     "Amyndeon",
+     "阿敏德奥，产区名，也写成 Amyntaio"
+    ],
+    [
+     "Xinomavro",
+     "葡萄名，字面是“酸黑”"
+    ]
+   ],
+   "story": [
+    "扬尼斯 1942 年生在塞萨洛尼基，1969 年进自家的酒厂，1996 年离开，1998 年开了这个庄。",
+    "卖酒之外他还当过塞萨洛尼基的市长，2011 年干到 2019 年，上任时 68 岁。环保组织“大角星”也是他参与办起来的。2024 年 11 月去世，82 岁。"
+   ],
+   "src": [
+    [
+     "维基百科（英文）：扬尼斯·布塔里斯",
+     "https://en.wikipedia.org/wiki/Yiannis_Boutaris"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ],
+    [
+     "维基百科（英文）：黑喜诺",
+     "https://en.wikipedia.org/wiki/Xinomavro"
+    ],
+    [
+     "阿尔法酒庄官网（阿敏德奥的海拔）",
+     "https://www.alpha-estate.com/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "750 毫升 33.99 加元，没标年份，未税；布塔利纳乌萨 23.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "Yiannis Boutaris 1942 年生，1969 到 1996 年在家族公司，1998 年开 Kir-Yianni，园子在 Giannakochori 和 Amyntaio；2011 到 2019 年任市长；Arcturos 发起人之一；2024 年 11 月 9 日去世",
+    "https://en.wikipedia.org/wiki/Yiannis_Boutaris"
+   ],
+   [
+    "阿敏德奥高原，邻居阿尔法酒庄的园子海拔 620 到 710 米",
+    "https://www.alpha-estate.com/"
+   ],
+   [
+    "纳乌萨城海拔 330 到 480 米",
+    "https://en.wikipedia.org/wiki/Naousa,_Imathia"
+   ],
+   [
+    "黑喜诺高涩、酸偏高，能放",
+    "https://en.wikipedia.org/wiki/Xinomavro"
+   ],
+   [
+    "同庄有黑喜诺起泡酒",
+    "https://www.secretbottleshop.co.uk/search?q=xinomavro"
+   ],
+   [
+    "味道按同类写的：照同产区黑喜诺的番茄干、草莓、甘草、香料",
+    "https://alpha-estate.com/product/xinomavro-reserve/"
+   ],
+   [
+    "酒精度没查到，13–14.5 是照同产区估的；年份是估的，照同类酒上市的早晚写 2022",
+    ""
+   ],
+   [
+    "原名单叫“老藤”，树龄没查到，所以名字改成音译，老藤放进别名",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-alpha-estate-xinomavro",
+  "seq": null,
+  "zh": "阿尔法酒庄 老藤 黑喜诺",
+  "short": "阿尔法老藤",
+  "aka": [
+   "阿尔法 巴尔巴扬尼斯",
+   "阿法酒庄"
+  ],
+  "name": "Alpha Estate Xinomavro Reserve Vieilles Vignes “Barba Yannis”",
+  "maker": "Alpha Estate",
+  "mz": "阿尔法酒庄",
+  "reg": "gr-macedonia-amyndeon",
+  "cls": "PDO 阿敏德奥",
+  "rk": [],
+  "tier": "新锐",
+  "gr": [
+   "黑喜诺"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "历年都是",
+  "abv": "14.2",
+  "lev": [
+   4,
+   4.5,
+   4,
+   3.5
+  ],
+  "kw": [
+   "番茄干",
+   "烟熏",
+   "黑樱桃",
+   "甘草"
+  ],
+  "depth": 4,
+  "shape": "burgundy",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2010,
+  "y1": 2023,
+  "type": "greece",
+  "now": {
+   "p": 25.6,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "House of Wine（希腊网店）",
+   "u": "https://www.houseofwine.gr/en/product/ktima-alfa-xinomayro-reserve",
+   "k": "店里写作老藤"
+  },
+  "text": {
+   "one": "1919 年种下的黑喜诺，只取一小块地，新木桶里睡两年，又浓又涩。",
+   "what": [
+    "阿尔法是希腊北部的新庄，1997 年才有，自己的园子却有 220 公顷。这瓶是珍藏款，只用一块 3.71 公顷的地，藤是 1919 年种的。",
+    "酒在全新的法国橡木桶里放大约 24 个月，装瓶后再压 12 个月，不过滤。"
+   ],
+   "money": [
+    "希腊网店 2023 年份 25.6 欧。同一家店，他家的“刺猬园”黑喜诺 18.6 欧，多花 7 欧，换成 1919 年种下的老藤。",
+    "贵在三样：老藤结果少，木桶全用新的，装好瓶还得压一年才卖。"
+   ],
+   "now": [
+    "2023 年份涩还重，最早也得等到 2027 年。2031 到 2036 年才到好时候，2040 年前喝掉。放着放着，樱桃味会退到后头，番茄干、烟熏、甘草往前走。"
+   ],
+   "get": "希腊网店有现货，酒名后头写着 Palaia Klimata，就是希腊话的老藤。",
+   "nose": "番茄干、烟熏过的黑莓、黑樱桃，再有草莓、甘草和香料。",
+   "mouth": "满口黑莓、李子，涩很多可是磨得细，木头味和草药味跟在后头。",
+   "end": "留得长，涩和甘草味一直贴着舌根。",
+   "cmp": "跟靓茨伯一样涩，酸还高半分，身子轻半分。那瓶是黑加仑加烟草，它是番茄干加烟熏，更咸鲜。",
+   "land": [
+    "这块地叫“扬尼斯老爹”，海拔 647 米，四周的园子也都在 620 到 710 米。地高，夜里就凉，酸掉不下去；藤老，结得少，味道就浓。土里带沙，底下是石灰质的砾岩，存不住水。"
+   ],
+   "food": [
+    [
+     "酱牛肉",
+     "筋肉切厚片，嚼头够，涩有地方使。"
+    ],
+    [
+     "烟熏腊肉炒蒜苗",
+     "熏味对熏味，肥油又把涩裹住。"
+    ],
+    [
+     "番茄焖羊排",
+     "它自己就有番茄干味，等于加了份料。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-kir-yianni-kali-riza",
+     "同一片高原，涩少一点"
+    ],
+    [
+     "w-boutari-naoussa",
+     "山那边的，轻一点，涩也少"
+    ],
+    [
+     "w-lynch-bages",
+     "也这么涩，换成波尔多的味道"
+    ]
+   ],
+   "label": [
+    [
+     "Vieilles Vignes",
+     "法语，老藤，这里是 1919 年种的"
+    ],
+    [
+     "Barba Yannis",
+     "扬尼斯老爹，地块的名字"
+    ],
+    [
+     "Single Block",
+     "只用这一块地的葡萄"
+    ],
+    [
+     "Unfiltered",
+     "没过滤，瓶底有点渣不要紧"
+    ]
+   ],
+   "story": [
+    "开庄的是两个人：种葡萄的马基斯·马夫里迪斯，学化学出身、管酿酒的安耶洛斯·亚特里迪斯。酒庄是他们 1997 年一起办的，那块 1919 年的老藤，比酒庄大了 78 岁。"
+   ],
+   "serve": {
+    "dep": "没过滤，放几年会有渣，倒的时候慢一点"
+   },
+   "src": [
+    [
+     "阿尔法酒庄官网：这一款",
+     "https://alpha-estate.com/product/xinomavro-reserve/"
+    ],
+    [
+     "阿尔法酒庄官网",
+     "https://www.alpha-estate.com/"
+    ],
+    [
+     "Vinello：阿尔法酒庄",
+     "https://www.vinello.eu/alpha-estate"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "100% 黑喜诺；单一地块 3.71 公顷，647 米，多数年份写 1919 年种的藤；新 Allier 橡木桶约 24 个月，瓶中 12 个月，不过滤（有几年桶陈短些、掺过美国桶）",
+    "https://alpha-estate.com/product/xinomavro-reserve/"
+   ],
+   [
+    "酒精度 2020 年份 14.21，2019 年份 14.26，历年 13 到 14.5；沙质黏壤土，底下石灰质砾岩，排水好；官网列了 2004 到 2020 年份",
+    "https://alpha-estate.com/product/xinomavro-reserve/"
+   ],
+   [
+    "番茄干、烟熏黑莓、草莓、黑樱桃、甘草、香料；饱满，涩结实细密，留得长；16 到 18 度喝",
+    "https://alpha-estate.com/product/xinomavro-reserve/"
+   ],
+   [
+    "1997 年 Makis Mavridis 和 Angelos Iatridis 创办；220 公顷；620 到 710 米",
+    "https://www.alpha-estate.com/"
+   ],
+   [
+    "同庄刺猬园黑喜诺 16.09 欧；这家店没有老藤款",
+    "https://www.vinello.eu/alpha-estate"
+   ],
+   [
+    "别处没查到：德国、英国、意大利几家店和 BC 省价目都没有",
+    ""
+   ],
+   [
+    "y0 是估的",
+    ""
+   ],
+   [
+    "House of Wine：Ktima ALFA Xinomavro Reserve Palaia Klimata 2023，25.60 欧，750 毫升，有现货，酒精度 14；没写 Barba Yannis，也没写含不含税；桶里 18 个月、瓶中 18 个月，跟官网说的 24 加 12 不一样；藤龄一处写过百年，一处写 86 年",
+    "https://www.houseofwine.gr/en/product/ktima-alfa-xinomayro-reserve"
+   ],
+   [
+    "同一家店：刺猬园（Skatzochoiros）黑喜诺 2024 年份 18.60 欧",
+    "https://www.houseofwine.gr/en/catalogsearch/result/?q=ktima+alfa+xinomavro+reserve"
+   ]
+  ]
+ }
+]

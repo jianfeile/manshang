@@ -1,0 +1,217 @@
+[
+{
+"id": "w-tormaresca-neprica",
+"seq": null,
+"zh": "托玛雷斯卡 奈普利卡",
+"aka": [],
+"name": "Tormaresca Neprica Primitivo Puglia",
+"maker": "Tormaresca (Antinori)",
+"reg": "it-puglia",
+"where": "意大利 > 普利亚",
+"grapes": [
+"普里米蒂沃"
+],
+"grapesFrom": "网页",
+"tier": "平价",
+"cls": "IGT",
+"why": "安东尼世家在普利亚的庄，德国网店 11.38 欧。",
+"band": "eu5-15、cn100?",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.vinello.eu/tormaresca-antinori"
+]
+},
+{
+"id": "w-san-marzano-sessantanni",
+"seq": null,
+"zh": "圣马扎诺 六十年老藤 普里米蒂沃",
+"aka": [
+"60年老藤"
+],
+"name": "San Marzano Sessantanni Primitivo di Manduria",
+"maker": "Cantine San Marzano",
+"reg": "it-puglia-manduria",
+"where": "意大利 > 普利亚 > 曼杜里亚-普里米蒂沃",
+"grapes": [
+"普里米蒂沃"
+],
+"grapesFrom": "网页",
+"tier": "代表",
+"cls": "DOC",
+"why": "厚瓶子、老藤、果酱味，普利亚红里名气最响的一瓶。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.vinello.eu/sessantanni-primitivo-di-manduria-cantine-san-marzano"
+]
+},
+{
+"id": "w-varvaglione-papale",
+"seq": null,
+"zh": "瓦尔瓦廖内 教皇 曼杜里亚",
+"aka": [],
+"name": "Varvaglione Papale Primitivo di Manduria",
+"maker": "Varvaglione 1921",
+"reg": "it-puglia-manduria",
+"where": "意大利 > 普利亚 > 曼杜里亚-普里米蒂沃",
+"grapes": [
+"普里米蒂沃"
+],
+"grapesFrom": "网页",
+"tier": "平价",
+"cls": "DOC",
+"why": "正经曼杜里亚产区，德国网店 10.48 欧。",
+"band": "eu5-15、cn100?",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.vinello.eu/varvaglione"
+]
+},
+{
+"id": "w-cusumano-nero-davola",
+"seq": null,
+"zh": "库苏玛诺 黑达沃拉",
+"aka": [],
+"name": "Cusumano Nero d’Avola Terre Siciliane",
+"maker": "Cusumano",
+"reg": "it-sicilia",
+"where": "意大利 > 西西里",
+"grapes": [
+"黑达沃拉"
+],
+"grapesFrom": "网页",
+"tier": "平价",
+"cls": "IGT",
+"why": "玻璃塞、果味直，德国网店 8.98 欧，海外货架常见。",
+"band": "eu5-15、cn100?",
+"note": "",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": [
+"https://www.vinello.eu/cusumano"
+]
+},
+{
+"id": "w-tasca-rosso-del-conte",
+"seq": null,
+"zh": "塔斯卡 伯爵红",
+"aka": [],
+"name": "Tasca d’Almerita Rosso del Conte Tenuta Regaleali",
+"maker": "Tasca d’Almerita",
+"reg": "it-sicilia",
+"where": "意大利 > 西西里",
+"grapes": [
+"黑达沃拉"
+],
+"grapesFrom": "记忆",
+"tier": "名庄",
+"cls": "DOC",
+"why": "证明黑达沃拉能放的老资格，1970 年就开始单独装瓶。",
+"band": "",
+"note": "网页上标的是 Contea di Sclafani，产区表里还没有这一条，先放西西里。1970 年是凭记忆。",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": []
+},
+{
+"id": "w-planeta-la-segreta",
+"seq": null,
+"zh": "普拉内塔 秘密 黑达沃拉",
+"aka": [],
+"name": "Planeta La Segreta Nero d’Avola",
+"maker": "Planeta",
+"reg": "it-sicilia-doc",
+"where": "意大利 > 西西里 > 西西里 DOC",
+"grapes": [
+"黑达沃拉"
+],
+"grapesFrom": "网页",
+"tier": "平价",
+"cls": "DOC",
+"why": "西西里的门面酒庄，2026 年“全球最受敬佩”第 38 名，荷兰连锁店 7 到 10 欧。",
+"band": "eu5-15、cn100?",
+"note": "",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": [
+"https://www.gall.nl/wijn/rode-wijn/italie/",
+"https://winenews.it/?p=586228"
+]
+},
+{
+"id": "w-donnafugata-mille-e-una-notte",
+"seq": null,
+"zh": "多娜佳塔 一千零一夜",
+"aka": [],
+"name": "Donnafugata Mille e una Notte",
+"maker": "Donnafugata",
+"reg": "it-sicilia-doc",
+"where": "意大利 > 西西里 > 西西里 DOC",
+"grapes": [
+"黑达沃拉",
+"小维多",
+"西拉"
+],
+"grapesFrom": "记忆",
+"tier": "名庄",
+"cls": "DOC",
+"why": "酒标画得像童话，西西里红里最出名的高档款。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": []
+},
+{
+"id": "w-terre-nere-etna-rosso",
+"seq": null,
+"zh": "黑土庄 埃特纳红",
+"aka": [],
+"name": "Tenuta delle Terre Nere Etna Rosso",
+"maker": "Tenuta delle Terre Nere",
+"reg": "it-sicilia-etna",
+"where": "意大利 > 西西里 > 埃特纳",
+"grapes": [
+"马斯卡斯奈莱洛"
+],
+"grapesFrom": "记忆",
+"tier": "代表",
+"cls": "DOC",
+"why": "火山坡上的红，清瘦、带矿味，常被拿来比勃艮第。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": []
+},
+{
+"id": "w-sella-mosca-cannonau",
+"seq": null,
+"zh": "塞拉莫斯卡 卡诺娜 珍藏",
+"aka": [],
+"name": "Sella & Mosca Cannonau di Sardegna Riserva",
+"maker": "Sella & Mosca",
+"reg": "it-sardegna-cannonau",
+"where": "意大利 > 撒丁岛 > 撒丁岛卡诺娜",
+"grapes": [
+"卡诺娜"
+],
+"grapesFrom": "网页",
+"tier": "平价",
+"cls": "DOC",
+"why": "撒丁岛的歌海娜，暖、软、带草药味，德国网店 14.48 欧。",
+"band": "eu5-15",
+"note": "",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": [
+"https://www.vinello.eu/red-wine"
+]
+}
+]

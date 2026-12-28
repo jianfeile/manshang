@@ -1,0 +1,1664 @@
+[
+ {
+  "id": "w-villa-antinori-rosso",
+  "seq": null,
+  "zh": "安东尼世家 安东尼庄园红",
+  "short": "安东尼庄园红",
+  "aka": [
+   "安东尼庄园"
+  ],
+  "name": "Villa Antinori Rosso Toscana",
+  "maker": "Marchesi Antinori",
+  "mz": "安东尼世家",
+  "reg": "it-toscana-igt",
+  "cls": "托斯卡纳 IGT",
+  "rk": [],
+  "tier": "常见",
+  "gr": [
+   "桑娇维塞",
+   "赤霞珠",
+   "梅洛",
+   "西拉",
+   "小维多"
+  ],
+  "abv": "13",
+  "lev": [
+   3.5,
+   3,
+   3,
+   2.5
+  ],
+  "kw": [
+   "酸樱桃",
+   "血橙",
+   "青椒",
+   "烟草"
+  ],
+  "depth": 3.5,
+  "shape": "bordeaux",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2015,
+  "y1": 2024,
+  "type": "it-mid",
+  "now": {
+   "p": 19.18,
+   "c": "EUR",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "Vinello（德国网店）",
+   "u": "https://www.vinello.eu/villa-antinori-rosso-toscana-antinori-villa-antinori"
+  },
+  "ps": [
+   {
+    "p": 33.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0,
+    "v": 2023
+   }
+  ],
+  "text": {
+   "one": "安东尼世家的日常款，酸樱桃味里夹着青椒和烤木头，19 欧。",
+   "what": [
+    "托斯卡纳老东家安东尼的红酒。本地的桑娇维塞，跟赤霞珠、梅洛、西拉、小维多这四种法国葡萄混着酿。官网没写各占多少，维基百科记过一份配方，桑娇维塞占六成。",
+    "档次是 IGT，地区餐酒。这一级管得松，掺几种法国葡萄进去也不犯规。"
+   ],
+   "money": [
+    "德国网店 2024 年份 19.18 欧，含税，运费另算。加拿大 BC 省 2023 年份标 33.99 加元，还没加税。",
+    "德国店家说，酒在 225 升的小橡木桶里放了一年半，价钱有一部分就花在这上头。"
+   ],
+   "now": [
+    "2024 年份已经能开，就是木头味还冒在前头，倒进大杯晃一会儿再喝。2027 年到 2031 年正合适。德国店家写的是能放 8 年，也就是到 2032 年。再拖也别过 2034 年。"
+   ],
+   "get": "德国网店、加拿大专卖店都有现成的，不用抢。",
+   "nose": "酸樱桃和血橙先出来，接着是青椒、烤木头、一点烟丝。",
+   "mouth": "软和，清爽。涩不刮嘴，还有点甜润，酸在中间托着。",
+   "end": "留得长，有烤过的木头味，还带一丝桉树似的凉。",
+   "cmp": "木桐嘉棣全用法国葡萄，顺口。这瓶加了桑娇维塞，身子厚一点，涩多半档，烤木头味也更重。",
+   "land": [
+    "标上只写“托斯卡纳”，没锁定哪个村。几种葡萄熟的时候不一样：梅洛先摘，桑娇维塞第二，赤霞珠留到最后。得分三拨收，早了发青，晚了没酸。"
+   ],
+   "food": [
+    [
+     "青椒肉丝",
+     "酒里本来就有点青椒味，碰上了很对路。"
+    ],
+    [
+     "肉酱千层面",
+     "番茄和奶酪都重，得有点酸来解。"
+    ],
+    [
+     "孜然羊肉",
+     "孜然的香跟烤木头味能搭上话。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-santa-cristina",
+     "同一个东家，便宜一半，木桶味更淡"
+    ],
+    [
+     "w-tignanello",
+     "东家的名酒，涩更细，要一百多欧"
+    ],
+    [
+     "w-guidalberto",
+     "海边的托斯卡纳混酿，酸高一点，酒劲大一点"
+    ]
+   ],
+   "label": [
+    [
+     "Villa Antinori",
+     "安东尼家的宅子，这里是酒名"
+    ],
+    [
+     "Toscana",
+     "托斯卡纳，葡萄来自这个大区"
+    ],
+    [
+     "Indicazione Geografica Tipica",
+     "缩写 IGT，地区餐酒"
+    ],
+    [
+     "Marchesi Antinori",
+     "安东尼侯爵家，Marchesi 是侯爵"
+    ],
+    [
+     "Chianti Classico Riserva",
+     "标上多这行字的是同名的另一款，加拿大贵十加元"
+    ]
+   ],
+   "story": [
+    "1928 年，尼科洛·安东尼侯爵头一回做出这款酒，名字取自家里的别墅。他是皮耶罗·安东尼的父亲。官网说，当初要做的是一瓶能久放的经典基安蒂。现在这瓶，标上只写托斯卡纳。"
+   ],
+   "src": [
+    [
+     "安东尼官网，这款酒",
+     "https://www.antinori.it/en/vino/villa-antinori-rosso/"
+    ],
+    [
+     "Vinello，2024 年份",
+     "https://www.vinello.eu/villa-antinori-rosso-toscana-antinori-villa-antinori"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ],
+    [
+     "维基百科，安东尼",
+     "https://en.wikipedia.org/wiki/Antinori"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2024 年份 19.18 欧含税，750 毫升；酒精度 13；葡萄列了赤霞珠、梅洛、小维多、桑娇维塞、西拉，没给比例；法国、美国、匈牙利小橡木桶 18 个月；能放 8 年；黑莓、酸樱桃、黑加仑、桉树、烤木头",
+    "https://www.vinello.eu/villa-antinori-rosso-toscana-antinori-villa-antinori"
+   ],
+   [
+    "1928 年尼科洛·安东尼侯爵首创，皮耶罗的父亲；先收梅洛、再桑娇维塞、最后赤霞珠；酸樱桃、血橙、青椒、黄杨木、烤木、烟草；页面摆的是 2024 年份",
+    "https://www.antinori.it/en/vino/villa-antinori-rosso/"
+   ],
+   [
+    "BC 省 2023 年份 33.99 加元；同名的经典基安蒂珍藏 2022 年份 43.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "天娜 2022 年份 BC 省 189.99 加元，拿来比价",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "现在这一年的比例没查到；名单凭记忆写的三种不全",
+    "https://www.vinello.eu/villa-antinori-rosso-toscana-antinori-villa-antinori"
+   ],
+   [
+    "适饮期是程序按同类算的，不是酒庄说的；y0 是估的",
+    ""
+   ],
+   [
+    "维基百科记的配方：桑娇维塞 60%、赤霞珠 20%、梅洛 15%、西拉 5%，没写哪一年，也没有小维多；葡萄先后照它排",
+    "https://en.wikipedia.org/wiki/Antinori"
+   ]
+  ]
+ },
+ {
+  "id": "w-santa-cristina",
+  "seq": null,
+  "zh": "圣克里斯蒂娜 托斯卡纳红",
+  "short": "圣克里斯蒂娜",
+  "aka": [],
+  "name": "Santa Cristina Rosso Toscana",
+  "maker": "Santa Cristina (Antinori)",
+  "mz": "圣克里斯蒂娜（安东尼世家）",
+  "reg": "it-toscana-igt",
+  "cls": "托斯卡纳 IGT",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "桑娇维塞",
+   "赤霞珠",
+   "梅洛",
+   "西拉"
+  ],
+  "abv": "12.5",
+  "lev": [
+   2.5,
+   2,
+   3,
+   2
+  ],
+  "kw": [
+   "黑莓",
+   "黑樱桃",
+   "香草"
+  ],
+  "depth": 3,
+  "shape": "bordeaux",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2019,
+  "y1": 2024,
+  "type": "plain",
+  "now": {
+   "p": 9.88,
+   "c": "EUR",
+   "d": "2026-12-25",
+   "s": "Vinello（德国网店）",
+   "u": "https://www.vinello.eu/santa-cristina-rosso-toscana-antinori-santa-cristina"
+  },
+  "text": {
+   "one": "安东尼世家旗下的便宜牌子，不到 10 欧，软，好入口，趁新鲜喝。",
+   "what": [
+    "四种葡萄混的：桑娇维塞、赤霞珠、梅洛、西拉，比例没公开。酒在不锈钢罐和法国橡木桶里放几个月，木头味只有一点点。",
+    "安东尼世家把它单独当一个牌子做，公司地址在托斯卡纳的科尔托纳。"
+   ],
+   "money": [
+    "德国网店 9.88 欧一瓶，含税不含运费，2023 和 2024 两个年份一个价。同一家店里，东家的安东尼庄园红要 19.18 欧，差不多贵一倍。"
+   ],
+   "now": [
+    "店家写的是从采收算起放 4 年。2024 年份现在正好，2028 年前喝完。它就靠那股鲜果子味，搁久了果味散掉，剩下的没什么可喝。"
+   ],
+   "get": "德国网店两个年份都能下单，不用抢。",
+   "nose": "黑莓、黑樱桃，凑近了有一点香草，是木桶给的。",
+   "mouth": "滑，圆，不带甜。涩很轻，像放凉了的淡茶。",
+   "end": "果子味收尾，带一点香草和黑巧克力。",
+   "cmp": "平时喝黄尾西拉的，换这瓶会觉得果酱味少了，酸稍微亮一点，酒劲也小一档，一样好入口。",
+   "land": [
+    "葡萄从托斯卡纳大区里收，标上不写具体村子。这一级图的是年年一个味，几种葡萄混着用，哪种歉收了，别的还能补上。"
+   ],
+   "food": [
+    [
+     "番茄炒蛋",
+     "酸甜的家常味，这么轻的酒正好不压它。"
+    ],
+    [
+     "萨拉米披萨",
+     "香肠的咸油，有点酸就清爽了。"
+    ],
+    [
+     "红烧茄子",
+     "茄子吸油，酒里那点酸能刮一刮。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-villa-antinori-rosso",
+     "东家往上一级，贵一倍，木桶味足"
+    ],
+    [
+     "w-piccini-chianti",
+     "更便宜，桑娇维塞占九成"
+    ],
+    [
+     "w-yellow-tail-shiraz",
+     "还想更甜更软，选它"
+    ]
+   ],
+   "label": [
+    [
+     "Santa Cristina",
+     "牌子名，本来是一位女圣人的名字"
+    ],
+    [
+     "Rosso",
+     "红的，这里就是红葡萄酒"
+    ],
+    [
+     "Toscana",
+     "托斯卡纳，葡萄的来处"
+    ],
+    [
+     "IGT",
+     "地区餐酒，管得松的一级"
+    ]
+   ],
+   "story": [
+    "安东尼家有座庄园也叫圣克里斯蒂娜，又叫天娜庄园，名酒天娜的那片地就在里头。这瓶的标上只写大区，没写这座庄园。这家人 1385 年进的酿酒行会，做酒的年头一般从那年算起。"
+   ],
+   "src": [
+    [
+     "Vinello，单品页",
+     "https://www.vinello.eu/santa-cristina-rosso-toscana-antinori-santa-cristina"
+    ],
+    [
+     "圣克里斯蒂娜官网",
+     "https://www.santacristina.wine/en/"
+    ],
+    [
+     "维基百科，安东尼",
+     "https://en.wikipedia.org/wiki/Antinori"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "9.88 欧含税，750 毫升，2023、2024 两个年份可选；酒精度 12.5；赤霞珠、梅洛、桑娇维塞、西拉，没给比例；不锈钢罐发酵、法国小橡木桶；能放 4 年；黑莓、黑樱桃、香草；软木塞；12 瓶减 5%",
+    "https://www.vinello.eu/santa-cristina-rosso-toscana-antinori-santa-cristina"
+   ],
+   [
+    "经营地址在科尔托纳（Cortona）",
+    "https://www.santacristina.wine/en/"
+   ],
+   [
+    "天娜那块园子在圣克里斯蒂娜庄园里，庄园也叫天娜庄园；1385 年加入酿酒行会",
+    "https://en.wikipedia.org/wiki/Antinori"
+   ],
+   [
+    "名单凭记忆写桑娇维塞、梅洛两种，店家列的是四种",
+    "https://www.vinello.eu/santa-cristina-rosso-toscana-antinori-santa-cristina"
+   ],
+   [
+    "葡萄谁多谁少没查到，排前后是估的；价没分年份，默认年份取店里较新的 2024",
+    "https://www.vinello.eu/santa-cristina-rosso-toscana-antinori-santa-cristina"
+   ],
+   [
+    "涩轻、“大区里收葡萄，图年年一个味”是按同类写的",
+    ""
+   ],
+   [
+    "不锈钢罐和小木桶里发酵，不锈钢罐和法国橡木桶里陈放，带细酒泥放几个月；干型；店家写收尾长；香气里有香草、黑巧克力",
+    "https://www.vinello.eu/santa-cristina-rosso-toscana-antinori-santa-cristina"
+   ]
+  ]
+ },
+ {
+  "id": "w-ruffino-chianti",
+  "seq": null,
+  "zh": "鲁芬诺 基安蒂",
+  "short": "鲁芬诺基安蒂",
+  "aka": [
+   "卢菲诺",
+   "鲁菲诺",
+   "鲁芬诺奇安蒂"
+  ],
+  "name": "Ruffino Chianti",
+  "maker": "Ruffino",
+  "mz": "鲁芬诺",
+  "reg": "it-toscana-chianti",
+  "cls": "DOCG",
+  "rk": [
+   [
+    "docg",
+    1
+   ]
+  ],
+  "tier": "平价",
+  "gr": [
+   "桑娇维塞"
+  ],
+  "abv": "12.5–13.5",
+  "lev": [
+   3,
+   2.5,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "樱桃",
+   "红果子",
+   "淡香料"
+  ],
+  "depth": 2.5,
+  "shape": "bordeaux",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2025,
+  "y0": 2019,
+  "y1": 2025,
+  "type": "chianti",
+  "now": {
+   "p": 16.99,
+   "c": "CAD",
+   "d": "2026-09",
+   "s": "加拿大 BC 省专卖",
+   "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+   "tx": 0
+  },
+  "text": {
+   "one": "老牌子的入门基安蒂：樱桃味，酸亮，配番茄做的菜很顺手。",
+   "what": [
+    "鲁芬诺在佛罗伦萨边上的蓬塔谢韦。这瓶是他家的普通款，桑娇维塞打底，按这个产区的规矩，可以掺点别的葡萄。产区是大基安蒂，跟“经典基安蒂”隔着一道界。"
+   ],
+   "money": [
+    "加拿大 BC 省专卖的价目表上是 16.99 加元，没写年份，税另算。同一张表里，他家的公爵珍藏 27.99 加元，贵六成多。"
+   ],
+   "now": [
+    "这类酒要趁年轻喝。2025 年份眼下就能开，2029 年以前都舒服，拖过 2030 年，樱桃味就蔫了。买的时候挑年份新的。"
+   ],
+   "get": "加拿大专卖店有。标上只写 Chianti 的才是它，多了 Riserva 的是另一款。",
+   "nose": "樱桃打头，带一点花香和淡淡的香料。",
+   "mouth": "不轻不重。酸走在前头，像咬了颗没全红的樱桃，涩只有薄薄一层。",
+   "end": "留一点樱桃核的微苦，很快就清了。",
+   "cmp": "公爵珍藏是它的大哥：同样的樱桃味，那瓶厚一点，酸涩都足，还有皮革和巧克力味，这瓶简单，也更好下口。",
+   "land": [
+    "基安蒂的地盘很大，围着经典基安蒂那块老核心铺开。桑娇维塞在这儿酸高、颜色浅。这一档图的是新鲜，三五年里喝完正好。"
+   ],
+   "food": [
+    [
+     "西红柿鸡蛋面",
+     "番茄有多酸它就有多酸，正好拉平。"
+    ],
+    [
+     "玛格丽特披萨",
+     "意大利小馆子里的老搭档。"
+    ],
+    [
+     "锅包肉",
+     "外壳炸得油，酸甜汁跟它一个路数。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-ruffino-ducale",
+     "自家的珍藏，厚一点，涩也足"
+    ],
+    [
+     "w-castiglioni-chianti",
+     "另一家大户的基安蒂，掺了点梅洛"
+    ],
+    [
+     "w-piccini-chianti",
+     "法国超市不到 5 欧，更软"
+    ]
+   ],
+   "label": [
+    [
+     "Chianti",
+     "基安蒂，产区名，不是葡萄名"
+    ],
+    [
+     "DOCG",
+     "意大利管得严的一级，瓶口有张封条"
+    ],
+    [
+     "Ruffino 1877",
+     "酒庄和它开张的年份"
+    ],
+    [
+     "Imbottigliato da",
+     "由谁装的瓶，后面跟着厂名"
+    ]
+   ],
+   "story": [
+    "1877 年，堂兄弟伊拉里奥和莱奥波尔多·鲁芬诺在蓬塔谢韦开了间小酒窖。1913 年，布雷西亚来的福洛纳里家买下它。1999 年这家人分家，保罗和马可两兄弟留下招牌。2004 年，美国的星座集团花约 8000 万美元买走四成股份。"
+   ],
+   "myth": [
+    [
+     "鲁菲娜基安蒂就是鲁芬诺家的。",
+     "鲁菲娜（Rufina）是佛罗伦萨东边一片山地产区，好多家都在那儿做酒。鲁芬诺（Ruffino）是一家公司。名字像，两回事。"
+    ]
+   ],
+   "src": [
+    [
+     "维基百科，鲁芬诺",
+     "https://en.wikipedia.org/wiki/Ruffino"
+    ],
+    [
+     "鲁芬诺官网",
+     "https://ruffino.it/"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ],
+    [
+     "维基百科，基安蒂",
+     "https://en.wikipedia.org/wiki/Chianti_DOCG"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "桑娇维塞 75% 到 100%，准许掺别的红葡萄；普通基安蒂一般在采收后 3 到 5 年喝最合适",
+    "https://en.wikipedia.org/wiki/Chianti_DOCG"
+   ],
+   [
+    "酒精度、2025 这个年份、花香、樱桃核微苦、涩薄都是按同类估的；适饮期是程序算的，y0 是估的",
+    ""
+   ],
+   [
+    "BC 省普通基安蒂 750 毫升 16.99 加元，没标年份；公爵珍藏 2022 年份 27.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "1877 年创立，在蓬塔谢韦；1913 年福洛纳里家买下；1999 年分家，保罗和马可留下招牌；2004 年星座集团约 8000 万美元买 40%",
+    "https://en.wikipedia.org/wiki/Ruffino"
+   ],
+   [
+    "官网写“Ruffino 1877”，页脚版权是星座集团",
+    "https://ruffino.it/"
+   ]
+  ]
+ },
+ {
+  "id": "w-castiglioni-chianti",
+  "seq": null,
+  "zh": "花思蝶 卡斯蒂廖尼 基安蒂",
+  "short": "卡斯蒂廖尼",
+  "aka": [
+   "花思蝶基安蒂",
+   "弗雷斯科巴尔迪"
+  ],
+  "name": "Frescobaldi Castiglioni Chianti",
+  "maker": "Marchesi de’ Frescobaldi",
+  "mz": "花思蝶",
+  "reg": "it-toscana-chianti",
+  "cls": "DOCG",
+  "rk": [
+   [
+    "docg",
+    1
+   ]
+  ],
+  "tier": "平价",
+  "gr": [
+   "桑娇维塞",
+   "梅洛"
+  ],
+  "abv": "12.5–13",
+  "lev": [
+   3,
+   2.5,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "樱桃",
+   "紫罗兰",
+   "丁香",
+   "黑胡椒"
+  ],
+  "depth": 3,
+  "shape": "bordeaux",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2025,
+  "y0": 2019,
+  "y1": 2025,
+  "type": "chianti",
+  "now": {
+   "p": 11.98,
+   "c": "EUR",
+   "d": "2026-12-25",
+   "s": "Vinello（德国网店）",
+   "u": "https://www.vinello.eu/castiglioni-chianti-docg-frescobaldi"
+  },
+  "ps": [
+   {
+    "p": 19.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "花思蝶家的入门基安蒂，桑娇维塞兑了点梅洛，红果子味，12 欧。",
+   "what": [
+    "花思蝶是佛罗伦萨的老家族，姓弗雷斯科巴尔迪。这瓶出自他家的卡斯蒂廖尼庄园，在蒙特斯佩尔托利。桑娇维塞唱主角，掺少量梅洛。官网说只在不锈钢罐里放半年。"
+   ],
+   "money": [
+    "德国网店 11.98 欧，含税，2024 和 2025 两个年份同价，买 12 瓶送 1 瓶。加拿大 BC 省标 19.99 加元，税没算进去。"
+   ],
+   "now": [
+    "官网已经摆出 2025 年份，买来就能开。2026 年到 2029 年果子味最足，2030 年前喝掉。不用醒，倒进杯里晃两下就行。"
+   ],
+   "get": "德国网店、加拿大专卖店都摆着，随时能买。",
+   "nose": "红的黑的小浆果，夹着紫罗兰，后面冒出一点丁香和黑胡椒。",
+   "mouth": "清爽，滑。涩摸得着，不过分，梅洛让中间那段软了些。",
+   "end": "胡椒似的辛香能留一阵子，嘴里干净。",
+   "cmp": "路易亚都的黑皮诺也清爽多汁。这瓶颜色深些，身子厚一圈，涩多一点，还多了丁香、胡椒那股辛香。",
+   "land": [
+    "家族把卡斯蒂廖尼当老根，官网说，七百年前他们跟酒的缘分就是在这片地上结的。基安蒂这一带的桑娇维塞酸高，单独酿容易显瘦，兑点梅洛，喝着就圆了。"
+   ],
+   "food": [
+    [
+     "宫保鸡丁",
+     "花椒和干辣椒一逼，酒里的胡椒味也醒了。"
+    ],
+    [
+     "肉丸意面",
+     "番茄肉汁浓，这点涩刚够用。"
+    ],
+    [
+     "葱油拌面配卤蛋",
+     "油香重，来一口酸的清一清。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-nipozzano-riserva",
+     "同一家的珍藏，地方更凉，涩更足"
+    ],
+    [
+     "w-ruffino-chianti",
+     "价钱差不多，樱桃味更直白"
+    ],
+    [
+     "w-santa-cristina",
+     "更软，10 欧以内"
+    ]
+   ],
+   "label": [
+    [
+     "Tenuta Castiglioni",
+     "卡斯蒂廖尼庄园，Tenuta 是庄园"
+    ],
+    [
+     "Frescobaldi",
+     "弗雷斯科巴尔迪，国内叫花思蝶"
+    ],
+    [
+     "Chianti DOCG",
+     "基安蒂法定产区，管得严的一级"
+    ],
+    [
+     "Annata",
+     "年份，指采收那年"
+    ]
+   ],
+   "story": [
+    "十三世纪，这家人在佛罗伦萨开银行，分号一直开到伦敦，英王爱德华一世打仗的钱，有一部分就是找他们借的。1308 年起，家里开始做托斯卡纳的酒。借钱给国王这门生意早没了，酒还在卖。"
+   ],
+   "src": [
+    [
+     "花思蝶官网，这款酒",
+     "https://www.frescobaldi.com/en/wines/castiglioni-chianti/"
+    ],
+    [
+     "Vinello，单品页",
+     "https://www.vinello.eu/castiglioni-chianti-docg-frescobaldi"
+    ],
+    [
+     "维基百科，弗雷斯科巴尔迪家族",
+     "https://en.wikipedia.org/wiki/Frescobaldi"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "11.98 欧含税，750 毫升，2024、2025 两个年份可选，买 12 送 1；酒精度 13；桑娇维塞、梅洛，没给比例；樱桃、丁香、草本",
+    "https://www.vinello.eu/castiglioni-chianti-docg-frescobaldi"
+   ],
+   [
+    "桑娇维塞为主，少量梅洛；12.5 度；页面摆的是 2025 年份；红黑浆果、紫罗兰、丁香、黑胡椒，清爽滑口，涩明显不过分；庄园在蒙特斯佩尔托利；家族七百年前从这里开始",
+    "https://www.frescobaldi.com/en/wines/castiglioni-chianti/"
+   ],
+   [
+    "BC 省 19.99 加元，没标年份",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "十三世纪开银行、伦敦有分号、给爱德华一世的战事出钱；1308 年开始做酒",
+    "https://en.wikipedia.org/wiki/Frescobaldi"
+   ],
+   [
+    "名单只写了桑娇维塞，官网说还掺少量梅洛",
+    "https://www.frescobaldi.com/en/wines/castiglioni-chianti/"
+   ],
+   [
+    "桶陈两种说法：官网和 Vinello 的参数表写不锈钢罐（官网说六个月），Vinello 正文写大橡木桶放几个月；正文照官网写，注明是官网说的",
+    "https://www.vinello.eu/castiglioni-chianti-docg-frescobaldi"
+   ],
+   [
+    "价没分年份，默认年份取官网正在摆的 2025；y0 是估的",
+    "https://www.frescobaldi.com/en/wines/castiglioni-chianti/"
+   ]
+  ]
+ },
+ {
+  "id": "w-piccini-chianti",
+  "seq": null,
+  "zh": "彼奇尼 基安蒂",
+  "short": "彼奇尼基安蒂",
+  "aka": [
+   "彼奇尼 奇安蒂"
+  ],
+  "name": "Piccini Chianti",
+  "maker": "Piccini",
+  "mz": "彼奇尼",
+  "reg": "it-toscana-chianti",
+  "cls": "DOCG",
+  "rk": [
+   [
+    "docg",
+    1
+   ]
+  ],
+  "tier": "平价",
+  "gr": [
+   "桑娇维塞",
+   "希列格罗",
+   "卡内奥罗"
+  ],
+  "pct": [
+   90,
+   5,
+   5
+  ],
+  "pctv": "2022 年份",
+  "abv": "13",
+  "lev": [
+   2.5,
+   2,
+   3,
+   2.5
+  ],
+  "kw": [
+   "红樱桃",
+   "红李子",
+   "熟浆果"
+  ],
+  "depth": 3,
+  "shape": "bordeaux",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2018,
+  "y1": 2024,
+  "type": "chianti",
+  "now": {
+   "p": 4.95,
+   "c": "EUR",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "E.Leclerc（法国超市）",
+   "u": "https://www.e.leclerc/fp/piccini-chianti-2022-italie-rouge-75-cl-8002793000504"
+  },
+  "ps": [
+   {
+    "p": 118,
+    "c": "CNY",
+    "d": "2020-12-03",
+    "s": "京东（什么值得买上看到的）",
+    "u": "https://post.smzdm.com/p/andrnkvp/",
+    "k": "2020 年旧价"
+   }
+  ],
+  "text": {
+   "one": "法国超市不到 5 欧的基安蒂，软，红果子味，开了就能喝。",
+   "what": [
+    "彼奇尼是托斯卡纳的老牌子。这瓶九成是桑娇维塞，剩下一成对半分给希列格罗和卡内奥罗，两种都是当地老品种，用来添果味、让酒软一点。"
+   ],
+   "money": [
+    "法国 E.Leclerc 超市的 2022 年份卖 4.95 欧，含税。",
+    "国内能查到的是 2020 年底的老价：京东标 118 元，打完折 70 元左右。隔了六年，只能当个参考。"
+   ],
+   "now": [
+    "2022 年份正在好喝的时候，最晚拖到 2027 年。超市写的是两年内喝掉。它没多少涩撑着，放老了只剩酸，别往柜子里存。"
+   ],
+   "get": "法国大超市的货架酒。国内京东卖过，下单前看清年份，挑新的。",
+   "nose": "熟透的红樱桃、红李子，香得直白，不用使劲找。",
+   "mouth": "偏软，涩很顺，几乎觉不出来。酸比一般基安蒂收着些。",
+   "end": "红果子味停几秒，干净利落。",
+   "cmp": "张裕解百纳带点青椒味，这瓶没有，闻着喝着都是红樱桃。颜色一样不深，涩更轻，酒劲稍大一点。",
+   "land": [
+    "桑娇维塞单酿容易又酸又紧。基安蒂从前就爱掺几样本地葡萄进去：希列格罗的名字从樱桃来，给果香；卡内奥罗性子软，给顺口。"
+   ],
+   "food": [
+    [
+     "番茄牛肉丸子汤",
+     "汤酸肉鲜，便宜基安蒂干这个正合适。"
+    ],
+    [
+     "腊肠煲仔饭",
+     "腊肠甜咸带油，红果子味跟得上。"
+    ],
+    [
+     "茄汁焗豆",
+     "酱是甜酸的，这么软的酒不会抢。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-ruffino-chianti",
+     "也是普通基安蒂，酸更亮一点"
+    ],
+    [
+     "w-castiglioni-chianti",
+     "贵一倍多，多了丁香胡椒味"
+    ],
+    [
+     "w-changyu-noble-dragon",
+     "国内好买，黑加仑味，不太酸"
+    ]
+   ],
+   "label": [
+    [
+     "Piccini 1882",
+     "彼奇尼，后面是开张那年"
+    ],
+    [
+     "Chianti",
+     "基安蒂，托斯卡纳的大产区"
+    ],
+    [
+     "Denominazione di Origine Controllata e Garantita",
+     "就是 DOCG，全写出来有这么长"
+    ],
+    [
+     "Rosso",
+     "红葡萄酒"
+    ]
+   ],
+   "story": [
+    "1882 年，一个叫安吉奥洛的人在波吉邦西开了这家酒庄。现在的网址里还留着这个年份。打开官网首页，摆出来的是金标系列，还有卡斯特利纳的参观项目，这瓶平价基安蒂反倒一句没提。"
+   ],
+   "src": [
+    [
+     "E.Leclerc，2022 年份",
+     "https://www.e.leclerc/fp/piccini-chianti-2022-italie-rouge-75-cl-8002793000504"
+    ],
+    [
+     "什么值得买，2020 年的文章",
+     "https://post.smzdm.com/p/andrnkvp/"
+    ],
+    [
+     "彼奇尼官网",
+     "https://www.piccini1882.it/en/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2022 年份 4.95 欧，750 毫升；酒精度 13；桑娇维塞 90%、希列格罗 5%、卡内奥罗 5%；熟红果香，偏软，涩顺；两年内喝",
+    "https://www.e.leclerc/fp/piccini-chianti-2022-italie-rouge-75-cl-8002793000504"
+   ],
+   [
+    "2020 年 12 月 3 日的文章：京东 118 元，折后约 70 元；红樱桃、红李子，中等身子，涩顺",
+    "https://post.smzdm.com/p/andrnkvp/"
+   ],
+   [
+    "1882 年 Angiolo 在 Poggibonsi 创立；首页提到 Collezione Oro 和 Castellina 的体验项目，没介绍这款基安蒂",
+    "https://www.piccini1882.it/en/"
+   ],
+   [
+    "名单说“橙色酒标”，打开的几页都没提到，没写",
+    "https://www.piccini1882.it/en/"
+   ],
+   [
+    "希列格罗给果香、卡内奥罗添柔和，是按同类写的；Ciliegiolo 这个名字从意大利语“樱桃”来",
+    ""
+   ],
+   [
+    "滑条最新年份 2024、最老 2018 是估的，查到在卖的只有 2022",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-nipozzano-riserva",
+  "seq": null,
+  "zh": "花思蝶 尼波扎诺 鲁菲娜基安蒂珍藏",
+  "short": "尼波扎诺珍藏",
+  "aka": [
+   "花思蝶尼波扎诺",
+   "弗雷斯科巴尔迪 尼波扎诺"
+  ],
+  "name": "Frescobaldi Nipozzano Chianti Rufina Riserva",
+  "maker": "Marchesi de’ Frescobaldi",
+  "mz": "花思蝶",
+  "reg": "it-toscana-chianti-rufina",
+  "cls": "DOCG 珍藏",
+  "rk": [
+   [
+    "docg",
+    1
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "桑娇维塞",
+   "黑玛尔维萨",
+   "科罗里诺",
+   "梅洛",
+   "赤霞珠"
+  ],
+  "abv": "13–13.5",
+  "lev": [
+   3.5,
+   3.5,
+   4,
+   3
+  ],
+  "kw": [
+   "熟红果",
+   "肉豆蔻",
+   "丁香",
+   "咖啡"
+  ],
+  "depth": 3.5,
+  "shape": "bordeaux",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2012,
+  "y1": 2023,
+  "type": "chianti-cl",
+  "now": {
+   "p": 12.5,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "Bernabei（意大利网店）",
+   "u": "https://www.bernabei.it/chianti-rufina-riserva-nipozzano-frescobaldi"
+  },
+  "ps": [
+   {
+    "p": 24.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "佛罗伦萨东边山里的基安蒂珍藏，丁香、豆蔻带点咖啡味，才 12.5 欧。",
+   "what": [
+    "花思蝶家的尼波扎诺城堡，在佛罗伦萨东北几公里。2023 年份桑娇维塞约九成，剩下一成分给黑玛尔维萨、科罗里诺、梅洛和赤霞珠。",
+    "鲁菲娜是大基安蒂里头的一小块，标上能单写名字。珍藏是比普通款多放些日子的意思。"
+   ],
+   "money": [
+    "意大利网店 2023 年份 12.50 欧，不是打折价。加拿大 BC 省标 24.99 加元，没含税。",
+    "名字里多出 Vecchie Viti 的是老藤款，德国网店卖 22.18 欧，别拿两个价混着比。"
+   ],
+   "now": [
+    "2023 年份现在就可以开，倒出来放半个小时。2027 年到 2030 年正合适，卖它的意大利网店也劝人两三年里喝掉。搁到 2032 年，果味退了，剩香料和木头。"
+   ],
+   "get": "意大利、加拿大都好买，京东上也有卖。",
+   "nose": "花香和红果子开头，接着肉豆蔻、丁香，再闻有烤咖啡豆的味。",
+   "mouth": "果子味浓，涩又细又密，不粗，喝着清爽。",
+   "end": "香料味留得久，末了有点像薄荷的清凉。",
+   "cmp": "瑞格尔侯爵珍藏也是进过木桶的老派酒，香草味重。尼波扎诺酸更高，木头味往后站，多了丁香和豆蔻。",
+   "land": [
+    "鲁菲娜在佛罗伦萨东边的山里，地势高，天也凉，比一般基安蒂熟得慢，酸留得多，所以耐放些。名字跟鲁芬诺酒厂长得像，两家没关系。"
+   ],
+   "food": [
+    [
+     "五香酱牛肉",
+     "酱料里的丁香、豆蔻，酒里也有。"
+    ],
+    [
+     "蘑菇烧鸡",
+     "菌子的土香接得住那点咖啡味。"
+    ],
+    [
+     "托斯卡纳烤猪排",
+     "迷迭香加焦边，涩味有得忙。"
+    ],
+    [
+     "老北京炸酱面",
+     "酱咸油重，靠它的酸顺下去。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-castiglioni-chianti",
+     "自家普通款，软，不用等"
+    ],
+    [
+     "w-ruffino-ducale",
+     "经典基安蒂那边的珍藏，多点巧克力味"
+    ],
+    [
+     "w-ricasoli-brolio",
+     "换到加约莱的山头，同是桑娇维塞"
+    ]
+   ],
+   "label": [
+    [
+     "Castello Nipozzano",
+     "尼波扎诺城堡，酒从这座庄园来"
+    ],
+    [
+     "Rufina",
+     "鲁菲娜，基安蒂里的小产区"
+    ],
+    [
+     "Riserva",
+     "珍藏，上市前多存一段时间"
+    ],
+    [
+     "Vecchie Viti",
+     "老藤。有这两个词就是贵一档的那款"
+    ]
+   ],
+   "story": [
+    "这家姓弗雷斯科巴尔迪。1252 年，家里的兰贝托出力，在佛罗伦萨的河上修了圣三一桥。56 年以后，他们家开始做酒。官网上这款珍藏的年份，最早能翻到 1996 年。"
+   ],
+   "src": [
+    [
+     "花思蝶官网，这款酒",
+     "https://www.frescobaldi.com/en/wines/nipozzano-riserva/"
+    ],
+    [
+     "Bernabei，2023 年份",
+     "https://www.bernabei.it/chianti-rufina-riserva-nipozzano-frescobaldi"
+    ],
+    [
+     "Vinello，花思蝶各款",
+     "https://www.vinello.eu/frescobaldi"
+    ],
+    [
+     "维基百科，弗雷斯科巴尔迪家族",
+     "https://en.wikipedia.org/wiki/Frescobaldi"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2023 年份 12.50 欧，750 毫升，没打折；酒精度 13.5；桑娇维塞约 90%，其余 10% 是黑玛尔维萨、科罗里诺、梅洛、赤霞珠；小橡木桶 24 个月、瓶中 3 个月；熟红果、甜香料、清凉草本；店家说 2 到 3 年内喝",
+    "https://www.bernabei.it/chianti-rufina-riserva-nipozzano-frescobaldi"
+   ],
+   [
+    "酒精度 13；桑娇维塞加辅助品种；花香、淡果香、肉豆蔻、丁香、咖啡、烘烤味；涩密不粗；在佛罗伦萨东北几公里；年份列了 1996 到 2023",
+    "https://www.frescobaldi.com/en/wines/nipozzano-riserva/"
+   ],
+   [
+    "BC 省 24.99 加元，没标年份",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "Vecchie Viti 老藤款 22.18 欧，是另一款",
+    "https://www.vinello.eu/frescobaldi"
+   ],
+   [
+    "1252 年兰贝托参与修圣三一桥；1308 年开始做酒",
+    "https://en.wikipedia.org/wiki/Frescobaldi"
+   ],
+   [
+    "桶陈两种说法：官网写几个月，Bernabei 写 24 个月，正文没写死",
+    "https://www.frescobaldi.com/en/wines/nipozzano-riserva/"
+   ],
+   [
+    "京东有卖，是名单里别人查过的；没查到价",
+    "https://www.jd.com/jiage/12259e2d72d7eb0f7a641.html"
+   ],
+   [
+    "鲁菲娜地势高、凉、耐放，是队里产区表查过的",
+    "https://en.wikipedia.org/wiki/Chianti"
+   ],
+   [
+    "适饮期按同类算；店家说得比较短，所以没用经典基安蒂珍藏那一档；y0 是估的",
+    "https://www.bernabei.it/chianti-rufina-riserva-nipozzano-frescobaldi"
+   ]
+  ]
+ },
+ {
+  "id": "w-marchese-antinori-riserva",
+  "seq": null,
+  "zh": "安东尼世家 侯爵 经典基安蒂珍藏",
+  "short": "侯爵基安蒂",
+  "aka": [
+   "侯爵基安蒂",
+   "安东尼侯爵珍藏"
+  ],
+  "name": "Marchese Antinori Chianti Classico Riserva",
+  "maker": "Marchesi Antinori",
+  "mz": "安东尼世家",
+  "reg": "it-toscana-cc",
+  "cls": "DOCG 珍藏",
+  "rk": [
+   [
+    "docg",
+    1
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "桑娇维塞"
+  ],
+  "abv": "14.5",
+  "lev": [
+   4,
+   3.5,
+   3.5,
+   4
+  ],
+  "kw": [
+   "樱桃",
+   "覆盆子",
+   "紫罗兰",
+   "可可",
+   "姜"
+  ],
+  "depth": 3.5,
+  "shape": "bordeaux",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2011,
+  "y1": 2023,
+  "type": "chianti-ris",
+  "geo": [
+   43.595,
+   11.233
+  ],
+  "now": {
+   "p": 38.68,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "Vinello（德国网店）",
+   "u": "https://www.vinello.eu/chianti-classico-riserva-marchese-antinori"
+  },
+  "text": {
+   "one": "用天娜那座庄园的葡萄做的经典基安蒂珍藏，樱桃配可可，不到 39 欧。",
+   "what": [
+    "几乎全是桑娇维塞，别的葡萄只掺一点，官网没说哪几种。从 2011 年份起，葡萄改用天娜庄园的，就是安东尼家做名酒天娜的那座园子。"
+   ],
+   "money": [
+    "德国网店 2023 年份 38.68 欧，含税。同一座庄园出的天娜，2022 年份在加拿大标 189.99 加元，这瓶便宜得多。"
+   ],
+   "now": [
+    "2023 年份先别急，2027 年起再开，2031 年到 2035 年正当时。等不及的，提前一个小时倒进醒酒器，配块肉。放过十年，鲜樱桃会慢慢变成果干和皮革味。"
+   ],
+   "get": "德国网店有现货。京东上卖过，评论上千条。",
+   "nose": "樱桃、覆盆子果冻，夹着紫罗兰，再往下是姜、可可和一丝柑橘。",
+   "mouth": "滑得像缎子，涩细细密密，带点熟甜味。14.5 度，酒劲不小。",
+   "end": "先咸鲜，后头冒出巧克力和香草糖，散得慢。",
+   "cmp": "跟奔富 389 一样 14.5 度。它走的是樱桃味，没有桑葚那种浓黑，身子瘦一点，酸更亮。",
+   "land": [
+    "庄园夹在格雷韦河和佩萨河两道河谷中间的丘陵上。地里是石灰岩和片状的泥灰岩，还混着远古海底的泥。天娜和索拉雅两块名园就在同一座小山上。"
+   ],
+   "food": [
+    [
+     "香煎羊排",
+     "外焦里嫩，油脂把涩裹住了。"
+    ],
+    [
+     "板栗烧鸡",
+     "栗子的粉甜，搭它的可可味。"
+    ],
+    [
+     "红酒炖牛脸",
+     "炖到化开，正需要酸来提一提。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-tignanello",
+     "同一座庄园，掺了赤霞珠，贵得多"
+    ],
+    [
+     "w-ruffino-ducale",
+     "也是经典基安蒂珍藏，20 欧上下"
+    ],
+    [
+     "w-castello-di-ama",
+     "加约莱的经典基安蒂，不带“珍藏”"
+    ],
+    [
+     "w-nipozzano-riserva",
+     "想省钱，鲁菲娜的珍藏 12.5 欧"
+    ]
+   ],
+   "label": [
+    [
+     "Marchese",
+     "侯爵，单数。东家姓安东尼，有侯爵头衔"
+    ],
+    [
+     "Chianti Classico",
+     "经典基安蒂，跟普通基安蒂分开的产区"
+    ],
+    [
+     "Riserva",
+     "珍藏，存够日子才能卖"
+    ],
+    [
+     "Gallo Nero",
+     "黑公鸡，经典基安蒂瓶脖子上的圆标"
+    ]
+   ],
+   "story": [
+    "1900 年，一位皮耶罗·安东尼在经典基安蒂买下好几片园子，里头有天娜的 47 公顷。一百一十来年以后，这片地的葡萄进了这瓶侯爵珍藏。1987 年，家里又在帕西尼亚诺修道院周围买了 325 公顷。"
+   ],
+   "src": [
+    [
+     "安东尼官网，这款酒",
+     "https://www.antinori.it/en/vino/marchese-antinori/"
+    ],
+    [
+     "Vinello，2023 年份",
+     "https://www.vinello.eu/chianti-classico-riserva-marchese-antinori"
+    ],
+    [
+     "维基百科，安东尼",
+     "https://en.wikipedia.org/wiki/Antinori"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2023 年份 38.68 欧含税，750 毫升；酒精度 14.5",
+    "https://www.vinello.eu/chianti-classico-riserva-marchese-antinori"
+   ],
+   [
+    "几乎全用桑娇维塞，加少量别的；2011 年份起用天娜庄园的葡萄；法国、匈牙利小橡木桶约一年，瓶中 12 个月；樱桃、红浆果、覆盆子果冻、紫罗兰、姜、可可、柑橘，咸鲜收尾，巧克力和香草糖；两条河谷之间；石灰岩、泥灰岩",
+    "https://www.antinori.it/en/vino/marchese-antinori/"
+   ],
+   [
+    "Vinello 列的葡萄是品丽珠、科维纳、桑娇维塞，跟官网对不上，没采用；名单凭记忆写有赤霞珠，也没查实",
+    "https://www.vinello.eu/chianti-classico-riserva-marchese-antinori"
+   ],
+   [
+    "桶陈说法不一：Vinello 写至少 24 个月，官网写约一年，正文没写",
+    "https://www.antinori.it/en/vino/marchese-antinori/"
+   ],
+   [
+    "1900 年皮耶罗·安东尼买地，含天娜 47 公顷；1987 年买帕西尼亚诺修道院周边 325 公顷",
+    "https://en.wikipedia.org/wiki/Antinori"
+   ],
+   [
+    "天娜 2022 年份 189.99 加元；同表的“ANTINORI TENUTE 2021”珍藏 69.99 加元，不能确定是不是这一款，没放进价格栏",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "京东评论上千条，是名单里别人查过的",
+    "https://www.jd.com/jiage/12259e2d72d7eb0f7a641.html"
+   ],
+   [
+    "庄园坐标是队里做天娜时查的",
+    "https://www.antinori.it/en/tenuta/tenute-antinori/tenuta-tignanello/"
+   ],
+   [
+    "适饮期按同类算；放十年后的味道按同类写的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-fontodi-flaccianello",
+  "seq": null,
+  "zh": "冯特迪 弗拉恰内洛",
+  "short": "弗拉恰内洛",
+  "aka": [
+   "冯特迪"
+  ],
+  "name": "Fontodi Flaccianello della Pieve",
+  "maker": "Fontodi",
+  "mz": "冯特迪",
+  "reg": "it-toscana-igt",
+  "cls": "中托斯卡纳丘 IGT",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "桑娇维塞"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "酒庄说的",
+  "abv": "14.5",
+  "lev": [
+   4.5,
+   4,
+   4,
+   4
+  ],
+  "kw": [
+   "熟樱桃",
+   "黑果子",
+   "烟草",
+   "甜香料"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2020,
+  "y0": 2008,
+  "y1": 2020,
+  "type": "supertuscan-top",
+  "geo": [
+   43.531,
+   11.305
+  ],
+  "now": {
+   "p": 128,
+   "c": "EUR",
+   "v": 2020,
+   "d": "2026-12-25",
+   "s": "Bernabei（意大利网店）",
+   "u": "https://www.bernabei.it/flaccianello-della-pieve-2020-fontodi"
+  },
+  "ps": [
+   {
+    "p": 199.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0,
+    "v": 2019
+   },
+   {
+    "p": 189.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0,
+    "v": 2018
+   },
+   {
+    "p": 129.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0,
+    "v": 2015
+   }
+  ],
+  "text": {
+   "one": "潘扎诺向阳谷里的纯桑娇维塞，浓，有劲，128 欧，要慢慢等。",
+   "what": [
+    "冯特迪在经典基安蒂的潘扎诺村。这瓶百分之百桑娇维塞，从自家园子里挑好的地块来做。标上却不写基安蒂，写的是中托斯卡纳丘 IGT，一个管得松的地区餐酒级别。"
+   ],
+   "money": [
+    "意大利网店 2020 年份 128 欧，双瓶装的大瓶要 398 欧，比买两瓶小的贵出一截。",
+    "加拿大三个年份同时标着价：2015 年份 129.99 加元，2018 年份 189.99，2019 年份 199.99，都没含税。"
+   ],
+   "now": [
+    "2020 年份刚到能喝的门口，提前一两个小时倒出来。2034 年到 2044 年才是它的好时候，涩会松下来，烟草和皮革味跟上。开早了，满嘴是劲，香味缩着。"
+   ],
+   "get": "意大利网店能直接下单，加拿大有三个年份。",
+   "nose": "熟透的樱桃和黑果子，后面是烟草、甜香料，还飘着一点青草香。",
+   "mouth": "浓，满，酸却精神得很，把厚劲挑起来。涩多，颗粒磨得细。",
+   "end": "香料和果子一起往后拖，牙龈上微微发紧。",
+   "cmp": "论厚跟奔富 389 差不多，酸高一大截，没有椰子和巧克力的甜香，更干、更咸鲜，配肉比空口喝强。",
+   "land": [
+    "村子南边有个山谷，形状像碗，当地叫 Conca d’Oro，“金碗”。地势高，太阳足，又暖又干，夜里降温快。土是一片片的页岩，叫 galestro。葡萄熟得透，酸还不丢。"
+   ],
+   "food": [
+    [
+     "佛罗伦萨大牛排",
+     "三指厚，带血水，当地就拿桑娇维塞配。"
+    ],
+    [
+     "红焖羊肉",
+     "膻香浓，寡淡的酒顶不住，它顶得住。"
+    ],
+    [
+     "梅菜扣肉",
+     "肥肉配干菜的咸香，酸来收尾。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-montevertine-pergole-torte",
+     "也是纯桑娇维塞，换到拉达村，更瘦更酸"
+    ],
+    [
+     "w-castello-di-ama",
+     "加约莱村的经典基安蒂，不用等那么久"
+    ],
+    [
+     "w-marchese-antinori-riserva",
+     "不到 39 欧，几乎全是桑娇维塞"
+    ]
+   ],
+   "label": [
+    [
+     "Flaccianello della Pieve",
+     "酒名。Pieve 是乡下的老教堂"
+    ],
+    [
+     "Colli della Toscana Centrale",
+     "中托斯卡纳丘，地区餐酒的产区名"
+    ],
+    [
+     "Panzano in Chianti",
+     "潘扎诺村，酒庄所在地"
+    ],
+    [
+     "Imbottigliato all’origine",
+     "在产地自家装的瓶"
+    ]
+   ],
+   "story": [
+    "1968 年，马内蒂家买下冯特迪。这家人祖祖辈辈烧陶，那是基安蒂的老手艺。庄园 220 公顷，葡萄园占了一百多，拿了有机认证。他们还养着契安尼娜牛，牛粪和剪下来的葡萄枝堆成肥，再还到葡萄地里。"
+   ],
+   "src": [
+    [
+     "冯特迪官网，弗拉恰内洛",
+     "https://www.fontodi.com/Flaccianello.html"
+    ],
+    [
+     "冯特迪官网，家族介绍",
+     "https://www.fontodi.com/Chi-siamo.html"
+    ],
+    [
+     "冯特迪官网，首页",
+     "https://www.fontodi.com/"
+    ],
+    [
+     "Bernabei，2020 年份",
+     "https://www.bernabei.it/flaccianello-della-pieve-2020-fontodi"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2020 年份 128 欧，750 毫升；1.5 升 398 欧",
+    "https://www.bernabei.it/catalogsearch/result/?q=flaccianello"
+   ],
+   [
+    "2020 年份酒精度 14.5，桑娇维塞 100%，潘扎诺有机园子，本地酵母，新橡木桶 24 个月、瓶中 10 个月；熟红果黑果、烟草、甜香料、草本；浓，酸好，涩细；Colli Toscana Centrale IGT",
+    "https://www.bernabei.it/flaccianello-della-pieve-2020-fontodi"
+   ],
+   [
+    "桑娇维塞 100%，小橡木桶和法国橡木大桶 24 个月，挑好的地块",
+    "https://www.fontodi.com/Flaccianello.html"
+   ],
+   [
+    "在潘扎诺，村南山谷叫 Conca d’Oro；海拔高、光照足、暖而干、昼夜温差大；galestro 土；自有葡萄、手工采收、酒窖按高低排布；还做黑皮诺、西拉、圣酒、橄榄油",
+    "https://www.fontodi.com/"
+   ],
+   [
+    "BC 省 2019 年份 199.99、2018 年份 189.99、2015 年份 129.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "坐标 43.5309, 11.3049",
+    "https://nominatim.openstreetmap.org/search?q=Fontodi%20Panzano&format=json&limit=3"
+   ],
+   [
+    "这款头一个年份没查到",
+    "https://www.fontodi.com/"
+   ],
+   [
+    "适饮期、老了的味道按同类算的；滑条最新年份只写到查得到的 2020，y0 是估的",
+    ""
+   ],
+   [
+    "马内蒂家 1968 年起拥有冯特迪，世代做陶；220 公顷，葡萄园一百多公顷；有机认证；养契安尼娜牛，牛粪和剪枝堆肥",
+    "https://www.fontodi.com/Chi-siamo.html"
+   ]
+  ]
+ },
+ {
+  "id": "w-montevertine-pergole-torte",
+  "seq": null,
+  "zh": "蒙特维蒂内 佩戈拉托特",
+  "short": "佩戈拉托特",
+  "aka": [
+   "蒙特维蒂内"
+  ],
+  "name": "Montevertine Le Pergole Torte",
+  "maker": "Montevertine",
+  "mz": "蒙特维蒂内",
+  "reg": "it-toscana-igt",
+  "cls": "托斯卡纳 IGT",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "桑娇维塞"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2023 年份",
+  "abv": "14",
+  "lev": [
+   3.5,
+   4,
+   4.5,
+   3.5
+  ],
+  "kw": [
+   "熟樱桃",
+   "紫罗兰",
+   "甜香料",
+   "湿石头"
+  ],
+  "depth": 2.5,
+  "shape": "bordeaux",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2000,
+  "y1": 2023,
+  "type": "supertuscan-top",
+  "now": {
+   "p": 280,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "Bernabei（意大利网店）",
+   "u": "https://www.bernabei.it/le-pergole-torte-2021-montevertine"
+  },
+  "ps": [
+   {
+    "p": 289,
+    "c": "EUR",
+    "v": 2022,
+    "d": "2026-12-25",
+    "s": "Callmewine（意大利网店）",
+    "u": "https://www.callmewine.com/en/le-pergole-torte-montevertine-2022-P63708.htm",
+    "k": "暂缺货"
+   },
+   {
+    "p": 300,
+    "c": "EUR",
+    "v": 2018,
+    "d": "2026-12-25",
+    "s": "Callmewine（意大利网店）",
+    "u": "https://www.callmewine.com/en/pergole-torte-montevertine-2018-P30423.htm",
+    "k": "暂缺货"
+   }
+  ],
+  "text": {
+   "one": "拉达山上的纯桑娇维塞，酸亮，涩滑，香味细，两百多欧一瓶。",
+   "what": [
+    "蒙特维蒂内在拉达，经典基安蒂里又高又凉的一个村，园子在 350 到 550 米。这瓶一颗别的葡萄都不掺。论地方，它就在经典基安蒂里头，标上写的却是托斯卡纳 IGT，地区餐酒。"
+   ],
+   "money": [
+    "2023 年份，意大利网店 Bernabei 卖 280 欧。Callmewine 上 2022 年份标 289 欧、2018 年份标 300 欧，都没货了，老几年也没贵多少。",
+    "下单前认准酒名：他家还有一款 Aqua Vitae Pergole Torte，半升装，87 欧，那是 42 度的烈酒，不是这瓶。"
+   ],
+   "now": [
+    "2023 年份买来先放着，2029 年起能喝，2036 年到 2045 年正好。现在硬开，酸和涩都往外顶，香味闷在里面。等到十岁，紫罗兰和泥土味才慢慢打开。"
+   ],
+   "get": "意大利网店 Bernabei 有 2023 年份，更老的眼下断货。",
+   "nose": "熟樱桃、紫罗兰，一点甜香料，底下有股雨后石头的味。",
+   "mouth": "架子搭得结实，酸很亮。涩像绸子，滑过去才觉出劲来。",
+   "end": "酸领着走，樱桃味细细一线，很久不断。",
+   "cmp": "靓茨伯那种波尔多靠赤霞珠，黑、厚、涩得硬。它颜色浅，身子瘦，酸高出一截，喝的是细巧劲。",
+   "land": [
+    "拉达地势高，天凉，葡萄熟得慢，酒就偏瘦、偏酸、香得细。同门叫 Montevertine 的那款掺了一成科罗里诺和卡内奥罗，都是基安蒂的老品种，这瓶不掺。"
+   ],
+   "food": [
+    [
+     "清炖羊肉",
+     "汤清肉鲜，细巧的酒不会给盖住。"
+    ],
+    [
+     "菌菇炖土鸡",
+     "蘑菇的土香，跟老年份尤其对路。"
+    ],
+    [
+     "白切鸡蘸沙姜",
+     "肉嫩味淡，留地方给它的香。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-fontodi-flaccianello",
+     "也是纯桑娇维塞，更厚更浓，便宜一半"
+    ],
+    [
+     "w-altesino-rosso-di-montalcino",
+     "蒙塔奇诺的纯桑娇维塞，早喝，便宜"
+    ],
+    [
+     "w-castello-di-ama",
+     "旁边加约莱村的，先认认经典基安蒂"
+    ]
+   ],
+   "label": [
+    [
+     "Le Pergole Torte",
+     "酒名，字面是“歪扭的葡萄架”"
+    ],
+    [
+     "Montevertine",
+     "酒庄名，monte 是山"
+    ],
+    [
+     "Radda in Chianti",
+     "拉达村，酒庄在这儿"
+    ],
+    [
+     "Toscana IGT",
+     "托斯卡纳地区餐酒"
+    ]
+   ],
+   "story": [
+    "塞尔焦·马内蒂本来做钢铁生意，1967 年买下蒙特维蒂内，种了些葡萄，起先像玩票，酿给朋友和客人喝。1971 年才有头一批酒拿出来卖。",
+    "1982 年起，酒标请老朋友阿尔贝托·曼弗雷迪来画。画家不在了，酒庄每年从他留下的画稿里挑一张接着用。"
+   ],
+   "src": [
+    [
+     "Bernabei，2023 年份",
+     "https://www.bernabei.it/le-pergole-torte-2021-montevertine"
+    ],
+    [
+     "Callmewine，2018 年份",
+     "https://www.callmewine.com/en/pergole-torte-montevertine-2018-P30423.htm"
+    ],
+    [
+     "Callmewine，酒庄介绍",
+     "https://www.callmewine.com/en/winery/montevertine-B64.htm"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2023 年份 280 欧，750 毫升（网址里写着 2021，标题是 2023）；酒精度 14；桑娇维塞 100%；小橡木桶 12 个月再加斯拉沃尼亚橡木桶 12 个月；熟樱桃、紫罗兰、甜香料、矿物感；酸亮、涩滑",
+    "https://www.bernabei.it/le-pergole-torte-2021-montevertine"
+   ],
+   [
+    "2022 年份 75cl 289 欧（https://www.callmewine.com/en/le-pergole-torte-montevertine-2022-P63708.htm ），2018 年份 75cl 300 欧，两个年份都暂缺货；海拔 350–550 米",
+    "https://www.callmewine.com/en/pergole-torte-montevertine-2018-P30423.htm"
+   ],
+   [
+    "塞尔焦·马内蒂是钢铁商人，1967 年买下，1971 年头一批酒；另一款 Montevertine 是桑娇维塞 90%、卡内奥罗 5%、科罗里诺 5%",
+    "https://www.callmewine.com/en/winery/montevertine-B64.htm"
+   ],
+   [
+    "Aqua Vitae Pergole Torte 是 42 度烈酒，500 毫升，87 欧，已售罄",
+    "https://www.xtrawine.com/search?q=pergole%20torte"
+   ],
+   [
+    "酒庄官网打开是空白页，没读到东西",
+    "https://www.montevertine.it/"
+   ],
+   [
+    "1981 年起不按协会的规矩酿；1982 年起酒标由 Alberto Manfredi 画，他是塞尔焦的老朋友，现在每年用他存下的画稿；起先酿给朋友和客人",
+    "https://www.callmewine.com/en/pergole-torte-montevertine-2018-P30423.htm"
+   ],
+   [
+    "颜色浅、瘦、老了的味道按拉达的桑娇维塞一般样子写，按同类写的；适饮期是程序算的；y0 是估的",
+    ""
+   ]
+  ]
+ }
+]

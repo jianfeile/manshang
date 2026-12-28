@@ -1,0 +1,256 @@
+[
+{
+"id": "w-leoville-barton",
+"seq": null,
+"zh": "乐夫巴顿",
+"aka": [
+"巴顿雄狮"
+],
+"name": "Château Léoville-Barton",
+"maker": "Château Léoville-Barton",
+"reg": "fr-bordeaux-saint-julien",
+"where": "法国 > 波尔多 > 梅多克 > 圣朱利安",
+"grapes": [
+"赤霞珠",
+"梅洛"
+],
+"grapesFrom": "记忆",
+"tier": "名庄",
+"cls": "1855 二级庄",
+"why": "1855 二级庄，老派路子，二级庄里价钱一向厚道。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": [
+"https://en.wikipedia.org/wiki/Bordeaux_Wine_Official_Classification_of_1855"
+]
+},
+{
+"id": "w-leoville-poyferre",
+"seq": null,
+"zh": "波菲",
+"aka": [
+"乐夫波菲",
+"波菲庄园"
+],
+"name": "Château Léoville-Poyferré",
+"maker": "Château Léoville-Poyferré",
+"reg": "fr-bordeaux-saint-julien",
+"where": "法国 > 波尔多 > 梅多克 > 圣朱利安",
+"grapes": [
+"赤霞珠",
+"梅洛",
+"小维多"
+],
+"grapesFrom": "记忆",
+"tier": "名庄",
+"cls": "1855 二级庄",
+"why": "1855 二级庄，三家“乐夫”里果味最足的，京东上叫“波菲”。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://en.wikipedia.org/wiki/Bordeaux_Wine_Official_Classification_of_1855",
+"https://www.jd.com/tupian/122596d1e74fb4918a0bb.html",
+"https://www.jd.com/tupian/12259df906008efb72bcb.html"
+]
+},
+{
+"id": "w-ducru-beaucaillou",
+"seq": null,
+"zh": "宝嘉龙",
+"aka": [
+"宝嘉龙庄园"
+],
+"name": "Château Ducru-Beaucaillou",
+"maker": "Château Ducru-Beaucaillou",
+"reg": "fr-bordeaux-saint-julien",
+"where": "法国 > 波尔多 > 梅多克 > 圣朱利安",
+"grapes": [
+"赤霞珠",
+"梅洛"
+],
+"grapesFrom": "记忆",
+"tier": "名庄",
+"cls": "1855 二级庄",
+"why": "1855 二级庄，圣朱利安的门面之一，黄酒标好认。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://en.wikipedia.org/wiki/Bordeaux_Wine_Official_Classification_of_1855",
+"https://pinpai.smzdm.com/289249/"
+]
+},
+{
+"id": "w-gruaud-larose",
+"seq": null,
+"zh": "金玫瑰",
+"aka": [
+"金玫瑰庄园"
+],
+"name": "Château Gruaud-Larose",
+"maker": "Château Gruaud-Larose",
+"reg": "fr-bordeaux-saint-julien",
+"where": "法国 > 波尔多 > 梅多克 > 圣朱利安",
+"grapes": [
+"赤霞珠",
+"梅洛"
+],
+"grapesFrom": "记忆",
+"tier": "名庄",
+"cls": "1855 二级庄",
+"why": "1855 二级庄，“金玫瑰”这名字在国内很吃香。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://en.wikipedia.org/wiki/Bordeaux_Wine_Official_Classification_of_1855",
+"https://www.jd.com/tupian/122596fb597b06ca4e36b.html"
+]
+},
+{
+"id": "w-talbot",
+"seq": null,
+"zh": "大宝",
+"aka": [
+"大宝庄园"
+],
+"name": "Château Talbot",
+"maker": "Château Talbot",
+"reg": "fr-bordeaux-saint-julien",
+"where": "法国 > 波尔多 > 梅多克 > 圣朱利安",
+"grapes": [
+"赤霞珠",
+"梅洛"
+],
+"grapesFrom": "记忆",
+"tier": "名庄",
+"cls": "1855 四级庄",
+"why": "1855 四级庄，国内叫“大宝”，宴请桌上常见。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://en.wikipedia.org/wiki/Bordeaux_Wine_Official_Classification_of_1855",
+"https://www.jd.com/tupian/122596d1e74fb4918a0bb.html",
+"https://www.jd.com/tupian/12259df906008efb72bcb.html"
+]
+},
+{
+"id": "w-branaire-ducru",
+"seq": null,
+"zh": "周伯通",
+"aka": [
+"周伯通庄园",
+"班尼杜克"
+],
+"name": "Château Branaire-Ducru",
+"maker": "Château Branaire-Ducru",
+"reg": "fr-bordeaux-saint-julien",
+"where": "法国 > 波尔多 > 梅多克 > 圣朱利安",
+"grapes": [
+"赤霞珠",
+"梅洛"
+],
+"grapesFrom": "记忆",
+"tier": "代表",
+"cls": "1855 四级庄",
+"why": "1855 四级庄，中文名“周伯通”一听就记住。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://en.wikipedia.org/wiki/Bordeaux_Wine_Official_Classification_of_1855",
+"https://www.jd.com/tupian/122596fb597b06ca4e36b.html"
+]
+},
+{
+"id": "w-lagrange-saint-julien",
+"seq": null,
+"zh": "力关",
+"aka": [
+"力关庄园"
+],
+"name": "Château Lagrange",
+"maker": "Château Lagrange",
+"reg": "fr-bordeaux-saint-julien",
+"where": "法国 > 波尔多 > 梅多克 > 圣朱利安",
+"grapes": [
+"赤霞珠",
+"梅洛"
+],
+"grapesFrom": "记忆",
+"tier": "代表",
+"cls": "1855 三级庄",
+"why": "1855 三级庄，日本三得利家的，亚洲铺货多、价钱不高。",
+"band": "",
+"note": "波美侯也有一家 Château Lagrange，别弄混，认准 Saint-Julien。",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://en.wikipedia.org/wiki/Bordeaux_Wine_Official_Classification_of_1855",
+"https://www.e.leclerc/cat/vins-de-bordeaux?page=5",
+"https://www.jd.com/tupian/122596d1e74fb4918a0bb.html"
+]
+},
+{
+"id": "w-rauzan-segla",
+"seq": null,
+"zh": "鲁臣世家",
+"aka": [],
+"name": "Château Rauzan-Ségla",
+"maker": "Château Rauzan-Ségla",
+"reg": "fr-bordeaux-margaux",
+"where": "法国 > 波尔多 > 梅多克 > 玛歌",
+"grapes": [
+"赤霞珠",
+"梅洛"
+],
+"grapesFrom": "记忆",
+"tier": "名庄",
+"cls": "1855 二级庄",
+"why": "1855 二级庄，在名单上紧挨着一级庄，玛歌村的好手。",
+"band": "",
+"note": "国内“露仙歌”指的是隔壁的 Rauzan-Gassies，两家别弄混。",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": [
+"https://en.wikipedia.org/wiki/Bordeaux_Wine_Official_Classification_of_1855"
+]
+},
+{
+"id": "w-brane-cantenac",
+"seq": null,
+"zh": "布朗康田",
+"aka": [
+"布莱恩康特纳"
+],
+"name": "Château Brane-Cantenac",
+"maker": "Château Brane-Cantenac",
+"reg": "fr-bordeaux-margaux",
+"where": "法国 > 波尔多 > 梅多克 > 玛歌",
+"grapes": [
+"赤霞珠",
+"梅洛"
+],
+"grapesFrom": "记忆",
+"tier": "代表",
+"cls": "1855 二级庄",
+"why": "1855 二级庄，玛歌村老字号，国内叫“布朗康田”。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://en.wikipedia.org/wiki/Bordeaux_Wine_Official_Classification_of_1855",
+"https://www.jd.com/tupian/12259b8c29fc8f6da9639.html"
+]
+}
+]

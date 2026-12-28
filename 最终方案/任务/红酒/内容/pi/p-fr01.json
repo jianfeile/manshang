@@ -1,0 +1,254 @@
+[
+{
+"id": "w-saga-bordeaux",
+"seq": null,
+"zh": "拉菲传说 波尔多红",
+"aka": [
+"拉菲传说",
+"传说波尔多"
+],
+"name": "Saga R Bordeaux Rouge",
+"maker": "Domaines Barons de Rothschild (Lafite)",
+"reg": "fr-bordeaux-aoc",
+"where": "法国 > 波尔多 > 波尔多 AOC 和超级波尔多",
+"grapes": [
+"赤霞珠",
+"梅洛"
+],
+"grapesFrom": "网页",
+"tier": "平价",
+"cls": "波尔多大区级",
+"why": "跟“传奇”是一家的另一款入门酒，Maigoo 上列 99 元；国内人最容易把它当成拉菲古堡。",
+"band": "cn100",
+"note": "不是拉菲古堡，也不是它的副牌。原文名 Saga R 是凭记忆对的，中文页上只写“传说波尔多”。",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://www.maigoo.com/brand/product_19167.html",
+"https://www.maigoo.com/news/644095.html"
+]
+},
+{
+"id": "w-baron-de-lestac",
+"seq": null,
+"zh": "莱斯塔克男爵",
+"aka": [],
+"name": "Baron de Lestac Bordeaux Rouge",
+"maker": "Castel",
+"reg": "fr-bordeaux-aoc",
+"where": "法国 > 波尔多 > 波尔多 AOC 和超级波尔多",
+"grapes": [
+"梅洛",
+"赤霞珠"
+],
+"grapesFrom": "记忆",
+"tier": "平价",
+"cls": "波尔多大区级",
+"why": "法国超市里的波尔多大牌子，2007 年卖了 900 万瓶，是销量第三的波尔多牌子。",
+"band": "cn100?",
+"note": "网页只证明这个牌子卖得大，没看到在售页。",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://en.wikipedia.org/wiki/Castel_Group"
+]
+},
+{
+"id": "w-thomas-barton-bordeaux",
+"seq": null,
+"zh": "巴顿嘉斯蒂 托马斯巴顿珍藏 波尔多红",
+"aka": [
+"B&G 托马斯巴顿"
+],
+"name": "Thomas Barton Réserve Bordeaux Rouge",
+"maker": "Barton & Guestier",
+"reg": "fr-bordeaux-aoc",
+"where": "法国 > 波尔多 > 波尔多 AOC 和超级波尔多",
+"grapes": [
+"梅洛",
+"赤霞珠"
+],
+"grapesFrom": "记忆",
+"tier": "平价",
+"cls": "波尔多大区级",
+"why": "1725 年起家的老酒商，2026 年“全球最受敬佩”第 49 名；德国网店 13.88 欧。",
+"band": "eu5-15、cn100?",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.vinello.eu/barton-guestier",
+"https://winenews.it/?p=586228"
+]
+},
+{
+"id": "w-clarendelle",
+"seq": null,
+"zh": "克兰朵 波尔多红",
+"aka": [
+"克兰朵"
+],
+"name": "Clarendelle Bordeaux Rouge",
+"maker": "Clarence Dillon Wines",
+"reg": "fr-bordeaux-aoc",
+"where": "法国 > 波尔多 > 波尔多 AOC 和超级波尔多",
+"grapes": [
+"梅洛",
+"赤霞珠",
+"品丽珠"
+],
+"grapesFrom": "记忆",
+"tier": "常见",
+"cls": "波尔多大区级",
+"why": "侯伯王东家做的牌子酒；2026 年 12 月 23 日什么值得买上到手 99.5 元。",
+"band": "cn100",
+"note": "",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://www.smzdm.com/sou/4851/p2/"
+]
+},
+{
+"id": "w-bad-boy",
+"seq": null,
+"zh": "坏男孩",
+"aka": [
+"坏小子"
+],
+"name": "Bad Boy Bordeaux",
+"maker": "Thunevin",
+"reg": "fr-bordeaux-aoc",
+"where": "法国 > 波尔多 > 波尔多 AOC 和超级波尔多",
+"grapes": [
+"梅洛",
+"品丽珠"
+],
+"grapesFrom": "记忆",
+"tier": "常见",
+"cls": "波尔多大区级",
+"why": "黑绵羊酒标，瓦兰德鲁那家出的大区酒；2026 年 12 月国内到手 118 元。",
+"band": "cn100",
+"note": "同一款在什么值得买上还见过 186 元，别买贵。",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://www.smzdm.com/sou/4851/p4/",
+"https://www.smzdm.com/sou/4851/p5/",
+"https://www.smzdm.com/sou/4851/p2/",
+"https://www.smzdm.com/sou/4851/p6/"
+]
+},
+{
+"id": "w-marjosse",
+"seq": null,
+"zh": "玛久思",
+"aka": [],
+"name": "Château Marjosse Rouge",
+"maker": "Château Marjosse",
+"reg": "fr-bordeaux-aoc",
+"where": "法国 > 波尔多 > 波尔多 AOC 和超级波尔多",
+"grapes": [
+"梅洛",
+"赤霞珠",
+"品丽珠"
+],
+"grapesFrom": "记忆",
+"tier": "常见",
+"cls": "波尔多大区级",
+"why": "白马庄那位管家自己家的小庄，懂行的人公认便宜好喝；国内 98 到 140 元。",
+"band": "eu5-15、cn100",
+"note": "法国按箱买合每瓶十来欧。",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://www.smzdm.com/sou/4851/p4/",
+"https://www.smzdm.com/sou/4851/p6/"
+]
+},
+{
+"id": "w-reignac",
+"seq": null,
+"zh": "雷尼亚克城堡",
+"aka": [],
+"name": "Grand Vin de Reignac",
+"maker": "Château de Reignac",
+"reg": "fr-bordeaux-aoc",
+"where": "法国 > 波尔多 > 波尔多 AOC 和超级波尔多",
+"grapes": [
+"梅洛",
+"赤霞珠"
+],
+"grapesFrom": "记忆",
+"tier": "代表",
+"cls": "超级波尔多",
+"why": "级别只是超级波尔多，盲品里却常跟名庄摆一起比，法国超市十七八欧。",
+"band": "",
+"note": "价：E.Leclerc 2026-12-25 标 17.95 欧（2024 年份）、16.95 欧（2023 年份）；它家便宜的 Château de Reignac 标 8.90 欧。盲品的事是凭记忆。",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.e.leclerc/cat/vins-rouges?page=2",
+"https://www.e.leclerc/cat/vins-rouges?page=3",
+"https://www.e.leclerc/cat/vins-de-bordeaux"
+]
+},
+{
+"id": "w-paradis-casseuil",
+"seq": null,
+"zh": "凯萨天堂古堡",
+"aka": [
+"凯萨天堂"
+],
+"name": "Château Paradis Casseuil",
+"maker": "Domaines Barons de Rothschild (Lafite)",
+"reg": "fr-bordeaux-aoc",
+"where": "法国 > 波尔多 > 波尔多 AOC 和超级波尔多",
+"grapes": [
+"梅洛",
+"赤霞珠"
+],
+"grapesFrom": "记忆",
+"tier": "常见",
+"cls": "",
+"why": "拉菲集团的小庄，国内旗舰店一直在卖，二百来块。",
+"band": "",
+"note": "Maigoo 列的价 223.8 元。",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://www.maigoo.com/brand/product_19167.html",
+"https://www.jd.com/tupian/1225914f2738b1ca18a87.html"
+]
+},
+{
+"id": "w-la-lagune",
+"seq": null,
+"zh": "拉拉贡",
+"aka": [
+"拉拉贡庄园"
+],
+"name": "Château La Lagune",
+"maker": "Château La Lagune",
+"reg": "fr-bordeaux-haut-medoc",
+"where": "法国 > 波尔多 > 梅多克 > 上梅多克",
+"grapes": [
+"赤霞珠",
+"梅洛",
+"小维多"
+],
+"grapesFrom": "记忆",
+"tier": "代表",
+"cls": "1855 三级庄",
+"why": "1855 三级庄，上梅多克的头牌，离波尔多市区最近的列级庄之一。",
+"band": "",
+"note": "价：E.Leclerc 2026-12-25 标 28.95 欧（2024 年份，有机）。",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://en.wikipedia.org/wiki/Bordeaux_Wine_Official_Classification_of_1855",
+"https://www.e.leclerc/cat/vins-de-bordeaux?page=3",
+"https://www.jd.com/tupian/122596fb597b06ca4e36b.html"
+]
+}
+]

@@ -1,0 +1,181 @@
+[
+{
+"id": "w-barca-velha",
+"seq": null,
+"zh": "老船 巴卡维拉",
+"aka": [],
+"name": "Casa Ferreirinha Barca Velha",
+"maker": "Casa Ferreirinha",
+"reg": "pt-douro",
+"where": "葡萄牙 > 杜罗河谷",
+"grapes": [
+"国家杜丽佳",
+"法国杜丽佳",
+"罗丽红"
+],
+"grapesFrom": "记忆",
+"tier": "名庄",
+"cls": "",
+"why": "葡萄牙头一瓶出名的干红，七十来年只出过二十来个年份。",
+"band": "",
+"note": "出过多少个年份是凭记忆。",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": []
+},
+{
+"id": "w-vale-meao",
+"seq": null,
+"zh": "瓦勒梅奥酒庄",
+"aka": [],
+"name": "Quinta do Vale Meão",
+"maker": "Quinta do Vale Meão",
+"reg": "pt-douro",
+"where": "葡萄牙 > 杜罗河谷",
+"grapes": [
+"国家杜丽佳",
+"法国杜丽佳",
+"罗丽红",
+"巴罗卡红"
+],
+"grapesFrom": "记忆",
+"tier": "名庄",
+"cls": "",
+"why": "老船当年就是从这块地上来的，现在主人自己装瓶。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": []
+},
+{
+"id": "w-noval-passa",
+"seq": null,
+"zh": "火鸟庄园 帕萨",
+"aka": [
+"飞鸟园 帕萨"
+],
+"name": "Passa Tinto Douro",
+"maker": "Quinta do Passadouro (Quinta do Noval)",
+"reg": "pt-douro",
+"where": "葡萄牙 > 杜罗河谷",
+"grapes": [
+"国家杜丽佳",
+"法国杜丽佳",
+"罗丽红"
+],
+"grapesFrom": "记忆",
+"tier": "平价",
+"cls": "",
+"why": "名波特庄做的便宜干红，京东有卖，德国网店十欧上下。",
+"band": "eu5-15、cn100?",
+"note": "",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://www.jd.com/tupian/122596fb597b06ca4e36b.html",
+"https://www.vinello.eu/quinta-do-noval"
+]
+},
+{
+"id": "w-roquette-cazes",
+"seq": null,
+"zh": "罗凯特与卡兹",
+"aka": [],
+"name": "Roquette & Cazes",
+"maker": "Roquette & Cazes",
+"reg": "pt-douro",
+"where": "葡萄牙 > 杜罗河谷",
+"grapes": [
+"国家杜丽佳",
+"法国杜丽佳",
+"罗丽红"
+],
+"grapesFrom": "记忆",
+"tier": "代表",
+"cls": "",
+"why": "波尔多靓茨伯家跟当地人合伙，二十来欧的好杜罗。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": []
+},
+{
+"id": "w-niepoort-fabelhaft",
+"seq": null,
+"zh": "尼伯特 寓言",
+"aka": [],
+"name": "Niepoort Fabelhaft Tinto",
+"maker": "Niepoort",
+"reg": "pt-douro",
+"where": "葡萄牙 > 杜罗河谷",
+"grapes": [
+"国家杜丽佳",
+"法国杜丽佳",
+"罗丽红"
+],
+"grapesFrom": "记忆",
+"tier": "平价",
+"cls": "",
+"why": "酒标是一只乌鸦的漫画，德国网店 9.98 欧，年年卖得动。",
+"band": "eu5-15、cn100?",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.vinello.eu/niepoort",
+"https://www.gall.nl/wijn/rode-wijn/portugal/"
+]
+},
+{
+"id": "w-altano-douro",
+"seq": null,
+"zh": "阿尔塔诺 杜罗红",
+"aka": [],
+"name": "Altano Douro",
+"maker": "Symington Family Estates",
+"reg": "pt-douro",
+"where": "葡萄牙 > 杜罗河谷",
+"grapes": [
+"法国杜丽佳",
+"罗丽红"
+],
+"grapesFrom": "记忆",
+"tier": "平价",
+"cls": "",
+"why": "波特大户辛明顿家的日常干红；东家 2026 年“全球最受敬佩”第 8 名。",
+"band": "",
+"note": "这一页看不到价，档次凭记忆。",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.gall.nl/wijn/rode-wijn/portugal/",
+"https://winenews.it/?p=586228"
+]
+},
+{
+"id": "w-porca-de-murca",
+"seq": null,
+"zh": "穆尔萨母猪 杜罗红",
+"aka": [],
+"name": "Porca de Murça Tinto",
+"maker": "Real Companhia Velha",
+"reg": "pt-douro",
+"where": "葡萄牙 > 杜罗河谷",
+"grapes": [
+"国家杜丽佳",
+"法国杜丽佳",
+"罗丽红"
+],
+"grapesFrom": "记忆",
+"tier": "平价",
+"cls": "",
+"why": "酒标上一头石头猪，葡萄牙人从小看到大的便宜红。",
+"band": "cn100?",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": []
+}
+]

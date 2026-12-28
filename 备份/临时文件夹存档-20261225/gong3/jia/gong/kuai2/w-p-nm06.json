@@ -1,0 +1,2251 @@
+[
+ {
+  "id": "w-guado-al-tasso",
+  "seq": null,
+  "zh": "古道探索",
+  "short": "古道探索",
+  "aka": [
+   "瓜达塔索",
+   "瓜多阿尔塔索",
+   "安东尼世家 古道探索"
+  ],
+  "name": "Guado al Tasso Bolgheri Superiore",
+  "maker": "Tenuta Guado al Tasso（Marchesi Antinori）",
+  "mz": "安东尼世家",
+  "reg": "it-toscana-bolgheri",
+  "cls": "DOC",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "赤霞珠",
+   "梅洛",
+   "品丽珠"
+  ],
+  "abv": "14.5",
+  "lev": [
+   4.5,
+   3.5,
+   3.5,
+   4
+  ],
+  "kw": [
+   "李子",
+   "黑莓",
+   "黑加仑",
+   "烟草",
+   "血橙"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2010,
+  "y1": 2023,
+  "type": "supertuscan",
+  "now": {
+   "p": 128,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "Xtrawine（意大利网店）",
+   "u": "https://www.xtrawine.com/search?q=guado+al+tasso",
+   "k": "标着售罄"
+  },
+  "ps": [
+   {
+    "p": 219.99,
+    "c": "CAD",
+    "v": 2021,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "安东尼世家在保格利海边的庄，赤霞珠、梅洛、品丽珠混酿，128 欧。",
+   "what": [
+    "保格利是托斯卡纳靠海的一小条地，西施佳雅、奥纳亚都在这儿。古道探索是安东尼世家放在海边的一处庄子，他家的天娜长在内陆山上。",
+    "这瓶是庄里的正牌。整个庄子种了 320 公顷葡萄，这瓶用三样，每年兑多少都在变。"
+   ],
+   "money": [
+    "Xtrawine 上 2023 年份标 128 欧。同一个庄还有一款 Il Bruciato，2025 年份 26 欧，店里的名字都带 Guado al Tasso，价差一百来欧。",
+    "加拿大 BC 省的 2021 年份标 219.99 加元，没含税。"
+   ],
+   "now": [
+    "酒庄说 2023 年份现在就能喝，先倒进大杯放一个小时。耐得住性子的，等 2029 到 2034 年，香气更开。最晚留到 2038 年。"
+   ],
+   "get": "意大利网店按 Guado al Tasso 搜。旁边有家 Guado al Melo，是另一个庄。",
+   "nose": "李子、黑莓、黑加仑先出来，后面有烟草、甘草，还有点薄荷和血橙。",
+   "mouth": "满口熟果子，涩味又细又密，把嘴里填得满满的。",
+   "end": "黑果子味留得久，慢慢变成甘草味。",
+   "cmp": "它比奔富 Bin 389 酸半格，厚薄、涩、酒劲没差别。389 后头是椰子和巧克力，它是烟草和血橙。",
+   "land": [
+    "Guado 是河边能蹚过去的浅滩。酒庄说，这名字记的是老早的保格利：到处是天然浅滩，还没怎么被人动过。",
+    "2023 年，这儿 9 月初开始收梅洛，到 9 月底才收赤霞珠。转年 2 月兑好，装进全新的法国小橡木桶，2025 年 7 月装瓶。"
+   ],
+   "food": [
+    [
+     "烤羊排",
+     "羊油重，喝口涩的，嘴里就不腻了。"
+    ],
+    [
+     "红烧牛腩",
+     "酱汁浓，酒也厚，谁也不盖谁。"
+    ],
+    [
+     "孜然牛肉",
+     "香料味冲，烟草、甘草味接得上。"
+    ],
+    [
+     "清蒸鱼（别配）",
+     "涩碰上鱼鲜，嘴里容易发腥。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-guidalberto",
+     "也在这片海边，轻一格，五十欧就有"
+    ],
+    [
+     "w-ornellaia",
+     "再涩一点，酒劲更大，贵七十欧"
+    ],
+    [
+     "w-sassicaia",
+     "瘦半格，带迷迭香味，近三百欧"
+    ]
+   ],
+   "label": [
+    [
+     "Guado al Tasso",
+     "酒庄名，也是这瓶酒的名字"
+    ],
+    [
+     "Bolgheri Superiore",
+     "保格利产区里要求高一档的红酒"
+    ],
+    [
+     "Marchesi Antinori",
+     "安东尼侯爵家，庄子的东家"
+    ],
+    [
+     "Tenuta",
+     "庄园"
+    ]
+   ],
+   "story": [
+    "头一个年份是 1990 年。这片地早先是德拉·盖拉尔代斯卡家的，酒庄设计过一张酒标，印着这家的族徽和 DG 两个字母，记的就是老主人。封帽上另有安东尼世家自己的族徽。"
+   ],
+   "src": [
+    [
+     "安东尼世家官网：古道探索",
+     "https://www.antinori.it/en/vino/guado-al-tasso-en/"
+    ],
+    [
+     "Xtrawine：标价",
+     "https://www.xtrawine.com/search?q=guado+al+tasso"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Xtrawine 128 欧，2023 年份，酒精度 14.5%；同页 Il Bruciato 2025 年份 26 欧；页面显示售罄",
+    "https://www.xtrawine.com/search?q=guado+al+tasso"
+   ],
+   [
+    "BC 省 219.99 加元，2021 年份，0.75 升",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "赤霞珠、品丽珠、梅洛，每年比例不同，没给数字；庄子种葡萄 320 公顷；Bolgheri DOC Superiore；头一个年份 1990",
+    "https://www.antinori.it/en/vino/guado-al-tasso-en/"
+   ],
+   [
+    "2023 年份：9 月初收梅洛，9 月底收赤霞珠；2 月调配，进全新法国小桶，2025 年 7 月装瓶；李子、黑莓、黑加仑、烟草、甘草、薄荷、血橙；涩密，填满口腔；现在就能喝，也能久放",
+    "https://www.antinori.it/en/vino/guado-al-tasso-en/"
+   ],
+   [
+    "设计过一张酒标印德拉·盖拉尔代斯卡家族徽和 DG，纪念从前的主人（没说是哪一年份、哪一款）；封帽上加了安东尼家族徽；名字说的是天然浅滩的地貌",
+    "https://www.antinori.it/en/vino/guado-al-tasso-en/"
+   ],
+   [
+    "中文名“古道探索”没有网页可核，照名单写；安东尼世家照酒单里已有的叫法（没查到出处）",
+    ""
+   ]
+  ],
+  "补": "2026-12-25"
+ },
+ {
+  "id": "w-grattamacco",
+  "seq": null,
+  "zh": "格拉塔玛可",
+  "short": "格拉塔玛可",
+  "aka": [
+   "格拉塔马科",
+   "格拉塔玛科"
+  ],
+  "name": "Grattamacco Bolgheri Superiore",
+  "maker": "Podere Grattamacco",
+  "mz": "格拉塔玛可酒庄",
+  "reg": "it-toscana-bolgheri",
+  "cls": "DOC",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "赤霞珠",
+   "梅洛",
+   "桑娇维塞"
+  ],
+  "pct": [
+   65,
+   20,
+   15
+  ],
+  "pctv": "2023 年份",
+  "abv": "14–14.5",
+  "lev": [
+   4,
+   4,
+   3.5,
+   4
+  ],
+  "kw": [
+   "黑加仑",
+   "酸樱桃",
+   "干草药",
+   "雪松"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2008,
+  "y1": 2023,
+  "type": "supertuscan-top",
+  "now": {
+   "p": 104,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "Xtrawine（意大利网店）",
+   "u": "https://www.xtrawine.com/search?q=grattamacco",
+   "k": "标着售罄"
+  },
+  "text": {
+   "one": "赤霞珠里掺了 15% 桑娇维塞的保格利红酒，年轻时很涩，104 欧。",
+   "what": [
+    "格拉塔玛可在保格利的山坡上，80 公顷地，34 公顷种葡萄，5 公顷种橄榄，四周都是林子。酒庄说，自己是这一带第二家建起来的。",
+    "西施佳雅、奥纳亚用的都是波尔多来的葡萄。这瓶除了赤霞珠和梅洛，还留了一份托斯卡纳本地的桑娇维塞。"
+   ],
+   "money": [
+    "2023 年份在 Xtrawine 标 104 欧。同一年份的奥纳亚要 198 欧，它差不多是一半。"
+   ],
+   "now": [
+    "现在开 2023 年份，满嘴都是涩。等到 2029 年才算能喝，好时候在 2036 到 2045 年，放到 2051 年是头了。非要提前开，倒进醒酒器搁两个小时。"
+   ],
+   "get": "意大利网店搜 Grattamacco，认准带 Superiore 的，同名的还有白葡萄酒。",
+   "nose": "黑加仑和酸樱桃，带点晒干的草，还有雪松木头味。",
+   "mouth": "有劲，涩得明显，可是酸也鲜，喝着不闷。",
+   "end": "舌头有点干，樱桃的酸味最后才走。",
+   "cmp": "比瑞格尔侯爵的珍藏厚半格，涩多一格，酸和酒劲一样。那瓶木头香草味重，这瓶黑加仑味重。",
+   "land": [
+    "葡萄长在 100 到 200 米的坡上，土里有石英砂、白黏土，还有带化石的泥灰岩。名字里的 Macco，说的是古人炼铁时挑出来不要的硬石头，后来拿去铺了路。",
+    "发酵用敞口的木桶，靠人工把浮上来的葡萄皮一遍遍压下去，慢慢泡出颜色和涩味。之后进小橡木桶，待 18 个月。"
+   ],
+   "food": [
+    [
+     "红焖羊肉",
+     "膻味重，得有这么涩的酒压一压。"
+    ],
+    [
+     "番茄炖牛腩",
+     "番茄带酸，桑娇维塞也带酸，合得来。"
+    ],
+    [
+     "酱牛肉",
+     "肉紧有嚼头，越嚼涩味越淡。"
+    ],
+    [
+     "硬奶酪",
+     "又咸又油，涩味一下就软了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-guidalberto",
+     "也是保格利边上的，软一格，现在就能开"
+    ],
+    [
+     "w-sassicaia",
+     "保格利名气大的那家，没这么涩，贵得多"
+    ],
+    [
+     "w-ricasoli-brolio",
+     "想尝纯一点的桑娇维塞，十六欧半"
+    ]
+   ],
+   "label": [
+    [
+     "Grattamacco",
+     "庄子的名字"
+    ],
+    [
+     "Bolgheri Superiore",
+     "保格利产区里要求高一档的红酒"
+    ],
+    [
+     "Rosso",
+     "红葡萄酒"
+    ],
+    [
+     "Podere",
+     "小农庄"
+    ]
+   ],
+   "story": [
+    "1977 年，皮耶尔马里奥·梅莱蒂·卡瓦拉里买下这座庄子，把果园改成葡萄园，种了桑娇维塞和波尔多的葡萄，还带来了这儿从前没有的白葡萄维蒙蒂诺。",
+    "2002 年，他把酒庄卖给了克劳迪奥·蒂帕。两年后，园里种了一片不拉铁丝的赤霞珠和品丽珠，一株株像小树那样自己站着，酒庄说在当地算头一家。"
+   ],
+   "src": [
+    [
+     "酒庄官网：2023 年份",
+     "https://www.grattamacco.it/en/wines/2023/grattamacco"
+    ],
+    [
+     "酒庄官网：来历",
+     "https://www.grattamacco.it/en/history"
+    ],
+    [
+     "酒庄官网",
+     "https://www.grattamacco.it/en/"
+    ],
+    [
+     "Xtrawine：标价",
+     "https://www.xtrawine.com/search?q=grattamacco"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Xtrawine 104 欧，2023 年份，酒精度 14.0%；页面显示售罄",
+    "https://www.xtrawine.com/search?q=grattamacco"
+   ],
+   [
+    "2023 年份：赤霞珠 65%、梅洛 20%、桑娇维塞 15%；酒精度 14.5%；小橡木桶 18 个月；敞口橡木桶发酵，人工压帽；海拔 100–200 米；砂质石英、白黏土、含化石的泥灰岩",
+    "https://www.grattamacco.it/en/wines/2023/grattamacco"
+   ],
+   [
+    "有力、涩细而熟、鲜、有矿物感、能久放（酒庄没写具体果味）；黑加仑、酸樱桃、草药、雪松这几样，味道按同类写的",
+    "https://www.grattamacco.it/en/wines/2023/grattamacco"
+   ],
+   [
+    "自称 1977 年保格利第二家酒庄；80 公顷，葡萄 34 公顷，橄榄 5 公顷",
+    "https://www.grattamacco.it/en/"
+   ],
+   [
+    "1977 年 Piermario Meletti Cavallari 买下；2002 年卖给 Claudio Tipa；2004 年种 alberello（单株立着）的赤霞珠和品丽珠；Macco 是炼铁时丢弃的硬砂岩和石灰岩，用来修路",
+    "https://www.grattamacco.it/en/history"
+   ],
+   [
+    "奥纳亚 2023 年份 198 欧，用的是网页里已有那款的现价",
+    "https://www.bernabei.it/bolgheri-rosso-doc-superiore-ornellaia-2022-ornellaia"
+   ],
+   [
+    "中文名没有网页可核，照名单里国内的叫法写（没查到出处）",
+    ""
+   ]
+  ],
+  "补": "2026-12-25"
+ },
+ {
+  "id": "w-macchiole-paleo",
+  "seq": null,
+  "zh": "玛奇奥勒 帕雷欧",
+  "short": "帕雷欧",
+  "aka": [
+   "马基奥勒",
+   "玛奇奥勒",
+   "帕莱奥",
+   "Paleo"
+  ],
+  "name": "Le Macchiole Paleo Rosso",
+  "maker": "Le Macchiole",
+  "mz": "玛奇奥勒酒庄",
+  "reg": "it-toscana-igt",
+  "cls": "IGT",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "品丽珠"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2022 年份",
+  "abv": "14",
+  "lev": [
+   4,
+   3.5,
+   3.5,
+   3.5
+  ],
+  "kw": [
+   "黑莓",
+   "覆盆子",
+   "迷迭香",
+   "白胡椒"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2005,
+  "y1": 2022,
+  "type": "supertuscan",
+  "now": {
+   "p": 135,
+   "c": "EUR",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "Callmewine（意大利网店）",
+   "u": "https://www.callmewine.com/en/paleo-rosso-le-macchiole-2022-P65449.htm",
+   "k": "暂缺货"
+  },
+  "ps": [
+   {
+    "p": 127.98,
+    "c": "EUR",
+    "v": 2020,
+    "d": "2026-12-25",
+    "s": "Vinello（德国网店）",
+    "u": "https://www.vinello.eu/paleo-rosso-le-macchiole",
+    "k": "暂缺货"
+   },
+   {
+    "p": 117,
+    "c": "EUR",
+    "v": 2022,
+    "d": "2026-12-25",
+    "s": "Xtrawine（意大利网店）",
+    "u": "https://www.xtrawine.com/search?q=le+macchiole+paleo",
+    "k": "标着售罄"
+   }
+  ],
+  "text": {
+   "one": "保格利种的纯品丽珠，黑莓里透着迷迭香和白胡椒味，一百三十来欧。",
+   "what": [
+    "帕雷欧 1989 年头一回出，那时照着波尔多的路子，几样葡萄兑在一起。从 2001 年起，里头只剩品丽珠。",
+    "品丽珠在波尔多多半给赤霞珠、梅洛当配角，单独装一瓶的少。想知道它自己什么味，可以喝这瓶。"
+   ],
+   "money": [
+    "2022 年份在意大利网店 Callmewine 标 135 欧，Xtrawine 标 117 欧，眼下都没货。同一个庄还有更贵的 Messorio，2022 年份 228 欧。"
+   ],
+   "now": [
+    "2022 年份今天开就行。真正舒服的是 2029 到 2034 年，最晚别拖过 2039 年。开早了，在大杯里放一个小时。"
+   ],
+   "get": "好几家网店眼下断货。标着 Bianco 的是白葡萄酒，别的字差不多。",
+   "nose": "黑莓和覆盆子果酱打头，跟着是甘草、迷迭香，还有一点白胡椒。",
+   "mouth": "厚，滑，涩味紧紧贴着舌头，像刚喝过一口浓茶。",
+   "end": "有点咸，末了留一丝胡椒的辛。",
+   "cmp": "蒙特斯欧法是黑加仑配咖啡，跟它一样厚，酒劲也一样。它的涩和酸各多半格，还多一点迷迭香味。",
+   "land": [
+    "Paleo 是托斯卡纳海边的一种野草。酒庄拿草名当酒名，说的是这酒就是这块地上长出来的。",
+    "园子在保格利，酒标上写的却是托斯卡纳 IGT，管得松的那一级。养酒的家伙也杂，2023 年份用了新橡木桶、锥形木桶和陶罐，前后 16 个月。"
+   ],
+   "food": [
+    [
+     "青椒炒肉",
+     "品丽珠里那点草叶味，跟青椒是一路的。"
+    ],
+    [
+     "梅干菜扣肉",
+     "梅干菜又咸又香，跟它那点甘草甜合得来。"
+    ],
+    [
+     "烤鸭",
+     "鸭皮油大，这点酸和涩刚好解腻。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-roches-neuves-saumur-champigny",
+     "法国卢瓦尔的品丽珠，轻，涩也少"
+    ],
+    [
+     "w-gran-enemigo-gualtallary",
+     "阿根廷高山上的品丽珠，更酸一格"
+    ],
+    [
+     "w-guidalberto",
+     "保格利的混酿，轻一点，五十欧"
+    ]
+   ],
+   "label": [
+    [
+     "Paleo",
+     "酒名，海边的一种野草"
+    ],
+    [
+     "Rosso",
+     "红的。白的写 Bianco"
+    ],
+    [
+     "Toscana IGT",
+     "托斯卡纳地区餐酒，用什么葡萄酒庄自己定"
+    ],
+    [
+     "Le Macchiole",
+     "酒庄名"
+    ]
+   ],
+   "story": [
+    "酒庄是欧金尼奥·坎波尔米和钦齐娅·梅利在 1980 年代初办的，在保格利算早的一批。现在当家的是钦齐娅，带着两个儿子埃利亚和马蒂亚，园子按有机的路子种。"
+   ],
+   "src": [
+    [
+     "酒庄官网：Paleo Rosso",
+     "http://www.lemacchiole.it/en/vini/paleorosso.html"
+    ],
+    [
+     "酒庄官网：酒庄",
+     "http://www.lemacchiole.it/en/azienda.html"
+    ],
+    [
+     "Callmewine：2022 年份",
+     "https://www.callmewine.com/en/paleo-rosso-le-macchiole-2022-P65449.htm"
+    ],
+    [
+     "Vinello：2020 年份",
+     "https://www.vinello.eu/paleo-rosso-le-macchiole"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Callmewine 2022 年份 75cl 135 欧，暂缺货；14 度；黑莓、覆盆子果酱、甘草、迷迭香、白胡椒，清爽，带咸；配烤肉、炖肉、野味、陈年奶酪",
+    "https://www.callmewine.com/en/paleo-rosso-le-macchiole-2022-P65449.htm"
+   ],
+   [
+    "Xtrawine 117 欧，2022 年份；同页 Messorio 2022 年份 228 欧；页面显示售罄",
+    "https://www.xtrawine.com/search?q=le+macchiole+paleo"
+   ],
+   [
+    "头一个年份 1989；原是波尔多式混酿，2001 年起纯品丽珠；Toscana IGT；Paleo 是托斯卡纳海岸的野草；2023 年份 16 个月，新橡木桶、锥形桶、陶罐",
+    "http://www.lemacchiole.it/en/vini/paleorosso.html"
+   ],
+   [
+    "桶陈几处说法不同：官网 2023 年份 16 个月，Callmewine 的 2022 年份一处写 14 个月、一处写 18 个月，正文只写 2023 年份",
+    "https://www.callmewine.com/en/paleo-rosso-le-macchiole-2022-P65449.htm"
+   ],
+   [
+    "1980 年代初 Eugenio Campolmi 和 Cinzia Merli 创办，现由 Cinzia 和儿子 Elia、Mattia 经营，坚持有机种植（没写哪年开始、有没有认证）",
+    "http://www.lemacchiole.it/en/azienda.html"
+   ],
+   [
+    "酒标是 Toscana IGT，所以产区挂在托斯卡纳 IGT，没挂保格利",
+    "http://www.lemacchiole.it/en/vini/paleorosso.html"
+   ],
+   [
+    "中文名没有网页可核，照名单里国内的叫法写（没查到出处）",
+    ""
+   ],
+   [
+    "Vinello 2020 年份 0.75 升 127.98 欧，暂缺货，14.5 度；覆盆子、黑加仑、百里香、白胡椒",
+    "https://www.vinello.eu/paleo-rosso-le-macchiole"
+   ]
+  ],
+  "补": "2026-12-25"
+ },
+ {
+  "id": "w-petrolo-galatrona",
+  "seq": null,
+  "zh": "佩特罗洛 嘉乐托纳",
+  "short": "嘉乐托纳",
+  "aka": [
+   "加拉特罗娜",
+   "佩特罗洛",
+   "嘉拉托纳"
+  ],
+  "name": "Petrolo Galatrona",
+  "maker": "Petrolo",
+  "mz": "佩特罗洛酒庄",
+  "reg": "it-toscana",
+  "cls": "上阿尔诺谷 DOC",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "梅洛"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2023 年份",
+  "abv": "14",
+  "lev": [
+   4.5,
+   3.5,
+   3.5,
+   3.5
+  ],
+  "kw": [
+   "黑莓",
+   "李子",
+   "香料"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2006,
+  "y1": 2023,
+  "type": "supertuscan-top",
+  "ps": [
+   {
+    "p": 127,
+    "c": "EUR",
+    "v": 2023,
+    "d": "2026-12-25",
+    "s": "Xtrawine（意大利网店）",
+    "u": "https://www.xtrawine.com/search?q=petrolo+galatrona",
+    "k": "标着售罄"
+   }
+  ],
+  "text": {
+   "one": "托斯卡纳内陆山坡上的纯梅洛，只用自家一块园子，果味黑，涩细。",
+   "what": [
+    "马赛多、雷迪加菲这两瓶有名的托斯卡纳梅洛，都长在海边。这瓶在内陆，上阿尔诺谷里一片 300 米高的坡上。",
+    "葡萄全是梅洛，出自一块 10 公顷上下的园子，五万来株，从 1980 年代末陆续种到 1990 年代中。"
+   ],
+   "money": [
+    "意大利网店 Xtrawine 的 2023 年份标 127 欧。马赛多的 2023 年份要 880 欧，同样是托斯卡纳的纯梅洛，这瓶只要七分之一。"
+   ],
+   "now": [
+    "梅洛一般软得早，这瓶 2023 年份喝着嘴里还发紧，至少等到 2029 年。2036 到 2045 年喝正合适，藏到 2051 年为止。现在开也有黑莓味，得先倒出来放两个小时。"
+   ],
+   "get": "有的店写 IGT，有的写 DOC，是同一款，搜 Petrolo Galatrona。",
+   "nose": "黑莓、李子在前，后面有香料，还有一点新木桶的味道。",
+   "mouth": "满满一口，可是有股清爽劲，涩味细，不刮舌头。",
+   "end": "黑果子味留得长，嘴里不腻。",
+   "cmp": "靓茨伯闻着是黑加仑和烟草，这瓶是黑莓和李子。两瓶一样厚、一样酸，这瓶涩少一格，酒劲少半格。",
+   "land": [
+    "土里黏土多，夹着页岩、泥灰岩和砂岩。黏土存得住水，梅洛喜欢这个，天热也不容易渴着。",
+    "酒在法国小橡木桶里待 18 到 20 个月，三分之一是新桶。头六个月老把桶底的细渣搅起来，喝着会更圆。"
+   ],
+   "food": [
+    [
+     "东坡肉",
+     "肉肥酱甜，梅洛的果味接得住。"
+    ],
+    [
+     "京酱肉丝",
+     "甜面酱厚，它的果味不会被盖掉。"
+    ],
+    [
+     "烤牛肋排",
+     "油多，正好化开年轻时候的涩。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-tua-rita-redigaffi",
+     "海边的纯梅洛，酒劲更大，贵一倍多"
+    ],
+    [
+     "w-duckhorn-napa-merlot",
+     "美国纳帕的梅洛，樱桃桂皮味，没这么涩"
+    ],
+    [
+     "w-montes-classic-merlot",
+     "想先尝尝梅洛，从智利这瓶平价的起"
+    ]
+   ],
+   "label": [
+    [
+     "Galatrona",
+     "葡萄园的名字"
+    ],
+    [
+     "Valdarno di Sopra",
+     "上阿尔诺谷，产区名"
+    ],
+    [
+     "Merlot",
+     "梅洛"
+    ],
+    [
+     "Vigna",
+     "单独一块葡萄园"
+    ],
+    [
+     "Petrolo",
+     "酒庄名"
+    ]
+   ],
+   "story": [
+    "1716 年，托斯卡纳大公科西莫三世划出四块好酒地，上阿尔诺谷就在里头。1834 年，这庄子的主人叫乔治·佩林，到 1940 年代才由巴佐基家买下。",
+    "1994 年酿出头一个年份，2004 年起地里不施肥、不打合成农药，2016 年拿到有机认证。2024 年份的酒标上多了一颗带翅膀的心，纪念头三十年。"
+   ],
+   "src": [
+    [
+     "酒庄官网：Galatrona",
+     "https://www.petrolo.it/en/wines/galatrona/"
+    ],
+    [
+     "Xtrawine：标价",
+     "https://www.xtrawine.com/search?q=petrolo+galatrona"
+    ],
+    [
+     "酒庄官网：来历",
+     "https://www.petrolo.it/en/the-wine-estate/our-history/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "黑莓、李子、香料、新桶味和口感按托斯卡纳梅洛同类写的",
+    ""
+   ],
+   [
+    "Xtrawine 127 欧，2023 年份，酒精度 14.0%；页面显示售罄",
+    "https://www.xtrawine.com/search?q=petrolo+galatrona"
+   ],
+   [
+    "约 10 公顷，约 5 万株，1980 年代末到 1990 年代中种；约 300 米；黏土多，页岩、泥灰岩、砂岩；法国小桶约 18–20 个月，三分之一新桶，头 6 个月搅细渣",
+    "https://www.petrolo.it/en/wines/galatrona/"
+   ],
+   [
+    "首个年份 1994；2004 年起不浇水、不施肥、不翻地、不用合成农药；2016 年有机认证；2024 年份酒标加了带翅膀的心，纪念 1994–2024 三十年",
+    "https://www.petrolo.it/en/wines/galatrona/"
+   ],
+   [
+    "1716 年科西莫三世划四块地，含上阿尔诺谷；1834 年主人 Giorgio Perrin；1940 年代 Bazzocchi 家买下",
+    "https://www.petrolo.it/en/the-wine-estate/our-history/"
+   ],
+   [
+    "马赛多 2023 年份 880 欧",
+    "https://www.bernabei.it/masseto-2023-tenuta-masseto"
+   ],
+   [
+    "产区表里没有 Valdarno di Sopra，挂在托斯卡纳",
+    "https://www.petrolo.it/en/wines/galatrona/"
+   ],
+   [
+    "中文名没有网页可核，照名单里国内的叫法写（没查到出处）",
+    ""
+   ]
+  ],
+  "补": "2026-12-25"
+ },
+ {
+  "id": "w-san-giusto-chianti",
+  "seq": null,
+  "zh": "圣朱斯托 经典基安蒂",
+  "short": "圣朱斯托",
+  "aka": [
+   "圣吉斯托",
+   "圣朱斯托阿伦特纳诺"
+  ],
+  "name": "San Giusto a Rentennano Chianti Classico",
+  "maker": "Fattoria San Giusto a Rentennano",
+  "mz": "圣朱斯托庄园",
+  "reg": "it-toscana-cc-gaiole",
+  "cls": "DOCG",
+  "rk": [
+   [
+    "docg",
+    1
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "桑娇维塞",
+   "卡内奥罗"
+  ],
+  "pct": [
+   95,
+   5
+  ],
+  "pctv": "酒庄说的大概",
+  "abv": "13.5",
+  "lev": [
+   3.5,
+   3.5,
+   4,
+   3
+  ],
+  "kw": [
+   "酸樱桃",
+   "紫罗兰",
+   "干草药"
+  ],
+  "depth": 3,
+  "shape": "bordeaux",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2016,
+  "y1": 2024,
+  "type": "chianti-cl",
+  "now": {
+   "p": 23,
+   "c": "EUR",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "Xtrawine（意大利网店）",
+   "u": "https://www.xtrawine.com/search?q=san+giusto+a+rentennano",
+   "k": "标着售罄"
+  },
+  "text": {
+   "one": "中世纪修女院变来的庄子，酿的经典基安蒂有樱桃味，酸得提神，23 欧。",
+   "what": [
+    "庄子在加约莱村，酒庄说这儿是经典基安蒂的最南头。只用自家种的葡萄，拿了有机认证。",
+    "桑娇维塞占 95%，剩下 5% 是卡内奥罗，也是本地的老葡萄。酒在木桶里待 10 到 12 个月，中间换好几回桶，好把桶底的沉渣去掉。"
+   ],
+   "money": [
+    "Xtrawine 标 23 欧，2024 年份。加约莱另一家瑞卡索利的是 16.5 欧，它贵一些。往上还有 37 欧的珍藏 Le Baròncole，纯桑娇维塞的 Percarlo 要 90 欧。"
+   ],
+   "now": [
+    "2024 年份现在刚能开，得配着肉，先在杯子里放半个小时。等到 2028 至 2031 年，那股紧劲就松了。留到 2033 年差不多到头。"
+   ],
+   "get": "意大利网店上挂着，眼下标着售罄。标 50 欧的那种是大瓶装，年份也是 2024。",
+   "nose": "酸樱桃、紫罗兰，带点干草药味。",
+   "mouth": "酸先到，口水跟着出来，涩也不轻，得配口肉。",
+   "end": "有点樱桃核的苦，很快就过去。",
+   "cmp": "鲁芬诺公爵珍藏跟它一样厚、一样涩、一样酸，酒劲多半格，还带烟草和巧克力味，它主要就是樱桃。",
+   "land": [
+    "庄子在阿比亚河上游的山丘上。加约莱这一带的酒涩得明显，年轻的时候发紧，买回来放两三年，跟刚上市时差得挺多。"
+   ],
+   "food": [
+    [
+     "番茄肉酱面",
+     "番茄的酸和它的酸对得上。"
+    ],
+    [
+     "炭烤牛排",
+     "烤到半生，肉汁能把涩味冲淡。"
+    ],
+    [
+     "葱爆羊肉",
+     "葱甜羊鲜，酒一酸就不腻。"
+    ],
+    [
+     "白切鸡（别配）",
+     "肉太清淡，只剩下酒的涩。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-ricasoli-brolio",
+     "同在加约莱，涩少半格，便宜六欧半"
+    ],
+    [
+     "w-nipozzano-riserva",
+     "涩和酸一样足，十二欧半"
+    ],
+    [
+     "w-ruffino-ducale",
+     "二十欧的珍藏，多了烟草巧克力味"
+    ]
+   ],
+   "label": [
+    [
+     "San Giusto",
+     "圣朱斯托，一位圣人的名字"
+    ],
+    [
+     "a Rentennano",
+     "地名，酒庄说是伊特鲁里亚人留下的叫法"
+    ],
+    [
+     "Fattoria",
+     "农庄"
+    ],
+    [
+     "Chianti Classico",
+     "经典基安蒂，基安蒂里的老产区"
+    ],
+    [
+     "Percarlo",
+     "他家另一款酒，纯桑娇维塞，贵得多"
+    ]
+   ],
+   "story": [
+    "这里原先是西多会的修女院，叫 San Giusto alle Monache，修女的圣朱斯托。佛罗伦萨和锡耶纳立约划界，界线正好从这儿过，1204 年佛罗伦萨人把它修成了工事。",
+    "1914 年，庄子随着一门婚事归了马蒂尼·迪·奇加拉家。1957 年传到恩里科手里，1992 年又传给他的九个孩子，现在有六个人一起管。"
+   ],
+   "src": [
+    [
+     "酒庄官网：经典基安蒂",
+     "https://www.fattoriasangiusto.it/en/products/chianti-classico-docg"
+    ],
+    [
+     "酒庄官网：来历",
+     "https://www.fattoriasangiusto.it/en/the-farm/our-history"
+    ],
+    [
+     "Xtrawine：标价",
+     "https://www.xtrawine.com/search?q=san+giusto+a+rentennano"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Xtrawine 23 欧，2024 年份，酒精度 13.5%；珍藏 Le Baròncole 37 欧，Percarlo 2022 年份 90 欧，大瓶 50 欧；页面显示售罄",
+    "https://www.xtrawine.com/search?q=san+giusto+a+rentennano"
+   ],
+   [
+    "桑娇维塞 95%，卡内奥罗 5%；木桶和 500 升橡木桶 10–12 个月，换桶几次",
+    "https://www.fattoriasangiusto.it/en/products/chianti-classico-docg"
+   ],
+   [
+    "西多会女修道院 San Giusto alle Monache；条约定为佛罗伦萨和锡耶纳的边界，1204 年佛罗伦萨加固；1914 年婚姻传入 Martini di Cigala 家；1957 年 Enrico 继承；1992 年九个子女继承，现六位合伙人；伊特鲁里亚地名；在 Arbia 河上游、经典基安蒂南端",
+    "https://www.fattoriasangiusto.it/en/the-farm/our-history"
+   ],
+   [
+    "有机认证，只用自家葡萄",
+    "https://www.fattoriasangiusto.it/en/"
+   ],
+   [
+    "瑞卡索利 16.5 欧，2024 年份，用的是网页里已有那款的现价，这次没重开",
+    "https://eshop.ricasoli.com/eu/shop/wines/red-wines/brolio-2024/"
+   ],
+   [
+    "味道按同类写的，酒庄和店页没写口味",
+    ""
+   ],
+   [
+    "中文名没有网页可核，照名单里国内的叫法写（没查到出处）",
+    ""
+   ],
+   [
+    "加约莱“涩得硬、年轻时偏紧”照产区.json 里那一条写，这次没查到新网页",
+    ""
+   ]
+  ],
+  "补": "2026-12-25"
+ },
+ {
+  "id": "w-felsina-berardenga",
+  "seq": null,
+  "zh": "费希娜 经典基安蒂",
+  "short": "费希娜",
+  "aka": [
+   "菲尔西纳",
+   "费尔西纳",
+   "贝拉登加"
+  ],
+  "name": "Fèlsina Berardenga Chianti Classico",
+  "maker": "Fèlsina",
+  "mz": "费希娜酒庄",
+  "reg": "it-toscana-cc-berardenga",
+  "cls": "DOCG",
+  "rk": [
+   [
+    "docg",
+    1
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "桑娇维塞"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "酒庄说的",
+  "abv": "13.5",
+  "lev": [
+   3.5,
+   3.5,
+   3.5,
+   3
+  ],
+  "kw": [
+   "野莓",
+   "熟红果",
+   "香料"
+  ],
+  "depth": 3,
+  "shape": "bordeaux",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2014,
+  "y1": 2023,
+  "type": "chianti-cl",
+  "now": {
+   "p": 17,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "Xtrawine（意大利网店）",
+   "u": "https://www.xtrawine.com/search?q=felsina+chianti+classico",
+   "k": "标着售罄"
+  },
+  "geo": [
+   43.349,
+   11.501
+  ],
+  "text": {
+   "one": "挨着锡耶纳的经典基安蒂，百分百桑娇维塞，野莓味带香料，17 欧。",
+   "what": [
+    "费希娜在卡斯特尔诺沃-贝拉登加，酒标上的 Berardenga 说的就是这地方。整个庄子有 500 来公顷，葡萄园只占其中一块。",
+    "头一个年份是 1967 年，经典基安蒂也是那年拿到 DOC 的。里头只有桑娇维塞，一点别的都不掺。"
+   ],
+   "money": [
+    "2023 年份在 Xtrawine 标 17 欧，跟同产区瑞卡索利的 16.5 欧差不多。想往上喝，同一个庄单块园子的 Rancia 是 46 欧，Colonia 是 95 欧。"
+   ],
+   "now": [
+    "买到 2023 年份，今晚就能开，倒进大杯，一顿饭工夫会越来越香。买两瓶的话，另一瓶留到 2027 至 2030 年，那时正合适。过了 2032 年果味就淡了。"
+   ],
+   "get": "意大利网店搜 Felsina 就行，e 上的重音符号不用打。2023 年份眼下标着售罄。",
+   "nose": "野莓味打头，后面跟着好几样香料。",
+   "mouth": "果味在前，涩明显但不扎，酸没那么尖。",
+   "end": "果味慢慢退，最后剩一点香料。",
+   "cmp": "跟吉佳乐世家的罗讷河谷红一样重，涩和酸各多半格，酒劲少一格。那瓶黑胡椒味重，它是野莓味。",
+   "land": [
+    "葡萄园在 320 到 420 米。高处是石英岩和石灰质的硬石头，混着水冲来的卵石；靠锡耶纳丘那边，换成砂岩和黏壤土。",
+    "这个村在经典基安蒂里偏南，也暖，葡萄熟得透。酒放在不大不小的斯拉沃尼亚橡木桶里养 12 个月，木头味不重。"
+   ],
+   "food": [
+    [
+     "卤猪蹄",
+     "胶质厚，喝口酸的，嘴里就不黏了。"
+    ],
+    [
+     "蒜薹炒肉",
+     "家常小炒，配十几欧的酒正好。"
+    ],
+    [
+     "烤香肠",
+     "肉里有香料，酒里也有，油还有人解。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-rocca-delle-macie-chianti-classico",
+     "轻半格，涩也少，十三欧"
+    ],
+    [
+     "w-marchese-antinori-riserva",
+     "也是纯桑娇维塞，酒劲大一格，三十九欧"
+    ],
+    [
+     "w-fontodi-flaccianello",
+     "纯桑娇维塞，厚一格，得等好些年"
+    ]
+   ],
+   "label": [
+    [
+     "Berardenga",
+     "贝拉登加，村子的名字"
+    ],
+    [
+     "Chianti Classico",
+     "经典基安蒂，佛罗伦萨到锡耶纳之间那一片"
+    ],
+    [
+     "DOCG",
+     "意大利管得严的一档产区"
+    ],
+    [
+     "Fèlsina",
+     "酒庄名"
+    ],
+    [
+     "黑公鸡标",
+     "经典基安蒂的标志，瓶颈或背标上找"
+    ]
+   ],
+   "story": [
+    "这儿原先是种橄榄和粮食的农场，葡萄只有几公顷。1970 年代，多梅尼科·波贾利和儿子朱塞佩动了念头，要把葡萄园全种上桑娇维塞。后来家里的女婿朱塞佩·马佐科林来管生意，把名声带到了国外。",
+    "1983 年，Rancia 和另一款 Fontalloro 头一次酿出来，园里也开始一株株挑好苗，前后用了 30 个桑娇维塞品系。2000 年代初，庄子改成有机。"
+   ],
+   "src": [
+    [
+     "酒庄官网：Berardenga",
+     "https://www.felsina.it/en/portfolio/berardenga-chianti-classico-docg/"
+    ],
+    [
+     "酒庄官网：来历",
+     "https://www.felsina.it/en/the-history/"
+    ],
+    [
+     "酒庄官网",
+     "https://www.felsina.it/en/"
+    ],
+    [
+     "Xtrawine：标价",
+     "https://www.xtrawine.com/search?q=felsina+chianti+classico"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Xtrawine 17 欧，2023 年份，酒精度 13.5%；Rancia 2021 年份 46 欧，Colonia 2019 年份 95 欧；页面显示售罄",
+    "https://www.xtrawine.com/search?q=felsina+chianti+classico"
+   ],
+   [
+    "桑娇维塞 100%；320–420 米；石英岩、石灰质 alberese、卵石，靠锡耶纳丘处砂岩和黏壤土；中型斯拉沃尼亚橡木桶为主，12 个月；野莓、香料；首个年份 1967",
+    "https://www.felsina.it/en/portfolio/berardenga-chianti-classico-docg/"
+   ],
+   [
+    "1970 年代 Domenico Poggiali 和儿子 Giuseppe，想把葡萄园全种桑娇维塞（页面没写哪年买的地、哪年改完）；原是橄榄、粮食农场，葡萄只有几公顷；Gloria Poggiali 的丈夫 Giuseppe Mazzocolin 管商业；1983 年 Rancia、Fontalloro 首个年份；30 种克隆；2000 年代初转有机；坐标 43.349499, 11.501247",
+    "https://www.felsina.it/en/the-history/"
+   ],
+   [
+    "庄园总共约 500 公顷",
+    "https://www.felsina.it/en/"
+   ],
+   [
+    "1967 年经典基安蒂拿到 DOC",
+    "https://www.isoleeolena.it/origini/"
+   ],
+   [
+    "中文名没有网页可核，照名单里国内的叫法写（没查到出处）",
+    ""
+   ],
+   [
+    "瑞卡索利 16.5 欧，2024 年份，用的是网页里已有那款的现价，这次没重开",
+    "https://eshop.ricasoli.com/eu/shop/wines/red-wines/brolio-2024/"
+   ]
+  ],
+  "补": "2026-12-25"
+ },
+ {
+  "id": "w-fonterutoli-cc",
+  "seq": null,
+  "zh": "凤都 经典基安蒂",
+  "short": "凤都",
+  "aka": [
+   "枫特",
+   "丰特鲁托利",
+   "凤都古堡",
+   "马泽伊"
+  ],
+  "name": "Fonterutoli Chianti Classico",
+  "maker": "Marchesi Mazzei",
+  "mz": "马泽伊家族",
+  "reg": "it-toscana-cc-castellina",
+  "cls": "DOCG",
+  "rk": [
+   [
+    "docg",
+    1
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "桑娇维塞",
+   "黑玛尔维萨",
+   "科罗里诺"
+  ],
+  "pct": [
+   90,
+   5,
+   5
+  ],
+  "pctv": "2024 年份",
+  "abv": "13.5",
+  "lev": [
+   3,
+   2.5,
+   3.5,
+   3
+  ],
+  "kw": [
+   "樱桃",
+   "李子",
+   "紫罗兰",
+   "香草"
+  ],
+  "depth": 3,
+  "shape": "bordeaux",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2017,
+  "y1": 2024,
+  "type": "chianti-cl",
+  "now": {
+   "p": 19.5,
+   "c": "EUR",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "Bernabei（意大利网店）",
+   "u": "https://www.bernabei.it/chianti-classico-fonterutoli-mazzei"
+  },
+  "text": {
+   "one": "传说里两位骑士划国界的那个小村子，出樱桃味的经典基安蒂，19.5 欧。",
+   "what": [
+    "凤都在卡斯特利纳村，是马泽伊家的老根据地，整个庄子 650 公顷。各块地的葡萄先分开酿，最后再兑到一起。",
+    "里头桑娇维塞 90%，黑玛尔维萨和科罗里诺各 5%，都是托斯卡纳本地的老品种。在法国橡木桶里养 12 个月。"
+   ],
+   "money": [
+    "Bernabei 上 2024 年份标 19.5 欧。名字前头多一个 Castello 的，是高一档的特选（Gran Selezione），2021 年份 44.9 欧，跟这瓶是两款酒。"
+   ],
+   "now": [
+    "涩是软的，2024 年份买来当晚就能喝，在杯子里晃几下就行。2028 到 2031 年味道更圆，再往后走下坡，2033 年以前要喝掉。"
+   ],
+   "get": "Bernabei 这会儿能买，搜 Fonterutoli，或者东家的姓 Mazzei。",
+   "nose": "樱桃、李子、紫罗兰，带一点香草。",
+   "mouth": "不厚不薄，涩味软，酸刚好让人想再夹口菜。",
+   "end": "樱桃味留一会儿，收得清爽。",
+   "cmp": "木桐嘉棣带蓝莓和甜香料，它多一股紫罗兰香。两瓶一样厚，涩都轻，它的酸和酒劲各多半格。",
+   "land": [
+    "葡萄园从海拔 220 米一路种到 570 米，上下差了 350 米。低处暖，葡萄熟得甜；高处凉，酸留得住。"
+   ],
+   "food": [
+    [
+     "宫保鸡丁",
+     "酸甜口，樱桃味跟得上。"
+    ],
+    [
+     "玛格丽特披萨",
+     "番茄配奶酪，来一口带酸的正顺。"
+    ],
+    [
+     "回锅肉",
+     "油大味重，喝一口酸的缓一缓。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-rocca-delle-macie-chianti-classico",
+     "同在卡斯特利纳，涩多一点，十三欧"
+    ],
+    [
+     "w-ricasoli-brolio",
+     "加约莱的，酸和涩都多半格，十六欧半"
+    ],
+    [
+     "w-ruffino-ducale",
+     "想喝重一点的，二十欧的珍藏"
+    ]
+   ],
+   "label": [
+    [
+     "Fonterutoli",
+     "村子的名字，也是酒庄名"
+    ],
+    [
+     "Mazzei",
+     "东家的姓，他家官网标着“1435 年起”"
+    ],
+    [
+     "Chianti Classico",
+     "经典基安蒂，基安蒂里的老产区"
+    ],
+    [
+     "Gran Selezione",
+     "特选级。瓶上有这个词，就是贵的那款"
+    ],
+    [
+     "黑公鸡标",
+     "经典基安蒂的标志，来历就跟这村子有关"
+    ]
+   ],
+   "story": [
+    "传说佛罗伦萨和锡耶纳约好，鸡一叫，两边骑士各自出发，在哪儿碰上就在哪儿划界。佛罗伦萨的黑公鸡饿得天没亮就叫，锡耶纳那位才骑了 12 公里，就在凤都撞见了对手。",
+    "马泽伊家的祖上有位公证人，叫拉波·马泽伊。1398 年 12 月 16 日他和商人达蒂尼的信里，提到付了 6 桶基安蒂的酒钱。酒庄说，这是基安蒂头一回当产区名写进文件。"
+   ],
+   "src": [
+    [
+     "Bernabei：标价和口味",
+     "https://www.bernabei.it/chianti-classico-fonterutoli-mazzei"
+    ],
+    [
+     "马泽伊官网：拉波·马泽伊",
+     "https://www.mazzei.it/en/pages/history-ser-lapo-mazzei"
+    ],
+    [
+     "马泽伊官网",
+     "https://www.mazzei.it/en/"
+    ],
+    [
+     "经典基安蒂协会：黑公鸡传说",
+     "https://www.chianticlassico.com/en/trademark/the-legend-of-the-black-rooster/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Bernabei 19.5 欧，2024 年份，0.75 升，有货；酒精度 13.5%；桑娇维塞 90%、黑玛尔维萨 5%、科罗里诺 5%；法国橡木桶 12 个月；樱桃、李子、紫罗兰、香料、香草；涩软",
+    "https://www.bernabei.it/chianti-classico-fonterutoli-mazzei"
+   ],
+   [
+    "Castello Fonterutoli Gran Selezione 2021 年份 44.9 欧",
+    "https://www.bernabei.it/catalogsearch/result/?q=fonterutoli"
+   ],
+   [
+    "卡斯特利纳；650 公顷；海拔 220–570 米；标题写 Contemporanei dal 1435（没讲那年出了什么事）；葡萄园页面写 110、114 两个数，看不准，没写",
+    "https://www.mazzei.it/en/"
+   ],
+   [
+    "各地块分开酿",
+    "https://www.mazzei.it/en/pages/castello-di-fonterutoli-wines"
+   ],
+   [
+    "丰特鲁托利是家族“一切开始的地方”",
+    "https://www.mazzei.it/en/pages/mazzei-family"
+   ],
+   [
+    "1398-12-16 Ser Lapo 与 Francesco Datini 的信，6 桶基安蒂酒，酒庄说是基安蒂作产区名最早的文献",
+    "https://www.mazzei.it/en/pages/history-ser-lapo-mazzei"
+   ],
+   [
+    "黑公鸡传说：锡耶纳骑士骑了约 12 公里，在 Fonterutoli 相遇",
+    "https://www.chianticlassico.com/en/trademark/the-legend-of-the-black-rooster/"
+   ],
+   [
+    "名单写的 Castello di Fonterutoli 是贵的那款 Gran Selezione，普通款叫 Fonterutoli，这里写普通款",
+    "https://www.bernabei.it/catalogsearch/result/?q=fonterutoli"
+   ],
+   [
+    "中文名没有网页可核，照名单里国内的叫法写（没查到出处）",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-querciabella-cc",
+  "seq": null,
+  "zh": "奎西亚贝拉 经典基安蒂",
+  "short": "奎西亚贝拉",
+  "aka": [
+   "美丽橡树",
+   "奎恰贝拉"
+  ],
+  "name": "Querciabella Chianti Classico",
+  "maker": "Querciabella",
+  "mz": "奎西亚贝拉酒庄",
+  "reg": "it-toscana-cc-greve",
+  "cls": "DOCG",
+  "rk": [
+   [
+    "docg",
+    1
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "桑娇维塞"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "酒庄说的",
+  "abv": 14,
+  "lev": [
+   3.5,
+   3,
+   4,
+   3.5
+  ],
+  "kw": [
+   "樱桃",
+   "红色浆果",
+   "香料"
+  ],
+  "depth": 3,
+  "shape": "bordeaux",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2013,
+  "y1": 2023,
+  "type": "chianti-cl",
+  "now": {
+   "p": 25.5,
+   "c": "EUR",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "Bernabei（意大利网店）",
+   "u": "https://www.bernabei.it/chianti-classico-querciabella"
+  },
+  "ps": [
+   {
+    "p": 28.9,
+    "c": "EUR",
+    "v": 2022,
+    "d": "2026-12-25",
+    "s": "Callmewine（意大利网店）",
+    "u": "https://www.callmewine.com/en/chianti-classico-querciabella-2022-P67965.htm"
+   },
+   {
+    "p": 28,
+    "c": "EUR",
+    "v": 2022,
+    "d": "2026-12-25",
+    "s": "Xtrawine（意大利网店）",
+    "u": "https://www.xtrawine.com/search?q=querciabella+chianti+classico",
+    "k": "标着售罄"
+   }
+  ],
+  "text": {
+   "one": "从种到酿都不碰动物制品的经典基安蒂，樱桃味带点香料，二十五六欧。",
+   "what": [
+    "酒庄在格雷韦的鲁福利，坡高，往下能望见格雷韦镇。葡萄来自三个村：格雷韦、拉达、加约莱。",
+    "酒庄说只用桑娇维塞一种葡萄。头一个年份是 1974 年，到现在酿了五十来季。"
+   ],
+   "money": [
+    "2022 年份在意大利网店 Bernabei 卖 25.50 欧，另外两家 28 欧、28.90 欧，比十几欧的普通经典基安蒂贵一截。珍藏 2020 年份 41 欧。"
+   ],
+   "now": [
+    "这瓶 2022 年份不用再等，2026 到 2030 年都是好时候，开瓶后在杯子里放半个小时。2032 年一过，樱桃味就剩不多了。"
+   ],
+   "get": "意大利网店有，Bernabei 就卖。",
+   "nose": "樱桃和红色浆果，带一丝香料，还有一点烤过的味道。",
+   "mouth": "汁水多，酸得爽口，涩味细，不刮舌头。",
+   "end": "樱桃味留着，回味里有点香料的辛。",
+   "cmp": "涩比鲁芬诺公爵珍藏少半格，别的都一样。公爵珍藏带巧克力和皮革味，它带一点香料的辛。",
+   "land": [
+    "三个村的土不一样，拉达多是一掰就碎的页岩土，加约莱是石灰质的硬石头地。园子都在高处，凉，酸就留得住。"
+   ],
+   "food": [
+    [
+     "烤茄子",
+     "蒜香油润，一口酸的下去就清爽了。"
+    ],
+    [
+     "干锅菌菇",
+     "有点焦香，跟酒里烤过的味道合得来。"
+    ],
+    [
+     "番茄意面",
+     "番茄酸，酒也酸，谁也不抢。"
+    ],
+    [
+     "酱鸭",
+     "鸭肉咸香带油，酒的酸把它解开。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-castello-di-ama",
+     "一样酸，轻半格，多点紫罗兰香"
+    ],
+    [
+     "w-marchese-antinori-riserva",
+     "厚半格，涩半格，樱桃配可可，三十九欧"
+    ],
+    [
+     "w-rocca-delle-macie-chianti-classico",
+     "轻半格，日常喝，十三欧"
+    ]
+   ],
+   "label": [
+    [
+     "Querciabella",
+     "字面是漂亮的橡树"
+    ],
+    [
+     "Chianti Classico",
+     "经典基安蒂，瓶上找得到黑公鸡标"
+    ],
+    [
+     "Vegan",
+     "酒庄拿的认证，酿酒没用动物做的东西"
+    ],
+    [
+     "DOCG",
+     "意大利管得严的一档产区"
+    ]
+   ],
+   "story": [
+    "酒庄是 1974 年办的。庄主朱塞佩·卡斯蒂廖尼本行做工业，爱喝葡萄酒，小名佩皮托，在鲁福利买下一处小庄子。",
+    "儿子塞巴斯蒂亚诺接手后，园子改成有机，又用上生物动力法，就是跟着月亮和节气干活的种法。2010 年，庄里样样都换成植物来的。现在当家的是佩皮托的长女米塔。"
+   ],
+   "myth": [
+    [
+     "葡萄酒是葡萄做的，吃素的都能喝。",
+     "不一定。有的酒为了弄清亮，会用蛋清、鱼胶这类动物来的东西。这瓶没用。"
+    ]
+   ],
+   "src": [
+    [
+     "酒庄官网：经典基安蒂",
+     "https://www.querciabella.com/wine/querciabella-chianti-classico/"
+    ],
+    [
+     "酒庄官网：来历",
+     "https://www.querciabella.com/history/"
+    ],
+    [
+     "Xtrawine：标价",
+     "https://www.xtrawine.com/search?q=querciabella+chianti+classico"
+    ],
+    [
+     "Bernabei：2022 年份",
+     "https://www.bernabei.it/chianti-classico-querciabella"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Bernabei 2022 年份 0.75 升 25.50 欧；14 度；桑娇维塞 100%；小橡木桶 12 个月；樱桃、覆盆子、香料",
+    "https://www.bernabei.it/chianti-classico-querciabella"
+   ],
+   [
+    "Xtrawine 28 欧，2022 年份，酒精度 14.0%；页面显示售罄",
+    "https://www.xtrawine.com/search?q=querciabella+chianti+classico"
+   ],
+   [
+    "桑娇维塞 100%；葡萄来自格雷韦、拉达、加约莱；拉达 galestro、加约莱 alberese；2023 年份 14%；樱桃、微辛、烘烤，涩如绒，酸爽多汁；首个年份 1974；Vegan 和有机认证",
+    "https://www.querciabella.com/wine/querciabella-chianti-classico/"
+   ],
+   [
+    "Callmewine 2022 年份 28.90 欧",
+    "https://www.callmewine.com/en/chianti-classico-querciabella-2022-P67965.htm"
+   ],
+   [
+    "Giuseppe “Pepito” Castiglioni 在鲁福利买下小庄园；儿子 Sebastiano 改有机、生物动力；2010 年全部改成植物来源；现由长女 Mita 接手；五十个年份",
+    "https://www.querciabella.com/history/"
+   ],
+   [
+    "珍藏 2020 年份 41 欧",
+    "https://www.bernabei.it/chianti-classico-riserva-querciabella"
+   ],
+   [
+    "葡萄来自三个村，酒标只写 Chianti Classico；产区按酒庄所在挂格雷韦",
+    "https://www.querciabella.com/wine/querciabella-chianti-classico/"
+   ],
+   [
+    "中文名没有网页可核，照名单里国内的叫法写（没查到出处）",
+    ""
+   ]
+  ],
+  "补": "2026-12-25"
+ },
+ {
+  "id": "w-castellare-sodi",
+  "seq": null,
+  "zh": "卡斯特拉雷 圣尼古拉",
+  "short": "圣尼古拉",
+  "aka": [
+   "卡斯特拉尔",
+   "I Sodi",
+   "卡斯特拉雷"
+  ],
+  "name": "Castellare di Castellina I Sodi di San Niccolò",
+  "maker": "Castellare di Castellina",
+  "mz": "卡斯特拉雷酒庄",
+  "reg": "it-toscana-igt",
+  "cls": "IGT",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "桑娇维塞",
+   "黑玛尔维萨"
+  ],
+  "pct": [
+   85,
+   15
+  ],
+  "pctv": "酒庄说的大概",
+  "abv": "14",
+  "lev": [
+   4,
+   4,
+   4,
+   3.5
+  ],
+  "kw": [
+   "樱桃",
+   "香料",
+   "烤木头"
+  ],
+  "depth": 3.5,
+  "shape": "bordeaux",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2005,
+  "y1": 2022,
+  "type": "supertuscan-top",
+  "now": {
+   "p": 94,
+   "c": "EUR",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "Xtrawine（意大利网店）",
+   "u": "https://www.xtrawine.com/search?q=castellare+sodi+san+niccolo",
+   "k": "标着售罄"
+  },
+  "ps": [
+   {
+    "p": 169.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "酒标上每年换一只鸟，桑娇维塞兑一点黑玛尔维萨，94 欧。",
+   "what": [
+    "卡斯特拉雷在卡斯特利纳村，33 公顷葡萄，平均海拔 370 米。这瓶的葡萄长得更高，在 430 米。",
+    "天娜、索拉雅里头都有赤霞珠，它没有。桑娇维塞占八成五到九成，剩下的是黑玛尔维萨，两样都是本地的。"
+   ],
+   "money": [
+    "2022 年份在 Xtrawine 标 94 欧。加拿大 BC 省标 169.99 加元，没写年份，也没含税。同一个庄的经典基安蒂才 16.5 欧，可以先拿那瓶认认门。"
+   ],
+   "now": [
+    "2022 年份买来先躺着放，到 2028 年再动它。2036 到 2046 年香气才全出来，能存到 2053 年。家里没有恒温的地方，就别一次买太多。"
+   ],
+   "get": "鸟年年换，照着图找会找错，认 I Sodi di San Niccolò 这几个字。",
+   "nose": "樱桃和香料，木桶里放得久，带点烤木头味。",
+   "mouth": "果味扎实，酸和涩都足，年轻时喝着嘴里发紧。",
+   "end": "涩味慢慢散，香料味留在后头。",
+   "cmp": "蒙特斯欧法先甜后涩，它一进嘴就是樱桃的酸。厚薄、酒劲差不多，涩和酸它各多一格。",
+   "land": [
+    "土是石灰质的泥灰岩混着碎页岩，黏土只有一点。酒进小橡木桶，一半是新桶，前后养 24 到 30 个月，装瓶后再压一年才卖。"
+   ],
+   "food": [
+    [
+     "佩科里诺羊奶酪",
+     "酒庄点名配它，又咸又冲，正好对上酒的酸和涩。"
+    ],
+    [
+     "腊肉炒蒜苗",
+     "腊味咸，有烟熏味，酒得有劲才跟得上。"
+    ],
+    [
+     "土豆烧牛肉",
+     "炖到软烂，汤汁又浓，酒就没那么冲了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-tignanello",
+     "桑娇维塞兑赤霞珠，涩少半格，一百四十欧"
+    ],
+    [
+     "w-montevertine-pergole-torte",
+     "纯桑娇维塞，更酸，两百八十欧"
+    ],
+    [
+     "w-rocca-delle-macie-chianti-classico",
+     "同在卡斯特利纳，天天喝的，十三欧"
+    ]
+   ],
+   "label": [
+    [
+     "I Sodi di San Niccolò",
+     "酒名，San Niccolò 是圣尼古拉"
+    ],
+    [
+     "Sangioveto",
+     "这庄子管桑娇维塞叫这个"
+    ],
+    [
+     "Malvasia Nera",
+     "黑玛尔维萨"
+    ],
+    [
+     "Toscana IGT",
+     "托斯卡纳地区餐酒，用什么葡萄酒庄自己定"
+    ],
+    [
+     "酒标上的鸟",
+     "一年一种，都是越来越少见的"
+    ]
+   ],
+   "story": [
+    "1970 年代，保罗·帕内拉伊把四座庄子并成一家，就是卡斯特拉雷。1977 年有了这款酒，酒庄说它是第四款“超级托斯卡纳”，就是不照产区老规矩酿的托斯卡纳红酒。",
+    "酒标上的鸟是有说法的。酒庄说，葡萄园里毒药和除草剂用多了，有些鸟越来越少，所以每年挑一种印上去。"
+   ],
+   "src": [
+    [
+     "酒庄官网：I Sodi di S. Niccolò",
+     "https://www.castellare.it/en/castellare-di-castellina/i-sodi-di-s-niccolo/"
+    ],
+    [
+     "酒庄官网：来历和鸟",
+     "https://www.castellare.it/en/castellare-di-castellina/"
+    ],
+    [
+     "酒庄官网：45 个年份",
+     "https://www.castellare.it/en/news-en/12664/"
+    ],
+    [
+     "Xtrawine：标价",
+     "https://www.xtrawine.com/search?q=castellare+sodi+san+niccolo"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Xtrawine 94 欧，2022 年份，酒精度 14.0%；同页经典基安蒂 2025 年份 16.5 欧；页面显示售罄",
+    "https://www.xtrawine.com/search?q=castellare+sodi+san+niccolo"
+   ],
+   [
+    "BC 省 169.99 加元，没标年份，0.75 升",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "桑娇维塞（Sangioveto）85–90%，黑玛尔维萨 10–15%；50% 新桶，24–30 个月，装瓶后再 12 个月；海拔 430 米；樱桃、香料；酒庄建议配咸肉、肉菜、味重的奶酪，点了托斯卡纳佩科里诺和帕尔马",
+    "https://www.castellare.it/en/castellare-di-castellina/i-sodi-di-s-niccolo/"
+   ],
+   [
+    "1970 年代 Paolo Panerai 把四座庄园合并；葡萄园 33 公顷，平均 370 米；泥灰岩、galestro、少量黏土；酒标每年换鸟，因毒物和除草剂变少的鸟",
+    "https://www.castellare.it/en/castellare-di-castellina/"
+   ],
+   [
+    "1977 年创立，酒庄说是意大利第四款超级托斯卡纳；桑娇维塞 85%、黑玛尔维萨 15%",
+    "https://www.castellare.it/en/news-en/12664/"
+   ],
+   [
+    "中文名没有网页可核，照名单里国内的叫法写（没查到出处）",
+    ""
+   ]
+  ],
+  "补": "2026-12-25"
+ },
+ {
+  "id": "w-isole-olena-cepparello",
+  "seq": null,
+  "zh": "奥莱娜岛 赛普莱诺",
+  "short": "赛普莱诺",
+  "aka": [
+   "伊索莱奥莱娜",
+   "伊索莱奥莲娜",
+   "切帕雷洛"
+  ],
+  "name": "Isole e Olena Cepparello",
+  "maker": "Isole e Olena",
+  "mz": "奥莱娜岛酒庄",
+  "reg": "it-toscana-igt",
+  "cls": "IGT",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "桑娇维塞"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "酒庄说的",
+  "abv": "15",
+  "lev": [
+   4.5,
+   4,
+   4,
+   5
+  ],
+  "kw": [
+   "熟红果",
+   "樱桃",
+   "甜香料",
+   "草药"
+  ],
+  "depth": 3.5,
+  "shape": "bordeaux",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2006,
+  "y1": 2022,
+  "type": "supertuscan-top",
+  "now": {
+   "p": 108,
+   "c": "EUR",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "Bernabei（意大利网店）",
+   "u": "https://www.bernabei.it/cepparello-isole-e-olena"
+  },
+  "ps": [
+   {
+    "p": 169.99,
+    "c": "CAD",
+    "v": 2019,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "1980 年就敢单用桑娇维塞酿的酒，熟红果带草药香，酒劲大，108 欧。",
+   "what": [
+    "奥莱娜岛不是海岛，是经典基安蒂里两个小村：伊索莱和奥莱娜，隔着一公里左右，后来并成了一个庄子。",
+    "赛普莱诺只用桑娇维塞。酒庄说，早年大家都觉得这葡萄单独酿不成酒，他们偏要试。"
+   ],
+   "money": [
+    "Bernabei 上 2022 年份 108 欧，能直接买。蒙特维蒂内那瓶 Pergole Torte 也是纯桑娇维塞，要 280 欧。加拿大 BC 省的 2019 年份标 169.99 加元，没含税。"
+   ],
+   "now": [
+    "2022 年份有 15 度，年轻时酒劲顶在前头，2028 年再开比较好。最合适的是 2036 到 2046 年，往后能撑到 2053 年。等不及，就先醒两个小时。"
+   ],
+   "get": "每年 4 月 1 日放出新年份。Bernabei 上标 320 欧的那瓶是大瓶装。",
+   "nose": "熟红果和樱桃，后面有甜香料，还有一点草药似的凉气。",
+   "mouth": "满口果味，酸撑得住，咽下去喉咙发热。",
+   "end": "香料味留得长。",
+   "cmp": "论厚薄，跟奔富 Bin 389 一样，涩多半格，酸和酒劲都多一格。389 是桑葚配椰子，它是熟红果配草药香。",
+   "land": [
+    "庄子在经典基安蒂产区里，这瓶写的却是托斯卡纳 IGT，管得松的那一级，到今天也没改挂经典基安蒂。酒在小橡木桶里养 18 个月，三分之一是新桶。"
+   ],
+   "food": [
+    [
+     "手抓羊肉",
+     "羊肉有膻有油，这么大的酒劲压得住。"
+    ],
+    [
+     "红烧牛尾",
+     "胶多味浓，涩味不会显得突兀。"
+    ],
+    [
+     "烤牛排",
+     "撒点黑胡椒，跟酒里的香料味接上。"
+    ],
+    [
+     "麻辣火锅（别配）",
+     "15 度的酒碰上辣，嘴里更烧。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-montevertine-pergole-torte",
+     "也是纯桑娇维塞，瘦一格，两百八十欧"
+    ],
+    [
+     "w-fontodi-flaccianello",
+     "一样厚一样涩，酒劲小一格，128 欧"
+    ],
+    [
+     "w-ricasoli-brolio",
+     "先认识桑娇维塞，从十六欧半这瓶起"
+    ]
+   ],
+   "label": [
+    [
+     "Cepparello",
+     "酒名"
+    ],
+    [
+     "Isole e Olena",
+     "两个小村的名字，中间的 e 是“和”"
+    ],
+    [
+     "Toscana IGT",
+     "托斯卡纳地区餐酒，用什么葡萄酒庄自己定"
+    ],
+    [
+     "Sangiovese",
+     "桑娇维塞"
+    ]
+   ],
+   "story": [
+    "1950 年代，这两个村子住着 130 来人，还在给地主种地、分收成。1956 年，律师弗朗切斯科·德马尔基把它们买下来，并成一处。1964 年，新法律废了分收成的老规矩。",
+    "1976 年，儿子保罗接手，在园里给长得好的桑娇维塞一株株做记号，留着育苗。2022 年，德马尔基家把庄子交给了克里斯托弗·德斯库尔一家。"
+   ],
+   "src": [
+    [
+     "酒庄官网：来历",
+     "https://www.isoleeolena.it/origini/"
+    ],
+    [
+     "酒庄官网：Cepparello",
+     "https://www.isoleeolena.it/vini/cepparello/"
+    ],
+    [
+     "酒庄官网",
+     "https://www.isoleeolena.it/"
+    ],
+    [
+     "Bernabei：2022 年份",
+     "https://www.bernabei.it/cepparello-isole-e-olena"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Bernabei 108 欧，2022 年份，75 厘升，有货；1.5 升装 320 欧",
+    "https://www.bernabei.it/catalogsearch/result/?q=cepparello"
+   ],
+   [
+    "单品页：2022 年份 108 欧，酒精度 15%；小橡木桶 18 个月，三分之一新桶；熟红果、香料、香脂草本",
+    "https://www.bernabei.it/cepparello-isole-e-olena"
+   ],
+   [
+    "BC 省 169.99 加元，2019 年份，0.75 升",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "1956 年 Francesco De Marchi（律师）买下两村合成一庄；1964 年废分成制；1976 年 Paolo 接手选种；1980 年开始酿；每年 4 月 1 日上市；2022 年交给 Christopher Descours 家",
+    "https://www.isoleeolena.it/origini/"
+   ],
+   [
+    "纯桑娇维塞，首个年份 1980，仍是 IGT；当年认为不能只用桑娇维塞酿酒",
+    "https://www.isoleeolena.it/vini/cepparello/"
+   ],
+   [
+    "1950 年代两村相距约一公里，约 130 人，还在分成制",
+    "https://www.isoleeolena.it/"
+   ],
+   [
+    "中文名没有网页可核，照名单里国内的叫法写（没查到出处）",
+    ""
+   ],
+   [
+    "樱桃味按桑娇维塞同类写的",
+    ""
+   ],
+   [
+    "Le Pergole Torte 2023 年份 280 欧，桑娇维塞 100%",
+    "https://www.bernabei.it/le-pergole-torte-2021-montevertine"
+   ]
+  ]
+ },
+ {
+  "id": "w-selvapiana-rufina",
+  "seq": null,
+  "zh": "塞尔瓦皮亚纳 鲁菲娜基安蒂",
+  "short": "塞尔瓦皮亚纳",
+  "aka": [
+   "赛瓦皮亚纳",
+   "塞尔瓦皮亚纳 鲁菲娜"
+  ],
+  "name": "Selvapiana Chianti Rufina",
+  "maker": "Fattoria Selvapiana",
+  "mz": "塞尔瓦皮亚纳庄园",
+  "reg": "it-toscana-chianti-rufina",
+  "cls": "DOCG",
+  "rk": [
+   [
+    "docg",
+    1
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "桑娇维塞"
+  ],
+  "abv": "13",
+  "lev": [
+   2.5,
+   3,
+   4,
+   2.5
+  ],
+  "kw": [
+   "熟红果",
+   "红色浆果",
+   "咸鲜"
+  ],
+  "depth": 2.5,
+  "shape": "bordeaux",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2016,
+  "y1": 2024,
+  "type": "chianti-cl",
+  "now": {
+   "p": 20.99,
+   "c": "USD",
+   "d": "2026-12-25",
+   "s": "ABC Fine Wine & Spirits（美国佛州连锁）",
+   "u": "https://abcfws.com/selvapiana-chianti-rufina-docg/691155",
+   "tx": 0
+  },
+  "serve": {
+   "c": "14–16"
+  },
+  "text": {
+   "one": "佛罗伦萨东边山脚下的基安蒂，13 度，酸高，带点咸鲜味，下饭。",
+   "what": [
+    "鲁菲娜是基安蒂里的一小块，跟大厂鲁芬诺（Ruffino）不是一回事。塞尔瓦皮亚纳的地横跨鲁菲娜、蓬塔谢韦、佩拉戈三个镇。",
+    "葡萄是桑娇维塞，基安蒂的当家品种，红果子味和那股酸都从它来。"
+   ],
+   "money": [
+    "美国佛州的连锁 ABC 标 20.99 美元，没写年份，税另算。酒庄另有单块园子的珍藏，标上写着 Vigneto Bucerchiale，是另一个价，别拿混。"
+   ],
+   "now": [
+    "这种轻的不用等，2024 年份现在开就顺口，稍微冰一下更好喝。2028 到 2031 年味道更开。2033 年还没喝，就别再留了。"
+   ],
+   "get": "美国的连锁酒铺有，瓶上有 Rufina 这个词才对。",
+   "nose": "熟透的红果子和浆果味，一倒出来就闻得到。",
+   "mouth": "不重，酸得口水直冒，带点咸鲜。",
+   "end": "果味退了还剩一点咸，想再夹口菜。",
+   "cmp": "路易亚都的勃艮第黑皮诺也是红果子味。它比那瓶重半格，涩多一格，酸多半格，酒劲一样。",
+   "land": [
+    "葡萄园挨着亚平宁山脚，夜里凉，葡萄熟得慢，酸就高。庄子一共 250 公顷，树林占了 140 公顷，葡萄 58 公顷，还有九千来棵橄榄树。"
+   ],
+   "food": [
+    [
+     "番茄炒蛋",
+     "家常菜配轻酒，酸跟酸对上了。"
+    ],
+    [
+     "萝卜炖排骨",
+     "汤水清，酒也轻，重酒就过了。"
+    ],
+    [
+     "意式肉肠拼盘",
+     "咸肉片配它的酸，一片接一片。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-nipozzano-riserva",
+     "也在鲁菲娜，重一格，丁香咖啡味，十二欧半"
+    ],
+    [
+     "w-castiglioni-chianti",
+     "普通基安蒂，没这么酸，十二欧"
+    ],
+    [
+     "w-jadot-bourgogne",
+     "喜欢轻的，再试黑皮诺，涩更少"
+    ]
+   ],
+   "label": [
+    [
+     "Rufina",
+     "鲁菲娜，基安蒂里的小产区"
+    ],
+    [
+     "Selvapiana",
+     "酒庄名，也是这地方的地名"
+    ],
+    [
+     "Vigneto Bucerchiale",
+     "单块园子的珍藏，是另一款"
+    ],
+    [
+     "DOCG",
+     "意大利管得严的一档产区"
+    ]
+   ],
+   "story": [
+    "中世纪，这里是佛罗伦萨守东北边界的瞭望塔，后来扩成了别墅。1827 年，银行家米凯莱·真蒂尼买下它，现在的主人弗朗切斯科是第五代。",
+    "弗朗切斯科收养了老管家马塞蒂的两个孩子，费德里科和西尔维娅，1997 年起庄子由他们管。别墅底下的老酒窖里，从 1948 年起的珍藏一年不落。"
+   ],
+   "src": [
+    [
+     "酒庄官网：来历",
+     "https://www.selvapiana.it/fattoria-selvapiana-history-tradition-passion/"
+    ],
+    [
+     "ABC：美国标价",
+     "https://abcfws.com/selvapiana-chianti-rufina-docg/691155"
+    ],
+    [
+     "酒庄官网：这款酒",
+     "https://www.selvapiana.it/portfolio/selvapiana-chianti-rufina-en/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "官网只写桑娇维塞一种葡萄",
+    "https://www.selvapiana.it/portfolio/selvapiana-chianti-rufina-en/"
+   ],
+   [
+    "2024 这个年份是估的；红果、咸鲜味按同类写的",
+    ""
+   ],
+   [
+    "ABC 20.99 美元，750 毫升，13 度，没标年份，不含税",
+    "https://abcfws.com/selvapiana-chianti-rufina-docg/691155"
+   ],
+   [
+    "中世纪瞭望塔，后扩为别墅；1827 年 Michele Giuntini 买下；Francesco 第五代；养子女 Federico、Silvia（原管理人 Franco Masseti 的孩子）1997 年起经营；老酒窖存 1948 年以来的 Riserva",
+    "https://www.selvapiana.it/fattoria-selvapiana-history-tradition-passion/"
+   ],
+   [
+    "250 公顷：葡萄 58、橄榄 36、森林 140；约 9000 棵橄榄；横跨 Rufina、Pontassieve、Pelago",
+    "https://www.selvapiana.it/fattoria-selvapiana-history-tradition-passion/"
+   ],
+   [
+    "中文名没有网页可核，照名单里国内的叫法写（没查到出处）",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-volpaia-cc",
+  "seq": null,
+  "zh": "沃尔帕亚 经典基安蒂",
+  "short": "沃尔帕亚",
+  "aka": [
+   "沃帕亚",
+   "沃尔帕亚城堡"
+  ],
+  "name": "Castello di Volpaia Chianti Classico",
+  "maker": "Castello di Volpaia",
+  "mz": "沃尔帕亚城堡",
+  "reg": "it-toscana-cc-radda",
+  "cls": "DOCG",
+  "rk": [
+   [
+    "docg",
+    1
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "桑娇维塞",
+   "梅洛"
+  ],
+  "abv": "13–14",
+  "lev": [
+   3,
+   3,
+   4,
+   3
+  ],
+  "kw": [
+   "红色浆果",
+   "樱桃",
+   "香料"
+  ],
+  "depth": 3,
+  "shape": "bordeaux",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2016,
+  "y1": 2024,
+  "type": "chianti-cl",
+  "text": {
+   "one": "拉达山上一座老村子酿的经典基安蒂，酒窖就藏在城墙里。",
+   "what": [
+    "沃尔帕亚是村名，海拔 600 米上下，2001 年数人口，村里只有 44 个人。酒庄就开在村里。",
+    "葡萄以桑娇维塞为主，兑了一点梅洛，那是法国来的品种，添一点圆润。"
+   ],
+   "money": [
+    "酒庄自己的网店里，2024 年份标 18.10 欧，瓶子有大有小，下单前看清选的是哪一种。珍藏 2022 年份标 32 欧，是另一款。"
+   ],
+   "now": [
+    "眼下喝 2024 年份，酸还挺明显，上桌前半个小时开瓶。2028 到 2031 年会圆一些，2033 年是个限，过了果味就薄了。"
+   ],
+   "get": "酒庄开着网店，搜 Volpaia 就能找到。",
+   "nose": "红色浆果和樱桃，带点香料。",
+   "mouth": "中等厚，果味圆圆的，酸得清楚，但不尖。",
+   "end": "末了还是果子味，清清楚楚。",
+   "cmp": "涩、厚薄都跟红魔鬼赤霞珠一样，酸多一格，酒劲多半格。红魔鬼有香草咖啡味，它是红浆果和樱桃。",
+   "land": [
+    "45 公顷葡萄园都在 400 米以上，土以砂岩为主，石头多。拉达地势高，天凉，酒一向偏瘦偏酸，掺一点梅洛，喝着就没那么尖。"
+   ],
+   "food": [
+    [
+     "糖醋排骨",
+     "酸甜都有，果味圆的酒才不打架。"
+    ],
+    [
+     "番茄牛肉丸",
+     "番茄的酸有它的酸接着，不会发腻。"
+    ],
+    [
+     "烤鸡腿",
+     "皮焦肉嫩，中等厚的酒刚刚好。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-castello-di-ama",
+     "隔壁加约莱的，厚薄酸涩都差不多"
+    ],
+    [
+     "w-montevertine-pergole-torte",
+     "也在拉达，更酸更涩，两百八十欧"
+    ],
+    [
+     "w-rocca-delle-macie-chianti-classico",
+     "酸少半格，也兑了梅洛，十三欧"
+    ]
+   ],
+   "label": [
+    [
+     "Castello di Volpaia",
+     "沃尔帕亚城堡，说的是整座带城墙的村子"
+    ],
+    [
+     "Radda in Chianti",
+     "拉达村，酒庄地址写在这儿"
+    ],
+    [
+     "Chianti Classico",
+     "经典基安蒂，跟普通基安蒂是两个产区"
+    ],
+    [
+     "黑公鸡标",
+     "经典基安蒂的标志"
+    ]
+   ],
+   "story": [
+    "最早提到这村子的文书是 1172 年的。1250 年，它是基安蒂联盟头一批成员，佛罗伦萨跟锡耶纳打仗，这里驻过兵。村名还成了一家人的姓，佛罗伦萨的德拉·沃尔帕亚家出过不少手艺人。",
+    "现在的主人是马斯凯罗尼·斯蒂安蒂家，2000 年 9 月开始办转有机的手续。"
+   ],
+   "src": [
+    [
+     "酒庄官网",
+     "https://www.volpaia.com/en/"
+    ],
+    [
+     "酒庄官网：村子",
+     "https://volpaia.com/en/scopri-volpaia/"
+    ],
+    [
+     "酒庄官网：几款酒",
+     "https://volpaia.com/en/i-nostri-vini/"
+    ],
+    [
+     "维基百科：沃尔帕亚",
+     "https://en.wikipedia.org/wiki/Volpaia"
+    ],
+    [
+     "酒庄网店：2024 年份",
+     "https://volpaia.com/en/product/volpaia-2024-chianti-classico-docg/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "酒庄网店 2024 年份 18.10 欧，规格有 0.375、0.75、1.5、3 升，没写这个价是哪一种的，所以没放进价格栏",
+    "https://volpaia.com/en/product/volpaia-2024-chianti-classico-docg/"
+   ],
+   [
+    "珍藏 Castello di Volpaia 2022 年份 32 欧，也有好几种瓶子，没写是哪一种的价",
+    "https://volpaia.com/en/shop/"
+   ],
+   [
+    "普通款写 Sangiovese Merlot；砂岩土，石头多",
+    "https://volpaia.com/en/i-nostri-vini/"
+   ],
+   [
+    "红色浆果和香料",
+    "https://volpaia.com/en/famiglia/volpaia-chianti-classico-red/"
+   ],
+   [
+    "1172 年最早记载；della Volpaia 家做艺术和手工艺；Mascheroni Stianti 家；约 45 公顷，400 米以上；酒窖在城墙内",
+    "https://www.volpaia.com/en/"
+   ],
+   [
+    "村子约 600 米；酒窖藏在城墙里；2000 年 9 月开始办转有机",
+    "https://volpaia.com/en/scopri-volpaia/"
+   ],
+   [
+    "1250 年基安蒂联盟创始成员，前线驻防；2001 年普查 44 人",
+    "https://en.wikipedia.org/wiki/Volpaia"
+   ],
+   [
+    "中文名没有网页可核，照名单里国内的叫法写（没查到出处）",
+    ""
+   ],
+   [
+    "酒精度是估的；樱桃味和口感按拉达的桑娇维塞同类写的",
+    ""
+   ]
+  ]
+ }
+]

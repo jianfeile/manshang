@@ -1,0 +1,1649 @@
+[
+ {
+  "id": "w-joseph-phelps-insignia",
+  "seq": null,
+  "zh": "约瑟夫·菲尔普斯 徽章",
+  "short": "菲尔普斯徽章",
+  "aka": [
+   "徽章",
+   "Insignia"
+  ],
+  "name": "Joseph Phelps Insignia",
+  "maker": "Joseph Phelps Vineyards",
+  "mz": "约瑟夫·菲尔普斯酒庄",
+  "reg": "us-napa",
+  "cls": "",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "赤霞珠",
+   "小维多",
+   "马尔贝克",
+   "品丽珠"
+  ],
+  "pct": [
+   92,
+   4,
+   2,
+   2
+  ],
+  "pctv": "2022 年份",
+  "abv": "14.5",
+  "lev": [
+   4.5,
+   4,
+   3.5,
+   4
+  ],
+  "kw": [
+   "黑加仑",
+   "黑樱桃",
+   "苦巧克力",
+   "雪松",
+   "咖啡"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "nap",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2010,
+  "y1": 2023,
+  "type": "napa-top",
+  "now": {
+   "p": 359.99,
+   "c": "USD",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "ABC Fine Wine & Spirits（美国佛州连锁）",
+   "tx": 0,
+   "u": "https://abcfws.com/joseph-phelps-insignia-2022/772455"
+  },
+  "ps": [
+   {
+    "p": 183.33,
+    "c": "GBP",
+    "v": 2022,
+    "d": "2026-12-25",
+    "s": "Farr Vintners（伦敦酒商）",
+    "tx": 0,
+    "k": "英国保税价",
+    "u": "https://www.farrvintners.com/wine.php?wine=113836"
+   },
+   {
+    "p": 183.33,
+    "c": "GBP",
+    "v": 2023,
+    "d": "2026-12-25",
+    "s": "Farr Vintners（伦敦酒商）",
+    "tx": 0,
+    "k": "英国保税价",
+    "u": "https://www.farrvintners.com/winelist.php?region=35"
+   }
+  ],
+  "text": {
+   "one": "赤霞珠打底，掺三种波尔多葡萄，菲尔普斯酒庄拿来撑门面的一瓶。",
+   "what": [
+    "酒标上找不到葡萄名，只写 Insignia，“徽章”是照字面翻的。2022 年份赤霞珠占 92%，剩下的是小维多、马尔贝克和品丽珠。没有梅洛，跟不少人印象里的波尔多配方不一样。"
+   ],
+   "money": [
+    "同是 2022 年份，美国 ABC 标 359.99 美元，伦敦酒商的保税仓 6 瓶 1100 镑，合 183 镑一瓶。伦敦那头得整箱拿，提出来还要补税。2021、2023 两年在伦敦也是这个数。"
+   ],
+   "now": [
+    "2022 年份还嫩，涩味绷着，得到 2029 年才算能喝，2035 年往后才舒展。伦敦酒商引的酒评倒说年轻时喝也行。非要现在开，就早早倒进醒酒器，配着肉喝。"
+   ],
+   "get": "美国连锁酒铺能买单瓶，伦敦按 6 瓶一箱卖。",
+   "nose": "黑加仑、黑樱桃先出来，再是苦巧克力、雪松，还有一把咖啡豆。",
+   "mouth": "满口，涩味扎实，摸着倒是滑的。酸也足，这么厚的果味喝着不闷。",
+   "end": "收尾带点咸鲜，像舔过酱汁，甜味不多。",
+   "cmp": "熟悉奔富 389 的话，这瓶一样厚，少了椰子那股甜木头味，换成雪松和咖啡，涩也更紧一点。",
+   "land": [
+    "标上只写纳帕谷，没落到哪个村。谷两边都是山，南头通着海湾，早晚有风和雾进来，白天再热，葡萄也有歇口气的时候。"
+   ],
+   "food": [
+    [
+     "干煸牛肉丝",
+     "煸干了的焦香，跟咖啡、苦巧克力是一路。"
+    ],
+    [
+     "酱大骨",
+     "啃得满手油，涩味正好刮一刮。"
+    ],
+    [
+     "羊肉串",
+     "孜然和炭火气冲，酒够厚，不会没味。"
+    ],
+    [
+     "清蒸鲈鱼（别配）",
+     "鱼嫩味淡，涩味一上来，鱼就没味了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-mondavi-napa-cabernet",
+     "也是纳帕的混酿，美国卖几十美元"
+    ],
+    [
+     "w-opus-one",
+     "一样是波尔多葡萄混的，更滑，也更贵"
+    ],
+    [
+     "w-montes-alpha-cabernet",
+     "智利的，先拿它试试受不受得了这种厚"
+    ]
+   ],
+   "label": [
+    [
+     "Insignia",
+     "徽章，酒的名字，不是地名也不是葡萄名"
+    ],
+    [
+     "Joseph Phelps",
+     "酒庄创始人的名字"
+    ],
+    [
+     "Napa Valley",
+     "葡萄产在纳帕谷"
+    ],
+    [
+     "2022",
+     "采收那年，各年的配方会变"
+    ]
+   ],
+   "story": [
+    "酒庄是乔·菲尔普斯办的，官网说做酒做了 50 年。讲到这款酒，页面上只有一句话，大意是每个年份挑出来的尖子。所以每年掺什么、掺多少，得看当年那瓶。"
+   ],
+   "src": [
+    [
+     "ABC（美国连锁酒铺）：2022 年份",
+     "https://abcfws.com/joseph-phelps-insignia-2022/772455"
+    ],
+    [
+     "Farr Vintners（伦敦酒商）：2022 年份",
+     "https://www.farrvintners.com/wine.php?wine=113836"
+    ],
+    [
+     "酒庄官网",
+     "https://www.josephphelps.com/"
+    ],
+    [
+     "酒庄官网（徽章）",
+     "https://www.josephphelps.com/insignia/"
+    ],
+    [
+     "维基百科：奥克维尔（纳帕谷的山和雾）",
+     "https://en.wikipedia.org/wiki/Oakville_AVA"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2022 年份 750 毫升 359.99 美元，酒精度 14.5；涩味扎实、酸亮、丝滑、收尾咸鲜。年份是从网址看出来的，美国标价一般不含销售税",
+    "https://abcfws.com/joseph-phelps-insignia-2022/772455"
+   ],
+   [
+    "2022 年份 6 瓶 1100 镑保税，折 183.33 镑；赤霞珠 92%、小维多 4%、马尔贝克 2%、品丽珠 2%（同页另一位酒评人写赤霞珠 93%）；黑加仑、苦巧克力、黑樱桃、雪松、咖啡豆；年轻时能喝，也能放",
+    "https://www.farrvintners.com/wine.php?wine=113836"
+   ],
+   [
+    "2021、2022、2023 三个年份都是 6 瓶 1100 镑保税；最老见到 2010 年份",
+    "https://www.farrvintners.com/winelist.php?region=35"
+   ],
+   [
+    "创始人 Joe Phelps；“50-year winemaking legacy”",
+    "https://www.josephphelps.com/"
+   ],
+   [
+    "官网对徽章的一句话 The finest from each vintage",
+    "https://www.josephphelps.com/insignia/"
+   ],
+   [
+    "纳帕谷夹在瓦卡山和玛雅卡玛斯山之间，圣巴勃罗湾的风和雾影响早晚",
+    "https://en.wikipedia.org/wiki/Oakville_AVA"
+   ],
+   [
+    "名单写有梅洛，2022 年份的配方里没有",
+    "https://www.farrvintners.com/wine.php?wine=113836"
+   ]
+  ]
+ },
+ {
+  "id": "w-duckhorn-napa-merlot",
+  "seq": null,
+  "zh": "杜克霍恩 纳帕谷 梅洛",
+  "short": "杜克霍恩梅洛",
+  "aka": [
+   "鸭子红酒",
+   "鸭牌梅洛"
+  ],
+  "name": "Duckhorn Vineyards Napa Valley Merlot",
+  "maker": "Duckhorn Vineyards",
+  "mz": "杜克霍恩酒庄",
+  "reg": "us-napa",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "梅洛"
+  ],
+  "abv": "14.5",
+  "lev": [
+   4,
+   3,
+   3,
+   4
+  ],
+  "kw": [
+   "樱桃",
+   "红醋栗",
+   "甘草",
+   "桂皮"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "nap",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2014,
+  "y1": 2022,
+  "type": "napa",
+  "now": {
+   "p": 44.99,
+   "c": "USD",
+   "d": "2026-12-25",
+   "s": "ABC Fine Wine & Spirits（美国佛州连锁）",
+   "tx": 0,
+   "k": "促销价",
+   "u": "https://abcfws.com/duckhorn-napa-merlot/289205"
+  },
+  "ps": [
+   {
+    "p": 49.99,
+    "c": "USD",
+    "d": "2026-12-25",
+    "s": "ABC Fine Wine & Spirits（美国佛州连锁）",
+    "tx": 0,
+    "k": "原价",
+    "u": "https://abcfws.com/duckhorn-napa-merlot/289205"
+   },
+   {
+    "p": 83.99,
+    "c": "CAD",
+    "v": 2017,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "tx": 0,
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   }
+  ],
+  "text": {
+   "one": "标上有只鸭子的纳帕梅洛，果子熟，涩味软，京东上就能搜到。",
+   "what": [
+    "纳帕谷名气多半在赤霞珠上，这家从头一年起就拿梅洛跟它平起平坐。梅洛是另一种葡萄，皮薄些，酿出来软，没那么涩。鸭子来自一张 19 世纪的法国石版画，国内店家干脆叫它“鸭子红酒”。"
+   ],
+   "money": [
+    "美国 ABC 原价 49.99 美元，正促销 44.99，都没含税。加拿大 BC 省要 83.99 加元，那是 2017 年份。",
+    "同一家还有个便宜牌子叫诱饵（Decoy），BC 省 39.99 加元，是另一款酒，别拿它的价来比。"
+   ],
+   "now": [
+    "2022 年份刚到能喝的时候，樱桃味正鲜，倒出来透半个多小时。放到 2030 年会更松。它的好处在果味，放过头就可惜了。"
+   ],
+   "get": "京东上有店卖 2022 年份，标题写着“杜克霍恩 梅洛”，下单前看清别点成诱饵。",
+   "nose": "熟樱桃、红醋栗，带一点桂皮和甘草，像炖水果时撒了香料。",
+   "mouth": "圆，肉乎乎的，涩味细，压在果子后面。14.5 度，酒劲落在后头。",
+   "end": "甘草的甜和桂皮的暖慢慢退，嘴里不发干。",
+   "cmp": "木桐嘉棣也有梅洛那股软劲，可它薄。这瓶果子熟得多，身子厚一截，酒劲也大，涩倒只多一点点。",
+   "land": [
+    "标上写 Napa Valley，葡萄就是纳帕谷里收的，没指明哪块地。同一家的三棕榈园梅洛才认准一块地：卡利斯托加附近，73 英亩，1976 年起就从那儿买葡萄。"
+   ],
+   "food": [
+    [
+     "红烧排骨",
+     "酱汁带甜，熟樱桃味接得顺，涩味不添乱。"
+    ],
+    [
+     "叉烧",
+     "蜜汁和桂皮味凑到一起，像多刷了一层料。"
+    ],
+    [
+     "番茄牛腩",
+     "番茄的酸有它的果味兜着，牛肉也不腻。"
+    ],
+    [
+     "火鸡、烤鸡",
+     "肉不肥，用不着太涩的酒，它软得正合适。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-mouton-cadet",
+     "波尔多的，也有梅洛，轻得多，也便宜"
+    ],
+    [
+     "w-mondavi-napa-cabernet",
+     "同在纳帕，换成赤霞珠，涩重一点"
+    ],
+    [
+     "w-silver-oak-napa",
+     "纳帕赤霞珠，想要涩一点的往这边走"
+    ]
+   ],
+   "label": [
+    [
+     "Duckhorn Vineyards",
+     "酒庄名，duck 正好是鸭子，horn 是角"
+    ],
+    [
+     "Merlot",
+     "梅洛，葡萄名，国内也写美乐"
+    ],
+    [
+     "Napa Valley",
+     "葡萄收自纳帕谷"
+    ],
+    [
+     "Decoy",
+     "诱饵，打猎用的假鸭子，同一家更便宜的牌子"
+    ]
+   ],
+   "story": [
+    "丹尼尔和玛格丽特·杜克霍恩 1976 年开的酒庄，当时叫圣海伦娜酒公司。1978 年头一回酿，赤霞珠和梅洛各 800 箱，葡萄都是买来的，1980 年才上市。",
+    "2021 年 3 月公司在纽约上市，2024 年 12 月又让一家基金以 19.5 亿美元上下买走。鸭子它看得很紧，2014 年还告过一款叫 Duck Commander（鸭子司令）的酒。"
+   ],
+   "myth": [
+    [
+     "拿过年度酒的就是这瓶。",
+     "《葡萄酒观察家》2017 年选的是同一家的三棕榈园梅洛，标上写 Three Palms，美国卖 119.99 美元。"
+    ]
+   ],
+   "src": [
+    [
+     "ABC（美国连锁酒铺）",
+     "https://abcfws.com/duckhorn-napa-merlot/289205"
+    ],
+    [
+     "维基百科：杜克霍恩",
+     "https://en.wikipedia.org/wiki/Duckhorn_Vineyards"
+    ],
+    [
+     "京东商品页",
+     "https://www.jd.com/tupian/12259440cf5276d4e5467.html?sort_type=sort_good_desc&extAttrValue=expand_name,@211030::19133&electedExtAttrSet=19133,"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ],
+   "serve": {
+    "air": "倒出来透半个多小时"
+   }
+  },
+  "fact": [
+   [
+    "750 毫升促销 44.99 美元，原价 49.99；酒精度 14.5；樱桃、红醋栗、甘草、桂皮，涩味细。页面没写年份",
+    "https://abcfws.com/duckhorn-napa-merlot/289205"
+   ],
+   [
+    "同店 Three Palms 梅洛 119.99 美元",
+    "https://abcfws.com/search.php?search_query=duckhorn+merlot"
+   ],
+   [
+    "BC 省 2026-09：MERLOT - DUCKHORN NAPA 2017，750 毫升 83.99 加元；Decoy 梅洛 2019 为 39.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "京东有 2022 年份 750 毫升，标题“鸭子红酒”；同页有诱饵美乐；没显示价格。网页默认年份 2022 照这个定",
+    "https://www.jd.com/tupian/12259440cf5276d4e5467.html?sort_type=sort_good_desc&extAttrValue=expand_name,@211030::19133&electedExtAttrSet=19133,"
+   ],
+   [
+    "1976 年创立，原名 St. Helena Wine Company；1978 年首酿，赤霞珠、梅洛各 800 箱，外购葡萄，1980 年上市；酒标来自 19 世纪法国石版画；三棕榈园 73 英亩、近卡利斯托加、1976 年起买；2017 年度酒是三棕榈园梅洛；2021 年 3 月上市；2024 年 12 月 Butterfly Equity 约 19.5 亿美元收购；2014 年告 Duck Commander",
+    "https://en.wikipedia.org/wiki/Duckhorn_Vineyards"
+   ],
+   [
+    "掺没掺别的葡萄、比例多少没查到，只写了梅洛",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-paul-hobbs-coombsville",
+  "seq": null,
+  "zh": "保罗霍布斯 库姆斯维尔 赤霞珠",
+  "short": "霍布斯库姆斯",
+  "aka": [
+   "保罗·霍布斯",
+   "库姆斯维尔赤霞珠"
+  ],
+  "name": "Paul Hobbs Coombsville Cabernet Sauvignon",
+  "maker": "Paul Hobbs Winery",
+  "mz": "保罗·霍布斯酒庄",
+  "reg": "us-napa-coombsville",
+  "cls": "",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "赤霞珠"
+  ],
+  "abv": "14–15",
+  "lev": [
+   4.5,
+   4,
+   3.5,
+   4
+  ],
+  "kw": [
+   "黑莓",
+   "蓝莓",
+   "茴香",
+   "铁锈",
+   "苹果木"
+  ],
+  "depth": 5,
+  "shape": "bordeaux",
+  "look": "nap",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2015,
+  "y1": 2023,
+  "type": "napa-top",
+  "win": [
+   4,
+   17
+  ],
+  "winb": "《葡萄酒观察家》",
+  "now": {
+   "p": 120,
+   "c": "USD",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "《葡萄酒观察家》（美国酒刊）写的定价",
+   "tx": 0,
+   "k": "报道里的价",
+   "u": "https://top100.winespectator.com/2026/wine/wine-no-1-napa-cabernet/"
+  },
+  "text": {
+   "one": "纳帕谷凉快角落里长的赤霞珠，颜色黑，带一股铁锅味。",
+   "what": [
+    "库姆斯维尔 2011 年才划成产区，在纳帕算新面孔。葡萄来自霍布斯自家的 Nathan Coombs 园，60 多英亩，最早种下的那片，藤有 21 岁。2023 年份做了 8730 箱，十万瓶出头。"
+   ],
+   "money": [
+    "美国酒刊写的定价是 120 美元，在纳帕名庄里不算高。它让这本刊物选成 2026 年的年度酒，眼下照不照这个价卖得到，两说。",
+    "别跟同一家标着 Nathan Coombs Estate 的弄混，那款在伦敦保税仓 6 瓶 1950 镑。"
+   ],
+   "now": [
+    "酒刊给 2023 年份的喝法是 2027 到 2040 年。它说现在开也行，汁水多，可要在瓶里待上十年左右才全打开。买了先搁着，2030 年往后再动。"
+   ],
+   "get": "酒庄官网有 2023 年份的单品页，要买从那儿下手。",
+   "nose": "黑莓、蓝莓打成的果泥，夹着茴香，还有铁锅和墨水的味道。",
+   "mouth": "汁水足，果味密，涩味抓得住舌头，酸把它提着，不觉得甜腻。",
+   "end": "铁味和一点苹果木的烟气留得久。",
+   "cmp": "红魔鬼赤霞珠是一口就懂的那种，这瓶颜色黑得多，厚、涩都重一大截，青椒味没有，多出来的是铁和墨水味。",
+   "land": [
+    "库姆斯维尔窝在一个老火山口里，土是瓦卡山淌下来的凝灰岩和熔岩碎末。这边比谷里别处凉，2023 年又是个凉年，葡萄熟得晚，酸就留住了。"
+   ],
+   "food": [
+    [
+     "烟熏排骨",
+     "果木熏出来的味，跟酒里的苹果木对得上。"
+    ],
+    [
+     "爆炒猪肝",
+     "猪肝有铁味，它也有，酱油蒜苗一炒，正好是一路。"
+    ],
+    [
+     "梅菜扣肉",
+     "肉肥、菜咸，酸和涩一起帮着解腻。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-stags-leap-slv",
+     "纳帕另一块火山土，也黑，也带铁味"
+    ],
+    [
+     "w-mondavi-napa-cabernet",
+     "便宜一半多，软，买来就能开"
+    ],
+    [
+     "w-montes-alpha-cabernet",
+     "智利赤霞珠，先尝个厚的，花不了多少"
+    ]
+   ],
+   "label": [
+    [
+     "Coombsville",
+     "库姆斯维尔，2011 年认定的产区，在纳帕谷里"
+    ],
+    [
+     "Cabernet Sauvignon",
+     "赤霞珠，葡萄名"
+    ],
+    [
+     "Paul Hobbs",
+     "酿酒师自己的名字，酒庄也叫这个"
+    ],
+    [
+     "Nathan Coombs Estate",
+     "自家的单一园，标上有这几个字的是另一款，更贵"
+    ]
+   ],
+   "story": [
+    "霍布斯在纽约州的苹果园里长大，十几岁尝过一口滴金，那是波尔多的甜白酒，从此惦记上了。他 1978 年前后进蒙大菲酒庄，赶上酿头几年的作品一号，1991 年才出自己的酒。",
+    "这块园子原来叫 Tourmaline，2002 到 2007 年分三批种的，梅洛不少。他 2012 年从一家基金手里买来，把一部分藤嫁接成了赤霞珠。"
+   ],
+   "src": [
+    [
+     "《葡萄酒观察家》2026 年度酒",
+     "https://top100.winespectator.com/2026/wine/wine-no-1-napa-cabernet/"
+    ],
+    [
+     "酒庄官网",
+     "https://paulhobbswinery.com/"
+    ],
+    [
+     "Farr Vintners（伦敦酒商）：加州酒单",
+     "https://www.farrvintners.com/winelist.php?region=35"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2023 年份定价 120 美元，8730 箱（按每箱 12 瓶是 104760 瓶）；适饮 2027 到 2040，要约十年才全展开",
+    "https://top100.winespectator.com/2026/wine/wine-no-1-napa-cabernet/"
+   ],
+   [
+    "黑莓、蓝莓、果泥，铸铁、茴香、苹果木、墨水；多汁",
+    "https://top100.winespectator.com/2026/wine/wine-no-1-napa-cabernet/"
+   ],
+   [
+    "Coombsville 2011 年认定，火山口盆地，瓦卡山来的流纹质凝灰岩和熔岩，凉；2023 年凉、熟得晚",
+    "https://top100.winespectator.com/2026/wine/wine-no-1-napa-cabernet/"
+   ],
+   [
+    "Nathan Coombs Estate 原名 Tourmaline，60 多英亩，2002、2004、2007 年种，2012 年买；嫁接，增赤霞珠减梅洛；含 21 年藤",
+    "https://top100.winespectator.com/2026/wine/wine-no-1-napa-cabernet/"
+   ],
+   [
+    "在纽约州苹果园长大；少年时喝到滴金；1978 年前后在蒙大菲，参与早期作品一号；1991 年自己出酒",
+    "https://top100.winespectator.com/2026/wine/wine-no-1-napa-cabernet/"
+   ],
+   [
+    "官网首页横幅是 2023 年份，单品页没显示价格",
+    "https://paulhobbswinery.com/"
+   ],
+   [
+    "Nathan Coombs Estate 2023 年份 6 瓶 1950 镑保税",
+    "https://www.farrvintners.com/winelist.php?region=35"
+   ],
+   [
+    "酒精度没查到，14–15 是估的；掺没掺别的葡萄也没查到",
+    ""
+   ],
+   [
+    "涩和酸有多重，酒刊没细说，按库姆斯维尔赤霞珠同类写的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-dominus",
+  "seq": null,
+  "zh": "多明纳斯",
+  "short": "多明纳斯",
+  "aka": [
+   "多米纳斯"
+  ],
+  "name": "Dominus Estate",
+  "maker": "Dominus Estate",
+  "mz": "多明纳斯酒庄",
+  "reg": "us-napa-yountville",
+  "cls": "",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "赤霞珠",
+   "品丽珠",
+   "小维多"
+  ],
+  "pct": [
+   87,
+   9,
+   4
+  ],
+  "pctv": "2023 年份",
+  "abv": "14–14.5",
+  "lev": [
+   4,
+   4,
+   3,
+   3.5
+  ],
+  "kw": [
+   "黑加仑",
+   "铅笔芯",
+   "紫罗兰",
+   "檀香",
+   "湿泥土"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "nap",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2002,
+  "y1": 2023,
+  "type": "napa-top",
+  "win": [
+   3,
+   22
+  ],
+  "winb": "酒评人（Farr Vintners 页上引的）",
+  "now": {
+   "p": 160,
+   "c": "GBP",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "Farr Vintners（伦敦酒商）",
+   "tx": 0,
+   "k": "英国保税价",
+   "u": "https://www.farrvintners.com/wine.php?wine=116132"
+  },
+  "ps": [
+   {
+    "p": 175,
+    "c": "GBP",
+    "v": 2021,
+    "d": "2026-12-25",
+    "s": "Farr Vintners（伦敦酒商）",
+    "tx": 0,
+    "k": "英国保税价",
+    "u": "https://www.farrvintners.com/winelist.php?region=35"
+   },
+   {
+    "p": 308.33,
+    "c": "GBP",
+    "v": 2013,
+    "d": "2026-12-25",
+    "s": "Farr Vintners（伦敦酒商）",
+    "tx": 0,
+    "k": "英国保税价",
+    "u": "https://www.farrvintners.com/winelist.php?region=35"
+   },
+   {
+    "p": 208.33,
+    "c": "GBP",
+    "v": 2010,
+    "d": "2026-12-25",
+    "s": "Farr Vintners（伦敦酒商）",
+    "tx": 0,
+    "k": "英国保税价",
+    "u": "https://www.farrvintners.com/winelist.php?region=35"
+   },
+   {
+    "p": 500,
+    "c": "CAD",
+    "v": 2019,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "tx": 0,
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   }
+  ],
+  "geo": [
+   38.405,
+   -122.374
+  ],
+  "text": {
+   "one": "波尔多酒商在纳帕种地，全靠下雨，不浇水，酒也收着，不往甜熟里走。",
+   "what": [
+    "庄主是法国人克里斯蒂安·莫意克斯。地叫 Napanook，在扬特维尔的山脚，种着 102 英亩葡萄。2023 年份赤霞珠 87%，另有品丽珠和小维多，在桶里放 20 个月，新桶只用四成。"
+   ],
+   "money": [
+    "伦敦保税仓 2023 年份 6 瓶 960 镑，合 160 镑一瓶，税没算。老的不一定更贵：2013 年份合 308 镑，2010 年份只合 208 镑。",
+    "加拿大 BC 省的 2018、2019 年份都标 500 加元。2018 年份，《葡萄酒观察家》2021 年写的定价是 269 美元。"
+   ],
+   "now": [
+    "2023 年份，有酒评说 2025 年就能开，也有说 2026 年的，放到 2045、2050 年都行。现在开了能喝，涩味还紧，等到 2031 年再开，舒服得多。"
+   ],
+   "get": "伦敦按 6 瓶一箱卖，加拿大 BC 省专卖的价目上有单瓶。",
+   "nose": "黑加仑、铅笔屑、紫罗兰，底下是檀香和下过雨的泥地味。",
+   "mouth": "中等偏厚，摸着圆。涩味极细，可一直在，像抿了口放凉的浓红茶。",
+   "end": "黑李子和一点黑巧克力，收得干净，后头有铁味。",
+   "cmp": "拿靓茨伯一比就明白庄主是哪儿来的：都有黑加仑和木头味，它涩得细些，果子熟些，酸低一点。",
+   "land": [
+    "地在玛雅卡玛斯山脚的缓坡上，石子混着黏壤土，下雨存不住。他们从一开始就不浇水，逼着根往深处找水。",
+    "1836 年扬特就在这儿种了葡萄，谷里数它早，扬特维尔这地名就是跟着他叫的。"
+   ],
+   "food": [
+    [
+     "葱爆羊肉",
+     "葱香冲，羊肉膻，它的泥土味和涩味都接得住。"
+    ],
+    [
+     "香菇焖鸡",
+     "香菇的土香跟它是一路，鸡肉也不会给盖住。"
+    ],
+    [
+     "煎小羊排",
+     "火候留点粉，肉汁把那层细涩化掉。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-lynch-bages",
+     "波尔多的，木头味重，涩也更硬"
+    ],
+    [
+     "w-opus-one",
+     "也是法国人掺和的纳帕酒，更滑更甜熟"
+    ],
+    [
+     "w-mondavi-napa-cabernet",
+     "几十美元，果味直，先认认纳帕"
+    ]
+   ],
+   "label": [
+    [
+     "Dominus",
+     "酒名，跟酒庄同名"
+    ],
+    [
+     "Napanook",
+     "葡萄园的名字；单写它的是另一款，1996 年起有"
+    ],
+    [
+     "Napa Valley",
+     "纳帕谷，酒庄在谷里的扬特维尔"
+    ],
+    [
+     "Christian Moueix",
+     "庄主的名字，莫意克斯"
+    ]
+   ],
+   "story": [
+    "莫意克斯家在波尔多做酒。1960 年代末他到加州大学戴维斯分校读书，看上了纳帕，1981 年找到这块地，跟前地主的两个女儿合伙，1983 年出了头一个年份，1995 年全归了他。",
+    "酒庄 1996 年盖好，外墙是铁笼子装石块，白天挡热，夜里保温。设计的是瑞士建筑师赫尔佐格和德梅隆，这是他们在美国的头一个项目。"
+   ],
+   "src": [
+    [
+     "Farr Vintners（伦敦酒商）：2023 年份",
+     "https://www.farrvintners.com/wine.php?wine=116132"
+    ],
+    [
+     "酒庄官网（葡萄园）",
+     "https://www.dominusestate.com/a-deep-connection-to-this-land/"
+    ],
+    [
+     "酒庄官网（两款酒）",
+     "https://www.dominusestate.com/wines-for-the-ages/"
+    ],
+    [
+     "维基百科",
+     "https://en.wikipedia.org/wiki/Dominus_Estate"
+    ],
+    [
+     "《葡萄酒观察家》：2018 年份",
+     "https://top100.winespectator.com/2021/wine/1-dominus/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2023 年份 6 瓶 960 镑保税，折 160 镑；赤霞珠 87%、品丽珠 9%、小维多 4%；四成新法国桶 20 个月；黑加仑、铅笔屑、檀香、湿泥土、紫罗兰；中等到饱满，涩极细；适饮 2025–2050 和 2026–2045 两种说法，win 用后一种",
+    "https://www.farrvintners.com/wine.php?wine=116132"
+   ],
+   [
+    "2021 年份 6 瓶 1050 镑折 175；2013 年份 6 瓶 1850 镑折 308.33；2010 年份 6 瓶 1250 镑折 208.33；最老见到 2002 年份",
+    "https://www.farrvintners.com/winelist.php?region=35"
+   ],
+   [
+    "BC 省 2026-09：2018、2019 年份 750 毫升都是 500 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "2018 年份 269 美元；从创立起不灌溉；烟草、铁味；穆埃克斯 1960 年代末在戴维斯读书；1995 年买下合伙人股份",
+    "https://top100.winespectator.com/2021/wine/1-dominus/"
+   ],
+   [
+    "园子 134 英亩，种了 102 英亩（维基写 124 和 108，照官网）；砾石黏壤土，坡 3% 到 10%",
+    "https://www.dominusestate.com/a-deep-connection-to-this-land/"
+   ],
+   [
+    "黑李子和巧克力味；玛雅卡玛斯山坡台地",
+    "https://www.dominusestate.com/wines-for-the-ages/"
+   ],
+   [
+    "1981 年发现 Napanook",
+    "https://dominusestate.com/"
+   ],
+   [
+    "1836 年 Yount 种葡萄；1982 年跟 Daniel 的两个女儿合作；1983 年头一个年份；1996 年酒庄，石笼墙，Herzog & de Meuron 在美国头一个项目；Napanook 1996 年起；坐标",
+    "https://en.wikipedia.org/wiki/Dominus_Estate"
+   ],
+   [
+    "酒精度没查到，14–14.5 是估的",
+    ""
+   ],
+   [
+    "名单说京东自营有 2023 年份，名单给的那页上没找到",
+    "https://www.jd.com/tupian/12259440cf5276d4e5467.html"
+   ]
+  ]
+ },
+ {
+  "id": "w-shafer-hillside-select",
+  "seq": null,
+  "zh": "谢弗 精选山坡 赤霞珠",
+  "short": "谢弗精选山坡",
+  "aka": [
+   "谢弗 Hillside Select",
+   "山坡精选"
+  ],
+  "name": "Shafer Hillside Select Cabernet Sauvignon",
+  "maker": "Shafer Vineyards",
+  "mz": "谢弗酒庄",
+  "reg": "us-napa-stagsleap",
+  "cls": "",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "赤霞珠"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2023 年份",
+  "abv": "15.5",
+  "lev": [
+   5,
+   4.5,
+   2.5,
+   5
+  ],
+  "kw": [
+   "黑莓",
+   "蓝莓",
+   "黑加仑",
+   "浓缩咖啡",
+   "紫罗兰"
+  ],
+  "depth": 5,
+  "shape": "bordeaux",
+  "look": "nap",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 1995,
+  "y1": 2023,
+  "type": "napa-top",
+  "now": {
+   "p": 395,
+   "c": "USD",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "酒庄官网",
+   "tx": 0,
+   "k": "眼下缺货",
+   "u": "https://www.shafervineyards.com/wines/hillside-select/"
+  },
+  "text": {
+   "one": "鹿跃区陡坡上的纯赤霞珠，15.5 度，黑、厚、猛，一口就占满嘴。",
+   "what": [
+    "纳帕名酒常掺点梅洛、品丽珠来调味，它一点不掺，赤霞珠 100%，全是自家山坡上的。2023 年份在全新的法国桶里待了 28 个月，两年多。"
+   ],
+   "money": [
+    "官网 2023 年份标 395 美元一瓶，税另算，这会儿缺货。新橡木桶本来就贵，它整批用新的，一放两年多，这笔钱算在酒价里。官网同一页还有 1.5 升、3 升的大瓶，看价时别混了。"
+   ],
+   "now": [
+    "2023 年份还没到时候，涩和酒劲都顶着，2031 年起才好入口，2039 年往后更顺。酒庄说能放 15 到 25 年，甚至更久。等不及的，找 2012、2016 年份。"
+   ],
+   "get": "平时官网自己卖，眼下 2023 年份缺货。",
+   "nose": "黑莓、蓝莓、黑加仑堆在一起，上头飘着浓缩咖啡和紫罗兰。",
+   "mouth": "浓得快能嚼。涩味密密一层，酒劲热，果子熟到发黑，酸不多。",
+   "end": "黑巧克力似的苦甜挂在舌根，热气半天才下去。",
+   "cmp": "蒙特斯欧法赤霞珠已经算厚了，这瓶再往上加一档，涩和酒劲都猛，颜色近乎墨水。酸反倒低些，吃得清淡就别开它。",
+   "land": [
+    "几块地都有名字：Sunspot、Hitching Post、Palisade、Firebreak，全在鹿跃区的火山岩陡坡上。陡坡存不住水，藤长不旺，果子就小，皮占得多，颜色和涩味都从皮里来。"
+   ],
+   "food": [
+    [
+     "红烧牛尾",
+     "胶质糊嘴，正好垫住它的涩和酒劲。"
+    ],
+    [
+     "炭烤牛小排",
+     "油花多，烤得焦，跟咖啡味凑成一对。"
+    ],
+    [
+     "东坡肉",
+     "肥肉化在嘴里，裹住舌头，涩就没那么冲。"
+    ],
+    [
+     "麻辣火锅（别配）",
+     "15.5 度碰上辣，嘴里像着了火。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-stags-leap-slv",
+     "同在鹿跃区，没这么猛，铁锈味重些"
+    ],
+    [
+     "w-penfolds-389",
+     "澳洲的，也浓，好买，不用等十年"
+    ],
+    [
+     "w-caymus-napa-cabernet",
+     "纳帕赤霞珠，也走熟果子的路子"
+    ]
+   ],
+   "label": [
+    [
+     "Hillside Select",
+     "从山坡地里挑出来的，酒名就这个意思"
+    ],
+    [
+     "Stags Leap District",
+     "鹿跃区，纳帕谷里的小产区"
+    ],
+    [
+     "Cabernet Sauvignon",
+     "赤霞珠，这瓶里只有它"
+    ],
+    [
+     "Shafer",
+     "酒庄名，谢弗"
+    ]
+   ],
+   "story": [
+    "约翰·谢弗原先在芝加哥做出版，1972 年带着家里人搬到这片山坡。1978 年出了头一瓶酒，1983 年才有精选山坡，是儿子道格从自家地的高处挑出来的。",
+    "酒窖里的埃利亚斯·费尔南德斯 1984 年就来了，一干四十年。官网上还点得到 1995、2012、2016 这些老年份的页面，家里存着旧瓶子的，可以上去对一对。"
+   ],
+   "src": [
+    [
+     "酒庄官网（这一款）",
+     "https://www.shafervineyards.com/wines/hillside-select/"
+    ],
+    [
+     "酒庄官网（来历）",
+     "https://www.shafervineyards.com/our-story/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2023 年份 750 毫升 395 美元，缺货（Currently Unavailable）；另有 1.5 升、3 升，没标价；没提税",
+    "https://www.shafervineyards.com/wines/hillside-select/"
+   ],
+   [
+    "酒精度 15.5，2023 年份",
+    "https://www.shafervineyards.com/wines/hillside-select/"
+   ],
+   [
+    "赤霞珠 100%，全是自有园；全新 60 加仑法国桶 28 个月",
+    "https://www.shafervineyards.com/wines/hillside-select/"
+   ],
+   [
+    "黑莓、蓝莓、黑加仑，浓缩咖啡、黑巧克力、紫罗兰；饱满，涩密，收尾长",
+    "https://www.shafervineyards.com/wines/hillside-select/"
+   ],
+   [
+    "酒庄说能发展 15 到 25 年以上；没说哪年起能喝，win 没写",
+    "https://www.shafervineyards.com/wines/hillside-select/"
+   ],
+   [
+    "鹿跃区陡峭火山岩山坡，Sunspot、Hitching Post、Palisade、Firebreak 四块",
+    "https://www.shafervineyards.com/wines/hillside-select/"
+   ],
+   [
+    "1983 年首酿；页面可选年份 2023、2022、2021、2018、2016、2012、1995",
+    "https://www.shafervineyards.com/wines/hillside-select/"
+   ],
+   [
+    "酸偏低是按 15.5 度的纳帕赤霞珠同类写的",
+    ""
+   ],
+   [
+    "约翰·谢弗原在芝加哥做出版，1972 年搬来；1978 年头一瓶酒；精选山坡 1983 年，道格从庄园高处挑的；Elias Fernández 1984 年加入",
+    "https://www.shafervineyards.com/our-story/"
+   ],
+   [
+    "陡坡、果子小、颜色深这层道理是按同类写的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-far-niente-cabernet",
+  "seq": null,
+  "zh": "法尼恩特 奥克维尔 赤霞珠",
+  "short": "法尼恩特",
+  "aka": [
+   "Far Niente 赤霞珠"
+  ],
+  "name": "Far Niente Oakville Cabernet Sauvignon",
+  "maker": "Far Niente",
+  "mz": "法尼恩特酒庄",
+  "reg": "us-napa-oakville",
+  "cls": "",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "赤霞珠",
+   "马尔贝克"
+  ],
+  "pct": [
+   98,
+   2
+  ],
+  "pctv": "2023 年份",
+  "abv": "14–14.5",
+  "lev": [
+   4.5,
+   3.5,
+   3,
+   4
+  ],
+  "kw": [
+   "黑樱桃",
+   "李子",
+   "黑加仑",
+   "茴香",
+   "甘草"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "nap",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2010,
+  "y1": 2023,
+  "type": "napa-top",
+  "win": [
+   5,
+   20
+  ],
+  "winb": "《葡萄酒观察家》",
+  "now": {
+   "p": 300,
+   "c": "USD",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "酒庄官网",
+   "tx": 0,
+   "u": "https://farniente.com/shop/wines/2023-far-niente-cabernet-sauvignon-oakville?id=001-FCSOA2312C"
+  },
+  "ps": [
+   {
+    "p": 240,
+    "c": "USD",
+    "v": 2023,
+    "d": "2026-12-25",
+    "s": "酒庄官网",
+    "tx": 0,
+    "k": "会员价",
+    "u": "https://farniente.com/shop/wines/2023-far-niente-cabernet-sauvignon-oakville?id=001-FCSOA2312C"
+   }
+  ],
+  "geo": [
+   38.426,
+   -122.403
+  ],
+  "text": {
+   "one": "名字是意大利话“啥也不干”，奥克维尔一座老石头酒庄的赤霞珠。",
+   "what": [
+    "2023 年份赤霞珠占 98%，掺了 2% 马尔贝克，在法国桶里放 20 个月，七成是新桶。标上写着 Oakville，是因为这家从 2001 年起，赤霞珠只用自家在奥克维尔种的。"
+   ],
+   "money": [
+    "官网 2023 年份 300 美元一瓶，税另算，会员 240。",
+    "同一家还有一款只写 Napa Valley 的，官网 130 美元，美国 ABC 卖 98.99。两瓶名字一样，就差标上那个地名，别拿 Oakville 的钱买了 Napa 的。"
+   ],
+   "now": [
+    "《葡萄酒观察家》说 2023 年份适合 2028 到 2043 年喝。现在开，涩倒不扎嘴，就是还嫩，先倒出来晾一阵。不急的话，等到 2032 年往后。"
+   ],
+   "get": "酒庄官网能下单，2023 年份是 2026 年夏天放出来的。",
+   "nose": "黑樱桃、李子、黑加仑，后面飘一点茴香和烤点心的香料味。",
+   "mouth": "滑，涩味像绒布蹭过舌头。果子熟，木头味藏在里头，不冒尖。",
+   "end": "熟果子混着甘草的甜，留得挺久。",
+   "cmp": "论厚薄跟奔富 389 差不多，涩也差不多。389 有椰子、巧克力那股甜香，这瓶换成黑樱桃和甘草。",
+   "land": [
+    "谷底平，土是河水冲来的砾石和沙，漏水快，藤不会疯长。天暖，赤霞珠熟得透；早晚有点海湾来的雾，让扬特维尔的小山挡掉一些。"
+   ],
+   "food": [
+    [
+     "京酱肉丝",
+     "酱香带甜，跟熟果子味合得来。"
+    ],
+    [
+     "煎牛仔骨",
+     "肉边带油，涩味一刮就清爽。"
+    ],
+    [
+     "可乐鸡翅",
+     "焦糖味的甜，碰上酒里的甘草味，顺口。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-opus-one",
+     "同村的，几种葡萄混着酿，圆滑"
+    ],
+    [
+     "w-mondavi-napa-cabernet",
+     "一半葡萄也来自奥克维尔，便宜"
+    ],
+    [
+     "w-silver-oak-napa",
+     "也是纳帕赤霞珠，换一家比比木桶味"
+    ]
+   ],
+   "label": [
+    [
+     "Far Niente",
+     "取自意大利老话 dolce far niente，闲着也美"
+    ],
+    [
+     "Oakville",
+     "奥克维尔，纳帕谷里的产区，1993 年划的"
+    ],
+    [
+     "Cabernet Sauvignon",
+     "赤霞珠"
+    ],
+    [
+     "Napa Valley",
+     "纳帕谷；单写它、没写 Oakville 的，是便宜的那款"
+    ]
+   ],
+   "story": [
+    "1880 年约翰·本森买下奥克维尔 216 英亩地，后来请人盖了石头酒庄。禁酒令一来就荒了。1979 年吉尔·尼克尔撞见这座空房子，动手修，到 1982 年才又在里头酿上酒，隔了六十来年。",
+    "头一瓶赤霞珠就是 1982 年份，葡萄全出自一块叫 Stelling 的园子。1980 年起还往山里挖了酒窖，挖挖停停，到 2001 年才算完。"
+   ],
+   "src": [
+    [
+     "酒庄官网（这一款）",
+     "https://farniente.com/shop/wines/2023-far-niente-cabernet-sauvignon-oakville?id=001-FCSOA2312C"
+    ],
+    [
+     "酒庄官网（全部酒款和价）",
+     "https://farniente.com/shop"
+    ],
+    [
+     "酒庄官网（来历）",
+     "https://farniente.com/our-history"
+    ],
+    [
+     "维基百科：奥克维尔",
+     "https://en.wikipedia.org/wiki/Oakville_AVA"
+    ],
+    [
+     "ABC（美国连锁酒铺）：Napa 款",
+     "https://abcfws.com/far-niente-napa-cabernet-sauvignon/319855"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Oakville 款 2023 年份 750 毫升 300 美元，会员 240，能加购物车，2026 年夏天上市；没提税",
+    "https://farniente.com/shop/wines/2023-far-niente-cabernet-sauvignon-oakville?id=001-FCSOA2312C"
+   ],
+   [
+    "同页 1.5 升 600 美元；只写 Napa Valley 的 2023 年份 750 毫升 130 美元",
+    "https://farniente.com/shop"
+   ],
+   [
+    "ABC 标 Napa 的一款 98.99 美元，14.5 度，莓果和樱桃、香料木头味；没写年份，也没写 Oakville",
+    "https://abcfws.com/far-niente-napa-cabernet-sauvignon/319855"
+   ],
+   [
+    "酒精度没查到，14–14.5 是估的",
+    ""
+   ],
+   [
+    "黑樱桃、李子、黑加仑、茴香、烘焙香料、甘草；丝滑，涩如绒，木头味融进去了，收尾长",
+    "https://farniente.com/shop/wines/2023-far-niente-cabernet-sauvignon-oakville?id=001-FCSOA2312C"
+   ],
+   [
+    "1880 年本森买 216 英亩；1979 年尼克尔发现；1982 年恢复酿酒，隔六十年；头一个赤霞珠 1982 年份全用 Stelling 园；酒窖 1980 年开挖，2001 年完工",
+    "https://farniente.com/our-history"
+   ],
+   [
+    "1885 年建、禁酒令时废弃；名字来自 dolce far niente；坐标",
+    "https://en.wikipedia.org/wiki/Far_Niente_Winery"
+   ],
+   [
+    "奥克维尔 1993 年 7 月 2 日设立；平地，河流冲来的砾石和沙质壤土；暖；海湾风雾被扬特维尔小山挡了一部分",
+    "https://en.wikipedia.org/wiki/Oakville_AVA"
+   ],
+   [
+    "赤霞珠 98%、马尔贝克 2%，2023 年份；法国桶 20 个月，七成新桶",
+    "https://farniente.com/shop/wines/2023-far-niente-cabernet-sauvignon-oakville?id=001-FCSOA2312C"
+   ],
+   [
+    "适饮 2028 到 2043，官网页上引的《葡萄酒观察家》",
+    "https://farniente.com/shop/wines/2023-far-niente-cabernet-sauvignon-oakville?id=001-FCSOA2312C"
+   ],
+   [
+    "2001 年起赤霞珠全用奥克维尔自有园",
+    "https://farniente.com/our-history"
+   ]
+  ]
+ },
+ {
+  "id": "w-heitz-marthas-vineyard",
+  "seq": null,
+  "zh": "海茨 玛莎园 赤霞珠",
+  "short": "海茨玛莎园",
+  "aka": [
+   "海茨酒窖 玛莎园",
+   "玛莎葡萄园"
+  ],
+  "name": "Heitz Cellar Martha's Vineyard Cabernet Sauvignon",
+  "maker": "Heitz Cellar",
+  "mz": "海茨酒窖",
+  "reg": "us-napa-oakville",
+  "cls": "",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "赤霞珠"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "酒庄说的",
+  "abv": "14–14.5",
+  "lev": [
+   4,
+   3.5,
+   3.5,
+   3.5
+  ],
+  "kw": [
+   "薄荷",
+   "月桂叶",
+   "黑加仑",
+   "蓝莓",
+   "黑巧克力"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "nap",
+  "screw": 0,
+  "vin": 2021,
+  "y0": 2012,
+  "y1": 2021,
+  "type": "napa-top",
+  "win": [
+   5,
+   39
+  ],
+  "winb": "酒评人（Farr Vintners 页上引的）",
+  "now": {
+   "p": 228,
+   "c": "GBP",
+   "v": 2021,
+   "d": "2026-12-25",
+   "s": "Farr Vintners（伦敦酒商）",
+   "tx": 0,
+   "k": "英国保税价",
+   "u": "https://www.farrvintners.com/wine.php?wine=119292"
+  },
+  "ps": [
+   {
+    "p": 200,
+    "c": "GBP",
+    "v": 2013,
+    "d": "2026-12-25",
+    "s": "Farr Vintners（伦敦酒商）",
+    "tx": 0,
+    "k": "英国保税价",
+    "u": "https://www.farrvintners.com/winelist.php?region=35"
+   },
+   {
+    "p": 200,
+    "c": "GBP",
+    "v": 2012,
+    "d": "2026-12-25",
+    "s": "Farr Vintners（伦敦酒商）",
+    "tx": 0,
+    "k": "英国保税价",
+    "u": "https://www.farrvintners.com/winelist.php?region=35"
+   }
+  ],
+  "text": {
+   "one": "闻着有薄荷味的纳帕赤霞珠，收完葡萄要等五年上下才拿出来卖。",
+   "what": [
+    "葡萄全来自奥克维尔西边的玛莎园，34 英亩，百分之百赤霞珠。酒庄说先在旧的大木桶里放一年，再进全新的法国桶放三年，装了瓶还要压上一年。"
+   ],
+   "money": [
+    "伦敦保税仓 2021 年份 6 瓶 1368 镑，合 228 镑一瓶。怪的是 2012、2013 年份反倒便宜，合 200 镑，等于人家替你存了八九年。都没算税。",
+    "2016 年份，《葡萄酒观察家》2021 年写的定价是 250 美元。"
+   ],
+   "now": [
+    "2021 年份，伦敦酒商引的酒评说 2026 年起能喝，放到 2060 年。这会儿开，薄荷和果子都新鲜，涩也细；2035 年往后巧克力和香料味才出来。"
+   ],
+   "get": "伦敦酒商按 6 瓶一箱卖，酒庄官网也能订。",
+   "nose": "先是薄荷、月桂叶，凉丝丝的，后面才是黑加仑和蓝莓。",
+   "mouth": "不算太厚，果子脆生生的，涩味很细，酸很足。",
+   "end": "薄荷又回来一趟，带点黑巧克力。",
+   "cmp": "靓茨伯靠烟草和烤木头出味，这瓶靠薄荷。身子轻一点，涩也少一截，酸差不多高，头一回喝容易记住。",
+   "land": [
+    "园子背靠玛雅卡玛斯山，早上晒得足，傍晚太阳让山一挡，热气就断了。葡萄熟得慢，往往是全酒庄收得靠后的一块。",
+    "东边长着一片高大的桉树林。种的赤霞珠也特别，果粒小，颜色深，酒庄管它叫玛莎克隆，伦敦酒商引的酒评说这种藤本身就带点薄荷香。"
+   ],
+   "food": [
+    [
+     "薄荷羊排",
+     "羊肉配薄荷本来就有人吃，酒里自带一份。"
+    ],
+    [
+     "孜然牛肉",
+     "香料味对香料味，月桂叶也在里头。"
+    ],
+    [
+     "盐水鸭",
+     "鸭肉紧，咸口，用它的酸和凉味去油。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-lynch-bages",
+     "波尔多的，也能久放，没有薄荷味"
+    ],
+    [
+     "w-mondavi-napa-cabernet",
+     "也有奥克维尔的葡萄，几十美元"
+    ],
+    [
+     "w-opus-one",
+     "同村，圆滑甜熟，正好是另一头"
+    ]
+   ],
+   "label": [
+    [
+     "Martha's Vineyard",
+     "玛莎的葡萄园，跟东海岸那座同名的岛没关系"
+    ],
+    [
+     "Heitz Cellar",
+     "海茨酒窖，cellar 是酒窖"
+    ],
+    [
+     "Oakville",
+     "奥克维尔，园子在这儿"
+    ],
+    [
+     "2021",
+     "采收那年，过好几年才上市"
+    ]
+   ],
+   "story": [
+    "玛莎真有其人，姓 May，园子是她和丈夫汤姆的。乔·海茨 1965 年头一次来买葡萄，第二年单独酿、把园名印上酒标。酒庄说，在纳帕这么标赤霞珠，它是开头的。1976 年巴黎那场盲品，桌上也有它，是 1970 年份的。",
+    "1990 年代初园子闹根瘤蚜，一种啃根的虫子，中间有几年没出酒。2018 年海茨家把酒庄卖给了盖伦·劳伦斯。"
+   ],
+   "src": [
+    [
+     "酒庄官网（这一款）",
+     "https://heitzcellar.com/purchase-2/marthas-vineyard-cabernet-sauvignon-oakville-napa-valley/"
+    ],
+    [
+     "酒庄官网（来历）",
+     "https://heitzcellar.com/about/"
+    ],
+    [
+     "维基百科：海茨",
+     "https://en.wikipedia.org/wiki/Heitz_Wine_Cellars"
+    ],
+    [
+     "Farr Vintners（伦敦酒商）：2021 年份",
+     "https://www.farrvintners.com/wine.php?wine=119292"
+    ],
+    [
+     "《葡萄酒观察家》：2016 年份",
+     "https://top100.winespectator.com/2021/wine/3-heitz/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2021 年份 6 瓶 1368 镑保税，折 228 镑；适饮 2026–2060；薄荷、桉树、月桂叶、脆的红果，涩极细，酸挺",
+    "https://www.farrvintners.com/wine.php?wine=119292"
+   ],
+   [
+    "2012、2013 年份都是 6 瓶 1200 镑保税，折 200 镑",
+    "https://www.farrvintners.com/winelist.php?region=35"
+   ],
+   [
+    "100% 赤霞珠；中性橡木大桶一年，全新法国桶三年，装瓶后再放一年才卖（同页另有一句笼统说桶里五年）；2021 年份黑加仑、蓝莓、薄荷；34 英亩，靠玛雅卡玛斯山，傍晚有遮挡，收得晚；Martha's Clone",
+    "https://heitzcellar.com/purchase-2/marthas-vineyard-cabernet-sauvignon-oakville-napa-valley/"
+   ],
+   [
+    "2016 年份 250 美元；薄荷、月桂叶",
+    "https://top100.winespectator.com/2021/wine/3-heitz/"
+   ],
+   [
+    "1965 年首次买葡萄，1966 年份单独酿并标园名；园主 Tom 和 Martha May；1990 年代初根瘤蚜，90 年代中期没出；2018 年卖给 Gaylon Lawrence Jr.",
+    "https://en.wikipedia.org/wiki/Heitz_Wine_Cellars"
+   ],
+   [
+    "酒庄说是纳帕头一款标葡萄园名的赤霞珠",
+    "https://heitzcellar.com/about/"
+   ],
+   [
+    "1976 年巴黎盲品有它，1970 年份",
+    "https://en.wikipedia.org/wiki/Heitz_Wine_Cellars"
+   ],
+   [
+    "酒精度没查到，14–14.5 是估的",
+    ""
+   ],
+   [
+    "园子东侧有高大桉树林，玛莎克隆带些薄荷香（酒评人）",
+    "https://www.farrvintners.com/wine.php?wine=119292"
+   ]
+  ]
+ },
+ {
+  "id": "w-screaming-eagle",
+  "seq": null,
+  "zh": "啸鹰 赤霞珠",
+  "short": "啸鹰",
+  "aka": [
+   "尖叫之鹰",
+   "鸣鹰",
+   "Screaming Eagle"
+  ],
+  "name": "Screaming Eagle Cabernet Sauvignon",
+  "maker": "Screaming Eagle",
+  "mz": "啸鹰酒庄",
+  "reg": "us-napa-oakville",
+  "cls": "",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "赤霞珠",
+   "梅洛",
+   "品丽珠"
+  ],
+  "abv": "14–15",
+  "lev": [
+   4.5,
+   4,
+   3,
+   4
+  ],
+  "kw": [
+   "黑加仑",
+   "薄荷",
+   "甘草",
+   "丁香",
+   "铅笔芯"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "nap",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2010,
+  "y1": 2023,
+  "type": "napa-top",
+  "win": [
+   10,
+   30
+  ],
+  "winb": "酒评人（Farr Vintners 页上引的）",
+  "now": {
+   "p": 1866.67,
+   "c": "GBP",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "Farr Vintners（伦敦酒商）",
+   "tx": 0,
+   "k": "英国保税价",
+   "u": "https://www.farrvintners.com/wine.php?wine=116492"
+  },
+  "ps": [
+   {
+    "p": 5000,
+    "c": "CAD",
+    "v": 2021,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "tx": 0,
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   },
+   {
+    "p": 5000,
+    "c": "CAD",
+    "v": 2019,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "tx": 0,
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   }
+  ],
+  "text": {
+   "one": "一年只出几千瓶，一瓶上万元，多数人是在新闻里认识它的。",
+   "what": [
+    "奥克维尔的小庄，葡萄园不到 50 英亩，种赤霞珠、梅洛、品丽珠。维基百科记的产量是一年 400 到 750 箱。这种量少、价高的纳帕酒，行里叫“膜拜酒”，提起来总先说到它。"
+   ],
+   "money": [
+    "2023 年份在伦敦保税仓 3 瓶 5600 镑，合 1867 镑一瓶。加拿大 BC 省标 5000 加元，2019、2021 年份都这个数。两处都没含税。",
+    "贵在少，也贵在名气。酒标上写 The Flight 的是同一家另一款，BC 省 2000 到 2550 加元。"
+   ],
+   "now": [
+    "2023 年份还早得很。伦敦酒商引的两位酒评人，一个说 2033 年起，一个说 2035 年起，往后还能放二十到四十年。现在就开，香味没散开，这钱花得冤。"
+   ],
+   "get": "多半在专做名酒的酒商手里转。没有来路凭证的，别碰。",
+   "nose": "黑加仑甜酒、紫罗兰，还有薄荷、丁香、甘草，凉凉的。",
+   "mouth": "黑果子厚厚一层，夹着碎石头和铅笔芯味。涩有劲，但是圆的。",
+   "end": "雪松、干草药慢慢淡下去。",
+   "cmp": "拿奔富 389 垫个底：厚度差不多，涩重一点，椰子甜味换成薄荷和铅笔芯。价钱差几十倍，味道可差不出几十倍。",
+   "land": [
+    "园子在奥克维尔，谷底暖，生长季一年有 277 天上下，赤霞珠熟得透。2006 年换了东家，跟着重种 34 英亩，差不多占如今葡萄地的七成。"
+   ],
+   "food": [
+    [
+     "清炖牛腩",
+     "真开这瓶，菜就别抢，盐少放，喝得出酒味。"
+    ],
+    [
+     "白切羊肉",
+     "肉香干净，酒里的薄荷和草药味正好补上。"
+    ],
+    [
+     "烤鸭胸",
+     "皮脆油香，涩味有地方落脚。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-opus-one",
+     "同村，几百美元，买得着"
+    ],
+    [
+     "w-heitz-marthas-vineyard",
+     "同村，也有薄荷凉味，价是八分之一"
+    ],
+    [
+     "w-mondavi-napa-cabernet",
+     "先花几十美元，弄明白纳帕什么味"
+    ]
+   ],
+   "label": [
+    [
+     "Screaming Eagle",
+     "尖叫的鹰，酒庄名"
+    ],
+    [
+     "Oakville",
+     "奥克维尔，酒庄所在的产区"
+    ],
+    [
+     "The Flight",
+     "有这个字的是另一款，早先叫 Second Flight"
+    ],
+    [
+     "Sauvignon Blanc",
+     "长相思，它家也出白的，别买错"
+    ]
+   ],
+   "story": [
+    "让·菲利普斯原先做房地产中介，1986 年买下这块 57 英亩的园子。头一个年份是 1992 年，1995 年才放出来卖。2000 年纳帕一场慈善拍卖上，一瓶 1992 年份拍到 50 万美元。",
+    "2006 年她把酒庄卖给了斯坦·克伦克和查尔斯·班克斯。三年后班克斯走了，剩克伦克一个东家。"
+   ],
+   "src": [
+    [
+     "Farr Vintners（伦敦酒商）：2023 年份",
+     "https://www.farrvintners.com/wine.php?wine=116492"
+    ],
+    [
+     "Farr Vintners（伦敦酒商）：加州酒单",
+     "https://www.farrvintners.com/winelist.php?region=35"
+    ],
+    [
+     "维基百科：啸鹰",
+     "https://en.wikipedia.org/wiki/Screaming_Eagle_Winery_and_Vineyards"
+    ],
+    [
+     "维基百科：奥克维尔",
+     "https://en.wikipedia.org/wiki/Oakville_AVA"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2023 年份 3 瓶 5600 镑保税，折 1866.67 镑；适饮 2033–2053、2035–2075 两种说法，win 用前一种；黑加仑甜酒、紫罗兰、碎石、雪松、薄荷脑、甘草、丁香、铅笔芯、干草药；酒体饱满，涩圆润",
+    "https://www.farrvintners.com/wine.php?wine=116492"
+   ],
+   [
+    "The Flight 原名 Second Flight；也有长相思",
+    "https://www.farrvintners.com/winelist.php?region=35"
+   ],
+   [
+    "BC 省 2026-09：2019、2021 年份 750 毫升各 5000 加元；The Flight 2018 为 2000，2019 为 2500，2020 为 2550",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "1986 年菲利普斯买 57 英亩，原是房产中介；头一个年份 1992，1995 年上市；现在 48.21 英亩；一年 400 到 750 箱；2006 年 3 月卖给克伦克和班克斯，2009 年 4 月班克斯离开；2006 年重种 34 英亩；2000 年慈善拍卖一瓶 1992 年份 50 万美元（同页引杂志的说法）",
+    "https://en.wikipedia.org/wiki/Screaming_Eagle_Winery_and_Vineyards"
+   ],
+   [
+    "葡萄按园里种的写：赤霞珠、梅洛、品丽珠；2023 年份的比例没查到",
+    "https://en.wikipedia.org/wiki/Screaming_Eagle_Winery_and_Vineyards"
+   ],
+   [
+    "生长季约 277 天，暖",
+    "https://en.wikipedia.org/wiki/Oakville_AVA"
+   ],
+   [
+    "酒精度没查到，14–15 是估的",
+    ""
+   ]
+  ]
+ }
+]

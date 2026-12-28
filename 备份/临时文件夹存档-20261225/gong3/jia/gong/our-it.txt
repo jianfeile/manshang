@@ -1,0 +1,163 @@
+B zaccagnini-tralcetto | Zaccagnini Il Vino dal Tralcetto Montepulciano d’Abruzzo <Cantina Zaccagnini>
+O emidio-pepe-montepulciano | Emidio Pepe Montepulciano d’Abruzzo
+O masciarelli-montepulciano | Masciarelli Montepulciano d’Abruzzo
+O zonin-montepulciano-dabruzzo | Zonin Montepulciano d’Abruzzo <Zonin 1821>
+O novacella-lagrein | Abbazia di Novacella Alto Adige Lagrein
+O cretes-torrette | Les Crêtes Torrette
+N cantine-notaio | Cantine del Notaio Il Repertorio Aglianico del Vulture
+N elena-fucci-titolo | Elena Fucci Titolo Aglianico del Vulture
+O librandi-ciro-rosso | Librandi Segno Cirò Rosso Classico
+N montevetrano | Montevetrano
+O feudi-san-gregorio-rubrato | Feudi di San Gregorio Rubrato Aglianico
+O mastroberardino-radici-taurasi | Mastroberardino Radici Taurasi
+O cesari-liano | Umberto Cesari Liano
+O cavicchioli-sorbara | Cavicchioli Vigna del Cristo Lambrusco di Sorbara
+O felluga-vertigo | Livio Felluga Vertigo
+O cialla-schioppettino | Ronchi di Cialla Schioppettino di Cialla
+O cotarella-montiano | Famiglia Cotarella Montiano
+O ioria-torre-del-piano | Casale della Ioria Torre del Piano Cesanese del Piglio Superiore
+N terre-bianche-rossese | Terre Bianche Rossese di Dolceacqua
+O maurizio-zanella | Ca’ del Bosco Maurizio Zanella Sebino
+N fiamberti-solenga | Fiamberti Buttafuoco Storico Vigna Solenga
+O nino-negri-sfursat | Nino Negri Carlo Negri Sfursat di Valtellina
+B arpepe-valtellina | ARPEPE Valtellina Superiore Il Pettirosso
+N umani-ronchi-cumaro | Umani Ronchi Cùmaro Conero Riserva
+O velenosi-roggio | Velenosi Roggio del Filare Rosso Piceno Superiore
+O dimajo-norante | Di Majo Norante Ramitello Biferno Rosso
+O gaja-barbaresco | Gaja Barbaresco
+O giacosa-barbaresco-asili | Bruno Giacosa Barbaresco Asili
+B produttori-del-barbaresco | Produttori del Barbaresco Barbaresco
+O gresy-martinenga | Marchesi di Grésy Barbaresco Martinenga <Tenute Cisa Asinari dei Marchesi di Grésy>
+O spinetta-barbaresco | La Spinetta Barbaresco Starderi
+N ceretto-bernardot | Ceretto Barbaresco Bernadot
+O san-silvestro-barbera | San Silvestro Barbera d’Alba Superiore <Cantine San Silvestro>
+O fontanafredda-barbera | Fontanafredda Barbera d’Alba
+O braida-bricco-delluccellone | Braida Bricco dell’Uccellone Barbera d’Asti <Braida di Giacomo Bologna>
+O bartolo-mascarello-barolo | Bartolo Mascarello Barolo
+B batasiolo-barolo | Batasiolo Barolo <Beni di Batasiolo>
+B damilano-lecinquevigne | Damilano Barolo Lecinquevigne
+B sandrone-le-vigne | Luciano Sandrone Barolo Le Vigne
+O scavino-barolo | Paolo Scavino Barolo
+O pio-cesare-barolo | Pio Cesare Barolo
+B prunotto-barolo | Prunotto Barolo
+O vietti-castiglione | Vietti Barolo Castiglione
+O borgogno-barolo | Borgogno Barolo <Giacomo Borgogno & Figli>
+O rinaldi-brunate | Giuseppe Rinaldi Barolo Brunate
+B marchesi-di-barolo | Marchesi di Barolo Barolo della Tradizione
+O mascarello-monprivato | Giuseppe Mascarello e Figlio Barolo Monprivato
+O altare-arborina | Elio Altare Barolo Arborina
+B renato-ratti-marcenasco | Renato Ratti Barolo Marcenasco
+N voerzio-barolo | Roberto Voerzio Barolo La Serra
+N clerico-ciabot | Domenico Clerico Barolo Ciabot Mentin
+O aldo-conterno-bussia | Poderi Aldo Conterno Barolo Bussia
+B fontanafredda-barolo | Fontanafredda Barolo Serralunga d’Alba
+O giacomo-conterno-monfortino | Giacomo Conterno Barolo Riserva Monfortino
+O massolino-barolo | Massolino Barolo
+O produttori-carema | Cantina Produttori Nebbiolo di Carema Carema
+B chionetti-dogliani | Chionetti Dogliani San Luigi <Quinto Chionetti>
+O pio-cesare-dolcetto | Pio Cesare Dolcetto d’Alba
+B travaglini-gattinara | Travaglini Gattinara Riserva
+O ioppa-ghemme | Ioppa Ghemme
+B produttori-langhe-nebbiolo | Produttori del Barbaresco Langhe Nebbiolo
+O chiarlo-nizza-cipressi | Michele Chiarlo Cipressi Nizza
+O monchiero-carbone-sru | Monchiero Carbone Roero Srü
+O montalbera-ruche | Montalbera Ruchè di Castagnole Monferrato La Tradizione
+N burlotto-pelaverga | Comm. G.B. Burlotto Verduno Pelaverga
+O doppio-passo-primitivo | Doppio Passo Primitivo Puglia <Casa Vinicola Botter>
+O tormaresca-neprica | Tormaresca Neprica Primitivo Puglia <Tormaresca (Antinori)>
+O rivera-il-falcone | Rivera Il Falcone Castel del Monte Rosso Riserva
+O san-marzano-sessantanni | San Marzano Sessantanni Primitivo di Manduria <Cantine San Marzano>
+O varvaglione-papale | Varvaglione Papale Primitivo di Manduria <Varvaglione 1921>
+O taurino-patriglione | Cosimo Taurino Patriglione
+O gianfranco-fino-es | Gianfranco Fino Es Primitivo Salento
+O altemura-negroamaro | Masseria Altemura Salento Negroamaro
+O monaci-aiace | Castello Monaci Aiace Salice Salentino Riserva
+O leone-de-castris | Leone de Castris 50° Vendemmia Salice Salentino Riserva
+O condello-predappio | Chiara Condello Romagna Sangiovese Predappio
+O argiolas-turriga | Argiolas Turriga
+O sella-mosca-cannonau | Sella & Mosca Cannonau di Sardegna Riserva
+O santadi-rocca-rubia | Santadi Rocca Rubia Carignano del Sulcis Riserva <Cantina di Santadi>
+B occhipinti | Arianna Occhipinti Il Frappato Terre Siciliane
+B cusumano-nero-davola | Cusumano Nero d’Avola Terre Siciliane
+O tasca-rosso-del-conte | Tasca d’Almerita Rosso del Conte Tenuta Regaleali
+O planeta-cerasuolo-vittoria | Planeta Cerasuolo di Vittoria
+O donnafugata-mille-e-una-notte | Donnafugata Mille e una Notte
+O planeta-la-segreta | Planeta La Segreta Nero d’Avola
+O benanti-etna | Benanti Etna Rosso
+O graci-etna | Graci Etna Rosso
+O passopisciaro | Passopisciaro Passorosso Etna Rosso
+B terre-nere-etna-rosso | Tenuta delle Terre Nere Etna Rosso
+O palari-faro | Palari Faro
+N petrolo-galatrona | Petrolo Galatrona
+B ornellaia | Ornellaia <Ornellaia (Frescobaldi)>
+O grattamacco | Grattamacco Bolgheri Superiore <Podere Grattamacco>
+B guado-al-tasso | Guado al Tasso Bolgheri Superiore <Tenuta Guado al Tasso（Marchesi Antinori）>
+B argiano-brunello | Argiano Brunello di Montalcino
+O biondi-santi | Biondi-Santi Brunello di Montalcino
+O casanova-di-neri-tenuta-nuova | Casanova di Neri Brunello di Montalcino Tenuta Nuova
+B banfi-brunello | Castello Banfi Brunello di Montalcino
+B ciacci-brunello | Ciacci Piccolomini d’Aragona Brunello di Montalcino
+B col-dorcia-brunello | Col d’Orcia Brunello di Montalcino
+B fuligni-brunello | Fuligni Brunello di Montalcino <Eredi Fuligni>
+B mastrojanni-brunello | Mastrojanni Brunello di Montalcino
+O poggio-di-sotto-brunello | Poggio di Sotto Brunello di Montalcino
+O poggione-brunello | Il Poggione Brunello di Montalcino <Tenuta Il Poggione>
+O capezzana-carmignano | Capezzana Villa di Capezzana Carmignano <Tenuta di Capezzana>
+B gabbiano-chianti-classico | Castello di Gabbiano Chianti Classico
+O marchese-antinori-riserva | Marchese Antinori Chianti Classico Riserva <Marchesi Antinori>
+B ruffino-ducale | Ruffino Riserva Ducale Chianti Classico Riserva
+O felsina-berardenga | Fèlsina Berardenga Chianti Classico
+O fonterutoli-cc | Fonterutoli Chianti Classico <Marchesi Mazzei>
+B rocca-delle-macie-chianti-classico | Rocca delle Macìe Chianti Classico
+B ricasoli-brolio | Barone Ricasoli Brolio Chianti Classico
+B castello-di-ama | Castello di Ama Chianti Classico Ama
+O san-giusto-chianti | San Giusto a Rentennano Chianti Classico <Fattoria San Giusto a Rentennano>
+O querciabella-cc | Querciabella Chianti Classico
+N volpaia-cc | Castello di Volpaia Chianti Classico
+O leonardo-vitruviano-chianti | Leonardo da Vinci Vitruviano Chianti <Cantine Leonardo da Vinci>
+B castiglioni-chianti | Frescobaldi Castiglioni Chianti <Marchesi de’ Frescobaldi>
+O piccini-chianti | Piccini Chianti
+B ruffino-chianti | Ruffino Chianti
+O selvapiana-rufina | Selvapiana Chianti Rufina <Fattoria Selvapiana>
+B nipozzano-riserva | Frescobaldi Nipozzano Chianti Rufina Riserva <Marchesi de’ Frescobaldi>
+O braccesca-bramasole | La Braccesca Bramasole Cortona Syrah <La Braccesca (Marchesi Antinori)>
+O carpineto-farnito-cabernet | Carpineto Farnito Cabernet Sauvignon Toscana
+O soldera-case-basse | Soldera Case Basse Sangiovese Toscana <Case Basse di Gianfranco Soldera>
+B castellare-sodi | Castellare di Castellina I Sodi di San Niccolò
+B fontodi-flaccianello | Fontodi Flaccianello della Pieve
+B isole-olena-cepparello | Isole e Olena Cepparello
+O macchiole-paleo | Le Macchiole Paleo Rosso
+B tignanello | Tignanello <Marchesi Antinori>
+B solaia | Solaia <Marchesi Antinori>
+B villa-antinori-rosso | Villa Antinori Rosso Toscana <Marchesi Antinori>
+B masseto | Masseto
+O montevertine-pergole-torte | Montevertine Le Pergole Torte
+O santa-cristina | Santa Cristina Rosso Toscana <Santa Cristina (Antinori)>
+B luce | Luce <Tenuta Luce>
+B guidalberto | Guidalberto <Tenuta San Guido>
+B tua-rita-redigaffi | Tua Rita Redigaffi
+O avignonesi-nobile | Avignonesi Vino Nobile di Montepulciano
+B boscarelli-vino-nobile | Poderi Boscarelli Vino Nobile di Montepulciano
+B le-pupille-morellino | Fattoria Le Pupille Morellino di Scansano
+B altesino-rosso-di-montalcino | Altesino Rosso di Montalcino
+O poliziano-rosso | Poliziano Rosso di Montepulciano
+B sassicaia | Sassicaia <Tenuta San Guido>
+O san-leonardo | San Leonardo Vigneti delle Dolomiti <Tenuta San Leonardo>
+B foradori-teroldego | Foradori Teroldego Vigneti delle Dolomiti
+O antonelli-montefalco-rosso | Antonelli San Marco Montefalco Rosso
+O caprai-sagrantino | Arnaldo Caprai Collepiano Montefalco Sagrantino
+O lungarotti-rubesco-monticchio | Lungarotti Rubesco Vigna Monticchio Torgiano Rosso Riserva
+B masi-campofiorin | Masi Campofiorin Rosso del Veronese <Masi Agricola>
+B allegrini-amarone | Allegrini Amarone della Valpolicella Classico
+O bertani-amarone | Bertani Amarone della Valpolicella Classico
+O dal-forno-amarone | Dal Forno Romano Amarone della Valpolicella
+O quintarelli-amarone | Giuseppe Quintarelli Amarone della Valpolicella Classico
+B masi-costasera | Masi Costasera Amarone della Valpolicella Classico <Masi Agricola>
+O speri-amarone | Speri Amarone della Valpolicella Classico Sant’Urbano
+B tedeschi-amarone | Tedeschi Amarone della Valpolicella Marne 180
+B tommasi-amarone | Tommasi Amarone della Valpolicella Classico
+O zenato-bardolino | Zenato Bardolino
+O cesari-recioto | Cesari Recioto della Valpolicella Classico <Gerardo Cesari>
+O zonin-ripasso | Zonin Valpolicella Ripasso Superiore <Zonin 1821>
+B bolla-valpolicella | Bolla Valpolicella Classico
+O ca-la-bionda-valpolicella | Ca’ La Bionda Valpolicella Classico

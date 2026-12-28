@@ -1,0 +1,1929 @@
+[
+ {
+  "id": "w-gato-negro-cabernet",
+  "seq": null,
+  "cls": "",
+  "rk": [],
+  "shape": "bordeaux",
+  "screw": 0,
+  "zh": "黑猫 赤霞珠",
+  "short": "黑猫赤霞珠",
+  "aka": [
+   "山猫",
+   "嘉图内格罗",
+   "Gato",
+   "GatoNegro"
+  ],
+  "name": "Gato Negro Cabernet Sauvignon",
+  "maker": "Viña San Pedro",
+  "mz": "圣醅罗酒庄",
+  "reg": "cl-central",
+  "tier": "平价",
+  "gr": [
+   "赤霞珠"
+  ],
+  "abv": "13",
+  "lev": [
+   2.5,
+   2.5,
+   3,
+   2.5
+  ],
+  "kw": [
+   "樱桃",
+   "黑加仑",
+   "香草",
+   "巧克力"
+  ],
+  "depth": 3.5,
+  "look": "mod",
+  "vin": 2024,
+  "y0": 2018,
+  "y1": 2024,
+  "type": "cl-basic",
+  "now": {
+   "p": 10.99,
+   "c": "CAD",
+   "d": "2026-09",
+   "s": "加拿大 BC 省专卖",
+   "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+   "tx": 0
+  },
+  "ps": [
+   {
+    "p": 99,
+    "c": "MXN",
+    "d": "2026-12-25",
+    "s": "Chedraui（墨西哥连锁超市）",
+    "u": "https://www.chedraui.com.mx/vino-tinto-chileno-gato-negro-cabernet-sauvignon-750ml-3002270/p",
+    "k": "促销价"
+   }
+  ],
+  "text": {
+   "one": "标上有只黑猫的便宜智利酒，红的白的加起来，一年卖掉将近四千万升。",
+   "what": [
+    "圣醅罗酒庄的日常酒，葡萄来自智利中央山谷，不细分是哪条谷。同一只猫还有白的、低酒精的，拿的时候看清标上写的是不是赤霞珠。"
+   ],
+   "money": [
+    "加拿大 BC 省卖 10.99 加元，没含税。同一张价目上，1.5 升的大瓶 17.99 加元，聚餐买大瓶，折下来一瓶省 2 加元。",
+    "墨西哥超市平时 123 比索，这阵子打折卖 99。"
+   ],
+   "now": [
+    "2024 年份买来当晚就能开，2027 年以前喝，果子味最足。再往后越来越淡，2028 年是最后一年。"
+   ],
+   "get": "七十多个国家有卖，超市的智利酒那一排找黑猫就行。",
+   "nose": "樱桃、黑加仑，后面跟着香草和一点巧克力。",
+   "mouth": "不厚，果汁感在前头，涩很软，像凉了的淡红茶。",
+   "end": "果味顺着下去，留一点香草甜，收得不快。",
+   "cmp": "红魔鬼赤霞珠比它厚半格、涩半格，还多一股青椒味。酸和酒劲两瓶一样。怕涩的选黑猫。",
+   "land": [
+    "中央山谷从迈坡一直连到莫莱，几条谷的葡萄都能往里混。这样酿的酒，今年和明年喝着差别不大，也便宜。"
+   ],
+   "food": [
+    [
+     "可乐鸡翅",
+     "甜口的菜，配涩味重的酒会发苦，它不会。"
+    ],
+    [
+     "番茄牛腩",
+     "番茄的酸跟它的樱桃味碰得上。"
+    ],
+    [
+     "夜宵的烤串",
+     "孜然味大，喝便宜的就够。"
+    ],
+    [
+     "清蒸鱼（别配）",
+     "再软的红酒也带点涩，碰上白肉鱼会腥。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-casillero-cabernet",
+     "厚一点，涩一点，带青椒味"
+    ],
+    [
+     "w-frontera-cabernet",
+     "酒劲再小半格，舌尖有点甜"
+    ],
+    [
+     "w-santa-rita-120-cabernet",
+     "也是日常赤霞珠，涩多半格"
+    ]
+   ],
+   "label": [
+    [
+     "Gato Negro",
+     "西班牙语，黑猫"
+    ],
+    [
+     "San Pedro",
+     "酒庄名，圣醅罗"
+    ],
+    [
+     "Valle Central",
+     "中央山谷，葡萄的产地"
+    ],
+    [
+     "Low 5.5%",
+     "低酒精版，跟普通版是两种酒"
+    ],
+    [
+     "Alcohol Free 0.5%",
+     "几乎没有酒精的版本"
+    ]
+   ],
+   "story": [
+    "大约 1960 年代，圣醅罗推出了这个牌子，是它家牌子里年纪最大的。起先只有红的，过了十来年才有白的。"
+   ],
+   "src": [
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ],
+    [
+     "维基百科（西班牙文）：圣佩德罗酒庄",
+     "https://es.wikipedia.org/wiki/Vi%C3%B1a_San_Pedro"
+    ],
+    [
+     "VSPT 集团：Gato Negro",
+     "https://vsptwinegroup.com/marcas/everyday-wines/gato-negro/"
+    ],
+    [
+     "Chedraui（墨西哥超市的商品页）",
+     "https://www.chedraui.com.mx/vino-tinto-chileno-gato-negro-cabernet-sauvignon-750ml-3002270/p"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "BC 省：SAN PEDRO GATO NEGRO 赤霞珠 0.75 升 10.99 加元，1.5 升 17.99 加元，没标年份",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "Chedraui 赤霞珠 750 ml 99 比索，原价 123，有货；13 度；中央山谷；浆果、樱桃、黑加仑、香草、巧克力（从它公开的商品接口看到）",
+    "https://www.chedraui.com.mx/api/catalog_system/pub/products/search/gato%20negro"
+   ],
+   [
+    "圣佩德罗最早的牌子，约 1960 年代推出，起先只有红的，白的约 1970–1975 年才有；年销近 4000 万升，70 多国",
+    "https://es.wikipedia.org/wiki/Vi%C3%B1a_San_Pedro"
+   ],
+   [
+    "中央山谷；另有 Low 5.5% 和 Alcohol Free 0.5%",
+    "https://vsptwinegroup.com/marcas/everyday-wines/gato-negro/"
+   ],
+   [
+    "年份是估的：两家都没标年份，按规格写 2024",
+    ""
+   ],
+   [
+    "中文名没查到官方叫法，“黑猫”是照西班牙文和通行叫法写的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-vina-maipo-classic-cabernet",
+  "seq": null,
+  "cls": "",
+  "rk": [],
+  "shape": "bordeaux",
+  "screw": 0,
+  "zh": "麦坡 经典系列 赤霞珠",
+  "short": "麦坡经典赤霞珠",
+  "aka": [
+   "迈坡酒庄",
+   "迈颇",
+   "Vina Maipo"
+  ],
+  "name": "Viña Maipo Classic Series Cabernet Sauvignon",
+  "maker": "Viña Maipo",
+  "mz": "麦坡酒庄",
+  "reg": "cl-central",
+  "tier": "平价",
+  "gr": [
+   "赤霞珠"
+  ],
+  "abv": "12",
+  "lev": [
+   2.5,
+   2,
+   2.5,
+   1.5
+  ],
+  "kw": [
+   "熟黑莓",
+   "香草",
+   "咖啡",
+   "巧克力"
+  ],
+  "depth": 3.5,
+  "look": "mod",
+  "vin": 2024,
+  "y0": 2018,
+  "y1": 2024,
+  "type": "cl-basic",
+  "now": {
+   "p": 109,
+   "c": "MXN",
+   "d": "2026-12-25",
+   "s": "Chedraui（墨西哥连锁超市）",
+   "u": "https://www.chedraui.com.mx/vino-tinto-chileno-maipo-classic-cabernet-sauvignon-750ml-3104582/p"
+  },
+  "text": {
+   "one": "干露旗下的便宜赤霞珠，只有 12 度，涩味很轻，怕涩的可以从它试起。",
+   "what": [
+    "牌子叫麦坡，跟智利出赤霞珠的名谷迈坡谷是同一个词。可这瓶标的产地是中央山谷，范围大得多，别当迈坡谷的酒买。",
+    "经典系列是它家的基本款，同价的还有佳美娜、梅洛、西拉。"
+   ],
+   "money": [
+    "四种葡萄一个价，墨西哥超市都卖 109 比索，没打折。照口味挑就行，不用比贵贱。"
+   ],
+   "now": [
+    "2024 年份买回来就喝，别存。它没什么涩味撑着，越放越淡，2027 年以前正好，最晚到 2028 年。"
+   ],
+   "get": "墨西哥超市里就有。国内买的时候对准 Viña Maipo 这几个字母。",
+   "nose": "熟透的黑莓味，带着香草、咖啡和巧克力。",
+   "mouth": "滑，圆，涩几乎碰不着，酒劲也小，像兑淡了的黑莓汁。",
+   "end": "咽下去是咖啡和香草味，不呛嗓子。",
+   "cmp": "黄尾袋鼠西拉甜得像樱桃果酱，它没那么甜，也薄半格。涩和酸两瓶一样，酒劲比黄尾小得多。",
+   "land": [
+    "智利的赤霞珠到 13.5 度、14 度很平常，这瓶只有 12 度。度数低，喝着就轻，配饭不觉得沉。"
+   ],
+   "food": [
+    [
+     "意大利肉酱面",
+     "酒庄自己就这么配，肉酱浓，酒淡一点正合适。"
+    ],
+    [
+     "奶油蘑菇汤",
+     "汤已经够厚，酒薄才喝得下去。"
+    ],
+    [
+     "酱牛肉",
+     "凉着切片吃，肉里没多少油，不需要涩味重的酒。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-marques-casa-concha-cabernet",
+     "干露家真正用迈坡谷葡萄的"
+    ],
+    [
+     "w-casillero-cabernet",
+     "同一家公司，涩多一格"
+    ],
+    [
+     "w-concha-y-toro-reserva-cabernet",
+     "也轻，多点青椒味"
+    ]
+   ],
+   "label": [
+    [
+     "Viña",
+     "西班牙语，葡萄园、酒庄"
+    ],
+    [
+     "Maipo",
+     "迈坡，这里是牌子名"
+    ],
+    [
+     "Classic Series",
+     "经典系列，它家的基本款"
+    ],
+    [
+     "Valle Central",
+     "中央山谷，这才是产地"
+    ],
+    [
+     "12% vol",
+     "酒精度"
+    ]
+   ],
+   "story": [
+    "1968 年，干露把麦坡买了下来，到现在还在它名下。麦坡自己说，这块牌子有七十多年了。"
+   ],
+   "src": [
+    [
+     "麦坡官网：经典系列赤霞珠",
+     "https://vinamaipo.com/vinos/cabernet-sauvignon/"
+    ],
+    [
+     "麦坡官网：关于酒庄",
+     "https://vinamaipo.com/nosotros/"
+    ],
+    [
+     "Chedraui（墨西哥超市的商品页）",
+     "https://www.chedraui.com.mx/vino-tinto-chileno-maipo-classic-cabernet-sauvignon-750ml-3104582/p"
+    ],
+    [
+     "维基百科（英文）：干露",
+     "https://en.wikipedia.org/wiki/Concha_y_Toro_Winery"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Classic Series 赤霞珠 750 ml 109 比索，原价也是 109，有货，没标年份；同系列佳美娜、梅洛、西拉都是 109；12 度；产区 Valle Central（从它公开的商品接口看到）",
+    "https://www.chedraui.com.mx/api/catalog_system/pub/products/search/maipo%20classic"
+   ],
+   [
+    "中等酒体，涩柔和，圆润",
+    "https://www.chedraui.com.mx/api/catalog_system/pub/products/search/maipo%20classic"
+   ],
+   [
+    "黑色熟果、香草、咖啡、巧克力，口感柔顺；配熟成奶酪、浓肉酱或蘑菇奶油酱的面、红肉",
+    "https://vinamaipo.com/vinos/cabernet-sauvignon/"
+   ],
+   [
+    "1968 年被干露收购，是它的智利子酒庄",
+    "https://en.wikipedia.org/wiki/Concha_y_Toro_Winery"
+   ],
+   [
+    "有 70 多年历史，没写哪年建的",
+    "https://vinamaipo.com/nosotros/"
+   ],
+   [
+    "年份是估的：店里没标，按规格写 2024",
+    ""
+   ],
+   [
+    "中文名没查到官方叫法",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-tarapaca-gran-reserva-cabernet",
+  "seq": null,
+  "cls": "特级珍藏",
+  "rk": [],
+  "shape": "bordeaux",
+  "screw": 0,
+  "zh": "塔拉帕卡 特级珍藏 赤霞珠",
+  "short": "塔拉帕卡特藏",
+  "aka": [
+   "塔拉帕戈",
+   "Gran Reserva Tarapacá"
+  ],
+  "name": "Tarapacá Gran Reserva Cabernet Sauvignon",
+  "maker": "Viña Tarapacá",
+  "mz": "塔拉帕卡酒庄",
+  "reg": "cl-maipo",
+  "tier": "常见",
+  "gr": [
+   "赤霞珠"
+  ],
+  "abv": "13.6",
+  "lev": [
+   3.5,
+   3,
+   3,
+   3
+  ],
+  "kw": [
+   "黑加仑",
+   "樱桃",
+   "黑胡椒",
+   "月桂叶",
+   "太妃糖"
+  ],
+  "depth": 4,
+  "look": "bdx",
+  "vin": 2024,
+  "y0": 2016,
+  "y1": 2024,
+  "type": "chile-mid",
+  "now": {
+   "p": 496,
+   "c": "MXN",
+   "d": "2026-12-25",
+   "s": "Chedraui（墨西哥连锁超市）",
+   "u": "https://www.chedraui.com.mx/vino-tinto-chileno-gran-reserva-tarapaca-cabernet-sauvignon-750ml-3063369/p",
+   "k": "缺货，标价"
+  },
+  "text": {
+   "one": "一座换过两回名字的智利老庄，在迈坡谷酿的赤霞珠，比超市款厚一截。",
+   "what": [
+    "酒庄在迈坡谷的迈坡岛镇。特级珍藏按标的颜色分三种：白标有七样葡萄，黑标只做赤霞珠，蓝标是几种葡萄混的。"
+   ],
+   "money": [
+    "赤霞珠标 496 比索，同系列的佳美娜 389，都是墨西哥超市的价。差一百多，不挑葡萄的可以拿那瓶。",
+    "同一家店还有一款 Gran Tarapacá，299 比索，名字只差一个词，低一档。"
+   ],
+   "now": [
+    "2024 年份已经能喝，再放两年涩会更软，2028 到 2031 年喝最合适，到 2033 年就该喝完了。着急开的，倒出来放半小时。"
+   ],
+   "get": "墨西哥超市在卖，赤霞珠这阵子断货，佳美娜还有。",
+   "nose": "黑加仑、李子里夹着樱桃，后面有黑胡椒、月桂叶，还有太妃糖的甜香。",
+   "mouth": "中等偏厚，涩是圆的，不刮舌头，嘴里觉得挺满。",
+   "end": "黑果味退得慢，最后剩一点桶里来的香草味。",
+   "cmp": "喝过蒙特斯欧法，就把它想成瘦半格的版本，酒劲也小半格，涩和酸一样。少的是欧法那股咖啡、烟熏味。",
+   "land": [
+    "迈坡谷挨着圣地亚哥，在智利就是靠赤霞珠出名的。气候暖，葡萄熟得透，涩味就圆。"
+   ],
+   "food": [
+    [
+     "红烧排骨",
+     "糖色重，肉香，酒得有点厚度才不被盖住。"
+    ],
+    [
+     "孜然羊排",
+     "羊油遇上涩味，嘴里就清爽了。"
+    ],
+    [
+     "干煎牛排",
+     "只撒盐和粗胡椒，跟酒里那点胡椒味接得上。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-carmen-gran-reserva-cabernet",
+     "也在迈坡谷，更厚，更涩"
+    ],
+    [
+     "w-marques-casa-concha-cabernet",
+     "迈坡谷，14.5 度，酒劲大"
+    ],
+    [
+     "w-montes-alpha-cabernet",
+     "厚半格，多一股烟熏味"
+    ]
+   ],
+   "label": [
+    [
+     "Gran Reserva",
+     "特级珍藏，它家这条线的名字"
+    ],
+    [
+     "Gran Tarapacá",
+     "另一款，便宜一档，别拿错"
+    ],
+    [
+     "Etiqueta Negra",
+     "黑标，特级珍藏里专做赤霞珠的那款"
+    ],
+    [
+     "Valle del Maipo",
+     "迈坡谷，产地"
+    ],
+    [
+     "Cabernet Sauvignon",
+     "赤霞珠，葡萄名"
+    ]
+   ],
+   "story": [
+    "1874 年，弗朗西斯科·德·罗哈斯建庄，用自己的姓，叫罗哈斯酒庄。1892 年换成萨瓦拉，叫到 1927 年，后来才是塔拉帕卡。2008 年，它跟圣醅罗合成一家公司。"
+   ],
+   "src": [
+    [
+     "VSPT 集团：Gran Reserva Tarapacá",
+     "https://vsptwinegroup.com/marcas/fine-wines/gran-reserva-tarapaca/"
+    ],
+    [
+     "维基百科（西班牙文）：塔拉帕卡酒庄",
+     "https://es.wikipedia.org/wiki/Vi%C3%B1a_Tarapac%C3%A1"
+    ],
+    [
+     "VSPT 集团：由来",
+     "https://www.vsptwinegroup.com/"
+    ],
+    [
+     "Chedraui（墨西哥超市的商品页）",
+     "https://www.chedraui.com.mx/vino-tinto-chileno-gran-reserva-tarapaca-cabernet-sauvignon-750ml-3063369/p"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Gran Reserva 赤霞珠 750 ml 496 比索，无货，没标年份，13.6 度，迈坡谷；中等酒体，涩圆润成熟，余味长（从它公开的商品接口看到）",
+    "https://www.chedraui.com.mx/api/catalog_system/pub/products/search/tarapaca"
+   ],
+   [
+    "同店 Gran Reserva 佳美娜 389 比索有货；Gran Tarapacá 赤霞珠 299 比索，14 度",
+    "https://www.chedraui.com.mx/api/catalog_system/pub/products/search/tarapaca"
+   ],
+   [
+    "1874 年 Francisco de Rojas y Salamanca 创立，在 Isla de Maipo；1874–1892 叫 Viña de Rojas，1892–1927 叫 Viña Zavala",
+    "https://es.wikipedia.org/wiki/Vi%C3%B1a_Tarapac%C3%A1"
+   ],
+   [
+    "2008 年 Viña San Pedro 与 Viña Tarapacá Ex Zavala 合并",
+    "https://www.vsptwinegroup.com/"
+   ],
+   [
+    "迈坡谷；Gran Reserva 分 Etiqueta Azul（混酿）、Etiqueta Negra（赤霞珠）、Etiqueta Blanca（七种葡萄，也有赤霞珠）；店里这瓶是黑标还是白标没查到",
+    "https://vsptwinegroup.com/marcas/fine-wines/gran-reserva-tarapaca/"
+   ],
+   [
+    "香气照店里的描述：樱桃、覆盆子、李子、黑莓、黑加仑、黑胡椒、月桂叶，桶里来的焦糖、太妃糖、香草；余味里“退得慢”没查到细说，按同类写的",
+    ""
+   ],
+   [
+    "年份是估的：店里没标，按规格写 2024",
+    ""
+   ],
+   [
+    "改名的原因没查到，正文不提",
+    ""
+   ],
+   [
+    "迈坡谷以赤霞珠出名",
+    "https://castillodemolina.cl/"
+   ]
+  ]
+ },
+ {
+  "id": "w-undurraga-aliwen-cabernet",
+  "seq": null,
+  "cls": "珍藏",
+  "rk": [],
+  "shape": "bordeaux",
+  "screw": 0,
+  "zh": "安杜拉加 阿丽文珍藏 赤霞珠",
+  "short": "安杜拉加阿丽文",
+  "aka": [
+   "安都拉加",
+   "Aliwen",
+   "阿利文"
+  ],
+  "name": "Undurraga Aliwen Reserva Cabernet Sauvignon",
+  "maker": "Viña Undurraga",
+  "mz": "安杜拉加酒庄",
+  "reg": "cl-central",
+  "tier": "平价",
+  "gr": [
+   "赤霞珠"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2024 年份",
+  "abv": "13–13.5",
+  "lev": [
+   3,
+   2.5,
+   3,
+   3
+  ],
+  "kw": [
+   "黑加仑",
+   "樱桃",
+   "烤木头"
+  ],
+  "depth": 4,
+  "look": "mod",
+  "vin": 2024,
+  "y0": 2018,
+  "y1": 2024,
+  "type": "cl-basic",
+  "now": {
+   "p": 5990,
+   "c": "CLP",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "酒庄官网网店（智利）",
+   "u": "https://tiendaonline.undurraga.cl/aliwen-cabernet-sauvignon-6-5ac101kp24/p",
+   "k": "整箱折单瓶"
+  },
+  "text": {
+   "one": "智利老庄安杜拉加的日常赤霞珠，水灵，果味里带点烤木头香。",
+   "what": [
+    "安杜拉加的酒分好几层，Aliwen 是珍藏这一层，往上还有 Sibaris、T.H.。全用赤霞珠，七成进法国和美国橡木桶放九个月左右，三成留在钢罐里保住果味。"
+   ],
+   "money": [
+    "酒庄自己的网店六瓶一箱，35940 智利比索，折下来一瓶 5990。高一层的 Sibaris 平时一瓶 7390，赶上店里打六折，反倒比它还便宜。"
+   ],
+   "now": [
+    "网店在卖的就是 2024 年份，现在喝正合适，到 2027 年都好。它图的是鲜果子味，2028 年以后就没意思了。"
+   ],
+   "get": "在智利直接找酒庄网店，按箱卖。加拿大 BC 省有同系列的佳美娜，15.49 加元。",
+   "nose": "新鲜的黑加仑、樱桃，隔一会儿闻到烤过的木头。",
+   "mouth": "多汁，爽口，涩是软的，木头味不压果子。",
+   "end": "收得干净，留一点桶里带来的香。",
+   "cmp": "厚薄、涩、酸都跟木桐嘉棣一个样，酒劲多半格。木桐嘉棣是好几种葡萄混的，酸樱桃味；它只用赤霞珠，黑果味更明显。",
+   "land": [
+    "产地要看瓶子：酒庄网站上说这款出自莫莱谷，网店里的 2024 年份写的是科尔查瓜谷。两条谷都在中央山谷里，年份不同，葡萄来处可能会换。"
+   ],
+   "food": [
+    [
+     "土豆烧牛肉",
+     "酒庄就推荐配牛肉，家常做法最省事。"
+    ],
+    [
+     "金华火腿蒸蛋",
+     "火腿咸香，配这种水灵的酒不会齁。"
+    ],
+    [
+     "蒜香排骨",
+     "炸得酥，酒里的酸正好去油。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-santa-rita-120-cabernet",
+     "智利日常赤霞珠，涩多半格"
+    ],
+    [
+     "w-montes-classic-cabernet",
+     "厚半格，有股薄荷味"
+    ],
+    [
+     "w-errazuriz-max-cabernet",
+     "想喝厚的、涩的，加点钱买它"
+    ]
+   ],
+   "label": [
+    [
+     "Aliwen",
+     "马普切人的话，神圣的树"
+    ],
+    [
+     "Reserva",
+     "珍藏，这款七成在桶里放过"
+    ],
+    [
+     "Reserva Especial",
+     "另一条线，用有机葡萄"
+    ],
+    [
+     "Valle del Maule",
+     "莫莱谷。也可能写 Valle de Colchagua，看年份"
+    ]
+   ],
+   "story": [
+    "1870 年，弗朗西斯科·安杜拉加从法国带回黑皮诺和赤霞珠，从德国带回雷司令。船要过热带，他把苗装进小铅管，怕路上枯死。",
+    "1885 年酒庄开张，庄园用妻子安娜的名字，叫圣安娜。1890 年前后又请法国园艺师乔治·杜布瓦造了座花园，种黎巴嫩雪松和日本红枫。1903 年酒卖到美国，当时有 45 个州，每州一箱黑皮诺。"
+   ],
+   "src": [
+    [
+     "安杜拉加官网：Aliwen",
+     "https://undurraga.cl/reserva/aliwen/"
+    ],
+    [
+     "安杜拉加官网：来历",
+     "https://undurraga.cl/nuestra-historia/"
+    ],
+    [
+     "安杜拉加网店：Aliwen 赤霞珠",
+     "https://tiendaonline.undurraga.cl/aliwen-cabernet-sauvignon-6-5ac101kp24/p"
+    ],
+    [
+     "维基百科（西班牙文）：安杜拉加酒庄",
+     "https://es.wikipedia.org/wiki/Vi%C3%B1a_Undurraga"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Aliwen 赤霞珠 2024 年份，六瓶 35940 比索，折一瓶 5990；100% 赤霞珠；科尔查瓜谷；多汁、清爽、果香、橡木；配牛肉、火腿、熟成奶酪",
+    "https://tiendaonline.undurraga.cl/aliwen-cabernet-sauvignon-6-5ac101kp24/p"
+   ],
+   [
+    "Sibaris 赤霞珠六瓶 26604，原价 44340（打六折），折一瓶 4434 和 7390",
+    "https://tiendaonline.undurraga.cl/sibaris-cabernet-sauvignon-5sncsk123-1/p"
+   ],
+   [
+    "官网写 Aliwen 赤霞珠产区莫莱谷，跟网店写的科尔查瓜谷不一样，所以 reg 挂中央山谷；70% 进法国、美国桶约 9 个月，30% 留钢罐",
+    "https://undurraga.cl/reserva/aliwen/"
+   ],
+   [
+    "Aliwen 是马普切语“神圣之树”；Reserva Especial 是有机系列",
+    "https://undurraga.cl/reserva/"
+   ],
+   [
+    "1870 年从法国带回黑皮诺、赤霞珠，从德国带回雷司令、琼瑶浆，装小铅管；1885 年建庄；庄园叫 Fundo Santa Ana；约 1890 年 George Henri Dubois 建花园",
+    "https://undurraga.cl/nuestra-historia/"
+   ],
+   [
+    "1903 年出口美国，西班牙文维基说是智利头一家；官网说当时 45 个州各放一箱 Pinot（https://undurraga.cl/nuestra-historia/）",
+    "https://es.wikipedia.org/wiki/Vi%C3%B1a_Undurraga"
+   ],
+   [
+    "BC 省 UNDURRAGA ALIWEN 佳美娜 15.49 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "酒精度 13–13.5 是估的，官网、网店都没写",
+    ""
+   ],
+   [
+    "黑加仑、樱桃是味道按同类写的，官网只说果香",
+    ""
+   ],
+   [
+    "“阿丽文”是自译，没查到国内叫法",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-viu-manent-gran-reserva-malbec",
+  "seq": null,
+  "cls": "特级珍藏",
+  "rk": [],
+  "shape": "bordeaux",
+  "screw": 0,
+  "zh": "威玛 特级珍藏 马尔贝克",
+  "short": "威玛马尔贝克",
+  "aka": [
+   "维玛",
+   "维乌马嫩特"
+  ],
+  "name": "Viu Manent Gran Reserva Malbec",
+  "maker": "Viu Manent",
+  "mz": "威玛酒庄",
+  "reg": "cl-colchagua",
+  "tier": "常见",
+  "gr": [
+   "马尔贝克"
+  ],
+  "abv": "13.5–14.5",
+  "lev": [
+   3.5,
+   2.5,
+   3,
+   3.5
+  ],
+  "kw": [
+   "熟樱桃",
+   "蓝莓",
+   "核桃",
+   "烤木头"
+  ],
+  "depth": 4.5,
+  "look": "mod",
+  "vin": 2023,
+  "y0": 2016,
+  "y1": 2023,
+  "type": "chile-mid",
+  "now": {
+   "p": 11890,
+   "c": "CLP",
+   "d": "2026-12-25",
+   "s": "酒庄官网网店（智利）",
+   "u": "https://tienda.viumanent.cl/collections/catalogo-navidad/products/caja-6-botellas-gran-reserva-malbec-con-estuche-individual",
+   "k": "礼盒整箱折单瓶"
+  },
+  "text": {
+   "one": "马尔贝克不光阿根廷有，这瓶长在安第斯山西边的智利，蓝莓味很明显。",
+   "what": [
+    "威玛是科尔查瓜谷的家族酒庄，在圣克鲁斯边上的库纳科。葡萄来自自家的圣卡洛斯园，马尔贝克的藤平均二十来岁。"
+   ],
+   "money": [
+    "六瓶一箱，每瓶带单独的礼盒，官网平时卖 71340 比索，折一瓶 11890。圣诞这阵子打七折，一箱 49990，一瓶 8300 出头，盒子还在。"
+   ],
+   "now": [
+    "官网最新的是 2023 年份，2025 年起就能喝，2027 到 2030 年最合适，过了 2032 年就老了。现在开也行，涩本来就不重，倒出来晃几下就好。"
+   ],
+   "get": "酒庄网店按六瓶一箱卖。",
+   "nose": "熟樱桃和蓝莓的味道很浓，细闻有一点核桃仁的香。",
+   "mouth": "果汁感厚，涩软，酸不多不少，喝着顺。",
+   "end": "新鲜果子味留得久，收尾有淡淡的烘烤味。",
+   "cmp": "吉佳乐世家的罗讷河谷红跟它一样厚，涩多半格，酒劲也多半格。那瓶是黑胡椒味，这瓶是蓝莓加核桃。",
+   "land": [
+    "科尔查瓜谷在智利中部，出名的是厚实的红酒，赤霞珠、佳美娜、西拉、马尔贝克都种。同一个圣卡洛斯园里，还有一片一百多岁的赤霞珠老藤。"
+   ],
+   "food": [
+    [
+     "干锅牛蛙",
+     "辣油重，软一点的红酒不会火上浇油。"
+    ],
+    [
+     "蜜汁叉烧",
+     "外头一层甜，跟蓝莓味是一路。"
+    ],
+    [
+     "核桃仁炒鸡丁",
+     "酒里也有核桃香，两边对得上。"
+    ],
+    [
+     "烤牛肋条",
+     "肥瘦相间，它的厚度够用。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-catena-malbec",
+     "阿根廷高山上的，花香多，更酸"
+    ],
+    [
+     "w-trapiche-oak-cask-malbec",
+     "阿根廷的，便宜，酸少一点"
+    ],
+    [
+     "w-los-vascos-cabernet",
+     "同一条谷的赤霞珠，酸得多"
+    ]
+   ],
+   "label": [
+    [
+     "Viu Manent",
+     "两个姓连着写，父亲姓和母亲姓"
+    ],
+    [
+     "Gran Reserva",
+     "特级珍藏，它家的一条线"
+    ],
+    [
+     "San Carlos",
+     "葡萄园的名字"
+    ],
+    [
+     "Valle de Colchagua",
+     "科尔查瓜谷，产地"
+    ],
+    [
+     "Malbec",
+     "马尔贝克，葡萄名"
+    ]
+   ],
+   "story": [
+    "1935 年，从西班牙加泰罗尼亚来的米格尔·维乌·加西亚带着两个儿子在圣地亚哥开了家酒行，装瓶卖酒，贴“维乌”的牌子，卖给本地人喝。现在这家人在科尔查瓜谷有 254 公顷葡萄园，分成三块。"
+   ],
+   "src": [
+    [
+     "威玛官网：特级珍藏",
+     "https://viumanent.cl/our-wines/gran-reserva/"
+    ],
+    [
+     "威玛官网：来历",
+     "https://viumanent.cl/quienes-somos/"
+    ],
+    [
+     "威玛网店：特级珍藏马尔贝克礼盒",
+     "https://tienda.viumanent.cl/collections/catalogo-navidad/products/caja-6-botellas-gran-reserva-malbec-con-estuche-individual"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "网店 Caja 6 Botellas Gran Reserva Malbec 带单独礼盒，现价 49990 比索，原价 71340（七折），折一瓶 8332 和 11890，没标年份",
+    "https://tienda.viumanent.cl/"
+   ],
+   [
+    "马尔贝克来自 Cunaco 附近的 San Carlos 园，藤平均约 21 年；熟樱桃、蓝莓、核桃；涩柔和，酸适中，余味果香加淡淡烘烤；最新 2023 年份",
+    "https://viumanent.cl/our-wines/gran-reserva/"
+   ],
+   [
+    "同园赤霞珠的藤超过 100 年",
+    "https://viumanent.cl/our-wines/gran-reserva/"
+   ],
+   [
+    "1935 年 Miguel Viu García 和儿子 Agustín、Miguel Viu Manent 创立，在圣地亚哥以 Vinos Viu 的牌子装瓶卖酒；254 公顷，三个园子；科尔查瓜谷以赤霞珠、佳美娜、西拉、马尔贝克出名",
+    "https://viumanent.cl/quienes-somos/"
+   ],
+   [
+    "酒精度 13.5–14.5 是估的，官网没写",
+    ""
+   ],
+   [
+    "换掉了名单里的卡利特拉：官网打不开（429），价也没查到",
+    ""
+   ],
+   [
+    "中文名“威玛”没查到官方出处",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-montgras-de-vine-cabernet",
+  "seq": null,
+  "cls": "珍藏",
+  "rk": [],
+  "shape": "bordeaux",
+  "screw": 0,
+  "zh": "蒙嘉斯 德万珍藏 赤霞珠",
+  "short": "蒙嘉斯德万珍藏",
+  "aka": [
+   "蒙特格拉斯",
+   "De Vine",
+   "MontGras 珍藏"
+  ],
+  "name": "MontGras Reserva De Vine Cabernet Sauvignon",
+  "maker": "MontGras",
+  "mz": "蒙嘉斯酒庄",
+  "reg": "cl-central",
+  "tier": "平价",
+  "gr": [
+   "赤霞珠"
+  ],
+  "abv": "13–14",
+  "lev": [
+   3.5,
+   2.5,
+   3,
+   3
+  ],
+  "kw": [
+   "黑加仑",
+   "黑李子",
+   "黑胡椒",
+   "香草"
+  ],
+  "depth": 4,
+  "look": "mod",
+  "vin": 2023,
+  "y0": 2017,
+  "y1": 2023,
+  "type": "cl-basic",
+  "now": {
+   "p": 5550,
+   "c": "CLP",
+   "d": "2026-12-25",
+   "s": "酒庄官网网店（智利）",
+   "u": "https://tienda.montgras.cl/product/reserva-cabernet-sauvignon-caja-de-6-botellas",
+   "k": "整箱折单瓶"
+  },
+  "text": {
+   "one": "科尔查瓜谷一家年轻酒庄的平价赤霞珠，黑果子味里有点胡椒和铅笔芯。",
+   "what": [
+    "蒙嘉斯把酒分成好几条线，De Vine 珍藏是日常喝的那条，除了赤霞珠还有佳美娜、梅洛、黑皮诺。酒庄在科尔查瓜谷，这瓶标的产地却大得多，是整个中央山谷。"
+   ],
+   "money": [
+    "一瓶 5550 比索，得整箱买，六瓶 33300。官网现在打八折，一瓶落到 4440。平时就喝这一款的，趁打折买一箱才合算，只想尝一瓶的就别凑了。"
+   ],
+   "now": [
+    "2023 年份正在好时候，现在开正好，再搁一年果子味就往下走了。2027 年是最后期限。"
+   ],
+   "get": "酒庄网店六瓶起卖。加拿大 BC 省有同系列的仙粉黛，11.99 加元。",
+   "nose": "黑加仑、黑李子，夹着黑胡椒，还有削铅笔时的那股味。",
+   "mouth": "多汁，比一般平价赤霞珠厚一点，涩是圆的。",
+   "end": "桶里来的香草味轻轻收住。",
+   "cmp": "拿红魔鬼赤霞珠对着喝：它厚半格，酒劲多半格，涩反而少半格。红魔鬼有青椒味，它换成了黑胡椒。",
+   "land": [
+    "酒庄的葡萄园散在几处：叫“宁肯”的那处，是科尔查瓜谷里一座火山留下的小山，阿马拉尔在莱达谷，离太平洋约 12 公里，英特里加在迈坡谷。地方一多，冷的热的葡萄都有得挑。"
+   ],
+   "food": [
+    [
+     "黑椒牛柳饭",
+     "酒里本来就有黑胡椒味。"
+    ],
+    [
+     "糖醋里脊",
+     "糖醋汁浓，多汁的酒顶得上。"
+    ],
+    [
+     "煎饺",
+     "底下焦脆，猪肉馅有油，有点涩刚好。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-los-vascos-cabernet",
+     "没进过桶，更酸，红果子味"
+    ],
+    [
+     "w-montes-classic-cabernet",
+     "厚薄一样，涩多半格"
+    ],
+    [
+     "w-concha-y-toro-diancang-cabernet",
+     "一样厚，多点巧克力味"
+    ]
+   ],
+   "label": [
+    [
+     "De Vine",
+     "系列名，vine 是葡萄藤"
+    ],
+    [
+     "Reserva",
+     "珍藏，进过橡木桶"
+    ],
+    [
+     "Valle Central",
+     "中央山谷，产地"
+    ],
+    [
+     "Vegano",
+     "全素，酿的时候没用蛋清这类东西"
+    ],
+    [
+     "Empresa B",
+     "B 型企业认证，2025 年拿到"
+    ]
+   ],
+   "story": [
+    "1993 年才开张，在智利算小辈。开张第三年，它的 1994 年份珍藏赤霞珠就在智利本国的酒评手册里拿了头名。到 2013 年，一年能出 100 万箱。"
+   ],
+   "src": [
+    [
+     "蒙嘉斯官网：来历",
+     "https://www.montgras.cl/nuestra-historia/"
+    ],
+    [
+     "蒙嘉斯官网：De Vine 珍藏",
+     "https://montgras.cl/lineas/montgras-reserva-de-vine/"
+    ],
+    [
+     "蒙嘉斯网店：珍藏赤霞珠",
+     "https://tienda.montgras.cl/product/reserva-cabernet-sauvignon-caja-de-6-botellas"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "珍藏赤霞珠六瓶一箱原价 33300，现价 26640 比索（八折），页面写每瓶 5550；产区 Valle Central；黑加仑、黑李子、熟红果、黑胡椒、石墨；中等到饱满，涩圆，淡淡香草",
+    "https://tienda.montgras.cl/product/reserva-cabernet-sauvignon-caja-de-6-botellas"
+   ],
+   [
+    "系列有赤霞珠、佳美娜、梅洛、黑皮诺",
+    "https://montgras.cl/lineas/montgras-reserva-de-vine/"
+   ],
+   [
+    "1993 年在科尔查瓜谷成立；1995 年，1994 年份珍藏赤霞珠被 Guía de Vinos de Chile 评为智利当年最好的酒；2013 年 100 万箱；2021 年起全素；2025 年 B Corp",
+    "https://www.montgras.cl/nuestra-historia/"
+   ],
+   [
+    "Ninquén 是科尔查瓜谷的火山小山，1998 年种；Amaral 在莱达谷，离太平洋约 12 公里；Intriga 在迈坡谷的 Linderos",
+    "https://www.montgras.cl/nuestra-historia/"
+   ],
+   [
+    "BC 省 MONTGRAS DE VINE RESERVA 仙粉黛 11.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "年份按网店技术单文件名里的 2023 写，页面没写明，算估的",
+    "https://tienda.montgras.cl/product/reserva-cabernet-sauvignon-caja-de-6-botellas"
+   ],
+   [
+    "酒精度 13–14 是估的，网店没写",
+    ""
+   ],
+   [
+    "“德万”是自译，国内叫法没查到",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-castillo-de-molina-cabernet",
+  "seq": null,
+  "cls": "特级珍藏",
+  "rk": [],
+  "shape": "bordeaux",
+  "screw": 0,
+  "zh": "莫利纳城堡 赤霞珠",
+  "short": "莫利纳城堡",
+  "aka": [
+   "莫莉娜",
+   "莫丽娜城堡",
+   "卡斯蒂略莫利纳"
+  ],
+  "name": "Castillo de Molina Gran Reserva Cabernet Sauvignon",
+  "maker": "Viña San Pedro",
+  "mz": "圣醅罗酒庄",
+  "reg": "cl-rapel",
+  "tier": "常见",
+  "gr": [
+   "赤霞珠"
+  ],
+  "abv": "13–14",
+  "lev": [
+   3.5,
+   3,
+   3,
+   3
+  ],
+  "kw": [
+   "黑莓",
+   "李子",
+   "香草",
+   "巧克力",
+   "青草"
+  ],
+  "depth": 4,
+  "look": "bdx",
+  "vin": 2024,
+  "y0": 2016,
+  "y1": 2024,
+  "type": "chile-mid",
+  "text": {
+   "one": "跟平价酒“黑猫”同一家，高一档，进过法国橡木桶，黑莓味里带点青草气。",
+   "what": [
+    "圣醅罗酒庄的中档酒，赤霞珠来自拉佩尔谷，再往上一档是同门的 1865。官网现在管它叫特级珍藏，1980 年代刚推出时叫珍藏，是同一条线。"
+   ],
+   "money": [
+    "十个月的法国橡木桶是一笔成本，比黑猫贵点说得过去。1865 是同门高一档的酒，佳美娜在加拿大 BC 省卖 21.99 加元，这瓶要是标到那个价，就买贵了。"
+   ],
+   "now": [
+    "2024 年份已经开得了瓶，不过木头味还有点冒头，2028 年往后才跟果味融到一起，能好到 2031 年，2033 年收尾。"
+   ],
+   "get": "五十多个国家有卖，智利酒多的店里问一声。",
+   "nose": "黑莓、李子打头，接着是香草、巧克力和一点香料，还有揉碎的青草味。",
+   "mouth": "有点厚度，涩味软，喝完嘴里不发干。",
+   "end": "黑果子和巧克力味慢慢退，要好一会儿。",
+   "cmp": "张裕解百纳带青椒味，它带青草味，有点像。它厚半格、涩半格，酒劲大一格，桶里来的香草、巧克力味也重。",
+   "land": [
+    "拉佩尔谷在迈坡谷南边。酒庄说，这条谷出的红酒果子味足，颜色好看；想要更结实、更撑得住的，得看迈坡谷。"
+   ],
+   "food": [
+    [
+     "酱大骨",
+     "肉贴着骨头，酱香浓，正缺一点涩来解腻。"
+    ],
+    [
+     "香煎猪排",
+     "煎出焦边，跟桶味合得来。"
+    ],
+    [
+     "软质奶酪",
+     "酒庄推荐黄油口感的那种，奶味厚，涩味就不显。"
+    ],
+    [
+     "干煸杏鲍菇",
+     "不吃肉的也有得配，焦香就够。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-casillero-cabernet",
+     "薄半格，日常喝更省钱"
+    ],
+    [
+     "w-san-pedro-1865-carmenere",
+     "同一家，高一档，换成佳美娜"
+    ],
+    [
+     "w-montes-alpha-cabernet",
+     "更厚，酒劲大半格"
+    ]
+   ],
+   "label": [
+    [
+     "Castillo de Molina",
+     "莫利纳城堡，酒名，没有这么一座酒庄"
+    ],
+    [
+     "San Pedro",
+     "圣醅罗，真正的酒庄"
+    ],
+    [
+     "Gran Reserva",
+     "特级珍藏"
+    ],
+    [
+     "Valle del Rapel",
+     "拉佩尔谷，产地"
+    ]
+   ],
+   "story": [
+    "莫利纳是库里科谷的一个镇，圣醅罗就是在那儿起家的。1980 年代，酒庄想出一款像样的珍藏酒，拿老家的镇名来取，前面加个“城堡”显得体面。它在自家酒单最上头待了将近二十年。"
+   ],
+   "src": [
+    [
+     "莫利纳城堡官网：赤霞珠",
+     "https://castillodemolina.cl/carbenet-sauvignon/"
+    ],
+    [
+     "VSPT 集团：莫利纳城堡",
+     "https://vsptwinegroup.com/marcas/premium-wines/castillos-de-molina/"
+    ],
+    [
+     "维基百科（西班牙文）：圣佩德罗酒庄",
+     "https://es.wikipedia.org/wiki/Vi%C3%B1a_San_Pedro"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Gran Reserva 赤霞珠：拉佩尔谷；黑莓、李子、香料、香草、巧克力、一点草味；涩软而熟；法国橡木桶 10 个月；配黄油质地奶酪、烤红肉、煎玉米糕",
+    "https://castillodemolina.cl/carbenet-sauvignon/"
+   ],
+   [
+    "1980 年推出，酒庄头一个高档珍藏系列；Castillo 取尊贵的意思，Molina 是酒庄发源地",
+    "https://vsptwinegroup.com/marcas/premium-wines/castillos-de-molina/"
+   ],
+   [
+    "1980 年代推出，在产品线最上头近 20 年；50 多国有卖",
+    "https://es.wikipedia.org/wiki/Vi%C3%B1a_San_Pedro"
+   ],
+   [
+    "拉佩尔谷的红酒果味足、颜色好，迈坡谷的更有结构",
+    "https://castillodemolina.cl/"
+   ],
+   [
+    "BC 省 1865 佳美娜 2020 年份 21.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "没查到价：BC 省、Chedraui、Xtrawine 都没有；官网指去的 catadores.cl 条款不许复制内容，没开商品页",
+    ""
+   ],
+   [
+    "酒精度 13–14 是估的，官网没写",
+    ""
+   ],
+   [
+    "年份是估的，按规格写 2024",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-aresti-trisquel-cabernet",
+  "seq": null,
+  "cls": "特级珍藏",
+  "rk": [],
+  "shape": "bordeaux",
+  "screw": 0,
+  "zh": "阿雷斯蒂 特里斯克 赤霞珠",
+  "short": "阿雷斯蒂赤霞珠",
+  "aka": [
+   "雅士帝",
+   "Trisquel",
+   "Aresti"
+  ],
+  "name": "Aresti Trisquel Gran Reserva Cabernet Sauvignon",
+  "maker": "Viña Aresti",
+  "mz": "阿雷斯蒂酒庄",
+  "reg": "cl-curico",
+  "tier": "常见",
+  "gr": [
+   "赤霞珠"
+  ],
+  "abv": "13–14",
+  "lev": [
+   3.5,
+   3,
+   3,
+   3
+  ],
+  "kw": [
+   "李子",
+   "黑莓",
+   "黑胡椒",
+   "摩卡"
+  ],
+  "depth": 4,
+  "look": "mod",
+  "vin": 2024,
+  "y0": 2017,
+  "y1": 2024,
+  "type": "chile-mid",
+  "now": {
+   "p": 10990,
+   "c": "CLP",
+   "d": "2026-12-25",
+   "s": "酒庄官网网店（智利）",
+   "u": "https://tienda.arestichile.cl/product/trisquel-gran-reserva-cabernet-sauvignon-caja-6-un-750-cc/",
+   "k": "整箱折单瓶"
+  },
+  "text": {
+   "one": "库里科谷一家人酿的赤霞珠，李子味里掺着黑胡椒和摩卡咖啡。",
+   "what": [
+    "阿雷斯蒂在库里科谷的莫利纳镇，离圣地亚哥不到 200 公里。Trisquel 是它家的特级珍藏，在橡木桶里放八到十个月。"
+   ],
+   "money": [
+    "比同国的平价赤霞珠贵一倍左右：官网一箱六瓶原价 65940 比索，一瓶合 10990，眼下降到差不多一万。佳美娜也是这个价。"
+   ],
+   "now": [
+    "2024 年份现在能开，不过不用急。2028 到 2031 年最合适，涩会更软，最晚到 2033 年。"
+   ],
+   "get": "赤霞珠和佳美娜眼下都有货，在酒庄网店，一箱六瓶。",
+   "nose": "李子、黑莓，跟着黑胡椒，还有摩卡咖啡的甜香。",
+   "mouth": "头一口有点甜润，汁水足，涩是软的，喝着不单薄。",
+   "end": "最后留下的是咖啡味和一点胡椒的辛。",
+   "cmp": "瑞格尔侯爵珍藏跟它一样厚、一样涩，酸多半格，酒劲大一格。那瓶有桂皮、松针味，这瓶是李子加咖啡。",
+   "land": [
+    "库里科谷夹在科尔查瓜谷和莫莱谷中间。酒庄在这儿有四块葡萄园，酒厂一年要收约六百万公斤葡萄，已经不是小作坊的量了。"
+   ],
+   "food": [
+    [
+     "回锅肉",
+     "豆瓣酱咸香，酒里的甜润感能缓一缓。"
+    ],
+    [
+     "牛肉火锅涮肥牛",
+     "清汤或者番茄锅，别选特辣的。"
+    ],
+    [
+     "熟成奶酪",
+     "挑硬一点的，切小块，咸香配它的李子味。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-manso-de-velasco",
+     "也在库里科谷，厚半格，涩一格"
+    ],
+    [
+     "w-errazuriz-max-cabernet",
+     "更厚更涩，从阿空加瓜谷来"
+    ],
+    [
+     "w-montes-alpha-cabernet",
+     "厚半格，带烟草、烟熏味"
+    ]
+   ],
+   "label": [
+    [
+     "Trisquel",
+     "系列名"
+    ],
+    [
+     "Gran Reserva",
+     "特级珍藏"
+    ],
+    [
+     "Valle de Curicó",
+     "库里科谷，产地"
+    ],
+    [
+     "Estate Selection",
+     "它家另一条线，别拿混"
+    ],
+    [
+     "Aresti",
+     "创始人的姓"
+    ]
+   ],
+   "story": [
+    "1951 年，比森特·阿雷斯蒂买下贝拉维斯塔农场。过了快半个世纪，1999 年才开始自己装瓶往外卖。老爷子活到 92 岁，酒庄交给了两个女儿，贝戈尼娅和安娜·玛丽亚。"
+   ],
+   "src": [
+    [
+     "阿雷斯蒂网店：Trisquel 赤霞珠",
+     "https://tienda.arestichile.cl/product/trisquel-gran-reserva-cabernet-sauvignon-caja-6-un-750-cc/"
+    ],
+    [
+     "阿雷斯蒂官网：来历",
+     "https://arestichile.cl/about/"
+    ],
+    [
+     "阿雷斯蒂官网：酒厂",
+     "https://arestichile.cl/company/"
+    ],
+    [
+     "阿雷斯蒂官网：各条线",
+     "https://arestichile.cl/our-wines/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Trisquel Gran Reserva 赤霞珠六瓶原价 65940、现价 59990 比索，有货，没标年份，折一瓶 10990 和 9998；李子、黑莓、黑胡椒、摩卡；甜润多汁，涩软；配红肉、熟成奶酪",
+    "https://tienda.arestichile.cl/product/trisquel-gran-reserva-cabernet-sauvignon-caja-6-un-750-cc/"
+   ],
+   [
+    "同系列佳美娜同价有货，西拉、佳丽酿同价缺货",
+    "https://tienda.arestichile.cl/"
+   ],
+   [
+    "库里科谷；Trisquel 桶里 8–10 个月；另有 Estate Selection 等线",
+    "https://arestichile.cl/our-wines/"
+   ],
+   [
+    "1951 年 Vicente Aresti Astica 买下 Fundo Bellavista；1999 年开始装瓶出口；享年 92 岁，女儿 Begoña、Ana María 接手",
+    "https://arestichile.cl/about/"
+   ],
+   [
+    "在莫利纳，离圣地亚哥不到 200 公里；四个园子；一年加工约 600 万公斤葡萄，装瓶约 800 万升",
+    "https://arestichile.cl/company/"
+   ],
+   [
+    "酒精度 13–14 是估的，网店没写",
+    ""
+   ],
+   [
+    "年份是估的，按规格写 2024",
+    ""
+   ],
+   [
+    "“特里斯克”是自译，国内叫法没查到",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-santa-helena-cabernet",
+  "seq": null,
+  "cls": "",
+  "rk": [],
+  "shape": "bordeaux",
+  "screw": 0,
+  "zh": "圣海莲娜 赤霞珠",
+  "short": "圣海莲娜赤霞珠",
+  "aka": [
+   "圣海伦娜",
+   "圣赫勒拿",
+   "Santa Helena"
+  ],
+  "name": "Santa Helena Cabernet Sauvignon",
+  "maker": "Viña Santa Helena",
+  "mz": "圣海莲娜酒庄",
+  "reg": "cl-central",
+  "tier": "平价",
+  "gr": [
+   "赤霞珠"
+  ],
+  "abv": "13",
+  "lev": [
+   2.5,
+   2,
+   3,
+   2.5
+  ],
+  "kw": [
+   "浆果",
+   "樱桃",
+   "黑加仑",
+   "香草"
+  ],
+  "depth": 3,
+  "look": "bdx",
+  "vin": 2024,
+  "y0": 2018,
+  "y1": 2024,
+  "type": "cl-basic",
+  "now": {
+   "p": 99,
+   "c": "MXN",
+   "d": "2026-12-25",
+   "s": "Chedraui（墨西哥连锁超市）",
+   "u": "https://www.chedraui.com.mx/vino-tinto-chileno-santa-helena-cabernet-sauvignon-750ml-3063309/p",
+   "k": "促销价"
+  },
+  "text": {
+   "one": "清爽路子的智利赤霞珠，酸比涩明显，跟加州的圣海伦娜没关系。",
+   "what": [
+    "它家的酒分单一葡萄、珍藏、特级珍藏三层，这瓶是最底下那层，价钱低，平时喝的。另外还有个牌子叫 Alpaca，就是羊驼。"
+   ],
+   "money": [
+    "跟同一集团的黑猫一个价：墨西哥超市里都是打折卖 99 比索，它平时 116。两瓶都摆着的话，怕涩的拿它，想有一点涩味的拿黑猫。"
+   ],
+   "now": [
+    "拿到 2024 年份就开，冰箱里放二十分钟再倒，酸会更精神。2027 年以前喝都好，2028 年以后别留。"
+   ],
+   "get": "墨西哥超市里有。它出口到五十多个市场，别处也碰得上。",
+   "nose": "一把混在一起的浆果，樱桃和黑加仑最清楚，香草、巧克力很淡。",
+   "mouth": "清爽，酸把果子味提了起来，涩很轻。",
+   "end": "圆圆地收住，嘴里不干。",
+   "cmp": "平时爱喝路易亚都勃艮第黑皮诺的，也能喝它：涩、酒劲一样，它厚半格，酸少半格，覆盆子换成了黑加仑。",
+   "land": [
+    "瓶上只写中央山谷，没细到哪条谷。迈坡、科尔查瓜、库里科、莫莱都算在里头，好比只写了省名，没写县名。"
+   ],
+   "food": [
+    [
+     "白切鸡",
+     "蘸姜葱油，清爽的红酒不抢味。"
+    ],
+    [
+     "番茄鸡蛋面",
+     "面汤带酸，它的酸也不低，接得上。"
+    ],
+    [
+     "卤水拼盘",
+     "凉菜配稍冰过的红酒，夏天舒服。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-casillero-merlot",
+     "涩一样轻，多点太妃糖的甜"
+    ],
+    [
+     "w-yellow-tail-chile-merlot",
+     "也是智利的，酸少半格，更软"
+    ],
+    [
+     "w-frontera-cabernet",
+     "涩多半格，舌尖带点甜"
+    ]
+   ],
+   "label": [
+    [
+     "Santa Helena",
+     "酒庄名。加州那个镇写 St. Helena"
+    ],
+    [
+     "Varietal",
+     "单一葡萄，它家最基本的一层"
+    ],
+    [
+     "Alpaca",
+     "羊驼，同一家的另一个牌子"
+    ],
+    [
+     "Valle Central",
+     "中央山谷，产地"
+    ],
+    [
+     "Hecho en Chile",
+     "智利产"
+    ]
+   ],
+   "story": [
+    "1942 年建庄，如今排在智利出口量前十的酒商里。2008 年圣醅罗跟塔拉帕卡合并，集团名下的牌子里就有它。"
+   ],
+   "src": [
+    [
+     "VSPT 集团：Santa Helena",
+     "https://vsptwinegroup.com/marcas/everyday-wines/santa-helena/"
+    ],
+    [
+     "VSPT 集团：由来",
+     "https://www.vsptwinegroup.com/"
+    ],
+    [
+     "Chedraui（墨西哥超市的商品页）",
+     "https://www.chedraui.com.mx/vino-tinto-chileno-santa-helena-cabernet-sauvignon-750ml-3063309/p"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "赤霞珠 750 ml 99 比索，原价 116，有货但只剩 1 瓶，没标年份；13 度；中央山谷（从它公开的商品接口看到）",
+    "https://www.chedraui.com.mx/api/catalog_system/pub/products/search/santa%20helena%20cabernet"
+   ],
+   [
+    "浆果、樱桃、黑加仑，一点香草、巧克力；清爽，酸好，涩软，收尾圆",
+    "https://www.chedraui.com.mx/vino-tinto-chileno-santa-helena-cabernet-sauvignon-750ml-3063309/p"
+   ],
+   [
+    "黑猫赤霞珠同店也是 99 比索",
+    "https://www.chedraui.com.mx/api/catalog_system/pub/products/search/gato%20negro"
+   ],
+   [
+    "1942 年创立；智利前十大出口酒商之一；50 多个市场；系列有 Varietal、Reserva、Gran Reserva、Alpaca；中央山谷",
+    "https://vsptwinegroup.com/marcas/everyday-wines/santa-helena/"
+   ],
+   [
+    "2008 年 San Pedro 与 Tarapacá 合并成 VSPT，名下有 Santa Helena",
+    "https://www.vsptwinegroup.com/"
+   ],
+   [
+    "名单挂科尔查瓜谷，店里和集团网站都写中央山谷，已改",
+    "https://vsptwinegroup.com/marcas/everyday-wines/santa-helena/"
+   ],
+   [
+    "年份是估的，按规格写 2024",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-lfe-gran-reserva-merlot",
+  "seq": null,
+  "cls": "特级珍藏",
+  "rk": [],
+  "shape": "bordeaux",
+  "screw": 0,
+  "zh": "路易斯爱德华 特级珍藏 梅洛",
+  "short": "路易斯爱德华",
+  "aka": [
+   "LFE",
+   "路易菲利普爱德华",
+   "路易斯菲利普爱德华兹"
+  ],
+  "name": "Luis Felipe Edwards Gran Reserva Merlot",
+  "maker": "Luis Felipe Edwards",
+  "mz": "路易斯爱德华酒庄",
+  "reg": "cl-colchagua",
+  "tier": "平价",
+  "gr": [
+   "梅洛"
+  ],
+  "abv": "13–14",
+  "lev": [
+   3.5,
+   2.5,
+   2.5,
+   3
+  ],
+  "kw": [
+   "熟李子",
+   "黑樱桃",
+   "香草"
+  ],
+  "depth": 4,
+  "look": "mod",
+  "vin": 2024,
+  "y0": 2018,
+  "y1": 2024,
+  "type": "cl-basic",
+  "now": {
+   "p": 10,
+   "c": "GBP",
+   "d": "2026-12-25",
+   "s": "英国乐购 Tesco（比价网 Trolley 上看到的）",
+   "u": "https://trolley.co.uk/product/luis-felipe-edwards-gran-reserva-merlot/JEF437"
+  },
+  "text": {
+   "one": "智利科尔查瓜谷的梅洛，果子熟透了，嘴里很满，涩不重。",
+   "what": [
+    "LFE 是庄主名字的缩写，一家两代人在管，酒卖到一百多个国家。特级珍藏在有的国家改叫“家族精选”，瓶上字不一样，是同一条线。"
+   ],
+   "money": [
+    "乐购标 10 英镑，黑皮诺也是 10 镑。同一家的 Bin Series 梅洛只要 6.5 镑，平时配饭买那个，周末吃肉买这瓶。"
+   ],
+   "now": [
+    "2024 年份已经在卖了，现在开正是时候。梅洛软，用不着等，2027 年前喝完正好，再晚也别过 2028 年。"
+   ],
+   "get": "乐购网上就能买。它家牌子多得很，认准 Luis Felipe Edwards 全名。",
+   "nose": "熟李子、黑樱桃，带一点香草。",
+   "mouth": "一口下去很满，果肉感重，涩只有薄薄一层。",
+   "end": "熟果子味拖得比较长，不酸不苦。",
+   "cmp": "习惯了黄尾袋鼠西拉的软甜，可以试试它：厚半格，涩半格，酸和酒劲照旧，果酱味没那么重。",
+   "land": [
+    "酒庄起家的普基拉伊就在科尔查瓜谷，山坡上的葡萄最高种到海拔九百米。这瓶标的是整条谷，葡萄不一定来自山上。"
+   ],
+   "food": [
+    [
+     "梅菜扣肉",
+     "肥肉化在嘴里，酒也得够满才压得住。"
+    ],
+    [
+     "京酱肉丝",
+     "甜面酱跟熟李子味很合。"
+    ],
+    [
+     "奶油意面",
+     "梅洛涩少，碰上奶油不会发苦。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-montes-classic-merlot",
+     "同一条谷，酒劲大半格"
+    ],
+    [
+     "w-casillero-merlot",
+     "薄半格，更便宜，太妃糖味"
+    ],
+    [
+     "w-montes-red-angel-merlot",
+     "也是科尔查瓜谷梅洛，酸多半格"
+    ]
+   ],
+   "label": [
+    [
+     "Gran Reserva",
+     "特级珍藏"
+    ],
+    [
+     "Family Selection",
+     "有的国家这么写，跟特级珍藏是一条线"
+    ],
+    [
+     "Bin Series",
+     "它家另一条便宜的线"
+    ],
+    [
+     "D.O. Valle de Colchagua",
+     "科尔查瓜谷，产地"
+    ],
+    [
+     "Merlot",
+     "梅洛，葡萄名"
+    ]
+   ],
+   "story": [
+    "1976 年，路易斯·费利佩·爱德华兹夫妇从欧洲搬回智利，买下普基拉伊的一座庄园，里头带着 60 公顷葡萄。将近二十年后，1995 年，头一批挂自家名字的瓶装酒才上市，一款赤霞珠，一款霞多丽。"
+   ],
+   "src": [
+    [
+     "Trolley：乐购标价",
+     "https://trolley.co.uk/product/luis-felipe-edwards-gran-reserva-merlot/JEF437"
+    ],
+    [
+     "LFE 官网：来历",
+     "https://www.lfewines.com/"
+    ],
+    [
+     "LFE 官网：家族系列",
+     "https://www.lfewines.com/portfolio/lfe-family-wines/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Tesco 10 英镑 75cl，没标年份，没写促销；Bin Series 梅洛 6.5 英镑；特级珍藏黑皮诺 10 英镑",
+    "https://trolley.co.uk/product/luis-felipe-edwards-gran-reserva-merlot/JEF437"
+   ],
+   [
+    "特级珍藏的梅洛是 D.O. Valle de Colchagua；有的国家叫 Selección de Familia 或 Family Selection；口感饱满，熟果味浓；2024 年份已得过奖，说明在卖",
+    "https://www.lfewines.com/portfolio/lfe-family-wines/"
+   ],
+   [
+    "1976 年从欧洲回智利，买下科尔查瓜谷的 Fundo San José de Puquillay，60 公顷葡萄园；1995 年头一批瓶装酒，赤霞珠和霞多丽；两代人经营；100 多国；自称智利前五",
+    "https://www.lfewines.com/"
+   ],
+   [
+    "山上葡萄园最高约 900 米",
+    "https://www.lfewines.com/"
+   ],
+   [
+    "酒精度 13–14 是估的，官网和店里都没写",
+    ""
+   ],
+   [
+    "李子、黑樱桃、香草是味道按同类写的，官网只说熟果、饱满",
+    ""
+   ],
+   [
+    "名单点的是赤霞珠，英国超市查得到价的是梅洛，换成了梅洛",
+    "https://trolley.co.uk/product/luis-felipe-edwards-gran-reserva-merlot/JEF437"
+   ]
+  ]
+ },
+ {
+  "id": "w-argento-estate-malbec",
+  "seq": null,
+  "cls": "",
+  "rk": [],
+  "shape": "bordeaux",
+  "screw": 0,
+  "zh": "阿根托 庄园 有机马尔贝克",
+  "short": "阿根托有机",
+  "aka": [
+   "银",
+   "银牌",
+   "Argento"
+  ],
+  "name": "Argento Estate Collection Organic Malbec",
+  "maker": "Bodega Argento",
+  "mz": "阿根托酒庄",
+  "reg": "ar-mendoza",
+  "tier": "平价",
+  "gr": [
+   "马尔贝克"
+  ],
+  "abv": "13",
+  "lev": [
+   3,
+   2.5,
+   2.5,
+   2.5
+  ],
+  "kw": [
+   "红果子",
+   "李子",
+   "甜香料"
+  ],
+  "depth": 4,
+  "look": "mod",
+  "vin": 2024,
+  "y0": 2018,
+  "y1": 2024,
+  "type": "ar-basic",
+  "now": {
+   "p": 12,
+   "c": "GBP",
+   "d": "2026-12-25",
+   "s": "英国圣斯伯里 Sainsbury’s（比价网 Trolley 上看到的）",
+   "u": "https://trolley.co.uk/product/argento-estate-collection-organic-fairtrade-malbec-red-wine/DDT368"
+  },
+  "text": {
+   "one": "葡萄按有机的法子种，还带公平贸易标的门多萨马尔贝克，只有 13 度。",
+   "what": [
+    "门多萨的酒庄，主推有机酒。庄园系列是它的基本款，往上有珍藏、单一园、单一地块。英国卖的这瓶另外贴着公平贸易标，那是保证种地的人拿到合理价钱的认证。"
+   ],
+   "money": [
+    "英国圣斯伯里 12 英镑。在英国，翠帝的马尔贝克 7.75 镑，黄尾袋鼠的 8.47 镑，它贵出三四镑，多了有机和公平贸易两张证。"
+   ],
+   "now": [
+    "2024 年份现在喝，红果子味正鲜。2025 到 2028 年都合适，2029 年是最后一年。它走的就是清爽路子，存着没好处。"
+   ],
+   "get": "英国圣斯伯里有卖。阿根廷的 Jumbo 超市也上过，眼下断货。",
+   "nose": "新鲜的红果子、李子，一点点甜香料。",
+   "mouth": "轻快，涩是圆的，木头味不重，果子很干净。",
+   "end": "红果味淡淡收尾，不腻。",
+   "cmp": "跟红魔鬼赤霞珠一样厚，酒劲也一样，涩和酸各少半格。没有青椒味，红果子更多，配菜不挑。",
+   "land": [
+    "五块自家葡萄园，大的在阿格雷洛最高处，231.8 公顷，海拔 980 到 1080 米。最高的在阿尔塔米拉，1100 米，石头面上结着一层白石灰。"
+   ],
+   "food": [
+    [
+     "葱爆羊肉",
+     "羊肉瘦，火快，不需要重酒。"
+    ],
+    [
+     "胡萝卜炖牛腩",
+     "胡萝卜的甜和它的红果味很搭。"
+    ],
+    [
+     "凉拌牛肉",
+     "清淡，酒也清淡。"
+    ],
+    [
+     "鸡肉沙拉",
+     "阿根廷超市就推荐配沙拉、鲜意面。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-bousquet-malbec",
+     "也是有机的，酸得多，酒劲大"
+    ],
+    [
+     "w-trivento-reserve-malbec",
+     "英国超市里更便宜，有椰子香"
+    ],
+    [
+     "w-alamos-malbec",
+     "没有有机标，黑果味更厚"
+    ]
+   ],
+   "label": [
+    [
+     "Argento",
+     "牌子名，意大利语的“银”"
+    ],
+    [
+     "Organic",
+     "有机，葡萄不用化学农药化肥"
+    ],
+    [
+     "Fairtrade",
+     "公平贸易标"
+    ],
+    [
+     "Estate",
+     "庄园，用自家葡萄园的果子"
+    ],
+    [
+     "Mendoza",
+     "门多萨，产地"
+    ]
+   ],
+   "story": [
+    "1998 年，一伙酿酒师看好马尔贝克，动了做这个牌子的念头。2012 年重新来过，转去种有机葡萄，现在归阿维内亚集团。洗酒罐的水，处理干净了再拿去浇地。"
+   ],
+   "src": [
+    [
+     "阿根托官网：葡萄园",
+     "https://bodegaargento.com/rest/our-vineyards"
+    ],
+    [
+     "阿根托官网：有机酒",
+     "https://bodegaargento.com/rest/organic-wines"
+    ],
+    [
+     "阿根托官网：环保做法",
+     "https://bodegaargento.com/rest/sustainability"
+    ],
+    [
+     "Trolley：圣斯伯里标价",
+     "https://trolley.co.uk/product/argento-estate-collection-organic-fairtrade-malbec-red-wine/DDT368"
+    ],
+    [
+     "Jumbo（阿根廷超市的商品页）",
+     "https://www.jumbo.com.ar/vino-argento-estate-malbec-organico-750cc/p"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Estate Collection Organic Fairtrade Malbec 75cl，Sainsbury’s 12 英镑，没标年份；旁边还有一个 10 英镑的 Nectar 字样，应是会员价，没采用",
+    "https://trolley.co.uk/product/argento-estate-collection-organic-fairtrade-malbec-red-wine/DDT368"
+   ],
+   [
+    "同一次搜索：Trapiche Reserve Malbec 7.75 英镑，Yellow Tail Malbec 8.47 英镑，都是 75cl",
+    "https://www.trolley.co.uk/search/?q=argento+malbec"
+   ],
+   [
+    "Jumbo 的 Estate Malbec Orgánico 750 ml，缺货，13 度，红果味",
+    "https://www.jumbo.com.ar/vino-argento-estate-malbec-organico-750cc/p"
+   ],
+   [
+    "有机马尔贝克：红果、淡淡香料，涩圆，配瘦肉、鲜意面、沙拉；缺货",
+    "https://www.jumbo.com.ar/api/catalog_system/pub/products/search/argento%20malbec"
+   ],
+   [
+    "五块园子：Alto Agrelo 231.8 公顷，3215–3540 英尺；Altamira 20.72 公顷，3609 英尺，石块上有碳酸钙；另有 Ugarteche、Cruz de Piedra、Carrizal",
+    "https://bodegaargento.com/rest/our-vineyards"
+   ],
+   [
+    "有机、Fairtrade 标识；清洗水处理后浇葡萄园",
+    "https://bodegaargento.com/rest/sustainability"
+   ],
+   [
+    "系列有 Estate Collection、Estate Reserva、Single Vineyard、Single Block",
+    "https://bodegaargento.com/rest/organic-wines"
+   ],
+   [
+    "1998 年看好马尔贝克；版权署名 Argento Wine Co.",
+    "https://www.argentowine.com/about-argento/"
+   ],
+   [
+    "2012 年翻开新一页，转做有机；Grupo Avinea",
+    "https://bodegaargento.com/rest/home"
+   ],
+   [
+    "年份是估的，按规格写 2024",
+    ""
+   ],
+   [
+    "中文名没查到官方叫法；“银”是照字面，放进了 aka",
+    ""
+   ]
+  ]
+ }
+]

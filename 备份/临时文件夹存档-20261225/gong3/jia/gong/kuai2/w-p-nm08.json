@@ -1,0 +1,2189 @@
+[
+ {
+  "id": "w-contino-reserva",
+  "seq": null,
+  "zh": "康蒂诺 珍藏",
+  "short": "康蒂诺 珍藏",
+  "aka": [
+   "孔蒂诺",
+   "Contino"
+  ],
+  "name": "Contino Reserva",
+  "maker": "Viñedos del Contino",
+  "mz": "康蒂诺酒庄",
+  "reg": "es-rioja-alavesa",
+  "cls": "珍藏",
+  "rk": [
+   [
+    "rioja",
+    2
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "丹魄",
+   "佳丽酿",
+   "格拉西亚诺",
+   "歌海娜"
+  ],
+  "pct": [
+   86,
+   6,
+   6,
+   2
+  ],
+  "pctv": "2022 年份，酒庄写的",
+  "abv": "14",
+  "lev": [
+   4,
+   3.5,
+   3.5,
+   3.5
+  ],
+  "kw": [
+   "覆盆子",
+   "草莓",
+   "香草",
+   "甜香料"
+  ],
+  "depth": 3.5,
+  "shape": "bordeaux",
+  "look": "esp",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2010,
+  "y1": 2022,
+  "type": "rioja-reserva",
+  "now": {
+   "p": 30.25,
+   "c": "EUR",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "Vinissimus（西班牙网店）",
+   "u": "https://www.vinissimus.com/es/vino/contino-reserva/"
+  },
+  "geo": [
+   42.501,
+   -2.506
+  ],
+  "text": {
+   "one": "酒名说的是古时候国王的卫兵，酒出自里奥哈一整片自家的园子。",
+   "what": [
+    "CVNE 是里奥哈的老酒商，帝国、库内都是它家的，康蒂诺也归它。这儿只收自家园子的葡萄，62 公顷，在拉瓜迪亚镇的小村拉塞尔纳。",
+    "珍藏的意思是桶里、瓶里加起来至少陈三年。2022 年份丹魄占 86%，剩下三样本地葡萄添香、添酸。"
+   ],
+   "money": [
+    "西班牙的店里 30.25 欧一瓶，2022 年份。一年大概出 30 万瓶，供得上，碰上卖贵很多的，换一家就行。"
+   ],
+   "now": [
+    "2022 年份刚上市，2026 年起就能喝，现在开涩味还明显，倒进大杯等一等会顺些。想喝它软下来的样子，放到 2031 至 2036 年。最晚别过 2041 年。"
+   ],
+   "get": "西班牙网店常年有，认准标签上的 Reserva。",
+   "nose": "覆盆子、草莓这些红果子先出来，后面跟着香草和烘烤味。",
+   "mouth": "滑，暖，满口红果子带点甜香料。涩味细，但喝得出来。",
+   "end": "烤过的木头味和香料味，暖暖的。",
+   "cmp": "跟瑞格尔侯爵的珍藏放一起喝，这瓶厚半格，涩也多半格，酸一样。它酒劲反而小一点，木头味没那么抢。",
+   "land": [
+    "埃布罗河在这里绕了个弯，把园子围在中间，地里多是河水冲来的卵石。2017 到 2020 年，酒庄把土重新查了一遍，切成更小的块，一块一罐分开酿。"
+   ],
+   "food": [
+    [
+     "红烧排骨",
+     "酱香带甜，跟草莓、香草味顺着走。"
+    ],
+    [
+     "葱爆羊肉",
+     "羊油厚，配点涩的不腻。"
+    ],
+    [
+     "烤羊排",
+     "撒点迷迭香和盐就够，别放太辣。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-cvne-cune-reserva",
+     "也是 CVNE 的珍藏，十几镑，轻一格"
+    ],
+    [
+     "w-cvne-imperial",
+     "同门的特级珍藏，价高一倍多，皮革味重"
+    ],
+    [
+     "w-muga-reserva",
+     "上里奥哈的，便宜几欧，没这么涩"
+    ]
+   ],
+   "label": [
+    [
+     "Contino",
+     "酒庄名，古时候的一种卫兵，来历见下面"
+    ],
+    [
+     "Reserva",
+     "珍藏，至少陈三年，其中桶里不少于一年"
+    ],
+    [
+     "Laserna",
+     "葡萄园所在的小村"
+    ],
+    [
+     "Rioja",
+     "里奥哈，产区名"
+    ]
+   ],
+   "story": [
+    "15 世纪末，西班牙国王身边有一百名卫兵，昼夜“不间断”地守着，这差事就叫 contino。其中一位叫佩德罗·德·萨马涅戈，国王把这块地赏给了他。",
+    "1973 年，地主佩雷斯·比利奥塔家跟 CVNE 合伙办起酒庄。2013 年底，CVNE 把股份买到 95%。"
+   ],
+   "myth": [
+    [
+     "康蒂诺是里奥哈头一个庄园酒。",
+     "酒庄说自己从 1973 年起是头一个。可雷美露丽 1971 年份就按庄园酒上市了，有行家把头一个算给那家。"
+    ]
+   ],
+   "src": [
+    [
+     "CVNE 官网：康蒂诺酒庄",
+     "https://cvne.com/bodegas/vinedos-del-contino/"
+    ],
+    [
+     "CVNE 官网：珍藏",
+     "https://cvne.com/vinos/contino-reserva/"
+    ],
+    [
+     "Spanish Wine Lover：康蒂诺",
+     "https://spanishwinelover.com/bodega/vinedos-del-contino"
+    ],
+    [
+     "Vinissimus：标价、口味",
+     "https://www.vinissimus.com/es/vino/contino-reserva/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "标价 30.25 欧，2022 年份，0.75 升；酒精度 14.0；店里写的比例是 85/10/3/2，跟酒庄的不一样",
+    "https://www.vinissimus.com/es/vino/contino-reserva/"
+   ],
+   [
+    "2022 年份：丹魄 86%、佳丽酿（Mazuelo）6%、格拉西亚诺 6%、歌海娜 2%",
+    "https://cvne.com/vinos/contino-reserva/"
+   ],
+   [
+    "62 公顷，在 Laserna（属 Laguardia），埃布罗河河湾；酒庄说“el primer vino de parcela de Rioja desde 1973”；contino.es 写 55 公顷",
+    "https://cvne.com/bodegas/vinedos-del-contino/"
+   ],
+   [
+    "1973 年由 Pérez Villota 家族和 CVNE 合办；2013 年底 CVNE 占 95%；Reserva 约 30 万瓶；卵石土；2017–2020 年重新查土分块",
+    "https://spanishwinelover.com/bodega/vinedos-del-contino"
+   ],
+   [
+    "名字来自 Pedro de Samaniego，天主教双王一百名卫兵之一，获赠这块地",
+    "https://www.vinissimus.com/es/vino/contino-reserva/"
+   ],
+   [
+    "雷美露丽 1971 年份被视为第一款现代的庄园型里奥哈",
+    "https://spanishwinelover.com/bodega/la-granja-ntra-sra-de-remelluri"
+   ],
+   [
+    "里奥哈珍藏至少陈 36 个月，其中桶里至少 12 个月",
+    "https://en.wikipedia.org/wiki/Rioja_DOCa"
+   ],
+   [
+    "红果、覆盆子、草莓、香草、烘烤、香料；口感圆",
+    "https://www.vinissimus.com/es/vino/contino-reserva/"
+   ],
+   [
+    "坐标是 Laserna 村的，不是酒庄大门的",
+    "https://nominatim.openstreetmap.org/search?q=Laserna+Laguardia+Álava&format=json&limit=3"
+   ]
+  ]
+ },
+ {
+  "id": "w-remelluri-reserva",
+  "seq": null,
+  "zh": "雷美露丽 珍藏",
+  "short": "雷美露丽 珍藏",
+  "aka": [
+   "雷梅尤里",
+   "Remelluri"
+  ],
+  "name": "La Granja Nuestra Señora de Remelluri Reserva",
+  "maker": "La Granja Nuestra Señora de Remelluri",
+  "mz": "雷美露丽酒庄",
+  "reg": "es-rioja-alavesa",
+  "cls": "珍藏",
+  "rk": [
+   [
+    "rioja",
+    2
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "丹魄",
+   "歌海娜",
+   "格拉西亚诺"
+  ],
+  "abv": "13.5",
+  "lev": [
+   3.5,
+   3,
+   3.5,
+   3
+  ],
+  "kw": [
+   "野莓",
+   "烟熏",
+   "香料",
+   "樱桃"
+  ],
+  "depth": 3.5,
+  "shape": "bordeaux",
+  "look": "esp",
+  "screw": 0,
+  "vin": 2018,
+  "y0": 2009,
+  "y1": 2018,
+  "type": "rioja-reserva",
+  "now": {
+   "p": 29,
+   "c": "EUR",
+   "v": 2018,
+   "d": "2026-12-25",
+   "s": "Vinissimus（西班牙网店）",
+   "u": "https://www.vinissimus.com/es/vino/remelluri-reserva/"
+  },
+  "geo": [
+   42.603,
+   -2.775
+  ],
+  "text": {
+   "one": "里奥哈山坡上一座老农庄的酒，父母买下，儿子接着酿。",
+   "what": [
+    "酒庄在拉巴斯蒂达，托洛尼奥山脚下，一百多公顷葡萄分成 150 多块。现在管事的是泰尔莫·罗德里格斯，西班牙有名的酿酒师。",
+    "这款珍藏一年二十多万瓶，是酒庄的主力。丹魄打底，掺了歌海娜和格拉西亚诺。"
+   ],
+   "money": [
+    "2018 年份 29 欧。半瓶装要 23 欧，两个人喝也是买整瓶划算。采收过了八年还在卖，等于酒庄和店家替你先存了一阵。"
+   ],
+   "now": [
+    "2018 年份 2022 年就能喝了，现在开，果味和涩都还在。2027 到 2032 年会更顺。别拖太久，2037 年是底线。"
+   ],
+   "get": "西班牙酒商有货，搜 Remelluri，看清是 Reserva 还是 Lindes。",
+   "nose": "熟透的野莓，带一缕烟熏味，再闻有香料。",
+   "mouth": "滑，像抿了一口绸子，果味饱，涩味很细。",
+   "end": "香料味慢慢退，嘴里是清爽的。",
+   "cmp": "厚薄、涩度都和吉佳乐世家的罗讷河谷红一样。那瓶酒劲冲、带黑胡椒，这瓶酸多半格，度数低一度上下，喉咙里没那么热。",
+   "land": [
+    "地在山坡高处，种白葡萄的那几块快到海拔 800 米。夜里凉，葡萄熟得慢，2014 年到 10 月 11 日才开始收。土是黏土夹石灰，2013 年拿到有机认证。"
+   ],
+   "food": [
+    [
+     "孜然羊肉",
+     "孜然和它的香料味接得上。"
+    ],
+    [
+     "腊肉炒蒜苗",
+     "腊肉有烟熏味，酒里也有。"
+    ],
+    [
+     "菌菇炖鸡",
+     "清淡的炖菜，13.5 度的酒不会压过去。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-muga-reserva",
+     "厚薄、涩、酸都一样，酒劲大一格"
+    ],
+    [
+     "w-lopez-de-heredia-tondonia",
+     "更老派，酸多半格，有干花和皮革味"
+    ],
+    [
+     "w-riscal-reserva",
+     "同在阿拉维萨，便宜十欧，木头味重"
+    ]
+   ],
+   "label": [
+    [
+     "La Granja Nuestra Señora de Remelluri",
+     "圣母农庄，指修士当年的那座农场"
+    ],
+    [
+     "Reserva",
+     "珍藏，陈了三年以上才卖"
+    ],
+    [
+     "Labastida",
+     "拉巴斯蒂达，酒庄所在的镇"
+    ],
+    [
+     "Lindes",
+     "同一家的另一个系列，用邻居家的葡萄，别拿错"
+    ]
+   ],
+   "story": [
+    "十四五世纪，托洛尼奥圣所的修士在这儿开农场，种麦子也种葡萄。1596 年的账本上，还记着庄子每年交多少酒。",
+    "1967 年，海梅·罗德里格斯和阿马娅·埃尔南多雷纳夫妇买下庄子，把它重新收拾起来，1971 年份头一回上市。儿子泰尔莫离开 11 年，2009 年回来接手。从 2010 年份起，珍藏只用自家葡萄。"
+   ],
+   "src": [
+    [
+     "Spanish Wine Lover：雷美露丽",
+     "https://spanishwinelover.com/bodega/la-granja-ntra-sra-de-remelluri"
+    ],
+    [
+     "Vinissimus：标价、口味",
+     "https://www.vinissimus.com/es/vino/remelluri-reserva/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "标价 29.00 欧，2018 年份，0.75 升；0.37 升 23.00 欧；酒精度 13.5",
+    "https://www.vinissimus.com/es/vino/remelluri-reserva/"
+   ],
+   [
+    "店里列的葡萄是丹魄、歌海娜、格拉西亚诺、维尤拉、玛尔维萨，没写比例；桶陈 20–22 个月，美国和法国橡木",
+    "https://www.vinissimus.com/es/vino/remelluri-reserva/"
+   ],
+   [
+    "深樱桃红，野莓、烟熏、香料，丝滑，单宁细",
+    "https://www.vinissimus.com/es/vino/remelluri-reserva/"
+   ],
+   [
+    "Jancis Robinson 网站说 2017 年份能放到 2030 年代初；2014 年 10 月 11 日开始采收",
+    "https://www.vinissimus.com/es/vino/remelluri-reserva/"
+   ],
+   [
+    "1596 年账本；1967 年家族接手；1971 首个年份；2009 年 Telmo 接手，离开 11 年；2010 年起 Reserva 只用自家葡萄；2013 年有机认证",
+    "https://spanishwinelover.com/bodega/la-granja-ntra-sra-de-remelluri"
+   ],
+   [
+    "父母 Jaime Rodríguez Salís、Amaia Hernandoarena；葡萄园一百公顷出头，150 多块；白葡萄园约 800 米；Reserva 约 25 万瓶（Vinissimus 的表里写 28.1 万）",
+    "https://spanishwinelover.com/bodega/la-granja-ntra-sra-de-remelluri"
+   ],
+   [
+    "名单说是“罗德里格斯家的老庄”，核过属实，1967 年买下的",
+    "https://spanishwinelover.com/bodega/la-granja-ntra-sra-de-remelluri"
+   ],
+   [
+    "坐标是 Bodegas Remelluri",
+    "https://nominatim.openstreetmap.org/search?q=Remelluri&format=json&limit=3"
+   ]
+  ]
+ },
+ {
+  "id": "w-remirez-ganuza",
+  "seq": null,
+  "zh": "雷米雷兹加努萨 珍藏",
+  "short": "加努萨 珍藏",
+  "aka": [
+   "拉米雷斯",
+   "拉米雷斯 珍藏",
+   "雷米雷兹·德·加努萨"
+  ],
+  "name": "Remírez de Ganuza Reserva",
+  "maker": "Bodegas Fernando Remírez de Ganuza",
+  "mz": "雷米雷兹加努萨酒庄",
+  "reg": "es-rioja-alavesa",
+  "cls": "珍藏",
+  "rk": [
+   [
+    "rioja",
+    2
+   ]
+  ],
+  "tier": "名庄",
+  "gr": [
+   "丹魄",
+   "格拉西亚诺"
+  ],
+  "abv": "14",
+  "lev": [
+   3.5,
+   3,
+   3.5,
+   3.5
+  ],
+  "kw": [
+   "樱桃酒",
+   "草莓酱",
+   "香草",
+   "橙皮"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "esp",
+  "screw": 0,
+  "vin": 2019,
+  "y0": 2008,
+  "y1": 2019,
+  "type": "rioja-reserva",
+  "now": {
+   "p": 83.1,
+   "c": "EUR",
+   "v": 2019,
+   "d": "2026-12-25",
+   "s": "Vinissimus（西班牙网店）",
+   "u": "https://www.vinissimus.com/es/vino/remirez-de-ganuza-reserva/"
+  },
+  "text": {
+   "one": "里奥哈的珍藏，一串葡萄剪成两截，只用靠近梗、熟得透的那半截。",
+   "what": [
+    "酒庄在萨马涅戈镇上，石头房子围着一个院子，大约 80 公顷葡萄园分在六个村镇。2019 年起，乌尔塔松一家全资接了手。",
+    "丹魄占九成上下，另有格拉西亚诺，还丢了些白葡萄的皮进去。桶里待 26 个月，用的全是新桶。"
+   ],
+   "money": [
+    "83.1 欧，2019 年份，是一般里奥哈珍藏的三四倍。钱花在挑葡萄和新桶上，一年也就 4 万瓶左右。"
+   ],
+   "now": [
+    "2019 年份从 2023 年起能喝，现在新桶味还足，要喝就早点开瓶醒着。等到 2028 至 2033 年，木头味和果味会合到一块儿。最晚 2038 年开掉。"
+   ],
+   "get": "量少价高，西班牙大一点的网店才有，2019 年份正在卖。",
+   "nose": "樱桃泡的酒，草莓酱，还有新木桶给的香草味。",
+   "mouth": "不轻不重，涩味细，带点甜熟感。木桶味重，果子还喝得到。",
+   "end": "橙子皮的微苦，再加一点酱油似的咸鲜。",
+   "cmp": "蒙特斯欧法的赤霞珠比它厚半格，涩和酒劲一样。那瓶是黑加仑配咖啡，这瓶是草莓酱配橙皮，酸多半格。",
+   "land": [
+    "园子都在坎塔布里亚山脚下，这款用的藤有六十来岁。老藤结得少，味道却集中。葡萄装在 12 公斤的小箱里送来，先冷藏，再上选果台。"
+   ],
+   "food": [
+    [
+     "酱牛肉",
+     "它收尾有酱油似的咸鲜，两样挨得近。"
+    ],
+    [
+     "红烧肉",
+     "甜口、油多，新桶的香草味配得上。"
+    ],
+    [
+     "烤羊腿",
+     "肉味重，才不会被木桶味盖住。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-roda-reserva",
+     "便宜一半，涩少半格，红樱桃味更鲜"
+    ],
+    [
+     "w-la-rioja-alta-904",
+     "价差不多，美国桶陈四年，烟草味足"
+    ],
+    [
+     "w-cvne-imperial",
+     "也是名家，更涩一点，皮革味重"
+    ]
+   ],
+   "label": [
+    [
+     "Fernando Remírez de Ganuza",
+     "创始人的全名"
+    ],
+    [
+     "Reserva",
+     "珍藏，陈够三年才卖"
+    ],
+    [
+     "Samaniego",
+     "萨马涅戈，酒庄所在的镇"
+    ],
+    [
+     "Rioja",
+     "里奥哈"
+    ]
+   ],
+   "story": [
+    "费尔南多·雷米雷兹·德·加努萨先当了快二十年中间人，专替人买卖葡萄园，哪块地好心里有数。1989 年他自己开庄，挑的都是老藤。",
+    "他把每串葡萄剪开：靠近梗的肩膀晒得足，留给要陈年的酒；尖头那截拿去做当年喝的年轻酒。压皮渣也不用铁板，往袋子里灌水，让袋子慢慢鼓起来挤。"
+   ],
+   "src": [
+    [
+     "Spanish Wine Lover：雷米雷兹加努萨",
+     "https://spanishwinelover.com/bodega/remirez-de-ganuza"
+    ],
+    [
+     "Vinissimus：珍藏的标价、口味",
+     "https://www.vinissimus.com/es/vino/remirez-de-ganuza-reserva/"
+    ],
+    [
+     "Vinissimus：同一家的 Erre Punto",
+     "https://www.vinissimus.com/es/vino/erre-punto/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "标价 83.10 欧，2019 年份，0.75 升；酒精度 14.0；约 4 万瓶（Spanish Wine Lover 写约 6 万）；藤 60 年；中等酒体",
+    "https://www.vinissimus.com/es/vino/remirez-de-ganuza-reserva/"
+   ],
+   [
+    "店页比例两处不一样：表里丹魄 90%、格拉西亚诺 10%；正文约 90%、5%，另加 5% 白葡萄皮，所以没写 pct",
+    "https://www.vinissimus.com/es/vino/remirez-de-ganuza-reserva/"
+   ],
+   [
+    "26 个月，新的法国、美国桶；12 公斤箱；冷藏；口味樱桃酒、草莓酱、香草、橙皮、酱油",
+    "https://www.vinissimus.com/es/vino/remirez-de-ganuza-reserva/"
+   ],
+   [
+    "选果台把葡萄串的尖和肩分开，尖做年轻酒，肩做陈年酒；往球囊里灌水慢慢压",
+    "https://spanishwinelover.com/bodega/remirez-de-ganuza"
+   ],
+   [
+    "创始人以前近二十年做葡萄园买卖的中介；2019 年 Urtasun 家族取得全部股权；约 80 公顷，在六个村镇；石头面的房子围着院子",
+    "https://spanishwinelover.com/bodega/remirez-de-ganuza"
+   ],
+   [
+    "1989 年建庄（Spanish Wine Lover 说是 90 年代初）；酒庄在萨马涅戈镇中心；全庄的藤平均约 50 年",
+    "https://www.vinissimus.com/es/vino/erre-punto/"
+   ]
+  ]
+ },
+ {
+  "id": "w-predicador",
+  "seq": null,
+  "zh": "布道者",
+  "short": "布道者",
+  "aka": [
+   "普雷迪卡多",
+   "Predicador"
+  ],
+  "name": "Predicador",
+  "maker": "Bodega Contador",
+  "mz": "康塔多酒庄",
+  "reg": "es-rioja-alta",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "丹魄",
+   "格拉西亚诺",
+   "佳丽酿"
+  ],
+  "pct": [
+   98,
+   1,
+   1
+  ],
+  "pctv": "2023 年份",
+  "abv": "15",
+  "lev": [
+   4,
+   3,
+   3.5,
+   5
+  ],
+  "kw": [
+   "李子",
+   "黑莓",
+   "甘草",
+   "草药"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2015,
+  "y1": 2023,
+  "type": "rioja-crianza",
+  "now": {
+   "p": 32.8,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "Vinissimus（西班牙网店）",
+   "u": "https://www.vinissimus.com/es/vino/predicador/"
+  },
+  "ps": [
+   {
+    "p": 32.4,
+    "c": "EUR",
+    "v": 2022,
+    "d": "2026-12-25",
+    "s": "Vinissimus（西班牙网店）",
+    "u": "https://www.vinissimus.com/es/vino/predicador/"
+   }
+  ],
+  "text": {
+   "one": "酿酒师罗梅奥自家酒庄里好买的一款，三十来欧，有 15 度。",
+   "what": [
+    "贝尼亚明·罗梅奥办的酒庄，在圣维森特村的城堡底下。这是他家出得多的一款，另有一款白的，也叫这个名字。",
+    "葡萄收自圣维森特和隔壁的布里奥内斯，98% 是丹魄。藤有 20 到 35 岁，在用过一两回的法国桶里待 17 个月。"
+   ],
+   "money": [
+    "2023 年份 32.8 欧，2022 年份 32.4 欧，两个年份摆在一家店里，几乎一个价。一年少说七八万瓶，不用抢。"
+   ],
+   "now": [
+    "买来就能开，2023 年份在 2026 到 2029 年喝正好。果味冲，倒进大肚瓶里晾上一阵再喝。再放果子味会往香料味上走，2031 年以后就别留了。"
+   ],
+   "get": "西班牙网店有，搜 Predicador 时看清是 Tinto，别点成白的。",
+   "nose": "熟李子、黑莓，接着是草药味，凉丝丝的。",
+   "mouth": "汁水足，酸把它提起来。涩味有，但不扎嘴，酒劲喝得出来。",
+   "end": "甘草、香料，还有一点烤面包的焦香。",
+   "cmp": "奔富 Bin 389 比它厚半格，也更涩。这瓶酸多半格，喝着不腻；可它有 15 度，酒劲比 389 还大一格。",
+   "land": [
+    "地块散在埃布罗河两岸，黏土夹石灰，葡萄既能熟透，又留得住酸。藤剪成一丛一丛的矮棵，不拉铁丝。"
+   ],
+   "food": [
+    [
+     "回锅肉",
+     "肉肥酱浓，15 度的酒压得住。"
+    ],
+    [
+     "啤酒鸭",
+     "草药、香料放得多，跟它一个路数。"
+    ],
+    [
+     "清蒸鱼（别配）",
+     "酒劲太大，鱼味全没了。"
+    ],
+    [
+     "伊比利亚香肠",
+     "油脂足，酸能清一清嘴。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-emilio-moro",
+     "杜埃罗河岸的丹魄，一样厚，涩多半格"
+    ],
+    [
+     "w-muga-reserva",
+     "便宜八九欧，酒劲小一点，木头味多"
+    ],
+    [
+     "w-petalos-del-bierzo",
+     "换成门西亚葡萄，轻一格，带花香"
+    ]
+   ],
+   "label": [
+    [
+     "Predicador",
+     "西班牙语，布道的人、传教士"
+    ],
+    [
+     "Tinto",
+     "红的，白的那款写 Blanco"
+    ],
+    [
+     "Benjamín Romeo",
+     "创办酒庄的酿酒师的名字"
+    ],
+    [
+     "Contador",
+     "酒庄名，数数记账的人"
+    ]
+   ],
+   "story": [
+    "罗梅奥先在阿塔迪当技术总监，一直干到 2000 年。1995 年，他买下城堡下面石头里凿出来的老酒窖，从前的人在那儿存酒、点数、卖酒，“康塔多”就是这么来的。",
+    "2001 年他把父母家的车库改成酒坊。2004、2005 两个年份的 Contador 让他在国外出了名。2008 年夏至那天，新酒庄开张，顺着山坡分三层，葡萄和酒都顺着坡往下走。"
+   ],
+   "src": [
+    [
+     "康塔多官网：来历",
+     "https://www.bodegacontador.com/index.php?secc=1&idioma=1"
+    ],
+    [
+     "Spanish Wine Lover：康塔多",
+     "https://spanishwinelover.com/bodega/contador"
+    ],
+    [
+     "Vinissimus：标价、口味",
+     "https://www.vinissimus.com/es/vino/predicador/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "标价 32.80 欧，2023 年份，0.75 升；2022 年份 32.40 欧；酒精度 15.0",
+    "https://www.vinissimus.com/es/vino/predicador/"
+   ],
+   [
+    "2023 年份丹魄 98%、格拉西亚诺 1%、佳丽酿（Mazuelo）1%；17 个月，用过一次和两次的法国桶",
+    "https://www.vinissimus.com/es/vino/predicador/"
+   ],
+   [
+    "地块在 San Vicente de la Sonsierra 和 Briones，所以挂上里奥哈；藤 20–35 岁，杯状；黏土石灰土",
+    "https://www.vinissimus.com/es/vino/predicador/"
+   ],
+   [
+    "李子、黑莓、草药、甘草、香料、轻微烘烤；现在能喝，再放会更融合",
+    "https://www.vinissimus.com/es/vino/predicador/"
+   ],
+   [
+    "1995 年买老酒窖，2001 年车库，2004、2005 年份 Contador 得 100 分，2008 年 6 月 21 日新酒庄开业",
+    "https://www.bodegacontador.com/index.php?secc=1&idioma=1"
+   ],
+   [
+    "Benjamín Romeo（1964–2026），在 Artadi 当技术总监到 2000 年；Predicador 红约 13 万瓶（Vinissimus 的表里写 7–9 万，正文按少的说）；名字来自老酒窖从前存酒、数酒、卖酒。去世一事只有这一处写",
+    "https://spanishwinelover.com/bodega/contador"
+   ],
+   [
+    "名单说“宽檐帽那种传教士”，几处都没讲名字来历，正文没写",
+    "https://spanishwinelover.com/bodega/contador"
+   ]
+  ]
+ },
+ {
+  "id": "w-san-vicente",
+  "seq": null,
+  "zh": "圣维森特",
+  "short": "圣维森特",
+  "aka": [
+   "圣文森特",
+   "圣维森特园"
+  ],
+  "name": "San Vicente",
+  "maker": "Señorío de San Vicente",
+  "mz": "圣维森特酒庄",
+  "reg": "es-rioja-alta",
+  "cls": "",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "丹魄"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2022 年份，全用毛丹魄",
+  "abv": "14.5",
+  "lev": [
+   4.5,
+   3.5,
+   3.5,
+   4
+  ],
+  "kw": [
+   "覆盆子",
+   "蓝莓",
+   "紫罗兰",
+   "焦油"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "esp",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2010,
+  "y1": 2023,
+  "type": "rioja-reserva",
+  "now": {
+   "p": 43.75,
+   "c": "EUR",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "Vinissimus（西班牙网店）",
+   "u": "https://www.vinissimus.com/es/vino/san-vicente/"
+  },
+  "text": {
+   "one": "叶子背面长绒毛的一种丹魄，种满 18 公顷一块地，只做这一款酒。",
+   "what": [
+    "埃古伦家手里有好几家酒庄。这一家在圣维森特村，只管一块园子，叫拉卡诺卡。里头种的是毛丹魄，当地的老品种，一度快没人种了。",
+    "酒标上不写陈酿、珍藏。从 1991 年头一个年份起，他们就不按桶里待的年头给酒排级，爱陈多久自己定。"
+   ],
+   "money": [
+    "2022 年份 43.75 欧。每株藤只结一公斤上下的葡萄，一年四五万瓶。拿杜埃罗河岸的阿尔托来看，两瓶差不了几欧。"
+   ],
+   "now": [
+    "2022 年份 2026 年才刚能喝，眼下果味浓、涩也紧。不急的话，2031 到 2036 年再开。存得住，放到 2041 年也行。"
+   ],
+   "get": "去西班牙酒商那儿找。圣维森特也是村名，认准 Señorío 这个词。",
+   "nose": "新鲜的覆盆子、蓝莓，夹着紫罗兰和一点焦油、迷迭香味。",
+   "mouth": "满口的浆果，厚，涩味多但是滑，酸够，不发闷。",
+   "end": "有人喝出焦糖和甘草，甜丝丝的。",
+   "cmp": "论厚薄、论酸，它跟波尔多的靓茨伯一个样，酒劲也同，涩要少一格。那边黑加仑、烟草重，这边是蓝莓和花香。",
+   "land": [
+    "拉卡诺卡是一面朝南的缓坡，背靠坎塔布里亚山，黏土带石灰。藤拉着铁丝，种得很密。毛丹魄本来就结得少，葡萄味道浓。"
+   ],
+   "food": [
+    [
+     "黑椒牛排",
+     "肉厚，胡椒味跟焦油味合得来。"
+    ],
+    [
+     "孜然烤羊腿",
+     "它够厚，羊膻味盖不过去。"
+    ],
+    [
+     "梅菜扣肉",
+     "肥肉配浓酒，酸还能解腻。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-aalto",
+     "杜埃罗河岸的丹魄，一样厚，涩多半格"
+    ],
+    [
+     "w-roda-reserva",
+     "便宜两欧，轻一格，没这么涩"
+    ],
+    [
+     "w-tinto-pesquera",
+     "价钱只要一半，草莓味，轻一格"
+    ]
+   ],
+   "label": [
+    [
+     "Señorío de San Vicente",
+     "酒庄名，圣维森特领地的意思"
+    ],
+    [
+     "La Canoca",
+     "拉卡诺卡，那块 18 公顷的园子"
+    ],
+    [
+     "Tempranillo Peludo",
+     "毛丹魄，叶背有绒毛的丹魄"
+    ],
+    [
+     "San Vicente de la Sonsierra",
+     "村子的全名"
+    ]
+   ],
+   "story": [
+    "1980 年代，埃古伦家的人在自家老园子里一株一株地挑好藤，剪枝去接新苗，毛丹魄就这样留了下来。1985 年，他们拿它种满了拉卡诺卡。",
+    "头几年法国桶只占四成，除了 1992、1993 两年，一路往上加，如今到了九成。"
+   ],
+   "src": [
+    [
+     "埃古伦家官网：圣维森特酒庄",
+     "https://www.sierracantabria.com/bodegas/senorio-de-san-vicente/"
+    ],
+    [
+     "Spanish Wine Lover：圣维森特",
+     "https://spanishwinelover.com/bodega/senorio-de-san-vicente"
+    ],
+    [
+     "Vinissimus：标价、口味",
+     "https://www.vinissimus.com/es/vino/san-vicente/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "标价 43.75 欧，2022 年份，0.75 升；同页“其他年份”2023 标 60.75 欧，不确定，没引；酒精度 14.5",
+    "https://www.vinissimus.com/es/vino/san-vicente/"
+   ],
+   [
+    "100% 毛丹魄（Tempranillo peludo）；拉卡诺卡 18 公顷，单一葡萄园",
+    "https://www.vinissimus.com/es/vino/san-vicente/"
+   ],
+   [
+    "1985 年种下；1991 年首个年份，从那时起不用传统陈酿等级；法国桶从 40% 加到 90%，1992、1993 除外；约 5 万瓶（Vinissimus 上的酒评说 2018 年份 4 万瓶）",
+    "https://spanishwinelover.com/bodega/senorio-de-san-vicente"
+   ],
+   [
+    "叶背有明显绒毛；1980 年代家族开始在老园子里选种；每株约 1 公斤；朝南缓坡，黏土石灰土，篱架、密植",
+    "https://spanishwinelover.com/bodega/senorio-de-san-vicente"
+   ],
+   [
+    "酒庄 1991 年起步，毛丹魄由 Eguren 家族恢复；店页写它“濒临消失”",
+    "https://www.sierracantabria.com/bodegas/senorio-de-san-vicente/"
+   ],
+   [
+    "味道取自 James Suckling 对 2018 年份的描述和顾客对 2018 年份的评论，2022 年份没有单独的描述",
+    "https://www.vinissimus.com/es/vino/san-vicente/"
+   ]
+  ]
+ },
+ {
+  "id": "w-allende",
+  "seq": null,
+  "zh": "阿连德",
+  "short": "阿连德",
+  "aka": [
+   "芬卡阿连德",
+   "阿连德庄园"
+  ],
+  "name": "Finca Allende Tinto",
+  "maker": "Finca Allende",
+  "mz": "阿连德庄园",
+  "reg": "es-rioja-alta",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "丹魄"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2015 年份",
+  "abv": "14",
+  "lev": [
+   4,
+   2.5,
+   3,
+   3.5
+  ],
+  "kw": [
+   "樱桃",
+   "石榴",
+   "巧克力",
+   "皮革",
+   "湿泥土"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "esp",
+  "screw": 0,
+  "vin": 2015,
+  "y0": 2012,
+  "y1": 2020,
+  "type": "rioja-reserva",
+  "now": {
+   "p": 23.7,
+   "c": "EUR",
+   "v": 2015,
+   "d": "2026-12-25",
+   "s": "Vinissimus（西班牙网店）",
+   "u": "https://www.vinissimus.com/es/vino/allende/"
+  },
+  "ps": [
+   {
+    "p": 32.5,
+    "c": "GBP",
+    "v": 2015,
+    "d": "2026-12-25",
+    "s": "NY Wines（英国酒铺）",
+    "u": "https://www.nywines.co.uk/search?q=allende"
+   }
+  ],
+  "text": {
+   "one": "布里奥内斯村只用丹魄酿的红酒，2015 年份还在卖，二十来欧喝得到十来年的酒。",
+   "what": [
+    "酿酒师叫米格尔·安赫尔·德·格雷戈里奥，先在布雷东酒庄做事，后来靠自己的阿连德出了名。葡萄全是村里和邻村的丹魄，桶用得克制，法国桶占大头。"
+   ],
+   "money": [
+    "2015 年份在西班牙 23.7 欧，到了英国的酒铺要 32.5 镑，贵出一大截。同一家的单块地酒 Calvario 得 80 欧上下。"
+   ],
+   "now": [
+    "2015 年份正当时，2024 到 2029 年都是好时候，不用再藏。皮革、泥土味已经出来了，果子还在。最迟 2034 年开。"
+   ],
+   "get": "西班牙和英国的酒商手里都还有 2015 年份，搜 Finca Allende。",
+   "nose": "樱桃、石榴，放一会儿冒出皮革和巧克力味。",
+   "mouth": "多汁，圆滚滚的，稠稠地滑过去，涩味软。",
+   "end": "留一股湿泥土味，慢慢才散。",
+   "cmp": "比红魔鬼的赤霞珠厚一格，涩反倒少半格，酸一样。红魔鬼有青椒味，这瓶是熟樱桃，酒劲也大一格。",
+   "land": [
+    "布里奥内斯在埃布罗河右岸。酒庄几块有名的园子都在这一带：Gaminde 是 1942 年种的老藤，朝东，用牲口犁地；Mingortiz 朝南，海拔 515 米。"
+   ],
+   "food": [
+    [
+     "红烧牛尾",
+     "胶质厚、炖得烂，它的圆软正好陪着。"
+    ],
+    [
+     "小炒牛肉配蘑菇",
+     "蘑菇的土味跟酒里的泥土味一路。"
+    ],
+    [
+     "腊肠焖饭",
+     "油润、带点甜，软一点的红才顺口。"
+    ],
+    [
+     "煎鸭胸",
+     "樱桃配鸭子是老搭子。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-emilio-moro",
+     "厚薄、酒劲都一样，涩多一格"
+    ],
+    [
+     "w-roda-reserva",
+     "也在上里奥哈，酸多半格，贵十几欧"
+    ],
+    [
+     "w-marques-de-caceres-crianza",
+     "入门价，轻半格，带点薄荷凉"
+    ]
+   ],
+   "label": [
+    [
+     "Finca Allende",
+     "阿连德庄园"
+    ],
+    [
+     "Tinto",
+     "红的，同一家还有白的"
+    ],
+    [
+     "Briones",
+     "布里奥内斯，酒庄所在的村"
+    ],
+    [
+     "2015",
+     "采收的年份，不是装瓶的年份"
+    ]
+   ],
+   "story": [
+    "格雷戈里奥是较早改讲“葡萄从哪块地来”的里奥哈酿酒师，西班牙人管这种酒叫 vino de pago，单块地的酒。他出名的两瓶是 Calvario 和 Aurus。还有一款白的叫 Mártires，圣殉道者，名字来自地边一座小教堂。"
+   ],
+   "src": [
+    [
+     "Spanish Wine Lover：阿连德庄园",
+     "https://spanishwinelover.com/bodega/finca-allende"
+    ],
+    [
+     "Vinissimus：标价、口味",
+     "https://www.vinissimus.com/es/vino/allende/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "标价 23.70 欧，2015 年份，0.75 升，有货；酒精度 14.0；丹魄 100%",
+    "https://www.vinissimus.com/es/vino/allende/"
+   ],
+   [
+    "标价 32.50 英镑，2015 年份",
+    "https://www.nywines.co.uk/search?q=allende"
+   ],
+   [
+    "深樱桃红，樱桃、石榴、香料、巧克力，醒后有皮革、咸味；多汁、甘油感，余味带泥土；推荐炖牛尾、牛肉配蘑菇、鸭胸",
+    "https://www.vinissimus.com/es/vino/allende/"
+   ],
+   [
+    "早先在 Bodegas Bretón；较早投身 vinos de pago，Calvario、Aurus 是代表",
+    "https://www.vinissimus.com/es/vino/allende/"
+   ],
+   [
+    "酒庄在 Briones，埃布罗河右岸；Gaminde 1942 年种、朝东、畜力耕作；Mingortiz 1964 年种、515 米、朝南；Calvario 约 80 欧；法国橡木占大头",
+    "https://spanishwinelover.com/bodega/finca-allende"
+   ],
+   [
+    "店页列出 2016、2018、2019、2020 年份的评分，所以 y1 写 2020；没看到 2020 年份的价",
+    "https://www.vinissimus.com/es/vino/allende/"
+   ]
+  ]
+ },
+ {
+  "id": "w-marques-vargas",
+  "seq": null,
+  "zh": "巴尔加斯侯爵 珍藏",
+  "short": "巴尔加斯侯爵",
+  "aka": [
+   "瓦尔加斯",
+   "瓦尔加斯侯爵"
+  ],
+  "name": "Marqués de Vargas Reserva",
+  "maker": "Bodegas Marqués de Vargas",
+  "mz": "巴尔加斯侯爵酒庄",
+  "reg": "es-rioja-alta",
+  "cls": "珍藏",
+  "rk": [
+   [
+    "rioja",
+    2
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "丹魄",
+   "歌海娜",
+   "佳丽酿"
+  ],
+  "pct": [
+   74,
+   17,
+   9
+  ],
+  "pctv": "2021 年份，酒庄写的",
+  "abv": "14",
+  "lev": [
+   3.5,
+   2.5,
+   3.5,
+   3.5
+  ],
+  "kw": [
+   "覆盆子",
+   "草莓",
+   "甘草",
+   "香料"
+  ],
+  "depth": 3.5,
+  "shape": "bordeaux",
+  "look": "esp",
+  "screw": 0,
+  "vin": 2021,
+  "y0": 2014,
+  "y1": 2021,
+  "type": "rioja-reserva",
+  "now": {
+   "p": 29.6,
+   "c": "EUR",
+   "v": 2021,
+   "d": "2026-12-25",
+   "s": "酒庄官方网店",
+   "u": "https://www.marquesdevargas.com/tienda/producto/marques-de-vargas-reserva/"
+  },
+  "ps": [
+   {
+    "p": 24.5,
+    "c": "EUR",
+    "v": 2020,
+    "d": "2026-12-25",
+    "s": "Vinissimus（西班牙网店）",
+    "u": "https://www.vinissimus.com/es/vino/marques-de-vargas-reserva/"
+   }
+  ],
+  "geo": [
+   42.454,
+   -2.371
+  ],
+  "text": {
+   "one": "里奥哈的珍藏，名字不是编的，真有这么一位侯爵，传到现在是第十三代。",
+   "what": [
+    "洛格罗尼奥是里奥哈的首府，酒庄就在城边的普拉多拉加尔庄园里，52 公顷葡萄分成 32 块，围着房子一圈。",
+    "2021 年份是丹魄、歌海娜、佳丽酿三样混的，歌海娜占到 17%，前一年才 5%。法国桶里待 21 个月，桶都是用过的，旧的有四年。"
+   ],
+   "money": [
+    "酒庄自己的网店卖 29.6 欧，含税，2021 年份，整箱六瓶也不打折。西班牙网店 Vinissimus 的 2020 年份只要 24.5 欧，早一个年份，省五欧。"
+   ],
+   "now": [
+    "2021 年份 2025 年起就可以喝，旧桶木头味不重，早开不难受，酒庄建议先醒一醒。它在 2031 到 2037 年状态好，2041 年前开掉。"
+   ],
+   "get": "酒庄网店单瓶也卖，西班牙别的网店也有。",
+   "nose": "覆盆子和草莓最明显，后面有一点甘草和香料。",
+   "mouth": "清清爽爽，果味走在前头，木头味不抢，涩味软。",
+   "end": "酸酸的，干净，咽下去嘴里不腻。",
+   "cmp": "鲁芬诺的公爵珍藏酸先到，涩跟着来；这瓶涩少一格，酸少半格，厚薄和酒劲相同。那边有苦杏仁味，这边是草莓。",
+   "land": [
+    "里奥哈分三段，洛格罗尼奥在上里奥哈的东头，再往东就是更热的东里奥哈。珍藏和特级珍藏只用酒庄周围自家的葡萄，还专门请人给园子画了土壤图，照图来管。"
+   ],
+   "food": [
+    [
+     "白切羊肉",
+     "蘸点椒盐，软一些的红不抢肉味。"
+    ],
+    [
+     "火腿",
+     "酒庄推荐伊比利亚火腿，国内拿宣威火腿也行。"
+    ],
+    [
+     "宫保鸡丁",
+     "微甜微辣，草莓味接得住。"
+    ],
+    [
+     "羊奶酪",
+     "奶酪咸香，酸能把它化开。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-riscal-reserva",
+     "也是侯爵的庄，便宜十欧，涩多半格"
+    ],
+    [
+     "w-roda-reserva",
+     "厚薄、涩、酸都一样，贵十来欧"
+    ],
+    [
+     "w-cvne-cune-reserva",
+     "便宜一半多，英国超市里就有"
+    ]
+   ],
+   "label": [
+    [
+     "Marqués",
+     "侯爵"
+    ],
+    [
+     "Vargas",
+     "巴尔加斯，封号里的地名"
+    ],
+    [
+     "Hacienda Pradolagar",
+     "普拉多拉加尔庄园，葡萄都从这儿来"
+    ],
+    [
+     "Reserva",
+     "珍藏，陈够三年才卖"
+    ]
+   ],
+   "story": [
+    "1840 年，第八代侯爵费利佩·德·拉·马塔在庄园里种下头一批葡萄。第九代侯爵弗朗西斯科当过洛格罗尼奥的市长。",
+    "酒庄却要再等一百多年。侯爵伊拉里奥一直想有自己的酒庄，早早去世，没等到。1989 年，他的儿子、第十三代侯爵佩拉约带着兄弟姐妹把酒庄盖了起来。"
+   ],
+   "src": [
+    [
+     "巴尔加斯侯爵官网：酒庄",
+     "https://www.marquesdevargas.com/es/bodegas/bodega-marques-vargas/"
+    ],
+    [
+     "官方网店：珍藏",
+     "https://www.marquesdevargas.com/tienda/producto/marques-de-vargas-reserva/"
+    ],
+    [
+     "Vinissimus：标价、口味",
+     "https://www.vinissimus.com/es/vino/marques-de-vargas-reserva/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "官方网店单瓶 29.60 欧含税，六瓶 177.60 欧，2021 年份，0.75 升；酒精度 14",
+    "https://www.marquesdevargas.com/tienda/producto/marques-de-vargas-reserva/"
+   ],
+   [
+    "2021 年份：丹魄 74%、歌海娜 17%、佳丽酿 9%；法国桶 21 个月，桶龄最长 4 年；清新、果香、细单宁；建议醒酒",
+    "https://www.marquesdevargas.com/tienda/producto/marques-de-vargas-reserva/"
+   ],
+   [
+    "标价 24.50 欧，2020 年份；这一年歌海娜 5%；覆盆子、草莓、甘草",
+    "https://www.vinissimus.com/es/vino/marques-de-vargas-reserva/"
+   ],
+   [
+    "1840 年第八代侯爵 Felipe de la Mata 种下首批葡萄；1989 年第十三代 Pelayo 建庄，圆父亲 Hilario 的愿；第九代 Francisco 当过市长；52 公顷 32 块",
+    "https://www.marquesdevargas.com/es/bodegas/bodega-marques-vargas/"
+   ],
+   [
+    "配烤红肉、伊比利亚火腿、羊奶酪",
+    "https://www.marquesdevargas.com/es/bodegas/bodega-marques-vargas/rioja-reserva/"
+   ],
+   [
+    "官网写在 Rioja Alta，名单只挂里奥哈，改挂上里奥哈",
+    "https://www.marquesdevargas.com/es/bodegas/bodega-marques-vargas/"
+   ],
+   [
+    "坐标是酒庄",
+    "https://nominatim.openstreetmap.org/search?q=Marqués+de+Vargas+Logroño&format=json&limit=3"
+   ]
+  ]
+ },
+ {
+  "id": "w-luis-canas",
+  "seq": null,
+  "zh": "路易斯卡尼亚斯 陈酿",
+  "short": "卡尼亚斯 陈酿",
+  "aka": [
+   "路易斯 卡尼亚斯",
+   "卡纳斯",
+   "路易斯卡纳斯"
+  ],
+  "name": "Luis Cañas Crianza",
+  "maker": "Bodegas Luis Cañas",
+  "mz": "路易斯卡尼亚斯酒庄",
+  "reg": "es-rioja-alavesa",
+  "cls": "陈酿",
+  "rk": [
+   [
+    "rioja",
+    3
+   ]
+  ],
+  "tier": "常见",
+  "gr": [
+   "丹魄",
+   "歌海娜"
+  ],
+  "pct": [
+   95,
+   5
+  ],
+  "pctv": "2023 年份，店里标的",
+  "abv": "14.5",
+  "lev": [
+   3.5,
+   2.5,
+   3,
+   4
+  ],
+  "kw": [
+   "樱桃",
+   "草莓",
+   "香草",
+   "胡椒"
+  ],
+  "depth": 3.5,
+  "shape": "bordeaux",
+  "look": "esp",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2018,
+  "y1": 2023,
+  "type": "rioja-crianza",
+  "now": {
+   "p": 12.75,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "Vinissimus（西班牙网店）",
+   "u": "https://www.vinissimus.com/es/vino/luis-canas-crianza/"
+  },
+  "geo": [
+   42.545,
+   -2.667
+  ],
+  "text": {
+   "one": "十几欧的里奥哈陈酿，村里四代人种葡萄，用的是三十来岁的藤。",
+   "what": [
+    "酒庄在阿拉维萨的比利亚布埃纳村，自家的加上替人照看的，有 450 公顷上下，碎成一千多小块。",
+    "陈酿这一档，丹魄占大头。桶里待 12 个月，法国桶六成，美国桶四成，都是用了三年的旧桶。"
+   ],
+   "money": [
+    "12.75 欧买 2023 年份，一整瓶。半升的小瓶反倒更贵，要 13 欧往上，别拿错。"
+   ],
+   "now": [
+    "图的就是新鲜，2023 年份到 2029 年都正好，买回来当周喝掉也不可惜。2031 年是个坎，过了果味就淡了。"
+   ],
+   "get": "西班牙网店常备，日常喝的价，不用抢。",
+   "nose": "樱桃、草莓很直接，香草和胡椒在后面。",
+   "mouth": "圆，涩味不碍事，果子熟，14.5 度的热乎劲儿有一点。",
+   "end": "不拖泥带水，剩一点香草甜。",
+   "cmp": "黄尾袋鼠的西拉喝顺了，可以试这瓶：厚、涩、酸都只多半格，果酱味少了，多了胡椒和木桶的香，酒劲要大一格。",
+   "land": [
+    "里奥哈阿拉维萨在埃布罗河北边，二十来个村镇，一万一千多公顷葡萄，比利亚布埃纳是其中一个。酒庄那一千多小块地，平均一块还不到半公顷，比一个足球场小。"
+   ],
+   "food": [
+    [
+     "大盘鸡",
+     "有肉有土豆，胡椒味正好呼应。"
+    ],
+    [
+     "鱼香肉丝",
+     "酸甜口，果味浓的酒不会发苦。"
+    ],
+    [
+     "烤五花肉",
+     "油滋滋的，这点涩正好解腻。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-lan-crianza",
+     "便宜三欧，轻半格，酸多半格"
+    ],
+    [
+     "w-ramon-bilbao-crianza",
+     "九欧左右，酸一些，酒劲小一格"
+    ],
+    [
+     "w-borsao-garnacha",
+     "歌海娜做的，一样厚，更甜熟"
+    ]
+   ],
+   "label": [
+    [
+     "Crianza",
+     "陈酿，至少陈两年，其中桶里一年"
+    ],
+    [
+     "Luis Cañas",
+     "创始人的名字"
+    ],
+    [
+     "Villabuena de Álava",
+     "比利亚布埃纳，酒庄所在的村"
+    ],
+    [
+     "Rioja",
+     "里奥哈"
+    ]
+   ],
+   "story": [
+    "早先卡尼亚斯家和村里人一样，酿的是当年就喝的年轻酒，做酒的窖叫“神父洞”。1970 年，1928 年生的路易斯开始自己装瓶，在老窖边上盖了酒庄。",
+    "1989 年，儿子胡安·路易斯接手，1994 年搬进新厂房。2006 年，他们给采葡萄的工人盖了宿舍。老路易斯 2019 年底去世，活到 91 岁。"
+   ],
+   "src": [
+    [
+     "路易斯卡尼亚斯官网：酒庄",
+     "https://www.luiscanas.com/bodega"
+    ],
+    [
+     "路易斯卡尼亚斯官网：陈酿",
+     "https://www.luiscanas.com/vino/luis-canas-crianza"
+    ],
+    [
+     "Vinissimus：标价、口味",
+     "https://www.vinissimus.com/es/vino/luis-canas-crianza/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "标价 12.75 欧，2023 年份，0.75 升；0.5 升 2023 年份 13.15 欧、2022 年份 14.90 欧；酒精度 14.5",
+    "https://www.vinissimus.com/es/vino/luis-canas-crianza/"
+   ],
+   [
+    "店里写丹魄 95%、歌海娜 5%；官网说还掺少量格拉西亚诺、佳丽酿、维尤拉、rojal，没写比例",
+    "https://www.vinissimus.com/es/vino/luis-canas-crianza/"
+   ],
+   [
+    "桶里 12 个月，60% 法国、40% 美国橡木，桶龄 3 年；14.5 度；树龄 30–35 年",
+    "https://www.luiscanas.com/vino/luis-canas-crianza"
+   ],
+   [
+    "1928 年 Luis 出生；1970 年建庄装瓶；1989 年 Juan Luis 接手；1994 年新厂；2006 年工人宿舍；2019 年 12 月去世，91 岁；约 450 公顷，一千多块；Cueva de los Curas",
+    "https://www.luiscanas.com/bodega"
+   ],
+   [
+    "樱桃、草莓、香草、胡椒；圆润",
+    "https://www.vinissimus.com/es/vino/luis-canas-crianza/"
+   ],
+   [
+    "里奥哈陈酿至少陈两年，其中桶里至少一年",
+    "https://en.wikipedia.org/wiki/Rioja_DOCa"
+   ],
+   [
+    "坐标是酒庄",
+    "https://nominatim.openstreetmap.org/search?q=Bodegas+Luis+Cañas&format=json&limit=3"
+   ],
+   [
+    "里奥哈阿拉维萨约 11500 公顷葡萄园，23 个居民点，含 Villabuena de Álava",
+    "https://es.wikipedia.org/wiki/Rioja_Alavesa"
+   ]
+  ]
+ },
+ {
+  "id": "w-baigorri",
+  "seq": null,
+  "zh": "百歌丽 陈酿",
+  "short": "百歌丽 陈酿",
+  "aka": [
+   "拜戈里",
+   "百歌丽",
+   "Baigorri"
+  ],
+  "name": "Baigorri Crianza",
+  "maker": "Bodegas Baigorri",
+  "mz": "百歌丽酒庄",
+  "reg": "es-rioja-alavesa",
+  "cls": "陈酿",
+  "rk": [
+   [
+    "rioja",
+    3
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "丹魄",
+   "歌海娜"
+  ],
+  "pct": [
+   90,
+   5
+  ],
+  "pctv": "酒庄说的大概，剩下 5% 是别的本地葡萄",
+  "abv": "14.5",
+  "lev": [
+   3.5,
+   2.5,
+   3.5,
+   4
+  ],
+  "kw": [
+   "红果子",
+   "黑莓",
+   "香料",
+   "奶油"
+  ],
+  "depth": 3.5,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2018,
+  "y1": 2022,
+  "type": "rioja-crianza",
+  "now": {
+   "p": 12.25,
+   "c": "EUR",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "Vinissimus（西班牙网店）",
+   "u": "https://www.vinissimus.com/es/vino/baigorri-crianza/"
+  },
+  "geo": [
+   42.566,
+   -2.686
+  ],
+  "text": {
+   "one": "从路边看只有一间玻璃房，酒窖往地下挖了七层，出的是里奥哈陈酿。",
+   "what": [
+    "酒庄在萨马涅戈，2002 年落成。葡萄从地面进去，一层一层往下走，发酵、进桶都不用水泵抽。",
+    "这瓶是陈酿，在桶里待 14 个月，比规定的一年多两个月，九成是法国桶。"
+   ],
+   "money": [
+    "2022 年份 12.25 欧。有 9.95 欧的半升瓶，也有 26.75 欧的一升半大瓶，大瓶比买两瓶普通的还贵两欧多。"
+   ],
+   "now": [
+    "2022 年份从 2025 年到 2029 年都是正当年，不必等。果味新鲜，涩味也软了。2031 年以后就不值得再留。"
+   ],
+   "get": "西班牙网店和酒庄自己的网店都卖，瓶子大小三种，下单看清。",
+   "nose": "红果子打头，也有黑莓、果酱，加上一点香料。",
+   "mouth": "清爽，滑，涩味软，酸让它显得轻快。",
+   "end": "像抿了一口奶油，滑滑地收住。",
+   "cmp": "木桐嘉棣是超市里常见的波尔多，这瓶比它厚半格，酸多半格，涩差不多，酒劲却大出一截，14.5 度，别当淡酒喝。",
+   "land": [
+    "葡萄种在海拔 550 米的地方，黏土混石灰，藤 25 岁上下。地势高，夜里凉，葡萄熟透了还留得住酸。"
+   ],
+   "food": [
+    [
+     "可乐鸡翅",
+     "甜咸口，奶油味的收尾正好接上。"
+    ],
+    [
+     "蚝油牛肉",
+     "牛肉嫩，酒的涩味也软，不会越嚼越柴。"
+    ],
+    [
+     "烤蔬菜拼盘",
+     "茄子、彩椒烤焦一点，酸能提味。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-lan-crianza",
+     "便宜两欧多，轻半格，草莓味"
+    ],
+    [
+     "w-faustino-vii",
+     "也在阿拉维萨，轻一格，度数低不少"
+    ],
+    [
+     "w-enate-tempranillo",
+     "八欧出头的丹魄，厚薄一样，更涩些"
+    ]
+   ],
+   "label": [
+    [
+     "Crianza",
+     "陈酿，至少陈两年才卖"
+    ],
+    [
+     "Baigorri",
+     "酒庄名"
+    ],
+    [
+     "Samaniego",
+     "萨马涅戈，酒庄所在的镇"
+    ],
+    [
+     "Rioja Alavesa",
+     "里奥哈阿拉维萨，里奥哈在埃布罗河北岸的一段"
+    ]
+   ],
+   "story": [
+    "建筑师伊尼亚基·阿斯皮亚苏先想好酒怎么往下走，再照着盖房子，挖到地下 32 米。用的料就是水泥、玻璃、钢，钢罐和木桶排在柱子中间。",
+    "他 2014 年 4 月去世。2015 到 2017 年，有个摄影比赛用了他的名字。"
+   ],
+   "src": [
+    [
+     "百歌丽官网",
+     "https://www.bodegasbaigorri.com/"
+    ],
+    [
+     "百歌丽官网：建筑",
+     "https://bodegasbaigorri.com/arquitectura"
+    ],
+    [
+     "百歌丽官网：陈酿",
+     "https://bodegasbaigorri.com/producto/baigorri-crianza/"
+    ],
+    [
+     "Vinissimus：标价、酒窖深度",
+     "https://www.vinissimus.com/es/vino/baigorri-crianza/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "标价 12.25 欧，2022 年份，0.75 升；0.5 升 9.95 欧；1.5 升 26.75 欧；酒精度 14.5",
+    "https://www.vinissimus.com/es/vino/baigorri-crianza/"
+   ],
+   [
+    "丹魄 90%、歌海娜 5%、其他本地品种 5%；14 个月，法国桶 90%、美国桶 10%",
+    "https://www.bodegasbaigorri.com/"
+   ],
+   [
+    "地下七层，全程靠重力，建筑师 Iñaki Aspiazu",
+    "https://www.bodegasbaigorri.com/"
+   ],
+   [
+    "七层、深 32 米，地面只看得见玻璃大厅，2002 年开业；海拔 550 米，藤 25 年，黏土石灰土",
+    "https://www.vinissimus.com/es/vino/baigorri-crianza/"
+   ],
+   [
+    "2002 年落成；混凝土、玻璃、钢；Aspiazu 2014 年 4 月去世；2015–2017 年有以他命名的摄影比赛",
+    "https://bodegasbaigorri.com/arquitectura"
+   ],
+   [
+    "黑果、果酱、香料、乳脂；清爽丝滑；官网价 10.35–31.20 欧，按瓶子大小分，没写哪个对应 0.75 升，没引",
+    "https://bodegasbaigorri.com/producto/baigorri-crianza/"
+   ],
+   [
+    "坐标是酒庄",
+    "https://nominatim.openstreetmap.org/search?q=Bodegas+Baigorri&format=json&limit=3"
+   ]
+  ]
+ },
+ {
+  "id": "w-ysios",
+  "seq": null,
+  "zh": "伊修斯 逐粒丹魄",
+  "short": "伊修斯 逐粒",
+  "aka": [
+   "怡思妙",
+   "伊修斯",
+   "Ysios"
+  ],
+  "name": "Ysios Grano a Grano",
+  "maker": "Bodegas Ysios",
+  "mz": "伊修斯酒庄",
+  "reg": "es-rioja-alavesa",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "丹魄"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2023 年份",
+  "abv": "14.5",
+  "lev": [
+   4,
+   3,
+   3.5,
+   4
+  ],
+  "kw": [
+   "红樱桃",
+   "草莓",
+   "李子",
+   "甘草"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2017,
+  "y1": 2023,
+  "type": "rioja-reserva",
+  "now": {
+   "p": 97.2,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "Vinissimus（西班牙网店）",
+   "u": "https://www.vinissimus.com/es/vino/ysios-grano-a-grano/"
+  },
+  "geo": [
+   42.569,
+   -2.591
+  ],
+  "text": {
+   "one": "波浪屋顶的那家里奥哈，葡萄一粒一粒用手从梗上摘下来才酿。",
+   "what": [
+    "酒庄在拉瓜迪亚，背后就是坎塔布里亚山。酒名 Grano a Grano，意思是一粒接一粒：挑颗粒小、长得松的丹魄串，全庄的人带上家里人一起剥。",
+    "剥好的葡萄直接倒进竖着的旧橡木桶，发酵、养酒都在这一只桶里。2023 年份养了 12 个月。"
+   ],
+   "money": [
+    "2023 年份 97.2 欧，贵在人工。酒庄另有一款 Selección，用好几个村的葡萄混的，同样全是丹魄，买的时候别弄混。"
+   ],
+   "now": [
+    "2023 年份先别开，2027 年再动它。太早喝，涩味扎嘴，木头味也冲。2031 到 2036 年是它的好时候，能存到 2040 年。"
+   ],
+   "get": "不多见，西班牙网店里找。同一家还有白的，看准 Grano a Grano。",
+   "nose": "香气很冲，红樱桃、草莓、李子，带点香料。",
+   "mouth": "满，但涩味细。木桶味跟果子搅在一起，不单独跳出来。",
+   "end": "甘草和香草味，滑，留得久。",
+   "cmp": "瑞格尔侯爵的珍藏离它不远，涩、酸、酒劲都一样，它只厚半格。侯爵那瓶木头味占一半，这瓶是一口红樱桃。",
+   "land": [
+    "拉瓜迪亚和旁边的埃尔维利亚尔，地在海拔 540 到 630 米。伊修斯手里有几块很老的园子，Las Naves 是 1902 年以前种的，只有 1.1 公顷。"
+   ],
+   "food": [
+    [
+     "烤乳鸽",
+     "皮脆肉嫩，樱桃味跟野禽合得来。"
+    ],
+    [
+     "东坡肉",
+     "肥而不散的大块肉，配得上它的厚。"
+    ],
+    [
+     "菲力牛排",
+     "七分熟以下，涩味遇上肉汁就软了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-riscal-reserva",
+     "也在阿拉维萨，价钱只有它两成"
+    ],
+    [
+     "w-roda-reserva",
+     "一半不到的价，也是红樱桃味"
+    ],
+    [
+     "w-cvne-imperial",
+     "特级珍藏，陈得久，皮革、雪松味"
+    ]
+   ],
+   "label": [
+    [
+     "Grano a Grano",
+     "一粒一粒，讲的是手工脱梗"
+    ],
+    [
+     "Ysios",
+     "取自古埃及的两位神，伊西斯和奥西里斯"
+    ],
+    [
+     "Tempranillo",
+     "丹魄"
+    ],
+    [
+     "Laguardia",
+     "拉瓜迪亚，酒庄所在的镇"
+    ]
+   ],
+   "story": [
+    "西班牙建筑师圣地亚哥·卡拉特拉瓦设计的酒庄，1998 年动工，2001 年落成。木梁上铺铝板，高高低低像一道波浪，远看和后面的山连成一片。",
+    "好看归好看，屋顶漏水。2013 年 4 月，酒庄把卡拉特拉瓦告了，后来私下和解。酒庄从前归保乐力加，如今官网落款换成了 Vinarchy。"
+   ],
+   "src": [
+    [
+     "伊修斯官网：逐粒丹魄",
+     "https://bodegasysios.com/wine/ysios-grano-a-grano/"
+    ],
+    [
+     "伊修斯官网：葡萄园",
+     "https://bodegasysios.com/vinedos/"
+    ],
+    [
+     "西班牙文维基：伊修斯酒庄",
+     "https://es.wikipedia.org/wiki/Bodegas_Ysios"
+    ],
+    [
+     "Vinissimus：标价、口味",
+     "https://www.vinissimus.com/es/vino/ysios-grano-a-grano/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "标价 97.20 欧，2023 年份，0.75 升；酒精度 14.5；丹魄 100%；法国桶 12 个月",
+    "https://www.vinissimus.com/es/vino/ysios-grano-a-grano/"
+   ],
+   [
+    "挑小而散的丹魄串，全体员工和家人手工逐粒脱梗；225 升旧法国桶一端开口，发酵和养酒同一批桶；官网页面是 2021 年份",
+    "https://bodegasysios.com/wine/ysios-grano-a-grano/"
+   ],
+   [
+    "红樱桃、草莓、李子、香料、甘草、香草；单宁细；收尾丝滑悠长",
+    "https://bodegasysios.com/wine/ysios-grano-a-grano/"
+   ],
+   [
+    "1998 年动工，2001 年落成，建筑师 Calatrava；层压木梁铺铝板；2013 年 4 月因漏水起诉，庭外和解；名字来自 Isis 和 Osiris",
+    "https://es.wikipedia.org/wiki/Bodegas_Ysios"
+   ],
+   [
+    "Las Naves 1.1 公顷，1902 年前种；页脚版权方 Vinarchy Spain S.A.U.",
+    "https://bodegasysios.com/vinedos/"
+   ],
+   [
+    "店页说隶属 Pernod Ricard（保乐力加）",
+    "https://www.vinissimus.com/es/vino/ysios-reserva/"
+   ],
+   [
+    "Selección 是多村混酿，100% 丹魄，没查到今天的标价，所以定了 Grano a Grano",
+    "https://bodegasysios.com/wine/ysios-seleccion/"
+   ],
+   [
+    "坐标是酒庄",
+    "https://nominatim.openstreetmap.org/search?q=Bodegas+Ysios&format=json&limit=3"
+   ]
+  ]
+ },
+ {
+  "id": "w-montesa",
+  "seq": null,
+  "zh": "拉蒙特莎",
+  "short": "拉蒙特莎",
+  "aka": [
+   "帕拉西奥雷蒙多",
+   "帕拉西奥雷蒙多 拉蒙特莎",
+   "La Montesa"
+  ],
+  "name": "Palacios Remondo La Montesa",
+  "maker": "Bodegas Palacios Remondo",
+  "mz": "帕拉西奥雷蒙多酒庄",
+  "reg": "es-rioja-oriental",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "歌海娜"
+  ],
+  "pct": [
+   95
+  ],
+  "pctv": "2022 年份，剩下 5% 是别的红葡萄",
+  "abv": "14",
+  "lev": [
+   3,
+   2.5,
+   3.5,
+   3.5
+  ],
+  "kw": [
+   "樱桃",
+   "熟红果",
+   "香料"
+  ],
+  "depth": 3,
+  "shape": "bordeaux",
+  "look": "esp",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2018,
+  "y1": 2022,
+  "type": "rioja-crianza",
+  "now": {
+   "p": 16.95,
+   "c": "EUR",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "Vinissimus（西班牙网店）",
+   "u": "https://www.vinissimus.com/es/vino/la-montesa/"
+  },
+  "text": {
+   "one": "里奥哈东头的歌海娜，出自名酿酒师帕拉西奥的老家酒庄。",
+   "what": [
+    "酒庄在阿尔法罗，里奥哈东头的一个镇。别处的里奥哈靠丹魄，这瓶 95% 是歌海娜，果味甜熟，颜色浅一些。",
+    "葡萄来自耶尔加山坡上一百公顷上下的自家园子，有机种植。桶里待 12 个月，装瓶前不过滤，瓶底有点渣是正常的。"
+   ],
+   "money": [
+    "2022 年份 16.95 欧，一升半的大瓶 42.85 欧。它一年能出 65 万瓶左右，是帕拉西奥这个名字底下好买又不贵的一款。"
+   ],
+   "now": [
+    "不用等，2022 年份 2025 到 2029 年都正好。天热时放冰箱里凉一刻钟，14 到 16 度喝，更清爽。别留过 2031 年。"
+   ],
+   "get": "产量大，西班牙网店随时有，半瓶装也找得到。",
+   "nose": "熟透的红果子，樱桃最清楚，带一丝香料。",
+   "mouth": "不重，顺着就下去了。涩味细，酸在里面撑着，不腻。",
+   "end": "干净利落，还想夹口菜。",
+   "cmp": "像路易亚都的勃艮第黑皮诺那样以红果子为主，酸也一样，可它厚一格，涩多半格，酒劲大一格，熟得多。",
+   "land": [
+    "东里奥哈比西边热、干，名声一直不如西边。这块地在海拔 550 米，比镇上凉，土里带卵石，歌海娜熟了还留得住酸。"
+   ],
+   "food": [
+    [
+     "新疆烤串",
+     "红肉配香料，歌海娜的老路子。"
+    ],
+    [
+     "番茄牛腩",
+     "番茄酸，它也有酸，谁也不压谁。"
+    ],
+    [
+     "西班牙海鲜饭",
+     "有肉有虾，不重的红酒正合适。"
+    ],
+    [
+     "凉拌牛肉",
+     "酒稍微冰一下，配凉菜也行。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-borsao-garnacha",
+     "也是歌海娜，便宜一半，更厚更甜熟"
+    ],
+    [
+     "w-palacios-camins-del-priorat",
+     "同一位酿酒师在普里奥拉托做的，更厚"
+    ],
+    [
+     "w-petalos-del-bierzo",
+     "他跟外甥在别尔索做的，紫罗兰香"
+    ]
+   ],
+   "label": [
+    [
+     "La Montesa",
+     "葡萄园的名字"
+    ],
+    [
+     "Palacios Remondo",
+     "帕拉西奥、雷蒙多，父母两边的姓"
+    ],
+    [
+     "Alfaro",
+     "阿尔法罗，酒庄所在的镇"
+    ],
+    [
+     "Garnacha",
+     "歌海娜"
+    ]
+   ],
+   "story": [
+    "酒庄 1945 年办起来，做大的是何塞·帕拉西奥斯·雷蒙多。儿子阿尔瓦罗出门去了普里奥拉托，酿出名酒莱尔米塔，又回来接家里的摊子。",
+    "他把心思放在歌海娜和高处的地上，减了产。这一带原来叫“下里奥哈”，听着低人一等，他提议改叫“东里奥哈”，后来写进了法规。"
+   ],
+   "src": [
+    [
+     "Spanish Wine Lover：帕拉西奥雷蒙多",
+     "https://spanishwinelover.com/bodega/palacios-remondo"
+    ],
+    [
+     "Vinissimus：标价、口味",
+     "https://www.vinissimus.com/es/vino/la-montesa/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "标价 16.95 欧，2022 年份，0.75 升；1.5 升 42.85 欧；2021 年份 0.37 升 14.45 欧；酒精度 14.0",
+    "https://www.vinissimus.com/es/vino/la-montesa/"
+   ],
+   [
+    "歌海娜 95%，其他红葡萄 5%；法国和美国桶 12 个月，不过滤；约 100 公顷，海拔 550 米，黏土石灰带卵石；有机",
+    "https://www.vinissimus.com/es/vino/la-montesa/"
+   ],
+   [
+    "熟红果、樱桃、淡香料，中等酒体，单宁细，收尾干净；14–16 度喝；买来就能喝",
+    "https://www.vinissimus.com/es/vino/la-montesa/"
+   ],
+   [
+    "1945 年创立；Álvaro Palacios 接手，重心是歌海娜和海拔；推动 Rioja Oriental 改名并写进法规；2017 年份起有机标志；约 65 万瓶；Monte Yerga 山坡",
+    "https://spanishwinelover.com/bodega/palacios-remondo"
+   ],
+   [
+    "José Palacios Remondo 是主要奠基人，现由子女管；近年降低产量",
+    "https://www.vinissimus.com/es/vino/la-montesa/"
+   ],
+   [
+    "外甥 Ricardo Pérez 跟他一起做别尔索的酒",
+    "https://spanishwinelover.com/bodega/palacios-remondo"
+   ],
+   [
+    "名单说东里奥哈还没有酒，酒单里确实没有",
+    "https://spanishwinelover.com/bodega/palacios-remondo"
+   ]
+  ]
+ },
+ {
+  "id": "w-artadi-gain",
+  "seq": null,
+  "zh": "阿塔迪 加因",
+  "short": "阿塔迪 加因",
+  "aka": [
+   "阿塔第",
+   "阿塔迪加因园",
+   "Viñas de Gain"
+  ],
+  "name": "Artadi Viñas de Gain",
+  "maker": "Bodegas y Viñedos Artadi",
+  "mz": "阿塔迪酒庄",
+  "reg": "es",
+  "cls": "",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "丹魄"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2023 年份",
+  "abv": "14",
+  "lev": [
+   3.5,
+   3,
+   3.5,
+   3.5
+  ],
+  "kw": [
+   "樱桃",
+   "桉树叶",
+   "甘草",
+   "咖啡豆"
+  ],
+  "depth": 3.5,
+  "shape": "bordeaux",
+  "look": "esp",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2015,
+  "y1": 2023,
+  "type": "rioja-crianza",
+  "now": {
+   "p": 30.9,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "Vinissimus（西班牙网店）",
+   "u": "https://www.vinissimus.com/es/vino/vinas-de-gain/"
+  },
+  "ps": [
+   {
+    "p": 31.3,
+    "c": "EUR",
+    "v": 2022,
+    "d": "2026-12-25",
+    "s": "Vinissimus（西班牙网店）",
+    "u": "https://www.vinissimus.com/es/vino/vinas-de-gain/"
+   },
+   {
+    "p": 32,
+    "c": "EUR",
+    "v": 2021,
+    "d": "2026-12-25",
+    "s": "Vinissimus（西班牙网店）",
+    "u": "https://www.vinissimus.com/es/vino/vinas-de-gain/"
+   }
+  ],
+  "geo": [
+   42.547,
+   -2.575
+  ],
+  "text": {
+   "one": "地在里奥哈，酒标上偏不写里奥哈，2015 年底酒庄自己退了出来。",
+   "what": [
+    "酒庄在拉瓜迪亚，周围全是里奥哈的葡萄园。退出之后，酒标上只剩年份和葡萄名，产地一栏空着，按规矩算没有产区的西班牙酒。",
+    "这款全用丹魄，收自拉瓜迪亚、埃尔维利亚尔和莱萨几个村，在半新的法国桶里养 9 个月。"
+   ],
+   "money": [
+    "2023 年份 30.9 欧，2022 年份 31.3，2021 年份 32，三个年份几乎一个价。挑哪年都行，不必为老一点的年份多花钱。"
+   ],
+   "now": [
+    "2023 年份 2026 到 2029 年喝着最顺，刚开时带一股桉树叶的凉。店家说至少能存五年，稳妥点 2031 年前喝。"
+   ],
+   "get": "搜里奥哈搜不着它，直接搜 Artadi 或 Viñas de Gain。",
+   "nose": "樱桃，加上晒干的桉树叶，闻着凉丝丝的。",
+   "mouth": "脆生生的红果子，不沉，喝着轻快，涩味软。",
+   "end": "桶给的甘草和咖啡豆味，后面有点潮土气。",
+   "cmp": "张裕解百纳喝着圆软，这瓶厚、涩、酸都多半格，酒劲大一格半。两瓶都带点绿叶气，张裕是青椒，它是桉树叶。",
+   "land": [
+    "地在托洛尼奥山南坡，海拔 450 到 700 米，藤二三十岁。土是石灰、砾石和黏土混着，偏瘦。酒庄自家的 57 公顷不用化肥，也不打化学药。"
+   ],
+   "food": [
+    [
+     "香煎三文鱼",
+     "酒不沉，酸够，油润的鱼配得上。"
+    ],
+    [
+     "白灼牛肉片",
+     "蘸酱油就行，红果子味很清楚。"
+    ],
+    [
+     "小鸡炖蘑菇",
+     "菌子的土气跟它的收尾接得上。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-roda-reserva",
+     "一样厚，涩少半格，贵十来欧"
+    ],
+    [
+     "w-tinto-pesquera",
+     "杜埃罗河岸的，便宜九欧，草莓味"
+    ],
+    [
+     "w-mucho-mas-tinto",
+     "同样不写产区的西班牙红，超市价"
+    ]
+   ],
+   "label": [
+    [
+     "Viñas de Gain",
+     "加因的葡萄园"
+    ],
+    [
+     "Tempranillo",
+     "丹魄，葡萄名"
+    ],
+    [
+     "Artadi",
+     "酒庄名"
+    ],
+    [
+     "2023",
+     "采收年份，没有产区的酒也可以写"
+    ]
+   ],
+   "story": [
+    "酒庄 1985 年起步，做的是当地合作社那种当年喝的红酒。带头的胡安·卡洛斯·洛佩斯·德·拉卡列后来改了路子，一块地酿一款酒。祖父 1945 年种下的 El Pisón，1991 年起单独装瓶。",
+    "酿名酒康塔多的贝尼亚明·罗梅奥，2000 年以前就在这儿当技术总监。如今管酒窖的是下一代的卡洛斯。"
+   ],
+   "myth": [
+    [
+     "酒标上没写里奥哈，八成是冒牌的。",
+     "地还是原来那些地，人也还是那家人。只是退出了法定产区，按规矩不能再写里奥哈。"
+    ]
+   ],
+   "src": [
+    [
+     "Spanish Wine Lover：阿塔迪",
+     "https://spanishwinelover.com/bodega/artadi"
+    ],
+    [
+     "阿塔迪官网：葡萄园",
+     "https://artadi.com/vinedos/"
+    ],
+    [
+     "阿塔迪官网：来历",
+     "https://artadi.com/historia/"
+    ],
+    [
+     "Vinissimus：标价、口味",
+     "https://www.vinissimus.com/es/vino/vinas-de-gain/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "标价 2023 年份 30.90 欧、2022 年份 31.30 欧、2021 年份 32.00 欧，都是 0.75 升；酒精度 14.0；丹魄 100%；半新法国桶 9 个月",
+    "https://www.vinissimus.com/es/vino/vinas-de-gain/"
+   ],
+   [
+    "产区标“Sin indicación geográfica”（无产区标识），所以挂在西班牙这一级",
+    "https://www.vinissimus.com/es/vino/vinas-de-gain/"
+   ],
+   [
+    "园子在 Laguardia、Elvillar、Leza，450–700 米，藤 20–30 年；樱桃、桉树、甘草、咖啡豆、湿土；店家说至少能存五年",
+    "https://www.vinissimus.com/es/vino/vinas-de-gain/"
+   ],
+   [
+    "2015 年 12 月底退出 Rioja，之后装瓶不标产区，标年份和品种；没说理由",
+    "https://spanishwinelover.com/bodega/artadi"
+   ],
+   [
+    "Juan Carlos López de Lacalle；祖父 1945 年种下 El Pisón，1991 年起单独装瓶；从合作社式的年轻红酒起步；Carlos 2022 年起任技术总监；57 公顷",
+    "https://spanishwinelover.com/bodega/artadi"
+   ],
+   [
+    "1985 年起步",
+    "https://artadi.com/historia/"
+   ],
+   [
+    "石灰土、砾石、淤泥、黏土；不用合成肥料和化学合成物；这页写 56 公顷",
+    "https://artadi.com/vinedos/"
+   ],
+   [
+    "Benjamín Romeo 在 Artadi 当技术总监到 2000 年",
+    "https://spanishwinelover.com/bodega/contador"
+   ],
+   [
+    "坐标是酒庄",
+    "https://nominatim.openstreetmap.org/search?q=Bodegas+Artadi+Laguardia&format=json&limit=3"
+   ]
+  ]
+ }
+]

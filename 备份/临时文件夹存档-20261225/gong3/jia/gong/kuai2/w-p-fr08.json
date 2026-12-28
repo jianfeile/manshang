@@ -1,0 +1,1874 @@
+[
+ {
+  "id": "w-la-conseillante",
+  "seq": null,
+  "zh": "康赛扬",
+  "short": "康赛扬",
+  "aka": [
+   "La Conseillante"
+  ],
+  "name": "Château La Conseillante",
+  "maker": "Château La Conseillante",
+  "mz": "康赛扬酒庄",
+  "reg": "fr-bordeaux-pomerol",
+  "cls": "",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "梅洛",
+   "品丽珠"
+  ],
+  "pct": [
+   87,
+   13
+  ],
+  "pctv": "2020 年份",
+  "abv": "14",
+  "lev": [
+   4,
+   3.5,
+   3.5,
+   3.5
+  ],
+  "kw": [
+   "黑加仑",
+   "黑莓",
+   "牡丹"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0,
+  "vin": 2020,
+  "y0": 2004,
+  "y1": 2022,
+  "type": "right-top",
+  "now": {
+   "p": 307,
+   "c": "EUR",
+   "v": 2020,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=la+conseillante"
+  },
+  "ps": [
+   {
+    "p": 361,
+    "c": "EUR",
+    "v": 2019,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=la+conseillante"
+   },
+   {
+    "p": 480,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0,
+    "v": 2020
+   },
+   {
+    "p": 650,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0,
+    "v": 2022
+   },
+   {
+    "p": 193.2,
+    "c": "EUR",
+    "v": 2025,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=la+conseillante",
+    "k": "期酒"
+   }
+  ],
+  "rel": {
+   "p": 221,
+   "c": "EUR",
+   "v": 2020,
+   "d": "2021",
+   "u": "https://www.bordoverview.com/?wine=Conseillante"
+  },
+  "geo": [
+   44.926,
+   -0.195
+  ],
+  "text": {
+   "one": "名字来自将近三百年前的一位女东家，做铁器买卖的。黑果子配牡丹香，涩味细。",
+   "what": [
+    "波美侯的庄，12 公顷，种的八成是梅洛，两成是品丽珠。2020 年份梅洛放到 87%，剩下 13% 是品丽珠。波美侯没有官方排名，瓶子上找不到“列级”字样。",
+    "正牌一年 4000 箱左右。副牌叫 Duo de Conseillante，另有 1000 箱上下，2022 年份在法国卖 84 欧。"
+   ],
+   "money": [
+    "2019 年份翻了一倍还多，当年 169 欧，如今 361 欧，反倒比 2020 年份贵。2020 年份上市均价 221 欧，现在法国的酒行卖 307 欧。",
+    "看见不到一百欧的，多半是副牌。193 欧的那种是 2025 年份的期酒：酒还在桶里就先收钱，拿到手要等。"
+   ],
+   "now": [
+    "2020 年份还早。卖它的酒行让人等到 2031 年，放到二十岁往后更顺口。非要现在开，提前三个小时把瓶塞拔了。"
+   ],
+   "get": "法国的酒行有 2019、2020 年份的普通瓶，2018、2021、2022 只有大瓶。",
+   "nose": "黑加仑和别的黑果子在前，牡丹香跟在后面。",
+   "mouth": "14 度，喝着厚实，涩味却细，不刮舌头。有酸托着，果子味不腻。",
+   "end": "果子味先收，花香慢一步。年轻时牙床上还留点干。",
+   "cmp": "靓茨伯的涩嚼得出来，它低一档，也细得多。酸差不多，没有烟草和烤木头味，换成了花香。",
+   "land": [
+    "它在波美侯东边的边界上，隔壁是老色丹和乐王吉，再往东就是圣埃美隆的白马。1741 年量过一回地，一共 23 公顷，种葡萄的还不到 2 公顷，十几年后才大片改种。",
+    "梅洛熟得早，酒就厚；品丽珠给它添花香，喝着清爽些。"
+   ],
+   "serve": {
+    "air": "年轻的提前三个小时拔瓶塞；过了十五年的先站一夜，慢慢倒，把渣留在瓶底，别再久醒"
+   },
+   "food": [
+    [
+     "香煎鹅肝",
+     "肥得化开，它的酸正好来收一收。"
+    ],
+    [
+     "葱烧海参",
+     "葱香厚，酱汁浓，涩味细的酒才不打架。"
+    ],
+    [
+     "烤乳鸽",
+     "皮脆肉嫩，野味香跟牡丹香凑得到一块。"
+    ],
+    [
+     "清蒸鲈鱼（别配）",
+     "鱼太淡，涩一上来只剩腥。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-gazin",
+     "同产区，不到一百欧"
+    ],
+    [
+     "w-vieux-chateau-certan",
+     "隔壁邻居，涩更明显，酒劲大一点"
+    ],
+    [
+     "w-figeac",
+     "圣埃美隆的，赤霞珠多，更涩"
+    ]
+   ],
+   "label": [
+    [
+     "La Conseillante",
+     "从老东家的姓 Conseillan 变来的"
+    ],
+    [
+     "Pomerol",
+     "波美侯，产区名，在波尔多右岸"
+    ],
+    [
+     "Duo de Conseillante",
+     "多了 Duo 就是副牌，价差好几倍"
+    ],
+    [
+     "Mis en bouteille au château",
+     "在酒庄里装的瓶"
+    ]
+   ],
+   "story": [
+    "1734 年，利布尔讷的铁器商人卡特琳·孔塞扬继承了这块地，后来传给家里的晚辈玛丽·德皮若尔。东家换了，庄名里还带着她的姓。",
+    "1871 年路易·尼古拉买下它，偏赶上根瘤蚜，就是啃葡萄根的小虫子。1878 年他往土里打二硫化碳熏虫，在当时算抢先的办法。庄子到现在还是尼古拉家的。"
+   ],
+   "src": [
+    [
+     "维基百科（英文）：康赛扬",
+     "https://en.wikipedia.org/wiki/Ch%C3%A2teau_La_Conseillante"
+    ],
+    [
+     "La Cave du Château：2020 年份",
+     "https://www.lacaveduchateau.com/chateau-la-conseillante-2020-rouge-vconspomerc20b7ccu1.html"
+    ],
+    [
+     "La Cave du Château：各年份的价",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=la+conseillante"
+    ],
+    [
+     "Bordoverview：历年上市价",
+     "https://www.bordoverview.com/?wine=Conseillante"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2020 年份 750 毫升含税 307 欧，2019 年份 361 欧，2025 年份期酒 193.2 欧；2018、2021、2022 年份只有 1.5 升大瓶；副牌 2022 年份 84 欧",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=la+conseillante"
+   ],
+   [
+    "上市含税均价：2020 年份 221 欧，2019 年份 169 欧（发售年按次年推）",
+    "https://www.bordoverview.com/?wine=Conseillante"
+   ],
+   [
+    "BC 省价目 2020 年份 480 加元，2022 年份 650 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "2020 年份梅洛 87%、品丽珠 13%，14 度；2031 年起喝，提前 3 小时开瓶；黑果、黑加仑、牡丹，涩味丝绒般",
+    "https://www.lacaveduchateau.com/chateau-la-conseillante-2020-rouge-vconspomerc20b7ccu1.html"
+   ],
+   [
+    "12 公顷，梅洛 80%、品丽珠 20%；正牌约 4000 箱，副牌约 1000 箱；邻居有老色丹、乐王吉、白马",
+    "https://en.wikipedia.org/wiki/Ch%C3%A2teau_La_Conseillante"
+   ],
+   [
+    "1734 年 Catherine Conseillan 继承，1741 年量得 23 公顷、葡萄不到 2 公顷，传给 niece Marie Despujol；1871 年 Louis Nicolas 买下，1878 年注射二硫化碳",
+    "https://en.wikipedia.org/wiki/Ch%C3%A2teau_La_Conseillante"
+   ],
+   [
+    "波美侯没有官方分级",
+    "https://en.wikipedia.org/wiki/Pomerol"
+   ],
+   [
+    "酸和收尾按波美侯同类写的",
+    "味道有一部分按同类写的"
+   ],
+   [
+    "坐标 44.926、-0.195",
+    "https://nominatim.openstreetmap.org/search?q=Ch%C3%A2teau+La+Conseillante+Pomerol&format=json&limit=3"
+   ]
+  ]
+ },
+ {
+  "id": "w-vieux-chateau-certan",
+  "seq": null,
+  "zh": "老色丹",
+  "short": "老色丹",
+  "aka": [
+   "老塞丹",
+   "VCC",
+   "Vieux Chateau Certan"
+  ],
+  "name": "Vieux Château Certan",
+  "maker": "Vieux Château Certan",
+  "mz": "老色丹酒庄",
+  "reg": "fr-bordeaux-pomerol",
+  "cls": "",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "梅洛",
+   "品丽珠",
+   "赤霞珠"
+  ],
+  "pct": [
+   78,
+   15,
+   7
+  ],
+  "pctv": "2019 年份",
+  "abv": "14.5",
+  "lev": [
+   4.5,
+   4,
+   3.5,
+   4
+  ],
+  "kw": [
+   "樱桃",
+   "紫罗兰",
+   "甜香料"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0,
+  "vin": 2019,
+  "y0": 2003,
+  "y1": 2022,
+  "type": "right-top",
+  "now": {
+   "p": 348,
+   "c": "EUR",
+   "v": 2019,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=vieux+chateau+certan"
+  },
+  "ps": [
+   {
+    "p": 196,
+    "c": "EUR",
+    "v": 2007,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=vieux+chateau+certan"
+   },
+   {
+    "p": 299,
+    "c": "EUR",
+    "v": 2017,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=vieux+chateau+certan"
+   },
+   {
+    "p": 475,
+    "c": "EUR",
+    "v": 2020,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=vieux+chateau+certan"
+   },
+   {
+    "p": 800,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0,
+    "v": 2022
+   }
+  ],
+  "geo": [
+   44.927,
+   -0.198
+  ],
+  "text": {
+   "one": "柏图斯的隔壁，19 世纪名气还在它前头。园子里品丽珠占了三成。",
+   "what": [
+    "14 公顷，种的是梅洛 60%、品丽珠 30%、赤霞珠 10%。2019 年份装瓶时，梅洛 78%，品丽珠 15%，赤霞珠 7%。",
+    "比利时酒商蒂安蓬家的产业，一年做 5000 箱左右正牌。副牌叫 Gravette de Certan。"
+   ],
+   "money": [
+    "2019 年份在法国 348 欧，2020 年份跳到 475 欧。想少花点，2007 年份 196 欧，酒也早就能喝了。",
+    "2025 年份的期酒 186 欧，看着划算，可酒还没装瓶，得等。"
+   ],
+   "now": [
+    "2019 年份现在还涩得紧，2028 年起能喝，2040 年往后才顺口。等不及，就提前一小时开瓶。今晚就想喝的，挑 2007 那样的老年份。"
+   ],
+   "get": "法国的酒行从 2003 到 2021 摆了九个年份，2003 的只有大瓶。",
+   "nose": "樱桃打头，带花香，后面有一点像桂皮、丁香的甜香料。",
+   "mouth": "浓，14.5 度，酒劲喝得出来，可又清爽，不闷。涩得明显，像泡久了的茶。",
+   "end": "香料味拖在后头，嘴里清清爽爽，涩要过一会儿才散。",
+   "cmp": "厚和酒劲都跟奔富 389 一个水平，味道两样：389 是黑巧克力加椰子，它是樱桃加花香，涩和酸都多半档。",
+   "land": [
+    "旁边就是柏图斯，那家只用梅洛一种。这里留了四成地给品丽珠和赤霞珠，它们熟得晚，涩和酸都多一些，酒喝着就更结实。"
+   ],
+   "food": [
+    [
+     "孜然羊排",
+     "孜然冲，它自己也带香料味，压得住。"
+    ],
+    [
+     "腊味煲仔饭",
+     "腊肠油润，咸香重，酒里的酸能解。"
+    ],
+    [
+     "红烧狮子头",
+     "肥瘦相间，涩味遇上油就软了。"
+    ],
+    [
+     "陈年硬奶酪",
+     "咸，有嚼劲，受得住它的涩。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-la-conseillante",
+     "隔壁，涩更细，牡丹香明显"
+    ],
+    [
+     "w-cheval-blanc",
+     "品丽珠放得更多，也更贵"
+    ],
+    [
+     "w-gazin",
+     "同村，不到三分之一的价"
+    ]
+   ],
+   "label": [
+    [
+     "Vieux Château Certan",
+     "Vieux 是“老”，Certan 是地名"
+    ],
+    [
+     "Pomerol",
+     "产区名，波美侯"
+    ],
+    [
+     "Gravette de Certan",
+     "看见这个就是副牌"
+    ],
+    [
+     "Thienpont",
+     "蒂安蓬，1924 年起的东家"
+    ]
+   ],
+   "story": [
+    "有学者估摸，这庄子 1770 年前后就有了，原来归德梅家，那时写作 Sertan。村里一直拿它当头牌，到 1875 年才让隔壁的柏图斯盖过去。",
+    "1924 年，比利时酒商乔治·蒂安蓬买下它。1979 年，家里的马塞尔和热拉尔在附近弄了一小块地，做出了里鹏。1985 年起，庄子由亚历山大接手。"
+   ],
+   "src": [
+    [
+     "维基百科（英文）：老色丹",
+     "https://en.wikipedia.org/wiki/Vieux_Ch%C3%A2teau_Certan"
+    ],
+    [
+     "La Cave du Château：2019 年份",
+     "https://www.lacaveduchateau.com/vieux-chateau-certan-2019-rouge-vvichpomerc19b7ccu1.html"
+    ],
+    [
+     "La Cave du Château：各年份的价",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=vieux+chateau+certan"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "750 毫升含税：2019 年份 348 欧，2020 年份 475 欧，2017 年份 299 欧，2007 年份 196 欧，2025 年份期酒 186 欧；普通瓶还有 2021、2015、2014、2008，2003 年份只有 1.5 升",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=vieux+chateau+certan"
+   ],
+   [
+    "BC 省价目 2022 年份 800 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "2019 年份梅洛 78%、品丽珠 15%、赤霞珠 7%，14.5 度，65% 新桶；樱桃、花香、清新、浓、香料；提前 1 小时醒",
+    "https://www.lacaveduchateau.com/vieux-chateau-certan-2019-rouge-vvichpomerc19b7ccu1.html"
+   ],
+   [
+    "园子 14 公顷，梅洛 60%、品丽珠 30%、赤霞珠 10%；副牌 Gravette de Certan；挨着柏图斯",
+    "https://en.wikipedia.org/wiki/Vieux_Ch%C3%A2teau_Certan"
+   ],
+   [
+    "约 1770 年起，Demay 家，旧名 Sertan；1875 年被柏图斯超过；1924 年 Georges Thienpont 买下；1979 年 Marcel 和 Gérard 创里鹏；1985 年 Alexandre 接手",
+    "https://en.wikipedia.org/wiki/Vieux_Ch%C3%A2teau_Certan"
+   ],
+   [
+    "适饮期没有酒庄说法，照类型表算",
+    "适饮期按同类算的"
+   ],
+   [
+    "上市价 bordoverview 上没有这一款",
+    "https://www.bordoverview.com/?wine=Certan"
+   ],
+   [
+    "坐标 44.927、-0.198",
+    "https://nominatim.openstreetmap.org/search?q=Vieux+Ch%C3%A2teau+Certan+Pomerol&format=json&limit=3"
+   ]
+  ]
+ },
+ {
+  "id": "w-la-fleur-petrus",
+  "seq": null,
+  "zh": "帕图斯之花",
+  "short": "帕图斯之花",
+  "aka": [
+   "柏图斯之花",
+   "La Fleur Petrus"
+  ],
+  "name": "Château La Fleur-Pétrus",
+  "maker": "Château La Fleur-Pétrus",
+  "mz": "帕图斯之花酒庄",
+  "reg": "fr-bordeaux-pomerol",
+  "cls": "",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "梅洛",
+   "品丽珠",
+   "小维多"
+  ],
+  "abv": "13.5–14.5",
+  "lev": [
+   4.5,
+   3.5,
+   3,
+   3.5
+  ],
+  "kw": [
+   "黑莓",
+   "紫罗兰",
+   "松露",
+   "铅笔芯"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2004,
+  "y1": 2023,
+  "type": "right-gc",
+  "now": {
+   "p": 336,
+   "c": "EUR",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=fleur+petrus"
+  },
+  "ps": [
+   {
+    "p": 234,
+    "c": "EUR",
+    "v": 2023,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=fleur+petrus"
+   },
+   {
+    "p": 288,
+    "c": "EUR",
+    "v": 2017,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=fleur+petrus"
+   },
+   {
+    "p": 500,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0,
+    "v": 2022
+   },
+   {
+    "p": 460,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0,
+    "v": 2020
+   }
+  ],
+  "rel": {
+   "p": 245,
+   "c": "EUR",
+   "v": 2022,
+   "d": "2023",
+   "u": "https://www.bordoverview.com/?wine=Fleur-Petrus"
+  },
+  "text": {
+   "one": "名字里有“帕图斯”，跟柏图斯只隔一条马路，却是另一家的园子、另一种价钱。",
+   "what": [
+    "名字是拼出来的：一边挨着花堡（Lafleur），一边对着柏图斯（Petrus），合起来就叫它。园子 18.7 公顷，在波美侯的高地上，以梅洛为主，配一点品丽珠和小维多。",
+    "东家是利布尔讷的酒商莫意克斯家，同一家还管着卓龙（Trotanoy）。"
+   ],
+   "money": [
+    "2022 年份上市均价 245 欧，现在 336 欧。2023 年份便宜一截，上市 165 欧，眼下 234 欧，想尝尝它的从这年下手。",
+    "柏图斯一瓶要几千欧。有人说它是“柏图斯家的”，想多要钱，拿上面的数比一比就清楚。"
+   ],
+   "now": [
+    "2022 年份得先存着，等到 2029 年再动，2036 年往后更舒服。酒行说它一般能放 10 到 20 年，有的年份还能更久。老了松露味会更重，果子味往后退。"
+   ],
+   "get": "法国的酒行有 2017、2022、2023。京东上见过 2018 年份。",
+   "nose": "黑果子和花香，底下压着松露、铅笔芯那种土味和矿石味。",
+   "mouth": "满口都是，滑。涩味不少，可裹在果子味里，不扎嘴。酸不高。",
+   "end": "顺着就下去了，不刮喉咙，松露味能赖上一阵。",
+   "cmp": "蒙特斯欧法赤霞珠有咖啡和烟熏味，它没有，换成松露和花香。它更厚，涩多半档，酸和酒劲差不多。",
+   "land": [
+    "波美侯的高地，厚黏土里混着石子，底下是含铁的硬层，当地人叫“铁渣”。黏土攒得住水，梅洛不容易渴着，果子就厚实。",
+    "1950 年买进来时没这么大。九十年代从隔壁乐凯（Le Gay）买了一批葡萄藤，2012 年又添了几块，才成了现在的个头。"
+   ],
+   "food": [
+    [
+     "小鸡炖蘑菇",
+     "榛蘑的土香，跟它的松露味是一路。"
+    ],
+    [
+     "东坡肉",
+     "肉皮糯，酒也滑，两样都不硬。"
+    ],
+    [
+     "黑椒牛柳",
+     "胡椒提香，牛肉嫩，不用太涩的酒。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-gazin",
+     "也挨着柏图斯，不到一百欧"
+    ],
+    [
+     "w-la-conseillante",
+     "花香更足，酸高一点"
+    ],
+    [
+     "w-petrus",
+     "马路对面那家，只用梅洛，几千欧"
+    ]
+   ],
+   "label": [
+    [
+     "La Fleur-Pétrus",
+     "两家邻居的名字拼成的，别只认后半截"
+    ],
+    [
+     "Pomerol",
+     "波美侯，产区名"
+    ],
+    [
+     "Jean-Pierre Moueix",
+     "莫意克斯，1950 年买下它的人"
+    ],
+    [
+     "Appellation Pomerol Contrôlée",
+     "法定产区酒，葡萄都得是波美侯的"
+    ]
+   ],
+   "story": [
+    "让-皮埃尔·莫意克斯在利布尔讷做酒商，1950 年买下这里。1978 年交给克里斯蒂安打理，2007 年起由埃里克·莫意克斯掌管，酿酒请了让-克洛德·贝鲁埃帮忙。"
+   ],
+   "myth": [
+    [
+     "这是柏图斯的副牌。",
+     "两块地，两家酒，中间隔着路。它有自己的园子，用自己的葡萄，瓶上写的是 La Fleur-Pétrus。"
+    ]
+   ],
+   "src": [
+    [
+     "维基百科（英文）：帕图斯之花",
+     "https://en.wikipedia.org/wiki/Ch%C3%A2teau_La_Fleur-P%C3%A9trus"
+    ],
+    [
+     "La Cave du Château：2022 年份",
+     "https://www.lacaveduchateau.com/chateau-la-fleur-petrus-2022-rouge-vflpepomerc22b7ccu1.html"
+    ],
+    [
+     "La Cave du Château：各年份的价",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=fleur+petrus"
+    ],
+    [
+     "Bordoverview：上市价",
+     "https://www.bordoverview.com/?wine=Fleur-Petrus"
+    ],
+    [
+     "京东商品页",
+     "https://www.jd.com/tupian/12259df906008efb72bcb.html"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "750 毫升含税：2022 年份 336 欧，2023 年份 234 欧，2017 年份 288 欧",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=fleur+petrus"
+   ],
+   [
+    "上市含税均价：2022 年份 245 欧，2023 年份 165 欧（发售年按次年推）",
+    "https://www.bordoverview.com/?wine=Fleur-Petrus"
+   ],
+   [
+    "BC 省价目 2022 年份 500 加元，2020 年份 460 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "酒行同一页写了两种比例（97/3/1 和 91/6/3），对不上，所以没写比例",
+    "https://www.lacaveduchateau.com/chateau-la-fleur-petrus-2022-rouge-vflpepomerc22b7ccu1.html"
+   ],
+   [
+    "黑果、花香、香料、松露、石墨，饱满丝滑；一般能放 10 到 20 年；黏土加砾石，底下含铁叫 crasse de fer；1978 年 Christian 接手，2012 年添地，2007 年起由 Éric Moueix 管理，Jean-Claude Berrouet 协助",
+    "https://www.lacaveduchateau.com/chateau-la-fleur-petrus-2022-rouge-vflpepomerc22b7ccu1.html"
+   ],
+   [
+    "1950 年 Jean-Pierre Moueix 买下；1994 年从 Le Gay 买葡萄藤（酒行写 1995 年扩园）；18.7 公顷；柏图斯在马路对面，挨着 Lafleur；姊妹庄 Trotanoy",
+    "https://en.wikipedia.org/wiki/Ch%C3%A2teau_La_Fleur-P%C3%A9trus"
+   ],
+   [
+    "京东商品页写 2018 年份 750 毫升，没有价",
+    "https://www.jd.com/tupian/12259df906008efb72bcb.html"
+   ],
+   [
+    "酒精度 13.5–14.5 是估的，页面没写",
+    "酒精度是估的"
+   ]
+  ]
+ },
+ {
+  "id": "w-gazin",
+  "seq": null,
+  "zh": "嘉仙",
+  "short": "嘉仙",
+  "aka": [
+   "嘉仙庄园",
+   "Gazin"
+  ],
+  "name": "Château Gazin",
+  "maker": "Château Gazin",
+  "mz": "嘉仙酒庄",
+  "reg": "fr-bordeaux-pomerol",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "梅洛",
+   "赤霞珠"
+  ],
+  "pct": [
+   92,
+   8
+  ],
+  "pctv": "2020 年份",
+  "abv": "13.5–14.5",
+  "lev": [
+   4,
+   4,
+   3,
+   3.5
+  ],
+  "kw": [
+   "李子",
+   "黑樱桃",
+   "雪松",
+   "可可"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0,
+  "vin": 2020,
+  "y0": 2004,
+  "y1": 2022,
+  "type": "right-gc",
+  "win": [
+   5,
+   20
+  ],
+  "winb": "La Cave du Château（法国酒行）",
+  "now": {
+   "p": 97,
+   "c": "EUR",
+   "v": 2020,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=gazin"
+  },
+  "ps": [
+   {
+    "p": 98,
+    "c": "EUR",
+    "v": 2017,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=gazin"
+   },
+   {
+    "p": 96,
+    "c": "EUR",
+    "v": 2021,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=gazin"
+   },
+   {
+    "p": 121,
+    "c": "EUR",
+    "v": 2019,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=gazin"
+   },
+   {
+    "p": 220,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0,
+    "v": 2020
+   }
+  ],
+  "rel": {
+   "p": 80,
+   "c": "EUR",
+   "v": 2020,
+   "d": "2021",
+   "u": "https://www.bordoverview.com/?wine=Gazin"
+  },
+  "geo": [
+   44.932,
+   -0.187
+  ],
+  "text": {
+   "one": "卖过一块地给柏图斯的老庄。波美侯动不动两三百欧，它百来欧就能进门。",
+   "what": [
+    "二十多公顷连成一整片，在小门小户的波美侯算大户，一年九万到十一万瓶，所以不难买。2020 年份 92% 梅洛，8% 赤霞珠。",
+    "老东家是医院骑士团，中世纪在这儿开过一间医院，招待朝圣的人。副牌 l’Hospitalet de Gazin 的名字就是这么来的。"
+   ],
+   "money": [
+    "几年下来没涨多少：2020 年份上市均价 80 欧，现在法国 97 欧。2017、2021 年份也都在一百欧以里，2019 年份 121 欧。",
+    "加拿大那边 2020 年份要 220 加元，还没算税。同一瓶酒，换个地方差出一大截，先比比再买。"
+   ],
+   "now": [
+    "2020 年份，卖酒的说 2025 年起就能开，能放 15 到 20 年。现在喝得着，就是还紧，提前一个小时倒出来；2029 年到 2036 年正当年，2040 年前喝掉。"
+   ],
+   "get": "法国的酒行里 2017、2019、2020、2021 四个年份都有普通瓶。",
+   "nose": "熟李子、黑樱桃，桶里带来的雪松和可可味，年轻时木头味重些。",
+   "mouth": "结实，果子味厚，涩得明显，有点粗，开瓶放一阵才顺。",
+   "end": "可可的微苦收尾，中等长短，喝完想吃口肉。",
+   "cmp": "跟木桐嘉棣一样是梅洛打底。它厚一圈，涩多得多，酸樱桃变成了黑樱桃。",
+   "land": [
+    "园子贴着柏图斯，地势最高的地方才四十米。表面是石子，下头是蓝绿色的黏土，酒行说跟柏图斯脚下的是一种。这种黏土咬得住水，夏天再旱，梅洛也有得喝。"
+   ],
+   "food": [
+    [
+     "土豆烧牛肉",
+     "家常做法就行，肉汁和涩味互相迁就。"
+    ],
+    [
+     "酱肘子",
+     "胶多，酱香重，压得住这股涩。"
+    ],
+    [
+     "烤五花肉",
+     "油滋滋的，来一口涩的刮一刮。"
+    ],
+    [
+     "卤豆干",
+     "没肉也能配，豆香接得住可可味。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-la-fleur-petrus",
+     "也在柏图斯边上，更滑，三倍多的价"
+    ],
+    [
+     "w-fombrauge",
+     "圣埃美隆的，梅洛为主，换个村试试"
+    ],
+    [
+     "w-lynch-bages",
+     "波亚克的，更涩，黑加仑和烟草味更冲"
+    ]
+   ],
+   "label": [
+    [
+     "Gazin",
+     "嘉仙，酒庄名"
+    ],
+    [
+     "l’Hospitalet de Gazin",
+     "副牌。加拿大 2019 年份卖 85 加元"
+    ],
+    [
+     "Lafleur-Gazin",
+     "另一家酒庄，名字里也有 Gazin，别拿错"
+    ],
+    [
+     "Pomerol",
+     "波美侯，产区名"
+    ]
+   ],
+   "story": [
+    "医院骑士团从 12 世纪起在这一带种葡萄，法国大革命时地全给没收了。1918 年，路易·苏阿勒买下嘉仙，2018 年，一家人在这儿过了满一百年。",
+    "1970 年，家里把大约 4.5 公顷卖给了隔壁的柏图斯。柏图斯如今的园子里，就有当年嘉仙的这一块。"
+   ],
+   "src": [
+    [
+     "维基百科（英文）：嘉仙",
+     "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Gazin"
+    ],
+    [
+     "La Cave du Château：2020 年份",
+     "https://www.lacaveduchateau.com/chateau-gazin-2020-rouge-vgazipomerc20b7ccu1.html"
+    ],
+    [
+     "La Cave du Château：各年份的价",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=gazin"
+    ],
+    [
+     "Bordoverview：历年上市价",
+     "https://www.bordoverview.com/?wine=Gazin"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "750 毫升含税：2020 年份 97 欧，2021 年份 96 欧，2017 年份 98 欧，2019 年份 121 欧；2011、2014、2015、2016 只有 1.5 升",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=gazin"
+   ],
+   [
+    "2020 年份上市含税均价 80 欧（发售年按次年推）",
+    "https://www.bordoverview.com/?wine=Gazin"
+   ],
+   [
+    "BC 省价目 2020 年份 220 加元；副牌 L’Hospitalet de Gazin 2019 年份 85 加元；另有 Château Lafleur Gazin",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "2020 年份梅洛 92%、赤霞珠 8%，桶里 18 个月、一半新桶；2025 年起可喝，能放 15 到 20 年甚至更久",
+    "https://www.lacaveduchateau.com/chateau-gazin-2020-rouge-vgazipomerc20b7ccu1.html"
+   ],
+   [
+    "26 公顷连片（维基写 24 公顷），蓝绿色黏土，海拔约 40 米，跟柏图斯的黏土相同；12 世纪骑士团医院旧址",
+    "https://www.lacaveduchateau.com/chateau-gazin-2020-rouge-vgazipomerc20b7ccu1.html"
+   ],
+   [
+    "挨着柏图斯；1918 年 Louis Soualle 买下；1970 年约 4.5 公顷卖给柏图斯；2018 年满百年；年产 9 万到 11 万瓶；副牌 l’Hospitalet de Gazin",
+    "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Gazin"
+   ],
+   [
+    "酒精度 13.5–14.5 是估的，页面没写",
+    "酒精度是估的"
+   ],
+   [
+    "味道按同类写的，酒行页面没有口味描述",
+    "味道按同类写的"
+   ],
+   [
+    "坐标 44.932、-0.187",
+    "https://nominatim.openstreetmap.org/search?q=Ch%C3%A2teau+Gazin+Pomerol&format=json&limit=3"
+   ]
+  ]
+ },
+ {
+  "seq": null,
+  "reg": "fr-bourgogne-aoc",
+  "cls": "勃艮第大区级",
+  "rk": [
+   [
+    "burg",
+    4
+   ]
+  ],
+  "tier": "常见",
+  "gr": [
+   "黑皮诺"
+  ],
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "type": "burg-basic",
+  "id": "w-faiveley-bourgogne",
+  "zh": "法维莱 勃艮第黑皮诺",
+  "short": "法维莱黑皮诺",
+  "aka": [
+   "法维莱",
+   "Faiveley Bourgogne Rouge"
+  ],
+  "name": "Joseph Faiveley Bourgogne Pinot Noir",
+  "maker": "Joseph Faiveley",
+  "mz": "法维莱",
+  "abv": "12.5–13",
+  "lev": [
+   2.5,
+   2.5,
+   3.5,
+   2
+  ],
+  "kw": [
+   "红樱桃",
+   "覆盆子",
+   "红醋栗"
+  ],
+  "depth": 2.5,
+  "vin": 2023,
+  "y0": 2017,
+  "y1": 2024,
+  "now": {
+   "p": 28.9,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "Kölner Weinkeller（德国酒商）",
+   "u": "https://www.koelner-weinkeller.de/2023-Bourgogne-Pinot-Noir-Faiveley-23297-23"
+  },
+  "ps": [
+   {
+    "p": 29.9,
+    "c": "EUR",
+    "v": 2024,
+    "d": "2026-12-25",
+    "s": "Kölner Weinkeller（德国酒商）",
+    "u": "https://www.koelner-weinkeller.de/2024-Bourgogne-Pinot-Noir-Faiveley-23297-24"
+   }
+  ],
+  "text": {
+   "one": "夜-圣乔治老酒商的入门款。同样是大区级，它比别家厚一点、涩一点。",
+   "what": [
+    "法维莱在勃艮第有大约 125 公顷地，算当地的大地主，特级园、一级园都有。这瓶排在他家单子的末尾，标上只写 Bourgogne，不写村名，用的是黑皮诺。"
+   ],
+   "money": [
+    "德国酒商 2023 年份卖 28.90 欧，2024 年份 29.90 欧，都含税。大区级里算贵的：法国超市里 Bouchard Aîné 的同级酒才 10.95 欧。",
+    "他家往上走一步是梅尔居雷的覆盆子园，写得出村名和园名，加拿大 2023 年份 93.99 加元，税另算。"
+   ],
+   "now": [
+    "2023 年份已经能喝，2027 到 2030 年味道最足。现在开也行，涩还有点生。酒庄说放 3 到 5 年，存得再好也别过 2033 年。"
+   ],
+   "get": "德国酒商有现货，两个年份都在卖。法国超市摆的是他家更贵的园子。",
+   "nose": "新鲜的红果子，樱桃、覆盆子那一挂，不甜。",
+   "mouth": "果子熟，有点肉，涩细细圆圆的。比多数大区级撑得起来。",
+   "end": "还是红果子味，不长，嘴里干净。",
+   "cmp": "吉佳乐世家的罗讷河谷红有黑胡椒味，酒劲足。它轻一圈，酒劲小得多，只有红果子味，酸更明显。",
+   "land": [
+    "勃艮第的酒分四层，特级园、一级园、村级、大区级，大区级垫底，整个产区的葡萄都能用。所以标上找不到村名，酒里也别去猜是哪个村。"
+   ],
+   "food": [
+    [
+     "京酱肉丝",
+     "酱甜肉嫩，酒里的酸刚好解一解。"
+    ],
+    [
+     "宫保鸡丁（少放辣椒）",
+     "荔枝口的酸甜跟红果子合拍，太辣就冲了。"
+    ],
+    [
+     "烧茄子",
+     "吸饱了油，需要一口酸的。"
+    ],
+    [
+     "火腿拼盘",
+     "火腿咸香，酒稍微冰一下更爽口。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-jadot-bourgogne",
+     "同一级，更轻更软，好买"
+    ],
+    [
+     "w-faiveley-mercurey-framboisiere",
+     "自家往上一级，独占的一块园子"
+    ],
+    [
+     "w-louis-latour-bourgogne",
+     "同一级，另一家老酒商"
+    ]
+   ],
+   "label": [
+    [
+     "Joseph Faiveley",
+     "法维莱是这家人的姓，约瑟夫是第二代当家的名字"
+    ],
+    [
+     "Bourgogne",
+     "光写勃艮第，没有村名，就是大区级"
+    ],
+    [
+     "Pinot Noir",
+     "黑皮诺，葡萄名"
+    ],
+    [
+     "Mis en bouteille",
+     "装瓶的意思，后面跟着谁装的"
+    ]
+   ],
+   "story": [
+    "1825 年，夜-圣乔治人皮埃尔·法维莱开了这家酒行。侄子约瑟夫 1860 年接班，后来买下科尔登山上一块特级园，整块都归他家。",
+    "2005 年起当家的是埃尔万，妹妹夏娃 2014 年也进来了。2021 年，他们入股了加州一家做黑皮诺的酒庄，叫 Williams Selyem。"
+   ],
+   "src": [
+    [
+     "法维莱官网：这一款",
+     "https://domaine-faiveley.com/fiche-vin/bourgogne-pinot-noir/"
+    ],
+    [
+     "维基百科（英文）：法维莱",
+     "https://en.wikipedia.org/wiki/Domaine_Faiveley"
+    ],
+    [
+     "维基百科（英文）：勃艮第大区级",
+     "https://en.wikipedia.org/wiki/Bourgogne_AOC"
+    ],
+    [
+     "Kölner Weinkeller（德国酒商）：2023 年份",
+     "https://www.koelner-weinkeller.de/2023-Bourgogne-Pinot-Noir-Faiveley-23297-23"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Xtrawine 标 2024 年份 35 欧，已售完，12.5 度，页面没写瓶子大小，所以没放进现价",
+    "https://www.xtrawine.com/search?q=bourgogne+pinot+noir+faiveley"
+   ],
+   [
+    "酒庄说放 3 到 5 年；宝石红，新鲜红果，果味熟、有肉，涩细而圆，结构好",
+    "https://domaine-faiveley.com/fiche-vin/bourgogne-pinot-noir/"
+   ],
+   [
+    "1825 年 Pierre Faiveley 创立，侄子 Joseph 1860 年接手，买下 Clos des Corton（独占园，哪年买的没写），2005 年起 Erwan，2014 年 Eve；约 125 公顷；2021 年买下 Williams Selyem 的少数股份",
+    "https://en.wikipedia.org/wiki/Domaine_Faiveley"
+   ],
+   [
+    "大区级是四级里垫底的，葡萄可以来自整个勃艮第",
+    "https://en.wikipedia.org/wiki/Bourgogne_AOC"
+   ],
+   [
+    "梅尔居雷 La Framboisière 2023 年份 93.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "法国超市有他家 2020 年份 Clos des Cortons 245 欧、Pommard Les Rugiens 99 欧，没有这一款",
+    "https://www.e.leclerc/recherche?q=bourgogne+pinot+noir+faiveley"
+   ],
+   [
+    "2023 年份 0.75 升单瓶 28.90 欧，含税，运费另算，有货，13 度",
+    "https://www.koelner-weinkeller.de/2023-Bourgogne-Pinot-Noir-Faiveley-23297-23"
+   ],
+   [
+    "2024 年份 0.75 升单瓶 29.90 欧，含税，有货，12.5 度",
+    "https://www.koelner-weinkeller.de/2024-Bourgogne-Pinot-Noir-Faiveley-23297-24"
+   ],
+   [
+    "路易拉图 Bourgogne 2023 年份 39.99 加元，未含税",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "宝尚 Aîné 家 2025 年份大区级黑皮诺 10.95 欧",
+    "https://www.e.leclerc/recherche?q=bourgogne+pinot+noir+bouchard+pere"
+   ]
+  ]
+ },
+ {
+  "seq": null,
+  "reg": "fr-bourgogne-aoc",
+  "cls": "勃艮第大区级",
+  "rk": [
+   [
+    "burg",
+    4
+   ]
+  ],
+  "tier": "常见",
+  "gr": [
+   "黑皮诺"
+  ],
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "type": "burg-basic",
+  "id": "w-louis-latour-bourgogne",
+  "zh": "路易拉图 勃艮第黑皮诺",
+  "short": "路易拉图黑皮诺",
+  "aka": [
+   "路易拉图",
+   "Louis Latour"
+  ],
+  "name": "Louis Latour Bourgogne Pinot Noir",
+  "maker": "Maison Louis Latour",
+  "mz": "路易拉图",
+  "abv": "12.5–13.5",
+  "lev": [
+   2,
+   2,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "草莓",
+   "红樱桃",
+   "甘草"
+  ],
+  "depth": 2,
+  "vin": 2023,
+  "y0": 2015,
+  "y1": 2023,
+  "now": {
+   "p": 39.99,
+   "c": "CAD",
+   "d": "2026-09",
+   "s": "加拿大 BC 省专卖",
+   "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+   "tx": 0,
+   "v": 2023
+  },
+  "text": {
+   "one": "自家会箍橡木桶的老酒商，出的入门黑皮诺。跟波尔多那家拉图没有关系。",
+   "what": [
+    "路易拉图从 1797 年起就是一家人的生意，根据地在科尔登山脚的阿罗克斯村，自己有 50 公顷地。这瓶是大区级，全勃艮第的黑皮诺都能往里收。"
+   ],
+   "money": [
+    "加拿大 2023 年份 39.99 加元，税另算。同一张价目上还有他家的 Bourgogne Gamay，30.99 加元，那瓶是佳美葡萄，便宜在这儿，别拿混。",
+    "法国超市没有这瓶，倒有他家 2022 年份的伯恩丘村庄，23.75 欧，高一级，能比着看。"
+   ],
+   "now": [
+    "2023 年份从 2025 年起就能喝，2027 到 2030 年更合适，再晚也别拖过 2033 年。这一级别攒着，越放果子味越少。"
+   ],
+   "get": "加拿大专卖店有。酒庄的目录上 2005 到 2023 年年都有。",
+   "nose": "草莓、红樱桃，带一点点甘草的甜味。",
+   "mouth": "清瘦，酸爽，涩很少，凉一点喝像咬了口没熟透的草莓。",
+   "end": "短，干净，果子味走了就走了。",
+   "cmp": "黄尾袋鼠西拉是樱桃果酱，它是刚洗好的樱桃：不甜，酸高一截，涩一样少，颜色能透光。",
+   "land": [
+    "黑皮诺皮薄，怕热，勃艮第天凉，果子慢慢熟，酸才留得住。同一家在法国南边的瓦尔省也种黑皮诺，叫 Valmoissine，两瓶摆一起，就喝出冷热了。"
+   ],
+   "food": [
+    [
+     "白切鸡",
+     "肉嫩味清，蘸姜葱也不冲突。"
+    ],
+    [
+     "番茄牛腩",
+     "番茄本身酸，酒也酸，谁也不显得尖。"
+    ],
+    [
+     "叉烧",
+     "蜜汁带甜，草莓味跟它亲。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-drouhin-bourgogne",
+     "同一级，涩更少，像一把小红果"
+    ],
+    [
+     "w-louis-latour-corton-grancey",
+     "自家的招牌特级园，贵得多"
+    ],
+    [
+     "w-cono-sur-bicicleta-pinot-noir",
+     "智利的黑皮诺，果味甜，便宜"
+    ]
+   ],
+   "label": [
+    [
+     "Louis Latour",
+     "人名，酒商家的姓。拉图城堡写的是 Château Latour"
+    ],
+    [
+     "Bourgogne",
+     "勃艮第，大区级就写这一个词"
+    ],
+    [
+     "Pinot Noir",
+     "黑皮诺。写 Gamay 的是另一瓶"
+    ],
+    [
+     "Maison",
+     "酒行，自己种，也收别人的葡萄"
+    ]
+   ],
+   "story": [
+    "科尔登山上原来种着一片阿里高特，也是白葡萄，让根瘤蚜（啃葡萄根的小虫子）毁了。家里第七代的路易·拉图没有补种，换成了霞多丽。",
+    "他们自己开着桶坊，一年箍 3500 个上下的橡木桶，一半留着装自家的酒，一半卖到国外去。"
+   ],
+   "myth": [
+    [
+     "路易拉图是拉图酒庄的平价酒。",
+     "两家只是同姓。拉图在波尔多的波亚克；路易拉图在勃艮第，他家的城堡叫科尔登格兰西。"
+    ]
+   ],
+   "src": [
+    [
+     "维基百科（英文）：路易拉图",
+     "https://en.wikipedia.org/wiki/Maison_Louis_Latour"
+    ],
+    [
+     "路易拉图官网：这一款有哪些年份",
+     "https://www.louislatour.com/en/wines/94/bourgogne-pinot-noir"
+    ],
+    [
+     "E.Leclerc（法国超市）",
+     "https://www.e.leclerc/recherche?q=louis+latour+bourgogne+pinot+noir"
+    ],
+    [
+     "维基百科（英文）：勃艮第大区级",
+     "https://en.wikipedia.org/wiki/Bourgogne_AOC"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "BC 省价目 2023 年份 39.99 加元；Bourgogne Gamay 2023 年份 30.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "官网列的年份：2003，2005 到 2023",
+    "https://www.louislatour.com/en/wines/94/bourgogne-pinot-noir"
+   ],
+   [
+    "法国超市 2022 年份 Côte de Beaune Villages 23.75 欧，没有这款大区级",
+    "https://www.e.leclerc/recherche?q=louis+latour+bourgogne+pinot+noir"
+   ],
+   [
+    "1797 年起家族经营；约 50 公顷，33 公顷在阿罗克斯科尔登；桶坊一年约 3500 个，一半自用一半出口；第七代在科尔登山改种霞多丽，顶替被根瘤蚜毁掉的阿里高特；1989 年在瓦尔的 Valmoissine 种黑皮诺；城堡是 Château Corton Grancey",
+    "https://en.wikipedia.org/wiki/Maison_Louis_Latour"
+   ],
+   [
+    "大区级可以用整个勃艮第的葡萄",
+    "https://en.wikipedia.org/wiki/Bourgogne_AOC"
+   ],
+   [
+    "味道按同类写的，官网这一页没有口味",
+    "味道按同类写的"
+   ],
+   [
+    "酒精度 12.5–13.5 是估的",
+    "酒精度是估的"
+   ]
+  ]
+ },
+ {
+  "seq": null,
+  "reg": "fr-bourgogne-aoc",
+  "cls": "勃艮第大区级",
+  "rk": [
+   [
+    "burg",
+    4
+   ]
+  ],
+  "tier": "常见",
+  "gr": [
+   "黑皮诺"
+  ],
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "type": "burg-basic",
+  "id": "w-drouhin-bourgogne",
+  "zh": "杜鲁安 勃艮第黑皮诺",
+  "short": "杜鲁安黑皮诺",
+  "aka": [
+   "约瑟夫杜鲁安",
+   "Drouhin"
+  ],
+  "name": "Joseph Drouhin Bourgogne Pinot Noir",
+  "maker": "Maison Joseph Drouhin",
+  "mz": "杜鲁安",
+  "pct": [
+   100
+  ],
+  "pctv": "酒庄说的",
+  "abv": "12.5–13.5",
+  "lev": [
+   2,
+   1.5,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "覆盆子",
+   "红醋栗",
+   "野草莓"
+  ],
+  "depth": 2,
+  "vin": 2022,
+  "y0": 2017,
+  "y1": 2024,
+  "win": [
+   2,
+   2,
+   5,
+   7
+  ],
+  "winb": "酒庄",
+  "now": {
+   "p": 39.99,
+   "c": "CAD",
+   "d": "2026-09",
+   "s": "加拿大 BC 省专卖",
+   "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+   "tx": 0,
+   "v": 2022
+  },
+  "ps": [
+   {
+    "p": 14.98,
+    "c": "EUR",
+    "d": "2026-12-25",
+    "s": "Vinello（德国网店）",
+    "u": "https://www.vinello.eu/bourgogne-pinot-noir-laforet-aoc-0-375-l-joseph-drouhin",
+    "ml": 375,
+    "k": "Laforêt 半瓶，6 支起卖"
+   }
+  ],
+  "text": {
+   "one": "满口小红果，几乎不涩。平时嫌红酒苦、嫌红酒涩的人，可以拿它试一回。",
+   "what": [
+    "杜鲁安 1880 年在勃艮第开的酒行。这瓶的葡萄和葡萄汁是跟十来个产地的农户收来的，怎么种、怎么摘，酒庄先立规矩。全是黑皮诺。",
+    "去梗，泡皮一两个星期，再进桶待 10 到 14 个月，新桶只占 15% 到 20%，木头味很轻。"
+   ],
+   "money": [
+    "加拿大 2022 年份 39.99 加元，税另算，跟路易拉图的同级酒一个价。",
+    "德国网店里挂的是他家的 Laforêt，也是大区级黑皮诺，半瓶 14.98 欧，6 支起卖。两瓶的标上差一个词，比价的时候别当成同一款。"
+   ],
+   "now": [
+    "酒庄给的话很明白：2 到 5 年里喝，顶多放 7 年。2022 年份从 2024 年喝到 2027 年正好，最晚别过 2029 年。"
+   ],
+   "get": "加拿大专卖店有这瓶，德国网店只见到 Laforêt。新年份已经出到 2024。",
+   "nose": "覆盆子、红醋栗、野草莓，一篮子刚摘的小红果。",
+   "mouth": "爽，水灵，涩味淡得像凉白开里搁了一片茶叶。",
+   "end": "不长，嘴里留点酸甜的果子味，催着人吃下一口菜。",
+   "cmp": "张裕解百纳本来就不算涩，它还要再少一档。解百纳有青椒味，它没有，换成草莓；颜色也浅。",
+   "land": [
+    "收葡萄的那些地，都是黏土加石灰岩。年份不同，味道也有差别：2022 年份带点牡丹和紫罗兰香；2023 年比 2022 年还热，产量大，果子更熟。"
+   ],
+   "food": [
+    [
+     "清蒸鸡",
+     "鸡肉清淡，这么轻的酒盖不住它。"
+    ],
+    [
+     "煎三文鱼",
+     "酒几乎不涩，碰上鱼油也不发腥。"
+    ],
+    [
+     "京葱炒鸭片",
+     "鸭肉有点野味，小红果提一提。"
+    ],
+    [
+     "水煮鱼（别配）",
+     "麻辣一上来，这点果子味全没了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-drouhin-cote-de-beaune-villages",
+     "自家往上一级，写得出地方"
+    ],
+    [
+     "w-drouhin-oregon-pinot-noir",
+     "同一家在美国种的，果子更熟"
+    ],
+    [
+     "w-duboeuf-beaujolais-villages",
+     "佳美葡萄，也不涩，更便宜"
+    ]
+   ],
+   "label": [
+    [
+     "Joseph Drouhin",
+     "约瑟夫·杜鲁安，创始人"
+    ],
+    [
+     "Bourgogne Pinot Noir",
+     "勃艮第大区级，黑皮诺"
+    ],
+    [
+     "Laforêt",
+     "同一家的另一款大区级，标上多这一个词"
+    ],
+    [
+     "Mis en bouteille par",
+     "由某某装瓶，后面写的是酒行名"
+    ]
+   ],
+   "serve": {
+    "c": "12–13"
+   },
+   "story": [
+    "罗贝尔·杜鲁安从 1960 年代起就往美国俄勒冈跑。1979 到 1980 年巴黎有过一场比酒，他家 1959 年份的老酒排在前头，紧跟着的就是一瓶俄勒冈黑皮诺，Eyrie 酒庄的。",
+    "后来他在那边买了地，1988 年盖起自己的酒庄，酿酒的是韦罗妮克·杜鲁安。所以市面上有两种杜鲁安黑皮诺，一种法国的，一种美国的。"
+   ],
+   "src": [
+    [
+     "杜鲁安官网：2023 年份",
+     "https://www.drouhin.com/en_US/wine/bourgogne-pinot-noir/2023"
+    ],
+    [
+     "杜鲁安官网：2022 年份",
+     "https://www.drouhin.com/en_US/wine/bourgogne-pinot-noir/2022"
+    ],
+    [
+     "维基百科（英文）：杜鲁安",
+     "https://en.wikipedia.org/wiki/Joseph_Drouhin"
+    ],
+    [
+     "Vinello（德国网店）：Laforêt 半瓶",
+     "https://www.vinello.eu/bourgogne-pinot-noir-laforet-aoc-0-375-l-joseph-drouhin"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "BC 省价目 2022 年份 39.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "2 到 5 年喝正好，最多约 7 年；2022 年份有牡丹、紫罗兰香；年份菜单出到 2024",
+    "https://www.drouhin.com/en_US/wine/bourgogne-pinot-noir/2022"
+   ],
+   [
+    "100% 黑皮诺，收来的葡萄和葡萄汁，十来个产区，黏土石灰岩；去梗，泡 1 到 2 周；10 到 14 个月，新桶 15% 到 20%；覆盆子、红醋栗、野草莓，涩轻；12–13 度喝；2023 年很热、量大",
+    "https://www.drouhin.com/en_US/wine/bourgogne-pinot-noir/2023"
+   ],
+   [
+    "1880 年创立；Robert Drouhin 1960 年代起去俄勒冈，1988 年建酒庄，Véronique 酿酒；1979 到 1980 年的比赛，Eyrie 排在 1959 年份杜鲁安后面",
+    "https://en.wikipedia.org/wiki/Joseph_Drouhin"
+   ],
+   [
+    "Laforêt 半瓶 375 毫升 14.98 欧，含税，6 支一组才卖；年份有 2022、2023 两个选项，没写选中哪个；14 度",
+    "https://www.vinello.eu/bourgogne-pinot-noir-laforet-aoc-0-375-l-joseph-drouhin"
+   ],
+   [
+    "酒精度 12.5–13.5 是估的，官网没写",
+    "酒精度是估的"
+   ],
+   [
+    "路易拉图同级 2023 年份也是 39.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ]
+  ]
+ },
+ {
+  "seq": null,
+  "reg": "fr-bourgogne-aoc",
+  "cls": "勃艮第大区级",
+  "rk": [
+   [
+    "burg",
+    4
+   ]
+  ],
+  "tier": "常见",
+  "gr": [
+   "黑皮诺"
+  ],
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "type": "burg-basic",
+  "id": "w-bouchard-bourgogne",
+  "zh": "宝尚 勃艮第黑皮诺",
+  "short": "宝尚黑皮诺",
+  "aka": [
+   "宝尚父子",
+   "布夏父子",
+   "Bouchard Père et Fils"
+  ],
+  "name": "Bouchard Père & Fils Bourgogne Pinot Noir",
+  "maker": "Bouchard Père & Fils",
+  "mz": "宝尚父子",
+  "abv": "12.5–13.5",
+  "lev": [
+   2,
+   2,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "红樱桃",
+   "覆盆子",
+   "湿泥土"
+  ],
+  "depth": 2,
+  "vin": 2020,
+  "y0": 2017,
+  "y1": 2024,
+  "text": {
+   "one": "卖布出身的老字号，手里攥着一大把一级园，这瓶是他家最基本的一款红。",
+   "what": [
+    "宝尚是勃艮第的大地主，130 公顷里有 74 公顷一级园、12 公顷特级园。大区级黑皮诺在他家排在底下，标上只有 Bourgogne 和葡萄名，没有村名。"
+   ],
+   "money": [
+    "同级的法维莱，德国酒商卖 28.90 欧。要是看见十来欧的“宝尚”，先看名字，多半是 Bouchard Aîné，那是另一家。",
+    "再往上，法国超市里他家 2021 年份的伯恩一级园 Les Grèves 是 55.95 欧。"
+   ],
+   "now": [
+    "2020 年份现在正好，2024 到 2027 年是它顺口的时候，最晚放到 2030 年。买来就开，倒进大杯里放一会儿再喝。"
+   ],
+   "get": "名字要认全：Père & Fils 才是这家。法国超市里多是他家更贵的园子。",
+   "nose": "红樱桃、覆盆子，晃开了有点下过雨的泥土味。",
+   "mouth": "轻巧，酸在前，涩在后，都不大。喝着像冰过的樱桃水，只是不甜。",
+   "end": "泥土味比果子味多待一会儿，然后就没了。",
+   "cmp": "喝惯蒙特斯欧法赤霞珠的，头一口会觉得它淡：轻很多，涩少一档，没有咖啡和烟熏味，酸倒更明显。",
+   "land": [
+    "勃艮第大区级的红，规矩上可以掺最多 15% 的白葡萄，霞多丽、白皮诺都行。现在没几家这么做了。"
+   ],
+   "food": [
+    [
+     "香菇炖鸡",
+     "菌子的土味，跟它的泥土味碰头。"
+    ],
+    [
+     "葱油拌面",
+     "油香，面素，喝口酸的不腻。"
+    ],
+    [
+     "清炒虾仁",
+     "清甜，酒轻才不盖味。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-bouchard-aine-bourgogne",
+     "名字差一个词的另一家，法国 10.95 欧"
+    ],
+    [
+     "w-bouchard-greves-enfant-jesus",
+     "自家招牌一级园，圣婴园"
+    ],
+    [
+     "w-oyster-bay-pinot-noir",
+     "新西兰的，果味直，好买"
+    ]
+   ],
+   "label": [
+    [
+     "Bouchard Père & Fils",
+     "布夏尔父子，国内叫宝尚父子。Père 是父亲，Fils 是儿子"
+    ],
+    [
+     "Bourgogne",
+     "勃艮第大区级"
+    ],
+    [
+     "Pinot Noir",
+     "黑皮诺"
+    ],
+    [
+     "Aîné",
+     "看到这个词，就是另一家了"
+    ]
+   ],
+   "story": [
+    "1731 年，米歇尔·布夏尔做的是布料买卖。儿子约瑟夫 1746 年开始卖酒、置葡萄园，到 1785 年，孙子那一辈才正式挂出“布夏尔父子”的招牌。",
+    "这家人守了两百多年，1995 年卖给了约瑟夫·昂里奥。如今官网上挂着 Artémis Domaines 的名字。"
+   ],
+   "src": [
+    [
+     "维基百科（英文）：宝尚父子",
+     "https://en.wikipedia.org/wiki/Bouchard_P%C3%A8re_et_Fils"
+    ],
+    [
+     "宝尚官网",
+     "https://www.bouchard-pereetfils.com/"
+    ],
+    [
+     "宝尚官网：酒单",
+     "https://www.bouchard-pereetfils.com/fr/liste-des-vins"
+    ],
+    [
+     "维基百科（英文）：勃艮第大区级",
+     "https://en.wikipedia.org/wiki/Bourgogne_AOC"
+    ],
+    [
+     "E.Leclerc（法国超市）：宝尚的一级园",
+     "https://www.e.leclerc/fp/bouchard-pere-fils-les-greves-2021-beaune-1er-cru-aop-rouge-75-cl-3337694123232"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Beaune 1er Cru Les Grèves 2021 年份 55.95 欧",
+    "https://www.e.leclerc/recherche?q=bourgogne+pinot+noir+faiveley"
+   ],
+   [
+    "酒庄酒单上有 Bourgogne Pinot Noir（细节只在 PDF 里，没打开）",
+    "https://www.bouchard-pereetfils.com/fr/liste-des-vins"
+   ],
+   [
+    "1731 年 Michel Bouchard 做布料，1746 年 Joseph 开始卖酒，1785 年定名，1995 年卖给 Joseph Henriot；约 130 公顷，特级园 12、一级园 74",
+    "https://en.wikipedia.org/wiki/Bouchard_P%C3%A8re_et_Fils"
+   ],
+   [
+    "官网挂着 Artémis Domaines",
+    "https://www.bouchard-pereetfils.com/"
+   ],
+   [
+    "大区级红最多可掺 15% 的霞多丽、白皮诺、灰皮诺，现在少见",
+    "https://en.wikipedia.org/wiki/Bourgogne_AOC"
+   ],
+   [
+    "酒精度是估的",
+    "估的"
+   ],
+   [
+    "味道按同类写的",
+    "味道按同类写的"
+   ],
+   [
+    "年份是估的，没有店页可以对",
+    ""
+   ],
+   [
+    "参照价：法维莱同级 2023 年份 28.90 欧，含税",
+    "https://www.koelner-weinkeller.de/2023-Bourgogne-Pinot-Noir-Faiveley-23297-23"
+   ],
+   [
+    "Bouchard Aîné & Fils 2025 年份 10.95 欧，是另一家",
+    "https://www.e.leclerc/recherche?q=bourgogne+pinot+noir+bouchard+pere"
+   ],
+   [
+    "Beaune 1er Cru Les Grèves 2021 年份 75 厘升 55.95 欧，有货",
+    "https://www.e.leclerc/fp/bouchard-pere-fils-les-greves-2021-beaune-1er-cru-aop-rouge-75-cl-3337694123232"
+   ]
+  ]
+ },
+ {
+  "seq": null,
+  "reg": "fr-bourgogne-aoc",
+  "cls": "勃艮第大区级",
+  "rk": [
+   [
+    "burg",
+    4
+   ]
+  ],
+  "tier": "平价",
+  "gr": [
+   "黑皮诺"
+  ],
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "type": "plain",
+  "id": "w-bouchard-aine-bourgogne",
+  "zh": "布夏尔长子 勃艮第黑皮诺",
+  "short": "布夏尔长子",
+  "aka": [
+   "Bouchard Aine"
+  ],
+  "name": "Bouchard Aîné & Fils Bourgogne Pinot Noir",
+  "maker": "Bouchard Aîné & Fils",
+  "mz": "布夏尔长子",
+  "abv": "12.5",
+  "lev": [
+   2,
+   2,
+   3,
+   2
+  ],
+  "kw": [
+   "黑莓",
+   "蓝莓",
+   "红樱桃"
+  ],
+  "depth": 2.5,
+  "vin": 2025,
+  "y0": 2020,
+  "y1": 2025,
+  "now": {
+   "p": 10.95,
+   "c": "EUR",
+   "v": 2025,
+   "d": "2026-12-25",
+   "s": "E.Leclerc（法国超市）",
+   "u": "https://www.e.leclerc/fp/bouchard-aine-fils-2025-bourgogne-pinot-noir-aop-rouge-75-cl-3340180001112"
+  },
+  "text": {
+   "one": "法国超市十来欧的勃艮第黑皮诺，买菜顺手带一瓶，当晚就开。",
+   "what": [
+    "伯恩城里的老酒行，官网写着“1750 年起”。这瓶是大区级，12.5 度，法国超市的普通货架上就有，不写村名，也不讲哪块地。"
+   ],
+   "money": [
+    "2025 年份 10.95 欧。同一家超市还有更便宜的 Couvent des Visitandines，也是 2025 年份的勃艮第黑皮诺，9.29 欧。",
+    "宝尚跟它名字只差一个词，付钱前看清标上是 Père 还是 Aîné。"
+   ],
+   "now": [
+    "2025 年份买来就能喝，2026 到 2028 年果子味最鲜，2029 年以前喝完。超市自己写的是顶多放 5 年，别往柜子深处塞。"
+   ],
+   "get": "法国 E.Leclerc 超市有，不用抢。加拿大卖的是他家别的酒。",
+   "nose": "黑色的小浆果，黑莓、蓝莓那种，带点樱桃。",
+   "mouth": "圆，软，涩很细，带点清爽，喝着顺。",
+   "end": "几秒钟就散，嘴里干干净净。",
+   "cmp": "木桐嘉棣也是超市里拿了就走的酒。那瓶多一点涩和甜香料，这瓶更轻更软，酒劲也小。",
+   "land": [
+    "新年份上架这么早，图的就是鲜。黑皮诺皮薄，涩本来就少，早早装瓶，留下的是浆果味，不是木头味。冰到 15 度上下喝，夏天也不闷。"
+   ],
+   "food": [
+    [
+     "可乐鸡翅",
+     "甜口的小菜，它软，不较劲。"
+    ],
+    [
+     "披萨",
+     "超市酒配家常披萨，奶酪的油它带得走。"
+    ],
+    [
+     "酱爆鸡丁",
+     "酱香不重，浆果味压得过来。"
+    ],
+    [
+     "凉拌木耳",
+     "酒冰一点，配凉菜也成。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-louis-latour-bourgogne",
+     "同一级，酸高一点，更清瘦"
+    ],
+    [
+     "w-duboeuf-beaujolais-villages",
+     "隔壁博若莱，也是冰一点喝"
+    ],
+    [
+     "w-leyda-reserva-pinot-noir",
+     "智利的，涩更少，果味更浓"
+    ]
+   ],
+   "label": [
+    [
+     "Bouchard Aîné & Fils",
+     "布夏尔长子和儿子们。Aîné 是老大"
+    ],
+    [
+     "Bourgogne Pinot Noir",
+     "勃艮第大区级，黑皮诺"
+    ],
+    [
+     "AOP",
+     "欧盟的法定产区标记，跟 AOC 一个意思"
+    ],
+    [
+     "12,5 % vol.",
+     "酒精度，法国人小数点写成逗号"
+    ]
+   ],
+   "serve": {
+    "c": "15",
+    "glass": "大肚圆杯（勃艮第杯）"
+   },
+   "story": [
+    "他家的门市在伯恩的福煦元帅大道 4 号，官网上还列着一座“国王顾问府”。周二到周日开门，一天走五趟参观，头一趟上午十点半，得先约。有条路线叫“五种感官”。"
+   ],
+   "myth": [
+    [
+     "它就是宝尚，换了个标。",
+     "宝尚是 Bouchard Père & Fils，这家是 Aîné & Fils，两家各有官网，写的年头也不一样，1731 年和 1750 年。"
+    ]
+   ],
+   "src": [
+    [
+     "E.Leclerc（法国超市）：这一款",
+     "https://www.e.leclerc/fp/bouchard-aine-fils-2025-bourgogne-pinot-noir-aop-rouge-75-cl-3340180001112"
+    ],
+    [
+     "布夏尔长子官网",
+     "https://www.bouchard-aine.fr/"
+    ],
+    [
+     "E.Leclerc：勃艮第红酒那一页",
+     "https://www.e.leclerc/cat/vins-de-bourgogne"
+    ],
+    [
+     "维基百科（英文）：宝尚父子",
+     "https://en.wikipedia.org/wiki/Bouchard_P%C3%A8re_et_Fils"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2025 年份 750 毫升 10.95 欧，一升 14.60 欧，12.5 度，15 度喝，最多放 5 年；圆、软、涩细、清爽，黑色小浆果",
+    "https://www.e.leclerc/fp/bouchard-aine-fils-2025-bourgogne-pinot-noir-aop-rouge-75-cl-3340180001112"
+   ],
+   [
+    "Couvent des Visitandines 2025 年份 9.29 欧",
+    "https://www.e.leclerc/cat/vins-de-bourgogne"
+   ],
+   [
+    "官网写 1750 年起；伯恩 4 Boulevard Maréchal Foch；Hôtel du Conseiller du Roy；周二到周日，一天五场，要预约；“五种感官”路线",
+    "https://www.bouchard-aine.fr/"
+   ],
+   [
+    "BC 省价目只有他家的 Beaujolais 和奥克黑皮诺，都是 19.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "宝尚父子 1731 年起",
+    "https://en.wikipedia.org/wiki/Bouchard_P%C3%A8re_et_Fils"
+   ],
+   [
+    "两家早年是不是一家人没查到；官网图片走 boisset.fr 的域名，东家是谁也没查到",
+    "https://www.bouchard-aine.fr/"
+   ],
+   [
+    "酸和颜色按同类写的",
+    "味道有一部分按同类写的"
+   ]
+  ]
+ }
+]

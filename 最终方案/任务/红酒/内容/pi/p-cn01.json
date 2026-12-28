@@ -1,0 +1,273 @@
+[
+{
+"id": "w-jiabeilan-estate",
+"seq": null,
+"zh": "贺兰晴雪 加贝兰 庄园",
+"aka": [
+"加贝兰庄园"
+],
+"name": "Helan Qingxue Jia Bei Lan Estate",
+"maker": "Helan Qingxue Vineyard",
+"reg": "cn-helan",
+"where": "中国 > 贺兰山东麓",
+"grapes": [
+"赤霞珠",
+"梅洛",
+"蛇龙珠"
+],
+"grapesFrom": "网页",
+"tier": "代表",
+"cls": "宁夏列级 二级庄（2021）",
+"why": "比珍藏便宜的那款加贝兰，导购文章标 398 元，2021 年份得过银奖；没找到公开的在售页",
+"band": "",
+"note": "",
+"sure": "查过",
+"sale": "国内没查到在卖",
+"zhFrom": "网页",
+"seen": [
+"https://www.decanterchina.com/zh/美酒美评/2026年decanter世界葡萄酒大赛获奖中国葡萄酒-银奖-90-91分/宁夏贺兰晴雪酒庄-加贝兰庄园干红葡萄酒-贺兰山东麓-宁夏-中国-2021",
+"https://post.smzdm.com/p/a602lpdo/",
+"https://www.decanterchina.com/en/wine-reviews/2026-dwwa-award-winning-chinese-wines-silver-90-91-points",
+"https://m.thepaper.cn/newsDetail_forward_14672105"
+]
+},
+{
+"id": "w-xige-jade-dove-gernischt",
+"seq": null,
+"zh": "西鸽 玉鸽 单一园 蛇龙珠",
+"aka": [
+"玉鸽蛇龙珠"
+],
+"name": "Xige Estate Jade Dove Single Vineyard Cabernet Gernischt",
+"maker": "Xige Estate",
+"reg": "cn-helan",
+"where": "中国 > 贺兰山东麓",
+"grapes": [
+"蛇龙珠"
+],
+"grapesFrom": "网页",
+"tier": "代表",
+"cls": "宁夏列级 四级庄（2021）",
+"why": "想认识蛇龙珠就拿它当样子：2019、2020、2021 三个年份都在 Decanter 得过奖，媒体标价 598 元，京东有卖",
+"band": "",
+"note": "",
+"sure": "查过",
+"sale": "国内在卖",
+"zhFrom": "网页",
+"seen": [
+"https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=西鸽酒庄",
+"https://www.decanterchina.com/zh/名家专栏/庄布忠专栏-坐忘/品味中国葡萄酒的多样性-六产区14款高分酒推荐",
+"https://www.decanterchina.com/en/wine-reviews/2024-dwwa-award-winning-chinese-wines-silver-ii-90-91-points/",
+"https://www.decanterchina.com/en/wine-reviews/2025-dwwa-award-winning-chinese-wines-bronze-86-87-points"
+]
+},
+{
+"id": "w-kanaan-pretty-pony",
+"seq": null,
+"zh": "迦南美地 小马驹",
+"aka": [
+"小马驹"
+],
+"name": "Kanaan Winery Pretty Pony",
+"maker": "Kanaan Winery",
+"reg": "cn-helan",
+"where": "中国 > 贺兰山东麓",
+"grapes": [
+"赤霞珠",
+"梅洛"
+],
+"grapesFrom": "凭记忆",
+"tier": "代表",
+"cls": "宁夏列级 二级庄（2021）",
+"why": "二级庄里名气大的一家，小马驹是它的主打，导购文章标 328 元，京东有卖",
+"band": "",
+"note": "",
+"sure": "查过",
+"sale": "国内在卖",
+"zhFrom": "网页",
+"seen": [
+"https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=迦南美地（Kanaan%20Winery）",
+"https://post.smzdm.com/p/a602lpdo/",
+"https://www.decanterchina.com/zh/美酒美评/2020年decanter世界葡萄酒大赛获奖中国葡萄酒-铜奖-i/"
+]
+},
+{
+"id": "w-kanaan-wild-pony",
+"seq": null,
+"zh": "迦南美地 小野马",
+"aka": [
+"小野马"
+],
+"name": "Kanaan Winery Wild Pony",
+"maker": "Kanaan Winery",
+"reg": "cn-helan",
+"where": "中国 > 贺兰山东麓",
+"grapes": [
+"赤霞珠",
+"梅洛"
+],
+"grapesFrom": "凭记忆",
+"tier": "常见",
+"cls": "宁夏列级 二级庄（2021）",
+"why": "一百多块就能喝到二级庄，买购网标 174.3 元，京东有卖",
+"band": "",
+"note": "",
+"sure": "查过",
+"sale": "国内在卖",
+"zhFrom": "网页",
+"seen": [
+"https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=迦南美地（Kanaan%20Winery）",
+"https://www.maigoo.com/news/593287.html"
+]
+},
+{
+"id": "w-legacy-peak-marselan",
+"seq": null,
+"zh": "留世 蘭羽 马瑟兰",
+"aka": [
+"留世兰羽"
+],
+"name": "Legacy Peak Lan Yu Marselan",
+"maker": "Legacy Peak",
+"reg": "cn-helan",
+"where": "中国 > 贺兰山东麓",
+"grapes": [
+"马瑟兰"
+],
+"grapesFrom": "网页",
+"tier": "代表",
+"cls": "宁夏列级 二级庄（2021）",
+"why": "二级庄做的马瑟兰，导购文章标 396 元，京东有卖",
+"band": "",
+"note": "",
+"sure": "查过",
+"sale": "国内在卖",
+"zhFrom": "网页",
+"seen": [
+"https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=留世（LEGACY%20PEAK）",
+"https://post.smzdm.com/p/a602lpdo/"
+]
+},
+{
+"id": "w-yuanshi-soul-of-mountain",
+"seq": null,
+"zh": "源石 山之魂",
+"aka": [
+"志辉源石 山之魂"
+],
+"name": "Yuanshi Vineyard Soul of Mountain",
+"maker": "Yuanshi Vineyard",
+"reg": "cn-helan",
+"where": "中国 > 贺兰山东麓",
+"grapes": [
+"赤霞珠",
+"梅洛",
+"品丽珠",
+"马瑟兰",
+"小维多"
+],
+"grapesFrom": "网页",
+"tier": "名庄",
+"cls": "宁夏列级 二级庄（2021）",
+"why": "二级庄的头牌，2021 年份在 2026 年的 Decanter 大赛拿了金奖，京东有卖；2020 年的报道标 980 元",
+"band": "",
+"note": "",
+"sure": "查过",
+"sale": "国内在卖",
+"zhFrom": "网页",
+"seen": [
+"https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=源石酒庄",
+"https://www.decanterchina.com/zh/美酒美评/2026年decanter世界葡萄酒大赛获奖中国葡萄酒-金奖/源石酒庄-山之魂干红葡萄酒-贺兰山东麓-宁夏-中国-2021",
+"https://www.decanterchina.com/en/wine-reviews/2026-dwwa-award-winning-chinese-wines-gold",
+"https://www.decanterchina.com/zh/行业新闻/Decanter特写/宁夏2020-地平线上的中国精品葡萄酒产区"
+]
+},
+{
+"id": "w-hedong-root-syrah",
+"seq": null,
+"zh": "贺东庄园 根系列 西拉",
+"aka": [
+"贺东 根 西拉"
+],
+"name": "Chateau Hedong Root Syrah",
+"maker": "Chateau Hedong",
+"reg": "cn-helan",
+"where": "中国 > 贺兰山东麓",
+"grapes": [
+"西拉"
+],
+"grapesFrom": "网页",
+"tier": "代表",
+"cls": "宁夏列级 二级庄（2021）",
+"why": "宁夏西拉里得奖次数多的一家，2022 年份在 2026 年又是银奖；没找到公开的在售页",
+"band": "",
+"note": "",
+"sure": "查过",
+"sale": "国内没查到在卖",
+"zhFrom": "网页",
+"seen": [
+"https://www.decanterchina.com/en/wine-reviews/2026-dwwa-award-winning-chinese-wines-silver-92-94-points",
+"https://www.decanterchina.com/zh/美酒美评/2026年decanter世界葡萄酒大赛获奖中国葡萄酒-银奖-92-94分/",
+"https://m.thepaper.cn/newsDetail_forward_14672105"
+]
+},
+{
+"id": "w-mihope-reserve",
+"seq": null,
+"zh": "美贺 珍藏",
+"aka": [
+"美贺庄园珍藏"
+],
+"name": "Chateau Mihope Reserve",
+"maker": "Chateau Mihope",
+"reg": "cn-helan",
+"where": "中国 > 贺兰山东麓",
+"grapes": [
+"赤霞珠",
+"马瑟兰"
+],
+"grapesFrom": "网页",
+"tier": "代表",
+"cls": "宁夏列级 三级庄（2021）",
+"why": "赤霞珠配马瑟兰，2020 年份得过银奖，京东有卖",
+"band": "",
+"note": "",
+"sure": "查过",
+"sale": "国内在卖",
+"zhFrom": "网页",
+"seen": [
+"https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=美贺庄园",
+"https://www.decanterchina.com/zh/美酒美评/2026年decanter世界葡萄酒大赛获奖中国葡萄酒-银奖-92-94分/宁夏美御葡萄酒酿造有限公司-美贺庄园珍藏干红葡萄酒-贺兰山东麓-宁夏-中国-2020",
+"https://www.decanterchina.com/en/wine-reviews/2026-dwwa-award-winning-chinese-wines-silver-92-94-points"
+]
+},
+{
+"id": "w-greatwall-terroir-1266",
+"seq": null,
+"zh": "长城天赋 1266 赤霞珠",
+"aka": [
+"天赋酒庄 1266"
+],
+"name": "Greatwall Chateau Terroir 1266 Cabernet Sauvignon",
+"maker": "COFCO Great Wall（Chateau Terroir）",
+"reg": "cn-helan",
+"where": "中国 > 贺兰山东麓",
+"grapes": [
+"赤霞珠"
+],
+"grapesFrom": "网页",
+"tier": "代表",
+"cls": "宁夏列级 四级庄（2021）",
+"why": "长城在宁夏的酒庄，2016 年份在 2021 年的 Decanter 大赛拿过金奖，京东有卖",
+"band": "",
+"note": "",
+"sure": "查过",
+"sale": "国内在卖",
+"zhFrom": "网页",
+"seen": [
+"https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=长城（great%20wall）",
+"https://www.decanterchina.com/zh/美酒美评/2021年decanter世界葡萄酒大赛获奖中国葡萄酒-白金奖-金奖和银奖/",
+"https://m.thepaper.cn/newsDetail_forward_14672105"
+]
+}
+]

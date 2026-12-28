@@ -1,0 +1,253 @@
+[
+ {
+  "id": "w-montes-red-angel-merlot",
+  "seq": null,
+  "zh": "蒙特斯 红天使珍藏 梅洛",
+  "aka": [
+   "蒙特斯天使系列梅洛"
+  ],
+  "name": "Montes Red Angel Reserva Merlot",
+  "maker": "Montes",
+  "reg": "cl-colchagua",
+  "where": "智利 > 中央山谷 > 科尔查瓜谷",
+  "grapes": [
+   "梅洛"
+  ],
+  "grapesFrom": "网页",
+  "tier": "平价",
+  "cls": "",
+  "why": "京东有卖；买购网上的“天使系列梅洛”标 6 瓶 578 元",
+  "band": "cn100",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内在卖",
+  "zhFrom": "网页",
+  "seen": [
+   "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=蒙特斯（MONTES）",
+   "https://www.jd.com/tupian/12259440cf5276d4e5467.html?sort_type=sort_good_desc&extAttrValue=expand_name,@211026::19133&electedExtAttrSet=19133,",
+   "https://www.maigoo.com/brand/product_128562.html"
+  ]
+ },
+ {
+  "id": "w-montes-red-angel-cabernet",
+  "seq": null,
+  "zh": "蒙特斯 红天使珍藏 赤霞珠",
+  "aka": [],
+  "name": "Montes Red Angel Reserva Cabernet Sauvignon",
+  "maker": "Montes",
+  "reg": "cl-colchagua",
+  "where": "智利 > 中央山谷 > 科尔查瓜谷",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "grapesFrom": "网页",
+  "tier": "平价",
+  "cls": "",
+  "why": "红天使珍藏里的赤霞珠，京东单瓶、六瓶都有",
+  "band": "cn100?",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内在卖",
+  "zhFrom": "网页",
+  "seen": [
+   "https://www.jd.com/tupian/12259440cf5276d4e5467.html?sort_type=sort_good_desc&extAttrValue=expand_name,@211026::19133&electedExtAttrSet=19133,"
+  ]
+ },
+ {
+  "id": "w-montes-family-reserve",
+  "seq": null,
+  "zh": "蒙特斯 家族珍藏 赤霞珠佳美娜",
+  "aka": [],
+  "name": "Montes Family Reserve Cabernet Sauvignon Carmenère",
+  "maker": "Montes",
+  "reg": "cl-colchagua",
+  "where": "智利 > 中央山谷 > 科尔查瓜谷",
+  "grapes": [
+   "赤霞珠",
+   "佳美娜"
+  ],
+  "grapesFrom": "网页",
+  "tier": "平价",
+  "cls": "",
+  "why": "不到一百块一瓶的蒙特斯，赤霞珠里掺了佳美娜，买购网标 6 瓶 528 元，京东有卖",
+  "band": "cn100",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内在卖",
+  "zhFrom": "网页",
+  "seen": [
+   "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=蒙特斯（MONTES）",
+   "https://www.maigoo.com/news/644098.html"
+  ]
+ },
+ {
+  "id": "w-los-vascos-le-dix",
+  "seq": null,
+  "zh": "巴斯克 十世",
+  "aka": [],
+  "name": "Los Vascos Le Dix",
+  "maker": "Los Vascos（Domaines Barons de Rothschild Lafite）",
+  "reg": "cl-colchagua",
+  "where": "智利 > 中央山谷 > 科尔查瓜谷",
+  "grapes": [
+   "赤霞珠",
+   "西拉"
+  ],
+  "grapesFrom": "网页",
+  "tier": "代表",
+  "cls": "",
+  "why": "巴斯克的高档款，京东有卖，加拿大也有",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内在卖",
+  "zhFrom": "网页",
+  "seen": [
+   "https://www.jd.com/tupian/12259440cf5276d4e5467.html?sort_type=sort_good_desc&extAttrValue=expand_name,@211026::19133&electedExtAttrSet=19133,",
+   "https://www.lafite.com/?p=2023"
+  ]
+ },
+ {
+  "id": "w-emiliana-coyam",
+  "seq": null,
+  "zh": "艾米利亚纳 科雅",
+  "aka": [],
+  "name": "Emiliana Coyam",
+  "maker": "Emiliana",
+  "reg": "cl-colchagua",
+  "where": "智利 > 中央山谷 > 科尔查瓜谷",
+  "grapes": [
+   "西拉",
+   "佳美娜",
+   "赤霞珠",
+   "梅洛"
+  ],
+  "grapesFrom": "凭记忆",
+  "tier": "代表",
+  "cls": "",
+  "why": "智利有机红酒的代表，官网有 2022 年份，加拿大有卖；国内没查到在卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "自译或凭记忆",
+  "seen": [
+   "https://www.emiliana.cl/en/wines/coyam/"
+  ]
+ },
+ {
+  "id": "w-san-pedro-1865-carmenere",
+  "seq": null,
+  "zh": "圣醅罗 1865 佳美娜",
+  "aka": [
+   "圣派德罗 1865"
+  ],
+  "name": "San Pedro 1865 Single Vineyard Carmenère",
+  "maker": "San Pedro",
+  "reg": "cl-maule",
+  "where": "智利 > 中央山谷 > 莫莱谷",
+  "grapes": [
+   "佳美娜"
+  ],
+  "grapesFrom": "网页",
+  "tier": "代表",
+  "cls": "",
+  "why": "莫莱谷的佳美娜，京东有卖，加拿大也有",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内在卖",
+  "zhFrom": "网页",
+  "seen": [
+   "https://www.jd.com/tupian/12259440cf5276d4e5467.html?sort_type=sort_good_desc&extAttrValue=expand_name,@211026::19133&electedExtAttrSet=19133,"
+  ]
+ },
+ {
+  "id": "w-montes-alpha-m",
+  "seq": null,
+  "zh": "蒙特斯 欧法 M",
+  "aka": [
+   "欧法大 M"
+  ],
+  "name": "Montes Alpha M",
+  "maker": "Montes",
+  "reg": "cl-apalta",
+  "where": "智利 > 中央山谷 > 科尔查瓜谷 > 阿帕塔",
+  "grapes": [
+   "赤霞珠",
+   "品丽珠",
+   "梅洛",
+   "小维多"
+  ],
+  "grapesFrom": "凭记忆",
+  "tier": "名庄",
+  "cls": "",
+  "why": "蒙特斯走波尔多路子的高档款，京东有卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内在卖",
+  "zhFrom": "网页",
+  "seen": [
+   "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=蒙特斯（MONTES）",
+   "https://www.monteswines.com/ES/vinos/alpha-m",
+   "https://www.maigoo.com/brand/128562.html"
+  ]
+ },
+ {
+  "id": "w-montes-folly",
+  "seq": null,
+  "zh": "蒙特斯 富乐 西拉",
+  "aka": [],
+  "name": "Montes Folly",
+  "maker": "Montes",
+  "reg": "cl-apalta",
+  "where": "智利 > 中央山谷 > 科尔查瓜谷 > 阿帕塔",
+  "grapes": [
+   "西拉"
+  ],
+  "grapesFrom": "网页",
+  "tier": "名庄",
+  "cls": "",
+  "why": "阿帕塔坡地上的西拉，蒙特斯三款高档酒里的一款；京东没看到",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内只看到同厂别的酒",
+  "zhFrom": "网页",
+  "seen": [
+   "https://www.monteswines.com/ES/vinos/folly",
+   "https://www.maigoo.com/brand/128562.html"
+  ]
+ },
+ {
+  "id": "w-clos-apalta",
+  "seq": null,
+  "zh": "阿帕塔园",
+  "aka": [
+   "蓝宝堂 阿帕塔园"
+  ],
+  "name": "Clos Apalta",
+  "maker": "Clos Apalta（Lapostolle）",
+  "reg": "cl-apalta",
+  "where": "智利 > 中央山谷 > 科尔查瓜谷 > 阿帕塔",
+  "grapes": [
+   "佳美娜",
+   "梅洛",
+   "赤霞珠",
+   "小维多"
+  ],
+  "grapesFrom": "网页",
+  "tier": "名庄",
+  "cls": "",
+  "why": "2021 年份是 Wine Spectator 2025 年度第 6，加拿大从 2016 到 2020 年份都有；京东有一款标“十八罗汉”的蓝宝堂 2021，没写是不是它",
+  "band": "",
+  "note": "京东那款的标题是“蓝宝堂干红葡萄酒 2021 年 智利十八罗汉”，没写 Clos Apalta。",
+  "sure": "查过",
+  "sale": "国内有这家的酒，没写明是不是这款",
+  "zhFrom": "自译或凭记忆",
+  "seen": [
+   "https://top100.winespectator.com/2025/wine/wine-no-6-chile/"
+  ]
+ }
+]

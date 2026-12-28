@@ -1,0 +1,212 @@
+[
+ {
+  "id": "w-laya-almansa",
+  "seq": null,
+  "zh": "拉雅 阿尔曼萨红",
+  "aka": [],
+  "name": "Laya",
+  "maker": "Bodegas Atalaya",
+  "reg": "es-clm-almansa",
+  "where": "西班牙 > 卡斯蒂利亚-拉曼恰 > 阿尔曼萨",
+  "grapes": [
+   "紫北塞"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "果肉也是红的葡萄",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-mano-a-mano-tempranillo",
+  "seq": null,
+  "zh": "手挽手 丹魄",
+  "aka": [],
+  "name": "Mano a Mano",
+  "maker": "Bodegas Mano a Mano",
+  "reg": "es-clm-vt",
+  "where": "西班牙 > 卡斯蒂利亚-拉曼恰 > 卡斯蒂利亚地区餐酒",
+  "grapes": [
+   "丹魄"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-lar-de-barros-crianza",
+  "seq": null,
+  "zh": "巴罗斯之家 陈酿",
+  "aka": [],
+  "name": "Lar de Barros Crianza",
+  "maker": "Bodegas Valdeorite",
+  "reg": "es-extremadura-guadiana",
+  "where": "西班牙 > 埃斯特雷马杜拉 > 瓜迪亚纳河岸",
+  "grapes": [
+   "丹魄"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-castano-monastrell",
+  "seq": null,
+  "zh": "卡斯塔诺 莫纳斯特雷尔",
+  "aka": [],
+  "name": "Castaño Monastrell Ecológico",
+  "maker": "Bodegas Castaño",
+  "reg": "es-murcia-yecla",
+  "where": "西班牙 > 穆尔西亚 > 耶克拉",
+  "grapes": [
+   "慕合怀特"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-la-del-terreno-bullas",
+  "seq": null,
+  "zh": "本乡种 布利亚斯红",
+  "aka": [],
+  "name": "La del Terreno",
+  "maker": "La del Terreno",
+  "reg": "es-murcia-bullas",
+  "where": "西班牙 > 穆尔西亚 > 布利亚斯",
+  "grapes": [
+   "慕合怀特"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-sericis-bobal",
+  "seq": null,
+  "zh": "塞里西斯 老藤博巴尔",
+  "aka": [],
+  "name": "Sericis Cepas Viejas Bobal",
+  "maker": "Bodegas Murviedro",
+  "reg": "es-valencia-utiel",
+  "where": "西班牙 > 瓦伦西亚大区 > 乌迭尔-雷格纳",
+  "grapes": [
+   "博巴尔"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-el-seque-alicante",
+  "seq": null,
+  "zh": "埃尔塞克 阿利坎特",
+  "aka": [],
+  "name": "El Sequé",
+  "maker": "Bodegas y Viñedos El Sequé",
+  "reg": "es-valencia-alicante",
+  "where": "西班牙 > 瓦伦西亚大区 > 阿利坎特",
+  "grapes": [
+   "慕合怀特"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-sta-manto-negro",
+  "seq": null,
+  "zh": "圣卡塔琳娜 曼托内格罗",
+  "aka": [],
+  "name": "Sta Manto Negro",
+  "maker": "Bodega Santa Catarina",
+  "reg": "es-baleares-binissalem",
+  "where": "西班牙 > 巴利阿里群岛 > 比尼萨莱姆",
+  "grapes": [
+   "黑曼托"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "马略卡岛",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-flor-de-la-mar-palmela",
+  "seq": null,
+  "zh": "海之花 帕尔梅拉红",
+  "aka": [],
+  "name": "Flor de la Mar Tinto",
+  "maker": "Casa Ermelinda Freitas",
+  "reg": "pt-setubal-palmela",
+  "where": "葡萄牙 > 塞图巴尔半岛 > 帕尔梅拉",
+  "grapes": [
+   "卡斯特劳"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "里斯本对岸",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-aphros-vinhao",
+  "seq": null,
+  "zh": "阿芙罗斯 维毫 红绿酒",
+  "aka": [],
+  "name": "Aphros Vinhão",
+  "maker": "Aphros Wine",
+  "reg": "pt-minho",
+  "where": "葡萄牙 > 绿酒产区",
+  "grapes": [
+   "苏沙奥"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "绿酒也有红的，当地人用白碗喝",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-portalegre-doc-reserva",
+  "seq": null,
+  "zh": "波塔莱格雷酒窖 珍藏红",
+  "aka": [],
+  "name": "Portalegre DOC Tinto Reserva",
+  "maker": "Adega de Portalegre",
+  "reg": "pt-alentejo-portalegre",
+  "where": "葡萄牙 > 阿连特茹 > 波塔莱格雷",
+  "grapes": [
+   "阿拉哥斯",
+   "紫北塞"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ }
+]

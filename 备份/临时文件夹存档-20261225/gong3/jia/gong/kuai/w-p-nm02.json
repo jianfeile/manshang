@@ -1,0 +1,2407 @@
+[
+ {
+  "id": "w-claude-dugat",
+  "seq": null,
+  "zh": "克劳德杜卡 热夫雷-香贝丹",
+  "short": "克劳德杜卡",
+  "aka": [
+   "克劳德杜加",
+   "克劳德·杜卡"
+  ],
+  "name": "Claude Dugat Gevrey-Chambertin",
+  "maker": "Domaine Claude Dugat",
+  "mz": "克劳德杜卡酒庄",
+  "reg": "fr-bourgogne-gevrey",
+  "cls": "村级",
+  "rk": [
+   [
+    "burg",
+    3
+   ]
+  ],
+  "tier": "名庄",
+  "gr": [
+   "黑皮诺"
+  ],
+  "abv": "13–13.5",
+  "lev": [
+   3,
+   2.5,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "酸樱桃",
+   "红果",
+   "接骨木花",
+   "奶油"
+  ],
+  "depth": 2.5,
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2005,
+  "y1": 2023,
+  "type": "burg-vil",
+  "win": [
+   3,
+   19
+  ],
+  "winb": "La Cave du Château（法国酒行）",
+  "now": {
+   "p": 111,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=claude+dugat"
+  },
+  "ps": [
+   {
+    "p": 111,
+    "c": "EUR",
+    "v": 2021,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=claude+dugat"
+   }
+  ],
+  "text": {
+   "one": "热夫雷村的村级红，花香明显，涩味滑，价比村里好几家都高。",
+   "what": [
+    "热夫雷-香贝丹在夜丘北头，村里名庄不少，克劳德·杜卡是其中一家。这瓶是村级：标上只写村名，没写哪块园子。",
+    "往上他家还有一级园，还有香牡、格厘特、教堂三块特级园的酒，全在这个村里。"
+   ],
+   "money": [
+    "法国的酒行 2023 和 2021 年份都标 111 欧。同一家店，塔佩的 2023 年份村级 78 欧，它贵四成多。只想先认认这家的味道，有一款大区级的勃艮第红，59 欧。"
+   ],
+   "now": [
+    "法国的酒行给 2023 年份的说法是 2026 到 2042 年喝。2026 年刚到能开的时候，木桶味还没化进果子里。2030 到 2037 年最合适。"
+   ],
+   "get": "法国名酒行里有。下单前认准 Claude 这个名。",
+   "nose": "篱笆边的野花、接骨木花，后面是软软的红果，隐约有点木桶味。",
+   "mouth": "进口就是柔的，酸樱桃味，涩滑得像绸子。",
+   "end": "末了有一层奶油似的木桶味，留得比一般村级久。",
+   "cmp": "路易亚都的勃艮第黑皮诺跟它一样酸、一样的酒劲。它厚一格，涩多半格，多出来的是花香。",
+   "land": [
+    "夜丘各村里，热夫雷用村名的地最大，2008 年村级和一级园合起来 409.65 公顷。这儿的黑皮诺颜色偏深，味道足，常带黑加仑、樱桃和甘草味。"
+   ],
+   "food": [
+    [
+     "白切鸡",
+     "鸡肉淡，蘸姜葱就行，花香不会被盖住。"
+    ],
+    [
+     "蜜汁叉烧",
+     "它带酸樱桃味，叉烧的甜有东西托着。"
+    ],
+    [
+     "清炒牛肝菌",
+     "菌子的土香配黑皮诺，老搭档了。"
+    ],
+    [
+     "水煮鱼（别配）",
+     "又麻又辣，喝什么花香都没了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-drouhin-gevrey",
+     "同村的村级，涩、酸一样，美国能买到"
+    ],
+    [
+     "w-jadot-bourgogne",
+     "轻一格，日常喝，好找得多"
+    ],
+    [
+     "w-amiot-servelle-chambolle",
+     "南边香波村的，轻半格，79 欧"
+    ]
+   ],
+   "label": [
+    [
+     "Claude Dugat",
+     "克劳德·杜卡，人名，也是庄名"
+    ],
+    [
+     "Gevrey-Chambertin",
+     "热夫雷-香贝丹，村名。后面没跟别的，就是村级"
+    ],
+    [
+     "Domaine",
+     "酒庄，自己有地、自己酿"
+    ]
+   ],
+   "story": [
+    "如今克劳德的三个孩子已经接了班。2008 年，写勃艮第的比尔·南森头一回喝它家的酒，开的就是这款，2005 年份。他说价钱差不多是普通热夫雷的两倍，可下回还买。"
+   ],
+   "myth": [
+    [
+     "杜卡就是杜卡-派。",
+     "两家都在热夫雷，都姓杜卡，酒庄是两个。那家的标上多一个 Py，下单前看清楚。"
+    ]
+   ],
+   "src": [
+    [
+     "La Cave du Château：标价",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=claude+dugat"
+    ],
+    [
+     "La Cave du Château：酒庄介绍、适饮年份",
+     "https://www.lacaveduchateau.com/domaine-claude-dugat-2023-rouge-vcldugechrc23b7ccu1.html"
+    ],
+    [
+     "Burgundy Report：2005 年份",
+     "https://www.burgundy-report.com/2008/07/claude-dugat-2005-gevrey-chambertin/"
+    ],
+    [
+     "维基百科：热夫雷-香贝丹",
+     "https://en.wikipedia.org/wiki/Gevrey-Chambertin_wine"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "含税标价：村级 2023、2021 年份都是 111 欧；大区级 2023 年份 59 欧；一级园 2022 年份 194 欧；香牡 2022 年份 545 欧",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=claude+dugat"
+   ],
+   [
+    "塔佩（Trapet Père & Fils）村级 2023 年份 78 欧，111÷78≈1.42",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=trapet"
+   ],
+   [
+    "适饮 2026–2042；三个孩子已接手；酒庄的黑皮诺向来饱满、成熟",
+    "https://www.lacaveduchateau.com/domaine-claude-dugat-2023-rouge-vcldugechrc23b7ccu1.html"
+   ],
+   [
+    "2005 年份：中等偏深樱桃红；篱笆花、接骨木花、软红果，隐约有橡木；单宁丝滑，奶油似的橡木收尾；酸樱桃；价约为普通热夫雷两倍，会再买。正文的味道照这个年份写的",
+    "https://www.burgundy-report.com/2008/07/claude-dugat-2005-gevrey-chambertin/"
+   ],
+   [
+    "格厘特、教堂两块特级园的生产者名单里有 Claude Dugat",
+    "https://fr.wikipedia.org/wiki/Griotte-chambertin"
+   ],
+   [
+    "教堂-香贝丹 2023 年 10 家里有 Claude Dugat",
+    "https://fr.wikipedia.org/wiki/Chapelle-chambertin"
+   ],
+   [
+    "2008 年热夫雷村级和一级园 409.65 公顷，夜丘用村名的产区里最大；颜色深，黑醋栗、樱桃、麝香、甘草",
+    "https://en.wikipedia.org/wiki/Gevrey-Chambertin_wine"
+   ],
+   [
+    "名单说“跟杜卡-派是堂兄弟”，没核到，正文没写",
+    "没查到"
+   ],
+   [
+    "酒精度没查到，按同类一般的样子写，估的",
+    ""
+   ],
+   [
+    "年份滑条两头（y0、y1）按店里和酒评里见得到的年份写，没有专门查证，算估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-dugat-py",
+  "seq": null,
+  "zh": "杜卡-派 国王之心",
+  "short": "杜卡-派",
+  "aka": [
+   "杜加皮",
+   "杜加派",
+   "Coeur de Roy",
+   "热夫雷-香贝丹 国王之心"
+  ],
+  "name": "Domaine Dugat-Py Gevrey-Chambertin Cœur de Roy Très Vieilles Vignes",
+  "maker": "Domaine Dugat-Py",
+  "mz": "杜卡-派酒庄",
+  "reg": "fr-bourgogne-gevrey",
+  "cls": "村级",
+  "rk": [
+   [
+    "burg",
+    3
+   ]
+  ],
+  "tier": "名庄",
+  "gr": [
+   "黑皮诺"
+  ],
+  "abv": "13–13.5",
+  "lev": [
+   3.5,
+   3,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "黑加仑",
+   "橙皮",
+   "香料",
+   "紫罗兰"
+  ],
+  "depth": 3.5,
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2010,
+  "y1": 2024,
+  "type": "burg-vil",
+  "win": [
+   4,
+   14
+  ],
+  "winb": "La Cave du Château（法国酒行）",
+  "now": {
+   "p": 184,
+   "c": "EUR",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=dugat-py"
+  },
+  "ps": [
+   {
+    "p": 178,
+    "c": "EUR",
+    "v": 2023,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=dugat-py"
+   }
+  ],
+  "text": {
+   "one": "老藤葡萄酿的村级热夫雷，颜色深，味道浓，木桶味也重。",
+   "what": [
+    "Cœur de Roy 是“国王之心”，杜卡-派的一款村级酒，拿村里几块老藤地的葡萄混着酿。2016 年份那批，藤龄从 50 岁到 105 岁。",
+    "2024 年份在木桶里住了 17 个月，桶有八成是新的，装瓶前不过滤。"
+   ],
+   "money": [
+    "同是热夫雷村级，克劳德杜卡 111 欧，它 2024 年份要 184 欧，2023 年份 178 欧。贵在老藤结的葡萄少，新桶又费钱。他家的特级园香牡要 691 欧。"
+   ],
+   "now": [
+    "法国的酒行说 2024 年份要等到 2028 年，能喝到 2038 年。现在开，新桶的味道会压着果子。2031 到 2035 年正合适。真等不及，提前两个小时开瓶。"
+   ],
+   "get": "做得不多，法国的酒行能订。标上写着 Dugat-Py，别拿成另一家杜卡。",
+   "nose": "黑加仑、黑莓打头，接着是橙皮和香料，还有点花香。",
+   "mouth": "比一般黑皮诺厚，黑果子味浓，涩有一些，但不硌嘴，酸把它提着。",
+   "end": "香料味和木桶味一块儿往后走，留得久。",
+   "cmp": "厚薄、涩味都跟吉佳乐世家的罗讷河谷红一样，酸多半格，酒劲小得多，黑胡椒换成了橙皮。",
+   "land": [
+    "酒庄现在有 15 公顷地，2003 年起全改成有机种植。其中 2 公顷只用马耕，拖拉机不进去。他家在特级园马兹-香贝丹有几块地，最大的那块也用马犁。"
+   ],
+   "food": [
+    [
+     "红酒炖牛肉",
+     "本地老做法，肉烂汁浓，正配它的厚。"
+    ],
+    [
+     "陈皮鸭",
+     "酒里就有橙皮味，跟陈皮很像。"
+    ],
+    [
+     "酱牛肉",
+     "凉的切厚片，咸香能压住新桶味。"
+    ],
+    [
+     "清蒸鲈鱼（别配）",
+     "鱼肉淡，会被新桶味压过去。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-drouhin-gevrey",
+     "同村的村级，轻半格、涩少半格，便宜"
+    ],
+    [
+     "w-faiveley-nuits-porets",
+     "夜-圣乔治一级园，涩多半格"
+    ],
+    [
+     "w-gelin-fixin",
+     "北边菲克桑村的，涩一样，轻半格"
+    ]
+   ],
+   "label": [
+    [
+     "Cœur de Roy",
+     "国王之心，这款酒的名字，不是园子名"
+    ],
+    [
+     "Très Vieilles Vignes",
+     "很老的藤"
+    ],
+    [
+     "Dugat-Py",
+     "丈夫姓杜卡，妻子姓派，连起来就是庄名"
+    ],
+    [
+     "Non filtré",
+     "没过滤，瓶底可能有渣"
+    ]
+   ],
+   "story": [
+    "杜卡家从 17 世纪初就在村里酿酒。贝尔纳·杜卡 1975 年第一回自己酿，1979 年娶了若瑟琳·派，1994 年庄名改成杜卡-派。儿子洛伊克是第 13 代。",
+    "酒窖在一座小修道院底下，11 到 12 世纪修的，早先归第戎的圣贝尼涅修道院。酒桶就搁在那些石头拱顶下面。"
+   ],
+   "src": [
+    [
+     "La Cave du Château：标价",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=dugat-py"
+    ],
+    [
+     "La Cave du Château：2024 年份",
+     "https://www.lacaveduchateau.com/domaine-dugat-py-coeur-de-roy-tres-vieilles-vignes-2024-rouge-vdugagccrrc24b7ccu1.html"
+    ],
+    [
+     "杜卡-派官网：来历",
+     "https://www.dugat-py.com/historique/historique-1"
+    ],
+    [
+     "杜卡-派官网：酒窖",
+     "https://www.dugat-py.com/l-aumonerie/aumonerie"
+    ],
+    [
+     "Burgundy Report：酒庄介绍",
+     "https://www.burgundy-report.com/burgundy-report-extra/11-2017/profile-dugat-py/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "含税标价：Coeur de Roy 2024 年份 184 欧，2023 年份 178 欧；香牡 691 欧",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=dugat-py"
+   ],
+   [
+    "2024 年份：黑皮诺，不过滤，80% 新桶 17 个月；黑果、橙皮、香料、花香；适饮 2028–2038；喝前两小时开瓶",
+    "https://www.lacaveduchateau.com/domaine-dugat-py-coeur-de-roy-tres-vieilles-vignes-2024-rouge-vdugagccrrc24b7ccu1.html"
+   ],
+   [
+    "2016 年份由 50 到 105 岁的藤混酿；黑醋栗、深色果子，单宁成熟，浓又清新",
+    "https://www.burgundy-report.com/burgundy-report-extra/11-2017/profile-dugat-py/"
+   ],
+   [
+    "1979 年 Bernard 娶 Jocelyn Py，1994 年改名；2003 年全面有机；2 公顷只用马耕；长期带整串",
+    "https://www.burgundy-report.com/burgundy-report-extra/11-2017/profile-dugat-py/"
+   ],
+   [
+    "家族 17 世纪初起在热夫雷；1923 年 Fernand Dugat 和 Jeanne Bolnot 建 Dugat 酒庄；1975 年 Bernard 首酿；Loïc 第 13 代",
+    "https://www.dugat-py.com/historique/historique-1"
+   ],
+   [
+    "酒庄 15 公顷；6 个特级园、12 个一级园",
+    "https://www.dugat-py.com/appellations"
+   ],
+   [
+    "Aumônerie 早先属圣贝尼涅修道院，现存地窖 11–12 世纪；酒在里头养 18–24 个月",
+    "https://www.dugat-py.com/l-aumonerie/aumonerie"
+   ],
+   [
+    "克劳德杜卡村级 111 欧",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=claude+dugat"
+   ],
+   [
+    "马兹-香贝丹最大的一块也用马耕",
+    "https://www.burgundy-report.com/burgundy-report-extra/11-2017/profile-dugat-py/"
+   ],
+   [
+    "酒精度没查到，按同类一般的样子写，估的",
+    ""
+   ],
+   [
+    "年份滑条两头（y0、y1）按店里和酒评里见得到的年份写，没有专门查证，算估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-denis-mortet",
+  "seq": null,
+  "zh": "丹尼斯莫泰 五块地",
+  "short": "莫泰 五块地",
+  "aka": [
+   "莫尔泰",
+   "丹尼斯·莫泰",
+   "Mes Cinq Terroirs",
+   "我的五块风土"
+  ],
+  "name": "Domaine Denis Mortet Gevrey-Chambertin Mes Cinq Terroirs",
+  "maker": "Domaine Denis Mortet",
+  "mz": "丹尼斯莫泰酒庄",
+  "reg": "fr-bourgogne-gevrey",
+  "cls": "村级",
+  "rk": [
+   [
+    "burg",
+    3
+   ]
+  ],
+  "tier": "名庄",
+  "gr": [
+   "黑皮诺"
+  ],
+  "abv": "13–13.5",
+  "lev": [
+   3,
+   2.5,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "黑樱桃",
+   "黑莓",
+   "紫罗兰",
+   "甘草",
+   "香料"
+  ],
+  "depth": 3,
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2010,
+  "y1": 2023,
+  "type": "burg-vil",
+  "win": [
+   4,
+   17
+  ],
+  "winb": "La Cave du Château（法国酒行）",
+  "now": {
+   "p": 134,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=mortet"
+  },
+  "ps": [
+   {
+    "p": 134,
+    "c": "EUR",
+    "v": 2022,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=mortet"
+   },
+   {
+    "p": 311,
+    "c": "EUR",
+    "v": 2021,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=mortet",
+    "ml": 1500,
+    "k": "1.5 升大瓶"
+   }
+  ],
+  "text": {
+   "one": "热夫雷的村级红，黑樱桃味足，带紫罗兰香，涩不硌嘴。",
+   "what": [
+    "酒名直译是“我的五块地”。五块都在热夫雷村北，叫布罗雄坡，种的是老藤，收下来混成一瓶。",
+    "葡萄去掉一部分梗，靠自带的酵母发酵，再进橡木桶住 18 个月，新桶占三分之一。"
+   ],
+   "money": [
+    "134 欧，2022 和 2023 年份一个价。再上一级，同一个庄的一级园混酿 248 欧，拉沃圣雅克园 398 欧，伏旧园 750 欧。想喝他家的热夫雷，从这瓶起步。"
+   ],
+   "now": [
+    "按法国的酒行的说法，2023 年份 2027 年起能喝，放到 2040 年。眼下木桶味还浮在面上，2030 到 2036 年会舒服得多。"
+   ],
+   "get": "法国的酒行有货，也卖 1.5 升的大瓶，看清容量再比价。",
+   "nose": "黑樱桃、黑莓，夹着紫罗兰和甘草，底下有点树林里的潮气。",
+   "mouth": "果子味一下子就满了，涩是软的，像丝绒，酸清爽。",
+   "end": "香料和甘草味留到最后，比较长。",
+   "cmp": "跟木桐嘉棣一样厚、一样涩、一样的酒劲，酸多半格。木桐是酸樱桃，它是黑樱桃加紫罗兰。",
+   "land": [
+    "热夫雷往北走就是布罗雄村，这面坡借了它的名字。热夫雷出名的特级园多在村子南头，莫泰也酿马兹-香贝丹和香贝丹，这瓶用的是北头的地。"
+   ],
+   "food": [
+    [
+     "烤鸭",
+     "卖它的酒行也这么配，鸭皮的油靠酸来解。"
+    ],
+    [
+     "孜然羊排",
+     "羊肉配黑果子味，香料也凑得上。"
+    ],
+    [
+     "香菇滑鸡",
+     "菌子味跟它的树林气味很像。"
+    ],
+    [
+     "孔泰奶酪",
+     "法国硬奶酪，咸里带坚果香。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-jadot-marsannay",
+     "再往北的马沙内村，轻半格"
+    ],
+    [
+     "w-rousseau-clos-saint-jacques",
+     "同村名园，涩多半格，贵得多"
+    ],
+    [
+     "w-faiveley-mercurey-framboisiere",
+     "厚薄、涩味一样，南边梅尔居雷的"
+    ]
+   ],
+   "label": [
+    [
+     "Mes Cinq Terroirs",
+     "我的五块地，这款酒的名字"
+    ],
+    [
+     "Denis Mortet",
+     "丹尼斯·莫泰，庄名用的是他的名字"
+    ],
+    [
+     "Vieilles Vignes",
+     "老藤"
+    ],
+    [
+     "Mis en bouteille au domaine",
+     "在酒庄里装瓶"
+    ]
+   ],
+   "story": [
+    "1956 年，夏尔·莫泰从一公顷葡萄园起步。丹尼斯把地一块块添上去，马沙内、香波、伏旧园、香贝丹都有了，如今一共 11.2 公顷。",
+    "2006 年起，劳伦斯带着阿诺和克莱芒丝接着做。阿诺是她和丹尼斯的儿子，母子俩一起管酒庄。"
+   ],
+   "src": [
+    [
+     "莫泰官网：五块地",
+     "https://www.domaine-denis-mortet.com/vins/gevrey-chambertin-mes-cinq-terroirs/"
+    ],
+    [
+     "莫泰官网",
+     "https://www.domaine-denis-mortet.com/"
+    ],
+    [
+     "La Cave du Château：标价",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=mortet"
+    ],
+    [
+     "La Cave du Château：2023 年份",
+     "https://www.lacaveduchateau.com/domaine-denis-mortet-mes-cinq-terroirs-2023-rouge-vmortgemerc23b7cpu1.html"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "含税标价：Mes Cinq Terroirs 2023、2022 年份各 134 欧，2021 年份 1.5 升 311 欧；一级园混酿 2022 年份 248 欧；Lavaux St-Jacques 2022 年份 398 欧；伏旧园 2022 年份 750 欧",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=mortet"
+   ],
+   [
+    "官网酒单里有马兹-香贝丹、香贝丹；热夫雷村级只有这一款。五个地块都在村北 Côteau de Brochon，老藤；果味足、单宁像丝绒、清新、收尾长",
+    "https://www.domaine-denis-mortet.com/vins/gevrey-chambertin-mes-cinq-terroirs/"
+   ],
+   [
+    "黑樱桃、黑莓、紫罗兰、香料、甘草、林下；本土酵母，部分去梗；18 个月，33% 新桶；适饮 2027–2040；配羊排、孔泰、烤鸭",
+    "https://www.lacaveduchateau.com/domaine-denis-mortet-mes-cinq-terroirs-2023-rouge-vmortgemerc23b7cpu1.html"
+   ],
+   [
+    "1956 年 Charles Mortet 一公顷起家；现在 11.2 公顷；Arnaud 和母亲 Laurence 一起管",
+    "https://www.lacaveduchateau.com/domaine-denis-mortet-mes-cinq-terroirs-2023-rouge-vmortgemerc23b7cpu1.html"
+   ],
+   [
+    "2006 年起 Laurence、Arnaud、Clémence 接着做",
+    "https://www.domaine-denis-mortet.com/"
+   ],
+   [
+    "酒精度没查到，按同类一般的样子写，估的",
+    ""
+   ],
+   [
+    "年份滑条两头（y0、y1）按店里和酒评里见得到的年份写，没有专门查证，算估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-laurent-ponsot-griotte",
+  "seq": null,
+  "zh": "洛朗彭寿 格厘特-香贝丹",
+  "short": "洛朗彭寿",
+  "aka": [
+   "洛朗庞索",
+   "柳树特酿",
+   "Cuvée du Saule",
+   "格里特-香贝丹"
+  ],
+  "name": "Laurent Ponsot Griotte-Chambertin Grand Cru Cuvée du Saule",
+  "maker": "Laurent Ponsot",
+  "mz": "洛朗彭寿酒庄",
+  "reg": "fr-bourgogne-griotte-chambertin",
+  "cls": "特级园",
+  "rk": [
+   [
+    "burg",
+    1
+   ]
+  ],
+  "tier": "名庄",
+  "gr": [
+   "黑皮诺"
+  ],
+  "abv": "13–13.5",
+  "lev": [
+   3,
+   2.5,
+   3.5,
+   3
+  ],
+  "kw": [
+   "红醋栗",
+   "红果",
+   "香料",
+   "深色花"
+  ],
+  "depth": 3,
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "vin": 2020,
+  "y0": 2016,
+  "y1": 2023,
+  "type": "burg-gc",
+  "now": {
+   "p": 689,
+   "c": "EUR",
+   "v": 2020,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=griotte"
+  },
+  "ps": [
+   {
+    "p": 689,
+    "c": "EUR",
+    "v": 2017,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=griotte"
+   },
+   {
+    "p": 689,
+    "c": "EUR",
+    "v": 2016,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=griotte"
+   },
+   {
+    "p": 615,
+    "c": "EUR",
+    "d": "2026-12-25",
+    "s": "酒庄官网网店",
+    "u": "https://boutique.laurentponsot.com/product/griotte-chambertin/",
+    "k": "官网起价"
+   }
+  ],
+  "text": {
+   "one": "热夫雷的小特级园，酒圆，涩细，后味长。",
+   "what": [
+    "格厘特-香贝丹是热夫雷村的特级园，种下去的只有 2.73 公顷，由九家分着种。",
+    "洛朗·彭寿原先管着自家的彭寿酒庄，2017 年离开，另立门户。这瓶是他的新牌子，跟彭寿酒庄是两回事。"
+   ],
+   "money": [
+    "酒庄网店 615 欧起，眼下打九折。法国的酒行 689 欧，2016、2017、2020 年份同价。园子小，2024 年天气又不好，九家加起来才 54 百升，合七千来瓶。"
+   ],
+   "now": [
+    "2020 年份 2026 年起能喝，2035 到 2046 年才到好时候，放到 2055 年也行。酒庄说得更远，讲能存四五十年。要是现在开，先醒两个小时。"
+   ],
+   "get": "酒庄网店能选四个年份，要 2020 年份得找法国的酒行。",
+   "nose": "红醋栗、小红果，后面有香料，还有玫瑰、紫罗兰那类花香。",
+   "mouth": "圆，滑，果子味很深，涩很细。",
+   "end": "留得很长，红果味慢慢淡下去。",
+   "cmp": "比张裕解百纳特选级酸半格、酒劲大一格，厚薄和涩味倒差不多。解百纳有青椒味，它是红醋栗。",
+   "land": [
+    "Griotte 在法语里也指酸樱桃，这块地的名字却跟樱桃没关系。当地土话管石头地叫 crais，后来一路写错，成了 Griotte。土底下是硬石灰岩，里头嵌着海百合的化石。"
+   ],
+   "food": [
+    [
+     "烤乳鸽",
+     "皮脆肉嫩，味道细，配得上它的滑。"
+    ],
+    [
+     "清炖牛腩",
+     "汤清肉香，少放酱油，别盖了酒。"
+    ],
+    [
+     "云南火腿炒菌子",
+     "咸鲜带土香，果味衬得更亮。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-ponsot-clos-de-la-roche",
+     "他从前管的那家，更厚更涩"
+    ],
+    [
+     "w-arlaud-charmes-chambertin",
+     "同村特级园，厚薄和涩酸都一样，不到一半的价"
+    ],
+    [
+     "w-faiveley-clos-de-beze",
+     "同村特级园，厚半格、涩半格"
+    ]
+   ],
+   "label": [
+    [
+     "Cuvée du Saule",
+     "柳树特酿。Saule 是柳树"
+    ],
+    [
+     "Griotte-Chambertin",
+     "格厘特-香贝丹，特级园的名字"
+    ],
+    [
+     "Laurent Ponsot",
+     "洛朗·彭寿。写 Domaine Ponsot 的是他原来那家"
+    ],
+    [
+     "瓶上的小圆点",
+     "温度到过 28°C 左右就变色，路上晒没晒过一看就知"
+    ]
+   ],
+   "story": [
+    "洛朗 1981 年进家里的酒庄，两年后开始管酿酒。后来纽约有场拍卖混进了假的“彭寿”，有的酒，标上那个年份酒庄根本还没开始酿这款。他飞过去让酒撤了拍，又帮美国联邦调查局查案，还写了本书。",
+    "他现在的一级园、特级园，瓶口的封套里都嵌了芯片，手机能验真假，瓶子一开就失效。瓶上那个会变色的温度圆点也是他想出来的，1999 年跟第戎的葡萄酒学院一起做的。"
+   ],
+   "src": [
+    [
+     "洛朗彭寿网店：这款酒",
+     "https://boutique.laurentponsot.com/product/griotte-chambertin/"
+    ],
+    [
+     "洛朗彭寿官网：防伪芯片和温度标",
+     "https://laurentponsot.com/innovation/"
+    ],
+    [
+     "La Cave du Château：标价",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=griotte"
+    ],
+    [
+     "维基百科：格厘特-香贝丹",
+     "https://fr.wikipedia.org/wiki/Griotte-chambertin"
+    ],
+    [
+     "维基百科：彭寿酒庄",
+     "https://en.wikipedia.org/wiki/Domaine_Ponsot"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "含税标价：Cuvée du Saule 2020、2017、2016 年份各 689 欧",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=griotte"
+   ],
+   [
+    "官网起价 615 欧，打九折 553.5 欧；可选 2023、2022、2021、2019 年份，没分年份标价；18 个月木桶；宝石红偏深，红醋栗、红果、香料、深色花；圆润丝滑；可存 40–50 年；醒 2 小时",
+    "https://boutique.laurentponsot.com/product/griotte-chambertin/"
+   ],
+   [
+    "网店标价含税（TTC）",
+    "https://boutique.laurentponsot.com/conditions-generales-de-vente/"
+   ],
+   [
+    "种植 2.7271 公顷，9 家；2024 年 54 百升，天气不好，减产；这块园子的酒有玫瑰、紫罗兰香；名字来自 crais（石头地），底下是含海百合化石的石灰岩",
+    "https://fr.wikipedia.org/wiki/Griotte-chambertin"
+   ],
+   [
+    "54 百升÷0.75 升≈7200 瓶，自己算的",
+    "https://fr.wikipedia.org/wiki/Griotte-chambertin"
+   ],
+   [
+    "1981 年进酒庄，1983 年起管酿酒，2017 年离开；纽约拍卖的假酒：酒庄 1934 年前没自己装瓶，Clos St. Denis 1982 年才开始酿；他飞去撤拍，与 FBI 合作",
+    "https://en.wikipedia.org/wiki/Domaine_Ponsot"
+   ],
+   [
+    "NFC 芯片在瓶封（capsule）里，不在瓶塞里（一级、特级园），开瓶即失效；温度圆点 1999 年跟第戎葡萄酒学院研究，约 28°C 变色",
+    "https://laurentponsot.com/innovation/"
+   ],
+   [
+    "写过一本《FBI : Fausses Bouteilles Investigation》",
+    "https://www.laurentponsot.com/"
+   ],
+   [
+    "名单原来是傅里叶（Fourrier）的格厘特，官网和这款的价都没查到，换成这款；傅里叶也做格厘特",
+    "https://fr.wikipedia.org/wiki/Griotte-chambertin"
+   ],
+   [
+    "Saule 是法文柳树，酒庄没解释为什么叫这个名",
+    "https://boutique.laurentponsot.com/product/griotte-chambertin/"
+   ],
+   [
+    "酒精度没查到，按同类一般的样子写，估的",
+    ""
+   ],
+   [
+    "年份滑条两头（y0、y1）按店里和酒评里见得到的年份写，没有专门查证，算估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-trapet-chapelle",
+  "seq": null,
+  "zh": "塔佩 教堂-香贝丹",
+  "short": "塔佩 教堂园",
+  "aka": [
+   "特拉佩",
+   "塔佩父子",
+   "小教堂-香贝丹"
+  ],
+  "name": "Domaine Trapet Père & Fils Chapelle-Chambertin Grand Cru",
+  "maker": "Domaine Trapet Père & Fils",
+  "mz": "塔佩酒庄",
+  "reg": "fr-bourgogne-chapelle-chambertin",
+  "cls": "特级园",
+  "rk": [
+   [
+    "burg",
+    1
+   ]
+  ],
+  "tier": "名庄",
+  "gr": [
+   "黑皮诺"
+  ],
+  "abv": "13–13.5",
+  "lev": [
+   3,
+   2.5,
+   3.5,
+   3
+  ],
+  "kw": [
+   "红果",
+   "香料",
+   "干花"
+  ],
+  "depth": 2.5,
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 1976,
+  "y1": 2022,
+  "type": "burg-gc",
+  "now": {
+   "p": 598,
+   "c": "EUR",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=trapet"
+  },
+  "ps": [
+   {
+    "p": 590,
+    "c": "EUR",
+    "v": 2020,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=trapet"
+   },
+   {
+    "p": 696,
+    "c": "EUR",
+    "v": 2021,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=trapet"
+   },
+   {
+    "p": 483,
+    "c": "EUR",
+    "v": 1999,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=trapet"
+   },
+   {
+    "p": 1100,
+    "v": 2020,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "热夫雷的特级园，喝着饱满，又不粗，红果子味里带点香料。",
+   "what": [
+    "塔佩家在热夫雷有三块特级园，加起来 4 公顷：香贝丹、拉提歇尔，还有这块教堂-香贝丹。",
+    "教堂这块 0.6 公顷，连成一整片，里头岁数大的藤是 1945 年种的。整个园子也才 5 公顷多一点，2023 年由十家分着种。"
+   ],
+   "money": [
+    "法国的酒行 2022 年份 598 欧，2020 年份 590 欧，2021 年份 696 欧。放了二十多年的 1999 年份反倒只要 483 欧，想喝现成的老酒，可以看看那瓶。"
+   ],
+   "now": [
+    "2022 年份 2029 年起能喝，2039 到 2051 年是它的好时候，2060 年前喝完。现在就开，果子和涩味都还绷着，早了点。"
+   ],
+   "get": "法国的酒行有 1999 和 2020 到 2022 年份，加拿大 BC 省也卖。",
+   "nose": "红果子、甜香料，加一点干花。",
+   "mouth": "饱满，进口细，涩不扎人，果子和香料一起出来。",
+   "end": "顺着喉咙滑下去，留得久。",
+   "cmp": "瑞格尔侯爵珍藏比它厚半格、涩半格，酒劲更大，还有一股木头味。酸两边一样。",
+   "land": [
+    "这片地暖，土浅，排水快，细黏土里露着一块块石灰岩。",
+    "1155 年，贝日修道院的修士在这儿盖了座礼拜堂，园子就叫了“教堂”。1457 年重修过一回，法国大革命时拆了，只剩名字。"
+   ],
+   "food": [
+    [
+     "葱油鸡",
+     "鸡肉嫩，葱油香，盖不住它的细。"
+    ],
+    [
+     "松茸炖汤",
+     "汤清，菌子香，酒里的干花味显得出来。"
+    ],
+    [
+     "香煎鸭胸",
+     "粉红的肉带点血气，配红果子味正好。"
+    ],
+    [
+     "麻辣火锅（别配）",
+     "六百欧的细味道，一筷子毛肚就盖没了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-arlaud-charmes-chambertin",
+     "隔壁香牡，厚薄涩酸一样，便宜一半"
+    ],
+    [
+     "w-rousseau-chambertin",
+     "坡上的香贝丹，厚半格、涩一格"
+    ],
+    [
+     "w-drouhin-gevrey",
+     "同村村级，酒劲小半格，日常喝"
+    ]
+   ],
+   "label": [
+    [
+     "Chapelle-Chambertin",
+     "教堂-香贝丹。Chapelle 是小礼拜堂"
+    ],
+    [
+     "Trapet Père & Fils",
+     "塔佩父子"
+    ],
+    [
+     "Grand Cru",
+     "特级园"
+    ],
+    [
+     "Biodyvin、Demeter",
+     "两家生物动力农法的认证，不用化学农药"
+    ]
+   ],
+   "story": [
+    "1859 年，塔佩家在热夫雷买下头一块地，那块地叫 En Dérée。1877 年路易·塔佩买了小教堂一级园，1919 年家里才有了香贝丹。",
+    "1990 年分家，一半跟了罗西诺-塔佩，另一半由让和让-路易这一支接着做。1995 年试生物动力农法，两年后全部地都改了过来。如今当家的是皮埃尔和路易。"
+   ],
+   "src": [
+    [
+     "塔佩官网：教堂园",
+     "https://www.domaine-trapet.fr/fr/vins-bourgogne/terroirs-et-vins/3/la-chapelle"
+    ],
+    [
+     "塔佩官网：来历",
+     "https://www.domaine-trapet.fr/fr/terroir-et-tradition-bourgogne"
+    ],
+    [
+     "La Cave du Château：标价",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=trapet"
+    ],
+    [
+     "La Cave du Château：1990 年分家",
+     "https://www.lacaveduchateau.com/domaine-rossignol-trapet-2015-rouge-vrotrlachrc15m1ccu1.html"
+    ],
+    [
+     "维基百科：教堂-香贝丹",
+     "https://fr.wikipedia.org/wiki/Chapelle-chambertin"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "含税标价：教堂-香贝丹 2022 年份 598 欧，2021 年份 696 欧，2020 年份 590 欧，1999 年份 483 欧，1976 年份大瓶 2426 欧",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=trapet"
+   ],
+   [
+    "BC 省公开价目：CHAPELLE-CHAMBERTIN - DOMAINE TRAPET 2020，0.75 升，1100 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "60 ares（0.6 公顷）一整块，老藤 1945 年种；地暖、土浅、排水好，细黏土带石灰岩块；酒庄形容这块地的酒“细、饱满、有表现力”",
+    "https://www.domaine-trapet.fr/fr/vins-bourgogne/terroirs-et-vins/3/la-chapelle"
+   ],
+   [
+    "1859 年买 en Dérée，1877 年 Louis Trapet 买 Petite Chapelle，1919 年头一块香贝丹；1995 年试生物动力，1997 年全庄；三块特级园共 4 公顷；现任 Pierre 和 Louis",
+    "https://www.domaine-trapet.fr/fr/terroir-et-tradition-bourgogne"
+   ],
+   [
+    "1990 年分家成 Rossignol-Trapet 和 Jean、Jean-Louis Trapet 两支",
+    "https://www.lacaveduchateau.com/domaine-rossignol-trapet-2015-rouge-vrotrlachrc15m1ccu1.html"
+   ],
+   [
+    "1155 年修士命名并建礼拜堂，1457 年重建，大革命时拆；2023 年种植 5.2279 公顷、10 家",
+    "https://fr.wikipedia.org/wiki/Chapelle-chambertin"
+   ],
+   [
+    "味道按同类写的，酒庄只说细、饱满、有表现力",
+    ""
+   ],
+   [
+    "酒精度没查到，按同类一般的样子写，估的",
+    ""
+   ],
+   [
+    "年份滑条两头（y0、y1）按店里和酒评里见得到的年份写，没有专门查证，算估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-rossignol-trapet-latricieres",
+  "seq": null,
+  "zh": "罗西诺-塔佩 拉提歇尔-香贝丹",
+  "short": "罗西诺-塔佩",
+  "aka": [
+   "罗斯诺塔佩",
+   "罗西尼奥尔-特拉佩",
+   "拉奇希尔-香贝丹"
+  ],
+  "name": "Domaine Rossignol-Trapet Latricières-Chambertin Grand Cru",
+  "maker": "Domaine Rossignol-Trapet",
+  "mz": "罗西诺-塔佩酒庄",
+  "reg": "fr-bourgogne-latricieres-chambertin",
+  "cls": "特级园",
+  "rk": [
+   [
+    "burg",
+    1
+   ]
+  ],
+  "tier": "名庄",
+  "gr": [
+   "黑皮诺"
+  ],
+  "abv": "13–13.5",
+  "lev": [
+   3,
+   3,
+   3.5,
+   3
+  ],
+  "kw": [
+   "野樱桃",
+   "黑莓",
+   "湿树叶"
+  ],
+  "depth": 2.5,
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "vin": 2015,
+  "y0": 2005,
+  "y1": 2022,
+  "type": "burg-gc",
+  "now": {
+   "p": 909,
+   "c": "EUR",
+   "v": 2015,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=rossignol-trapet",
+   "ml": 1500,
+   "k": "1.5 升大瓶"
+  },
+  "text": {
+   "one": "香贝丹南边的特级园，喝着不算厚，后味长，得多放些年头。",
+   "what": [
+    "拉提歇尔-香贝丹紧挨着香贝丹，在它南边。罗西诺-塔佩在里头有 0.73 公顷，两批藤分别是 1934 年和 1957 年种的。酒庄说它的果味比香贝丹收着，没那么圆。"
+   ],
+   "money": [
+    "法国的酒行这会儿卖的是 2015 年份的 1.5 升大瓶，909 欧，折成平常瓶子大约 455 欧。同一家店里，他家的香贝丹 2022 年份一瓶 630 欧。"
+   ],
+   "now": [
+    "2015 年份能喝了，可还没到顶，2032 到 2044 年才最合适。大瓶里的酒变得慢，不用赶。新年份更急不得，有酒评人喝完 2022 年份，说放 15 年再开。"
+   ],
+   "get": "法国的酒行眼下只有大瓶的，看好容量再付钱。",
+   "nose": "雨后的树林子，野樱桃，黑莓。",
+   "mouth": "身子不胖，酸和涩都在，果子味要等一会儿才出来。放够年头，涩会变得像丝绒。",
+   "end": "不冲，可是留得很久。",
+   "cmp": "它跟红魔鬼赤霞珠一样厚、一样涩，酸和酒劲都多半格。红魔鬼一开就是甜熟的果子，它要等。",
+   "land": [
+    "土薄，石头常常露在外头，底下的岩石比香贝丹还硬。坡上头是树林，旁边山沟里又常有凉风吹出来，葡萄熟得晚，酒庄多半最后才来收这块。",
+    "名字从拉丁文来，说的就是山坡。整个园子 7.3 公顷，十二家分着种。"
+   ],
+   "food": [
+    [
+     "小鸡炖蘑菇",
+     "它自己就有树林子味，蘑菇一衬更明显。"
+    ],
+    [
+     "烤羊腿",
+     "涩和酸都够，羊油腻不住人。"
+    ],
+    [
+     "腊味煲仔饭",
+     "腊肠咸香带甜，野樱桃味接得上。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-faiveley-clos-de-beze",
+     "香贝丹坡上的，厚半格，涩一样"
+    ],
+    [
+     "w-clos-des-lambrays",
+     "莫雷村的特级园，厚薄、涩、酸都一样"
+    ],
+    [
+     "w-gelin-fixin",
+     "村级，涩和酸一样，酒劲小半格"
+    ]
+   ],
+   "label": [
+    [
+     "Latricières-Chambertin",
+     "拉提歇尔-香贝丹，特级园的名字"
+    ],
+    [
+     "Rossignol-Trapet",
+     "两家的姓，罗西诺和塔佩"
+    ],
+    [
+     "Magnum",
+     "1.5 升大瓶，抵两瓶"
+    ],
+    [
+     "Grand Cru",
+     "特级园"
+    ]
+   ],
+   "story": [
+    "1990 年，塔佩家的葡萄园一分为二，一支叫罗西诺-塔佩，另一支留着塔佩这个老名字。所以热夫雷有两家塔佩，都做香贝丹、教堂和拉提歇尔。",
+    "这边现在是尼古拉和大卫两兄弟管，14 公顷地，2004 年起全用生物动力农法。"
+   ],
+   "src": [
+    [
+     "罗西诺-塔佩官网：拉提歇尔",
+     "https://rossignol-trapet.com/nos-vins/latricieres-chambertin/"
+    ],
+    [
+     "La Cave du Château：标价",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=rossignol-trapet"
+    ],
+    [
+     "La Cave du Château：分家的来历",
+     "https://www.lacaveduchateau.com/domaine-rossignol-trapet-2015-rouge-vrotrlachrc15m1ccu1.html"
+    ],
+    [
+     "Burgundy Report：2022 年份",
+     "https://www.burgundy-report.com/burgundy-report-extra/12-2023/rossignol-trapet-2022/"
+    ],
+    [
+     "维基百科：拉提歇尔-香贝丹",
+     "https://fr.wikipedia.org/wiki/Latrici%C3%A8res-chambertin"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "含税标价：Latricières 2015 年份 Magnum（1.5 升）909 欧；Chambertin 2022 年份 630 欧。909÷2=454.5，自己折的",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=rossignol-trapet"
+   ],
+   [
+    "0.73 公顷；藤平均 55 岁，1934 年和 1957 年种；果味比香贝丹收着，更长而不是更浓；湿林下、野樱桃、黑莓；要放很久才像丝绒；底土比香贝丹硬，下段薄、岩石露头；Combe Grisard 山沟的凉风让它比香贝丹晚熟一点",
+    "https://rossignol-trapet.com/nos-vins/latricieres-chambertin/"
+   ],
+   [
+    "在树林下头，偏凉，通常最后采收；2022 年份建议等 15 年",
+    "https://www.burgundy-report.com/burgundy-report-extra/12-2023/rossignol-trapet-2022/"
+   ],
+   [
+    "1990 年分家；Nicolas 和 David Rossignol；14 公顷；2004 年起全庄生物动力",
+    "https://www.lacaveduchateau.com/domaine-rossignol-trapet-2015-rouge-vrotrlachrc15m1ccu1.html"
+   ],
+   [
+    "名单说“跟塔佩原是一家，1990 年分开”属实",
+    "https://www.lacaveduchateau.com/domaine-rossignol-trapet-2015-rouge-vrotrlachrc15m1ccu1.html"
+   ],
+   [
+    "2023 年种植 7.3053 公顷，12 家；名字来自拉丁文，指山坡；北邻香贝丹",
+    "https://fr.wikipedia.org/wiki/Latrici%C3%A8res-chambertin"
+   ],
+   [
+    "塔佩也做香贝丹、教堂、拉提歇尔",
+    "https://www.domaine-trapet.fr/fr/vins-bourgogne"
+   ],
+   [
+    "涩、酸两项按酒庄的描述和同类估着填",
+    "https://rossignol-trapet.com/nos-vins/latricieres-chambertin/"
+   ],
+   [
+    "酒精度没查到，按同类一般的样子写，估的",
+    ""
+   ],
+   [
+    "年份滑条两头（y0、y1）按店里和酒评里见得到的年份写，没有专门查证，算估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-henri-richard-mazoyeres",
+  "seq": null,
+  "zh": "亨利理查 马索耶-香贝丹",
+  "short": "亨利理查",
+  "aka": [
+   "亨利·理查德",
+   "玛佐耶-香贝丹"
+  ],
+  "name": "Domaine Henri Richard Mazoyères-Chambertin Grand Cru",
+  "maker": "Domaine Henri Richard",
+  "mz": "亨利理查酒庄",
+  "reg": "fr-bourgogne-mazoyeres-chambertin",
+  "cls": "特级园",
+  "rk": [
+   [
+    "burg",
+    1
+   ]
+  ],
+  "tier": "名庄",
+  "gr": [
+   "黑皮诺"
+  ],
+  "abv": "12.5–13.5",
+  "lev": [
+   3,
+   3,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "红果",
+   "花香",
+   "青草"
+  ],
+  "depth": 2.5,
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "vin": 2021,
+  "y0": 2010,
+  "y1": 2021,
+  "type": "burg-gc",
+  "now": {
+   "p": 229,
+   "c": "EUR",
+   "v": 2021,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=mazoyeres"
+  },
+  "text": {
+   "one": "热夫雷的特级园，清新，带点青草气，标上写的是少见的马索耶。",
+   "what": [
+    "马索耶-香贝丹和香牡-香贝丹圈的是同一片地，种在马索耶的，标上写哪个都合法。香牡名气大，多数人就写香牡。",
+    "亨利理查两块都有，分开装，各写各的名字。地里用生物动力法，不打化学农药；他家酿酒，有一部分葡萄连梗一起下缸。"
+   ],
+   "money": [
+    "229 欧，在特级园里算低的。同一家店里，傅里叶的马索耶 2023 年份 631 欧，佩罗-米诺的 2018 年份 515 欧。亨利理查自己的香牡，2020 年份 226 欧，跟这瓶差不多。"
+   ],
+   "now": [
+    "2021 年份 2027 年起能喝，2035 到 2045 年最好，再晚也别过 2053 年。那点青草气和涩里的颗粒，都要靠年头磨掉。"
+   ],
+   "get": "法国的酒行单瓶在卖。",
+   "nose": "刚开时有点青草气，晃一晃，花香和红果才上来。",
+   "mouth": "摊得开，清新，涩有点颗粒，像没磨匀的茶粉。",
+   "end": "花香走在最后，收得干净。",
+   "cmp": "跟鲁芬诺公爵珍藏比，它轻半格，涩、酸也各少半格，酒劲小一格，没有巧克力味，花香多。",
+   "land": [
+    "写在法规里的马索耶-香贝丹有 30 公顷多，跟香牡一样大。可 2023 年真拿这个名字报的，只有 3.19 公顷。",
+    "1945 年有过一条规定，种在马索耶的可以当香牡卖，一卖就卖到了今天。Mazoyères 是古法语，指小屋子。"
+   ],
+   "food": [
+    [
+     "手撕鸡",
+     "鸡丝淡，花香和红果都喝得出来。"
+    ],
+    [
+     "京酱肉丝",
+     "甜面酱压得住那点青草气。"
+    ],
+    [
+     "蒜香排骨",
+     "有油有焦香，它的涩不会显得硬。"
+    ],
+    [
+     "布里奶酪",
+     "软，奶香重，把涩味裹住了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-arlaud-charmes-chambertin",
+     "同一片地，写的是香牡，涩少半格"
+    ],
+    [
+     "w-clos-des-lambrays",
+     "隔壁莫雷村的特级园，酒劲大半格"
+    ],
+    [
+     "w-gelin-fixin",
+     "厚薄、涩、酸都一样，村级"
+    ]
+   ],
+   "label": [
+    [
+     "Mazoyères-Chambertin",
+     "马索耶-香贝丹。跟 Charmes-Chambertin 是同一片地"
+    ],
+    [
+     "Demeter",
+     "生物动力农法的认证标"
+    ],
+    [
+     "Grand Cru",
+     "特级园"
+    ],
+    [
+     "Henri Richard",
+     "亨利·理查，第二代庄主"
+    ]
+   ],
+   "story": [
+    "1938 年，箍桶匠让·理查买下头几块地，就在马索耶和香牡。第二年，儿子亨利毕业，是最早那批科班出身的酿酒师。1985 年他早早去世，妻子、女儿和女婿把酒庄撑了下来。",
+    "2001 年地里开始改种有机。2013 年，外孙理查和外孙女萨拉接手，学农业的纪尧姆也来了，2018 年拿到 Demeter 认证。"
+   ],
+   "src": [
+    [
+     "亨利理查官网：家里人",
+     "https://www.domainehenririchard.com/une-famille?lang=en"
+    ],
+    [
+     "La Cave du Château：标价",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=mazoyeres"
+    ],
+    [
+     "La Cave du Château：2021 年份",
+     "https://www.lacaveduchateau.com/domaine-henri-richard-2021-rouge-vherimachrc21b7ccu1.html"
+    ],
+    [
+     "Burgundy Report：2021 年份",
+     "https://www.burgundy-report.com/?s=henri+richard+mazoyeres"
+    ],
+    [
+     "维基百科：马索耶-香贝丹",
+     "https://fr.wikipedia.org/wiki/Mazoy%C3%A8res-chambertin"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "含税标价：Henri Richard Mazoyères 2021 年份 229 欧；Fourrier 2023 年份 631 欧；Perrot-Minot 2018 年份 515 欧",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=mazoyeres"
+   ],
+   [
+    "Henri Richard 香牡 2020 年份 226 欧",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=henri+richard"
+   ],
+   [
+    "1938 年箍桶匠 Jean Richard 买马索耶、香牡头几块地；Henri 1939 年毕业，1985 年去世；女婿 Jean Bastien 1977 年加入；2013 年 Richard Bastien、Sarah Bastien-Berthier 接手，Guillaume Berthier 加入；2001 年转有机，2018 年 Demeter",
+    "https://www.domainehenririchard.com/une-famille?lang=en"
+   ],
+   [
+    "2021 年份：红果；酒行说这家的酒部分整串酿（没专指这一瓶）；酒行写 2024 年起可喝，没写到哪年，所以没填 win",
+    "https://www.lacaveduchateau.com/domaine-henri-richard-2021-rouge-vherimachrc21b7ccu1.html"
+   ],
+   [
+    "2021 年份：先是草本气，后转花香；口感宽、清新，涩有颗粒",
+    "https://www.burgundy-report.com/?s=henri+richard+mazoyeres"
+   ],
+   [
+    "AOC 面积跟香牡相同，30.83 公顷；2023 年报马索耶的 3.19 公顷；1945 年规定马索耶可当香牡卖；名字是小屋",
+    "https://fr.wikipedia.org/wiki/Mazoy%C3%A8res-chambertin"
+   ],
+   [
+    "名单原来是托佩诺-梅尔：官网打不开，这款的价也没查到，换成这家。名单说“多数人当香牡卖”属实，但写马索耶的不止一家",
+    "https://fr.wikipedia.org/wiki/Mazoy%C3%A8res-chambertin"
+   ],
+   [
+    "酒精度没查到，按同类一般的样子写，估的",
+    ""
+   ],
+   [
+    "年份滑条两头（y0、y1）按店里和酒评里见得到的年份写，没有专门查证，算估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-rebourseau-mazis",
+  "seq": null,
+  "zh": "亨利雷布索 马兹-香贝丹",
+  "short": "雷布索 马兹",
+  "aka": [
+   "亨利·瑞布索",
+   "玛兹-香贝丹",
+   "马泽-香贝丹"
+  ],
+  "name": "Domaine Henri Rebourseau Mazis-Chambertin Grand Cru",
+  "maker": "Domaine Henri Rebourseau",
+  "mz": "亨利雷布索酒庄",
+  "reg": "fr-bourgogne-mazis-chambertin",
+  "cls": "特级园",
+  "rk": [
+   [
+    "burg",
+    1
+   ]
+  ],
+  "tier": "名庄",
+  "gr": [
+   "黑皮诺"
+  ],
+  "abv": "13–14",
+  "lev": [
+   3.5,
+   3.5,
+   3.5,
+   3
+  ],
+  "kw": [
+   "樱桃酱",
+   "红果",
+   "甘草",
+   "果核"
+  ],
+  "depth": 3,
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2005,
+  "y1": 2023,
+  "type": "burg-gc",
+  "now": {
+   "p": 386,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=mazis-chambertin"
+  },
+  "text": {
+   "one": "热夫雷的特级园，厚实有力，涩得明显，樱桃酱味浓。",
+   "what": [
+    "马兹-香贝丹是热夫雷村靠北的特级园，南边接着贝日园。雷布索在里头有 0.96 公顷，藤平均 41 岁，从坡脚一直种到坡顶。",
+    "这家手里特级园不少：香牡 1.32 公顷，伏旧园 2.21 公顷，香贝丹和贝日园也各有一小块。"
+   ],
+   "money": [
+    "2023 年份 386 欧。同一家店另有一款马兹，孔夫龙-科特蒂多的，也是 2023 年份，480 欧。雷布索的村级热夫雷 2022 年份 67 欧，想先试试这家，从那瓶起步。"
+   ],
+   "now": [
+    "2023 年份眼下打开，涩会把果子挡在后头。等到 2029 年再动它，2038 到 2049 年最好喝，最晚放到 2058 年。"
+   ],
+   "get": "法国的酒行能订到。酒庄官网做了中文页，国内买家可以先看看。",
+   "nose": "熬过的樱桃酱，红果，甘草，还有一点樱桃核的味道。",
+   "mouth": "有力气，厚实，涩得明显，不过不粗。",
+   "end": "甘草味拖在后面，带一点核仁的微苦。",
+   "cmp": "靓茨伯比它厚一格，涩多一格，酸两瓶一样。那瓶喝着是黑加仑和烟草，这瓶是樱桃酱和甘草。",
+   "land": [
+    "坡上石灰岩一块块冒出地面，北边有村子挡着风。",
+    "中世纪这儿有个小村落，后来没了，留下 Mazis 这个名字，意思是乡下的房子。上半坡叫上马兹，下半坡叫下马兹。"
+   ],
+   "food": [
+    [
+     "菲力牛排配羊肚菌",
+     "卖它的酒行推荐的，肉嫩菌香。"
+    ],
+    [
+     "红焖羊肉",
+     "羊肉炖得烂，涩味正好解油。"
+    ],
+    [
+     "卤牛腱",
+     "五香里有甘草，跟酒里的甘草对上了。"
+    ],
+    [
+     "清炒时蔬（别配）",
+     "没油没肉，酒的涩会发苦。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-faiveley-clos-de-beze",
+     "南边隔壁那块，涩少半格"
+    ],
+    [
+     "w-faiveley-nuits-porets",
+     "夜-圣乔治一级园，涩一样，轻半格"
+    ],
+    [
+     "w-arlaud-charmes-chambertin",
+     "同村特级园，涩少一格，296 欧"
+    ]
+   ],
+   "label": [
+    [
+     "Mazis-Chambertin",
+     "马兹-香贝丹，特级园的名字"
+    ],
+    [
+     "Domaine Henri Rebourseau",
+     "亨利·雷布索酒庄，用的是当过将军的那位亨利的名字"
+    ],
+    [
+     "Grand Cru",
+     "特级园"
+    ],
+    [
+     "Mis en bouteille au domaine",
+     "酒庄里装瓶"
+    ]
+   ],
+   "story": [
+    "这几块特级园是 19 世纪的让-巴蒂斯特·雷布索一点点并到一起的。儿子亨利是位将军，一战上过前线，1919 年回村住进布吕内尔老宅，十年后牵头办了香贝丹葡萄农协会。",
+    "1980 年，将军的儿子皮埃尔把酒庄交给自己的外孙让·德·叙雷尔，地里改用有机种法。2018 年底，布依格家族的马丁和奥利维耶入主，叙雷尔家的贝尼涅和路易接着管。"
+   ],
+   "src": [
+    [
+     "雷布索官网：葡萄园",
+     "https://www.rebourseau.com/vines"
+    ],
+    [
+     "雷布索官网：来历",
+     "https://www.rebourseau.com/enghistoire"
+    ],
+    [
+     "La Cave du Château：标价",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=mazis-chambertin"
+    ],
+    [
+     "La Cave du Château：2023 年份",
+     "https://www.lacaveduchateau.com/domaine-henri-rebourseau-2023-rouge-vrebomachrc23b7ccu1.html"
+    ],
+    [
+     "维基百科：马兹-香贝丹",
+     "https://fr.wikipedia.org/wiki/Mazis-chambertin"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "含税标价：Henri Rebourseau Mazis 2023 年份 386 欧；Confuron-Cotetidot Mazis 2023 年份 480 欧",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=mazis-chambertin"
+   ],
+   [
+    "Rebourseau 热夫雷村级 2022 年份 67 欧",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=gevrey-chambertin"
+   ],
+   [
+    "马兹 0.96 公顷，藤平均 41 岁；接着贝日园，北面有村子挡；有力、丰满、细；红果、甘草、樱桃酱。香牡 1.32、伏旧园 2.21、香贝丹 0.46、贝日园 0.33 公顷",
+    "https://www.rebourseau.com/vines"
+   ],
+   [
+    "Jean-Baptiste（1839 年生）合并地块；亨利将军 1919 年回热夫雷，1929 年办协会；1949 年交给儿子 Pierre；1980 年 Pierre 交给外孙 Jean de Surrel；2018 年 12 月 Martin、Olivier Bouygues 控股；Bénigne 和 Louis de Surrel 管理",
+    "https://www.rebourseau.com/enghistoire"
+   ],
+   [
+    "2023 年份：红果、果核、甘草；配菲力牛排加羊肚菌；六个工作日到店",
+    "https://www.lacaveduchateau.com/domaine-henri-rebourseau-2023-rouge-vrebomachrc23b7ccu1.html"
+   ],
+   [
+    "名字来自中世纪消失的小村，意思是乡间住宅；分 Mazis-Hauts 和 Mazis-Bas",
+    "https://fr.wikipedia.org/wiki/Mazis-chambertin"
+   ],
+   [
+    "有中文页",
+    "https://www.rebourseau.com/cny"
+   ],
+   [
+    "中文名“亨利雷布索”是音译，官网中文页只写拉丁字母",
+    "https://www.rebourseau.com/cny"
+   ],
+   [
+    "酒精度没查到，按同类一般的样子写，估的",
+    ""
+   ],
+   [
+    "年份滑条两头（y0、y1）按店里和酒评里见得到的年份写，没有专门查证，算估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-perrot-minot",
+  "seq": null,
+  "zh": "佩罗-米诺 维吉路",
+  "short": "佩罗-米诺",
+  "aka": [
+   "贝洛米诺",
+   "佩罗米诺",
+   "莫雷-圣丹尼 维吉路",
+   "En la Rue de Vergy"
+  ],
+  "name": "Domaine Perrot-Minot Morey-Saint-Denis En la Rue de Vergy",
+  "maker": "Domaine Perrot-Minot",
+  "mz": "佩罗-米诺酒庄",
+  "reg": "fr-bourgogne-morey",
+  "cls": "村级",
+  "rk": [
+   [
+    "burg",
+    3
+   ]
+  ],
+  "tier": "名庄",
+  "gr": [
+   "黑皮诺"
+  ],
+  "abv": "13",
+  "lev": [
+   2.5,
+   2.5,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "红果",
+   "花香",
+   "香料",
+   "咸鲜"
+  ],
+  "depth": 2.5,
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "vin": 2020,
+  "y0": 2010,
+  "y1": 2023,
+  "type": "burg-vil",
+  "now": {
+   "p": 279,
+   "c": "EUR",
+   "v": 2020,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=perrot-minot"
+  },
+  "text": {
+   "one": "莫雷村的村级红，酒细，清爽，带点咸，价钱可不像村级。",
+   "what": [
+    "莫雷-圣丹尼有块特级园叫大德园，这块“维吉路”就在它正上方，可级别只算村级。",
+    "佩罗-米诺在这儿有 1.48 公顷，1974 年种的黑皮诺。产量看天，2020 年份装了 3887 瓶，2024 年份只有 1764 瓶。"
+   ],
+   "money": [
+    "2020 年份 279 欧，按村级酒算，真不便宜。坡下的大德园，2023 年份一瓶 960 欧。同一家店，利涅的莫雷村级 104 欧。"
+   ],
+   "now": [
+    "2020 年份能喝了。2029 到 2032 年会更顺，卖它的法国的酒行说 2035 年以前要喝掉。酒庄给 2023 年份的说法也差不多：2028 到 2034 年。"
+   ],
+   "get": "法国的酒行门店没现货，得预订。",
+   "nose": "小红果、花香，带一点香料。",
+   "mouth": "身子细，清爽，舌头两边有点咸味，涩不重。",
+   "end": "咸味和酸一起收尾，嘴里很干净。",
+   "cmp": "路易亚都的勃艮第黑皮诺再加半格厚、半格涩，差不多就是它的分量。酸和酒劲不变，多一股咸鲜。",
+   "land": [
+    "这块地石头多，好些地方岩石直接露着，肥力极薄。酒庄说，这儿的酒不往浓里走，喝着又紧又细。"
+   ],
+   "food": [
+    [
+     "盐水鸭",
+     "鸭子的咸香，跟酒里那点咸接得上。"
+    ],
+    [
+     "小炒黄牛肉",
+     "少放辣椒，牛肉嫩，酒不厚也够用。"
+    ],
+    [
+     "金枪鱼刺身",
+     "少见的红酒配生鱼，它细，涩又轻，不起腥。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-dujac-morey",
+     "同村村级，厚半格，英国卖 98 镑"
+    ],
+    [
+     "w-clos-de-tart",
+     "坡下的特级园，厚一格，价是三倍多"
+    ],
+    [
+     "w-amiot-servelle-chambolle",
+     "隔壁香波的村级，轻重涩酸都一样，79 欧"
+    ]
+   ],
+   "label": [
+    [
+     "En la Rue de Vergy",
+     "维吉路，地块的名字"
+    ],
+    [
+     "Morey-Saint-Denis",
+     "莫雷-圣丹尼，村名。没写 1er Cru，就是村级"
+    ],
+    [
+     "Christophe Perrot-Minot",
+     "有的标上带庄主全名，克里斯托夫"
+    ]
+   ],
+   "story": [
+    "18 世纪中叶，艾蒂安·德·梅尔梅蒂夫妇在莫雷开始酿酒。房子更老，是 16、17 世纪的。",
+    "克里斯托夫是第 12 代。他先当了七年葡萄酒经纪，替人找酒、牵线，1993 年才从父母亨利和玛丽-弗朗丝手里接过酒庄。"
+   ],
+   "src": [
+    [
+     "佩罗-米诺官网：维吉路",
+     "https://www.perrot-minot.com/vins/morey-saint-denis-la-rue-de-vergy/"
+    ],
+    [
+     "佩罗-米诺官网：来历",
+     "https://www.perrot-minot.com/une-histoire/"
+    ],
+    [
+     "La Cave du Château：标价",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=perrot-minot"
+    ],
+    [
+     "La Cave du Château：2020 年份",
+     "https://www.lacaveduchateau.com/domaine-christophe-perrot-minot-en-la-rue-de-vergy-2020-rouge-vpemimdrvrc20b7ccu1.html"
+    ],
+    [
+     "La Cave du Château：大德园标价",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=clos+de+tart"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "含税标价：En la Rue de Vergy 2020 年份 279 欧",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=perrot-minot"
+   ],
+   [
+    "2020 年份：酒精度 13，黑皮诺；香料、红果、花香；2035 年前喝；三家门店没现货，要预订",
+    "https://www.lacaveduchateau.com/domaine-christophe-perrot-minot-en-la-rue-de-vergy-2020-rouge-vpemimdrvrc20b7ccu1.html"
+   ],
+   [
+    "1.48 公顷，1974 年种，在大德园正上方；多石、岩石露头、有机质极少；红果、花香，细长，带咸；2020 年份 3887 瓶；2023 年份 5215 瓶、建议 2028–2034 年喝；2024 年份 1764 瓶",
+    "https://www.perrot-minot.com/vins/morey-saint-denis-la-rue-de-vergy/"
+   ],
+   [
+    "18 世纪中叶 Étienne de Mermety 夫妇开始；1993 年 Christophe 从 Marie-France 和 Henri 手里接；七年酒经纪；第 12 代；房子 16、17 世纪",
+    "https://www.perrot-minot.com/une-histoire/"
+   ],
+   [
+    "大德园 2023 年份 75cl 含税 960 欧",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=clos+de+tart"
+   ],
+   [
+    "利涅 Trilogie 2023 年份 104 欧",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=hubert+lignier"
+   ],
+   [
+    "同一家还做香波、热夫雷、沃恩的村级，挑莫雷这块是因为官网和价都有",
+    "https://www.perrot-minot.com/des_vins/"
+   ],
+   [
+    "年份滑条两头（y0、y1）按店里和酒评里见得到的年份写，没有专门查证，算估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-hubert-lignier",
+  "seq": null,
+  "zh": "于贝尔利涅 三部曲",
+  "short": "利涅 三部曲",
+  "aka": [
+   "利尼耶",
+   "于贝尔·利涅",
+   "莫雷-圣丹尼 三部曲",
+   "Trilogie"
+  ],
+  "name": "Domaine Hubert Lignier Morey-Saint-Denis Trilogie",
+  "maker": "Domaine Hubert Lignier",
+  "mz": "于贝尔利涅酒庄",
+  "reg": "fr-bourgogne-morey",
+  "cls": "村级",
+  "rk": [
+   [
+    "burg",
+    3
+   ]
+  ],
+  "tier": "名庄",
+  "gr": [
+   "黑皮诺"
+  ],
+  "abv": "13–13.5",
+  "lev": [
+   3,
+   3,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "黑樱桃",
+   "李子",
+   "甘草",
+   "湿泥土"
+  ],
+  "depth": 3,
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2010,
+  "y1": 2023,
+  "type": "burg-vil",
+  "now": {
+   "p": 104,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=hubert+lignier"
+  },
+  "ps": [
+   {
+    "p": 201,
+    "c": "EUR",
+    "v": 2022,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=hubert+lignier",
+    "ml": 1500,
+    "k": "1.5 升大瓶"
+   }
+  ],
+  "text": {
+   "one": "莫雷村的村级红，颜色深，酒结实，年轻时偏硬，放得住。",
+   "what": [
+    "名叫“三部曲”，因为用了三块地：舍内弗里占六成，另外两块是波鲁和索隆园。三块从村北排到村南，都挨着一级园，加起来才 1 公顷。",
+    "藤分四批种下，1936、1942、1964、1972 年，结的果子少，一公顷只出四千瓶上下。"
+   ],
+   "money": [
+    "2023 年份 104 欧，同一家店里它的热夫雷村级也是这个价。往上，莫雷一级园 218 欧。利涅的招牌是洛奇园，2023 年份 632 欧。"
+   ],
+   "now": [
+    "2023 年份再等两年，2028 年起可以开，2032 到 2035 年最好，到 2038 年差不多该喝光。照酒庄的说法，二十年以上也存得住。"
+   ],
+   "get": "法国的酒行里这家的酒很全，光红的就挂着三十多款，别点错行。",
+   "nose": "黑樱桃和李子，带点甘草，还有湿泥土的味道。",
+   "mouth": "满口，紧，涩和酸都有分量，年轻时喝着偏硬。",
+   "end": "果味收得慢，后面有一点土味。",
+   "cmp": "厚薄、涩味、酒劲都跟红魔鬼赤霞珠一样，酸多半格。红魔鬼有香草和咖啡味，它没有，泥土味重些。",
+   "land": [
+    "莫雷夹在热夫雷和香波中间，名气让两头占了去，特级园倒有好几块。利涅家的地从 1990 年代起重新翻土，不打除草剂，2019 年拿到有机认证。"
+   ],
+   "food": [
+    [
+     "土豆烧牛肉",
+     "家常味，肉香压得住它的涩。"
+    ],
+    [
+     "干锅茶树菇",
+     "菌子的土香跟酒里的泥土味很搭，辣椒少放。"
+    ],
+    [
+     "烤羊肉串",
+     "有油，有孜然，酒够结实，不怕。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-dujac-morey",
+     "同村村级，涩少半格，酒劲大半格"
+    ],
+    [
+     "w-ponsot-clos-de-la-roche",
+     "洛奇园里地多的那家，厚半格"
+    ],
+    [
+     "w-gelin-fixin",
+     "北边菲克桑的村级，轻重、涩、酸都一样"
+    ]
+   ],
+   "label": [
+    [
+     "Trilogie",
+     "三部曲，三块地的意思"
+    ],
+    [
+     "Morey-Saint-Denis",
+     "莫雷-圣丹尼，村名"
+    ],
+    [
+     "Agriculture Biologique",
+     "有机种植认证"
+    ],
+    [
+     "Hubert Lignier",
+     "于贝尔·利涅。村里还有别的利涅，认准名字"
+    ]
+   ],
+   "story": [
+    "1885 年，雅克·利涅收下几块被根瘤蚜啃坏的葡萄园，和儿子于勒重新种上。于贝尔 1959 年接手，1973 年开始自己装瓶。",
+    "小儿子罗曼 1992 年回来帮忙，34 岁就去世了。2004 年，洛朗回家帮父母撑着，一直管到现在，地添到了 11 公顷。"
+   ],
+   "src": [
+    [
+     "利涅官网：三部曲",
+     "https://hubert-lignier.com/fr/vins/morey-saint-denis-trilogie"
+    ],
+    [
+     "利涅官网：来历",
+     "https://hubert-lignier.com/fr/domaine-hubert-lignier-morey-saint-denis"
+    ],
+    [
+     "La Cave du Château：标价",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=hubert+lignier"
+    ],
+    [
+     "La Cave du Château：2023 年份",
+     "https://www.lacaveduchateau.com/domaine-hubert-lignier-trilogie-2023-rouge-vlignmdtrrc23b7ccu1.html"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "含税标价：Trilogie 2023 年份 104 欧，2022 年份 1.5 升 201 欧；Gevrey Les Seuvrées 2023 年份 104 欧；莫雷一级园 2023 年份 218 欧；洛奇园 2023 年份 632 欧；页面上共 35 款红的",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=hubert+lignier"
+   ],
+   [
+    "Chenevery 60%、Porroux 25%、Clos Solon 15%；共 1 公顷，挨着一级园；藤种于 1936、1942、1964、1972 年；约 30 百升一公顷；颜色深、满、紧；能放 20 年以上",
+    "https://hubert-lignier.com/fr/vins/morey-saint-denis-trilogie"
+   ],
+   [
+    "2023 年份的比例酒行写成 60、30、10，跟官网对不上，所以正文只写六成；2026 年起可喝，没写到哪年",
+    "https://www.lacaveduchateau.com/domaine-hubert-lignier-trilogie-2023-rouge-vlignmdtrrc23b7ccu1.html"
+   ],
+   [
+    "1885 年 Jacques 买地；1959 年 Hubert 接手，1973 年装瓶；Romain 1992 年加入，34 岁去世；Laurent 2004 年回来；1990 年代起翻土；2019 年有机认证；2020 年 11 公顷",
+    "https://hubert-lignier.com/fr/domaine-hubert-lignier-morey-saint-denis"
+   ],
+   [
+    "名单说“洛奇园名家”：酒行说洛奇园是这家的代表作",
+    "https://www.lacaveduchateau.com/domaine-hubert-lignier-trilogie-2023-rouge-vlignmdtrrc23b7ccu1.html"
+   ],
+   [
+    "味道按同类写的，官网只说颜色深、满、紧",
+    ""
+   ],
+   [
+    "酒精度没查到，按同类一般的样子写，估的",
+    ""
+   ],
+   [
+    "年份滑条两头（y0、y1）按店里和酒评里见得到的年份写，没有专门查证，算估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-robert-chevillon",
+  "seq": null,
+  "zh": "罗伯特舍维永 夜-圣乔治 老藤",
+  "short": "舍维永 夜圣乔治",
+  "aka": [
+   "雪维隆",
+   "罗伯特·舍维永",
+   "罗贝尔舍维永"
+  ],
+  "name": "Domaine Robert Chevillon Nuits-Saint-Georges Vieilles Vignes",
+  "maker": "Domaine Robert Chevillon",
+  "mz": "罗伯特舍维永酒庄",
+  "reg": "fr-bourgogne-nsg",
+  "cls": "村级",
+  "rk": [
+   [
+    "burg",
+    3
+   ]
+  ],
+  "tier": "名庄",
+  "gr": [
+   "黑皮诺"
+  ],
+  "abv": "13–13.5",
+  "lev": [
+   3,
+   3,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "黑樱桃",
+   "夏天的莓果",
+   "湿泥土"
+  ],
+  "depth": 3,
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "vin": 2021,
+  "y0": 2007,
+  "y1": 2023,
+  "type": "burg-vil",
+  "now": {
+   "p": 77.95,
+   "c": "GBP",
+   "v": 2021,
+   "d": "2026-12-25",
+   "s": "Secret Bottle Shop（英国酒铺）",
+   "u": "https://www.secretbottleshop.co.uk/search?q=robert+chevillon",
+   "k": "挂价，售罄"
+  },
+  "text": {
+   "one": "夜-圣乔治的老藤村级，两兄弟在做，黑樱桃味，厚薄适中。",
+   "what": [
+    "夜-圣乔治是夜丘南头的镇子，“夜丘”的“夜”就是从它来的。镇上没有特级园，一级园有 41 块。",
+    "舍维永家 13 公顷地，8 公顷是红的一级园，一共八块。这瓶是下面一级的村级，用的地有 3.38 公顷。"
+   ],
+   "money": [
+    "英国酒铺挂过 77.95 镑，2021 年份，眼下卖完了。八块一级园每块单装一款，要找便宜的，还是这瓶村级。"
+   ],
+   "now": [
+    "酒庄说这款放 5 到 10 年，有耐心的能等到 20 年。2021 年份 2026 年起能喝，2029 到 2032 年正好，2035 年前喝完比较稳。"
+   ],
+   "get": "酒庄说主要卖给英国和美国，中国也有。",
+   "nose": "黑樱桃，夏天的熟莓果，底下有点湿泥土。",
+   "mouth": "颜色深红，喝着饱满，涩有一点，酸把果子提起来。",
+   "end": "果味退了，留点土味，不短。",
+   "cmp": "蒙特斯欧法赤霞珠比它厚一格，酒劲大一格，两瓶涩味一样。那瓶有咖啡和烟熏，这瓶是新鲜黑樱桃，酸多半格。",
+   "land": [
+    "地在坡脚，石灰岩里掺着黏土和泥灰土，石头多，雨水存不住。葡萄收回来先挑一遍，扔掉 5% 到 20%，再在十度左右泡五六天，颜色和果味先出来，才开始发酵。"
+   ],
+   "food": [
+    [
+     "勃艮第红酒炖牛肉",
+     "酒庄自己列的，用它炖也用它配。"
+    ],
+    [
+     "烤小牛排骨",
+     "肉嫩油少，这种厚薄刚刚好。"
+    ],
+    [
+     "卤鸭翅",
+     "咸香带骨头，适合慢慢喝。"
+    ],
+    [
+     "埃普瓦斯奶酪",
+     "本地的软奶酪，味冲，酒也不会被它盖掉。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-faiveley-nuits-porets",
+     "同镇一级园，涩多半格，酒劲大半格"
+    ],
+    [
+     "w-drouhin-cote-de-nuits-villages",
+     "夜丘村庄级，轻半格，涩少半格"
+    ],
+    [
+     "w-gelin-fixin",
+     "夜丘北头的村级，厚薄、涩、酸没差别"
+    ]
+   ],
+   "label": [
+    [
+     "Vieilles Vignes",
+     "老藤"
+    ],
+    [
+     "Nuits-Saint-Georges",
+     "夜-圣乔治，镇名。后面没跟园名，就是村级"
+    ],
+    [
+     "Robert Chevillon",
+     "罗伯特·舍维永，现在管事的两兄弟的父亲"
+    ]
+   ],
+   "story": [
+    "最早是桑福里安·舍维永在镇上种葡萄。后来当家的莫里斯还兼了份工，买了两台蒸馏器，走村串户替人蒸酒。",
+    "罗伯特 1961 年结婚，生了德尼和贝特朗。1990 年父子三人合伙，2003 年罗伯特退休，酒庄归了兄弟俩。"
+   ],
+   "src": [
+    [
+     "舍维永官网：村级红酒",
+     "https://www.domainerobertchevillon.fr/nuits-saint-georges-wines/nuits-saint-georges-red.html"
+    ],
+    [
+     "舍维永官网：来历",
+     "https://www.domainerobertchevillon.fr/nuits-saint-georges-wines/the-domaine-robert-chevillon.html"
+    ],
+    [
+     "舍维永官网：怎么酿",
+     "https://www.domainerobertchevillon.fr/nuits-saint-georges-wines/expertise.html"
+    ],
+    [
+     "Secret Bottle Shop：标价",
+     "https://www.secretbottleshop.co.uk/search?q=robert+chevillon"
+    ],
+    [
+     "维基百科：夜-圣乔治",
+     "https://en.wikipedia.org/wiki/Nuits-Saint-Georges_wine"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Vieilles Vignes 75cl 标 77.95 镑，已售罄；标题写 2021 年份，商品链接里却是 2020，按标题写",
+    "https://www.secretbottleshop.co.uk/search?q=robert+chevillon"
+   ],
+   [
+    "村级红酒 3.38 公顷；坡脚，石灰岩夹黏土、泥灰土，多石，排水好；深红，饱满，黑樱桃和夏天的果子；放 5–10 年，能到 20 年；配红酒炖牛肉、烤鸭、小牛排骨、Époisses 等",
+    "https://www.domainerobertchevillon.fr/nuits-saint-georges-wines/nuits-saint-georges-red.html"
+   ],
+   [
+    "13 公顷，8 公顷红一级园；冷浸 5–6 天，约 10°C；木桶 15–18 个月，30% 新桶；挑掉 5–20% 的果子",
+    "https://www.domainerobertchevillon.fr/nuits-saint-georges-wines/expertise.html"
+   ],
+   [
+    "Symphorien；Maurice 买两台蒸馏器当流动蒸馏师；Robert 1961 年结婚，Denis 1963 年生、Bertrand 1967 年生；1990 年合伙，2003 年退休；卖到英国、美国、中国等",
+    "https://www.domainerobertchevillon.fr/nuits-saint-georges-wines/the-domaine-robert-chevillon.html"
+   ],
+   [
+    "一级园八款：Chaignots、Bousselots、Roncières、Perrières、Pruliers、Cailles、Vaucrains、Saint-Georges",
+    "https://www.domainerobertchevillon.fr/nuits-saint-georges-wines/our-wines-nuits-saint-georges.html"
+   ],
+   [
+    "没有特级园，41 块一级园",
+    "https://en.wikipedia.org/wiki/Nuits-Saint-Georges_wine"
+   ],
+   [
+    "官网把这款叫 Nuits-Saint-Georges Rouge，店里叫 Vieilles Vignes，按同一款写；藤龄没查到",
+    "https://www.domainerobertchevillon.fr/nuits-saint-georges-wines/our-wines-nuits-saint-georges.html"
+   ],
+   [
+    "湿泥土那点味道按同类写的",
+    ""
+   ],
+   [
+    "酒精度没查到，按同类一般的样子写，估的",
+    ""
+   ],
+   [
+    "年份滑条两头（y0、y1）按店里和酒评里见得到的年份写，没有专门查证，算估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-henri-gouges",
+  "seq": null,
+  "zh": "亨利古日 夜-圣乔治",
+  "short": "亨利古日",
+  "aka": [
+   "古格",
+   "亨利·古日",
+   "亨利古热"
+  ],
+  "name": "Domaine Henri Gouges Nuits-Saint-Georges",
+  "maker": "Domaine Henri Gouges",
+  "mz": "亨利古日酒庄",
+  "reg": "fr-bourgogne-nsg",
+  "cls": "村级",
+  "rk": [
+   [
+    "burg",
+    3
+   ]
+  ],
+  "tier": "名庄",
+  "gr": [
+   "黑皮诺"
+  ],
+  "abv": "13–13.5",
+  "lev": [
+   3,
+   3,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "樱桃",
+   "红莓果",
+   "湿泥土"
+  ],
+  "depth": 2.5,
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "vin": 2019,
+  "y0": 2010,
+  "y1": 2023,
+  "type": "burg-vil",
+  "now": {
+   "p": 41,
+   "c": "EUR",
+   "v": 2019,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=gouges",
+   "ml": 375,
+   "k": "375 毫升小瓶"
+  },
+  "text": {
+   "one": "夜-圣乔治老庄子的村级红，清爽多汁，樱桃味很直接。",
+   "what": [
+    "亨利古日的 14 公顷地全在夜-圣乔治，别的村一块没有。手里有圣乔治、沃克兰这些一级园，还独占一块波雷园。",
+    "这瓶是村级，五小块地合起来约 2 公顷，都在镇子南边，贴着坡脚。"
+   ],
+   "money": [
+    "法国的酒行现在只有 2019 年份的小瓶，375 毫升卖 41 欧，两瓶抵一整瓶，合 82 欧。同一家店里，这镇上别家的村级整瓶多在 66 到 111 欧。"
+   ],
+   "now": [
+    "酒庄说得等几年才喝得出它的好。2019 年份现在开不算早，2029 到 2032 年最好，2036 年到头。小瓶里的酒老得快些，买的是小瓶，就往前赶赶。"
+   ],
+   "get": "法国的酒行眼下只剩小瓶，两个人吃饭正好开一支。",
+   "nose": "樱桃、红莓果，果香很直接，后头有点泥土气。",
+   "mouth": "清爽，多汁，涩有一点，酸推着果味往前走。",
+   "end": "收尾靠酸，嘴里湿润润的，还想再吃口菜。",
+   "cmp": "吉佳乐世家的罗讷河谷红厚半格，酒劲大一截，涩一样。那瓶是黑胡椒，这瓶是樱桃，酸多半格。",
+   "land": [
+    "这五小块在坡刚起头的地方，土比坡上深，黏土、冲下来的泥和石灰石子混在一块儿。土深，酒喝着就直来直去。",
+    "全镇种了 306 公顷，北边的土多碎石和粉沙，南边泥灰土深。"
+   ],
+   "food": [
+    [
+     "红烧排骨",
+     "甜咸口，酸能解腻。"
+    ],
+    [
+     "葱爆羊肉",
+     "羊肉配葱香，配点樱桃味就不腻。"
+    ],
+    [
+     "春卷",
+     "炸得酥，馅清淡，多汁的酒不抢味。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-faiveley-nuits-porets",
+     "同镇一级园，涩多半格，酒劲大半格"
+    ],
+    [
+     "w-jadot-bourgogne",
+     "轻一格、涩少一格，随手开的"
+    ],
+    [
+     "w-drouhin-cote-de-nuits-villages",
+     "夜丘村庄级，轻半格，便宜些"
+    ]
+   ],
+   "label": [
+    [
+     "Henri Gouges",
+     "亨利·古日，创始人"
+    ],
+    [
+     "Nuits-Saint-Georges",
+     "夜-圣乔治，镇名。后面写了园名的才是一级园"
+    ],
+    [
+     "Appellation Contrôlée",
+     "法定产区。这套规矩，当年亨利·古日出过力"
+    ],
+    [
+     "Mis en bouteille au domaine",
+     "酒庄里自己装瓶"
+    ]
+   ],
+   "story": [
+    "一战后地价跌了，亨利·古日从 1919 年起一块块买进葡萄园，1929 年开始自己装瓶，后来又当勃艮第名酒保护联合会主席，帮着推法定产区的法律。",
+    "1930 年，他发现一株黑皮诺有根枝条结了白葡萄，剪下来单种，就有了“古日皮诺”，酿的是白酒。如今管事的是第四代，格雷戈里和安托万。"
+   ],
+   "src": [
+    [
+     "古日官网：来历",
+     "https://www.gouges.com/le-domaine/"
+    ],
+    [
+     "古日官网：村级夜-圣乔治",
+     "https://www.gouges.com/portfolio-item/nuits-saint-georges-village/"
+    ],
+    [
+     "古日官网",
+     "https://www.gouges.com/"
+    ],
+    [
+     "La Cave du Château：标价",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=gouges"
+    ],
+    [
+     "Burgundy Report：村级品酒记录",
+     "https://www.burgundy-report.com/?s=henri+gouges"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "含税标价：Nuits-St-Georges 2019 年份 37.5cl 41 欧，整瓶没有",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=gouges"
+   ],
+   [
+    "同店别家夜-圣乔治村级 75cl 多在 66 到 111 欧（Boudots 两款不算）",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=nuits-st-georges"
+   ],
+   [
+    "五小块：Les Plateaux、Les Belles Croix、Les Fleurières、Les Brulées、Les Chaliots；约 2 公顷；镇南，坡脚；土较深，黏土、冲积土、石灰砾石；直率饱满，要等几年",
+    "https://www.gouges.com/portfolio-item/nuits-saint-georges-village/"
+   ],
+   [
+    "1919 年起买地，1929 年起自己装瓶；勃艮第名酒保护联合会主席、推动 AOC、进 INAO；1930 年发现白果枝；第四代 Grégory（2003 年）和 Antoine（2011 年）；有机约 15 年",
+    "https://www.gouges.com/le-domaine/"
+   ],
+   [
+    "约 14 公顷，全在夜-圣乔治；1933 年买下独占的 Clos des Porrets",
+    "https://www.gouges.com/"
+   ],
+   [
+    "2014 年份村级：樱桃、红浆果，清新，收尾多汁、靠酸带动。正文味道照这条写",
+    "https://www.burgundy-report.com/?s=henri+gouges"
+   ],
+   [
+    "名单说“上世纪二三十年代带头自己装瓶”属实，酒庄说是 1929 年",
+    "https://www.gouges.com/le-domaine/"
+   ],
+   [
+    "306 公顷；北边粉沙带碎石，南边深的泥灰土",
+    "https://fr.wikipedia.org/wiki/Nuits-saint-georges_(AOC)"
+   ],
+   [
+    "小瓶老得快是一般规律，没有专门查",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=gouges"
+   ],
+   [
+    "酒精度没查到，按同类一般的样子写，估的",
+    ""
+   ],
+   [
+    "年份滑条两头（y0、y1）按店里和酒评里见得到的年份写，没有专门查证，算估的",
+    ""
+   ]
+  ]
+ }
+]

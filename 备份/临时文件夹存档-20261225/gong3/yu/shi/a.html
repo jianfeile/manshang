@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-home="">
+<head>
+<meta charset="utf-8">
+<title>满上调酒台</title>
+<meta name="claude:search" content="满上是一个可以上手的鸡尾酒调酒台，外加一整块红酒。左右滑动挑一杯酒，按住画面倒酒，松手就停，还能加冰、搅拌、摇壶、放装饰，最后看每样原料差了几毫升。35 款经典酒，加上十位世界级调酒师的 63 款作品，一格一杯摆在立体的格子柜里。酒柜里的 145 样原料照市面上的瓶子做成 3D，能拿近了转着看，有几样点开有详细介绍。也能自由调、保存和分享自己的配方。红酒单独一块：转转地球，从国家一路放大到村子，看哪儿出什么酒；一千二百多款红酒，点开有现在多少钱、能不能喝、什么味道、怎么喝、配什么菜，能按葡萄、价钱、口味筛。画面是白底的实时 3D。类似：鸡尾酒模拟器、电子酒单、红酒产区地图。">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#fbfbfa">
+<meta name="description" content="按住倒酒，松手就停。35 款经典鸡尾酒，加上十位世界级调酒师的 63 款作品，每一杯都能上手调。">
+<link rel="icon" href="data:,">
+<script data-zh>try{var l=localStorage.getItem("ms.lang")}catch(e){}</script>
+<link rel="alternate" hreflang="fr" href="fr.html"><link rel="alternate" hreflang="zh" href="index.html">
+<script>if (location.hash === '#hong') location.replace('hong/index.html');</script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="gl" aria-hidden="true"></canvas>
+
+<div id="home">
+  <section id="hero" aria-label="酒单">
+    <header>
+      <a class="logo" href="#" aria-label="满上，回到酒单开头">满上</a>
+      <nav>
+        <button id="goList" type="button">酒单</button>
+        <button id="goMas" type="button">大师</button>
+        <button id="goFree" type="button">自由调</button>
+        <button id="goCab" type="button"><span class="xl">我的</span>酒柜</button>
+        <a id="goWine" href="hong/index.html">红酒</a>
+      </nav>
+      <div class="end"><claude-share class="s1"></claude-share><button class="snd" type="button" aria-pressed="true" aria-label="声音"><span>声音</span><i class="w">开</i><i class="x">关</i></button></div>
+    </header>
+    <a data-yu="zh" href="index.html" hreflang="zh" aria-current="true">中</a><a data-yu="fr" href="fr.html">FR</a><select><option value="zh" selected>中文</option><option value="fr">Français</option></select><p id="hTitle" data-y="<span id=&quot;hDay&quot;>今晚</span>，<br>调一杯。"><span id="hDay">今晚</span>，<br>调一杯。</p>
+    <div id="strip" tabindex="0" role="group" aria-label="左右滑动选酒，方向键也可以"></div>
+    <div id="info">
+      <div class="txt">
+        <h1 id="iName">尼格罗尼</h1>
+        <p id="iEn" class="en">Negroni</p>
+        <p id="iLine"></p>
+        <p id="iFacts"></p>
+      </div>
+      <div class="act">
+        <button id="iGo" class="main" type="button">上手调这杯</button>
+        <button id="iRec" class="sub" type="button">看配方</button>
+        <button id="iAll" class="sub" type="button"></button>
+      </div>
+    </div>
+    <div id="pos">
+      <button id="prev" type="button" aria-label="上一杯"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H4M10 6l-6 6 6 6"/></svg></button>
+      <b id="pNow">01</b><input id="pBar" type="range" min="1" max="36" value="1" aria-label="翻到第几杯"><span id="pAll">36</span>
+      <button id="next" type="button" aria-label="下一杯"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></button>
+    </div>
+  </section>
+
+  <main id="list">
+    <div class="lhead"><div class="wrap">
+      <div class="head"><h2 id="lTitle"><button id="tabA" type="button" aria-pressed="true">酒单</button><button id="tabM" type="button" aria-pressed="false">大师</button><button id="tabB" type="button" aria-pressed="false">我的酒柜</button></h2><p id="lCount" aria-live="polite"></p></div>
+      <div id="forA">
+        <div class="find"><input id="q" type="search" placeholder="搜酒名或原料，比如 金巴利" autocomplete="off" aria-label="搜索酒名或原料"><button id="write" class="sub" type="button">写一份自己的配方</button><button id="wPaste" class="sub" type="button">粘贴朋友的分享码</button><claude-share class="s2"></claude-share></div>
+        <div class="chips" id="fTaste" role="group" aria-label="按口味筛选"></div>
+        <div class="chips" id="fBase" role="group" aria-label="按基酒筛选"></div>
+        <div id="buy"></div>
+      </div>
+      <div id="forM" hidden>
+        <div class="chips" id="fWho" role="group" aria-label="按调酒师看"></div>
+        <div id="mBio" aria-live="polite"></div>
+      </div>
+      <div id="forB" hidden>
+        <div class="chips" id="fKind" role="group" aria-label="按种类看"></div>
+        <div class="btns"><button class="main" id="bGo" type="button"></button><button class="sub" id="bClr" type="button">清空</button><div class="seg" id="bTap" role="group" aria-label="点一下做什么"><span>点一下</span><button type="button" data-t="0" aria-pressed="true">看介绍</button><button type="button" data-t="1" aria-pressed="false">记成家里有</button></div></div>
+      </div>
+      <p id="none" hidden></p>
+    </div></div>
+    <div id="wall"><ul id="grid"></ul></div>
+    <div class="lfoot">
+    <footer class="wrap">
+      <p>酒谱的用量以国际调酒师协会（IBA）官网为准，标“约”的是协会没有写毫升数的，比如“加满”“几茶匙糖”，这里换成了常用的毫升数。金汤力、蓝色潟湖、秀兰邓波儿取自 Difford's Guide；大师的作品，出处写在每杯的配方里。酒精度按配方估算，仅供参考。</p>
+      <p>酒柜里的瓶子照着市面上能买到的真酒做，酒标是我们自己重画的，只为了好认，和这些品牌没有合作关系。</p>
+      <p>未成年人请勿饮酒。喝了酒别开车。</p>
+    </footer>
+    </div>
+  </main>
+</div>
+
+<div id="bar" hidden>
+  <div id="stage" tabindex="0" role="application" aria-label="吧台，按住空格键也能倒酒"></div>
+  <header>
+    <button id="bBack" type="button" aria-label="离开吧台"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H4M10 6l-6 6 6 6"/></svg><span>离开</span></button>
+    <div class="mid"><p id="bName"></p><div id="bProg" role="img"></div></div>
+    <div class="end"><button class="snd" type="button" aria-pressed="true" aria-label="声音"><span>声音</span><i class="w">开</i><i class="x">关</i></button></div>
+  </header>
+  <div id="mark" aria-hidden="true"><i></i><b></b></div>
+  <p id="note" aria-hidden="true"><span></span><svg viewBox="0 0 64 30" width="56" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3 9c17-5 34 0 53 13M47 23l9-1-3-9"/></svg></p>
+  <p id="say" class="sr" aria-live="polite"></p>
+
+  <section id="panel">
+    <div id="sTop"><p id="sStep"></p><h2 id="sTitle"></h2><p id="sHint"></p></div>
+    <output id="sRead" aria-live="off"></output>
+    <div id="pB">
+      <div id="meter" aria-hidden="true"><i></i><u></u></div>
+      <div class="btns"><button id="hold" class="main" type="button">按住倒</button><button id="auto" class="sub" type="button">替我倒</button><button id="skip" class="sub" type="button">跳过</button></div>
+    </div>
+    <button id="motion" class="sub" type="button" hidden>改成拿手机摇</button>
+    <div id="sList" aria-hidden="true"></div>
+    <p id="sTip" aria-hidden="true">按住画面或空格键也行，回车跳过</p>
+  </section>
+
+  <section id="free" hidden>
+    <div id="fStat"></div>
+    <div class="chips" id="fCat" role="tablist" aria-label="原料分类"></div>
+    <div id="fShelf">
+      <div id="shelf" role="listbox" aria-label="原料" aria-orientation="vertical"></div>
+      <button id="fAll" class="sub" type="button">全部</button>
+    </div>
+    <div id="fB">
+      <div class="btns"><button id="fHold" class="main" type="button"><span>按住倒</span><small id="fHoldN"></small></button><button id="fDone" class="sub" type="button">调好了</button><button id="fUndo" class="sub" data-t="undo" type="button">撤回</button></div>
+    </div>
+    <output id="fRead" aria-hidden="true"></output>
+    <div id="fIn"></div>
+    <div class="tools"><button data-t="ice" type="button">加冰</button><button data-t="stir" type="button" aria-label="搅一搅">搅</button><button data-t="shake" type="button" aria-label="摇一摇">摇</button><button data-t="glass" type="button">换杯</button><button data-t="undo" type="button">撤回</button><button data-t="clear" type="button">倒掉</button></div>
+    <p id="fTip" aria-hidden="true">按住画面或空格键也行</p>
+  </section>
+
+  <section id="result" hidden></section>
+  <div id="toast" role="status" aria-live="polite"></div>
+</div>
+
+<dialog id="dlg"><button id="dX" type="button" aria-label="关闭"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><div id="dBody"></div></dialog>
+<dialog id="pk" aria-labelledby="kName">
+  <div id="kStage" aria-hidden="true"></div>
+  <button id="kX" type="button" aria-label="放回去"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <p id="kNow" class="sr" aria-live="polite"></p><p id="kCap" aria-live="polite"></p>
+  <section id="kInfo">
+    <div id="kRoll"><div id="kGap" aria-hidden="true"></div><div id="kSheet">
+    <div class="txt"><h2 id="kName" tabindex="-1"></h2><div class="kEn"><p id="kEn" class="en"></p><button id="kSay" class="sub" type="button" hidden>听听怎么念</button></div><p id="kBy"></p><p id="kLine"></p><p id="kMine" hidden></p><p id="kAka" hidden></p><p id="kFacts"></p></div>
+    <div id="kMore"></div>
+    </div></div>
+    <div class="act"><button id="kGo" class="main" type="button">上手调这杯</button><button id="kRec" class="sub" type="button">看配方</button>
+      <div class="mv"><button id="kPrev" type="button" aria-label="左边一格"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H4M10 6l-6 6 6 6"/></svg></button><button id="kNext" type="button" aria-label="右边一格"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></button></div></div>
+  </section>
+  <div id="kDots"></div><div id="kNote" role="status" hidden></div>
+</dialog>
+<noscript><p style="padding:24px">这个页面需要打开 JavaScript 才能调酒。</p></noscript>
+
+<script src="js/yu.js"></script>
+<script src="js/glass.js"></script>
+<script src="js/liquid.js"></script>
+<script src="js/shaders.js"></script>
+<script src="js/bottle.js"></script>
+<script src="js/b/s1.js"></script>
+<script src="js/b/bs1.js"></script>
+<script src="js/b/bs2.js"></script>
+<script src="js/b/lq1.js"></script>
+<script src="js/b/lq2.js"></script>
+<script src="js/b/wn.js"></script>
+<script src="js/b/sf.js"></script>
+<script src="js/b/jc.js"></script>
+<script src="js/b/sy1.js"></script>
+<script src="js/b/sy2.js"></script>
+<script src="js/labels.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/data.js"></script>
+<script src="js/masters.js"></script>
+<script src="js/cups.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/wall.js"></script>
+<script src="js/about.js"></script>
+<script src="js/about/00-biao.js"></script>
+<script src="js/about/01-campari.js"></script>
+<script src="js/about/02-tequila.js"></script>
+<script src="js/about/03-chartreuse.js"></script>
+<script src="js/about/04-svermouth.js"></script>
+<script src="js/about/05-bitters.js"></script>
+<script src="js/about/06-tonic.js"></script>
+<script src="js/about/07-lime.js"></script>
+<script src="js/about/08-grenadine.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

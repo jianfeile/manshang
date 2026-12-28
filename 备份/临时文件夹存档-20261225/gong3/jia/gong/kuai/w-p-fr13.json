@@ -1,0 +1,1841 @@
+[
+ {
+  "id": "w-perrin-reserve",
+  "seq": null,
+  "zh": "佩兰家族 罗讷河谷珍藏",
+  "short": "佩兰珍藏",
+  "aka": [
+   "佩兰珍藏"
+  ],
+  "name": "Famille Perrin Côtes du Rhône Réserve Rouge",
+  "maker": "Famille Perrin",
+  "mz": "佩兰家族",
+  "reg": "fr-rhone-cdr",
+  "cls": "罗讷河谷丘 AOC",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "歌海娜",
+   "慕合怀特",
+   "西拉"
+  ],
+  "abv": "14",
+  "lev": [
+   3.5,
+   2.5,
+   3,
+   3.5
+  ],
+  "kw": [
+   "黑加仑",
+   "黑莓",
+   "胡椒",
+   "草药",
+   "香草"
+  ],
+  "depth": 3.5,
+  "shape": "rhone",
+  "look": "rho",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2017,
+  "y1": 2024,
+  "type": "cdr",
+  "now": {
+   "p": 11.58,
+   "c": "EUR",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "Vinello（德国网店）",
+   "u": "https://www.vinello.eu/rouge-reserve-cotes-du-rhone-famille-perrin"
+  },
+  "ps": [
+   {
+    "p": 19.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "教皇新堡名庄博卡斯特尔那家人，做的一瓶十来欧的日常红酒。",
+   "what": [
+    "佩兰家在罗讷河谷南边。这瓶标的是大产区罗讷河谷丘，歌海娜、慕合怀特、西拉三样兑着酿。德国网店 Vinello 上，自家名庄博卡斯特尔的教皇新堡要 109 欧上下，是它的九倍多。"
+   ],
+   "money": [
+    "德国网店 Vinello 上，2024 年份卖 11.58 欧，含税不含运费，零买一两瓶要把运费算进去。",
+    "加拿大 BC 省专卖店标 19.99 加元，没写年份，税还要另加。"
+   ],
+   "now": [
+    "2024 年份眼下正好，2028 年以前喝都新鲜，拖过 2029 年就没必要了。它靠的是黑加仑和胡椒那股冲劲，放久了只会变淡，买回来别往酒柜深处塞。"
+   ],
+   "get": "德国、加拿大都有货，国内苏宁自营也上架过。",
+   "nose": "黑加仑、黑莓在前，跟着是胡椒和干草药，再有一点烟熏、香草。",
+   "mouth": "满满一口，顺，涩味磨得细，14 度的酒劲让嗓子微微发热。",
+   "end": "咽下去不扎嗓子，胡椒味多待一小会儿。",
+   "cmp": "喝过木桐嘉棣的，把酸樱桃换成黑加仑，撒一撮胡椒，就差不多是它了。涩差不多，身子厚一点，酒劲大些。",
+   "land": [
+    "罗讷河谷南段是地中海天气，夏天干热，地里有石灰岩、砂岩、黄土，还有石英卵石。歌海娜喜欢这种热法，容易熟，所以十来欧的酒也能到 14 度。"
+   ],
+   "food": [
+    [
+     "孜然羊肉串",
+     "孜然、辣椒面都冲，它的胡椒味正好接上。"
+    ],
+    [
+     "茄子肉末",
+     "油和酱裹着茄子，靠它的酸刮一刮。"
+    ],
+    [
+     "烤香肠",
+     "肉里本来就有黑胡椒，配着顺口。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-guigal-cotes-du-rhone",
+     "西拉占一半，颜色更深，黑胡椒味更重"
+    ],
+    [
+     "w-la-vieille-ferme",
+     "也是佩兰家的平价红，可以两瓶对着尝"
+    ],
+    [
+     "w-beaucastel",
+     "同一家的教皇新堡，厚得多，也贵得多"
+    ]
+   ],
+   "label": [
+    [
+     "Famille Perrin",
+     "佩兰家族，法语 famille 就是家"
+    ],
+    [
+     "Côtes du Rhône",
+     "罗讷河谷丘，产区名"
+    ],
+    [
+     "Réserve",
+     "珍藏，这里是这款酒的名字"
+    ],
+    [
+     "Rouge",
+     "红的，买的时候看清颜色"
+    ]
+   ],
+   "story": [
+    "1909 年，皮埃尔·特拉米耶买下博卡斯特尔庄，后来传给女婿皮埃尔·佩兰，再传给儿子雅克，家业从那以后姓了佩兰。眼下当家的是第五代。"
+   ],
+   "src": [
+    [
+     "Vinello：2024 年份",
+     "https://www.vinello.eu/rouge-reserve-cotes-du-rhone-famille-perrin"
+    ],
+    [
+     "佩兰家族官网：家史",
+     "https://familleperrin.com/en/pages/our-history"
+    ],
+    [
+     "维基百科：罗讷河谷丘",
+     "https://en.wikipedia.org/wiki/C%C3%B4tes_du_Rh%C3%B4ne_AOC"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2024 年份 750 毫升 11.58 欧含税，不含运费；酒精度 14；歌海娜、慕合怀特、西拉，没写比例",
+    "https://www.vinello.eu/rouge-reserve-cotes-du-rhone-famille-perrin"
+   ],
+   [
+    "口味：黑醋栗、黑莓、草本香料、胡椒、烟熏、香草；饱满顺滑，涩味细，收尾圆",
+    "https://www.vinello.eu/rouge-reserve-cotes-du-rhone-famille-perrin"
+   ],
+   [
+    "桶陈说法自相矛盾（一处写不锈钢罐加大木桶，一处写橡木桶几个月），正文没写",
+    "https://www.vinello.eu/rouge-reserve-cotes-du-rhone-famille-perrin"
+   ],
+   [
+    "BC 省 19.99 加元，没标年份",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "1909 年 Pierre Tramier 买下 Beaucastel，传女婿 Pierre Perrin，再传 Jacques Perrin，如今第五代",
+    "https://familleperrin.com/en/pages/our-history"
+   ],
+   [
+    "博卡斯特尔教皇新堡约 109 欧，是这瓶的九倍多",
+    "https://www.vinello.eu/chateau-de-beaucastel-chateauneuf-du-pape-perrin-fils"
+   ],
+   [
+    "南段地中海气候，砂岩、石灰岩、黄土、石英砾石",
+    "https://en.wikipedia.org/wiki/C%C3%B4tes_du_Rh%C3%B4ne_AOC"
+   ],
+   [
+    "苏宁自营上架过，是列名单的人看到的，没记价",
+    "https://search.suning.com/法国红葡萄酒/"
+   ],
+   [
+    "年份滑条的老头 2017 是估的",
+    ""
+   ],
+   [
+    "La Vieille Ferme 列在佩兰家族官网的“Estates & Vineyards”菜单里",
+    "https://familleperrin.com/en/pages/our-history"
+   ]
+  ]
+ },
+ {
+  "id": "w-louis-bernard-cotes-du-rhone",
+  "seq": null,
+  "zh": "路易贝尔纳 罗讷河谷红",
+  "short": "路易贝尔纳",
+  "aka": [],
+  "name": "Louis Bernard Côtes du Rhône Rouge",
+  "maker": "Maison Louis Bernard",
+  "mz": "路易贝尔纳酒商",
+  "reg": "fr-rhone-cdr",
+  "cls": "罗讷河谷丘 AOC",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "歌海娜",
+   "西拉",
+   "慕合怀特",
+   "神索"
+  ],
+  "abv": "13.5",
+  "lev": [
+   2.5,
+   2,
+   3,
+   3
+  ],
+  "kw": [
+   "红樱桃",
+   "覆盆子",
+   "胡椒"
+  ],
+  "depth": 3,
+  "shape": "rhone",
+  "look": "rho",
+  "screw": 0,
+  "vin": 2025,
+  "y0": 2018,
+  "y1": 2025,
+  "type": "plain",
+  "now": {
+   "p": 6.99,
+   "c": "EUR",
+   "v": 2025,
+   "d": "2026-12-25",
+   "s": "Gall & Gall（荷兰连锁酒铺）",
+   "u": "https://www.gall.nl/louis-bernard-c%C3%B4tes-du-rh%C3%B4ne-rood-75cl-180815.html"
+  },
+  "ps": [
+   {
+    "p": 19.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "荷兰连锁酒铺里不到七欧的罗讷红，汁水多，冰一下更好喝。",
+   "what": [
+    "路易贝尔纳是一家酒商，总部在南罗讷的吉贡达斯村，如今归 Boisset 集团。这瓶是四种葡萄兑的，店家介绍里主要提的是西拉和歌海娜。"
+   ],
+   "money": [
+    "荷兰 Gall & Gall 平常价 6.99 欧，办了他家会员打九折，6.3 欧上下。",
+    "漂到加拿大就成了 19.99 加元，还没算税。买它图的是便宜，隔着海买就不划算了。"
+   ],
+   "now": [
+    "2025 年份刚上架，现在就是喝它的时候，到 2028 年都行，2029 年以前喝光。它没多少涩味撑着，搁久了果子味一散，就剩一杯淡红水。"
+   ],
+   "get": "荷兰街边的连锁店就有，加拿大也卖。",
+   "nose": "红樱桃、覆盆子这类小红果，带一丁点胡椒似的辛味。",
+   "mouth": "汁水足，涩很少，像咬了一口熟樱桃。店家建议稍微冰一下再喝。",
+   "end": "走得快，嘴里干干净净，剩点红果的酸甜。",
+   "cmp": "涩跟黄尾袋鼠西拉一样少，可没有那股香草和果酱的甜，身子也轻一点，更像鲜果子。",
+   "land": [
+    "罗讷河谷丘横跨 171 个村镇，蒙特利马尔以南的红酒，歌海娜得占四成以上。歌海娜皮薄，涩少，果子味足，便宜的罗讷红喝着软，多半是它的功劳。"
+   ],
+   "food": [
+    [
+     "番茄炒蛋",
+     "番茄的酸甜跟红果是一路，不会打架。"
+    ],
+    [
+     "肉夹馍",
+     "瘦肉加青椒，来点冰过的红酒解腻。"
+    ],
+    [
+     "披萨",
+     "芝士拉丝，番茄酱带酸，正合适。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-perrin-reserve",
+     "贵四五欧，黑果子和胡椒味更足"
+    ],
+    [
+     "w-guigal-cotes-du-rhone",
+     "西拉占一半，颜色深，涩也多些"
+    ],
+    [
+     "w-la-vieille-ferme",
+     "也是平价南罗讷，好找"
+    ]
+   ],
+   "label": [
+    [
+     "Louis Bernard",
+     "酒商的名字，不是酒庄"
+    ],
+    [
+     "Côtes du Rhône",
+     "罗讷河谷丘，法定产区"
+    ],
+    [
+     "Rouge",
+     "红的，荷兰店里写成 Rood"
+    ],
+    [
+     "Gigondas",
+     "吉贡达斯，公司在的村，跟这瓶的产区是两回事"
+    ]
+   ],
+   "story": [
+    "罗讷河谷丘这个产区，1937 年就由法院认下来了。路易贝尔纳 1976 年才开张，在动不动上百年的法国的酒行里算小辈。"
+   ],
+   "src": [
+    [
+     "Gall & Gall：2025 年份",
+     "https://www.gall.nl/louis-bernard-c%C3%B4tes-du-rh%C3%B4ne-rood-75cl-180815.html"
+    ],
+    [
+     "维基百科：罗讷河谷丘",
+     "https://en.wikipedia.org/wiki/C%C3%B4tes_du_Rh%C3%B4ne_AOC"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2025 年份 750 毫升平常价 6.99 欧，会员打九折，约 6.29 欧（页面小数显示不全，按九折算的）；酒精度 13.5",
+    "https://www.gall.nl/louis-bernard-c%C3%B4tes-du-rh%C3%B4ne-rood-75cl-180815.html"
+   ],
+   [
+    "歌海娜、慕合怀特、神索、西拉，没写比例，主要提西拉和歌海娜",
+    "https://www.gall.nl/louis-bernard-c%C3%B4tes-du-rh%C3%B4ne-rood-75cl-180815.html"
+   ],
+   [
+    "多汁、红色浆果、一点辛香，店家建议稍微冰过再喝；涩少、收尾短这两句按同类写的",
+    "https://www.gall.nl/louis-bernard-c%C3%B4tes-du-rh%C3%B4ne-rood-75cl-180815.html"
+   ],
+   [
+    "Maison Louis Bernard 1976 年创立，总部 Gigondas，属 Boisset Collection",
+    "https://www.gall.nl/louis-bernard-c%C3%B4tes-du-rh%C3%B4ne-rood-75cl-180815.html"
+   ],
+   [
+    "BC 省 19.99 加元，没标年份",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "171 个村镇，1937 年法院裁定，蒙特利马尔以南红酒歌海娜至少 40%",
+    "https://en.wikipedia.org/wiki/C%C3%B4tes_du_Rh%C3%B4ne_AOC"
+   ],
+   [
+    "年份滑条的老头 2018 是估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-vidal-fleury-cotes-du-rhone",
+  "seq": null,
+  "zh": "维达弗勒里 罗讷河谷红",
+  "short": "维达弗勒里",
+  "aka": [],
+  "name": "Vidal-Fleury Côtes du Rhône Rouge",
+  "maker": "Vidal-Fleury",
+  "mz": "维达弗勒里酒商",
+  "reg": "fr-rhone-cdr",
+  "cls": "罗讷河谷丘 AOC",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "歌海娜",
+   "西拉",
+   "慕合怀特",
+   "佳丽酿"
+  ],
+  "abv": "15",
+  "lev": [
+   3.5,
+   3,
+   3,
+   5
+  ],
+  "kw": [
+   "樱桃",
+   "黑加仑",
+   "迷迭香",
+   "巧克力",
+   "胡椒"
+  ],
+  "depth": 4,
+  "shape": "rhone",
+  "look": "rho",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2016,
+  "y1": 2022,
+  "type": "cdr",
+  "now": {
+   "p": 11.29,
+   "c": "EUR",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "Gall & Gall（荷兰连锁酒铺）",
+   "u": "https://www.gall.nl/vidal-fleury-c%C3%B4tes-du-rh%C3%B4ne-rood-75cl-110299.html"
+  },
+  "text": {
+   "one": "1781 年就开张的老酒商做的日常红，15 度，酒劲比看着大。",
+   "what": [
+    "维达弗勒里在北罗讷，离罗第丘的陡坡没几步路。它也卖贵酒，这瓶是便宜的一档，南罗讷的路子：歌海娜占 65%，再兑西拉、慕合怀特和一点佳丽酿。"
+   ],
+   "money": [
+    "荷兰 Gall & Gall 标 11.29 欧，会员价八欧多，便宜两三成。不是会员就按 11.29 欧算。"
+   ],
+   "now": [
+    "2022 年南罗讷特别热，又旱，葡萄熟得透，酒也烈。2024 到 2026 年喝最合适，最晚 2027 年开掉。别等，也别在大热天喝，15 度会显得烫嘴。"
+   ],
+   "get": "荷兰的连锁店有。加拿大只见到他家的吉贡达斯。",
+   "nose": "樱桃、黑加仑、黑莓，带点紫罗兰，凑近有迷迭香和胡椒。",
+   "mouth": "熟黑果配一点巧克力，身子不薄，酒精的热劲一路跟着。",
+   "end": "胡椒和草药味收尾，喉咙里热乎乎的。",
+   "cmp": "跟吉佳乐罗讷河谷红像兄弟，厚薄、涩味差不多；它歌海娜多，樱桃味更甜一点，酒劲再冲一点。",
+   "land": [
+    "公司在北边，这瓶用的葡萄却是南边的配法。北罗讷的西拉长在花岗岩坡上，瘦而香；南边太阳毒，歌海娜晒足了，糖多，发酵完酒精度就上去了。"
+   ],
+   "food": [
+    [
+     "新疆大盘鸡",
+     "辣椒、花椒、土豆，得配个有劲的。"
+    ],
+    [
+     "迷迭香烤鸡腿",
+     "酒里就有迷迭香味，等于撒了两回。"
+    ],
+    [
+     "腊肠煲仔饭",
+     "腊味油香重，15 度的酒压得住。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-guigal-cotes-du-rhone",
+     "当年的伙计开的店，西拉多，价低一点"
+    ],
+    [
+     "w-louis-bernard-cotes-du-rhone",
+     "同一家店里更便宜，轻，能冰着喝"
+    ],
+    [
+     "w-perrin-reserve",
+     "酒劲小一度，黑加仑味更明显"
+    ]
+   ],
+   "label": [
+    [
+     "Vidal-Fleury",
+     "两个姓，娶亲以后拼到一起的"
+    ],
+    [
+     "Côtes du Rhône",
+     "罗讷河谷丘，法定产区"
+    ],
+    [
+     "Rouge",
+     "红的"
+    ],
+    [
+     "15% vol",
+     "酒精度，这瓶偏高，倒少点"
+    ]
+   ],
+   "story": [
+    "1781 年约瑟夫·维达开的店，六年后，当时的美国驻法大使杰斐逊来参观过。1890 年代，古斯塔夫·维达娶了弗勒里家的小姐，嫁妆拿去补种被虫害毁掉的葡萄园，店名也添上了新娘的姓。",
+    "1924 年店里雇了个管酒窖的，叫艾蒂安·吉佳乐。1984 年，吉佳乐家把这家老东家买了下来。"
+   ],
+   "src": [
+    [
+     "维达弗勒里官网：家史",
+     "https://www.vidal-fleury.com/la-maison-vidal-fleury"
+    ],
+    [
+     "Gall & Gall：这款酒",
+     "https://www.gall.nl/vidal-fleury-c%C3%B4tes-du-rh%C3%B4ne-rood-75cl-110299.html"
+    ],
+    [
+     "维基百科：吉佳乐",
+     "https://en.wikipedia.org/wiki/Guigal"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "平常价 11.29 欧，会员约 8 欧（小数看不全）；标题写 2017，产品信息和列表页写 2022，按 2022 记",
+    "https://www.gall.nl/vidal-fleury-c%C3%B4tes-du-rh%C3%B4ne-rood-75cl-110299.html"
+   ],
+   [
+    "酒精度 15；歌海娜 65%，其余西拉、慕合怀特，佳丽酿 5%；西拉和慕合怀特各多少没写，所以没填比例",
+    "https://www.gall.nl/vidal-fleury-c%C3%B4tes-du-rh%C3%B4ne-rood-75cl-110299.html"
+   ],
+   [
+    "樱桃、黑加仑、迷迭香、巧克力、黑莓、紫罗兰、胡椒",
+    "https://www.gall.nl/vidal-fleury-c%C3%B4tes-du-rh%C3%B4ne-rood-75cl-110299.html"
+   ],
+   [
+    "1781 年 Joseph Vidal 创立；1787 年杰斐逊来访；1890 年代 Gustave Vidal 娶 Fleury 小姐，嫁妆用来重种葡萄园；1924 年雇 Etienne Guigal；1984 年归吉佳乐家",
+    "https://www.vidal-fleury.com/la-maison-vidal-fleury"
+   ],
+   [
+    "1984 年被吉佳乐买下，仍单独经营",
+    "https://en.wikipedia.org/wiki/Guigal"
+   ],
+   [
+    "E.Leclerc 搜不到这个牌子",
+    "https://www.e.leclerc/recherche?q=vidal+fleury"
+   ],
+   [
+    "北段花岗岩多，南段地中海气候",
+    "https://en.wikipedia.org/wiki/C%C3%B4tes_du_Rh%C3%B4ne_AOC"
+   ]
+  ]
+ },
+ {
+  "id": "w-guigal-la-landonne",
+  "seq": null,
+  "zh": "吉佳乐 朗德露",
+  "short": "朗德露",
+  "aka": [
+   "兰多纳",
+   "三个拉拉"
+  ],
+  "name": "E. Guigal Côte-Rôtie La Landonne",
+  "maker": "E. Guigal",
+  "mz": "吉佳乐世家",
+  "reg": "fr-rhone-cote-rotie",
+  "cls": "罗第丘 AOC",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "西拉"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "酒庄写的常年配比",
+  "abv": "14",
+  "lev": [
+   5,
+   4.5,
+   3.5,
+   3.5
+  ],
+  "kw": [
+   "黑莓",
+   "甘草",
+   "烤木头",
+   "皮革",
+   "桂皮"
+  ],
+  "depth": 5,
+  "shape": "rhone",
+  "look": "rho",
+  "screw": 0,
+  "vin": 2020,
+  "y0": 1978,
+  "y1": 2020,
+  "type": "rhone-n-top",
+  "win": [
+   3,
+   20
+  ],
+  "winb": "La Cave du Château（法国酒行）",
+  "now": {
+   "p": 335,
+   "c": "EUR",
+   "v": 2020,
+   "d": "2026-12-25",
+   "s": "E.Leclerc（法国超市）",
+   "u": "https://www.e.leclerc/fp/e-guigal-la-landonne-2020-cote-rotie-aop-rouge-75-cl-3536650121002"
+  },
+  "ps": [
+   {
+    "p": 475,
+    "c": "EUR",
+    "v": 2020,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/e-guigal-la-landonne-2020-rouge-vguigcrlarc20b7ccu1.html"
+   },
+   {
+    "p": 440,
+    "c": "EUR",
+    "v": 2019,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/e-guigal-la-landonne-2019-rouge-vguigcrlarc19b7ccu1.html"
+   },
+   {
+    "p": 446.28,
+    "c": "EUR",
+    "d": "2026-12-25",
+    "s": "Vinello（德国网店）",
+    "u": "https://www.vinello.eu/cote-rotie-la-landonne-domaine-e-guigal"
+   },
+   {
+    "p": 710,
+    "c": "CAD",
+    "v": 2017,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "吉佳乐“三个拉拉”里硬气的那个，纯西拉，新木桶里一睡 40 个月。",
+   "what": [
+    "吉佳乐在罗第丘有三块地单独装瓶，名字都是 La 打头，酒迷叫它们“三个拉拉”。朗德露是其中一瓶，百分之百西拉，连梗整串下缸，颜色黑得像墨水。"
+   ],
+   "money": [
+    "同样是 2020 年份，E.Leclerc 超市卖 335 欧，法国的酒行要 475 欧，一瓶差出 140 欧。三兄弟里 La Mouline 也是 335 欧，La Turque 365 欧。",
+    "三年多的新桶占着，地又只有那一块，价低不下来。"
+   ],
+   "now": [
+    "法国的酒行写的是 2020 年份从 2023 年喝到 2040 年。照这个算，2027 年往后才到好时候。酒庄口气大，说能放 50 年左右。现在就想开，提前三个钟头拔塞子，不然满嘴又硬又苦。"
+   ],
+   "get": "法国大超市的网店就能下单，几家价差很大，多比两家。京东上也见得到。",
+   "nose": "黑莓、黑加仑这类小黑果，甘草、皮革，还有烤木头和桂皮似的香料。",
+   "mouth": "一口下去又浓又紧，涩味一层层压上来，像嚼没泡开的浓茶叶。",
+   "end": "黑果和烤木头味赖着不走，牙床发干。",
+   "cmp": "奔富 389 的浓是甜的、滑的；它一样浓，却是咸香、带烟火气的，涩也重一截，得耐着性子等。",
+   "land": [
+    "这块地的黏土里夹着石灰，氧化铁特别多。罗第丘的棕坡就是这种含铁的深色土，出来的酒又硬又涩，要等。藤是 1975 年种的，平均五十来岁。"
+   ],
+   "serve": {
+    "air": "年轻的提前三个小时拔瓶塞；过了十五年的先站一夜，慢慢倒，把渣留在瓶底，别再久醒"
+   },
+   "food": [
+    [
+     "红酒炖野兔",
+     "酒庄自己点的就是野味，浓对浓。"
+    ],
+    [
+     "酱烧羊腱子",
+     "筋多胶厚，把那层涩裹住。"
+    ],
+    [
+     "黑椒牛仔骨",
+     "焦边和肥油都要，配它不腻。"
+    ],
+    [
+     "陈年硬奶酪",
+     "没有热菜的时候，切几片慢慢嚼。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-guigal-brune-et-blonde",
+     "同一家、同一个产区，六分之一的价"
+    ],
+    [
+     "w-jamet-cote-rotie",
+     "老派做法，新木桶少，花香多些"
+    ],
+    [
+     "w-penfolds-389",
+     "要浓要厚又不想等，先喝它"
+    ]
+   ],
+   "label": [
+    [
+     "La Landonne",
+     "那块地的名字"
+    ],
+    [
+     "Côte-Rôtie",
+     "罗第丘，字面是“烤熟的坡”"
+    ],
+    [
+     "E. Guigal",
+     "吉佳乐，E 是创始人艾蒂安"
+    ],
+    [
+     "Ampuis",
+     "安皮，罗第丘山脚下的村"
+    ]
+   ],
+   "story": [
+    "1946 年，艾蒂安·吉佳乐离开老东家维达弗勒里，自己开张。儿子马塞尔后来把一块地一块地分开装瓶：La Mouline 从 1966 年做起，朗德露 1978 年，La Turque 1985 年。罗第丘在外头出名，多半是 80 年代这几瓶带起来的。"
+   ],
+   "src": [
+    [
+     "吉佳乐官网：朗德露",
+     "https://www.guigal.com/en/wine/cote-rotie-la-landonne/"
+    ],
+    [
+     "La Cave du Château：2020 年份",
+     "https://www.lacaveduchateau.com/e-guigal-la-landonne-2020-rouge-vguigcrlarc20b7ccu1.html"
+    ],
+    [
+     "E.Leclerc：2020 年份",
+     "https://www.e.leclerc/fp/e-guigal-la-landonne-2020-cote-rotie-aop-rouge-75-cl-3536650121002"
+    ],
+    [
+     "维基百科：吉佳乐",
+     "https://en.wikipedia.org/wiki/Guigal"
+    ],
+    [
+     "维基百科：罗第丘",
+     "https://en.wikipedia.org/wiki/C%C3%B4te-R%C3%B4tie_AOC"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2020 年份 75cl 335 欧；同店 La Mouline 335 欧、La Turque 365 欧",
+    "https://www.e.leclerc/recherche?q=cote+rotie+guigal"
+   ],
+   [
+    "2020 年份 475 欧、2019 年份 440 欧，含税",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=cote+rotie"
+   ],
+   [
+    "西拉 100%，全新桶 40 个月，2023 到 2040 年喝，提前 3 小时开瓶；黑果、香料、甘草、皮革",
+    "https://www.lacaveduchateau.com/e-guigal-la-landonne-2020-rouge-vguigcrlarc20b7ccu1.html"
+   ],
+   [
+    "西拉 100%，整串，藤平均 50 岁，1975 年种，石灰质黏土、氧化铁多，新桶 40 个月，能放 50 年左右；配野味",
+    "https://www.guigal.com/en/wine/cote-rotie-la-landonne/"
+   ],
+   [
+    "Vinello 446.28 欧（另一条 597.88 欧），没标年份",
+    "https://www.vinello.eu/e.-guigal"
+   ],
+   [
+    "BC 省 2017 年份 710 加元，2014 年份 510 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "1946 年创立，之前在 Vidal-Fleury 干活（维基写 15 年，跟 Vidal-Fleury 官网说的 1924 年进店对不上，正文不写几年）；La Mouline 头一年 1966，La Landonne 1978，La Turque 1985",
+    "https://en.wikipedia.org/wiki/Guigal"
+   ],
+   [
+    "棕坡是含铁的深色片岩，酒涩而厚；Marcel Guigal 早早做单一园，80 年代起带动产区",
+    "https://en.wikipedia.org/wiki/C%C3%B4te-R%C3%B4tie_AOC"
+   ],
+   [
+    "京东有它的页面，是列名单的人打开的，中文名照名单，没记价",
+    "https://www.jd.com/tupian/12259c0448132e99e3e00.html"
+   ],
+   [
+    "酒精度 14，2020 年份",
+    "https://www.e.leclerc/fp/e-guigal-la-landonne-2020-cote-rotie-aop-rouge-75-cl-3536650121002"
+   ],
+   [
+    "年份滑条从头一个年份 1978 起，现货看到的只有 2014 到 2020（自己定的，估）",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-guigal-brune-et-blonde",
+  "seq": null,
+  "zh": "吉佳乐 罗第丘 棕与金",
+  "short": "棕与金",
+  "aka": [
+   "吉佳乐罗第丘"
+  ],
+  "name": "E. Guigal Côte-Rôtie Brune et Blonde",
+  "maker": "E. Guigal",
+  "mz": "吉佳乐世家",
+  "reg": "fr-rhone-cote-rotie",
+  "cls": "罗第丘 AOC",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "西拉",
+   "维欧尼"
+  ],
+  "pct": [
+   96,
+   4
+  ],
+  "pctv": "酒庄写的常年配比",
+  "abv": "14",
+  "lev": [
+   3.5,
+   3.5,
+   3,
+   3.5
+  ],
+  "kw": [
+   "覆盆子",
+   "黑莓",
+   "香草",
+   "桂皮"
+  ],
+  "depth": 4,
+  "shape": "rhone",
+  "look": "rho",
+  "screw": 0,
+  "vin": 2020,
+  "y0": 2012,
+  "y1": 2022,
+  "type": "rhone-n-top",
+  "win": [
+   5,
+   15
+  ],
+  "winb": "酒庄说能放 15 年上下",
+  "now": {
+   "p": 53.99,
+   "c": "EUR",
+   "v": 2020,
+   "d": "2026-12-25",
+   "s": "E.Leclerc（法国超市）",
+   "u": "https://www.e.leclerc/fp/e-guigal-brune-blonde-2020-cote-rotie-aop-rouge-75-cl-3536650101004"
+  },
+  "ps": [
+   {
+    "p": 70.18,
+    "c": "EUR",
+    "d": "2026-12-25",
+    "s": "Vinello（德国网店）",
+    "u": "https://www.vinello.eu/brune-et-blonde-cote-rotie-domaine-e-guigal",
+    "k": "促销价"
+   },
+   {
+    "p": 37.5,
+    "c": "GBP",
+    "v": 2021,
+    "d": "2026-12-25",
+    "s": "Farr Vintners（伦敦酒商）",
+    "u": "https://www.farrvintners.com/wine.php?wine=111554",
+    "tx": 0,
+    "k": "英国保税价"
+   }
+  ],
+  "text": {
+   "one": "想知道罗第丘什么味，又不想花几百欧，多半从这瓶喝起。",
+   "what": [
+    "吉佳乐做的罗第丘里价钱亲民的一款。棕坡、金坡两边的葡萄兑在一起，西拉占 96%，另外 4% 是白葡萄维欧尼，红白一起下缸发酵，图的是那点花香。"
+   ],
+   "money": [
+    "E.Leclerc 上 2020 年份 53.99 欧。德国 Vinello 平时 77.98 欧，眼下打九折 70.18 欧，照样比法国超市贵。",
+    "伦敦 Farr 的 2021 年份一箱 12 瓶 450 镑，没含税，折下来不到 38 镑。"
+   ],
+   "now": [
+    "2020 年份刚能喝，2028 到 2032 年火候更足。酒庄说能放 15 年上下，也就是 2035 年前喝完。现在开的话，倒出来晾一个多钟头，木桶味会收下去，覆盆子才冒头。"
+   ],
+   "get": "罗第丘里头算好找的，法国超市、德国网店都有。国内卖多少不知道。",
+   "nose": "覆盆子、黑莓，淡淡的橡木香，桂皮和姜饼似的甜香料。",
+   "mouth": "滑，中间饱满，涩味圆圆的，抓一下舌头就松手。",
+   "end": "香草和红果一起退，涩味留一小会儿，想再吃口肉。",
+   "cmp": "跟吉佳乐自家的罗讷河谷红差不多厚，涩多一点，酒劲小一点，黑胡椒味换成了覆盆子和木桶香。",
+   "land": [
+    "棕坡在北，深色片岩，含铁多；金坡颜色浅，花岗岩混着片岩。棕坡的酒厚、涩，得等；金坡的软一些，早几年就能喝。",
+    "坡陡的地方将近 60 度，得砌石墙做梯田。石头白天晒热，夜里替葡萄挡北风的寒气。"
+   ],
+   "food": [
+    [
+     "北京烤鸭",
+     "鸭皮的油裹得住那点涩，甜面酱跟覆盆子味也合。"
+    ],
+    [
+     "红烧排骨",
+     "甜咸口，跟酒里的香草味合得来。"
+    ],
+    [
+     "菌菇炖鸡",
+     "汤头鲜，酒不算重，盖不过去。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-guigal-la-landonne",
+     "同门的单一块地，浓得多，要等，要三百多欧"
+    ],
+    [
+     "w-guigal-cotes-du-rhone",
+     "同一家的八欧款，先试试合不合口"
+    ],
+    [
+     "w-jaboulet-thalabert",
+     "隔壁产区的西拉，好入手些"
+    ]
+   ],
+   "label": [
+    [
+     "Brune et Blonde",
+     "棕与金，指两片山坡"
+    ],
+    [
+     "Côte-Rôtie",
+     "罗第丘，意思是晒得滚烫的坡"
+    ],
+    [
+     "Brune & Blonde de Guigal",
+     "同一款，现在标上这么写"
+    ],
+    [
+     "E. Guigal",
+     "酒商的名字"
+    ]
+   ],
+   "story": [
+    "当地有个老故事：从前的领主有两个女儿，一个棕头发，一个金头发，脾气完全两样。棕坡、金坡的名字据说就是这么来的。"
+   ],
+   "myth": [
+    [
+     "棕与金说的是两种葡萄",
+     "说的是两片坡，棕坡和金坡。葡萄几乎全是西拉，白葡萄维欧尼只有 4%。"
+    ]
+   ],
+   "src": [
+    [
+     "吉佳乐官网：棕与金",
+     "https://www.guigal.com/en/wine/cote-rotie-brune-blonde-de-guigal/"
+    ],
+    [
+     "Vinello：棕与金",
+     "https://www.vinello.eu/brune-et-blonde-cote-rotie-domaine-e-guigal"
+    ],
+    [
+     "E.Leclerc：2020 年份",
+     "https://www.e.leclerc/fp/e-guigal-brune-blonde-2020-cote-rotie-aop-rouge-75-cl-3536650101004"
+    ],
+    [
+     "维基百科：罗第丘",
+     "https://en.wikipedia.org/wiki/C%C3%B4te-R%C3%B4tie_AOC"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2020 年份 75cl 53.99 欧",
+    "https://www.e.leclerc/recherche?q=cote+rotie+guigal"
+   ],
+   [
+    "Vinello 促销 70.18 欧，原价 77.98 欧；2021、2022 两个年份可选，没写哪个；酒精度一处 13.5 一处 14；黑莓、肉桂、姜饼、香草，丝滑、有抓口感",
+    "https://www.vinello.eu/brune-et-blonde-cote-rotie-domaine-e-guigal"
+   ],
+   [
+    "Farr 2021 年份 12 瓶 450 镑保税（原标 530），折 37.5 镑",
+    "https://www.farrvintners.com/winelist.php?region=7&location=215"
+   ],
+   [
+    "西拉 96%、维欧尼 4%；藤平均 35 年；橡木桶 38 个月，一半新桶；能放约 15 年；覆盆子、黑莓、香草，涩味圆",
+    "https://www.guigal.com/en/wine/cote-rotie-brune-blonde-de-guigal/"
+   ],
+   [
+    "适饮期：酒庄只说能放 15 年，没分年份，尾巴照它；开头第 5 年是照类型表估的，中间两个数程序补",
+    "https://www.guigal.com/en/wine/cote-rotie-brune-blonde-de-guigal/"
+   ],
+   [
+    "棕坡深色含铁片岩、金坡浅色花岗岩加片岩；领主两个女儿的传说；近 60 度陡坡；西拉和维欧尼要一起发酵",
+    "https://en.wikipedia.org/wiki/C%C3%B4te-R%C3%B4tie_AOC"
+   ],
+   [
+    "如今叫 Brune et Blonde de Guigal",
+    "https://en.wikipedia.org/wiki/Guigal"
+   ],
+   [
+    "年份滑条的老头 2012 是估的",
+    ""
+   ],
+   [
+    "酒精度 14，2020 年份；这家写 10 年内喝",
+    "https://www.e.leclerc/fp/e-guigal-brune-blonde-2020-cote-rotie-aop-rouge-75-cl-3536650101004"
+   ],
+   [
+    "酒庄说酸几乎觉不出来，所以酸写 3",
+    "https://www.guigal.com/en/wine/cote-rotie-brune-blonde-de-guigal/"
+   ]
+  ]
+ },
+ {
+  "id": "w-jamet-cote-rotie",
+  "seq": null,
+  "zh": "雅梅 罗第丘",
+  "short": "雅梅罗第丘",
+  "aka": [
+   "贾梅",
+   "雅美"
+  ],
+  "name": "Domaine Jamet Côte-Rôtie",
+  "maker": "Domaine Jamet",
+  "mz": "雅梅酒庄",
+  "reg": "fr-rhone-cote-rotie",
+  "cls": "罗第丘 AOC",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "西拉"
+  ],
+  "abv": "12.5–14",
+  "lev": [
+   3,
+   3.5,
+   4,
+   3
+  ],
+  "kw": [
+   "樱桃",
+   "黑莓",
+   "胡椒",
+   "干草药",
+   "碎石头"
+  ],
+  "depth": 4,
+  "shape": "rhone",
+  "look": "rho",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2001,
+  "y1": 2023,
+  "type": "rhone-n-top",
+  "win": [
+   9,
+   30
+  ],
+  "winb": "Farr Vintners（伦敦酒商）",
+  "now": {
+   "p": 95.83,
+   "c": "GBP",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "Farr Vintners（伦敦酒商）",
+   "u": "https://www.farrvintners.com/wine.php?wine=110654",
+   "tx": 0,
+   "k": "英国保税价"
+  },
+  "ps": [
+   {
+    "p": 91.67,
+    "c": "GBP",
+    "v": 2023,
+    "d": "2026-12-25",
+    "s": "Farr Vintners（伦敦酒商）",
+    "u": "https://www.farrvintners.com/wine.php?wine=116014",
+    "tx": 0,
+    "k": "英国保税价"
+   },
+   {
+    "p": 125,
+    "c": "GBP",
+    "v": 2019,
+    "d": "2026-12-25",
+    "s": "Farr Vintners（伦敦酒商）",
+    "u": "https://www.farrvintners.com/wine.php?wine=77213",
+    "tx": 0,
+    "k": "英国保税价"
+   },
+   {
+    "p": 209.99,
+    "c": "CAD",
+    "v": 2021,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "罗第丘的老派做法：葡萄带梗下缸，新木桶用得少，酒瘦一点、香一点。",
+   "what": [
+    "雅梅是自己种、自己酿的农家酒庄，挨着坡上的勒瓦兰村，现在是让-保罗带着儿子洛伊克干，妻子和女儿也搭手。17 处有名字的地段里，他家一共占了 25 小块，多数在棕坡那边。"
+   ],
+   "money": [
+    "伦敦 Farr 的 2022 年份，6 瓶一箱 575 镑，折 96 镑一瓶，这是没交税的价。2019 年份要 125 镑。",
+    "加拿大 BC 省 2021 年份标 209.99 加元，税也另算。"
+   ],
+   "now": [
+    "Farr 劝人别急着开 2022 年份，2031 年起喝，能喝到 2052 年，2036 年往后才算到火候。急着喝，不如找 2009、2015 这类放过些年的。"
+   ],
+   "get": "多在酒商手里整箱走，加拿大 BC 省有单瓶。",
+   "nose": "樱桃、李子、黑莓，鲜花似的香，还有干草药、胡椒和碎石头的凉气。",
+   "mouth": "不算厚，酸提着，涩很细，一点点往上垒。",
+   "end": "拖得长，收得干净，胡椒和石头味在后面。",
+   "cmp": "拿吉佳乐罗讷河谷红对着喝：都是黑果、黑胡椒，它瘦一些、酸一些，花香多，酒劲没那么冲。",
+   "land": [
+    "地块多在高处，脚下以片岩为主，薄薄一层碎石板。地势高，凉快些，酸留得住；散在十七处，哪块地遇上坏天气，还有别的顶上。"
+   ],
+   "food": [
+    [
+     "葱爆羊肉",
+     "大葱的甜和羊肉的膻，胡椒味都接得上。"
+    ],
+    [
+     "烟熏鸭胸",
+     "熏香对它的草药味，肥瘦刚好。"
+    ],
+    [
+     "清炖牛腩",
+     "别放太多酱油，不然盖了花香。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-guigal-brune-et-blonde",
+     "同产区，五十多欧，木桶味多，早几年能喝"
+    ],
+    [
+     "w-clape-cornas",
+     "南边科尔纳斯的老派西拉，更粗野"
+    ],
+    [
+     "w-jaboulet-thalabert",
+     "克罗兹的西拉，便宜，不用等"
+    ]
+   ],
+   "label": [
+    [
+     "Domaine",
+     "自己有地、自己酿的酒庄"
+    ],
+    [
+     "Jamet",
+     "庄主的姓"
+    ],
+    [
+     "Côte-Rôtie",
+     "罗第丘"
+    ],
+    [
+     "Côte Brune",
+     "标上多了这两个字，就是另一款单一地块的，贵得多"
+    ]
+   ],
+   "story": [
+    "酒庄做事按年份来：葡萄多半连梗整串下缸，哪年放多少看天气；大木桶里待两年上下，新桶只占一成半到三成，装瓶前不澄清也不过滤。棕坡那款单独装瓶，量很小，伦敦还有单卖的 2001 年份，保税价要五百镑往上。"
+   ],
+   "myth": [
+    [
+     "标上有 Jamet 的都是这一家",
+     "Farr 的单子上还有让-吕克·雅梅的酒，跟让-保罗这家是两回事。买的时候看清名字前头写的是谁。"
+    ]
+   ],
+   "src": [
+    [
+     "Farr Vintners：2022 年份",
+     "https://www.farrvintners.com/wine.php?wine=110654"
+    ],
+    [
+     "Farr Vintners：罗第丘单子",
+     "https://www.farrvintners.com/winelist.php?region=7&location=215"
+    ],
+    [
+     "维基百科：罗第丘",
+     "https://en.wikipedia.org/wiki/C%C3%B4te-R%C3%B4tie_AOC"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2022 年份 6 瓶 575 镑保税，折 95.83 镑；2023 年份 6 瓶 550 镑，折 91.67 镑；2019 年份 6 瓶 750 镑，折 125 镑",
+    "https://www.farrvintners.com/winelist.php?region=7&location=215"
+   ],
+   [
+    "Jean-Paul Jamet 和儿子 Loïc，妻子 Corinne、女儿 Fanny；17 个地段 25 块地，多在棕坡片岩，另有金坡 Lancement；地块在高处",
+    "https://www.farrvintners.com/wine.php?wine=110654"
+   ],
+   [
+    "多用整串，比例看年份；多为旧的大木桶，新桶 15% 到 30%；约两年后装瓶，不澄清不过滤；棕坡单装那款量小（页面说 2015 年才推出，可同店单子上有 2014、2001 年份，所以正文不写哪年开始）",
+    "https://www.farrvintners.com/wine.php?wine=110654"
+   ],
+   [
+    "Farr 写 2022 年份需要 7 到 8 年，2031 到 2052 年喝；红黑果、碎石、花香、干草药、胡椒，涩细，酸鲜，收尾长",
+    "https://www.farrvintners.com/wine.php?wine=110654"
+   ],
+   [
+    "BC 省 2021 年份 209.99 加元，2018 年份 199.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "老年份 2001 还在卖，单瓶 290 镑保税",
+    "https://www.farrvintners.com/winelist.php?region=7&location=215"
+   ],
+   [
+    "Jean-Luc Jamet 的酒另列",
+    "https://www.farrvintners.com/winelist.php?region=7&location=215"
+   ],
+   [
+    "这个产区的红酒用西拉，准许掺维欧尼到 20%；他家掺不掺没查到，只写了西拉",
+    "https://en.wikipedia.org/wiki/C%C3%B4te-R%C3%B4tie_AOC"
+   ],
+   [
+    "酒精度没查到，12.5–14 是按同类估的",
+    ""
+   ],
+   [
+    "Côte Brune 2001 年份单瓶 500 到 600 镑保税；普通款 2009、2015 年份还在卖",
+    "https://www.farrvintners.com/winelist.php?region=7&location=215"
+   ]
+  ]
+ },
+ {
+  "id": "w-jaboulet-la-chapelle",
+  "seq": null,
+  "zh": "嘉伯乐 小教堂",
+  "short": "小教堂",
+  "aka": [
+   "教堂园",
+   "嘉伯乐小教堂"
+  ],
+  "name": "Paul Jaboulet Aîné Hermitage La Chapelle",
+  "maker": "Paul Jaboulet Aîné",
+  "mz": "嘉伯乐酒庄",
+  "reg": "fr-rhone-hermitage",
+  "cls": "埃米塔日 AOC",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "西拉"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "德国网店 Vinello 写的",
+  "abv": "13",
+  "lev": [
+   4.5,
+   4,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "黑莓",
+   "覆盆子",
+   "紫罗兰",
+   "烤面包",
+   "松露"
+  ],
+  "depth": 4.5,
+  "shape": "rhone",
+  "look": "rho",
+  "screw": 0,
+  "vin": 2020,
+  "y0": 1969,
+  "y1": 2021,
+  "type": "rhone-n-top",
+  "now": {
+   "p": 250.48,
+   "c": "EUR",
+   "d": "2026-12-25",
+   "s": "Vinello（德国网店）",
+   "u": "https://www.vinello.eu/hermitage-la-chapelle-aop-jaboulet"
+  },
+  "ps": [
+   {
+    "p": 80,
+    "c": "GBP",
+    "v": 2017,
+    "d": "2026-12-25",
+    "s": "Farr Vintners（伦敦酒商）",
+    "u": "https://www.farrvintners.com/wine.php?wine=52703",
+    "tx": 0,
+    "k": "英国保税价"
+   },
+   {
+    "p": 106.67,
+    "c": "GBP",
+    "v": 2009,
+    "d": "2026-12-25",
+    "s": "Farr Vintners（伦敦酒商）",
+    "u": "https://www.farrvintners.com/wine.php?wine=29367",
+    "tx": 0,
+    "k": "英国保税价"
+   },
+   {
+    "p": 365.99,
+    "c": "CAD",
+    "v": 2020,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "名字来自埃米塔日山顶那座真教堂，纯西拉，老年份至今有人收。",
+   "what": [
+    "嘉伯乐是坦恩镇上的老酒商，小教堂是他家的招牌。埃米塔日是北罗讷一座晒太阳的石头山，山顶那座小教堂就归这家公司，酒名直接拿来用了。"
+   ],
+   "money": [
+    "德国 Vinello 卖 250.48 欧，2020、2021 两个年份可选。同一家店另有一条标 305.38 欧，没写年份，下单前看清楚。",
+    "老一点的反倒便宜：Farr 的 2017 年份保税价折 80 镑，2009 年份 107 镑。税要另交，算上还是省不少。"
+   ],
+   "now": [
+    "2020 年份从 2025 年起能喝，2031 到 2038 年是好时候，2043 年前喝掉。店家说喝之前先醒几个小时。不想等的，2009 年份伦敦还有货。"
+   ],
+   "get": "德国网店、伦敦酒商都有，京东上叫“教堂园”。",
+   "nose": "黑果、红果、紫罗兰混在一起，有烤面包味，放久了带点松露。",
+   "mouth": "满，紧，涩味密而细，13 度的酒没有热辣感。",
+   "end": "紫罗兰和烤香留得很久，末了有股石头的凉味。",
+   "cmp": "跟靓茨伯一样结实、一样要等，可它没有黑加仑和烟草味，换成紫罗兰和烤香，酒劲也小。",
+   "land": [
+    "整座山能种的就 135 公顷上下。西头的坡陡，是花岗岩；别的坡上有卵石地，也有黏土地。山顶两块地叫隐士和小教堂。红酒在这儿占七成多，剩下的是白葡萄。"
+   ],
+   "serve": {
+    "air": "店家说年轻的先醒几个小时；过了十五年的先站一夜，慢慢倒，把渣留在瓶底，别再久醒"
+   },
+   "food": [
+    [
+     "红烧牛舌",
+     "软糯油润，正好垫着那层密密的涩。"
+    ],
+    [
+     "松茸炖排骨",
+     "留给有年头的那几瓶，松露味碰松茸。"
+    ],
+    [
+     "烤羊腿",
+     "撒迷迭香和海盐就够，别抹甜酱。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-jaboulet-thalabert",
+     "同一家，山脚克罗兹的西拉，平常能喝"
+    ],
+    [
+     "w-jaboulet-parallele-45",
+     "同一家的罗讷河谷丘，拿来认牌子"
+    ],
+    [
+     "w-chapoutier-le-pavillon",
+     "同一座山，邻居家的单一地块，更浓"
+    ]
+   ],
+   "label": [
+    [
+     "La Chapelle",
+     "小教堂"
+    ],
+    [
+     "Hermitage",
+     "埃米塔日，从法语“隐士”来的"
+    ],
+    [
+     "Paul Jaboulet Aîné",
+     "老大保罗·嘉伯乐，Aîné 是长子"
+    ],
+    [
+     "Rouge",
+     "红的，这座山也出白葡萄酒"
+    ]
+   ],
+   "story": [
+    "传说 1224 年，骑士加斯帕尔·德·斯特兰贝格打完仗，带着伤回来，获准在山上盖间屋子，当了隐士。山名就从隐士来，山顶那座供圣克里斯多福的小教堂到今天还在。",
+    "1834 年，安托万·嘉伯乐在山下的坦恩镇开了酒行，传给儿子保罗和亨利。2006 年 1 月，弗雷家买下了公司。"
+   ],
+   "src": [
+    [
+     "Vinello：小教堂",
+     "https://www.vinello.eu/hermitage-la-chapelle-aop-jaboulet"
+    ],
+    [
+     "Farr Vintners：埃米塔日单子",
+     "https://www.farrvintners.com/winelist.php?region=7&location=217"
+    ],
+    [
+     "维基百科（英文）：埃米塔日",
+     "https://en.wikipedia.org/wiki/Hermitage_AOC"
+    ],
+    [
+     "维基百科（法文）：嘉伯乐",
+     "https://fr.wikipedia.org/wiki/Paul_Jaboulet_a%C3%AEn%C3%A9"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "250.48 欧含税，2020、2021 两个年份可选，没写这个价是哪一年的；酒精度 13；西拉 100%；提前几小时醒；黑果、红果、紫罗兰、烤香、松露、石头味",
+    "https://www.vinello.eu/hermitage-la-chapelle-aop-jaboulet"
+   ],
+   [
+    "同一家店另一条标 305.38 欧，没标年份",
+    "https://www.vinello.eu/paul-jaboulet-aine"
+   ],
+   [
+    "2017 年份 6 瓶 480 镑保税，折 80 镑；2009 年份 6 瓶 640 镑，折 106.67 镑；还有 1969 年份在卖",
+    "https://www.farrvintners.com/winelist.php?region=7&location=217"
+   ],
+   [
+    "BC 省 2020 年份 365.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "1834 年 Antoine Jaboulet 创立，传 Paul（长子）和 Henri；2006 年 1 月 Frey 家收购",
+    "https://fr.wikipedia.org/wiki/Paul_Jaboulet_a%C3%AEn%C3%A9"
+   ],
+   [
+    "1224 年骑士 Gaspard de Stérimberg 的传说；小教堂供圣克里斯托弗，归 Paul Jaboulet Aîné；山顶地块叫 L’Hermite 和 La Chapelle",
+    "https://en.wikipedia.org/wiki/Hermitage_AOC"
+   ],
+   [
+    "2024 年 135 公顷，红 98、白 37；Les Bessards 是花岗岩陡坡，Le Méal 有卵石，Les Murets 是黏土",
+    "https://fr.wikipedia.org/wiki/Hermitage_(AOC)"
+   ],
+   [
+    "京东写作“教堂园”，是列名单的人看到的",
+    "https://www.jd.com/tupian/122596d1e74fb4918a0bb.html"
+   ],
+   [
+    "年份写 2020，是因为网店两年都卖，取有 BC 价对照的那年（自己定的，估）",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-chapoutier-le-pavillon",
+  "seq": null,
+  "zh": "莎普蒂尔 埃米塔日 亭园",
+  "short": "亭园",
+  "aka": [
+   "莎普蒂尔亭园"
+  ],
+  "name": "M. Chapoutier Ermitage Le Pavillon",
+  "maker": "M. Chapoutier",
+  "mz": "莎普蒂尔酒庄",
+  "reg": "fr-rhone-hermitage",
+  "cls": "埃米塔日 AOC",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "西拉"
+  ],
+  "abv": "13–15",
+  "lev": [
+   5,
+   4.5,
+   3,
+   3.5
+  ],
+  "kw": [
+   "黑加仑",
+   "铅笔芯",
+   "皮革",
+   "烟熏",
+   "碎石头"
+  ],
+  "depth": 5,
+  "shape": "rhone",
+  "look": "rho",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2009,
+  "y1": 2022,
+  "type": "rhone-n-top",
+  "win": [
+   10,
+   38
+  ],
+  "winb": "Farr Vintners 网页引的酒评",
+  "now": {
+   "p": 180,
+   "c": "GBP",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "Farr Vintners（伦敦酒商）",
+   "u": "https://www.farrvintners.com/wine.php?wine=99953",
+   "tx": 0,
+   "k": "英国保税价"
+  },
+  "ps": [
+   {
+    "p": 156.67,
+    "c": "GBP",
+    "v": 2021,
+    "d": "2026-12-25",
+    "s": "Farr Vintners（伦敦酒商）",
+    "u": "https://www.farrvintners.com/wine.php?wine=85533",
+    "tx": 0,
+    "k": "英国保税价"
+   },
+   {
+    "p": 155.83,
+    "c": "GBP",
+    "v": 2020,
+    "d": "2026-12-25",
+    "s": "Farr Vintners（伦敦酒商）",
+    "u": "https://www.farrvintners.com/wine.php?wine=71489",
+    "tx": 0,
+    "k": "英国保税价"
+   },
+   {
+    "p": 479.99,
+    "c": "CAD",
+    "v": 2019,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "只用埃米塔日西边那片花岗岩坡的西拉，酒标上摸得到盲文。",
+   "what": [
+    "莎普蒂尔在埃米塔日有好几款酒，各取一块地。亭园的葡萄来自山西侧的贝萨尔，也就是 Les Bessards，坡陡石头硬。山顶那块地另做一款，叫 L’Ermite。"
+   ],
+   "money": [
+    "伦敦 Farr 的 2022 年份 6 瓶 1080 镑，折 180 镑一瓶，没含税。往前两个年份便宜些：2021 年份 157 镑，2020 年份 156 镑。",
+    "加拿大 2019 年份 479.99 加元，2017 年份就要 630 加元，隔两年差出 150 加元。"
+   ],
+   "now": [
+    "2022 年份还早得很。Farr 网页上引的说法是先存着，2032 年起喝，一直到 2060 年。现在开，满口涩，香味躲着不出来，钱等于白花。"
+   ],
+   "get": "伦敦酒商整箱卖，加拿大 BC 省有单瓶。",
+   "nose": "黑加仑、铅笔芯、皮革，还有沥青和炭火灭了以后的余味。",
+   "mouth": "浓，满，中间很厚实，涩味多，可是不生、不苦。",
+   "end": "咽下去还很有劲，石头味留得久。",
+   "cmp": "把奔富 389 的椰子味和甜果拿掉，添上炭灰和石头，涩再加一档，就是它年轻时的样子。",
+   "land": [
+    "贝萨尔这片坡，花岗岩，陡得站不稳人，历来被看成埃米塔日出红酒的好地方。石头地存不住水，藤要往深处扎，酒里的硬骨头就从这儿来。"
+   ],
+   "food": [
+    [
+     "炭烤战斧牛排",
+     "烟火气碰烟火气，肥油化开它的涩。"
+    ],
+    [
+     "红焖鹿肉",
+     "野味的腥香要重口的酒才镇得住。"
+    ],
+    [
+     "梅菜扣肉",
+     "五花的油够厚，梅菜的咸香也不怯。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-chapoutier-les-meysonniers",
+     "同一家在克罗兹的西拉，三十来加元"
+    ],
+    [
+     "w-chapoutier-belleruche",
+     "同一家的罗讷河谷丘，标上一样有盲文"
+    ],
+    [
+     "w-chave-hermitage",
+     "同一座山，几块地合着酿，早几年能喝"
+    ]
+   ],
+   "label": [
+    [
+     "Ermitage",
+     "少了 H 的老写法，跟 Hermitage 是一个地方"
+    ],
+    [
+     "Le Pavillon",
+     "亭子，这款酒的名字"
+    ],
+    [
+     "盲文",
+     "凸起的小点，给看不见的人摸的"
+    ],
+    [
+     "M. Chapoutier",
+     "酒庄名"
+    ]
+   ],
+   "story": [
+    "有一回，盲人歌手吉尔贝·蒙塔涅在电视上说，他买酒得有人陪着，不然认不出瓶子。朋友米歇尔·莎普蒂尔听见了，1994 年先给一款埃米塔日印上盲文，到 1996 年，他家装瓶的酒全有了。",
+    "这家人 1879 年买下头一块葡萄园，酒庄说如今自家地里都照生物动力法种，农活要对着月历排。"
+   ],
+   "src": [
+    [
+     "Farr Vintners：2022 年份",
+     "https://www.farrvintners.com/wine.php?wine=99953"
+    ],
+    [
+     "Farr Vintners：埃米塔日单子",
+     "https://www.farrvintners.com/winelist.php?region=7&location=217"
+    ],
+    [
+     "维基百科：米歇尔·莎普蒂尔",
+     "https://en.wikipedia.org/wiki/Michel_Chapoutier"
+    ],
+    [
+     "维基百科（法文）：埃米塔日",
+     "https://fr.wikipedia.org/wiki/Hermitage_(AOC)"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2022 年份 6 瓶 1080 镑保税，折 180 镑",
+    "https://www.farrvintners.com/wine.php?wine=99953"
+   ],
+   [
+    "2021 年份 6 瓶 940 镑，折 156.67 镑；2020 年份 6 瓶 935 镑，折 155.83 镑",
+    "https://www.farrvintners.com/winelist.php?region=7&location=217"
+   ],
+   [
+    "BC 省 2019 年份 479.99 加元，2017 年份 630 加元，2016 年份 500 加元；L’Ermite 是另一款；Meysonniers 2019 年份 29.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "地块 Les Bessards；大木桶 18 个月；引的酒评写 2032 到 2060 年喝，先放 7 到 8 年；石墨、黑醋栗、皮革、沥青、余烬",
+    "https://www.farrvintners.com/wine.php?wine=99953"
+   ],
+   [
+    "Les Bessards 花岗岩，坡很陡，被看成出红酒的好地块",
+    "https://fr.wikipedia.org/wiki/Hermitage_(AOC)"
+   ],
+   [
+    "1879 年买下头一块葡萄园；盲文酒标 1994 年从 Monier de la Sizeranne 开始，1996 年全用上；起因是 Gilbert Montagné；生物动力法",
+    "https://en.wikipedia.org/wiki/Michel_Chapoutier"
+   ],
+   [
+    "酒精度没查到，13–15 是按同类估的",
+    ""
+   ],
+   [
+    "藤龄没查到，名单里说的“老藤”没写进正文",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-chave-hermitage",
+  "seq": null,
+  "zh": "让路易沙夫 埃米塔日",
+  "short": "沙夫埃米塔日",
+  "aka": [
+   "沙夫"
+  ],
+  "name": "Domaine Jean-Louis Chave Hermitage Rouge",
+  "maker": "Domaine Jean-Louis Chave",
+  "mz": "让路易沙夫酒庄",
+  "reg": "fr-rhone-hermitage",
+  "cls": "埃米塔日 AOC",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "西拉"
+  ],
+  "abv": "13–14.5",
+  "lev": [
+   4.5,
+   4,
+   3.5,
+   3.5
+  ],
+  "kw": [
+   "黑莓",
+   "甘草",
+   "烟熏",
+   "百里香"
+  ],
+  "depth": 4.5,
+  "shape": "rhone",
+  "look": "rho",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2000,
+  "y1": 2023,
+  "type": "rhone-n-top",
+  "win": [
+   6,
+   20
+  ],
+  "winb": "Farr Vintners 网页引的酒评",
+  "now": {
+   "p": 225,
+   "c": "GBP",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "Farr Vintners（伦敦酒商）",
+   "u": "https://www.farrvintners.com/wine.php?wine=109516",
+   "tx": 0,
+   "k": "英国保税价"
+  },
+  "ps": [
+   {
+    "p": 213.33,
+    "c": "GBP",
+    "v": 2023,
+    "d": "2026-12-25",
+    "s": "Farr Vintners（伦敦酒商）",
+    "u": "https://www.farrvintners.com/wine.php?wine=115852",
+    "tx": 0,
+    "k": "英国保税价"
+   },
+   {
+    "p": 275,
+    "c": "GBP",
+    "v": 2019,
+    "d": "2026-12-25",
+    "s": "Farr Vintners（伦敦酒商）",
+    "u": "https://www.farrvintners.com/wine.php?wine=77207",
+    "tx": 0,
+    "k": "英国保税价"
+   },
+   {
+    "p": 416.67,
+    "c": "GBP",
+    "v": 2009,
+    "d": "2026-12-25",
+    "s": "Farr Vintners（伦敦酒商）",
+    "u": "https://www.farrvintners.com/wine.php?wine=31542",
+    "tx": 0,
+    "k": "英国保税价"
+   },
+   {
+    "p": 449.99,
+    "c": "CAD",
+    "v": 2022,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "1481 年就在种葡萄的人家，把埃米塔日几块坡地的西拉合成一瓶。",
+   "what": [
+    "沙夫家的酒庄在河对岸的莫夫村，埃米塔日的地分在好几处：贝萨尔、梅阿、隐士、博姆、佩莱阿。别家爱把地块拆开卖，他家反着来，挑好了兑到一起。"
+   ],
+   "money": [
+    "伦敦 Farr 的 2022 年份 6 瓶 1350 镑，合 225 镑一瓶，保税价。2023 年份 213 镑，放到 2009 年份就是 417 镑。",
+    "写着 J.L. Chave Sélection 的是另一条线，加拿大有款罗讷河谷丘才 33.99 加元，别按这瓶的价买。"
+   ],
+   "now": [
+    "2022 年份的说法是 2028 到 2042 年喝，还有人劝存满十年再开，那就等到 2032 年。那年日头毒，酒里倒没有煮熟的果酱味。手头有老年份的，先喝老的。"
+   ],
+   "get": "伦敦酒商、加拿大专卖店都有货。伦敦那边按六瓶一箱卖。",
+   "nose": "野黑莓、甘草、烟熏，掰开新鲜百里香的那股青气。",
+   "mouth": "刚进嘴很宽，含一会儿就收紧了，涩磨得细，酸在里头撑着。",
+   "end": "收口有点咬劲，像甘草嚼到最后，慢慢回甜。",
+   "cmp": "跟吉佳乐罗讷河谷红同是罗讷的黑莓加甘草，它厚一圈、涩一截，胡椒的辣换成了烟熏和草药。",
+   "land": [
+    "他家的地散在五处，高矮、石头都不一样：贝萨尔是又陡又硬的花岗岩，隐士在山顶上。几处的西拉兑起来，这块缺的那块补，味道就宽。"
+   ],
+   "food": [
+    [
+     "东坡肉",
+     "肥而不腻全靠酒解，这瓶的涩刚够用。"
+    ],
+    [
+     "铁锅炖大鹅",
+     "肉粗味重，烟熏味跟柴火灶是一家。"
+    ],
+    [
+     "百里香烤乳鸽",
+     "鸽子肉嫩，百里香正好对上酒里那股青气。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-jaboulet-la-chapelle",
+     "同一座山，老年份多，价钱松一些"
+    ],
+    [
+     "w-cave-de-tain-crozes",
+     "山脚合作社的西拉，平常喝"
+    ],
+    [
+     "w-clape-cornas",
+     "也是农家老派，换到科尔纳斯"
+    ]
+   ],
+   "label": [
+    [
+     "Domaine Jean-Louis Chave",
+     "自家地、自家酿的那一线"
+    ],
+    [
+     "J.L. Chave Sélection",
+     "同一个姓，另一条平价线"
+    ],
+    [
+     "Hermitage Rouge",
+     "埃米塔日红，他家也有白的"
+    ],
+    [
+     "Mauves",
+     "莫夫，酒庄所在的村"
+    ]
+   ],
+   "story": [
+    "家谱能往上数到 1481 年，那时候哥伦布还没到美洲。同在这座山上的莎普蒂尔，买下头一块葡萄园是 1879 年，嘉伯乐开张是 1834 年，跟沙夫家比都是晚辈，差着三四百年。"
+   ],
+   "src": [
+    [
+     "Farr Vintners：2022 年份",
+     "https://www.farrvintners.com/wine.php?wine=109516"
+    ],
+    [
+     "Farr Vintners：埃米塔日单子",
+     "https://www.farrvintners.com/winelist.php?region=7&location=217"
+    ],
+    [
+     "维基百科（英文）：埃米塔日",
+     "https://en.wikipedia.org/wiki/Hermitage_AOC"
+    ],
+    [
+     "维基百科（法文）：埃米塔日",
+     "https://fr.wikipedia.org/wiki/Hermitage_(AOC)"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2022 年份 6 瓶 1350 镑保税，折 225 镑；引的酒评写 2028 到 2042 年喝，另一条说要约十年瓶陈；西拉；烟熏、甘草、野莓、百里香；宽厚、中段紧、涩细、收尾有咬劲；没有过熟感",
+    "https://www.farrvintners.com/wine.php?wine=109516"
+   ],
+   [
+    "2023 年份 6 瓶 1280 镑，折 213.33 镑；2019 年份 1650 镑，折 275 镑；2009 年份 2500 镑，折 416.67 镑；2000、2001 年份还在卖",
+    "https://www.farrvintners.com/winelist.php?region=7&location=217"
+   ],
+   [
+    "BC 省 2022 年份 449.99 加元；JL Chave Selection Mon Coeur 33.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "酒庄在 Mauves；地块 Péleat、Les Beaumes、L’Ermite、Le Méal、Les Bessards",
+    "https://www.farrvintners.com/wine.php?wine=109516"
+   ],
+   [
+    "家史到 1481 年",
+    "https://en.wikipedia.org/wiki/Hermitage_AOC"
+   ],
+   [
+    "莎普蒂尔 1879 年买下头一块葡萄园",
+    "https://en.wikipedia.org/wiki/Michel_Chapoutier"
+   ],
+   [
+    "嘉伯乐 1834 年创立",
+    "https://fr.wikipedia.org/wiki/Paul_Jaboulet_a%C3%AEn%C3%A9"
+   ],
+   [
+    "Les Bessards 花岗岩陡坡",
+    "https://fr.wikipedia.org/wiki/Hermitage_(AOC)"
+   ],
+   [
+    "酒精度没查到，13–14.5 是按同类估的",
+    ""
+   ]
+  ]
+ }
+]

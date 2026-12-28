@@ -1,0 +1,229 @@
+[
+ {
+  "id": "w-rosemount-diamond-shiraz",
+  "seq": null,
+  "zh": "玫瑰山庄 钻石 西拉",
+  "aka": [
+   "若诗庄园",
+   "Diamond Label",
+   "Diamond Selection"
+  ],
+  "name": "Rosemount Diamond Selection Shiraz",
+  "maker": "Rosemount Estate",
+  "reg": "au-southeastern",
+  "where": "澳大利亚 > 东南澳大利亚",
+  "grapes": [
+   "西拉"
+  ],
+  "tier": "常见",
+  "cls": "",
+  "why": "方底菱形标的瓶子，国内早年就有",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-hardys-stamp-shiraz-cabernet",
+  "seq": null,
+  "zh": "夏迪 邮票 西拉赤霞珠",
+  "aka": [
+   "哈迪",
+   "哈迪斯",
+   "Stamp of Australia"
+  ],
+  "name": "Hardys Stamp Shiraz Cabernet",
+  "maker": "Hardys",
+  "reg": "au-southeastern",
+  "where": "澳大利亚 > 东南澳大利亚",
+  "grapes": [
+   "西拉",
+   "赤霞珠"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "南澳老牌子，英国超市卖得最多的几个之一，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-mcguigan-black-label-shiraz",
+  "seq": null,
+  "zh": "麦格根 黑牌 西拉",
+  "aka": [
+   "麦克格根",
+   "黑标"
+  ],
+  "name": "McGuigan Black Label Shiraz",
+  "maker": "McGuigan Wines",
+  "reg": "au-southeastern",
+  "where": "澳大利亚 > 东南澳大利亚",
+  "grapes": [
+   "西拉"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "猎人谷起家",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-george-wyndham-bin-555",
+  "seq": null,
+  "zh": "云咸 Bin 555 西拉",
+  "aka": [
+   "温德姆",
+   "乔治·云咸",
+   "Wyndham Estate Bin 555"
+  ],
+  "name": "George Wyndham Bin 555 Shiraz",
+  "maker": "George Wyndham",
+  "reg": "au-southeastern",
+  "where": "澳大利亚 > 东南澳大利亚",
+  "grapes": [
+   "西拉"
+  ],
+  "tier": "常见",
+  "cls": "",
+  "why": "现在还出不出要核，停了就换猎人谷别的常见款",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-st-hugo-cabernet",
+  "seq": null,
+  "zh": "圣雨果 库纳瓦拉 赤霞珠",
+  "aka": [
+   "圣休高",
+   "圣雨果酒庄"
+  ],
+  "name": "St Hugo Coonawarra Cabernet Sauvignon",
+  "maker": "St Hugo",
+  "reg": "au-coonawarra",
+  "where": "澳大利亚 > 南澳大利亚 > 库纳瓦拉",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "杰卡斯那家人的高一档牌子",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-grant-burge-barossa-ink",
+  "seq": null,
+  "zh": "格兰特伯爵 巴罗萨墨水 西拉",
+  "aka": [
+   "格兰特伯吉",
+   "墨水西拉",
+   "Barossa Ink"
+  ],
+  "name": "Grant Burge Barossa Ink Shiraz",
+  "maker": "Grant Burge",
+  "reg": "au-barossa",
+  "where": "澳大利亚 > 南澳大利亚 > 巴罗萨谷",
+  "grapes": [
+   "西拉"
+  ],
+  "tier": "常见",
+  "cls": "",
+  "why": "国内卖得不少的巴罗萨",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-mcwilliams-alternis-nero-davola",
+  "seq": null,
+  "zh": "麦克威廉 黑达沃拉",
+  "aka": [
+   "麦克威廉斯",
+   "黑珍珠",
+   "Alternis"
+  ],
+  "name": "McWilliam’s Alternis Nero d’Avola",
+  "maker": "McWilliam’s Wines",
+  "reg": "au-riverina",
+  "where": "澳大利亚 > 新南威尔士 > 滨海沿岸",
+  "grapes": [
+   "黑达沃拉"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "滨海沿岸的大户，出贵腐甜白出名，这里要的是红的",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-taylors-estate-cabernet",
+  "seq": null,
+  "zh": "泰勒斯 庄园 赤霞珠",
+  "aka": [
+   "威克菲尔德",
+   "Wakefield",
+   "三只海马"
+  ],
+  "name": "Taylors Estate Cabernet Sauvignon",
+  "maker": "Taylors Wines",
+  "reg": "au-clare",
+  "where": "澳大利亚 > 南澳大利亚 > 克莱尔谷",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "tier": "常见",
+  "cls": "",
+  "why": "出口时改叫 Wakefield，标上三只海马",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-brown-brothers-tarrango",
+  "seq": null,
+  "zh": "布琅兄弟 塔兰戈",
+  "aka": [
+   "布朗兄弟",
+   "Tarrango"
+  ],
+  "name": "Brown Brothers Tarrango",
+  "maker": "Brown Brothers",
+  "reg": "au-vic",
+  "where": "澳大利亚 > 维多利亚",
+  "grapes": [
+   "塔兰戈"
+  ],
+  "tier": "常见",
+  "cls": "",
+  "why": "爱试新葡萄的老家族；甜的莫斯卡托不收",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-tyrrells-hunter-shiraz",
+  "seq": null,
+  "zh": "天瑞 猎人谷 西拉",
+  "aka": [
+   "蒂勒尔",
+   "天瑞酒庄"
+  ],
+  "name": "Tyrrell’s Shiraz",
+  "maker": "Tyrrell’s Wines",
+  "reg": "au-hunter",
+  "where": "澳大利亚 > 新南威尔士 > 猎人谷",
+  "grapes": [
+   "西拉"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "猎人谷老家族",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ }
+]

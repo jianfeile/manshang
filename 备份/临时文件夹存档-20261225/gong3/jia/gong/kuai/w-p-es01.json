@@ -1,0 +1,1655 @@
+[
+ {
+  "id": "w-mucho-mas-tinto",
+  "seq": null,
+  "zh": "更多更多 红",
+  "short": "更多更多",
+  "aka": [
+   "Mucho Mas",
+   "Mucho Más 黑标"
+  ],
+  "name": "Mucho Más Tinto",
+  "maker": "Félix Solís",
+  "mz": "菲利克斯索利斯",
+  "reg": "es",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "丹魄",
+   "歌海娜",
+   "西拉"
+  ],
+  "abv": "13",
+  "lev": [
+   3,
+   2,
+   2.5,
+   2.5
+  ],
+  "kw": [
+   "黑莓",
+   "香草",
+   "可可",
+   "皮革"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "nv": 1,
+  "type": "es-basic",
+  "now": {
+   "p": 9.25,
+   "c": "GBP",
+   "d": "2026-12-25",
+   "s": "英国乐购 Tesco（比价网 Trolley 上看到的）",
+   "u": "https://trolley.co.uk/product/mucho-mas-black-label-red/QBU282"
+  },
+  "ps": [
+   {
+    "p": 7.25,
+    "c": "GBP",
+    "d": "2026-12-25",
+    "s": "英国阿斯达 Asda（比价网 Trolley 上看到的）",
+    "u": "https://trolley.co.uk/product/mucho-mas-black-label-red/QBU282"
+   },
+   {
+    "p": 9.75,
+    "c": "GBP",
+    "d": "2026-12-25",
+    "s": "英国 Waitrose（比价网 Trolley 上看到的）",
+    "u": "https://trolley.co.uk/product/mucho-mas-black-label-red/QBU282"
+   }
+  ],
+  "text": {
+   "one": "不标年份、也不标产区的西班牙红，果味带点甜，配零食喝的。",
+   "what": [
+    "菲利克斯索利斯家的牌子，这家的总部在西班牙中部的瓦尔德佩涅斯。丹魄、歌海娜、西拉三样混着酿，葡萄有北边来的，也有南边来的，所以标上写不了哪个产区。"
+   ],
+   "money": [
+    "同一瓶，英国五家超市标了三个价：阿斯达 7.25 镑，乐购和另外两家 9.25 镑，Waitrose 9.75 镑。标着 Gold 的是另一款，11 镑。"
+   ],
+   "now": [
+    "没有年份，就是把不同年的酒兑成一个味儿，出厂时已经调好了。买回来趁新鲜开，搁两三年果味只会往下掉，不会越放越好喝。"
+   ],
+   "get": "英国几家大超市的货架上都有，不用专门去酒铺找。",
+   "nose": "熟透的黑莓，有点灌木丛的草叶气，后面跟着香草和一丝皮革。",
+   "mouth": "果子味抢在前头，微微发甜，不怎么涩，咽之前冒出一点可可。",
+   "end": "甜味和可可一起收，不长，嘴里不发干。",
+   "cmp": "喝过黄尾袋鼠的，把那股果酱甜往下调一点，再添点皮革和草叶气，就到它这儿了。涩一样轻。",
+   "land": [
+    "北边凉，葡萄留得住酸；南边晒，果子甜、颜色深。两头的葡萄兑在一起，喝不出是哪块地的，好处是哪回买都差不多。"
+   ],
+   "food": [
+    [
+     "可乐鸡翅",
+     "酱汁甜，酒也带一点甜，不会显得发酸。"
+    ],
+    [
+     "孜然羊肉串",
+     "西拉本来就有点香料气，跟孜然顺路。"
+    ],
+    [
+     "火腿奶酪拼盘",
+     "酒庄自己就让配西班牙小吃和陈年奶酪。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-sangre-de-toro",
+     "也是西班牙日常酒，标得出产区"
+    ],
+    [
+     "w-campo-viejo-tempranillo",
+     "差不多的钱，正经里奥哈"
+    ],
+    [
+     "w-yellow-tail-shiraz",
+     "更甜更软，国内好买"
+    ],
+    [
+     "w-casa-albali",
+     "同一家公司做的，丹魄配西拉"
+    ]
+   ],
+   "label": [
+    [
+     "Mucho Más",
+     "西班牙话“多得多”，牌子就叫这个"
+    ],
+    [
+     "Vino Tinto",
+     "红葡萄酒"
+    ],
+    [
+     "没有四位数的年份",
+     "几年的酒兑在一起的，正常，别当成假货"
+    ],
+    [
+     "Gold",
+     "同牌子贵一档的，买前看清"
+    ]
+   ],
+   "story": [
+    "1952 年，Félix Solís Fernández 带着太太搬到瓦尔德佩涅斯，买下一处叫“神父菜园”的老房子起家。1962 年他在马德里收了一家装瓶厂，1968 年把厂子挪到马德里通往加的斯的公路边。",
+    "如今管事的是第三代几兄弟，酒卖到 135 个以上的国家，1998 年就在中国开了分公司。2023 年新盖的自动化酒窖，放得下 13 万只橡木桶。"
+   ],
+   "src": [
+    [
+     "Mucho Más 官网（红）",
+     "https://muchomaswine.com/en/red/"
+    ],
+    [
+     "Mucho Más 官网",
+     "https://www.muchomaswine.com/en/"
+    ],
+    [
+     "菲利斯索利斯官网（来历）",
+     "https://felixsolisavantis.com/en/company/"
+    ],
+    [
+     "Trolley（英国比价网）",
+     "https://trolley.co.uk/product/mucho-mas-black-label-red/QBU282"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "75cl：乐购、Morrisons、Sainsbury's 9.25 镑，阿斯达 7.25 镑，Waitrose 9.75 镑，Sainsbury's 会员价 7.50 镑；页面叫 Black Label Red，就是常规红，没写年份",
+    "https://trolley.co.uk/product/mucho-mas-black-label-red/QBU282"
+   ],
+   [
+    "Gold Red 75cl 11.00 镑，另一款",
+    "https://www.trolley.co.uk/search/?q=mucho+mas"
+   ],
+   [
+    "丹魄、歌海娜、西拉（名单上漏了歌海娜）；13 度；美国橡木桶 3 到 4 个月；不标年份、不写产区；黑果、灌木、皮革、香草、可可；配小吃、陈年奶酪、瘦肉",
+    "https://muchomaswine.com/en/red/"
+   ],
+   [
+    "葡萄来自西班牙北边和南边；带轻微甜感；Félix Solís 旗下",
+    "https://www.muchomaswine.com/en/"
+   ],
+   [
+    "1952 年创始人和太太搬到巴尔德佩涅斯，买下 Casa del Huerto del Cura；1962 年马德里装瓶厂；1968 年迁到马德里到加的斯的国道边（同一页又说老房子现在是总部，正文没写总部在哪处），1998 年中国分公司，2023 年自动化酒窖 13 万只桶，135 个以上国家，第三代兄弟",
+    "https://felixsolisavantis.com/en/company/"
+   ],
+   [
+    "轻重、涩、酸的数是按同类估的；不同年份兑在一起，是照“不标年份”的一般意思写的",
+    "按同类估的"
+   ]
+  ]
+ },
+ {
+  "id": "w-campo-viejo-tempranillo",
+  "seq": null,
+  "zh": "帝国田园 丹魄",
+  "short": "帝国田园",
+  "aka": [
+   "坎波维尧",
+   "黄标里奥哈"
+  ],
+  "name": "Campo Viejo Rioja Tempranillo",
+  "maker": "Campo Viejo",
+  "mz": "帝国田园酒庄",
+  "reg": "es-rioja",
+  "cls": "",
+  "rk": [
+   [
+    "rioja",
+    4
+   ]
+  ],
+  "tier": "平价",
+  "gr": [
+   "丹魄"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "酒庄官网说的，没分年份",
+  "abv": "13.5",
+  "lev": [
+   3,
+   2.5,
+   3,
+   3
+  ],
+  "kw": [
+   "红樱桃",
+   "李子",
+   "香草",
+   "紫罗兰"
+  ],
+  "depth": 3,
+  "shape": "bordeaux",
+  "look": "esp",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2018,
+  "y1": 2024,
+  "type": "rioja-joven",
+  "now": {
+   "p": 9.25,
+   "c": "GBP",
+   "d": "2026-12-25",
+   "s": "英国乐购 Tesco（比价网 Trolley 上看到的）",
+   "u": "https://trolley.co.uk/product/campo-viejo-rioja-tempranillo-red-wine/QFZ196"
+  },
+  "ps": [
+   {
+    "p": 7.5,
+    "c": "GBP",
+    "d": "2026-12-25",
+    "s": "英国阿斯达 Asda（比价网 Trolley 上看到的）",
+    "u": "https://trolley.co.uk/product/campo-viejo-rioja-tempranillo-red-wine/QFZ196"
+   },
+   {
+    "p": 16.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "tx": 0,
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   }
+  ],
+  "text": {
+   "one": "英国超市里那瓶黄标的里奥哈，没喝过西班牙红，拿它认门。",
+   "what": [
+    "葡萄只用丹魄一种，西班牙红酒的当家品种。皮在汁里泡 12 天，再进美国橡木桶待 4 个月，够沾上点香草味，离里奥哈“陈酿”要求的一年还远，所以标上没有 Crianza（陈酿）那个词。"
+   ],
+   "money": [
+    "乐购 9.25 镑，阿斯达和 Waitrose 7.5 镑，比价网说平时多半在 9.5 镑上下。看到 7 镑多就是便宜的时候。它家的珍藏，在加拿大 BC 省只贵 2.5 加元。"
+   ],
+   "now": [
+    "店里多半不写年份，瓶上要是 2024，这会儿开正合适，别留过 2028 年。它图的就是果子新鲜，放久了樱桃味先走，剩下干巴巴的木头味。"
+   ],
+   "get": "英国六家超市都在卖，加拿大也有，认那张黄标就行。",
+   "nose": "红樱桃、熟李子，凑近有点紫罗兰，香草是桶里带出来的。",
+   "mouth": "滑，软，中等身子。酸不冲，涩像凉透的红茶，抿一下就过去了。",
+   "end": "红果子味先走，香草和可可粉多留一小会儿。",
+   "cmp": "跟瑞格尔珍藏放一块儿，像个还没长大的弟弟：木头味、香料味少一半，身子轻，酒劲也小，果子更直白。",
+   "land": [
+    "里奥哈种的红葡萄，差不多九成是丹魄（2018 年统计是 87.67%）。按规矩可以兑上歌海娜、格拉西亚诺这些，慕佳、库内的珍藏就都兑了。这瓶没兑，尝到的就是丹魄自己的味道。"
+   ],
+   "food": [
+    [
+     "番茄炒蛋盖饭",
+     "酒里有果味也有点酸，跟番茄合拍。"
+    ],
+    [
+     "盐水鸡、白切鸡",
+     "酒不重，压不住鸡肉那点鲜。"
+    ],
+    [
+     "肉酱意面",
+     "官网就这么配，番茄肉酱正好。"
+    ],
+    [
+     "小炒肉",
+     "少放辣椒，太辣会把涩味顶出来。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-cvne-cune-reserva",
+     "添几镑，桶里待得久得多"
+    ],
+    [
+     "w-lan-crianza",
+     "也是里奥哈，陈酿那一档"
+    ],
+    [
+     "w-faustino-vii",
+     "里奥哈另一家的入门款"
+    ],
+    [
+     "w-riscal-reserva",
+     "想尝木头味和桂皮，升到这瓶"
+    ]
+   ],
+   "label": [
+    [
+     "Campo Viejo",
+     "西班牙话“老田”，酒庄的名字"
+    ],
+    [
+     "Rioja",
+     "产区名，里奥哈"
+    ],
+    [
+     "Tempranillo",
+     "葡萄名，丹魄"
+    ],
+    [
+     "Reserva",
+     "同一个黄标也有珍藏款，多了这个词就不是这瓶"
+    ]
+   ],
+   "story": [
+    "牌子是 1959 年起的。酒庄在里奥哈的首府洛格罗尼奥边上，房子大半埋在地底下，又暗又静，橡木桶就摆在里头，四周是葡萄园。",
+    "它是西班牙头一家请人认证碳足迹的酒庄，就是算清楚酿一瓶酒要排多少碳。官网上现在署的是 Vinarchy 公司的名字。"
+   ],
+   "src": [
+    [
+     "帝国田园官网（这一款）",
+     "https://www.campoviejo.com/en/wines/tempranillo/"
+    ],
+    [
+     "帝国田园官网（酒庄）",
+     "https://www.campoviejo.com/winery/"
+    ],
+    [
+     "Trolley（英国比价网）",
+     "https://trolley.co.uk/product/campo-viejo-rioja-tempranillo-red-wine/QFZ196"
+    ],
+    [
+     "维基百科：Campo Viejo",
+     "https://en.wikipedia.org/wiki/Campo_Viejo"
+    ],
+    [
+     "维基百科：里奥哈",
+     "https://en.wikipedia.org/wiki/Rioja_(wine)"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "75cl：乐购、Morrisons 9.25 镑，阿斯达、Waitrose 7.50 镑，Iceland、Co-op 7.75 镑，平时价 9.50 镑；没写年份",
+    "https://trolley.co.uk/product/campo-viejo-rioja-tempranillo-red-wine/QFZ196"
+   ],
+   [
+    "BC 省 2026-09：丹魄 16.99 加元，珍藏 19.49 加元，没写年份",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "13.5 度；25 度发酵，带皮 12 天，美国橡木桶 4 个月；红樱桃、香草、香料",
+    "https://trolley.co.uk/product/campo-viejo-rioja-tempranillo-red-wine/QFZ196"
+   ],
+   [
+    "丹魄 100%，13.5 度；黑李、浆果、紫罗兰、香草、雪松、可可；酸温和、涩细；配意面、禽肉、烤鸡",
+    "https://www.campoviejo.com/en/wines/tempranillo/"
+   ],
+   [
+    "在洛格罗尼奥（Camino de Lapuebla 50），建在地下，周围是葡萄园；西班牙头一家通过 AENOR 认证碳足迹的酒庄",
+    "https://www.campoviejo.com/winery/"
+   ],
+   [
+    "页脚写 © 2026 Vinarchy",
+    "https://www.campoviejo.com/"
+   ],
+   [
+    "1959 年创立",
+    "https://en.wikipedia.org/wiki/Campo_Viejo"
+   ],
+   [
+    "丹魄占里奥哈红葡萄 87.67%（2018 年面积）；陈酿要桶里满一年",
+    "https://en.wikipedia.org/wiki/Rioja_(wine)"
+   ],
+   [
+    "年份 2024 是估的，几家店都没标年份",
+    "年份是估的"
+   ]
+  ]
+ },
+ {
+  "id": "w-lopez-de-heredia-tondonia",
+  "seq": null,
+  "zh": "洛佩兹埃雷蒂亚 通多尼亚园 珍藏",
+  "short": "通多尼亚珍藏",
+  "aka": [
+   "通多尼亚",
+   "Tondonia"
+  ],
+  "name": "R. López de Heredia Viña Tondonia Reserva",
+  "maker": "R. López de Heredia",
+  "mz": "洛佩兹埃雷蒂亚酒庄",
+  "reg": "es-rioja-alta",
+  "cls": "珍藏",
+  "rk": [
+   [
+    "rioja",
+    2
+   ]
+  ],
+  "tier": "名庄",
+  "gr": [
+   "丹魄",
+   "歌海娜",
+   "格拉西亚诺",
+   "佳丽酿"
+  ],
+  "abv": "13",
+  "lev": [
+   3,
+   3,
+   4,
+   2.5
+  ],
+  "kw": [
+   "酸樱桃",
+   "香草",
+   "皮革",
+   "干花",
+   "烤面包"
+  ],
+  "depth": 2.5,
+  "shape": "bordeaux",
+  "look": "esp",
+  "screw": 0,
+  "vin": 2014,
+  "y0": 2006,
+  "y1": 2014,
+  "type": "rioja-gr",
+  "now": {
+   "p": 40.95,
+   "c": "GBP",
+   "v": 2014,
+   "d": "2026-12-25",
+   "s": "NY Wines（英国酒铺）",
+   "u": "https://www.nywines.co.uk/search?q=tondonia+reserva"
+  },
+  "ps": [
+   {
+    "p": 57,
+    "c": "EUR",
+    "v": 2014,
+    "d": "2026-12-25",
+    "s": "Xtrawine（意大利网店）",
+    "k": "已卖完",
+    "u": "https://www.xtrawine.com/search?q=tondonia+reserva"
+   },
+   {
+    "p": 27,
+    "c": "GBP",
+    "v": 2014,
+    "d": "2026-12-25",
+    "s": "NY Wines（英国酒铺）",
+    "k": "保税整箱折单瓶",
+    "tx": 0,
+    "u": "https://www.nywines.co.uk/search?q=tondonia+reserva"
+   }
+  ],
+  "text": {
+   "one": "老派里奥哈，上架时已经十来岁：先在桶里待六年，再到瓶里接着等。",
+   "what": [
+    "哈罗镇的老酒庄，葡萄只用自家的。丹魄占 75%，歌海娜 15%，剩下一成是格拉西亚诺和佳丽酿。",
+    "官方的“珍藏”只要求桶里待满一年，再高一档的特级珍藏也才两年，它远远超了。桶里每年倒两次，装瓶前打新鲜蛋清进去，把细渣粘下来，不再过滤。"
+   ],
+   "money": [
+    "英国酒铺 40.95 镑，意大利网店标 57 欧，已经卖空。酒庄替你存了这么久，这个数不算狠。同一块园子的特级珍藏，2001 年份就要 175 镑。"
+   ],
+   "now": [
+    "2014 年份酒庄已经替你等过了，买来就能喝，2027 到 2033 年前后都在好时候。酒庄说，放在 14 度上下的地方，再存十年往上也行。越老果子越淡，干果味越重。"
+   ],
+   "get": "酒庄说做 18 万瓶，不算稀罕，英国酒铺有现货。碰上先看年份。",
+   "nose": "烤过的面包皮、淡淡的香草，樱桃是晒干的那种，还带旧皮具的味道。",
+   "mouth": "一点不甜。酸把人叫醒，涩早磨圆了，身子不重，像一壶陈了的茶。",
+   "end": "香草和干花留在鼻子后头，慢慢地散。",
+   "cmp": "别按奔富 389 那个路子期待它：颜色浅一截，熟果子和甜味都少，身子轻，撑场面的是酸和木头香。",
+   "land": [
+    "通多尼亚是块一百多公顷的园子，在埃布罗河右岸。河在这儿拐了个大弯，三面把它兜住，成了个半岛，土是河水冲来的，混着石灰。"
+   ],
+   "food": [
+    [
+     "烤乳猪、脆皮烧肉",
+     "酒庄自己就配乳猪，酸把油解开。"
+    ],
+    [
+     "清炖羊肉",
+     "酒不甜不冲，羊汤的鲜还在。"
+    ],
+    [
+     "当归鸭",
+     "酒里的旧木头味跟药材香是一路的。"
+    ],
+    [
+     "鹅肝",
+     "也是官网的主意，肥的配酸的。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-la-rioja-alta-904",
+     "同一个镇，桶里四年，更圆更甜"
+    ],
+    [
+     "w-castillo-ygay",
+     "也是等老了才卖，贵得多"
+    ],
+    [
+     "w-faustino-i",
+     "先花二十来欧试试老里奥哈"
+    ],
+    [
+     "w-riscal-reserva",
+     "怕木头味太老，从这瓶起"
+    ]
+   ],
+   "label": [
+    [
+     "Viña Tondonia",
+     "园子的名字，Viña 就是葡萄园"
+    ],
+    [
+     "Reserva",
+     "珍藏；写 Gran Reserva 的是更老更贵的那款"
+    ],
+    [
+     "R. López de Heredia",
+     "创始人的姓名，后来成了酒庄名"
+    ],
+    [
+     "Haro",
+     "镇名，在上里奥哈"
+    ],
+    [
+     "Cosecha 2014",
+     "2014 年采收的"
+    ]
+   ],
+   "story": [
+    "1877 年前后，Rafael López de Heredia 在哈罗动手盖酒庄。1913 到 1914 年，他在河湾那块地上种下葡萄，取名通多尼亚。地下酒窖有三千多平米，波尔多式的桶大约 12900 只。",
+    "2006 年门口多了个新玩意儿，扎哈·哈迪德设计的展厅入口，样子照着醒酒器来。"
+   ],
+   "myth": [
+    [
+     "颜色都发砖红了，是不是坏了？",
+     "桶会一点点透气，酒待久了边上褪成砖红是正常的，酒庄自己也写着杯边带瓦片色。闻着发霉、发醋才是坏了。"
+    ]
+   ],
+   "src": [
+    [
+     "酒庄官网（这一款）",
+     "https://www.lopezdeheredia.com/spanish/vinos/tondoniaRT.html"
+    ],
+    [
+     "酒庄官网（葡萄园）",
+     "https://www.lopezdeheredia.com/spanish/vinedos/vinedos.html"
+    ],
+    [
+     "酒庄官网（来历）",
+     "https://www.lopezdeheredia.com/"
+    ],
+    [
+     "维基百科：López de Heredia",
+     "https://en.wikipedia.org/wiki/L%C3%B3pez_de_Heredia"
+    ],
+    [
+     "NY Wines（英国酒铺）",
+     "https://www.nywines.co.uk/search?q=tondonia+reserva"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2014 年份单瓶 40.95 镑，有货；保税 6 瓶 162 镑，折 27 镑一瓶（价在搜索页看的，页面标着单瓶、非保税；单品页限流，两回都没打开）",
+    "https://www.nywines.co.uk/search?q=tondonia+reserva"
+   ],
+   [
+    "2014 年份 57 欧，13 度，已售完",
+    "https://www.xtrawine.com/search?q=tondonia+reserva"
+   ],
+   [
+    "特级珍藏 2001 年份 175 镑",
+    "https://www.nywines.co.uk/search?q=rioja+gran+reserva"
+   ],
+   [
+    "丹魄 75%、歌海娜 15%、格拉西亚诺加佳丽酿 10%（合着写的，所以没填 pct）；桶里 6 年，一年换桶 2 次，新鲜蛋清澄清，不过滤；180,000 瓶；13 度；边上带砖色，烤面包、香草；很干、圆；配乳猪、羊羔、鹅肝；14 度左右存十年以上",
+    "https://www.lopezdeheredia.com/spanish/vinos/tondoniaRT.html"
+   ],
+   [
+    "通多尼亚园一百多公顷，埃布罗河右岸，在哈罗，河湾成半岛；冲积土、石灰；1913–1914 年种",
+    "https://www.lopezdeheredia.com/spanish/vinedos/vinedos.html"
+   ],
+   [
+    "1877 年前后开始盖酒庄；地下酒窖 3,433 平米，约 12,900 只波尔多桶",
+    "https://www.lopezdeheredia.com/"
+   ],
+   [
+    "2006 年扎哈·哈迪德的展厅入口，照醒酒器的样子",
+    "https://en.wikipedia.org/wiki/L%C3%B3pez_de_Heredia"
+   ],
+   [
+    "珍藏：总共至少 36 个月，桶里至少 12 个月",
+    "https://en.wikipedia.org/wiki/Rioja_(wine)"
+   ],
+   [
+    "桶里六年、十来年才卖，适饮期按里奥哈特级珍藏那一类算；y0 是估的；干花、皮革味按同类写",
+    "按同类估的"
+   ]
+  ]
+ },
+ {
+  "id": "w-la-rioja-alta-904",
+  "seq": null,
+  "zh": "橡树河畔 904 特级珍藏",
+  "short": "橡树河畔 904",
+  "aka": [
+   "上里奥哈酒庄 904",
+   "904",
+   "Gran Reserva 904"
+  ],
+  "name": "La Rioja Alta Gran Reserva 904",
+  "maker": "La Rioja Alta, S.A.",
+  "mz": "橡树河畔酒庄",
+  "reg": "es-rioja-alta",
+  "cls": "特级珍藏",
+  "rk": [
+   [
+    "rioja",
+    1
+   ]
+  ],
+  "tier": "名庄",
+  "gr": [
+   "丹魄",
+   "格拉西亚诺"
+  ],
+  "pct": [
+   90,
+   10
+  ],
+  "pctv": "2016 年份",
+  "abv": "13.5–14.5",
+  "lev": [
+   3.5,
+   3,
+   3.5,
+   3.5
+  ],
+  "kw": [
+   "黑樱桃",
+   "香草",
+   "烟草",
+   "咖啡",
+   "桂皮"
+  ],
+  "depth": 3.5,
+  "shape": "bordeaux",
+  "look": "esp",
+  "screw": 0,
+  "vin": 2016,
+  "y0": 1997,
+  "y1": 2016,
+  "type": "rioja-gr",
+  "now": {
+   "p": 79.95,
+   "c": "GBP",
+   "v": 2016,
+   "d": "2026-12-25",
+   "s": "NY Wines（英国酒铺）",
+   "u": "https://www.nywines.co.uk/search?q=rioja+gran+reserva"
+  },
+  "ps": [
+   {
+    "p": 79.98,
+    "c": "EUR",
+    "v": 2016,
+    "d": "2026-12-25",
+    "s": "Vinello（德国网店）",
+    "k": "特选版",
+    "u": "https://www.vinello.eu/gran-reserva-904-seleccion-especial-doca-la-rioja-alta"
+   },
+   {
+    "p": 89.48,
+    "c": "EUR",
+    "d": "2026-12-25",
+    "s": "Vinello（德国网店）",
+    "u": "https://www.vinello.eu/gran-reserva-la-rioja-alta"
+   }
+  ],
+  "text": {
+   "one": "在美国橡木桶里睡满四年的里奥哈，香草、烟草味是它的招牌。",
+   "what": [
+    "酒庄就叫 La Rioja Alta，跟上里奥哈这个产区同名，在哈罗镇的火车站边上。2016 年份九成丹魄、一成格拉西亚诺。",
+    "特级珍藏按规矩桶里两年就够，它翻了一倍。每半年照老法子倒一次桶，前后八回，把沉渣留在旧桶里。"
+   ],
+   "money": [
+    "2016 年份在英国卖 79.95 镑，六瓶一箱 432 镑，摊下来一瓶 72 镑。德国网店的特选版 79.98 欧，普通版 89.48 欧，后一个没说清年份。"
+   ],
+   "now": [
+    "2016 年份现在能喝，木头味还站在前头。等到 2030 年，烟草、咖啡味才跟果子搅匀，那以后七年都正当喝。急着开，就先倒出来放半个钟头。"
+   ],
+   "get": "英国、德国网上都在卖。认准 904 这三个数字，别跟自家的 890 弄混。",
+   "nose": "黑樱桃、蓝莓垫底，香草、烟草、咖啡粉一层压一层，还有点薄荷似的凉。",
+   "mouth": "涩滑得像缎子，酸藏在底下，果子和焦糖味一块儿化开。",
+   "end": "甜香料和烤木头味走得慢，像喝完咖啡嘴里那股香。",
+   "cmp": "蒙特斯欧法那种烤木头香它也有，可是果子没那么黑、没那么稠，酸明显一点，还多一股香草甜。",
+   "land": [
+    "丹魄来自 Villalba、Briñas、Rodezno 三个村，格拉西亚诺单从一块叫 Montecillo 的园子采。上里奥哈地势高，葡萄生长的日子短，做出来的酒身子偏轻，果味亮。"
+   ],
+   "food": [
+    [
+     "叉烧",
+     "焦糖边对上酒里的焦糖和香草。"
+    ],
+    [
+     "茶树菇烧肉",
+     "菌子味跟烟草味凑得近，肉又够油。"
+    ],
+    [
+     "黑椒牛柳",
+     "香料叠香料，涩也不碍事。"
+    ],
+    [
+     "黑巧克力",
+     "酒庄说能配巧克力甜点，挑苦一点的。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-lopez-de-heredia-tondonia",
+     "同镇，酸更高，更瘦，便宜一半"
+    ],
+    [
+     "w-cvne-imperial",
+     "也在哈罗，法国桶、美国桶都用"
+    ],
+    [
+     "w-muga-reserva",
+     "二十来欧，果味更鲜"
+    ],
+    [
+     "w-faustino-i",
+     "特级珍藏里便宜好买的"
+    ]
+   ],
+   "label": [
+    [
+     "Gran Reserva 904",
+     "款名，904 指 1904 年；它家更贵的那款叫 890"
+    ],
+    [
+     "La Rioja Alta, S.A.",
+     "酒庄的名字，S.A. 是股份公司"
+    ],
+    [
+     "Selección Especial",
+     "“特选”，有的瓶子上多这一行"
+    ],
+    [
+     "Haro",
+     "镇名"
+    ]
+   ],
+   "story": [
+    "1890 年，里奥哈和巴斯克的五家人合伙开了这家酒庄。头一任董事长是位女士，Saturnina García Cid y Gárate；头一个酿酒师是法国人，姓 Vigier。",
+    "1904 年，创始人之一 Alfredo Ardanza 提出把自己的 Ardanza 酒庄并进来。为了记住这件事，做了一款“1904 珍藏”，后来改叫 904。890 也是这么来的，取自开张的 1890 年。"
+   ],
+   "src": [
+    [
+     "酒庄官网（904）",
+     "https://www.riojalta.com/en/wines_rioja-alta/gran-reserva-904/"
+    ],
+    [
+     "酒庄官网（2016 年份）",
+     "https://www.riojalta.com/en/blog-news/post/gran-reserva-904-2016-elegance-measured-in-time/"
+    ],
+    [
+     "酒庄官网（来历）",
+     "https://www.riojalta.com/en/la-rioja-alta-group/"
+    ],
+    [
+     "NY Wines（英国酒铺）",
+     "https://www.nywines.co.uk/search?q=rioja+gran+reserva"
+    ],
+    [
+     "Vinello（德国网店）",
+     "https://www.vinello.eu/gran-reserva-la-rioja-alta"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2016 年份单瓶 79.95 镑，6 瓶 432 镑，有货（价在搜索页看的，单品页限流没打开）",
+    "https://www.nywines.co.uk/search?q=rioja+gran+reserva"
+   ],
+   [
+    "Selección Especial 2016 年份 0.75 升 79.98 欧含税，14.5 度；李子、焦糖、薄荷、巧克力、香草、桂皮",
+    "https://www.vinello.eu/gran-reserva-904-seleccion-especial-doca-la-rioja-alta"
+   ],
+   [
+    "普通版 0.75 升 89.48 欧含税，13.5 度，年份可选 1997、2004、2016，没说这个价是哪一年；美国桶 48 个月；店家说从采收年算能存 20 年",
+    "https://www.vinello.eu/gran-reserva-la-rioja-alta"
+   ],
+   [
+    "2016 年份：丹魄 90%、格拉西亚诺 10%；美国橡木桶 4 年；每六个月倒桶一次；Villalba、Briñas、Rodezno、Fuenmayor 的 Montecillo；野莓、黑樱桃、蓝莓、烟草、香草、咖啡；配巧克力甜点",
+    "https://www.riojalta.com/en/wines_rioja-alta/gran-reserva-904/"
+   ],
+   [
+    "2016 年份倒桶八次",
+    "https://www.riojalta.com/en/blog-news/post/gran-reserva-904-2016-elegance-measured-in-time/"
+   ],
+   [
+    "1890 年五个家族；头一任董事长 Saturnina García Cid y Gárate；酿酒师 Vigier；1904 年 Alfredo Ardanza 提议合并，为纪念合并做了 Reserva 1904，后来成了 Gran Reserva 904；890 来自 1890 珍藏",
+    "https://www.riojalta.com/en/la-rioja-alta-group/"
+   ],
+   [
+    "特级珍藏桶里至少 24 个月，瓶里至少 36 个月；上里奥哈在西边，地势高，生长季短",
+    "https://en.wikipedia.org/wiki/Rioja_(wine)"
+   ],
+   [
+    "890 在 BC 省标 455.99 加元，比 904 贵一大截",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ]
+  ]
+ },
+ {
+  "id": "w-cvne-imperial",
+  "seq": null,
+  "zh": "CVNE 帝国 特级珍藏",
+  "short": "CVNE 帝国",
+  "aka": [
+   "库内 帝国",
+   "Imperial 特级珍藏"
+  ],
+  "name": "CVNE Imperial Gran Reserva",
+  "maker": "CVNE",
+  "mz": "CVNE 酒庄",
+  "reg": "es-rioja-alta",
+  "cls": "特级珍藏",
+  "rk": [
+   [
+    "rioja",
+    1
+   ]
+  ],
+  "tier": "名庄",
+  "gr": [
+   "丹魄",
+   "格拉西亚诺",
+   "佳丽酿"
+  ],
+  "abv": "13.5–14",
+  "lev": [
+   3.5,
+   3.5,
+   3.5,
+   3.5
+  ],
+  "kw": [
+   "樱桃",
+   "香草",
+   "皮革",
+   "雪松",
+   "甘草"
+  ],
+  "depth": 3.5,
+  "shape": "bordeaux",
+  "look": "esp",
+  "screw": 0,
+  "vin": 2017,
+  "y0": 2009,
+  "y1": 2019,
+  "type": "rioja-gr",
+  "now": {
+   "p": 64.95,
+   "c": "GBP",
+   "v": 2017,
+   "d": "2026-12-25",
+   "s": "Secret Bottle Shop（英国酒铺）",
+   "u": "https://www.secretbottleshop.co.uk/search?q=cune+reserva"
+  },
+  "ps": [
+   {
+    "p": 63.95,
+    "c": "GBP",
+    "v": 2016,
+    "d": "2026-12-25",
+    "s": "NY Wines（英国酒铺）",
+    "u": "https://www.nywines.co.uk/search?q=rioja+gran+reserva"
+   },
+   {
+    "p": 40,
+    "c": "GBP",
+    "v": 2019,
+    "d": "2026-12-25",
+    "s": "NY Wines（英国酒铺）",
+    "k": "保税整箱折单瓶",
+    "tx": 0,
+    "u": "https://www.nywines.co.uk/search?q=rioja+gran+reserva"
+   },
+   {
+    "p": 115.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "tx": 0,
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "v": 2017
+   }
+  ],
+  "text": {
+   "one": "CVNE 酒庄只挑好年份才酿的一款里奥哈，桶里两年，瓶里再等。",
+   "what": [
+    "CVNE 是哈罗镇的老酒庄，帝国是它家的招牌，在老厂区里单有一座酒窖。官网登的 2018 年份，丹魄占 85%，另外兑了格拉西亚诺和佳丽酿。",
+    "法国桶、美国桶都用，有新桶，也有装过一回酒的，八个月换一次。装了瓶还要在老酒窖里接着放，够了年头才卖。"
+   ],
+   "money": [
+    "英国酒铺 2017 年份 64.95 镑，2016 年份 63.95 镑，两年差不多。2019 年份还存在保税仓里，6 瓶 240 镑，提货得另外补税。少个 Gran 字的帝国珍藏，超市里 27 镑。"
+   ],
+   "now": [
+    "2017 年份现在开得了，只是涩还没全松，先倒出来晾半个钟头。等到 2030 年，果子味会往皮革、雪松那头走，好时候能到 2036 年。"
+   ],
+   "get": "英国酒铺有现货，加拿大 BC 省的专卖店也卖。认准标上的 Gran。",
+   "nose": "熟樱桃打头，香草和雪松跟着，搁久了出来皮革和甘草。",
+   "mouth": "比一般里奥哈骨头硬一点，涩有嚼头但不粗，酸把它拉得直直的。",
+   "end": "木头香和一丝甘草的凉甜，咽下去还挂着。",
+   "cmp": "像把靓茨伯改小了一号：没那么厚，涩也退一步，黑加仑换成樱桃，多一股香草味。",
+   "land": [
+    "葡萄长在上里奥哈海拔 550 到 650 米的地块，藤矮矮的不搭架，也不浇水。地方高，果子要挂很久才熟，酸跑不掉，酿出来不肥。"
+   ],
+   "food": [
+    [
+     "红焖羊肉",
+     "羊油厚，酒里的涩正好派上用场。"
+    ],
+    [
+     "酱烧排骨",
+     "酱香和木头香都沉，合得来。"
+    ],
+    [
+     "腊肉炒蒜苗",
+     "咸香重，酒的酸让嘴里清一清。"
+    ],
+    [
+     "老母鸡炖蘑菇",
+     "留给放老了的瓶子，皮革味接菌子味。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-cvne-cune-reserva",
+     "自家的日常款，十几镑"
+    ],
+    [
+     "w-la-rioja-alta-904",
+     "全用美国桶，更香更圆"
+    ],
+    [
+     "w-lopez-de-heredia-tondonia",
+     "老派到底，酸高、颜色浅"
+    ],
+    [
+     "w-castillo-ygay",
+     "里奥哈另一款头牌，更贵"
+    ]
+   ],
+   "label": [
+    [
+     "Imperial",
+     "款名，来自英制品脱（Imperial Pint）那种瓶子"
+    ],
+    [
+     "Gran Reserva",
+     "特级珍藏；只写 Reserva 的是低一档的帝国珍藏"
+    ],
+    [
+     "CVNE",
+     "“西班牙北方葡萄酒公司”的缩写"
+    ],
+    [
+     "Rioja DOCa",
+     "里奥哈的产区标志"
+    ]
+   ],
+   "story": [
+    "早年酒庄给英国市场单装过一批酒，用的瓶子叫 Imperial Pint，英制一品脱，半升出头。名字就这么留了下来，1920 年代起成了正式的牌子。藏酒的那间窖是艾菲尔的事务所设计的，就是造巴黎铁塔那位，里头一根柱子都没有。",
+    "2013 年，美国《葡萄酒观察家》杂志把它的 2004 年份选成那一年的年度酒，西班牙酒里头一回。"
+   ],
+   "src": [
+    [
+     "酒庄官网（这一款）",
+     "https://cvne.com/en/wines/imperial-gran-reserva/"
+    ],
+    [
+     "酒庄官网（帝国酒窖）",
+     "https://cvne.com/en/wineries/imperial/"
+    ],
+    [
+     "维基百科：CVNE",
+     "https://en.wikipedia.org/wiki/Compa%C3%B1%C3%ADa_Vin%C3%ADcola_del_Norte_de_Espa%C3%B1a"
+    ],
+    [
+     "NY Wines（英国酒铺）",
+     "https://www.nywines.co.uk/search?q=rioja+gran+reserva"
+    ],
+    [
+     "Secret Bottle Shop（英国酒铺）",
+     "https://www.secretbottleshop.co.uk/search?q=cune+reserva"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2017 年份 75cl 64.95 镑，有货（价在搜索页看的，单品页限流没打开；页面没写含不含税，按这家酒铺的零售价算）",
+    "https://www.secretbottleshop.co.uk/search?q=cune+reserva"
+   ],
+   [
+    "2016 年份单瓶 63.95 镑；保税 2019 年份 6 瓶 240 镑，折 40 镑；还有 2009、2010、2011 三瓶装",
+    "https://www.nywines.co.uk/search?q=rioja+gran+reserva"
+   ],
+   [
+    "BC 省 2026-09：2017 年份 115.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "帝国珍藏（Reserva，低一档）英国超市 27 镑",
+    "https://www.trolley.co.uk/search/?q=cune+rioja"
+   ],
+   [
+    "2018 年份丹魄 85%，格拉西亚诺加佳丽酿 10%（官网就这么写，加起来只有 95%，所以没填 pct）；地块海拔 550–650 米，灌木式老法子种，不浇水；新桶和用过一回的桶；法国桶、美国桶两年，每 8 个月换桶；只在好年份做；1920 年代起",
+    "https://cvne.com/en/wines/imperial-gran-reserva/"
+   ],
+   [
+    "名字来自给英国市场装的 Imperial Pint，半升左右；葡萄来自上里奥哈；艾菲尔事务所的酒窖（官网写 1909 年，维基写 1890 年，正文没写年份）",
+    "https://cvne.com/en/wineries/imperial/"
+   ],
+   [
+    "2013 年《葡萄酒观察家》年度酒，2004 年份，西班牙头一回；艾菲尔酒窖没有柱子",
+    "https://en.wikipedia.org/wiki/Compa%C3%B1%C3%ADa_Vin%C3%ADcola_del_Norte_de_Espa%C3%B1a"
+   ],
+   [
+    "酒精度是估的，官网和店家页面都没写",
+    "酒精度是估的"
+   ],
+   [
+    "味道按里奥哈特级珍藏一般的样子写的，酒庄页面没有品酒描述",
+    "味道按同类写的"
+   ]
+  ]
+ },
+ {
+  "id": "w-cvne-cune-reserva",
+  "seq": null,
+  "zh": "库内 珍藏",
+  "short": "库内 珍藏",
+  "aka": [
+   "CVNE 珍藏"
+  ],
+  "name": "Cune Reserva",
+  "maker": "CVNE",
+  "mz": "CVNE 酒庄",
+  "reg": "es-rioja-alta",
+  "cls": "珍藏",
+  "rk": [
+   [
+    "rioja",
+    2
+   ]
+  ],
+  "tier": "平价",
+  "gr": [
+   "丹魄",
+   "歌海娜",
+   "格拉西亚诺",
+   "佳丽酿"
+  ],
+  "abv": "13.5–14",
+  "lev": [
+   3,
+   3,
+   3.5,
+   3
+  ],
+  "kw": [
+   "樱桃",
+   "李子",
+   "香草",
+   "甘草"
+  ],
+  "depth": 3,
+  "shape": "bordeaux",
+  "look": "esp",
+  "screw": 0,
+  "vin": 2020,
+  "y0": 2012,
+  "y1": 2020,
+  "type": "rioja-reserva",
+  "now": {
+   "p": 12,
+   "c": "GBP",
+   "d": "2026-12-25",
+   "s": "英国 Waitrose（比价网 Trolley 上看到的）",
+   "u": "https://trolley.co.uk/product/cune-rioja-reserva/QIF505"
+  },
+  "ps": [
+   {
+    "p": 14.25,
+    "c": "GBP",
+    "d": "2026-12-25",
+    "s": "英国 Sainsbury’s（比价网 Trolley 上看到的）",
+    "u": "https://trolley.co.uk/product/cune-rioja-reserva/QIF505"
+   }
+  ],
+  "text": {
+   "one": "十几镑买到养够年头的里奥哈，超市货架上就能拿。",
+   "what": [
+    "跟帝国是同一家，CVNE 酒庄的日常款。丹魄 85%，歌海娜、格拉西亚诺、佳丽酿三样合起来 15%。",
+    "先在不锈钢罐里待一年半，再进橡木桶两年，装瓶后至少又歇一年。里奥哈的“珍藏”总共三年、桶里一年就能过关，它多养了一年多。"
+   ],
+   "money": [
+    "Waitrose 卖 12 镑，Sainsbury’s 14.25 镑，会员价 11 镑。养了四年多才出门的酒，卖这个价不贵。同家的帝国特级珍藏要 65 镑上下。"
+   ],
+   "now": [
+    "官网最新的一档是 2020 年份，现在能喝，提前一个钟头倒出来，涩会松一点。放到 2029 年更顺，一直到 2034 年都是好时候。店里没标年份，买时看一眼瓶子。"
+   ],
+   "get": "英国两家大超市在卖。一个人喝嫌多，荷兰的连锁店有半瓶装。",
+   "nose": "红樱桃、熟李子，桶带来的香草和一点椰子味跟在旁边。",
+   "mouth": "不厚不薄，果子先到，涩收得紧实，酸刚好让人想再夹一口菜。",
+   "end": "甘草和香草，短短一截，干净。",
+   "cmp": "跟木桐嘉棣差不多厚，涩和酸都多一点；两年的桶摆在那儿，香草味明显，果子是红樱桃，没有蓝莓那点甜。",
+   "land": [
+    "酒庄在哈罗，海拔 479 米的小镇，火车站旁边挤着好几家百年老庄。这个高度季节短，丹魄的酸留得住，喝着不腻。"
+   ],
+   "food": [
+    [
+     "土豆炖牛肉",
+     "牛肉炖烂了，肉汁把涩裹住，喝着更滑。"
+    ],
+    [
+     "回锅肉",
+     "肥油多，酸能把腻带走，豆瓣少放点。"
+    ],
+    [
+     "煎饺、锅贴",
+     "底子焦香，跟桶的烤木头味搭。"
+    ],
+    [
+     "烤鸡腿",
+     "鸡肉味淡，这酒不算重，盖不过去。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-campo-viejo-tempranillo",
+     "再便宜几镑，木头味少"
+    ],
+    [
+     "w-muga-reserva",
+     "多花十来欧，自家做桶"
+    ],
+    [
+     "w-riscal-reserva",
+     "同样是珍藏，桂皮味更明显"
+    ],
+    [
+     "w-cune-ribera",
+     "同牌子，换到杜埃罗，更黑更厚"
+    ]
+   ],
+   "label": [
+    [
+     "Cune",
+     "CVNE 酒庄放在日常款上的牌子名"
+    ],
+    [
+     "Reserva",
+     "珍藏，比陈酿（Crianza）多养一年"
+    ],
+    [
+     "Haro",
+     "镇名，酒庄所在地"
+    ],
+    [
+     "Rioja DOCa",
+     "里奥哈的产区标志"
+    ]
+   ],
+   "story": [
+    "1879 年，Raimundo 和 Eusebio 两兄弟跟懂酿酒的 Isidro Corcuera 在哈罗合伙开了 CVNE，现在管事的已经是创始家族第五代。",
+    "这家爱折腾新东西：1940 年盖了西班牙头一座水泥酿酒厂，1989 年又建了一座靠高低差让葡萄汁自己往下流的，少用泵，葡萄就少受罪。"
+   ],
+   "src": [
+    [
+     "酒庄官网（这一款）",
+     "https://cvne.com/en/wines/cune-reserva/"
+    ],
+    [
+     "Trolley（英国比价网）",
+     "https://trolley.co.uk/product/cune-rioja-reserva/QIF505"
+    ],
+    [
+     "维基百科：CVNE",
+     "https://en.wikipedia.org/wiki/Compa%C3%B1%C3%ADa_Vin%C3%ADcola_del_Norte_de_Espa%C3%B1a"
+    ],
+    [
+     "维基百科：哈罗镇",
+     "https://en.wikipedia.org/wiki/Haro,_La_Rioja"
+    ],
+    [
+     "维基百科：里奥哈",
+     "https://en.wikipedia.org/wiki/Rioja_(wine)"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "75cl：Waitrose 12.00 镑，Sainsbury's 14.25 镑、会员价 11 镑，没写年份；第五代",
+    "https://trolley.co.uk/product/cune-rioja-reserva/QIF505"
+   ],
+   [
+    "丹魄 85%，歌海娜、格拉西亚诺、佳丽酿共 15%（名单上漏了歌海娜）；不锈钢罐约 18 个月，法国桶和美国桶 24 个月，瓶里至少 12 个月；英文页列到 2019 年份，西班牙文页已经换成 2020 年份",
+    "https://cvne.com/en/wines/cune-reserva/"
+   ],
+   [
+    "英国超市的说明写桶里“至少一年”，跟官网的 24 个月不一样，正文照官网",
+    "https://trolley.co.uk/product/cune-rioja-reserva/QIF505"
+   ],
+   [
+    "1879 年，Raimundo 和 Eusebio Real de Asúa 兄弟、Isidro Corcuera；1940 年水泥酿酒厂；1989 年 El Pilar 靠重力走汁",
+    "https://en.wikipedia.org/wiki/Compa%C3%B1%C3%ADa_Vin%C3%ADcola_del_Norte_de_Espa%C3%B1a"
+   ],
+   [
+    "哈罗海拔 479 米，火车站区有七家酒庄",
+    "https://en.wikipedia.org/wiki/Haro,_La_Rioja"
+   ],
+   [
+    "珍藏至少 36 个月、桶里 12 个月",
+    "https://en.wikipedia.org/wiki/Rioja_(wine)"
+   ],
+   [
+    "店里没标年份，2020 是按官网西班牙文页上最新的一档填的（cvne.com/vinos/cune-reserva/）",
+    "年份是估的"
+   ],
+   [
+    "酒精度是估的，官网和超市页面都没写",
+    "酒精度是估的"
+   ],
+   [
+    "味道按里奥哈珍藏一般的样子写的；荷兰连锁店有半瓶装是名单里带来的",
+    "味道按同类写的"
+   ]
+  ]
+ },
+ {
+  "id": "w-muga-reserva",
+  "seq": null,
+  "zh": "慕佳 珍藏",
+  "short": "慕佳 珍藏",
+  "aka": [
+   "穆加 珍藏",
+   "Muga"
+  ],
+  "name": "Muga Reserva",
+  "maker": "Bodegas Muga",
+  "mz": "慕佳酒庄",
+  "reg": "es-rioja-alta",
+  "cls": "珍藏",
+  "rk": [
+   [
+    "rioja",
+    2
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "丹魄",
+   "歌海娜",
+   "佳丽酿",
+   "格拉西亚诺"
+  ],
+  "abv": "14–14.5",
+  "lev": [
+   3.5,
+   3,
+   3.5,
+   4
+  ],
+  "kw": [
+   "黑莓",
+   "酸樱桃",
+   "烤木头",
+   "甘草"
+  ],
+  "depth": 3.5,
+  "shape": "bordeaux",
+  "look": "esp",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2014,
+  "y1": 2022,
+  "type": "rioja-reserva",
+  "now": {
+   "p": 24.18,
+   "c": "EUR",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "Vinello（德国网店）",
+   "u": "https://www.vinello.eu/reserva-rioja-bodegas-muga"
+  },
+  "ps": [
+   {
+    "p": 38.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "tx": 0,
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "v": 2021
+   }
+  ],
+  "text": {
+   "one": "连橡木桶都自己动手做的一家里奥哈，二十来欧，果味和木头味都给足。",
+   "what": [
+    "慕佳是哈罗镇的家族酒庄，三代人了。四种葡萄混着用，丹魄领头。酿在大木槽里，养在自家箍的桶里，24 个月，九成是法国橡木，一成是美国的。",
+    "装瓶前打新鲜蛋清进去，把浮着的细渣粘住沉下来，这是老办法，酒会更清、涩更滑。"
+   ],
+   "money": [
+    "德国网店 2022 年份 24.18 欧，含税，运费另算；大瓶 1.5 升 49.98 欧，半瓶 14.98 欧，都不如买整瓶合算。养两年的桶全是自家工匠做的，这个价里有手工钱。"
+   ],
+   "now": [
+    "2022 年份能喝了，就是年纪小，木头味和涩都冲在前面，倒出来晾上一个钟头再喝。想省事就存到 2031 年后，那时果子和木头才混成一个味。"
+   ],
+   "get": "德国网店卖的是 2022 年份，加拿大 BC 省专卖店还是 2021。",
+   "nose": "黑莓、酸樱桃，刚烤过的木头味，还有点雨后树林的潮气。",
+   "mouth": "果子足，身子中等偏厚。涩摸得着，滑滑的，酸跟着一起走完全程。",
+   "end": "烤木头和甘草味留得久，嘴里有点热。",
+   "cmp": "跟吉佳乐世家罗讷河谷红差不多厚，酒劲也差不多。那瓶是胡椒味，这瓶是酸樱桃、烤木头味，酸再高一点。",
+   "land": [
+    "园子围着哈罗镇，土是黏土带石灰。旁边有两道山，奥巴雷内斯山和坎塔布里亚山，像屏风一样给葡萄挡着，能慢慢挂到熟透。"
+   ],
+   "food": [
+    [
+     "孜然烤羊排",
+     "酒庄自家配的是大块牛排，羊排也行。"
+    ],
+    [
+     "梅菜扣肉",
+     "肥肉和梅干菜都重，它的果味撑得住。"
+    ],
+    [
+     "红烧狮子头",
+     "肉圆子油润，涩在这儿不扎人。"
+    ],
+    [
+     "香肠、腊肠",
+     "官网点名配腌肉肠，中式的更甜更搭。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-cvne-cune-reserva",
+     "同镇的珍藏，便宜四成"
+    ],
+    [
+     "w-roda-reserva",
+     "也在火车站边上，涩更细，做法新派"
+    ],
+    [
+     "w-riscal-reserva",
+     "十九欧，桂皮味重一点"
+    ],
+    [
+     "w-la-rioja-alta-904",
+     "想喝老一点、圆一点的"
+    ]
+   ],
+   "label": [
+    [
+     "Muga",
+     "家族的姓，也是酒庄名"
+    ],
+    [
+     "Reserva",
+     "珍藏，采收后至少三年才卖"
+    ],
+    [
+     "Selección Especial",
+     "多这行的是更贵的“特选”，别拿错"
+    ],
+    [
+     "Prado Enea",
+     "它家的特级珍藏，另一款酒"
+    ],
+    [
+     "Haro",
+     "镇名"
+    ]
+   ],
+   "story": [
+    "1932 年，Isaac Muga 和太太 Aurora Caño 创下这家酒庄。现在的房子在哈罗火车站那一片，有两百来年了。",
+    "酒庄里有一位制桶师傅、三个做桶的工匠，自己选木头、箍桶、拿火烤桶壁。官网说，西班牙就它一家配得这么齐。酒从一只桶换到另一只，靠高低差让它自己流。"
+   ],
+   "src": [
+    [
+     "酒庄官网（这一款）",
+     "https://www.bodegasmuga.com/en/muga/"
+    ],
+    [
+     "酒庄官网（酒窖和做桶）",
+     "https://www.bodegasmuga.com/en/muga-family/winery/"
+    ],
+    [
+     "酒庄官网",
+     "https://www.bodegasmuga.com/en/"
+    ],
+    [
+     "Vinello（德国网店）",
+     "https://www.vinello.eu/reserva-rioja-bodegas-muga"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2022 年份 0.75 升 24.18 欧含税，不含运费；页面上 14.0 度和 14.5 度都写了；黑莓、酸樱桃、烤木头；店家说从采收年起可存 10 年",
+    "https://www.vinello.eu/reserva-rioja-bodegas-muga"
+   ],
+   [
+    "1.5 升 49.98 欧，0.375 升 14.98 欧",
+    "https://www.vinello.eu/bodegas-muga"
+   ],
+   [
+    "BC 省 2026-09：2021 年份 38.99 加元；特选 56.99 加元；Prado Enea 特级珍藏 2015 年份 105.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "2022 年份：丹魄、歌海娜、佳丽酿、格拉西亚诺，没给比例；木槽发酵；自家桶 24 个月，90% 法国、10% 美国橡木；新鲜蛋清澄清；瓶里至少 12 个月；黏土石灰，第三纪地层，奥巴雷内斯山和坎塔布里亚山挡着；配牛排、腌肉、炖菜",
+    "https://www.bodegasmuga.com/en/muga/"
+   ],
+   [
+    "一位制桶师傅加三个工匠，酒庄说西班牙独一家；靠重力换桶",
+    "https://www.bodegasmuga.com/en/muga-family/winery/"
+   ],
+   [
+    "1932 年 Isaac Muga 和 Aurora Caño 创立；三代；火车站区约 200 年的老房子",
+    "https://www.bodegasmuga.com/en/"
+   ],
+   [
+    "珍藏至少 36 个月、桶里 12 个月",
+    "https://en.wikipedia.org/wiki/Rioja_(wine)"
+   ]
+  ]
+ },
+ {
+  "id": "w-roda-reserva",
+  "seq": null,
+  "zh": "罗达 珍藏",
+  "short": "罗达 珍藏",
+  "aka": [
+   "Roda",
+   "RODA 珍藏"
+  ],
+  "name": "Roda Reserva",
+  "maker": "Bodegas Roda",
+  "mz": "罗达酒庄",
+  "reg": "es-rioja-alta",
+  "cls": "珍藏",
+  "rk": [
+   [
+    "rioja",
+    2
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "丹魄",
+   "歌海娜",
+   "格拉西亚诺"
+  ],
+  "pct": [
+   91,
+   7,
+   2
+  ],
+  "pctv": "2022 年份",
+  "abv": "14–14.5",
+  "lev": [
+   3.5,
+   2.5,
+   3.5,
+   3.5
+  ],
+  "kw": [
+   "红樱桃",
+   "覆盆子",
+   "黑莓",
+   "皮革"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2014,
+  "y1": 2022,
+  "type": "rioja-reserva",
+  "now": {
+   "p": 41.58,
+   "c": "EUR",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "Vinello（德国网店）",
+   "u": "https://www.vinello.eu/roda-reserva-bodegas-roda"
+  },
+  "text": {
+   "one": "哈罗火车站边上的后来者，不拼木头味，要的是红樱桃那股鲜。",
+   "what": [
+    "酒庄 1987 年才有，在一堆百年老庄中间算小辈。2022 年份丹魄 91%，歌海娜 7%，格拉西亚诺 2%。",
+    "只用法国橡木桶，14 个月，六成是用过一回的旧桶，免得木头抢戏。养够了再在瓶里歇 20 个月才卖。"
+   ],
+   "money": [
+    "德国网店 2022 年份 41.58 欧，含税。比慕佳珍藏贵出一大截。它一棵藤最多留 1.5 公斤葡萄，收得少，本钱就高。买前多比两处的价。"
+   ],
+   "now": [
+    "2022 年份果子正鲜，现在喝就图这个。想看它变样就留一瓶，2031 年起会更圆，皮革味也出来，2036 年前都在好时候。"
+   ],
+   "get": "德国网店在卖，得自己付运费。瓶上只写 RODA 的是它，写 RODA I 的是另一款。",
+   "nose": "一把洗干净的红樱桃，夹着覆盆子、黑莓，香料味只有一点点。",
+   "mouth": "多汁，不压舌头。涩很细，舌头上几乎不扎，酸让果子一直是新鲜的。",
+   "end": "红果子味收尾，清清爽爽，再过一会儿才想起有木头。",
+   "cmp": "拿路易亚都那瓶黑皮诺垫个底：同样是红果子、多汁，罗达颜色深一倍，身子厚，酒劲也大一截。",
+   "land": [
+    "葡萄来自哈罗和附近几个村，都是三十年以上的老藤，一棵棵矮矮地蹲着长，不搭架子。藤老、果子少，丹魄熟得透，又没熟过头，喝着是红樱桃，不是果酱。"
+   ],
+   "food": [
+    [
+     "宫保鸡丁",
+     "有甜有酸，酒的红果子味接得上。"
+    ],
+    [
+     "香煎鸭胸",
+     "鸭肉配樱桃本来就有这道菜。"
+    ],
+    [
+     "京酱肉丝",
+     "甜面酱要果味足的酒，它够鲜。"
+    ],
+    [
+     "烤三文鱼",
+     "涩轻，油多的鱼也不怕发腥。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-muga-reserva",
+     "邻居，便宜四成，木头味重些"
+    ],
+    [
+     "w-lopez-de-heredia-tondonia",
+     "想尝反过来的老派，选它"
+    ],
+    [
+     "w-jadot-bourgogne",
+     "也走红果子路子，轻很多"
+    ],
+    [
+     "w-petalos-del-bierzo",
+     "西班牙西北的，换种葡萄，也鲜"
+    ]
+   ],
+   "label": [
+    [
+     "RODA",
+     "酒庄名，也是这款酒的名字，官网就写一个 RODA"
+    ],
+    [
+     "RODA I",
+     "名字多个 I，是另一款，走黑果子的路子"
+    ],
+    [
+     "Reserva",
+     "珍藏，养够三年才上市"
+    ],
+    [
+     "Cirsion",
+     "它家另一款酒，别弄混"
+    ]
+   ],
+   "story": [
+    "1980 年代末，Rotllant 和 Daurella 这一家子跑到里奥哈来从头做酒。两个姓各取头两个字母，拼起来正好是 RODA。",
+    "挑的地方是哈罗的火车站区，左邻右舍好些是老字号。临街那层开着酒馆，底下连着 19 世纪的老酒窖。1998 年起它还专门立项做研究，一期三年，一直没断。"
+   ],
+   "src": [
+    [
+     "酒庄官网（这一款）",
+     "https://www.roda.es/en/our-wines/roda"
+    ],
+    [
+     "酒庄官网",
+     "https://www.roda.es/en/"
+    ],
+    [
+     "Vinello（德国网店）",
+     "https://www.vinello.eu/roda-reserva-bodegas-roda"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2022 年份 0.75 升 41.58 欧含税，不含运费，14.5 度；黑莓、覆盆子、酸樱桃、皮革",
+    "https://www.vinello.eu/roda-reserva-bodegas-roda"
+   ],
+   [
+    "2022 年份：丹魄 91%、歌海娜 7%、格拉西亚诺 2%；法国橡木桶 14 个月，新桶 40%、二手桶 60%；瓶里 20 个月；14 度；三十年以上的灌木式老藤，一棵 1.5 公斤；红樱桃、香料，涩很细",
+    "https://www.roda.es/en/our-wines/roda"
+   ],
+   [
+    "RODA 是红果子的样子，RODA I 是黑果子的",
+    "https://www.roda.es/en/our-wines/roda"
+   ],
+   [
+    "1987 年在哈罗开始；Rotllant Daurella 家族 1980 年代末到里奥哈；1998 年起按三年一期做研发；火车站区，19 世纪的酒窖。维基的哈罗镇那页写 1989 年，正文照官网",
+    "https://www.roda.es/en/"
+   ],
+   [
+    "名字由两个姓的头两个字母拼成，是照姓的写法看出来的，官网这几页没明说",
+    "https://www.roda.es/en/"
+   ],
+   [
+    "Cirsion 是它家另一款酒",
+    "https://www.roda.es/en/"
+   ],
+   [
+    "只查到一处现价；BC 省价目里没有这款",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "珍藏总共至少 36 个月",
+    "https://en.wikipedia.org/wiki/Rioja_(wine)"
+   ]
+  ]
+ }
+]

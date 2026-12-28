@@ -1,0 +1,1 @@
+for (const [id, zh, liquid] of [['zt_a', '测试甲', '#e2a04a'], ['zt_b', '测试乙', '#6a3fb4']]) BOT.add(id, { zh, short: zh, en: id, body: [[0, 3.6], [15, 3.6], [18.4, 1.6, , , 2], [23, 1.4]], glass: '#f4f8f6', liquid, labels: [{ art: id + '-main', y0: 4, y1: 12, w: 8, mat: 'paper' }], cap: [{ body: [[22.6, 1.6], [25, 1.6]], mat: 'plastic', col: '#b01d22' }] });

@@ -1,0 +1,570 @@
+[
+{
+"id": "us",
+"zh": "美国",
+"name": "United States",
+"up": "",
+"rank": "国家",
+"big": 1,
+"kids": "加利福尼亚、俄勒冈、华盛顿州、纽约州、弗吉尼亚、得克萨斯、爱达荷、亚利桑那、新墨西哥、科罗拉多、密歇根、密苏里、新泽西",
+"reds": [
+"赤霞珠",
+"梅洛",
+"黑皮诺",
+"仙粉黛"
+],
+"one": "果子熟、酒劲足，入口圆润；加州最浓，往北、往海边走就清爽些。",
+"known": "1976 年巴黎盲品，加州红酒压过波尔多名庄，一战成名。",
+"src": [
+"https://en.wikipedia.org/wiki/California_wine",
+"https://en.wikipedia.org/wiki/List_of_American_Viticultural_Areas"
+]
+},
+{
+"id": "us-ca",
+"zh": "加利福尼亚",
+"name": "California",
+"up": "美国",
+"rank": "州",
+"big": 1,
+"kids": "纳帕谷、索诺玛县、门多西诺、莱克县、中央海岸、蒙特雷、圣克鲁斯山、利弗莫尔谷、康特拉科斯塔、帕索罗布尔斯、圣路易斯-奥比斯波海岸、圣巴巴拉县、洛代、中央山谷",
+"reds": [
+"赤霞珠",
+"梅洛",
+"黑皮诺",
+"仙粉黛"
+],
+"one": "太阳足、葡萄熟得透，果味冲在前头，酒精度常过 13.5 度，浓郁饱满。",
+"known": "全美国九成左右的葡萄酒出在这一个州。",
+"src": [
+"https://en.wikipedia.org/wiki/California_wine"
+]
+},
+{
+"id": "us-napa",
+"zh": "纳帕谷",
+"name": "Napa Valley",
+"up": "加利福尼亚 < 美国",
+"rank": "AVA",
+"big": 0,
+"kids": "卡内罗斯、库姆斯维尔、野马谷、橡树丘、维德山、扬特维尔、鹿跃区、奥克维尔、卢瑟福、阿特拉斯峰、圣海伦娜、春山、水晶泉、豪厄尔山",
+"reds": [
+"赤霞珠",
+"梅洛",
+"品丽珠",
+"仙粉黛"
+],
+"one": "赤霞珠的招牌地：黑加仑、黑樱桃味浓，酒身厚实，涩味足，也能放。",
+"known": "啸鹰、蒙大菲都在这里；1976 年巴黎盲品靠它出名。",
+"src": [
+"https://napavintners.com/napa_valley/appellations.asp",
+"https://en.wikipedia.org/wiki/Napa_Valley_AVA",
+"https://en.wikipedia.org/wiki/Oakville_AVA",
+"https://en.wikipedia.org/wiki/California_wine",
+"https://en.wikipedia.org/wiki/Cabernet_Sauvignon"
+]
+},
+{
+"id": "us-napa-oakville",
+"zh": "奥克维尔",
+"name": "Oakville",
+"up": "纳帕谷 < 加利福尼亚 < 美国",
+"rank": "AVA",
+"big": 0,
+"kids": "",
+"reds": [
+"赤霞珠",
+"梅洛",
+"品丽珠"
+],
+"one": "口感厚实丰润，涩味扎实，黑果子里带一点薄荷和药草味。",
+"known": "啸鹰、哈兰、蒙大菲和有名的喀龙园都在这里。",
+"src": [
+"https://napavintners.com/napa_valley/appellations.asp",
+"https://en.wikipedia.org/wiki/Oakville_AVA"
+]
+},
+{
+"id": "us-napa-rutherford",
+"zh": "卢瑟福",
+"name": "Rutherford",
+"up": "纳帕谷 < 加利福尼亚 < 美国",
+"rank": "AVA",
+"big": 0,
+"kids": "",
+"reds": [
+"赤霞珠",
+"梅洛",
+"品丽珠"
+],
+"one": "赤霞珠圆厚，黑樱桃、李子味，收口带点干爽的泥土粉感。",
+"known": "璞立（BV）、英格努克这些老牌酒庄的地盘。",
+"src": [
+"https://napavintners.com/napa_valley/appellations.asp",
+"https://en.wikipedia.org/wiki/Rutherford_AVA",
+"https://en.wikipedia.org/wiki/Cabernet_Sauvignon"
+]
+},
+{
+"id": "us-napa-stagsleap",
+"zh": "鹿跃区",
+"name": "Stags Leap District",
+"up": "纳帕谷 < 加利福尼亚 < 美国",
+"rank": "AVA",
+"big": 0,
+"kids": "",
+"reds": [
+"赤霞珠",
+"梅洛",
+"品丽珠"
+],
+"one": "颜色深、果味浓，可入口偏软，喝着像掺了梅洛，涩得细。",
+"known": "1976 年巴黎盲品红酒第一，就是这里的鹿跃酒窖。",
+"src": [
+"https://napavintners.com/napa_valley/appellations.asp",
+"https://en.wikipedia.org/wiki/Stags_Leap_District_AVA"
+]
+},
+{
+"id": "us-sonoma",
+"zh": "索诺玛县",
+"name": "Sonoma County",
+"up": "加利福尼亚 < 美国",
+"rank": "县",
+"big": 0,
+"kids": "俄罗斯河谷、绿谷、干溪谷、亚历山大谷、骑士谷、索诺玛海岸、西索诺玛海岸、罗斯堡-西景、佩塔卢马风口、索诺玛谷、索诺玛山、月亮山、罗克派尔、贝内特谷",
+"reds": [
+"黑皮诺",
+"赤霞珠",
+"仙粉黛",
+"梅洛"
+],
+"one": "靠海的黑皮诺清爽带酸，内陆的仙粉黛、赤霞珠浓郁，一个县两种口味。",
+"known": "纳帕隔壁，地方更大，十几个小产区各有各的拿手葡萄。",
+"src": [
+"https://sonomawine.com/appellations/",
+"https://en.wikipedia.org/wiki/Sonoma_County_wine"
+]
+},
+{
+"id": "us-sonoma-russian",
+"zh": "俄罗斯河谷",
+"name": "Russian River Valley",
+"up": "索诺玛县 < 加利福尼亚 < 美国",
+"rank": "AVA",
+"big": 0,
+"kids": "",
+"reds": [
+"黑皮诺",
+"仙粉黛",
+"西拉",
+"梅洛"
+],
+"one": "黑皮诺颜色浅、酸度活泼，樱桃浆果味里带点蘑菇、泥土气；新派更浓。",
+"known": "美国黑皮诺的名牌产地。",
+"src": [
+"https://sonomawine.com/appellations/",
+"https://en.wikipedia.org/wiki/Russian_River_Valley_AVA"
+]
+},
+{
+"id": "us-paso",
+"zh": "帕索罗布尔斯",
+"name": "Paso Robles",
+"up": "加利福尼亚 < 美国",
+"rank": "AVA",
+"big": 0,
+"kids": "阿德莱达、柳溪、坦普尔顿风口",
+"reds": [
+"赤霞珠",
+"梅洛",
+"西拉",
+"仙粉黛"
+],
+"one": "白天热、夜里凉下来，赤霞珠熟得透，仙粉黛软而圆，西拉浓、带香料味。",
+"known": "Saxum 酒庄拿过《葡萄酒观察家》2010 年榜首。",
+"src": [
+"https://en.wikipedia.org/wiki/Paso_Robles_AVA",
+"https://pasowine.com/paso-robles/varieties-produced/",
+"https://pasowine.com/paso-robles/ava/",
+"https://en.wikipedia.org/wiki/Zinfandel"
+]
+},
+{
+"id": "us-santabarbara",
+"zh": "圣巴巴拉县",
+"name": "Santa Barbara County",
+"up": "加利福尼亚 < 美国",
+"rank": "县",
+"big": 0,
+"kids": "圣玛丽亚谷、圣伊内斯谷、圣丽塔山、巴拉德峡谷、快乐峡谷",
+"reds": [
+"黑皮诺",
+"西拉",
+"赤霞珠",
+"歌海娜"
+],
+"one": "西头靠海冷，出酸爽的黑皮诺；越往东越暖，西拉、赤霞珠浓起来。",
+"known": "电影《杯酒人生》就在这一带取景。",
+"src": [
+"https://sbcountywines.com/areas-avas/",
+"https://en.wikipedia.org/wiki/Santa_Ynez_Valley_AVA",
+"https://en.wikipedia.org/wiki/Sta._Rita_Hills_AVA",
+"https://en.wikipedia.org/wiki/Cabernet_Sauvignon",
+"https://en.wikipedia.org/wiki/Pinot_noir",
+"https://en.wikipedia.org/wiki/Syrah"
+]
+},
+{
+"id": "us-lodi",
+"zh": "洛代",
+"name": "Lodi",
+"up": "加利福尼亚 < 美国",
+"rank": "AVA",
+"big": 0,
+"kids": "莫凯勒米河",
+"reds": [
+"仙粉黛",
+"赤霞珠",
+"梅洛",
+"小西拉"
+],
+"one": "老藤仙粉黛出名：熟黑莓、果酱味，甜美柔和，酒劲大，好入口。",
+"known": "加州两成左右的葡萄酒出自这里。",
+"src": [
+"https://en.wikipedia.org/wiki/Lodi_AVA",
+"https://en.wikipedia.org/wiki/Mokelumne_River_AVA",
+"https://en.wikipedia.org/wiki/California_wine",
+"https://en.wikipedia.org/wiki/Zinfandel"
+]
+},
+{
+"id": "us-or",
+"zh": "俄勒冈",
+"name": "Oregon",
+"up": "美国",
+"rank": "州",
+"big": 1,
+"kids": "威拉米特谷、安普夸谷、罗格谷、密尔顿-弗里沃特岩石区",
+"reds": [
+"黑皮诺",
+"西拉",
+"赤霞珠"
+],
+"one": "冬天湿冷、夏天干爽，黑皮诺当家，颜色浅、樱桃味、细巧带酸；越往南越暖，也出浓的。",
+"known": "1979 年法国办的盲品会上，这里的黑皮诺拿过同类第一。",
+"src": [
+"https://en.wikipedia.org/wiki/Oregon_wine",
+"https://www.oregonwine.org/regions/",
+"https://www.willamettewines.com/about-the-valley/ava-overviews/",
+"https://en.wikipedia.org/wiki/Pinot_noir"
+]
+},
+{
+"id": "us-willamette",
+"zh": "威拉米特谷",
+"name": "Willamette Valley",
+"up": "俄勒冈 < 美国",
+"rank": "AVA",
+"big": 0,
+"kids": "邓迪山、扬希尔-卡尔顿、伊奥拉-阿米蒂山、切哈勒姆山、丝带岭、月桂木、麦克明维尔、范杜泽走廊、图拉丁山、皮斯加山、下朗汤姆",
+"reds": [
+"黑皮诺"
+],
+"one": "黑皮诺颜色浅、樱桃红莓味，酸爽细巧，不靠酒劲，带点泥土气。",
+"known": "俄勒冈黑皮诺的大本营，底下还分十一个小产区。",
+"src": [
+"https://www.willamettewines.com/about-the-valley/ava-overviews/",
+"https://www.oregonwine.org/regions/",
+"https://en.wikipedia.org/wiki/Oregon_wine",
+"https://en.wikipedia.org/wiki/Pinot_noir"
+]
+},
+{
+"id": "us-wa",
+"zh": "华盛顿州",
+"name": "Washington",
+"up": "美国",
+"rank": "州",
+"big": 0,
+"kids": "哥伦比亚谷、普吉特海湾、哥伦比亚峡谷",
+"reds": [
+"赤霞珠",
+"梅洛",
+"西拉"
+],
+"one": "黑莓、樱桃味集中，口感厚而软滑，涩味明显，酒劲中等偏上。",
+"known": "在西北角，不是首都华盛顿；产量在美国各州排第三。",
+"src": [
+"https://www.washingtonwine.org/regions-and-avas/",
+"https://en.wikipedia.org/wiki/Washington_wine"
+]
+},
+{
+"id": "cl",
+"zh": "智利",
+"name": "Chile",
+"up": "",
+"rank": "国家",
+"big": 1,
+"kids": "海岸带、两山之间、安第斯带、阿塔卡马、科金博、阿空加瓜大区、中央山谷、南部大区、最南大区",
+"reds": [
+"赤霞珠",
+"佳美娜",
+"梅洛",
+"西拉"
+],
+"one": "赤霞珠果味足、常带薄荷味；佳美娜口感软，有香料和一点青椒味。",
+"known": "1994 年才认出来：一直当梅洛种的，其实是佳美娜。",
+"src": [
+"https://www.winesofchile.org/winegrowing-regions/",
+"https://en.wikipedia.org/wiki/Chilean_wine",
+"https://en.wikipedia.org/wiki/Carm%C3%A9n%C3%A8re"
+]
+},
+{
+"id": "cl-central",
+"zh": "中央山谷",
+"name": "Valle Central",
+"up": "智利",
+"rank": "大区",
+"big": 1,
+"kids": "迈坡谷、卡恰波阿尔谷、科尔查瓜谷、库里科谷、莫莱谷",
+"reds": [
+"赤霞珠",
+"佳美娜",
+"梅洛",
+"西拉"
+],
+"one": "智利红酒的主力：黑加仑、李子味，圆润好喝，从平价到名庄都有。",
+"known": "超市里的智利红酒，酒标常写 Central Valley。",
+"src": [
+"https://www.winesofchile.org/winegrowing-regions/",
+"https://es.wikipedia.org/wiki/Anexo:Regiones_vit%C3%ADcolas_de_Chile",
+"https://en.wikipedia.org/wiki/Chilean_wine",
+"https://en.wikipedia.org/wiki/Cabernet_Sauvignon",
+"https://en.wikipedia.org/wiki/Merlot"
+]
+},
+{
+"id": "cl-maipo",
+"zh": "迈坡谷",
+"name": "Valle del Maipo",
+"up": "中央山谷 < 智利",
+"rank": "DO",
+"big": 0,
+"kids": "上普恩特",
+"reds": [
+"赤霞珠",
+"梅洛",
+"西拉",
+"佳美娜"
+],
+"one": "智利赤霞珠的老大：黑加仑带薄荷味，涩味有骨架，又不粗。",
+"known": "智利酿酒业的发源地，就在首都圣地亚哥边上。",
+"src": [
+"https://www.winesofchile.org/winegrowing-regions/",
+"https://en.wikipedia.org/wiki/Maipo_Valley"
+]
+},
+{
+"id": "cl-colchagua",
+"zh": "科尔查瓜谷",
+"name": "Valle de Colchagua",
+"up": "中央山谷 < 智利",
+"rank": "DO",
+"big": 0,
+"kids": "阿帕塔",
+"reds": [
+"佳美娜",
+"赤霞珠",
+"梅洛",
+"西拉"
+],
+"one": "红酒颜色深、酒身厚，黑果子味足，又带着新鲜劲，好的能放。",
+"known": "蒙特斯、巴斯克的老家；别和阿空加瓜谷弄混。",
+"src": [
+"https://www.winesofchile.org/winegrowing-regions/",
+"https://en.wikipedia.org/wiki/Chilean_wine",
+"https://southamericawineguide.com/blogs/articles/the-ultimate-guide-to-syrah-in-south-america",
+"https://southamericawineguide.com/blogs/articles/the-ultimate-guide-to-cabernet-franc-wines-in-south-america"
+]
+},
+{
+"id": "cl-maule",
+"zh": "莫莱谷",
+"name": "Valle del Maule",
+"up": "中央山谷 < 智利",
+"rank": "DO",
+"big": 0,
+"kids": "考克内斯",
+"reds": [
+"赤霞珠",
+"佳美娜",
+"梅洛",
+"佳丽酿"
+],
+"one": "赤霞珠有劲，佳美娜胡椒味重；老藤佳丽酿带泥土和李子味，很有个性。",
+"known": "智利种葡萄最多的地方，占全国三分之一强。",
+"src": [
+"https://www.winesofchile.org/winegrowing-regions/",
+"https://en.wikipedia.org/wiki/Chilean_wine",
+"https://southamericawineguide.com/blogs/articles/ultimate-guide-to-pais-pipeno-criolla-wines-in-chile"
+]
+},
+{
+"id": "ar",
+"zh": "阿根廷",
+"name": "Argentina",
+"up": "",
+"rank": "国家",
+"big": 1,
+"kids": "门多萨、圣胡安、拉里奥哈、卡塔马卡、图库曼、萨尔塔、胡胡伊、内乌肯、里奥内格罗、拉潘帕、丘布特、布宜诺斯艾利斯省",
+"reds": [
+"马尔贝克",
+"伯纳达",
+"赤霞珠",
+"西拉"
+],
+"one": "马尔贝克当家：颜色深、李子和紫罗兰味，口感像丝绒，涩味不硬，配牛排。",
+"known": "葡萄多种在海拔一千米上下，高得出奇。",
+"src": [
+"https://en.wikipedia.org/wiki/Argentine_wine",
+"https://en.wikipedia.org/wiki/Malbec",
+"https://es.wikipedia.org/wiki/Vino_de_Argentina"
+]
+},
+{
+"id": "ar-mendoza",
+"zh": "门多萨",
+"name": "Mendoza",
+"up": "阿根廷",
+"rank": "省",
+"big": 1,
+"kids": "卢汉德库约、迈普、优克谷、门多萨东部、圣拉斐尔",
+"reds": [
+"马尔贝克",
+"伯纳达",
+"赤霞珠",
+"丹魄"
+],
+"one": "马尔贝克的大本营：熟李子、黑莓味，酒身厚软，靠雪水浇地、日照足。",
+"known": "全国六成多的酒出在这里，安第斯山就在背后。",
+"src": [
+"https://en.wikipedia.org/wiki/Mendoza_wine",
+"https://en.wikipedia.org/wiki/Argentine_wine"
+]
+},
+{
+"id": "ar-lujan",
+"zh": "卢汉德库约",
+"name": "Luján de Cuyo",
+"up": "门多萨 < 阿根廷",
+"rank": "DOC",
+"big": 0,
+"kids": "阿格雷洛、佩德里埃尔、维斯塔巴、拉斯孔普埃尔塔斯",
+"reds": [
+"马尔贝克",
+"赤霞珠"
+],
+"one": "八百到一千一百米，马尔贝克颜色深，李子味带紫罗兰香，涩味熟软，不扎嘴。",
+"known": "1993 年划出来的，阿根廷头一个法定产区。",
+"src": [
+"https://en.wikipedia.org/wiki/Luj%C3%A1n_de_Cuyo",
+"https://en.wikipedia.org/wiki/Mendoza_wine",
+"https://en.wikipedia.org/wiki/Malbec",
+"https://southamericawineguide.com/blogs/articles/the-ultimate-guide-to-cabernet-franc-wines-in-south-america"
+]
+},
+{
+"id": "ar-uco",
+"zh": "优克谷",
+"name": "Valle de Uco",
+"up": "门多萨 < 阿根廷",
+"rank": "产区",
+"big": 0,
+"kids": "图蓬加托、瓜塔雅里、圣巴勃罗、洛斯查卡耶斯、维斯塔弗洛雷斯、拉孔苏尔塔、阿尔塔米拉、埃尔塞皮约",
+"reds": [
+"马尔贝克",
+"赤霞珠",
+"品丽珠",
+"黑皮诺"
+],
+"one": "九百到一千七百米的高谷，颜色深、香气冲，果味润，酸度比平地亮。",
+"known": "阿根廷现在最受追捧的一片，名家都往这里挤。",
+"src": [
+"https://es.wikipedia.org/wiki/Valle_de_Uco",
+"https://en.wikipedia.org/wiki/Uco_Valley",
+"https://en.wikipedia.org/wiki/Mendoza_wine",
+"https://southamericawineguide.com/blogs/articles/guide-to-the-wine-regions-of-argentina",
+"https://southamericawineguide.com/blogs/articles/the-ultimate-guide-to-cabernet-franc-wines-in-south-america"
+]
+},
+{
+"id": "ar-salta",
+"zh": "萨尔塔",
+"name": "Salta",
+"up": "阿根廷",
+"rank": "省",
+"big": 0,
+"kids": "卡法亚特、卡奇-莫利诺斯",
+"reds": [
+"马尔贝克",
+"赤霞珠",
+"丹娜"
+],
+"one": "一千六到三千米的高山葡萄园，紫外线强，红酒颜色深、浓、果味冲。",
+"known": "世界上最高的葡萄园有好几片在这里。",
+"src": [
+"https://en.wikipedia.org/wiki/Argentine_wine",
+"https://en.wikipedia.org/wiki/Malbec",
+"https://es.wikipedia.org/wiki/Valles_Calchaqu%C3%ADes"
+]
+},
+{
+"id": "uy",
+"zh": "乌拉圭",
+"name": "Uruguay",
+"up": "",
+"rank": "国家",
+"big": 1,
+"kids": "卡内洛内斯、蒙得维的亚、马尔多纳多、科洛尼亚、圣何塞、里韦拉",
+"reds": [
+"丹娜",
+"梅洛",
+"赤霞珠",
+"品丽珠"
+],
+"one": "丹娜当家：黑莓味、颜色深，比法国老家的软和，涩而不扎，配烤肉。",
+"known": "丹娜占全国三成半，当地人叫它“国宝葡萄”。",
+"src": [
+"https://en.wikipedia.org/wiki/Uruguayan_wine",
+"https://en.wikipedia.org/wiki/Tannat",
+"https://southamericawineguide.com/blogs/articles/uruguay-wine-regions-guide"
+]
+},
+{
+"id": "ca",
+"zh": "加拿大",
+"name": "Canada",
+"up": "",
+"rank": "国家",
+"big": 1,
+"kids": "不列颠哥伦比亚、安大略、魁北克、新斯科舍",
+"reds": [
+"梅洛",
+"黑皮诺",
+"品丽珠",
+"赤霞珠"
+],
+"one": "天冷，红的多半清爽偏酸；只有西岸内陆的热谷地做得出浓厚的。",
+"known": "冰酒世界有名；红酒看奥肯那根谷和尼亚加拉。",
+"src": [
+"https://en.wikipedia.org/wiki/Canadian_wine",
+"https://en.wikipedia.org/wiki/Ontario_wine",
+"https://winebc.com/discover-bc-wine-country/",
+"https://en.wikipedia.org/wiki/Merlot",
+"https://en.wikipedia.org/wiki/Pinot_noir"
+]
+}
+]

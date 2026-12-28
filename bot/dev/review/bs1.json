@@ -1,0 +1,90 @@
+{
+ "group": "bs1",
+ "bottles": [
+  {
+   "id": "citron",
+   "product": "Absolut Citron（透明瓶、黄字版）",
+   "builderDoubt": "瓶身按要求沿用样品伏特加的身形，比真瓶略矮胖；手写体用系统字体代替，没有真瓶那种连笔；人像圆章是自己画的简化头像；玻璃边缘比照片暗、偏一点青。",
+   "photoChecked": true
+  },
+  {
+   "id": "rum",
+   "product": "Bacardí Carta Blanca",
+   "builderDoubt": "蝙蝠是简化剪影，真标是有灰色层次的写实蝙蝠；下方一排奖章只做了示意；肩上的浮雕小字没做；玻璃略偏薄荷绿。照片上是 37.5 度，和网站的 40 不一致，所以酒标没写度数。",
+   "photoChecked": true
+  },
+  {
+   "id": "cachaca",
+   "product": "Cachaça 51",
+   "builderDoubt": "轮廓和酒标很接近；红飘带的明暗和“Cachaça”字形只是近似。",
+   "photoChecked": true
+  },
+  {
+   "id": "tequila",
+   "product": "Patrón Silver",
+   "builderDoubt": "颈里的软木塞是用贴在瓶外的一圈标签模拟的，近看像外面箍了一圈；丝带偏平、缎面光泽不够；蜜蜂翅膀没有真标细；真瓶手工玻璃的气泡和不平整没做。",
+   "photoChecked": true
+  },
+  {
+   "id": "aquavit",
+   "product": "Lysholm Linie Aquavit",
+   "builderDoubt": "照片是分上下两截看的，没有整瓶并排比过，总高比例可能有小误差；帆船是自己画的简化船；瓶盖颈标上的图案凭印象简化；酒色比照片略亮。",
+   "photoChecked": true
+  },
+  {
+   "id": "mezcal",
+   "product": "Del Maguey Vida（Clásico 标）",
+   "builderDoubt": "整体很接近；瓶底没有真瓶的凹窝；龙舌兰田是规则排列，真标更随意；封套顶部比真瓶更直、更方。最后一次只微调了龙舌兰大小，看过渲染，没有再和照片拼图比。",
+   "photoChecked": true
+  },
+  {
+   "id": "repo",
+   "product": "Don Julio Reposado",
+   "builderDoubt": "真瓶棕玻璃中间透亮、边缘近黑，我的更均匀；酒标没有嵌在凹框里；木塞比照片浅、光泽弱一点；Don Julio 的字形是近似字体。",
+   "photoChecked": true
+  },
+  {
+   "id": "oldtom",
+   "product": "Hayman's Old Tom Gin",
+   "builderDoubt": "颈套的猫图案是自己画的规则重复花纹，真瓶更细更密；正面拱形凹窗只用一条浮雕线表示，没有真的凹进去；酒标没写度数（照片度数和网站的 40 不一致）。",
+   "photoChecked": true
+  },
+  {
+   "id": "vvodka",
+   "product": "Stoli Vanil（Stolichnaya 旧款标）",
+   "builderDoubt": "照片是带 Stolichnaya 横幅的旧款，现在市面上可能是新包装；香草荚和叶子比真标少、更平面；瓶底竖纹仍比真瓶明显。",
+   "photoChecked": true
+  },
+  {
+   "id": "pisco",
+   "product": "Campo de Encanto（Grand & Noble 标）",
+   "builderDoubt": "卷草花纹比真标稀疏简单；Encanto 字体是近似的粗衬线体；瓶身下方的金色签名用手写字体代替，和真迹不一样；封套比照片偏亮红；真瓶底部凹窝没做。",
+   "photoChecked": true
+  },
+  {
+   "id": "grappa",
+   "product": "Nonino Grappa Il Moscato",
+   "builderDoubt": "外圈小字的内容是大意拼成，不是原文；真瓶那一圈是白色磨砂印刷，我做成浅灰半透明圆片才看得清；瓶塞木质段画在瓶口外，真瓶有一截在瓶颈里。",
+   "photoChecked": true
+  },
+  {
+   "id": "pearbrandy",
+   "product": "Massenez Poire Prisonnière（瓶中整梨）",
+   "builderDoubt": "玻璃塞是半透明贴图模拟，没有真玻璃的折射，是 14 瓶里最不像的零件；梨是光滑模型、颜色偏均匀，也没有完全沉到瓶底；金标上“l'Authentique et l'Originale”两端贴近边缘，会被弧面压窄；没做背标，酒标没写度数。",
+   "photoChecked": true
+  },
+  {
+   "id": "framboise",
+   "product": "Massenez Framboise Sauvage",
+   "builderDoubt": "封套上的花体字母是普通 M，不是真标的组合字母；花体字比真标简单；纸色略白。",
+   "photoChecked": true
+  },
+  {
+   "id": "newmake",
+   "product": "Monkey Shoulder Fresh Monkey",
+   "builderDoubt": "三只猴子是用椭球和管子拼的，毛发和脸没有细节，比真瓶略大、颜色略浅；右下角的猴子暗纹和棕榈叶是自己画的示意；真瓶底部的厚玻璃台阶没做。",
+   "photoChecked": true
+  }
+ ],
+ "builderNotes": "14 款都做完了，只改了 bot/js/b/bs1.js 和 bot/dev/art/bs1.js。\n\n检查结果：最后一次修改后两个文件 node --check 都通过，全组分 4 张图用 files=bs1 渲染，没有报错；14 个 id 齐全，用到的酒标都有对应的画。正面、转 35 度、背面、开瓶倾倒 110 度每瓶都看过一次，没看到悬空零件、镜像文字或酒标翘起。侧面、背面和倾倒图是在最后几处小改之前看的，之后只重看了正面，以及卡莎萨、培恩、梅斯卡尔三瓶的侧面。\n\n照片来源：每款都看过真瓶照片并和渲染图并排比过。中途必应图片开始断开连接，只有 Citron、51、Patrón 来自必应，其余来自 DuckDuckGo 图片搜索。没有保存官方图稿，但浏览器截图留在 原临时目录/bs1w/ 里做对比用，不在网站目录，不需要可以删。\n\n轮数说明：rounds 是初稿之后改了几轮，个别轮只改了玻璃颜色或加背标。\n\n背标：10 款加了简单背标（品名、示意小字、条码），版式是自己编的，没有对照真瓶背面。Citron、朗姆、Patrón、Nonino、梨酒没有单独背标；朗姆的主标是绕瓶一圈的。\n\n度数：只在和网站度数一致时才写。朗姆、Hayman's、皮斯科、梨酒的酒标没写度数，BOT.add 里也没填 abv；利尼的酒标没写，但 abv 填了 41.5。\n\n没守住的一处：有四张侧面和背面图一次渲染了 7 瓶，超过了 2–5 瓶的建议。自己的浏览器标签页已关闭，剩下打开的几个不是我的。"
+}

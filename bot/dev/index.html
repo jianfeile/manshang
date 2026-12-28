@@ -1,0 +1,18 @@
+<!doctype html><meta charset="utf-8"><title>瓶子核对</title><style>html,body{margin:0;height:100%;background:#fff;overflow:hidden}canvas{display:block;width:100vw;height:100vh}#n{position:fixed;left:0;right:0;bottom:6px;display:flex;font:12px/1.2 "PingFang SC";color:#777;text-align:center}#n b{flex:1;font-weight:400}#fail{position:fixed;inset:0;background:#fee;color:#a00;font:14px monospace;padding:20px;white-space:pre-wrap}</style>
+<canvas id="c"></canvas><div id="n"></div><script>
+const Q = new URLSearchParams(location.search), F = Q.get('files') || 'all', put = u => new Promise((a, b) => { const s = document.createElement('script'); s.src = u + '?' + Q.get('v'); s.onload = a; s.onerror = () => b(Error('读不到 ' + u)); document.head.append(s); });
+window.onerror = (m, f, l) => die(m + '\n' + f + ':' + l); window.addEventListener('unhandledrejection', e => die(e.reason.stack || e.reason)); const die = t => { if (!window.fail) { const d = document.createElement('div'); d.id = 'fail'; d.textContent = t; document.body.append(d); } }; const ce = console.error; console.error = (...a) => { ce(...a); die(a.join(' ')); };
+(async () => {
+  for (const f of ['data', 'glass', 'liquid', 'masters', 'shaders', 'bottle', 'engine']) await put('../js/' + f + '.js'); await put('kit.js'); const L = await (await fetch('/list')).json(); for (const f of L.b) if (F === 'all' || F.split(',').includes(f)) await put('../js/b/' + f + '.js'); for (const f of L.art) if (F === 'all' || F.split(',').includes(f)) await put('art/' + f + '.js');
+  window.ARTK = +(Q.get('artk') || 1.6); BOT.art = ART.$art; const c = document.getElementById('c'); if (!E.setup(c)) throw Error('没有 WebGL2'); while (!E.compiled()) await new Promise(r => setTimeout(r, 20));
+  const ids = (Q.get('ids') || Object.keys(BOT.DEF).join()).split(',').filter(Boolean), w = innerWidth, h = innerHeight, dpr = devicePixelRatio, yaw = +(Q.get('yaw') || 0) * Math.PI / 180, open = Q.get('open') === '1', el = +(Q.get('el') || .10), tilt = +(Q.get('tilt') || 0) * Math.PI / 180, zoom = Q.get('zoom');
+  const gd = id => window.DATA.ING[id] || { id, color: '#ffffff', look: 'clear' }; for (const i of ids) if (!BOT.has(i)) throw Error('没有这瓶：' + i);
+  const S = ids.map(BOT.size), Hm = Math.max(...S.map(s => s.H)); let hv = +(Q.get('hv') || 0), sp = +(Q.get('sp') || 0); const same = Q.get('same') === '1';
+  if (!hv) { hv = Hm * 1.16; const need = ids.length * Math.max(...S.map(s => s.r)) * 2.35; if (need > hv * w / h) hv = need * h / w; } if (!sp) sp = hv * w / h / ids.length;
+  const y0 = +(Q.get('y0') || 0), yc = zoom ? +zoom : hv * .5 - hv * .065; E.resize(w, h, dpr); E.vig = 0; E.cups = []; E.view = { hv, cx: 0, cy: 0, yc, elev: el, mid: yc };
+  E.theme = { ground: [.965, .965, .96], disc: [1, 1, 1] };
+  E.tools = ids.map((id, i) => ({ bot: id, g: gd(id), open, hi: 1, at: E.trs([(i - (ids.length - 1) / 2) * sp, 0, 0], [0, yaw + Math.atan2(-(i - (ids.length - 1) / 2) * sp, hv * E.FL / 2) * -1 * (Q.get('face') === '0' ? 0 : 1) * -1, tilt], same ? Hm / S[i].H : 1) })); const t0 = performance.now(); E.render(); E.gl.finish(); window.ms = performance.now() - t0; E.render(); E.gl.finish();
+  document.getElementById('n').innerHTML = Q.get('blind') === '1' ? '' : ids.map(i => `<b>${i} ${BOT.DEF[i].zh || ''}</b>`).join('');
+  const im = c.toDataURL('image/png'); document.body.classList.add('ready');
+})();
+</script>

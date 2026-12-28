@@ -1,0 +1,425 @@
+[
+{
+"id": "fr",
+"zh": "法国",
+"name": "France",
+"up": "",
+"rank": "国家",
+"big": 1,
+"kids": "波尔多、勃艮第、博若莱、罗讷河谷、朗格多克、鲁西永、普罗旺斯、科西嘉、西南产区、卢瓦尔河谷、阿尔萨斯、香槟、汝拉、萨瓦",
+"reds": [
+"梅洛",
+"歌海娜",
+"西拉",
+"赤霞珠"
+],
+"one": "南北差得远：波尔多偏涩耐放，勃艮第清淡细巧，南边晒足太阳、浓而暖。",
+"known": "红酒讲究产区、讲究分级，规矩大多是从这里传出去的。",
+"src": [
+"https://en.wikipedia.org/wiki/French_wine",
+"https://fr.wikipedia.org/wiki/Vignoble_de_Bordeaux"
+]
+},
+{
+"id": "fr-bordeaux",
+"zh": "波尔多",
+"name": "Bordeaux",
+"up": "法国",
+"rank": "大区",
+"big": 1,
+"kids": "波尔多 AOC 和超级波尔多、梅多克、格拉夫、利布尔讷（右岸）、波尔多丘、布尔丘、两海之间",
+"reds": [
+"梅洛",
+"赤霞珠",
+"品丽珠"
+],
+"one": "几种葡萄兑着酿，黑加仑、李子味，涩感明显，好的放很多年更顺。",
+"known": "拉菲、拉图、玛歌、柏图斯都出自这里，八成是红的。",
+"src": [
+"https://fr.wikipedia.org/wiki/Vignoble_de_Bordeaux",
+"https://en.wikipedia.org/wiki/Bordeaux_wine_regions"
+]
+},
+{
+"id": "fr-bordeaux-aoc",
+"zh": "波尔多 AOC 和超级波尔多",
+"name": "Bordeaux / Bordeaux Supérieur",
+"up": "波尔多 < 法国",
+"rank": "AOC",
+"big": 0,
+"kids": "",
+"reds": [
+"梅洛",
+"赤霞珠",
+"品丽珠"
+],
+"one": "日常喝的波尔多：红果子、李子味，涩感中等，买来一两年内喝掉就好。",
+"known": "酒标上只写“Bordeaux”的都算这一级，量最大。",
+"src": [
+"https://fr.wikipedia.org/wiki/Bordeaux_(AOC)",
+"https://fr.wikipedia.org/wiki/Vignoble_de_Bordeaux"
+]
+},
+{
+"id": "fr-bordeaux-medoc",
+"zh": "梅多克",
+"name": "Médoc",
+"up": "波尔多 < 法国",
+"rank": "AOC",
+"big": 0,
+"kids": "上梅多克、圣埃斯泰夫、波亚克、圣朱利安、玛歌、利斯特拉克-梅多克、慕利斯",
+"reds": [
+"赤霞珠",
+"梅洛",
+"品丽珠",
+"小维多"
+],
+"one": "赤霞珠当家，颜色深，黑加仑和雪松味，涩、有骨架，年轻时偏硬。",
+"known": "左岸名庄的大本营；2025 年评的中级庄，这里有 91 家。",
+"src": [
+"https://fr.wikipedia.org/wiki/M%C3%A9doc_(AOC)",
+"https://en.wikipedia.org/wiki/Bordeaux_wine_regions"
+]
+},
+{
+"id": "fr-bordeaux-haut-medoc",
+"zh": "上梅多克",
+"name": "Haut-Médoc",
+"up": "梅多克 < 波尔多 < 法国",
+"rank": "AOC",
+"big": 0,
+"kids": "",
+"reds": [
+"赤霞珠",
+"梅洛",
+"品丽珠",
+"小维多"
+],
+"one": "颜色深到发黑，黑果子、皮革、橡木味，年轻时又涩又板，放几年才松开。",
+"known": "六个名村以外的上梅多克，也有五家 1855 列级庄。",
+"src": [
+"https://fr.wikipedia.org/wiki/Haut-m%C3%A9doc_(AOC)"
+]
+},
+{
+"id": "fr-bordeaux-saint-estephe",
+"zh": "圣埃斯泰夫",
+"name": "Saint-Estèphe",
+"up": "梅多克 < 波尔多 < 法国",
+"rank": "AOC",
+"big": 0,
+"kids": "",
+"reds": [
+"赤霞珠",
+"梅洛",
+"品丽珠",
+"小维多"
+],
+"one": "颜色深、涩得重、酸也足，年轻时硬邦邦，放上十来年才变圆润。",
+"known": "爱士图尔、玫瑰山都在这个村，1855 列级庄有五家。",
+"src": [
+"https://fr.wikipedia.org/wiki/Saint-est%C3%A8phe_(AOC)",
+"https://en.wikipedia.org/wiki/Bordeaux_wine_regions"
+]
+},
+{
+"id": "fr-bordeaux-pauillac",
+"zh": "波亚克",
+"name": "Pauillac",
+"up": "梅多克 < 波尔多 < 法国",
+"rank": "AOC",
+"big": 0,
+"kids": "",
+"reds": [
+"赤霞珠",
+"梅洛",
+"品丽珠",
+"小维多"
+],
+"one": "黑加仑、雪松味，浓而紧，骨架硬，放得住，赤霞珠最有劲的样子。",
+"known": "五大名庄里的拉菲、拉图、木桐，都在这一个村。",
+"src": [
+"https://fr.wikipedia.org/wiki/Pauillac_(AOC)"
+]
+},
+{
+"id": "fr-bordeaux-saint-julien",
+"zh": "圣朱利安",
+"name": "Saint-Julien",
+"up": "梅多克 < 波尔多 < 法国",
+"rank": "AOC",
+"big": 0,
+"kids": "",
+"reds": [
+"赤霞珠",
+"梅洛",
+"品丽珠",
+"小维多"
+],
+"one": "黑莓、蓝莓味，涩得细滑，放久了有可可和烟草香，不偏不倚。",
+"known": "十一家 1855 列级庄，“龙船”酒庄就在这里。",
+"src": [
+"https://fr.wikipedia.org/wiki/Saint-julien_(AOC)",
+"https://en.wikipedia.org/wiki/Ch%C3%A2teau_Beychevelle"
+]
+},
+{
+"id": "fr-bordeaux-margaux",
+"zh": "玛歌",
+"name": "Margaux",
+"up": "梅多克 < 波尔多 < 法国",
+"rank": "AOC",
+"big": 0,
+"kids": "",
+"reds": [
+"赤霞珠",
+"梅洛",
+"品丽珠",
+"小维多"
+],
+"one": "比邻村少几分涩，果香明显，口感细巧，放久了层次越来越多。",
+"known": "玛歌酒庄就在这里；1855 列级庄数这个产区最多。",
+"src": [
+"https://fr.wikipedia.org/wiki/Margaux_(AOC)"
+]
+},
+{
+"id": "fr-bordeaux-graves",
+"zh": "格拉夫",
+"name": "Graves",
+"up": "波尔多 < 法国",
+"rank": "AOC",
+"big": 0,
+"kids": "佩萨克-雷奥良",
+"reds": [
+"梅洛",
+"赤霞珠",
+"品丽珠"
+],
+"one": "红果子和紫罗兰香，带点烟熏、烤面包味，收尾长而柔。",
+"known": "名字就是“碎石子”的意思，葡萄种在河边的石子地上。",
+"src": [
+"https://fr.wikipedia.org/wiki/Graves_(AOC)"
+]
+},
+{
+"id": "fr-bordeaux-pessac",
+"zh": "佩萨克-雷奥良",
+"name": "Pessac-Léognan",
+"up": "格拉夫 < 波尔多 < 法国",
+"rank": "AOC",
+"big": 0,
+"kids": "",
+"reds": [
+"赤霞珠",
+"梅洛",
+"品丽珠"
+],
+"one": "肉感足，涩味比梅多克轻，放久了有熟果子、可可、咖啡味。",
+"known": "五大名庄里的侯伯王就在这儿，离波尔多城最近。",
+"src": [
+"https://fr.wikipedia.org/wiki/Pessac-l%C3%A9ognan"
+]
+},
+{
+"id": "fr-bordeaux-libournais",
+"zh": "利布尔讷（右岸）",
+"name": "Libournais",
+"up": "波尔多 < 法国",
+"rank": "大区",
+"big": 0,
+"kids": "圣埃美隆、圣埃美隆特级园、蒙塔涅-圣埃美隆、吕萨克-圣埃美隆、普瑟冈-圣埃美隆、圣乔治-圣埃美隆、波美侯、拉朗德-波美侯、弗龙萨克、卡农-弗龙萨克",
+"reds": [
+"梅洛",
+"品丽珠",
+"赤霞珠"
+],
+"one": "梅洛当家，比左岸软、涩得轻，李子、熟樱桃味，早几年喝也舒服。",
+"known": "柏图斯、白马都在河的这一边，和梅多克隔河相望。",
+"src": [
+"https://fr.wikipedia.org/wiki/Vignoble_de_Bordeaux",
+"https://en.wikipedia.org/wiki/Bordeaux_wine_regions"
+]
+},
+{
+"id": "fr-bordeaux-saint-emilion-gc",
+"zh": "圣埃美隆特级园",
+"name": "Saint-Émilion Grand Cru",
+"up": "利布尔讷（右岸） < 波尔多 < 法国",
+"rank": "AOC",
+"big": 0,
+"kids": "",
+"reds": [
+"梅洛",
+"品丽珠",
+"赤霞珠"
+],
+"one": "和圣埃美隆同一片地，规矩更严、多养十来个月，酒更浓更厚、更能放。",
+"known": "“列级庄”名单大约每十年重评一次，常打官司、上新闻。",
+"src": [
+"https://fr.wikipedia.org/wiki/Saint-%C3%A9milion_grand_cru"
+]
+},
+{
+"id": "fr-bordeaux-pomerol",
+"zh": "波美侯",
+"name": "Pomerol",
+"up": "利布尔讷（右岸） < 波尔多 < 法国",
+"rank": "AOC",
+"big": 0,
+"kids": "",
+"reds": [
+"梅洛",
+"品丽珠",
+"赤霞珠"
+],
+"one": "颜色深，紫罗兰和松露香，涩得像丝绒，又软又厚，不用等太久。",
+"known": "柏图斯、里鹏就在这儿；这里从来没有官方分级。",
+"src": [
+"https://fr.wikipedia.org/wiki/Pomerol_(AOC)",
+"https://en.wikipedia.org/wiki/Bordeaux_wine_regions"
+]
+},
+{
+"id": "fr-bourgogne",
+"zh": "勃艮第",
+"name": "Bourgogne",
+"up": "法国",
+"rank": "大区",
+"big": 1,
+"kids": "勃艮第 AOC（大区级）、约讷（欧塞尔一带）、夜丘、上夜丘、伯恩丘、上伯恩丘、夏隆内丘、马孔",
+"reds": [
+"黑皮诺",
+"佳美"
+],
+"one": "只用黑皮诺一种葡萄，颜色浅、不太涩，樱桃草莓味，细巧，越放越香。",
+"known": "罗曼尼康帝的老家；村名、地块名直接写在酒标上。",
+"src": [
+"https://en.wikipedia.org/wiki/Burgundy_wine",
+"https://fr.wikipedia.org/wiki/Bourgogne_(AOC)"
+]
+},
+{
+"id": "fr-bourgogne-aoc",
+"zh": "勃艮第 AOC（大区级）",
+"name": "Bourgogne",
+"up": "勃艮第 < 法国",
+"rank": "AOC",
+"big": 0,
+"kids": "",
+"reds": [
+"黑皮诺"
+],
+"one": "最入门的勃艮第：颜色浅，樱桃红果味，轻快不涩，买来就能喝。",
+"known": "标上只写“Bourgogne”的就是它，想尝黑皮诺从这里起。",
+"src": [
+"https://fr.wikipedia.org/wiki/Bourgogne_(AOC)"
+]
+},
+{
+"id": "fr-bourgogne-nuits",
+"zh": "夜丘",
+"name": "Côte de Nuits",
+"up": "勃艮第 < 法国",
+"rank": "大区",
+"big": 0,
+"kids": "马沙内、菲克桑、热夫雷-香贝丹、莫雷-圣丹尼、香波-慕西尼、武若、沃恩-罗曼尼、夜-圣乔治、夜丘村庄、香贝丹、香贝丹-贝日园、教堂-香贝丹、香牡-香贝丹、马索耶-香贝丹",
+"reds": [
+"黑皮诺"
+],
+"one": "黑皮诺最有分量的地方：红果、紫罗兰、泥土香，年轻时紧，放久了很香。",
+"known": "勃艮第二十五块红的特级园，二十四块在这里。",
+"src": [
+"https://en.wikipedia.org/wiki/C%C3%B4te_de_Nuits",
+"https://en.wikipedia.org/wiki/Burgundy_wine"
+]
+},
+{
+"id": "fr-bourgogne-gevrey",
+"zh": "热夫雷-香贝丹",
+"name": "Gevrey-Chambertin",
+"up": "夜丘 < 勃艮第 < 法国",
+"rank": "AOC",
+"big": 0,
+"kids": "",
+"reds": [
+"黑皮诺"
+],
+"one": "夜丘里最壮的一类，酒身厚，黑樱桃味，有劲、有骨架，能放。",
+"known": "一个村就有九块特级园，拿破仑爱喝的香贝丹在这里。",
+"src": [
+"https://en.wikipedia.org/wiki/C%C3%B4te_de_Nuits",
+"https://fr.wikipedia.org/wiki/Chambertin"
+]
+},
+{
+"id": "fr-bourgogne-vosne",
+"zh": "沃恩-罗曼尼",
+"name": "Vosne-Romanée",
+"up": "夜丘 < 勃艮第 < 法国",
+"rank": "AOC",
+"big": 0,
+"kids": "",
+"reds": [
+"黑皮诺"
+],
+"one": "浓郁又像天鹅绒，红黑果子加香料、紫罗兰，香气一层接一层。",
+"known": "罗曼尼康帝、踏雪、里奇堡都在这个村。",
+"src": [
+"https://en.wikipedia.org/wiki/C%C3%B4te_de_Nuits",
+"https://en.wikipedia.org/wiki/List_of_Burgundy_Grand_Crus"
+]
+},
+{
+"id": "fr-bourgogne-beaune-cote",
+"zh": "伯恩丘",
+"name": "Côte de Beaune",
+"up": "勃艮第 < 法国",
+"rank": "大区",
+"big": 0,
+"kids": "科尔登、拉都瓦、佩尔南-韦热莱斯、阿罗克斯-科尔登、萨维尼-伯恩、绍黑-伯恩、伯恩、波玛、沃尔奈、蒙蝶利、欧克塞-迪雷斯、圣罗曼、布拉尼、夏山-蒙哈榭",
+"reds": [
+"黑皮诺"
+],
+"one": "比夜丘软一点、早熟一点，红果味明显；波玛偏涩，沃尔奈偏细。",
+"known": "白的比红的更出名，红的特级园只有科尔登一块。",
+"src": [
+"https://en.wikipedia.org/wiki/C%C3%B4te_de_Beaune",
+"https://en.wikipedia.org/wiki/Burgundy_wine"
+]
+},
+{
+"id": "fr-bourgogne-beaune",
+"zh": "伯恩",
+"name": "Beaune",
+"up": "伯恩丘 < 勃艮第 < 法国",
+"rank": "AOC",
+"big": 0,
+"kids": "",
+"reds": [
+"黑皮诺"
+],
+"one": "北边的地块偏硬，南边的偏软，红果味，涩得适中。",
+"known": "勃艮第酒生意的中心，济贫院每年办一场慈善拍卖。",
+"src": [
+"https://en.wikipedia.org/wiki/C%C3%B4te_de_Beaune"
+]
+},
+{
+"id": "fr-bourgogne-chalonnaise",
+"zh": "夏隆内丘",
+"name": "Côte Chalonnaise",
+"up": "勃艮第 < 法国",
+"rank": "大区",
+"big": 0,
+"kids": "吕利、梅尔居雷、日夫里",
+"reds": [
+"黑皮诺"
+],
+"one": "果味直接，带点泥土气，没有北边名村那么复杂，早几年就好喝。",
+"known": "",
+"src": [
+"https://en.wikipedia.org/wiki/C%C3%B4te_Chalonnaise"
+]
+}
+]

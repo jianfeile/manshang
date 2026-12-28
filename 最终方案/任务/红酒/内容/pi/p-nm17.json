@@ -1,0 +1,264 @@
+[
+ {
+  "id": "w-finca-dofi",
+  "seq": null,
+  "zh": "帕拉西奥 多菲园",
+  "aka": [
+   "芬卡多菲"
+  ],
+  "name": "Álvaro Palacios Finca Dofí",
+  "maker": "Álvaro Palacios",
+  "reg": "es-catalunya-priorat",
+  "where": "西班牙 > 加泰罗尼亚 > 普里奥拉托",
+  "grapes": [
+   "歌海娜"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "拉米塔的弟弟",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-clos-erasmus-laurel",
+  "seq": null,
+  "zh": "伊拉斯姆斯 劳蕾尔",
+  "aka": [
+   "伊拉斯谟"
+  ],
+  "name": "Clos i Terrasses Laurel",
+  "maker": "Clos i Terrasses（Clos Erasmus）",
+  "reg": "es-catalunya-priorat",
+  "where": "西班牙 > 加泰罗尼亚 > 普里奥拉托",
+  "grapes": [
+   "歌海娜",
+   "西拉",
+   "赤霞珠"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "Clos Erasmus 的二军，正牌太贵太少，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-clos-obac",
+  "seq": null,
+  "zh": "欧巴克园",
+  "aka": [
+   "科斯特德西乌拉纳"
+  ],
+  "name": "Clos de l’Obac",
+  "maker": "Costers del Siurana",
+  "reg": "es-catalunya-priorat",
+  "where": "西班牙 > 加泰罗尼亚 > 普里奥拉托",
+  "grapes": [
+   "歌海娜",
+   "赤霞珠",
+   "西拉"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "八十年代末那几个人合开的头一批，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-alto-moncayo-veraton",
+  "seq": null,
+  "zh": "上蒙卡约 维拉顿",
+  "aka": [
+   "阿尔托蒙卡约"
+  ],
+  "name": "Alto Moncayo Veraton",
+  "maker": "Bodegas Alto Moncayo",
+  "reg": "es-aragon-borja",
+  "where": "西班牙 > 阿拉贡 > 博尔哈",
+  "grapes": [
+   "歌海娜"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "博尔哈的老藤歌海娜",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-juan-gil-plata",
+  "seq": null,
+  "zh": "胡安吉尔 银标",
+  "aka": [
+   "璜吉尔"
+  ],
+  "name": "Juan Gil Etiqueta Plata",
+  "maker": "Bodegas Juan Gil",
+  "reg": "es-murcia-jumilla",
+  "where": "西班牙 > 穆尔西亚 > 胡米亚",
+  "grapes": [
+   "莫纳斯特雷尔"
+  ],
+  "tier": "常见",
+  "cls": "",
+  "why": "胡米亚出口多的样板",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-el-nido-clio",
+  "seq": null,
+  "zh": "艾尼多 克里奥",
+  "aka": [
+   "艾尼多"
+  ],
+  "name": "Bodegas El Nido Clio",
+  "maker": "Bodegas El Nido",
+  "reg": "es-murcia-jumilla",
+  "where": "西班牙 > 穆尔西亚 > 胡米亚",
+  "grapes": [
+   "莫纳斯特雷尔",
+   "赤霞珠"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "胡米亚贵一档的，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-casa-castillo",
+  "seq": null,
+  "zh": "卡萨卡斯蒂略",
+  "aka": [
+   "城堡之家"
+  ],
+  "name": "Casa Castillo Monastrell",
+  "maker": "Propiedad Vitícola Casa Castillo",
+  "reg": "es-murcia-jumilla",
+  "where": "西班牙 > 穆尔西亚 > 胡米亚",
+  "grapes": [
+   "莫纳斯特雷尔"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-finca-terrerazo",
+  "seq": null,
+  "zh": "特雷拉索园",
+  "aka": [
+   "穆斯蒂吉洛"
+  ],
+  "name": "Mustiguillo Finca Terrerazo",
+  "maker": "Bodega Mustiguillo",
+  "reg": "es-valencia-terrerazo",
+  "where": "西班牙 > 瓦伦西亚大区 > 特雷拉索园",
+  "grapes": [
+   "博巴尔"
+  ],
+  "tier": "代表",
+  "cls": "VP",
+  "why": "把博巴尔做出名的一家，这块地还没有酒",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-crasto-douro",
+  "seq": null,
+  "zh": "克拉斯托庄园 老藤珍藏",
+  "aka": [
+   "克拉斯托"
+  ],
+  "name": "Quinta do Crasto Reserva Vinhas Velhas",
+  "maker": "Quinta do Crasto",
+  "reg": "pt-douro-cima",
+  "where": "葡萄牙 > 杜罗河谷 > 上科尔戈",
+  "grapes": [
+   "国产多瑞加",
+   "多瑞加弗兰卡",
+   "罗丽红"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "河边悬崖上有个出名的泳池，要核；产区看酒标挂",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-vallado-douro",
+  "seq": null,
+  "zh": "瓦拉多 杜罗红",
+  "aka": [
+   "瓦亚多"
+  ],
+  "name": "Quinta do Vallado Tinto",
+  "maker": "Quinta do Vallado",
+  "reg": "pt-douro-baixo",
+  "where": "葡萄牙 > 杜罗河谷 > 下科尔戈",
+  "grapes": [
+   "国产多瑞加",
+   "多瑞加弗兰卡"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "1716 年的老庄，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-chryseia-post-scriptum",
+  "seq": null,
+  "zh": "克里塞亚 附言",
+  "aka": [
+   "附言"
+  ],
+  "name": "Post Scriptum de Chryseia",
+  "maker": "Prats & Symington",
+  "reg": "pt-douro-cima",
+  "where": "葡萄牙 > 杜罗河谷 > 上科尔戈",
+  "grapes": [
+   "多瑞加弗兰卡",
+   "国产多瑞加"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "爱士图尔从前的东家和波特大户合办的，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-mouchao",
+  "seq": null,
+  "zh": "穆尚",
+  "aka": [
+   "莫查"
+  ],
+  "name": "Mouchão Tinto",
+  "maker": "Herdade do Mouchão",
+  "reg": "pt-alentejo",
+  "where": "葡萄牙 > 阿连特茹",
+  "grapes": [
+   "紫北塞",
+   "特林加岱拉"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "还用脚踩，紫北塞的样板，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ }
+]

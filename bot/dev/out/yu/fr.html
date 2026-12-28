@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="fr" data-home="">
+<head>
+<meta charset="utf-8">
+<title>满上 (Manshang), comptoir à cocktails</title>
+<meta name="claude:search" content="满上 (Manshang) est un comptoir à cocktails où vous préparez tout vous-même, avec une partie entière consacrée au vin rouge. Faites glisser à gauche ou à droite pour choisir un cocktail, maintenez appuyé pour verser, relâchez pour arrêter ; ajoutez des glaçons, remuez, frappez au shaker, posez la garniture, et voyez à la fin de combien de millilitres chaque dose s’écarte. 35 classiques et 63 créations de dix barmans reconnus dans le monde entier, un cocktail par case, dans des casiers en relief. Les 145 ingrédients du bar sont modélisés en 3D d’après les bouteilles du commerce : vous les prenez en main, vous les tournez, et quelques-uns ont une fiche détaillée. Vous pouvez aussi mélanger librement, puis enregistrer et partager vos recettes. Le vin rouge a sa partie à lui : faites tourner le globe, descendez du pays au village, voyez ce qu’on y produit ; plus de 1 200 rouges, avec pour chacun le prix constaté, s’il est à boire maintenant, son goût, comment le servir et avec quels plats, à trier par cépage, par prix ou par goût. Image 3D en temps réel, sur fond blanc. Dans le même genre : simulateur de cocktails, carte de bar numérique, carte des régions de vin rouge.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#fbfbfa">
+<meta name="description" content="Maintenez pour verser, relâchez pour arrêter. 35 cocktails classiques et 63 créations de dix barmans reconnus dans le monde entier, tous à préparer vous-même.">
+<link rel="icon" href="data:,">
+<script>if (location.hash === '#hong') location.replace('hong/fr.html');</script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="gl" aria-hidden="true"></canvas>
+
+<div id="home">
+  <section id="hero" aria-label="La carte">
+    <header>
+      <a class="logo" href="#" aria-label="满上, retour au début de la carte">满上</a>
+      <nav>
+        <button id="goList" type="button">La carte</button>
+        <button id="goMas" type="button"><span class=xl>Les maîtres</span><span class=xs>Maîtres</span></button>
+        <button id="goFree" type="button"><span class=xl>Mélange libre</span><span class=xs>Libre</span></button>
+        <button id="goCab" type="button"><span class=xl>Mon bar</span><span class=xs>Bar</span></button>
+        <a id="goWine" href="hong/fr.html"><span class=xl>Vins rouges</span><span class=xs>Vins</span></a>
+      </nav>
+      <div class="end"><claude-share class="s1"></claude-share><button class="snd" type="button" aria-pressed="true" aria-label="Son"><span>Son</span><i class="w">Son activé</i><i class="x">Son coupé</i></button><div class="yu"><a data-yu="zh" href="index.html" hreflang="zh-CN" lang="zh-CN" title="中文">中</a><a data-yu="fr" href="fr.html" hreflang="fr" lang="fr" title="Français" aria-current="true">FR</a><a data-yu="en" href="en.html" hreflang="en" lang="en" title="English">EN</a><select aria-label="Changer de langue" autocomplete="off"><option value="zh" lang="zh-CN">中文</option><option value="fr" lang="fr" selected>Français</option><option value="en" lang="en">English</option></select></div></div>
+    </header>
+    <p id="hTitle">Ce soir,<br>un cocktail.</p>
+    <div id="strip" tabindex="0" role="group" aria-label="Glissez à gauche ou à droite pour choisir un cocktail, ou utilisez les flèches"></div>
+    <div id="info">
+      <div class="txt">
+        <h1 id="iName">Negroni</h1>
+        <p id="iEn" class="en">Negroni</p>
+        <p id="iLine"></p>
+        <p id="iFacts"></p>
+      </div>
+      <div class="act">
+        <button id="iGo" class="main" type="button">Préparer ce cocktail</button>
+        <button id="iRec" class="sub" type="button">Voir la recette</button>
+        <button id="iAll" class="sub" type="button"></button>
+      </div>
+    </div>
+    <div id="pos">
+      <button id="prev" type="button" aria-label="Cocktail précédent"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H4M10 6l-6 6 6 6"/></svg></button>
+      <b id="pNow">01</b><input id="pBar" type="range" min="1" max="36" value="1" aria-label="Numéro du cocktail"><span id="pAll">36</span>
+      <button id="next" type="button" aria-label="Cocktail suivant"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></button>
+    </div>
+  </section>
+
+  <main id="list">
+    <div class="lhead"><div class="wrap">
+      <div class="head"><h2 id="lTitle"><button id="tabA" type="button" aria-pressed="true">La carte</button><button id="tabM" type="button" aria-pressed="false">Les maîtres</button><button id="tabB" type="button" aria-pressed="false">Mon bar</button></h2><p id="lCount" aria-live="polite"></p></div>
+      <div id="forA">
+        <div class="find"><input id="q" type="search" placeholder="Cocktail ou ingrédient, par ex. Campari" autocomplete="off" aria-label="Chercher un cocktail ou un ingrédient"><button id="write" class="sub" type="button">Écrire ma recette</button><button id="wPaste" class="sub" type="button">Coller le code d’un ami</button><claude-share class="s2"></claude-share></div>
+        <div class="chips" id="fTaste" role="group" aria-label="Filtrer par goût"></div>
+        <div class="chips" id="fBase" role="group" aria-label="Filtrer par alcool de base"></div>
+        <div id="buy"></div>
+      </div>
+      <div id="forM" hidden>
+        <div class="chips" id="fWho" role="group" aria-label="Voir par barman"></div>
+        <div id="mBio" aria-live="polite"></div>
+      </div>
+      <div id="forB" hidden>
+        <div class="chips" id="fKind" role="group" aria-label="Voir par catégorie"></div>
+        <div class="btns"><button class="main" id="bGo" type="button"></button><button class="sub" id="bClr" type="button">Tout effacer</button><div class="seg" id="bTap" role="group" aria-label="Ce que fait un appui"><span>Appuyer pour</span><button type="button" data-t="0" aria-pressed="true">lire la fiche</button><button type="button" data-t="1" aria-pressed="false">cocher ce que j’ai</button></div></div>
+      </div>
+      <p id="none" hidden></p>
+    </div></div>
+    <div id="wall"><ul id="grid"></ul></div>
+    <div class="lfoot">
+    <footer class="wrap">
+      <p>Les doses suivent le site de l’International Bartenders Association (IBA). La mention « env. » signale celles que l’IBA ne donne pas en millilitres (« compléter », « quelques cuillères à café de sucre ») : nous avons mis une quantité courante. Le Gin Tonic, le Blue Lagoon et le Shirley Temple viennent de Difford’s Guide ; pour les cocktails des maîtres, la source figure dans chaque recette. Les degrés d’alcool sont calculés d’après la recette, à titre indicatif.</p>
+      <p>Les bouteilles du bar sont modelées sur celles du commerce. Nous avons redessiné les étiquettes nous-mêmes, juste pour qu’on les reconnaisse ; nous n’avons aucun partenariat avec ces marques.</p>
+      <p>L’abus d’alcool est dangereux pour la santé, à consommer avec modération. Interdit aux moins de 18 ans. Si vous buvez, ne conduisez pas.</p>
+      <p class="yu3"><a data-yu="zh" href="index.html" hreflang="zh-CN" lang="zh-CN">中文</a><a data-yu="fr" href="fr.html" hreflang="fr" lang="fr" aria-current="true">Français</a><a data-yu="en" href="en.html" hreflang="en" lang="en">English</a></p>
+    </footer>
+    </div>
+  </main>
+</div>
+
+<div id="bar" hidden>
+  <div id="stage" tabindex="0" role="application" aria-label="Comptoir. Maintenez la barre d’espace pour verser"></div>
+  <header>
+    <button id="bBack" type="button" aria-label="Quitter le comptoir"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H4M10 6l-6 6 6 6"/></svg><span>Quitter</span></button>
+    <div class="mid"><p id="bName"></p><div id="bProg" role="img"></div></div>
+    <div class="end"><button class="snd" type="button" aria-pressed="true" aria-label="Son"><span>Son</span><i class="w">Son activé</i><i class="x">Son coupé</i></button></div>
+  </header>
+  <div id="mark" aria-hidden="true"><i></i><b></b></div>
+  <p id="note" aria-hidden="true"><span></span><svg viewBox="0 0 64 30" width="56" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3 9c17-5 34 0 53 13M47 23l9-1-3-9"/></svg></p>
+  <p id="say" class="sr" aria-live="polite"></p>
+
+  <section id="panel">
+    <div id="sTop"><p id="sStep"></p><h2 id="sTitle"></h2><p id="sHint"></p></div>
+    <output id="sRead" aria-live="off"></output>
+    <div id="pB">
+      <div id="meter" aria-hidden="true"><i></i><u></u></div>
+      <div class="btns"><button id="hold" class="main" type="button">Maintenir pour verser</button><button id="auto" class="sub" type="button">Verser à ma place</button><button id="skip" class="sub" type="button">Passer</button></div>
+    </div>
+    <button id="motion" class="sub" type="button" hidden>Secouer le téléphone</button>
+    <div id="sList" aria-hidden="true"></div>
+    <p id="sTip" aria-hidden="true">Ou clic maintenu sur l’image, ou barre d’espace. Entrée pour passer</p>
+  </section>
+
+  <section id="free" hidden>
+    <div id="fStat"></div>
+    <div class="chips" id="fCat" role="tablist" aria-label="Catégories d’ingrédients"></div>
+    <div id="fShelf">
+      <div id="shelf" role="listbox" aria-label="Ingrédients" aria-orientation="vertical"></div>
+      <button id="fAll" class="sub" type="button">Tous</button>
+    </div>
+    <div id="fB">
+      <div class="btns"><button id="fHold" class="main" type="button"><span>Maintenir pour verser</span><small id="fHoldN"></small></button><button id="fDone" class="sub" type="button">C’est prêt</button><button id="fUndo" class="sub" data-t="undo" type="button">Annuler</button></div>
+    </div>
+    <output id="fRead" aria-hidden="true"></output>
+    <div id="fIn"></div>
+    <div class="tools"><button data-t="ice" type="button">Glaçons</button><button data-t="stir" type="button" aria-label="Remuer">Remuer</button><button data-t="shake" type="button" aria-label="Frapper au shaker">Shaker</button><button data-t="glass" type="button">Verre</button><button data-t="undo" type="button">Annuler</button><button data-t="clear" type="button">Vider</button></div>
+    <p id="fTip" aria-hidden="true">Ou clic maintenu sur l’image, ou barre d’espace</p>
+  </section>
+
+  <section id="result" hidden></section>
+  <div id="toast" role="status" aria-live="polite"></div>
+</div>
+
+<dialog id="dlg"><button id="dX" type="button" aria-label="Fermer"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><div id="dBody"></div></dialog>
+<dialog id="pk" aria-labelledby="kName">
+  <div id="kStage" aria-hidden="true"></div>
+  <button id="kX" type="button" aria-label="Remettre en place"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <p id="kNow" class="sr" aria-live="polite"></p><p id="kCap" aria-live="polite"></p>
+  <section id="kInfo">
+    <div id="kRoll"><div id="kGap" aria-hidden="true"></div><div id="kSheet">
+    <div class="txt"><h2 id="kName" tabindex="-1"></h2><div class="kEn"><p id="kEn" class="en"></p><button id="kSay" class="sub" type="button" hidden>Écouter le nom</button></div><p id="kBy"></p><p id="kLine"></p><p id="kMine" hidden></p><p id="kAka" hidden></p><p id="kFacts"></p></div>
+    <div id="kMore"></div>
+    </div></div>
+    <div class="act"><button id="kGo" class="main" type="button">Préparer ce cocktail</button><button id="kRec" class="sub" type="button">Voir la recette</button>
+      <div class="mv"><button id="kPrev" type="button" aria-label="Case de gauche"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H4M10 6l-6 6 6 6"/></svg></button><button id="kNext" type="button" aria-label="Case de droite"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></button></div></div>
+  </section>
+  <div id="kDots"></div><div id="kNote" role="status" hidden></div>
+</dialog>
+<noscript><p style="padding:24px">Activez JavaScript pour préparer des cocktails sur cette page.</p></noscript>
+
+<script src="js/yu.js"></script>
+<script src="yu/fr-ui.js"></script>
+<script src="yu/fr-shu.js"></script>
+<script src="js/glass.js"></script>
+<script src="js/liquid.js"></script>
+<script src="js/shaders.js"></script>
+<script src="js/bottle.js"></script>
+<script src="js/b/s1.js"></script>
+<script src="js/b/bs1.js"></script>
+<script src="js/b/bs2.js"></script>
+<script src="js/b/lq1.js"></script>
+<script src="js/b/lq2.js"></script>
+<script src="js/b/wn.js"></script>
+<script src="js/b/sf.js"></script>
+<script src="js/b/jc.js"></script>
+<script src="js/b/sy1.js"></script>
+<script src="js/b/sy2.js"></script>
+<script src="js/labels.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/data.js"></script>
+<script src="js/masters.js"></script>
+<script src="js/cups.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/wall.js"></script>
+<script src="js/about.js"></script>
+<script src="js/about/00-biao.js"></script>
+<script src="js/about/fr/01-campari.js"></script>
+<script src="js/about/fr/02-tequila.js"></script>
+<script src="js/about/fr/03-chartreuse.js"></script>
+<script src="js/about/fr/04-svermouth.js"></script>
+<script src="js/about/fr/05-bitters.js"></script>
+<script src="js/about/fr/06-tonic.js"></script>
+<script src="js/about/fr/07-lime.js"></script>
+<script src="js/about/fr/08-grenadine.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

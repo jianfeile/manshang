@@ -1,0 +1,2 @@
+{ "note": "点开才加载的栏目分组。page0 是这一组拼图的起始页号：基础 0-99 不登记在这里，wine 100，baijiu 200，测试组 900。路径相对 bot/。",
+  "groups": { "zt": { "dev": true, "page0": 900, "run": ["dev/test/zt-data.js", "dev/test/zt-b.js", "js/labels-zt.js"], "b": ["dev/test/zt-b.js"], "art": ["dev/test/zt-art.js"] } } }

@@ -1,0 +1,261 @@
+[
+{
+"id": "w-hansen-desert-five-star",
+"seq": null,
+"zh": "汉森 沙漠窖藏 五星",
+"aka": [],
+"name": "Hansen Desert Cellar Five Star",
+"maker": "Hansen",
+"reg": "cn-wuhai",
+"where": "中国 > 乌海",
+"grapes": [
+"赤霞珠",
+"品丽珠",
+"蛇龙珠"
+],
+"grapesFrom": "网页",
+"tier": "常见",
+"cls": "",
+"why": "内蒙古乌海沙漠边上的酒庄，京东有卖",
+"band": "",
+"note": "",
+"sure": "查过",
+"sale": "国内在卖",
+"zhFrom": "网页",
+"seen": [
+"https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=汉森",
+"https://www.maigoo.com/top/428464.html"
+]
+},
+{
+"id": "w-greatwall-classic-3-jiebaina",
+"seq": null,
+"zh": "长城 特酿 3 年 解百纳",
+"aka": [
+"特酿 3"
+],
+"name": "Great Wall 3-Year Jiebaina",
+"maker": "COFCO Great Wall",
+"reg": "cn-hebei",
+"where": "中国 > 河北",
+"grapes": [
+"赤霞珠",
+"蛇龙珠",
+"品丽珠"
+],
+"grapesFrom": "凭记忆",
+"tier": "平价",
+"cls": "",
+"why": "二十多块一瓶的长城，买购网标 24.9 元，京东自营有卖",
+"band": "cn100",
+"note": "",
+"sure": "查过",
+"sale": "国内在卖",
+"zhFrom": "网页",
+"seen": [
+"https://www.jd.com/tupian/12259440cf5276d4e5467.html",
+"https://www.maigoo.com/news/529759.html",
+"https://www.smzdm.com/fenlei/putaojiu/"
+]
+},
+{
+"id": "w-greatwall-classic-6-jiebaina",
+"seq": null,
+"zh": "长城 特酿 6 年 解百纳",
+"aka": [
+"特酿 6"
+],
+"name": "Great Wall 6-Year Jiebaina",
+"maker": "COFCO Great Wall",
+"reg": "cn-hebei",
+"where": "中国 > 河北",
+"grapes": [
+"赤霞珠",
+"蛇龙珠",
+"品丽珠"
+],
+"grapesFrom": "凭记忆",
+"tier": "平价",
+"cls": "",
+"why": "比特酿 3 高一档，圆筒装，买购网标 47.9 到 89 元，京东自营有卖",
+"band": "cn100",
+"note": "",
+"sure": "查过",
+"sale": "国内在卖",
+"zhFrom": "网页",
+"seen": [
+"https://www.jd.com/tupian/12259440cf5276d4e5467.html",
+"https://www.maigoo.com/news/529759.html",
+"https://www.maigoo.com/news/644099.html"
+]
+},
+{
+"id": "w-greatwall-red-label-jiebaina",
+"seq": null,
+"zh": "长城 经典红标 解百纳",
+"aka": [
+"长城华夏经典红标"
+],
+"name": "Great Wall Classic Red Label Jiebaina",
+"maker": "COFCO Great Wall",
+"reg": "cn-hebei",
+"where": "中国 > 河北",
+"grapes": [
+"赤霞珠",
+"蛇龙珠",
+"品丽珠"
+],
+"grapesFrom": "凭记忆",
+"tier": "平价",
+"cls": "",
+"why": "五十块上下的长城，苏宁自营 1900 多条评价，买购网标 49 元",
+"band": "cn100",
+"note": "",
+"sure": "查过",
+"sale": "国内在卖",
+"zhFrom": "网页",
+"seen": [
+"https://search.suning.com/宁夏干红葡萄酒/",
+"https://www.maigoo.com/news/529759.html"
+]
+},
+{
+"id": "w-greatwall-gold-label-cabernet",
+"seq": null,
+"zh": "长城 经典金标 赤霞珠",
+"aka": [
+"金标长城"
+],
+"name": "Great Wall Classic Gold Label Cabernet Sauvignon",
+"maker": "COFCO Great Wall",
+"reg": "cn-hebei",
+"where": "中国 > 河北",
+"grapes": [
+"赤霞珠"
+],
+"grapesFrom": "网页",
+"tier": "平价",
+"cls": "",
+"why": "不到一百块、写明了品种的长城，买购网标 79 元，京东有卖",
+"band": "cn100",
+"note": "",
+"sure": "查过",
+"sale": "国内在卖",
+"zhFrom": "网页",
+"seen": [
+"https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=长城（great%20wall）",
+"https://www.maigoo.com/news/529759.html"
+]
+},
+{
+"id": "w-greatwall-north-37",
+"seq": null,
+"zh": "长城 北纬37 解百纳",
+"aka": [
+"北纬 37°"
+],
+"name": "Great Wall North 37° Jiebaina",
+"maker": "COFCO Great Wall",
+"reg": "cn-hebei",
+"where": "中国 > 河北",
+"grapes": [
+"赤霞珠"
+],
+"grapesFrom": "网页",
+"tier": "平价",
+"cls": "",
+"why": "四五十块的常见款，买购网标 49 元，京东有卖",
+"band": "cn100",
+"note": "",
+"sure": "查过",
+"sale": "国内在卖",
+"zhFrom": "网页",
+"seen": [
+"https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=长城（great%20wall）",
+"https://www.maigoo.com/news/529759.html"
+]
+},
+{
+"id": "w-changyu-afip-a8",
+"seq": null,
+"zh": "张裕爱斐堡 A8 赤霞珠",
+"aka": [
+"爱斐堡 A8"
+],
+"name": "Chateau Changyu Afip A8 Cabernet Sauvignon",
+"maker": "Chateau Changyu Afip",
+"reg": "cn-beijing",
+"where": "中国 > 北京",
+"grapes": [
+"赤霞珠"
+],
+"grapesFrom": "网页",
+"tier": "代表",
+"cls": "",
+"why": "北京密云的酒庄，2022 年份得过银奖，京东有卖",
+"band": "",
+"note": "",
+"sure": "查过",
+"sale": "国内在卖",
+"zhFrom": "网页",
+"seen": [
+"https://www.jd.com/tupian/122590d88375472ba09e8.html",
+"https://www.decanterchina.com/en/wine-reviews/2026-dwwa-award-winning-chinese-wines-silver-90-91-points"
+]
+},
+{
+"id": "w-dragon-seal-estate-cabernet",
+"seq": null,
+"zh": "龙徽 庄园优选 赤霞珠",
+"aka": [
+"龙徽"
+],
+"name": "Dragon Seal Estate Selection Cabernet Sauvignon",
+"maker": "Dragon Seal",
+"reg": "cn-beijing",
+"where": "中国 > 北京",
+"grapes": [
+"赤霞珠"
+],
+"grapesFrom": "网页",
+"tier": "平价",
+"cls": "",
+"why": "北京的老牌子，不到二十块，买购网标 19.9 元，京东有卖",
+"band": "cn100",
+"note": "",
+"sure": "查过",
+"sale": "国内在卖",
+"zhFrom": "网页",
+"seen": [
+"https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=龙徽",
+"https://www.maigoo.com/news/557699.html",
+"https://www.maigoo.com/maigoo/003ptj_index.html"
+]
+},
+{
+"id": "w-dynasty-cellar-six-jiebaina",
+"seq": null,
+"zh": "王朝 窖藏六 解百纳",
+"aka": [],
+"name": "Dynasty Cellar 6 Jiebaina",
+"maker": "Dynasty",
+"reg": "cn-tianjin",
+"where": "中国 > 天津",
+"grapes": [
+"赤霞珠"
+],
+"grapesFrom": "网页",
+"tier": "平价",
+"cls": "",
+"why": "王朝现在主推的解百纳里便宜的一款，买购网标 6 瓶 298 元，京东有卖",
+"band": "cn100",
+"note": "",
+"sure": "查过",
+"sale": "国内在卖",
+"zhFrom": "网页",
+"seen": [
+"https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=王朝（Dynasty）",
+"https://www.maigoo.com/news/529761.html"
+]
+}
+]

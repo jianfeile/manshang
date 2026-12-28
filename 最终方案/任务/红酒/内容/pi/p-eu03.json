@@ -1,0 +1,219 @@
+[
+{
+"id": "w-skouras-nemea",
+"seq": null,
+"zh": "斯库拉斯 圣乔治 内梅亚",
+"aka": [],
+"name": "Domaine Skouras Saint George Nemea",
+"maker": "Domaine Skouras",
+"reg": "gr-peloponnese-nemea",
+"where": "希腊 > 伯罗奔尼撒 > 内梅亚",
+"grapes": [
+"圣乔治"
+],
+"grapesFrom": "网页",
+"tier": "平价",
+"cls": "",
+"why": "希腊南边的软红，李子味，德国网店 11.68 欧。",
+"band": "eu5-15",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.vinello.eu/domaine-skouras"
+]
+},
+{
+"id": "w-tikves-vranec",
+"seq": null,
+"zh": "蒂克韦什 威尔娜",
+"aka": [],
+"name": "Tikveš Vranec (T’ga za Jug)",
+"maker": "Tikveš Winery",
+"reg": "mk-povardarie-tikves",
+"where": "北马其顿 > 瓦尔达尔河谷 > 蒂克韦什",
+"grapes": [
+"威尔娜"
+],
+"grapesFrom": "网页",
+"tier": "代表",
+"cls": "",
+"why": "北马其顿最大产区的当家葡萄，浓黑、果味重，巴尔干超市里常见。",
+"band": "",
+"note": "网页只讲产区和葡萄，酒款名“T’ga za Jug”凭记忆。",
+"sure": "凭记忆",
+"zhFrom": "自译",
+"seen": [
+"https://en.wikipedia.org/wiki/Tikve%C5%A1",
+"https://en.wikipedia.org/wiki/Macedonian_wine"
+]
+},
+{
+"id": "w-plantaze-vranac",
+"seq": null,
+"zh": "普兰塔热 威尔娜",
+"aka": [],
+"name": "Plantaže Vranac",
+"maker": "13. jul Plantaže",
+"reg": "me-skadar-podgorica",
+"where": "黑山 > 斯库台湖盆地 > 波德戈里察",
+"grapes": [
+"威尔娜"
+],
+"grapesFrom": "网页",
+"tier": "代表",
+"cls": "",
+"why": "黑山的国民红，酒厂一片葡萄园就有两千三百多公顷。",
+"band": "cn100?",
+"note": "",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": [
+"https://en.wikipedia.org/wiki/Planta%C5%BEe"
+]
+},
+{
+"id": "w-stina-plavac-mali",
+"seq": null,
+"zh": "斯蒂纳 小兰珍",
+"aka": [],
+"name": "Stina Plavac Mali Majstor",
+"maker": "Stina (Jako vino)",
+"reg": "hr-dalmatia-brac",
+"where": "克罗地亚 > 达尔马提亚 > 布拉奇岛",
+"grapes": [
+"小兰珍"
+],
+"grapesFrom": "网页",
+"tier": "代表",
+"cls": "",
+"why": "克罗地亚海岛上的红，太阳晒得足，浓、咸鲜、度数高。",
+"band": "",
+"note": "在布拉奇岛是凭记忆，网页只写克罗地亚。",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": []
+},
+{
+"id": "w-teliani-saperavi",
+"seq": null,
+"zh": "捷利阿尼谷 萨别拉维 不过滤",
+"aka": [],
+"name": "Teliani Valley Saperavi Unfiltered",
+"maker": "Teliani Valley",
+"reg": "ge-kakheti",
+"where": "格鲁吉亚 > 卡赫季",
+"grapes": [
+"萨别拉维"
+],
+"grapesFrom": "网页",
+"tier": "平价",
+"cls": "",
+"why": "八千年酿酒的国家，连果肉都是红的葡萄；德国网店 12.58 欧。",
+"band": "eu5-15",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.vinello.eu/teliani-valley-winery"
+]
+},
+{
+"id": "w-teliani-kindzmarauli",
+"seq": null,
+"zh": "捷利阿尼谷 金兹玛拉乌里",
+"aka": [],
+"name": "Teliani Valley Kindzmarauli",
+"maker": "Teliani Valley",
+"reg": "ge-kakheti-kindzmarauli",
+"where": "格鲁吉亚 > 卡赫季 > 金兹玛拉乌里",
+"grapes": [
+"萨别拉维"
+],
+"grapesFrom": "产区规定",
+"tier": "平价",
+"cls": "",
+"why": "半甜的红，喝不惯干红的人多半爱这瓶，德国网店 14.38 欧。",
+"band": "eu5-15",
+"note": "半甜这一点凭记忆。",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.vinello.eu/teliani-valley-winery"
+]
+},
+{
+"id": "w-mukhrani-saperavi",
+"seq": null,
+"zh": "穆赫拉尼城堡 萨别拉维",
+"aka": [],
+"name": "Château Mukhrani Saperavi Supérieur",
+"maker": "Château Mukhrani",
+"reg": "ge-kartli",
+"where": "格鲁吉亚 > 卡特利",
+"grapes": [
+"萨别拉维"
+],
+"grapesFrom": "网页",
+"tier": "代表",
+"cls": "",
+"why": "从前格鲁吉亚王族的庄子，欧式做法，德国网店 21.98 欧。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.vinello.eu/chateau-mukhrani"
+]
+},
+{
+"id": "w-buzbag",
+"seq": null,
+"zh": "布兹巴",
+"aka": [],
+"name": "Buzbağ",
+"maker": "Kayra",
+"reg": "tr-east",
+"where": "土耳其 > 埃拉泽",
+"grapes": [
+"奥古斯阁主",
+"宝佳斯科"
+],
+"grapesFrom": "网页",
+"tier": "代表",
+"cls": "",
+"why": "土耳其红酒的老样板，东部两种本地葡萄兑在一起。",
+"band": "",
+"note": "两种葡萄分别长在埃拉泽和迪亚巴克尔，地图先落在埃拉泽。",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://en.wikipedia.org/wiki/Turkish_wine"
+]
+},
+{
+"id": "w-doluca-tugra-okuzgozu",
+"seq": null,
+"zh": "多卢贾 图拉 奥古斯阁主",
+"aka": [],
+"name": "Doluca Tuğra Öküzgözü",
+"maker": "Doluca",
+"reg": "tr-east",
+"where": "土耳其 > 埃拉泽",
+"grapes": [
+"奥古斯阁主"
+],
+"grapesFrom": "网页",
+"tier": "代表",
+"cls": "",
+"why": "单用一种土耳其本地葡萄，2023 年在土耳其国内的比赛拿过大金奖；国内没查到在卖",
+"band": "",
+"note": "",
+"sure": "查过",
+"sale": "国内没查到在卖",
+"zhFrom": "自译或凭记忆",
+"seen": [
+"https://en.wikipedia.org/wiki/%C3%96k%C3%BCzg%C3%B6z%C3%BC"
+]
+}
+]

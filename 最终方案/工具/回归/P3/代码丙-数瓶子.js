@@ -1,0 +1,1 @@
+(() => { const M = BOT.LIVE, s = M.set.bind(M), seen = new Map(); window.__mk = window.__re = 0; M.set = (k, v) => { if (seen.get(k) !== v) { seen.has(k) ? window.__re++ : window.__mk++; seen.set(k, v); } return s(k, v); }; return 1; })()

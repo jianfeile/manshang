@@ -1,0 +1,233 @@
+[
+{
+"id": "w-pichon-comtesse",
+"seq": null,
+"zh": "碧尚女爵",
+"aka": [
+"女爵古堡",
+"拉朗德女爵"
+],
+"name": "Château Pichon Longueville Comtesse de Lalande",
+"maker": "Château Pichon Comtesse",
+"reg": "fr-bordeaux-pauillac",
+"where": "法国 > 波尔多 > 梅多克 > 波亚克",
+"grapes": [
+"赤霞珠",
+"梅洛",
+"品丽珠"
+],
+"grapesFrom": "记忆",
+"tier": "名庄",
+"cls": "1855 二级庄",
+"why": "1855 二级庄，波亚克里偏柔的一家，国内外都有卖。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://en.wikipedia.org/wiki/Bordeaux_Wine_Official_Classification_of_1855",
+"https://www.jd.com/tupian/12259e389bb2cfe385287.html"
+]
+},
+{
+"id": "w-pontet-canet",
+"seq": null,
+"zh": "庞特卡奈",
+"aka": [
+"庞特卡内"
+],
+"name": "Château Pontet-Canet",
+"maker": "Château Pontet-Canet",
+"reg": "fr-bordeaux-pauillac",
+"where": "法国 > 波尔多 > 梅多克 > 波亚克",
+"grapes": [
+"赤霞珠",
+"梅洛"
+],
+"grapesFrom": "记忆",
+"tier": "名庄",
+"cls": "1855 五级庄",
+"why": "1855 五级庄，整园按生物动力法种，名声比五级高。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://en.wikipedia.org/wiki/Bordeaux_Wine_Official_Classification_of_1855",
+"https://www.jd.com/tupian/122596fb597b06ca4e36b.html"
+]
+},
+{
+"id": "w-duhart-milon",
+"seq": null,
+"zh": "杜哈米隆",
+"aka": [
+"都夏美隆",
+"杜哈米隆古堡"
+],
+"name": "Château Duhart-Milon",
+"maker": "Domaines Barons de Rothschild (Lafite)",
+"reg": "fr-bordeaux-pauillac",
+"where": "法国 > 波尔多 > 梅多克 > 波亚克",
+"grapes": [
+"赤霞珠",
+"梅洛"
+],
+"grapesFrom": "记忆",
+"tier": "名庄",
+"cls": "1855 四级庄",
+"why": "1855 四级庄，拉菲集团的，国内沾着拉菲的名气卖得动。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://en.wikipedia.org/wiki/Bordeaux_Wine_Official_Classification_of_1855",
+"https://www.jd.com/tupian/1225914f2738b1ca18a87.html",
+"https://www.maigoo.com/brand/19167.html"
+]
+},
+{
+"id": "w-grand-puy-lacoste",
+"seq": null,
+"zh": "拉古斯",
+"aka": [
+"大宝拉古斯"
+],
+"name": "Château Grand-Puy-Lacoste",
+"maker": "Château Grand-Puy-Lacoste",
+"reg": "fr-bordeaux-pauillac",
+"where": "法国 > 波尔多 > 梅多克 > 波亚克",
+"grapes": [
+"赤霞珠",
+"梅洛"
+],
+"grapesFrom": "记忆",
+"tier": "代表",
+"cls": "1855 五级庄",
+"why": "1855 五级庄，行里公认波亚克里价钱实在的一家。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": [
+"https://en.wikipedia.org/wiki/Bordeaux_Wine_Official_Classification_of_1855"
+]
+},
+{
+"id": "w-armailhac",
+"seq": null,
+"zh": "达玛雅克",
+"aka": [
+"达马雅克"
+],
+"name": "Château d’Armailhac",
+"maker": "Baron Philippe de Rothschild",
+"reg": "fr-bordeaux-pauillac",
+"where": "法国 > 波尔多 > 梅多克 > 波亚克",
+"grapes": [
+"赤霞珠",
+"梅洛",
+"品丽珠"
+],
+"grapesFrom": "记忆",
+"tier": "代表",
+"cls": "1855 五级庄",
+"why": "1855 五级庄，木桐家的；2026 年 12 月国内天猫国际上 2020 年份三百九十多块，列级庄里算便宜。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://en.wikipedia.org/wiki/Bordeaux_Wine_Official_Classification_of_1855",
+"https://www.vinello.eu/baron-philippe-de-rothschild",
+"https://www.smzdm.com/sou/4851/p4/"
+]
+},
+{
+"id": "w-forts-de-latour",
+"seq": null,
+"zh": "小拉图",
+"aka": [
+"拉图副牌",
+"拉图堡垒"
+],
+"name": "Les Forts de Latour",
+"maker": "Château Latour",
+"reg": "fr-bordeaux-pauillac",
+"where": "法国 > 波尔多 > 梅多克 > 波亚克",
+"grapes": [
+"赤霞珠",
+"梅洛"
+],
+"grapesFrom": "记忆",
+"tier": "代表",
+"cls": "拉图的副牌",
+"why": "拉图的副牌，京东上叫“小拉图”。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://www.jd.com/tupian/122596d1e74fb4918a0bb.html",
+"https://www.jd.com/tupian/12259df906008efb72bcb.html"
+]
+},
+{
+"id": "w-petit-mouton",
+"seq": null,
+"zh": "小木桐",
+"aka": [
+"木桐副牌"
+],
+"name": "Le Petit Mouton de Mouton Rothschild",
+"maker": "Château Mouton Rothschild",
+"reg": "fr-bordeaux-pauillac",
+"where": "法国 > 波尔多 > 梅多克 > 波亚克",
+"grapes": [
+"赤霞珠",
+"梅洛"
+],
+"grapesFrom": "记忆",
+"tier": "代表",
+"cls": "木桐的副牌",
+"why": "木桐的副牌，京东上叫“小木桐”。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://www.jd.com/jiage/122596b2eeb96c2b693fc.html"
+]
+},
+{
+"id": "w-leoville-las-cases",
+"seq": null,
+"zh": "雄狮",
+"aka": [
+"雄狮庄园",
+"拉卡斯"
+],
+"name": "Château Léoville-Las Cases",
+"maker": "Château Léoville-Las Cases",
+"reg": "fr-bordeaux-saint-julien",
+"where": "法国 > 波尔多 > 梅多克 > 圣朱利安",
+"grapes": [
+"赤霞珠",
+"梅洛",
+"品丽珠"
+],
+"grapesFrom": "记忆",
+"tier": "名庄",
+"cls": "1855 二级庄",
+"why": "1855 二级庄，标上一头狮子，常被说离一级庄只差一步。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://en.wikipedia.org/wiki/Bordeaux_Wine_Official_Classification_of_1855",
+"https://www.smzdm.com/sou/4851/p4/"
+]
+}
+]

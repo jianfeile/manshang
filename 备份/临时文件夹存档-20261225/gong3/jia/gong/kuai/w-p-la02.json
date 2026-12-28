@@ -1,0 +1,1697 @@
+[
+ {
+  "id": "w-cono-sur-bicicleta-pinot-noir",
+  "seq": null,
+  "zh": "柯诺苏 自行车 黑皮诺",
+  "short": "柯诺苏自行车",
+  "aka": [
+   "柯诺苏 黑比诺"
+  ],
+  "name": "Cono Sur Bicicleta Pinot Noir",
+  "maker": "Cono Sur",
+  "mz": "柯诺苏",
+  "reg": "cl-central",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "黑皮诺"
+  ],
+  "abv": "13.5",
+  "lev": [
+   2,
+   1.5,
+   3,
+   3
+  ],
+  "kw": [
+   "樱桃",
+   "黑莓",
+   "李子"
+  ],
+  "depth": 2,
+  "shape": "burgundy",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2019,
+  "y1": 2024,
+  "type": "cl-basic",
+  "now": {
+   "p": 7.5,
+   "c": "GBP",
+   "d": "2026-12-25",
+   "s": "英国莫里森 Morrisons（比价网 Trolley 上看到的）",
+   "u": "https://www.trolley.co.uk/product/cono-sur-bicicleta-pinot-noir/EYN912"
+  },
+  "ps": [
+   {
+    "p": 6.9,
+    "c": "GBP",
+    "d": "2026-12-25",
+    "s": "英国阿斯达 Asda（比价网 Trolley 上看到的）",
+    "u": "https://www.trolley.co.uk/product/cono-sur-bicicleta-pinot-noir/EYN912"
+   },
+   {
+    "p": 7.75,
+    "c": "GBP",
+    "d": "2026-12-25",
+    "s": "英国乐购 Tesco（比价网 Trolley 上看到的）",
+    "u": "https://www.trolley.co.uk/product/cono-sur-bicicleta-pinot-noir/EYN912"
+   },
+   {
+    "p": 12.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "名字就叫“自行车”，智利的便宜黑皮诺，想认识这种葡萄，从它起步。",
+   "what": [
+    "柯诺苏是干露 1993 年办的子公司，维基上说，瓶装酒出口量在智利排第三。自行车是它家的平价系列，这瓶是黑皮诺，产区写中央山谷。",
+    "同门还有珍藏黑皮诺，再往上有“20 桶”，国内页面上都叫柯诺苏黑皮诺。下单前认准“自行车”三个字。"
+   ],
+   "money": [
+    "英国三家大超市都有：Asda 6.9 镑，Morrisons 7.5 镑，Tesco 7.75 镑。平常就在 7.5 镑上下，看到 6 镑出头的可以下手。",
+    "什么值得买上，同一个牌子的珍藏黑皮诺 158 元起，“20 桶”539 元起，自行车是它家便宜的那一头。"
+   ],
+   "now": [
+    "照 2024 年份说，现在开正合适，到 2027 年都还新鲜，2028 年之前喝完。它就靠那股鲜果味，搁久了果味先没，剩下的就寡淡了。"
+   ],
+   "get": "英国大超市就有。京东也有，标题常把几种葡萄写一块，问清是黑皮诺再下单。",
+   "nose": "樱桃先出来，后面跟着黑莓和李子，像刚洗好的一盆果子。",
+   "mouth": "新鲜，汁水足，果子是熟的。涩只有薄薄一层，不会皱眉。",
+   "end": "收得快，留一点樱桃的酸甜，正好再夹一口菜。",
+   "cmp": "路易亚都的勃艮第黑皮诺更酸，涩也多一丝。这瓶果子熟一些，酒劲大半档，轻重差不多。",
+   "land": [
+    "黑皮诺皮薄怕热，晒过头就没了清爽劲。柯诺苏在智利从北到南十个谷里有地，八个谷种了黑皮诺。这瓶只写中央山谷，用的是哪个谷的没说。",
+    "1998 年起，它家种地开始少用化学的东西，拿鹅、羊和虫子来对付害虫和杂草。"
+   ],
+   "food": [
+    [
+     "烤鸡",
+     "英国比价网上的介绍就写配它，酒轻，盖不住鸡肉味。"
+    ],
+    [
+     "香菇滑鸡",
+     "菌子的土香，黑皮诺接得很顺。"
+    ],
+    [
+     "腊肠煲仔饭",
+     "腊肠又油又甜，它的果酸冲一冲正好。"
+    ],
+    [
+     "水煮鱼（别配）",
+     "又麻又辣，那点果味一下就没了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-leyda-reserva-pinot-noir",
+     "海边凉地种的，更清爽一点"
+    ],
+    [
+     "w-jadot-bourgogne",
+     "勃艮第本地的，更酸一点"
+    ],
+    [
+     "w-casillero-merlot",
+     "东家干露的梅洛，软和"
+    ]
+   ],
+   "label": [
+    [
+     "Bicicleta",
+     "自行车，这个系列的名字"
+    ],
+    [
+     "Pinot Noir",
+     "黑皮诺，葡萄名，国内也写黑比诺"
+    ],
+    [
+     "Valle Central",
+     "中央山谷，葡萄的产地"
+    ],
+    [
+     "Cono Sur",
+     "南美洲南头那片叫“南锥体”，念快了又像英语里的“行家”"
+    ]
+   ],
+   "story": [
+    "1999 年，柯诺苏专门为黑皮诺立了个项目，请来勃艮第的酿酒师马丁·普里厄，帮着挑地、照勃艮第的老办法酿，还单设了一座只做黑皮诺的酒厂。2009 年又盖了一座 53 万升的酒窖，专门酿高档黑皮诺。",
+    "2015 年，环法自行车赛用它家当官方葡萄酒，跟“自行车”这个名字正好凑上。"
+   ],
+   "src": [
+    [
+     "Trolley（英国超市比价）",
+     "https://www.trolley.co.uk/product/cono-sur-bicicleta-pinot-noir/EYN912"
+    ],
+    [
+     "维基百科（英文）：柯诺苏",
+     "https://en.wikipedia.org/wiki/Cono_Sur_Vineyards_%26_Winery"
+    ],
+    [
+     "什么值得买：柯诺苏的酒款",
+     "https://wiki.smzdm.com/hongputaojiu/b_43078/"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ],
+   "serve": {
+    "c": "14–16",
+    "glass": "大肚圆杯（勃艮第杯）"
+   }
+  },
+  "fact": [
+   [
+    "Asda 6.90 镑、Morrisons 7.50 镑、Tesco 7.75 镑，75cl；平常价 7.50 镑；樱桃、黑莓、李子；配烤鸡或红肉",
+    "https://www.trolley.co.uk/product/cono-sur-bicicleta-pinot-noir/EYN912"
+   ],
+   [
+    "BC 省 12.99 加元，0.75 升，没标年份",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "酒精度 13.5 是“黑比诺自行车限量版 13.5%vol 750ml*2 瓶”标题里写的，国内版",
+    "https://wiki.smzdm.com/hongputaojiu/b_43078/"
+   ],
+   [
+    "自行车中央山谷黑比诺暂无报价；珍藏黑比诺 158 元起；20 桶黑皮诺 539 元起",
+    "https://wiki.smzdm.com/hongputaojiu/b_43078/"
+   ],
+   [
+    "1993 年成立，干露子公司，智利第三大瓶装酒出口商；名字是南锥体加 connoisseur 双关",
+    "https://en.wikipedia.org/wiki/Cono_Sur_Vineyards_%26_Winery"
+   ],
+   [
+    "1999 年黑皮诺项目，勃艮第酿酒师 Martin Prieur；同年专做黑皮诺的附属酒厂；2009 年 53 万升酒窖，专做高档黑皮诺；2015 年环法官方葡萄酒；1998 年起转可持续，用鹅、羊、昆虫",
+    "https://en.wikipedia.org/wiki/Cono_Sur_Vineyards_%26_Winery"
+   ],
+   [
+    "十个谷有地，其中八个列了黑皮诺（阿空加瓜、卡萨布兰卡、圣安东尼奥、迈坡、科尔查瓜、库里科、莫莱、比奥比奥）",
+    "https://en.wikipedia.org/wiki/Cono_Sur_Vineyards_%26_Winery"
+   ],
+   [
+    "年份是估的：价钱和标题都没标年份，按规格写 2024",
+    ""
+   ],
+   [
+    "收尾、涩和酸的轻重：味道按同类写的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-ventisquero-explorador-cabernet",
+  "seq": null,
+  "zh": "冰川酒庄 探索者珍藏 赤霞珠",
+  "short": "冰川探索者",
+  "aka": [
+   "探索者珍藏赤霞珠"
+  ],
+  "name": "Ventisquero Explorador Reserva Cabernet Sauvignon",
+  "maker": "Viña Ventisquero",
+  "mz": "冰川酒庄",
+  "reg": "cl-central",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "赤霞珠"
+  ],
+  "abv": "13–14",
+  "lev": [
+   3,
+   3,
+   3,
+   3
+  ],
+  "kw": [
+   "黑加仑",
+   "李子",
+   "青椒"
+  ],
+  "depth": 3.5,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2019,
+  "y1": 2024,
+  "type": "cl-basic",
+  "text": {
+   "one": "冰川酒庄的日常赤霞珠，京东上六瓶一箱地卖，适合平时配饭。",
+   "what": [
+    "智利冰川酒庄的酒，国内标题写“探索者珍藏”，探索者就是 Explorador 这个词。",
+    "京东把它跟同系列的梅洛挂在一起，标题里“梅洛赤霞珠”连着写，看着像两种葡萄混的。其实是两个选项，下单时选带“赤霞珠”的那一项。"
+   ],
+   "money": [
+    "京东是六瓶一箱卖，看到箱价先除以六。红魔鬼、圣丽塔 120 也是智利的日常赤霞珠，单瓶折下来比它们贵出一截，就没必要了。"
+   ],
+   "now": [
+    "2024 年份的，2025 年起就到了好时候，能保持到 2027 年，别拖过 2028 年。年份看背标或者瓶身，要是 2020 年以前的，果味多半淡了，就别买了。"
+   ],
+   "get": "京东有，只见到整箱六瓶的。买之前让店家拍一张背标，看清年份。",
+   "nose": "这一档的智利赤霞珠，多半是黑加仑、李子，带点青椒味。",
+   "mouth": "中等厚，果子熟，涩有一点，酸不冒头。",
+   "end": "收得干脆，牙上留一点葡萄皮的涩。",
+   "cmp": "喝得惯红魔鬼赤霞珠，这瓶也不会陌生：厚薄、涩、酸都差不多，酒劲高一点。",
+   "land": [
+    "中央山谷是好几个谷连成的一大片产区。就说里头的卡恰波阿尔谷，冬天又冷又多雨，热天里白天暖、夜里凉，果子晒得熟，酸也不至于掉光。"
+   ],
+   "food": [
+    [
+     "土豆烧牛肉",
+     "肉有油，土豆吸汁，那点涩派得上用场。"
+    ],
+    [
+     "孜然炒羊肉",
+     "孜然冲，熟果味兜得住。"
+    ],
+    [
+     "卤鸭腿",
+     "卤汁咸香，跟深色果子味合得来。"
+    ],
+    [
+     "清蒸鱼（别配）",
+     "涩碰上鱼腥，嘴里容易发苦。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-casillero-cabernet",
+     "同一个产区，好买，味道有数"
+    ],
+    [
+     "w-santa-rita-120-cabernet",
+     "圣丽塔卖得很开的日常款"
+    ],
+    [
+     "w-montes-alpha-cabernet",
+     "想喝厚一点，加点钱买它"
+    ]
+   ],
+   "label": [
+    [
+     "Ventisquero",
+     "酒庄名，国内叫冰川酒庄"
+    ],
+    [
+     "Explorador",
+     "探索者，这个系列的名字"
+    ],
+    [
+     "Reserva",
+     "珍藏，跟在系列名后头的字"
+    ],
+    [
+     "Cabernet Sauvignon",
+     "赤霞珠，葡萄名"
+    ]
+   ],
+   "story": [
+    "Ventisquero 是西班牙语，说的是高山上积雪、结冰的地方，中文就叫了冰川酒庄。买的时候对着酒标认这个词。"
+   ],
+   "src": [
+    [
+     "京东：冰川酒庄的商品页",
+     "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=VENTISQUERO"
+    ],
+    [
+     "维基百科（西班牙文）：胜卡罗（讲到各个谷的气候）",
+     "https://es.wikipedia.org/wiki/Vi%C3%B1a_Santa_Carolina"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "京东标题：智利原瓶进口梅洛赤霞珠干红葡萄酒 探索者珍藏赤霞珠整箱 750ml*6；另一个选项是探索者珍藏梅洛整箱；没显示价钱、年份、度数、产区",
+    "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=VENTISQUERO"
+   ],
+   [
+    "BC 省公开价目里没有 Ventisquero 的红酒",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "卡恰波阿尔谷白天暖、夜里凉，冬天冷又多雨",
+    "https://es.wikipedia.org/wiki/Vi%C3%B1a_Santa_Carolina"
+   ],
+   [
+    "没查到价钱；酒庄官网 403，来历没查到",
+    ""
+   ],
+   [
+    "酒精度 13–14 是估的，按中央山谷平价赤霞珠",
+    ""
+   ],
+   [
+    "年份是估的：价钱和标题都没标年份，按规格写 2024",
+    ""
+   ],
+   [
+    "味道按同类写的，整款都没有单独的酒评",
+    ""
+   ],
+   [
+    "ventisquero 是西班牙语单词，字面意思，没查到酒庄自己的解释",
+    ""
+   ],
+   [
+    "产区写中央山谷是照名单来的，没查到网页；京东标题只写智利",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-santa-carolina-winemakers-cabernet",
+  "seq": null,
+  "zh": "胜卡罗 酿酒师之选 赤霞珠",
+  "short": "胜卡罗酿酒师",
+  "aka": [
+   "圣卡罗",
+   "富隆胜卡罗"
+  ],
+  "name": "Santa Carolina Winemaker's Selection Cabernet Sauvignon",
+  "maker": "Viña Santa Carolina",
+  "mz": "胜卡罗",
+  "reg": "cl-central",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "赤霞珠"
+  ],
+  "abv": "13–14",
+  "lev": [
+   3,
+   2.5,
+   3,
+   3
+  ],
+  "kw": [
+   "黑加仑",
+   "樱桃",
+   "香草"
+  ],
+  "depth": 3.5,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2019,
+  "y1": 2024,
+  "type": "cl-basic",
+  "text": {
+   "one": "1875 年建庄的智利老牌子，这瓶是它家在京东卖的日常赤霞珠。",
+   "what": [
+    "京东标题前头常加“富隆”两个字，也有人把胜卡罗写成圣卡罗，说的是一家。这瓶标着智利中央谷、赤霞珠、750 毫升。",
+    "它家在京东上名目很多，珍藏、至臻、尊荣都有赤霞珠或者混酿。尊荣那款标的是半干、微甜，跟这瓶不是一个味道，别点错。"
+   ],
+   "money": [
+    "“酿酒师之选”听着高档，酒庄英文官网首页列的系列里却没有它，别光为名字多掏钱。京东常有买六赠一、买六赠二，算单价把赠的也算进去。",
+    "同门的可以参考：加拿大 BC 省，2022 年份的特级珍藏赤霞珠 19.99 加元，El Pacto 系列那款 14.99 加元，都没含税。"
+   ],
+   "now": [
+    "买到 2024 年份的，2026、2027 年开正好，2028 年以前喝光它。日常酒放不出新花样，多搁两年，果味淡了，酸和涩反倒露出来。"
+   ],
+   "get": "京东有。还有一种标题只写“酿酒师赤霞珠”，是不是同一款，对着酒标图看。",
+   "nose": "中央山谷平价赤霞珠的路子：黑加仑、樱桃打头，带一丝香草。",
+   "mouth": "圆，果子熟，涩只有一点，酸不扎嘴。",
+   "end": "留得不长，剩一点果子甜和微微的干。",
+   "cmp": "跟张裕解百纳特选级放一起，厚薄、涩、酸都差不多。它酒劲大一档，果子更熟，青椒味少。",
+   "land": [
+    "它家自己有约 1000 公顷葡萄园，分在迈坡、莱达、拉佩尔、莫莱、伊塔塔几个谷，另有约 1000 家果农给它供葡萄。",
+    "其中迈坡谷是地中海那种气候，适合红葡萄，酒庄的家族珍藏赤霞珠就在那儿收。这瓶只写中央谷，没说用了哪儿的。"
+   ],
+   "food": [
+    [
+     "洋葱炒牛肉",
+     "洋葱炒出甜味，跟熟果子一个方向。"
+    ],
+    [
+     "酱肘子",
+     "皮冻厚、酱香重，那点涩刚好刮油。"
+    ],
+    [
+     "茄汁肉丸",
+     "番茄酸，酒也有点酸，碰上不别扭。"
+    ],
+    [
+     "麻辣火锅（别配）",
+     "辣会把涩和酒劲都放大，烧嘴。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-santa-rita-120-cabernet",
+     "也是智利老庄的日常赤霞珠"
+    ],
+    [
+     "w-casillero-cabernet",
+     "干露家的，厚薄差不多，涩多一点"
+    ],
+    [
+     "w-marques-casa-concha-cabernet",
+     "迈坡谷的，厚一大截"
+    ]
+   ],
+   "label": [
+    [
+     "Santa Carolina",
+     "酒庄名，跟创始人的妻子同名"
+    ],
+    [
+     "Winemaker’s Selection",
+     "酿酒师之选，系列名，算不上等级"
+    ],
+    [
+     "Cabernet Sauvignon",
+     "赤霞珠，葡萄名"
+    ],
+    [
+     "Valle Central",
+     "中央山谷，国内标题写中央谷"
+    ]
+   ],
+   "story": [
+    "1875 年，路易斯·佩雷拉在圣地亚哥办起酒庄，用妻子卡罗琳娜的名字起了名。两年后动工盖酒窖，分三期，1898 年才全部完工，1973 年被列为国家古迹。",
+    "酒窖附近的葡萄园，1967 年收了末一季，酒窖留着接着用。2010 年地震伤了房子，2012 年才重新开门。"
+   ],
+   "src": [
+    [
+     "维基百科（西班牙文）：胜卡罗",
+     "https://es.wikipedia.org/wiki/Vi%C3%B1a_Santa_Carolina"
+    ],
+    [
+     "胜卡罗英文官网",
+     "https://www.santacarolina.cl/en/"
+    ],
+    [
+     "京东：胜卡罗的商品页",
+     "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=SANTA%20CAROLINA"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "京东标题：富隆胜卡罗 智利中央谷酿酒师之选赤霞珠干红葡萄酒 750ml，没显示价钱；另有“酿酒师赤霞珠”，带 6 瓶赠 1 瓶、买 6 赠 2 瓶；尊荣（Premio）标半干、微甜；还有珍藏、至臻",
+    "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=SANTA%20CAROLINA"
+   ],
+   [
+    "官网首页系列：Reserva de Familia、El Pacto、Carolina Gran Reserva、Carolina Reserva、Estelar 57 等，没有 Winemaker's Selection",
+    "https://www.santacarolina.cl/en/"
+   ],
+   [
+    "1875 年 Luis Pereira Cotapos 创立，以妻子 Carolina Iñiguez 命名；酒窖 1877 到 1898 年分三期建成；1973 年列为古迹",
+    "https://es.wikipedia.org/wiki/Vi%C3%B1a_Santa_Carolina"
+   ],
+   [
+    "1967 年附近葡萄园末次采收；2010 年地震，2012 年重开",
+    "https://es.wikipedia.org/wiki/Vi%C3%B1a_Santa_Carolina"
+   ],
+   [
+    "2019 年自有约 1000 公顷，在迈坡、莱达、拉佩尔、莫莱、伊塔塔；另约 1000 家供应商；家族珍藏赤霞珠产自迈坡",
+    "https://es.wikipedia.org/wiki/Vi%C3%B1a_Santa_Carolina"
+   ],
+   [
+    "BC 省：Gran Reserva 2022 赤霞珠 19.99 加元，Pacto Cachapoal 2022 赤霞珠 14.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "这一款没查到价钱",
+    ""
+   ],
+   [
+    "酒精度 13–14 是估的，按中央山谷平价赤霞珠",
+    ""
+   ],
+   [
+    "年份是估的：价钱和标题都没标年份，按规格写 2024",
+    ""
+   ],
+   [
+    "味道按同类写的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-santa-rita-tres-medallas-cabernet",
+  "seq": null,
+  "zh": "圣丽塔 三勋章 赤霞珠",
+  "short": "圣丽塔三勋章",
+  "aka": [
+   "三勋章"
+  ],
+  "name": "Santa Rita Tres Medallas Cabernet Sauvignon",
+  "maker": "Santa Rita",
+  "mz": "圣丽塔",
+  "reg": "cl-central",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "赤霞珠"
+  ],
+  "abv": "13–14",
+  "lev": [
+   3,
+   3,
+   3,
+   3
+  ],
+  "kw": [
+   "李子",
+   "黑加仑",
+   "樱桃"
+  ],
+  "depth": 3.5,
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2019,
+  "y1": 2024,
+  "type": "cl-basic",
+  "text": {
+   "one": "圣丽塔的日常赤霞珠，京东上很好找，大瓶、小瓶都有。",
+   "what": [
+    "圣丽塔是智利的老庄，总部在布因镇的上哈韦尔。三勋章是它家的一个系列，除了赤霞珠，还有霞多丽、长相思两种白的，买红的别点错。",
+    "除了 750 毫升的大瓶，还有 187 毫升的小瓶，一瓶就是一大杯，一个人吃饭不用愁剩酒。"
+   ],
+   "money": [
+    "墨西哥的连锁超市 Chedraui 卖 117 比索一瓶，同系列的梅洛、佳美娜也是这个价。旁边翠帝的木桶款马尔贝克要 265 比索，贵出一倍多。",
+    "京东上单瓶、整箱、小瓶混着卖，187 毫升和 750 毫升的字样常挤在同一个标题里。便宜得离谱的，多半是把小瓶看成了大瓶。"
+   ],
+   "now": [
+    "拿 2024 年份来算，大瓶到 2027 年都在好时候，过了 2028 年就晚了。小瓶装得少，老得比大瓶快，买回来就早点喝。"
+   ],
+   "get": "京东上二十来条都是它，单瓶、六瓶、小瓶随便挑，容量看两遍。",
+   "nose": "李子、黑加仑，夹一点樱桃。",
+   "mouth": "顺，果味在前，涩跟在后头，不重。",
+   "end": "几秒钟就收住，嘴里有点干，想吃口肉。",
+   "cmp": "黄尾袋鼠西拉像果酱，它没那么甜。两瓶厚薄、酒劲差不多，它涩多一档，酸高半档，更适合配菜。",
+   "land": [
+    "圣丽塔在迈坡、卡萨布兰卡、拉佩尔、隆图埃、莱达五个谷里有葡萄园，一共五座酒厂。三勋章在国内只标“智利”，没说是哪个谷的。",
+    "五个谷冷热差得远：莱达离太平洋约 8 公里，冬夏都冷；迈坡是地中海气候，暖和，适合种红葡萄。"
+   ],
+   "food": [
+    [
+     "红烧肉",
+     "油多糖重，靠那点涩和酸收一收。"
+    ],
+    [
+     "回锅肉盖饭",
+     "开小瓶正合适，一份饭一瓶酒。"
+    ],
+    [
+     "芝士焗饭",
+     "奶酪一裹，涩就不显了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-santa-rita-120-cabernet",
+     "同门卖得很开的那款"
+    ],
+    [
+     "w-santa-rita-casa-real",
+     "同门的高档赤霞珠，留给大日子"
+    ],
+    [
+     "w-casillero-cabernet",
+     "干露家的，好找，同一档"
+    ]
+   ],
+   "label": [
+    [
+     "Santa Rita",
+     "酒庄名，用的是一位圣女的名字"
+    ],
+    [
+     "Tres Medallas",
+     "三块奖牌，国内译成三勋章"
+    ],
+    [
+     "Cabernet Sauvignon",
+     "赤霞珠，葡萄名"
+    ],
+    [
+     "187 ml",
+     "小瓶，四瓶才顶一大瓶"
+    ]
+   ],
+   "story": [
+    "独立战争时，智利人在坎查拉亚达打了败仗，120 个人撤下来，一位叫保拉·哈拉克马达的夫人收留了他们，地方就在今天的酒庄。圣丽塔有个系列叫“120”，说的就是这件事。",
+    "1880 年，费尔南德斯·孔查在这里建庄。1980 年克拉罗集团跟别家合伙买下，1988 年全归了它。现在庄里有安第斯博物馆，还有一家小酒店。"
+   ],
+   "myth": [
+    [
+     "三勋章，就是得过三块金奖。",
+     "京东标题写“口感色泽香气三大金奖”，没说哪年、哪个比赛给的，别当得奖证明看。"
+    ]
+   ],
+   "src": [
+    [
+     "京东：圣丽塔的商品页",
+     "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=SANTA%20RITA"
+    ],
+    [
+     "维基百科（西班牙文）：圣丽塔",
+     "https://es.wikipedia.org/wiki/Vi%C3%B1a_Santa_Rita"
+    ],
+    [
+     "维基百科（西班牙文）：胜卡罗（讲到各个谷的气候）",
+     "https://es.wikipedia.org/wiki/Vi%C3%B1a_Santa_Carolina"
+    ],
+    [
+     "Chedraui（墨西哥超市的商品页）",
+     "https://www.chedraui.com.mx/vino-tinto-santa-rita-tres-medallas-cabernet-sauvignon-750-ml-3390442/p"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "京东 26 条三勋章，赤霞珠 20 条左右，750ml 单支、六支，187ml、187.5ml 多种；没显示价钱，标题只写智利；另有霞多丽、长相思；标题写“口感色泽香气三大金奖”",
+    "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=SANTA%20RITA"
+   ],
+   [
+    "1880 年 Domingo Fernández Concha 创立；1980 年 Grupo Claro 与 Owens Illinois 收购，1988 年 Claro 取得全部控制权",
+    "https://es.wikipedia.org/wiki/Vi%C3%B1a_Santa_Rita"
+   ],
+   [
+    "120 指坎查拉亚达战役后撤退的 120 名爱国者，Paula Jaraquemada 收留",
+    "https://es.wikipedia.org/wiki/Vi%C3%B1a_Santa_Rita"
+   ],
+   [
+    "葡萄园在迈坡、卡萨布兰卡、拉佩尔、隆图埃、莱达；五座厂；安第斯博物馆、Casa Real 酒店",
+    "https://es.wikipedia.org/wiki/Vi%C3%B1a_Santa_Rita"
+   ],
+   [
+    "莱达离太平洋约 8 公里，冬夏都冷；迈坡地中海气候，适合红葡萄",
+    "https://es.wikipedia.org/wiki/Vi%C3%B1a_Santa_Carolina"
+   ],
+   [
+    "圣丽塔 120 赤霞珠 12.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "现价：Santa Rita Tres Medallas Cabernet Sauvignon 750 ml，117 比索，有货，没标年份。单品页的价要等脚本才显示，数是从这家店自己的公开商品接口看到的：https://www.chedraui.com.mx/api/catalog_system/pub/products/search/santa%20rita%20medallas",
+    "https://www.chedraui.com.mx/vino-tinto-santa-rita-tres-medallas-cabernet-sauvignon-750-ml-3390442/p"
+   ],
+   [
+    "同一个接口：同系列梅洛、佳美娜都是 117 比索",
+    "https://www.chedraui.com.mx/api/catalog_system/pub/products/search/santa%20rita%20medallas"
+   ],
+   [
+    "同一家店的翠帝 Roble（木桶款）马尔贝克 265 比索",
+    "https://www.chedraui.com.mx/api/catalog_system/pub/products/search/trapiche%20malbec"
+   ],
+   [
+    "墨西哥酒商 Bodegas Alianza 有一款 Tres Medallas Cabernet 750 ml，115 比索，没货。那一页没写圣丽塔，全名对不上，没放进价钱里（价是从它的公开商品接口看到的）",
+    "https://bodegasalianza.com/vino-tinto-3-tres-medallas-cabernet-750-ml-34062/p"
+   ],
+   [
+    "圣丽塔官网证书报错，没查到东西",
+    ""
+   ],
+   [
+    "酒精度 13–14 是估的，按中央山谷平价赤霞珠",
+    ""
+   ],
+   [
+    "年份是估的：价钱和标题都没标年份，按规格写 2024",
+    ""
+   ],
+   [
+    "味道按同类写的",
+    ""
+   ],
+   [
+    "产区写中央山谷是照名单来的，没查到网页；三勋章名字的来历没查到",
+    ""
+   ]
+  ],
+  "now": {
+   "p": 117,
+   "c": "MXN",
+   "d": "2026-12-25",
+   "s": "Chedraui（墨西哥连锁超市）",
+   "u": "https://www.chedraui.com.mx/vino-tinto-santa-rita-tres-medallas-cabernet-sauvignon-750-ml-3390442/p"
+  }
+ },
+ {
+  "id": "w-sena",
+  "seq": null,
+  "zh": "桑雅",
+  "short": "桑雅",
+  "aka": [
+   "赛妮娅",
+   "Sena"
+  ],
+  "name": "Seña",
+  "maker": "Viña Seña",
+  "mz": "桑雅酒庄",
+  "reg": "cl-aconcagua",
+  "cls": "",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "赤霞珠",
+   "马尔贝克",
+   "佳美娜",
+   "品丽珠",
+   "小维多"
+  ],
+  "pct": [
+   55,
+   18,
+   15,
+   7,
+   5
+  ],
+  "pctv": "2018 年份",
+  "abv": "13.5–14.5",
+  "lev": [
+   4.5,
+   3.5,
+   3,
+   4
+  ],
+  "kw": [
+   "黑加仑",
+   "黑莓",
+   "雪松",
+   "烟草"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2021,
+  "y0": 2017,
+  "y1": 2021,
+  "type": "chile-top",
+  "now": {
+   "p": 234.99,
+   "c": "CAD",
+   "v": 2021,
+   "d": "2026-09",
+   "s": "加拿大 BC 省专卖",
+   "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+   "tx": 0
+  },
+  "ps": [
+   {
+    "p": 204.99,
+    "c": "CAD",
+    "v": 2020,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   },
+   {
+    "p": 204.99,
+    "c": "CAD",
+    "v": 2019,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "伊拉苏跟美国蒙大菲合办的智利名庄酒，1995 年起步，加拿大卖两百多加元。",
+   "what": [
+    "酒标上就一个词 Seña，国内叫桑雅，也有叫赛妮娅的。产在阿空加瓜谷的潘克韦，几种波尔多红葡萄混着酿，赤霞珠占一半多。",
+    "每年的比例都在变：2018 年份马尔贝克 18%，佳美娜 15%；2015 年份倒过来，佳美娜 21%，马尔贝克 12%。"
+   ],
+   "money": [
+    "加拿大 BC 省标价：2021 年份 234.99 加元，2020 和 2019 年份都是 204.99 加元，没含税。同一个谷里的伊拉苏 Max 珍藏，价钱大约是它的十分之一。",
+    "还有一款 Rocas de Seña，2021 年份 79.99 加元，是另一款酒。花桑雅的钱买回它，就亏大了。"
+   ],
+   "now": [
+    "2021 年份 2026 年起能开，2031 到 2035 年更好，最晚到 2040 年。现在就要喝，提前一两个小时倒出来。国内挂着的 2017 年份正在好时候，2018 年份也能开了，等不及的挑这两年。"
+   ],
+   "get": "京东有 2017、2018、2020 年份，其中两个标着自营。记得要发票。",
+   "nose": "智利名庄酒的样子：黑加仑、黑莓打头，后面有雪松和烟草。",
+   "mouth": "年轻时满满一口，涩有劲，可是磨得细，酸刚好提神。",
+   "end": "黑果味和木头香，能在嘴里留好一阵。",
+   "cmp": "靓茨伯摆在旁边，厚度和酒劲差不多，桑雅涩少一档，酸低半档，年轻的时候好入口些。",
+   "land": [
+    "阿空加瓜谷里头太阳足，赤霞珠熟得透，酿出来厚，涩也足；越往海边越凉，那头种的是黑皮诺这种怕热的葡萄。"
+   ],
+   "food": [
+    [
+     "红烧牛肋排",
+     "肉厚油足，酒再浓也接得住。"
+    ],
+    [
+     "炭烤羊排",
+     "焦香配雪松味，膻气给涩压下去。"
+    ],
+    [
+     "黑椒牛柳",
+     "黑胡椒的辛，跟它的烟草味是一路。"
+    ],
+    [
+     "清炒时蔬（别配）",
+     "菜太清淡，满嘴只剩酒的涩。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-errazuriz-max-cabernet",
+     "同一个谷，十分之一的价"
+    ],
+    [
+     "w-vinedo-chadwick",
+     "查德威克家的，种在上普恩特"
+    ],
+    [
+     "w-almaviva",
+     "迈坡谷的名庄，国内更好找"
+    ],
+    [
+     "w-don-melchor",
+     "干露的高档赤霞珠"
+    ]
+   ],
+   "label": [
+    [
+     "Seña",
+     "西班牙语，记号、手势的意思，n 上有道弯"
+    ],
+    [
+     "Rocas de Seña",
+     "多了 Rocas（石头）就是另一款，便宜得多"
+    ],
+    [
+     "Valle de Aconcagua",
+     "阿空加瓜谷，产地"
+    ],
+    [
+     "2021",
+     "收葡萄的年份，南半球是上半年收"
+    ]
+   ],
+   "story": [
+    "1995 年，伊拉苏跟美国的罗伯特·蒙大菲合伙做出桑雅，头一个年份就是 1995。2005 年起，它全归了查德威克家，伊拉苏也是这家的。当家的叫爱德华多·查德威克，是伊拉苏创始人往下数的第五代。"
+   ],
+   "myth": [
+    [
+     "它是官方评出来的“智利十八罗汉”。",
+     "这是京东标题里的叫法，伊拉苏的马克西米诺也挂着这个名头。标题没说谁排的、按什么排，别当成官方分级。"
+    ]
+   ],
+   "src": [
+    [
+     "维基百科（英文）：桑雅",
+     "https://en.wikipedia.org/wiki/Sena_wine"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ],
+    [
+     "京东：桑雅的商品页",
+     "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=SENA"
+    ],
+    [
+     "维基百科（英文）：伊拉苏",
+     "https://en.wikipedia.org/wiki/Vi%C3%B1a_Err%C3%A1zuriz"
+    ]
+   ],
+   "serve": {
+    "air": "提前一两个小时倒出来"
+   }
+  },
+  "fact": [
+   [
+    "BC 省 0.75 升：2021 年份 234.99 加元，2020、2019 年份各 204.99 加元；2018 年份 1.5 升 409.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "Rocas de Seña 2021 年份 79.99 加元，2020 年份 74.99 加元；伊拉苏 Max 珍藏 23.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "价目写 SENA - CHADWICK、SENA - VINEDO CHADWICK；另有 VINEDO CHADWICK - ERRAZURIZ MAIPO",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "1995 年 Viña Errázuriz 与 Robert Mondavi 合作创立，首个年份 1995；2005 年起由查德威克家族全资拥有，该家族也是伊拉苏的所有者；产自阿空加瓜谷潘克韦",
+    "https://en.wikipedia.org/wiki/Sena_wine"
+   ],
+   [
+    "2018 年份：赤霞珠 55%、马尔贝克 18%、佳美娜 15%、品丽珠 7%、小维多 5%；2015 年份：赤霞珠 57%、佳美娜 21%、马尔贝克 12%、小维多 7%、品丽珠 3%；2021 年份的比例没查到",
+    "https://en.wikipedia.org/wiki/Sena_wine"
+   ],
+   [
+    "京东标题：2017、2018、2020 年份，“智利十八罗汉”，2017、2020 标自营；没显示价钱",
+    "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=SENA"
+   ],
+   [
+    "马克西米诺也标“智利十八罗汉”",
+    "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=伊拉苏"
+   ],
+   [
+    "伊拉苏 1870 年由 Maximiano Errázuriz 创立，实业家兼政治家；第五代 Eduardo Chadwick 任总裁",
+    "https://en.wikipedia.org/wiki/Vi%C3%B1a_Err%C3%A1zuriz"
+   ],
+   [
+    "酒精度 13.5–14.5 是估的，按智利名庄",
+    ""
+   ],
+   [
+    "味道按同类写的，适饮期按类型算",
+    ""
+   ],
+   [
+    "阿空加瓜谷内陆热、海边凉：按产区表里队友查过的同类说法写",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-errazuriz-max-cabernet",
+  "seq": null,
+  "zh": "伊拉苏 马克西 赤霞珠",
+  "short": "伊拉苏 Max",
+  "aka": [
+   "伊拉苏 MAX",
+   "伊拉苏 Max 珍藏"
+  ],
+  "name": "Errázuriz Max Reserva Cabernet Sauvignon",
+  "maker": "Viña Errázuriz",
+  "mz": "伊拉苏",
+  "reg": "cl-aconcagua",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "赤霞珠"
+  ],
+  "abv": "13.5–14",
+  "lev": [
+   4,
+   3.5,
+   3,
+   3.5
+  ],
+  "kw": [
+   "黑加仑",
+   "黑樱桃",
+   "雪松"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2017,
+  "y1": 2024,
+  "type": "chile-mid",
+  "now": {
+   "p": 23.99,
+   "c": "CAD",
+   "d": "2026-09",
+   "s": "加拿大 BC 省专卖",
+   "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+   "tx": 0
+  },
+  "text": {
+   "one": "想尝阿空加瓜谷的赤霞珠，又舍不得花桑雅的钱，就看这瓶。",
+   "what": [
+    "伊拉苏的庄子在阿空加瓜谷的潘克韦。这瓶全名是 Max 珍藏赤霞珠，加拿大的价目上写明产地就是阿空加瓜。",
+    "国内容易拿错。京东上的“伊拉苏马克西米诺”是另一款；还有一款“总统珍藏级赤霞珠”，是不是它，标题看不出来。瓶上有 Max Reserva 才算。"
+   ],
+   "money": [
+    "加拿大 BC 省标 23.99 加元，没含税。同一张价目上，伊拉苏的 Villa 红葡萄酒 59.99 加元，桑雅 234.99 加元。",
+    "跟干露侯爵的 27.99 加元挨得近，一个阿空加瓜谷，一个迈坡谷，想比比两个谷有什么不一样，可以一起买。"
+   ],
+   "now": [
+    "2024 年份从 2026 年起可以喝，2028 到 2031 年更顺，最晚放到 2033 年。早开的话涩还硬，倒进大杯里晃一晃，等半个小时。"
+   ],
+   "get": "加拿大好买。国内京东有伊拉苏的几款赤霞珠，标题里都没写 Max，别买错。",
+   "nose": "这个谷的赤霞珠，多半是黑加仑、黑樱桃，后头带点雪松。",
+   "mouth": "偏厚，果子浓，涩明显，酸刚好提神。",
+   "end": "收尾有点干，黑果味比平价款多留一会儿。",
+   "cmp": "蒙特斯欧法赤霞珠跟它厚薄、酒劲一样。这瓶涩多半档，喝着硬一些，没有那股稠稠的甜。",
+   "land": [
+    "谷的内陆这头晒足太阳，赤霞珠熟得透，酒就厚，涩也足。伊拉苏在卡萨布兰卡和库里科两个谷也有葡萄，这瓶用的是阿空加瓜的。"
+   ],
+   "food": [
+    [
+     "黄焖羊肉",
+     "羊油厚，要有点涩才解得开。"
+    ],
+    [
+     "酱爆鸡丁",
+     "酱香带甜，果子味跟得上。"
+    ],
+    [
+     "铁板牛肉",
+     "滋滋冒油的时候配它，正好不腻。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-marques-casa-concha-cabernet",
+     "迈坡谷的，价钱挨着"
+    ],
+    [
+     "w-montes-alpha-cabernet",
+     "国内好买，软一点"
+    ],
+    [
+     "w-sena",
+     "同一个谷的名庄，贵十倍"
+    ]
+   ],
+   "label": [
+    [
+     "Max Reserva",
+     "系列名，认这瓶就认这两个词"
+    ],
+    [
+     "Errázuriz",
+     "酒庄名，也是创始人的姓"
+    ],
+    [
+     "Aconcagua",
+     "阿空加瓜，产地"
+    ],
+    [
+     "Cabernet Sauvignon",
+     "赤霞珠，葡萄名"
+    ]
+   ],
+   "story": [
+    "创始人马克西米亚诺·埃拉苏里斯做实业，也从政，1870 年来这个谷办了酒庄，后来当了九年参议员，从 1873 年到 1882 年。",
+    "2019 年，这家一年出了约 45 万箱酒，卖到 78 个国家，八成半进了欧洲、美国和亚洲。"
+   ],
+   "src": [
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ],
+    [
+     "维基百科（英文）：伊拉苏",
+     "https://en.wikipedia.org/wiki/Vi%C3%B1a_Err%C3%A1zuriz"
+    ],
+    [
+     "京东：伊拉苏的商品页",
+     "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=伊拉苏"
+    ],
+    [
+     "维基百科（西班牙文）：伊拉苏",
+     "https://es.wikipedia.org/wiki/Vi%C3%B1a_Err%C3%A1zuriz"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "BC 省：Max Reserva Aconcagua 赤霞珠 0.75 升 23.99 加元，没标年份；Villa 红 59.99 加元；侯爵赤霞珠 27.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "1870 年创立，在潘克韦；阿空加瓜、卡萨布兰卡、库里科三个谷；2019 年约 45 万箱，78 国，欧美亚占 85%",
+    "https://en.wikipedia.org/wiki/Vi%C3%B1a_Err%C3%A1zuriz"
+   ],
+   [
+    "创始人 Maximiano Errázuriz Valdivieso 1870 年在潘克韦建庄，1873 到 1882 年任参议员",
+    "https://es.wikipedia.org/wiki/Vi%C3%B1a_Err%C3%A1zuriz"
+   ],
+   [
+    "京东伊拉苏页有马克西米诺、山谷特级赤霞珠、总统珍藏级赤霞珠，没有写 Max 的赤霞珠，跟名单说的“京东有卖”对不上",
+    "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=伊拉苏"
+   ],
+   [
+    "酒精度 13.5–14 是估的，按智利中等赤霞珠",
+    ""
+   ],
+   [
+    "年份是估的：价钱和标题都没标年份，按规格写 2024",
+    ""
+   ],
+   [
+    "味道按同类写的，阿空加瓜谷内陆赤霞珠浓厚有骨架",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-leyda-reserva-pinot-noir",
+  "seq": null,
+  "zh": "蕾妲 珍藏 黑皮诺",
+  "short": "蕾妲黑皮诺",
+  "aka": [
+   "莱达酒庄",
+   "蕾妲酒庄"
+  ],
+  "name": "Leyda Reserva Pinot Noir",
+  "maker": "Viña Leyda",
+  "mz": "蕾妲酒庄",
+  "reg": "cl-leyda",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "黑皮诺"
+  ],
+  "abv": "13",
+  "lev": [
+   2,
+   1.5,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "樱桃",
+   "覆盆子",
+   "湿泥土"
+  ],
+  "depth": 2,
+  "shape": "burgundy",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2019,
+  "y1": 2024,
+  "type": "cl-basic",
+  "now": {
+   "p": 17.99,
+   "c": "CAD",
+   "d": "2026-09",
+   "s": "加拿大 BC 省专卖",
+   "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+   "tx": 0
+  },
+  "text": {
+   "one": "智利海边凉地方出的黑皮诺，在加拿大不到 18 加元，身子轻，酸得清爽。",
+   "what": [
+    "蕾妲是酒庄名，也是地名，地名多译成莱达，在圣安东尼奥谷里头。这瓶是珍藏系列的黑皮诺，走轻的路子。",
+    "苏宁上还有它家的 Lot 21 黑皮诺，单支带礼盒，跟这瓶是两款。只看见“蕾妲黑皮诺”几个字，先别急着下单。"
+   ],
+   "money": [
+    "加拿大 BC 省标 17.99 加元，没含税。柯诺苏自行车黑皮诺在那儿是 12.99 加元，这瓶贵 5 加元，产地从一大片山谷缩到了海边一小块。",
+    "同样写莱达谷的黑皮诺，另一家 Undurraga 的标 19.99 加元，比它还贵 2 加元。"
+   ],
+   "now": [
+    "2024 年份眼下就在好喝的时候，到 2027 年都行，2028 年前得喝掉。放久了，樱桃味会淡下去，只剩酸。"
+   ],
+   "get": "苏宁自营有一款“蕾妲珍藏黑皮诺”，标题又写桃红又写干红，下单前问清颜色。",
+   "nose": "海边黑皮诺的样子：樱桃、覆盆子，底下一点湿泥土味。",
+   "mouth": "轻，像咬了口刚熟的樱桃，酸酸的提神，涩几乎碰不到。",
+   "end": "干净利落，口水会冒出来一点。",
+   "cmp": "平时喝木桐嘉棣的，会觉得它颜色浅、身子轻一截，涩也少，酸倒是高一点，酒劲差不多。",
+   "land": [
+    "莱达离太平洋只有 8 公里上下，海的影响大，冬天夏天都冷。黑皮诺怕热，在这儿慢慢熟，酸就留住了。",
+    "跟它一起种在这儿的多是霞多丽、长相思、雷司令这些白葡萄，红的除了黑皮诺，还有西拉。"
+   ],
+   "food": [
+    [
+     "香煎三文鱼",
+     "鱼油厚，酒里没多少涩，不会发腥。"
+    ],
+    [
+     "小鸡炖蘑菇",
+     "蘑菇的土味，跟它的湿泥土味接得上。"
+    ],
+    [
+     "烤鸭卷饼",
+     "鸭皮油，酸一冲就清爽了。"
+    ],
+    [
+     "酱大骨（别配）",
+     "酱重肉厚，酒太轻，喝着像没味道。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-cono-sur-bicicleta-pinot-noir",
+     "便宜 5 加元，果子更熟"
+    ],
+    [
+     "w-jadot-bourgogne",
+     "勃艮第的入门款，一样轻"
+    ],
+    [
+     "w-oyster-bay-pinot-noir",
+     "新西兰的，也是凉地方"
+    ]
+   ],
+   "label": [
+    [
+     "Leyda",
+     "酒庄名，也是产地莱达谷的名字"
+    ],
+    [
+     "Reserva",
+     "珍藏，这里是系列名"
+    ],
+    [
+     "Pinot Noir",
+     "黑皮诺，葡萄名"
+    ],
+    [
+     "Lot 21",
+     "看到这个就是另一款，带礼盒的"
+    ]
+   ],
+   "story": [
+    "在莱达谷种葡萄的不止它一家。胜卡罗 1875 年建庄，圣丽塔 1880 年建庄，这两家 19 世纪的老庄，在莱达谷也都有葡萄园。"
+   ],
+   "src": [
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ],
+    [
+     "维基百科（西班牙文）：胜卡罗（讲到莱达谷）",
+     "https://es.wikipedia.org/wiki/Vi%C3%B1a_Santa_Carolina"
+    ],
+    [
+     "苏宁：智利红葡萄酒",
+     "https://search.suning.com/%E6%99%BA%E5%88%A9%E7%BA%A2%E8%91%A1%E8%90%84%E9%85%92/"
+    ],
+    [
+     "维基百科（西班牙文）：圣丽塔",
+     "https://es.wikipedia.org/wiki/Vi%C3%B1a_Santa_Rita"
+    ]
+   ],
+   "serve": {
+    "c": "14–16",
+    "glass": "大肚圆杯（勃艮第杯）"
+   }
+  },
+  "fact": [
+   [
+    "BC 省：PINOT NOIR - VINA LEYDA RESERVA 0.75 升 17.99 加元，没标年份；柯诺苏自行车 12.99；Undurraga Sibaris 莱达谷 19.99",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "莱达离太平洋约 8 公里，冬夏寒冷，海洋影响大；种霞多丽、黑皮诺、长相思、西拉、雷司令；胜卡罗 1875 年建、在莱达有园",
+    "https://es.wikipedia.org/wiki/Vi%C3%B1a_Santa_Carolina"
+   ],
+   [
+    "圣丽塔 1880 年建，在莱达有葡萄园",
+    "https://es.wikipedia.org/wiki/Vi%C3%B1a_Santa_Rita"
+   ],
+   [
+    "苏宁自营：蕾妲酒庄珍藏黑皮诺桃红干红葡萄酒 750ml，描述写 13 度酒精；另有 lot21 黑皮诺单支礼盒装；没显示价钱",
+    "https://search.suning.com/%E6%99%BA%E5%88%A9%E7%BA%A2%E8%91%A1%E8%90%84%E9%85%92/"
+   ],
+   [
+    "酒庄官网跳到社交账号，来历没查到",
+    ""
+   ],
+   [
+    "酒精度 13 是苏宁页面上写的，国内版",
+    "https://search.suning.com/%E6%99%BA%E5%88%A9%E7%BA%A2%E8%91%A1%E8%90%84%E9%85%92/"
+   ],
+   [
+    "年份是估的：价钱和标题都没标年份，按规格写 2024",
+    ""
+   ],
+   [
+    "味道按同类写的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-marques-casa-concha-cabernet",
+  "seq": null,
+  "zh": "干露 侯爵 赤霞珠",
+  "short": "干露侯爵",
+  "aka": [
+   "侯爵大都会",
+   "干露侯爵大都会"
+  ],
+  "name": "Marqués de Casa Concha Cabernet Sauvignon",
+  "maker": "Concha y Toro",
+  "mz": "干露",
+  "reg": "cl-maipo",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "赤霞珠"
+  ],
+  "abv": "14.5",
+  "lev": [
+   4,
+   3.5,
+   3,
+   4
+  ],
+  "kw": [
+   "黑加仑",
+   "薄荷",
+   "黑樱桃",
+   "雪松"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2017,
+  "y1": 2024,
+  "type": "chile-mid",
+  "now": {
+   "p": 27.99,
+   "c": "CAD",
+   "d": "2026-09",
+   "s": "加拿大 BC 省专卖",
+   "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+   "tx": 0
+  },
+  "text": {
+   "one": "喝惯了红魔鬼，想在同一家往上走一步，多半就走到这瓶“侯爵”。",
+   "what": [
+    "干露家的赤霞珠，产在迈坡谷，比红魔鬼高一档。苏宁的商品页写 14.5 度，酒劲不小。",
+    "国内标题叫“侯爵大都会”，酒标原文只有“孔查家的侯爵”这个意思，没有大都会三个字，搜的时候两种叫法都试试。"
+   ],
+   "money": [
+    "加拿大 BC 省标 27.99 加元，没含税。同门的园中园 56.99 加元，刚好翻一倍。",
+    "京东有单瓶、两瓶礼盒、六瓶整箱三种，礼盒是给送礼的，自己喝先折成一瓶多少钱再比。"
+   ],
+   "now": [
+    "照 2024 年份看，2026 年起能开，2028 到 2031 年喝更好，拖到 2033 年就该喝完。刚打开觉得冲，倒出来放一个小时，酒劲和涩都会柔和一点。"
+   ],
+   "get": "苏宁自营有六瓶整箱，京东单瓶、整箱都有，算这一档里省事的。",
+   "nose": "迈坡谷赤霞珠的样子：黑加仑、黑樱桃，带一股凉凉的薄荷，还有点雪松。",
+   "mouth": "厚，满嘴熟果子，涩明显但不粗，酒劲也冲。",
+   "end": "喉咙里热一下，薄荷似的凉味跟在后面。",
+   "cmp": "从红魔鬼赤霞珠换过来，先觉得厚了一大截，涩多半档，酒劲大得多。酸差不多，青椒味换成了薄荷味。",
+   "land": [
+    "迈坡谷就在首都圣地亚哥边上，地中海那种气候，暖和，红葡萄熟得透。这儿的赤霞珠常带一股薄荷味。",
+    "干露在这个谷里有好几片园子，它家更贵的魔爵、跟法国木桐合办的活灵魂，也都在这儿。"
+   ],
+   "food": [
+    [
+     "蒜香牛排",
+     "油和蒜都重，酒劲也重，谁也不输谁。"
+    ],
+    [
+     "红焖羊腿",
+     "焖出来的胶裹住涩，薄荷味还能去膻。"
+    ],
+    [
+     "东坡肉",
+     "又甜又肥，得有这么厚的酒来接。"
+    ],
+    [
+     "生蚝（别配）",
+     "涩和海鲜的腥碰一起，嘴里像含了铁。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-casillero-cabernet",
+     "低一档，便宜，国内也好买"
+    ],
+    [
+     "w-terrunyo-cabernet",
+     "高一档，只写皮尔克一处"
+    ],
+    [
+     "w-errazuriz-max-cabernet",
+     "阿空加瓜谷的，价钱挨着"
+    ],
+    [
+     "w-montes-alpha-cabernet",
+     "科尔查瓜谷的，更圆更甜"
+    ]
+   ],
+   "label": [
+    [
+     "Marqués",
+     "侯爵"
+    ],
+    [
+     "Casa Concha",
+     "孔查家，创始人的家族"
+    ],
+    [
+     "Cabernet Sauvignon",
+     "赤霞珠，葡萄名"
+    ],
+    [
+     "Concha y Toro",
+     "干露，酒庄名，也是创始人的姓"
+    ]
+   ],
+   "story": [
+    "1883 年，当过智利财政部长的梅尔乔·孔查-托罗，跟妻子埃米利亚娜一起办了干露，从波尔多引来赤霞珠、梅洛这些葡萄。",
+    "酒名里的侯爵真有其人：“卡萨·孔查侯爵”是这家的爵位，后人马里亚诺·丰特西利亚继承着，还坐在公司的董事会里。皮尔克的园区里，有条路也叫这个名字。"
+   ],
+   "myth": [
+    [
+     "标题写着“干露红魔鬼侯爵”，就是红魔鬼的一种。",
+     "红魔鬼和侯爵是干露的两个牌子，标题把两个名字写到了一起。认酒标上的 Marqués de Casa Concha。"
+    ]
+   ],
+   "src": [
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ],
+    [
+     "维基百科（英文）：干露",
+     "https://en.wikipedia.org/wiki/Concha_y_Toro_Winery"
+    ],
+    [
+     "苏宁：智利红葡萄酒",
+     "https://search.suning.com/%E6%99%BA%E5%88%A9%E7%BA%A2%E8%91%A1%E8%90%84%E9%85%92/"
+    ],
+    [
+     "京东：干露的商品页",
+     "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=干露"
+    ]
+   ],
+   "serve": {
+    "air": "倒出来放一个小时"
+   }
+  },
+  "fact": [
+   [
+    "BC 省：CONCHA Y TORO MARQUES DE CASA CONCHA 20（年份被截断）0.75 升 27.99 加元；园中园 2021 年份 56.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "苏宁自营：干露侯爵大都会赤霞珠整箱六支 750ml，页面写 14.5 度，没显示价钱",
+    "https://search.suning.com/%E6%99%BA%E5%88%A9%E7%BA%A2%E8%91%A1%E8%90%84%E9%85%92/"
+   ],
+   [
+    "京东：侯爵大都会赤霞珠单瓶、两瓶礼盒、六瓶整箱，标题带“红魔鬼”，没显示价钱",
+    "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=干露"
+   ],
+   [
+    "1883 年 Melchor de Santiago Concha y Toro（前财政部长）与妻子 Emiliana Subercaseaux 创立，从波尔多引进赤霞珠、梅洛等",
+    "https://en.wikipedia.org/wiki/Concha_y_Toro_Winery"
+   ],
+   [
+    "董事 Mariano Fontecilla de Santiago-Concha 持有 Marqués de Casa Concha 头衔；皮尔克园区道路用它命名；商标单上与 Casillero del Diablo 分列",
+    "https://en.wikipedia.org/wiki/Concha_y_Toro_Winery"
+   ],
+   [
+    "迈坡谷有 Don Melchor、Almaviva、Pirque 等园",
+    "https://en.wikipedia.org/wiki/Concha_y_Toro_Winery"
+   ],
+   [
+    "迈坡谷是地中海气候，适合红葡萄",
+    "https://es.wikipedia.org/wiki/Vi%C3%B1a_Santa_Carolina"
+   ],
+   [
+    "年份是估的：价钱和标题都没标年份，按规格写 2024",
+    ""
+   ],
+   [
+    "味道按同类写的，迈坡谷赤霞珠黑加仑带薄荷味",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-terrunyo-cabernet",
+  "seq": null,
+  "zh": "干露 园中园 赤霞珠",
+  "short": "干露园中园",
+  "aka": [
+   "园中园",
+   "Terrunyo 皮尔克"
+  ],
+  "name": "Terrunyo Cabernet Sauvignon",
+  "maker": "Concha y Toro",
+  "mz": "干露",
+  "reg": "cl-maipo",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "赤霞珠"
+  ],
+  "abv": "14–14.5",
+  "lev": [
+   4.5,
+   3.5,
+   3,
+   4
+  ],
+  "kw": [
+   "黑加仑",
+   "雪松",
+   "薄荷",
+   "铅笔芯"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2021,
+  "y0": 2017,
+  "y1": 2021,
+  "type": "chile-mid",
+  "now": {
+   "p": 56.99,
+   "c": "CAD",
+   "v": 2021,
+   "d": "2026-09",
+   "s": "加拿大 BC 省专卖",
+   "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+   "tx": 0
+  },
+  "text": {
+   "one": "干露拿皮尔克的赤霞珠做的一款，价钱夹在侯爵和名庄酒中间。",
+   "what": [
+    "干露家的赤霞珠，葡萄产在皮尔克，迈坡谷里的一处，加拿大的价目上，名字后头就跟着 Pirque。国内叫园中园，买的时候对着酒标找 Terrunyo 这个词。"
+   ],
+   "money": [
+    "2021 年份在加拿大 BC 省标 56.99 加元，没含税，是侯爵的两倍。再往上，桑雅要两百多加元，它算中间那一级。",
+    "京东的标题写成“干露红魔鬼干露园中园”，其实跟红魔鬼是两款酒，别拿红魔鬼的价去量它。"
+   ],
+   "now": [
+    "2021 年份已经能喝，2025 到 2029 年正在好时候，2031 年前喝完。现在开，倒进醒酒器等一个小时，果味才出得来。没有醒酒器，大杯也行。"
+   ],
+   "get": "京东只见到一条，单瓶卖。加拿大 BC 省的专卖店有 2021 年份。",
+   "nose": "迈坡谷好一点的赤霞珠，多半是黑加仑、雪松、薄荷，带点铅笔芯味。",
+   "mouth": "很厚，果子浓，涩细但有劲，得慢慢喝。",
+   "end": "黑果味退下去以后，还有一丝凉凉的木头香。",
+   "cmp": "奔富 389 跟它差不多厚，涩和酒劲也是一档。389 有椰子、黑巧克力的甜香，它没有，薄荷味多些。",
+   "land": [
+    "皮尔克划在圣地亚哥大都会区里。干露的葡萄园、酒厂和创始人的老宅都在那儿，算是自家的后院。",
+    "写大产区的酒，好几个谷的葡萄能掺着用，哪年差一点还能互相补。只用皮尔克一处，那年天气好坏就直接喝得出来。"
+   ],
+   "food": [
+    [
+     "葱烧牛蹄筋",
+     "筋糯汁浓，涩一碰就软了。"
+    ],
+    [
+     "迷迭香烤羊排",
+     "香草味跟酒里的薄荷凑一对。"
+    ],
+    [
+     "酱牛腱子",
+     "切厚片，越嚼越香，酒也得慢慢喝。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-marques-casa-concha-cabernet",
+     "半价，也是迈坡谷的"
+    ],
+    [
+     "w-don-melchor",
+     "同门更高一级的赤霞珠"
+    ],
+    [
+     "w-almaviva-epu",
+     "活灵魂的副牌，也在迈坡谷"
+    ]
+   ],
+   "label": [
+    [
+     "Terrunyo",
+     "从西班牙语 terruño（风土、故土）变来的"
+    ],
+    [
+     "Pirque",
+     "皮尔克，迈坡谷里的地名"
+    ],
+    [
+     "Cabernet Sauvignon",
+     "赤霞珠，葡萄名"
+    ],
+    [
+     "Concha y Toro",
+     "干露，酒庄名"
+    ]
+   ],
+   "story": [
+    "干露往贵里做酒，是从 1987 年的魔爵开始的，同一年用上了法国小橡木桶。1997 年又跟法国木桐合伙，做起了活灵魂。"
+   ],
+   "src": [
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ],
+    [
+     "维基百科（英文）：干露",
+     "https://en.wikipedia.org/wiki/Concha_y_Toro_Winery"
+    ],
+    [
+     "京东：干露的商品页",
+     "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=干露"
+    ]
+   ],
+   "serve": {
+    "air": "倒进醒酒器等一个小时，没有就倒进大杯"
+   }
+  },
+  "fact": [
+   [
+    "BC 省：CONCHA Y TORO TERRUNYO PIRQUE 2021，0.75 升 56.99 加元；侯爵 27.99 加元；桑雅 2021 年份 234.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "京东标题：干露红魔鬼干露园中园赤霞珠干红葡萄酒 750ml 单瓶，没显示价钱",
+    "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=干露"
+   ],
+   [
+    "皮尔克在圣地亚哥大都会区，有干露的葡萄园、生产设施和故居；列在迈坡谷",
+    "https://en.wikipedia.org/wiki/Concha_y_Toro_Winery"
+   ],
+   [
+    "1987 年推出 Don Melchor，同年开始用法国小橡木桶；1997 年与木桐合资做 Almaviva",
+    "https://en.wikipedia.org/wiki/Concha_y_Toro_Winery"
+   ],
+   [
+    "名单说“单用皮尔克一块地”，只查实了皮尔克，“一块地”没查到，正文不写",
+    ""
+   ],
+   [
+    "酒精度 14–14.5 是估的，按智利中等偏上的赤霞珠",
+    ""
+   ],
+   [
+    "味道按同类写的",
+    ""
+   ]
+  ]
+ }
+]

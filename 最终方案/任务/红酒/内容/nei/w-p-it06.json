@@ -1,0 +1,1654 @@
+[
+ {
+  "id": "w-castello-di-ama",
+  "seq": null,
+  "zh": "阿玛城堡 经典基安蒂",
+  "short": "阿玛城堡",
+  "aka": [
+   "阿玛"
+  ],
+  "name": "Castello di Ama Chianti Classico Ama",
+  "maker": "Castello di Ama",
+  "mz": "阿玛城堡",
+  "reg": "it-toscana-cc-gaiole",
+  "cls": "DOCG",
+  "rk": [
+   [
+    "docg",
+    1
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "桑娇维塞"
+  ],
+  "abv": "13–14",
+  "lev": [
+   3,
+   3,
+   4,
+   3
+  ],
+  "kw": [
+   "红樱桃",
+   "覆盆子",
+   "紫罗兰",
+   "甘草"
+  ],
+  "depth": 2.5,
+  "shape": "bordeaux",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2016,
+  "y1": 2024,
+  "type": "chianti-cl",
+  "now": {
+   "p": 44.99,
+   "c": "CAD",
+   "d": "2026-09",
+   "s": "加拿大 BC 省专卖",
+   "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+   "tx": 0
+  },
+  "text": {
+   "one": "阿玛城堡拿年轻的藤做的经典基安蒂，图果味新鲜，不图久放。",
+   "what": [
+    "阿玛是个小村名，也是这瓶酒的名字。酒庄说，里头几乎全是桑娇维塞，手工采，藤平均才十到十二岁。",
+    "它是自家经典基安蒂里起步的一款。往上还有珍藏 Montebuoni、特选级 San Lorenzo，再往上是 Bellavista、La Casuccia 两块单一园。"
+   ],
+   "money": [
+    "加拿大专卖店 44.99 加元，税另算，没标年份。同一家店里，他家高两级的特选级 San Lorenzo 是 65.99 加元。那两款单一园就贵了，意大利网店 188 欧起。"
+   ],
+   "now": [
+    "价没标年份，要是 2024 年的，2026 年起能开，2028 到 2031 年喝着顺，2033 年前收尾。那年又凉又湿，酒偏轻，别指望它越放越厚。买到别的年份，看着瓶上的数字往后推。"
+   ],
+   "get": "加拿大专卖店有。意大利网店多摆他家更贵的几款，这瓶反而少见。",
+   "nose": "红樱桃、覆盆子打头，后面一点紫罗兰。",
+   "mouth": "圆乎乎的，果汁感足，酸跟得紧，涩味不多。",
+   "end": "咽下去很清爽，嘴里剩点樱桃核的微苦。",
+   "cmp": "鲁芬诺公爵珍藏带烟草和巧克力味，身子也厚些。这瓶轻一点，樱桃味更直更鲜，酸差不多，涩要少。",
+   "land": [
+    "酒庄在加约莱的山上，海拔 500 米上下，地是石灰质的黏土。山高夜里凉，葡萄熟透了酸也还在，喝着就不腻。"
+   ],
+   "food": [
+    [
+     "番茄炖牛腩",
+     "酒里的酸接得住番茄，也解了牛油的腻。"
+    ],
+    [
+     "小炒黄牛肉",
+     "果味能缓一缓辣，涩少，不会越喝越辣。"
+    ],
+    [
+     "野菌烩饭",
+     "菌子的鲜味淡，这酒轻，不会压过去。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-ricasoli-brolio",
+     "同在加约莱，官网 16.5 欧，更好买"
+    ],
+    [
+     "w-montevertine-pergole-torte",
+     "隔壁拉达的纯桑娇维塞，贵得多也细得多"
+    ],
+    [
+     "w-marchese-antinori-riserva",
+     "珍藏款，多了可可味，也更厚"
+    ]
+   ],
+   "label": [
+    [
+     "Ama",
+     "村名，也是这款酒的名字"
+    ],
+    [
+     "Castello di Ama",
+     "阿玛城堡，酒庄名"
+    ],
+    [
+     "Chianti Classico",
+     "经典基安蒂，基安蒂里的老产区"
+    ],
+    [
+     "Gran Selezione",
+     "特选级。瓶上有这个词，就是贵的那几款"
+    ]
+   ],
+   "story": [
+    "这款酒岁数不大，2010 年份才头一回出。也是那年份起，经典基安蒂添了“特选级”这一档，放在珍藏上头，瓶上写 Gran Selezione。",
+    "庄上还有个当代艺术项目。官网说，目的只有一个：让艺术家来当一回酿酒师。"
+   ],
+   "src": [
+    [
+     "酒庄官网，Ama 这款酒",
+     "https://www.castellodiama.com/en/wines/ama"
+    ],
+    [
+     "酒庄官网",
+     "https://www.castellodiama.com/en/"
+    ],
+    [
+     "Bernabei（意大利网店）",
+     "https://www.bernabei.it/catalogsearch/result/?q=castello+di+ama"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "BC 省同店 San Lorenzo 特选级 65.99 加元，0.75 升，没标年份（核对时在接口里看到）；阿玛官网：几乎全部桑娇维塞；2010 年份起加入，同年引入 Gran Selezione；藤平均 10–12 岁，手工采；果味足、圆",
+    "https://www.castellodiama.com/en/wines/ama"
+   ],
+   [
+    "海拔约 500 米，石灰质黏土；有当代艺术项目",
+    "https://www.castellodiama.com/en/"
+   ],
+   [
+    "BC 省 44.99 加元，0.75 升，没标年份",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "Montebuoni 珍藏 2021 年份 45 欧，San Lorenzo 2018 年份 65 欧，Bellavista 2016 年份 188 欧、2020 年份 248 欧，La Casuccia 2016 年份 198 欧、2019 年份 289 欧；没有 Ama 这款",
+    "https://www.bernabei.it/catalogsearch/result/?q=castello+di+ama"
+   ],
+   [
+    "Callmewine 搜不到",
+    "https://www.callmewine.com/en/search?q=castello+di+ama+chianti+classico"
+   ],
+   [
+    "年份是估的（官网只列了 2016–2019）；酒精度是估的，照经典基安蒂一般范围写",
+    ""
+   ],
+   [
+    "紫罗兰、甘草、樱桃核这些味道按同类写的，官网只说果味足、圆",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-ricasoli-brolio",
+  "seq": null,
+  "zh": "瑞卡索利 布罗里奥 经典基安蒂",
+  "short": "布罗里奥",
+  "aka": [
+   "瑞卡索",
+   "瑞卡索利男爵",
+   "布洛里奥"
+  ],
+  "name": "Barone Ricasoli Brolio Chianti Classico",
+  "maker": "Barone Ricasoli",
+  "mz": "瑞卡索利",
+  "reg": "it-toscana-cc-gaiole",
+  "cls": "DOCG",
+  "rk": [
+   [
+    "docg",
+    1
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "桑娇维塞",
+   "科罗里诺"
+  ],
+  "pct": [
+   95,
+   5
+  ],
+  "pctv": "2024 年份",
+  "abv": "13.5",
+  "lev": [
+   3,
+   3,
+   4,
+   3
+  ],
+  "kw": [
+   "红樱桃",
+   "红色浆果",
+   "紫罗兰",
+   "甜香料"
+  ],
+  "depth": 3,
+  "shape": "bordeaux",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2017,
+  "y1": 2024,
+  "type": "chianti-cl",
+  "now": {
+   "p": 16.5,
+   "c": "EUR",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "酒庄官网商城",
+   "u": "https://eshop.ricasoli.com/eu/shop/wines/red-wines/brolio-2024/"
+  },
+  "ps": [
+   {
+    "p": 29.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "意大利一位首相家的经典基安蒂，樱桃味，涩不重，官网 16.5 欧。",
+   "what": [
+    "瑞卡索利家的地盘大：庄园 1200 公顷，近 240 公顷种葡萄，布罗里奥是城堡的名字。2024 年份桑娇维塞 95%，兑了 5% 的科罗里诺，一种专管加颜色的本地葡萄。"
+   ],
+   "money": [
+    "官网 2024 年份 16.50 欧，含税。加拿大 29.99 加元，税另算。",
+    "名字里带 Brolio 的有一串：Bettino 20.50 欧，珍藏 24.90 欧，Castello di Brolio 特选级 49 欧。比价要照着全名看，差一个词能差三十多欧。"
+   ],
+   "now": [
+    "2024 年份从 2026 年起可以开，2028 到 2031 年最顺口，2033 年前喝掉。早开也没大碍，它在旧桶里只待了 9 个月左右，涩不扎嘴。"
+   ],
+   "get": "官网自己卖，加拿大专卖店也有，不用抢。",
+   "nose": "红樱桃和红莓子，干净，没多少木头味。",
+   "mouth": "软，不冲，涩里带点甜，酸脆生生的。",
+   "end": "留一口樱桃的酸甜，停得挺久。",
+   "cmp": "拿木桐嘉棣来比，厚薄差不多，它更酸，樱桃味更尖，涩也多一点点。空口喝木桐嘉棣舒服，上了饭桌它更来劲。",
+   "land": [
+    "庄里的土分五种：砂岩、页岩、石灰岩、海里沉下来的沙，还有老河床的淤泥。同一种桑娇维塞，种在石灰岩上和沙地上，出来不一个味儿。他家把其中几块单独装瓶，就是卖 64 欧的那三款。"
+   ],
+   "food": [
+    [
+     "西红柿炒牛肉",
+     "番茄酸，它也酸，牛肉再把涩吃掉。"
+    ],
+    [
+     "京酱肉丝",
+     "酱是甜的，喝一口酸的正好解一解。"
+    ],
+    [
+     "蒜香烤排骨",
+     "外皮焦，肥瘦相间，酸能切开那层油。"
+    ],
+    [
+     "清蒸鲈鱼（别配）",
+     "鱼肉太淡，扛不住涩，吃着反倒腥。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-rocca-delle-macie-chianti-classico",
+     "更便宜，13 欧出头，兑了点梅洛"
+    ],
+    [
+     "w-castello-di-ama",
+     "同在加约莱，山更高，果味更亮"
+    ],
+    [
+     "w-ruffino-ducale",
+     "珍藏款，多了烟草和巧克力味"
+    ]
+   ],
+   "label": [
+    [
+     "Brolio",
+     "布罗里奥，城堡的名字"
+    ],
+    [
+     "Barone Ricasoli",
+     "瑞卡索利男爵，酒庄名"
+    ],
+    [
+     "Bettino",
+     "贝蒂诺，多了这个词就是贵一点的另一款"
+    ],
+    [
+     "Riserva",
+     "珍藏，放得更久的那款"
+    ]
+   ],
+   "story": [
+    "贝蒂诺·瑞卡索利 18 岁成了孤儿，家里地多，债也多。大公特批他提前成年，他书不念了，回布罗里奥一点点把债理清，还照看几个弟弟。他对自己管得极严，外号“铁男爵”。",
+    "他后来两次当意大利首相，1861 年一回，1866 年一回。酿酒上他定了个调子：基安蒂要让桑娇维塞唱主角。1880 年，他在这座城堡里去世。"
+   ],
+   "myth": [
+    [
+     "基安蒂各种葡萄掺百分之几，是铁男爵定的。",
+     "维基百科说，那个具体的百分比是后人安在他头上的。他做的，是把桑娇维塞提成主料。"
+    ]
+   ],
+   "src": [
+    [
+     "酒庄官网商城，2024 年份",
+     "https://eshop.ricasoli.com/eu/shop/wines/red-wines/brolio-2024/"
+    ],
+    [
+     "酒庄官网商城，全部酒款",
+     "https://eshop.ricasoli.com/eu/shop/wines/"
+    ],
+    [
+     "酒庄官网",
+     "https://www.ricasoli.com/en/"
+    ],
+    [
+     "维基百科，贝蒂诺·瑞卡索利",
+     "https://en.wikipedia.org/wiki/Bettino_Ricasoli"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2024 年份 16.50 欧含税（页面另列 40 欧，按次序是 1.5 升的；总表也写 16.50 起）；桑娇维塞 95%、Colorino 5%；13.5 度；用过两三回的中号桶约 9 个月；红色水果、樱桃，柔和，单宁甜润",
+    "https://eshop.ricasoli.com/eu/shop/wines/red-wines/brolio-2024/"
+   ],
+   [
+    "五种土壤：砂岩、页岩、石灰岩、海相沉积、古河流阶地",
+    "https://eshop.ricasoli.com/eu/shop/wines/red-wines/brolio-2024/"
+   ],
+   [
+    "Bettino 2023 年份 20.50 欧，Riserva 2023 年份 24.90 欧，Castello di Brolio 49 欧，Colledilà、Roncicone、CeniPrimo 各 64 欧",
+    "https://eshop.ricasoli.com/eu/shop/wines/"
+   ],
+   [
+    "庄园约 1200 公顷，葡萄园近 240 公顷",
+    "https://www.ricasoli.com/en/"
+   ],
+   [
+    "BC 省 29.99 加元，没标年份",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "1809–1880；首相 1861–1862、1866–1867；18 岁成孤儿、家产负债、大公特令成年；外号铁男爵；把桑娇维塞定为主料，具体百分比是误归；死在布罗里奥；酒庄叫 Ricasoli 1141",
+    "https://en.wikipedia.org/wiki/Bettino_Ricasoli"
+   ],
+   [
+    "紫罗兰、甜香料按同类写的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-rocca-delle-macie-chianti-classico",
+  "seq": null,
+  "zh": "玛奇堡 经典基安蒂",
+  "short": "玛奇堡",
+  "aka": [
+   "洛卡玛奇"
+  ],
+  "name": "Rocca delle Macìe Chianti Classico",
+  "maker": "Rocca delle Macìe",
+  "mz": "玛奇堡",
+  "reg": "it-toscana-cc-castellina",
+  "cls": "DOCG",
+  "rk": [
+   [
+    "docg",
+    1
+   ]
+  ],
+  "tier": "平价",
+  "gr": [
+   "桑娇维塞",
+   "梅洛"
+  ],
+  "abv": "13.5",
+  "lev": [
+   3,
+   3,
+   3.5,
+   3
+  ],
+  "kw": [
+   "蓝莓",
+   "黑莓",
+   "李子",
+   "香草"
+  ],
+  "depth": 3,
+  "shape": "bordeaux",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2017,
+  "y1": 2024,
+  "type": "chianti-cl",
+  "now": {
+   "p": 13.18,
+   "c": "EUR",
+   "d": "2026-12-25",
+   "s": "Vinello（德国网店）",
+   "u": "https://www.vinello.eu/chianti-classico-docg-rocca-delle-macie"
+  },
+  "ps": [
+   {
+    "p": 21.99,
+    "c": "CAD",
+    "v": 2022,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "拍西部片的制片人办的酒庄，13 欧出头就能喝到经典基安蒂。",
+   "what": [
+    "庄子在卡斯特利纳，如今 500 公顷，葡萄园占 200 公顷。经典基安蒂是他家的招牌。葡萄是桑娇维塞，兑了梅洛。梅洛软和，兑进去，桑娇维塞的酸就没那么尖。"
+   ],
+   "money": [
+    "德国网店 13.18 欧，含税，运费另算，2023 和 2024 两个年份都在卖。加拿大 2022 年份 21.99 加元，税另算。",
+    "同一家店里，半瓶装要 9.18 欧，不划算；加 6 欧能上他家的珍藏，19.38 欧。"
+   ],
+   "now": [
+    "2023 年份现在就能喝，2027 到 2030 年都在好日子里，2032 年前收尾。那年春天潮，霜冻加霉病，酒好坏不齐，不值得久藏。挑到 2024 年份的，放到 2027 年再开。"
+   ],
+   "get": "德国网店大瓶、半瓶都有，加拿大专卖店也见得到。",
+   "nose": "蓝莓、黑莓、李子，边上一点香草。",
+   "mouth": "果味密，满口都是，涩有点抓舌头，不带甜。",
+   "end": "李子味和一点红茶味，能停上一会儿。",
+   "cmp": "喝惯红魔鬼的话，涩和厚薄都不陌生，没有青椒味，酸要高半格，像多挤了几滴柠檬。",
+   "land": [
+    "卡斯特利纳是经典基安蒂山里的一个镇。这瓶在小橡木桶里放了几个月，桶是斯拉沃尼亚的木头，香草味就从这儿来。"
+   ],
+   "food": [
+    [
+     "意式肉酱面",
+     "肉酱又酸又油，它的酸和涩都用得上。"
+    ],
+    [
+     "蚝油牛柳",
+     "牛肉滑，酱汁咸鲜，李子味跟得上。"
+    ],
+    [
+     "酱爆茄子",
+     "油大酱重，要点涩来刮油。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-ricasoli-brolio",
+     "贵三欧，酸更脆，樱桃味更纯"
+    ],
+    [
+     "w-ruffino-chianti",
+     "再低一档的普通基安蒂，涩少一点"
+    ],
+    [
+     "w-castiglioni-chianti",
+     "也兑了梅洛，12 欧，胡椒味多点"
+    ]
+   ],
+   "label": [
+    [
+     "Rocca delle Macìe",
+     "酒庄名，Le Macìe 是当年那座庄园"
+    ],
+    [
+     "Chianti Classico",
+     "经典基安蒂，跟只写 Chianti 的不是一个产区"
+    ],
+    [
+     "Vernaiolo",
+     "有这个词，就是他家的普通基安蒂，更便宜"
+    ],
+    [
+     "Riserva",
+     "珍藏，放得更久，贵六欧"
+    ],
+    [
+     "Famiglia Zingarelli",
+     "津加雷利家族，庄主的姓"
+    ]
+   ],
+   "story": [
+    "伊塔洛·津加雷利是电影制片人，跟巴德·斯宾塞、特伦斯·希尔这对打闹搭档拍过西部喜剧。1973 年他圆了个酿酒的梦，买下 Le Macìe 庄园，93 公顷地，种了葡萄的才 2 公顷。",
+    "1985 年他把庄子交给三个孩子。后来他家出过一款大瓶装，名字就叫 Lo Chiamavano Trinità，那是老爷子一部片子的意大利片名。"
+   ],
+   "src": [
+    [
+     "Vinello，这款酒",
+     "https://www.vinello.eu/chianti-classico-docg-rocca-delle-macie"
+    ],
+    [
+     "Vinello，酒庄介绍和价目",
+     "https://www.vinello.eu/rocca-delle-macie"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "0.75 升 13.18 欧含税不含运费，能选 2023、2024；桑娇维塞和梅洛，没给比例；13.5 度；软木塞；斯拉沃尼亚小桶放几个月；蓝莓、黑莓、李子、香草；密实、抓口；还有红茶味，余味较长",
+    "https://www.vinello.eu/chianti-classico-docg-rocca-delle-macie"
+   ],
+   [
+    "价钱没写对应哪个年份，2023 是从页面能选的两个年份里挑的",
+    "https://www.vinello.eu/chianti-classico-docg-rocca-delle-macie"
+   ],
+   [
+    "半瓶 9.18 欧，珍藏 19.38 欧，Vernaiolo 基安蒂 8.40 欧，Lo Chiamavano Trinità 1.5 升 261.58 欧",
+    "https://www.vinello.eu/rocca-delle-macie"
+   ],
+   [
+    "Italo Zingarelli，电影制片人，跟 Bud Spencer、Terence Hill 合作；1973 年买下 Le Macie，93 公顷只有 2 公顷葡萄；1985 年交给 Sergio、Fabio、Sandra；现在 500 公顷、葡萄园 200 公顷；在卡斯特利纳",
+    "https://www.vinello.eu/rocca-delle-macie"
+   ],
+   [
+    "BC 省 2022 年份 21.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ]
+  ]
+ },
+ {
+  "id": "w-soldera-case-basse",
+  "seq": null,
+  "zh": "索德拉 卡塞巴塞",
+  "short": "索德拉",
+  "aka": [
+   "卡塞巴塞",
+   "索得拉"
+  ],
+  "name": "Soldera Case Basse Sangiovese Toscana",
+  "maker": "Case Basse di Gianfranco Soldera",
+  "mz": "卡塞巴塞",
+  "reg": "it-toscana-igt",
+  "cls": "托斯卡纳 IGT",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "桑娇维塞"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "酒庄说的，2021 年份",
+  "abv": "13–14.5",
+  "lev": [
+   3.5,
+   4,
+   4.5,
+   3.5
+  ],
+  "kw": [
+   "酸樱桃",
+   "干玫瑰",
+   "橙皮",
+   "甘草",
+   "皮革"
+  ],
+  "depth": 2,
+  "shape": "bordeaux",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2020,
+  "y0": 2006,
+  "y1": 2021,
+  "type": "brunello-ris",
+  "now": {
+   "p": 807,
+   "c": "EUR",
+   "v": 2020,
+   "d": "2026-12-25",
+   "s": "Xtrawine（意大利网店）",
+   "u": "https://www.xtrawine.com/search?q=soldera+case+basse",
+   "k": "标价，已售罄"
+  },
+  "text": {
+   "one": "蒙塔奇诺的纯桑娇维塞，瓶上不写布鲁奈罗，标价八百多欧还断货。",
+   "what": [
+    "庄子在蒙塔奇诺西南，海拔 320 米，一共 23 公顷出头。酒是 100% 桑娇维塞，全用自家园子的果，手工采。",
+    "照葡萄和地方，它本可以叫布鲁奈罗。瓶上写的却是 Toscana，托斯卡纳地区餐酒，法定级别低两档。买它的人看的是索德拉这个姓。"
+   ],
+   "money": [
+    "意大利网店 2020 年份标 807 欧，已经卖空。贵在少：酒庄说 2021 年份只出了约 1.9 万瓶。要是碰上便宜一大截的，先问清来路。"
+   ],
+   "now": [
+    "2020 年份 2026 年才摸到门槛，开了也紧。2033 到 2042 年才是好时候，能放到 2049 年。真要早开，上午就倒出来，晚饭再喝。老年份瓶底有渣，先把瓶子竖着放一夜。"
+   ],
+   "get": "难买。意大利网店的 2020 年份卖空了，只留了一个到货提醒。",
+   "nose": "酸樱桃、干玫瑰，久了冒出橙皮和皮革味。",
+   "mouth": "颜色浅，力气不小。酸很亮，涩一层层铺开，不带木桶的甜。",
+   "end": "酸和涩一起慢慢退，剩点甘草和咸味。",
+   "cmp": "瑞格尔侯爵珍藏一口下去半口是木头和香草。它反着来，桶味几乎闻不着，酸高一截，涩也重一截，颜色倒更浅。",
+   "land": [
+    "索德拉种葡萄不用农药。他修了两公顷花园，光玫瑰就有一千五百多种，又跟学植物的太太搭了几百个鸟窝和蜂箱，引来鸟和虫，去吃葡萄藤上的害虫。"
+   ],
+   "food": [
+    [
+     "松露拌蛋面",
+     "松露香，面又素净，盖不住酒里那点细味道。"
+    ],
+    [
+     "葱烧海参",
+     "胶质糯，汁咸鲜，涩有东西可抓。"
+    ],
+    [
+     "烤乳鸽",
+     "皮脆肉嫩，带点野味，跟皮革味是一路。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-biondi-santi",
+     "老派布鲁奈罗，220 欧，买得着"
+    ],
+    [
+     "w-poggio-di-sotto-brunello",
+     "也是大木桶慢慢养，205 欧"
+    ],
+    [
+     "w-montevertine-pergole-torte",
+     "一样不进法定产区，纯桑娇维塞"
+    ]
+   ],
+   "label": [
+    [
+     "Case Basse",
+     "“低处的房子”，庄园的名字"
+    ],
+    [
+     "Soldera",
+     "索德拉，庄主的姓，也是酒名"
+    ],
+    [
+     "Toscana IGT / IGP",
+     "托斯卡纳地区餐酒，规矩比 DOCG 松"
+    ],
+    [
+     "100% Sangiovese",
+     "只用桑娇维塞一种葡萄"
+    ]
+   ],
+   "story": [
+    "索德拉原先在米兰做保险经纪，1972 年买下这座破败的庄园，请来懂桑娇维塞的甘贝利做顾问。他脾气出了名：来访的人试酒，不许吐。小橡木桶他也看不上，自己的酒在大木桶里能放到六年。",
+    "2012 年 12 月 2 日，有人闯进酒窖拧开桶龙头，2007 到 2012 六个年份，六万多升酒白白流掉，够装八万多瓶。十几天后警察抓了一个前员工，他认了。2019 年，索德拉 82 岁去世。"
+   ],
+   "src": [
+    [
+     "酒庄官网",
+     "https://www.soldera.it/en/"
+    ],
+    [
+     "酒庄官网，2021 年份",
+     "https://www.soldera.it/en/the-wine-toscana-sangiovese-ig-soldera-case-basse/"
+    ],
+    [
+     "维基百科，索德拉",
+     "https://en.wikipedia.org/wiki/Gianfranco_Soldera"
+    ],
+    [
+     "Xtrawine（意大利网店）",
+     "https://www.xtrawine.com/search?q=soldera+case+basse"
+    ]
+   ],
+   "serve": {
+    "air": "年轻的上午倒出来，晚饭再喝；老年份先把瓶子竖着放一夜，慢慢倒，把渣留在瓶底"
+   }
+  },
+  "fact": [
+   [
+    "2020 年份标价 807 欧，售罄；搜索页没写瓶子大小，单品页连着报 429 没打开，按标准瓶放的",
+    "https://www.xtrawine.com/search?q=soldera+case+basse"
+   ],
+   [
+    "Hedonism 搜不到",
+    "https://hedonism.co.uk/search?search_api_fulltext=soldera"
+   ],
+   [
+    "23 公顷出头，海拔 320 米，蒙塔奇诺西南，100% 桑娇维塞，手工采",
+    "https://www.soldera.it/en/"
+   ],
+   [
+    "2021 年份 Toscana IGP，约 19000 瓶",
+    "https://www.soldera.it/en/the-wine-toscana-sangiovese-ig-soldera-case-basse/"
+   ],
+   [
+    "米兰前保险经纪；1972 年买下；顾问 Giulio Gambelli；两公顷花园、1500 多种玫瑰、鸟巢蜂箱；大桶最长六年；试酒不许吐；2006 年份起有 IGT 的 Soldera",
+    "https://en.wikipedia.org/wiki/Gianfranco_Soldera"
+   ],
+   [
+    "2012 年 12 月 2 日，600 多百升（合六万多升，约 8.5 万瓶），2007–2012 年份；12 月 18 日前员工被捕并承认；2019 年 2 月 16 日去世，82 岁",
+    "https://en.wikipedia.org/wiki/Gianfranco_Soldera"
+   ],
+   [
+    "名单说“退出布鲁奈罗协会”，没查到，没写进正文",
+    ""
+   ],
+   [
+    "酒精度是估的；味道按同类写的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-casanova-di-neri-tenuta-nuova",
+  "seq": null,
+  "zh": "卡萨诺瓦迪内里 新园 布鲁奈罗",
+  "short": "新园布鲁奈罗",
+  "aka": [
+   "卡萨诺瓦",
+   "内里新园"
+  ],
+  "name": "Casanova di Neri Brunello di Montalcino Tenuta Nuova",
+  "maker": "Casanova di Neri",
+  "mz": "卡萨诺瓦迪内里",
+  "reg": "it-toscana-brunello",
+  "cls": "DOCG",
+  "rk": [
+   [
+    "docg",
+    1
+   ]
+  ],
+  "tier": "名庄",
+  "gr": [
+   "桑娇维塞"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "布鲁奈罗的法规只许用这一种",
+  "abv": "14–15",
+  "lev": [
+   4,
+   4,
+   4,
+   4
+  ],
+  "kw": [
+   "黑樱桃",
+   "黑莓",
+   "巧克力",
+   "皮革",
+   "紫罗兰"
+  ],
+  "depth": 3.5,
+  "shape": "bordeaux",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2021,
+  "y0": 2015,
+  "y1": 2021,
+  "type": "brunello",
+  "now": {
+   "p": 121,
+   "c": "EUR",
+   "v": 2021,
+   "d": "2026-12-25",
+   "s": "Xtrawine（意大利网店）",
+   "u": "https://www.xtrawine.com/search?q=casanova+di+neri+tenuta+nuova",
+   "k": "标价，已售罄"
+  },
+  "ps": [
+   {
+    "p": 108,
+    "c": "EUR",
+    "v": 2020,
+    "d": "2026-12-25",
+    "s": "Xtrawine（意大利网店）",
+    "u": "https://www.xtrawine.com/search?q=casanova+di+neri+tenuta+nuova",
+    "k": "标价，已售罄"
+   }
+  ],
+  "text": {
+   "one": "内里家单独起名的一款布鲁奈罗，比他家普通款贵一倍，眼下还断着货。",
+   "what": [
+    "Casanova 拆开是“新房子”，Tenuta Nuova 是“新庄园”，名字里两个“新”。前头是酒庄，后头是这款酒。葡萄只有桑娇维塞，法规定死的。",
+    "它在自家排中间：比普通布鲁奈罗贵，上头还有个贵好几倍的 Cerretalto。"
+   ],
+   "money": [
+    "意大利网店 2021 年份标 121 欧，2020 年份 108 欧，两个都卖完了。同一家店里，他家普通布鲁奈罗 2021 年份 59 欧。",
+    "三款别看混。Cerretalto 在加拿大专卖店要 780 加元，税另算。"
+   ],
+   "now": [
+    "2021 年份得等，2027 年起能喝，2033 到 2038 年最舒服，放到 2045 年差不多到头。没到时候就开，嘴里多半只剩涩。心急就找 2015 年份往前的，十来岁，涩化开了，皮革味也出来了。"
+   ],
+   "get": "不好买，意大利网店眼下没货，得等新年份。",
+   "nose": "黑樱桃、黑莓，压着一层巧克力，边上有紫罗兰。",
+   "mouth": "满，热乎，果子熟透了。涩量大，磨得不算粗，酸在后面顶着。",
+   "end": "巧克力和皮革味拖着走，舌面发干，好一阵才散。",
+   "cmp": "跟蒙特斯欧法差不多厚，可那瓶涩细得摸不到，这瓶得嚼。酸也高出一格，黑加仑换成黑樱桃，没那么甜。",
+   "land": [
+    "蒙塔奇诺四面坡脾气不一样。北坡凉，熟得慢，酒香；南坡、西坡晒得足，又有海风，酒壮。最低的园子 149 米，最高到 500 米，好些酒庄几面坡都占一块，再兑到一起。"
+   ],
+   "food": [
+    [
+     "黑椒牛仔骨",
+     "油花多，黑椒冲，它的力气正好用上。"
+    ],
+    [
+     "东坡肉",
+     "肥肉糯，酱汁甜咸，靠涩和酸切开。"
+    ],
+    [
+     "野猪肉酱宽面",
+     "托斯卡纳乡下的吃法，肉野，酒也壮。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-banfi-brunello",
+     "同一个产区，三十多欧先认路"
+    ],
+    [
+     "w-altesino-rosso-di-montalcino",
+     "同种葡萄养得短，不用等"
+    ],
+    [
+     "w-fontodi-flaccianello",
+     "经典基安蒂那边的，差不多价，也壮"
+    ]
+   ],
+   "label": [
+    [
+     "Tenuta Nuova",
+     "新庄园，这一款的名字"
+    ],
+    [
+     "Casanova di Neri",
+     "酒庄名，内里家的新房子"
+    ],
+    [
+     "Brunello di Montalcino",
+     "蒙塔奇诺的布鲁奈罗，产区名"
+    ],
+    [
+     "Cerretalto",
+     "看到这个词，是他家贵好几倍的另一款"
+    ]
+   ],
+   "story": [
+    "布鲁奈罗热起来没多久。1960 年代，整个蒙塔奇诺做它的才 11 家，1970 年 25 家，1980 年 53 家，到二十一世纪初快 200 家了。四十来年，家数涨到原来的十几倍。"
+   ],
+   "src": [
+    [
+     "Xtrawine（意大利网店）",
+     "https://www.xtrawine.com/search?q=casanova+di+neri+tenuta+nuova"
+    ],
+    [
+     "维基百科，布鲁奈罗",
+     "https://en.wikipedia.org/wiki/Brunello_di_Montalcino"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2021 年份 121 欧、2020 年份 108 欧，都售罄；大瓶 1.5 升 258 欧；普通布鲁奈罗 2021 年份 59 欧，也售罄。页面没写标准瓶的容量",
+    "https://www.xtrawine.com/search?q=casanova+di+neri+tenuta+nuova"
+   ],
+   [
+    "BC 省普通款 2013 年份 115.99 加元，Cerretalto 780 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "BC 省写着 TENUTA NUOVA 230.97 加元，没年份，正好是 76.99 的三倍，疑是箱价或错标，没放进价格栏",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "布鲁奈罗只许用桑娇维塞；北坡凉、南坡西坡壮；149–500 米；黑莓、黑樱桃、巧克力、皮革、紫罗兰",
+    "https://en.wikipedia.org/wiki/Brunello_di_Montalcino"
+   ],
+   [
+    "酒庄数：1960 年代 11、1970 年 25、1980 年 53、二十一世纪初近 200",
+    "https://en.wikipedia.org/wiki/Brunello_di_Montalcino"
+   ],
+   [
+    "酒庄官网两个网址都没连上；“新派、不用等太久”没查到出处，没写",
+    ""
+   ],
+   [
+    "味道按同类写的；酒精度是估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-banfi-brunello",
+  "seq": null,
+  "zh": "班菲 布鲁奈罗",
+  "short": "班菲布鲁奈罗",
+  "aka": [
+   "班菲",
+   "班菲城堡",
+   "班菲布鲁内洛"
+  ],
+  "name": "Castello Banfi Brunello di Montalcino",
+  "maker": "Castello Banfi",
+  "mz": "班菲城堡",
+  "reg": "it-toscana-brunello",
+  "cls": "DOCG",
+  "rk": [
+   [
+    "docg",
+    1
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "桑娇维塞"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2021 年份",
+  "abv": "15.5",
+  "lev": [
+   4,
+   3.5,
+   3.5,
+   5
+  ],
+  "kw": [
+   "熟樱桃",
+   "烟草",
+   "皮革",
+   "甜香料"
+  ],
+  "depth": 3.5,
+  "shape": "bordeaux",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2021,
+  "y0": 2013,
+  "y1": 2021,
+  "type": "brunello",
+  "now": {
+   "p": 35.9,
+   "c": "EUR",
+   "v": 2021,
+   "d": "2026-12-25",
+   "s": "Bernabei（意大利网店）",
+   "u": "https://www.bernabei.it/brunello-di-montalcino-docg-castello-banfi"
+  },
+  "ps": [
+   {
+    "p": 61.99,
+    "c": "CAD",
+    "v": 2020,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "不到 36 欧的布鲁奈罗，酒劲足，烟草、皮革味都有，拿来认路正合适。",
+   "what": [
+    "班菲是美国一家葡萄酒进口商在蒙塔奇诺办的大庄子。这瓶是他家布鲁奈罗的基本款，100% 桑娇维塞。",
+    "法国橡木的大桶小桶都用，至少待两年。网店给 2021 年份标的酒精度是 15.5，在红酒里算高的。"
+   ],
+   "money": [
+    "意大利网店 2021 年份 35.90 欧。同一家店里，碧安帝山迪的布鲁奈罗要 220 欧。加拿大 2020 年份 61.99 加元，税另算。",
+    "想试味道，有 18.20 欧的半瓶。Poggio alle Mura 那款 53 欧，珍藏 Poggio all’Oro 2016 年份 175 欧，名字长，看仔细。"
+   ],
+   "now": [
+    "别急着开，2021 年份眼下酒劲冲在前面，别的味道还没出来。2027 年起能喝，2033 到 2038 年正当年，最晚 2045 年喝掉。半瓶装老得快，可以早两年开。"
+   ],
+   "get": "意大利、加拿大的店里都在卖，半瓶、大瓶也有。",
+   "nose": "熟透的红果子，跟着是香料、皮革和烟草。",
+   "mouth": "进嘴就热，裹得满满的，涩滑得像缎子，不刮嘴。",
+   "end": "热劲留得久，烟草味最后才走。",
+   "cmp": "爱喝奔富 389 的可以试试它：酒劲比那瓶还大，涩差不多，少了椰子和巧克力的甜，多一股干烟叶味。",
+   "land": [
+    "蒙塔奇诺比基安蒂干，一年下雨 700 毫米左右，那边要 900 毫米。旁边还有座阿米亚塔山替它挡着天气。日头足，雨少，葡萄糖分高，酿出来酒劲就大。"
+   ],
+   "food": [
+    [
+     "红烧肘子",
+     "皮肥肉厚，酒劲大的才压得住。"
+    ],
+    [
+     "烤鹿排",
+     "野味配香料，意大利网店也这么推荐。"
+    ],
+    [
+     "陈年帕玛森奶酪",
+     "咸、硬、鲜，掰一块慢慢嚼。"
+    ],
+    [
+     "水煮鱼（别配）",
+     "又麻又辣，15.5 度的酒下去更烧嘴。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-altesino-rosso-di-montalcino",
+     "蒙塔奇诺红，不用等，酒劲小些"
+    ],
+    [
+     "w-biondi-santi",
+     "老派那一头，瘦、酸、耐放，价钱六倍"
+    ],
+    [
+     "w-nipozzano-riserva",
+     "12.5 欧的珍藏基安蒂，先练练口味"
+    ]
+   ],
+   "label": [
+    [
+     "Castello Banfi",
+     "班菲城堡，酒庄名"
+    ],
+    [
+     "Brunello di Montalcino",
+     "只用桑娇维塞、放够年头的蒙塔奇诺红酒"
+    ],
+    [
+     "Poggio alle Mura",
+     "瓶上多了这一行，是贵一档的那款"
+    ],
+    [
+     "Poggio all’Oro",
+     "珍藏款的名字，要一百五十欧往上"
+    ]
+   ],
+   "story": [
+    "班菲的根在纽约。1919 年，约翰·马里亚尼在小意大利开了这家公司，隔年美国就禁酒了。名字是从他姑姑的姓来的。到 1970 年代，这家人在蒙塔奇诺买下约 700 公顷地。",
+    "2008 年意大利查布鲁奈罗有没有偷掺别的葡萄，闹得很大。那年 10 月《葡萄酒观察家》报道，班菲的酒化验完了：除了一小部分说不准，都是百分之百的桑娇维塞。"
+   ],
+   "src": [
+    [
+     "Bernabei，2021 年份",
+     "https://www.bernabei.it/brunello-di-montalcino-docg-castello-banfi"
+    ],
+    [
+     "Bernabei，班菲各款价目",
+     "https://www.bernabei.it/catalogsearch/result/?q=brunello+banfi"
+    ],
+    [
+     "维基百科，布鲁奈罗",
+     "https://en.wikipedia.org/wiki/Brunello_di_Montalcino"
+    ],
+    [
+     "维基百科，班菲",
+     "https://en.wikipedia.org/wiki/Banfi_Vintners"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2021 年份 0.75 升 35.90 欧，没打折；15.5 度（标题和参数两处都这么写）；桑娇维塞 100%；法国橡木大桶加小桶至少 2 年；熟红果、香料、皮革、烟草，暖、单宁如丝；配红肉、野味、陈年奶酪",
+    "https://www.bernabei.it/brunello-di-montalcino-docg-castello-banfi"
+   ],
+   [
+    "半瓶 2020 年份 18.20 欧，Poggio alle Mura 2021 年份 53 欧，Poggio all’Oro 珍藏 2016 年份 175 欧、2010 年份 150 欧",
+    "https://www.bernabei.it/catalogsearch/result/?q=brunello+banfi"
+   ],
+   [
+    "BC 省 2020 年份 61.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "1980 年代初种麝香葡萄想恢复 Moscadello；2008 年 10 月 20 日 Wine Spectator 文章标题说化验结论除一小部分外都是 100% 桑娇维塞（维基引的）",
+    "https://en.wikipedia.org/wiki/Brunello_di_Montalcino"
+   ],
+   [
+    "年雨约 700 毫米，基安蒂约 900 毫米，阿米亚塔山挡着",
+    "https://en.wikipedia.org/wiki/Brunello_di_Montalcino"
+   ],
+   [
+    "1919 年 John F. Mariani Sr. 在纽约小意大利创立，早于禁酒令一年；名字取自姑姑 Teodolinda Banfi；美国进口商；1970 年代在蒙塔奇诺买下约 700 公顷",
+    "https://en.wikipedia.org/wiki/Banfi_Vintners"
+   ],
+   [
+    "同店碧安帝山迪 2020 年份 220 欧，队里已查好的",
+    "https://www.bernabei.it/brunello-di-montalcino-riserva-biondi-santi"
+   ]
+  ]
+ },
+ {
+  "id": "w-poggio-di-sotto-brunello",
+  "seq": null,
+  "zh": "索托丘 布鲁奈罗",
+  "short": "索托丘",
+  "aka": [
+   "波吉奥迪索托"
+  ],
+  "name": "Poggio di Sotto Brunello di Montalcino",
+  "maker": "Poggio di Sotto",
+  "mz": "索托丘",
+  "reg": "it-toscana-brunello",
+  "cls": "DOCG",
+  "rk": [
+   [
+    "docg",
+    1
+   ]
+  ],
+  "tier": "名庄",
+  "gr": [
+   "桑娇维塞"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2020 年份",
+  "abv": "13.5",
+  "lev": [
+   3.5,
+   3.5,
+   4,
+   3
+  ],
+  "kw": [
+   "红樱桃",
+   "干花",
+   "甜香料",
+   "烤木头"
+  ],
+  "depth": 2.5,
+  "shape": "bordeaux",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2020,
+  "y0": 2015,
+  "y1": 2021,
+  "type": "brunello",
+  "now": {
+   "p": 205,
+   "c": "EUR",
+   "v": 2020,
+   "d": "2026-12-25",
+   "s": "Bernabei（意大利网店）",
+   "u": "https://www.bernabei.it/brunello-di-montalcino-poggio-di-sotto-2020"
+  },
+  "ps": [
+   {
+    "p": 210,
+    "c": "EUR",
+    "v": 2021,
+    "d": "2026-12-25",
+    "s": "Xtrawine（意大利网店）",
+    "u": "https://www.xtrawine.com/search?q=poggio+di+sotto+brunello",
+    "k": "标价，已售罄"
+   },
+   {
+    "p": 171,
+    "c": "EUR",
+    "v": 2018,
+    "d": "2026-12-25",
+    "s": "Xtrawine（意大利网店）",
+    "u": "https://www.xtrawine.com/search?q=poggio+di+sotto+brunello",
+    "k": "折后价，已售罄"
+   }
+  ],
+  "text": {
+   "one": "在大木桶里待足三年半的布鲁奈罗，酒劲不大，香味细，两百欧出头。",
+   "what": [
+    "Poggio di Sotto 直译是“下面的小丘”，中文就叫了索托丘。它是 ColleMassari 集团四个庄园里的一个，葡萄按有机的办法种。",
+    "用 100% 桑娇维塞，在大橡木桶里至少放 42 个月。法规只要求两年，它多待了一年半。"
+   ],
+   "money": [
+    "意大利网店 2020 年份 205 欧。另一家 2021 年份标 210 欧，2018 年份从 201 欧打折到 171 欧，都卖空了。",
+    "珍藏是另一回事，2018 年份 380 欧。他家的蒙塔奇诺红也不便宜，72 欧，顶得上班菲两瓶布鲁奈罗。"
+   ],
+   "now": [
+    "2020 年份已经能开，涩还绷着，倒进大瓶里放一两个钟头再喝。2031 到 2035 年是它的好光景，再往后撑得到 2042 年。那年又热又干，葡萄熟得有点不匀，不必死等到最后。"
+   ],
+   "get": "2020 年份意大利网店还有。另一家店的几个年份都卖空了。",
+   "nose": "红果子、干花，一点香料，桶烤过的味道淡淡的。",
+   "mouth": "13.5 度，不烧。涩软，酸挺着，不轻也不重。",
+   "end": "干花味慢慢淡出去，要好一会儿。",
+   "cmp": "同样上百欧，靓茨伯浓、硬、黑加仑味重。它颜色浅，涩轻一格，酸更亮，闻着是樱桃和干花。",
+   "land": [
+    "蒙塔奇诺的桶分两路。老做法用斯拉沃尼亚来的大木桶，装得多，酒贴着木头的少，木头味就淡。后来有人改用法国小桶，香草味一下重了。这家走的是大桶那一路。"
+   ],
+   "food": [
+    [
+     "黄焖羊肉",
+     "肉烂汤浓，酒里的酸正好解膻解腻。"
+    ],
+    [
+     "黑松露炒蛋",
+     "蛋滑，松露香，它的细味道露得出来。"
+    ],
+    [
+     "巴罗洛式红酒炖牛肉",
+     "炖久了的肉没筋，正配涩软的酒。"
+    ],
+    [
+     "腊味合蒸",
+     "腊肉又咸又油，喝一口酸的，嘴里就清爽了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-biondi-santi",
+     "差不多价，更酸更紧，得多等几年"
+    ],
+    [
+     "w-banfi-brunello",
+     "同产区，不到 36 欧，酒劲大得多"
+    ],
+    [
+     "w-boscarelli-vino-nobile",
+     "邻镇的桑娇维塞，25 欧，也用大桶"
+    ]
+   ],
+   "label": [
+    [
+     "Poggio di Sotto",
+     "“下面的小丘”，酒庄名"
+    ],
+    [
+     "Riserva",
+     "珍藏，贵将近一倍的那款"
+    ],
+    [
+     "Rosso di Montalcino",
+     "同一家的蒙塔奇诺红，瓶子像，别拿错"
+    ],
+    [
+     "Sangiovese",
+     "桑娇维塞，这里只许用它"
+    ]
+   ],
+   "story": [
+    "Brunello 是“棕色的小家伙”。当地人一直当它是自己独有的葡萄，到 1879 年才弄明白，它跟桑娇维塞就是一回事。葡萄从此按桑娇维塞算，酒还叫 Brunello。"
+   ],
+   "src": [
+    [
+     "Bernabei，2020 年份",
+     "https://www.bernabei.it/brunello-di-montalcino-poggio-di-sotto-2020"
+    ],
+    [
+     "Bernabei，索托丘各款价目",
+     "https://www.bernabei.it/catalogsearch/result/?q=poggio+di+sotto"
+    ],
+    [
+     "Xtrawine（意大利网店）",
+     "https://www.xtrawine.com/search?q=poggio+di+sotto+brunello"
+    ],
+    [
+     "维基百科，布鲁奈罗",
+     "https://en.wikipedia.org/wiki/Brunello_di_Montalcino"
+    ],
+    [
+     "ColleMassari 集团官网",
+     "https://www.collemassariestates.com/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2020 年份 0.75 升 205 欧，没写折扣；13.5 度；桑娇维塞 100%；大橡木桶至少 42 个月；红果、干花、香料、烘烤味，单宁柔和；品牌写作 Poggio di Sotto - ColleMassari",
+    "https://www.bernabei.it/brunello-di-montalcino-poggio-di-sotto-2020"
+   ],
+   [
+    "ColleMassari 集团四个有机种植的庄园之一，在蒙塔奇诺",
+    "https://www.collemassariestates.com/"
+   ],
+   [
+    "珍藏 2018 年份 380 欧，Rosso 2022 年份 72 欧",
+    "https://www.bernabei.it/catalogsearch/result/?q=poggio+di+sotto"
+   ],
+   [
+    "2021 年份 210 欧、2018 年份 171 欧（原价 201）、珍藏 2020 年份 405 欧，都售罄；没写瓶子大小",
+    "https://www.xtrawine.com/search?q=poggio+di+sotto+brunello"
+   ],
+   [
+    "法规要橡木桶至少 2 年；大桶小桶两种做法；1879 年确认跟桑娇维塞是同一种；名字从 bruno（棕）来",
+    "https://en.wikipedia.org/wiki/Brunello_di_Montalcino"
+   ],
+   [
+    "名单给的京东页面打开是别的酒，没有索托丘，国内价没查到",
+    "https://www.jd.com/tupian/12259df906008efb72bcb.html"
+   ]
+  ]
+ },
+ {
+  "id": "w-altesino-rosso-di-montalcino",
+  "seq": null,
+  "zh": "阿特西诺 蒙塔奇诺红",
+  "short": "阿特西诺",
+  "aka": [
+   "阿尔特西诺"
+  ],
+  "name": "Altesino Rosso di Montalcino",
+  "maker": "Altesino",
+  "mz": "阿特西诺",
+  "reg": "it-toscana-rosso-montalcino",
+  "cls": "DOC",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "桑娇维塞"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "蒙塔奇诺红的法规只许用这一种",
+  "abv": "13.5–14.5",
+  "lev": [
+   3,
+   3,
+   4,
+   3.5
+  ],
+  "kw": [
+   "红樱桃",
+   "覆盆子",
+   "紫罗兰",
+   "甘草"
+  ],
+  "depth": 2.5,
+  "shape": "bordeaux",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2017,
+  "y1": 2024,
+  "type": "rosso-montalcino",
+  "now": {
+   "p": 31.99,
+   "c": "CAD",
+   "d": "2026-09",
+   "s": "加拿大 BC 省专卖",
+   "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+   "tx": 0
+  },
+  "text": {
+   "one": "布鲁奈罗的弟弟：同一片地、同一种葡萄，少放几年，早早就能喝。",
+   "what": [
+    "蒙塔奇诺的酒庄多半出两种红酒。布鲁奈罗要在桶里、瓶里熬好几年，这种叫蒙塔奇诺红，桶里半年，满一年就能卖。阿特西诺两样都做，这瓶是等不及的人喝的。"
+   ],
+   "money": [
+    "加拿大专卖店 31.99 加元，税另算，没标年份。同店他家 2020 年份的布鲁奈罗 68.99 加元，弟弟连一半都不到。差价多半差在时间上：布鲁奈罗收完葡萄要等 50 个月才上市。"
+   ],
+   "now": [
+    "拿 2024 年的来说，2026 年起就能开，2027 到 2030 年最好喝，拖过 2032 年就晚了。它生来就是早喝的料，放久了果味先掉光，剩下酸。"
+   ],
+   "get": "加拿大专卖店有，欧洲几家网店倒没摆。",
+   "nose": "新鲜的红樱桃和覆盆子，带点紫罗兰。",
+   "mouth": "水灵，酸走在前头，涩薄薄的，抿两下就没了。",
+   "end": "干脆，一口下去还想夹一筷子菜。",
+   "cmp": "张裕解百纳的涩像淡红茶，这瓶略涩一点点，酸要高出一大格，没有青椒味，全是红果子。配菜更灵，空喝嫌酸。",
+   "land": [
+    "地跟布鲁奈罗是同一片，石灰岩、黏土、片岩，还有火山土，东一块西一块。哪桶酒做布鲁奈罗不够好，酒庄也可以降一级，当蒙塔奇诺红卖。"
+   ],
+   "food": [
+    [
+     "回锅肉",
+     "豆瓣酱香，肥肉卷边，一口酸正好接上。"
+    ],
+    [
+     "番茄海鲜面",
+     "番茄跟酒里的酸合得来，涩又不重，海鲜不容易发腥。"
+    ],
+    [
+     "小鸡炖蘑菇",
+     "汤浓肉紧，酒不重，不抢鸡汤。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-banfi-brunello",
+     "想试正经布鲁奈罗，不到 36 欧那瓶"
+    ],
+    [
+     "w-boscarelli-vino-nobile",
+     "隔壁产区的桑娇维塞，稍厚一点"
+    ],
+    [
+     "w-le-pupille-morellino",
+     "海边的桑娇维塞，更暖更圆"
+    ]
+   ],
+   "label": [
+    [
+     "Rosso di Montalcino",
+     "蒙塔奇诺红，产区名"
+    ],
+    [
+     "DOC",
+     "比 DOCG 低一级，规矩松些"
+    ],
+    [
+     "Altesino",
+     "酒庄名"
+    ],
+    [
+     "Brunello di Montalcino",
+     "瓶上要是写这个，就是他家贵一倍的那款"
+    ]
+   ],
+   "story": [
+    "蒙塔奇诺红 1984 年才有了自己的法定名号。那时候布鲁奈罗一放好几年，酒庄的钱全压在酒窖里。有了这个弟弟，年轻的酒先卖掉换现钱，哥哥就能安心在桶里待着。"
+   ],
+   "src": [
+    [
+     "维基百科，布鲁奈罗（里头有蒙塔奇诺红一节）",
+     "https://en.wikipedia.org/wiki/Brunello_di_Montalcino"
+    ],
+    [
+     "加拿大 BC 省酒类价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "BC 省 Altesino Rosso di Montalcino 31.99 加元，0.75 升，没标年份；Altesino 布鲁奈罗 2020 年份 68.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "蒙塔奇诺红 1984 年设 DOC；100% 桑娇维塞；橡木桶至少 6 个月，满 1 年可上市，布鲁奈罗要采收后 50 个月；一般是布鲁奈罗价的三分之一到一半；布鲁奈罗可以降级成它；能早点回笼资金",
+    "https://en.wikipedia.org/wiki/Brunello_di_Montalcino"
+   ],
+   [
+    "土壤有石灰岩、黏土、片岩、火山土、泥灰岩",
+    "https://en.wikipedia.org/wiki/Brunello_di_Montalcino"
+   ],
+   [
+    "Bernabei 搜不到",
+    "https://www.bernabei.it/catalogsearch/result/?q=altesino"
+   ],
+   [
+    "Slurp 头一页没有",
+    "https://www.slurp.co.uk/search/?q=altesino"
+   ],
+   [
+    "Xtrawine 看得见的部分没有",
+    "https://www.xtrawine.com/search?q=altesino+rosso+di+montalcino"
+   ],
+   [
+    "年份是估的；酒精度是估的；味道按同类写的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-boscarelli-vino-nobile",
+  "seq": null,
+  "zh": "博斯卡雷利 蒙特布查诺贵族酒",
+  "short": "博斯卡雷利",
+  "aka": [
+   "博斯卡雷利贵族酒",
+   "高贵酒"
+  ],
+  "name": "Poderi Boscarelli Vino Nobile di Montepulciano",
+  "maker": "Poderi Boscarelli",
+  "mz": "博斯卡雷利",
+  "reg": "it-toscana-montepulciano",
+  "cls": "DOCG",
+  "rk": [
+   [
+    "docg",
+    1
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "桑娇维塞",
+   "卡内奥罗"
+  ],
+  "abv": "13.5–14.5",
+  "lev": [
+   3.5,
+   3.5,
+   4,
+   3.5
+  ],
+  "kw": [
+   "樱桃",
+   "李子",
+   "紫罗兰",
+   "甜香料",
+   "湿泥土"
+  ],
+  "depth": 3,
+  "shape": "bordeaux",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2016,
+  "y1": 2023,
+  "type": "vino-nobile",
+  "now": {
+   "p": 25,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "酒庄官网商城",
+   "u": "https://www.poderiboscarelli.com/en/article_details.php?item=7449",
+   "k": "没写含不含税"
+  },
+  "ps": [
+   {
+    "p": 47.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "名字叫“贵族酒”，官网卖 25 欧。桑娇维塞做的，比一般的基安蒂厚一点。",
+   "what": [
+    "蒙特布查诺是托斯卡纳南边的山城，贵族酒是那儿的招牌。博斯卡雷利有 30 公顷园子，这款占了产量一半左右，一年 5 万瓶上下。主料桑娇维塞，本地话叫 Prugnolo Gentile，另加一点卡内奥罗。"
+   ],
+   "money": [
+    "官网 2023 年份标 25 欧，含不含税没注明。加拿大 47.99 加元，税另算，没标年份。",
+    "同一家还有两款带名字的贵族酒，il nocio 120 欧，costa grande 85 欧。只写 Vino Nobile 的，就是 25 欧这瓶。"
+   ],
+   "now": [
+    "酒庄说，一般收完第 5 到第 8 年最好喝。2023 年份 2026 年起能开，2029 到 2032 年都在好时候，2035 年到头。那年霜冻闹病害，别照好年份的寿命去等。"
+   ],
+   "get": "酒庄官网直接卖，加拿大专卖店也有。",
+   "nose": "樱桃和李子，后面有紫罗兰、甜香料，带点土味。",
+   "mouth": "果子熟，酸还鲜，涩有点抓劲，嚼两口肉就顺了。",
+   "end": "李子味先走，香料和一丝土腥味留着。",
+   "cmp": "厚薄跟吉佳乐世家的罗讷河谷红一个档，酸高一格，涩稍多。那瓶靠黑胡椒和酒劲，这瓶靠樱桃和酸。",
+   "land": [
+    "园子多在切尔沃尼亚诺一带，河水冲来的石灰质沙土，混着黏土和石头。藤要长满 10 年，果子才用来做这款。"
+   ],
+   "food": [
+    [
+     "土豆烧牛肉",
+     "肉香土豆面，涩和酸都有地方使。"
+    ],
+    [
+     "香菇滑鸡",
+     "香菇本来就带点土味，跟这酒合得来。"
+    ],
+    [
+     "梅干菜烧排骨",
+     "咸里回甜，樱桃味给衬得更亮。"
+    ],
+    [
+     "锡耶纳粗面配肉酱",
+     "当地手搓的面，酱挂得多，配当地的酒。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-altesino-rosso-di-montalcino",
+     "也是桑娇维塞，更轻，喝得更早"
+    ],
+    [
+     "w-marchese-antinori-riserva",
+     "经典基安蒂珍藏，不到 39 欧，带可可味"
+    ],
+    [
+     "w-poggio-di-sotto-brunello",
+     "大桶慢养，价钱八倍，香味更细"
+    ]
+   ],
+   "label": [
+    [
+     "Vino Nobile di Montepulciano",
+     "蒙特布查诺的贵族酒，产区名"
+    ],
+    [
+     "Prugnolo Gentile",
+     "当地人给桑娇维塞起的名"
+    ],
+    [
+     "Poderi Boscarelli",
+     "博斯卡雷利庄园"
+    ],
+    [
+     "Il Nocio",
+     "有这个词，就是 120 欧的那款"
+    ],
+    [
+     "Rosso di Montepulciano",
+     "同一家的小弟弟，14.5 欧"
+    ]
+   ],
+   "story": [
+    "酒庄 1961 年立起来，1968 年出了头一个年份的贵族酒。1976 年，意大利酒评家维罗内利挑了 80 款意大利酒，里头有它。1991 年起又把 Nocio 那块园子的果子单独装瓶。"
+   ],
+   "myth": [
+    [
+     "Montepulciano 就是蒙特布查诺葡萄做的。",
+     "这里的蒙特布查诺是城名，酒是桑娇维塞做的。另有一种葡萄也叫蒙特布查诺，两码事，看瓶上有没有 Vino Nobile。"
+    ]
+   ],
+   "src": [
+    [
+     "酒庄官网，2023 年份",
+     "https://www.poderiboscarelli.com/en/article_details.php?item=7449"
+    ],
+    [
+     "酒庄官网，来历",
+     "https://www.poderiboscarelli.com/en/"
+    ],
+    [
+     "酒庄官网，价目",
+     "https://www.poderiboscarelli.com/en/vini.php"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2023 年份 750 毫升 25 欧，没写含不含税；桑娇维塞（Prugnolo Gentile）为主加少量卡内奥罗；法国 Allier 和斯拉沃尼亚橡木桶 18–24 个月，桶从 500 升到 3500 升；一般收后第 5–8 年最好；年产约 5 万瓶，约占一半；Cervognano，石灰质冲积沙土混黏土石块；藤至少 10 年",
+    "https://www.poderiboscarelli.com/en/article_details.php?item=7449"
+   ],
+   [
+    "页面标题是 2023，介绍文字里写的是 2022",
+    "https://www.poderiboscarelli.com/en/article_details.php?item=7449"
+   ],
+   [
+    "1961 年建立（官网横幅另写着 1962）；1968 年首个年份；1976 年进 Veronelli 的 80 款；1991 年 Nocio 首个年份；30 公顷；Nocio 2020 年份 120 欧，Costa Grande 2020 年份 85 欧",
+    "https://www.poderiboscarelli.com/en/"
+   ],
+   [
+    "Rosso di Montepulciano 14.50 欧",
+    "https://www.poderiboscarelli.com/en/vini.php"
+   ],
+   [
+    "BC 省 47.99 加元，没标年份",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "Xtrawine 只见珍藏 2022 年份 41 欧，售罄",
+    "https://www.xtrawine.com/search?q=boscarelli+vino+nobile"
+   ],
+   [
+    "酒精度是估的；樱桃、李子、土味按同类写的",
+    ""
+   ]
+  ]
+ }
+]

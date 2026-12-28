@@ -1,0 +1,431 @@
+[
+{
+"id": "it",
+"zh": "意大利",
+"name": "Italia",
+"up": "",
+"rank": "国家",
+"big": 1,
+"kids": "皮埃蒙特、瓦莱达奥斯塔、伦巴第、特伦蒂诺-上阿迪杰、威尼托、弗留利-威尼斯朱利亚、利古里亚、艾米利亚-罗马涅、托斯卡纳、翁布里亚、马尔凯、拉齐奥、阿布鲁佐、莫利塞",
+"reds": [
+"桑娇维塞",
+"蒙特布查诺",
+"梅洛",
+"巴贝拉"
+],
+"one": "二十个大区各种各的，多半酸得清爽、涩得明显，天生是配饭的酒。",
+"known": "基安蒂、巴罗洛、阿玛罗尼都是它的；产量和法国争第一。",
+"src": [
+"https://it.wikipedia.org/wiki/Vini_DOCG",
+"https://it.wikipedia.org/wiki/Vini_DOC"
+]
+},
+{
+"id": "it-piemonte",
+"zh": "皮埃蒙特",
+"name": "Piemonte",
+"up": "意大利",
+"rank": "大区",
+"big": 1,
+"kids": "巴罗洛、巴巴莱斯科、朗格、阿尔巴内比奥罗、阿尔巴巴贝拉、阿尔巴多姿桃、迪亚诺-阿尔巴、多利亚尼、奥瓦达、罗埃洛、阿斯蒂巴贝拉、尼扎、蒙费拉托巴贝拉、阿斯蒂格丽尼奥里诺",
+"reds": [
+"巴贝拉",
+"内比奥罗",
+"多姿桃"
+],
+"one": "颜色不一定深，可是酸、涩都足，玫瑰、樱桃、焦油味，耐放。",
+"known": "巴罗洛、巴巴莱斯科的老家，白松露也出在这一带。",
+"src": [
+"https://italianwinecentral.com/region/piemonte/",
+"https://www.quattrocalici.it/vitigni/nebbiolo/"
+]
+},
+{
+"id": "it-piemonte-barolo",
+"zh": "巴罗洛",
+"name": "Barolo",
+"up": "皮埃蒙特 < 意大利",
+"rank": "DOCG",
+"big": 0,
+"kids": "拉莫拉、巴罗洛村、卡斯蒂廖内-法列托、塞拉伦加-阿尔巴、蒙福特-阿尔巴、诺韦洛、维尔杜诺",
+"reds": [
+"内比奥罗"
+],
+"one": "颜色浅，劲头却大：玫瑰、樱桃、焦油味，很涩很酸，放十年才舒展。",
+"known": "老话叫它“王者之酒，酒中之王”。",
+"src": [
+"https://www.quattrocalici.it/denominazioni/barolo-docg/",
+"https://italianwinecentral.com/denomination/barolo-docg/",
+"https://en.wikipedia.org/wiki/Barolo"
+]
+},
+{
+"id": "it-piemonte-barbaresco",
+"zh": "巴巴莱斯科",
+"name": "Barbaresco",
+"up": "皮埃蒙特 < 意大利",
+"rank": "DOCG",
+"big": 0,
+"kids": "巴巴莱斯科村、内韦、特雷伊索",
+"reds": [
+"内比奥罗"
+],
+"one": "和巴罗洛同一种葡萄，涩得软一些、熟得早一些，玫瑰、红果香。",
+"known": "常被叫作巴罗洛的“妹妹”，隔着阿尔巴城相望。",
+"src": [
+"https://www.quattrocalici.it/denominazioni/barbaresco-docg/",
+"https://en.wikipedia.org/wiki/Barbaresco"
+]
+},
+{
+"id": "it-piemonte-barbera-asti",
+"zh": "阿斯蒂巴贝拉",
+"name": "Barbera d'Asti",
+"up": "皮埃蒙特 < 意大利",
+"rank": "DOCG",
+"big": 0,
+"kids": "",
+"reds": [
+"巴贝拉"
+],
+"one": "宝石红，酸得活泼，涩得软，酒身中等，樱桃、李子味。",
+"known": "阿斯蒂在国内是靠甜起泡出名，红的看巴贝拉。",
+"src": [
+"https://www.quattrocalici.it/denominazioni/barbera-dasti-docg/"
+]
+},
+{
+"id": "it-toscana",
+"zh": "托斯卡纳",
+"name": "Toscana",
+"up": "意大利",
+"rank": "大区",
+"big": 1,
+"kids": "托斯卡纳 IGT（超级托斯卡纳）、基安蒂、经典基安蒂、蒙塔奇诺、蒙特布查诺、保格利、卡尔米尼亚诺、斯坎萨诺-莫雷利诺、蒙特库科、苏韦雷托、科尔尼亚谷红、厄尔巴阿利蒂科甜红、马雷玛、科尔托纳",
+"reds": [
+"桑娇维塞",
+"赤霞珠",
+"梅洛",
+"卡内奥罗"
+],
+"one": "樱桃、香草、皮革味，酸得清爽，涩得结实，配番茄和烤肉正好。",
+"known": "佛罗伦萨、比萨所在的大区，八成多是红的。",
+"src": [
+"https://italianwinecentral.com/region/toscana/",
+"https://en.wikipedia.org/wiki/Super_Tuscan"
+]
+},
+{
+"id": "it-toscana-chianti",
+"zh": "基安蒂",
+"name": "Chianti",
+"up": "托斯卡纳 < 意大利",
+"rank": "DOCG",
+"big": 0,
+"kids": "基安蒂-鲁菲娜、基安蒂-锡耶纳丘、基安蒂-比萨丘",
+"reds": [
+"桑娇维塞",
+"卡内奥罗",
+"赤霞珠",
+"梅洛"
+],
+"one": "酸樱桃味，清爽，有点涩，配意面、披萨最顺手。",
+"known": "从前装在草编大肚瓶里，意大利餐馆的标配。",
+"src": [
+"https://www.quattrocalici.it/denominazioni/chianti-docg/",
+"https://en.wikipedia.org/wiki/Chianti"
+]
+},
+{
+"id": "it-toscana-cc",
+"zh": "经典基安蒂",
+"name": "Chianti Classico",
+"up": "托斯卡纳 < 意大利",
+"rank": "DOCG",
+"big": 0,
+"kids": "格雷韦、潘扎诺、拉达、加约莱、卡斯特利纳、卡斯特尔诺沃-贝拉登加",
+"reds": [
+"桑娇维塞"
+],
+"one": "樱桃、香草味，干爽，酸和涩都比普通基安蒂足，能放。",
+"known": "瓶颈上有只黑公鸡的就是它，和普通基安蒂不是一个产区。",
+"src": [
+"https://www.quattrocalici.it/denominazioni/chianti-classico-docg/",
+"https://en.wikipedia.org/wiki/Chianti"
+]
+},
+{
+"id": "it-toscana-brunello",
+"zh": "布鲁奈罗-蒙塔奇诺",
+"name": "Brunello di Montalcino",
+"up": "蒙塔奇诺 < 托斯卡纳 < 意大利",
+"rank": "DOCG",
+"big": 0,
+"kids": "",
+"reds": [
+"桑娇维塞"
+],
+"one": "黑莓、樱桃、紫罗兰味，暖、厚、涩得结实，余味很长。",
+"known": "收成后第五年才准上市，珍藏款要第六年。",
+"src": [
+"https://www.quattrocalici.it/denominazioni/brunello-di-montalcino-docg/",
+"https://en.wikipedia.org/wiki/Brunello_di_Montalcino"
+]
+},
+{
+"id": "it-toscana-montepulciano",
+"zh": "蒙特布查诺",
+"name": "Vino Nobile di Montepulciano",
+"up": "托斯卡纳 < 意大利",
+"rank": "DOCG",
+"big": 0,
+"kids": "蒙特布查诺红",
+"reds": [
+"桑娇维塞",
+"卡内奥罗"
+],
+"one": "干爽，有骨架，李子、樱桃味，涩感放几年就软。",
+"known": "名叫“贵族酒”；和阿布鲁佐那种同名葡萄没关系。",
+"src": [
+"https://www.quattrocalici.it/denominazioni/vino-nobile-di-montepulciano-docg/"
+]
+},
+{
+"id": "it-toscana-bolgheri",
+"zh": "保格利",
+"name": "Bolgheri",
+"up": "托斯卡纳 < 意大利",
+"rank": "DOC",
+"big": 0,
+"kids": "保格利西施佳雅",
+"reds": [
+"赤霞珠",
+"梅洛",
+"品丽珠",
+"西拉"
+],
+"one": "用的是波尔多那套葡萄：果味足，干而匀称，好的能放很多年。",
+"known": "靠海的一小条地，几十年里一跃成了意大利名庄扎堆处。",
+"src": [
+"https://www.quattrocalici.it/denominazioni/bolgheri-doc/",
+"https://www.quattrocalici.it/tipologie-vino/bolgheri-doc-rosso/"
+]
+},
+{
+"id": "it-toscana-igt",
+"zh": "托斯卡纳 IGT（超级托斯卡纳）",
+"name": "Toscana IGT",
+"up": "托斯卡纳 < 意大利",
+"rank": "IGT",
+"big": 0,
+"kids": "",
+"reds": [
+"桑娇维塞",
+"赤霞珠",
+"梅洛",
+"西拉"
+],
+"one": "想用什么葡萄就用什么：果味加香料味，酒身足，涩得明显。",
+"known": "“超托”不是官方级别，是酒庄嫌规矩死，自己另起炉灶。",
+"src": [
+"https://en.wikipedia.org/wiki/Super_Tuscan",
+"https://www.quattrocalici.it/tipologie-vino/toscano-o-toscana-igt-rosso/"
+]
+},
+{
+"id": "it-veneto",
+"zh": "威尼托",
+"name": "Veneto",
+"up": "意大利",
+"rank": "大区",
+"big": 1,
+"kids": "瓦坡里切拉、巴多利诺、巴尼奥利弗留拉罗、科内利亚诺丘、蒙特罗红、皮亚韦、尤佳宁丘、贝里奇丘",
+"reds": [
+"科维纳",
+"梅洛",
+"拉波索",
+"赤霞珠"
+],
+"one": "从轻快的樱桃味，到葡萄干酿的又浓又烈，都有。",
+"known": "威尼斯所在的大区；普罗塞克起泡卖得最多，红的看瓦坡里切拉。",
+"src": [
+"https://italianwinecentral.com/region/veneto/"
+]
+},
+{
+"id": "it-veneto-valpolicella",
+"zh": "瓦坡里切拉",
+"name": "Valpolicella",
+"up": "威尼托 < 意大利",
+"rank": "大区",
+"big": 0,
+"kids": "阿玛罗尼、瓦坡里切拉甜红、瓦坡里切拉里帕索、瓦坡里切拉 DOC",
+"reds": [
+"科维纳",
+"科维诺尼",
+"罗蒂内拉"
+],
+"one": "一个地方四种做法，从清爽的樱桃味一直到浓烈的葡萄干味。",
+"known": "在维罗纳城外，罗密欧与朱丽叶的城市。",
+"src": [
+"https://www.quattrocalici.it/denominazioni/valpolicella-doc/",
+"https://www.quattrocalici.it/denominazioni/amarone-della-valpolicella-docg/"
+]
+},
+{
+"id": "it-veneto-amarone",
+"zh": "阿玛罗尼",
+"name": "Amarone della Valpolicella",
+"up": "瓦坡里切拉 < 威尼托 < 意大利",
+"rank": "DOCG",
+"big": 0,
+"kids": "",
+"reds": [
+"科维纳",
+"科维诺尼",
+"罗蒂内拉"
+],
+"one": "葡萄先晾成半干再酿：又浓又暖，樱桃干、巧克力味，度数至少十四度。",
+"known": "意大利最厚重的红之一，冬天配炖肉、老奶酪。",
+"src": [
+"https://www.quattrocalici.it/denominazioni/amarone-della-valpolicella-docg/"
+]
+},
+{
+"id": "it-lombardia-valtellina",
+"zh": "瓦尔泰利纳",
+"name": "Valtellina",
+"up": "伦巴第 < 意大利",
+"rank": "大区",
+"big": 0,
+"kids": "超级瓦尔泰利纳、瓦尔泰利纳风干红、瓦尔泰利纳红",
+"reds": [
+"内比奥罗"
+],
+"one": "阿尔卑斯山陡坡上的内比奥罗，比巴罗洛轻，花香、红果，酸爽。",
+"known": "葡萄种在石头垒的梯田上，一眼望上去像长城。",
+"src": [
+"https://www.quattrocalici.it/denominazioni/valtellina-superiore-docg/",
+"https://it.wikipedia.org/wiki/Sforzato_di_Valtellina"
+]
+},
+{
+"id": "it-abruzzo",
+"zh": "阿布鲁佐",
+"name": "Abruzzo",
+"up": "意大利",
+"rank": "大区",
+"big": 1,
+"kids": "阿布鲁佐-蒙特布查诺、泰拉莫丘、卡萨乌里亚、图卢姆",
+"reds": [
+"蒙特布查诺"
+],
+"one": "颜色深，李子、黑樱桃味，软，好喝又不贵。",
+"known": "亚得里亚海边，一头是雪山一头是海滩。",
+"src": [
+"https://italianwinecentral.com/region/abruzzo/"
+]
+},
+{
+"id": "it-campania",
+"zh": "坎帕尼亚",
+"name": "Campania",
+"up": "意大利",
+"rank": "大区",
+"big": 1,
+"kids": "图拉西、塔布尔诺-艾格尼科、伊尔皮尼亚、萨尼奥、马西科-法莱诺、维苏威、坎皮佛莱格瑞、奇伦托",
+"reds": [
+"艾格尼科",
+"皮耶迪罗索"
+],
+"one": "火山地：艾格尼科又浓又涩能放几十年，皮耶迪罗索轻快多汁。",
+"known": "那不勒斯、庞贝、维苏威火山都在这里。",
+"src": [
+"https://italianwinecentral.com/region/campania/",
+"https://www.quattrocalici.it/vitigni/aglianico/"
+]
+},
+{
+"id": "it-puglia",
+"zh": "普利亚",
+"name": "Puglia",
+"up": "意大利",
+"rank": "大区",
+"big": 1,
+"kids": "曼杜里亚-普里米蒂沃、萨利切-萨伦蒂诺、焦亚-德尔科莱、布林迪西、蒙特堡",
+"reds": [
+"普里米蒂沃",
+"黑曼罗",
+"桑娇维塞",
+"黑特洛伊"
+],
+"one": "太阳晒透的红：熟李子、果酱味，暖、厚、涩得软，不贵。",
+"known": "意大利地图上“靴子的后跟”，产量全国第二。",
+"src": [
+"https://italianwinecentral.com/region/puglia/",
+"https://www.quattrocalici.it/vitigni/primitivo/"
+]
+},
+{
+"id": "it-sicilia",
+"zh": "西西里",
+"name": "Sicilia",
+"up": "意大利",
+"rank": "大区",
+"big": 1,
+"kids": "西西里 DOC、埃特纳、维多利亚-切拉索罗、维多利亚、诺托、法罗",
+"reds": [
+"黑达沃拉",
+"马斯卡斯奈莱洛",
+"弗莱帕托",
+"西拉"
+],
+"one": "海边的黑达沃拉熟而圆，火山上的马斯卡斯奈莱洛浅而清爽。",
+"known": "地中海最大的岛，电影《教父》的老家。",
+"src": [
+"https://italianwinecentral.com/region/sicilia/",
+"https://en.wikipedia.org/wiki/Nero_d'Avola"
+]
+},
+{
+"id": "it-sicilia-etna",
+"zh": "埃特纳",
+"name": "Etna",
+"up": "西西里 < 意大利",
+"rank": "DOC",
+"big": 0,
+"kids": "",
+"reds": [
+"马斯卡斯奈莱洛",
+"奈莱洛卡普乔"
+],
+"one": "颜色浅，红莓、花香、香料味，酸爽，涩得明显，有点像勃艮第。",
+"known": "欧洲数一数二高的活火山，葡萄种到海拔一千米。",
+"src": [
+"https://www.quattrocalici.it/denominazioni/etna-doc/",
+"https://en.wikipedia.org/wiki/Nerello_Mascalese"
+]
+},
+{
+"id": "it-sardegna",
+"zh": "撒丁岛",
+"name": "Sardegna",
+"up": "意大利",
+"rank": "大区",
+"big": 1,
+"kids": "撒丁岛卡诺娜、苏尔奇斯-佳丽酿、撒丁岛莫妮卡、曼德罗利赛",
+"reds": [
+"卡诺娜（歌海娜）",
+"佳丽酿",
+"莫妮卡",
+"博瓦莱"
+],
+"one": "暖而顺口：黑果、香料、山野香草味，涩得软。",
+"known": "意大利第二大岛，以长寿老人多出名。",
+"src": [
+"https://italianwinecentral.com/region/sardegna/",
+"https://www.quattrocalici.it/vitigni/cannonau/",
+"https://en.wikipedia.org/wiki/Blue_zone"
+]
+}
+]

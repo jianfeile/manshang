@@ -1,0 +1,219 @@
+[
+{
+"id": "w-santa-rita-casa-real",
+"seq": null,
+"zh": "圣丽塔 真实家园 赤霞珠",
+"aka": [
+"圣丽塔皇家",
+"Casa Real"
+],
+"name": "Santa Rita Casa Real Cabernet Sauvignon",
+"maker": "Santa Rita",
+"reg": "cl-maipo",
+"where": "智利 > 中央山谷 > 迈坡谷",
+"grapes": [
+"赤霞珠"
+],
+"grapesFrom": "凭记忆",
+"tier": "名庄",
+"cls": "",
+"why": "圣丽塔的头牌，迈坡谷老派赤霞珠，京东有 2020、2023 年份",
+"band": "",
+"note": "",
+"sure": "查过",
+"sale": "国内在卖",
+"zhFrom": "网页",
+"seen": [
+"https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=SANTA%20RITA"
+]
+},
+{
+"id": "w-carmen-gran-reserva-cabernet",
+"seq": null,
+"zh": "卡乐门 格兰珍藏 赤霞珠",
+"aka": [
+"卡门"
+],
+"name": "Carmen Gran Reserva Cabernet Sauvignon",
+"maker": "Carmen",
+"reg": "cl-maipo",
+"where": "智利 > 中央山谷 > 迈坡谷",
+"grapes": [
+"赤霞珠"
+],
+"grapesFrom": "网页",
+"tier": "平价",
+"cls": "",
+"why": "智利老酒庄的中间档，京东有卖，加拿大也有",
+"band": "cn100?",
+"note": "",
+"sure": "查过",
+"sale": "国内在卖",
+"zhFrom": "网页",
+"seen": [
+"https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=CARMEN"
+]
+},
+{
+"id": "w-de-martino-legado-carmenere",
+"seq": null,
+"zh": "德马丁诺 传承 佳美娜",
+"aka": [],
+"name": "De Martino Legado Carmenère",
+"maker": "De Martino",
+"reg": "cl-maipo",
+"where": "智利 > 中央山谷 > 迈坡谷",
+"grapes": [
+"佳美娜"
+],
+"grapesFrom": "网页",
+"tier": "代表",
+"cls": "",
+"why": "迈坡谷的佳美娜，京东有 2022 年份",
+"band": "",
+"note": "",
+"sure": "查过",
+"sale": "国内在卖",
+"zhFrom": "网页",
+"seen": [
+"https://www.jd.com/tupian/12259440cf5276d4e5467.html?sort_type=sort_good_desc&extAttrValue=expand_name,@211026::19133&electedExtAttrSet=19133,",
+"https://www.jd.com/tupian/12259440cf5276d4e5467.html?brand=世界名庄（Fine%20Wine）&sort_type=sort_good_desc&extAttrValue=expand_name,@@211026::19133&electedExtAttrSet=19133"
+]
+},
+{
+"id": "w-almaviva-epu",
+"seq": null,
+"zh": "活灵魂 副牌 EPU",
+"aka": [
+"艾普"
+],
+"name": "Epu",
+"maker": "Almaviva",
+"reg": "cl-maipo-puentealto",
+"where": "智利 > 中央山谷 > 迈坡谷 > 上普恩特",
+"grapes": [
+"赤霞珠",
+"佳美娜"
+],
+"grapesFrom": "凭记忆",
+"tier": "代表",
+"cls": "",
+"why": "活灵魂的副牌，京东有 2020、2022 年份",
+"band": "",
+"note": "",
+"sure": "查过",
+"sale": "国内在卖",
+"zhFrom": "网页",
+"seen": [
+"https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=活灵魂（ALMAVIVA）"
+]
+},
+{
+"id": "w-vinedo-chadwick",
+"seq": null,
+"zh": "查德威克",
+"aka": [],
+"name": "Viñedo Chadwick",
+"maker": "Viñedo Chadwick",
+"reg": "cl-maipo-puentealto",
+"where": "智利 > 中央山谷 > 迈坡谷 > 上普恩特",
+"grapes": [
+"赤霞珠",
+"小维多"
+],
+"grapesFrom": "凭记忆",
+"tier": "名庄",
+"cls": "",
+"why": "迈坡谷的名酒，加拿大有 2019 年份；国内没查到在卖",
+"band": "",
+"note": "",
+"sure": "查过",
+"sale": "国内没查到在卖",
+"zhFrom": "自译或凭记忆",
+"seen": []
+},
+{
+"id": "w-vik",
+"seq": null,
+"zh": "维克 正牌",
+"aka": [
+"VIK"
+],
+"name": "VIK",
+"maker": "Viña VIK",
+"reg": "cl-cachapoal",
+"where": "智利 > 中央山谷 > 卡恰波阿尔谷",
+"grapes": [
+"赤霞珠",
+"佳美娜",
+"品丽珠"
+],
+"grapesFrom": "凭记忆",
+"tier": "名庄",
+"cls": "",
+"why": "智利新一代名庄，京东有正牌和副牌，加拿大也有",
+"band": "",
+"note": "",
+"sure": "查过",
+"sale": "国内在卖",
+"zhFrom": "网页",
+"seen": [
+"https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=VIK",
+"https://vikwine.com/"
+]
+},
+{
+"id": "w-montes-classic-cabernet",
+"seq": null,
+"zh": "蒙特斯 经典 赤霞珠",
+"aka": [],
+"name": "Montes Classic Series Cabernet Sauvignon",
+"maker": "Montes",
+"reg": "cl-colchagua",
+"where": "智利 > 中央山谷 > 科尔查瓜谷",
+"grapes": [
+"赤霞珠"
+],
+"grapesFrom": "网页",
+"tier": "平价",
+"cls": "",
+"why": "六十来块的蒙特斯，买购网标 66 元，京东有卖",
+"band": "cn100",
+"note": "",
+"sure": "查过",
+"sale": "国内在卖",
+"zhFrom": "网页",
+"seen": [
+"https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=蒙特斯（MONTES）",
+"https://www.maigoo.com/brand/product_128562.html",
+"https://www.monteswines.com/ES/vinos/classic-series"
+]
+},
+{
+"id": "w-montes-classic-merlot",
+"seq": null,
+"zh": "蒙特斯 经典 梅洛",
+"aka": [],
+"name": "Montes Classic Series Merlot",
+"maker": "Montes",
+"reg": "cl-colchagua",
+"where": "智利 > 中央山谷 > 科尔查瓜谷",
+"grapes": [
+"梅洛"
+],
+"grapesFrom": "网页",
+"tier": "平价",
+"cls": "",
+"why": "跟经典赤霞珠一个系列，梅洛更软，买购网也标 66 元，京东有卖",
+"band": "cn100",
+"note": "",
+"sure": "查过",
+"sale": "国内在卖",
+"zhFrom": "网页",
+"seen": [
+"https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=蒙特斯（MONTES）",
+"https://www.maigoo.com/brand/product_128562.html",
+"https://www.monteswines.com/ES/vinos/classic-series"
+]
+}
+]

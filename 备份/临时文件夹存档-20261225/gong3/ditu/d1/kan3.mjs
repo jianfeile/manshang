@@ -1,0 +1,4 @@
+import { readFileSync } from 'fs'; const T=new URL('./tmp/',import.meta.url).pathname, rd=f=>JSON.parse(readFileSync(T+f,'utf8'));
+const L=rd('rivers.json'), B=process.argv[2].split(',').map(Number); const len=p=>{let s=0;for(let i=1;i<p.length;i++)s+=Math.hypot((p[i][0]-p[i-1][0])*Math.cos(p[i][1]*Math.PI/180),p[i][1]-p[i-1][1])*111;return s;};
+const out=[]; for(const f of L){ const q=f.p.filter(l=>l.some(([a,b])=>a>B[0]&&a<B[2]&&b>B[1]&&b<B[3])); if(!q.length) continue; const all=q.flat(); out.push([f.n||'-',f.s,f.r,f.c==='River'?'':f.c.slice(0,5),Math.round(q.reduce((s,l)=>s+len(l),0))+'km',all.length+'点',q.length+'段', [Math.min(...all.map(p=>p[0])),Math.min(...all.map(p=>p[1])),Math.max(...all.map(p=>p[0])),Math.max(...all.map(p=>p[1]))].map(v=>v.toFixed(1)).join('/')]); }
+out.sort((a,b)=>a[2]-b[2]||(a[0]<b[0]?-1:1)); console.log(out.length); console.log(out.map(x=>x.join(' ')).join('\n'));

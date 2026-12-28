@@ -1,0 +1,275 @@
+{
+ "页": "yu-zhu/fr",
+ "屏幕": "360x740t",
+ "几屏": 33,
+ "几条字": 940,
+ "没走完的": [],
+ "出错": [],
+ "漏网的汉字": [],
+ "漏网几处": 0,
+ "画布上的汉字": [],
+ "没译的": [],
+ "格子柜里截掉的名字": [],
+ "撑破的": {
+  "#auto 按钮两行": {
+   "n": 29,
+   "li": [
+    "调 espresso-martini 第 1 步｜Faire à ma place",
+    "调 espresso-martini 第 5 步｜Tout mettre"
+   ]
+  },
+  "#mark>b 出屏": {
+   "n": 7,
+   "li": [
+    "调 espresso-martini 第 1 步 过 1｜50 ml",
+    "调 espresso-martini 第 2 步｜30 ml"
+   ]
+  },
+  "#note>span>span 压到 #sRead": {
+   "n": 2,
+   "li": [
+    "调 espresso-martini 第 2 步｜Les yeux 〔16,477,89,501 对 25,477,43,508〕",
+    "调 espresso-martini 第 2 步｜sur le repère 〔18,500,128,526 对 25,477,43,508〕"
+   ]
+  },
+  "#note>span>span 压到 #sRead>small": {
+   "n": 1,
+   "li": [
+    "调 espresso-martini 第 2 步｜sur le repère 〔18,500,128,526 对 17,520,51,531〕"
+   ]
+  },
+  "#hold 按钮两行": {
+   "n": 4,
+   "li": [
+    "调 espresso-martini 第 6 步｜Maintenir pour secouer"
+   ]
+  }
+ },
+ "字": {
+  "调 espresso-martini 第 1 步": [
+   "@aria-label Comptoir. Maintenez la barre d’espace pour verser",
+   "@aria-label Quitter le comptoir",
+   "（藏）Quitter",
+   "Espresso Martini",
+   "@aria-label Étape 1 sur 8",
+   "@aria-label Son",
+   "（藏）Son",
+   "Son activé",
+   "（藏）Son coupé",
+   "50 ml",
+   "Sans trembler",
+   "Versez la vodka, 50 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Étape 1 sur 8",
+   "Versez la vodka",
+   "Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "0",
+   "/ 50 ml",
+   "Maintenir pour verser",
+   "Faire à ma place",
+   "Passer",
+   "（藏）Secouer le téléphone",
+   "（藏）Vodka",
+   "（藏）50 ml",
+   "（藏）Liqueur de café",
+   "（藏）30 ml",
+   "（藏）Sirop de sucre",
+   "（藏）10 ml",
+   "（藏）Espresso",
+   "（藏）env. 30 ml",
+   "（藏）Des glaçons dans le shaker",
+   "（藏）4 glaçons",
+   "（藏）Frappez au shaker",
+   "（藏）Filtrez dans le verre",
+   "（藏）Posez les trois grains de café",
+   "（藏）Ou clic maintenu sur l’image, ou barre d’espace. Entrée pour passer",
+   "（藏）@aria-label Catégories d’ingrédients",
+   "（藏）@aria-label Ingrédients",
+   "（藏）Tous",
+   "（藏）Maintenir pour verser",
+   "（藏）C’est prêt",
+   "（藏）Annuler",
+   "（藏）Glaçons",
+   "（藏）@aria-label Remuer",
+   "（藏）Remuer",
+   "（藏）@aria-label Frapper au shaker",
+   "（藏）Shaker",
+   "（藏）Verre",
+   "（藏）Vider",
+   "（藏）Ou clic maintenu sur l’image, ou barre d’espace",
+   "M",
+   "标题 Espresso Martini, en préparation"
+  ],
+  "调 espresso-martini 第 1 步 过 1": [
+   "8"
+  ],
+  "调 espresso-martini 第 1 步 过 2": [
+   "19"
+  ],
+  "调 espresso-martini 第 1 步 过 3": [
+   "30"
+  ],
+  "调 espresso-martini 第 2 步": [
+   "@aria-label Étape 2 sur 8",
+   "30 ml",
+   "Les yeux",
+   "sur le repère",
+   "Versez la liqueur de café, 30 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Étape 2 sur 8",
+   "Versez la liqueur de café",
+   "/ 30 ml",
+   "Pile la dose"
+  ],
+  "调 espresso-martini 第 2 步 过 1": [
+   "5"
+  ],
+  "调 espresso-martini 第 2 步 过 2": [
+   "11"
+  ],
+  "调 espresso-martini 第 2 步 过 3": [
+   "18"
+  ],
+  "调 espresso-martini 第 3 步": [
+   "@aria-label Étape 3 sur 8",
+   "10 ml",
+   "Lourd, le sirop",
+   "file au fond",
+   "Versez le sirop de sucre, 10 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Étape 3 sur 8",
+   "Versez le sirop de sucre",
+   "/ 10 ml"
+  ],
+  "调 espresso-martini 第 3 步 过 1": [
+   "3"
+  ],
+  "调 espresso-martini 第 3 步 过 2": [
+   "6"
+  ],
+  "调 espresso-martini 第 3 步 过 3": [
+   "10"
+  ],
+  "调 espresso-martini 第 4 步": [
+   "@aria-label Étape 4 sur 8",
+   "Versez l’espresso, 30 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Étape 4 sur 8",
+   "Versez l’espresso"
+  ],
+  "调 espresso-martini 第 5 步": [
+   "@aria-label Étape 5 sur 8",
+   "Plus de glace,",
+   "moins d’eau",
+   "Des glaçons dans le shaker, Un appui, un glaçon. Maintenez pour continuer",
+   "Étape 5 sur 8",
+   "Des glaçons dans le shaker",
+   "Un appui, un glaçon. Maintenez pour continuer",
+   "/ 4",
+   "Un glaçon",
+   "Tout mettre"
+  ],
+  "调 espresso-martini 第 5 步 过 1": [
+   "2"
+  ],
+  "调 espresso-martini 第 5 步 过 2": [
+   "4"
+  ],
+  "调 espresso-martini 第 6 步": [
+   "@aria-label Étape 6 sur 8",
+   "Frappez au shaker, Secouez le shaker de haut en bas : plus vite, plus froid",
+   "Étape 6 sur 8",
+   "Frappez au shaker",
+   "Secouez le shaker de haut en bas : plus vite, plus froid",
+   "%",
+   "Maintenir pour secouer",
+   "（藏）Ou barre d’espace maintenue. Entrée pour passer"
+  ],
+  "调 espresso-martini 第 6 步 过 1": [
+   "14"
+  ],
+  "调 espresso-martini 第 6 步 过 2": [
+   "29"
+  ],
+  "调 espresso-martini 第 6 步 过 3": [
+   "43"
+  ],
+  "调 espresso-martini 第 7 步": [
+   "@aria-label Étape 7 sur 8",
+   "Sans la glace",
+   "Filtrez dans le verre, Maintenez pour verser : la glace reste dans le shaker",
+   "Étape 7 sur 8",
+   "Filtrez dans le verre",
+   "Maintenez pour verser : la glace reste dans le shaker",
+   "Le shaker est givré"
+  ],
+  "调 espresso-martini 第 7 步 过 1": [
+   "13"
+  ],
+  "调 espresso-martini 第 7 步 过 2": [
+   "32"
+  ],
+  "调 espresso-martini 第 7 步 过 3": [
+   "52"
+  ],
+  "调 espresso-martini 第 8 步": [
+   "@aria-label Étape 8 sur 8",
+   "Touche finale",
+   "Posez les trois grains de café, Un appui et c’est posé",
+   "Étape 8 sur 8",
+   "Posez les trois grains de café",
+   "Un appui et c’est posé",
+   "Poser"
+  ],
+  "调 espresso-martini 第 8 步 过 1": [
+   "Espresso Martini : c’est prêt. Vous avez vu le geste ? À vous de verser",
+   "（藏）Étape 8 sur 8",
+   "（藏）Un appui et c’est posé",
+   "（藏）Poser",
+   "（藏）Tout mettre",
+   "（藏）Passer"
+  ],
+  "调完 espresso-martini": [
+   "Espresso Martini : c’est prêt",
+   "Démo",
+   "Vous avez vu le geste ? À vous de verser",
+   "Vodka",
+   "50 / 50 ml",
+   "Liqueur de café",
+   "30 / 30 ml",
+   "Sirop de sucre",
+   "10 / 10 ml",
+   "Espresso",
+   "Environ 17 % vol. et 19,6 g d’alcool pur, glace fondue comprise",
+   "Verser moi-même",
+   "Envoyer à un ami",
+   "Enregistrer en image",
+   "Voir la recette",
+   "Retour à la carte",
+   "Dans le même genre",
+   "Ben 90 Espresso",
+   "Black Russian",
+   "Old Fashioned",
+   "Un cran plus loin",
+   "Long Island Iced Tea",
+   "Whiskey Sour"
+  ],
+  "调完 espresso-martini 接着": [
+   "（藏）Espresso Martini : c’est prêt",
+   "（藏）Démo",
+   "（藏）Vous avez vu le geste ? À vous de verser",
+   "（藏）50 / 50 ml",
+   "（藏）30 / 30 ml",
+   "（藏）10 / 10 ml",
+   "（藏）Environ 17 % vol. et 19,6 g d’alcool pur, glace fondue comprise",
+   "（藏）Verser moi-même",
+   "（藏）Envoyer à un ami",
+   "（藏）Enregistrer en image",
+   "（藏）Voir la recette",
+   "（藏）Retour à la carte",
+   "（藏）Dans le même genre",
+   "（藏）Ben 90 Espresso",
+   "（藏）Black Russian",
+   "（藏）Old Fashioned",
+   "（藏）Un cran plus loin",
+   "（藏）Long Island Iced Tea",
+   "（藏）Whiskey Sour"
+  ]
+ }
+}

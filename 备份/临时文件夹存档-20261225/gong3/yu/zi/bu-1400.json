@@ -1,0 +1,23 @@
+{
+"w-beaucastel.money.0": {
+"zh": "德国网店 Vinello 卖 108.98 欧。加拿大的 2020 年份反倒便宜，109.99 加元，没算税，折七十欧出头。",
+"pi": "hong-chang-1.json",
+"jiu0": "德国网店 Vinello 卖 108.98 欧。加拿大的 2020 年份反倒便宜，105.99 加元，没算税，折不到七十欧。"
+},
+"w-la-vieille-ferme.money.0": {
+"zh": "法国超市 4.58 欧，德国网店 7.68 欧，都含税。加拿大 BC 省 14.99 加元，没算税，还是标旺度的那一版。不用买木桶，也不用压着等几年，成本就低。",
+"pi": "hong-chang-1.json",
+"jiu0": "法国超市 4.58 欧，德国网店 7.68 欧，都含税。加拿大 BC 省 12.99 加元，没算税，还是标旺度的那一版。不用买木桶，也不用压着等几年，成本就低。"
+},
+"价目上写着 2023": {
+"zh": "价目上写着 2023",
+"shi": "价钱的说明",
+"pi": "hong-ci.json"
+},
+"w-leyda-reserva-pinot-noir": {
+"zh": "智利海边凉地方出的黑皮诺，在加拿大不到 19 加元，身子轻，酸得清爽。",
+"jiu": "Leyda Reserva Pinot Noir · Chile › Aconcagua › Valle de San Antonio › Valle de Leyda",
+"pi": "hong-jiu-2.json",
+"jiu0": "智利海边凉地方出的黑皮诺，在加拿大不到 18 加元，身子轻，酸得清爽。"
+}
+}

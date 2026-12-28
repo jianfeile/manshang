@@ -1,0 +1,215 @@
+[
+ {
+  "id": "w-pascual-toso-estate-malbec",
+  "seq": null,
+  "zh": "帕斯夸尔托索 庄园 马尔贝克",
+  "aka": [],
+  "name": "Pascual Toso Estate Malbec",
+  "maker": "Pascual Toso",
+  "reg": "ar-maipu",
+  "where": "阿根廷 > 门多萨 > 迈普",
+  "grapes": [
+   "马尔贝克"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "门多萨老酒庄最多的一块",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-decero-cabernet",
+  "seq": null,
+  "zh": "德塞罗 赤霞珠",
+  "aka": [],
+  "name": "Finca Decero Signature Cabernet Sauvignon",
+  "maker": "Finca Decero",
+  "reg": "ar-lujan-agrelo",
+  "where": "阿根廷 > 门多萨 > 卢汉德库约 > 阿格雷洛",
+  "grapes": [
+   "马尔贝克"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-zuccardi-concreto",
+  "seq": null,
+  "zh": "朱卡迪 水泥池 马尔贝克",
+  "aka": [],
+  "name": "Zuccardi Concreto Malbec",
+  "maker": "Zuccardi",
+  "reg": "ar-uco-altamira",
+  "where": "阿根廷 > 门多萨 > 优克谷 > 阿尔塔米拉",
+  "grapes": [
+   "马尔贝克"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "乌科谷里的石头地",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-masi-passo-doble",
+  "seq": null,
+  "zh": "马西 图蓬加托 双步",
+  "aka": [],
+  "name": "Masi Tupungato Passo Doble Malbec Corvina",
+  "maker": "Masi Tupungato",
+  "reg": "ar-uco-tupungato",
+  "where": "阿根廷 > 门多萨 > 优克谷 > 图蓬加托",
+  "grapes": [
+   "马尔贝克"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-elsa-bianchi-malbec",
+  "seq": null,
+  "zh": "比安奇 艾尔莎 马尔贝克",
+  "aka": [],
+  "name": "Elsa Bianchi Malbec",
+  "maker": "Bodegas Bianchi",
+  "reg": "ar-sanrafael",
+  "where": "阿根廷 > 门多萨 > 圣拉斐尔",
+  "grapes": [
+   "马尔贝克"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-la-riojana-raza-tintas",
+  "seq": null,
+  "zh": "拉里奥哈纳 拉扎 红混酿",
+  "aka": [],
+  "name": "Raza Argentina Blend de Tintas",
+  "maker": "La Riojana",
+  "reg": "ar-larioja",
+  "where": "阿根廷 > 拉里奥哈",
+  "grapes": [
+   "马尔贝克",
+   "伯纳达"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "跟西班牙里奥哈重名，打过官司",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-humberto-canale-malbec",
+  "seq": null,
+  "zh": "卡纳莱 庄园 1909 马尔贝克",
+  "aka": [],
+  "name": "Humberto Canale Estate 1909 Malbec",
+  "maker": "Humberto Canale",
+  "reg": "ar-rionegro-altovalle",
+  "where": "阿根廷 > 巴塔哥尼亚 > 里奥内格罗 > 里奥内格罗上谷",
+  "grapes": [
+   "黑皮诺",
+   "马尔贝克"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "巴塔哥尼亚的河谷；酒单里已经有施语花（Chacra）了，换一家",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-fairview-primo-pinotage",
+  "seq": null,
+  "zh": "锦绣 普里莫 皮诺塔吉",
+  "aka": [],
+  "name": "Fairview Primo Pinotage",
+  "maker": "Fairview",
+  "reg": "za-paarl",
+  "where": "南非 > 沿海区 > 帕尔",
+  "grapes": [
+   "西拉",
+   "赤霞珠"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-boekenhoutskloof-franschhoek-cabernet",
+  "seq": null,
+  "zh": "布肯霍斯克鲁夫 弗兰谷 赤霞珠",
+  "aka": [],
+  "name": "Boekenhoutskloof Franschhoek Cabernet Sauvignon",
+  "maker": "Boekenhoutskloof",
+  "reg": "za-franschhoek",
+  "where": "南非 > 沿海区 > 弗兰谷",
+  "grapes": [
+   "赤霞珠",
+   "西拉"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "法国逃难来的新教徒开的",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-lothian-pinot-noir",
+  "seq": null,
+  "zh": "洛锡安 黑皮诺",
+  "aka": [],
+  "name": "Lothian Vineyards Pinot Noir",
+  "maker": "Lothian Vineyards",
+  "reg": "za-elgin",
+  "where": "南非 > 开普南海岸 > 埃尔金",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "苹果园里",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-newton-johnson-family-pinot",
+  "seq": null,
+  "zh": "牛顿约翰逊 家族园 黑皮诺",
+  "aka": [],
+  "name": "Newton Johnson Family Vineyards Pinot Noir",
+  "maker": "Newton Johnson",
+  "reg": "za-wb-upper",
+  "where": "南非 > 开普南海岸 > 沃克湾 > 上天地谷",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "看鲸鱼的赫曼努斯",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ }
+]

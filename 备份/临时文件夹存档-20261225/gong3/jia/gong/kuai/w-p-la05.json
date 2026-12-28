@@ -1,0 +1,1622 @@
+[
+ {
+  "id": "w-lapostolle-cuvee-alexandre-cabernet",
+  "seq": null,
+  "cls": "",
+  "rk": [],
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "zh": "蓝宝堂 亚历山大 赤霞珠",
+  "short": "蓝宝堂亚历山大",
+  "aka": [
+   "拉博丝特",
+   "拉博丝特 亚历山大"
+  ],
+  "name": "Lapostolle Cuvée Alexandre Cabernet Sauvignon",
+  "maker": "Lapostolle",
+  "mz": "蓝宝堂",
+  "reg": "cl-apalta",
+  "tier": "代表",
+  "gr": [
+   "赤霞珠",
+   "西拉",
+   "品丽珠"
+  ],
+  "pct": [
+   85,
+   14,
+   1
+  ],
+  "pctv": "2024 年份",
+  "abv": "13.5–14.5",
+  "lev": [
+   4,
+   3.5,
+   3,
+   3.5
+  ],
+  "kw": [
+   "黑莓",
+   "黑加仑",
+   "桂皮",
+   "雪松"
+  ],
+  "depth": 4.5,
+  "vin": 2024,
+  "y0": 2016,
+  "y1": 2024,
+  "type": "chile-mid",
+  "text": {
+   "one": "智利名酒“阿帕塔园”那家酒庄做的中档赤霞珠，黑果子味里带点香料。",
+   "what": [
+    "酒庄叫 Lapostolle，国内有人叫蓝宝堂，也有人叫拉博丝特，是同一家。它家的名酒是 Clos Apalta（阿帕塔园），这瓶亚历山大排在中间一档，用的也是阿帕塔的自家葡萄。",
+    "2024 年份：赤霞珠 85%，西拉 14%，品丽珠 1%。名字只写赤霞珠，那股香料味里有西拉的份。"
+   ],
+   "money": [
+    "美国的 SaratogaWine 网店标 25.56 美元，2024 年份，没含税；一次拿 12 瓶，每瓶降到 22.80。同系列的佳美娜 23.93 美元，差得不多。",
+    "同一家的赤霞珠有两种，差着一档。名字里没有 Cuvée Alexandre 的那瓶便宜，美国佛州的连锁店标 12.99 美元，原价 14.99。碰上这个价，多半就是便宜的那瓶。"
+   ],
+   "now": [
+    "2024 年份 2026 年起能开，2028 到 2031 年喝着更顺，留到 2033 年算到头。那年智利中部又冷又湿，收得晚，酒不会太冲。眼下就想开，先倒出来放一个小时，让涩松一松。"
+   ],
+   "get": "国内网店挂蓝宝堂的，多半是 Clos Apalta 正牌和副牌，看清英文再付钱。",
+   "nose": "黑色果子和香料先到，橡木味很淡，跟在后头。",
+   "mouth": "浓，汁水足，涩味带着果汁一起上来，不干巴。",
+   "end": "黑果子和香料味留得久，涩味到最后是滑的。",
+   "cmp": "蒙特斯欧法也长在科尔查瓜谷，厚薄、酸、酒劲一个档。欧法多咖啡和烟熏味，涩也软半档；这瓶香料味更冲。",
+   "land": [
+    "阿帕塔是科尔查瓜谷里的一小块，夹在河和山中间，坡上是老花岗岩和滚下来的碎石。土瘦，藤长得慢，葡萄皮厚，颜色就深。佳美娜、西拉、赤霞珠在这儿都种得好。"
+   ],
+   "food": [
+    [
+     "孜然羊肉",
+     "西拉那点香料味，跟孜然碰得上。"
+    ],
+    [
+     "土豆烧牛肉",
+     "肉汁浓，土豆绵，正好垫着它的涩。"
+    ],
+    [
+     "蒜苗炒腊肉",
+     "腊肉咸香带烟熏，酒里的果味甜得刚好。"
+    ],
+    [
+     "清蒸鱼（别配）",
+     "鱼鲜怕涩，凑一块儿腥味就冒头。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-montes-alpha-cabernet",
+     "同一条山谷，软一点，国内好找"
+    ],
+    [
+     "w-clos-apalta",
+     "自家名酒，佳美娜挑大梁，贵得多"
+    ],
+    [
+     "w-los-vascos-cabernet",
+     "也在科尔查瓜，没进桶，喝鲜果味"
+    ]
+   ],
+   "label": [
+    [
+     "Cuvée Alexandre",
+     "系列名，认这瓶就认这两个词"
+    ],
+    [
+     "Lapostolle",
+     "酒庄名，国内译成蓝宝堂、拉博丝特"
+    ],
+    [
+     "Apalta",
+     "阿帕塔，葡萄园在的那片坡"
+    ],
+    [
+     "Grand Selection",
+     "同一家便宜些的系列，标上有它就是另一瓶"
+    ]
+   ],
+   "story": [
+    "酒庄在自家网页上讲过一段：家里人刚到阿帕塔谷，头一眼看见的是一片葡萄园，他们在智利的事就从那儿开的头。那块地现在叫 8 号地，单独出一款酒，叫 La Parcelle 8。"
+   ],
+   "src": [
+    [
+     "蓝宝堂官网（各款酒）",
+     "https://lapostollewines.com/en/vinos/"
+    ],
+    [
+     "什么值得买（蓝宝堂各款）",
+     "https://wiki.smzdm.com/hongputaojiu/b_306410/"
+    ],
+    [
+     "SaratogaWine（2024 年份的标价）",
+     "https://www.saratogawine.com/product/casa-lapostolle-cabernet-sauvignon-cuvee-alexandre-2024-750ml/"
+    ],
+    [
+     "ABC（低一档那瓶的标价）",
+     "https://abcfws.com/search.php?search_query=lapostolle+cabernet"
+    ]
+   ],
+   "serve": {
+    "air": "先倒出来放一个小时"
+   }
+  },
+  "fact": [
+   [
+    "2024 年份：赤霞珠 85%、西拉 14%、品丽珠 1%，阿帕塔自家葡萄园；深红带紫，香料和黑色水果，橡木融得好，单宁多汁、收尾像天鹅绒，浓，收尾长",
+    "https://lapostollewines.com/en/vinos/"
+   ],
+   [
+    "低一档的 Grand Selection 赤霞珠产自科尔查瓜谷，比例是 90/6/4，跟这款不是一回事",
+    "https://lapostollewines.com/en/vinos/"
+   ],
+   [
+    "La Parcelle 8 来自家族到阿帕塔谷后看到的头一块地，是智利篇章的开头",
+    "https://lapostollewines.com/en/vinos/"
+   ],
+   [
+    "ABC 的 Lapostolle Cabernet Sauvignon 750 毫升 12.99 美元，原价 14.99；名字里没有 Cuvée Alexandre，没当成这款的价",
+    "https://abcfws.com/search.php?search_query=lapostolle+cabernet"
+   ],
+   [
+    "蓝宝堂酒庄、拉博丝特、Clos Apalta 在商品标题里混着叫；24 条商品都是 Clos Apalta 系列或“珍藏、特藏”，没有写亚历山大的，都没报价",
+    "https://wiki.smzdm.com/hongputaojiu/b_306410/"
+   ],
+   [
+    "现价：Casa Lapostolle Cabernet Sauvignon Cuvee Alexandre 2024，750 毫升，25.56 美元，单瓶能买；12 瓶起每瓶 22.80，24 瓶起 21.28；没含税；页面写 14.5 度",
+    "https://www.saratogawine.com/product/casa-lapostolle-cabernet-sauvignon-cuvee-alexandre-2024-750ml/"
+   ],
+   [
+    "同一家店：同系列佳美娜 2024 年份 23.93 美元，梅洛 2022 年份 25.92 美元",
+    "https://www.saratogawine.com/?s=lapostolle+cuvee+alexandre&post_type=product"
+   ],
+   [
+    "BC 省价目、Vinello、Slurp、ABC、什么值得买五处都没查到这一款",
+    ""
+   ],
+   [
+    "酒精度 13.5–14.5 是估的，按智利中等赤霞珠；官网网页没写",
+    ""
+   ],
+   [
+    "黑莓、黑加仑、桂皮、雪松是按官网“黑色水果、香料、橡木”和同类写的",
+    ""
+   ],
+   [
+    "阿帕塔的土、2024 年智利中部又冷又湿：按队里产区表、年份表写，是同类说法，我没另开网页",
+    ""
+   ],
+   [
+    "名单只写赤霞珠，官网 2024 年份还有西拉和品丽珠；y0 是估的",
+    ""
+   ]
+  ],
+  "now": {
+   "p": 25.56,
+   "c": "USD",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "SaratogaWine（美国网店）",
+   "u": "https://www.saratogawine.com/product/casa-lapostolle-cabernet-sauvignon-cuvee-alexandre-2024-750ml/",
+   "tx": 0
+  }
+ },
+ {
+  "id": "w-nicolas-catena-zapata",
+  "seq": null,
+  "cls": "",
+  "rk": [],
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "zh": "卡帝娜 尼古拉斯",
+  "short": "卡帝娜尼古拉斯",
+  "aka": [
+   "卡氏家族 尼古拉斯",
+   "尼古拉斯 卡帝娜 萨帕塔"
+  ],
+  "name": "Nicolás Catena Zapata",
+  "maker": "Bodega Catena Zapata",
+  "mz": "卡帝娜",
+  "reg": "ar-mendoza",
+  "tier": "名庄",
+  "gr": [
+   "赤霞珠",
+   "马尔贝克"
+  ],
+  "pct": [
+   65,
+   35
+  ],
+  "pctv": "2020 年份",
+  "abv": "13.9",
+  "lev": [
+   4.5,
+   4,
+   3.5,
+   3.5
+  ],
+  "kw": [
+   "黑莓",
+   "黑加仑",
+   "苦巧克力",
+   "甘草"
+  ],
+  "depth": 4.5,
+  "vin": 2020,
+  "y0": 1997,
+  "y1": 2022,
+  "type": "ar-top",
+  "now": {
+   "p": 118.25,
+   "c": "EUR",
+   "v": 2020,
+   "d": "2026-12-25",
+   "s": "Vinissimus（西班牙网店）",
+   "u": "https://www.vinissimus.fr/fr/vin/nicolas-catena-zapata/"
+  },
+  "ps": [
+   {
+    "p": 154.99,
+    "c": "CAD",
+    "v": 2020,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "庄主拿自己名字当酒名，赤霞珠领头，配马尔贝克，走老波尔多的路子。",
+   "what": [
+    "卡帝娜以马尔贝克出名，这瓶偏让赤霞珠当主角。2020 年份赤霞珠 65%、马尔贝克 35%，只用新的法国橡木桶，放了 24 个月。",
+    "每年配法不一样。2022 年份赤霞珠降到 46%，马尔贝克 43%，还添了 11% 的品丽珠。买哪年，喝到的就不是一个味。"
+   ],
+   "money": [
+    "2020 年份，西班牙酒商标 118.25 欧，加拿大 BC 省标 154.99 加元，没算税。在欧洲，它是自家入门马尔贝克价钱的七倍多；在加拿大，跟“阿根廷马尔贝克”几乎同价。",
+    "国内有 375 毫升的小瓶在卖，标题跟大瓶几乎一样，看见便宜一半先看容量。"
+   ],
+   "now": [
+    "2020 年份已经能开，2030 到 2038 年才到好时候，2043 年前喝完。现在喝，先倒进醒酒器放一个小时，不然满嘴是木头味和涩。那年夏天热，葡萄熟得早，果味不缺。"
+   ],
+   "get": "京东有 2021 年份，标题写着“阿根廷酒王”，那是卖家自己封的。",
+   "nose": "熟透的黑莓、黑加仑，跟着是苦巧克力和甘草。",
+   "mouth": "很厚，涩得明显，像喝浓茶，熟果子味裹在里头。",
+   "end": "苦巧克力味收尾，拖得久，嘴里有点发干。",
+   "cmp": "靓茨伯也是赤霞珠领头，一样厚，一样酸。它的涩和酒劲都低半档，烟草味换成了苦巧克力，果子更熟。",
+   "land": [
+    "2022 年份的葡萄来自两块高地，都在优克谷。阿德里安娜园海拔 1450 米，石灰土夹着砾石；尼卡西亚园 1095 米，大石头混沙子。山上夜里冷，酸留得住，赤霞珠也不会熟成果酱。"
+   ],
+   "food": [
+    [
+     "红烧牛尾",
+     "胶多肉烂，涩味一碰就软了。"
+    ],
+    [
+     "黑椒牛仔骨",
+     "带骨肉有嚼头，吃得住它的涩。"
+    ],
+    [
+     "烤羊腿",
+     "羊油厚，撒点迷迭香更搭。"
+    ],
+    [
+     "老坛酸菜鱼（别配）",
+     "又酸又辣，把涩味顶得发苦。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-catena-argentino",
+     "同一家同一档，纯马尔贝克，花香多"
+    ],
+    [
+     "w-caro",
+     "也是赤霞珠配马尔贝克的阿根廷名酒"
+    ],
+    [
+     "w-catena-malbec",
+     "先花百来块认识这家"
+    ],
+    [
+     "w-lynch-bages",
+     "想比比波尔多原版，选它"
+    ]
+   ],
+   "label": [
+    [
+     "Nicolás Catena Zapata",
+     "庄主的全名，尼古拉斯是名，后头是父母两家的姓"
+    ],
+    [
+     "Cabernet Sauvignon",
+     "赤霞珠，这瓶里占得多的那种葡萄"
+    ],
+    [
+     "375 ml",
+     "半瓶装，京东上有，跟 750 ml 的别看岔"
+    ],
+    [
+     "Mendoza",
+     "门多萨，产区名"
+    ],
+    [
+     "2020",
+     "采收年份，这款每年配比都变，年份要看准"
+    ]
+   ],
+   "story": [
+    "尼古拉斯 1963 年接手家里的生意，后来把欧洲的酿法带进阿根廷。这款用他名字的酒，头一个年份是 1997。酒庄说，十八、十九世纪的梅多克，马尔贝克跟赤霞珠平起平坐，这瓶就是想找回那个老配方。",
+    "官网把历年的酒一年一年列着，排到 2022 年份，中间缺了 1998 和 2012 两年。"
+   ],
+   "src": [
+    [
+     "卡帝娜官网（2022 年份）",
+     "https://catenazapata.com/nicolas-catena-zapata-2022/"
+    ],
+    [
+     "Vinissimus（2020 年份）",
+     "https://www.vinissimus.fr/fr/vin/nicolas-catena-zapata/"
+    ],
+    [
+     "维基百科：卡帝娜",
+     "https://en.wikipedia.org/wiki/Catena_Zapata"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ],
+    [
+     "京东：卡氏家族的商品页",
+     "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=卡氏家族"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2020 年份 118.25 欧，0.75 升，有货；13.9 度；赤霞珠 65%、马尔贝克 35%，全新法国桶 24 个月；熟黑果、苦巧克力、甘草，结构紧，矿物感。页面没写明含不含税，按欧洲零售价算含税",
+    "https://www.vinissimus.fr/fr/vin/nicolas-catena-zapata/"
+   ],
+   [
+    "BC 省 2020 年份 154.99 加元，名字写 CABERNET SAUVIGNON MALBEC",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "2022 年份：赤霞珠 46%、马尔贝克 43%、品丽珠 11%，13.9 度，法国桶 18 个月；阿德里安娜园 1450 米、尼卡西亚园 1095 米，都在优克谷；首个年份 1997；重现十八、十九世纪的老波尔多混酿；年份列到 2022，缺 1998、2012",
+    "https://catenazapata.com/nicolas-catena-zapata-2022/"
+   ],
+   [
+    "1963 年尼古拉斯接管，被看作把欧洲技术引进阿根廷的先驱之一",
+    "https://en.wikipedia.org/wiki/Catena_Zapata"
+   ],
+   [
+    "京东有 2021 年份 750 毫升，标题写“阿根廷酒王”；另有 2020 年份 375 毫升；都不显示价钱",
+    "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=卡氏家族"
+   ],
+   [
+    "自家阿根廷马尔贝克 2023 年份 91.85 欧、BC 省 2022 年份 149.99 加元，队里已查好的",
+    "https://www.vinissimus.fr/fr/vin/catena-zapata-malbec-argentino/"
+   ],
+   [
+    "黑加仑是按同类写的；2020 年夏天热、熟得早，按队里年份表写",
+    ""
+   ],
+   [
+    "酒庄坐标用队里查过的",
+    "https://nominatim.openstreetmap.org/search?q=Catena+Zapata+Mendoza&format=json&limit=3"
+   ]
+  ],
+  "geo": [
+   -33.168,
+   -68.904
+  ]
+ },
+ {
+  "id": "w-catena-alta-malbec",
+  "seq": null,
+  "cls": "",
+  "rk": [],
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "zh": "卡帝娜 阿尔塔 马尔贝克",
+  "short": "卡帝娜阿尔塔",
+  "aka": [
+   "卡帝娜 高地 马尔贝克",
+   "Alta 马尔贝克"
+  ],
+  "name": "Catena Alta Malbec",
+  "maker": "Bodega Catena Zapata",
+  "mz": "卡帝娜",
+  "reg": "ar-mendoza",
+  "tier": "代表",
+  "gr": [
+   "马尔贝克"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2022 年份",
+  "abv": "13.6–13.8",
+  "lev": [
+   4.5,
+   3.5,
+   3.5,
+   3
+  ],
+  "kw": [
+   "黑莓",
+   "黑胡椒",
+   "香草",
+   "紫罗兰"
+  ],
+  "depth": 5,
+  "vin": 2022,
+  "y0": 2010,
+  "y1": 2023,
+  "type": "ar-mid",
+  "now": {
+   "p": 36.35,
+   "c": "EUR",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "Vinissimus（西班牙网店）",
+   "u": "https://www.vinissimus.fr/fr/vin/catena-alta-malbec/"
+  },
+  "text": {
+   "one": "五块园子各挑一小片拼成的马尔贝克，比卡帝娜入门款浓一大截。",
+   "what": [
+    "卡帝娜的马尔贝克按价钱分三层：普通款打底，阿尔塔居中，“阿根廷马尔贝克”更贵。2023 年份全用马尔贝克，每块园子只取一个编了号的地块，像安赫利卡园的 18 号。",
+    "在橡木桶里放 12 到 18 个月，从新桶到用第三回的旧桶都有。"
+   ],
+   "money": [
+    "2022 年份，西班牙酒商标 36.35 欧，是普通卡帝娜马尔贝克的两倍多，“阿根廷马尔贝克”2023 年份的四成。"
+   ],
+   "now": [
+    "2022 年份正当时，好喝的日子到 2030 年，2032 年前喝完稳妥。酒庄口气大些，说 2023 年份收完三年就能开，还能再放一二十年。2022 年先遭霜，后来转暖，果子熟得匀。"
+   ],
+   "get": "欧洲的西班牙酒专门店有现货。加拿大 BC 省卖的阿尔塔是赤霞珠款，别拿混。",
+   "nose": "黑莓熬成酱的味，撒了黑胡椒，再点一滴香草。",
+   "mouth": "浓，劲头大，涩味有，但磨得细，不剌嘴。",
+   "end": "香草和木头的甜味慢慢退，留一点胡椒的辣。",
+   "cmp": "吉佳乐世家的罗讷河谷红也是黑莓加黑胡椒。这瓶厚一整档，酸亮一点，酒劲反倒低，还多一股香草味。",
+   "land": [
+    "五块园子从海拔 920 米排到 1450 米，隔着五百多米的高低差。底下暖，果子熟得甜；上头冷，花香和酸都留着。兑到一块儿，浓和清爽都占了。"
+   ],
+   "food": [
+    [
+     "烤羊排",
+     "胡椒香和羊油是老搭档。"
+    ],
+    [
+     "粉蒸排骨",
+     "米粉吸油，酒浓一点也不抢。"
+    ],
+    [
+     "烧鹅",
+     "皮脆肉肥，靠它的酸清口。"
+    ],
+    [
+     "牛肉汉堡",
+     "肉饼厚、带焦边的那种，喝着痛快。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-catena-malbec",
+     "自家入门款，价钱不到一半"
+    ],
+    [
+     "w-catena-argentino",
+     "再往上一层，老藤，花香更足"
+    ],
+    [
+     "w-zuccardi-serie-a-malbec",
+     "优克谷另一家，也是纯马尔贝克"
+    ],
+    [
+     "w-terrazas-reserva-malbec",
+     "果味更鲜，国内京东有"
+    ]
+   ],
+   "label": [
+    [
+     "Catena Alta",
+     "Alta 是“高”的意思，标上有它才是这一档"
+    ],
+    [
+     "Malbec",
+     "马尔贝克，也有同名的赤霞珠款，看清这个词"
+    ],
+    [
+     "Mendoza",
+     "门多萨，产区名"
+    ],
+    [
+     "Catena Zapata",
+     "酒庄名，国内也写“卡氏家族”"
+    ]
+   ],
+   "story": [
+    "五块园子里高的那块叫阿德里安娜，1992 年种下，在图蓬加托。2022 年份的尼古拉斯也用了这块园子的葡萄。",
+    "尼古拉斯的女儿劳拉 1995 年进酒庄，2012 年当上总经理。官网能翻到的阿尔塔，最早是 1996 年份。"
+   ],
+   "src": [
+    [
+     "卡帝娜官网（2023 年份）",
+     "https://catenazapata.com/catena-alta-malbec-2023/"
+    ],
+    [
+     "Vinissimus（2022 年份）",
+     "https://www.vinissimus.fr/fr/vin/catena-alta-malbec/"
+    ],
+    [
+     "维基百科：卡帝娜",
+     "https://en.wikipedia.org/wiki/Catena_Zapata"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2022 年份 36.35 欧，0.75 升，有货，13.8 度，100% 马尔贝克；黑莓果酱、黑胡椒、香草、木质，浓郁有力，单宁偏软",
+    "https://www.vinissimus.fr/fr/vin/catena-alta-malbec/"
+   ],
+   [
+    "2023 年份：13.6 度，100% 马尔贝克；五块园子各取一个编号地块：安赫利卡 18 号 920 米、金字塔 4 号 950 米、尼卡西亚 1 号 1095 米、阿德里安娜 9 号 1450 米、安赫利卡南 6 号 1100 米；头一次到第三次使用的桶 12–18 个月；采收后三年起可喝，能放一到两个十年；年份从 1996 列到 2023",
+    "https://catenazapata.com/catena-alta-malbec-2023/"
+   ],
+   [
+    "适饮期官网说的是 2023 年份，跟 vin 的 2022 对不上，没写 win，按类型算",
+    "https://catenazapata.com/catena-alta-malbec-2023/"
+   ],
+   [
+    "普通卡帝娜马尔贝克 2024 年份 15.65 欧",
+    "https://www.vinissimus.fr/fr/vin/catena-malbec/"
+   ],
+   [
+    "阿根廷马尔贝克 2023 年份 91.85 欧，队里已查好的",
+    "https://www.vinissimus.fr/fr/vin/catena-zapata-malbec-argentino/"
+   ],
+   [
+    "BC 省只有 Catena Alta 赤霞珠 58.99 加元，没有马尔贝克款",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "阿德里安娜园 1992 年种，约 1450 米；劳拉 1995 年加入，2012 年任总经理",
+    "https://en.wikipedia.org/wiki/Catena_Zapata"
+   ],
+   [
+    "紫罗兰是按同类写的；2022 年先霜后暖按队里年份表写；y0 是估的",
+    ""
+   ],
+   [
+    "酒庄坐标用队里查过的",
+    "https://nominatim.openstreetmap.org/search?q=Catena+Zapata+Mendoza&format=json&limit=3"
+   ]
+  ],
+  "geo": [
+   -33.168,
+   -68.904
+  ]
+ },
+ {
+  "id": "w-catena-malbec",
+  "seq": null,
+  "cls": "",
+  "rk": [],
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "zh": "卡帝娜 高山葡萄园 马尔贝克",
+  "short": "卡帝娜高山园",
+  "aka": [
+   "卡帝娜 马尔贝克",
+   "卡氏家族 马尔贝克"
+  ],
+  "name": "Catena High Mountain Vines Malbec",
+  "maker": "Bodega Catena Zapata",
+  "mz": "卡帝娜",
+  "reg": "ar-mendoza",
+  "tier": "代表",
+  "gr": [
+   "马尔贝克"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2024 年份",
+  "abv": "13.5",
+  "lev": [
+   3.5,
+   3,
+   3.5,
+   3
+  ],
+  "kw": [
+   "紫罗兰",
+   "黑莓",
+   "李子",
+   "香草"
+  ],
+  "depth": 4.5,
+  "vin": 2024,
+  "y0": 2016,
+  "y1": 2024,
+  "type": "ar-mid",
+  "now": {
+   "p": 15.65,
+   "c": "EUR",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "Vinissimus（西班牙网店）",
+   "u": "https://www.vinissimus.fr/fr/vin/catena-malbec/"
+  },
+  "ps": [
+   {
+    "p": 27.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "想知道高山上的马尔贝克什么味，从这瓶认起，花香清楚，十几欧就够。",
+   "what": [
+    "卡帝娜的入门款，100% 马尔贝克，13.5 度。2024 年份取自三块园子，低的伦伦塔 920 米，高的瓜塔雅里 1450 米，山脚山腰都沾一点。",
+    "酿好后在法国橡木桶里放 11 到 13 个月。香草味淡淡的，没把花香盖住。"
+   ],
+   "money": [
+    "2024 年份，西班牙酒商标 15.65 欧。加拿大 BC 省标 27.99 加元，没算税，也没标年份。美国佛州一家连锁店的原价是 18.99 美元。折算下来，几处差得不多。"
+   ],
+   "now": [
+    "2024 年份到 2026 年就能开了，2028 到 2032 年更舒展，再往后别拖过 2034 年。酒庄说这款放十年二十年也行，又说多数人买回去没多久就喝掉了，早开也不可惜。"
+   ],
+   "get": "西班牙、美国佛州、加拿大都有店在卖，日常款，不用抢。",
+   "nose": "花香先冒头，像紫罗兰，后面是新鲜的黑莓和李子。",
+   "mouth": "鲜，利落，涩是软的，酸把果味托着，喝第二口不累。",
+   "end": "收得干爽，花香还能回来一下。",
+   "cmp": "张裕解百纳也有紫罗兰那点花香。换成这瓶，厚了半档，涩和酸都多半档，没有青椒味，李子味更浓。",
+   "land": [
+    "三块园子的土各是各的：瓜塔雅里是砾石夹石灰石，伦伦塔是一层黏土盖着圆石头，埃尔塞皮约沙多。越往山上越凉，瓜塔雅里比伦伦塔高出五百多米，花香和酸靠它留住。"
+   ],
+   "food": [
+    [
+     "孜然烤肉",
+     "肉焦香，酒里的果味新鲜，吃着不腻。"
+    ],
+    [
+     "京酱肉丝卷饼",
+     "酱是甜咸的，酒里的李子味接得上。"
+    ],
+    [
+     "腊味煲仔饭",
+     "腊肠油润，喝一口就不腻。"
+    ],
+    [
+     "蘑菇披萨",
+     "芝士厚，它的酸刚好切开。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-catena-alta-malbec",
+     "同一家，浓一大截，价钱翻倍多"
+    ],
+    [
+     "w-alamos-malbec",
+     "再便宜些，软，不爱涩的选它"
+    ],
+    [
+     "w-kaiken-malbec",
+     "另一瓶门多萨马尔贝克，国内有卖"
+    ],
+    [
+     "w-montes-alpha-cabernet",
+     "翻过山是智利，换赤霞珠喝"
+    ]
+   ],
+   "label": [
+    [
+     "Catena",
+     "酒庄的姓，也是这个系列的名字"
+    ],
+    [
+     "High Mountain Vines",
+     "高山葡萄藤，说的是园子的海拔"
+    ],
+    [
+     "Malbec",
+     "马尔贝克，葡萄名"
+    ],
+    [
+     "Mendoza",
+     "门多萨，产区名"
+    ]
+   ],
+   "story": [
+    "1898 年，意大利人尼古拉·卡帝娜到了阿根廷，1902 年在门多萨种下头一片马尔贝克。庄子传给儿子多明戈，又传给孙子尼古拉斯，如今曾孙女劳拉管事，葡萄还是那一种。",
+    "九十年代末，家里盖了座新酒庄，请建筑师巴勃罗·桑切斯·埃利亚设计，样子像座金字塔。"
+   ],
+   "src": [
+    [
+     "卡帝娜官网（2024 年份）",
+     "https://catenazapata.com/catena-malbec-2024/"
+    ],
+    [
+     "Vinissimus（2024 年份）",
+     "https://www.vinissimus.fr/fr/vin/catena-malbec/"
+    ],
+    [
+     "维基百科：卡帝娜",
+     "https://en.wikipedia.org/wiki/Catena_Zapata"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2024 年份 15.65 欧，0.75 升，13.5 度，100% 马尔贝克；花香明显，果味新鲜，单宁软，收尾干爽。桶陈那页写法国桶加美国桶 12 个月，跟官网不一样，正文按官网",
+    "https://www.vinissimus.fr/fr/vin/catena-malbec/"
+   ],
+   [
+    "BC 省 MALBEC - CATENA HIGH MOUNTAIN VINES 27.99 加元，没标年份",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "2024 年份：100% 马尔贝克，13.5 度；瓜塔雅里 1450 米、埃尔塞皮约 1090 米、伦伦塔 920 米；土：瓜塔雅里砾石加石灰石，伦伦塔黏壤土盖圆石，埃尔塞皮约沙壤土带石灰层；法国桶 11–13 个月；多数上市不久就喝掉，能放 10–20 年；年份从 1996 列到 2024",
+    "https://catenazapata.com/catena-malbec-2024/"
+   ],
+   [
+    "ABC 写的是 Catena Mendoza Malbec，原价 18.99 美元，正在打折但没显示折后价，所以没放进价钱栏",
+    "https://abcfws.com/search.php?search_query=alamos+malbec"
+   ],
+   [
+    "1898 年移民，1902 年种下第一片马尔贝克；传给多明戈、尼古拉斯、劳拉；金字塔酒庄九十年代末建成，设计师 Pablo Sánchez Elía",
+    "https://en.wikipedia.org/wiki/Catena_Zapata"
+   ],
+   [
+    "酒庄只说能放 10–20 年，没给从哪年起，没写 win，按类型算",
+    "https://catenazapata.com/catena-malbec-2024/"
+   ],
+   [
+    "黑莓、李子、香草是按同类写的；y0 是估的",
+    ""
+   ],
+   [
+    "官网叫 Catena Malbec，BC 省价目带 High Mountain Vines，按同一款写，是推断",
+    "https://catenazapata.com/catena-malbec-2024/"
+   ],
+   [
+    "酒庄坐标用队里查过的",
+    "https://nominatim.openstreetmap.org/search?q=Catena+Zapata+Mendoza&format=json&limit=3"
+   ]
+  ],
+  "geo": [
+   -33.168,
+   -68.904
+  ]
+ },
+ {
+  "id": "w-alamos-malbec",
+  "seq": null,
+  "cls": "",
+  "rk": [],
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "zh": "阿拉莫斯 马尔贝克",
+  "short": "阿拉莫斯",
+  "aka": [
+   "阿拉莫斯 门多萨 马尔贝克"
+  ],
+  "name": "Alamos Malbec",
+  "maker": "Alamos",
+  "mz": "阿拉莫斯",
+  "reg": "ar-mendoza",
+  "tier": "平价",
+  "gr": [
+   "马尔贝克"
+  ],
+  "abv": "13.5",
+  "lev": [
+   3.5,
+   2.5,
+   2.5,
+   3
+  ],
+  "kw": [
+   "黑莓",
+   "黑樱桃",
+   "白胡椒",
+   "巧克力"
+  ],
+  "depth": 4.5,
+  "vin": 2023,
+  "y0": 2018,
+  "y1": 2023,
+  "type": "ar-basic",
+  "now": {
+   "p": 15.99,
+   "c": "CAD",
+   "d": "2026-09",
+   "s": "加拿大 BC 省专卖",
+   "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+   "tx": 0
+  },
+  "ps": [
+   {
+    "p": 10.99,
+    "c": "USD",
+    "d": "2026-12-25",
+    "s": "ABC Fine Wine & Spirits（美国佛州连锁）",
+    "u": "https://abcfws.com/alamos-malbec/467505",
+    "tx": 0,
+    "k": "折前标价"
+   }
+  ],
+  "text": {
+   "one": "十来美元一瓶的门多萨马尔贝克，黑莓、樱桃加一点巧克力，不怎么涩。",
+   "what": [
+    "阿根廷的平价牌子，主打长在高处的马尔贝克。这瓶 13.5 度，用软木塞，买来当天就能开，喝的是熟果子味。",
+    "酿好后法国桶、美国桶混着用，巧克力和甜香料味就从桶里来。"
+   ],
+   "money": [
+    "加拿大 BC 省标 15.99 加元，美国佛州的连锁店标 10.99 美元，都没算税。它在 BC 省比高山园那瓶卡帝娜便宜 12 加元，跟翠帝的 Reserve 马尔贝克比，又贵 3 加元。"
+   ],
+   "now": [
+    "2023 年份现在开刚好，2027 年以前喝都新鲜，拖到 2028 年就到头了。这酒靠的是果子味，放久了果味一淡，就没什么可喝的了。"
+   ],
+   "get": "美国、加拿大的连锁酒铺里好找，出差顺手带一瓶还行。",
+   "nose": "黑莓、深色樱桃，撒了一点白胡椒，凑近有黑加仑。",
+   "mouth": "满口熟果子味，涩是软的，不扎嘴。",
+   "end": "留一点巧克力的甜苦，夹着淡淡的皮革味。",
+   "cmp": "比红魔鬼赤霞珠厚半档，涩和酸都少半档。那瓶的青椒、咖啡味在这儿没有，换成了白胡椒和巧克力。",
+   "land": [
+    "门多萨贴着安第斯山脚，雨少，太阳大，马尔贝克在这儿容易熟透，皮又厚，便宜酒也能酿得又黑又软。牌子自己最爱说的是“高海拔”：山坡上白天晒、夜里凉，果味不容易发闷。"
+   ],
+   "food": [
+    [
+     "蜜汁叉烧",
+     "叉烧甜，它的果味也熟，两边不顶。"
+    ],
+    [
+     "香煎猪排",
+     "家常肉菜，配它不心疼。"
+    ],
+    [
+     "烤香肠",
+     "官网推的就是烧烤，香肠油滋滋的正合适。"
+    ],
+    [
+     "炸酱面",
+     "酱咸肉香，酒软，不打架。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-trapiche-oak-cask-malbec",
+     "差不多的价，香草、烟熏味多点"
+    ],
+    [
+     "w-catena-malbec",
+     "多花十来加元，花香和酸都清楚"
+    ],
+    [
+     "w-trivento-reserve-malbec",
+     "红果味多，国内京东有"
+    ],
+    [
+     "w-yellow-tail-shiraz",
+     "更甜软，换成西拉"
+    ]
+   ],
+   "label": [
+    [
+     "Malbec",
+     "马尔贝克，葡萄名"
+    ],
+    [
+     "Mendoza",
+     "门多萨，产区名"
+    ],
+    [
+     "Selección",
+     "标上多了这个词，就是另一款，别拿混"
+    ]
+   ],
+   "story": [
+    "牌子在官网上说，自家在阿根廷酿酒已经 120 多年。美国官网底下署的是 Alamos USA，在加州海沃德。"
+   ],
+   "src": [
+    [
+     "阿拉莫斯美国官网（马尔贝克）",
+     "https://www.alamoswinesus.com/malbec.html"
+    ],
+    [
+     "阿拉莫斯美国官网（首页）",
+     "https://www.alamoswinesus.com/"
+    ],
+    [
+     "ABC Fine Wine & Spirits（美国连锁酒铺）",
+     "https://abcfws.com/alamos-malbec/467505"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "BC 省 MALBEC - ALAMOS MENDOZA 0.75 升 15.99 加元，没标年份；卡帝娜高山园 27.99 加元；翠帝 Reserve 马尔贝克 12.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "ABC 原价 10.99 美元，搜索页写正在打折，没显示折后价；13.5 度，软木塞；黑覆盆子、黑加仑、甜香料、淡皮革，单宁软",
+    "https://abcfws.com/alamos-malbec/467505"
+   ],
+   [
+    "2023 年份：法国桶、美国桶混用；黑莓、深色樱桃、白胡椒、巧克力、黑加仑、刨花巧克力收尾；Alamos USA 在加州海沃德",
+    "https://www.alamoswinesus.com/malbec.html"
+   ],
+   [
+    "120 多年家族酿酒历史，高海拔；配烧烤",
+    "https://www.alamoswinesus.com/"
+   ],
+   [
+    "名单说它是卡帝娜家的牌子：打开的几页都没写东家是谁，没查到，正文没提",
+    ""
+   ],
+   [
+    "Alamos Malbec Selección 2023 年份 14.30 欧，是另一款，没当成它的价",
+    "https://www.vinissimus.fr/fr/vin/catena-malbec/"
+   ],
+   [
+    "年份跟着美国官网写 2023，价钱都没标年份",
+    "https://www.alamoswinesus.com/malbec.html"
+   ],
+   [
+    "马尔贝克占多少没查到；y0 是估的",
+    ""
+   ],
+   [
+    "官网分美国站、英国站",
+    "https://www.alamoswines.com/"
+   ]
+  ]
+ },
+ {
+  "id": "w-trapiche-iscay",
+  "seq": null,
+  "cls": "",
+  "rk": [],
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "zh": "翠帝 伊斯凯 马尔贝克品丽珠",
+  "short": "翠帝伊斯凯",
+  "aka": [
+   "翠帝 Iscay",
+   "翠碧 伊斯凯"
+  ],
+  "name": "Trapiche Iscay Malbec Cabernet Franc",
+  "maker": "Trapiche",
+  "mz": "翠帝酒庄",
+  "reg": "ar-mendoza",
+  "tier": "代表",
+  "gr": [
+   "马尔贝克",
+   "品丽珠"
+  ],
+  "abv": "14–14.5",
+  "lev": [
+   4.5,
+   3,
+   3,
+   4
+  ],
+  "kw": [
+   "黑莓",
+   "李子",
+   "烟草",
+   "雪松",
+   "皮革"
+  ],
+  "depth": 4.5,
+  "vin": 2012,
+  "y0": 2010,
+  "y1": 2020,
+  "type": "ar-top",
+  "now": {
+   "p": 79.99,
+   "c": "CAD",
+   "v": 2012,
+   "d": "2026-09",
+   "s": "加拿大 BC 省专卖",
+   "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+   "tx": 0
+  },
+  "text": {
+   "one": "翠帝的高档酒，马尔贝克搭品丽珠，市面上见到的是 2012 年份的老酒。",
+   "what": [
+    "翠帝在国内常见的是橡木桶系列，伊斯凯是同一家做的贵酒。两种葡萄各管一样：马尔贝克出果味和厚度，品丽珠添一股草叶、烟草香。"
+   ],
+   "money": [
+    "加拿大 BC 省的 2012 年份标 79.99 加元，没算税。同一张价目上，翠帝的 Reserve 马尔贝克 12.99 加元，一瓶顶六瓶。你付的钱里有一份是年头，葡萄是十多年前收的。"
+   ],
+   "now": [
+    "2012 年份正在好喝的那一段，能到 2028 年，再晚别过 2033 年。老酒有渣，先站一夜，慢慢倒，别在醒酒器里久放。到这个岁数，鲜果味该淡了，皮革、烟草味往上走。"
+   ],
+   "get": "加拿大 BC 省有 2012 年份。京东上的翠帝是橡木桶、乐章、奖章这些系列。",
+   "nose": "李子干、黑莓，夹着烟草和雪松，老年份会有皮革味。",
+   "mouth": "厚，喝着发热，涩味放软了，还剩薄薄一层。",
+   "end": "烟草和一点草叶的清苦，咽下去胸口微微发热。",
+   "cmp": "跟奔富 389 一个分量，酒劲也一档。389 甜香重，有椰子、黑巧克力；这瓶放老了，涩少半档，烟草和皮革味占上风。",
+   "land": [
+    "门多萨种得多的是马尔贝克，太阳一晒就熟得又黑又甜。品丽珠爱凉快，山上优克谷那片种得不少，香气清、酸也亮，兑进去，酒就不显笨。2012 年二月下过大雨，那年的酒算中等。"
+   ],
+   "food": [
+    [
+     "手抓羊肉",
+     "肉香纯，蘸点椒盐，正好衬它的老味。"
+    ],
+    [
+     "红烧鹿肉",
+     "野味配放老了的酒，两头都有皮革香。"
+    ],
+    [
+     "菌菇炖鸡",
+     "蘑菇味跟烟草味靠得近。"
+    ],
+    [
+     "陈年硬奶酪",
+     "咸香压得住酒劲，切薄片慢慢吃。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-trapiche-oak-cask-malbec",
+     "同一家的便宜款，喝新鲜果味"
+    ],
+    [
+     "w-gran-enemigo-gualtallary",
+     "想认真认识品丽珠，看这瓶"
+    ],
+    [
+     "w-nicolas-catena-zapata",
+     "换成赤霞珠加马尔贝克，架子更硬"
+    ],
+    [
+     "w-cheval-des-andes",
+     "门多萨另一瓶混酿名酒"
+    ]
+   ],
+   "label": [
+    [
+     "Iscay",
+     "酒名。安第斯山的克丘亚语里，iskay 是“二”"
+    ],
+    [
+     "Malbec – Cabernet Franc",
+     "马尔贝克配品丽珠"
+    ],
+    [
+     "Trapiche",
+     "翠帝，西班牙语里是压榨机的意思"
+    ],
+    [
+     "2012",
+     "采收年份，老酒要看准这一行"
+    ]
+   ],
+   "story": [
+    "翠帝的首席酿酒师叫丹尼尔·皮，2002 年上任，2012 年份的伊斯凯出在他管酒窖的那些年。",
+    "酒庄老得多。1883 年，蒂武西奥·贝内加斯买下门多萨一处产业，起名叫“埃尔·特拉皮切”。2010 年，本贝格家把它背后的公司全买了下来。"
+   ],
+   "src": [
+    [
+     "维基百科：翠帝酒庄",
+     "https://en.wikipedia.org/wiki/Trapiche_(winery)"
+    ],
+    [
+     "维基词典：iskay",
+     "https://en.wiktionary.org/wiki/iskay"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ],
+   "serve": {
+    "air": "先站一夜，慢慢倒，别久醒",
+    "dep": "有渣"
+   }
+  },
+  "fact": [
+   [
+    "BC 省 MALBEC CABERNET FRANC - TRAPICHE ISCAY MENDOZA 2012，0.75 升 79.99 加元；TRAPICHE RESERVE 马尔贝克 12.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "1883 年 Tiburcio Benegas 买下产业，叫 El Trapiche；Daniel Pi 2002 年起任首席酿酒师；2010 年本贝格家买下 Grupo Peñaflor 全部股份；Iscay 是系列之一",
+    "https://en.wikipedia.org/wiki/Trapiche_(winery)"
+   ],
+   [
+    "iskay 在克丘亚语里是数字 2；页面没提 iscay 这个拼法，跟酒名的关系是推断",
+    "https://en.wiktionary.org/wiki/iskay"
+   ],
+   [
+    "trapiche 在西班牙语里是压榨机",
+    "https://en.wiktionary.org/wiki/trapiche"
+   ],
+   [
+    "两种葡萄的比例、桶陈都没查到，官网猜的网址打不开",
+    ""
+   ],
+   [
+    "酒精度 14–14.5 是估的，按门多萨高档混酿",
+    ""
+   ],
+   [
+    "味道按同类写的：门多萨的马尔贝克配品丽珠、放了十来年的样子",
+    ""
+   ],
+   [
+    "y0、y1 是估的，只看到 2012 年份在卖",
+    ""
+   ],
+   [
+    "品丽珠在优克谷种得多、2012 年二月大雨：按队里产区表、年份表写，是同类说法，没另开网页",
+    ""
+   ],
+   [
+    "国内有橡木桶、乐章、徽章、奖章、单一园等系列，没见到伊斯凯：队里看过的京东翠帝页",
+    "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=TRAPICHE"
+   ],
+   [
+    "酒庄坐标用队里查过的",
+    "https://nominatim.openstreetmap.org/search?q=Bodega+Trapiche+Mendoza&format=json&limit=3"
+   ]
+  ],
+  "geo": [
+   -32.972,
+   -68.747
+  ]
+ },
+ {
+  "id": "w-trivento-reserve-malbec",
+  "seq": null,
+  "cls": "",
+  "rk": [],
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "zh": "风之语 珍酿 马尔贝克",
+  "short": "风之语珍酿",
+  "aka": [
+   "干露 风之语",
+   "风之语 马尔贝克"
+  ],
+  "name": "Trivento Reserve Malbec",
+  "maker": "Trivento",
+  "mz": "风之语",
+  "reg": "ar-mendoza",
+  "tier": "平价",
+  "gr": [
+   "马尔贝克"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2024 年份",
+  "abv": "13–13.5",
+  "lev": [
+   3,
+   2,
+   2.5,
+   3
+  ],
+  "kw": [
+   "樱桃",
+   "覆盆子",
+   "李子",
+   "香草",
+   "椰子"
+  ],
+  "depth": 4,
+  "vin": 2024,
+  "y0": 2018,
+  "y1": 2024,
+  "type": "ar-basic",
+  "now": {
+   "p": 9,
+   "c": "GBP",
+   "d": "2026-12-25",
+   "s": "英国乐购 Tesco（比价网 Trolley 上看到的）",
+   "u": "https://www.trolley.co.uk/product/trivento-reserve-malbec/EGQ248"
+  },
+  "ps": [
+   {
+    "p": 7.5,
+    "c": "GBP",
+    "d": "2026-12-25",
+    "s": "英国阿斯达 Asda（比价网 Trolley 上看到的）",
+    "u": "https://www.trolley.co.uk/product/trivento-reserve-malbec/EGQ248"
+   },
+   {
+    "p": 17.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "英国超市货架上的熟面孔，红果子味的马尔贝克，香草甜，涩很轻。",
+   "what": [
+    "风之语是干露在阿根廷的牌子，干露就是做红魔鬼的那家智利酒厂。这瓶全用门多萨的马尔贝克，在法国桶、美国桶里放半年，香草和椰子味是桶给的。"
+   ],
+   "money": [
+    "英国各家超市价差不小：Asda 7.5 镑，Tesco 9 镑，Co-op 要 10.95 镑。碰上 Sainsbury’s 会员价，7 镑就能拿走。",
+    "加拿大 BC 省的价是 17.99 加元，没算税。那边的 Golden Reserve 要 27.99 加元，是高一档的另一瓶。"
+   ],
+   "now": [
+    "2024 年份现在正顺口，2028 年之前喝都行，2029 年以后就别留了。冰箱里放二十分钟再开，樱桃味更亮，甜香不腻。"
+   ],
+   "get": "京东有卖，珍酿和藏酿是两款，下单前对一眼标上的英文。",
+   "nose": "樱桃、草莓、覆盆子，罩着一层香草和椰子的甜香。",
+   "mouth": "软和，好咽，红果味在前，几乎觉不出涩。",
+   "end": "滑滑地下去，剩一点香草味，走得快。",
+   "cmp": "木桐嘉棣也是覆盆子味，果子酸些。两瓶差不多厚，这瓶涩和酸各少半档，多一层香草、椰子的甜香。",
+   "land": [
+    "三股风轮着吹门多萨：南极来的冷风、从安第斯山翻下来的焚风、东南边的湿风。地方干，葡萄不容易烂，风大又把叶子吹透，日常酒也能收得干净。"
+   ],
+   "food": [
+    [
+     "可乐鸡翅",
+     "甜口的菜，碰上香草味很合拍。"
+    ],
+    [
+     "番茄肉酱面",
+     "比价网上的介绍就推荐它配番茄菜。"
+    ],
+    [
+     "韩式烤肉",
+     "酱料带甜，涩轻的酒才不发苦。"
+    ],
+    [
+     "红烧茄子",
+     "油多味浓，没肉也撑得起这瓶。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-alamos-malbec",
+     "黑果和胡椒味多点，甜香少点"
+    ],
+    [
+     "w-terrazas-reserva-malbec",
+     "往上走一步，花香和酸都更清楚"
+    ],
+    [
+     "w-casillero-cabernet",
+     "同一个东家，换智利赤霞珠"
+    ],
+    [
+     "w-norton-porteno-malbec",
+     "另一瓶便宜的门多萨马尔贝克"
+    ]
+   ],
+   "label": [
+    [
+     "Trivento",
+     "牌子名，官网一开头讲的就是吹过门多萨的三股风"
+    ],
+    [
+     "Reserve",
+     "这一档的名字，别跟 Golden Reserve 看混"
+    ],
+    [
+     "Private Reserve",
+     "多一个 Private，又是另一款"
+    ],
+    [
+     "Malbec",
+     "马尔贝克，葡萄名"
+    ]
+   ],
+   "story": [
+    "1996 年，智利的干露翻过安第斯山，到门多萨开了这家酒庄。酒庄网站还介绍过一栋 1940 年的老宅，叫“德拉蒙德之家”，里头开了餐厅，主厨是纳迪娅·哈龙。"
+   ],
+   "src": [
+    [
+     "风之语官网（各款酒）",
+     "https://www.trivento.com/vinos.php"
+    ],
+    [
+     "风之语官网（首页）",
+     "https://www.trivento.com/"
+    ],
+    [
+     "Trolley（英国超市比价）",
+     "https://www.trolley.co.uk/product/trivento-reserve-malbec/EGQ248"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "75 厘升：Asda、Iceland 7.50 镑，Waitrose 8.00，Morrisons 8.75，Sainsbury’s、Tesco 9.00，Co-op 10.95；Nectar 会员 7.00；没标年份。李子、覆盆子、香草，法国桶加美国桶 6 个月，配肉和番茄菜",
+    "https://www.trolley.co.uk/product/trivento-reserve-malbec/EGQ248"
+   ],
+   [
+    "BC 省 Reserve 17.99 加元；Golden Reserve 2022 年份 27.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "2024 年份：100% 马尔贝克，门多萨；樱桃、草莓、覆盆子，桶来的香草和椰子，单宁软",
+    "https://www.trivento.com/vinos.php"
+   ],
+   [
+    "三股风 Polar、Zonda、Sudestada；1940 年老宅 Casa Drummond，主厨 Nadia Haron",
+    "https://www.trivento.com/"
+   ],
+   [
+    "干露在阿根廷的子公司 Trivento 1996 年成立，在门多萨",
+    "https://es.wikipedia.org/wiki/Vi%C3%B1a_Concha_y_Toro"
+   ],
+   [
+    "酒精度 13–13.5 是估的，按这类酒",
+    ""
+   ],
+   [
+    "京东有珍酿、藏酿两款马尔贝克，不显示价钱",
+    "https://www.jd.com/tupian/12259440cf5276d4e5467.html?sort_type=sort_good_desc&extAttrValue=expand_name,@210984::19133&electedExtAttrSet=19133,"
+   ],
+   [
+    "名单说买购网标 69 元：那是“藏酿”，跟“珍酿”是两款；我打开那一页时也没见到这一条，国内价没查到",
+    "https://www.maigoo.com/news/601055.html"
+   ],
+   [
+    "三股风各从哪儿来、干燥少烂果，是按同类说法写的；y0 是估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-terrazas-reserva-malbec",
+  "seq": null,
+  "cls": "",
+  "rk": [],
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "zh": "台阶 典藏 马尔贝克",
+  "short": "台阶典藏",
+  "aka": [
+   "安第斯台阶",
+   "台阶 马尔贝克"
+  ],
+  "name": "Terrazas de los Andes Reserva Malbec",
+  "maker": "Terrazas de los Andes",
+  "mz": "安第斯台阶",
+  "reg": "ar-mendoza",
+  "tier": "代表",
+  "gr": [
+   "马尔贝克"
+  ],
+  "abv": "13.5",
+  "lev": [
+   4,
+   3,
+   3.5,
+   3
+  ],
+  "kw": [
+   "黑莓",
+   "李子",
+   "草莓",
+   "紫罗兰"
+  ],
+  "depth": 4.5,
+  "vin": 2024,
+  "y0": 2016,
+  "y1": 2024,
+  "type": "ar-mid",
+  "text": {
+   "one": "一百多个小地块的马尔贝克混到一起，果味新鲜，带紫罗兰香。",
+   "what": [
+    "酒庄叫 Terrazas de los Andes，直译是“安第斯的梯田”，国内叫它台阶。典藏是它四个系列里的头一个，后面还有 Grand、Parcel、Extremo。",
+    "2024 年份 13.5 度，葡萄一部分来自优克谷，一部分来自卢汉德库约的拉斯孔普埃尔塔斯，酒庄说正一步步改成有机种植。"
+   ],
+   "money": [
+    "阿根廷的家乐福和 Jumbo 两家超市都标 20,100 比索一瓶。半瓶装 11,000 比索，两个半瓶比一整瓶还贵。诺顿的珍藏马尔贝克，自家网店卖 14,150，便宜三成。",
+    "它跟自家的 Grand 只差标上一个词，却是两档酒。加拿大 BC 省的 Grand 赤霞珠标 65.99 加元，没算税。谁拿 Grand 的价钱卖你典藏，别接。"
+   ],
+   "now": [
+    "2024 年份刚进能喝的年头，2028 到 2032 年更圆，最晚留到 2034 年。酒庄说它能放 5 到 10 年，跟这个对得上。"
+   ],
+   "get": "京东有，标题写“安第斯山脉典藏马尔贝克”，找带 Reserva 的。",
+   "nose": "黑莓、李子、草莓挤在一起，中间夹着紫罗兰和山里野草的香。",
+   "mouth": "新鲜，有劲，涩味磨得细，酸得让人想吃口肉。",
+   "end": "果味收得慢，留一丝花草香。",
+   "cmp": "黄尾袋鼠西拉像樱桃果酱，又软又甜。这瓶酒劲一样，厚一档，涩也多一档，酸亮得多，闻着有花香，没有摩卡味。",
+   "land": [
+    "酒庄的地顺着山坡一级一级往上走，低的 1100 米上下，高的那块 1650 米。水是引来的冰川水，1993 年起用滴灌，一滴一滴喂到根上，酒庄说比老办法省水，能省到六成。"
+   ],
+   "food": [
+    [
+     "培根煎牛排",
+     "酒庄推荐配牛肉，培根的烟熏味也搭。"
+    ],
+    [
+     "羊肉泡馍",
+     "汤浓肉烂，它的酸正好提神。"
+    ],
+    [
+     "糖醋里脊",
+     "酸甜口，跟李子味合得来。"
+    ],
+    [
+     "黑巧克力",
+     "酒庄推荐配巧克力甜点，挑不太甜的。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-catena-malbec",
+     "同样重花香，欧洲卖十几欧"
+    ],
+    [
+     "w-cheval-des-andes",
+     "门多萨的名庄酒，舍得花钱再看"
+    ],
+    [
+     "w-trivento-reserve-malbec",
+     "更软更甜，超市价"
+    ],
+    [
+     "w-kaiken-malbec",
+     "也是京东能买到的门多萨马尔贝克"
+    ]
+   ],
+   "label": [
+    [
+     "Terrazas de los Andes",
+     "安第斯的梯田，酒庄名"
+    ],
+    [
+     "Reserva",
+     "典藏，这家四个系列里的一个"
+    ],
+    [
+     "Grand",
+     "标上有它就是贵一档的，别认错"
+    ],
+    [
+     "Malbec",
+     "马尔贝克，葡萄名"
+    ]
+   ],
+   "story": [
+    "酒庄用的老房子叫 La Perla，是索特罗·阿里苏 1895 年在佩德里埃尔盖的，一百年后才归了台阶。头一款典藏马尔贝克 1996 年酿，1999 年上市。",
+    "拉斯孔普埃尔塔斯有片 1929 年种的老马尔贝克，搁了六十多年才被他们发现。"
+   ],
+   "src": [
+    [
+     "台阶官网（2024 年份）",
+     "https://www.terrazasdelosandes.com/en-ww/our-wines/reserva-malbec-2024"
+    ],
+    [
+     "台阶官网（酒庄来历）",
+     "https://www.terrazasdelosandes.com/en-ww/about-us"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ],
+    [
+     "京东：台阶的商品页",
+     "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=TERRAZAS"
+    ],
+    [
+     "家乐福阿根廷（商品页）",
+     "https://www.carrefour.com.ar/vino-tinto-terrazas-de-los-andes-reserva-malbec-750-ml-128940/p"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2024 年份：13.5 度，马尔贝克；100 多个地块，优克谷加拉斯孔普埃尔塔斯，逐步转有机；黑莓、李子、草莓、紫罗兰、山地香草；能放 5–10 年；配牛羊猪肉、番茄意面、巧克力、培根菲力牛排；16 度喝；年份从 2016 列到 2024",
+    "https://www.terrazasdelosandes.com/en-ww/our-wines/reserva-malbec-2024"
+   ],
+   [
+    "1895 年 Sotero Arizu 在 Perdriel 建 La Perla，一个世纪后被买下；1929 年的老马尔贝克六十多年后才被发现；1996 年首款 Reserva Malbec，1999 年上市；Los Castaños 约 1100 米，El Espinillo 约 1650 米；1993 年用滴灌，省水最多六成；冰川水",
+    "https://www.terrazasdelosandes.com/en-ww/about-us"
+   ],
+   [
+    "系列有 Reserva、Grand、Parcel、Extremo",
+    "https://www.terrazasdelosandes.com/"
+   ],
+   [
+    "BC 省只有 Terrazas Grand 赤霞珠 65.99 加元，没有典藏马尔贝克",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "京东有“安第斯山脉典藏马尔贝克”，不显示价钱",
+    "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=TERRAZAS"
+   ],
+   [
+    "现价：Vino tinto Malbec Reserva Terrazas de los Andes 750 ml，20,100 阿根廷比索，有货，没标年份；375 毫升半瓶 11,000 比索。价是从这家店自己的公开商品接口看到的：https://www.carrefour.com.ar/api/catalog_system/pub/products/search/terrazas%20reserva%20malbec",
+    "https://www.carrefour.com.ar/vino-tinto-terrazas-de-los-andes-reserva-malbec-750-ml-128940/p"
+   ],
+   [
+    "Jumbo 同一款 750 毫升也是 20,100 比索，有货（接口：https://www.jumbo.com.ar/api/catalog_system/pub/products/search/terrazas%20reserva%20malbec）",
+    "https://www.jumbo.com.ar/vino-terrazas-de-los-andes-reserva-malbec-750ml/p"
+   ],
+   [
+    "墨西哥 Chedraui 同一款 750 毫升标 499 比索，眼下没货（也是从它的公开商品接口看到的）",
+    "https://www.chedraui.com.mx/vino-tinto-terrazas-de-los-andes-reserva-malbec-750ml-3063251/p"
+   ],
+   [
+    "诺顿珍藏马尔贝克 14,150 比索（队里已查好的）",
+    "https://shop.norton.com.ar/"
+   ],
+   [
+    "英国两家酒铺卖 2024 年份的 Terrazas Malbec Organic：Secret Bottle Shop 16.95 镑（原价 19.95）、Slurp 14.80 镑（原价 18.76）。标题都没写 Reserva，单品页打不开（429），没当成这款的价",
+    "https://www.secretbottleshop.co.uk/search?q=terrazas+malbec"
+   ],
+   [
+    "Vinissimus、La Cave du Château、Callmewine、Hedonism、Trolley、ABC、BC 省都没查到这一款",
+    ""
+   ],
+   [
+    "酒庄说的“5 到 10 年”是能放多久，没说从哪年起最好，没写 win，按类型算",
+    "https://www.terrazasdelosandes.com/en-ww/our-wines/reserva-malbec-2024"
+   ],
+   [
+    "马尔贝克占多少、桶陈几个月都没查到",
+    ""
+   ]
+  ],
+  "now": {
+   "p": 20100,
+   "c": "ARS",
+   "d": "2026-12-25",
+   "s": "家乐福（阿根廷）",
+   "u": "https://www.carrefour.com.ar/vino-tinto-terrazas-de-los-andes-reserva-malbec-750-ml-128940/p"
+  },
+  "ps": [
+   {
+    "p": 20100,
+    "c": "ARS",
+    "d": "2026-12-25",
+    "s": "Jumbo（阿根廷超市）",
+    "u": "https://www.jumbo.com.ar/vino-terrazas-de-los-andes-reserva-malbec-750ml/p"
+   },
+   {
+    "p": 499,
+    "c": "MXN",
+    "d": "2026-12-25",
+    "s": "Chedraui（墨西哥连锁超市）",
+    "u": "https://www.chedraui.com.mx/vino-tinto-terrazas-de-los-andes-reserva-malbec-750ml-3063251/p",
+    "k": "暂缺货"
+   }
+  ]
+ }
+]

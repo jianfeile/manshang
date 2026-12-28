@@ -1,0 +1,392 @@
+lafite | Château Lafite Rothschild | 拉菲古堡 | 1855 一级庄 | 赤霞珠,梅洛,小维多 ||  PAUILLAC - CHATEAU LAFITE ROTHSCHILD ;; PAUILLAC - CHATEAU LAFITE ROTHCHILD ;; PAUILLAC - CHATEAU LAFITTE ROTHSCHILD ;; CHATEAU LAFITE ROTHSCHILD
+carruades | Carruades de Lafite | 拉菲珍宝 | 拉菲副牌 | 赤霞珠,梅洛,品丽珠 ||  CARRUADES DE LAFITE ;; PAUILLAC - CARRUADES DE LAFITE
+latour | Château Latour | 拉图 | 1855 一级庄 | 赤霞珠,梅洛 ||  CHATEAU LATOUR ;; PAUILLAC - CHATEAU LATOUR
+forts-de-latour | Les Forts de Latour | 小拉图 | 拉图的副牌 | 赤霞珠,梅洛,小维多 ||  PAUILLAC - CHATEAU LATOUR LES FORTS DE LATOUR ;; PAUILLAC - FORTS DE LATOUR ;; PAUILLAC - LES FORTS DE LATOUR
+margaux | Château Margaux | 玛歌 | 1855 一级庄 | 赤霞珠,梅洛,品丽珠 ||  MARGAUX - CHATEAU MARGAUX ;; CHATEAU MARGAUX
+pavillon-rouge | Pavillon Rouge du Château Margaux | 玛歌红亭 | 玛歌的副牌 | 赤霞珠,梅洛,小维多 ||  MARGAUX - PAVILLON ROUGE DU CHATEAU MARGAUX
+mouton | Château Mouton Rothschild | 木桐 | 1855 一级庄 | 赤霞珠,梅洛 ||  PAUILLAC - CHATEAU MOUTON ROTHSCHILD ;; CHATEAU MOUTON ROTHSCHILD ;; CHATEAU MOUTON ROTHSCHILD PAUILLAC
+petit-mouton | Le Petit Mouton de Mouton Rothschild | 小木桐 | 木桐的副牌 | 赤霞珠,梅洛,品丽珠 ||  LE PETIT MOUTON ;; PAUILLAC - LE PETIT MOUTON DE MOUTON ROTHSCHILD ;; PAUILLAC - LE PETIT MOUTON ROTHSCHILD ;; PAUILLAC - PETIT MOUTON ROTHSCHILD
+haut-brion | Château Haut-Brion | 侯伯王 | 1855 一级庄 | 梅洛,赤霞珠,品丽珠 ||  PESSAC LEOGNAN - CHATEAU HAUT BRION ROUGE ;; PESSAC LEOGNAN - CHATEAU HAUT BRION ;; CHATEAU HAUT BRION ;; CHATEAU HAUT BRION ROUGE
+clarence-de-haut-brion | Le Clarence de Haut-Brion | 侯伯王副牌 | 侯伯王的副牌 | 梅洛,赤霞珠,品丽珠 ||  PESSAC LEOGNAN - LE CLARENCE DE HAUT BRION ROUGE ;; PESSAC LEOGNAN - LE CLARENCE DE HAUT BRION
+la-mission-haut-brion | Château La Mission Haut-Brion | 美讯侯伯王 | 格拉夫列级庄 | 梅洛,赤霞珠,品丽珠 ||  PESSAC LEOGNAN - CHATEAU LA MISSION HAUT BRION ROUGE ;; PESSAC LEOGNAN - CHATEAU LA MISSION HAUT BRION ;; CHATEAU LA MISSION HAUT BRION
+carmes-haut-brion | Château Les Carmes Haut-Brion | 卡门红颜容 |  | 品丽珠,梅洛,赤霞珠 ||  PESSAC LEOGNAN - CHATEAU LES CARMES HAUT BRION
+cheval-blanc | Château Cheval Blanc | 白马 | 原一级 A，已退出 | 梅洛,品丽珠,赤霞珠 ||  ST EMILION - CHATEAU CHEVAL BLANC ;; CHATEAU CHEVAL BLANC ;; CHEVAL BLANC
+petrus | Petrus | 柏图斯 |  | 梅洛 ||  POMEROL - CHATEAU PETRUS ;; POMEROL - PETRUS ;; CHATEAU PETRUS
+cos-destournel | Château Cos d'Estournel | 爱士图尔 | 1855 二级庄 | 赤霞珠,梅洛,品丽珠 ||  ST ESTEPHE - CHATEAU COS D'ESTOURNEL ;; ST ESTEPHE - COS D'ESTOURNEL ;; CHATEAU COS D'ESTOURNEL
+pagodes-de-cos | Les Pagodes de Cos | 爱士图尔副牌 | 爱士图尔的副牌 | 赤霞珠,梅洛,小维多 ||  ST ESTEPHE - LES PAGODES DE COS ;; ST ESTEPHE - PAGODES DE COS
+palmer | Château Palmer | 宝马庄 | 1855 三级庄 | 赤霞珠,梅洛,小维多 ||  MARGAUX - CHATEAU PALMER
+beychevelle | Château Beychevelle | 龙船 | 1855 四级庄 | 赤霞珠,梅洛,小维多 ||  ST JULIEN - CHATEAU BEYCHEVELLE ;; CHATEAU BEYCHEVELLE
+lynch-bages | Château Lynch-Bages | 靓茨伯 | 1855 五级庄 | 赤霞珠,梅洛,品丽珠 ||  PAUILLAC - CHATEAU LYNCH BAGES ;; CHATEAU LYNCH BAGES
+figeac | Château Figeac | 飞卓 | 圣埃美隆一级 A | 梅洛,品丽珠,赤霞珠 ||  ST EMILION - CHATEAU FIGEAC ;; CHATEAU FIGEAC
+mouton-cadet | Mouton Cadet Rouge | 木桐嘉棣 红 | 波尔多 AOC | 梅洛,赤霞珠,品丽珠 ||  BORDEAUX - MOUTON CADET
+marjosse | Château Marjosse Rouge | 玛久思 | 波尔多 AOC | 梅洛,赤霞珠,品丽珠 ||  BORDEAUX - CHATEAU MARJOSSE ROUGE
+clarendelle | Clarendelle Bordeaux Rouge | 克兰朵 波尔多红 | 波尔多 AOC | 梅洛,赤霞珠,品丽珠 ||  BORDEAUX - CLARENDELLE
+pey-la-tour | Château Pey La Tour Réserve du Château | 佩拉图 | 超级波尔多 | 梅洛,赤霞珠,品丽珠 ||  BORDEAUX SUPERIEUR - CHATEAU PEY LA TOUR RES DU CHATEAU
+reynon-cadillac | Château Reynon Rouge | 雷农庄 |  | 梅洛,赤霞珠,小维多 ||  CADILLAC COTES DE BORDEAUX - CHATEAU REYNON ROUGE ;; BORDEAUX - CHATEAU REYNON ROUGE ;; COTES DE BORDEAUX - CHATEAU REYNON
+aiguilhe-castillon | Château d'Aiguilhe Castillon Côtes de Bordeaux | 艾吉尔城堡 卡斯蒂永 |  | 梅洛,品丽珠 ||  BORDEAUX - CHATEAU D'AIGUILHE ;; CASTILLON COTES DE BORDEAUX - CHATEAU D'AIGUILHE ;; COTES DE BORDEAUX - CHATEAU D'AIGUILHE
+puygueraud | Château Puygueraud | 普吉罗庄 |  | 梅洛,品丽珠,马尔贝克 ||  COTES DE BORDEAUX - CHATEAU PUYGUERAUD
+dauphine-fronsac | Château de La Dauphine | 太子妃庄 |  | 梅洛,品丽珠 ||  FRONSAC - CHATEAU DE LA DAUPHINE ;; FRONSAC - CHATEAU LA DAUPHINE
+belgrave | Château Belgrave | 百家富 | 1855 五级庄 | 赤霞珠,梅洛,小维多 ||  HAUT MEDOC - CHATEAU BELGRAVE
+cantemerle | Château Cantemerle | 佳得美 | 1855 五级庄 | 赤霞珠,梅洛,品丽珠 ||  HAUT MEDOC - CHATEAU CANTEMERLE
+camensac | Château de Camensac | 卡门萨克 | 1855 五级庄 | 赤霞珠,梅洛 ||  HAUT MEDOC - CHATEAU CAMENSAC ;; HAUT MEDOC - CHATEAU DE CAMENSAC
+la-lagune | Château La Lagune | 拉拉贡 | 1855 三级庄 | 赤霞珠,梅洛,小维多 ||  HAUT MEDOC - CHATEAU LA LAGUNE
+sociando-mallet | Château Sociando-Mallet | 索西安多马莱 |  | 梅洛,赤霞珠,品丽珠 ||  HAUT MEDOC - CHATEAU SOCIANDO MALLET
+boyd-cantenac | Château Boyd-Cantenac | 贝卡塔纳 | 1855 三级庄 | 赤霞珠,梅洛,品丽珠 ||  MARGAUX - CHATEAU BOYD CANTENAC
+brane-cantenac | Château Brane-Cantenac | 布朗康田 | 1855 二级庄 | 赤霞珠,梅洛,品丽珠 ||  MARGAUX - CHATEAU BRANE CANTENAC
+cantenac-brown | Château Cantenac Brown | 肯德布朗 | 1855 三级庄 | 赤霞珠,梅洛,品丽珠 ||  MARGAUX - CHATEAU CANTENAC BROWN ;; CHATEAU CANTENAC BROWN
+issan | Château d’Issan | 迪仙 | 1855 三级庄 | 赤霞珠,梅洛,品丽珠 ||  MARGAUX - CHATEAU D'ISSAN ;; CHATEAU D'ISSAN
+dauzac | Château Dauzac | 杜扎克 | 1855 五级庄 | 赤霞珠,梅洛 ||  MARGAUX - CHATEAU DAUZAC
+durfort-vivens | Château Durfort-Vivens | 度韦 | 1855 二级庄 | 赤霞珠,梅洛,品丽珠 ||  MARGAUX - CHATEAU DUFORT VIVENS ;; MARGAUX - CHATEAU DURFORT VIVENS
+ferriere | Château Ferrière | 费里埃 | 1855 三级庄 | 赤霞珠,梅洛,小维多 ||  MARGAUX - CHATEAU FERRIERE
+giscours | Château Giscours | 美人鱼 | 1855 三级庄 | 赤霞珠,梅洛 ||  MARGAUX - CHATEAU GISCOURS ;; CHATEAU GISCOURS MARGAUX
+kirwan | Château Kirwan | 麒麟 | 1855 三级庄 | 赤霞珠,梅洛,品丽珠 ||  MARGAUX - CHATEAU KIRWAN
+labegorce | Château Labégorce | 拉贝格 |  | 赤霞珠,梅洛,品丽珠 ||  MARGAUX - CHATEAU LABEGORCE
+lascombes | Château Lascombes | 力士金 | 1855 二级庄 | 赤霞珠,梅洛,小维多 ||  MARGAUX - CHATEAU LASCOMBES ;; CHATEAU LASCOMBES
+malescot-st-exupery | Château Malescot St. Exupéry | 马利哥 | 1855 三级庄 | 赤霞珠,梅洛,品丽珠 ||  MARGAUX - CHATEAU MALESCOT SAINT EXUPERY
+marquis-dalesme | Château Marquis d’Alesme | 碧加侯爵 | 1855 三级庄 | 赤霞珠,梅洛,小维多 ||  MARGAUX - CHATEAU MARQUIS D'ALESME BECKER ;; MARGAUX - CHATEAU MARQUIS D'ALESME ROUGE
+marquis-de-terme | Château Marquis de Terme | 德达侯爵 | 1855 四级庄 | 赤霞珠,梅洛,小维多 ||  MARGAUX - CHATEAU MARQUIS DE TERME
+pouget | Château Pouget | 宝爵 | 1855 四级庄 | 赤霞珠,梅洛,品丽珠 ||  MARGAUX - CHATEAU POUGET
+prieure-lichine | Château Prieuré-Lichine | 荔仙 | 1855 四级庄 | 赤霞珠,梅洛,小维多 ||  MARGAUX - CHATEAU PRIEURE LICHINE
+rauzan-segla | Château Rauzan-Ségla | 鲁臣世家 | 1855 二级庄 | 赤霞珠,梅洛,小维多 ||  MARGAUX - CHATEAU RAUZAN SEGLA ;; MARGAUX - CHATEAU RAUSAN SEGLA ;; CHATEAU RAUSAN SEGLA ;; CHATEAU RAUZAN SEGLA
+siran | Château Siran | 西航 |  | 梅洛,赤霞珠,小维多 ||  MARGAUX - CHATEAU SIRAN
+potensac | Château Potensac | 波坦萨 |  | 梅洛,赤霞珠,品丽珠 ||  MEDOC - CHATEAU POTENSAC
+chasse-spleen | Château Chasse-Spleen | 忘忧堡 |  | 赤霞珠,梅洛,小维多 ||  MOULIS - CHATEAU CHASSE SPLEEN ;; MOULIS - CHATEAU CHASSE-SPLEEN
+maucaillou | Château Maucaillou | 莫卡尤城堡 |  | 赤霞珠,梅洛,小维多 ||  MOULIS - CHATEAU MAUCAILLOU
+poujeaux | Château Poujeaux | 宝捷 |  | 赤霞珠,梅洛,小维多 ||  MOULIS - CHATEAU POUJEAUX ;; CHATEAU POUJEAUX
+clerc-milon | Château Clerc Milon | 克拉米伦 | 1855 五级庄 | 赤霞珠,梅洛,品丽珠 ||  PAUILLAC - CHATEAU CLERC MILON ;; CHATEAU CLERC MILON ;; CHATEAU CLERC MILON ROUGE
+croizet-bages | Château Croizet-Bages | 歌碧 | 1855 五级庄 | 赤霞珠,梅洛,小维多 ||  PAUILLAC - CHATEAU CROIZET BAGES
+armailhac | Château d’Armailhac | 达玛雅克 | 1855 五级庄 | 赤霞珠,梅洛,品丽珠 ||  PAUILLAC - CHATEAU D'ARMAILHAC ;; CHATEAU D'ARMAILHAC
+duhart-milon | Château Duhart-Milon | 杜哈米隆 | 1855 四级庄 | 赤霞珠,梅洛 ||  PAUILLAC - CHATEAU DUHART MILON ;; CHATEAU DUHART MILON ;; CHATEAU DUHART MILON ROTHSCHILD
+grand-puy-ducasse | Château Grand-Puy Ducasse | 杜卡斯 | 1855 五级庄 | 赤霞珠,梅洛,小维多 ||  PAUILLAC - CHATEAU GRAND PUY DUCASSE
+grand-puy-lacoste | Château Grand-Puy-Lacoste | 拉古斯 | 1855 五级庄 | 赤霞珠,梅洛,品丽珠 ||  PAUILLAC - CHATEAU GRAND PUY LACOSTE ;; CHATEAU GRAND PUY LACOSTE
+haut-bages-liberal | Château Haut-Bages Libéral | 奥巴里奇 | 1855 五级庄 | 赤霞珠,梅洛 ||  PAUILLAC - CHATEAU HAUT BAGES LIBERAL ;; PAUILLAC CHATEAU HAUT BAGES LIBERAL
+haut-batailley | Château Haut-Batailley | 奥巴特利 | 1855 五级庄 | 赤霞珠,梅洛,小维多 ||  PAUILLAC - CHATEAU HAUT BATAILLEY
+lynch-moussas | Château Lynch-Moussas | 浪琴慕沙 | 1855 五级庄 | 赤霞珠,梅洛 ||  PAUILLAC - CHATEAU LYNCH MOUSSAS ;; PAUILLAC - CHATEAU LYNCH-MOUSSAS
+pedesclaux | Château Pédesclaux | 百德诗歌 | 1855 五级庄 | 赤霞珠,梅洛,品丽珠 ||  PAUILLAC - CHATEAU PEDESCLAUX
+pichon-baron | Château Pichon Longueville Baron | 碧尚男爵 | 1855 二级庄 | 赤霞珠,梅洛 ||  PAUILLAC - CHATEAU PICHON BARON ;; CHATEAU PICHON BARON
+pichon-comtesse | Château Pichon Longueville Comtesse de Lalande | 碧尚女爵 | 1855 二级庄 | 赤霞珠,梅洛,品丽珠 ||  PAUILLAC - CHATEAU PICHON COMTESSE DE LALANDE ;; PAUILLAC - CHATEAU PICHON COMTESSE LALANDE ;; PAUILLAC - CHATEAU PICHON COMTESSE ;; PAUILLAC - CHATEAU PICHON LONGUEVILLE COMTESSE DE LALANDE ;; CHATEAU PICHON COMTESSE DE LALANDE ;; CHATEAU PICHON LALANDE
+pontet-canet | Château Pontet-Canet | 庞特卡奈 | 1855 五级庄 | 赤霞珠,梅洛,品丽珠 ||  PAUILLAC - CHATEAU PONTET CANET ;; CHATEAU PONTET CANET
+pape-clement | Château Pape Clément | 黑教皇 | 格拉夫列级庄 | 赤霞珠,梅洛,小维多 ||  PESSAC LEOGNAN - CHATEAU PAPE CLEMENT ROUGE ;; CHATEAU PAPE CLEMENT
+carbonnieux | Château Carbonnieux | 卡尔邦女爵 | 格拉夫列级庄 | 赤霞珠,梅洛,品丽珠 ||  PESSAC LEOGNAN - CHATEAU CARBONNIEUX ROUGE ;; CHATEAU CARBONNIEUX ROUGE ;; CHATEAU CARBONNIEUX
+fieuzal | Château de Fieuzal | 佛泽尔 | 格拉夫列级庄 | 赤霞珠,梅洛,小维多 ||  PESSAC LEOGNAN - CHATEAU DE FIEUZAL ROUGE
+haut-bailly | Château Haut-Bailly | 高柏丽 | 格拉夫列级庄 | 赤霞珠,梅洛,小维多 ||  PESSAC LEOGNAN - CHATEAU HAUT BAILLY ;; PESSAC LEOGNAN - CHATEAU HAUT BAILLY ROUGE ;; CHATEAU HAUT BAILLY
+latour-martillac | Château Latour-Martillac | 拉图玛蒂雅克 | 格拉夫列级庄 | 赤霞珠,梅洛,小维多 ||  PESSAC LEOGNAN - CHATEAU LATOUR MARTILLAC ROUGE ;; PESSAC LEOGNAN - CHATEAU LATOUR MARTILLAC ;; CHATEAU LATOUR MARTILLAC ROUGE
+malartic-lagraviere | Château Malartic-Lagravière | 马拉狄 | 格拉夫列级庄 | 赤霞珠,梅洛,品丽珠 ||  PESSAC LEOGNAN - CHATEAU MALARTIC LAGRAVIERE ROUGE ;; PESSAC LEOGNAN - CHATEAU MALARTIC LAGRAVIERRE ROUGE ;; CHATEAU MALARTIC LAGRAVIERE
+olivier | Château Olivier | 奥莉薇 | 格拉夫列级庄 | 赤霞珠,梅洛,小维多 ||  PESSAC LEOGNAN - CHATEAU OLIVIER ROUGE ;; CHATEAU OLIVIER ROUGE ;; CHATEAU OLIVIER RG
+smith-haut-lafitte | Château Smith Haut Lafitte | 史密斯拉菲特 | 格拉夫列级庄 | 赤霞珠,梅洛,品丽珠 ||  PESSAC LEOGNAN - CHATEAU SMITH HAUT LAFITTE ROUGE ;; CHATEAU SMITH HAUT LAFITTE ROUGE ;; CHATEAU SMITH HAUT LAFITTE
+domaine-de-chevalier | Domaine de Chevalier | 骑士 | 格拉夫列级庄 | 赤霞珠,梅洛,小维多 ||  PESSAC LEOGNAN - DOMAINE DE CHEVALIER ROUGE ;; PESSAC-LEOGNAN - DOMAINE DE CHEVALIER ROUGE ;; DOMAINE DE CHEVALIER ROUGE ;; DOMAINE DE CHEVALIER
+beauregard-pomerol | Château Beauregard | 博雷加德 |  | 梅洛,品丽珠 ||  POMEROL - CHATEAU BEAUREGARD
+clinet | Château Clinet | 克里奈 |  | 梅洛,赤霞珠 ||  POMEROL - CHATEAU CLINET
+gazin | Château Gazin | 嘉仙 |  | 梅洛,赤霞珠 ||  POMEROL - CHATEAU GAZIN ;; POMEROL - CHATAEU GAZIN
+hosanna | Hosanna | 欧莎娜 |  | 梅洛,品丽珠 ||  POMEROL - CHATEAU HOSANNA
+eglise-clinet | Château L’Église-Clinet | 克里奈教堂 |  | 梅洛,品丽珠 ||  POMEROL - CHATEAU L'EGLISE CLINET ;; CHATEAU L'EGLISE CLINET
+levangile | Château L’Évangile | 乐王吉 |  | 梅洛,品丽珠,赤霞珠 ||  POMEROL - CHATEAU L'EVANGILE ;; PAUILLAC - CHATEAU L'EVANGILE ;; CHATEAU L'EVANGILE
+la-conseillante | Château La Conseillante | 康赛扬 |  | 梅洛,品丽珠 ||  POMEROL - CHATEAU LA CONSEILLANTE
+croix-de-gay | Château La Croix de Gay | 格加十字 |  | 梅洛,品丽珠 ||  POMEROL - CHATEAU LA CROIX DE GAY
+la-fleur-petrus | Château La Fleur-Pétrus | 帕图斯之花 |  | 梅洛,品丽珠,小维多 ||  POMEROL - CHATEAU LA FLEUR PETRUS ;; CHATEAU LA FLEUR PETRUS
+lafleur | Château Lafleur | 花堡 |  | 品丽珠,梅洛 ||  POMEROL - CHATEAU LAFLEUR ;; CHATEAU LAFLEUR
+latour-a-pomerol | Château Latour à Pomerol | 拉图波美侯 |  | 梅洛 ||  POMEROL - CHATEAU LATOUR A POMEROL
+nenin | Château Nénin | 列兰 |  | 梅洛,品丽珠,赤霞珠 ||  POMEROL - CHATEAU NENIN
+petit-village | Château Petit-Village | 小村庄 |  | 梅洛,品丽珠,赤霞珠 ||  POMEROL - CHATEAU PETIT VILLAGE ;; CHATEAU PETIT VILLAGE
+rouget | Château Rouget | 鲁热 |  | 梅洛,品丽珠 ||  POMEROL - CHATEAU ROUGET
+trotanoy | Château Trotanoy | 卓龙 |  | 梅洛 ||  POMEROL - CHATEAU TROTANOY
+le-pin | Le Pin | 里鹏 |  | 梅洛 ||  POMEROL - CHATEAU LE PIN
+vieux-chateau-certan | Vieux Château Certan | 老色丹 |  | 梅洛,品丽珠,赤霞珠 ||  POMEROL - VIEUX CHATEAU CERTAN ;; VIEUX CHATEAU CERTAN
+fombrauge | Château Fombrauge | 芳宝 | 圣埃美隆列级 | 梅洛,品丽珠,赤霞珠 ||  ST EMILION - CHATEAU FOMBRAUGE
+angelus | Château Angélus | 金钟 | 原一级 A，已退出 | 梅洛,品丽珠,赤霞珠 ||  ST EMILION - CHATEAU ANGELUS ;; CHATEAU ANGELUS
+ausone | Château Ausone | 欧颂 | 原一级 A，已退出 | 品丽珠,梅洛 ||  ST EMILION - CHATEAU AUSONE ;; CHATEAU AUSONE ;; CHATEAU AUSONE ST. EMILION
+beau-sejour-becot | Château Beau-Séjour Bécot | 博塞留贝戈 | 圣埃美隆一级 B | 梅洛,品丽珠,赤霞珠 ||  ST EMILION - CHATEAU BEAU SEJOUR BECOT
+beausejour-duffau | Château Beauséjour (héritiers Duffau-Lagarrosse) | 博塞留 | 圣埃美隆一级 B | 梅洛,品丽珠 ||  ST EMILION - CHATEAU BEAUSEJOUR DUFFAU ;; ST EMILION - CHATEAU BEAUSEJOUR ;; ST EMILION - CHATEAU BEAUSEHOUR
+belair-monange | Château Bélair-Monange | 宝雅 | 圣埃美隆一级 B | 梅洛,品丽珠 ||  ST EMILION - CHATEAU BELAIR MONAGE ;; CHATEAU BELAIR MONANGE
+canon | Château Canon | 卡侬 | 圣埃美隆一级 B | 梅洛,品丽珠 ||  ST EMILION - CHATEAU CANON
+canon-la-gaffeliere | Château Canon La Gaffelière | 卡农嘉芙丽 | 圣埃美隆一级 B | 梅洛,品丽珠,赤霞珠 ||  ST EMILION - CHATEAU CANON LA GAFFELIERE ;; CHATEAU CANON LA GAFFELIERE
+fleur-cardinale | Château Fleur Cardinale | 芙蕾卡迪娜 | 圣埃美隆列级 | 梅洛,品丽珠,赤霞珠 ||  ST EMILION - CHATEAU FLEUR CARDINALE ;; CHATEAU FLEUR CARDINALE
+larcis-ducasse | Château Larcis Ducasse | 拉斯杜卡斯 | 圣埃美隆一级 B | 梅洛,品丽珠 ||  ST EMILION - CHATEAU LARCIS DUCASSE
+pavie | Château Pavie | 柏菲 | 圣埃美隆一级 A | 梅洛,品丽珠,赤霞珠 ||  ST EMILION - CHATEAU PAVIE ;; CHATEAU PAVIE
+pavie-macquin | Château Pavie Macquin | 柏菲玛凯 | 圣埃美隆一级 B | 梅洛,品丽珠,赤霞珠 ||  ST EMILION - CHATEAU PAVIE MACQUIN ;; CHATEAU PAVIE MACQUIN
+soutard | Château Soutard | 苏塔 | 圣埃美隆列级 | 梅洛,品丽珠,赤霞珠 ||  ST EMILION - CHATEAU SOUTARD ;; CHATEAU SOUTARD
+troplong-mondot | Château Troplong Mondot | 卓龙梦特 | 圣埃美隆一级 B | 梅洛,赤霞珠,品丽珠 ||  ST EMILION - CHATEAU TROPLONG MONDOT ;; CHATEAU TROPLONG MONDOT
+trottevieille | Château Trotte Vieille | 卓特威 | 圣埃美隆一级 B | 梅洛,品丽珠,赤霞珠 ||  ST EMILION - CHATEAU TROTTE VIEILLE
+clos-fourtet | Clos Fourtet | 福尔泰 | 圣埃美隆一级 B | 梅洛,赤霞珠,品丽珠 ||  ST EMILION - CLOS FOURTET ;; CLOS FOURTET ;; CHATEAU CLOS FOURTET
+la-mondotte | La Mondotte | 拉梦多 | 圣埃美隆一级 B | 梅洛,品丽珠 ||  ST EMILION - LA MONDOTTE ;; ST EMILION - CHATEAU LA MONDOTTE
+calon-segur | Château Calon-Ségur | 凯隆世家 | 1855 三级庄 | 赤霞珠,梅洛,品丽珠 ||  ST ESTEPHE - CHATEAU CALON SEGUR
+cos-labory | Château Cos Labory | 科斯拉柏丽 | 1855 五级庄 | 赤霞珠,梅洛,品丽珠 ||  ST ESTEPHE - CHATEAU COS LABORY
+lafon-rochet | Château Lafon-Rochet | 拉科鲁锡 | 1855 四级庄 | 赤霞珠,梅洛,品丽珠 ||  ST ESTEPHE - CHATEAU LAFON ROCHET ;; CHATEAU LAFON ROCHET
+meyney | Château Meyney | 美妮 |  | 赤霞珠,梅洛,小维多 ||  ST ESTEPHE - CHATEAU MEYNEY
+montrose | Château Montrose | 玫瑰山 | 1855 二级庄 | 赤霞珠,梅洛,品丽珠 ||  ST ESTEPHE - CHATEAU MONTROSE ;; CHATEAU MONTROSE
+ormes-de-pez | Château Ormes de Pez | 奥得比斯 |  | 梅洛,赤霞珠,品丽珠 ||  ST ESTEPHE - CHATEAU LES ORMES DE PEZ ;; ST ESTEPHE - CHATEAU ORMES DE PEZ
+phelan-segur | Château Phélan Ségur | 飞龙世家 |  | 赤霞珠,梅洛 ||  ST ESTEPHE - CHATEAU PHELAN SEGUR ;; CHATEAU PHELAN SEGUR
+branaire-ducru | Château Branaire-Ducru | 周伯通 | 1855 四级庄 | 赤霞珠,梅洛,品丽珠 ||  ST JULIEN - CHATEAU BRANAIRE DUCRU ;; CHATEAU BRANAIRE DUCRU
+ducru-beaucaillou | Château Ducru-Beaucaillou | 宝嘉龙 | 1855 二级庄 | 赤霞珠,梅洛 ||  ST JULIEN - CHATEAU DUCRU BEAUCAILLOU ;; CHATEAU DUCRU BEAUCAILLOU
+gloria | Château Gloria | 歌丽雅 |  | 赤霞珠,梅洛,小维多 ||  ST JULIEN - CHATEAU GLORIA
+gruaud-larose | Château Gruaud-Larose | 金玫瑰 | 1855 二级庄 | 赤霞珠,梅洛,品丽珠 ||  ST JULIEN - CHATEAU GRUAUD LAROSE ;; ST JULIEN - CHATEAU GRAUD LAROSE ;; CHATEAU GRUAUD LAROSE
+lagrange-saint-julien | Château Lagrange | 力关 | 1855 三级庄 | 赤霞珠,梅洛,小维多 ||  ST JULIEN - CHATEAU LAGRANGE
+langoa-barton | Château Langoa Barton | 丽冠巴顿 | 1855 三级庄 | 赤霞珠,梅洛,品丽珠 ||  ST JULIEN - CHATEAU LANGOA BARTON
+leoville-barton | Château Léoville-Barton | 乐夫巴顿 | 1855 二级庄 | 赤霞珠,梅洛,品丽珠 ||  ST JULIEN - CHATEAU LEOVILLE BARTON ;; CHATEAU LEOVILLE BARTON
+leoville-las-cases | Château Léoville-Las Cases | 雄狮 | 1855 二级庄 | 赤霞珠,梅洛,品丽珠 ||  ST JULIEN - CHATEAU LEOVILLE LAS CASES ;; CHATEAU LEOVILLE LAS CASES
+leoville-poyferre | Château Léoville-Poyferré | 波菲 | 1855 二级庄 | 赤霞珠,梅洛,品丽珠 ||  ST JULIEN - CHATEAU LEOVILLE POYFERRE ;; ST. JULIEN - CHATEAU LEOVILLE POYFERRE ;; CHATEAU LEOVILLE POYFERRE
+saint-pierre | Château Saint-Pierre | 圣皮尔 | 1855 四级庄 | 赤霞珠,梅洛,小维多 ||  ST JULIEN - CHATEAU SAINT PIERRE
+talbot | Château Talbot | 大宝 | 1855 四级庄 | 赤霞珠,梅洛,小维多 ||  ST JULIEN - CHATEAU TALBOT
+drouhin-bourgogne | Joseph Drouhin Bourgogne Pinot Noir | 杜鲁安 勃艮第黑皮诺 | 勃艮第大区级 | 黑皮诺 ||  BOURGOGNE PINOT NOIR - JOSEPH DROUHIN
+jadot-bourgogne | Louis Jadot Bourgogne Pinot Noir “Couvent des Jacobins” | 路易亚都 勃艮第黑皮诺 | 勃艮第大区级 | 黑皮诺 ||  BOURGOGNE PINOT NOIR - LOUIS JADOT COUVENT DES JACOBINS
+louis-latour-bourgogne | Louis Latour Bourgogne Pinot Noir | 路易拉图 勃艮第黑皮诺 | 勃艮第大区级 | 黑皮诺 ||  BOURGOGNE PINOT NOIR - LOUIS LATOUR
+bouchard-greves-enfant-jesus | Bouchard Père & Fils Beaune 1er Cru Grèves Vigne de l’Enfant Jésus | 宝尚 圣婴园 | 一级园 | 黑皮诺 ||  BEAUNE 1ER GREVES - DOM BOUCHARD PERE L'ENFANT JESUS ;; BEAUNE 1ER GREVES - DOM BOUCHARD PERE LENFANT JESUS ;; BEAUNE 1ER GREVES VIGNE DE L'ENFANT JESUS - DOM BOUCHARD PER
+drouhin-clos-des-mouches | Joseph Drouhin Beaune Premier Cru Clos des Mouches Rouge | 杜鲁安 伯恩一级园 Clos des Mouches 红 | 一级园 | 黑皮诺 ||  BEAUNE 1ER CLOS DES MOUCHES ROUGE - JOSEPH DROUHIN
+jadot-clos-des-ursules | Louis Jadot Beaune 1er Cru Clos des Ursules Monopole | 路易亚都 乌苏勒园 | 一级园 | 黑皮诺 ||  BEAUNE 1ER CRU CLOS DES URSULES - LOUIS JADOT
+vogue-bonnes-mares | Domaine Comte Georges de Vogüé Bonnes-Mares | 武戈 邦马尔 | 特级园 | 黑皮诺 ||  BONNES MARES GRAND CRU - COMTE GEORGE DE VOGUE ;; BONNES MARES GRAND CRU - DOMAINE COMTE GEORGES DE VOGUE
+trapet-chapelle | Domaine Trapet Père & Fils Chapelle-Chambertin Grand Cru | 塔佩 教堂-香贝丹 | 特级园 | 黑皮诺 ||  CHAPELLE-CHAMBERTIN - DOMAINE TRAPET
+faiveley-clos-de-beze | Domaine Faiveley Chambertin-Clos de Bèze Grand Cru | 法维莱 香贝丹-贝日园 | 特级园 | 黑皮诺 ||  CHAMBERTIN CLOS DE BEZE - DOMAINE FAIVELEY
+clos-de-tart | Clos de Tart Grand Cru Monopole | 大德园 | 特级园 | 黑皮诺 ||  CLOS DE TART - CLOS DE TART MONOPOLE ;; CLOS DE TART MONOPOLE
+louis-latour-corton-grancey | Louis Latour Château Corton Grancey Grand Cru | 路易拉图 科尔登 格兰西 | 特级园 | 黑皮诺 ||  CHATEAU CORTON GRANCEY - LOUIS LATOUR ;; CORTON - LOUIS LATOUR CHATEAU GRANCEY ;; CORTON CHATEAU CORTON GRANCEY - DOMAINE LOUIS LATOUR ;; CORTON GRAND CRU CHATEAU GRANCEY - LOUIS LATOUR
+faiveley-mercurey-framboisiere | Domaine Faiveley Mercurey La Framboisière Monopole | 法维莱 梅尔居雷 覆盆子园 | 村级 | 黑皮诺 ||  MERCUREY - DOMAINE FAIVELEY LA FRAMBOISIERE MONOPOLE
+vogue-musigny | Domaine Comte Georges de Vogüé Musigny Grand Cru Vieilles Vignes | 武戈 慕西尼 老藤 | 特级园 | 黑皮诺 ||  MUSIGNY - DOM COMTE GEORGES DE VOGUE VIEILLES VIGNES ;; MUSIGNY VIELLES VIGNES - COMTE GEORGES DE VOGUE
+faiveley-nuits-porets | Domaine Faiveley Nuits-Saint-Georges 1er Cru Les Porêts Saint-Georges | 法维莱 夜-圣乔治 波雷 | 一级园 | 黑皮诺 ||  NUITS SAINT GEORGES 1ER LES PORETS ST GEORGES - DOMAINE FAIV
+drouhin-cote-de-nuits-villages | Joseph Drouhin Côte de Nuits-Villages | 杜鲁安 夜丘村庄 | 村级 | 黑皮诺 ||  COTE DE NUITS VILLAGES - JOSEPH DROUHIN
+chandon-briailles-pernand | Domaine Chandon de Briailles Pernand-Vergelesses 1er Cru Île des Vergelesses Rouge | 尚东-布里艾 佩尔南 韦热莱斯岛 | 一级园 | 黑皮诺 ||  PERNAND 1ER ILE DES VERGELESSES - CHANDON DE BRIAILLES ;; PERNAND 1ER ILE VERGELESSES - CHANDON DE BRIAILLES ;; PERNAND VERGELESSES 1ER ILE DES VERGELESSES - CHANDON DE BRI
+courcel-pommard-rugiens | Domaine de Courcel Pommard 1er Cru Les Rugiens | 库塞尔 波玛 鲁吉安 | 一级园 | 黑皮诺 ||  POMMARD 1ER CRU LES RUGIENS - DOMAINE DE COURCEL
+buisson-saint-romain | Domaine Henri & Gilles Buisson Saint-Romain Sous Roche Rouge | 布伊松 圣罗曼 岩下园 | 村级 | 黑皮诺 ||  SAINT ROMAIN - BUISSON SOUS ROCHE
+bouchard-volnay-caillerets | Bouchard Père & Fils Volnay 1er Cru Caillerets Ancienne Cuvée Carnot | 宝尚 沃尔奈 卡耶雷 | 一级园 | 黑皮诺 ||  VOLNAY 1ER CAILLERETS ANC CUVEE CARNOT - BOUCHARD PERE
+michel-gros-clos-des-reas | Domaine Michel Gros Vosne-Romanée 1er Cru Clos des Réas | 米歇尔格罗 雷阿园 | 一级园 | 黑皮诺 ||  VOSNE ROMANEE 1ER CLOS DE REAS - DOMAINE MICHEL GROS ;; VOSNE ROMANEE 1ER CRU CLOS DE REAS - MICHEL GROS
+brun-lancien | Jean-Paul Brun Terres Dorées L’Ancien Beaujolais | 布伦 金土地 老藤博若莱 | 大区级 | 佳美 ||  BEAUJOLAIS - J P BRUN TERRES DOREES L'ANCIEN
+marrans-fleurie | Domaine des Marrans Fleurie Clos du Pavillon | 马朗 福乐里 | 博若莱特级村 | 佳美 ||  FLEURIE - DOMAINE DES MARRANS CLOS DU PAVILLON
+lapierre-morgon | Marcel Lapierre Morgon | 拉皮埃尔 墨贡 | 博若莱特级村 | 佳美 ||  MORGON - MATHIEU & CAMILLE LAPIERRE
+chateau-du-moulin-a-vent | Château du Moulin-à-Vent Couvent des Thorins | 风车磨坊城堡 | 博若莱特级村 | 佳美 ||  MOULIN A VENT - CHATEAU DU MOULIN A VENT COUVENT DES THORINS
+jadot-combe-aux-jacques | Louis Jadot Beaujolais-Villages Combe aux Jacques | 路易亚都 博若莱村庄 | 村庄级 | 佳美 ||  BEAUJOLAIS VILLAGES - LOUIS JADOT COMBE AUX JACQUES
+rolet-arbois-trousseau | Domaine Rolet Arbois Trousseau | 罗莱 阿尔布瓦 特鲁索 |  | 特鲁索 ||  ARBOIS TROUSSEAU - DOMAINE ROLET
+saint-verny-privilege | Desprat Saint-Verny Privilège Rouge Côtes d’Auvergne | 圣韦尔尼 特选 奥弗涅丘 | AOC | 佳美,黑皮诺 ||  COTES D'AUVERGNE - PRIVILEGE
+arrogant-frog | Arrogant Frog Cabernet Sauvignon Merlot | 傲慢青蛙 赤霞珠梅洛 | 地区餐酒 | 赤霞珠,梅洛 ||  PAYS D'OC CABERNET MERLOT - ARROGANT FROG
+jp-chenet | J.P. Chenet Cabernet-Syrah | 香奈 赤霞珠西拉 | IGP 地区餐酒 | 赤霞珠,西拉 ||  CABERNET SYRAH - JP CHENET CLASSIC
+roches-neuves-saumur-champigny | Domaine des Roches Neuves Saumur-Champigny | 新岩酒庄 索米尔-尚皮尼 |  | 品丽珠 ||  SAUMUR CHAMPIGNY - DOMAINE DES ROCHES NEUVES ROCHE
+guigal-cotes-du-rhone | E. Guigal Côtes du Rhône Rouge | 吉佳乐世家 罗讷河谷红 | 罗讷河谷丘 AOC | 西拉,歌海娜,慕合怀特 ||  COTES DU RHONE - GUIGAL
+perrin-reserve | Famille Perrin Côtes du Rhône Réserve Rouge | 佩兰家族 罗讷河谷珍藏 | 罗讷河谷丘 AOC | 歌海娜,慕合怀特,西拉 ||  COTES DU RHONE - PERRIN RESERVE
+chapoutier-belleruche | M. Chapoutier Belleruche Côtes-du-Rhône Rouge | 莎普蒂尔 罗讷河谷红 | 罗讷河谷丘 AOC | 歌海娜,西拉 ||  COTES DU RHONE - CHAPOUTIER BELLERUCHE
+louis-bernard-cotes-du-rhone | Louis Bernard Côtes du Rhône Rouge | 路易贝尔纳 罗讷河谷红 | 罗讷河谷丘 AOC | 歌海娜,西拉,慕合怀特 ||  COTES DU RHONE - LOUIS BERNARD
+delas-saint-esprit | Delas Saint-Esprit Côtes-du-Rhône Rouge | 德拉斯 圣灵 罗讷河谷红 | 罗讷河谷丘 AOC | 歌海娜,西拉,马瑟兰 ||  COTES DU RHONE - DELAS ST ESPRIT
+beaucastel | Château de Beaucastel Châteauneuf-du-Pape Rouge | 博卡斯特尔 教皇新堡 | 教皇新堡 AOC | 慕合怀特,歌海娜,西拉 ||  CHATEAUNEUF DU PAPE - CHATEAU DE BEAUCASTEL ;; CHATEAUNEUF DU PAPE - BEAUCASTEL
+rayas | Château Rayas Châteauneuf-du-Pape Réservé | 稀雅丝 |  | 歌海娜 ||  CHATEAUNEUF DU PAPE - CHATEAU RAYAS RESERVE ;; CHATEAUNEUF DU PAPE - CHATEAU RAYAS
+clos-des-papes | Clos des Papes Châteauneuf-du-Pape Rouge | 教皇园 |  | 歌海娜,慕合怀特,西拉 ||  CHATEAUNEUF DU PAPE - CLOS DES PAPES
+la-fiole-du-pape | La Fiole du Pape Châteauneuf-du-Pape Rouge | 芙华 歪脖子教皇新堡 |  | 歌海娜,西拉,慕合怀特 ||  CHATEAUNEUF DU PAPE - LA FIOLE DU PAPE
+jamet-cote-rotie | Domaine Jamet Côte-Rôtie | 雅梅 罗第丘 | 罗第丘 AOC | 西拉 ||  COTE ROTIE - DOMAINE JAMET ;; COTE-ROTIE - DOMAINE JAMET ;; COTE-ROTIE - JP ET C DOMAINE JAMET AC
+rostaing-ampodium | Domaine Rostaing Côte-Rôtie Ampodium | 罗斯坦 安波迪姆 | 罗第丘 AOC | 西拉 ||  COTE ROTIE - RENE ROSTAING CUVEE AMPODIUM
+guigal-la-landonne | E. Guigal Côte-Rôtie La Landonne | 吉佳乐 朗德露 | 罗第丘 AOC | 西拉 ||  COTE ROTIE - E GUIGAL LA LANDONNE
+chapoutier-les-meysonniers | M. Chapoutier Crozes-Hermitage Les Meysonniers | 莎普蒂尔 克罗兹-埃米塔日 |  | 西拉 ||  CROZES HERMITAGE - CHAPOUTIER MEYSONNIERS ORGANIC
+jaboulet-thalabert | Paul Jaboulet Aîné Crozes-Hermitage Domaine de Thalabert | 嘉伯乐 塔拉贝尔园 |  | 西拉 ||  CROZES HERMITAGE - PAUL JABOULET DOMAINE DE THALABERT
+saint-cosme-gigondas | Château de Saint Cosme Gigondas | 圣科姆 吉贡达斯 |  | 歌海娜,西拉,慕合怀特 ||  GIGONDAS - CHATEAU DE SAINT COSME
+chave-hermitage | Domaine Jean-Louis Chave Hermitage Rouge | 让路易沙夫 埃米塔日 | 埃米塔日 AOC | 西拉 ||  HERMITAGE - DOMAINE J L CHAVE
+chapoutier-le-pavillon | M. Chapoutier Ermitage Le Pavillon | 莎普蒂尔 埃米塔日 亭园 | 埃米塔日 AOC | 西拉 ||  ERMITAGE - CHAPOUTIER LE PAVILLON
+jaboulet-la-chapelle | Paul Jaboulet Aîné Hermitage La Chapelle | 嘉伯乐 小教堂 | 埃米塔日 AOC | 西拉 ||  HERMITAGE - PAUL JABOULET LA CHAPELLE
+la-vieille-ferme | La Vieille Ferme Rouge | 老农庄 |  | 歌海娜,西拉,佳丽酿 ||  VENTOUX - LA VIEILLE FERME
+pesquie-ventoux | Château Pesquié Terrasses Ventoux | 佩斯基耶 旺度 |  | 歌海娜,西拉 ||  CHATEAU PESQUIE - TERRASSES AOC VENTOUX ROUGE
+cedre-cahors | Château du Cèdre Cahors Extra Libre | 雪松城堡 卡奥尔 |  | 马尔贝克 ||  CAHORS - CHATEAU DU CEDRE EXTRA LIBRE VIN NATURAL
+montus-madiran | Château Montus Madiran Rouge | 蒙图斯 马迪朗 |  | 丹娜,赤霞珠 ||  MADIRAN - BRUMONT CHATEAU MONTUS
+zaccagnini-tralcetto | Zaccagnini Il Vino dal Tralcetto Montepulciano d’Abruzzo | 扎卡尼尼 小树枝 | DOC | 蒙特布查诺 ||  MONTEPULCIANO D'ABRUZZO - ZACCAGNINI TRALCETTO
+arpepe-valtellina | ARPEPE Valtellina Superiore Il Pettirosso | 阿尔佩佩 知更鸟 超级瓦尔泰利纳 | DOCG | 内比奥罗 ||  VALTELLINA SUPERIORE NEBBIOLO - ARPEPE IL PETTIROSSO
+produttori-del-barbaresco | Produttori del Barbaresco Barbaresco | 巴巴莱斯科酒农合作社 | DOCG | 内比奥罗 ||  BARBARESCO - PRODUTTORI DEL BARBARESCO ;; BARBARESCO - PRODUTTORI DEL BARBARESCO MAGNUM ;; BARBARESCO - PRODUTTORI DEL BARBARESCO DOUBLE MAGNUM
+produttori-langhe-nebbiolo | Produttori del Barbaresco Langhe Nebbiolo | 巴巴莱斯科酒农合作社 朗格内比奥罗 | DOC | 内比奥罗 ||  LANGHE NEBBIOLO - PRODUTTORI DEL BARBARESCO
+batasiolo-barolo | Batasiolo Barolo | 巴塔西奥洛 巴罗洛 | DOCG | 内比奥罗 ||  BAROLO - BATASIOLO
+damilano-lecinquevigne | Damilano Barolo Lecinquevigne | 达米拉诺 五园 巴罗洛 | DOCG | 内比奥罗 ||  BAROLO - DAMILANO LECINQUEVIGNE
+sandrone-le-vigne | Luciano Sandrone Barolo Le Vigne | 绅洛 乐维涅 巴罗洛 | DOCG | 内比奥罗 ||  BAROLO - SANDRONE LE VIGNE
+prunotto-barolo | Prunotto Barolo | 普鲁诺托 巴罗洛 | DOCG | 内比奥罗 ||  BAROLO - PRUNOTTO
+marchesi-di-barolo | Marchesi di Barolo Barolo della Tradizione | 巴罗洛侯爵 传统巴罗洛 | DOCG | 内比奥罗 ||  MARCHESI DI BAROLO - BAROLO DOCG DELLA TRADIZIONE
+renato-ratti-marcenasco | Renato Ratti Barolo Marcenasco | 雷纳托拉蒂 玛切纳斯科 巴罗洛 | DOCG | 内比奥罗 ||  BAROLO - RENATO RATTI MARCENASCO ;; BAROLO - RENATO RATTI MARCENASCO MAGNUM
+fontanafredda-barolo | Fontanafredda Barolo Serralunga d’Alba | 冷泉酒庄 塞拉伦加巴罗洛 | DOCG | 内比奥罗 ||  BAROLO - FONTANAFREDDA SERRALUNGA D'ALBA
+chionetti-dogliani | Chionetti Dogliani San Luigi | 奇奥内蒂 多利亚尼 圣路易园 | DOCG | 多姿桃 ||  DOGLIANI DOLCETTO - CHIONETTI SAN LUIGI ORGANIC
+travaglini-gattinara | Travaglini Gattinara Riserva | 特拉瓦利尼 加蒂纳拉 珍藏 | DOCG 珍藏 | 内比奥罗 ||  GATTINARA RISERVA - TRAVAGLINI
+rivera-il-falcone | Rivera Il Falcone Castel del Monte Rosso Riserva | 里维拉 猎鹰 蒙特堡珍藏 | DOCG 珍藏 | 黑特洛伊 ||  CASTEL DEL MONTE RISERVA - RIVERA IL FALCONE
+condello-predappio | Chiara Condello Romagna Sangiovese Predappio | 基娅拉康德洛 普雷达皮奥 桑娇维塞 | DOC 普雷达皮奥 | 桑娇维塞 ||  ROMAGNA SANGIOVESE PREDAPPIO - CHIARA CONDELLO
+occhipinti | Arianna Occhipinti Il Frappato Terre Siciliane | 奥基平蒂 弗莱帕托 | 西西里 IGT | 弗莱帕托 ||  SICILIA FRAPPATO - ARIANNA OCCHIPINTI II FRAPPATO
+cusumano-nero-davola | Cusumano Nero d’Avola Terre Siciliane | 库苏玛诺 黑达沃拉 | IGT | 黑达沃拉 ||  SICILIA NERO D'AVOLA - CUSUMANO
+terre-nere-etna-rosso | Tenuta delle Terre Nere Etna Rosso | 黑土庄 埃特纳红 | DOC | 马斯卡斯奈莱洛,奈莱洛卡普乔 ||  ETNA ROSSO - TENUTA DELLE TERRE NERE
+ornellaia | Ornellaia | 奥纳亚 | DOC Superiore | 赤霞珠,梅洛,品丽珠 ||  BOLGHERI SUPERIORE - ORNELLAIA
+guado-al-tasso | Guado al Tasso Bolgheri Superiore | 古道探索 | DOC | 赤霞珠,梅洛,品丽珠 ||  BOLGHERI SUPERIORE - GUADO AL TASSO ;; BOLGHERI - GUADO AL TASSO
+argiano-brunello | Argiano Brunello di Montalcino | 阿吉亚诺 布鲁奈罗 | DOCG | 桑娇维塞 ||  BRUNELLO DI MONTALCINO - ARGIANO
+casanova-di-neri-tenuta-nuova | Casanova di Neri Brunello di Montalcino Tenuta Nuova | 卡萨诺瓦迪内里 新园 布鲁奈罗 | DOCG | 桑娇维塞 ||  BRUNELLO DI MONTALCINO - CASANOVA DI NERI TENUTA NUOVA
+banfi-brunello | Castello Banfi Brunello di Montalcino | 班菲 布鲁奈罗 | DOCG | 桑娇维塞 ||  BRUNELLO DI MONTALCINO - BANFI
+ciacci-brunello | Ciacci Piccolomini d’Aragona Brunello di Montalcino | 恰奇皮科洛米尼 布鲁奈罗 | DOCG | 桑娇维塞 ||  BRUNELLO DI MONTALCINO - CIACCI PICCOLOMINI D'ARAGONA
+col-dorcia-brunello | Col d’Orcia Brunello di Montalcino | 奥希亚山 布鲁奈罗 | DOCG | 桑娇维塞 ||  BRUNELLO DI MONTALCINO - COL D'ORCIA
+fuligni-brunello | Fuligni Brunello di Montalcino | 富利尼 布鲁奈罗 | DOCG | 桑娇维塞 ||  BRUNELLO DI MONTALCINO - FULIGNI
+mastrojanni-brunello | Mastrojanni Brunello di Montalcino | 马斯特罗贾尼 布鲁奈罗 | DOCG | 桑娇维塞 ||  BRUNELLO DI MONTALCINO - MASTROJANNI
+gabbiano-chianti-classico | Castello di Gabbiano Chianti Classico | 佳碧诺 经典基安蒂 | DOCG | 桑娇维塞 ||  CHIANTI CLASSICO - CASTELLO DI GABBIANO
+ruffino-ducale | Ruffino Riserva Ducale Chianti Classico Riserva | 鲁芬诺 公爵珍藏 | DOCG 珍藏 | 桑娇维塞,赤霞珠,梅洛 ||  CHIANTI CLASSICO RISERVA - RUFFINO RISERVA DUCALE
+rocca-delle-macie-chianti-classico | Rocca delle Macìe Chianti Classico | 玛奇堡 经典基安蒂 | DOCG | 桑娇维塞,梅洛 ||  CHIANTI CLASSICO - ROCCA DELLE MACIE
+ricasoli-brolio | Barone Ricasoli Brolio Chianti Classico | 瑞卡索利 布罗里奥 经典基安蒂 | DOCG | 桑娇维塞,科罗里诺 ||  CHIANTI CLASSICO - RICASOLI BROLIO
+castello-di-ama | Castello di Ama Chianti Classico Ama | 阿玛城堡 经典基安蒂 | DOCG | 桑娇维塞 ||  CHIANTI CLASSICO - CASTELLO DI AMA AMA
+castiglioni-chianti | Frescobaldi Castiglioni Chianti | 花思蝶 卡斯蒂廖尼 基安蒂 | DOCG | 桑娇维塞,梅洛 ||  CHIANTI - FRESCOBALDI CASTIGLIONI
+ruffino-chianti | Ruffino Chianti | 鲁芬诺 基安蒂 | DOCG | 桑娇维塞 ||  CHIANTI - RUFFINO
+nipozzano-riserva | Frescobaldi Nipozzano Chianti Rufina Riserva | 花思蝶 尼波扎诺 鲁菲娜基安蒂珍藏 | DOCG 珍藏 | 桑娇维塞,黑玛尔维萨,科罗里诺 ||  CHIANTI RUFINA RISERVA - FRESCOBALDI NIPOZZANO
+castellare-sodi | Castellare di Castellina I Sodi di San Niccolò | 卡斯特拉雷 圣尼古拉 | IGT | 桑娇维塞,黑玛尔维萨 ||  TOSCANA SAN NICCOLO - CASTELLARE
+fontodi-flaccianello | Fontodi Flaccianello della Pieve | 冯特迪 弗拉恰内洛 | 中托斯卡纳丘 IGT | 桑娇维塞 ||  COLLI TOSCANA CENTRALE - FONTODI FLACCIANELLO ;; TOSCANA - FONTODI FLACCIANELLO
+isole-olena-cepparello | Isole e Olena Cepparello | 奥莱娜岛 赛普莱诺 | IGT | 桑娇维塞 ||  TOSCANA - ISOLE E OLENA CEPPARELLO
+tignanello | Tignanello | 天娜 | 托斯卡纳 IGT | 桑娇维塞,赤霞珠,品丽珠 ||  TOSCANA - ANTINORI TIGNANELLO ;; TIGNANELLO - ANTINORI
+solaia | Solaia | 索拉雅 | IGT | 赤霞珠,桑娇维塞,品丽珠 ||  TOSCANA - ANTINORI SOLAIA ;; SOLAIA - ANTINORI SOLAIA
+villa-antinori-rosso | Villa Antinori Rosso Toscana | 安东尼世家 安东尼庄园红 | 托斯卡纳 IGT | 桑娇维塞,赤霞珠,梅洛 ||  TOSCANA - ANTINORI VILLA ANTINORI
+masseto | Masseto | 马赛多 | IGT | 梅洛 ||  TOSCANA - MASSETO ;; TOSCANA - ORNELLAIA MASSETO ;; TOSCANA - MASSETO 6L
+luce | Luce | 麓鹊 | IGT | 桑娇维塞,梅洛 ||  TOSCANA - LUCE DELLA VITE
+guidalberto | Guidalberto | 西施佳雅副牌 | IGT | 赤霞珠,梅洛 ||  TOSCANA - SAN GUIDO GUIDALBERTO
+tua-rita-redigaffi | Tua Rita Redigaffi | 图阿丽塔 雷迪加菲 | Toscana IGT | 梅洛 ||  TOSCANA - TUA RITA REDIGAFFI
+boscarelli-vino-nobile | Poderi Boscarelli Vino Nobile di Montepulciano | 博斯卡雷利 蒙特布查诺贵族酒 | DOCG | 桑娇维塞,卡内奥罗 ||  VINO NOBILE DI MONTEPULCIANO - PODERI BOSCARELLI
+le-pupille-morellino | Fattoria Le Pupille Morellino di Scansano | 乐普比勒 莫雷利诺 | DOCG | 桑娇维塞 ||  MORELLINO DI SCANSANO - LE PUPILLE
+altesino-rosso-di-montalcino | Altesino Rosso di Montalcino | 阿特西诺 蒙塔奇诺红 | DOC | 桑娇维塞 ||  ROSSO DI MONTALCINO - ALTESINO
+sassicaia | Sassicaia | 西施佳雅 | 自成一个 DOC | 赤霞珠,品丽珠 ||  BOLGHERI SASSICAIA - SAN GUIDO SASSICAIA
+foradori-teroldego | Foradori Teroldego Vigneti delle Dolomiti | 芙拉多里 特洛迪歌 | IGT | 特洛迪歌 ||  DOLOMITI TEROLDEGO - FORADORI
+masi-campofiorin | Masi Campofiorin Rosso del Veronese | 马西 坎波菲奥林 | IGT | 科维纳,罗蒂内拉,莫利纳拉 ||  VENETO APPASSIMENTO - MASI CAMPOFIORIN
+allegrini-amarone | Allegrini Amarone della Valpolicella Classico | 阿莱格里尼 阿玛罗尼 | DOCG | 科维纳,科维诺尼,罗蒂内拉 ||  AMARONE CLASSICO - ALLEGRINI
+masi-costasera | Masi Costasera Amarone della Valpolicella Classico | 马西 科斯塔塞拉 阿玛罗尼 | DOCG | 科维纳,罗蒂内拉,莫利纳拉 ||  AMARONE CLASSICO - MASI COSTASERA
+tedeschi-amarone | Tedeschi Amarone della Valpolicella Marne 180 | 泰德斯基 阿玛罗尼 | DOCG | 科维纳,科维诺尼,罗蒂内拉 ||  AMARONE - TEDESCHI
+tommasi-amarone | Tommasi Amarone della Valpolicella Classico | 托马斯 阿玛罗尼 | DOCG | 科维纳,罗蒂内拉,科维诺尼 ||  AMARONE CLASSICO - TOMMASI
+bolla-valpolicella | Bolla Valpolicella Classico | 宝娜 瓦坡里切拉 | DOC 经典区 | 科维纳,科维诺尼,罗蒂内拉 ||  VALPOLICELLA CLASSICO - BOLLA
+apothic-red | Apothic Red | 亚皮思 红混酿 |  | 仙粉黛,西拉,梅洛 ||  CALIFORNIA RED - APOTHIC WINEMAKERS BLEND
+carlo-rossi | Carlo Rossi California Red | 加州乐事 红 |  |  ||  CALIFORNIA RED - CARLO ROSSI
+carnivor-cabernet | Carnivor Cabernet Sauvignon | 食肉者 赤霞珠 |  | 赤霞珠 ||  CABERNET SAUVIGNON - CARNIVOR
+conundrum-red | Conundrum Red Blend | 谜题 红混酿 |  | 小西拉,仙粉黛,赤霞珠 ||  CALIFORNIA RED - CONUNDRUM
+decoy-california-cabernet | Decoy California Cabernet Sauvignon | 诱饵 加州 赤霞珠 |  | 赤霞珠 ||  CABERNET SAUVIGNON - DUCKHORN DECOY CALIFORNIA
+josh-cabernet | Josh Cellars Cabernet Sauvignon | 乔西 赤霞珠 |  | 赤霞珠 ||  CABERNET SAUVIGNON - JOSH CELLARS
+meiomi-pinot-noir | Meiomi Pinot Noir | 美欧米 黑皮诺 |  | 黑皮诺 ||  PINOT NOIR - MEIOMI
+menage-a-trois-red | Ménage à Trois California Red Blend | 三人行 红混酿 |  | 仙粉黛,梅洛,赤霞珠 ||  CALIFORNIA RED - FOLIE A DEUX MENAGE A TROIS
+the-prisoner | The Prisoner Red Blend | 囚徒 红混酿 |  | 仙粉黛,赤霞珠,小西拉 ||  CALIFORNIA RED - THE PRISONER
+woodbridge-cabernet | Woodbridge by Robert Mondavi Cabernet Sauvignon | 木桥 赤霞珠 |  | 赤霞珠 ||  CABERNET SAUVIGNON - WOODBRIDGE
+wente-southern-hills-cabernet | Wente Vineyards Southern Hills Cabernet Sauvignon | 温蒂 南山 赤霞珠 |  | 赤霞珠 ||  CABERNET SAUVIGNON - WENTE SOUTHERN HILLS LIVERMORE
+columbia-crest-grand-estates-cabernet | Columbia Crest Grand Estates Cabernet Sauvignon | 哥伦比亚山峰 大庄园 赤霞珠 |  | 赤霞珠 ||  CABERNET SAUVIGNON - COLUMBIA CREST GRAND ESTATES
+7-deadly-zins | 7 Deadly Zins Old Vine Zinfandel Lodi | 七宗罪 仙粉黛 |  | 仙粉黛 ||  ZINFANDEL - SEVEN DEADLY ZINS LODI OLD VINE
+cline-old-vine-zinfandel | Cline Old Vine Zinfandel Lodi | 克莱恩 洛代 老藤仙粉黛 |  | 仙粉黛 ||  ZINFANDEL - CLINE OLD VINE LODI
+hahn-pinot | Hahn Founders Pinot Noir | 哈恩 蒙特雷 黑皮诺 |  | 黑皮诺 ||  PINOT NOIR - HAHN MONTEREY
+bond | BOND Quella Napa Valley Red Wine | 邦德 奎拉 |  | 赤霞珠 ||  NAPA VALLEY RED - BOND QUELLA
+cakebread-cabernet | Cakebread Cellars Napa Valley Cabernet Sauvignon | 蛋糕面包 纳帕谷 赤霞珠 |  | 赤霞珠 ||  CABERNET SAUVIGNON - CAKEBREAD CELLARS NAPA
+caymus-napa-cabernet | Caymus Vineyards Napa Valley Cabernet Sauvignon | 佳慕 纳帕谷 赤霞珠 |  | 赤霞珠 ||  CABERNET SAUVIGNON - CAYMUS NAPA
+colgin | Colgin IX Estate Napa Valley Red Wine | 寇金 九号园 |  | 赤霞珠,品丽珠,梅洛 ||  NAPA VALLEY RED - COLGIN IX ESTATE
+duckhorn-napa-merlot | Duckhorn Vineyards Napa Valley Merlot | 杜克霍恩 纳帕谷 梅洛 |  | 梅洛 ||  MERLOT - DUCKHORN NAPA
+freemark-abbey | Freemark Abbey Napa Valley Cabernet Sauvignon | 自由马克修道院 纳帕谷 赤霞珠 |  | 赤霞珠,品丽珠,小维多 ||  CABERNET SAUVIGNON - FREEMARK ABBEY NAPA
+mondavi-napa-cabernet | Robert Mondavi Winery Napa Valley Cabernet Sauvignon | 蒙大菲 纳帕谷赤霞珠 |  | 赤霞珠,小维多,品丽珠 ||  CABERNET SAUVIGNON - ROBERT MONDAVI NAPA
+silver-oak-alexander-valley | Silver Oak Alexander Valley Cabernet Sauvignon | 银色橡树 亚历山大谷 赤霞珠 |  | 赤霞珠 ||  CABERNET SAUVIGNON - SILVER OAK ALEXANDER VALLEY
+dunn-howell-mountain | Dunn Vineyards Howell Mountain Cabernet Sauvignon | 邓恩 豪厄尔山 赤霞珠 |  | 赤霞珠 ||  CABERNET SAUVIGNON - DUNN HOWELL MOUNTAIN
+opus-one | Opus One | 作品一号 |  | 赤霞珠,梅洛,品丽珠 ||  NAPA VALLEY - OPUS ONE ;; NAPA VALLEY RED - OPUS ONE ;; NAPA VALLEY ROUGE - OPUS ONE
+schrader | Schrader Cellars RBS Beckstoffer To Kalon Vineyard Cabernet Sauvignon | 施拉德 RBS 赤霞珠 |  | 赤霞珠 ||  CABERNET SAUVIGNON - SCHRADER RBS BECKSTOFFER TO KALON
+screaming-eagle | Screaming Eagle Cabernet Sauvignon | 啸鹰 赤霞珠 |  | 赤霞珠,梅洛,品丽珠 ||  CABERNET SAUVIGNON - SCREAMING EAGLE
+bv-georges-de-latour | Beaulieu Vineyard Georges de Latour Private Reserve Cabernet Sauvignon | 美丽园 乔治拉图 私家珍藏 赤霞珠 |  | 赤霞珠 ||  CABERNET SAUVIGNON - BEAULIEU VINEYARDS GEORGES DE
+spottswoode-estate-cabernet | Spottswoode Estate Cabernet Sauvignon | 斯波茨伍德 庄园 赤霞珠 |  | 赤霞珠,品丽珠,小维多 ||  CABERNET SAUVIGNON - SPOTTSWOODE ESTATE NAPA
+dominus | Dominus Estate | 多明纳斯 |  | 赤霞珠,品丽珠,小维多 ||  NAPA VALLEY RED - DOMINUS ESTATE
+a-to-z-pinot-noir | A to Z Wineworks Oregon Pinot Noir | A to Z 黑皮诺 |  | 黑皮诺 ||  PINOT NOIR - A TO Z
+daou-cabernet | DAOU Paso Robles Cabernet Sauvignon | 道乌 帕索罗布尔斯 赤霞珠 |  | 赤霞珠 ||  CABERNET SAUVIGNON - DAOU PASO ROBLES
+j-lohr-seven-oaks | J. Lohr Seven Oaks Cabernet Sauvignon | 杰洛 七橡园 赤霞珠 |  | 赤霞珠,小西拉,小维多 ||  CABERNET SAUVIGNON - J LOHR SEVEN OAKS
+belle-glos-clark-telephone | Belle Glos Clark & Telephone Vineyard Pinot Noir | 美丽格洛斯 克拉克与电话园 黑皮诺 |  | 黑皮诺 ||  PINOT NOIR - BELLE GLOS CLARK AND TELEPHONE
+rodney-strong-sonoma-cabernet | Rodney Strong Sonoma County Cabernet Sauvignon | 罗德尼斯壮 索诺玛县 赤霞珠 |  | 赤霞珠 ||  CABERNET SAUVIGNON - RODNEY STRONG SONOMA COUNTY
+seghesio-zinfandel | Seghesio Sonoma County Zinfandel | 塞格西奥 索诺玛 仙粉黛 |  | 仙粉黛 ||  ZINFANDEL - SEGHESIO SONOMA
+flowers-pinot | Flowers Sonoma Coast Pinot Noir | 花酒庄 索诺玛海岸 黑皮诺 |  | 黑皮诺 ||  PINOT NOIR - FLOWERS SONOMA COAST
+beringer-knights-valley | Beringer Knights Valley Cabernet Sauvignon | 贝灵哲 骑士谷 赤霞珠 |  | 赤霞珠 ||  CABERNET SAUVIGNON - BERINGER KNIGHTS VALLEY
+kistler-russian-river-pinot | Kistler Russian River Valley Pinot Noir | 奇斯乐 俄罗斯河谷 黑皮诺 |  | 黑皮诺 ||  PINOT NOIR - KISTLER RUSSIAN RIVER
+drouhin-oregon-pinot-noir | Domaine Drouhin Oregon Dundee Hills Pinot Noir | 杜鲁安 俄勒冈 邓迪山 黑皮诺 |  | 黑皮诺 ||  PINOT NOIR - DOMAINE DROUHIN DUNDEE HILLS
+sangre-de-toro | Torres Sangre de Toro Original | 桃乐丝 公牛血 |  | 歌海娜,佳丽酿 ||  CATALUNYA - TORRES SANGRE DE TORO
+torres-mas-la-plana | Torres Mas La Plana | 桃乐丝 黑牌 玛斯拉普拉纳 |  | 赤霞珠 ||  PENEDES CABERNET SAUVIGNON - TORRES MAS LA PLANA
+scala-dei-cartoixa | Scala Dei Cartoixa | 斯卡拉黛伊 修道院 |  |  ||  PRIORAT - SCALA DEI CARTOIXA
+torres-purgatori | Torres Purgatori | 桃乐丝 炼狱 | DO | 歌海娜 ||  COSTERS DEL SEGRE - MIGUEL TORRES PURGATORI
+laya-almansa | Laya | 拉雅 阿尔曼萨红 |  | 紫北塞,莫纳斯特雷尔 ||  ALMANSA - LAYA
+petalos-del-bierzo | Pétalos del Bierzo | 花瓣 别尔索 |  | 门西亚 ||  BIERZO - ALVARO PALACIOS PETALOS
+vega-sicilia-unico | Vega Sicilia Único | 贝加西西里亚 “唯一” |  | 丹魄,赤霞珠 ||  RIBERA DEL DUERO - VEGA SICILIA UNICO
+alion | Alión | 阿利昂 |  | 丹魄 ||  RIBERA DEL DUERO - VEGA SICILIA ALION
+pintia | Pintia | 品蒂亚 |  | 丹魄 ||  RIBERA DEL DUERO - VEGA SICILIA PINTIA
+castillo-de-madax-jumilla | Castillo de Madax Jumilla Red Blend | 马达克斯城堡 胡米亚红 |  |  ||  JUMILLA - CASTILLO DE MADAX RED BLEND
+campo-viejo-tempranillo | Campo Viejo Rioja Tempranillo | 帝国田园 丹魄 |  | 丹魄 ||  RIOJA TEMPRANILLO - CAMPO VIEJO
+faustino-i | Faustino I Gran Reserva | 菲斯特一世 特级珍藏 | 特级珍藏 | 丹魄,格拉西亚诺,佳丽酿 ||  RIOJA GRAN RESERVA - FAUSTINO I
+riscal-reserva | Marqués de Riscal Reserva | 瑞格尔侯爵 珍藏 | 珍藏 | 丹魄,格拉西亚诺 ||  RIOJA RESERVA - MARQUES DE RISCAL
+beronia-reserva | Beronia Reserva | 贝隆尼亚 珍藏 | 珍藏 | 丹魄,格拉西亚诺 ||  RIOJA RESERVA - BERONIA
+muga-reserva | Muga Reserva | 慕佳 珍藏 | 珍藏 | 丹魄,歌海娜,佳丽酿 ||  RIOJA RESERVA - MUGA
+cvne-imperial | CVNE Imperial Gran Reserva | CVNE 帝国 特级珍藏 | 特级珍藏 | 丹魄,格拉西亚诺,佳丽酿 ||  RIOJA GRAN RESERVA - CVNE IMPERIAL
+marques-de-caceres-crianza | Marqués de Cáceres Crianza | 卡塞里侯爵 陈酿 | 陈酿 | 丹魄 ||  RIOJA CRIANZA - MARQUES DE CACERES VEGAN
+castillo-ygay | Marqués de Murrieta Castillo Ygay Gran Reserva Especial | 伊格城堡 特级珍藏 | 特级珍藏 | 丹魄,佳丽酿 ||  RIOJA - MARQUES DE MURRIETA CASTILLO YGAY
+jacobs-creek-double-barrel-shiraz | Jacob's Creek Double Barrel Shiraz | 杰卡斯 金桶 西拉 |  | 西拉 ||  SHIRAZ - JACOB'S CREEK DOUBLE BARREL BAROSSA
+langmeil | Langmeil Valley Floor Shiraz | 朗美 谷底 西拉 |  | 西拉 ||  SHIRAZ - LANGMEIL BAROSSA VALLEY FLOOR
+penfolds-150 | Penfolds Bin 150 Marananga Shiraz | 奔富 Bin 150 |  | 西拉 ||  SHIRAZ - PENFOLDS BIN 150
+peter-lehmann-barossan | Peter Lehmann The Barossan Shiraz | 彼得利蒙 巴罗萨人 西拉 |  | 西拉 ||  SHIRAZ - PETER LEHMANN THE BAROSSAN
+torbreck-woodcutters | Torbreck Woodcutter's Shiraz | 托布雷 伐木工 西拉 |  | 西拉 ||  SHIRAZ - TORBRECK WOODCUTTER'S
+penfolds-128 | Penfolds Bin 128 Coonawarra Shiraz | 奔富 Bin 128 |  | 西拉 ||  SHIRAZ- PENFOLDS BIN 128 COONAWARRA
+wynns-black-label | Wynns Coonawarra Estate Black Label Cabernet Sauvignon | 酝思 黑牌 赤霞珠 | 兰顿第二档 | 赤霞珠 ||  CABERNET SAUVIGNON - WYNNS BLACK LABEL COONAWARRA
+nineteen-crimes-cabernet | 19 Crimes Cabernet Sauvignon | 19 宗罪 赤霞珠 |  | 赤霞珠 ||  CABERNET SAUVIGNON - 19 CRIMES LIMESTONE COAST
+wirra-wirra-church | Wirra Wirra Church Block Cabernet Sauvignon Shiraz Merlot | 维拉维拉 教堂园 赤霞珠西拉梅洛 |  | 赤霞珠,西拉,梅洛 ||  CHURCH BLOCK - WIRRA WIRRA MCLAREN VALE
+mollydooker-boxer | Mollydooker The Boxer Shiraz | 左撇子 拳击手 西拉 |  | 西拉 ||  SHIRAZ - MOLLYDOOKER THE BOXER
+penfolds-grange | Penfolds Grange | 奔富 葛兰许 | 兰顿第一档 | 西拉,赤霞珠 ||  SHIRAZ - PENFOLDS GRANGE
+penfolds-389 | Penfolds Bin 389 Cabernet Shiraz | 奔富 Bin 389 | 兰顿第一档 | 赤霞珠,西拉 ||  CABERNET SHIRAZ - PENFOLDS BIN 389 ;; CABERNET SHIRAZ - PENFOLDS BIN 389 LUNAR NEW YEAR
+penfolds-28 | Penfolds Bin 28 Shiraz | 奔富 Bin 28 |  | 西拉 ||  SHIRAZ - PENFOLDS BIN 28 KALIMNA
+penfolds-407 | Penfolds Bin 407 Cabernet Sauvignon | 奔富 Bin 407 | 兰顿第二档 | 赤霞珠 ||  CABERNET SAUVIGNON - PENFOLDS BIN 407
+penfolds-st-henri | Penfolds St Henri Shiraz | 奔富 圣亨利 西拉 | 兰顿第二档 | 西拉 ||  SHIRAZ - PENFOLDS ST. HENRI
+penfolds-koonunga-hill | Penfolds Koonunga Hill Shiraz Cabernet | 奔富 蔻兰山 西拉赤霞珠 |  | 西拉,赤霞珠 ||  SHIRAZ CABERNET SAUVIGNON - PENFOLDS KOONUNGA HILL
+wolf-blass-yellow-cabernet | Wolf Blass Yellow Label Cabernet Sauvignon | 纷赋 黄牌 赤霞珠 |  | 赤霞珠 ||  CABERNET SAUVIGNON - WOLF BLASS YELLOW LABEL
+yellow-tail-shiraz | [yellow tail] Shiraz | 黄尾袋鼠 西拉 |  | 西拉 ||  SHIRAZ - YELLOW TAIL
+yellow-tail-cabernet | [yellow tail] Cabernet Sauvignon | 黄尾袋鼠 赤霞珠 |  | 赤霞珠 ||  CABERNET SAUVIGNON - YELLOW TAIL
+yellow-tail-merlot | [yellow tail] Merlot | 黄尾袋鼠 梅洛 |  | 梅洛 ||  MERLOT - YELLOW TAIL
+george-wyndham-bin-555 | George Wyndham Bin 555 Shiraz | 云咸 Bin 555 西拉 |  | 西拉 ||  SHIRAZ - GEORGE WYNDHAM BIN 555
+lindemans-bin-45 | Lindeman's Bin 45 Cabernet Sauvignon | 利达民 Bin 45 赤霞珠 |  | 赤霞珠 ||  CABERNET SAUVIGNON - LINDEMANS BIN 45
+rosemount-diamond-shiraz | Rosemount Diamond Selection Shiraz | 玫瑰山庄 钻石 西拉 |  | 西拉 ||  SHIRAZ - ROSEMOUNT ESTATE
+errazuriz-max-cabernet | Errázuriz Max Reserva Cabernet Sauvignon | 伊拉苏 马克西 赤霞珠 |  | 赤霞珠 ||  CABERNET SAUVIGNON - ERRAZURIZ MAX RESERVA ACONCAGUA
+sena | Seña | 桑雅 |  | 赤霞珠,马尔贝克,佳美娜 ||  SENA - CHADWICK ;; SENA - VINEDO CHADWICK
+clos-apalta | Clos Apalta | 阿帕塔园 |  | 佳美娜,赤霞珠,梅洛 ||  CHILEAN RED - CLOS APALTA COLCHAGUA
+montes-alpha-m | Montes Alpha M | 蒙特斯 欧法 M |  | 赤霞珠,品丽珠,梅洛 ||  ALPHA M - MONTES
+montes-folly | Montes Folly | 蒙特斯 富乐 西拉 |  | 西拉 ||  SYRAH - MONTES FOLLY COLCHAGUA APALTA
+altair-sideral | Sideral | 圣醅罗 星辰 |  |  ||  SIDERAL - ALTAIR RAPEL VALLEY
+vik | VIK | 维克 正牌 |  | 赤霞珠,品丽珠 ||  RED BLEND - VIK
+casillero-cabernet | Casillero del Diablo Cabernet Sauvignon | 红魔鬼 赤霞珠 |  | 赤霞珠,西拉,小维多 ||  CABERNET SAUVIGNON - CONCHA Y TORO CASILLERO DEL DIABLO
+casillero-carmenere | Casillero del Diablo Carmenère | 红魔鬼 佳美娜 |  | 佳美娜 ||  CARMENERE - CONCHA Y TORO CASILLERO DEL DIABLO
+frontera-cabernet | Frontera Cabernet Sauvignon | 缘峰 赤霞珠 |  | 赤霞珠 ||  CABERNET SAUVIGNON - CONCHA Y TORO FRONTERA
+cono-sur-bicicleta-pinot-noir | Cono Sur Bicicleta Pinot Noir | 柯诺苏 自行车 黑皮诺 |  | 黑皮诺 ||  PINOT NOIR - CONO SUR BICICLETA
+santa-rita-120-cabernet | Santa Rita 120 Cabernet Sauvignon | 圣丽塔 120 赤霞珠 |  | 赤霞珠 ||  CABERNET SAUVIGNON - SANTA RITA 120
+gato-negro-cabernet | Gato Negro Cabernet Sauvignon | 黑猫 赤霞珠 |  | 赤霞珠 ||  CABERNET SAUVIGNON - SAN PEDRO GATO NEGRO
+emiliana-coyam | Emiliana Coyam | 艾米利亚纳 科雅 |  |  ||  CHILEAN RED - EMILIANA COYAM COLCHAGUA
+los-vascos-le-dix | Los Vascos Le Dix | 巴斯克 十世 |  | 赤霞珠,西拉 ||  CHILEAN RED - LOS VASCOS LE DIX COLCHAGUA
+montes-alpha-cabernet | Montes Alpha Cabernet Sauvignon | 蒙特斯 欧法 赤霞珠 |  | 赤霞珠,梅洛 ||  CABERNET SAUVIGNON - MONTES ALPHA COLCHAGUA VALLEY
+montes-purple-angel | Montes Purple Angel | 蒙特斯 紫天使 |  | 佳美娜,小维多 ||  CARMENERE PETIT VERDOT - MONTES PURPLE ANGEL COLCHAGUA ;; CARMENERE - MONTES PURPLE ANGEL MAGNUM
+falernia-carmenere-gran-reserva | Viña Falernia Carmenère Gran Reserva | 法莱尼亚 佳美娜 特级珍藏 | 特级珍藏 | 佳美娜 ||  CARMENERE - FALERNIA GRAN RESERVA ELQUI VALLEY
+leyda-reserva-pinot-noir | Leyda Reserva Pinot Noir | 蕾妲 珍藏 黑皮诺 |  | 黑皮诺 ||  PINOT NOIR - VINA LEYDA RESERVA
+carmen-gran-reserva-cabernet | Carmen Gran Reserva Cabernet Sauvignon | 卡乐门 格兰珍藏 赤霞珠 |  | 赤霞珠 ||  CABERNET SAUVIGNON - CARMEN GRAN RESERVA MAIPO
+marques-casa-concha-cabernet | Marqués de Casa Concha Cabernet Sauvignon | 干露 侯爵 赤霞珠 |  | 赤霞珠 ||  CABERNET SAUVIGNON - CONCHA Y TORO MARQUES DE CASA CONCHA
+terrunyo-cabernet | Terrunyo Cabernet Sauvignon | 干露 园中园 赤霞珠 |  | 赤霞珠 ||  CABERNET SAUVIGNON - CONCHA Y TORO TERRUNYO PIRQUE
+almaviva | Almaviva | 活灵魂 |  | 赤霞珠,佳美娜,品丽珠 ||  PUENTA ALTA RED - ROTHSCHILD CONCHA Y TORO ALMAVIVA ;; PUENTE ALTA RED - ROTHSCHILD ALMAVIVA ;; PUENTE ALTA RED - ROTHSCHILD CONCHA Y TORO ALMAVIVA ;; PUENTE ALTO RED - ALMAVIVA
+don-melchor | Don Melchor Cabernet Sauvignon | 魔爵 |  | 赤霞珠,品丽珠,梅洛 ||  CABERNET SAUVIGNON - DON MELCHOR PUENTE ALTO
+vinedo-chadwick | Viñedo Chadwick | 查德威克 |  |  ||  VINEDO CHADWICK - ERRAZURIZ MAIPO
+san-pedro-1865-carmenere | San Pedro 1865 Single Vineyard Carmenère | 圣醅罗 1865 佳美娜 |  | 佳美娜 ||  CARMENERE - SAN PEDRO 1865 SINGLE VINEYARD MAULE
+pascual-toso-estate-malbec | Pascual Toso Estate Malbec | 帕斯夸尔托索 庄园 马尔贝克 |  | 马尔贝克 ||  MALBEC - PASCUAL TOSO ESTATE BOTTLED
+alamos-malbec | Alamos Malbec | 阿拉莫斯 马尔贝克 |  | 马尔贝克 ||  MALBEC - ALAMOS MENDOZA
+catena-argentino | Catena Zapata Malbec Argentino | 卡帝娜 阿根廷马尔贝克 |  | 马尔贝克 ||  MALBEC - CATENA ZAPATA ARGENTINO
+nicolas-catena-zapata | Nicolás Catena Zapata | 卡帝娜 尼古拉斯 |  | 赤霞珠,马尔贝克 ||  CABERNET SAUVIGNON MALBEC - CATENA ZAPATA NICOLAS
+catena-malbec | Catena High Mountain Vines Malbec | 卡帝娜 高山葡萄园 马尔贝克 |  | 马尔贝克 ||  MALBEC - CATENA HIGH MOUNTAIN VINES
+bousquet-malbec | Domaine Bousquet Organic Malbec | 布斯克 有机 马尔贝克 |  | 马尔贝克 ||  MALBEC - DOMAINE BOUSQUET MENDOZA ORGANIC VEGAN
+luigi-bosca-malbec | Luigi Bosca Malbec | 路易吉博斯卡 马尔贝克 |  | 马尔贝克 ||  MALBEC - LUIGI BOSCA MENDOZA
+trapiche-iscay | Trapiche Iscay Malbec Cabernet Franc | 翠帝 伊斯凯 马尔贝克品丽珠 |  | 马尔贝克,品丽珠 ||  MALBEC CABERNET FRANC - TRAPICHE ISCAY MENDOZA
+trivento-reserve-malbec | Trivento Reserve Malbec | 风之语 珍酿 马尔贝克 |  | 马尔贝克 ||  MALBEC - TRIVENTO RESERVE
+don-david-malbec | Don David Reserve Malbec | 唐大卫 珍藏 马尔贝克 |  | 马尔贝克 ||  MALBEC - MICHEL TORINO DON DAVID RESERVE
+elsa-bianchi-malbec | Elsa Bianchi Malbec | 比安奇 艾尔莎 马尔贝克 |  | 马尔贝克 ||  MALBEC - ELSA BIANCHI
+clos-de-los-siete | Clos de los Siete | 七园 |  | 马尔贝克,梅洛,赤霞珠 ||  MENDOZA RED - CLOS DE LOS SIETE
+dona-paula | Doña Paula Estate Malbec | 宝拉夫人 庄园 马尔贝克 |  | 马尔贝克 ||  MALBEC - DONA PAULA ESTATE MENDOZA UCO VALLEY
+zuccardi-serie-a-malbec | Zuccardi Serie A Malbec | 朱卡迪 A 系列 马尔贝克 |  | 马尔贝克 ||  ZUCCARDI SERIE A MALBEC
+zuccardi-concreto | Zuccardi Concreto Malbec | 朱卡迪 水泥池 马尔贝克 |  | 马尔贝克 ||  MALBEC - ZUCCARDI CONCRETO VALLE DE UCO PARAJE ALTAMIRA
+masi-passo-doble | Masi Tupungato Passo Doble Malbec Corvina | 马西 图蓬加托 双步 |  | 马尔贝克,科维纳 ||  MALBEC CORVINA - MASI PASSO DOBLE TUPUNGATO ORGANIC
+luis-pato-baga | Luis Pato Baga Touriga Nacional | 路易帕托 巴加 |  | 巴加,国家杜丽佳 ||  BEIRA ATLANTICO BAGA TOURIGA NACIONAL - LUIS PATO
+grao-vasco-dao | Grão Vasco Dão | 格朗瓦斯科 杜奥红 |  |  ||  DAO - GRAO VASCO
+barca-velha | Casa Ferreirinha Barca Velha | 老船 巴卡维拉 |  |  ||  DOURO - CASA FERREIRINHA BARCA VELHA
+porca-de-murca | Porca de Murça Tinto | 穆尔萨母猪 杜罗红 |  |  ||  DOURO - PORCA DE MURCA
+vale-meao | Quinta do Vale Meão | 瓦勒梅奥酒庄 |  |  ||  DOURO - QUINTA DO VALE MEAO
+periquita | Periquita Tinto | 小鹦鹉 |  | 卡斯特劳,特林加岱拉,紫北塞 ||  SETUBAL - JOSE MARIA DA FONSECA PERIQUITA
+the-chocolate-block | The Chocolate Block | 巧克力板 |  | 西拉,歌海娜,赤霞珠 ||  THE CHOCOLATE BLOCK - BOEKENHOUTSKLOOF SWARTLAND
+the-wolftrap | The Wolftrap Red | 捕狼器 红混酿 |  | 西拉,慕合怀特,维欧尼 ||  THE WOLFTRAP RED - BOEKENHOUTSKLOOF
+kwv-cathedral-cellar-cabernet | KWV Cathedral Cellar Cabernet Sauvignon | KWV 大教堂酒窖 赤霞珠 |  | 赤霞珠 ||  CABERNET SAUVIGNON - KWV CATHEDRAL CELLAR
+spier-signature-merlot | Spier Signature Merlot | 斯皮尔 签名系列 梅洛 |  | 梅洛 ||  MERLOT - SPIER SIGNATURE
+felton-road-bannockburn | Felton Road Bannockburn Pinot Noir | 飞腾路 班诺克本 黑皮诺 |  | 黑皮诺 ||  PINOT NOIR - FELTON ROAD BANNOCKBURN
+babich-marlborough-pinot-noir | Babich Marlborough Pinot Noir | 百祺 马尔堡 黑皮诺 |  | 黑皮诺 ||  PINOT NOIR - BABICH MARLBOROUGH
+kim-crawford-pinot-noir | Kim Crawford Pinot Noir | 金凯福 黑皮诺 |  | 黑皮诺 ||  PINOT NOIR - KIM CRAWFORD SOUTH ISLAND
+oyster-bay-pinot-noir | Oyster Bay Pinot Noir | 蚝湾 黑皮诺 |  | 黑皮诺 ||  PINOT NOIR - OYSTER BAY MARLBOROUGH
+stoneleigh-pinot-noir | Stoneleigh Classic Marlborough Pinot Noir | 石伦 黑皮诺 |  | 黑皮诺 ||  PINOT NOIR - STONELEIGH MARLBOROUGH
+whitehaven-pinot-noir | Whitehaven Marlborough Pinot Noir | 怀特黑文 黑皮诺 |  | 黑皮诺 ||  PINOT NOIR - WHITEHAVEN MARLBOROUGH
+pegasus-bay-pinot-noir | Pegasus Bay Pinot Noir | 飞马湾 黑皮诺 |  | 黑皮诺 ||  PINOT NOIR - PEGASUS BAY
+balthasar-ress-spaetburgunder | Balthasar Ress Rheingau Pinot Noir trocken | 巴塔萨雷斯 莱茵高黑皮诺 | VDP 庄园级 | 黑皮诺 ||  RHEINGAU PINOT NOIR TROCKEN - BALTHASAR RESS
+boutari-naoussa | Boutari Naoussa | 布塔利 纳乌萨 | PDO 纳乌萨 | 黑喜诺 ||  NAOUSSA - BOUTARI
+kir-yianni-kali-riza | Kir-Yianni Kali Riza Amyndeon Xinomavro | 基尔雅尼 卡利里扎 黑喜诺 | PDO 阿敏德奥 | 黑喜诺 ||  AMYNDEON XINOMAVRO - KIR-YIANNI KALI RIZA
+chateau-musar | Château Musar Red | 睦纱酒庄 红 |  | 赤霞珠,佳丽酿,神索 ||  CHATEAU MUSAR
+galil-mountain-cabernet | Galil Mountain Cabernet Sauvignon | 加利利山 赤霞珠 |  | 赤霞珠 ||  CABERNET SAUVIGNON - GALIL MOUNTAIN KOSHER
+syrocco | Syrocco Syrah | 西罗科 西拉 |  | 西拉 ||  ZENATA - THALVIN GRAILLOT SYROCCO
+plantaze-vranac | Plantaže Crnogorski Vranac | 普兰塔热 威尔娜 |  | 威尔娜 ||  VRANAC - PLANTAZE
+stina-plavac-mali | Stina Plavac Mali Majstor | 斯蒂纳 小兰珍 |  | 小兰珍 ||  PLAVAC MALI MAJSTOR - STINA
+garzon-tannat-reserva | Bodega Garzón Tannat Reserva | 加尔松 珍藏 丹娜 |  | 丹娜 ||  TANNAT - BODEGA GARZON RESERVA
+garzon-balasto | Garzón Balasto | 加尔松 巴拉斯托 |  | 丹娜,品丽珠,小维多 ||  BALASTO - BODEGA GARZON
+ao-yun | Ao Yun | 敖云 |  | 赤霞珠,品丽珠,西拉 ||  CABERNET SAUVIGNON - AO YUN
+long-dai | Long Dai | 瓏岱 |  | 赤霞珠,马瑟兰,品丽珠 ||  SHANDONG - DOMAINE DE LONG DAI QUI SHAN VALLEY
+silver-heights-emmas-reserve | Silver Heights Emma's Reserve | 银色高地 爱玛私家珍藏 |  | 赤霞珠 ||  CABERNET SAUVIGNON MERLOT - SILVER HEIGHTS EMMA'S RESERVE
+black-hills-nota-bene | Black Hills Estate Nota Bene | 黑山 诺塔贝内 |  | 梅洛,赤霞珠,品丽珠 ||  BLACK HILLS - NOTA BENE ;; BLACK HILLS ESTATE WINERY - NOTA BENE
+mission-hill-oculus | Mission Hill Oculus | 使命山 奥酷乐 |  | 梅洛,赤霞珠,品丽珠 ||  MISSION HILL - FAMILY ESTATE OCULUS ;; MISSION HILL - OCULUS ;; MISSION HILL FAMILY ESTATE - OCULUS ;; MISSION HILL FAMILY ESTATE OCULUS 1.5L ;; MISSION HILL FAMILY ESTATE OCULUS 3L

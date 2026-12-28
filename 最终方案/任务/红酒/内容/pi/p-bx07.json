@@ -1,0 +1,232 @@
+[
+ {
+  "id": "w-chateau-bonnet-rouge",
+  "seq": null,
+  "zh": "宝奈",
+  "aka": [
+   "博内"
+  ],
+  "name": "Château Bonnet Rouge",
+  "maker": "André Lurton",
+  "reg": "fr-bordeaux-aoc",
+  "where": "法国 > 波尔多 > 波尔多 AOC 和超级波尔多",
+  "grapes": [
+   "梅洛",
+   "赤霞珠"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "两海之间的老牌子，超市里常见；产区挂哪一级看酒标",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-thieuley",
+  "seq": null,
+  "zh": "蒂洛伊",
+  "aka": [
+   "蒂欧雷"
+  ],
+  "name": "Château Thieuley Rouge",
+  "maker": "Vignobles Courselle",
+  "reg": "fr-bordeaux-aoc",
+  "where": "法国 > 波尔多 > 波尔多 AOC 和超级波尔多",
+  "grapes": [
+   "梅洛",
+   "赤霞珠"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "波尔多平价里口碑好的，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-mont-perat",
+  "seq": null,
+  "zh": "蒙佩拉",
+  "aka": [
+   "廷贝莱"
+  ],
+  "name": "Château Mont-Pérat Rouge",
+  "maker": "Despagne",
+  "reg": "fr-bordeaux-aoc",
+  "where": "法国 > 波尔多 > 波尔多 AOC 和超级波尔多",
+  "grapes": [
+   "梅洛",
+   "赤霞珠"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "出口多的超级波尔多，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-pey-la-tour",
+  "seq": null,
+  "zh": "佩拉图",
+  "aka": [
+   "贝拉图"
+  ],
+  "name": "Château Pey La Tour Réserve du Château",
+  "maker": "Vignobles Dourthe",
+  "reg": "fr-bordeaux-aoc",
+  "where": "法国 > 波尔多 > 波尔多 AOC 和超级波尔多",
+  "grapes": [
+   "梅洛",
+   "赤霞珠"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "杜夫家的超级波尔多",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-tour-de-mirambeau",
+  "seq": null,
+  "zh": "米兰宝塔",
+  "aka": [
+   "米朗博塔"
+  ],
+  "name": "Château Tour de Mirambeau Rouge",
+  "maker": "Despagne",
+  "reg": "fr-bordeaux-aoc",
+  "where": "法国 > 波尔多 > 波尔多 AOC 和超级波尔多",
+  "grapes": [
+   "梅洛",
+   "赤霞珠"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "园子里一座老风车塔",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-canon-pecresse",
+  "seq": null,
+  "zh": "卡农佩克雷斯",
+  "aka": [],
+  "name": "Château Canon Pécresse",
+  "maker": "Château Canon Pécresse",
+  "reg": "fr-bordeaux-canon-fronsac",
+  "where": "法国 > 波尔多 > 利布尔讷（右岸） > 卡农-弗龙萨克",
+  "grapes": [
+   "梅洛",
+   "品丽珠"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "弗龙萨克山坡上更小的一块，老年间比波美侯还贵，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-chateau-de-lussac",
+  "seq": null,
+  "zh": "吕萨克庄",
+  "aka": [],
+  "name": "Château de Lussac",
+  "maker": "Château de Lussac",
+  "reg": "fr-bordeaux-lussac",
+  "where": "法国 > 波尔多 > 利布尔讷（右岸） > 吕萨克-圣埃美隆",
+  "grapes": [
+   "梅洛",
+   "品丽珠"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "圣埃美隆的卫星产区",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-chateau-saint-georges",
+  "seq": null,
+  "zh": "圣乔治庄",
+  "aka": [],
+  "name": "Château Saint-Georges",
+  "maker": "Château Saint-Georges",
+  "reg": "fr-bordeaux-saint-georges",
+  "where": "法国 > 波尔多 > 利布尔讷（右岸） > 圣乔治-圣埃美隆",
+  "grapes": [
+   "梅洛",
+   "品丽珠"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "圣埃美隆的卫星产区，最小的一个，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-reynon-cadillac",
+  "seq": null,
+  "zh": "雷农庄",
+  "aka": [],
+  "name": "Château Reynon Rouge",
+  "maker": "Denis Dubourdieu Domaines",
+  "reg": "fr-bordeaux-cadillac",
+  "where": "法国 > 波尔多 > 波尔多丘 > 卡迪亚克",
+  "grapes": [
+   "梅洛",
+   "赤霞珠"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "加龙河右岸一长条坡",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-martet-reserve-famille",
+  "seq": null,
+  "zh": "马尔泰 家族珍藏",
+  "aka": [],
+  "name": "Château Martet La Réserve de Famille",
+  "maker": "Château Martet",
+  "reg": "fr-bordeaux-sainte-foy",
+  "where": "法国 > 波尔多 > 波尔多丘 > 圣富瓦",
+  "grapes": [
+   "梅洛",
+   "品丽珠"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "波尔多最东头",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-cantelaudette",
+  "seq": null,
+  "zh": "康特洛黛",
+  "aka": [],
+  "name": "Château Cantelaudette Rouge",
+  "maker": "Château Cantelaudette",
+  "reg": "fr-bordeaux-vayres",
+  "where": "法国 > 波尔多 > 两海之间 > 韦雷-格拉夫",
+  "grapes": [
+   "梅洛",
+   "赤霞珠"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "多尔多涅河左岸一小块",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ }
+]

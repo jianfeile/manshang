@@ -1,0 +1,13 @@
+fr：205 块，贴海 38，接断 0，10.2 秒
+    fr-bordeaux-saint-estephe 补岸线：24 → 29 km2
+    fr-bordeaux-pauillac 补岸线：23 → 28 km2
+    fr-bordeaux-bourg 补岸线：104 → 86 km2
+    fr-bordeaux-e2m 没包住 fr-bordeaux-vayres 的 100.0%，并进来
+    "Arcenant|Meuilley|Chaux" & poly(4.70 47.30,4.66 47.13,4.745 47.128,4.80 47.105,4.875 47.092,4.99 47.09,4.99 47.30) 里混着 aluze,ancey,asquins,augy,auxerre,barizey,baubigny,belan sur ource
+    "Arcenant|Meuilley|Chaux" & poly(4.52 47.12,4.66 47.13,4.745 47.128,4.80 47.105,4.875 47.092,4.93 47.085,4.86 47.0,4.72 46.93,4.62 46.86,4.52 46.88) 里混着 aluze,ancey,asquins,augy,auxerre,barizey,baubigny,belan sur ource
+    fr-bourgogne 没包住 fr-bourgogne-yonne 的 14.7%，并进来
+    fr-bourgogne 没包住 fr-bourgogne-chalonnaise 的 7.5%，并进来
+    fr-languedoc 没包住 fr-languedoc-malepere 的 100.0%，并进来
+    fr-roussillon-collioure 补岸线：78 → 91 km2
+    fr-roussillon-banyuls 补岸线：78 → 91 km2
+    fr-corse 没包住 fr-corse-patrimonio 的 100.0%，并进来

@@ -1,0 +1,1582 @@
+[
+ {
+  "id": "w-zuccardi-serie-a-malbec",
+  "seq": null,
+  "zh": "朱卡迪 A 系列 马尔贝克",
+  "short": "朱卡迪 A 系列",
+  "aka": [
+   "祖卡迪",
+   "Serie A"
+  ],
+  "name": "Zuccardi Serie A Malbec",
+  "maker": "Zuccardi",
+  "mz": "朱卡迪",
+  "reg": "ar-uco",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "马尔贝克"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2025 年份",
+  "abv": "14",
+  "lev": [
+   3.5,
+   2.5,
+   3.5,
+   3.5
+  ],
+  "kw": [
+   "黑莓",
+   "李子",
+   "黑胡椒",
+   "紫罗兰"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2025,
+  "y0": 2020,
+  "y1": 2025,
+  "type": "ar-basic",
+  "now": {
+   "p": 14.95,
+   "c": "EUR",
+   "v": 2025,
+   "d": "2026-12-25",
+   "s": "Vinissimus（西班牙网店）",
+   "u": "https://www.vinissimus.fr/fr/vin/zuccardi-serie-a-malbec/"
+  },
+  "ps": [
+   {
+    "p": 24.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "十五欧的马尔贝克，葡萄长在安第斯山脚的高地上，黑果味里透着酸劲。",
+   "what": [
+    "门多萨的朱卡迪家做的。这家的酒按地方大小分档：A 系列属于“大区酒”，葡萄从优克谷各处收来；再往上是一个村、一片园、一小块地单做。",
+    "只用马尔贝克一种葡萄。在法国橡木桶里放 11 个月，桶是用过的旧桶，木头味不会盖过果子。"
+   ],
+   "money": [
+    "2025 年份在西班牙酒商的法国站卖 14.95 欧，加拿大的专卖店标 24.99 加元，税另算。它家单用阿尔塔米拉一个村葡萄的 Concreto，在加拿大要 59.99 加元。"
+   ],
+   "now": [
+    "买的是 2025 年份，回家当晚就能开。2026 到 2029 年都合适，2030 年是个头。它图的是新鲜，买一瓶喝一瓶，不用存。放过头，果子味先没。"
+   ],
+   "get": "欧洲网店和加拿大都有。认准标上的 Serie A，它家另有一个 Q 系列，别拿混。",
+   "nose": "黑莓、李子这些黑果子先出来，跟着一点胡椒似的辛香。",
+   "mouth": "圆，不扎嘴。酸挺足，嚼着肉喝，嘴里不腻。",
+   "end": "果味收得干净，留一点辣丝丝的香料味。",
+   "cmp": "黄尾袋鼠西拉软软的，像樱桃果酱。这瓶换成了黑莓味，酸高出一截，涩也多一点点，吃油大的菜更解腻。",
+   "land": [
+    "优克谷在门多萨城西南，一年有 250 多个晴天，雨很少，浇地靠安第斯山流下来的水。",
+    "A 系列的园子在海拔 940 到 1400 米。白天晒得足，葡萄能熟；夜里一下凉下来，酸就留住了。"
+   ],
+   "food": [
+    [
+     "孜然羊肉串",
+     "酒里那点胡椒味接得上孜然，羊油靠酸来解。"
+    ],
+    [
+     "京酱肉丝",
+     "酱是甜咸的，黑果子味接得上。"
+    ],
+    [
+     "烤鸡腿",
+     "皮烤得焦香，配果子味重的酒正好。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-catena-malbec",
+     "价钱差不多，花香更清楚"
+    ],
+    [
+     "w-alamos-malbec",
+     "再便宜一档，酸低些"
+    ],
+    [
+     "w-clos-de-los-siete",
+     "也在优克谷，六种葡萄混着酿"
+    ]
+   ],
+   "label": [
+    [
+     "Serie A",
+     "A 系列，这家的大区酒"
+    ],
+    [
+     "Malbec",
+     "马尔贝克，葡萄的名字"
+    ],
+    [
+     "Valle de Uco",
+     "优克谷，葡萄的产地"
+    ],
+    [
+     "Zuccardi",
+     "酒庄这家人的姓"
+    ]
+   ],
+   "story": [
+    "朱卡迪家从 1963 年开始种葡萄酿酒，到现在祖孙三代人都在酒庄里做事。"
+   ],
+   "src": [
+    [
+     "朱卡迪官网：大区酒",
+     "https://zuccardiwines.com/en/vinos/vinos-de-region/"
+    ],
+    [
+     "朱卡迪官网首页",
+     "https://zuccardiwines.com/en/"
+    ],
+    [
+     "Vinissimus：2025 年份",
+     "https://www.vinissimus.fr/fr/vin/zuccardi-serie-a-malbec/"
+    ],
+    [
+     "维基百科：优克谷",
+     "https://en.wikipedia.org/wiki/Uco_Valley"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2025 年份 0.75 升 14.95 欧（页面没写含不含税，欧洲零售站一般含税）",
+    "https://www.vinissimus.fr/fr/vin/zuccardi-serie-a-malbec/"
+   ],
+   [
+    "酒精度 14，马尔贝克 100%，旧法国橡木桶 11 个月；黑果、辛香，酸好，圆；配烤肉",
+    "https://www.vinissimus.fr/fr/vin/zuccardi-serie-a-malbec/"
+   ],
+   [
+    "BC 省 0.75 升 24.99 加元，没标年份；Concreto Paraje Altamira 59.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "Serie A Malbec 归在 Regional Wines，优克谷，海拔 940 到 1400 米，100% 马尔贝克；同页有 Q 系列",
+    "https://zuccardiwines.com/en/vinos/vinos-de-region/"
+   ],
+   [
+    "1963 年起，三代人",
+    "https://zuccardiwines.com/en/"
+   ],
+   [
+    "优克谷在门多萨西南，每年 250 多个晴天，雨少，昼夜温差大，用安第斯山的水灌溉",
+    "https://en.wikipedia.org/wiki/Uco_Valley"
+   ],
+   [
+    "2020、2024 年份出现在评分表里，y0 照这个写",
+    "https://www.vinissimus.fr/fr/vin/zuccardi-serie-a-malbec/"
+   ],
+   [
+    "紫罗兰、李子是按优克谷马尔贝克一般的样子写的",
+    "味道有一部分按同类写的"
+   ]
+  ]
+ },
+ {
+  "id": "w-clos-de-los-siete",
+  "seq": null,
+  "zh": "七园",
+  "short": "七园",
+  "aka": [
+   "Clos 7"
+  ],
+  "name": "Clos de los Siete",
+  "maker": "Clos de los Siete",
+  "mz": "七园",
+  "reg": "ar-uco",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "马尔贝克",
+   "梅洛",
+   "赤霞珠",
+   "西拉",
+   "小维多",
+   "品丽珠"
+  ],
+  "pct": [
+   55,
+   16,
+   15,
+   9,
+   3,
+   2
+  ],
+  "pctv": "2020 年份",
+  "abv": "14.5",
+  "lev": [
+   4.5,
+   3,
+   3,
+   4
+  ],
+  "kw": [
+   "黑莓",
+   "蓝莓",
+   "花香",
+   "甜香料"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2021,
+  "y0": 2012,
+  "y1": 2021,
+  "type": "ar-mid",
+  "now": {
+   "p": 14.79,
+   "c": "EUR",
+   "v": 2021,
+   "d": "2026-12-25",
+   "s": "E.Leclerc（法国超市）",
+   "u": "https://www.e.leclerc/fp/clos-de-los-siete-2021-argentine-rouge-75-cl-7798104410414",
+   "k": "促销期标价"
+  },
+  "ps": [
+   {
+    "p": 30.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "geo": [
+   -33.666,
+   -69.24
+  ],
+  "text": {
+   "one": "一帮波尔多人跑到安第斯山脚下，用马尔贝克打底，掺进五种葡萄酿的酒。",
+   "what": [
+    "优克谷里一整块大园子，里头住着四家酒庄，分属四个波尔多家族。各家有各家的牌子，又合着出这一瓶。",
+    "马尔贝克占一半多，2020 年份是 55%，剩下的是梅洛、赤霞珠、西拉，再加一点小维多和品丽珠。配方年年变，马尔贝克 2006 年份只有 45%，2015 年份加到 58%。"
+   ],
+   "money": [
+    "法国 E.Leclerc 超市 2021 年份标 14.79 欧，赶上促销期。加拿大标 30.99 加元，还没算税，就已经比法国贵了。",
+    "同一家超市里 1.5 升的大瓶 29.05 欧，折成小瓶是 14.5 欧出头，省不了几个钱。"
+   ],
+   "now": [
+    "2021 年份正在好喝的时候，能一直喝到 2029 年，2031 年前开掉。法国超市的说明也讲，最多放 10 年。再放下去，黑果味会淡，剩下木头和干果味。"
+   ],
+   "get": "法国 E.Leclerc 超市就卖，不用专门找酒行。加拿大的专卖店也有。",
+   "nose": "黑莓、蓝莓很冲，底下有花香，还有点甜香料。",
+   "mouth": "满口熟果子，滑溜溜的。涩有一点，很细。14.5 度，喝着身上发热。",
+   "end": "热乎乎的，黑果子味能停一会儿。",
+   "cmp": "跟蒙特斯欧法赤霞珠一个路数，都是熟黑果加木桶味。它再厚一点，酒劲也再大一点，涩差不多。",
+   "land": [
+    "园子 850 公顷，连成一片，海拔 1100 到 1200 米。浇地的水是山上化下来的雪水。",
+    "地里是卵石、黏土和沙子，往下挖一米左右就是砾石，水存不住，根得往深处扎，结的果子味道就浓。"
+   ],
+   "food": [
+    [
+     "牛排抹青酱",
+     "阿根廷人的吃法，欧芹大蒜的冲味它顶得住。"
+    ],
+    [
+     "红烧排骨",
+     "酱汁浓，得要这么厚的酒来配。"
+    ],
+    [
+     "葱爆羊肉",
+     "羊味重，酒里的香料味正好搭上。"
+    ],
+    [
+     "硬奶酪",
+     "咸香的，压一压酒劲。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-cheval-des-andes",
+     "也是波尔多人在门多萨做的，贵得多"
+    ],
+    [
+     "w-zuccardi-serie-a-malbec",
+     "只用马尔贝克，轻一点、酸一点"
+    ],
+    [
+     "w-emiliana-coyam",
+     "智利的混酿，有机，没这么沉"
+    ]
+   ],
+   "label": [
+    [
+     "Clos",
+     "法语，围起来的一整块园子"
+    ],
+    [
+     "Siete",
+     "西班牙语的数字七"
+    ],
+    [
+     "Valle de Uco",
+     "优克谷，在门多萨"
+    ],
+    [
+     "Mendoza",
+     "门多萨，阿根廷的一个省"
+    ]
+   ],
+   "story": [
+    "米歇尔·罗兰和波尔多波美侯的酒农让-米歇尔·阿尔科特一起到阿根廷找地，在门多萨往南一百公里左右看中了这片地。后来种葡萄的朋友也跟着入伙，一家家盖起了酒庄。"
+   ],
+   "src": [
+    [
+     "七园官网：历年配比、来历",
+     "https://www.closdelossiete.com/"
+    ],
+    [
+     "E.Leclerc：2021 年份",
+     "https://www.e.leclerc/fp/clos-de-los-siete-2021-argentine-rouge-75-cl-7798104410414"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2021 年份 75 厘升 14.79 欧，页面写着促销期 2026-11-02 到 2027-01-03",
+    "https://www.e.leclerc/fp/clos-de-los-siete-2021-argentine-rouge-75-cl-7798104410414"
+   ],
+   [
+    "2021 年份 1.5 升 29.05 欧",
+    "https://www.e.leclerc/recherche?q=clos%20de%20los%20siete"
+   ],
+   [
+    "BC 省 0.75 升 30.99 加元，没标年份",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "2020 年份马尔贝克 55%、梅洛 16%、赤霞珠 15%、西拉 9%、小维多 3%、品丽珠 2%；各年份都是 14.5 度；从 2003 年份列起",
+    "https://www.closdelossiete.com/"
+   ],
+   [
+    "超市 2021 年份的页面写的配比是 55、19、12、10、2、2，跟官网 2018 年份一模一样，像是没更新，没用",
+    "https://www.e.leclerc/fp/clos-de-los-siete-2021-argentine-rouge-75-cl-7798104410414"
+   ],
+   [
+    "850 公顷，海拔一处写 1100 米、一处写 1200 米；四家酒庄四个家族；罗兰和阿尔科特发起；门多萨往南约 100 公里",
+    "https://www.closdelossiete.com/"
+   ],
+   [
+    "卵石、黏土、沙，约 1 米深是砾石层；法国橡木桶",
+    "https://www.closdelossiete.com/"
+   ],
+   [
+    "黑莓、蓝莓、花香、香料；丝滑、浓；最多放 10 年；配阿根廷牛排和青酱",
+    "https://www.e.leclerc/fp/clos-de-los-siete-2021-argentine-rouge-75-cl-7798104410414"
+   ],
+   [
+    "坐标",
+    "https://nominatim.openstreetmap.org/search?q=Clos%20de%20los%20Siete&format=json&limit=3"
+   ],
+   [
+    "2006 年份马尔贝克 45%，2015 年份 58%；官网年份列到 2020 为止",
+    "https://www.closdelossiete.com/"
+   ]
+  ]
+ },
+ {
+  "id": "w-gran-enemigo-gualtallary",
+  "seq": null,
+  "zh": "大敌 瓜塔雅里 品丽珠",
+  "short": "大敌 瓜塔雅里",
+  "aka": [
+   "Gran Enemigo",
+   "大敌"
+  ],
+  "name": "Gran Enemigo Gualtallary Single Vineyard Cabernet Franc",
+  "maker": "El Enemigo",
+  "mz": "敌人酒庄",
+  "reg": "ar-uco-gualtallary",
+  "cls": "",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "品丽珠",
+   "马尔贝克"
+  ],
+  "pct": [
+   85,
+   15
+  ],
+  "pctv": "2022 年份",
+  "abv": "13.5",
+  "lev": [
+   4,
+   3.5,
+   4.5,
+   3
+  ],
+  "kw": [
+   "红醋栗",
+   "黑莓",
+   "干草药",
+   "黑胡椒"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2013,
+  "y1": 2022,
+  "type": "ar-top",
+  "now": {
+   "p": 82.25,
+   "c": "GBP",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "NY Wines（英国酒铺）",
+   "u": "https://www.nywines.co.uk/search?q=enemigo"
+  },
+  "ps": [
+   {
+    "p": 81.95,
+    "c": "GBP",
+    "v": 2021,
+    "d": "2026-12-25",
+    "s": "NY Wines（英国酒铺）",
+    "u": "https://www.nywines.co.uk/search?q=enemigo"
+   }
+  ],
+  "text": {
+   "one": "阿根廷人拿品丽珠当主角的酒，马尔贝克退到旁边打下手。",
+   "what": [
+    "El Enemigo 是西班牙语“敌人”，Gran Enemigo 是它家高一档的系列。这瓶只用瓜塔雅里一片园子的葡萄，品丽珠 85%，马尔贝克 15%。",
+    "2022 年份没进过橡木桶，在水泥罐里发酵，又在水泥罐里放了 15 个月，所以闻不到香草、烤木头那一套。"
+   ],
+   "money": [
+    "英国酒铺 2022 年份卖 82.25 镑，2021 年份 81.95 镑，只差三十便士，挑哪一年都行。",
+    "同系列还有阿格雷洛、查卡耶斯、塞皮约几个地方的，77.95 镑一瓶。不分地方的混酿 58.5 镑，名字长得像，别拿错。"
+   ],
+   "now": [
+    "2022 年份 2026 年起能喝，可还绷着，酸也冲。耐得住就等到 2032 至 2040 年，别晚过 2045 年。眼下想开，早点倒进醒酒器，晾够一个钟头。"
+   ],
+   "get": "英国剑桥的酒铺单瓶、整箱都卖，2021 和 2022 年份都标着价。",
+   "nose": "红醋栗、黑莓，带一股晒干的草药味，再有点黑胡椒。",
+   "mouth": "入口先是酸，像咬了颗山楂。涩跟着上来，颗粒细，但舌头上摸得着。",
+   "end": "草药和胡椒味留得久，嘴里有点凉，像刚喝过凉茶。",
+   "cmp": "靓茨伯是烟草和烤木头的味道，更厚更涩；这瓶没有木头味，酸高一大截，喝着瘦一些。",
+   "land": [
+    "瓜塔雅里在优克谷里地势高的一头，这片园子海拔 1470 米，差不多是泰山顶的高度。天凉，葡萄熟得慢，酸掉得少。",
+    "地里是带石灰的石头。在这种又凉又瘦的地上，品丽珠酿到 13.5 度就够熟了，没有热地方那股果酱味。"
+   ],
+   "food": [
+    [
+     "烤羊排",
+     "羊油一裹，酸就不显得尖了。"
+    ],
+    [
+     "黑椒牛柳",
+     "胡椒味酒里也有，正好接上。"
+    ],
+    [
+     "蒜薹炒腊肉",
+     "腊肉咸香，蒜薹那点青味，酒里也有。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-trapiche-iscay",
+     "也是这两种葡萄，更厚，涩少些"
+    ],
+    [
+     "w-butte-bourgueil",
+     "法国卢瓦尔的品丽珠，轻，便宜"
+    ],
+    [
+     "w-longting-cabernet-franc",
+     "蓬莱的品丽珠，国内好买"
+    ]
+   ],
+   "label": [
+    [
+     "Gran Enemigo",
+     "大敌，酒的名字"
+    ],
+    [
+     "Gualtallary",
+     "瓜塔雅里，优克谷里的一片高地"
+    ],
+    [
+     "Single Vineyard",
+     "只用一片园子的葡萄"
+    ],
+    [
+     "Cabernet Franc",
+     "品丽珠，葡萄的名字"
+    ]
+   ],
+   "story": [
+    "两个合伙人都跟卡帝娜酒庄有关：阿德里安娜·卡帝娜是老庄主尼古拉斯的小女儿；亚历杭德罗·维希尔 14 岁辍学去酒厂干活，晚上念夜校，2002 年起当上那儿的首席酿酒师。",
+    "名字里的“敌人”指自己。官网开头写道，一路走到最后，人记得住的只有一场仗，就是跟自己打的那场。"
+   ],
+   "src": [
+    [
+     "敌人酒庄官网",
+     "https://enemigowines.com/"
+    ],
+    [
+     "NY Wines：几款大敌的价",
+     "https://www.nywines.co.uk/search?q=enemigo"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2022 年份单瓶 82.25 镑，2021 年份 81.95 镑；阿格雷洛、查卡耶斯、塞皮约 2022 年份各 77.95 镑，混酿 2022 年份 58.5 镑（搜索页没写瓶子大小，大瓶另标了 Magnum，单瓶按 750 毫升算）",
+    "https://www.nywines.co.uk/search?q=enemigo"
+   ],
+   [
+    "2022 年份品丽珠 85%、马尔贝克 15%，酒精度 13.5，海拔 1470 米",
+    "https://enemigowines.com/"
+   ],
+   [
+    "水泥罐发酵，浸皮约 40 天，水泥罐放 15 个月；总酸 7.0、pH 3.03，酸偏高",
+    "https://enemigowines.com/"
+   ],
+   [
+    "钙质岩石土",
+    "https://enemigowines.com/"
+   ],
+   [
+    "维希尔 2002 年起是卡帝娜首席酿酒师；阿德里安娜是尼古拉斯·卡帝娜的小女儿",
+    "https://enemigowines.com/"
+   ],
+   [
+    "首页讲“原初的敌人”、跟自己较劲",
+    "https://enemigowines.com/"
+   ],
+   [
+    "2013 年份的大瓶还在卖，y0 照这个写",
+    "https://www.nywines.co.uk/search?q=enemigo"
+   ],
+   [
+    "官网没有酒评，味道按高海拔品丽珠写的",
+    "味道按同类写的"
+   ],
+   [
+    "维希尔 14 岁辍学进葡萄酒合作社干活，同时念夜校；首页大意：旅程到头，人只记得跟自己的那场战斗",
+    "https://enemigowines.com/"
+   ]
+  ]
+ },
+ {
+  "id": "w-chacra-barda",
+  "seq": null,
+  "zh": "施语花 巴尔达 黑皮诺",
+  "short": "施语花 巴尔达",
+  "aka": [
+   "Chacra",
+   "巴尔达"
+  ],
+  "name": "Chacra Barda Pinot Noir",
+  "maker": "Bodega Chacra",
+  "mz": "施语花酒庄",
+  "reg": "ar-rionegro",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "黑皮诺"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "酒庄说的，不分年份",
+  "abv": "12–13",
+  "lev": [
+   2,
+   1.5,
+   3.5,
+   2
+  ],
+  "kw": [
+   "红李子",
+   "覆盆子",
+   "檀香"
+  ],
+  "depth": 2,
+  "shape": "burgundy",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2020,
+  "y1": 2023,
+  "type": "light",
+  "now": {
+   "p": 230,
+   "c": "HKD",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "Lyndhurst（香港酒商）",
+   "u": "https://lyndhurstwine.com/search?q=chacra"
+  },
+  "ps": [],
+  "text": {
+   "one": "巴塔哥尼亚来的黑皮诺，轻，鲜，度数也低，夏天冰一会儿也好喝。",
+   "what": [
+    "施语花酒庄在阿根廷南边的里奥内格罗，专攻黑皮诺。巴尔达是它家价钱低、也好入口的一款，葡萄藤 1990 年种下，在自家园子里算年纪小的。",
+    "酿好以后一半放水泥罐，一半放法国橡木桶，待 11 个月，新桶只占 15%，木头味很淡。"
+   ],
+   "money": [
+    "香港酒商 2023 年份卖 230 港币。同一页上，自家的 55 号卖 460，32 号卖 920，都是黑皮诺，巴尔达只要一半、四分之一的钱。"
+   ],
+   "now": [
+    "2023 年份正当年，2027 年以前喝都好，别拖过 2029 年。酒庄自己也说，趁年轻、趁新鲜喝。搁久了，那点鲜果味就跑了。"
+   ],
+   "get": "香港的酒商在卖，单瓶就能买。它家同时摆着好几款施语花，看准 Barda。",
+   "nose": "红李子、晒干的覆盆子，还有一点肉香，不甜。",
+   "mouth": "身子轻，汁水多。涩几乎碰不到，酸清清爽爽。",
+   "end": "收尾带点檀香味，像老木头盒子刚打开。",
+   "cmp": "路易亚都的勃艮第黑皮诺跟它差不多轻，也一样酸。巴尔达的涩更少，酒劲再小一点，少了甘草味。",
+   "land": [
+    "里奥内格罗在巴塔哥尼亚，风大，早上冷，水干净。收葡萄在二月底到三月初，南半球正是夏末。",
+    "藤没有嫁接，根就是它自己的，种在带点沙的地上。田里按有机和生物动力法管着，后一种还要看月亮、看节气干活。"
+   ],
+   "food": [
+    [
+     "香煎三文鱼",
+     "鱼油多，酒轻，谁也不压谁。"
+    ],
+    [
+     "木耳炒鸡蛋",
+     "酒庄说能配煎蛋卷，换成这盘家常的也行。"
+    ],
+    [
+     "白切鸡",
+     "鸡肉清淡，蘸点姜葱，酸正好提鲜。"
+    ],
+    [
+     "麻辣火锅（别配）",
+     "又麻又辣，这么轻的酒喝着像水。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-leyda-reserva-pinot-noir",
+     "智利海边的，便宜，也清爽"
+    ],
+    [
+     "w-jadot-bourgogne",
+     "法国的，好买，涩多一点点"
+    ],
+    [
+     "w-hamilton-russell-pinot-noir",
+     "南非凉地方的黑皮诺，好比着喝"
+    ]
+   ],
+   "label": [
+    [
+     "Barda",
+     "巴尔达，这款酒的名字"
+    ],
+    [
+     "Chacra",
+     "酒庄名，施语花"
+    ],
+    [
+     "Pinot Noir",
+     "黑皮诺，葡萄的名字"
+    ],
+    [
+     "Patagonia",
+     "巴塔哥尼亚，南美洲靠南的一大片"
+    ]
+   ],
+   "story": [
+    "庄主叫皮耶罗·因奇萨·德拉罗凯塔，意大利名酒西施佳雅就是他祖父做出来的。他在纽约一次品酒会上碰到一款黑皮诺，才留意到里奥内格罗，2003 年前后在这儿办起了酒庄。",
+    "“Chacra”在当地指种果树的地。庄主还取了另一层意思，就是练瑜伽的人常说的“脉轮”，身上的能量中心。"
+   ],
+   "src": [
+    [
+     "施语花官网：酒款",
+     "https://www.bodegachacra.com/wines.php"
+    ],
+    [
+     "施语花官网：来历",
+     "https://www.bodegachacra.com/about.php"
+    ],
+    [
+     "Lyndhurst（香港酒商）",
+     "https://lyndhurstwine.com/search?q=chacra"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2023 年份 750 毫升 230 港币；55 号 2024 年份 460，32 号 2022 年份 920",
+    "https://lyndhurstwine.com/search?q=chacra"
+   ],
+   [
+    "黑皮诺 100%；1990 年种，酒庄里最年轻的园子；酒精度一般在 12 到 13",
+    "https://www.bodegachacra.com/wines.php"
+   ],
+   [
+    "放 11 个月，一半水泥罐一半法国橡木桶，新桶 15%",
+    "https://www.bodegachacra.com/wines.php"
+   ],
+   [
+    "红李、干覆盆子、肉味、檀香收尾，涩软；趁年轻喝；配鱼、沙拉、煎蛋卷",
+    "https://www.bodegachacra.com/wines.php"
+   ],
+   [
+    "没嫁接，带沙的土，有机加生物动力法",
+    "https://www.bodegachacra.com/wines.php"
+   ],
+   [
+    "创始人 Piero Incisa della Rocchetta，页面一处写 2004 年、一处写 2003 年；在里奥内格罗的 Mainqué；风大、早上冷、2 月下旬到 3 月初收",
+    "https://www.bodegachacra.com/about.php"
+   ],
+   [
+    "Chacra 是巴塔哥尼亚种果树的一块地，也指能量中心",
+    "https://www.bodegachacra.com/about.php"
+   ],
+   [
+    "官网那页的标是 2020 年份，y0 照这个写",
+    "https://www.bodegachacra.com/wines.php"
+   ],
+   [
+    "庄主是 Mario Incisa della Rocchetta 的孙子，页面说祖父是 Sassicaia 的创造者；他在纽约一次品酒会上碰到黑皮诺，由此关注里奥内格罗",
+    "https://www.bodegachacra.com/about.php"
+   ]
+  ]
+ },
+ {
+  "id": "w-garzon-tannat-reserva",
+  "seq": null,
+  "zh": "加尔松 珍藏 丹娜",
+  "short": "加尔松 丹娜",
+  "aka": [
+   "Garzon Tannat"
+  ],
+  "name": "Bodega Garzón Tannat Reserva",
+  "maker": "Bodega Garzón",
+  "mz": "加尔松酒庄",
+  "reg": "uy-maldonado",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "丹娜"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2023 年份",
+  "abv": "14",
+  "lev": [
+   3.5,
+   3.5,
+   3.5,
+   3.5
+  ],
+  "kw": [
+   "李子",
+   "覆盆子",
+   "香料"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2023,
+  "y1": 2024,
+  "type": "tannat",
+  "now": {
+   "p": 23.5,
+   "c": "GBP",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "NY Wines（英国酒铺）",
+   "u": "https://www.nywines.co.uk/search?q=garzon"
+  },
+  "ps": [
+   {
+    "p": 168,
+    "c": "HKD",
+    "v": 2023,
+    "d": "2026-12-25",
+    "s": "Lyndhurst（香港酒商）",
+    "u": "https://lyndhurstwine.com/search?q=garzon"
+   },
+   {
+    "p": 23.99,
+    "c": "GBP",
+    "v": 2023,
+    "d": "2026-12-25",
+    "s": "Slurp（英国网店）",
+    "u": "https://www.slurp.co.uk/search/?q=garzon"
+   },
+   {
+    "p": 24.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "geo": [
+   -34.569,
+   -54.628
+  ],
+  "text": {
+   "one": "乌拉圭的招牌葡萄叫丹娜，想知道它什么味，这瓶好找，价也不吓人。",
+   "what": [
+    "酒庄在乌拉圭东南的马尔多纳多，离大西洋 18 公里。这款全用丹娜，是它家的珍藏档，上头还有单一园和高档的巴拉斯托。",
+    "丹娜天生涩重。酒庄把它放在 5000 升的大木桶里，桶没烤过，6 到 12 个月，尽量不添木头味。"
+   ],
+   "money": [
+    "2023 年份，香港卖 168 港币，英国两家分别是 23.5 镑和 23.99 镑。加拿大不含税 24.99 加元。",
+    "往上一档的单一园丹娜，同一家英国酒铺卖 34.25 镑，标上多一行 Single Vineyard，结账前看一眼。"
+   ],
+   "now": [
+    "2023 年份已经能喝，还带点硬。2027 到 2029 年涩味会顺一些，最晚别过 2032 年。今晚就想开，饭前一个钟头先倒出来。"
+   ],
+   "get": "香港、英国的网店都有现货，加拿大的专卖店也卖。",
+   "nose": "李子和覆盆子，新鲜，带点香料味。",
+   "mouth": "果子先到，涩后脚就来，压得住舌头，但不粗，不刮嘴。",
+   "end": "果子味先退，牙床上还要干一会儿。",
+   "cmp": "吉佳乐世家罗讷河谷红跟它一样厚，黑胡椒味重，酒劲还大一点。加尔松多的是李子味，更涩，也更酸。",
+   "land": [
+    "园子切成了一千多小块，朝向、干湿、土都不一样，一块一块分着管。坡上还留着原来的树林和野棕榈。",
+    "海拔 160 米，算不上高。凉快靠的是海：大西洋的风一直吹，不闷热，丹娜慢慢熟，酸也在。"
+   ],
+   "food": [
+    [
+     "炖羊腿",
+     "酒庄的配法，放鼠尾草、薄荷和大蒜，羊肉的油解涩。"
+    ],
+    [
+     "红焖羊肉",
+     "不想折腾羊腿，家里这锅一样行。"
+    ],
+    [
+     "酱肘子",
+     "皮厚胶多，涩味遇上它就软了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-bouza-tannat-pan-de-azucar",
+     "同一个省的丹娜，进橡木桶，更厚"
+    ],
+    [
+     "w-garzon-balasto",
+     "自家的高档混酿，贵得多"
+    ],
+    [
+     "w-bouscasse-reserve-madiran",
+     "丹娜的老家法国，涩一样重，酸少半档"
+    ]
+   ],
+   "label": [
+    [
+     "Tannat",
+     "丹娜，葡萄的名字"
+    ],
+    [
+     "Reserva",
+     "珍藏，这家自己分的档"
+    ],
+    [
+     "Uruguay",
+     "乌拉圭"
+    ],
+    [
+     "Garzón",
+     "加尔松，酒庄所在的地方"
+    ]
+   ],
+   "story": [
+    "丹娜的老家在法国西南。19 世纪，巴斯克移民把它带到乌拉圭，有名的一位叫帕斯夸尔·阿里亚格，当地人干脆拿他的姓叫这种葡萄。如今它是乌拉圭的“国家葡萄”。"
+   ],
+   "myth": [
+    [
+     "丹娜都涩得张不开嘴。",
+     "那多半说的是法国马迪朗。维基百科上讲，乌拉圭的丹娜身子轻些，涩也少些。"
+    ]
+   ],
+   "src": [
+    [
+     "加尔松官网：丹娜 2023 年份",
+     "https://bodegagarzon.com/en/wine/tannat-2023/"
+    ],
+    [
+     "加尔松官网：葡萄园",
+     "https://bodegagarzon.com/en/vineyards/"
+    ],
+    [
+     "维基百科：丹娜",
+     "https://en.wikipedia.org/wiki/Tannat"
+    ],
+    [
+     "NY Wines",
+     "https://www.nywines.co.uk/search?q=garzon"
+    ],
+    [
+     "Lyndhurst（香港酒商）",
+     "https://lyndhurstwine.com/search?q=garzon"
+    ]
+   ],
+   "serve": {
+    "c": "14–16"
+   }
+  },
+  "fact": [
+   [
+    "2023 年份丹娜 100%，酒精度 14，50 百升没烤过的法国橡木桶 6 到 12 个月；李子、覆盆子；适饮温度 14–16 度",
+    "https://bodegagarzon.com/en/wine/tannat-2023/"
+   ],
+   [
+    "2023 年份单瓶 23.5 镑，单一园 2023 年份 34.25 镑（搜索页没写瓶子大小，按 750 毫升算）",
+    "https://www.nywines.co.uk/search?q=garzon"
+   ],
+   [
+    "2023 年份 750 毫升 168 港币",
+    "https://lyndhurstwine.com/search?q=garzon"
+   ],
+   [
+    "2023 年份 23.99 镑",
+    "https://www.slurp.co.uk/search/?q=garzon"
+   ],
+   [
+    "BC 省 0.75 升 24.99 加元，没标年份",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "2024 年份丹娜 100%，酒精度 13；配野味和炖羊腿；适饮温度 14–16 度；y1 照这个年份写",
+    "https://bodegagarzon.com/en/wine/tannat-2024/"
+   ],
+   [
+    "一千多块地，海拔 160 米，离大西洋约 18 公里，有原生林和棕榈",
+    "https://bodegagarzon.com/en/vineyards/"
+   ],
+   [
+    "丹娜由 19 世纪巴斯克移民带到乌拉圭，Harriague 的由来，比马迪朗轻、涩少",
+    "https://en.wikipedia.org/wiki/Tannat"
+   ],
+   [
+    "坐标",
+    "https://nominatim.openstreetmap.org/search?q=Bodega%20Garz%C3%B3n&format=json&limit=3"
+   ]
+  ]
+ },
+ {
+  "id": "w-garzon-balasto",
+  "seq": null,
+  "zh": "加尔松 巴拉斯托",
+  "short": "巴拉斯托",
+  "aka": [
+   "Balasto",
+   "加尔松 旗舰"
+  ],
+  "name": "Garzón Balasto",
+  "maker": "Bodega Garzón",
+  "mz": "加尔松酒庄",
+  "reg": "uy-maldonado",
+  "cls": "",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "丹娜",
+   "品丽珠",
+   "小维多",
+   "梅洛",
+   "马瑟兰"
+  ],
+  "pct": [
+   40,
+   34,
+   18,
+   5,
+   3
+  ],
+  "pctv": "2018 年份",
+  "abv": "13.5",
+  "lev": [
+   4.5,
+   4,
+   3.5,
+   3
+  ],
+  "kw": [
+   "黑莓",
+   "红李子",
+   "香料",
+   "紫罗兰"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2018,
+  "y0": 2018,
+  "y1": 2022,
+  "type": "sw",
+  "now": {
+   "p": 680,
+   "c": "HKD",
+   "v": 2018,
+   "d": "2026-12-25",
+   "s": "Lyndhurst（香港酒商）",
+   "u": "https://lyndhurstwine.com/search?q=garzon"
+  },
+  "ps": [
+   {
+    "p": 129.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "geo": [
+   -34.569,
+   -54.628
+  ],
+  "text": {
+   "one": "加尔松家的高档酒，丹娜打头，品丽珠紧跟着，一共混了五种葡萄。",
+   "what": [
+    "配方不固定。2018 年份是丹娜 40%、品丽珠 34%、小维多 18%，再加一点梅洛和马瑟兰；到 2022 年份只剩前三样，小维多加到 35%，丹娜 45%。",
+    "在 2500 升和 5000 升的大桶里待 20 个月，桶没烤过，酒里就没有焦糖、咖啡那种烤出来的味。"
+   ],
+   "money": [
+    "香港酒商 2018 年份标 680 港币，是自家珍藏丹娜的四倍。加拿大的专卖店标 129.99 加元，税另算。"
+   ],
+   "now": [
+    "2018 年份开得正是时候，到 2029 年都好，再往后放到 2034 年也还行。手里是 2022 年份的话不用急，2029 年往后再开，涩会松下来。"
+   ],
+   "get": "香港有 2018 年份，单瓶卖。加拿大的专卖店也进了货。",
+   "nose": "黑莓、红李子混在一起，挺新鲜，后头是香料味。",
+   "mouth": "有劲，汁水也多。涩味密，铺满整个嘴，靠酸撑着才不闷。",
+   "end": "涩和果子味一起慢慢退，要好一会儿。",
+   "cmp": "喝过奔富 Bin 389 的，会觉得它一样厚，涩更足，酸更高。389 那股巧克力、椰子的甜香，它没有。",
+   "land": [
+    "Balasto 是当地一种碎石头土，山上的老岩石慢慢风化，碎成渣，就成了它。下了雨很快就漏走，葡萄根不会泡在水里。",
+    "这一带的岩石底子有 25 亿年，比恐龙早得多。水存不住，藤就长不疯，果子小，颜色和涩味就足。"
+   ],
+   "food": [
+    [
+     "烤牛肋排",
+     "带骨头带油，涩味有地方使劲。"
+    ],
+    [
+     "东坡肉",
+     "肥肉化在嘴里，酒正好把它刮干净。"
+    ],
+    [
+     "卤牛腱",
+     "筋道，越嚼越香，配涩味重的酒，嘴里不寡淡。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-garzon-tannat-reserva",
+     "同一家的丹娜，便宜一大半"
+    ],
+    [
+     "w-montus-madiran",
+     "法国的丹娜名庄，更涩更硬"
+    ],
+    [
+     "w-montes-purple-angel",
+     "智利的高档混酿，甜润些"
+    ]
+   ],
+   "label": [
+    [
+     "Balasto",
+     "巴拉斯托，园子里那种碎石头土的名字"
+    ],
+    [
+     "Garzón",
+     "加尔松，酒庄和当地的地名"
+    ],
+    [
+     "Uruguay",
+     "乌拉圭"
+    ],
+    [
+     "2018",
+     "采葡萄的年份"
+    ]
+   ],
+   "story": [
+    "亚历杭德罗·布尔盖罗尼和妻子贝蒂娜看中了加尔松这片丘陵，想在乌拉圭盖一座现代的酒庄。请来的酿酒师是意大利人阿尔贝托·安东尼尼。",
+    "酒庄盖得很大，建筑面积 19050 平方米，一次装得下 220 万升酒。"
+   ],
+   "src": [
+    [
+     "加尔松官网：巴拉斯托 2018 年份",
+     "https://bodegagarzon.com/en/wine/balasto-2018/"
+    ],
+    [
+     "加尔松官网：葡萄园和石头土",
+     "https://bodegagarzon.com/en/vineyards/"
+    ],
+    [
+     "加尔松官网：酒庄",
+     "https://bodegagarzon.com/en/winery/"
+    ],
+    [
+     "Lyndhurst（香港酒商）",
+     "https://lyndhurstwine.com/search?q=garzon"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2018 年份 750 毫升 680 港币；同页珍藏丹娜 168 港币",
+    "https://lyndhurstwine.com/search?q=garzon"
+   ],
+   [
+    "BC 省 0.75 升 129.99 加元，没标年份",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "2022 年份丹娜 45%、小维多 35%、品丽珠 20%，酒精度 14，25 和 50 百升没烤过的法国橡木桶 20 个月；红黑果子、香料，涩多汁有劲",
+    "https://bodegagarzon.com/en/wine/balasto-2022/"
+   ],
+   [
+    "2018 年份丹娜 40%、品丽珠 34%、小维多 18%、梅洛 5%、马瑟兰 3%，酒精度 13.5，25 和 50 百升没烤过的法国橡木桶 20 个月；红黑果子、香料",
+    "https://bodegagarzon.com/en/wine/balasto-2018/"
+   ],
+   [
+    "balasto 是结晶岩风化成的碎石土，排水好，岩石有 25 亿年",
+    "https://bodegagarzon.com/en/vineyards/"
+   ],
+   [
+    "Alejandro Bulgheroni 和妻子 Bettina，酿酒师 Alberto Antonini，19050 平方米，220 万升",
+    "https://bodegagarzon.com/en/winery/"
+   ],
+   [
+    "适饮按丹娜打底的耐放酒那一类估的，酒庄没说能放几年",
+    "适饮期是估的"
+   ],
+   [
+    "紫罗兰按同类写的",
+    "味道有一部分按同类写的"
+   ]
+  ]
+ },
+ {
+  "id": "w-bouza-tannat-pan-de-azucar",
+  "seq": null,
+  "zh": "布萨 糖面包山 丹娜",
+  "short": "布萨 糖面包山",
+  "aka": [
+   "Bouza",
+   "布萨 丹娜"
+  ],
+  "name": "Bouza Tannat Pan de Azúcar",
+  "maker": "Bodega Bouza",
+  "mz": "布萨酒庄",
+  "reg": "uy-maldonado",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "丹娜"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2023、2024 年份",
+  "abv": "13–14.5",
+  "lev": [
+   4,
+   4,
+   3.5,
+   3.5
+  ],
+  "kw": [
+   "黑莓",
+   "李子",
+   "烤木头",
+   "香草"
+  ],
+  "depth": 5,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2023,
+  "y1": 2024,
+  "type": "tannat",
+  "text": {
+   "one": "离海七公里的陡坡上，只有 2.2 公顷丹娜，酿出来的就是这瓶。",
+   "what": [
+    "布萨是乌拉圭的家族酒庄，酒庄设在首都蒙得维的亚边上，糖面包山是它在东边另开的一片园子。这瓶只用那儿的丹娜。",
+    "两个年份做法不同：2023 年份在橡木桶里发酵，又放了 13 个月，有美国新桶；2024 年份在不锈钢罐里发酵，进桶 9 个月。"
+   ],
+   "money": [
+    "酒庄网店里，2023 年份 2590 乌拉圭比索，2024 年份 2350。比索在那边也写成 $，别看成美元。",
+    "拿它自家的酒来比：普通丹娜 1250 比索，这瓶要贵一倍；单挑一小块地做的丹娜 3100 比索，又高它一截。"
+   ],
+   "now": [
+    "2023 年份开了能喝，但涩还硬。2027 到 2029 年喝正好，拖到 2032 年就该收尾了。2024 年份再晚一年开，进桶时间短，果子味会更靠前。"
+   ],
+   "get": "酒庄自己的网店有货，去乌拉圭玩可以带两瓶。",
+   "nose": "黑莓、李子，加上烤木头和一点香草。",
+   "mouth": "颜色黑，身子厚，涩得明显，像喝了口浓茶。",
+   "end": "木头和黑果子味，牙龈上还有点干。",
+   "cmp": "红魔鬼赤霞珠的涩来得快去得快，它的涩要待上一阵，也更厚更酸。习惯红魔鬼的，先配着肉喝它。",
+   "land": [
+    "园子在马尔多纳多省南边，两道山梁碰头的地方，再往前就是拉普拉塔河入海口。一共 7.5 公顷，种了五种葡萄。",
+    "土只有浅浅一层，底下就是岩浆冷下来结成的硬石头。石头有裂缝，根顺着缝往下找水，藤长得慢。"
+   ],
+   "food": [
+    [
+     "炭烤牛肉",
+     "南美人的家常，焦边和木桶味是一路的。"
+    ],
+    [
+     "梅菜扣肉",
+     "肥肉多，涩味正好拿来解腻。"
+    ],
+    [
+     "孜然炒羊杂",
+     "杂碎味冲，酒得厚一点才不被盖住。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-garzon-tannat-reserva",
+     "同省的丹娜，好买，没那么厚"
+    ],
+    [
+     "w-bouscasse-reserve-madiran",
+     "法国马迪朗，便宜，路子更老派"
+    ],
+    [
+     "w-kaiken-malbec",
+     "阿根廷的马尔贝克，涩少得多"
+    ]
+   ],
+   "label": [
+    [
+     "Tannat",
+     "丹娜，葡萄的名字"
+    ],
+    [
+     "Pan de Azúcar",
+     "西班牙语“糖面包”，这里是园子的名字"
+    ],
+    [
+     "Bodega",
+     "酒庄"
+    ],
+    [
+     "Maldonado",
+     "马尔多纳多，乌拉圭东南的省"
+    ]
+   ],
+   "story": [
+    "布萨 1998 年才入行，头一步是在卡内洛内斯买下一片 35 岁的老葡萄园。2001 年又在蒙得维的亚边上的梅利利亚置地，把一座五六十年代的旧酒厂修好了用。糖面包山这片，2010 年开始种。",
+    "他们家还攒老汽车。2017 年起，客人能坐在车库里，对着一排古董车品酒。"
+   ],
+   "src": [
+    [
+     "布萨官网：这款酒",
+     "https://bodegabouza.com/p/tannat-pan-de-azucar/359/732"
+    ],
+    [
+     "布萨官网：葡萄园",
+     "https://bodegabouza.com/vinedos"
+    ],
+    [
+     "布萨官网：来历",
+     "https://bodegabouza.com/historia"
+    ],
+    [
+     "布萨官网：各款酒和标价",
+     "https://bodegabouza.com/vinos"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "现价：酒庄网店 2023 年份标 $ 2.590，2024 年份标 $ 2.350（点号是千位）。页面只写 $，没写是哪国的钱，也没提税。币种是推的：酒庄在蒙得维的亚，标价旁边是当地丰业银行的折扣价，一瓶两千多不会是美元，所以按乌拉圭比索记。2023 年份那一栏还有 Pre-order（预订）字样，没说哪天发货",
+    "https://bodegabouza.com/p/tannat-pan-de-azucar/359/732"
+   ],
+   [
+    "瓶子大小：酒单页上不是标准瓶的都在名字里写明（500 mL、700 mL），葡萄酒没另写，按 750 毫升记，这也是推的",
+    "https://bodegabouza.com/vinos"
+   ],
+   [
+    "同一页：普通 Tannat 1.250，单一地块的 Tannat B6、A6、C9 都是 3.100，糖面包山的梅洛、黑皮诺也是 2.350",
+    "https://bodegabouza.com/vinos"
+   ],
+   [
+    "两个年份都是 100% 丹娜",
+    "https://bodegabouza.com/p/tannat-pan-de-azucar/359/732"
+   ],
+   [
+    "2023 年份橡木桶发酵，陈 13 个月：法国桶 52%、新美国桶 26%、用过的美国桶 22%；2024 年份不锈钢罐发酵，法国和美国桶 9 个月",
+    "https://bodegabouza.com/p/tannat-pan-de-azucar/359/732"
+   ],
+   [
+    "7.5 公顷，丹娜 2.2 公顷，离海约 7 公里，坡陡；土浅，底下是结晶火成岩，多正长岩",
+    "https://bodegabouza.com/vinedos"
+   ],
+   [
+    "1998 年买 35 年老藤的 Las Violetas；2001 年在 Melilla 置地；2010 年开始种糖面包山；2017 年开车库",
+    "https://bodegabouza.com/historia"
+   ],
+   [
+    "酒精度没查到，13–14.5 是这类酒一般的范围",
+    "酒精度是估的"
+   ],
+   [
+    "酒庄页面没有酒评，黑莓、李子、烤木头是按桶陈丹娜写的",
+    "味道按同类写的"
+   ]
+  ],
+  "now": {
+   "p": 2590,
+   "c": "UYU",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "酒庄官网（乌拉圭）",
+   "u": "https://bodegabouza.com/p/tannat-pan-de-azucar/359/732",
+   "k": "页面只写 $"
+  },
+  "ps": [
+   {
+    "p": 2350,
+    "c": "UYU",
+    "v": 2024,
+    "d": "2026-12-25",
+    "s": "酒庄官网（乌拉圭）",
+    "u": "https://bodegabouza.com/p/tannat-pan-de-azucar/359/732",
+    "k": "页面只写 $"
+   }
+  ]
+ },
+ {
+  "id": "w-miolo-lote-43",
+  "seq": null,
+  "zh": "米奥罗 43 号地块",
+  "short": "米奥罗 43 号",
+  "aka": [
+   "Lote 43",
+   "米奥罗"
+  ],
+  "name": "Miolo Lote 43",
+  "maker": "Miolo",
+  "mz": "米奥罗酒庄",
+  "reg": "br-vinhedos",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "梅洛",
+   "赤霞珠"
+  ],
+  "abv": "15",
+  "lev": [
+   4.5,
+   3,
+   3,
+   5
+  ],
+  "kw": [
+   "李子",
+   "烟草",
+   "松露",
+   "可可",
+   "丁香"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2022,
+  "y1": 2023,
+  "type": "ar-top",
+  "geo": [
+   -29.183,
+   -51.582
+  ],
+  "text": {
+   "one": "巴西南边一条山谷里出的红酒，梅洛加赤霞珠，度数高到 15 度。",
+   "what": [
+    "米奥罗是巴西南边葡萄园谷的酒庄。这款归在他们家叫“传奇”的系列里，碰上年成不好就不做，所以年份不一定连着。",
+    "梅洛和赤霞珠搭着酿，在法国桶和美国桶里放 12 个月，烟草、可可味都挺明显。"
+   ],
+   "money": [
+    "酒庄自己在巴西的网店，2023 年份卖 274.90 雷亚尔，合 45 欧上下。阿根廷的七园也是几种葡萄混着酿，法国超市促销卖 14.79 欧，只要它的三分之一。",
+    "买之前看清瓶子大小：2023 年份是普通的 750 毫升，2022 年份还出过 1.5 升的大瓶。两种瓶子一个名字，只看总价容易觉得买贵了。"
+   ],
+   "now": [
+    "2023 年份先别动，等到 2027 年再说，2032 到 2039 年开正好。酒庄说一般能放 20 年上下，也就是 2043、2044 年。现在硬要开，酒劲会盖过果子味。"
+   ],
+   "get": "酒庄自己开着网店，在巴西国内卖。去巴西南部旅行时可以留意。",
+   "nose": "李子打头，接着是烟草、可可、丁香，还有点松露味。",
+   "mouth": "厚，满口。涩磨圆了，酸不多不少，酒劲是真大。",
+   "end": "可可和丁香味，喉咙里热一阵。",
+   "cmp": "张裕解百纳也有赤霞珠的底子，可它才 12.5 度，轻快；43 号厚得多，15 度，酒劲大得多。",
+   "land": [
+    "葡萄园谷大约 82 平方公里，夹在本图贡萨尔维斯几座小城当中。2002 年先有了地理标志，2012 年升成法定产区。",
+    "产区的规矩是红酒让梅洛当主角，混着酿的话至少占六成，赤霞珠、品丽珠、丹娜只能搭着用。"
+   ],
+   "food": [
+    [
+     "烤羊小排",
+     "酒庄推荐的，羊油多，接得住 15 度。"
+    ],
+    [
+     "炖牛肋条",
+     "也是酒庄说的，炖到脱骨，汁收浓一点。"
+    ],
+    [
+     "笋干烧肉",
+     "笋干吸油又带烟火气，跟烟草味合得来。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-almaviva-epu",
+     "智利的，也走波尔多配方，国内有卖"
+    ],
+    [
+     "w-clos-de-los-siete",
+     "阿根廷的混酿，好买，十几欧"
+    ],
+    [
+     "w-marques-casa-concha-cabernet",
+     "智利赤霞珠，好找，涩重一点"
+    ]
+   ],
+   "label": [
+    [
+     "Lote 43",
+     "43 号地块"
+    ],
+    [
+     "Miolo",
+     "酒庄这家人的姓"
+    ],
+    [
+     "Vale dos Vinhedos",
+     "葡萄园谷，巴西的产区"
+    ],
+    [
+     "Merlot",
+     "梅洛，葡萄的名字"
+    ]
+   ],
+   "story": [
+    "1875 年，头一批意大利移民到了巴西南部。1897 年，朱塞佩·米奥罗也来了，在这条山谷里买下一块地，编号 43。一百零二年后，1999 年，后人拿这个编号给酒起了名字。"
+   ],
+   "src": [
+    [
+     "米奥罗官网：2023 年份",
+     "https://www.miolo.com.br/vinho-miolo-lote-43-2023/p"
+    ],
+    [
+     "米奥罗官网：2022 年份 1.5 升",
+     "https://www.miolo.com.br/lote-43-2022-15l"
+    ],
+    [
+     "维基百科（葡萄牙文）：葡萄园谷",
+     "https://pt.wikipedia.org/wiki/Vale_dos_Vinhedos"
+    ],
+    [
+     "E.Leclerc（七园的标价）",
+     "https://www.e.leclerc/fp/clos-de-los-siete-2021-argentine-rouge-75-cl-7798104410414"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2023 年份 750 毫升，酒精度 15，梅洛和赤霞珠，没写比例",
+    "https://www.miolo.com.br/vinho-miolo-lote-43-2023/p"
+   ],
+   [
+    "现价：Vinho Miolo Lote 43 2023，750 毫升，274.90，有货。单品页的价要等脚本才显示，数是从酒庄网店自己的公开商品接口看到的；接口没写币种，网店只寄巴西（要填巴西邮编），按雷亚尔记",
+    "https://www.miolo.com.br/api/catalog_system/pub/products/search/vinho-miolo-lote-43-2023/p"
+   ],
+   [
+    "折欧元用的是欧洲央行 2026-12-24 的牌价，1 欧 6.0418 雷亚尔",
+    "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+   ],
+   [
+    "七园 2021 年份 14.79 欧，促销期标价（队里已查好的）",
+    "https://www.e.leclerc/fp/clos-de-los-siete-2021-argentine-rouge-75-cl-7798104410414"
+   ],
+   [
+    "法国桶、美国桶 12 个月",
+    "https://www.miolo.com.br/vinho-miolo-lote-43-2023/p"
+   ],
+   [
+    "李子、烟草、松露、可可、丁香；厚，涩圆，酸合适；平均能放 20 年",
+    "https://www.miolo.com.br/vinho-miolo-lote-43-2023/p"
+   ],
+   [
+    "配烤羊小排、牛肋排",
+    "https://www.miolo.com.br/vinho-miolo-lote-43-2023/p"
+   ],
+   [
+    "1897 年 Giuseppe Miolo 到巴西买地；1999 年推出，名字是地块编号；只在好年份做；属于 Lendários 系列",
+    "https://www.miolo.com.br/vinho-miolo-lote-43-2023/p"
+   ],
+   [
+    "2022 年份有 1.5 升装，也是 15 度",
+    "https://www.miolo.com.br/lote-43-2022-15l"
+   ],
+   [
+    "2002 年 IP，2012 年 DO，约 82 平方公里；红酒以梅洛为主，赤霞珠、品丽珠、丹娜辅助；1875 年意大利移民到巴西",
+    "https://pt.wikipedia.org/wiki/Vale_dos_Vinhedos"
+   ],
+   [
+    "坐标",
+    "https://nominatim.openstreetmap.org/search?q=Vin%C3%ADcola%20Miolo&format=json&limit=3"
+   ],
+   [
+    "产区规定混酿红酒梅洛至少 60%；这款自己的比例酒庄没写",
+    "https://pt.wikipedia.org/wiki/Vale_dos_Vinhedos"
+   ]
+  ],
+  "now": {
+   "p": 274.9,
+   "c": "BRL",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "酒庄官网（巴西）",
+   "u": "https://www.miolo.com.br/vinho-miolo-lote-43-2023/p"
+  }
+ }
+]

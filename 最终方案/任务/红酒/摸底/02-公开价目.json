@@ -1,0 +1,716 @@
+[
+ {
+  "source": "加拿大 BC 省酒类专卖价目表（开放数据）",
+  "url": "https://catalogue.data.gov.bc.ca/api/3/action/package_show?id=bc-liquor-store-product-price-list-historical-prices",
+  "access": "不用登录。WebFetch 打得开。不下载文件也能按条件查：datastore_search 和 datastore_search_sql 两个接口都试通了。每月换文件名，但资源编号没变（09a4eba7-c357-4764-8ef8-5f0499e11a3e），接口地址不用改。任务里给的那个“现价”地址 bc-liquor-store-product-price-list-current-prices 已经是 404，只剩“历史价”这一份。",
+  "fields": [
+   "大类/小类/类别（如 France Red Wine）",
+   "产国",
+   "货号",
+   "名字（法国、意大利酒开头是产区，新世界酒开头是品种，七成带年份）",
+   "条码（3891 款里 3316 款有）",
+   "容量",
+   "每件几瓶",
+   "酒精度",
+   "价钱（加元，不含税）",
+   "甜度码"
+  ],
+  "reds": "3891 行（去掉同名同价同容量的重复，约 3200 款）；名字里带年份的 2737 行；法国 2310、意大利 453、BC 本地 383、美国 237、澳大利亚 130、智利 119、西班牙 80、阿根廷 78",
+  "updated": "官方只写“按需更新”。实际看到：8 月的表 11 月下旬出现在联邦门户，9 月的表 2026-12-23 放上来，看着是每月一次、慢三个月左右（按这两次推的）",
+  "licence": "OGL-BC：可以复制、改编、发布，商用也行，要写明出处并尽量链到授权页；不许弄得像官方背书。https://www2.gov.bc.ca/gov/content/data/policy-standards/data-policies/open-data/open-government-licence-bc",
+  "publicUse": "能。要写：Contains information licensed under the Open Government Licence – British Columbia.",
+  "sample": [
+   {
+    "name": "Penfolds Bin 389 Cabernet Shiraz",
+    "vintage": "2023",
+    "region": "澳大利亚（表里只写到国家）",
+    "price": 99.99,
+    "currency": "CAD",
+    "date": "2026-09（这份表 2026-12-23 才放上来）",
+    "taste": "只有甜度码 0（干）",
+    "url": "https://catalogue.data.gov.bc.ca/api/3/action/datastore_search_sql?sql=SELECT%20%22PRODUCT_SKU_NO%22%2C%22PRODUCT_LONG_NAME%22%2C%22ITEM_CLASS_NAME%22%2C%22PRODUCT_COUNTRY_ORIGIN_NAME%22%2C%22PRODUCT_PRICE%22%2C%22PRODUCT_LITRES_PER_CONTAINER%22%2C%22PRODUCT_ALCOHOL_PERCENT%22%2C%22SWEETNESS_CODE%22%2C%22PRODUCT_BASE_UPC_NO%22%20FROM%20%2209a4eba7-c357-4764-8ef8-5f0499e11a3e%22%20WHERE%20%22PRODUCT_SKU_NO%22%20IN%20%28309625%2C259721%2C98933%2C178541%2C278416%2C624544%29"
+   },
+   {
+    "name": "E. Guigal Côtes du Rhône",
+    "vintage": "2022",
+    "region": "法国 罗讷河谷 Côtes du Rhône",
+    "price": 26.99,
+    "currency": "CAD",
+    "date": "2026-09（这份表 2026-12-23 才放上来）",
+    "taste": "只有甜度码 0（干）",
+    "url": "https://catalogue.data.gov.bc.ca/api/3/action/datastore_search_sql?sql=SELECT%20%22PRODUCT_SKU_NO%22%2C%22PRODUCT_LONG_NAME%22%2C%22ITEM_CLASS_NAME%22%2C%22PRODUCT_COUNTRY_ORIGIN_NAME%22%2C%22PRODUCT_PRICE%22%2C%22PRODUCT_LITRES_PER_CONTAINER%22%2C%22PRODUCT_ALCOHOL_PERCENT%22%2C%22SWEETNESS_CODE%22%2C%22PRODUCT_BASE_UPC_NO%22%20FROM%20%2209a4eba7-c357-4764-8ef8-5f0499e11a3e%22%20WHERE%20%22PRODUCT_SKU_NO%22%20IN%20%28309625%2C259721%2C98933%2C178541%2C278416%2C624544%29"
+   },
+   {
+    "name": "Château Lafite Rothschild",
+    "vintage": "2018",
+    "region": "法国 波尔多 Pauillac",
+    "price": 1600,
+    "currency": "CAD",
+    "date": "2026-09（这份表 2026-12-23 才放上来）",
+    "taste": "甜度码空着（NA）",
+    "url": "https://catalogue.data.gov.bc.ca/api/3/action/datastore_search_sql?sql=SELECT%20%22PRODUCT_SKU_NO%22%2C%22PRODUCT_LONG_NAME%22%2C%22ITEM_CLASS_NAME%22%2C%22PRODUCT_COUNTRY_ORIGIN_NAME%22%2C%22PRODUCT_PRICE%22%2C%22PRODUCT_LITRES_PER_CONTAINER%22%2C%22PRODUCT_ALCOHOL_PERCENT%22%2C%22SWEETNESS_CODE%22%2C%22PRODUCT_BASE_UPC_NO%22%20FROM%20%2209a4eba7-c357-4764-8ef8-5f0499e11a3e%22%20WHERE%20%22PRODUCT_SKU_NO%22%20IN%20%28309625%2C259721%2C98933%2C178541%2C278416%2C624544%29"
+   },
+   {
+    "name": "Batasiolo Barolo",
+    "vintage": "2021",
+    "region": "意大利 皮埃蒙特 Barolo",
+    "price": 37.99,
+    "currency": "CAD",
+    "date": "2026-09（这份表 2026-12-23 才放上来）",
+    "taste": "只有甜度码 0（干）",
+    "url": "https://catalogue.data.gov.bc.ca/api/3/action/datastore_search_sql?sql=SELECT%20%22PRODUCT_SKU_NO%22%2C%22PRODUCT_LONG_NAME%22%2C%22ITEM_CLASS_NAME%22%2C%22PRODUCT_COUNTRY_ORIGIN_NAME%22%2C%22PRODUCT_PRICE%22%2C%22PRODUCT_LITRES_PER_CONTAINER%22%2C%22PRODUCT_ALCOHOL_PERCENT%22%2C%22SWEETNESS_CODE%22%2C%22PRODUCT_BASE_UPC_NO%22%20FROM%20%2209a4eba7-c357-4764-8ef8-5f0499e11a3e%22%20WHERE%20%22PRODUCT_SKU_NO%22%20IN%20%28309625%2C259721%2C98933%2C178541%2C278416%2C624544%29"
+   },
+   {
+    "name": "Concha y Toro Casillero del Diablo Cabernet Sauvignon",
+    "vintage": "没写",
+    "region": "智利（表里只写到国家）",
+    "price": 14.99,
+    "currency": "CAD",
+    "date": "2026-09（这份表 2026-12-23 才放上来）",
+    "taste": "只有甜度码 0（干）",
+    "url": "https://catalogue.data.gov.bc.ca/api/3/action/datastore_search_sql?sql=SELECT%20%22PRODUCT_SKU_NO%22%2C%22PRODUCT_LONG_NAME%22%2C%22ITEM_CLASS_NAME%22%2C%22PRODUCT_COUNTRY_ORIGIN_NAME%22%2C%22PRODUCT_PRICE%22%2C%22PRODUCT_LITRES_PER_CONTAINER%22%2C%22PRODUCT_ALCOHOL_PERCENT%22%2C%22SWEETNESS_CODE%22%2C%22PRODUCT_BASE_UPC_NO%22%20FROM%20%2209a4eba7-c357-4764-8ef8-5f0499e11a3e%22%20WHERE%20%22PRODUCT_SKU_NO%22%20IN%20%28309625%2C259721%2C98933%2C178541%2C278416%2C624544%29"
+   }
+  ],
+  "pitfalls": [
+   "价慢三个月左右，不能叫“现价”",
+   "不含税：酒在当地另加 10% 省销售税（https://www2.gov.bc.ca/gov/content/taxes/sales-taxes/pst/publications/small-business-guide），联邦税 5% 是凭记忆写的",
+   "同一款吉佳乐罗讷河谷，比法国 Leclerc 贵一倍多",
+   "整箱价混在里面：Duclot 套装 9 瓶标 20000 加元、容量却写 0.75 升；名字带 case、gift、bottles 或每件多瓶的有 49 行；还有带 (REPACK) 的重包装",
+   "同一款同年份会重复好几行（拉菲 2018 有 8 行以上）",
+   "偏得厉害：法国 2310 行里，波亚克、圣埃美隆、佩萨克、玛歌、圣于连、波美侯、圣埃斯泰夫七个地方占 1439 行；勃艮第、卢瓦尔、南法很薄",
+   "名字全大写，没口味、没适饮期、没库存"
+  ]
+ },
+ {
+  "source": "BC 省酒类专卖的零售网站（bcliquorstores.com）",
+  "url": "https://www.bcliquorstores.com/legal",
+  "access": "不用登录。商品目录页 WebFetch 只看到菜单；背后的搜索接口打得开，读过一页（2129 款红酒），之后才看到法律声明不许爬，就没再碰。",
+  "fields": [
+   "名字",
+   "产区/小产区",
+   "品种",
+   "现价/原价",
+   "库存瓶数",
+   "评分",
+   "口味描述"
+  ],
+  "reds": "2129（2026-12-25 那一页写的总数）",
+  "updated": "网站当天价",
+  "licence": "法律声明：没有省政府书面同意不许复制转发；明文不许爬取商品信息和价格；连链接都要先问。https://www.bcliquorstores.com/legal",
+  "publicUse": "不能。用上面那份开放数据代替。",
+  "sample": [],
+  "pitfalls": [
+   "字段最全，但明文禁止抓",
+   "拿那一页跟 9 月的开放数据比了 7 款：5 款原价没变，2 款变了（一款 13.99 涨到 17.99，一款换了新年份 33.99 变 36.99）"
+  ]
+ },
+ {
+  "source": "加拿大育空地区酒类公司零售价目表（开放数据）",
+  "url": "https://open.canada.ca/data/api/3/action/package_show?id=85ef5f5c-d285-4703-a2f2-afd780b67f02",
+  "access": "资料说明在联邦开放数据门户上，不用登录、WebFetch 打得开；育空自己的网站 open.yukon.ca 和 yukon.ca 都是 403。文件是 xlsx，按规矩没下载。最新一份：https://open.yukon.ca/data/85ef5f5c-d285-4703-a2f2-afd780b67f02/resource/08c1783f-6dc8-4512-bcce-f231ad6e03a4/download/ylc-retail-price-list-dec-2026.xlsx",
+  "fields": [
+   "文件没打开。搜索摘要说同系列 2026 年 3 月那份有：供货商编号、酒精度、容器、国家、常规零售价"
+  ],
+  "reds": "没打开文件，不知道",
+  "updated": "每月一份，已经有 2026 年 12 月的（资料改动时间 2026-12-09）。同系列还有特别订货价、店外售卖最高价、批发价三份，也都到 2026 年 12 月",
+  "licence": "门户上标的是 OGL-Yukon。授权页本身 403 没打开；搜索摘要说要写指定的出处句子。",
+  "publicUse": "按标的授权应该能，用之前要把授权页看一遍",
+  "sample": [],
+  "pitfalls": [
+   "文件大小没写",
+   "授权页没亲眼看到",
+   "yukon.ca 自己的版权页据搜索摘要说商用要先书面同意，和开放数据的授权是两码事，要分清"
+  ]
+ },
+ {
+  "source": "香港消费者委员会「网上价格一览通」（资料一线通开放数据）",
+  "url": "https://data.gov.hk/en-data/dataset/cc-pricewatch-pricewatch",
+  "access": "不用登录。单品页 WebFetch 打得开；分类列表页要跑脚本，读不出货。整份数据有简体中文 CSV、繁体 CSV、英文 CSV、JSON，没下载：https://online-price-watch.consumer.org.hk/opw/opendata/pricewatch_zh-Hans.csv",
+  "fields": [
+   "中文名和英文名",
+   "条码",
+   "容量",
+   "各家超市标价（惠康、百佳、Market Place、AEON 等）",
+   "优惠（买两件、六支几折）",
+   "过去 7 天和 30 天最高最低价",
+   "分类只到产国"
+  ],
+  "reds": "没数出来。红酒分澳大利亚、法国、美国三类；看到的牌子有奔富、黄尾袋鼠、杰卡斯、禾富、夏迪、利达民、羅遜氏、木桐嘉棣、蒙大菲等，都是大牌子",
+  "updated": "每天。2026-12-25 看到的是 2026-12-24 10:22 更新",
+  "licence": "两边不一样。资料一线通：免费复制、分发，商用也行，要写明出处、承认版权归属，没写提供方另有规定时听谁的（https://data.gov.hk/en/terms-and-conditions）。消委会自己的网站：只供个人用，不得商用，别的用途要先申请；并写明按《消费者委员会条例》第 20 条，没有书面同意就在广告里提到它或它的调查结果是犯法，最高罚 10 万港元（https://online-price-watch.consumer.org.hk/opw/disclaimer）。",
+  "publicUse": "先别放，要书面问清楚（资料页留的邮箱 cc@consumer.org.hk）",
+  "sample": [
+   {
+    "name": "禾富巴斯 Wolf Blass 黄牌 Merlot 750 毫升",
+    "vintage": "没写",
+    "region": "澳大利亚",
+    "price": 109,
+    "currency": "HKD",
+    "date": "2026-12-24",
+    "taste": "没有",
+    "url": "https://online-price-watch.consumer.org.hk/opw/product/P000001606"
+   },
+   {
+    "name": "羅遜氏 Rawson's Retreat Shiraz Cabernet 750 毫升",
+    "vintage": "没写",
+    "region": "澳大利亚",
+    "price": 39,
+    "currency": "HKD",
+    "date": "2026-12-24",
+    "taste": "没有。页面上有 39 和 99 两种标价，哪家是哪个没标清",
+    "url": "https://online-price-watch.consumer.org.hk/opw/product/P000000701"
+   },
+   {
+    "name": "傑卡斯 Jacob's Creek Shiraz Cabernet 750 毫升",
+    "vintage": "没写",
+    "region": "澳大利亚",
+    "price": 79,
+    "currency": "HKD",
+    "date": "2026-12-24",
+    "taste": "没有。另一家标 99，过去 30 天最低 68",
+    "url": "https://online-price-watch.consumer.org.hk/opw/product/P000001164"
+   }
+  ],
+  "pitfalls": [
+   "一边要求写出处，一边不许在广告里提它的名字；网站要是卖酒或帮人推酒，风险更大",
+   "只有超市大牌子，没有名庄和小产区",
+   "没年份、没口味、没适饮期",
+   "单瓶标价和多买价差得大（见过一瓶 99 港元、第二瓶 1 元的），两个都要写",
+   "单品页上价钱和店名没一一对上，要用数据文件才准",
+   "只找到 3 款能直接打开的红酒，凑不够 5 款"
+  ]
+ },
+ {
+  "source": "Open Prices（Open Food Facts 的大家上传价）",
+  "url": "https://prices.openfoodfacts.org/api/v1/prices?product__categories_tags__contains=en:red-wines&size=10&order_by=-date",
+  "access": "不用登录就能查。WebFetch 打得开。问法：product__categories_tags__contains=en:red-wines 查红酒，product_code=条码 查单款，location__osm_address_country_code=FR 查国家，date__gte=2026-01-01 查日期，order_by=-date 新的在前。每个 IP 每分钟约 120 次。整包每天更新一次：https://prices.openfoodfacts.org/data/prices.jsonl.gz（没下载）",
+  "fields": [
+   "条码",
+   "名字",
+   "价钱和币种",
+   "是不是打折、原价",
+   "日期",
+   "哪家店、哪个城市",
+   "分类标签（有的到产区）",
+   "牌子"
+  ],
+  "reds": "150 条红酒价（法国 110 条；2026 年以来 63 条）；所有葡萄酒 1018 条；全库 360808 条",
+  "updated": "随时有人传，2026-12-24 有更新",
+  "licence": "ODbL：可以用、可以商用，要写出处；拿它拼成新数据库公开出去，那个库也得按同样条件开放；官方说明还劝别跟不能开放的数据混在一起。https://openfoodfacts.github.io/open-prices/guides/data/ ，https://world.openfoodfacts.org/terms-of-use",
+  "publicUse": "能。写“价钱来自 Open Prices / Open Food Facts，ODbL”并给链接；单独存一份，别跟别家数据搅在一起",
+  "sample": [
+   {
+    "name": "E. Guigal Côtes du Rhône 75 cl",
+    "vintage": "没写",
+    "region": "法国 罗讷河谷 Côtes du Rhône",
+    "price": 10.29,
+    "currency": "EUR",
+    "date": "2026-12-06",
+    "taste": "没有。店：Monoprix, Saint-Mandé",
+    "url": "https://prices.openfoodfacts.org/api/v1/prices?product_code=3536650501002&size=20&order_by=-date"
+   },
+   {
+    "name": "Vieux Carion Pays d'Oc Syrah 75 cl",
+    "vintage": "没写",
+    "region": "法国 朗格多克 Pays d'Oc",
+    "price": 2.25,
+    "currency": "EUR",
+    "date": "2026-12-09",
+    "taste": "没有。打折价。店：E.Leclerc, Saint-Loup",
+    "url": "https://prices.openfoodfacts.org/api/v1/prices?product__categories_tags__contains=en:red-wines&size=10&order_by=-date"
+   },
+   {
+    "name": "Domaine des Coccinelles Côtes du Rhône 有机 75 cl",
+    "vintage": "没写",
+    "region": "法国 罗讷河谷 Côtes du Rhône",
+    "price": 8.25,
+    "currency": "EUR",
+    "date": "2026-12-06",
+    "taste": "没有。店：Monoprix, Saint-Mandé",
+    "url": "https://prices.openfoodfacts.org/api/v1/prices?product__categories_tags__contains=en:red-wines&size=10&order_by=-date"
+   },
+   {
+    "name": "Repos des Grâces Brouilly 75 cl",
+    "vintage": "没写",
+    "region": "法国 博若莱 Brouilly",
+    "price": 7.96,
+    "currency": "EUR",
+    "date": "2026-11-05",
+    "taste": "没有。店：U Express",
+    "url": "https://prices.openfoodfacts.org/api/v1/prices?product__categories_tags__contains=en:red-wines&size=100&order_by=-date&page=1"
+   },
+   {
+    "name": "Saint Mont 75 cl（牌子没写）",
+    "vintage": "没写",
+    "region": "法国 西南产区 Saint-Mont",
+    "price": 5.69,
+    "currency": "EUR",
+    "date": "2026-09-11",
+    "taste": "没有。店：Auchan Supermarché",
+    "url": "https://prices.openfoodfacts.org/api/v1/prices?product__categories_tags__contains=en:red-wines&size=100&order_by=-date&page=1"
+   }
+  ],
+  "pitfalls": [
+   "太少，撑不起主要来源",
+   "分类乱：混进了波特酒、一条长相思白葡萄酒，还有一条看名字像奶酪的",
+   "有重复条目；25 cl、3 升盒装跟 75 cl 混着，要先换算",
+   "店名是人工或地图来的，价只代表那天那家店",
+   "有柬埔寨瑞尔、美元等各种币种"
+  ]
+ },
+ {
+  "source": "挪威酒类专卖 Vinmonopolet",
+  "url": "https://www.vinmonopolet.no/om-oss/presse/datadeling",
+  "access": "不用登录。商品页 https://www.vinmonopolet.no/p/货号 WebFetch 打得开，内容最全；搜索页只有空壳，但它自己用的搜索接口打得开（没有对外承诺）。正式的开放接口谁都能申请，要先注册、接受条款，我没注册。以前那份 csv 在官方“数据分享”页上已经不提了。",
+  "fields": [
+   "名字",
+   "年份",
+   "国家/产区/小产区",
+   "品种占比",
+   "价钱（含税）",
+   "颜色",
+   "香气",
+   "味道",
+   "适饮（现在喝/放一放更好）",
+   "配什么菜",
+   "酸糖酒精度",
+   "有没有货、每家店几瓶"
+  ],
+  "reds": "13814（2026-12-25 接口给的总数；法国 5977、意大利 3855、西班牙 1088、美国 875、德国 381）",
+  "updated": "一年只许调三次价：1 月 1 日、5 月 1 日、9 月 1 日。https://www.vinmonopolet.no/om-oss/aktuelt/prisjustering-1-september-2026",
+  "licence": "网站上没找到准许转用的条款，也没找到明文禁止。开放接口的条款是 PDF，按规矩没下载；搜索摘要说是有限授权、不得转售或再分发接口、不得违反酒类法。robots.txt 要求隔 10 秒一次、只在世界时 0 点到 5 点来：https://www.vinmonopolet.no/robots.txt",
+  "publicUse": "没说清。整批搬不行；口味可以照着核对、自己写。要用价，先写信问 api@vinmonopolet.no",
+  "sample": [
+   {
+    "name": "Guigal Côtes du Rhône Rouge",
+    "vintage": "2023",
+    "region": "法国 罗讷河谷 Côtes du Rhône",
+    "price": 205.9,
+    "currency": "NOK",
+    "date": "2026-12-25",
+    "taste": "深红；熟黑果、李子、香料，带点橡木和皮革；饱满、稍紧；现在能喝，也能再放；配牛羊肉",
+    "url": "https://www.vinmonopolet.no/p/730401"
+   },
+   {
+    "name": "Le Riche Reserve Cabernet Sauvignon",
+    "vintage": "2021",
+    "region": "南非 Stellenbosch",
+    "price": 754.9,
+    "currency": "NOK",
+    "date": "2026-12-25",
+    "taste": "黑加仑一类的黑果、紫罗兰、雪松；饱满又清爽，单宁明显；现在能喝，放一放更好",
+    "url": "https://www.vinmonopolet.no/p/14671501"
+   },
+   {
+    "name": "Buena Esperanza Canto del Agua（Syrah）",
+    "vintage": "2021",
+    "region": "智利 Atacama, Valle del Huasco",
+    "price": 349.9,
+    "currency": "NOK",
+    "date": "2026-12-25",
+    "taste": "黑莓、紫罗兰、黑胡椒、黑橄榄；现在能喝，也能放；配羊肉、野味",
+    "url": "https://www.vinmonopolet.no/p/21164401"
+   },
+   {
+    "name": "Accordini Acinatico Valpolicella Ripasso Classico Superiore 1.5 升",
+    "vintage": "2023",
+    "region": "意大利 威尼托 Valpolicella",
+    "price": 659.9,
+    "currency": "NOK",
+    "date": "2026-12-25",
+    "taste": "熟黑果、果干、甘草、香草；饱满，带一丝甜感；现在能喝，也能放",
+    "url": "https://www.vinmonopolet.no/p/3314005"
+   },
+   {
+    "name": "Château de Beaucastel 1.5 升",
+    "vintage": "2019",
+    "region": "法国 罗讷河谷 Châteauneuf-du-Pape",
+    "price": 2499.9,
+    "currency": "NOK",
+    "date": "2026-12-25",
+    "taste": "石头、烟熏、一点樱桃；单宁紧，酸度清爽，收口长；现在能喝，也能放",
+    "url": "https://www.vinmonopolet.no/p/21208705"
+   }
+  ],
+  "pitfalls": [
+   "税重：一瓶 199.90 克朗的酒，税占 47.1%。https://www.vinmonopolet.no/om-oss/drift/priser-og-avgifter",
+   "页面提醒送到的酒可能是别的年份",
+   "停售的酒页面还在，但没价",
+   "搜索接口随时会改",
+   "开放接口给不给价钱和口味没查实（凭记忆：只给编号、名字、改动时间）"
+  ]
+ },
+ {
+  "source": "芬兰酒类专卖 Alko",
+  "url": "https://github.com/markusl/alko-mcp/issues/1",
+  "access": "alko.fi 整站 WebFetch 都是 403（首页、价目页、robots、条款页都试了）。那份 xlsx（Alkon hinnasto tekstitiedostona）看来没了：2026-02-22 有人说链接失效，后来有人说官网换了平台；另一家数据商的页面也说随网站改版消失了（https://apify.com/studio-amba/alko-scraper）。都不是官方说法。",
+  "fields": [
+   "现在官方不给表，看不到"
+  ],
+  "reds": "不知道。全店约 11700 款（第三方项目写的：https://github.com/markusl/alko-mcp）",
+  "updated": "没有了",
+  "licence": "条款页打不开。搜索摘要说内容归 Alko，只许顾客私人看和打印（2025-02-27 版）。",
+  "publicUse": "不能",
+  "sample": [],
+  "pitfalls": [
+   "任务里说的 xlsx 别再指望",
+   "GitHub 上有人直接调它网站的接口，条款不支持，别学"
+  ]
+ },
+ {
+  "source": "瑞典酒类专卖 Systembolaget",
+  "url": "https://www.systembolaget.se/allmanna-anvandarvillkor/",
+  "access": "不用登录就能看；官方产品接口早已关掉（第三方项目说的：https://github.com/C4illin/systembolaget-data）。条款明文不许自动工具来收集，所以商品页我没开。",
+  "fields": [
+   "镜像里有编号、名字、价钱、容量、酒精度、国家、口味图标等"
+  ],
+  "reds": "没数",
+  "updated": "任务里提的 AlexGustafsson 镜像不是每天更新：最后一次是 2025-11-02，已经一年多没动（https://api.github.com/repos/AlexGustafsson/systembolaget-api-data/commits?per_page=10）。C4illin 那个说每天 03:00 更新，整包约 73 MB",
+  "licence": "条款 1.7：不许用机器人、爬虫一类工具收集信息去做酒的营销或介绍；第 4 条：数据库、图片等不得商用（2026-04-21 版）。镜像的 MIT 授权只管代码，管不到数据。",
+  "publicUse": "不能。镜像也不行",
+  "sample": [],
+  "pitfalls": [
+   "镜像挂着 MIT，容易误以为数据也能随便用",
+   "可以链到单个商品页，但不能暗示官方背书：https://www.systembolaget.se/om-lankning/"
+  ]
+ },
+ {
+  "source": "加拿大魁北克 SAQ",
+  "url": "https://www.saq.com/en/legal-aspects",
+  "access": "不用登录。分类页和商品页 WebFetch 只读到菜单，价钱、年份都读不出。魁北克开放数据站用“SAQ alcool”搜是 0 条。",
+  "fields": [
+   "读不出"
+  ],
+  "reds": "没数出来",
+  "updated": "不知道",
+  "licence": "不许复制、分发；网站数据只供个人用；明文禁止商业使用和转卖。https://www.saq.com/en/legal-aspects",
+  "publicUse": "不能",
+  "sample": [],
+  "pitfalls": [
+   "写得很死，别碰"
+  ]
+ },
+ {
+  "source": "加拿大安大略 LCBO",
+  "url": "https://data.ontario.ca/api/3/action/package_search?q=lcbo&rows=20",
+  "access": "lcbo.com 是 403，打不开。安大略开放数据站搜 LCBO 是 0 条。",
+  "fields": [
+   "看不到"
+  ],
+  "reds": "不知道",
+  "updated": "不知道",
+  "licence": "条款页打不开。搜索摘要说只许个人非商用，不许为商业目的抓取（2025-04-09 版）。",
+  "publicUse": "不能",
+  "sample": [],
+  "pitfalls": [
+   "第三方接口 lcbo.dev 现在连域名都解析不了"
+  ]
+ },
+ {
+  "source": "加拿大新不伦瑞克 ANBL",
+  "url": "https://www.anbl.com/red-table-1",
+  "access": "不用登录，WebFetch 打得开，有价有国家筛选。",
+  "fields": [
+   "名字",
+   "容量",
+   "价钱（含税）",
+   "按国家筛"
+  ],
+  "reds": "1058（意大利 265、法国 234、澳大利亚 91、智利 88、西班牙 86）",
+  "updated": "网站当天价",
+  "licence": "只许个人非商用看，不许复制、再发布、放到别的网站。https://www.anbl.com/terms",
+  "publicUse": "不能",
+  "sample": [],
+  "pitfalls": [
+   "列表里不写产区和年份"
+  ]
+ },
+ {
+  "source": "加拿大新斯科舍 NSLC、曼尼托巴 MBLL、纽芬兰 NLC、爱德华王子岛",
+  "url": "https://nlliquor.com/",
+  "access": "NSLC 和曼尼托巴两家网站都是 403；爱德华王子岛没响应；纽芬兰打得开，但没有价目表。",
+  "fields": [
+   "看不到"
+  ],
+  "reds": "不知道",
+  "updated": "不知道",
+  "licence": "没查到",
+  "publicUse": "当不能处理",
+  "sample": [],
+  "pitfalls": [
+   "没找到能下载的价目表"
+  ]
+ },
+ {
+  "source": "美国犹他州 DABS 每月价目",
+  "url": "https://abs.utah.gov/vendors/monthly-price-books/",
+  "access": "不用登录，页面 WebFetch 打得开。价目是 PDF（按类别的一份：https://abs.utah.gov/wp-content/uploads/Dec2026MasterCategoryPriceList.pdf），另有产品清单 xlsx（https://abs.utah.gov/wp-content/uploads/Dec2026ProductListFY27_P5.xlsx）。文件都没下载。查货网页要点按钮才出结果，读不出。",
+  "fields": [
+   "PDF：生效日期、类别、编号、容量、每箱几瓶、名字、状态、旧价和新价、备注",
+   "xlsx：名字、类别码、容量、编号、状态、是不是特价；页面没说有价",
+   "类别里有“P：红餐酒”"
+  ],
+  "reds": "没打开文件，不知道",
+  "updated": "每月，已有 2026 年 12 月",
+  "licence": "州政府网站声明：可以看、复制、分发，用于个人或提供信息，内容不得改动；不保证没有别人的版权。https://www.utah.gov/support/disclaimer.html",
+  "publicUse": "大概能（当资料原样引用），商用没说清，最好问一句",
+  "sample": [],
+  "pitfalls": [
+   "PDF 要另外拆表",
+   "没口味、没适饮期",
+   "字段说明在 https://abs.utah.gov/laws-policies/price-list-policies/"
+  ]
+ },
+ {
+  "source": "美国宾夕法尼亚州 PLCB 季度价目",
+  "url": "https://www.pa.gov/agencies/lcb/about-us/reports-and-publications/quarterly-price-listing",
+  "access": "列表页打得开，全是 PDF，没下载。最新：https://www.apps.lcb.pa.gov/webapp/reports/CRO000002_Report_20261001.pdf 。零售网站 finewineandgoodspirits.com 是 403。",
+  "fields": [
+   "页面没说有哪些列，也没说含不含葡萄酒"
+  ],
+  "reds": "不知道",
+  "updated": "每季一份，2016 年 10 月起，最新 2026-10-01",
+  "licence": "没查到",
+  "publicUse": "没说清",
+  "sample": [],
+  "pitfalls": [
+   "只有 PDF"
+  ]
+ },
+ {
+  "source": "美国新罕布什尔、爱达荷、蒙大拿、密西西比",
+  "url": "https://liquor.idaho.gov/",
+  "access": "新罕布什尔网站卡在机器人检查，没绕；密西西比 403；爱达荷、蒙大拿打得开。",
+  "fields": [
+   "爱达荷：官网说州里不管啤酒和葡萄酒",
+   "蒙大拿：每月 xlsx/txt，只提烈酒和加强酒（https://revenue.mt.gov/card/alcoholic-beverages/agency-liquor-stores/product-information）"
+  ],
+  "reds": "对普通红酒没用",
+  "updated": "—",
+  "licence": "没查",
+  "publicUse": "用不上",
+  "sample": [],
+  "pitfalls": [
+   "爱达荷别再查了"
+  ]
+ },
+ {
+  "source": "法国 E.Leclerc 网店",
+  "url": "https://www.e.leclerc/cat/vins-rouges",
+  "access": "不用登录，分类页和商品页 WebFetch 都打得开。网址最后一段就是条码，能跟别家对上。",
+  "fields": [
+   "名字",
+   "年份",
+   "产区",
+   "品种",
+   "现价和原价、促销起止",
+   "有没有货",
+   "香气口味",
+   "几年内喝完",
+   "侍酒温度",
+   "配菜",
+   "评分"
+  ],
+  "reds": "1771（分类页上写的）",
+  "updated": "网站当天价",
+  "licence": "条款页和法律声明页打开只有标题，读不出；搜索也没找到。没有准许转用的依据。",
+  "publicUse": "按不能处理。适合自己核价",
+  "sample": [
+   {
+    "name": "E. Guigal Côtes du Rhône",
+    "vintage": "2023",
+    "region": "法国 罗讷河谷 Côtes du Rhône",
+    "price": 8.11,
+    "currency": "EUR",
+    "date": "2026-12-25",
+    "taste": "黑莓、黑加仑、黑胡椒、甜香料；饱满，单宁顺；约 2 年内喝；有货",
+    "url": "https://www.e.leclerc/fp/e-guigal-2023-cotes-du-rhone-aop-rouge-75-cl-3536650501002"
+   },
+   {
+    "name": "L'Orangerie de Rahoul",
+    "vintage": "2022",
+    "region": "法国 波尔多 Graves",
+    "price": 5.95,
+    "currency": "EUR",
+    "date": "2026-12-25",
+    "taste": "红果，圆润，收口柔；5 年内喝；有货。原价 8.50，促销到 2027-01-03",
+    "url": "https://www.e.leclerc/fp/l-orangerie-de-rahoul-2022-graves-aop-rouge-75-cl-3258691599205"
+   },
+   {
+    "name": "Château L'Hospitalet 有机",
+    "vintage": "2024",
+    "region": "法国 朗格多克 La Clape",
+    "price": 10.95,
+    "currency": "EUR",
+    "date": "2026-12-25",
+    "taste": "黑果、甘草、香料面包；饱满，单宁软；现在就能喝；有货",
+    "url": "https://www.e.leclerc/fp/chateau-l-hospitalet-bio-2024-la-clape-aop-rouge-75-cl-3514123107401"
+   },
+   {
+    "name": "La Rougeante",
+    "vintage": "2025",
+    "region": "法国 朗格多克 Corbières",
+    "price": 4.95,
+    "currency": "EUR",
+    "date": "2026-12-25",
+    "taste": "熟果、香料、灌木香草，多汁；5 年内喝；有货",
+    "url": "https://www.e.leclerc/fp/la-rougeante-2025-corbieres-aop-rouge-75-cl-3760102321805"
+   },
+   {
+    "name": "Terre Métissée",
+    "vintage": "2024",
+    "region": "法国 Vin de France（不分产区）",
+    "price": 4.79,
+    "currency": "EUR",
+    "date": "2026-12-25",
+    "taste": "樱桃酒、黑莓、黑加仑，圆润；3 年内喝。原价 5.99，促销到 2026-12-27",
+    "url": "https://www.e.leclerc/fp/terre-metissee-2024-vin-de-france-rouge-75-cl-3272591540433"
+   }
+  ],
+  "pitfalls": [
+   "11 月到 1 月初是圣诞促销，不是平常价",
+   "有买家说收到的年份跟页面不一样"
+  ]
+ },
+ {
+  "source": "法国 Nicolas 连锁酒铺",
+  "url": "https://www.nicolas.com/fr/fr/vins/couleur/rouge.html",
+  "access": "不用登录，分类页和商品页 WebFetch 都打得开。",
+  "fields": [
+   "名字",
+   "年份",
+   "产区",
+   "品种",
+   "现价和原价、促销起止",
+   "香气口味",
+   "适合现在喝还是放",
+   "侍酒温度",
+   "配菜"
+  ],
+  "reds": "总数没写，只看到一页 19 款",
+  "updated": "网站当天价",
+  "licence": "网站内容和商品介绍归它所有，未经同意不许复制；数据库受保护，不许搬走大部分。https://www.nicolas.com/fr/fr/cgu.html",
+  "publicUse": "不能整批用。适合自己核价",
+  "sample": [
+   {
+    "name": "Château Cormeil-Figeac",
+    "vintage": "2021",
+    "region": "法国 波尔多 Saint-Émilion Grand Cru",
+    "price": 23.1,
+    "currency": "EUR",
+    "date": "2026-12-25",
+    "taste": "桑葚、黑樱桃、一点甘草；有分量；适合久放。原价 28.90，促销到 2027-01-03",
+    "url": "https://www.nicolas.com/fr/fr/p/chateau-cormeil-figeac-grand-cru---2021-521.html"
+   },
+   {
+    "name": "Château Ferrande",
+    "vintage": "2023",
+    "region": "法国 波尔多 Graves",
+    "price": 12.7,
+    "currency": "EUR",
+    "date": "2026-12-25",
+    "taste": "黑莓、黑樱桃、甘草，均衡；现在喝或放都行。原价 15.90",
+    "url": "https://www.nicolas.com/fr/fr/p/chateau-ferrande---2023-470.html"
+   },
+   {
+    "name": "Cave de Tain « Nobles Rives » Crozes-Hermitage",
+    "vintage": "2024",
+    "region": "法国 罗讷河谷 Crozes-Hermitage",
+    "price": 12.7,
+    "currency": "EUR",
+    "date": "2026-12-25",
+    "taste": "西拉，清爽、果味、带香料；现在喝或放一阵。原价 15.90",
+    "url": "https://www.nicolas.com/fr/fr/p/crozes-hermitage--nobles-rives----cave-de-tain---2024-2827.html"
+   },
+   {
+    "name": "Louis Latour Maranges",
+    "vintage": "2023",
+    "region": "法国 勃艮第 Maranges",
+    "price": 28.5,
+    "currency": "EUR",
+    "date": "2026-12-25",
+    "taste": "黑皮诺，柔顺，黑果和木香；现在喝或放都行",
+    "url": "https://www.nicolas.com/fr/fr/p/maranges---louis-latour---2023-1255.html"
+   },
+   {
+    "name": "Château Mont-Redon Châteauneuf-du-Pape",
+    "vintage": "2021",
+    "region": "法国 罗讷河谷 Châteauneuf-du-Pape",
+    "price": 45.8,
+    "currency": "EUR",
+    "date": "2026-12-25",
+    "taste": "香料、草本、黑果；紧实又柔；现在喝或放都行。原价 50.90",
+    "url": "https://www.nicolas.com/fr/fr/p/chateauneuf-du-pape---chateau-mont-redon-2021-180.html"
+   }
+  ],
+  "pitfalls": [
+   "每款都同时写“加购物车”和“到货提醒”，看不准有没有货",
+   "促销期价要连原价一起写"
+  ]
+ },
+ {
+  "source": "法国 Monoprix、Carrefour、Vinatis",
+  "url": "https://courses.monoprix.fr/categories/bi%25C3%25A8re-cave-et-spiritueux/1c32cbad-6e7e-437a-91b4-923d2c9fd6af",
+  "access": "Monoprix 打得开，能看到价，但没有单独的红酒分类；Carrefour 和 Vinatis 都是 403。",
+  "fields": [
+   "Monoprix：名字、价钱"
+  ],
+  "reds": "没数出来",
+  "updated": "网站当天价",
+  "licence": "条款没查",
+  "publicUse": "按不能处理",
+  "sample": [],
+  "pitfalls": [
+   "网页上的“2 送 1”没算进标价"
+  ]
+ },
+ {
+  "source": "法国官方零售均价（Insee、FranceAgriMer）",
+  "url": "https://www.insee.fr/fr/statistiques/serie/000442555",
+  "access": "打得开。Insee 那条“11 度普通红酒每升均价”已经停更。FranceAgriMer 的葡萄酒页没有零售价表，只有年报、月报 PDF，没下载。",
+  "fields": [
+   "只有平均价，没有单款"
+  ],
+  "reds": "不适用",
+  "updated": "Insee 停了",
+  "licence": "FranceAgriMer 网站文字是 Etalab 2.0 开放授权。https://www.franceagrimer.fr/chiffre-et-analyses-economiques/observatoires/visionet",
+  "publicUse": "只能当背景说一句",
+  "sample": [],
+  "pitfalls": [
+   "行业媒体给的数：2024 年法国超市静态酒平均 5.50 欧一升，AOC 一瓶平均 6.02 欧，IGP 3.07 欧，不分红白（https://www.reussir.fr/les-ventes-de-vin-en-grande-distribution-poursuivent-leur-chute）"
+  ]
+ },
+ {
+  "source": "美国劳工统计局葡萄酒均价",
+  "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/APU0000720311",
+  "access": "不用登录，WebFetch 打得开。",
+  "fields": [
+   "每月每升平均价，红白合在一起"
+  ],
+  "reds": "不适用",
+  "updated": "每月。2026 年 11 月是 13.993 美元一升，合 75 cl 约 10.5 美元",
+  "licence": "公有领域，随便用，希望注明出处。https://www.bls.gov/bls/linksite.htm",
+  "publicUse": "能",
+  "sample": [],
+  "pitfalls": [
+   "只是全美平均，不是哪一款的价"
+  ]
+ },
+ {
+  "source": "欧洲央行参考汇率",
+  "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+  "access": "不用登录，WebFetch 打得开。",
+  "fields": [
+   "1 欧元兑各种货币"
+  ],
+  "reds": "不适用",
+  "updated": "工作日约欧洲中部时间 16:00。这次看到的是 2026-12-24：人民币 7.1433、加元 1.5362、美元 1.0695、英镑 0.83718、瑞典克朗 11.2380、挪威克朗 10.6640、澳元 1.6412、港元 8.3825",
+  "licence": "可以免费用，要准确、写明来自欧洲央行；自己换算过的要说明。https://www.ecb.europa.eu/services/disclaimer/html/index.en.html",
+  "publicUse": "能",
+  "sample": [],
+  "pitfalls": [
+   "官方说只供参考，不建议拿来做交易",
+   "周末和假日不更新"
+  ]
+ }
+]

@@ -1,0 +1,1756 @@
+[
+ {
+  "id": "w-rosemount-diamond-shiraz",
+  "seq": null,
+  "cls": "",
+  "rk": [],
+  "shape": "bordeaux",
+  "look": "aus",
+  "screw": 0,
+  "zh": "玫瑰山庄 钻石 西拉",
+  "short": "玫瑰山庄 西拉",
+  "aka": [
+   "若诗庄园",
+   "Diamond Label",
+   "Diamond Selection"
+  ],
+  "name": "Rosemount Diamond Selection Shiraz",
+  "maker": "Rosemount Estate",
+  "mz": "玫瑰山庄",
+  "reg": "au-southeastern",
+  "tier": "平价",
+  "gr": [
+   "西拉"
+  ],
+  "abv": "13–14",
+  "lev": [
+   3.5,
+   2.5,
+   2.5,
+   3
+  ],
+  "kw": [
+   "黑莓",
+   "李子",
+   "樱桃",
+   "烤木头"
+  ],
+  "depth": 4,
+  "vin": 2024,
+  "y0": 2019,
+  "y1": 2024,
+  "type": "au-basic",
+  "now": {
+   "p": 7.5,
+   "c": "GBP",
+   "d": "2026-12-25",
+   "s": "Morrisons（英国超市）",
+   "u": "https://www.trolley.co.uk/product/rosemount-diamond-selection-shiraz/SMQ010"
+  },
+  "ps": [
+   {
+    "p": 17.49,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0,
+    "ml": 1000,
+    "k": "一升装"
+   }
+  ],
+  "text": {
+   "one": "七镑半的澳洲西拉，熟果子味足，配红肉、配奶酪都行。",
+   "what": [
+    "玫瑰山庄是 1969 年开的，创始人叫鲍勃·奥特利。现在归富邑集团，跟奔富是一家公司。",
+    "这瓶是它家的钻石系列，全用西拉，走甜熟好入口的路子。"
+   ],
+   "money": [
+    "英国 Morrisons 超市标 7.5 镑。加拿大 BC 省卖的是一升装，17.49 加元，没含税，比普通瓶多出三分之一。看见大瓶别只比瓶价，折成每升再比。"
+   ],
+   "now": [
+    "现在就能开，2024 年份在 2025 到 2027 年喝正好。过了 2028 年果子味就淡了，别往柜子里存。"
+   ],
+   "get": "英国 Morrisons、加拿大 BC 省专卖都有。",
+   "nose": "黑莓、李子、樱桃，都是熟透的，带一点烤木头味。",
+   "mouth": "果味甜甜的，喝着挺满，涩不多。",
+   "end": "果味先退，嘴里剩一点木桶味。",
+   "cmp": "跟黄尾袋鼠西拉比，酒劲和酸一样，它厚半格、涩半格。黄尾带点摩卡味，它是烤木头味。",
+   "land": [
+    "猎人谷和南澳它都有生意。本世纪初，它和另一家大户不再大量收猎人谷北边的葡萄，那一片的葡萄园跟着就少了。"
+   ],
+   "food": [
+    [
+     "红烧排骨",
+     "肉带甜口，碰上熟李子味很顺。"
+    ],
+    [
+     "孜然羊肉",
+     "羊肉膻，孜然冲，酒里的熟果味盖得住。"
+    ],
+    [
+     "老切达奶酪",
+     "奶酪咸，酒里的果味带甜，一咸一甜正好。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-yellow-tail-shiraz",
+     "轻一点，涩也少一点"
+    ],
+    [
+     "w-jacobs-creek",
+     "掺了赤霞珠，酸高半格"
+    ],
+    [
+     "w-peter-lehmann-barossan",
+     "巴罗萨的西拉，更厚更涩"
+    ]
+   ],
+   "label": [
+    [
+     "Diamond Selection",
+     "钻石系列，也有写成 Diamond Label 的"
+    ],
+    [
+     "Shiraz",
+     "西拉在澳洲的叫法"
+    ],
+    [
+     "Estate",
+     "庄园，牌子名里带的字，不代表葡萄全是自家种的"
+    ]
+   ],
+   "story": [
+    "它最早卖的一款酒，用霞多丽和赛美蓉两样白葡萄混的，酒标上却写着 Pinot Riesling：当年猎人谷管赛美蓉就叫“猎人雷司令”。2001 年它和南方酒业合并，2005 年南方酒业又并进福斯特集团。"
+   ],
+   "src": [
+    [
+     "维基百科：Rosemount Estate",
+     "https://en.wikipedia.org/wiki/Rosemount_Estate"
+    ],
+    [
+     "Trolley：英国超市比价",
+     "https://www.trolley.co.uk/product/rosemount-diamond-selection-shiraz/SMQ010"
+    ],
+    [
+     "BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ],
+    [
+     "维基百科：猎人谷葡萄酒",
+     "https://en.wikipedia.org/wiki/Hunter_Valley_wine"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Morrisons 7.5 镑，可在线买，页面没写瓶子大小，按 750 毫升算",
+    "https://www.trolley.co.uk/product/rosemount-diamond-selection-shiraz/SMQ010"
+   ],
+   [
+    "SHIRAZ - ROSEMOUNT ESTATE，1 升，17.49 加元，没含税",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "黑莓、李子、樱桃，饱满，甜美果香，橡木；配红肉、切达奶酪",
+    "https://www.trolley.co.uk/product/rosemount-diamond-selection-shiraz/SMQ010"
+   ],
+   [
+    "Bob Oatley 1969 年创立；2001 年并入 Southcorp，2005 年 Southcorp 并入 Foster’s；现归 Treasury Wine Estates",
+    "https://en.wikipedia.org/wiki/Rosemount_Estate"
+   ],
+   [
+    "第一款酒是霞多丽赛美蓉，标成 Pinot Riesling",
+    "https://en.wikipedia.org/wiki/Rosemount_Estate"
+   ],
+   [
+    "21 世纪初 Rosemount 和 Arrowfield 不再大量收购上猎人谷的葡萄，葡萄园面积下降",
+    "https://en.wikipedia.org/wiki/Hunter_Valley_wine"
+   ],
+   [
+    "酒精度是估的，店页没写",
+    ""
+   ],
+   [
+    "年份是估的：店页没标，按规格写 2024",
+    ""
+   ],
+   [
+    "产区级别没查到酒标原文，照名单挂东南澳大利亚",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-hardys-stamp-shiraz-cabernet",
+  "seq": null,
+  "cls": "",
+  "rk": [],
+  "shape": "bordeaux",
+  "look": "aus",
+  "screw": 0,
+  "zh": "夏迪 邮票 西拉赤霞珠",
+  "short": "夏迪 邮票",
+  "aka": [
+   "哈迪",
+   "哈迪斯",
+   "Stamp of Australia"
+  ],
+  "name": "Hardys Stamp Shiraz Cabernet",
+  "maker": "Hardys",
+  "mz": "夏迪酒庄",
+  "reg": "au-southeastern",
+  "tier": "平价",
+  "gr": [
+   "西拉",
+   "赤霞珠"
+  ],
+  "abv": "13–14",
+  "lev": [
+   3,
+   2.5,
+   3,
+   3
+  ],
+  "kw": [
+   "桑葚",
+   "樱桃",
+   "李子",
+   "甜香料"
+  ],
+  "depth": 3.5,
+  "vin": 2024,
+  "y0": 2019,
+  "y1": 2024,
+  "type": "au-basic",
+  "now": {
+   "p": 5.5,
+   "c": "GBP",
+   "d": "2026-12-25",
+   "s": "Tesco（英国超市）",
+   "u": "https://www.trolley.co.uk/product/hardys-stamp-shiraz-cabernet/VRK668"
+  },
+  "ps": [
+   {
+    "p": 5.5,
+    "c": "GBP",
+    "d": "2026-12-25",
+    "s": "Asda（英国超市）",
+    "u": "https://www.trolley.co.uk/product/hardys-stamp-shiraz-cabernet/VRK668"
+   },
+   {
+    "p": 7.25,
+    "c": "GBP",
+    "d": "2026-12-25",
+    "s": "Iceland（英国超市）",
+    "u": "https://www.trolley.co.uk/product/hardys-stamp-shiraz-cabernet/VRK668"
+   },
+   {
+    "p": 2.25,
+    "c": "GBP",
+    "d": "2026-12-25",
+    "s": "Trolley 上看到的（英国超市）",
+    "u": "https://www.trolley.co.uk/product/hardys-stamp-shiraz-cabernet/VRK668",
+    "ml": 187,
+    "k": "小瓶装"
+   }
+  ],
+  "text": {
+   "one": "五镑半一瓶的澳洲红酒，桑葚味里带点甜香料，平日吃饭喝。",
+   "what": [
+    "夏迪是南澳的老牌子，1853 年就有了。邮票系列是它家便宜的一档，同门的诺塔基山系列比它贵两镑。",
+    "西拉打底，掺赤霞珠：前一样出果子和香料，后一样添一点涩。"
+   ],
+   "money": [
+    "英国 Tesco 和 Asda 都是 5.5 镑，Iceland 要 7.25 镑，同一瓶差出三分之一。还有 187 毫升的小瓶，2.25 镑，一个人想尝一杯，买小的不浪费。"
+   ],
+   "now": [
+    "买回来当天就能喝。2024 年份的果味在 2025 到 2027 年正鲜，2028 年以后就走下坡了。"
+   ],
+   "get": "英国 Tesco、Asda、Iceland 都有，还出三升的盒装。",
+   "nose": "桑葚和樱桃打头，跟着一点桂皮似的甜香料。",
+   "mouth": "不轻不重，果汁感足，涩只有薄薄一层。",
+   "end": "收尾还是果子，多汁，走得快。",
+   "cmp": "跟张裕解百纳特选级摆一起，厚薄、涩、酸都一样，酒劲高一格。张裕有青椒味，它是熟桑葚。",
+   "land": [
+    "酒庄的老根在南澳，天塔拉那座酒厂在麦克拉伦谷。邮票系列是大产区的平价酒，想喝有地方味的，找他家写着 McLaren Vale 的。"
+   ],
+   "food": [
+    [
+     "番茄牛腩",
+     "番茄酸，酒也带酸，喝着不会发腻。"
+    ],
+    [
+     "京酱肉丝",
+     "酱甜，酒里的果味也甜。"
+    ],
+    [
+     "肉酱面",
+     "番茄加肉末，跟多汁的果味合得来。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-jacobs-creek",
+     "同样两种葡萄，多一点胡椒和摩卡味"
+    ],
+    [
+     "w-rawsons-retreat",
+     "奔富家的，也是这两种葡萄混的"
+    ],
+    [
+     "w-yellow-tail-shiraz",
+     "全是西拉，更软，涩更少"
+    ]
+   ],
+   "label": [
+    [
+     "Stamp",
+     "邮票，系列名"
+    ],
+    [
+     "Shiraz Cabernet",
+     "西拉在前，说明它比赤霞珠多"
+    ],
+    [
+     "Hardys",
+     "创始人托马斯·哈代的姓，夏迪是另一种译法"
+    ]
+   ],
+   "story": [
+    "托马斯·哈代是英国德文郡人，1850 年揣着大约 30 英镑去了澳洲。三年后在阿德莱德的托伦斯河边买下自己的地。1876 年，他又把破产的天塔拉酒庄收了过来。",
+    "1938 年，家里的汤姆·梅菲尔德·哈代死于一场空难。妻子艾琳从此替牌子四处露面。1973 年她过 80 岁生日，家里拿她的名字做了一款西拉。"
+   ],
+   "src": [
+    [
+     "夏迪官网：来历",
+     "https://hardyswines.com/pages/hardys-story"
+    ],
+    [
+     "Trolley：英国超市比价",
+     "https://www.trolley.co.uk/product/hardys-stamp-shiraz-cabernet/VRK668"
+    ],
+    [
+     "维基百科：Hardy Wine Company",
+     "https://en.wikipedia.org/wiki/Hardy_Wine_Company"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Tesco、Asda 5.5 镑，Iceland 7.25 镑，750 毫升；187 毫升 2.25 镑",
+    "https://www.trolley.co.uk/product/hardys-stamp-shiraz-cabernet/VRK668"
+   ],
+   [
+    "中等酒体，桑葚、樱桃、李子，柔和香料味橡木，收尾多汁",
+    "https://www.trolley.co.uk/product/hardys-stamp-shiraz-cabernet/VRK668"
+   ],
+   [
+    "三升盒装 22 镑，Nottage Hill 西拉 7.5 镑",
+    "https://www.trolley.co.uk/search/?q=hardys+shiraz"
+   ],
+   [
+    "Thomas Hardy 生在 Gittisham（德文郡），1850 年带约 30 英镑去澳洲，1853 年在 Torrens 河边买地，1876 年买下 Tintara",
+    "https://hardyswines.com/pages/hardys-story"
+   ],
+   [
+    "1938 年 Tom Mayfield Hardy 死于 Kyeema 空难，遗孀 Eileen 出任品牌大使；1973 年她 80 岁生日，推出首款 Eileen Hardy Shiraz",
+    "https://hardyswines.com/pages/hardys-story"
+   ],
+   [
+    "2025 年 Accolade 和保乐力加酒业合成 Vinarchy",
+    "https://en.wikipedia.org/wiki/Hardy_Wine_Company"
+   ],
+   [
+    "酒精度是估的，店页没写",
+    ""
+   ],
+   [
+    "年份是估的：店页没标，按规格写 2024",
+    ""
+   ],
+   [
+    "产区级别没查到酒标原文，照名单挂东南澳大利亚",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-mcguigan-black-label-shiraz",
+  "seq": null,
+  "cls": "",
+  "rk": [],
+  "shape": "bordeaux",
+  "look": "aus",
+  "screw": 0,
+  "zh": "麦格根 黑牌 西拉",
+  "short": "麦格根 黑牌",
+  "aka": [
+   "麦克格根",
+   "黑标"
+  ],
+  "name": "McGuigan Black Label Shiraz",
+  "maker": "McGuigan Wines",
+  "mz": "麦格根酒庄",
+  "reg": "au-southeastern",
+  "tier": "平价",
+  "gr": [
+   "西拉"
+  ],
+  "abv": "12–12.5",
+  "lev": [
+   3,
+   2,
+   2.5,
+   2
+  ],
+  "kw": [
+   "李子",
+   "黑莓",
+   "香草",
+   "桂皮",
+   "胡椒"
+  ],
+  "depth": 3.5,
+  "vin": 2025,
+  "y0": 2020,
+  "y1": 2025,
+  "type": "au-basic",
+  "now": {
+   "p": 7.25,
+   "c": "GBP",
+   "d": "2026-12-25",
+   "s": "Tesco（英国超市）",
+   "u": "https://www.trolley.co.uk/product/mcguigan-black-label-shiraz/HTW158"
+  },
+  "ps": [
+   {
+    "p": 6,
+    "c": "GBP",
+    "d": "2026-12-25",
+    "s": "Asda（英国超市）",
+    "u": "https://www.trolley.co.uk/product/mcguigan-black-label-shiraz/HTW158"
+   },
+   {
+    "p": 7.5,
+    "c": "GBP",
+    "d": "2026-12-25",
+    "s": "Sainsbury’s（英国超市）",
+    "u": "https://www.trolley.co.uk/product/mcguigan-black-label-shiraz/HTW158"
+   },
+   {
+    "p": 11,
+    "c": "AUD",
+    "v": 2025,
+    "d": "2026-12-25",
+    "s": "酒庄官网",
+    "u": "https://www.mcguiganwines.com.au/shop/red-wine/shiraz/2025-mcguigan-black-label-shiraz/1115606.html",
+    "k": "整箱折单瓶"
+   }
+  ],
+  "text": {
+   "one": "只有 12 度出头的澳洲西拉，软、顺、不涩，刚喝红酒的人不会皱眉。",
+   "what": [
+    "麦格根家从爷爷那辈起就在猎人谷种葡萄。不过这瓶的葡萄是从东南澳大利亚好几处收来的，不只猎人谷。",
+    "黑牌这个系列除了西拉，还有梅洛、赤霞珠、丹魄，和一款不写年份的混酿 Black Label Red。"
+   ],
+   "money": [
+    "英国各家差得不少：Asda 6 镑，Tesco 7.25 镑，Co-op 要 9.15 镑。澳洲官网成箱卖，六瓶 66 澳元，合 11 澳元一瓶。"
+   ],
+   "now": [
+    "眼下卖的是 2025 年份，开了就喝，2026 到 2028 年味道最足。最迟留到 2029 年，再放果味就散了。"
+   ],
+   "get": "英国的大超市几乎家家有，看哪家在打折。",
+   "nose": "熟李子、黑莓，后面有香草和一点桂皮。",
+   "mouth": "圆圆的，顺滑，涩很轻，胡椒味只有一丁点。",
+   "end": "软软地收住，带点焦糖味。",
+   "cmp": "比红魔鬼赤霞珠好入口：涩低一格，酸低半格，酒劲也小一点。红魔鬼有青椒味，它没有。",
+   "land": [
+    "东南澳大利亚是酒标上常见的一大片，跨了好几个州。标这个名字，几处的葡萄就可以混在一起，所以酒标上看不到更小的地名。"
+   ],
+   "food": [
+    [
+     "可乐鸡翅",
+     "甜口的菜配它，酒不会显酸。"
+    ],
+    [
+     "酱牛肉",
+     "官网也说配牛肉，切薄了当下酒菜。"
+    ],
+    [
+     "猪肉炖粉条",
+     "家常炖菜，用不着涩重的酒。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-yellow-tail-shiraz",
+     "一样软，酒劲高一格"
+    ],
+    [
+     "w-lindemans-bin-45",
+     "度数也低，赤霞珠，涩高一格"
+    ],
+    [
+     "w-jacobs-creek",
+     "涩和酸都多半格"
+    ]
+   ],
+   "label": [
+    [
+     "Black Label",
+     "黑牌，系列名"
+    ],
+    [
+     "South Eastern Australia",
+     "东南澳大利亚，葡萄从几个地方来"
+    ],
+    [
+     "12.5% vol",
+     "酒精度，澳洲西拉里算低的"
+    ]
+   ],
+   "story": [
+    "1991 年，布莱恩·麦格根注册了公司，太太费伊和弟弟尼尔跟着一起干，第二年公司就上市了。公司 2008 年改叫澳大利亚酿酒集团，麦格根成了它手里的牌子之一。2017 年，一家中国基金花 1650 万澳元买了这家集团的股份。"
+   ],
+   "src": [
+    [
+     "麦格根官网：黑牌西拉",
+     "https://www.mcguiganwines.com.au/shop/red-wine/shiraz/2025-mcguigan-black-label-shiraz/1115606.html"
+    ],
+    [
+     "麦格根官网：黑牌系列",
+     "https://www.mcguiganwines.com.au/shop/shop-by-range/black-label/"
+    ],
+    [
+     "Trolley：英国超市比价",
+     "https://www.trolley.co.uk/product/mcguigan-black-label-shiraz/HTW158"
+    ],
+    [
+     "维基百科：McGuigan Wines",
+     "https://en.wikipedia.org/wiki/McGuigan_Wines"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Asda 6 镑，Tesco 和 Morrisons 7.25 镑，Sainsbury’s 7.5 镑，Co-op 9.15 镑，750 毫升",
+    "https://www.trolley.co.uk/product/mcguigan-black-label-shiraz/HTW158"
+   ],
+   [
+    "2025 年份，六瓶 66 澳元（限时价），折 11 澳元一瓶",
+    "https://www.mcguiganwines.com.au/shop/red-wine/shiraz/2025-mcguigan-black-label-shiraz/1115606.html"
+   ],
+   [
+    "酒精度：澳洲官网 12.5，英国店页 12",
+    "https://www.mcguiganwines.com.au/shop/red-wine/shiraz/2025-mcguigan-black-label-shiraz/1115606.html"
+   ],
+   [
+    "葡萄来自东南澳大利亚多个葡萄园；李子、黑加仑、淡香料，柔和；配牛肉、猪肉",
+    "https://www.mcguiganwines.com.au/shop/red-wine/shiraz/2025-mcguigan-black-label-shiraz/1115606.html"
+   ],
+   [
+    "英国店页：黑李子、黑莓、香草、肉桂、胡椒、焦糖",
+    "https://www.trolley.co.uk/product/mcguigan-black-label-shiraz/HTW158"
+   ],
+   [
+    "Brian McGuigan 1991 年注册公司，妻 Fay、弟 Neil 协助；1992 年上市；2008 年改名 Australian Vintage；2017 年 Vintage China Fund 约 1650 万澳元买入 3590 万股（维基说是控股权，按股数对不上，正文只写买了股份）；祖父 Owen 1880 年在猎人谷 Rothbury 开葡萄园",
+    "https://en.wikipedia.org/wiki/McGuigan_Wines"
+   ]
+  ]
+ },
+ {
+  "id": "w-george-wyndham-bin-555",
+  "seq": null,
+  "cls": "",
+  "rk": [],
+  "shape": "bordeaux",
+  "look": "aus",
+  "screw": 0,
+  "zh": "云咸 Bin 555 西拉",
+  "short": "云咸 555",
+  "aka": [
+   "温德姆",
+   "乔治·云咸",
+   "Wyndham Estate Bin 555"
+  ],
+  "name": "George Wyndham Bin 555 Shiraz",
+  "maker": "George Wyndham",
+  "mz": "云咸酒庄",
+  "reg": "au-southeastern",
+  "tier": "平价",
+  "gr": [
+   "西拉"
+  ],
+  "abv": "13.5–14.5",
+  "lev": [
+   3.5,
+   2.5,
+   3,
+   3.5
+  ],
+  "kw": [
+   "李子",
+   "黑莓",
+   "黑胡椒",
+   "香草"
+  ],
+  "depth": 4,
+  "vin": 2024,
+  "y0": 2018,
+  "y1": 2024,
+  "type": "au-basic",
+  "now": {
+   "p": 15.99,
+   "c": "CAD",
+   "d": "2026-09",
+   "s": "加拿大 BC 省专卖",
+   "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+   "tx": 0
+  },
+  "text": {
+   "one": "老牌子出的平价澳洲西拉，李子味熟，带点黑胡椒，十几加元。",
+   "what": [
+    "老瓶子上写的是 Wyndham Estate，现在酒标改成了创始人的名字 George Wyndham，还是这个牌子。Bin 555 是这款西拉的编号。"
+   ],
+   "money": [
+    "加拿大 BC 省专卖 15.99 加元，没含税。同一份价目里，麦格根黑牌红 11.99 加元，猎人谷老字号天瑞的平价西拉 19.99 加元，它夹在中间。"
+   ],
+   "now": [
+    "不用等。2024 年份的好时候是 2025 到 2027 年，到 2028 年还没开的，赶紧开。"
+   ],
+   "get": "加拿大 BC 省的公家酒铺有。还写着 Wyndham Estate 的，先看年份，太老别买。",
+   "nose": "李子和黑莓，凑近了有黑胡椒，还有一点香草。",
+   "mouth": "偏厚，果味熟，涩不重，酒劲微微发热。",
+   "end": "胡椒味留在舌根上，一会儿就散。",
+   "cmp": "吉佳乐世家罗讷河谷红也有黑胡椒，厚薄和酸跟它一样；它涩少半格，酒劲小半格，更好入口。",
+   "land": [
+    "酒庄的老根在猎人谷。那地方又热又潮，收葡萄的时节还爱下雨，容易长霉，好在海风能从山口灌进来，把热气压一压。"
+   ],
+   "food": [
+    [
+     "黑椒牛柳",
+     "两边都有胡椒味，凑一块更香。"
+    ],
+    [
+     "干锅肥肠",
+     "油重味重，酒里那点酸能解一解。"
+    ],
+    [
+     "羊肉串",
+     "孜然和炭火味重，这酒偏厚，不会被盖过去。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-yellow-tail-shiraz",
+     "更软更轻，胡椒味少"
+    ],
+    [
+     "w-jacobs-creek",
+     "轻半格，掺了赤霞珠"
+    ],
+    [
+     "w-brokenwood-graveyard",
+     "真正的猎人谷西拉，贵出一大截"
+    ]
+   ],
+   "label": [
+    [
+     "Bin 555",
+     "酒的编号。Bin 是酒窖里堆酒的格子"
+    ],
+    [
+     "George Wyndham",
+     "创始人的名字，现在当牌子用"
+    ],
+    [
+     "Shiraz",
+     "西拉"
+    ]
+   ],
+   "story": [
+    "乔治·云咸 1827 年到的澳洲，在自己住的达尔伍德大屋周围种上葡萄。不少葡萄苗是从邻近的詹姆斯·巴斯比那儿剪枝条插活的。云咸这片园子，算猎人谷头一批。",
+    "老酒庄 2014 年关了门，两年后连房带地卖给了别人，新东家把名字改回达尔伍德。所以现在的达尔伍德酒庄，和这瓶 Bin 555 是两家。"
+   ],
+   "src": [
+    [
+     "维基百科：Wyndham Estate",
+     "https://en.wikipedia.org/wiki/Wyndham_Estate"
+    ],
+    [
+     "维基百科：猎人谷葡萄酒",
+     "https://en.wikipedia.org/wiki/Hunter_Valley_wine"
+    ],
+    [
+     "BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ],
+    [
+     "达尔伍德酒庄官网",
+     "https://dalwoodestate.com.au/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "SHIRAZ - GEORGE WYNDHAM BIN 555，750 毫升，15.99 加元，没含税",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "同一份价目：McGuigan Black Label 红 11.99，Tyrrell’s Old Winery Shiraz 19.99",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "George Wyndham 1827 年到澳洲，在 Dalwood House 周围种葡萄；2014 年关门；2016 年地产卖给 Iris Capital；改回 Dalwood Estate",
+    "https://en.wikipedia.org/wiki/Wyndham_Estate"
+   ],
+   [
+    "19 世纪 30 年代种下当地最早一批葡萄园之一，插条多来自 James Busby 的 Kirkton；气候又热又湿，收获季多雨易霉，山谷把海风引进来",
+    "https://en.wikipedia.org/wiki/Hunter_Valley_wine"
+   ],
+   [
+    "达尔伍德官网写 Est. 1828，在售酒里没有 Bin 555",
+    "https://dalwoodestate.com.au/"
+   ],
+   [
+    "味道按同类写的：平价澳洲西拉",
+    ""
+   ],
+   [
+    "酒精度是估的，价目上写 14 但那一栏不当出处",
+    ""
+   ],
+   [
+    "年份是估的：店页没标，按规格写 2024",
+    ""
+   ],
+   [
+    "产区级别没查到酒标原文，照名单挂东南澳大利亚；品牌和地产分开是从 2016 年地产易手、价目上酒名改成 George Wyndham 推的",
+    "https://en.wikipedia.org/wiki/Wyndham_Estate"
+   ]
+  ]
+ },
+ {
+  "id": "w-st-hugo-cabernet",
+  "seq": null,
+  "cls": "",
+  "rk": [],
+  "shape": "bordeaux",
+  "look": "aus",
+  "screw": 0,
+  "zh": "圣雨果 库纳瓦拉 赤霞珠",
+  "short": "圣雨果 赤霞珠",
+  "aka": [
+   "圣休高",
+   "圣雨果酒庄"
+  ],
+  "name": "St Hugo Coonawarra Cabernet Sauvignon",
+  "maker": "St Hugo",
+  "mz": "圣雨果酒庄",
+  "reg": "au-coonawarra",
+  "tier": "代表",
+  "gr": [
+   "赤霞珠"
+  ],
+  "abv": "13.5–14.5",
+  "lev": [
+   4,
+   3.5,
+   3.5,
+   3.5
+  ],
+  "kw": [
+   "黑加仑",
+   "李子",
+   "薄荷",
+   "雪松"
+  ],
+  "depth": 4.5,
+  "vin": 2024,
+  "y0": 2012,
+  "y1": 2024,
+  "type": "coonawarra",
+  "text": {
+   "one": "儿子为纪念父亲做的赤霞珠，葡萄来自库纳瓦拉，能放十几年。",
+   "what": [
+    "圣雨果是澳洲奥兰多酒业的牌子。奥兰多的根在巴罗萨，这瓶的葡萄却来自往南很远的库纳瓦拉，那儿的赤霞珠出名。"
+   ],
+   "money": [
+    "想知道库纳瓦拉的赤霞珠大概什么价，可以看同产区的酝思黑牌：2024 年份，澳洲官网卖 45 澳元。买圣雨果之前，先跟它比一比。"
+   ],
+   "now": [
+    "别买最新的急着开：2024 年份得等到 2027 年才顺口，2032 到 2036 年喝正好，能放到 2041 年。想现在喝，挑 2020 年前后的。"
+   ],
+   "get": "官网有店；酒标上找 Coonawarra 这个词，他家别的红酒不是这一款。",
+   "nose": "黑加仑、李子，加一丝薄荷的凉味，放几年会有雪松味。",
+   "mouth": "厚，果味收得紧，年轻时涩得像浓茶，酸也够。",
+   "end": "凉丝丝的，涩味过一会儿才退。",
+   "cmp": "蒙特斯欧法赤霞珠跟它厚薄、酒劲都一样，更软更甜；它涩和酸各多半格，多一股凉味。",
+   "land": [
+    "库纳瓦拉有名的是红土，底下垫着石灰岩。这条地大约 15 公里长、2 公里宽，离海 60 公里左右，夏天云多，热不起来，赤霞珠慢慢熟，李子和黑加仑味就足。"
+   ],
+   "food": [
+    [
+     "烤羊腿",
+     "油脂多的肉，能把涩味化开。"
+    ],
+    [
+     "葱爆羊肉",
+     "葱香冲，酒里的薄荷味接得上。"
+    ],
+    [
+     "土豆炖牛肉",
+     "牛肉炖得油润，一口肉一口酒，涩就轻了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-wynns-black-label",
+     "同一片红土，轻半格，酒劲小"
+    ],
+    [
+     "w-montes-alpha-cabernet",
+     "智利的，更软，刚买来就好喝"
+    ],
+    [
+     "w-penfolds-407",
+     "奔富的赤霞珠，葡萄不止一个产区"
+    ]
+   ],
+   "label": [
+    [
+     "Coonawarra",
+     "库纳瓦拉，葡萄的产地"
+    ],
+    [
+     "St Hugo",
+     "纪念雨果·格兰普，不是哪位圣人"
+    ],
+    [
+     "Cabernet Sauvignon",
+     "赤霞珠"
+    ]
+   ],
+   "story": [
+    "1847 年，约翰·格兰普在巴罗萨开了酒庄。孙子雨果 1920 到 1938 年当家，生意越做越大。雨果的儿子科林后来想给父亲留个纪念，就做了这款酒，头一个年份是 1980 年。"
+   ],
+   "src": [
+    [
+     "圣雨果官网：来历",
+     "https://www.sthugo.com/pages/heritage"
+    ],
+    [
+     "维基百科：库纳瓦拉",
+     "https://en.wikipedia.org/wiki/Coonawarra_wine_region"
+    ],
+    [
+     "维基百科：Orlando Wines",
+     "https://en.wikipedia.org/wiki/Orlando_Wines"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "首个年份 1980 年，由 Hugo 的儿子 Colin 推出，纪念父亲；Hugo 1920–1938 年当家；祖父 Johann Gramp 1847 年创立",
+    "https://www.sthugo.com/pages/heritage"
+   ],
+   [
+    "St Hugo 是 Orlando Wines 的牌子",
+    "https://en.wikipedia.org/wiki/Orlando_Wines"
+   ],
+   [
+    "红土约 15 乘 2 公里，石灰岩，离海约 60 公里，1 月均温约 19 度，云多；赤霞珠有李子、黑加仑味",
+    "https://en.wikipedia.org/wiki/Coonawarra_wine_region"
+   ],
+   [
+    "同产区对照价：酝思黑牌 2024 年份 45 澳元，已有条目里的数",
+    "https://www.wynns.com.au/en-au/black-label-cabernet-sauvignon-2024-8123182.html"
+   ],
+   [
+    "现价没查到：官网商店页打不开，几家英国店和 BC 省都没有",
+    ""
+   ],
+   [
+    "味道按同类写的：库纳瓦拉赤霞珠",
+    ""
+   ],
+   [
+    "酒精度是估的",
+    ""
+   ],
+   [
+    "年份是估的：店页没标，按规格写 2024",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-grant-burge-barossa-ink",
+  "seq": null,
+  "cls": "",
+  "rk": [],
+  "shape": "bordeaux",
+  "look": "aus",
+  "screw": 0,
+  "zh": "格兰特伯爵 巴罗萨墨水 西拉",
+  "short": "巴罗萨墨水",
+  "aka": [
+   "格兰特伯吉",
+   "墨水西拉",
+   "Barossa Ink"
+  ],
+  "name": "Grant Burge Barossa Ink Shiraz",
+  "maker": "Grant Burge",
+  "mz": "格兰特伯爵酒庄",
+  "reg": "au-barossa",
+  "tier": "常见",
+  "gr": [
+   "西拉"
+  ],
+  "abv": "14–14.5",
+  "lev": [
+   4,
+   2.5,
+   2.5,
+   4
+  ],
+  "kw": [
+   "黑莓",
+   "李子",
+   "摩卡",
+   "黑巧克力"
+  ],
+  "depth": 5,
+  "vin": 2024,
+  "y0": 2018,
+  "y1": 2024,
+  "type": "au-basic",
+  "now": {
+   "p": 12,
+   "c": "GBP",
+   "d": "2026-12-25",
+   "s": "Tesco（英国超市）",
+   "u": "https://www.trolley.co.uk/product/barossa-ink-shiraz/XZD211"
+  },
+  "ps": [
+   {
+    "p": 10.25,
+    "c": "GBP",
+    "d": "2026-12-25",
+    "s": "Waitrose（英国超市）",
+    "u": "https://www.trolley.co.uk/product/barossa-ink-shiraz/XZD211"
+   },
+   {
+    "p": 10,
+    "c": "GBP",
+    "d": "2026-12-25",
+    "s": "Asda（英国超市）",
+    "u": "https://www.trolley.co.uk/product/barossa-ink-shiraz/XZD211",
+    "k": "促销价"
+   },
+   {
+    "p": 12.25,
+    "c": "GBP",
+    "d": "2026-12-25",
+    "s": "Sainsbury’s（英国超市）",
+    "u": "https://www.trolley.co.uk/product/barossa-ink-shiraz/XZD211"
+   }
+  ],
+  "text": {
+   "one": "名字叫墨水的巴罗萨西拉，黑莓味浓，带黑巧克力，十来镑。",
+   "what": [
+    "伯格家在巴罗萨种了五代葡萄。这瓶用的是巴罗萨的西拉，归在墨水系列里。",
+    "跟它名字像的还有一瓶写南澳大利亚的 Grant Burge Shiraz，在 Waitrose 卖 10 镑，不是同一款。"
+   ],
+   "money": [
+    "Tesco、Morrisons 都卖 12 镑，Waitrose 10.25 镑，Asda 眼下打折，10 镑。差的这两镑全看哪家做活动，不急就等一等。"
+   ],
+   "now": [
+    "开瓶就能喝，2024 年份的果味在 2025 到 2027 年最冲。喝它就是喝这股浓果味，2028 年以后会散，别留。"
+   ],
+   "get": "英国五家大超市都有货。",
+   "nose": "浓浓的黑莓、李子，跟着是摩卡和黑巧克力。",
+   "mouth": "厚，几乎像果酱，涩不多，酒劲上来得快。",
+   "end": "黑巧克力的苦味垫底，嘴里暖暖的。",
+   "cmp": "奔富 Bin 389 比它厚半格、涩整整多一格。同样有黑巧克力味，墨水软得多，不用等。",
+   "land": [
+    "巴罗萨在南澳，谷底热，长葡萄的半年里只下 160 毫米上下的雨，多半得浇水。西拉在这儿熟得透，出来就是厚、黑、带巧克力味。"
+   ],
+   "food": [
+    [
+     "酱肘子",
+     "又肥又糯，酒够厚，不会显得寡淡。"
+    ],
+    [
+     "炭烤牛排",
+     "焦边和摩卡味是一路的。"
+    ],
+    [
+     "黑巧克力",
+     "酒里本来就有这个味，饭后来两块。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-jacobs-creek-double-barrel-shiraz",
+     "也是巴罗萨的，多一股威士忌桶味"
+    ],
+    [
+     "w-peter-lehmann-barossan",
+     "同产区，涩多半格，甜香料味重些"
+    ],
+    [
+     "w-torbreck-woodcutters",
+     "贵一倍，酸和涩都多一点"
+    ]
+   ],
+   "label": [
+    [
+     "Barossa",
+     "巴罗萨，葡萄的产地"
+    ],
+    [
+     "Ink",
+     "墨水，说的是颜色深"
+    ],
+    [
+     "Grant Burge",
+     "牌子名，伯格是这家的姓。“伯爵”是译名，不是爵位"
+    ]
+   ],
+   "story": [
+    "1865 年，家里的长子梅沙克·伯格在一间棚子里装上发酵罐，自己酿起酒来。现在这个牌子是 1988 年立的，如今归 Vinarchy 公司，跟夏迪同一个东家。"
+   ],
+   "src": [
+    [
+     "格兰特伯爵官网：来历",
+     "https://grantburgewines.com.au/pages/about-us"
+    ],
+    [
+     "Trolley：墨水西拉比价",
+     "https://www.trolley.co.uk/product/barossa-ink-shiraz/XZD211"
+    ],
+    [
+     "Trolley：南澳西拉",
+     "https://www.trolley.co.uk/product/grant-burge-shiraz/GMG483"
+    ],
+    [
+     "维基百科：巴罗萨谷",
+     "https://en.wikipedia.org/wiki/Barossa_Valley_(wine)"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Asda 10 镑（原价 12），Waitrose 10.25，Morrisons、Tesco 12，Sainsbury’s 12.25（会员 10.25），750 毫升",
+    "https://www.trolley.co.uk/product/barossa-ink-shiraz/XZD211"
+   ],
+   [
+    "浓郁莓果，摩卡、黑巧克力；巴罗萨",
+    "https://www.trolley.co.uk/product/barossa-ink-shiraz/XZD211"
+   ],
+   [
+    "Waitrose 另有 Grant Burge South Australian Shiraz，10 镑",
+    "https://www.trolley.co.uk/product/grant-burge-shiraz/GMG483"
+   ],
+   [
+    "五代葡萄农；Meshach Burge 是长子，1865 年在棚屋装发酵罐；页面写 since 1988；页脚公司是 Vinarchy Australia",
+    "https://grantburgewines.com.au/pages/about-us"
+   ],
+   [
+    "Vinarchy 由 Accolade（夏迪母公司）和保乐力加酒业合成",
+    "https://en.wikipedia.org/wiki/Hardy_Wine_Company"
+   ],
+   [
+    "谷底最热，生长季雨量约 160 毫米，多数要灌溉；西拉饱满，巧克力、香料",
+    "https://en.wikipedia.org/wiki/Barossa_Valley_(wine)"
+   ],
+   [
+    "酒精度是估的，店页没写",
+    ""
+   ],
+   [
+    "年份是估的：店页没标，按规格写 2024",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-mcwilliams-alternis-nero-davola",
+  "seq": null,
+  "cls": "",
+  "rk": [],
+  "shape": "bordeaux",
+  "look": "aus",
+  "screw": 0,
+  "zh": "麦克威廉 黑达沃拉",
+  "short": "麦克威廉 达沃拉",
+  "aka": [
+   "麦克威廉斯",
+   "黑珍珠",
+   "Alternis"
+  ],
+  "name": "McWilliam’s Alternis Nero d’Avola",
+  "maker": "McWilliam’s Wines",
+  "mz": "麦克威廉酒庄",
+  "reg": "au-riverina",
+  "tier": "常见",
+  "gr": [
+   "黑达沃拉"
+  ],
+  "abv": "13–14",
+  "lev": [
+   3,
+   2.5,
+   3,
+   3
+  ],
+  "kw": [
+   "红莓果",
+   "蓝莓",
+   "甜香料",
+   "干草药"
+  ],
+  "depth": 3.5,
+  "vin": 2021,
+  "y0": 2019,
+  "y1": 2021,
+  "type": "it-south",
+  "now": {
+   "p": 22,
+   "c": "AUD",
+   "v": 2021,
+   "d": "2026-12-25",
+   "s": "酒庄官网",
+   "u": "https://mcwilliams.com.au/mcwilliams-alternis-nero-davola"
+  },
+  "text": {
+   "one": "西西里的葡萄种到了澳洲内陆，果味亮，带点干草药香，22 澳元。",
+   "what": [
+    "麦克威廉的老窝在新南威尔士的滨海沿岸，酒庄说，当地的葡萄酒就是从他家开的头。Alternis 这个系列专挑澳洲人不常种的葡萄，丹魄、杜丽佳都有，这瓶是黑达沃拉。"
+   ],
+   "money": [
+    "官网单瓶 22 澳元，买六瓶也不打折。同一家的传承西拉只要 7.95 澳元，日常喝那瓶省钱。"
+   ],
+   "now": [
+    "2021 年份果味最亮的时候是 2022 到 2024 年，已经过了。2026 年前后就该喝完，手里有的别再等，再买先问有没有新年份。"
+   ],
+   "get": "澳洲官网能单瓶买，不用成箱。",
+   "nose": "红的、蓝的小浆果混在一起，有香料味和一把干草药。",
+   "mouth": "不厚不薄，果味鲜亮，涩细细的。",
+   "end": "草药味比果味留得久一点。",
+   "cmp": "换成国内常见的木桐嘉棣，厚薄、涩、酸都对得上，酒劲多半格。木桐是酸樱桃，它多了草药和香料。",
+   "land": [
+    "滨海沿岸名字听着靠海，其实在内陆，雨少，靠一百多年前修的水渠浇地。新南威尔士六成的葡萄出在这儿。黑达沃拉的老家西西里也热，种过来长得惯。"
+   ],
+   "food": [
+    [
+     "茄子煲",
+     "茄子吸油，酒里的草药味能提一提。"
+    ],
+    [
+     "披萨",
+     "葡萄老家在意大利，番茄、奶酪它都接得住。"
+    ],
+    [
+     "葱油拌面加卤蛋",
+     "味道不重，酒也不重。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-planeta-la-segreta",
+     "西西里原产地的，便宜，李子可可味"
+    ],
+    [
+     "w-cusumano-nero-davola",
+     "也是西西里的，涩多半格"
+    ],
+    [
+     "w-calabria-three-bridges-durif",
+     "同产区，又浓又涩，另一个路子"
+    ]
+   ],
+   "label": [
+    [
+     "Nero d’Avola",
+     "黑达沃拉，西西里来的红葡萄"
+    ],
+    [
+     "Riverina",
+     "滨海沿岸，产区名"
+    ],
+    [
+     "Alternis",
+     "系列名，专做少见的葡萄"
+    ]
+   ],
+   "story": [
+    "1913 年，麦克威廉家的 J.J. 把五万株葡萄苗运到滨海沿岸，四年后开了汉伍德酒庄。1973 年，格伦·麦克威廉照着酒桶的比例盖了间品酒室，整栋楼看着就是一只大酒桶，现在还在。",
+    "2020 年公司经营不下去，交给外人托管，第二年被卡拉布里亚家买下。"
+   ],
+   "src": [
+    [
+     "麦克威廉官网：黑达沃拉",
+     "https://mcwilliams.com.au/mcwilliams-alternis-nero-davola"
+    ],
+    [
+     "麦克威廉官网：来历",
+     "https://mcwilliams.com.au/about-us/our-history-heritage"
+    ],
+    [
+     "麦克威廉官网：红酒列表",
+     "https://mcwilliams.com.au/shop?wine_type=29"
+    ],
+    [
+     "维基百科：滨海沿岸",
+     "https://en.wikipedia.org/wiki/Riverina_wine_region"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2021 年份，单瓶 22 澳元，六瓶 132 澳元",
+    "https://mcwilliams.com.au/mcwilliams-alternis-nero-davola"
+   ],
+   [
+    "香料、红到蓝的果子、干草药；中等酒体，单宁细圆；产区写 Riverina",
+    "https://mcwilliams.com.au/mcwilliams-alternis-nero-davola"
+   ],
+   [
+    "传承西拉 Inheritance Shiraz 7.95 澳元",
+    "https://mcwilliams.com.au/shop?wine_type=29"
+   ],
+   [
+    "1913 年 J.J. 运五万株到 Riverina，1917 年开 Hanwood，1973 年酒桶形品酒室由 Glen 设计，2021 年被 Calabria 收购（此前破产管理一年）",
+    "https://mcwilliams.com.au/about-us/our-history-heritage"
+   ],
+   [
+    "灌溉工程 1906–1912 年；葡萄占新南威尔士 60%。页面写年降水约 200 毫米，数字偏低存疑，正文没用",
+    "https://en.wikipedia.org/wiki/Riverina_wine_region"
+   ],
+   [
+    "酒精度是估的，官网没写",
+    ""
+   ],
+   [
+    "中文名麦克威廉是通行译名，没核到酒标上的中文",
+    "没查到"
+   ]
+  ]
+ },
+ {
+  "id": "w-taylors-estate-cabernet",
+  "seq": null,
+  "cls": "",
+  "rk": [],
+  "shape": "bordeaux",
+  "look": "aus",
+  "screw": 0,
+  "zh": "泰勒斯 庄园 赤霞珠",
+  "short": "泰勒斯 赤霞珠",
+  "aka": [
+   "威克菲尔德",
+   "Wakefield",
+   "三只海马"
+  ],
+  "name": "Taylors Estate Cabernet Sauvignon",
+  "maker": "Taylors Wines",
+  "mz": "泰勒斯酒庄",
+  "reg": "au-clare",
+  "tier": "常见",
+  "gr": [
+   "赤霞珠"
+  ],
+  "abv": "13.5–14.5",
+  "lev": [
+   3.5,
+   3.5,
+   3,
+   3.5
+  ],
+  "kw": [
+   "黑加仑",
+   "薄荷",
+   "雪松",
+   "黑樱桃"
+  ],
+  "depth": 4,
+  "vin": 2021,
+  "y0": 2015,
+  "y1": 2023,
+  "type": "shiraz",
+  "now": {
+   "p": 14.05,
+   "c": "GBP",
+   "v": 2021,
+   "d": "2026-12-25",
+   "s": "Slurp（英国网店）",
+   "u": "https://www.slurp.co.uk/search/?q=wakefield+clare+valley",
+   "k": "已售罄"
+  },
+  "text": {
+   "one": "标着三只海马的克莱尔谷赤霞珠，涩得明显，带点薄荷凉味。",
+   "what": [
+    "泰勒家的酒庄在克莱尔谷的奥本，挨着威克菲尔德河。因为商标的缘故，北半球卖的多半改写 Wakefield，酒是同一家的。",
+    "庄园系列是平常喝的一档，更贵的有 Jaraman、圣安德鲁斯。"
+   ],
+   "money": [
+    "英国 Slurp 网店 2021 年份标 14.05 镑，眼下卖光了。同一家的克莱尔谷西拉，也是 2021 年份，在加拿大 BC 省卖 15.99 加元，没含税。"
+   ],
+   "now": [
+    "2021 年份现在能喝，过两年到 2028 年更顺，能一直好到 2033 年，2036 年是头。年轻的先倒出来放一个小时，涩会软下来。"
+   ],
+   "get": "在国内搜泰勒斯，去欧洲搜 Wakefield，认准三只海马。",
+   "nose": "黑加仑、黑樱桃，夹一点薄荷和雪松。",
+   "mouth": "涩得明显，像泡久了的红茶，果味也够，不甜。",
+   "end": "薄荷的凉味和一点木头味。",
+   "cmp": "红魔鬼赤霞珠比它轻半格、涩少半格，酒劲也小。两个都有黑加仑味，它没有青椒，换成了薄荷。",
+   "land": [
+    "克莱尔谷在阿德莱德北边，出名的是白葡萄雷司令。泰勒家的园子海拔 350 米，挨着河。这一带夏天白天热、夜里凉，葡萄熟得慢，酸留得住。"
+   ],
+   "food": [
+    [
+     "红烧牛腩",
+     "肉筋和油都多，酒涩一点反倒解腻。"
+    ],
+    [
+     "烤羊排",
+     "羊油裹住舌头，涩就不明显了。"
+    ],
+    [
+     "砂锅豆腐",
+     "汤熬浓一点，酒才不会显得太涩。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-wynns-black-label",
+     "库纳瓦拉的赤霞珠，酸多半格"
+    ],
+    [
+     "w-wolf-blass-yellow-cabernet",
+     "便宜，涩少半格，拧开就喝"
+    ],
+    [
+     "w-casillero-cabernet",
+     "智利的，到处有，更轻"
+    ]
+   ],
+   "label": [
+    [
+     "Estate",
+     "庄园系列，平常喝的那一档"
+    ],
+    [
+     "Clare Valley",
+     "克莱尔谷，产区名"
+    ],
+    [
+     "Wakefield",
+     "同一家酒在北半球的牌子"
+    ],
+    [
+     "三只海马",
+     "酒庄标志，代表三代人"
+    ]
+   ],
+   "story": [
+    "比尔·泰勒原先在悉尼卖酒。1969 年 7 月 21 日，他来到威克菲尔德河边那块地，正赶上阿姆斯特朗登月。后来挖水坝，挖出了海马化石，原来这儿从前是一片内海，海马就上了酒标。1973 年收了头一季，酿的正是赤霞珠。"
+   ],
+   "src": [
+    [
+     "泰勒斯官网：来历",
+     "https://www.taylorswines.com.au/pages/our-story"
+    ],
+    [
+     "维基百科：Taylors Wines",
+     "https://en.wikipedia.org/wiki/Taylors_Wines"
+    ],
+    [
+     "BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ],
+    [
+     "维基百科：克莱尔谷",
+     "https://en.wikipedia.org/wiki/Clare_Valley_wine_region"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Wakefield Estate Cabernet Sauvignon 2021 年份 14.05 镑，显示售罄，没写瓶子大小，按 750 毫升算；Jaraman 赤霞珠 2022 年份 11.93 镑（原价 17.95），也售罄；Estate 西拉有 2023 年份",
+    "https://www.slurp.co.uk/search/?q=wakefield+clare+valley"
+   ],
+   [
+    "1969 年 Bill Taylor 和两个儿子创立；首个年份 1973 年，第一款就是赤霞珠；挖水坝发现海马化石，三只海马代表三代人；北半球因商标限制用 Wakefield",
+    "https://en.wikipedia.org/wiki/Taylors_Wines"
+   ],
+   [
+    "悉尼葡萄酒商出身；1969 年 7 月 21 日到 Wakefield 河畔，登月那天",
+    "https://www.taylorswines.com.au/pages/our-story"
+   ],
+   [
+    "昼热夜凉，以雷司令出名（产区海拔写 400–500 米，泰勒斯自家的园子是 350 米，见 Taylors Wines 词条）",
+    "https://en.wikipedia.org/wiki/Clare_Valley_wine_region"
+   ],
+   [
+    "SHIRAZ - WAKEFIELD CLARE VALLEY 2021，750 毫升，15.99 加元，没含税",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "味道按同类写的：克莱尔谷赤霞珠",
+    ""
+   ],
+   [
+    "酒精度是估的，单品页打不开",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-brown-brothers-tarrango",
+  "seq": null,
+  "cls": "",
+  "rk": [],
+  "shape": "bordeaux",
+  "look": "aus",
+  "screw": 0,
+  "zh": "布琅兄弟 塔兰戈",
+  "short": "布琅兄弟塔兰戈",
+  "aka": [
+   "布朗兄弟",
+   "Tarrango"
+  ],
+  "name": "Brown Brothers Tarrango",
+  "maker": "Brown Brothers",
+  "mz": "布琅兄弟酒庄",
+  "reg": "au-vic",
+  "tier": "常见",
+  "gr": [
+   "塔兰戈"
+  ],
+  "abv": "12–13",
+  "lev": [
+   1.5,
+   1.5,
+   3.5,
+   2
+  ],
+  "kw": [
+   "覆盆子",
+   "红樱桃",
+   "草莓"
+  ],
+  "depth": 1.5,
+  "vin": 2024,
+  "y0": 2022,
+  "y1": 2024,
+  "type": "light",
+  "text": {
+   "one": "要冰着喝的淡红酒，几乎不涩，葡萄是澳洲人自己配出来的。",
+   "what": [
+    "布琅兄弟在维多利亚的米拉瓦，1889 年酿出第一批酒，传到了第四代，家里爱试少见的葡萄。",
+    "塔兰戈是两种葡萄杂交出来的：一种是葡萄牙做波特酒的杜丽佳，一种是无籽的苏丹娜，就是做葡萄干那种。它颜色浅，酸高，涩少。"
+   ],
+   "money": [
+    "价钱上酒庄自己的网店看，官网那页不标价。英国超市里摆的布琅兄弟是莫斯卡托，粉的那瓶颜色也浅，别当成它。"
+   ],
+   "now": [
+    "2024 年份现在喝就好，2025 到 2028 年都新鲜。最晚 2030 年，再放，那股新鲜劲就没了。"
+   ],
+   "get": "从酒庄自己的网店买，红酒那一栏里找 Tarrango。",
+   "nose": "新鲜的覆盆子、红樱桃，像刚洗好的一碗果子。",
+   "mouth": "轻，汁水多，酸得爽口，基本不涩，也不甜。",
+   "end": "留一点酸，很快就没味了。",
+   "cmp": "喝惯路易亚都勃艮第黑皮诺的人，会觉得它还要轻半格、少半格涩；酸一样高，没有甘草味。",
+   "land": [
+    "塔兰戈熟得慢，非得暖和的地方不可，多半种在维多利亚北边。布琅兄弟在内陆的神秘公园有块园子，1968 年遭了大霜以后买的，图那儿不结霜，里头就种着它。"
+   ],
+   "food": [
+    [
+     "麻辣香锅",
+     "冰一冰，辣得冒汗时来一口。"
+    ],
+    [
+     "夏天的烤串",
+     "天热不想喝重的，它正好。"
+    ],
+    [
+     "凉拌鸡丝",
+     "醋是酸的，酒也酸，凑一起更开胃。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-duboeuf-beaujolais-villages",
+     "法国的同一路，厚半格，好买"
+    ],
+    [
+     "w-duboeuf-nouveau",
+     "每年秋天的新酒，酸低一点"
+    ],
+    [
+     "w-jadot-bourgogne",
+     "换成黑皮诺，厚半格，涩也多半格"
+    ]
+   ],
+   "label": [
+    [
+     "Tarrango",
+     "塔兰戈，葡萄名，取自培育地旁边的地名"
+    ],
+    [
+     "Milawa",
+     "米拉瓦，酒庄所在的小镇"
+    ],
+    [
+     "Brown Brothers",
+     "布朗家的兄弟，酒庄名"
+    ]
+   ],
+   "serve": {
+    "c": "8–12",
+    "air": "不用醒，冰箱里放一个多小时，拿出来就喝"
+   },
+   "story": [
+    "1965 年，澳洲联邦科学院在维多利亚的默宾试验站配出了这种葡萄，想要酸够、涩少、耐得住热。从 1980 年代起，种它做它最多的就是布琅兄弟。2022 年，他们把这款酒重新推了出来。",
+    "酒庄里有间幼儿园酒厂，1989 年办的，专门小批量试新品种。"
+   ],
+   "src": [
+    [
+     "布琅兄弟官网：塔兰戈",
+     "https://www.brownbrothers.com.au/our-wines/varietals-tarrango"
+    ],
+    [
+     "布琅兄弟官网：来历",
+     "https://www.brownbrothers.com.au/about"
+    ],
+    [
+     "维基百科：Tarrango",
+     "https://en.wikipedia.org/wiki/Tarrango"
+    ],
+    [
+     "维基百科：Brown Brothers",
+     "https://en.wikipedia.org/wiki/Brown_Brothers_Milawa_Vineyard"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "CSIRO 1965 年在 Merbein 培育，Touriga Nacional 和 Sultana 杂交；慢熟，要特别暖的气候；酸好、单宁低，风格像博若莱",
+    "https://en.wikipedia.org/wiki/Tarrango"
+   ],
+   [
+    "果味足、多汁、清爽、酸，偏干；建议冰着喝，配辣菜、烧烤",
+    "https://www.brownbrothers.com.au/our-wines/varietals-tarrango"
+   ],
+   [
+    "2022 年重新推出 Tarrango；1989 年幼儿园酒厂；1889 年首个年份；1968 年大霜，买下 Mystic Park",
+    "https://www.brownbrothers.com.au/about"
+   ],
+   [
+    "Mystic Park 园里有 Tarrango",
+    "https://en.wikipedia.org/wiki/Brown_Brothers_Milawa_Vineyard"
+   ],
+   [
+    "英国 Trolley 上布琅兄弟只有两款莫斯卡托",
+    "https://www.trolley.co.uk/search/?q=brown+brothers+tarrango"
+   ],
+   [
+    "现价没查到：官网不标价，网店页打不开",
+    ""
+   ],
+   [
+    "覆盆子、樱桃、草莓这几样果子，味道按同类写的",
+    ""
+   ],
+   [
+    "酒精度是估的",
+    ""
+   ],
+   [
+    "年份是估的：店页没标，按规格写 2024",
+    ""
+   ]
+  ],
+  "补": "2026-12-25"
+ },
+ {
+  "id": "w-tyrrells-hunter-shiraz",
+  "seq": null,
+  "cls": "",
+  "rk": [],
+  "shape": "bordeaux",
+  "look": "aus",
+  "screw": 0,
+  "zh": "天瑞 猎人谷 西拉",
+  "short": "天瑞 西拉",
+  "aka": [
+   "蒂勒尔",
+   "天瑞酒庄"
+  ],
+  "name": "Tyrrell’s Shiraz",
+  "maker": "Tyrrell’s Wines",
+  "mz": "天瑞酒庄",
+  "reg": "au-hunter",
+  "tier": "常见",
+  "gr": [
+   "西拉"
+  ],
+  "abv": "13–14",
+  "lev": [
+   3,
+   2.5,
+   3.5,
+   3
+  ],
+  "kw": [
+   "红樱桃",
+   "李子",
+   "湿泥土",
+   "皮革"
+  ],
+  "depth": 3,
+  "vin": 2024,
+  "y0": 2017,
+  "y1": 2024,
+  "type": "shiraz",
+  "now": {
+   "p": 28,
+   "c": "AUD",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "酒庄官网",
+   "u": "https://www.tyrrells.com.au/wine/tyrrells-range-shiraz-2024"
+  },
+  "text": {
+   "one": "猎人谷老家族的西拉，不走浓黑那一路，喝着清爽，28 澳元。",
+   "what": [
+    "天瑞 1858 年就在猎人谷了，到现在还是自家人在管。这瓶用自家园子和旁边几块好地的西拉，藤平均四十来岁，大多不浇水，靠天吃饭。"
+   ],
+   "money": [
+    "官网 28 澳元一瓶，整箱不打折。往上有庄园自种西拉，45 澳元，只用三块地；往下有葡萄园精选，原价 25，打折 15 澳元。"
+   ],
+   "now": [
+    "这会儿开 2024 年份还早了点，2027 年起顺口，2030 到 2035 年最合适，最晚放到 2038 年。急着喝就提前一小时倒出来。"
+   ],
+   "get": "官网直接卖；加拿大能见到的 Old Winery 是另一款，别混了。",
+   "nose": "红樱桃、李子，放几年会冒出湿泥土和皮革味。",
+   "mouth": "中等厚，酸提着神，涩不多，没有果酱的甜腻。",
+   "end": "留一点咸鲜味，挺清爽。",
+   "cmp": "拿黄尾袋鼠西拉比，厚薄和酒劲一样，酸高一格，涩多半格，果味没那么甜，多一股泥土味。",
+   "land": [
+    "猎人谷是澳洲又热又潮的产区，靠山口灌进来的海风降温。这儿的西拉年轻时带点野味，老了会变得丝滑。还有一种出了名的皮革味，老酒客叫它“出汗的马鞍”，现在知道是一种酵母弄出来的。"
+   ],
+   "food": [
+    [
+     "烤鸭",
+     "鸭皮的油，有酸的酒来解。"
+    ],
+    [
+     "小炒黄牛肉",
+     "牛肉嫩，酒也不厚，酸味正好解油。"
+    ],
+    [
+     "香菇滑鸡",
+     "菌子味和泥土味搭得上。"
+    ],
+    [
+     "酱爆猪肝",
+     "内脏那股味，它压得住。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-brokenwood-graveyard",
+     "猎人谷的名园，涩多一格，贵十倍多"
+    ],
+    [
+     "w-clonakilla-hilltops",
+     "同一个州，胡椒味多，贵一点"
+    ],
+    [
+     "w-peter-lehmann-barossan",
+     "巴罗萨的，厚一格，巧克力味"
+    ]
+   ],
+   "label": [
+    [
+     "Hunter Valley",
+     "猎人谷，在悉尼北边"
+    ],
+    [
+     "Tyrrell’s",
+     "家族的姓，蒂勒尔，国内叫天瑞"
+    ],
+    [
+     "Est. 1858",
+     "家族在猎人谷拿到地的那年"
+    ]
+   ],
+   "story": [
+    "1858 年，爱德华·蒂勒尔在猎人谷拿到 320 英亩地，种的就是西拉和赛美蓉。1889 年，18 岁的丹接手酿酒，一口气干了 69 个年份。",
+    "2020 年大旱又赶上山火，葡萄沾了烟味，那年八成五的收成没了。"
+   ],
+   "src": [
+    [
+     "天瑞官网：这款西拉",
+     "https://www.tyrrells.com.au/wine/tyrrells-range-shiraz-2024"
+    ],
+    [
+     "天瑞官网：家族历史",
+     "https://www.tyrrells.com.au/family/history"
+    ],
+    [
+     "天瑞官网：庄园自种西拉",
+     "https://www.tyrrells.com.au/wine/estate-grown-shiraz-2024"
+    ],
+    [
+     "天瑞官网：葡萄园精选",
+     "https://www.tyrrells.com.au/Vineyard-Selection"
+    ],
+    [
+     "维基百科：猎人谷葡萄酒",
+     "https://en.wikipedia.org/wiki/Hunter_Valley_wine"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2024 年份单瓶 28 澳元，六瓶 168 澳元；自家和周边好地块，藤平均约 40 岁，大多旱作；现代、中等酒体",
+    "https://www.tyrrells.com.au/wine/tyrrells-range-shiraz-2024"
+   ],
+   [
+    "庄园自种西拉 2024 年份 45 澳元，Short Flat、Weinkeller、NVC 三块地",
+    "https://www.tyrrells.com.au/wine/estate-grown-shiraz-2024"
+   ],
+   [
+    "葡萄园精选西拉 15 澳元，原价 25（页面年份 2024、2025 混着写）",
+    "https://www.tyrrells.com.au/Vineyard-Selection"
+   ],
+   [
+    "1858 年 Edward Tyrrell 得 320 英亩；1889 年 Dan 18 岁接任，酿了 69 个年份；2020 年干旱山火损失约 85%",
+    "https://www.tyrrells.com.au/family/history"
+   ],
+   [
+    "猎人谷又热又湿；年轻时有野味，陈年后丝滑带泥土味；“出汗的马鞍”跟酒香酵母有关",
+    "https://en.wikipedia.org/wiki/Hunter_Valley_wine"
+   ],
+   [
+    "BC 省有 Tyrrell’s Old Winery Shiraz，19.99 加元，是另一款",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "果味、皮革几样，味道按同类写的",
+    ""
+   ],
+   [
+    "酒精度是估的，官网没写",
+    ""
+   ]
+  ]
+ }
+]

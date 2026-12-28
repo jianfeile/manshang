@@ -1,0 +1,107 @@
+fr.one	It varies hugely: Bordeaux is tannic and lasts, Burgundy light and fine, the sun-soaked south rich and warm.
+fr-bordeaux-aoc.one	Everyday claret: red fruit, plum, medium tannin. Drink it within three to five years.
+fr-bordeaux-aoc.known	If the label just says “Bordeaux”, this is the level it belongs to, and the one that makes the most wine.
+fr-bordeaux-haut-medoc.known	The Haut-Médoc outside its six famous villages. It has five 1855 classed growths of its own.
+fr-bordeaux-saint-estephe.one	Dark, very tannic, high in acid. Hard as nails when young; it takes ten years or so to round out.
+fr-bordeaux-saint-julien.one	Blackberry and blueberry over fine, smooth tannin; cocoa and tobacco with age. Nothing sticks out.
+fr-bordeaux-margaux.one	A touch less tannic than its neighbours, full of fruit and fine in texture. The scent keeps growing with age.
+fr-bordeaux-moulis.one	Dark, with blackcurrant, plum and a hint of vanilla. On the tannic side when young, smooth a few years on.
+fr-bordeaux-libournais.one	Merlot country: softer and less tannic than the Left Bank, with plum and ripe cherry. Ready a few years sooner.
+fr-bordeaux-lussac.one	Deep ruby and full of dark fruit. Round, with some drive to it, and tannin you notice.
+fr-bordeaux-fronsac.one	About 70% Merlot: red fruit and spice, a note of coffee behind, dense tannin.
+fr-bordeaux-cotes.known	Five scattered hillside areas share the name; the label puts the local one in front.
+fr-bordeaux-blaye.one	Purple-black: ripe red fruit and spice, soft and round, with just enough tannin. Fine to open young.
+fr-bordeaux-cadillac.one	From slopes on the right bank of the Garonne. Merlot-based, simple fruit, medium tannin: a weeknight wine.
+fr-bordeaux-castillon.one	Deep red, full of fruit, with some muscle. Four to nine years old is about right.
+fr-bordeaux-bourg.one	Red fruit, vanilla and spice, with silky tannin. There’s weight here, enough to age on.
+fr-bordeaux-e2m.one	The red is new here: cherry and red fruit, fresh, well built, a little tannic, with a trace of salt to finish.
+fr-bourgogne.one	Red means Pinot Noir, near enough: pale, delicate, little tannin, cherry and strawberry. Age adds scent.
+fr-bourgogne-aoc.one	Entry-level Burgundy: pale, light, all cherry and red fruit, no grip to speak of. Ready the day you buy it.
+fr-bourgogne-chambolle.one	Limestone makes it lighter and finer, with a complex scent of petals and red berries. A delicate mouthful.
+fr-bourgogne-vougeot.one	Full-bodied, with dark fruit and earth. Most of it comes from one old vineyard inside a stone wall.
+fr-bourgogne-nsg.one	Earthy, firm, hard at first. It takes a few extra years to come good.
+fr-bourgogne-nuits-villages.one	Ruby, with cherry and blackcurrant. Some are breezy, some solid; three to six years’ ageing is usual.
+fr-bourgogne-chambertin.one	Power and polish: red fruit, liquorice and spice, deep and long. It lasts for ages.
+fr-bourgogne-chapelle-chambertin.one	Red fruit, spice and flowers. Full but refined, and approachable even when young.
+fr-bourgogne-griotte-chambertin.one	Strong and complex: red fruit, liquorice, spice, and a refined finish.
+fr-bourgogne-griotte-chambertin.known	Little more than two hectares. “Griotte” here means stony ground, not the sour cherry.
+fr-bourgogne-latricieres-chambertin.one	Full, complex and well composed: red fruit edged with liquorice, as much finesse as strength.
+fr-bourgogne-clos-de-la-roche.one	Berries and truffle, deep, with good bones. Tight on release, then very long-lived.
+fr-bourgogne-clos-saint-denis.one	Deep ruby, blackcurrant and violets, evenly proportioned and well structured.
+fr-bourgogne-bonnes-mares.one	Violets and fallen leaves on the nose, good structure, a full mouthful.
+fr-bourgogne-musigny.one	A fine scent, with the strength tucked away inside. Ample, lingering, and good for fifteen to thirty years.
+fr-bourgogne-echezeaux.one	Concentrated and strong, with medium tannin, red and black fruit and spice. It has many years in it.
+fr-bourgogne-richebourg.one	Berries, violets and spice; power and finesse together. The colour turns carmine with age.
+fr-bourgogne-la-romanee.one	Truffle, dried fruit, liquorice; dense, with a taste that lingers. Stored well, it lasts for decades.
+fr-bourgogne-la-tache.known	The other vineyard Domaine de la Romanée-Conti has all to itself, roughly five hectares.
+fr-bourgogne-beaune-cote.one	Softer than the Côte de Nuits and quicker to mature, red fruit to the fore. Pommard grips, Volnay glides.
+fr-bourgogne-corton.one	Dark fruit and leather in a big, broad-shouldered, forceful wine. Leave it a few years.
+fr-bourgogne-ladoix.one	Some are light and juicy: cherry, redcurrant, strawberry. Others have grip. Age brings spice and earth.
+fr-bourgogne-pernand.one	Full and fleshy, with smooth tannin and a scent of strawberry, raspberry or violets.
+fr-bourgogne-chorey.one	Lighter than Beaune or Savigny, with straightforward red fruit. No need to keep it.
+fr-bourgogne-beaune.known	Hub of the Burgundy wine trade, where the Hospices de Beaune holds its charity auction each year.
+fr-bourgogne-pommard.one	The most tannic and burly of the Côte de Beaune: dark colour, dark fruit. It needs a few years.
+fr-bourgogne-volnay.one	The opposite of Pommard next door: light, fine, all flowers and red berries.
+fr-bourgogne-auxey.one	Soft from the first sip, with fine tannin and both red and black fruit. Good within a few years.
+fr-bourgogne-saint-romain.one	High vineyards ripen slowly, so the wine is a touch rustic and sharp. Give it a few years.
+fr-bourgogne-blagny.one	Dark, a little rustic, medium tannin. A few years make it much easier going.
+fr-bourgogne-beaune-villages.one	Deep colour and a fairly full body: red and black fruit, moderate tannin. Good for a few years.
+fr-bourgogne-hautes-beaune.one	It’s chillier up the hill, so light body, red berries, crisp acidity. Drink it young.
+fr-bourgogne-hautes-nuits.one	Cooler on the hilltops, so the wine is lighter and brisker. Red berries; drink it within a few years.
+fr-bourgogne-chalonnaise.one	Simple fruit, a little earth. Less complicated than the famous villages to the north, and ready sooner.
+fr-beaujolais-julienas.one	Deep-coloured, with strawberry and violets. Lively but fleshy, and a hint of peach at the end.
+fr-beaujolais-chiroubles.one	Fresh and generous: red fruit and flowers, barely any tannin. On the light side for a cru.
+fr-beaujolais-chiroubles.known	Vines climb to 600~metres here, higher than in most of the ten.
+fr-beaujolais-brouilly.one	Round, smooth and fruity, with strawberry, raspberry and very soft tannin.
+fr-beaujolais-cote-de-brouilly.one	Lively but firm: black fruit, pepper, fine tannin. Tighter than what grows at the foot of the hill.
+fr-beaujolais-cote-de-brouilly.known	Only the ring of slopes on Mont Brouilly itself; the wine is firmer than from down below.
+fr-rhone-cdr.known	The basic level of Rhône wine; more than 170 villages can use the name.
+fr-rhone-cdr-villages.one	Denser, darker and fuller-bodied than plain Côtes du Rhône. Dry, stony ground gives the fruitier ones.
+fr-rhone-saint-joseph.one	Strength without coarseness: spice, pepper and a thread of violet.
+fr-rhone-crozes-hermitage.one	Soft, smooth and well balanced, with red berries and flowers. No long wait.
+fr-rhone-diois.one	Mountain wine, so it’s fresh: cherry and spice, rounded, with a little tannin.
+fr-rhone-chateauneuf.one	Full and strong, ripe red fruit mixed with herbs and leather. Tannic when young, rounder in a few years.
+fr-rhone-lirac.one	Dark, with red and black berries, scrubland herbs and spice. Strong tannin; it will last and last.
+fr-rhone-laudun.one	Soft and graceful, though full-bodied: flowers and ripe fruit. Good young, good later.
+fr-rhone-grignan.one	Berries, liquorice and wild herbs; very easy to drink. Those heavy on Syrah can go ten years.
+fr-languedoc-paysdoc.known	Some 900 million bottles a year, from the most widely planted of France’s IGPs. The label says Pays d’Oc.
+fr-languedoc-larzac.known	It has only ever made red, and in the Languedoc its reputation has climbed fast these past few years.
+fr-languedoc-boutenac.one	Built on old-vine Carignan: deep, concentrated, with spice and wild herbs.
+fr-languedoc-fitou.known	Nothing but red, and the first red in these parts to get an appellation of its own.
+fr-languedoc-cabardes.known	North of walled Carcassonne. The rules insist on grapes from both sides, Atlantic and Mediterranean.
+fr-languedoc-malepere.one	Closer to the Atlantic, and it drinks like a cousin of Bordeaux: simple fruit, medium tannin.
+fr-provence-pierrevert.known	The northernmost part of Provence, and rather high up.
+fr-corse.one	Sciaccarellu gives pale reds with peppery red fruit. Niellucciu is darker, its bite and acidity rather Italian.
+fr-corse-calvi.one	Firmly built and full of character, among the weightier reds on the island.
+fr-corse-sartene.one	Full-bodied but gentle to drink, with a spicy edge. The vines are mostly on granite.
+fr-corse-figari.one	Deep-coloured and solidly built, from grapes that are Corsican through and through.
+fr-corse-figari.known	One of the southernmost vineyards in all of France, islands included.
+fr-corse-cap-corse.one	Schist terraces and a lot of sun make sturdy, well-built reds that can wait.
+fr-corse-patrimonio.known	The first part of Corsica to make its name, on a bay in the north.
+fr-sudouest-cahors.one	Purple-black, a rush of blackberry and spice, very tannic when young. Good with grilled meat or braised duck.
+fr-sudouest-pecharmant.one	The sturdiest around Bergerac: dark and hard with tannin, then red fruit and vanilla after a few years.
+fr-sudouest-duras.one	Soft and fruity, good to drink young. The barrel-aged ones have more backbone.
+fr-sudouest-marmandais.one	Full, round and fleshy, nicely balanced, with red berries and silky tannin.
+fr-sudouest-marmandais.known	A little Abouriou goes in, an old local grape seldom seen elsewhere.
+fr-sudouest-brulhois.one	Red fruit, soft and round, not much tannin. An easy weeknight red for a plate of meat.
+fr-sudouest-fronton.known	Toulouse’s local red. The grape, Négrette, is found almost nowhere else.
+fr-sudouest-entraygues.one	Lively and none too heavy: blackcurrant and other dark fruit, with a stony note.
+fr-sudouest-estaing.one	Soft, with strawberry and raspberry and very light tannin. Drink it while it’s young.
+fr-sudouest-saint-mont.one	Deep-coloured, with blackcurrant, red and black berries, candied fruit and liquorice.
+fr-sudouest-tursan.one	Forceful, with hard tannin: red berries, leather, spice. The younger styles are softer.
+fr-loire-anjou.one	Ruby and red-berried, spicy at times. Refreshing, with fine tannin; one to drink young.
+fr-loire-saumur-champigny.one	Deep garnet: red berries, spice, flowers. Full, with velvety tannin and a fresh finish.
+fr-loire-saumur-champigny.known	Red only, and one of the most popular in the Loire.
+fr-loire-touraine-region.one	The Loire’s main stretch for red: fresh, with raspberry and pencil lead. Serve it a little cool.
+fr-loire-valencay.one	Red fruit and spice, balanced and medium-bodied, with light tannin. Goes nicely with cheese.
+fr-loire-vendomois.one	Pepper and spice on red berries; light-bodied, with gentle tannin. Rather its own thing.
+fr-loire-menetou.one	Ripe cherry and plum, soft and full. At about three years old it’s just right.
+fr-loire-reuilly.one	Raised in tank, it’s soft and full of red fruit; in barrel, bigger and rounder.
+fr-loire-orleans.known	The grape is Meunier, familiar from Champagne and rarely made into red wine.
+fr-loire-chateaumeillant.one	Mostly Gamay, soft and fine-grained, full of fruit, barely tannic. Best young.
+fr-alsace.known	White-wine country. Since 2022 Pinot Noir can be grand cru too; by 2024 three sites qualified.
+fr-alsace-ottrott.one	Darker than most Alsace Pinot Noir, with red cherry and a crisp bite.
+fr-alsace-gc.one	Pinot Noir from three good slopes: richer, better structured, and able to age.
+fr-champagne.one	Red without the bubbles: pale, light-bodied and fresh, tasting of cherry.
+fr-champagne-bouzy.known	Champagne’s best-known village for red, and a grand cru village as well.
+fr-auvergne-cotes.one	Mostly fruity and easy to drink, though some are solid enough to keep.

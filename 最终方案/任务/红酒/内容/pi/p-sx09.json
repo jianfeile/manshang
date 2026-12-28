@@ -1,0 +1,215 @@
+[
+ {
+  "id": "w-fiamberti-solenga",
+  "seq": null,
+  "zh": "菲安贝蒂 喷火 索伦加园",
+  "aka": [],
+  "name": "Fiamberti Buttafuoco Storico Vigna Solenga",
+  "maker": "Fiamberti",
+  "reg": "it-lombardia-oltrepo",
+  "where": "意大利 > 伦巴第 > 帕维亚波河南岸",
+  "grapes": [
+   "克罗阿蒂纳"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "米兰人的家常红，常带点气",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-capcanes-mas-donis",
+  "seq": null,
+  "zh": "卡普萨内斯 马斯多尼斯",
+  "aka": [],
+  "name": "Mas Donís Negre",
+  "maker": "Celler de Capçanes",
+  "reg": "es-catalunya-montsant",
+  "where": "西班牙 > 加泰罗尼亚 > 蒙桑特",
+  "grapes": [
+   "歌海娜",
+   "佳丽酿"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "围着普里奥拉的一圈",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-atteca-garnacha",
+  "seq": null,
+  "zh": "阿特卡 歌海娜",
+  "aka": [],
+  "name": "Atteca",
+  "maker": "Bodegas Ateca",
+  "reg": "es-aragon-calatayud",
+  "where": "西班牙 > 阿拉贡 > 卡拉塔尤",
+  "grapes": [
+   "歌海娜"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "高地上的老藤",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-care-carinena",
+  "seq": null,
+  "zh": "凯尔 佳丽酿",
+  "aka": [],
+  "name": "Care Cariñena Nativa",
+  "maker": "Bodegas Añadas",
+  "reg": "es-aragon-carinena",
+  "where": "西班牙 > 阿拉贡 > 卡利涅纳",
+  "grapes": [
+   "歌海娜",
+   "佳丽酿"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "佳丽酿的老家",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-perelada-5-finques",
+  "seq": null,
+  "zh": "佩雷拉达 五园 珍藏",
+  "aka": [],
+  "name": "Perelada 5 Finques Reserva",
+  "maker": "Perelada",
+  "reg": "es-catalunya-emporda",
+  "where": "西班牙 > 加泰罗尼亚 > 恩波尔达",
+  "grapes": [
+   "歌海娜",
+   "佳丽酿"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "达利老家",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-torres-purgatori",
+  "seq": null,
+  "zh": "桃乐丝 炼狱",
+  "aka": [],
+  "name": "Torres Purgatori",
+  "maker": "Familia Torres",
+  "reg": "es-catalunya-segre",
+  "where": "西班牙 > 加泰罗尼亚 > 塞格雷河岸",
+  "grapes": [
+   "丹魄",
+   "赤霞珠"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-cesar-principe",
+  "seq": null,
+  "zh": "塞萨尔普林西佩",
+  "aka": [],
+  "name": "César Príncipe",
+  "maker": "Bodega César Príncipe",
+  "reg": "es-cyl-cigales",
+  "where": "西班牙 > 卡斯蒂利亚-莱昂 > 希加雷斯",
+  "grapes": [
+   "丹魄"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-pegaso-zeta",
+  "seq": null,
+  "zh": "飞马 泽塔",
+  "aka": [],
+  "name": "Pegaso Zeta",
+  "maker": "Telmo Rodríguez",
+  "reg": "es-cyl-cebreros",
+  "where": "西班牙 > 卡斯蒂利亚-莱昂 > 塞布雷罗斯",
+  "grapes": [
+   "歌海娜"
+  ],
+  "tier": "新锐",
+  "cls": "",
+  "why": "格雷多斯山",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-gaba-do-xil-mencia",
+  "seq": null,
+  "zh": "加巴希尔 门西亚",
+  "aka": [],
+  "name": "Gaba do Xil Mencía",
+  "maker": "Telmo Rodríguez",
+  "reg": "es-galicia-valdeorras",
+  "where": "西班牙 > 加利西亚 > 瓦尔德奥拉斯",
+  "grapes": [
+   "门西亚"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-el-vinculo-crianza",
+  "seq": null,
+  "zh": "纽带 陈酿",
+  "aka": [],
+  "name": "El Vínculo Crianza",
+  "maker": "El Vínculo",
+  "reg": "es-clm-mancha",
+  "where": "西班牙 > 卡斯蒂利亚-拉曼恰 > 拉曼恰",
+  "grapes": [
+   "丹魄"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "堂吉诃德的老家，西班牙最大的产区",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-ponce-clos-lojen",
+  "seq": null,
+  "zh": "庞塞 洛亨园",
+  "aka": [],
+  "name": "Ponce Clos Lojen",
+  "maker": "Bodegas y Viñedos Ponce",
+  "reg": "es-clm-manchuela",
+  "where": "西班牙 > 卡斯蒂利亚-拉曼恰 > 曼丘埃拉",
+  "grapes": [
+   "博巴尔"
+  ],
+  "tier": "新锐",
+  "cls": "",
+  "why": "",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ }
+]

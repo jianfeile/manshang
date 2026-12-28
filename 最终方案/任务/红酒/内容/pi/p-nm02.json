@@ -1,0 +1,252 @@
+[
+ {
+  "id": "w-claude-dugat",
+  "seq": null,
+  "zh": "克劳德 杜卡",
+  "aka": [
+   "克劳德杜加"
+  ],
+  "name": "Claude Dugat Gevrey-Chambertin",
+  "maker": "Domaine Claude Dugat",
+  "reg": "fr-bourgogne-gevrey",
+  "where": "法国 > 勃艮第 > 夜丘 > 热夫雷-香贝丹",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "名庄",
+  "cls": "村级",
+  "why": "跟杜卡-派是堂兄弟，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-dugat-py",
+  "seq": null,
+  "zh": "杜卡-派",
+  "aka": [
+   "杜加皮"
+  ],
+  "name": "Domaine Dugat-Py 的热夫雷",
+  "maker": "Domaine Dugat-Py",
+  "reg": "fr-bourgogne-gevrey",
+  "where": "法国 > 勃艮第 > 夜丘 > 热夫雷-香贝丹",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "名庄",
+  "cls": "村级",
+  "why": "老藤，颜色深、结实",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-denis-mortet",
+  "seq": null,
+  "zh": "丹尼斯 莫泰",
+  "aka": [
+   "莫尔泰"
+  ],
+  "name": "Domaine Denis Mortet 的热夫雷",
+  "maker": "Domaine Denis Mortet",
+  "reg": "fr-bourgogne-gevrey",
+  "where": "法国 > 勃艮第 > 夜丘 > 热夫雷-香贝丹",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "名庄",
+  "cls": "村级",
+  "why": "热夫雷名庄，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-laurent-ponsot-griotte",
+  "seq": null,
+  "zh": "洛朗彭寿 格厘特-香贝丹",
+  "aka": [
+   "富里耶"
+  ],
+  "name": "Laurent Ponsot Griotte-Chambertin Grand Cru Cuvée du Saule",
+  "maker": "Laurent Ponsot",
+  "reg": "fr-bourgogne-griotte-chambertin",
+  "where": "法国 > 勃艮第 > 夜丘 > 格厘特-香贝丹",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "名庄",
+  "cls": "特级园",
+  "why": "地图上这块特级园还没有酒；查不到就换 Drouhin 的",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-trapet-chapelle",
+  "seq": null,
+  "zh": "塔佩 教堂",
+  "aka": [
+   "特拉佩"
+  ],
+  "name": "Domaine Trapet Chapelle-Chambertin Grand Cru",
+  "maker": "Domaine Trapet Père & Fils",
+  "reg": "fr-bourgogne-chapelle-chambertin",
+  "where": "法国 > 勃艮第 > 夜丘 > 教堂-香贝丹",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "名庄",
+  "cls": "特级园",
+  "why": "地图上这块特级园还没有酒",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-rossignol-trapet-latricieres",
+  "seq": null,
+  "zh": "罗西诺-塔佩 拉提歇尔",
+  "aka": [
+   "罗斯诺塔佩"
+  ],
+  "name": "Domaine Rossignol-Trapet Latricières-Chambertin Grand Cru",
+  "maker": "Domaine Rossignol-Trapet",
+  "reg": "fr-bourgogne-latricieres-chambertin",
+  "where": "法国 > 勃艮第 > 夜丘 > 拉提歇尔-香贝丹",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "名庄",
+  "cls": "特级园",
+  "why": "跟塔佩原是一家，1990 年分开，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-henri-richard-mazoyeres",
+  "seq": null,
+  "zh": "亨利理查 马索耶-香贝丹",
+  "aka": [
+   "托伯努梅尔"
+  ],
+  "name": "Domaine Henri Richard Mazoyères-Chambertin Grand Cru",
+  "maker": "Domaine Henri Richard",
+  "reg": "fr-bourgogne-mazoyeres-chambertin",
+  "where": "法国 > 勃艮第 > 夜丘 > 马索耶-香贝丹",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "名庄",
+  "cls": "特级园",
+  "why": "多数人把它当香牡卖，这家写马索耶，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-rebourseau-mazis",
+  "seq": null,
+  "zh": "亨利雷布索 马兹-香贝丹",
+  "aka": [],
+  "name": "Domaine Henri Rebourseau Mazis-Chambertin Grand Cru",
+  "maker": "Domaine Henri Rebourseau",
+  "reg": "fr-bourgogne-mazis-chambertin",
+  "where": "法国 > 勃艮第 > 夜丘 > 马兹-香贝丹",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "名庄",
+  "cls": "特级园",
+  "why": "地图上这块特级园还没有酒",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-perrot-minot",
+  "seq": null,
+  "zh": "佩罗-米诺",
+  "aka": [
+   "贝洛米诺"
+  ],
+  "name": "Domaine Perrot-Minot 的莫雷或香波",
+  "maker": "Domaine Perrot-Minot",
+  "reg": "fr-bourgogne-morey",
+  "where": "法国 > 勃艮第 > 夜丘 > 莫雷-圣丹尼",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "莫雷村名庄，产区看挑的那款挂",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-hubert-lignier",
+  "seq": null,
+  "zh": "于贝尔 利涅",
+  "aka": [
+   "利尼耶"
+  ],
+  "name": "Domaine Hubert Lignier Morey-Saint-Denis",
+  "maker": "Domaine Hubert Lignier",
+  "reg": "fr-bourgogne-morey",
+  "where": "法国 > 勃艮第 > 夜丘 > 莫雷-圣丹尼",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "洛奇园名家，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-robert-chevillon",
+  "seq": null,
+  "zh": "罗伯特 舍维永",
+  "aka": [
+   "雪维隆"
+  ],
+  "name": "Domaine Robert Chevillon Nuits-Saint-Georges",
+  "maker": "Domaine Robert Chevillon",
+  "reg": "fr-bourgogne-nsg",
+  "where": "法国 > 勃艮第 > 夜丘 > 夜-圣乔治",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "夜-圣乔治老藤名家",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-henri-gouges",
+  "seq": null,
+  "zh": "亨利 古日",
+  "aka": [
+   "古格"
+  ],
+  "name": "Domaine Henri Gouges Nuits-Saint-Georges",
+  "maker": "Domaine Henri Gouges",
+  "reg": "fr-bourgogne-nsg",
+  "where": "法国 > 勃艮第 > 夜丘 > 夜-圣乔治",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "上世纪二三十年代带头自己装瓶的几家之一，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ }
+]

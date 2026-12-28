@@ -1,0 +1,491 @@
+[
+ {
+  "k": "<span class=xl>大师</span><span class=xs>大师</span>¦页头的按钮：宽屏用头一个，手机上用第二个，第二个八个字母以内",
+  "at": [
+   "src/index.html"
+  ],
+  "ctx": "整段换，可以带标签：<button id=\"goMas\" type=\"button\" data-y=\"<span class=xl>大师</span><span class=xs>大师</span>¦页头的按钮：宽屏用头一个，手机上用第二个，第二个八个字母以内\">大师</button>"
+ },
+ {
+  "k": "<span class=xl>自由调</span><span class=xs>自由调</span>¦页头的按钮：宽屏用头一个，手机上用第二个，第二个六个字母以内",
+  "at": [
+   "src/index.html"
+  ],
+  "ctx": "整段换，可以带标签：<button id=\"goFree\" type=\"button\" data-y=\"<span class=xl>自由调</span><span class=xs>自由调</span>¦页头的按钮：宽屏用头一个，手机上用第二个，第二个六个字母以内\">自由调</button>"
+ },
+ {
+  "k": "<span class=xl>我的酒柜</span><span class=xs>酒柜</span>¦页头的按钮：宽屏用头一个，手机上用第二个，第二个五个字母以内",
+  "at": [
+   "src/index.html"
+  ],
+  "ctx": "整段换，可以带标签：<button id=\"goCab\" type=\"button\" data-y=\"<span class=xl>我的酒柜</span><span class=xs>酒柜</span>¦页头的按钮：宽屏用头一个，手机上用第二个，第二个五个字母以内\"><span class=\"xl\">我的</span>酒柜</button>"
+ },
+ {
+  "k": "<span class=xl>红酒</span><span class=xs>红酒</span>¦页头的按钮：宽屏用头一个，手机上用第二个，第二个五个字母以内",
+  "at": [
+   "src/index.html"
+  ],
+  "ctx": "整段换，可以带标签：<a id=\"goWine\" href=\"hong/index.html\" data-y=\"<span class=xl>红酒</span><span class=xs>红酒</span>¦页头的按钮：宽屏用头一个，手机上用第二个，第二个五个字母以内\">红酒</a>"
+ },
+ {
+  "k": "开¦声音按钮，写整个：声音开着",
+  "at": [
+   "src/index.html",
+   "src/index.html"
+  ],
+  "ctx": "整段换，可以带标签：<i class=\"w\" data-y=\"开¦声音按钮，写整个：声音开着\">开</i>"
+ },
+ {
+  "k": "关¦声音按钮，写整个：声音关了",
+  "at": [
+   "src/index.html",
+   "src/index.html"
+  ],
+  "ctx": "整段换，可以带标签：<i class=\"x\" data-y=\"关¦声音按钮，写整个：声音关了\">关</i>"
+ },
+ {
+  "k": "今晚，<br>调一杯。¦首页大标题，两行，天黑以后用这句",
+  "at": [
+   "src/index.html"
+  ],
+  "ctx": "整段换，可以带标签：<p id=\"hTitle\" data-y=\"今晚，<br>调一杯。¦首页大标题，两行，天黑以后用这句\"><span id=\"hDay\">今晚</span>，<br>调一杯。</p>"
+ },
+ {
+  "k": "点一下¦后头跟着两个选项：看介绍、记成家里有",
+  "at": [
+   "src/index.html"
+  ],
+  "ctx": "整段换，可以带标签：<span data-y=\"点一下¦后头跟着两个选项：看介绍、记成家里有\">点一下</span>"
+ },
+ {
+  "k": "看介绍¦选项，跟在“点一下”后头",
+  "at": [
+   "src/index.html"
+  ],
+  "ctx": "整段换，可以带标签：<button type=\"button\" data-t=\"0\" aria-pressed=\"true\" data-y=\"看介绍¦选项，跟在“点一下”后头\">看介绍</button>"
+ },
+ {
+  "k": "记成家里有¦选项，跟在“点一下”后头",
+  "at": [
+   "src/index.html"
+  ],
+  "ctx": "整段换，可以带标签：<button type=\"button\" data-t=\"1\" aria-pressed=\"false\" data-y=\"记成家里有¦选项，跟在“点一下”后头\">记成家里有</button>"
+ },
+ {
+  "k": "全部¦筛选，一个也不挑",
+  "at": [
+   "src/index.html"
+  ],
+  "ctx": "整段换，可以带标签：<button id=\"fAll\" class=\"sub\" type=\"button\" data-y=\"全部¦筛选，一个也不挑\">全部</button>"
+ },
+ {
+  "k": "加冰¦自由调里的小按钮，八个字母以内",
+  "at": [
+   "src/index.html"
+  ],
+  "ctx": "整段换，可以带标签：<button data-t=\"ice\" type=\"button\" data-y=\"加冰¦自由调里的小按钮，八个字母以内\">加冰</button>"
+ },
+ {
+  "k": "搅¦自由调里的小按钮，八个字母以内",
+  "at": [
+   "src/index.html"
+  ],
+  "ctx": "整段换，可以带标签：<button data-t=\"stir\" type=\"button\" aria-label=\"搅一搅\" data-y=\"搅¦自由调里的小按钮，八个字母以内\">搅</button>"
+ },
+ {
+  "k": "摇¦自由调里的小按钮，八个字母以内",
+  "at": [
+   "src/index.html"
+  ],
+  "ctx": "整段换，可以带标签：<button data-t=\"shake\" type=\"button\" aria-label=\"摇一摇\" data-y=\"摇¦自由调里的小按钮，八个字母以内\">摇</button>"
+ },
+ {
+  "k": "换杯¦自由调里的小按钮，八个字母以内",
+  "at": [
+   "src/index.html"
+  ],
+  "ctx": "整段换，可以带标签：<button data-t=\"glass\" type=\"button\" data-y=\"换杯¦自由调里的小按钮，八个字母以内\">换杯</button>"
+ },
+ {
+  "k": "倒掉¦自由调里的小按钮，八个字母以内",
+  "at": [
+   "src/index.html"
+  ],
+  "ctx": "整段换，可以带标签：<button data-t=\"clear\" type=\"button\" data-y=\"倒掉¦自由调里的小按钮，八个字母以内\">倒掉</button>"
+ },
+ {
+  "k": "听听怎么念¦按钮，念一遍外文原名",
+  "at": [
+   "src/index.html"
+  ],
+  "ctx": "整段换，可以带标签：<button id=\"kSay\" class=\"sub\" type=\"button\" hidden data-y=\"听听怎么念¦按钮，念一遍外文原名\">听听怎么念</button>"
+ },
+ {
+  "k": "满上调酒台",
+  "at": [
+   "src/index.html"
+  ],
+  "ctx": "html 里写死的字： <title>满上调酒台</title> <meta name=\""
+ },
+ {
+  "k": "满上",
+  "at": [
+   "src/index.html"
+  ],
+  "ctx": "html 里写死的字：a-label=\"酒单\"> <header> <a class=\"logo\" href=\"#\" aria-label=\"满上，回到酒单开头\">满上</a> <nav> "
+ },
+ {
+  "k": "酒单",
+  "at": [
+   "src/index.html",
+   "src/index.html",
+   "src/index.html"
+  ],
+  "ctx": "html 里写死的字：a-label=\"满上，回到酒单开头\">满上</a> <nav> <button id=\"goList\" type=\"button\">酒单</button> "
+ },
+ {
+  "k": "声音",
+  "at": [
+   "src/index.html",
+   "src/index.html",
+   "src/index.html",
+   "src/index.html"
+  ],
+  "ctx": "html 里写死的字：hare><button class=\"snd\" type=\"button\" aria-pressed=\"true\" aria-label=\"声音\"><span>声音</span></button><div "
+ },
+ {
+  "k": "中",
+  "at": [
+   "src/index.html"
+  ],
+  "ctx": "html 里写死的字：\" href=\"index.html\" hreflang=\"zh-CN\" lang=\"zh-CN\" title=\"中文\" aria-current=\"true\">中</a><a data-yu=\"fr\" h"
+ },
+ {
+  "k": "中文",
+  "at": [
+   "src/index.html",
+   "src/index.html",
+   "src/index.html"
+  ],
+  "ctx": "html 里写死的字：ect aria-label=\"换语言\" autocomplete=\"off\"><option value=\"zh\" lang=\"zh-CN\" selected>中文</option><option valu"
+ },
+ {
+  "k": "尼格罗尼",
+  "at": [
+   "src/index.html"
+  ],
+  "ctx": "html 里写死的字：向键也可以\"></div> <div id=\"info\"> <div class=\"txt\"> <h1 id=\"iName\">尼格罗尼</h1> <p id=\""
+ },
+ {
+  "k": "上手调这杯",
+  "at": [
+   "src/index.html",
+   "src/index.html"
+  ],
+  "ctx": "html 里写死的字：div> <div class=\"act\"> <button id=\"iGo\" class=\"main\" type=\"button\">上手调这杯</button> <bu"
+ },
+ {
+  "k": "看配方",
+  "at": [
+   "src/index.html",
+   "src/index.html"
+  ],
+  "ctx": "html 里写死的字：type=\"button\">上手调这杯</button> <button id=\"iRec\" class=\"sub\" type=\"button\">看配方</button> <bu"
+ },
+ {
+  "k": "大师",
+  "at": [
+   "src/index.html"
+  ],
+  "ctx": "html 里写死的字：a-pressed=\"true\">酒单</button><button id=\"tabM\" type=\"button\" aria-pressed=\"false\">大师</button><button id=\""
+ },
+ {
+  "k": "我的酒柜",
+  "at": [
+   "src/index.html"
+  ],
+  "ctx": "html 里写死的字：-pressed=\"false\">大师</button><button id=\"tabB\" type=\"button\" aria-pressed=\"false\">我的酒柜</button></h2><p id=\""
+ },
+ {
+  "k": "写一份自己的配方",
+  "at": [
+   "src/index.html"
+  ],
+  "ctx": "html 里写死的字：complete=\"off\" aria-label=\"搜索酒名或原料\"><button id=\"write\" class=\"sub\" type=\"button\">写一份自己的配方</button><button id=\""
+ },
+ {
+  "k": "粘贴朋友的分享码",
+  "at": [
+   "src/index.html"
+  ],
+  "ctx": "html 里写死的字：ub\" type=\"button\">写一份自己的配方</button><button id=\"wPaste\" class=\"sub\" type=\"button\">粘贴朋友的分享码</button><claude-shar"
+ },
+ {
+  "k": "清空",
+  "at": [
+   "src/index.html"
+  ],
+  "ctx": "html 里写死的字：ain\" id=\"bGo\" type=\"button\"></button><button class=\"sub\" id=\"bClr\" type=\"button\">清空</button><div class=\""
+ },
+ {
+  "k": "酒谱的用量以国际调酒师协会（IBA）官网为准，标“约”的是协会没有写毫升数的，比如“加满”“几茶匙糖”，这里换成了常用的毫升数。金汤力、蓝色潟湖、秀兰邓波儿取自 Difford's Guide；大师的作品，出处写在每杯的配方里。酒精度按配方估算，仅供参考。",
+  "at": [
+   "src/index.html"
+  ],
+  "ctx": "html 里写死的字：id=\"grid\"></ul></div> <div class=\"lfoot\"> <footer class=\"wrap\"> <p>酒谱的用量以国际调酒师协会（IBA）官网为准，标“约”的是协会没有写毫升数的，比如“加满”“几茶匙糖”，这里换成了常用的毫升数。金汤力、蓝色潟湖、秀兰邓波儿取自 Difford's Guide；大师的作品，出处写在每杯的配方里。酒精度按配方估算，仅供参考。</p> <p>酒柜里的瓶子照"
+ },
+ {
+  "k": "酒柜里的瓶子照着市面上能买到的真酒做，酒标是我们自己重画的，只为了好认，和这些品牌没有合作关系。",
+  "at": [
+   "src/index.html"
+  ],
+  "ctx": "html 里写死的字：升数。金汤力、蓝色潟湖、秀兰邓波儿取自 Difford's Guide；大师的作品，出处写在每杯的配方里。酒精度按配方估算，仅供参考。</p> <p>酒柜里的瓶子照着市面上能买到的真酒做，酒标是我们自己重画的，只为了好认，和这些品牌没有合作关系。</p> <p>未成年人请勿饮"
+ },
+ {
+  "k": "未成年人请勿饮酒。喝了酒别开车。",
+  "at": [
+   "src/index.html"
+  ],
+  "ctx": "html 里写死的字：仅供参考。</p> <p>酒柜里的瓶子照着市面上能买到的真酒做，酒标是我们自己重画的，只为了好认，和这些品牌没有合作关系。</p> <p>未成年人请勿饮酒。喝了酒别开车。</p> <p class=\""
+ },
+ {
+  "k": "离开",
+  "at": [
+   "src/index.html"
+  ],
+  "ctx": "html 里写死的字：inejoin=\"round\" aria-hidden=\"true\"><path d=\"M20 12H4M10 6l-6 6 6 6\"/></svg><span>离开</span></button> "
+ },
+ {
+  "k": "按住倒",
+  "at": [
+   "src/index.html",
+   "src/index.html"
+  ],
+  "ctx": "html 里写死的字：></u></div> <div class=\"btns\"><button id=\"hold\" class=\"main\" type=\"button\">按住倒</button><button id=\""
+ },
+ {
+  "k": "替我倒",
+  "at": [
+   "src/index.html"
+  ],
+  "ctx": "html 里写死的字：ass=\"main\" type=\"button\">按住倒</button><button id=\"auto\" class=\"sub\" type=\"button\">替我倒</button><button id=\""
+ },
+ {
+  "k": "跳过",
+  "at": [
+   "src/index.html"
+  ],
+  "ctx": "html 里写死的字：lass=\"sub\" type=\"button\">替我倒</button><button id=\"skip\" class=\"sub\" type=\"button\">跳过</button></div> <"
+ },
+ {
+  "k": "改成拿手机摇",
+  "at": [
+   "src/index.html"
+  ],
+  "ctx": "html 里写死的字：utton></div> </div> <button id=\"motion\" class=\"sub\" type=\"button\" hidden>改成拿手机摇</button> <div id"
+ },
+ {
+  "k": "按住画面或空格键也行，回车跳过",
+  "at": [
+   "src/index.html"
+  ],
+  "ctx": "html 里写死的字： <div id=\"sList\" aria-hidden=\"true\"></div> <p id=\"sTip\" aria-hidden=\"true\">按住画面或空格键也行，回车跳过</p> </section> "
+ },
+ {
+  "k": "调好了",
+  "at": [
+   "src/index.html"
+  ],
+  "ctx": "html 里写死的字：<small id=\"fHoldN\"></small></button><button id=\"fDone\" class=\"sub\" type=\"button\">调好了</button><button id=\""
+ },
+ {
+  "k": "撤回",
+  "at": [
+   "src/index.html",
+   "src/index.html"
+  ],
+  "ctx": "html 里写死的字：=\"button\">调好了</button><button id=\"fUndo\" class=\"sub\" data-t=\"undo\" type=\"button\">撤回</button></div> <"
+ },
+ {
+  "k": "按住画面或空格键也行",
+  "at": [
+   "src/index.html"
+  ],
+  "ctx": "html 里写死的字：ata-t=\"undo\" type=\"button\">撤回</button></div> <p id=\"fTip\" aria-hidden=\"true\">按住画面或空格键也行</p> </section> "
+ },
+ {
+  "k": "满上是一个可以上手的鸡尾酒调酒台，外加一整块红酒。左右滑动挑一杯酒，按住画面倒酒，松手就停，还能加冰、搅拌、摇壶、放装饰，最后看每样原料差了几毫升。35 款经典酒，加上十位世界级调酒师的 63 款作品，一格一杯摆在立体的格子柜里。酒柜里的 145 样原料照市面上的瓶子做成 3D，能拿近了转着看，有几样点开有详细介绍。也能自由调、保存和分享自己的配方。红酒单独一块：转转地球，从国家一路放大到村子，看哪儿出什么酒；一千二百多款红酒，点开有现在多少钱、能不能喝、什么味道、怎么喝、配什么菜，能按葡萄、价钱、口味筛。画面是白底的实时 3D。类似：鸡尾酒模拟器、电子酒单、红酒产区地图。",
+  "at": [
+   "src/index.html"
+  ],
+  "ctx": "属性 content"
+ },
+ {
+  "k": "按住倒酒，松手就停。35 款经典鸡尾酒，加上十位世界级调酒师的 63 款作品，每一杯都能上手调。",
+  "at": [
+   "src/index.html"
+  ],
+  "ctx": "属性 content"
+ },
+ {
+  "k": "满上，回到酒单开头",
+  "at": [
+   "src/index.html"
+  ],
+  "ctx": "属性 aria-label"
+ },
+ {
+  "k": "换语言",
+  "at": [
+   "src/index.html"
+  ],
+  "ctx": "属性 aria-label"
+ },
+ {
+  "k": "左右滑动选酒，方向键也可以",
+  "at": [
+   "src/index.html"
+  ],
+  "ctx": "属性 aria-label"
+ },
+ {
+  "k": "上一杯",
+  "at": [
+   "src/index.html"
+  ],
+  "ctx": "属性 aria-label"
+ },
+ {
+  "k": "翻到第几杯",
+  "at": [
+   "src/index.html"
+  ],
+  "ctx": "属性 aria-label"
+ },
+ {
+  "k": "下一杯",
+  "at": [
+   "src/index.html"
+  ],
+  "ctx": "属性 aria-label"
+ },
+ {
+  "k": "搜酒名或原料，比如 金巴利",
+  "at": [
+   "src/index.html"
+  ],
+  "ctx": "属性 placeholder"
+ },
+ {
+  "k": "搜索酒名或原料",
+  "at": [
+   "src/index.html"
+  ],
+  "ctx": "属性 aria-label"
+ },
+ {
+  "k": "按口味筛选",
+  "at": [
+   "src/index.html"
+  ],
+  "ctx": "属性 aria-label"
+ },
+ {
+  "k": "按基酒筛选",
+  "at": [
+   "src/index.html"
+  ],
+  "ctx": "属性 aria-label"
+ },
+ {
+  "k": "按调酒师看",
+  "at": [
+   "src/index.html"
+  ],
+  "ctx": "属性 aria-label"
+ },
+ {
+  "k": "按种类看",
+  "at": [
+   "src/index.html"
+  ],
+  "ctx": "属性 aria-label"
+ },
+ {
+  "k": "点一下做什么",
+  "at": [
+   "src/index.html"
+  ],
+  "ctx": "属性 aria-label"
+ },
+ {
+  "k": "吧台，按住空格键也能倒酒",
+  "at": [
+   "src/index.html"
+  ],
+  "ctx": "属性 aria-label"
+ },
+ {
+  "k": "离开吧台",
+  "at": [
+   "src/index.html"
+  ],
+  "ctx": "属性 aria-label"
+ },
+ {
+  "k": "原料分类",
+  "at": [
+   "src/index.html"
+  ],
+  "ctx": "属性 aria-label"
+ },
+ {
+  "k": "原料",
+  "at": [
+   "src/index.html"
+  ],
+  "ctx": "属性 aria-label"
+ },
+ {
+  "k": "搅一搅",
+  "at": [
+   "src/index.html"
+  ],
+  "ctx": "属性 aria-label"
+ },
+ {
+  "k": "摇一摇",
+  "at": [
+   "src/index.html"
+  ],
+  "ctx": "属性 aria-label"
+ },
+ {
+  "k": "关闭",
+  "at": [
+   "src/index.html"
+  ],
+  "ctx": "属性 aria-label"
+ },
+ {
+  "k": "放回去",
+  "at": [
+   "src/index.html"
+  ],
+  "ctx": "属性 aria-label"
+ },
+ {
+  "k": "左边一格",
+  "at": [
+   "src/index.html"
+  ],
+  "ctx": "属性 aria-label"
+ },
+ {
+  "k": "右边一格",
+  "at": [
+   "src/index.html"
+  ],
+  "ctx": "属性 aria-label"
+ }
+]

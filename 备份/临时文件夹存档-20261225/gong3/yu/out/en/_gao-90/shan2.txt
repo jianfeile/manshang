@@ -1,0 +1,12 @@
+pt-alentejo-portalegre.one
+pt-alentejo-moura.one
+ch-geneve.known
+hu-eger.known
+ro-dobrogea-murfatlar.one
+bg-thrace-asenovgrad.one
+gr-thessaly.one
+gr-epirus.one
+hr-dalmatia-hvar.one
+tr-marmara-kirklareli.one
+tr-anatolia.one
+tr-anatolia-kapadokya.one

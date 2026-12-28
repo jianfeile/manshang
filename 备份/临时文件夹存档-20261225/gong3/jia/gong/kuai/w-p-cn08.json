@@ -1,0 +1,1772 @@
+[
+ {
+  "id": "w-changyu-duomingli",
+  "seq": null,
+  "zh": "张裕 多名利 赤霞珠",
+  "short": "多名利赤霞珠",
+  "aka": [
+   "多名利",
+   "张裕多名利"
+  ],
+  "name": "Changyu Duomingli Cabernet Sauvignon",
+  "maker": "Changyu",
+  "mz": "张裕",
+  "reg": "cn-yantai",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "赤霞珠"
+  ],
+  "abv": 13,
+  "lev": [
+   2.5,
+   2,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "红樱桃",
+   "李子",
+   "山楂"
+  ],
+  "depth": 3,
+  "shape": "bordeaux",
+  "look": "cn",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2019,
+  "y1": 2024,
+  "type": "plain",
+  "now": {
+   "p": 35,
+   "c": "CNY",
+   "d": "2026-12-25",
+   "s": "京东（什么值得买上看到的）",
+   "u": "https://wiki.smzdm.com/p/rnz5j1d/"
+  },
+  "ps": [
+   {
+    "p": 27.83,
+    "c": "CNY",
+    "d": "2026-12-25",
+    "s": "京东（什么值得买上看到的）",
+    "u": "https://wiki.smzdm.com/p/pr56310/",
+    "k": "整箱折单瓶"
+   },
+   {
+    "p": 28,
+    "c": "CNY",
+    "d": "2026-12-25",
+    "s": "买购网上的参考价",
+    "u": "https://www.maigoo.com/news/529758.html",
+    "k": "整箱折单瓶"
+   }
+  ],
+  "text": {
+   "one": "张裕三十来块的赤霞珠，平常吃饭开一瓶，煮热红酒也不心疼。",
+   "what": [
+    "张裕卖几十块干红用的牌子，葡萄写的是赤霞珠。名下分好几种：海边葡萄园、经典老门头、窖藏优选级，还有圆筒装的特选级。",
+    "名字长得像，容易点错。这页说的是标题里只写“多名利 赤霞珠”的那款，不带级别。"
+   ],
+   "money": [
+    "京东单瓶 35 元，会员 32 元。六瓶一箱 167 元，摊下来不到 28 元。海边葡萄园那款的双支礼盒标 108 元，一瓶合 54 元，别跟这款搞混。"
+   ],
+   "now": [
+    "网上没标年份，按 2024 年的看，眼下到 2027 年果味最足，过了 2028 年就只剩酸了。下单前问一声灌装日期，挑近的要。"
+   ],
+   "get": "苏宁自营卖的这款攒了 2.4 万多条评价，京东也有单瓶和整箱。",
+   "nose": "熟透的红果子味，不冲，凑近了才闻得见一点酒香。",
+   "mouth": "偏酸，不厚，涩只有一点点，像泡过两遍的红茶。",
+   "end": "咽下去就没了，嘴里剩一点山楂似的酸。",
+   "cmp": "张裕解百纳贵出近百块，圆一些，有青椒味。这瓶少了青椒味，更薄也更酸，胜在便宜。",
+   "land": [
+    "牌子是烟台的。烟台靠海，夏天雨多，这一带的赤霞珠长不出西北那种浓劲，酒偏清瘦。瓶身要是写着新疆葡萄园，那是张裕另一款。"
+   ],
+   "food": [
+    [
+     "番茄鸡蛋面",
+     "番茄的酸跟它差不多，吃着顺。"
+    ],
+    [
+     "肥牛火锅",
+     "清汤或番茄锅底，肥牛的油厚，酸一来就不腻了。"
+    ],
+    [
+     "照烧鸡腿",
+     "酱汁带甜，酒就没那么酸了。"
+    ],
+    [
+     "水煮鱼（别配）",
+     "花椒辣油一上来，它就只剩酸了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-changyu-texuan-cabernet",
+     "同门加十几块，厚实一点"
+    ],
+    [
+     "w-greatwall-classic-3-jiebaina",
+     "长城的二十多块，也是下饭酒"
+    ],
+    [
+     "w-casillero-cabernet",
+     "智利赤霞珠，果子更熟更甜"
+    ]
+   ],
+   "label": [
+    [
+     "多名利",
+     "张裕旗下的牌子，跟葡萄、年份都没关系"
+    ],
+    [
+     "海边葡萄园",
+     "多名利里的一款，另有价钱"
+    ],
+    [
+     "老门头",
+     "也算多名利，名字说的是张裕从前的大门"
+    ],
+    [
+     "干红",
+     "糖基本发酵完了，喝着不甜"
+    ]
+   ],
+   "story": [
+    "张裕 1892 年开在烟台，出钱的张弼士是南洋回来的商人，前后砸进去 300 万两白银。1915 年巴拿马博览会，张裕带回来四块金牌，其中一块给了白兰地，一块给了雷司令白葡萄酒。"
+   ],
+   "src": [
+    [
+     "什么值得买：单瓶价",
+     "https://wiki.smzdm.com/p/rnz5j1d/"
+    ],
+    [
+     "什么值得买：六瓶装",
+     "https://wiki.smzdm.com/p/pr56310/"
+    ],
+    [
+     "买购网：张裕各款",
+     "https://www.maigoo.com/news/529758.html"
+    ],
+    [
+     "苏宁：张裕干红",
+     "https://search.suning.com/张裕干红葡萄酒/"
+    ],
+    [
+     "The China Vine：张裕",
+     "https://thechinavine.pages.dev/ch07_shandong/02_changyu/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "京东单瓶 750 毫升划线价 35 元，PLUS 会员 32 元；赤霞珠；烟台产；页面没写价格日期",
+    "https://wiki.smzdm.com/p/rnz5j1d/"
+   ],
+   [
+    "京东六瓶 167 元起，折 27.83 元；口感偏酸，深宝石红，果香",
+    "https://wiki.smzdm.com/p/pr56310/"
+   ],
+   [
+    "买购网标六瓶 168 元、双支礼盒 108 元、特选级单瓶 51 元",
+    "https://www.maigoo.com/news/529758.html"
+   ],
+   [
+    "苏宁自营多名利有海边葡萄园、老门头、窖藏优选级、特选级圆筒、V9 几种，评价 2.4 万多",
+    "https://search.suning.com/张裕干红葡萄酒/"
+   ],
+   [
+    "1892 年张弼士投 300 万两白银创办",
+    "https://www.maigoo.com/news/529758.html"
+   ],
+   [
+    "1915 年巴拿马四块金牌",
+    "https://thechinavine.pages.dev/ch07_shandong/02_changyu/"
+   ],
+   [
+    "这款没写度数；苏宁上多名利的海边葡萄园、老门头都标 13 度，照着估的",
+    "估的"
+   ],
+   [
+    "年份是估的：各家页面都没写年份",
+    "估的"
+   ],
+   [
+    "涩、厚薄按同类写的；酸照什么值得买的说法",
+    "味道一部分按同类写的"
+   ]
+  ]
+ },
+ {
+  "id": "w-changyu-youxuan-cabernet",
+  "seq": null,
+  "zh": "张裕 优选级 赤霞珠",
+  "short": "张裕优选级",
+  "aka": [
+   "张裕优选",
+   "多名利窖藏优选级"
+  ],
+  "name": "Changyu Selected Cabernet Sauvignon",
+  "maker": "Changyu",
+  "mz": "张裕",
+  "reg": "cn-yantai",
+  "cls": "优选级",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "赤霞珠"
+  ],
+  "abv": 13,
+  "lev": [
+   3,
+   2.5,
+   2.5,
+   2.5
+  ],
+  "kw": [
+   "黑樱桃",
+   "李子",
+   "甘草"
+  ],
+  "depth": 3,
+  "shape": "bordeaux",
+  "look": "cn",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2019,
+  "y1": 2024,
+  "type": "plain",
+  "now": {
+   "p": 36.33,
+   "c": "CNY",
+   "d": "2026-12-25",
+   "s": "张裕自营旗舰店（买购网上看到的）",
+   "u": "https://www.maigoo.com/news/529758.html",
+   "k": "整箱折单瓶"
+  },
+  "ps": [
+   {
+    "p": 52.67,
+    "c": "CNY",
+    "d": "2026-12-25",
+    "s": "张裕官方旗舰店（买购网上看到的）",
+    "u": "https://www.maigoo.com/news/529758.html",
+    "k": "整箱折单瓶"
+   }
+  ],
+  "text": {
+   "one": "整箱买合三十六块一瓶的张裕赤霞珠，软和，不怎么酸，摆席用得上。",
+   "what": [
+    "苏宁上的全名叫“多名利窖藏优选级”，所以它跟多名利是一家子，只是多了个级别。单一种葡萄，赤霞珠。",
+    "“优选级”“特选级”是张裕自己排的先后，优选在下，特选在上，跟国家评级没有关系。"
+   ],
+   "money": [
+    "同是六瓶一箱，自营旗舰店标 218 元，官方旗舰店标 316 元，差了快一百。两家名字像，下单前看清进的是哪家。"
+   ],
+   "now": [
+    "照 2024 年的算，现在开正合适，2027 年以前喝完最划算，拖过 2028 年就没什么果味了。别看名字里有“窖藏”就往柜子里存。"
+   ],
+   "get": "单瓶、双支礼盒、六瓶箱都有得卖，张裕自营店和苏宁自营好找。",
+   "nose": "李子、黑樱桃，酒香比果香先出来。",
+   "mouth": "不厚不薄，涩有一层，抿一下就化开，酸不高，好入口。",
+   "end": "收得干净，留一点甘草味。",
+   "cmp": "论厚薄、涩、酒劲，跟木桐嘉棣差不多，酸低一点。那瓶是覆盆子、蓝莓的鲜果味，它往黑樱桃、李子上走。",
+   "land": [
+    "烟台冬天冷不到哪儿去，葡萄藤露天就能过年，省下一道埋土的工。夏天湿气重，7 月空气湿度能到八成多，果子容易烂，不敢留在藤上等太熟，酒也就浓不起来。"
+   ],
+   "food": [
+    [
+     "红烧排骨",
+     "酱香浓，肉带油，喝一口涩的，嘴里就清了。"
+    ],
+    [
+     "京酱肉丝",
+     "甜面酱的甜，把酒里的李子味带出来。"
+    ],
+    [
+     "可乐鸡翅",
+     "甜口的菜怕酒酸，这瓶酸低，两边不打架。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-changyu-duomingli",
+     "同一家，更轻，价钱差不多"
+    ],
+    [
+     "w-greatwall-gold-label-cabernet",
+     "长城的赤霞珠，贵一倍，涩重一点"
+    ],
+    [
+     "w-helan-hong-classic",
+     "宁夏的，一百多块，厚得多，酒劲也大"
+    ],
+    [
+     "w-changyu-noble-dragon",
+     "同门的蛇龙珠，多股青椒味"
+    ]
+   ],
+   "label": [
+    [
+     "优选级",
+     "张裕自己定的档，在特选级下面"
+    ],
+    [
+     "窖藏",
+     "写在款名里的两个字，各家没有统一标准"
+    ],
+    [
+     "赤霞珠",
+     "葡萄名，外文写 Cabernet Sauvignon"
+    ],
+    [
+     "CHANGYU",
+     "张裕的旧式拼音，出口也用它"
+    ]
+   ],
+   "story": [
+    "说到酒窖，张裕吃过苦头。1894 年它在烟台海边动工挖地下酒窖，离海不到一百米，海水往里渗，塌了三回，前后 11 年才修成。"
+   ],
+   "src": [
+    [
+     "买购网：张裕各款",
+     "https://www.maigoo.com/news/529758.html"
+    ],
+    [
+     "苏宁：张裕干红",
+     "https://search.suning.com/张裕干红葡萄酒/"
+    ],
+    [
+     "The China Vine：张裕",
+     "https://thechinavine.pages.dev/ch07_shandong/02_changyu/"
+    ],
+    [
+     "The China Vine：山东的天气",
+     "https://thechinavine.pages.dev/ch07_shandong/01_terroir/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "优选级赤霞珠六支装：自营旗舰店 218 元（折 36.33 元），官方旗舰店 316 元（折 52.67 元）",
+    "https://www.maigoo.com/news/529758.html"
+   ],
+   [
+    "苏宁自营商品名写“张裕多名利窖藏优选级赤霞珠”，有单瓶、双支、六瓶",
+    "https://search.suning.com/张裕干红葡萄酒/"
+   ],
+   [
+    "介绍说酒体深红、酒香浓郁",
+    "https://www.maigoo.com/news/529758.html"
+   ],
+   [
+    "酒窖离海不到 100 米，海水渗漏塌过三回，修了 11 年",
+    "https://thechinavine.pages.dev/ch07_shandong/02_changyu/"
+   ],
+   [
+    "蓬莱一带不埋土过冬，7 月相对湿度 84.6%",
+    "https://thechinavine.pages.dev/ch07_shandong/01_terroir/"
+   ],
+   [
+    "1894 年动工",
+    "https://en.wikipedia.org/wiki/Changyu"
+   ],
+   [
+    "苏宁自营单瓶的简介写 13 度，柔和顺口、低酸易饮",
+    "估的"
+   ],
+   [
+    "年份是估的：页面都没写年份",
+    "估的"
+   ],
+   [
+    "味道除颜色、酒香外按同类写的",
+    "味道按同类写的"
+   ]
+  ]
+ },
+ {
+  "id": "w-changyu-texuan-cabernet",
+  "seq": null,
+  "zh": "张裕 特选级 赤霞珠（圆筒）",
+  "short": "张裕特选圆筒",
+  "aka": [
+   "张裕特选",
+   "多名利特选级",
+   "张裕圆筒"
+  ],
+  "name": "Changyu Special Selected Cabernet Sauvignon",
+  "maker": "Changyu",
+  "mz": "张裕",
+  "reg": "cn-yantai",
+  "cls": "特选级",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "赤霞珠"
+  ],
+  "abv": 13,
+  "lev": [
+   3.5,
+   3,
+   3,
+   2.5
+  ],
+  "kw": [
+   "黑加仑",
+   "李子",
+   "樱桃"
+  ],
+  "depth": 3.5,
+  "shape": "bordeaux",
+  "look": "cn",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2019,
+  "y1": 2024,
+  "type": "plain",
+  "now": {
+   "p": 51,
+   "c": "CNY",
+   "d": "2026-12-25",
+   "s": "买购网上的参考价",
+   "u": "https://www.maigoo.com/news/529758.html"
+  },
+  "ps": [
+   {
+    "p": 48.17,
+    "c": "CNY",
+    "d": "2026-12-25",
+    "s": "买购网上的参考价",
+    "u": "https://www.maigoo.com/news/529758.html",
+    "k": "整箱折单瓶"
+   },
+   {
+    "p": 58.67,
+    "c": "CNY",
+    "d": "2026-12-25",
+    "s": "张裕官方旗舰店（买购网上看到的）",
+    "u": "https://www.maigoo.com/news/529758.html",
+    "k": "整箱折单瓶"
+   }
+  ],
+  "text": {
+   "one": "带个圆纸筒的张裕赤霞珠，五十来块，拎去别人家吃饭正合适。",
+   "what": [
+    "苏宁标题写的是“多名利特选级赤霞珠干红（圆筒）”，算多名利里靠上的一款。圆筒是包装，瓶子还是平常的 750 毫升。",
+    "张裕另有一瓶也叫“特选级”，那是解百纳 N158，葡萄换成了蛇龙珠，价钱也高出一截。买的时候得把后半截名字看全。"
+   ],
+   "money": [
+    "单瓶标 51 元。整箱六瓶有标 289 元的，也有标 352 元的，摊下来 48 到 59 元，贵的那箱比单瓶还贵。喝不了六瓶，就买单瓶。"
+   ],
+   "now": [
+    "趁年轻喝。当作 2024 年的，这会儿正好，最晚别拖过 2028 年。圆筒能挡光，挡不了热，别搁厨房灶台边上。"
+   ],
+   "get": "苏宁自营有单瓶、双支和六瓶箱，送礼的话认准标题带“圆筒”。",
+   "nose": "黑加仑打头，跟着李子，晃两下才肯出来。",
+   "mouth": "比同门便宜的那两款实在，涩摸得着，像咬了口没熟透的柿子边。",
+   "end": "有点回甘，几口饭的工夫就散了。",
+   "cmp": "红魔鬼跟它涩、酸、酒劲都是一个档，多了香草、咖啡味。这瓶素，厚上半档，果子没那么甜。",
+   "land": [
+    "赤霞珠皮厚，熟得晚，烟台夏天雨又多，熟不够就又生又瘦，熟够了才有黑加仑味。张裕在新疆、宁夏也种它，那边太阳足，出来的酒浓得多。"
+   ],
+   "food": [
+    [
+     "葱爆牛肉",
+     "牛肉炒得油亮，配这种摸得着的涩，不腻。"
+    ],
+    [
+     "酱肘子",
+     "皮上那层胶粘嘴，喝一口就松了。"
+    ],
+    [
+     "咖喱牛肉饭",
+     "选不辣的块状咖喱，香料盖不住黑加仑。"
+    ],
+    [
+     "清蒸鲈鱼（别配）",
+     "鱼肉嫩，碰上涩会发腥。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-changyu-youxuan-cabernet",
+     "低一档，整箱合三十六块"
+    ],
+    [
+     "w-greatwall-classic-6-jiebaina",
+     "长城也有圆筒装，带青椒味"
+    ],
+    [
+     "w-casillero-cabernet",
+     "同样赤霞珠，果味甜一号"
+    ]
+   ],
+   "label": [
+    [
+     "特选级",
+     "张裕自己的叫法，多名利、解百纳都用它"
+    ],
+    [
+     "圆筒",
+     "外面那层纸筒，送人好看，跟酒没关系"
+    ],
+    [
+     "赤霞珠",
+     "一种皮厚籽多的黑葡萄，涩主要从这儿来"
+    ],
+    [
+     "750ml",
+     "标准瓶，够四五个人各倒一杯"
+    ]
+   ],
+   "story": [
+    "张裕请来的头一位总酿酒师是奥匈帝国的男爵冯·巴保，当时还挂着驻烟台副领事的衔。他从欧洲弄来 124 种葡萄，接在中国野山葡萄的根上养活。1899 年，厂里酿出了葡萄酒。"
+   ],
+   "src": [
+    [
+     "买购网：张裕各款",
+     "https://www.maigoo.com/news/529758.html"
+    ],
+    [
+     "苏宁：张裕干红",
+     "https://search.suning.com/张裕干红葡萄酒/"
+    ],
+    [
+     "The China Vine：张裕",
+     "https://thechinavine.pages.dev/ch07_shandong/02_changyu/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "多名利特选级赤霞珠单瓶 750 毫升参考价 51 元；型号写“特选级赤霞珠红酒 750ml”的六瓶装 289 元（折 48.17 元）；张裕官方旗舰店特选级六瓶 352 元（折 58.67 元），标题带“百年国货旗舰店”字样，没写圆筒",
+    "https://www.maigoo.com/news/529758.html"
+   ],
+   [
+    "苏宁自营商品名“张裕(CHANGYU)多名利特选级赤霞珠干红葡萄酒(圆筒)750ML”，评价 2.4 万多；六瓶装写“特选级赤霞珠圆筒”",
+    "https://search.suning.com/张裕干红葡萄酒/"
+   ],
+   [
+    "同门解百纳 N158 也叫特选级，京东单瓶 133 元",
+    "https://wiki.smzdm.com/p/jxypjy5/"
+   ],
+   [
+    "单宁结构明显、酒体丰满、果香足，是买购网的介绍",
+    "https://www.maigoo.com/news/529758.html"
+   ],
+   [
+    "冯·巴保：奥匈帝国男爵、驻烟台副领事、首任总酿酒师，带来 124 个品种，用野山葡萄作砧木，1899 年出酒",
+    "https://thechinavine.pages.dev/ch07_shandong/02_changyu/"
+   ],
+   [
+    "张裕另有新疆葡萄园赤霞珠，13 度",
+    "https://www.maigoo.com/news/529758.html"
+   ],
+   [
+    "圆筒这款没写度数；苏宁上多名利别的几款都标 13 度，照着估的",
+    "估的"
+   ],
+   [
+    "年份是估的：页面都没写年份",
+    "估的"
+   ],
+   [
+    "黑加仑、李子这些味道词按同类写的",
+    "味道按同类写的"
+   ]
+  ]
+ },
+ {
+  "id": "w-changyu-castel-gernischt",
+  "seq": null,
+  "zh": "张裕卡斯特 特选级 蛇龙珠",
+  "short": "卡斯特蛇龙珠",
+  "aka": [
+   "卡斯特蛇龙珠",
+   "张裕卡斯特酒庄"
+  ],
+  "name": "Chateau Changyu Castel Premium Cabernet Gernischt",
+  "maker": "Chateau Changyu Castel",
+  "mz": "张裕卡斯特酒庄",
+  "reg": "cn-yantai",
+  "cls": "特选级",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "蛇龙珠",
+   "赤霞珠"
+  ],
+  "pct": [
+   75,
+   25
+  ],
+  "pctv": "2022 年份",
+  "abv": 13,
+  "lev": [
+   3.5,
+   3,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "黑加仑",
+   "李子",
+   "巧克力",
+   "香草",
+   "烟熏"
+  ],
+  "depth": 3.5,
+  "shape": "bordeaux",
+  "look": "cn",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2019,
+  "y1": 2022,
+  "type": "cn-mid",
+  "now": {
+   "p": 280,
+   "c": "CNY",
+   "d": "2026-12-25",
+   "s": "张裕自营旗舰店（买购网上看到的）",
+   "u": "https://www.maigoo.com/news/529758.html"
+  },
+  "ps": [
+   {
+    "p": 469,
+    "c": "CNY",
+    "d": "2026-12-25",
+    "s": "张裕官方旗舰店（买购网上看到的）",
+    "u": "https://www.maigoo.com/news/529758.html"
+   }
+  ],
+  "geo": [
+   37.576,
+   121.174
+  ],
+  "text": {
+   "one": "张裕的酒庄酒，拿蛇龙珠当主角，黑加仑里带巧克力味，涩是软的。",
+   "what": [
+    "张裕跟法国卡斯特合开的酒庄做的，就在烟台开发区。蛇龙珠里掺了赤霞珠：2019 年份掺 15%，2022 年份掺到 25%。",
+    "上面还有一档“珍藏级”，外文写 Reserva，带薄荷味。两瓶名字只差一个词，结账前对一眼。"
+   ],
+   "money": [
+    "自营旗舰店标 280 元，官方旗舰店标 469 元，同一款差出一百八九。",
+    "同门的解百纳 N158 京东卖 133 元，这瓶要两倍多。庄里的蛇龙珠六瓶装有标 1828 元的，合 305 元一瓶，不比单瓶划算。"
+   ],
+   "now": [
+    "2022 年份正好喝，巧克力味足，涩也软，2028 年前开都合适，别拖过 2031 年。2019 年份烟熏、皮革味重些，手里有的话，2029 年前喝掉。"
+   ],
+   "get": "网店单支、双支、六支都有，多半带礼盒。去烟台玩，酒庄可以参观。",
+   "nose": "巧克力和香草先飘出来，底下是黑加仑、黑李子。",
+   "mouth": "中等偏厚，涩是软的，只稍微抓一下舌头，酸够用。",
+   "end": "带点咸鲜，像刚嚼过一片牛肉干，留得不短。",
+   "cmp": "跟瑞格尔侯爵珍藏一样厚、一样涩，酒劲小了一大截。那瓶是桂皮、松针，这瓶是黑加仑、巧克力。",
+   "land": [
+    "酒庄有 135 公顷左右的葡萄园。门口那片种了 180 个品种，各栽一点，主要给游客认葡萄用。",
+    "蛇龙珠在莱西要等到 9 月最后两周才摘，在胶东算收得晚的。没熟透的话，青椒味会很冲。"
+   ],
+   "food": [
+    [
+     "烟台焖子",
+     "煎出焦壳，浇麻酱蒜汁，酒里的烟熏味跟它对路。"
+    ],
+    [
+     "黑椒牛柳",
+     "胡椒和黑加仑搭，肉嫩，涩不碍事。"
+    ],
+    [
+     "酱焖茄子",
+     "茄子吸油，这瓶酸够，吃着不腻。"
+    ],
+    [
+     "烤五花肉",
+     "肥油多，烤焦的边跟酒里的烟熏味是一路。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-changyu-noble-dragon",
+     "也是蛇龙珠，便宜一半多"
+    ],
+    [
+     "w-xige-jade-dove-gernischt",
+     "宁夏纯蛇龙珠，胡椒味重，更冲"
+    ],
+    [
+     "w-san-pedro-1865-carmenere",
+     "智利佳美娜，跟蛇龙珠是同一种"
+    ]
+   ],
+   "label": [
+    [
+     "Castel",
+     "法国卖酒的大公司，酒庄的合伙人"
+    ],
+    [
+     "Cabernet Gernischt",
+     "蛇龙珠的外文名"
+    ],
+    [
+     "特选级",
+     "英文印成 Premium，张裕自己定的档"
+    ],
+    [
+     "酒庄酒",
+     "葡萄种植、酿造、装瓶都算在一家庄子头上"
+    ]
+   ],
+   "story": [
+    "2002 年，张裕出七成、卡斯特出三成，在烟台盖了这座庄。有本讲中国葡萄酒的网书说，国内专门照法国酒庄的样子盖，它是头一家。",
+    "2008 年有个外国酒评人来逛，见地窖里摆着约 2000 只法国、西班牙橡木桶，红酒标 388 元，他嫌贵。2019 年份的这款，后来在 Decanter 的大赛上拿了金奖。"
+   ],
+   "myth": [
+    [
+     "蛇龙珠是中国土生的葡萄。",
+     "1892 年跟着张裕进的山东。验过 DNA，跟智利种得多的佳美娜是同一种。"
+    ]
+   ],
+   "src": [
+    [
+     "Decanter 中国：2022 年份",
+     "https://www.decanterchina.com/en/wine-reviews/2026-dwwa-award-winning-chinese-wines-bronze-86-87-points/chateau-changyu-castel-premium-cabernet-gernischt-yantai-shandong-china-2022"
+    ],
+    [
+     "Decanter 中国：2019 年份",
+     "https://www.decanterchina.com/en/wine-reviews/2023-dwwa-award-winning-chinese-wines-gold-and-silver-i/chateau-changyu-castel-premium-cabernet-gernischt-yantai-shandong-china-2019"
+    ],
+    [
+     "维基百科：张裕",
+     "https://en.wikipedia.org/wiki/Changyu"
+    ],
+    [
+     "Grape Wall 博客：2008 年探访",
+     "https://www.grapewallofchina.com/2008/09/04/on-the-wine-path-in-shandong-visits-to-huadong-changyu-castel-and-chateau-junding/"
+    ],
+    [
+     "买购网：张裕各款",
+     "https://www.maigoo.com/news/529758.html"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "特选级蛇龙珠 750 毫升单瓶：自营旗舰店 280 元，官方旗舰店 469 元",
+    "https://www.maigoo.com/news/529758.html"
+   ],
+   [
+    "2022 年份：蛇龙珠 75%、赤霞珠 25%，13 度；巧克力、香草、黑李、黑加仑，单宁柔和",
+    "https://www.decanterchina.com/en/wine-reviews/2026-dwwa-award-winning-chinese-wines-bronze-86-87-points/chateau-changyu-castel-premium-cabernet-gernischt-yantai-shandong-china-2022"
+   ],
+   [
+    "2019 年份：蛇龙珠 85%、赤霞珠 15%，13 度；黑加仑、樱桃、烘烤、烟熏、皮革，单宁略抓口，收尾长、咸鲜带肉感；2023 年 DWWA 金奖",
+    "https://www.decanterchina.com/en/wine-reviews/2023-dwwa-award-winning-chinese-wines-gold-and-silver-i/chateau-changyu-castel-premium-cabernet-gernischt-yantai-shandong-china-2019"
+   ],
+   [
+    "同庄有 Reserva 蛇龙珠 2019 年份，薄荷味黑加仑",
+    "https://www.decanterchina.com/en/wine-reviews/2023-dwwa-award-winning-chinese-wines-gold-and-silver-i/"
+   ],
+   [
+    "苏宁自营特选级蛇龙珠礼盒，13 度，有双支、六瓶装",
+    "https://search.suning.com/威龙蛇龙珠/"
+   ],
+   [
+    "2002 年建，张裕 70%、卡斯特 30%，国内头一个专门的酒堡模式酒庄",
+    "https://thechinavine.pages.dev/ch07_shandong/02_changyu/"
+   ],
+   [
+    "在烟台开发区，葡萄园约 135 公顷",
+    "https://en.wikipedia.org/wiki/Changyu"
+   ],
+   [
+    "前院种 180 个品种供展示，约 2000 只法国、西班牙橡木桶，2008 年一款红酒 388 元，作者觉得贵",
+    "https://www.grapewallofchina.com/2008/09/04/on-the-wine-path-in-shandong-visits-to-huadong-changyu-castel-and-chateau-junding/"
+   ],
+   [
+    "蛇龙珠在莱西 9 月最后两周采收",
+    "https://www.grapewallofchina.com/2019/10/08/the-best-vintage-denise-consentino-on-making-wine-at-nine-peaks/"
+   ],
+   [
+    "蛇龙珠与佳美娜基因相同",
+    "https://en.wikipedia.org/wiki/Cabernet_Gernischt"
+   ],
+   [
+    "坐标 37.5758, 121.1737",
+    "https://nominatim.openstreetmap.org/search?q=张裕卡斯特酒庄&format=json&limit=3"
+   ],
+   [
+    "年份：网店没写，照 2026 年大赛上见到的 2022 年份摆",
+    "https://www.decanterchina.com/en/wine-reviews/2026-dwwa-award-winning-chinese-wines-bronze-86-87-points"
+   ],
+   [
+    "庄里蛇龙珠六瓶装 1828 元，折 304.67 元；标题没写特选级",
+    "https://www.maigoo.com/news/529758.html"
+   ],
+   [
+    "解百纳 N158 京东单瓶 133 元",
+    "https://wiki.smzdm.com/p/jxypjy5/"
+   ]
+  ]
+ },
+ {
+  "id": "w-weilong-21-year-gernischt",
+  "seq": null,
+  "zh": "威龙 21 年树龄 蛇龙珠",
+  "short": "威龙金版21年",
+  "aka": [
+   "威龙金版蛇龙珠",
+   "威龙 21 年"
+  ],
+  "name": "Weilong 21-Year-Old Vine Cabernet Gernischt",
+  "maker": "Weilong（Grand Dragon）",
+  "mz": "威龙",
+  "reg": "cn-yantai",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "蛇龙珠"
+  ],
+  "abv": "12–13",
+  "lev": [
+   3,
+   2.5,
+   3,
+   2
+  ],
+  "kw": [
+   "黑加仑",
+   "青椒",
+   "香草"
+  ],
+  "depth": 3,
+  "shape": "bordeaux",
+  "look": "cn",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2019,
+  "y1": 2024,
+  "type": "plain",
+  "now": {
+   "p": 41.33,
+   "c": "CNY",
+   "d": "2026-12-25",
+   "s": "威龙自营旗舰店（买购网上看到的）",
+   "u": "https://www.maigoo.com/news/529763.html",
+   "k": "整箱折单瓶"
+  },
+  "text": {
+   "one": "四十来块的蛇龙珠，进过橡木桶。标上那个 21，数的是葡萄树的岁数。",
+   "what": [
+    "威龙是烟台龙口的厂，外文牌子叫 Grand Dragon。这款全名很长：21 年树龄、金版、橡木桶。葡萄用蛇龙珠，烟台一带的老熟人。"
+   ],
+   "money": [
+    "六瓶一箱标 248 元，合 41 元一瓶。张裕多名利也按整箱算，它每瓶贵十几块，多了木桶味。同名还有一款白的，用雷司令，别顺手点错。"
+   ],
+   "now": [
+    "买来就开。按 2024 年的说，2025 到 2027 年是好时候，到 2028 年就差不多到头了。树老不等于酒能放，几十块的酒，桶味撑不了几年。"
+   ],
+   "get": "京东有六瓶整箱，评价过万条。网上少见拆开卖的。",
+   "nose": "一股青椒味，混着黑加仑，后头有点香草。",
+   "mouth": "圆，不费劲，涩像晾凉了的茶水，酸刚刚好。",
+   "end": "木头的甜香多留一会儿，别的先走了。",
+   "cmp": "张裕解百纳也是蛇龙珠，厚薄、涩、酸都接近。那瓶花香多一点；这瓶木桶的香草味明显，整箱算下来不到它一半的价。",
+   "land": [
+    "威龙的老家龙口在烟台西北边，临着渤海，这一带冬天葡萄不用埋土，藤少受折腾，容易活到老。威龙在甘肃、新疆也有园子，这瓶的葡萄从哪儿来，看背标。"
+   ],
+   "food": [
+    [
+     "尖椒炒肉",
+     "青椒味遇上青椒味，挺合。"
+    ],
+    [
+     "韭菜盒子",
+     "油煎的皮，配它的酸，不腻。"
+    ],
+    [
+     "炖排骨豆角",
+     "豆角的青气跟酒是一路。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-weilong-93-gernischt",
+     "自家另一款蛇龙珠，也进过桶"
+    ],
+    [
+     "w-changyu-noble-dragon",
+     "名气大，花香多一点，贵不少"
+    ],
+    [
+     "w-casillero-carmenere",
+     "智利佳美娜，同一种葡萄，更熟"
+    ]
+   ],
+   "label": [
+    [
+     "21 年树龄",
+     "结果的那些藤种了 21 年，跟酒的年份是两码事"
+    ],
+    [
+     "金版",
+     "威龙自己起的款名"
+    ],
+    [
+     "橡木桶",
+     "酒在木桶里待过，香草味从这儿来"
+    ],
+    [
+     "GRAND DRAGON",
+     "威龙的外文牌子，直译是大龙"
+    ]
+   ],
+   "story": [
+    "威龙 1982 年在龙口起家，2007 年改成股份公司，2016 年 5 月在上海上了市。总部那条路，就叫威龙大道。"
+   ],
+   "myth": [
+    [
+     "写着 21 年，就是存了 21 年的老酒。",
+     "21 说的是葡萄树的年纪。真存了那么久的，四十来块买不到，瓶上会另外标采收年份。"
+    ]
+   ],
+   "src": [
+    [
+     "买购网：威龙各款",
+     "https://www.maigoo.com/news/529763.html"
+    ],
+    [
+     "买购网：威龙介绍",
+     "https://www.maigoo.com/maigoocms/special/chi/003weilong.html"
+    ],
+    [
+     "京东：威龙商品",
+     "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=威龙（GRAND%20DRAGON）"
+    ],
+    [
+     "新浪财经：威龙股份",
+     "https://vip.stock.finance.sina.com.cn/corp/go.php/vCI_CorpInfo/stockid/603779.phtml"
+    ],
+    [
+     "维基百科：蛇龙珠",
+     "https://en.wikipedia.org/wiki/Cabernet_Gernischt"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "“威龙 21 年树龄金版蛇龙珠橡木桶干红 750ml*6 支整箱”参考价 248 元，折 41.33 元；没写度数和年份",
+    "https://www.maigoo.com/news/529763.html"
+   ],
+   [
+    "京东“威龙 21 年树龄金版橡木桶干红 750ml*6 支整箱”，评价 10000+，这条标题里没写葡萄名",
+    "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=威龙（GRAND%20DRAGON）"
+   ],
+   [
+    "同名白葡萄酒用雷司令，标 58 元",
+    "https://www.maigoo.com/news/529763.html"
+   ],
+   [
+    "始创于 1982 年；地址龙口市威龙大道 567 号；英文牌子 Grand Dragon",
+    "https://www.maigoo.com/maigoocms/special/chi/003weilong.html"
+   ],
+   [
+    "2007 年 12 月 17 日成立股份公司，2016 年 5 月 16 日上市（603779）",
+    "https://vip.stock.finance.sina.com.cn/corp/go.php/vCI_CorpInfo/stockid/603779.phtml"
+   ],
+   [
+    "蛇龙珠带青椒味",
+    "https://en.wikipedia.org/wiki/Cabernet_Gernischt"
+   ],
+   [
+    "烟台蓬莱一带冬天不埋土",
+    "https://thechinavine.pages.dev/ch07_shandong/01_terroir/"
+   ],
+   [
+    "酒精度没查到，12–13 是估的",
+    "估的"
+   ],
+   [
+    "年份是估的：页面没写",
+    "估的"
+   ],
+   [
+    "味道没有单款描述，按烟台平价蛇龙珠写的",
+    "味道按同类写的"
+   ],
+   [
+    "张裕解百纳特选级六瓶 529 元，折 88.17 元",
+    "https://wiki.smzdm.com/p/njnn8v/"
+   ]
+  ]
+ },
+ {
+  "id": "w-weilong-93-gernischt",
+  "seq": null,
+  "zh": "威龙 93 珍藏 蛇龙珠",
+  "short": "威龙93珍藏",
+  "aka": [
+   "威龙金奖 93",
+   "威龙 93"
+  ],
+  "name": "Weilong 93 Reserve Cabernet Gernischt",
+  "maker": "Weilong（Grand Dragon）",
+  "mz": "威龙",
+  "reg": "cn-yantai",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "蛇龙珠"
+  ],
+  "abv": "12–13",
+  "lev": [
+   3,
+   2.5,
+   3,
+   2
+  ],
+  "kw": [
+   "李子",
+   "黑加仑",
+   "青椒",
+   "烤木头"
+  ],
+  "depth": 3,
+  "shape": "bordeaux",
+  "look": "cn",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2019,
+  "y1": 2024,
+  "type": "plain",
+  "now": {
+   "p": 128,
+   "c": "CNY",
+   "d": "2026-12-25",
+   "s": "威龙酒类旗舰店（买购网上看到的）",
+   "u": "https://www.maigoo.com/news/529763.html",
+   "k": "单支"
+  },
+  "ps": [
+   {
+    "p": 89.17,
+    "c": "CNY",
+    "d": "2026-12-25",
+    "s": "京东六瓶装 535 元折的",
+    "u": "https://wiki.smzdm.com/p/4qy37m0/",
+    "k": "整箱折单瓶"
+   },
+   {
+    "p": 83,
+    "c": "CNY",
+    "d": "2026-12-14",
+    "s": "京东六瓶装活动价 498 元折的",
+    "u": "https://www.smzdm.com/p/187827202/",
+    "k": "整箱折单瓶"
+   },
+   {
+    "p": 98,
+    "c": "CNY",
+    "d": "2026-07-09",
+    "s": "天猫（什么值得买上看到的）",
+    "u": "https://www.smzdm.com/p/178267279/",
+    "k": "单支促销价"
+   }
+  ],
+  "text": {
+   "one": "威龙拿数字起名的蛇龙珠，在木桶里待过，多半整箱卖。",
+   "what": [
+    "网上常写成“威龙金奖 93 珍藏”。威龙还有“92 珍藏版解百纳”和“95 蛇龙珠”，几个数字同时在卖，长得又像，得一个字一个字对着挑。"
+   ],
+   "money": [
+    "标题里带着“整箱”，规格写的却是单支，128 元买到的是一瓶。2026 年 7 月减过一回，到手 98 元。",
+    "京东六瓶一箱 535 元，合 89 元一瓶；12 月有过 498 元的价，合 83 元。同门的 21 年树龄，整箱合 41 元一瓶，不到它的一半。"
+   ],
+   "now": [
+    "别冲着“珍藏”去囤。没标年份，当 2024 年的算，2026、2027 年喝都在点上，2028 年是底线。喝之前倒大杯里晃一晃，木头味散得快。"
+   ],
+   "get": "京东有六支一箱的，评价上万条，逢年过节做礼品卖。",
+   "nose": "烤过的木头味在前，李子和青椒味藏在后面。",
+   "mouth": "不重，涩薄薄一层贴在牙龈上，吃两口菜就没了。",
+   "end": "有点干，像喝完一杯大麦茶。",
+   "cmp": "红魔鬼赤霞珠果子熟，带咖啡味。93 没那么甜，涩轻半格，青椒的生味更明显。",
+   "land": [
+    "威龙的葡萄来自好几处：山东龙口、甘肃武威、新疆霍尔果斯，还有澳大利亚的墨累达令，国内的多半来自武威。那边挨着沙漠，太阳毒，酒浓；龙口靠海，酒清瘦。这瓶是哪儿的，看背标。"
+   ],
+   "food": [
+    [
+     "鲅鱼饺子",
+     "胶东的做法，鱼馅里有肥肉，配这种轻的红酒不腥。"
+    ],
+    [
+     "地三鲜",
+     "青椒、茄子、土豆过了油，酒里也有青椒味。"
+    ],
+    [
+     "酱猪蹄",
+     "胶多粘嘴，喝口带涩的，嘴里就爽利了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-weilong-21-year-gernischt",
+     "自家的，价钱写得明白，一箱 248 元"
+    ],
+    [
+     "w-weilong-desert-oasis-marselan",
+     "威龙在甘肃种的，颜色深，更浓"
+    ],
+    [
+     "w-greatwall-north-37",
+     "长城的，也爱拿数字起名"
+    ]
+   ],
+   "label": [
+    [
+     "93",
+     "写在款名里的数字，别当成 1993 年采的"
+    ],
+    [
+     "珍藏",
+     "国内没有统一的标准，各家自己定"
+    ],
+    [
+     "蛇龙珠",
+     "葡萄名，跟智利的佳美娜是同一种"
+    ],
+    [
+     "橡木桶陈酿",
+     "装瓶前在木桶里放过"
+    ]
+   ],
+   "story": [
+    "蛇龙珠的外文名 Gernischt 来得怪。有人猜是德文的“混合”（gemischt）写走了样；还有一种说法，是上海的犹太商人开玩笑，拿意第绪语里“没有”那个词，笑它压根不是赤霞珠。"
+   ],
+   "src": [
+    [
+     "买购网：威龙各款",
+     "https://www.maigoo.com/news/529763.html"
+    ],
+    [
+     "京东：威龙商品",
+     "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=威龙（GRAND%20DRAGON）"
+    ],
+    [
+     "买购网：威龙介绍",
+     "https://www.maigoo.com/maigoocms/special/chi/003weilong.html"
+    ],
+    [
+     "维基百科：蛇龙珠",
+     "https://en.wikipedia.org/wiki/Cabernet_Gernischt"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "“威龙 93 珍藏蛇龙珠干红葡萄酒橡木桶陈酿热红酒整箱”参考价 128 元，标题写整箱，没写几瓶；对照下一条，128 元是单支的价",
+    "https://www.maigoo.com/news/529763.html"
+   ],
+   [
+    "天猫 93 珍藏蛇龙珠，规格写“单支750ml”，立减 30 元后 98 元，倒推减之前 128 元；日期 07-09（按网页编号推是 2026 年），已过期",
+    "https://www.smzdm.com/p/178267279/"
+   ],
+   [
+    "京东“93珍藏蛇龙珠750ml*6整箱”535 元（会员 532 元），折 89.17 元一瓶；没写年份、度数",
+    "https://wiki.smzdm.com/p/4qy37m0/"
+   ],
+   [
+    "京东自营六支整箱活动价 498 元，折 83 元一瓶，用满 300 减 30 的券是 468 元；日期 12-14（按网页编号推是 2026 年）",
+    "https://www.smzdm.com/p/187827202/"
+   ],
+   [
+    "京东“威龙金奖 93 珍藏蛇龙珠干红 750ml*6 支整箱”，评价 10000+，页面没有价",
+    "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=威龙（GRAND%20DRAGON）"
+   ],
+   [
+    "同门有 92 珍藏版解百纳（6 瓶 798 元）、95 蛇龙珠橡木桶",
+    "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=威龙（GRAND%20DRAGON）"
+   ],
+   [
+    "基地：山东龙口、甘肃武威、新疆霍尔果斯、澳洲墨累达令；甘肃的庄园在腾格里沙漠边上，国内原料大多来自那里",
+    "https://www.maigoo.com/maigoocms/special/chi/003weilong.html"
+   ],
+   [
+    "Gernischt 的几种来历；带青椒味；与佳美娜基因相同",
+    "https://en.wikipedia.org/wiki/Cabernet_Gernischt"
+   ],
+   [
+    "酒精度没查到，12–13 是估的",
+    "估的"
+   ],
+   [
+    "年份是估的：页面没写",
+    "估的"
+   ],
+   [
+    "93 是款名：标题里没有“1993 年份”的写法，几个数字并排在卖，是照这个推的",
+    "推的，估的"
+   ],
+   [
+    "味道没有单款描述，按烟台平价蛇龙珠写的",
+    "味道按同类写的"
+   ]
+  ]
+ },
+ {
+  "id": "w-nine-peaks-qi",
+  "seq": null,
+  "zh": "九顶庄园 氣",
+  "short": "九顶庄园氣",
+  "aka": [
+   "九顶 气",
+   "九顶庄园 QI",
+   "九顶气干红"
+  ],
+  "name": "Chateau Nine Peaks Qi",
+  "maker": "Chateau Nine Peaks",
+  "mz": "九顶庄园",
+  "reg": "cn-qingdao",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "赤霞珠",
+   "西拉",
+   "梅洛",
+   "马瑟兰",
+   "小维多"
+  ],
+  "pct": [
+   67,
+   21,
+   4,
+   4,
+   4
+  ],
+  "pctv": "2022 年份",
+  "abv": 14,
+  "lev": [
+   4,
+   3,
+   3.5,
+   3.5
+  ],
+  "kw": [
+   "黑樱桃",
+   "黑巧克力",
+   "香草"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "cn",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2018,
+  "y1": 2022,
+  "type": "cn-mid",
+  "text": {
+   "one": "青岛莱西的庄，建在旧采石场上。这是他家红酒里贵的一款，五种葡萄调的。",
+   "what": [
+    "2022 年份赤霞珠占三分之二，西拉两成出头，梅洛、马瑟兰、小维多各点一笔。14 度，在山东算有劲的。",
+    "“氣”是个系列，标上写 QI，有红也有白，白的是霞多丽。买的时候看清颜色。"
+   ],
+   "money": [
+    "庄里卖得贵的就是“氣”和“董事长珍藏”。酿酒师 2019 年说过，“氣”的赤霞珠只挑好地块，桶里放 14 个月，瓶里再放一年。想省钱，看它的经典款。"
+   ],
+   "now": [
+    "2022 年份现在喝正好，黑樱桃和巧克力都在，2028 年前开都行，2031 年是底线。想让香草味退一退，就搁到 2028、2028 年。"
+   ],
+   "get": "网店里常见的是九顶别的酒，要“氣”得问酒庄，或者托人从莱西带。",
+   "nose": "香草、黑樱桃、黑巧克力，还有一丝湿石头的味道。",
+   "mouth": "厚，满口都是，涩细得像面粉，抿不出颗粒，酸够，不腻。",
+   "end": "留一点黑巧克力的苦，不发腻。",
+   "cmp": "论厚薄和酒劲，跟蒙特斯欧法赤霞珠是一档。那瓶咖啡、烟草味重，这瓶多了巧克力味，酸也高一点。",
+   "land": [
+    "地底下是石灰岩，土偏碱，石子多，白天晒热了夜里还暖着。同在山东，蓬莱丘山谷是花岗岩，土偏酸，跟这儿正好反着。",
+    "莱西离海有段路，早上潮气少，风也稳，葡萄不容易发霉。"
+   ],
+   "food": [
+    [
+     "辣炒蛤蜊（别配）",
+     "青岛人爱吃，可海鲜碰上涩，会冒铁腥味。"
+    ],
+    [
+     "流亭猪蹄",
+     "青岛名菜，冷吃，胶冻厚，压得住它的酒劲。"
+    ],
+    [
+     "香煎羊排",
+     "羊油厚，这瓶又满又有酒劲，压得住膻味。"
+    ],
+    [
+     "黑巧克力蛋糕",
+     "酒里有同一个味，少放糖更好。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-junding-selection",
+     "也是山东的，小维多当主角"
+    ],
+    [
+     "w-long-dai",
+     "蓬莱花岗岩上的，花香多，贵得多"
+    ],
+    [
+     "w-longting-cabernet-franc",
+     "蓬莱的品丽珠，换个葡萄尝"
+    ],
+    [
+     "w-montes-alpha-cabernet",
+     "差不多厚，好买得多"
+    ]
+   ],
+   "label": [
+    [
+     "氣 QI",
+     "“气”的老写法，这个系列的名字"
+    ],
+    [
+     "Nine Peaks",
+     "九座山头，庄子就在九顶山脚下"
+    ],
+    [
+     "青岛",
+     "莱西归青岛管，所以产地写它"
+    ],
+    [
+     "2022",
+     "葡萄采收的年份"
+    ]
+   ],
+   "story": [
+    "卡尔·豪普特曼是做金融的，1994 年头一回来中国，先在保加利亚、罗马尼亚开过酒庄。2008 年他选中莱西，第二年种下葡萄。好苗难买，他索性自己进口砧木，辟了 3 公顷苗圃。",
+    "2019 年 7 月，园子里热到过 45 度。意大利来的酿酒师丹尼丝·科森蒂诺后来说，那是她在山东遇上的好年份，收葡萄前雨少。"
+   ],
+   "src": [
+    [
+     "Decanter 中国：氣 2022 年份",
+     "https://www.decanterchina.com/zh/美酒美评/2026年decanter世界葡萄酒大赛获奖中国葡萄酒-银奖-90-91分/九顶庄园-九顶庄园氣干红葡萄酒-青岛-山东-中国-2022"
+    ],
+    [
+     "Grape Wall 博客：豪普特曼访谈",
+     "https://www.grapewallofchina.com/2026/03/15/q8-karl-hauptmann-of-chateau-nine-peaks/"
+    ],
+    [
+     "Grape Wall 博客：酿酒师访谈",
+     "https://www.grapewallofchina.com/2019/10/08/the-best-vintage-denise-consentino-on-making-wine-at-nine-peaks/"
+    ],
+    [
+     "The China Vine：山东的土和天气",
+     "https://thechinavine.pages.dev/ch07_shandong/01_terroir/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2022 年份：赤霞珠 67%、西拉 21%、梅洛 4%、马瑟兰 4%、小维多 4%，14 度；香草、黑樱桃、黑巧克力、矿物气息，酒体饱满，单宁细",
+    "https://www.decanterchina.com/zh/美酒美评/2026年decanter世界葡萄酒大赛获奖中国葡萄酒-银奖-90-91分/九顶庄园-九顶庄园氣干红葡萄酒-青岛-山东-中国-2022"
+   ],
+   [
+    "2008 年在莱西创办，2009 年头一次种葡萄，共 160 公顷、葡萄园 90 公顷，自有 3 公顷苗圃；QI 霞多丽、QI 红和董事长珍藏价钱高；创始人 1994 年头一回来中国，在保加利亚、罗马尼亚办过酒庄",
+    "https://www.grapewallofchina.com/2026/03/15/q8-karl-hauptmann-of-chateau-nine-peaks/"
+   ],
+   [
+    "莱西离海较远，早上潮气少，风稳定；庄子在九顶山脚下",
+    "https://www.grapewallofchina.com/2026/03/15/q8-karl-hauptmann-of-chateau-nine-peaks/"
+   ],
+   [
+    "2019 年 7 月气温到过 45 度，成熟期雨少，科森蒂诺说是她在山东最好的年份；经典款亲民",
+    "https://www.grapewallofchina.com/2019/10/08/the-best-vintage-denise-consentino-on-making-wine-at-nine-peaks/"
+   ],
+   [
+    "旧采石场，石灰岩，pH 7.5–8.0，砾石多，保温；丘山谷是花岗岩，pH 6.0–6.5",
+    "https://thechinavine.pages.dev/ch07_shandong/01_terroir/"
+   ],
+   [
+    "现价没查到：Lyndhurst、BC 省价目都没有这家",
+    "没查到"
+   ],
+   [
+    "y0 是估的，适饮年份按类型算",
+    "估的"
+   ],
+   [
+    "QI 赤霞珠：挑好地块，桶陈 14 个月，15% 新桶，瓶里再陈一年（酿酒师 2019 年说的）",
+    "https://www.grapewallofchina.com/2019/10/08/the-best-vintage-denise-consentino-on-making-wine-at-nine-peaks/"
+   ]
+  ]
+ },
+ {
+  "id": "w-runaway-cow-marselan",
+  "seq": null,
+  "zh": "逃牛岭 木澜魂 马瑟兰",
+  "short": "逃牛岭木澜魂",
+  "aka": [
+   "木澜魂",
+   "逃牛岭马瑟兰"
+  ],
+  "name": "Runaway Cow Mulan Soul Marselan",
+  "maker": "Runaway Cow",
+  "mz": "逃牛岭酒庄",
+  "reg": "cn-penglai",
+  "cls": "",
+  "rk": [],
+  "tier": "新锐",
+  "gr": [
+   "马瑟兰"
+  ],
+  "abv": 15,
+  "lev": [
+   4,
+   3.5,
+   3,
+   5
+  ],
+  "kw": [
+   "黑莓",
+   "黑加仑",
+   "烟熏"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "cn",
+  "screw": 0,
+  "vin": 2019,
+  "y0": 2019,
+  "y1": 2022,
+  "type": "cn-top",
+  "now": {
+   "p": 860,
+   "c": "CNY",
+   "v": 2019,
+   "d": "2021-05-04",
+   "s": "酒庄零售价（Decanter 中文网报道）",
+   "u": "https://www.decanterchina.com/zh/葡萄酒学习/葡萄酒常识/马瑟兰大事记-中国-潜力特色品种-从何而来-风味如何-4大产地25款供你尝试-李德美",
+   "k": "2021 年报道价"
+  },
+  "text": {
+   "one": "蓬莱山沟里的新庄，跟拉菲的瓏岱隔一个村。马瑟兰做到 15 度，劲大。",
+   "what": [
+    "酒庄在蓬莱大辛店镇的丘山谷，带 47 间客房，能住下来喝。木澜魂是它家马瑟兰的酒名。"
+   ],
+   "money": [
+    "2021 年酒庄卖 860 元一瓶。那会儿庄子刚开张，产量没上来，葡萄园全用上也就 30 万瓶左右。对门的瓏岱，香港标三千多港元。"
+   ],
+   "now": [
+    "2019 年份现在喝正好，到 2031 年都不晚，2034 年前喝完。15 度的酒室温高了会冲鼻子，进冰箱二十分钟再开。"
+   ],
+   "get": "网店里难碰到，打酒庄电话订，或者去蓬莱住一晚顺手带。",
+   "nose": "树林里的野莓子味，搁一会儿出来黑加仑和烟熏。",
+   "mouth": "果味厚，涩不少，桶里待过以后圆了些。酒劲从喉咙往下烧。",
+   "end": "带点咸鲜，热乎气能留好一阵。",
+   "cmp": "马瑟兰的爹妈里有歌海娜，吉佳乐世家罗讷河谷红里也有它。木澜魂更黑更厚，涩多半格，胡椒味少。",
+   "land": [
+    "丘山谷是粉红色的花岗岩，土偏酸，水漏得快。一条沟里挤着七家酒庄，往北走十分钟就到另一家。",
+    "马瑟兰果粒小，皮占的份量大，颜色和涩都从皮里来，所以酒又黑又浓。"
+   ],
+   "food": [
+    [
+     "脆皮烧鹅",
+     "庄里的餐厅做粤菜，皮脆油多，酒劲顶得住。"
+    ],
+    [
+     "蜜汁叉烧",
+     "带甜的焦边，配它的野莓子味。"
+    ],
+    [
+     "啤酒鸭",
+     "酱味重，鸭子又肥，酒浓一点也盖不住它。"
+    ],
+    [
+     "清炒虾仁（别配）",
+     "15 度压上去，虾就没味了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-long-dai",
+     "对门拉菲的庄，掺马瑟兰，贵几倍"
+    ],
+    [
+     "w-langes-coast-marselan",
+     "河北昌黎的，也靠海"
+    ],
+    [
+     "w-franco-chinois-marselan",
+     "怀来的，国内种马瑟兰的老资格"
+    ],
+    [
+     "w-guigal-cotes-du-rhone",
+     "好买，歌海娜那股暖劲也有"
+    ]
+   ],
+   "label": [
+    [
+     "Runaway Cow",
+     "跑掉的牛，就是“逃牛”两个字"
+    ],
+    [
+     "木澜魂",
+     "酒名。旁边的村子叫木兰沟，念起来一样"
+    ],
+    [
+     "马瑟兰 Marselan",
+     "葡萄名，取自法国小镇马赛扬"
+    ],
+    [
+     "15%vol",
+     "酒精度，比多数红酒高 1 到 2 度"
+    ]
+   ],
+   "story": [
+    "张罗这事的是一对父子，父亲叫托马斯，儿子叫阿瑟。餐饮请了香港的喜粤八号，酒的事交给懂勃艮第的帕斯卡尔·迪朗。2020 年有人去试酒，马瑟兰还在罐子和桶里。",
+    "马瑟兰这种葡萄很年轻：1961 年，法国人保罗·特吕埃拿赤霞珠和歌海娜配出来的，2001 年才到中国。"
+   ],
+   "src": [
+    [
+     "Decanter 中国：25 款马瑟兰",
+     "https://www.decanterchina.com/zh/葡萄酒学习/葡萄酒常识/马瑟兰大事记-中国-潜力特色品种-从何而来-风味如何-4大产地25款供你尝试-李德美"
+    ],
+    [
+     "Grape Wall 博客：逃牛岭探访",
+     "https://www.grapewallofchina.com/2021/04/16/wheres-the-beef-moo-ving-experience-at-runaway-cow/"
+    ],
+    [
+     "逃牛岭官网",
+     "https://www.runawaycow.com/"
+    ],
+    [
+     "The China Vine：山东的土和天气",
+     "https://thechinavine.pages.dev/ch07_shandong/01_terroir/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2019 年份，15 度，零售价 860 元，联系酒庄买；文章日期 2021 年 5 月 4 日",
+    "https://www.decanterchina.com/zh/葡萄酒学习/葡萄酒常识/马瑟兰大事记-中国-潜力特色品种-从何而来-风味如何-4大产地25款供你尝试-李德美"
+   ],
+   [
+    "马瑟兰 1961 年由 Paul Truel 在法国用赤霞珠和歌海娜育成，名字来自小镇 Marseillan，2001 年引进中国；果粒小，颜色深",
+    "https://www.decanterchina.com/zh/葡萄酒学习/葡萄酒常识/马瑟兰大事记-中国-潜力特色品种-从何而来-风味如何-4大产地25款供你尝试-李德美"
+   ],
+   [
+    "家族经营，Thomas Leung 和儿子 Arthur Leung；勃艮第专家 Pascal Durand 管酒；最终产能约 30 万瓶；跟拉菲的庄隔着木兰沟村；北面走十分钟是 Treaty Port",
+    "https://www.grapewallofchina.com/2021/04/16/wheres-the-beef-moo-ving-experience-at-runaway-cow/"
+   ],
+   [
+    "罐里的马瑟兰有新鲜森林莓果、单宁很多；桶里的更圆，黑醋栗、烟熏、鲜味（试的是没装瓶的样品，2020 年）",
+    "https://www.grapewallofchina.com/2021/04/16/wheres-the-beef-moo-ving-experience-at-runaway-cow/"
+   ],
+   [
+    "地址蓬莱大辛店镇丘山山谷 18 号，47 间客房，餐厅喜粤八号",
+    "https://www.runawaycow.com/"
+   ],
+   [
+    "丘山谷粉红花岗岩，pH 6.0–6.5，七家酒庄之一",
+    "https://thechinavine.pages.dev/ch07_shandong/01_terroir/"
+   ],
+   [
+    "瓏岱 2021 年份香港标 3380 港元",
+    "https://lyndhurstwine.com/search?q=long+dai"
+   ],
+   [
+    "味道照 2020 年试没装瓶的样品写的，2019 年份没有单独的酒评",
+    "https://www.grapewallofchina.com/2021/04/16/wheres-the-beef-moo-ving-experience-at-runaway-cow/"
+   ],
+   [
+    "y1 是估的，只见过 2019 年份的资料",
+    "估的"
+   ]
+  ]
+ },
+ {
+  "id": "w-junding-selection",
+  "seq": null,
+  "zh": "君顶 优选级",
+  "short": "君顶优选级",
+  "aka": [
+   "君顶优选",
+   "君顶酒庄"
+  ],
+  "name": "Chateau Junding Junding Selection",
+  "maker": "Chateau Junding",
+  "mz": "君顶酒庄",
+  "reg": "cn-penglai",
+  "cls": "优选级",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "小维多",
+   "赤霞珠"
+  ],
+  "pct": [
+   60,
+   40
+  ],
+  "pctv": "2021 年份",
+  "abv": 13.5,
+  "lev": [
+   3.5,
+   3.5,
+   3.5,
+   3
+  ],
+  "kw": [
+   "李子",
+   "桂皮",
+   "雪松",
+   "烟草"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "cn",
+  "screw": 0,
+  "vin": 2021,
+  "y0": 2017,
+  "y1": 2021,
+  "type": "cn-mid",
+  "geo": [
+   37.748,
+   120.833
+  ],
+  "text": {
+   "one": "小维多平常给人打下手，在这瓶里占了六成，李子味里夹着桂皮。",
+   "what": [
+    "2021 年份是六成小维多、四成赤霞珠，13.5 度。小维多皮厚、色深、涩重，波尔多人一般只掺百分之几，这里反过来当主角。",
+    "酒庄在蓬莱南王街道，挨着凤凰湖，园子里有 92 间客房的酒店，还有高尔夫球场。"
+   ],
+   "money": [
+    "君顶早年走的是高价路子。2008 年它几款红酒标 549 到 1699 元，2011 年还有一瓶挂过 27998 元，说是开业时做的约 5000 瓶之一。优选级不是那几款，别拿老价钱去套。"
+   ],
+   "now": [
+    "2021 年份从现在到 2028 年都合适，过了 2031 年就晚了。小维多涩重，先倒出来放半个小时，桂皮味会更明白。"
+   ],
+   "get": "网店里不好找，去蓬莱玩的话，到酒庄里买最稳当。",
+   "nose": "像打开一个雪茄盒，后面跟着黑李子和甜甜的桂皮。",
+   "mouth": "汁水多，涩得明显，酸也提神，喝着不寡淡。",
+   "end": "桂皮的暖味最后走，牙龈上留一点干。",
+   "cmp": "鲁芬诺公爵珍藏也这么厚、这么涩，酸更尖，是樱桃配烟草。君顶颜色深得多，味道往黑李子、桂皮上走。",
+   "land": [
+    "蓬莱的沙壤土漏水快，好些地从前种花生，改种葡萄得先养三年。一年下 618 到 750 毫米雨，大半在夏天。",
+    "小维多熟得晚，天凉的地方常常熟不透。莱西的九顶庄园说，这个品种在他们那儿表现好，看来山东种得成。"
+   ],
+   "food": [
+    [
+     "红烧狮子头",
+     "肉圆肥，酱汁里的八角桂皮跟酒对得上。"
+    ],
+    [
+     "酱爆鸭丁",
+     "鸭子油大，酒涩，一口菜一口酒不腻。"
+    ],
+    [
+     "烤羊肉串",
+     "少放辣椒多放孜然，酒的香料味跟得住。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-nine-peaks-qi",
+     "莱西的，赤霞珠为主，巧克力味"
+    ],
+    [
+     "w-longting-cabernet-franc",
+     "也在蓬莱，品丽珠做的"
+    ],
+    [
+     "w-changyu-castel-gernischt",
+     "烟台的蛇龙珠，涩软些，好买"
+    ],
+    [
+     "w-changyu-noble-dragon",
+     "也是山东的，超市就有"
+    ]
+   ],
+   "label": [
+    [
+     "Junding Selection",
+     "优选级的英文写法，君顶自己排的级别"
+    ],
+    [
+     "小维多 Petit Verdot",
+     "也写成“小维尔多”，晚熟、色深的葡萄"
+    ],
+    [
+     "蓬莱",
+     "烟台西北边的海边小城，也是产区名"
+    ],
+    [
+     "干红",
+     "喝着不甜的红葡萄酒"
+    ]
+   ],
+   "story": [
+    "2008 年的报道说，君顶背后是中粮，长城葡萄酒也是它家的。这片山谷对外叫 Nava，跟美国的名产区 Napa 只差一个字母。",
+    "那一年，两位写酒的外国人说法正相反。鲍勃·怀斯去转了一趟，说这儿的酒比他在国内喝过的几乎都强；吉姆·博伊斯尝了五款，嫌果味甜得发腻，还贵。"
+   ],
+   "src": [
+    [
+     "Decanter 中国：优选级 2021 年份",
+     "https://www.decanterchina.com/zh/美酒美评/2024年decanter世界葡萄酒大赛获奖中国葡萄酒-铜奖-i-88-89分/君顶酒庄有限公司-君顶优选级干红葡萄酒-蓬莱-山东-中国-2021"
+    ],
+    [
+     "Grape Wall 博客：2008 年谈君顶",
+     "https://www.grapewallofchina.com/2008/11/28/price-trumps-product-the-wines-of-china-producer-chateau-junding/"
+    ],
+    [
+     "Grape Wall 博客：2008 年探访",
+     "https://www.grapewallofchina.com/2008/09/04/on-the-wine-path-in-shandong-visits-to-huadong-changyu-castel-and-chateau-junding/"
+    ],
+    [
+     "Grape Wall 博客：27998 元那瓶",
+     "https://www.grapewallofchina.com/2011/04/02/the-rmb27998-wine-question-in-china-chateau-junding/"
+    ],
+    [
+     "The China Vine：山东的土和天气",
+     "https://thechinavine.pages.dev/ch07_shandong/01_terroir/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2021 年份：小维多 60%、赤霞珠 40%，13.5 度；雪茄盒、黑李子、甜肉桂，多汁",
+    "https://www.decanterchina.com/zh/美酒美评/2024年decanter世界葡萄酒大赛获奖中国葡萄酒-铜奖-i-88-89分/君顶酒庄有限公司-君顶优选级干红葡萄酒-蓬莱-山东-中国-2021"
+   ],
+   [
+    "2008 年标价：两款入门红 549 元和 1099 元，高的一款 1699 元；中粮支持；作者 Jim Boyce 共尝五款，嫌果味甜腻、价高",
+    "https://www.grapewallofchina.com/2008/11/28/price-trumps-product-the-wines-of-china-producer-chateau-junding/"
+   ],
+   [
+    "Bob Wise 写的：有 92 间客房的酒店、高尔夫球场；山谷新起的名字叫 Nava Valley；背后是中粮；酒比他在中国尝过的都好，可能只有山西怡园例外",
+    "https://www.grapewallofchina.com/2008/09/04/on-the-wine-path-in-shandong-visits-to-huadong-changyu-castel-and-chateau-junding/"
+   ],
+   [
+    "2011 年一瓶标 27998 元，据说是开业时约 5000 瓶之一",
+    "https://www.grapewallofchina.com/2011/04/02/the-rmb27998-wine-question-in-china-chateau-junding/"
+   ],
+   [
+    "在南王谷，靠近凤凰湖东岸；蓬莱沙壤土，多块地原种花生，改种约要三年养土；年雨量 618–750 毫米",
+    "https://thechinavine.pages.dev/ch07_shandong/01_terroir/"
+   ],
+   [
+    "九顶庄园说小维多表现出色",
+    "https://www.grapewallofchina.com/2026/03/15/q8-karl-hauptmann-of-chateau-nine-peaks/"
+   ],
+   [
+    "坐标 37.7482, 120.8332，南王街道",
+    "https://nominatim.openstreetmap.org/search?q=君顶酒庄&format=json&limit=3"
+   ],
+   [
+    "现价没查到：国内没见到公开在售页，BC 省价目也没有",
+    "没查到"
+   ],
+   [
+    "y0 是估的；适饮年份按类型算",
+    "估的"
+   ]
+  ]
+ }
+]

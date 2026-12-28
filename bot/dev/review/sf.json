@@ -1,0 +1,90 @@
+{
+ "group": "sf",
+ "bottles": [
+  {
+   "id": "soda",
+   "product": "Schweppes Soda Water 200ml 玻璃瓶（灰色上半身加斜黄带的英国版）",
+   "builderDoubt": "Schweppes 花体字用现成字体压窄代替，笔画走势和真标有差别；颈上的皇家徽章是简化图形；瓶身凸点喷泉的点阵只求大致像",
+   "photoChecked": true
+  },
+  {
+   "id": "tonic",
+   "product": "Fever-Tree Premium Indian Tonic Water 200ml",
+   "builderDoubt": "树冠叶子是随机生成的，和真标的树形不完全一样；标签左下角的小字用灰字条代替",
+   "photoChecked": true
+  },
+  {
+   "id": "gingerbeer",
+   "product": "Bundaberg Ginger Beer 375ml 棕色矮胖瓶",
+   "builderDoubt": "BUNDABERG 花体大字是用衬线字体加手画卷尾拼的，不如真标华丽；真瓶的琥珀色中间更透亮；拉环是两根细绳状，比真的单薄",
+   "photoChecked": true
+  },
+  {
+   "id": "gingerale",
+   "product": "Canada Dry Ginger Ale 12oz 绿色长颈玻璃瓶",
+   "builderDoubt": "参考照片只有 300 到 474 像素，盾牌里的加拿大地图底纹看不清，只画了黄白分块；右侧红色小标没做；瓶盖上的图案没做",
+   "photoChecked": true
+  },
+  {
+   "id": "cola",
+   "product": "可口可乐经典弧形玻璃瓶（白字直接印在玻璃上、红色皇冠盖）",
+   "builderDoubt": "花体字是自己写的两个大 C 配花体字库的小写字母，近看和真商标有出入；红盖上没印字；背面直接重复了正面的字",
+   "photoChecked": true
+  },
+  {
+   "id": "sprite",
+   "product": "雪碧 330ml 绿色凸点玻璃瓶（蓝标蓝盖的旧版）",
+   "builderDoubt": "这是已换代的旧包装，现行瓶是透明的，选它是因为更好认；字形用粗斜体代替，水花比真标简单",
+   "photoChecked": true
+  },
+  {
+   "id": "gfsoda",
+   "product": "Three Cents Pink Grapefruit Soda 200ml",
+   "builderDoubt": "牛皮纸标中间的鸽子是自己拼的，远看是只展翅的鸟，近看更像麻雀，这是本组最不像的一处；数字 3 的写法也有差别",
+   "photoChecked": true
+  },
+  {
+   "id": "sarsa",
+   "product": "Bundaberg Sarsaparilla 375ml（与姜啤同瓶形，黑盖、黑飘带）",
+   "builderDoubt": "和姜啤一样，大字花体比真标朴素",
+   "photoChecked": true
+  },
+  {
+   "id": "rhubsoda",
+   "product": "Fever-Tree Raspberry & Rhubarb Tonic Water 200ml",
+   "builderDoubt": "真标粉色部分有点半透明，这里是实色；左下角小字用灰字条代替",
+   "photoChecked": true
+  },
+  {
+   "id": "cranberry",
+   "product": "Ocean Spray Cranberry Juice Cocktail 64oz 塑料瓶（现行海浪标）",
+   "builderDoubt": "真瓶肩部有几道塑料压出来的折面，这里是圆滑的；海浪和蔓越莓是插画感，不是照片感；标上 NEW LOOK 临时促销小旗故意没做",
+   "photoChecked": true
+  },
+  {
+   "id": "tomato",
+   "product": "Big Tom Spiced Tomato Mix 250ml 玻璃瓶",
+   "builderDoubt": "BIG TOM 的粗衬线字比真标略宽；酒色取了几张照片之间的红棕色，参考的那张更偏棕",
+   "photoChecked": true
+  },
+  {
+   "id": "apple",
+   "product": "Martinelli's Gold Medal Apple Juice 10oz 苹果形玻璃瓶",
+   "builderDoubt": "Martinelli's 手写字用了刷体字库，笔画更粗；金色奖章里的细节是简化的；瓶肩凸起的叶子只有线条，没有真瓶的砂面质感",
+   "photoChecked": true
+  },
+  {
+   "id": "pineapple",
+   "product": "Dole 100% Pineapple Juice 46oz 铁罐（蓝底、大字 pineapple juice 版）",
+   "builderDoubt": "罐上的菠萝和果汁是画的，比真罐的照片图案更像插画；绿色非转基因标志没做；罐身没做横向压筋，照片里也看不出",
+   "photoChecked": true
+  },
+  {
+   "id": "verjus",
+   "product": "Maggie Beer Verjuice 750ml",
+   "builderDoubt": "标上的木刻版画鸟简化得比较多，近看像小鸭子；真瓶底部有明显内凹，这里是平底",
+   "photoChecked": true
+  }
+ ],
+ "builderNotes": "14 款全部做完，只写了 bot/js/b/sf.js 和 bot/dev/art/sf.js。两个文件 node --check 都通过；用 files=sf 把全组渲染过，没有报错，没看到悬空零件或文字镜像。正面全组看过；转 35 度和背面全组看过一遍，但之后又加了背标、改了几处，没有再全组各角度重看。去盖倾倒看过 11 款，三分钱西柚、班德堡沙士没倾倒看（沙士和姜啤同形，姜啤看过），都乐是铁罐没有瓶盖。\n\n照片来源：前 5 款在必应看的；中途必应开始断开连接，后 9 款改用 DuckDuckGo 图片搜索看，加拿大干姜水两边都看了。只看没有下载。渲染图和照片没有拼成一张并排图，是从照片截图上量像素换算成厘米建模，再对着看的。我开的标签页已关掉。\n\n其他说明：\n- 雪碧选的是绿色凸点瓶加蓝标的旧包装，不是现行透明瓶。\n- 番茄汁选的 Big Tom 是香辣调味款，不是纯番茄汁。\n- 大黄汽水做的是芬味树的树莓大黄汤力水，严格说是汤力水。\n- 背标都是示意性的灰字条加条码，除优鲜沛、三分钱外没看过真背标，不是照真的做。\n- 14 款都没写酒精度。"
+}

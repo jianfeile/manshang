@@ -1,0 +1,1989 @@
+[
+ {
+  "id": "w-dourthe-saint-emilion",
+  "seq": null,
+  "zh": "杜夫 圣埃美隆",
+  "short": "杜夫圣埃美隆",
+  "aka": [
+   "杜尔特 圣埃美隆",
+   "Dourthe"
+  ],
+  "name": "Dourthe Saint-Émilion",
+  "maker": "Dourthe",
+  "mz": "杜夫",
+  "reg": "fr-bordeaux-saint-emilion",
+  "cls": "",
+  "rk": [],
+  "tier": "常见",
+  "gr": [
+   "梅洛",
+   "品丽珠"
+  ],
+  "abv": "14",
+  "lev": [
+   3,
+   2.5,
+   3,
+   3.5
+  ],
+  "kw": [
+   "红浆果",
+   "香料",
+   "湿泥土"
+  ],
+  "depth": 3.5,
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2018,
+  "y1": 2023,
+  "type": "bdx-basic",
+  "now": {
+   "p": 9.6,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "E.Leclerc（法国超市）",
+   "u": "https://www.e.leclerc/fp/dourthe-2023-saint-emilion-aop-rouge-75-cl-3258691255194"
+  },
+  "text": {
+   "one": "圣埃美隆里不带“特级园”三个字的那种，法国超市不到十欧。",
+   "what": [
+    "杜夫是波尔多的老牌酒商，手里有好几座酒庄。这瓶没写哪座庄子，只写了牌子名和村名。",
+    "圣埃美隆在波尔多右岸，梅洛当家，品丽珠搭手。同一片地分两种酒标，写了 Grand Cru（特级园）的规矩严，要多养一阵才卖；没写的，像这瓶，上市早，也便宜。"
+   ],
+   "money": [
+    "2023 年份在法国超市标 9.6 欧。同一家店里，普通圣埃美隆从 6.95 欧到 18.7 欧都有。同是 2023 年份、写着特级园的大梅恩要 38.5 欧。"
+   ],
+   "now": [
+    "2023 年份正是顺口的时候，2027 年以前喝，果味新鲜。超市写的是最多放 5 年，算到 2028 年，别往柜子里存。"
+   ],
+   "get": "法国大超市就摆着，挑的时候看清有没有 Grand Cru 两个词。",
+   "nose": "红色小浆果，带一点香料，还有雨后树林子的土味。",
+   "mouth": "圆，软，涩味滑过去就没了，不扎舌头。",
+   "end": "香料味最后才出来，在嘴里待得住。",
+   "cmp": "跟木桐嘉棣放一块儿，厚薄、涩、酸都一样，就是酒劲高出一格。木桐是酸樱桃，它多了股林子里的土味。",
+   "land": [
+    "右岸的土黏，存得住水，凉一些，早熟的梅洛待得住；对岸梅多克石子多，才是赤霞珠的地盘。所以同是波尔多，圣埃美隆的酒多半更圆、更软。"
+   ],
+   "food": [
+    [
+     "土豆烧牛肉",
+     "肉软汁稠，酒也软，吃着顺。"
+    ],
+    [
+     "蘑菇炒肉片",
+     "蘑菇的土香跟它是一路的。"
+    ],
+    [
+     "孜然羊肉",
+     "它尾巴上带香料味，不怕孜然。"
+    ],
+    [
+     "烤鸡",
+     "平常日子的菜，配十欧的酒不心疼。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-mouton-cadet",
+     "酒劲小一格，国内好找"
+    ],
+    [
+     "w-fombrauge",
+     "带特级园三个字的，更厚更涩"
+    ],
+    [
+     "w-aiguilhe-castillon",
+     "隔壁卡斯蒂永的，厚半格，贵十欧"
+    ]
+   ],
+   "label": [
+    [
+     "Saint-Émilion",
+     "镇名，也是产区名。后面没跟 Grand Cru，就是普通那一级"
+    ],
+    [
+     "Dourthe",
+     "牌子名，波尔多酒商"
+    ],
+    [
+     "AOP",
+     "原产地保护，跟老写法 AOC 是一回事"
+    ]
+   ],
+   "story": [
+    "杜夫 1840 年在波尔多开张。圣埃斯泰夫的勒博斯克、格拉夫的拉乌尔、圣埃美隆的大巴拉伊拉马泽勒飞卓，都是它的庄子。"
+   ],
+   "myth": [
+    [
+     "写着圣埃美隆的都是名庄。",
+     "名庄多半写 Saint-Émilion Grand Cru。光写镇名的是普通级，金钟庄的 N°3 也在这一级。"
+    ]
+   ],
+   "src": [
+    [
+     "E.Leclerc：这款酒",
+     "https://www.e.leclerc/fp/dourthe-2023-saint-emilion-aop-rouge-75-cl-3258691255194"
+    ],
+    [
+     "E.Leclerc：圣埃美隆的酒和标价",
+     "https://www.e.leclerc/recherche?q=saint+emilion+aop"
+    ],
+    [
+     "杜夫官网",
+     "https://www.dourthe.com/en/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "E.Leclerc 标 9.60 欧，2023 年份，75 cl，AOP Saint-Émilion",
+    "https://www.e.leclerc/fp/dourthe-2023-saint-emilion-aop-rouge-75-cl-3258691255194"
+   ],
+   [
+    "酒精度 14；葡萄写了品丽珠（Cabernet Franc）和梅洛，没有比例，谁多谁少是按产区习惯排的",
+    "https://www.e.leclerc/fp/dourthe-2023-saint-emilion-aop-rouge-75-cl-3258691255194"
+   ],
+   [
+    "圆、软，单宁丝滑，收尾长、带香料；红浆果、香料、林下；最多放 5 年",
+    "https://www.e.leclerc/fp/dourthe-2023-saint-emilion-aop-rouge-75-cl-3258691255194"
+   ],
+   [
+    "同页普通圣埃美隆：Franc Gueyrot 2025 6.95 欧、Cap Saint-George 2022 18.70 欧；N°3 d’Angélus 2020 标的也是 Saint-Emilion AOP",
+    "https://www.e.leclerc/recherche?q=saint+emilion+aop"
+   ],
+   [
+    "Château Grand Mayne 特级园 2023 年份 38.50 欧（2022 年份 48.30 欧），正文用同年份的比",
+    "https://www.e.leclerc/recherche?q=saint+emilion+aop"
+   ],
+   [
+    "1840 年创立；酒庄有 Belgrave、Le Boscq（Saint-Estèphe）、Rahoul（Graves）、La Garde、Grand Barrail Lamarzelle Figeac 等",
+    "https://www.dourthe.com/en/"
+   ],
+   [
+    "特级园规矩更严、多养一段，依据产区.json 里的说明（维基 Saint-émilion grand cru），本批没另开",
+    "https://fr.wikipedia.org/wiki/Saint-%C3%A9milion_grand_cru"
+   ],
+   [
+    "中文名“杜夫”没有官方出处，算自译；右岸黏土那段是通行说法，没单独开网页核，估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-fleur-de-bouard",
+  "seq": null,
+  "zh": "花宝庄",
+  "short": "花宝庄",
+  "aka": [
+   "德布瓦尔之花",
+   "Fleur de Bouard"
+  ],
+  "name": "La Fleur de Boüard",
+  "maker": "La Fleur de Boüard",
+  "mz": "花宝庄",
+  "reg": "fr-bordeaux-lalande",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "梅洛",
+   "品丽珠",
+   "赤霞珠",
+   "小维多"
+  ],
+  "pct": [
+   82,
+   10,
+   5,
+   3
+  ],
+  "pctv": "酒庄写的大概比例",
+  "abv": "14",
+  "lev": [
+   4,
+   3.5,
+   3,
+   3.5
+  ],
+  "kw": [
+   "红果子",
+   "黑加仑",
+   "甜香料"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2010,
+  "y1": 2023,
+  "type": "saint-emilion",
+  "now": {
+   "p": 31.5,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "Chateaunet（波尔多酒商）",
+   "u": "https://www.chateaunet.com/chateau-la-fleur-de-bouard-1153286-chateau-la-fleur-de-bouard-lalande-de-pomerol-rouge-2023-075",
+   "k": "按升价折"
+  },
+  "text": {
+   "one": "金钟庄的于贝尔·德布瓦尔在波美侯隔壁做的酒，三十来欧。",
+   "what": [
+    "拉朗德-波美侯就在波美侯北边，两块地挨着，主角都是梅洛。波美侯地方小、名气大，柏图斯就在那儿；这边名字长一截，价钱低一大截。",
+    "花宝庄的葡萄里，梅洛占八成多，剩下的是品丽珠、赤霞珠，还有一点小维多。"
+   ],
+   "money": [
+    "2023 年份在波尔多酒商那儿合 31.5 欧。波美侯的嘉仙，2020 年份要 97 欧。年份不同，不能死比，可差价多半出在产区的名字上。"
+   ],
+   "now": [
+    "2023 年份还嫩，等到 2027 年再说，2030 年到 2035 年喝着合适。它在桶里待了一年多，新桶占一半，开早了木头味会盖住果子。"
+   ],
+   "get": "波尔多酒商那边找得到，认准瓶上是 La Fleur，它家还有 Le Lion、Le Plus。",
+   "nose": "红果子、黑加仑，夹着一股烤过的甜香料味。",
+   "mouth": "满口都是，厚，涩味不小，可是滑，不拉嘴。",
+   "end": "果味和木头味一块儿留着，好一会儿才散。",
+   "cmp": "蒙特斯欧法赤霞珠也是这个厚度，酸和酒劲都一样，它再涩半格。蒙特斯是咖啡、烟草，它是红果子带香料。",
+   "land": [
+    "29 公顷分两种土。18 公顷在内阿克的高地上，黏土里带砾石；另外 11 公顷是大颗的砾石，黏土只占一成半。黏土存得住水，梅洛喜欢；石子多的地方水走得快，葡萄熟得早。"
+   ],
+   "food": [
+    [
+     "红酒炖牛腩",
+     "酒厚，汤汁再浓也盖不住它。"
+    ],
+    [
+     "酱肘子",
+     "肥肉油大，正好用它的涩去化。"
+    ],
+    [
+     "煎羊排",
+     "外头焦，里头嫩，桶里的烤味对得上。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-gazin",
+     "正经波美侯，更涩一点，三倍的价"
+    ],
+    [
+     "w-angelus",
+     "他家的名庄，厚半格，四百多欧"
+    ],
+    [
+     "w-fombrauge",
+     "圣埃美隆的，价钱相近，涩少半格"
+    ]
+   ],
+   "label": [
+    [
+     "La Fleur",
+     "花。Boüard 是德布瓦尔家的姓"
+    ],
+    [
+     "Lalande-de-Pomerol",
+     "拉朗德-波美侯，跟 Pomerol 是两个产区"
+    ],
+    [
+     "Le Lion",
+     "狮子，同一个庄子的另一款酒，别拿混"
+    ]
+   ],
+   "story": [
+    "酒庄把 1998 年当作 La Fleur 这款酒的头一年。领头的是于贝尔·德布瓦尔，管酒窖的金加·哈尔斯也是从金钟庄过来的。",
+    "它家 Le Plus 那款酒的木桶窖，装了灯光和音响，能租出去办活动、开舞会。"
+   ],
+   "src": [
+    [
+     "花宝庄官网：La Fleur",
+     "https://www.lafleurdebouard.com/les-vins/la-fleur/"
+    ],
+    [
+     "花宝庄官网",
+     "https://www.lafleurdebouard.com/"
+    ],
+    [
+     "Chateaunet（波尔多酒商）：2023 年份",
+     "https://www.chateaunet.com/chateau-la-fleur-de-bouard-1153286-chateau-la-fleur-de-bouard-lalande-de-pomerol-rouge-2023-075"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "每升 42.00 欧，75 cl 折 31.50 欧，2023 年份；页面没单独写这款含不含税（同页别的酒写 TTC）",
+    "https://www.chateaunet.com/chateau-la-fleur-de-bouard-1153286-chateau-la-fleur-de-bouard-lalande-de-pomerol-rouge-2023-075"
+   ],
+   [
+    "酒精度 14.00，2023 年份",
+    "https://www.chateaunet.com/chateau-la-fleur-de-bouard-1153286-chateau-la-fleur-de-bouard-lalande-de-pomerol-rouge-2023-075"
+   ],
+   [
+    "梅洛 82%、品丽珠 10%、赤霞珠 5%、小维多 3%",
+    "https://www.lafleurdebouard.com/les-vins/la-fleur/"
+   ],
+   [
+    "29 公顷：18 公顷黏土带砾石（Néac 高地），11 公顷大砾石、含 15% 黏土",
+    "https://www.lafleurdebouard.com/les-vins/la-fleur/"
+   ],
+   [
+    "橡木桶 15–18 个月，一半新桶",
+    "https://www.lafleurdebouard.com/les-vins/la-fleur/"
+   ],
+   [
+    "颜色浓；红果、黑加仑、辛香料；饱满，单宁柔滑",
+    "https://www.lafleurdebouard.com/les-vins/la-fleur/"
+   ],
+   [
+    "1998 年起；Hubert de Boüard，技术总监 Bryan Dessaint，酒窖主管 Kinga Hars 来自 Angélus",
+    "https://www.lafleurdebouard.com/les-vins/la-fleur/"
+   ],
+   [
+    "Le Plus 桶窖有声光系统，可办活动和舞会",
+    "https://www.lafleurdebouard.com/"
+   ],
+   [
+    "嘉仙 97 欧（2020）、芳宝 34 欧（2022）、金钟 450 欧（2020）是队里别的批次查到的价",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=gazin"
+   ]
+  ]
+ },
+ {
+  "id": "w-dauphine-fronsac",
+  "seq": null,
+  "zh": "太子妃庄",
+  "short": "太子妃庄",
+  "aka": [
+   "多芬酒庄",
+   "拉多芬"
+  ],
+  "name": "Château de La Dauphine",
+  "maker": "Château de La Dauphine",
+  "mz": "太子妃酒庄",
+  "reg": "fr-bordeaux-fronsac",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "梅洛",
+   "品丽珠"
+  ],
+  "pct": [
+   70,
+   30
+  ],
+  "pctv": "2025 年份",
+  "abv": "14",
+  "lev": [
+   3.5,
+   3,
+   3,
+   3.5
+  ],
+  "kw": [
+   "黑树莓",
+   "黑加仑",
+   "铅笔芯",
+   "巧克力",
+   "烟草"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2016,
+  "y1": 2023,
+  "type": "bdx-cru",
+  "now": {
+   "p": 19.95,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "E.Leclerc（法国超市）",
+   "u": "https://www.e.leclerc/recherche?q=chateau+la+dauphine+fronsac"
+  },
+  "ps": [
+   {
+    "p": 21.3,
+    "c": "EUR",
+    "v": 2022,
+    "d": "2026-12-25",
+    "s": "E.Leclerc（法国超市）",
+    "u": "https://www.e.leclerc/recherche?q=chateau+la+dauphine+fronsac"
+   },
+   {
+    "p": 25,
+    "c": "EUR",
+    "v": 2018,
+    "d": "2026-12-25",
+    "s": "酒庄官网网店",
+    "u": "https://wineshop.chateau-dauphine.com/"
+   },
+   {
+    "p": 55,
+    "c": "CAD",
+    "v": 2022,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "弗龙萨克村的大庄子，梅洛为主，法国超市二十欧一瓶。",
+   "what": [
+    "从圣埃美隆往西，过了波美侯和利布尔讷城，就到弗龙萨克。跟那两个邻居一样靠梅洛吃饭，涩味密实些，名气却小得多，价钱也就低。",
+    "太子妃庄有 66 公顷，全按有机和生物动力法种。生物动力法是有机再往前一步，连哪天下地都照历法来。"
+   ],
+   "money": [
+    "2023 年份在法国超市标 19.95 欧，2022 年份 21.3 欧。酒庄自己的网店里，放到今天的 2018 年份也才 25 欧，想喝老一点的，直接买那个划算。"
+   ],
+   "now": [
+    "2023 年份 2026 年起能喝，涩味还有点紧，提前一个小时倒出来会好些。放到 2030 年至 2035 年更舒服，最晚留到 2039 年。"
+   ],
+   "get": "法国超市和酒庄网店都有，网店能挑老年份。",
+   "nose": "黑树莓、黑加仑，后面跟着铅笔芯和巧克力，有点花香。",
+   "mouth": "不算厚重，涩味细，果子味干净，带一点干草和烟草。",
+   "end": "末了有点咸鲜，嘴里清爽。",
+   "cmp": "跟红魔鬼赤霞珠比，厚半格，酒劲大一格，涩和酸一样。红魔鬼有青椒、香草味，它是黑树莓和铅笔芯。",
+   "land": [
+    "葡萄园在石灰岩的台地上，酒庄说那片风景像托斯卡纳。做酒不全靠小木桶，2025 年份是大木桶、小木桶、陶罐各用一些，养了 12 个月。"
+   ],
+   "food": [
+    [
+     "葱爆羊肉",
+     "羊肉有膻有油，涩味刚够收拾它。"
+    ],
+    [
+     "回锅肉",
+     "肥瘦都有，酒里的果味压得住豆瓣酱。"
+    ],
+    [
+     "卤牛腱子",
+     "卤料的香跟烟草味凑得到一块儿。"
+    ],
+    [
+     "硬奶酪",
+     "咸香的东西，跟它的尾巴合得来。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-aiguilhe-castillon",
+     "圣埃美隆另一头的，轻重涩酸一样"
+    ],
+    [
+     "w-gazin",
+     "隔壁波美侯的，更厚更涩，近百欧"
+    ],
+    [
+     "w-mouton-cadet",
+     "轻半格，涩也少，更便宜"
+    ]
+   ],
+   "label": [
+    [
+     "La Dauphine",
+     "法国王太子妃。太子叫 Dauphin，跟海豚是同一个词"
+    ],
+    [
+     "Fronsac",
+     "弗龙萨克，村名"
+    ],
+    [
+     "AB",
+     "法国的有机标志"
+    ],
+    [
+     "Delphis de La Dauphine",
+     "副牌，酒庄网店卖 11 欧"
+    ]
+   ],
+   "story": [
+    "庄子从 1750 年算起。酒庄说，玛丽-约瑟夫·德·萨克森到过这儿，她是当时的法国王太子妃，路易十六的母亲，庄子跟凡尔赛宫的交情就从她算起。"
+   ],
+   "src": [
+    [
+     "太子妃酒庄官网",
+     "https://www.chateau-dauphine.com/"
+    ],
+    [
+     "太子妃酒庄：酒款",
+     "https://www.chateau-dauphine.com/nos-vins/"
+    ],
+    [
+     "太子妃酒庄网店",
+     "https://wineshop.chateau-dauphine.com/"
+    ],
+    [
+     "E.Leclerc：标价",
+     "https://www.e.leclerc/recherche?q=chateau+la+dauphine+fronsac"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "E.Leclerc：2023 年份 19.95 欧，2022 年份 21.30 欧，都是 75 cl",
+    "https://www.e.leclerc/recherche?q=chateau+la+dauphine+fronsac"
+   ],
+   [
+    "官网网店：2018 年份单瓶 25.00 欧；Delphis 2023 年份 11.00 欧",
+    "https://wineshop.chateau-dauphine.com/"
+   ],
+   [
+    "BC 省 2022 年份 55 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "梅洛 70%、品丽珠 30%，酒精度约 14，都是 2025 年份的；2023 年份没查到，abv 是照 2025 年份写的",
+    "https://www.chateau-dauphine.com/nos-vins/"
+   ],
+   [
+    "2025 年份养 12 个月，橡木桶、大木桶、陶罐",
+    "https://www.chateau-dauphine.com/nos-vins/"
+   ],
+   [
+    "黑树莓、黑加仑、石墨、巧克力、花香；烟草、干草、咸鲜（说的是 2025 年份）",
+    "https://www.chateau-dauphine.com/nos-vins/"
+   ],
+   [
+    "1750 年；66 公顷；有机和生物动力法；石灰岩台地；像托斯卡纳；Marie-Josèphe de Saxe",
+    "https://www.chateau-dauphine.com/"
+   ],
+   [
+    "中文名是自译，没查到官方中文名",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-baudon-terres-brunes",
+  "seq": null,
+  "zh": "博东 棕土",
+  "short": "博东棕土",
+  "aka": [
+   "Terres Brunes"
+  ],
+  "name": "Domaine Baudon Terres Brunes Montagne-Saint-Émilion",
+  "maker": "Domaine Baudon",
+  "mz": "博东酒庄",
+  "reg": "fr-bordeaux-montagne",
+  "cls": "",
+  "rk": [],
+  "tier": "新锐",
+  "gr": [
+   "梅洛"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "酒行写的",
+  "abv": "13–14",
+  "lev": [
+   3,
+   2.5,
+   3,
+   3
+  ],
+  "kw": [
+   "李子",
+   "黑果子",
+   "香料"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2022,
+  "y1": 2024,
+  "type": "bdx-cotes",
+  "now": {
+   "p": 37,
+   "c": "EUR",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=montagne+saint+emilion"
+  },
+  "ps": [
+   {
+    "p": 39,
+    "c": "EUR",
+    "v": 2023,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=montagne+saint+emilion"
+   }
+  ],
+  "text": {
+   "one": "小两口在圣埃美隆北边买了 3.8 公顷，用马松土，这瓶全是梅洛。",
+   "what": [
+    "蒙塔涅紧贴着圣埃美隆的北边，名字后头能带上“圣埃美隆”，大家管这样的村叫“卫星”。葡萄跟圣埃美隆一样，名气差一截，卖得便宜。",
+    "博东不走便宜的路子。地在帕尔萨克的山坡上，手工采，一公顷只收三千升上下。“棕土”说的是那块地的颜色。"
+   ],
+   "money": [
+    "2024 年份在法国的酒行标 37 欧，2023 年份 39 欧。同是蒙塔涅，法国超市里五六欧就有一瓶。贵在人工：地小，收得少，瓶口的蜡都是手封的。"
+   ],
+   "now": [
+    "酒行说 2025 年起就能喝。2024 年份现在开，喝的是那股果汁感；2028 年到 2032 年更圆，2035 年以前喝完。"
+   ],
+   "get": "这瓶一年只出 5500 瓶上下，得去法国的专门酒行找。",
+   "nose": "熟李子打头，后面跟着别的深颜色果子，带一丝香料。",
+   "mouth": "圆，滑，汁水多，涩味轻轻的，像咬了一口熟透的李子。",
+   "end": "果味留在嘴里，收得软。",
+   "cmp": "厚薄、涩、酸都跟木桐嘉棣一样，酒劲多半格。木桐是几样葡萄混的，酸樱桃味；它只有梅洛，一股熟李子味。",
+   "land": [
+    "这块地是棕色的黏土，存水，梅洛长得肉厚。他家另有一块地是白色的泥灰和石灰岩，单独装瓶，叫“白土”。两瓶摆一起喝，就知道土不一样差在哪儿。"
+   ],
+   "food": [
+    [
+     "糖醋里脊",
+     "带甜带酸的菜，要果味足、涩味轻的酒。"
+    ],
+    [
+     "烤鸭",
+     "鸭皮油，李子味跟甜面酱也合。"
+    ],
+    [
+     "茄子煲",
+     "软烂入味，跟这酒一样圆。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-aiguilhe-castillon",
+     "也挨着圣埃美隆，厚半格，便宜近一半"
+    ],
+    [
+     "w-fombrauge",
+     "圣埃美隆特级园，厚一格，价钱差不多"
+    ],
+    [
+     "w-mouton-cadet",
+     "轻重、涩、酸都一样，国内好买"
+    ]
+   ],
+   "label": [
+    [
+     "Terres Brunes",
+     "棕色的土"
+    ],
+    [
+     "Montagne-Saint-Émilion",
+     "蒙塔涅-圣埃美隆，跟圣埃美隆是两个产区"
+    ],
+    [
+     "Domaine",
+     "酒庄。波尔多多半写 Château，它没写"
+    ],
+    [
+     "瓶口的蜡",
+     "手工封的，开的时候先敲掉一圈"
+    ]
+   ],
+   "story": [
+    "玛丽娜和克莱芒·博东两口子，在波尔多别人家的酒庄干了十来年，克莱芒待过圣埃美隆的名庄拉西杜卡斯。2021 年他们买下这个小庄子，一接手就改成有机，地里撒谷子、种豆子养土。"
+   ],
+   "src": [
+    [
+     "La Cave du Château：这款酒",
+     "https://www.lacaveduchateau.com/domaine-baudon-terres-brunes-2024-rouge-vdobatebrrc24b7ccu1.html"
+    ],
+    [
+     "La Cave du Château：标价",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=montagne+saint+emilion"
+    ],
+    [
+     "E.Leclerc：蒙塔涅的超市价",
+     "https://www.e.leclerc/recherche?q=montagne+saint+emilion"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "La Cave du Château 搜索页：Terres Brunes 2024 年份 37.00 欧、2023 年份 39.00 欧，75 cl 含税；2024 年份的单品页上没显示价",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=montagne+saint+emilion"
+   ],
+   [
+    "梅洛 100%；约三成整串发酵，水泥罐；木桶 8 个月或 10 个月，同一页两种说法，正文没写",
+    "https://www.lacaveduchateau.com/domaine-baudon-terres-brunes-2024-rouge-vdobatebrrc24b7ccu1.html"
+   ],
+   [
+    "3.8 公顷，Parsac 山坡；有机，生物动力法处理；马匹松土；手工采，每公顷约 30 百升；手工封蜡",
+    "https://www.lacaveduchateau.com/domaine-baudon-terres-brunes-2024-rouge-vdobatebrrc24b7ccu1.html"
+   ],
+   [
+    "李子；丝滑、多汁；2025 年起可喝；一年约 5500 瓶；另一款 Terres Blanches 是白色泥灰和石灰岩",
+    "https://www.lacaveduchateau.com/domaine-baudon-terres-brunes-2024-rouge-vdobatebrrc24b7ccu1.html"
+   ],
+   [
+    "Marine 和 Clément Baudon，2021 年买下；Clément 在 Larcis Ducasse 干过",
+    "https://www.lacaveduchateau.com/domaine-baudon-terres-brunes-2024-rouge-vdobatebrrc24b7ccu1.html"
+   ],
+   [
+    "同产区超市价：Chanteclerc 2025 年份 5.95 欧，Angelot 7.79 欧",
+    "https://www.e.leclerc/recherche?q=montagne+saint+emilion"
+   ],
+   [
+    "酒精度是估的，酒行没写；味道词里的“黑果子”“香料”按同类写的，酒行只写了李子",
+    ""
+   ],
+   [
+    "中文名是自译，没查到官方中文名",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-laurets-puisseguin",
+  "seq": null,
+  "zh": "洛雷庄",
+  "short": "洛雷庄",
+  "aka": [
+   "罗莱酒庄",
+   "Laurets"
+  ],
+  "name": "Château des Laurets",
+  "maker": "Château des Laurets",
+  "mz": "洛雷酒庄（埃德蒙·罗斯柴尔德家）",
+  "reg": "fr-bordeaux-puisseguin",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "梅洛",
+   "品丽珠"
+  ],
+  "pct": [
+   80,
+   20
+  ],
+  "pctv": "2019 年份",
+  "abv": "14.5",
+  "lev": [
+   3.5,
+   3,
+   3,
+   4
+  ],
+  "kw": [
+   "李子",
+   "黑果子",
+   "甘草",
+   "香料",
+   "烤面包"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0,
+  "vin": 2019,
+  "y0": 2016,
+  "y1": 2019,
+  "type": "bdx-cotes",
+  "now": {
+   "p": 19.5,
+   "c": "EUR",
+   "v": 2019,
+   "d": "2026-12-25",
+   "s": "酒庄官网网店",
+   "u": "https://wineclub.edmondderothschildheritage.com/fr/vins/vins-de-bordeaux/chateau-des-laurets/puisseguin-saint-emilion/chateau-des-laurets-2019",
+   "k": "六瓶起订"
+  },
+  "text": {
+   "one": "罗斯柴尔德家的一支在普瑟冈村的庄子，熟李子味，十九欧半。",
+   "what": [
+    "普瑟冈在圣埃美隆东北边，村名后头能挂上“圣埃美隆”，这样的村叫“卫星”。梅洛当主力，配两成品丽珠，价钱比圣埃美隆本村低。",
+    "洛雷庄有 40 公顷，归埃德蒙·罗斯柴尔德这一支。它家在梅多克还有克拉克庄。"
+   ],
+   "money": [
+    "酒庄网店卖 19.5 欧，2019 年份，已经替你放了好几年。普瑟冈在法国超市里也有 5.95 欧的，那是 2024 年的新酒。"
+   ],
+   "now": [
+    "2019 年份正当时。酒庄给的期限是 10 年，算下来到 2029 年，在那之前喝最合适，拖过 2032 年果味就淡了。喝之前先醒一两个小时。"
+   ],
+   "get": "酒庄网店有，六瓶起订，还卖一升半的大瓶。",
+   "nose": "黑果子里李子最冲，后面有甘草和香料。",
+   "mouth": "果子是熟的，涩味细，但是紧，14.5 度的酒劲也在。",
+   "end": "一点烤面包味，一点甘草，留得住。",
+   "cmp": "吉佳乐世家罗讷河谷红跟它轻重、涩、酸、酒劲都是一档。两瓶都有甘草味，那瓶黑胡椒重，它李子味重。",
+   "land": [
+    "土是黏土加石灰岩，梅洛在这种地里长得好。酒庄说自家的酒有点野味，像走进树林子，又说涩味细得像丝绸。"
+   ],
+   "food": [
+    [
+     "小鸡炖蘑菇",
+     "蘑菇和林子味是一家的。"
+    ],
+    [
+     "红烧排骨",
+     "酱汁甜咸，李子味接得住。"
+    ],
+    [
+     "黑椒牛排",
+     "甘草和胡椒都带点辛，肉也够厚。"
+    ],
+    [
+     "清蒸鱼（别配）",
+     "酒劲大又带涩，鱼会发腥。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-aiguilhe-castillon",
+     "价钱差不多，酒劲小半格"
+    ],
+    [
+     "w-fombrauge",
+     "圣埃美隆特级园，厚半格，三十来欧"
+    ],
+    [
+     "w-guigal-cotes-du-rhone",
+     "一样的分量，换成胡椒味"
+    ]
+   ],
+   "label": [
+    [
+     "Puisseguin Saint-Émilion",
+     "普瑟冈-圣埃美隆，看清前头有 Puisseguin"
+    ],
+    [
+     "Edmond de Rothschild",
+     "埃德蒙·罗斯柴尔德，庄主家的名字"
+    ],
+    [
+     "Baron",
+     "男爵。写了这个的是单挑地块做的，贵一截"
+    ]
+   ],
+   "story": [
+    "这儿种葡萄能上溯到 12 世纪。城堡大约 1860 年盖的，中间立着一座八角塔。2003 年，本杰明·德·罗斯柴尔德男爵买下来，重新修整过。"
+   ],
+   "myth": [
+    [
+     "瓶上有罗斯柴尔德，就跟拉菲是一家酒庄。",
+     "罗斯柴尔德家分好几支，各管各的庄子。洛雷归埃德蒙这一支，跟拉菲、木桐分开经营。"
+    ]
+   ],
+   "serve": {
+    "air": "提前一两个小时倒进醒酒器"
+   },
+   "src": [
+    [
+     "洛雷酒庄网店：2019 年份",
+     "https://wineclub.edmondderothschildheritage.com/fr/vins/vins-de-bordeaux/chateau-des-laurets/puisseguin-saint-emilion/chateau-des-laurets-2019"
+    ],
+    [
+     "洛雷酒庄网店：酒庄介绍",
+     "https://wineclub.edmondderothschildheritage.com/fr/chateau-des-laurets"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "官网网店 19.50 欧，2019 年份；页面写最少订 6 瓶；没写含不含税；瓶子大小没标，大瓶另有页面，按 750 毫升算",
+    "https://wineclub.edmondderothschildheritage.com/fr/vins/vins-de-bordeaux/chateau-des-laurets/puisseguin-saint-emilion/chateau-des-laurets-2019"
+   ],
+   [
+    "梅洛 80%、品丽珠 20%；酒精度 14.5；40 公顷",
+    "https://wineclub.edmondderothschildheritage.com/fr/vins/vins-de-bordeaux/chateau-des-laurets/puisseguin-saint-emilion/chateau-des-laurets-2019"
+   ],
+   [
+    "能放 10 年；16 度，醒 1–2 小时",
+    "https://wineclub.edmondderothschildheritage.com/fr/vins/vins-de-bordeaux/chateau-des-laurets/puisseguin-saint-emilion/chateau-des-laurets-2019"
+   ],
+   [
+    "黑色水果、李子、香料、甘草；单宁细而紧；轻微烘烤味",
+    "https://wineclub.edmondderothschildheritage.com/fr/vins/vins-de-bordeaux/chateau-des-laurets/puisseguin-saint-emilion/chateau-des-laurets-2019"
+   ],
+   [
+    "12 世纪起有葡萄园；城堡约 1860 年，八角塔；2003 年 Benjamin de Rothschild 买下",
+    "https://wineclub.edmondderothschildheritage.com/fr/chateau-des-laurets"
+   ],
+   [
+    "黏土石灰岩；野味、林下、丝滑",
+    "https://wineclub.edmondderothschildheritage.com/fr/chateau-des-laurets"
+   ],
+   [
+    "Puisseguin 超市价 5.95 欧（Roc de Bécot 2024 年份）",
+    "https://www.e.leclerc/recherche?q=saint+emilion+aop"
+   ],
+   [
+    "跟拉菲、木桐分开经营是通行说法；埃德蒙集团名下的庄子列在它自己的网站上",
+    "https://www.edmondderothschildheritage.com/fr/lesvinsedmondderothschild"
+   ],
+   [
+    "市面最新年份没查到，滑条右头先停在 2019",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-clarke-listrac",
+  "seq": null,
+  "zh": "克拉克庄",
+  "short": "克拉克庄",
+  "aka": [
+   "克拉克城堡",
+   "Clarke"
+  ],
+  "name": "Château Clarke",
+  "maker": "Château Clarke",
+  "mz": "克拉克酒庄（埃德蒙·罗斯柴尔德家）",
+  "reg": "fr-bordeaux-listrac",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "梅洛",
+   "赤霞珠"
+  ],
+  "pct": [
+   70,
+   30
+  ],
+  "pctv": "2020 年份",
+  "abv": "14",
+  "lev": [
+   4,
+   3.5,
+   3,
+   3.5
+  ],
+  "kw": [
+   "黑果子",
+   "甘草",
+   "铅笔芯",
+   "薄荷"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0,
+  "vin": 2020,
+  "y0": 2016,
+  "y1": 2020,
+  "type": "bdx-cru",
+  "now": {
+   "p": 39.5,
+   "c": "EUR",
+   "v": 2020,
+   "d": "2026-12-25",
+   "s": "酒庄官网网店",
+   "u": "https://wineclub.edmondderothschildheritage.com/fr/vins/vins-de-bordeaux/chateau-clarke/listrac-medoc/chateau-clarke-2020",
+   "k": "六瓶起订"
+  },
+  "text": {
+   "one": "梅多克的庄子，偏偏梅洛比赤霞珠多，归罗斯柴尔德家的一支。",
+   "what": [
+    "利斯特拉克在梅多克的里头，离河远，挨着慕利斯，再往东南是玛歌。名气不如河边那几个村，酒年轻时涩得厉害，放几年才顺口。",
+    "克拉克有 55 公顷。梅多克多半拿赤霞珠当主力，它倒过来，梅洛七成，赤霞珠三成。"
+   ],
+   "money": [
+    "酒庄网店标 39.5 欧，2020 年份。邻村慕利斯的忘忧堡 2023 年份 33 欧，宝捷 2019 年份 40 欧，三家算一个价位。"
+   ],
+   "now": [
+    "2020 年份能喝了，涩味还有点硬，先醒两个小时。2028 年到 2033 年最顺。酒庄说能放 15 年，就是到 2035 年。"
+   ],
+   "get": "酒庄网店直接买，六瓶起订，大瓶另卖。",
+   "nose": "黑果子和甘草，再闻有铅笔芯，还有一丝薄荷凉。",
+   "mouth": "厚，满嘴都是。涩味不少，但不拉嘴，喝着并不闷。",
+   "end": "甘草味慢慢退，凉丝丝的。",
+   "cmp": "靓茨伯比它厚半格，涩整整多一格。靓茨伯是黑加仑带烟草，它梅洛多，黑果子里带点薄荷。",
+   "land": [
+    "这儿的山包是黏土混石灰岩，梅洛待着舒服。梅多克靠河的村子石子厚，太阳一晒就热，赤霞珠才熟得透。"
+   ],
+   "food": [
+    [
+     "炖牛尾",
+     "胶多汁浓，要厚一点的酒。"
+    ],
+    [
+     "烤羊腿",
+     "焦香带油，薄荷味还能解膻。"
+    ],
+    [
+     "啤酒鸭",
+     "酱色重的菜，它撑得起来。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-chasse-spleen",
+     "隔壁慕利斯的，轻半格，便宜几欧"
+    ],
+    [
+     "w-poujeaux",
+     "也在慕利斯，轻半格，一样涩"
+    ],
+    [
+     "w-maucaillou",
+     "涩一样，酒劲小一格，价钱一半"
+    ]
+   ],
+   "label": [
+    [
+     "Listrac-Médoc",
+     "利斯特拉克-梅多克，村名加大产区名"
+    ],
+    [
+     "Baron Edmond de Rothschild",
+     "埃德蒙·德·罗斯柴尔德男爵，重建庄子的人"
+    ],
+    [
+     "Le Merle Blanc",
+     "白乌鸫，它家的白葡萄酒，别拿错"
+    ]
+   ],
+   "story": [
+    "庄名是个爱尔兰姓。克拉克家的祖上是追随流亡英王的爱尔兰人，搬到了法国。1771 年，托比·克拉克买下这块地。1818 年，他儿子吕克-托比去世以后，庄名才定成克拉克。",
+    "1973 年，埃德蒙·德·罗斯柴尔德男爵接手，整个重建了一遍。"
+   ],
+   "serve": {
+    "air": "提前两个小时倒进醒酒器，没有就倒进大杯"
+   },
+   "src": [
+    [
+     "克拉克酒庄网店：2020 年份",
+     "https://wineclub.edmondderothschildheritage.com/fr/vins/vins-de-bordeaux/chateau-clarke/listrac-medoc/chateau-clarke-2020"
+    ],
+    [
+     "克拉克酒庄网店：酒庄介绍",
+     "https://wineclub.edmondderothschildheritage.com/fr/chateau-clarke"
+    ],
+    [
+     "维基百科（法文）：克拉克庄",
+     "https://fr.wikipedia.org/wiki/Château_Clarke"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "官网网店 39.50 欧，2020 年份；页面写最少订 6 瓶；没写含不含税；瓶子大小没标，大瓶另有页面，按 750 毫升算",
+    "https://wineclub.edmondderothschildheritage.com/fr/vins/vins-de-bordeaux/chateau-clarke/listrac-medoc/chateau-clarke-2020"
+   ],
+   [
+    "梅洛 70%、赤霞珠 30%；酒精度 14；能放 15 年；醒 2 小时",
+    "https://wineclub.edmondderothschildheritage.com/fr/vins/vins-de-bordeaux/chateau-clarke/listrac-medoc/chateau-clarke-2020"
+   ],
+   [
+    "深石榴红；黑色水果、甘草、石墨、薄荷；饱满，单宁细",
+    "https://wineclub.edmondderothschildheritage.com/fr/vins/vins-de-bordeaux/chateau-clarke/listrac-medoc/chateau-clarke-2020"
+   ],
+   [
+    "55 公顷（维基写 54）；黏土石灰岩山包；梅洛为主在梅多克少见；1973 年埃德蒙男爵买下重建",
+    "https://wineclub.edmondderothschildheritage.com/fr/chateau-clarke"
+   ],
+   [
+    "1771 年 2 月 27 日 Tobie Clarke 买下；1818 年 Luc-Tobie Clarke de Dromantin 去世后定名；祖上 James Clarke 是爱尔兰雅各宾派移民",
+    "https://fr.wikipedia.org/wiki/Château_Clarke"
+   ],
+   [
+    "1932 年是中级庄（cru bourgeois supérieur），2003 年的分级 2007 年取消，2010、2020 年没再申报，所以 cls 空着",
+    "https://fr.wikipedia.org/wiki/Château_Clarke"
+   ],
+   [
+    "忘忧堡 33 欧、莫卡尤 19.9 欧、宝捷 40 欧是队里别的批次查到的价",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=chasse+spleen"
+   ],
+   [
+    "市面最新年份没查到，滑条右头先停在 2020",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-petit-boyer-blaye",
+  "seq": null,
+  "zh": "小博耶庄",
+  "short": "小博耶庄",
+  "aka": [
+   "Petit Boyer"
+  ],
+  "name": "Château Petit Boyer Blaye",
+  "maker": "Château Petit Boyer",
+  "mz": "小博耶酒庄",
+  "reg": "fr-bordeaux-blaye",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "梅洛",
+   "赤霞珠"
+  ],
+  "abv": "14",
+  "lev": [
+   3,
+   2.5,
+   3,
+   3.5
+  ],
+  "kw": [
+   "红果子",
+   "香草",
+   "烤木头"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0,
+  "vin": 2025,
+  "y0": 2018,
+  "y1": 2025,
+  "type": "bdx-basic",
+  "now": {
+   "p": 5.6,
+   "c": "EUR",
+   "v": 2025,
+   "d": "2026-12-25",
+   "s": "E.Leclerc（法国超市）",
+   "u": "https://www.e.leclerc/fp/chateau-petit-boyer-2025-blaye-aop-rouge-75-cl-3760039460035"
+  },
+  "text": {
+   "one": "布莱的超市酒，熟红果子带香草味，五欧多一瓶。",
+   "what": [
+    "布莱在吉伦特河的东岸，对岸就是梅多克。一条河隔开，价钱差得远：那边的名庄动不动上百欧，这边超市里几欧就有。葡萄还是梅洛、赤霞珠那几样。",
+    "小博耶庄当家的叫让-樊尚·比多，自家网站上介绍他就一个词：葡萄农。"
+   ],
+   "money": [
+    "法国超市标 5.6 欧，2025 年份。它家还有一款 Les Lions，4.9 欧，名字很像，便宜一点。"
+   ],
+   "now": [
+    "刚上市的 2025 年份就是拿来现喝的，想再顺一点，放到 2027 年至 2029 年。超市页面写最多放 6 年，也就是 2031 年。"
+   ],
+   "get": "法国 E.Leclerc 的网站上按单瓶卖，不用整箱拿。",
+   "nose": "熟的红果子加香草，还有一股木头味。",
+   "mouth": "不厚，涩味细细一层，果子味跟香草味搅在一块儿。",
+   "end": "收得快，留点甜香。",
+   "cmp": "张裕解百纳的厚薄、涩、酸跟它一个样，酒劲比它小一格半。张裕带青椒味，它带香草和木头味。",
+   "land": [
+    "吉伦特河是两条河汇到一起、往海里去的那一段，布莱就挨着水。这边梅洛种得多，红酒一般做得软、圆，不用等。"
+   ],
+   "food": [
+    [
+     "红烧肉",
+     "家常菜配家常酒，果味能解点腻。"
+    ],
+    [
+     "麻婆豆腐（别配）",
+     "14 度的酒碰上麻辣，嘴里更烧。"
+    ],
+    [
+     "番茄炒牛肉",
+     "番茄的酸甜跟红果子味接得上。"
+    ],
+    [
+     "汉堡",
+     "肉饼和芝士都重口，酒软，好入口。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-mouton-cadet",
+     "酒劲小一格，国内有卖"
+    ],
+    [
+     "w-roc-de-cambes",
+     "隔壁布尔丘的名酒，近百欧"
+    ],
+    [
+     "w-marjosse",
+     "一样的分量，贵一大截，紫罗兰味"
+    ]
+   ],
+   "label": [
+    [
+     "Blaye",
+     "布莱，河边的镇子，也是产区名"
+    ],
+    [
+     "Petit Boyer",
+     "庄名，Petit 是“小”，这里不是副牌的意思"
+    ],
+    [
+     "AOP",
+     "原产地保护，产区写的是哪儿，葡萄就得出在哪儿"
+    ]
+   ],
+   "story": [
+    "比多先在圣埃美隆、卢瓦尔河谷学做酒，又到图内文、洛雷两家酒庄学怎么做买卖。1996 年庄子有 12 公顷，十年后扩到 33 公顷。早先整批散卖给酒商，2003 年起全都自己装瓶。"
+   ],
+   "src": [
+    [
+     "E.Leclerc：这款酒",
+     "https://www.e.leclerc/fp/chateau-petit-boyer-2025-blaye-aop-rouge-75-cl-3760039460035"
+    ],
+    [
+     "E.Leclerc：布莱的酒和标价",
+     "https://www.e.leclerc/recherche?q=blaye+cotes+de+bordeaux"
+    ],
+    [
+     "小博耶酒庄：庄主自述",
+     "https://petit-boyer.com/jv-bideau-2/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "E.Leclerc 标 5.60 欧，2025 年份，75 cl；产区写 Blaye AOP，网站导航里归在 Blaye Côtes de Bordeaux",
+    "https://www.e.leclerc/fp/chateau-petit-boyer-2025-blaye-aop-rouge-75-cl-3760039460035"
+   ],
+   [
+    "酒精度 14；葡萄写了赤霞珠和梅洛，没有比例，谁多谁少是按产区习惯排的",
+    "https://www.e.leclerc/fp/chateau-petit-boyer-2025-blaye-aop-rouge-75-cl-3760039460035"
+   ],
+   [
+    "熟红果、香草、橡木；单宁细；紫红色；最多放 6 年；18 度",
+    "https://www.e.leclerc/fp/chateau-petit-boyer-2025-blaye-aop-rouge-75-cl-3760039460035"
+   ],
+   [
+    "Les Lions 2025 年份 4.90 欧",
+    "https://www.e.leclerc/recherche?q=blaye+cotes+de+bordeaux"
+   ],
+   [
+    "Jean-Vincent Bideau，网页标题写 Vigneron；在圣埃美隆、卢瓦尔酿过酒，在 Thunevin 和 Château des Laurets 练的是商业和管理；早先全部散卖给酒商；1996 年 12 公顷，2006 年 33 公顷；2003 年起全部自己装瓶",
+    "https://petit-boyer.com/jv-bideau-2/"
+   ],
+   [
+    "吉伦特河两岸的位置照产区表；软、圆、能早喝照产区.json（维基 Blaye-côtes-de-bordeaux），本批没另开",
+    "https://fr.wikipedia.org/wiki/Blaye-c%C3%B4tes-de-bordeaux"
+   ],
+   [
+    "中文名是自译，没查到官方中文名",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-puygueraud",
+  "seq": null,
+  "zh": "普吉罗庄",
+  "short": "普吉罗庄",
+  "aka": [
+   "普格罗",
+   "Puygueraud"
+  ],
+  "name": "Château Puygueraud",
+  "maker": "Château Puygueraud",
+  "mz": "普吉罗酒庄（蒂安蓬家）",
+  "reg": "fr-bordeaux-francs",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "梅洛",
+   "品丽珠",
+   "马尔贝克"
+  ],
+  "abv": "14.5",
+  "lev": [
+   3.5,
+   3,
+   3.5,
+   4
+  ],
+  "kw": [
+   "红果子",
+   "花香",
+   "黑胡椒"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2016,
+  "y1": 2022,
+  "type": "bdx-cotes",
+  "now": {
+   "p": 15.5,
+   "c": "EUR",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "Chateaunet（波尔多酒商）",
+   "u": "https://www.chateaunet.com/chateau-puygueraud-1147948-chateau-puygueraud-francs-cotes-de-bordeaux-rouge-2022-075",
+   "k": "按升价折"
+  },
+  "ps": [
+   {
+    "p": 40,
+    "c": "CAD",
+    "v": 2019,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "酿老色丹的蒂安蓬家，在波尔多东边小产区做的红酒，十五欧出头。",
+   "what": [
+    "弗朗在圣埃美隆东边，跟卡斯蒂永挨着。葡萄跟圣埃美隆一个路子，知道的人少，价钱也就低一大截。",
+    "酒是梅洛为主，品丽珠放得比邻居多，再加一点马尔贝克。卖它的酒商说，普吉罗算弗朗里出色的庄子。"
+   ],
+   "money": [
+    "2022 年份在波尔多酒商那儿合 15.5 欧。蒂安蓬家在波美侯的老色丹，2019 年份要 348 欧，两块地没法比，管酒的是同一家人。"
+   ],
+   "now": [
+    "2022 年份已经能喝，2028 年到 2033 年更好。14.5 度，刚开的头一杯有点冲，放半个小时再倒。过了 2036 年就别留。"
+   ],
+   "get": "波尔多酒商那里 2021、2022 年份都有。它也做白的，写着 Rouge 的才是红的。",
+   "nose": "红果子很冲，夹着花香，还有胡椒似的辛味。",
+   "mouth": "入口满，酸挺新鲜，涩是软的，酒劲跟着就上来。",
+   "end": "胡椒味留在舌根，微微发热。",
+   "cmp": "瑞格尔侯爵珍藏跟它几样分量全一样：轻重、涩、酸、酒劲。差在味道，那瓶是桂皮、香草，它是红果子和胡椒。",
+   "land": [
+    "弗朗、布莱、卡斯蒂永这几处坡地，合用一块“波尔多丘”的牌子，前头再写自己的名字。所以这瓶的酒标上是 Francs Côtes de Bordeaux。"
+   ],
+   "food": [
+    [
+     "黑椒牛柳",
+     "它自己就带胡椒味，跟黑椒汁正好对上。"
+    ],
+    [
+     "孜然烤排骨",
+     "有酸，能把肥的那层冲掉。"
+    ],
+    [
+     "青椒肉丝",
+     "品丽珠多的酒常带点青椒味，配着不别扭。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-aiguilhe-castillon",
+     "隔壁卡斯蒂永的，酸和酒劲都小半格"
+    ],
+    [
+     "w-vieux-chateau-certan",
+     "同一家人在波美侯的名庄，三百多欧"
+    ],
+    [
+     "w-roc-de-cambes",
+     "也是小产区出的好酒，六倍的价"
+    ]
+   ],
+   "label": [
+    [
+     "Francs Côtes de Bordeaux",
+     "波尔多丘里的弗朗"
+    ],
+    [
+     "Thienpont",
+     "蒂安蓬，庄主的姓"
+    ],
+    [
+     "Rouge",
+     "红。它家的白酒写 Blanc"
+    ]
+   ],
+   "story": [
+    "1946 年起，庄子就归蒂安蓬家，现在由尼古拉·蒂安蓬打理。家里别的人在波美侯守着老色丹，1979 年又做出了里鹏。"
+   ],
+   "src": [
+    [
+     "Chateaunet（波尔多酒商）：2022 年份",
+     "https://www.chateaunet.com/chateau-puygueraud-1147948-chateau-puygueraud-francs-cotes-de-bordeaux-rouge-2022-075"
+    ],
+    [
+     "Chateaunet：几个年份",
+     "https://www.chateaunet.com/catalogsearch/result/?q=puygueraud"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "每升 20.67 欧，75 cl 折 15.50 欧，2022 年份；页面没单独写这款含不含税（同页别的酒写 TTC）",
+    "https://www.chateaunet.com/chateau-puygueraud-1147948-chateau-puygueraud-francs-cotes-de-bordeaux-rouge-2022-075"
+   ],
+   [
+    "BC 省 2019 年份 40 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "酒精度 14.5，2022 年份",
+    "https://www.chateaunet.com/chateau-puygueraud-1147948-chateau-puygueraud-francs-cotes-de-bordeaux-rouge-2022-075"
+   ],
+   [
+    "梅洛为主，品丽珠比例比同产区高，少量马尔贝克；同一页规格栏却写赤霞珠和梅洛，按正文的说法写",
+    "https://www.chateaunet.com/chateau-puygueraud-1147948-chateau-puygueraud-francs-cotes-de-bordeaux-rouge-2022-075"
+   ],
+   [
+    "红果、花香、胡椒似的辛香；酸度清新；饱满，单宁熟而滑",
+    "https://www.chateaunet.com/chateau-puygueraud-1147948-chateau-puygueraud-francs-cotes-de-bordeaux-rouge-2022-075"
+   ],
+   [
+    "1946 年起归 Thienpont 家，现由 Nicolas Thienpont 经营；算 Côtes de Francs 出色的庄子",
+    "https://www.chateaunet.com/chateau-puygueraud-1147948-chateau-puygueraud-francs-cotes-de-bordeaux-rouge-2022-075"
+   ],
+   [
+    "在售 2022、2021 年份红，另有 2025 年份白",
+    "https://www.chateaunet.com/catalogsearch/result/?q=puygueraud"
+   ],
+   [
+    "老色丹归蒂安蓬家、1979 年做出里鹏，是队里别的批次在维基上查到的，本批没另开；老色丹 348 欧、康宝石 96 欧也是",
+    "https://en.wikipedia.org/wiki/Vieux_Ch%C3%A2teau_Certan"
+   ],
+   [
+    "中文名是自译，没查到官方中文名",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-gelin-fixin",
+  "seq": null,
+  "zh": "热兰 菲克桑",
+  "short": "热兰菲克桑",
+  "aka": [
+   "皮埃尔热兰 菲尚",
+   "吉兰 菲克桑"
+  ],
+  "name": "Domaine Pierre Gelin Fixin",
+  "maker": "Domaine Pierre Gelin",
+  "mz": "皮埃尔·热兰酒庄",
+  "reg": "fr-bourgogne-fixin",
+  "cls": "村级",
+  "rk": [
+   [
+    "burg",
+    3
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "黑皮诺"
+  ],
+  "abv": "12.5–13.5",
+  "lev": [
+   3,
+   3,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "黑加仑",
+   "樱桃",
+   "紫罗兰",
+   "牡丹",
+   "黑胡椒"
+  ],
+  "depth": 3,
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2014,
+  "y1": 2022,
+  "type": "burg-vil",
+  "text": {
+   "one": "热夫雷-香贝丹北边隔壁村的黑皮诺，酒结实，名气小。",
+   "what": [
+    "菲克桑夹在马沙内和热夫雷-香贝丹中间。17 世纪末以前，它的名声还盖过热夫雷，后来才反过来。两个村的酒都偏结实，菲克桑的名字生，价钱低一些。",
+    "热兰家有 13 公顷上下，就在这两个村里。这瓶是村级，只用黑皮诺。"
+   ],
+   "money": [
+    "菲克桑别家的村级酒，在法国的酒行里多半卖 39 到 65 欧。热兰家的酒在桶里养近两年，装瓶后再压一两年才卖，买到手已经不是新酒。"
+   ],
+   "now": [
+    "它年轻时涩味明显，不急着开。2022 年份放到 2028 年再说，2032 年到 2035 年正好，之后慢慢往泥土、落叶的味道走。"
+   ],
+   "get": "酒庄就在菲克桑村，店里不常见，碰上了认准 Gelin 这个姓。",
+   "nose": "紫罗兰、牡丹打头，接着黑加仑、樱桃，还有点胡椒。",
+   "mouth": "刚进嘴是圆的，涩味随后到，比一般黑皮诺明显。",
+   "end": "有股樱桃核的味道，微微苦。",
+   "cmp": "路易亚都的勃艮第黑皮诺也是这么酸，这瓶厚一格、涩一格。那瓶是覆盆子、草莓，这瓶颜色深，黑加仑、樱桃更多。",
+   "land": [
+    "村级的菲克桑红酒一共才 84.5 公顷。热兰家翻地松土，施天然粪肥，多余的芽和叶子靠人手去掉，好让剩下的葡萄熟透。"
+   ],
+   "food": [
+    [
+     "酱焖鸡",
+     "酱香重一点也压不垮它。"
+    ],
+    [
+     "香煎鸭胸",
+     "鸭肉跟樱桃味本来就搭，再来点胡椒更香。"
+    ],
+    [
+     "木耳炒肉",
+     "木耳脆，肉片嫩，味道不重，抢不了酒的花香。"
+    ],
+    [
+     "卤猪蹄",
+     "胶质糊嘴，那点涩和酸正好清一清。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-drouhin-gevrey",
+     "隔壁热夫雷的，涩少半格"
+    ],
+    [
+     "w-jadot-marsannay",
+     "北边马沙内的，更轻，酸樱桃味"
+    ],
+    [
+     "w-jadot-bourgogne",
+     "想先试试黑皮诺，从它开始，便宜"
+    ]
+   ],
+   "label": [
+    [
+     "Fixin",
+     "菲克桑，村名，后面没有 1er Cru 就是村级"
+    ],
+    [
+     "Clos Napoléon",
+     "拿破仑园，它家独有的一级园，写了这个就高一级"
+    ],
+    [
+     "Mis en bouteille au domaine",
+     "在酒庄里装的瓶"
+    ]
+   ],
+   "story": [
+    "1925 年，皮埃尔·热兰建了庄。1969 年起是斯特凡管，现在传到儿子皮埃尔-埃马纽埃尔。",
+    "他家有块 2 公顷的一级园叫拿破仑园。原先叫 Les Cheusots，克洛德·努瓦佐为了纪念拿破仑，把名字改了。"
+   ],
+   "src": [
+    [
+     "热兰酒庄官网：酒庄",
+     "https://www.domaine-pierregelin.fr/vin-fixin-gevrey-chambertin/domaine-pierre-gelin.html"
+    ],
+    [
+     "热兰酒庄官网：菲克桑",
+     "https://www.domaine-pierregelin.fr/vin-fixin-gevrey-chambertin/vin-fixin-terroir.html"
+    ],
+    [
+     "La Cave du Château：菲克桑的标价",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=fixin"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "没查到这一款的价：La Cave du Château、Chateaunet、BC 省都没有，now 空着",
+    ""
+   ],
+   [
+    "菲克桑别家村级 39 到 65 欧（Berthaut-Gerbet 2024 年份 39 欧，Mongeard-Mugneret 2021 年份 65 欧）",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=fixin"
+   ],
+   [
+    "1925 年 Pierre Gelin 建庄；1969 年起 Stéphen；现在是 Pierre-Emmanuel；约 13 公顷",
+    "https://www.domaine-pierregelin.fr/vin-fixin-gevrey-chambertin/domaine-pierre-gelin.html"
+   ],
+   [
+    "橡木桶 20–22 个月，酒庄再放一到两年才上市；翻地、天然肥、人工去叶",
+    "https://www.domaine-pierregelin.fr/vin-fixin-gevrey-chambertin/domaine-pierre-gelin.html"
+   ],
+   [
+    "村级红酒 84.5 公顷（白的另有 2.5 公顷）；在马沙内和热夫雷之间；17 世纪末前名气超过热夫雷",
+    "https://www.domaine-pierregelin.fr/vin-fixin-gevrey-chambertin/vin-fixin-terroir.html"
+   ],
+   [
+    "紫罗兰、牡丹、黑加仑、樱桃、胡椒、樱桃核；年轻时单宁明显；入口圆。这是酒庄写整个菲克桑的，没单写这一款",
+    "https://www.domaine-pierregelin.fr/vin-fixin-gevrey-chambertin/vin-fixin-terroir.html"
+   ],
+   [
+    "味道按同类写的",
+    ""
+   ],
+   [
+    "Clos Napoléon 2 公顷，独占园，原名 Les Cheusots，Claude Noisot 改的名",
+    "https://www.domaine-pierregelin.fr/vin-fixin-gevrey-chambertin/vin-fixin-terroir.html"
+   ],
+   [
+    "年份是估的：酒庄说桶里 20–22 个月、装瓶后再放一两年，照这个推，2022 年份大约刚上市，2024 年份还没出来",
+    "https://www.domaine-pierregelin.fr/vin-fixin-gevrey-chambertin/domaine-pierre-gelin.html"
+   ],
+   [
+    "酒精度是估的，官网没写",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-dujac-morey",
+  "seq": null,
+  "zh": "杜雅克 莫雷-圣丹尼",
+  "short": "杜雅克莫雷",
+  "aka": [
+   "杜嘉克",
+   "杜雅克酒庄"
+  ],
+  "name": "Domaine Dujac Morey-Saint-Denis",
+  "maker": "Domaine Dujac",
+  "mz": "杜雅克酒庄",
+  "reg": "fr-bourgogne-morey",
+  "cls": "村级",
+  "rk": [
+   [
+    "burg",
+    3
+   ]
+  ],
+  "tier": "名庄",
+  "gr": [
+   "黑皮诺"
+  ],
+  "abv": "13–13.5",
+  "lev": [
+   3,
+   2.5,
+   3.5,
+   3
+  ],
+  "kw": [
+   "红樱桃",
+   "黑樱桃",
+   "香料",
+   "干玫瑰"
+  ],
+  "depth": 2.5,
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2010,
+  "y1": 2023,
+  "type": "burg-vil",
+  "now": {
+   "p": 98,
+   "c": "GBP",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "NY Wines（英国酒铺）",
+   "u": "https://www.nywines.co.uk/search?q=dujac+morey"
+  },
+  "text": {
+   "one": "莫雷村的村级黑皮诺，多半连着葡萄梗一起酿，买来得等几年。",
+   "what": [
+    "莫雷-圣丹尼左右两个邻居都比它出名：北边热夫雷-香贝丹，酒壮；南边香波-慕西尼，酒细。它的味道也在两家中间。大德园、朗贝雷园这些特级园就在村里。",
+    "杜雅克的老家就在这个村。这瓶是村级，用村里的葡萄，没挂哪块名园的名字。"
+   ],
+   "money": [
+    "2023 年份在英国酒铺标 98 英镑，折成欧元一百出头。邻村香波的村级，在法国的酒行多半卖 78 到 115 欧，它算靠贵的那头。"
+   ],
+   "now": [
+    "2023 年份等到 2028 年再动。带梗酿的酒，年轻时有股青枝子的辛味，2032 年到 2035 年散开，花香才出来。"
+   ],
+   "get": "英国酒铺有现货。看清 Domaine 这个词，它家另有酒商酒。",
+   "nose": "红樱桃、黑樱桃，一点香料，放一放有干玫瑰的味道。",
+   "mouth": "不薄也不重，酸挺直接，涩味轻，但摸得着。",
+   "end": "辛香味留在后面，像嚼过一小段青梗。",
+   "cmp": "同样是黑皮诺，路易亚都那瓶大区酒轻一格，酸一样。路易亚都像鲜草莓，它有黑樱桃味，还带香料。",
+   "land": [
+    "家里的地都用犁翻，不打除草剂，2008 年起全部按有机种，2011 年拿到认证。发酵也不买酵母，靠葡萄皮和酒窖里自己带的，泡两个星期左右，再进木桶养 14 到 18 个月。"
+   ],
+   "food": [
+    [
+     "盐水鸭",
+     "味道清，酒里的香料不会被盖住。"
+    ],
+    [
+     "清炖羊肉",
+     "汤清肉嫩，用不着更重的酒。"
+    ],
+    [
+     "松茸炒鸡片",
+     "山里的鲜味，跟它一个方向。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-clos-des-lambrays",
+     "同村的特级园，六百多欧"
+    ],
+    [
+     "w-drouhin-gevrey",
+     "北边热夫雷的村级，酒劲小半格"
+    ],
+    [
+     "w-jadot-marsannay",
+     "轻半格，酸樱桃味，价低得多"
+    ]
+   ],
+   "label": [
+    [
+     "Dujac",
+     "du Jacques，“雅克家的”，连起来写就成了庄名"
+    ],
+    [
+     "Morey-Saint-Denis",
+     "村名。后面没有 1er Cru，就是村级"
+    ],
+    [
+     "Domaine",
+     "酒庄酒。写 Dujac Fils & Père 的是它家的酒商酒"
+    ]
+   ],
+   "story": [
+    "雅克·塞斯先在沃尔奈村的 Pousse d’Or 酒庄跟热拉尔·波特尔学了两年。1968 年，他买下莫雷村的格拉耶酒庄，改叫杜雅克。那时只有 5 公顷，到 2005 年已经 15.5 公顷。1998 年起，下一辈的杰里米、黛安娜、亚历克先后进了庄。"
+   ],
+   "src": [
+    [
+     "杜雅克官网",
+     "https://www.dujac.com/"
+    ],
+    [
+     "NY Wines（英国酒铺）：标价",
+     "https://www.nywines.co.uk/search?q=dujac+morey"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "NY Wines 标 98.00 英镑，Domaine Dujac Morey St Denis 2023 年份，有货；页面没写瓶子大小和含不含税，按 750 毫升、含税算（这家店的保税酒链接里写 in-bond，这瓶没有）；同页一级园 185 英镑的链接写着 in-bond，口径不一样，正文不拿来比",
+    "https://www.nywines.co.uk/search?q=dujac+morey"
+   ],
+   [
+    "1968 年 Jacques Seysses 买下 Morey 的 Graillet 酒庄；1966–1967 年在 Pousse d’Or 跟 Gérard Potel 学",
+    "https://www.dujac.com/"
+   ],
+   [
+    "1968 年 5 公顷，1977 年 11 公顷，2005 年 15.5 公顷",
+    "https://www.dujac.com/"
+   ],
+   [
+    "Jeremy 1998 年、Diana 2001 年、Alec 2003 年加入",
+    "https://www.dujac.com/"
+   ],
+   [
+    "大部分整串发酵，少去梗或不去梗；本地酵母；浸渍约两周；桶里 14–18 个月，新桶比例较高",
+    "https://www.dujac.com/"
+   ],
+   [
+    "犁地、不用除草剂；2001 年开始试有机，2008 年覆盖全部，2011 年认证",
+    "https://www.dujac.com/"
+   ],
+   [
+    "莫雷的酒在热夫雷和香波之间，照产区.json（维基 Côte de Nuits），本批没另开",
+    "https://en.wikipedia.org/wiki/C%C3%B4te_de_Nuits"
+   ],
+   [
+    "味道按同类写的",
+    ""
+   ],
+   [
+    "邻村香波的村级价，多数在 78 到 115 欧",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=chambolle-musigny"
+   ],
+   [
+    "酒精度是估的，官网和店页都没写",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-amiot-servelle-chambolle",
+  "seq": null,
+  "zh": "阿米奥-赛韦勒 香波-慕西尼",
+  "short": "阿米奥香波",
+  "aka": [
+   "阿米欧 香波慕西尼",
+   "Amiot-Servelle"
+  ],
+  "name": "Domaine Amiot-Servelle Chambolle-Musigny",
+  "maker": "Domaine Amiot-Servelle",
+  "mz": "阿米奥-赛韦勒酒庄",
+  "reg": "fr-bourgogne-chambolle",
+  "cls": "村级",
+  "rk": [
+   [
+    "burg",
+    3
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "黑皮诺"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "酒庄写的",
+  "abv": "12.5–13.5",
+  "lev": [
+   2.5,
+   2.5,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "红樱桃",
+   "覆盆子",
+   "紫罗兰"
+  ],
+  "depth": 2.5,
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2014,
+  "y1": 2024,
+  "type": "burg-vil",
+  "now": {
+   "p": 79,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=chambolle-musigny"
+  },
+  "ps": [
+   {
+    "p": 82,
+    "c": "EUR",
+    "v": 2024,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=chambolle-musigny"
+   }
+  ],
+  "text": {
+   "one": "香波-慕西尼村里一户人家的村级酒，有机黑皮诺，八十欧上下。",
+   "what": [
+    "香波-慕西尼在夜丘中段，北边挨着莫雷。夜丘的红酒多半结实，香波出名的是轻、细、带花香。",
+    "这家在香波村里种着 7 公顷，2010 年起在莫雷和热夫雷又添了 1 公顷左右。这瓶只写村名，是村级。"
+   ],
+   "money": [
+    "2023 年份在法国的酒行标 79 欧，2024 年份 82 欧。同一家酒行里，香波村级从 69 欧到三百多欧都有，它靠近便宜的那头。"
+   ],
+   "now": [
+    "酒庄说放上四五年再开，能存 10 到 20 年。2023 年份照这个算，2028 年起喝，2032 年到 2035 年香气最足。"
+   ],
+   "get": "法国的酒行两个年份都在卖。它家还有写着 Les Bas-Doix 的，贵几欧，别拿混。",
+   "nose": "红樱桃、覆盆子，加一缕紫罗兰。",
+   "mouth": "不重，酸亮，涩味轻。酒庄自己说，这瓶性子偏硬朗。",
+   "end": "收得清爽，带一点矿泉水似的咸。",
+   "cmp": "比路易亚都勃艮第黑皮诺厚半格，涩多半格，酸一样。那瓶甘草、草莓味，这瓶多一层花香。",
+   "land": [
+    "村里的土石灰多，黑皮诺长出来就轻、香。混进这瓶的有八块地，Les Bas-Doix、Aux Croix、Les Cras 都在里头。桶里养 18 个月上下，新桶只占两三成，木头味不抢。"
+   ],
+   "food": [
+    [
+     "白斩鸡",
+     "肉嫩味淡，这瓶也轻，盖不住鸡的鲜。"
+    ],
+    [
+     "菌菇炖鸡",
+     "酒庄也说配带菌子的鸡肉。"
+    ],
+    [
+     "咸肉炖扁豆",
+     "酒庄推荐的，咸肉要有点酸来配。"
+    ],
+    [
+     "辣子鸡（别配）",
+     "酱重辣重，花香就闻不到了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-jadot-bourgogne",
+     "先试黑皮诺，从大区级开始，便宜"
+    ],
+    [
+     "w-drouhin-gevrey",
+     "北边热夫雷的，厚半格，蘑菇味"
+    ],
+    [
+     "w-vogue-musigny",
+     "同村的特级园慕西尼，一千多欧"
+    ]
+   ],
+   "label": [
+    [
+     "Chambolle-Musigny",
+     "香波-慕西尼，村名"
+    ],
+    [
+     "Amiot-Servelle",
+     "夫妻俩的姓，男方姓阿米奥，女方姓赛韦勒"
+    ],
+    [
+     "Agriculture Biologique",
+     "有机种植"
+    ],
+    [
+     "1er Cru",
+     "一级园。这瓶上没有，是村级"
+    ]
+   ],
+   "story": [
+    "村子原来只叫香波，1882 年申请把特级园慕西尼的名字加在后头。",
+    "1920 年代，克莱芒·塔肖开始在村里种葡萄，后来传给女儿女婿赛韦勒家。1980 年，伊丽莎白·赛韦勒和丈夫克里斯蒂安·阿米奥进了庄，1989 年接手，庄名就改成了两个姓。2011 年女儿普吕娜也回来了。"
+   ],
+   "src": [
+    [
+     "阿米奥-赛韦勒酒庄：这款酒",
+     "https://www.amiot-servelle.com/en/wine/6/chambolle-musigny"
+    ],
+    [
+     "阿米奥-赛韦勒酒庄：来历",
+     "https://www.amiot-servelle.com/en/history"
+    ],
+    [
+     "La Cave du Château：标价",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=chambolle-musigny"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "La Cave du Château：村级 2023 年份 79.00 欧，2024 年份 82.00 欧，75 cl 含税；Les Bas-Doix 86–88 欧",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=chambolle-musigny"
+   ],
+   [
+    "同页香波村级 69 欧（Clerget）到 351 欧（Vogüé），多数在 78 到 115 欧",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=chambolle-musigny"
+   ],
+   [
+    "有机黑皮诺；八块地：Les Bas-Doix、Les Danguerrins、Les Argillières、Les Drazeys、Aux Croix、Les Clos、Les Bussières、Les Cras；桶里约 18 个月，新桶 20–30%",
+    "https://www.amiot-servelle.com/en/wine/6/chambolle-musigny"
+   ],
+   [
+    "Best after 4 or 5 years；Ageing potential 10 to 20 years",
+    "https://www.amiot-servelle.com/en/wine/6/chambolle-musigny"
+   ],
+   [
+    "酒庄写的是“坚实”“矿物感”；果子和花香没写",
+    "https://www.amiot-servelle.com/en/wine/6/chambolle-musigny"
+   ],
+   [
+    "味道按同类写的",
+    ""
+   ],
+   [
+    "配咸肉扁豆、菌菇鸡、禽类",
+    "https://www.amiot-servelle.com/en/wine/6/chambolle-musigny"
+   ],
+   [
+    "1920 年代 Clément Tachot；1950 年代 Cécile 和 Jean Servelle；1980 年 Christian Amiot 和 Elisabeth 加入，1989 年接手；2011 年 Prune 回来",
+    "https://www.amiot-servelle.com/en/history"
+   ],
+   [
+    "村里 7 公顷，2010 年起又添约 1 公顷，在 Morey 和 Gevrey；1882 年村子申请加上 Musigny",
+    "https://www.amiot-servelle.com/en/history"
+   ],
+   [
+    "酒精度是估的，酒庄没写",
+    ""
+   ],
+   [
+    "名单原来是挑一家，定的这款；中文名是自译，没查到官方中文名",
+    ""
+   ]
+  ]
+ }
+]

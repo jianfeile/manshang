@@ -1,0 +1,4 @@
+/* zi/ 跟 zi-xin/ 差在哪：改了的、新添的 → zi/bu-1315.json（要补翻），没了的只报数 */
+import { readFileSync, readdirSync, writeFileSync } from 'fs'; import { dirname } from 'path'; import { fileURLToPath } from 'url'; const Y = dirname(dirname(fileURLToPath(import.meta.url))) + '/', z = v => typeof v === 'string' ? v : v && v.zh; const o = {}; let gone = 0;
+for (const f of readdirSync(Y + 'zi-xin').filter(f => /^hong-.*\.json$/.test(f) && f !== 'hong-lei.json')) { const a = JSON.parse(readFileSync(Y + 'zi/' + f, 'utf8')), b = JSON.parse(readFileSync(Y + 'zi-xin/' + f, 'utf8')); let n = 0; for (const k in b) if (z(a[k]) !== z(b[k])) { o[k] = typeof b[k] === 'string' ? { zh: b[k], pi: f } : { ...b[k], pi: f }; if (a[k]) o[k].jiu0 = z(a[k]); n++; } for (const k in a) if (!(k in b)) gone++; if (n) console.log(f, n); }
+writeFileSync(Y + 'zi/bu-1315.json', JSON.stringify(o, null, 0).replace(/\},"/g, '},\n"')); console.log('要补翻', Object.keys(o).length, '条；没了', gone);

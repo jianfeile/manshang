@@ -1,0 +1,58 @@
+it-piemonte.one	Two camps: one pale, fiercely tannic and rose-scented; the other dark, bright with acidity, barely tannic.
+it-piemonte-barolo-serralunga.one	The toughest Barolo: dense, very tannic, big-boned. It needs many years.
+it-piemonte-barolo-monforte.one	Rich, powerful and tannic, in the Serralunga mould. Waiting does it no harm.
+it-piemonte-barolo-castiglione.one	Stuck in the middle and better for it: the perfume of Barolo village, the backbone of Serralunga.
+it-piemonte-barolo-verduno.one	The northern end: graceful, all red fruit and flowers, with fine tannin.
+it-piemonte-barbaresco.one	The same grape as Barolo, but softer and ready sooner, scented with rose and red fruit.
+it-piemonte-barbaresco-barbaresco.one	Lightish in colour and body, but well structured and very aromatic: red fruit and rose.
+it-piemonte-dolcetto-alba.known	“Dolcetto” means “little sweet one”. It isn’t sweet.
+it-piemonte-diano.known	About 100~hectares in all, and each patch of it has a name of its own.
+it-piemonte-barbera-asti.one	Ruby, lively acidity, soft tannin, medium body. Cherry and plum do the talking.
+it-piemonte-monferrato.one	Dark, with fruit and spice, lively acidity, soft tannin and a long finish.
+it-piemonte-gattinara.one	Garnet going orange. Dry, with firm tannin and a faintly bitter finish, and very long-lived.
+it-piemonte-ghemme.one	Ruby and savoury, with a pleasantly bitter finish. The Riserva is serious, yet velvety too.
+it-piemonte-boca.one	Nebbiolo with some local grapes. A faint nose, then dry, savoury and clearly tannic. Needs time.
+it-aosta-donnas.one	Mountain Nebbiolo with some spice, firm acidity and firm tannin; soft and balanced in good years.
+it-lombardia-oltrepo.one	Full, with violets, red fruit, ripe plum and some spice. The acidity isn’t sharp.
+it-lombardia-bonarda.one	Purplish red and round, with plum, cherry and a little tannin. Often there’s a slight prickle of fizz.
+it-lombardia-scanzo.one	A sweet red that never cloys, scented with rose and spice, with a note of almond at the end.
+it-veneto-recioto.one	The sweet version of Amarone: cherry jam, soft and warm, with enough acidity to carry the sugar.
+it-veneto-ripasso.one	Given a second pass over the skins left from Amarone, so it’s velvety and fuller than the basic wine.
+it-veneto-conegliano.one	Dry and structured, with easy tannin. There’s also a sweet red made from dried Marzemino grapes.
+it-veneto-montello.one	Bordeaux grapes: black fruit, good structure, kept fresh by the foothills.
+it-veneto-euganei.one	Merlot and Cabernet on volcanic hills: soft, balanced, with red fruit and spice.
+it-friuli-collio.one	Full and round, with ripe fruit and mild tannin. Mostly Merlot and the two Cabernets.
+it-friuli-collio.known	It’s the whites that are famous. Red plays a supporting part.
+it-friuli-carso.one	Purple-tinged and herbal, with fierce acidity and good structure. Just what fatty meat needs.
+it-friuli-grave.known	Pebbles everywhere. The name means the same thing as Graves in Bordeaux.
+it-liguria-dolceacqua.one	Fragrant and soft, warm with a savoury streak. Hardly any tannin, and a tiny bitter twist at the end.
+it-emilia-lambrusco.known	The Italian red America couldn’t get enough of in the seventies and eighties. Made for ham and salami.
+it-toscana-igt.one	Growers can use any grapes they like. Expect fruit and spice, a full body and tannin you’ll notice.
+it-toscana-igt.known	“Super Tuscan” isn’t an official rank, just what came of estates tiring of the rules and going it alone.
+it-toscana-chianti-rufina.known	In the hills east of Florence. Not to be confused with Ruffino, the producer.
+it-toscana-chianti-senesi.one	Delicately floral, soft and balanced, a bit savoury, with light tannin. One to drink young.
+it-toscana-chianti-pisane.one	The lightest and palest of Chianti’s sub-zones. Drink it young.
+it-toscana-cc.one	Cherry and herbs, dry, with more acidity and tannin than plain Chianti. It ages well.
+it-toscana-cc-greve.one	One of the richer, more concentrated villages: black cherry and muscular tannin.
+it-toscana-cc-radda.one	High and cool, so leaner and sharper: delicate wine, with red cherry and flowers.
+it-toscana-cc-castellina.one	Refined and delicately scented, with fine tannin: one of the gentler villages.
+it-toscana-brunello.one	Blackberry, cherry, violets. Warm and full, with firm tannin and a taste that lingers.
+it-toscana-brunello.known	It can’t be sold until the fifth year after harvest, or the sixth for a Riserva.
+it-toscana-rosso-montalcino.one	The little brother, off the same ground: lots of fruit, warmth, easy tannin, no waiting.
+it-toscana-carmignano.one	Full and balanced, with graceful tannin and a fresh, slightly savoury finish.
+it-toscana-morellino.one	Warm land near the sea: ripe cherry, a soft glow, a touch of tannin. Best young.
+it-toscana-montecucco.one	Dry and balanced, a little tannin. The Riserva is fuller and warmer.
+it-toscana-cornia.one	Smooth, balanced and medium-bodied: red and black fruit with the warmth of the coast.
+it-marche.one	Plum and cherry, full and easy to drink. The sea nearby keeps it from feeling heavy.
+it-marche.known	On the Adriatic. White Verdicchio outweighs the red.
+it-marche-rosso-conero.one	The younger version from the same ground: fruity, dry, moderate tannin.
+it-marche-offida.one	Dry and big-framed, with hard tannin and dark fruit. Better after a few years.
+it-marche-lacrima.one	A gust of rose. Purplish red, soft, and gone from the glass with no effort at all.
+it-lazio-piglio.one	Dry but soft, with some structure. Cherry, violets and a faintly bitter finish.
+it-abruzzo-teramane.one	The same grape, higher spec: ripe red fruit, good structure, tannin in proportion. It ages.
+it-campania-taburno.one	Dry and full, with firm tannin. The Riserva is balanced and fresh.
+it-puglia-manduria-dolce.one	A sweet one: dried fig, plum jam, cocoa. Velvety, with acidity underneath to balance it.
+it-puglia-salento.one	The young ones are simple and fruity; the more careful ones have structure, ripe black fruit and warmth.
+it-calabria.one	Not much colour. Cherry, pomegranate, hard tannin, a faintly bitter finish.
+it-sicilia-cerasuolo.known	The only Sicilian wine in the top rank, DOCG. The name comes from its cherry-red colour.
+it-sicilia-faro.known	The name means “lighthouse”. A tiny appellation that almost died out.

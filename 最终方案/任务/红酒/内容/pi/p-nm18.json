@@ -1,0 +1,220 @@
+[
+ {
+  "id": "w-williams-selyem",
+  "seq": null,
+  "zh": "威廉斯塞勒姆 俄罗斯河谷 黑皮诺",
+  "aka": [
+   "威廉斯莱姆"
+  ],
+  "name": "Williams Selyem Russian River Valley Pinot Noir",
+  "maker": "Williams Selyem",
+  "reg": "us-sonoma-russian",
+  "where": "美国 > 加利福尼亚 > 索诺玛县 > 俄罗斯河谷",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "车库里起家，凭邮件名单卖酒，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-kosta-browne",
+  "seq": null,
+  "zh": "科斯塔布朗 索诺玛海岸 黑皮诺",
+  "aka": [
+   "柯斯达布朗"
+  ],
+  "name": "Kosta Browne Sonoma Coast Pinot Noir",
+  "maker": "Kosta Browne",
+  "reg": "us-sonoma-coast",
+  "where": "美国 > 加利福尼亚 > 索诺玛县 > 索诺玛海岸",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "三个餐馆打工的凑小费起家，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-merry-edwards",
+  "seq": null,
+  "zh": "梅里爱德华兹 索诺玛海岸 黑皮诺",
+  "aka": [
+   "美丽爱德华"
+  ],
+  "name": "Merry Edwards Sonoma Coast Pinot Noir",
+  "maker": "Merry Edwards",
+  "reg": "us-sonoma-coast",
+  "where": "美国 > 加利福尼亚 > 索诺玛县 > 索诺玛海岸",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "加州最早的女酿酒师之一，后来归了路易王妃，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-flowers-pinot",
+  "seq": null,
+  "zh": "花酒庄 索诺玛海岸 黑皮诺",
+  "aka": [
+   "福劳尔斯"
+  ],
+  "name": "Flowers Sonoma Coast Pinot Noir",
+  "maker": "Flowers Vineyards & Winery",
+  "reg": "us-sonoma-coast",
+  "where": "美国 > 加利福尼亚 > 索诺玛县 > 索诺玛海岸",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "名字是姓，离太平洋很近，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-peter-michael-pavots",
+  "seq": null,
+  "zh": "彼得迈克尔 罂粟园",
+  "aka": [
+   "彼得迈克尔"
+  ],
+  "name": "Peter Michael Les Pavots",
+  "maker": "Peter Michael Winery",
+  "reg": "us-sonoma-knights",
+  "where": "美国 > 加利福尼亚 > 索诺玛县 > 骑士谷",
+  "grapes": [
+   "赤霞珠",
+   "品丽珠",
+   "梅洛"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "英国爵士买下的山坡牧场，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-saxum",
+  "seq": null,
+  "zh": "萨克斯姆 詹姆斯贝里园",
+  "aka": [
+   "萨克姆"
+  ],
+  "name": "Saxum James Berry Vineyard",
+  "maker": "Saxum Vineyards",
+  "reg": "us-paso-willow",
+  "where": "美国 > 加利福尼亚 > 帕索罗布尔斯 > 柳溪",
+  "grapes": [
+   "西拉",
+   "歌海娜",
+   "慕合怀特"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "这一片还没有酒，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-tablas-creek",
+  "seq": null,
+  "zh": "塔布拉斯溪 精神",
+  "aka": [
+   "塔布拉"
+  ],
+  "name": "Tablas Creek Vineyard Esprit de Tablas",
+  "maker": "Tablas Creek Vineyard",
+  "reg": "us-paso-adelaida",
+  "where": "美国 > 加利福尼亚 > 帕索罗布尔斯 > 阿德莱达",
+  "grapes": [
+   "慕合怀特",
+   "歌海娜",
+   "西拉"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "博卡斯特尔那家人在加州种的，藤条从法国带去，要核；这一片还没有酒",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-justin-isosceles",
+  "seq": null,
+  "zh": "贾斯汀 等腰三角",
+  "aka": [
+   "正义"
+  ],
+  "name": "JUSTIN Isosceles",
+  "maker": "JUSTIN Vineyards & Winery",
+  "reg": "us-paso",
+  "where": "美国 > 加利福尼亚 > 帕索罗布尔斯",
+  "grapes": [
+   "赤霞珠",
+   "品丽珠",
+   "梅洛"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "帕索做波尔多混酿出名的",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-turley-zinfandel",
+  "seq": null,
+  "zh": "特利 少年 仙粉黛",
+  "aka": [
+   "特莉"
+  ],
+  "name": "Turley Juvenile Zinfandel",
+  "maker": "Turley Wine Cellars",
+  "reg": "us-ca",
+  "where": "美国 > 加利福尼亚",
+  "grapes": [
+   "仙粉黛"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "到处找老藤仙粉黛的人，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-hahn-pinot",
+  "seq": null,
+  "zh": "哈恩 蒙特雷 黑皮诺",
+  "aka": [
+   "哈恩"
+  ],
+  "name": "Hahn Founders Pinot Noir",
+  "maker": "Hahn Family Wines",
+  "reg": "us-monterey",
+  "where": "美国 > 加利福尼亚 > 蒙特雷",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "名字在德语里就是公鸡，酒标上也是一只；这一片还没有酒；产区看酒标挂",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ }
+]

@@ -1,0 +1,234 @@
+[
+{
+"id": "w-torres-salmos",
+"seq": null,
+"zh": "桃乐丝 圣咏",
+"aka": [],
+"name": "Torres Salmos",
+"maker": "Familia Torres",
+"reg": "es-catalunya-priorat",
+"where": "西班牙 > 加泰罗尼亚 > 普里奥拉托",
+"grapes": [
+"佳丽酿",
+"歌海娜",
+"西拉"
+],
+"grapesFrom": "记忆",
+"tier": "代表",
+"cls": "",
+"why": "大厂子做的普里奥拉托，三十来欧，比小庄好找。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.vinello.eu/miguel-torres"
+]
+},
+{
+"id": "w-scala-dei-cartoixa",
+"seq": null,
+"zh": "斯卡拉黛伊 修道院",
+"aka": [],
+"name": "Scala Dei Cartoixa",
+"maker": "Cellers de Scala Dei",
+"reg": "es-catalunya-priorat",
+"where": "西班牙 > 加泰罗尼亚 > 普里奥拉托",
+"grapes": [
+"歌海娜",
+"佳丽酿"
+],
+"grapesFrom": "记忆",
+"tier": "代表",
+"cls": "",
+"why": "产区的名字就从这家老修道院来，酒暖、香、不死沉。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": []
+},
+{
+"id": "w-torres-mas-la-plana",
+"seq": null,
+"zh": "桃乐丝 黑牌 玛斯拉普拉纳",
+"aka": [
+"黑牌"
+],
+"name": "Torres Mas La Plana",
+"maker": "Familia Torres",
+"reg": "es-catalunya-penedes",
+"where": "西班牙 > 加泰罗尼亚 > 佩内德斯",
+"grapes": [
+"赤霞珠"
+],
+"grapesFrom": "网页",
+"tier": "名庄",
+"cls": "",
+"why": "1979 年巴黎盲品赢过拉图，西班牙赤霞珠的招牌。",
+"band": "",
+"note": "盲品那件事是凭记忆写的，上网站前要再查。",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": [
+"https://www.vinello.eu/miguel-torres"
+]
+},
+{
+"id": "w-torres-gran-sangre-de-toro",
+"seq": null,
+"zh": "桃乐丝 特选公牛血",
+"aka": [
+"公牛血特选"
+],
+"name": "Torres Sangre de Toro Reserva",
+"maker": "Familia Torres",
+"reg": "es-catalunya-do",
+"where": "西班牙 > 加泰罗尼亚 > 加泰罗尼亚 DO",
+"grapes": [
+"歌海娜",
+"佳丽酿",
+"西拉"
+],
+"grapesFrom": "记忆",
+"tier": "平价",
+"cls": "珍藏",
+"why": "公牛血的升级款，国内一百三四十，德国网店 11.68 欧。",
+"band": "eu5-15、cn100",
+"note": "中文“特选”对的就是 Reserva 这款，是按名字推的；德国网店把它归到托罗产区，像是写错了。",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://www.jd.com/jiage/122592b63027aac7d973f.html",
+"https://www.jd.com/chanpin/3278685.html",
+"https://www.maigoo.com/brand/product_24866.html",
+"https://www.maigoo.com/goomai/249730.html"
+]
+},
+{
+"id": "w-alion",
+"seq": null,
+"zh": "阿利昂",
+"aka": [],
+"name": "Alión",
+"maker": "Bodegas y Viñedos Alión (Vega Sicilia)",
+"reg": "es-cyl-ribera",
+"where": "西班牙 > 卡斯蒂利亚-莱昂 > 杜埃罗河岸",
+"grapes": [
+"丹魄"
+],
+"grapesFrom": "记忆",
+"tier": "名庄",
+"cls": "",
+"why": "贝加西西里亚 1991 年开的另一家，新派做法，价低一大截。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": [
+"https://en.wikipedia.org/wiki/Vega_Sicilia",
+"https://en.wikipedia.org/wiki/Ribera_del_Duero"
+]
+},
+{
+"id": "w-pingus",
+"seq": null,
+"zh": "宾古斯",
+"aka": [
+"平古斯"
+],
+"name": "Pingus",
+"maker": "Dominio de Pingus",
+"reg": "es-cyl-ribera",
+"where": "西班牙 > 卡斯蒂利亚-莱昂 > 杜埃罗河岸",
+"grapes": [
+"丹魄"
+],
+"grapesFrom": "记忆",
+"tier": "名庄",
+"cls": "",
+"why": "车库里做出来的西班牙最贵红酒之一，一瓶上千欧；国内京东也有。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://en.wikipedia.org/wiki/Ribera_del_Duero",
+"https://www.jd.com/tupian/122596d1e74fb4918a0bb.html",
+"https://www.jd.com/tupian/12259e389bb2cfe385287.html"
+]
+},
+{
+"id": "w-tinto-pesquera",
+"seq": null,
+"zh": "佩斯科拉",
+"aka": [],
+"name": "Tinto Pesquera Crianza",
+"maker": "Alejandro Fernández Tinto Pesquera",
+"reg": "es-cyl-ribera",
+"where": "西班牙 > 卡斯蒂利亚-莱昂 > 杜埃罗河岸",
+"grapes": [
+"丹魄"
+],
+"grapesFrom": "网页",
+"tier": "代表",
+"cls": "陈酿",
+"why": "全用丹魄，把杜埃罗河岸带红的老功臣。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": [
+"https://en.wikipedia.org/wiki/Ribera_del_Duero"
+]
+},
+{
+"id": "w-protos-roble",
+"seq": null,
+"zh": "普罗托斯 橡木桶",
+"aka": [],
+"name": "Protos Roble",
+"maker": "Bodegas Protos",
+"reg": "es-cyl-ribera",
+"where": "西班牙 > 卡斯蒂利亚-莱昂 > 杜埃罗河岸",
+"grapes": [
+"丹魄"
+],
+"grapesFrom": "网页",
+"tier": "常见",
+"cls": "Roble",
+"why": "这片产区里数得着的老牌子，德国网店 14.48 欧。",
+"band": "eu5-15",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.vinello.eu/bodegas-protos",
+"https://en.wikipedia.org/wiki/Ribera_del_Duero"
+]
+},
+{
+"id": "w-emilio-moro",
+"seq": null,
+"zh": "埃米利奥莫罗",
+"aka": [],
+"name": "Emilio Moro",
+"maker": "Bodegas Emilio Moro",
+"reg": "es-cyl-ribera",
+"where": "西班牙 > 卡斯蒂利亚-莱昂 > 杜埃罗河岸",
+"grapes": [
+"丹魄"
+],
+"grapesFrom": "记忆",
+"tier": "代表",
+"cls": "",
+"why": "二十来欧的正经杜埃罗河岸，黑果味、有劲，不难找。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": [
+"https://en.wikipedia.org/wiki/Ribera_del_Duero"
+]
+}
+]

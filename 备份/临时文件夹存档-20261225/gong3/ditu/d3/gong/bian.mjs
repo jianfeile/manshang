@@ -1,0 +1,4 @@
+/* 原来编的那些形状，不裁岸线重编一遍，存成 bian.json：{ 产区id: [圈…] }（1e-5 度的整数）。“=上级” 照记 */
+import { build } from '../shou/qu.mjs'; import { readFileSync, writeFileSync } from 'fs'; import { dec, Q } from './jihe.mjs';
+const R = JSON.parse(readFileSync('../zl/regions.json', 'utf8')), by = new Map(R.map(r => [r.id, r])), lev = r => r.parent ? 1 + lev(by.get(r.parent)) : 1; for (const r of R) r.level = lev(r);
+const t = performance.now(), g = build(R, [], [], s => console.log(s)); const o = {}; for (const id in g.shapes) { const s = g.shapes[id]; o[id] = s[0][0] === '=' ? s[0] : s.map(x => { const p = dec(x); p.pop(); return p.flatMap(([a, b]) => [Math.round(a * Q), Math.round(b * Q)]); }); } writeFileSync('bian.json', JSON.stringify(o)); console.log(Object.keys(o).length, '个', (performance.now() - t).toFixed(0), 'ms'); console.log(Object.entries(o).filter(([, v]) => typeof v === 'string').map(([k, v]) => k + v).join(' '));

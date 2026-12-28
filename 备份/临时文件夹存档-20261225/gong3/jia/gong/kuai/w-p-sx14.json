@@ -1,0 +1,1916 @@
+[
+ {
+  "id": "w-pascual-toso-estate-malbec",
+  "zh": "帕斯夸尔托索 庄园 马尔贝克",
+  "short": "托索马尔贝克",
+  "aka": [
+   "Pascual Toso",
+   "托索酒庄"
+  ],
+  "name": "Pascual Toso Estate Malbec",
+  "maker": "Pascual Toso",
+  "mz": "帕斯夸尔托索酒庄",
+  "reg": "ar-maipu-barrancas",
+  "tier": "平价",
+  "gr": [
+   "马尔贝克"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2024 年份",
+  "abv": "13.5",
+  "lev": [
+   3.5,
+   2.5,
+   3,
+   3
+  ],
+  "kw": [
+   "李子",
+   "黑莓",
+   "甘草",
+   "烟熏",
+   "香草"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "mod",
+  "vin": 2024,
+  "y0": 2018,
+  "y1": 2024,
+  "type": "ar-basic",
+  "now": {
+   "p": 13.99,
+   "c": "CAD",
+   "d": "2026-09",
+   "s": "加拿大 BC 省专卖",
+   "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+   "tx": 0
+  },
+  "text": {
+   "one": "门多萨老酒区迈普的平价马尔贝克，李子味打头，后面带一点烟熏。",
+   "what": [
+    "门多萨城边上有两大片老葡萄地，卢汉德库约名气大，迈普就挨着它。托索的园子在迈普一个叫巴兰卡斯的地方，酿这瓶的葡萄全是自家种的。",
+    "只用马尔贝克一种。2024 年份有三成左右进过橡木桶，桶已经用过两三回，木头味不重。"
+   ],
+   "money": [
+    "加拿大 BC 省标 13.99 加元，没含税。同一张价目上，卡帝娜的高山葡萄园马尔贝克要 27.99，刚好贵一倍。"
+   ],
+   "now": [
+    "2024 年份现在就好喝，2028 年以前都不用急。它靠的是新鲜果子味，搁久了李子味会散，2029 年以前要喝掉。"
+   ],
+   "get": "加拿大 BC 省在卖，瓶上认 Pascual Toso。",
+   "nose": "李子和榅桲（长得像梨，闻着像苹果），后面有一点木头香。",
+   "mouth": "满口黑莓味，夹着甘草，涩不重。",
+   "end": "烟熏和香草味，还有一点木头。",
+   "cmp": "红魔鬼赤霞珠有青椒味，这瓶没有。这瓶重半格，酒劲大半格，涩少半格，酸一样。",
+   "land": [
+    "巴兰卡斯的园子在海拔 760 米上下，土是河水冲下来的，石头多，水漏得快。优克谷的好些园子在 1000 米往上，这儿低，也就暖一些，果子容易熟透。"
+   ],
+   "food": [
+    [
+     "孜然羊肉",
+     "孜然冲，它的烟熏味跟得上。"
+    ],
+    [
+     "红烧排骨",
+     "酱汁带甜，李子味接得住。"
+    ],
+    [
+     "牛肉汉堡",
+     "肉饼有油，配这种有点果甜的正好。"
+    ],
+    [
+     "酱牛肉",
+     "凉着切片，慢慢嚼，酒也不用醒。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-kaiken-malbec",
+     "厚薄、涩、酸都一样，多了丁香味"
+    ],
+    [
+     "w-trivento-reserve-malbec",
+     "更轻更软，英国超市就有"
+    ],
+    [
+     "w-catena-malbec",
+     "涩和酸都多半格，有紫罗兰香"
+    ]
+   ],
+   "label": [
+    [
+     "Pascual Toso",
+     "酒庄的名字"
+    ],
+    [
+     "Estate",
+     "庄园，指葡萄是自家园子里种的"
+    ],
+    [
+     "Malbec",
+     "马尔贝克，葡萄名"
+    ],
+    [
+     "Mendoza",
+     "门多萨省，迈普在它里头"
+    ]
+   ],
+   "story": [
+    "托索 1890 年就开了，是阿根廷年头很久的酒庄之一，现在还在一个家族手里。酿酒上请了保罗·霍布斯当顾问。"
+   ],
+   "src": [
+    [
+     "进口商 Quintessential：这款酒",
+     "https://www.quintessentialwines.com/pascual-toso-estate/wines/pascual-toso-estate-malbec/"
+    ],
+    [
+     "进口商 Quintessential：托索酒庄",
+     "https://www.quintessentialwines.com/wineries/argentina/pascual-toso/"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "BC 省价目 MALBEC - PASCUAL TOSO ESTATE BOTTLED，0.75 升 13.99 加元，没写年份；卡帝娜 HIGH MOUNTAIN VINES 27.99",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "100% 马尔贝克；酒精度 2024 年份 13.5，2021–2023 年份 14，2020 年份 14.5",
+    "https://www.quintessentialwines.com/pascual-toso-estate/wines/pascual-toso-estate-malbec/"
+   ],
+   [
+    "葡萄 100% 自有庄园，在门多萨迈普的巴兰卡斯，多石的冲积土",
+    "https://www.quintessentialwines.com/pascual-toso-estate/wines/pascual-toso-estate-malbec/"
+   ],
+   [
+    "2024 年份约 30% 在用过两三次的法国、美国橡木桶里陈过",
+    "https://www.quintessentialwines.com/pascual-toso-estate/wines/pascual-toso-estate-malbec/"
+   ],
+   [
+    "2024 年份：李子、榅桲、橡木；黑莓、甘草；余味烟熏、香草、橡木",
+    "https://www.quintessentialwines.com/pascual-toso-estate/wines/pascual-toso-estate-malbec/"
+   ],
+   [
+    "1890 年创立，家族所有，顾问酿酒师 Paul Hobbs；巴兰卡斯园子约 2500 英尺（约 760 米）",
+    "https://www.quintessentialwines.com/wineries/argentina/pascual-toso/"
+   ],
+   [
+    "迈普是门多萨两大葡萄园集中的地方之一",
+    "https://en.wikipedia.org/wiki/Argentine_wine"
+   ],
+   [
+    "vin 写 2024，是进口商页面默认的年份；价目没标年份",
+    "https://www.quintessentialwines.com/pascual-toso-estate/wines/pascual-toso-estate-malbec/"
+   ]
+  ],
+  "seq": null,
+  "cls": "",
+  "rk": [],
+  "screw": 0
+ },
+ {
+  "id": "w-decero-cabernet",
+  "zh": "德塞罗 赤霞珠",
+  "short": "德塞罗赤霞珠",
+  "aka": [
+   "Finca Decero",
+   "Decero"
+  ],
+  "name": "Finca Decero Signature Cabernet Sauvignon",
+  "maker": "Finca Decero",
+  "mz": "德塞罗酒庄",
+  "reg": "ar-lujan-agrelo",
+  "tier": "代表",
+  "gr": [
+   "赤霞珠"
+  ],
+  "abv": "13.5–14.5",
+  "lev": [
+   3.5,
+   3,
+   3.5,
+   3.5
+  ],
+  "kw": [
+   "红甜椒",
+   "樱桃",
+   "雪松",
+   "黑加仑"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "mod",
+  "vin": 2020,
+  "y0": 2016,
+  "y1": 2020,
+  "type": "ar-mid",
+  "now": {
+   "p": 36400,
+   "c": "ARS",
+   "v": 2020,
+   "d": "2026-12-25",
+   "s": "酒庄官网网店（阿根廷）",
+   "u": "https://shop.fincadecero.com/productos/finca-decero-signature-cabernet-sauvignon-2020-4z07z/"
+  },
+  "text": {
+   "one": "门多萨阿格雷洛高坡上的赤霞珠，闻着有红甜椒味，涩是软的。",
+   "what": [
+    "卢汉德库约是门多萨名气很大的一块，阿格雷洛是它下面靠山的一片。迈普的园子有的才 760 米，这家的园子在阿格雷洛高处，海拔 1050 米。",
+    "阿格雷洛多半拿马尔贝克出名，酒庄自己也做。这瓶是赤霞珠，在法国橡木桶里放了 14 个月。"
+   ],
+   "money": [
+    "酒庄网店一瓶 36400 比索，含税，2020 年份，用转账付再减 5%。同店小批量的品丽珠，2022 年份要 61400。"
+   ],
+   "now": [
+    "2020 年份放了六年，现在正是时候，2028 年以前都好喝。红果子味会慢慢退，雪松、烟叶味会重起来，最晚留到 2030 年。"
+   ],
+   "get": "酒庄网店按瓶卖，标阿根廷比索，剩得不多。",
+   "nose": "红甜椒、樱桃、黑加仑，还有雪松和铅笔芯味。",
+   "mouth": "不轻不重，红果子味在前头，酸清爽，涩软软的。",
+   "end": "收得干净，留一点黑加仑和木头味。",
+   "cmp": "蒙特斯欧法也是赤霞珠，长在安第斯山另一边的智利。这瓶轻半格，酸多半格，涩和酒劲一样，没有咖啡味。",
+   "land": [
+    "园子叫 Remolinos，西班牙语里是小旋风。1050 米的坡上太阳足，夜里凉得快，赤霞珠慢慢熟，那股甜椒味和酸都留了下来。"
+   ],
+   "food": [
+    [
+     "青椒肉丝",
+     "酒里就有甜椒味，跟菜里的青椒对上了。"
+    ],
+    [
+     "煎牛排",
+     "肉嫩汁多，它的涩软，正好不抢。"
+    ],
+    [
+     "葱爆羊肉",
+     "葱香重，它的酸能解油。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-casillero-cabernet",
+     "青椒味代替甜椒味，轻半格，国内好买"
+    ],
+    [
+     "w-montes-alpha-cabernet",
+     "涩一样，厚半格，有咖啡味"
+    ],
+    [
+     "w-norton-reserva-malbec",
+     "也在卢汉德库约，马尔贝克，厚半格"
+    ]
+   ],
+   "label": [
+    [
+     "Decero",
+     "西班牙语“从零”，酒庄的名字"
+    ],
+    [
+     "Remolinos Vineyard",
+     "雷莫利诺斯园，葡萄都从这儿来"
+    ],
+    [
+     "Agrelo",
+     "阿格雷洛，产区名"
+    ],
+    [
+     "Signature",
+     "酒庄给这个系列起的名，签名的意思"
+    ]
+   ],
+   "story": [
+    "酒庄说，这庄园是从零做起的，靠人手一点点种出了雷莫利诺斯这片园子。名字就从这儿来。"
+   ],
+   "src": [
+    [
+     "德塞罗官网：这款酒",
+     "https://fincadecero.com/decero-cabernet-sauvignon/"
+    ],
+    [
+     "德塞罗网店：标价",
+     "https://shop.fincadecero.com/productos/finca-decero-signature-cabernet-sauvignon-2020-4z07z/"
+    ],
+    [
+     "德塞罗官网",
+     "http://fincadecero.com/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "酒庄网店 Signature Cabernet Sauvignon 2020，750 毫升，36400 比索含税，不含税 30082.64，转账减 5%；页面一处写还剩 25 瓶，一处写没货，前后不一",
+    "https://shop.fincadecero.com/productos/finca-decero-signature-cabernet-sauvignon-2020-4z07z/"
+   ],
+   [
+    "Mini Ediciones Cabernet Franc 2022 单瓶 61400 比索",
+    "https://shop.fincadecero.com"
+   ],
+   [
+    "雷莫利诺斯园，海拔 1050 米，产区写 Alto Agrelo；法国橡木桶 14 个月",
+    "https://fincadecero.com/decero-cabernet-sauvignon/"
+   ],
+   [
+    "红甜椒、樱桃、红果；酸清新，单宁柔和，中等酒体",
+    "https://fincadecero.com/decero-cabernet-sauvignon/"
+   ],
+   [
+    "雪松、石墨、黑加仑香气",
+    "https://shop.fincadecero.com/productos/finca-decero-signature-cabernet-sauvignon-2020-4z07z/"
+   ],
+   [
+    "庄园从零开始，靠手工做出 Remolinos 园；也做马尔贝克",
+    "http://fincadecero.com/"
+   ],
+   [
+    "酒精度是估的，官网和网店都没写",
+    ""
+   ],
+   [
+    "余味按同类写的",
+    ""
+   ]
+  ],
+  "seq": null,
+  "cls": "",
+  "rk": [],
+  "screw": 0
+ },
+ {
+  "id": "w-zuccardi-concreto",
+  "zh": "朱卡迪 水泥池 马尔贝克",
+  "short": "朱卡迪水泥池",
+  "aka": [
+   "Concreto",
+   "朱卡迪 孔克雷托"
+  ],
+  "name": "Zuccardi Concreto Malbec",
+  "maker": "Zuccardi",
+  "mz": "朱卡迪",
+  "reg": "ar-uco-altamira",
+  "tier": "代表",
+  "gr": [
+   "马尔贝克"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "酒庄写的，没分年份",
+  "abv": "13.5–14",
+  "lev": [
+   4,
+   3,
+   3.5,
+   3
+  ],
+  "kw": [
+   "黑莓",
+   "李子",
+   "紫罗兰",
+   "黑胡椒"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "mod",
+  "vin": 2024,
+  "y0": 2017,
+  "y1": 2024,
+  "type": "ar-mid",
+  "now": {
+   "p": 31.95,
+   "c": "GBP",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "Secret Bottle Shop（英国酒铺）",
+   "u": "https://www.secretbottleshop.co.uk/search?q=argentina+malbec"
+  },
+  "ps": [
+   {
+    "p": 59.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "阿尔塔米拉石头地里的马尔贝克，发酵和存放都在水泥池里，不进木桶。",
+   "what": [
+    "优克谷在门多萨城西南，这些年名气很大。阿尔塔米拉是谷里的一小片，海拔 1100 米，地里石头多，带石灰。这瓶的酒标上就印着它的名字。",
+    "朱卡迪挑了其中石头更多的几块地，葡萄整串带梗放进池子。池壁没刷涂层，酒直接挨着水泥。"
+   ],
+   "money": [
+    "英国酒铺标 31.95 镑，2024 年份。加拿大 BC 省要 59.99 加元，没含税；同一张价目上，自家的 A 系列是 24.99，差了一倍多。"
+   ],
+   "now": [
+    "2024 年份现在能开了，就是酸和涩还有点冲，放到 2028 年会顺一些，好喝的日子能到 2032 年。过了 2034 年，花香就没了。"
+   ],
+   "get": "英国酒铺和加拿大 BC 省都有，认准瓶上的 Concreto。",
+   "nose": "黑莓、李子，带紫罗兰香，没有香草、烤面包那类木桶味。",
+   "mouth": "黑果子味很直接，酸提神，涩有一点，不甜腻。",
+   "end": "黑胡椒味留一会儿，嘴里清爽。",
+   "cmp": "奔富 Bin 389 的椰子、黑巧克力味，这瓶里没有。它比那瓶轻半格，涩少半格，酸多半格，酒劲小一格。",
+   "land": [
+    "1100 米的地方，白天晒得足，夜里一下凉下来，葡萄熟了，酸还在。底下是石头，水存不住，藤长不旺，结的果子少，味道就浓。"
+   ],
+   "food": [
+    [
+     "黑椒牛柳",
+     "酒里也有黑胡椒味，两边接得上。"
+    ],
+    [
+     "烤羊腿",
+     "羊油厚，它的酸能压一压。"
+    ],
+    [
+     "卤牛腱",
+     "卤味里的香料跟它的花香不打架。"
+    ],
+    [
+     "蘑菇披萨",
+     "没有木桶味，蘑菇的鲜盖不住。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-zuccardi-serie-a-malbec",
+     "自家便宜的一款，轻半格，早喝"
+    ],
+    [
+     "w-catena-malbec",
+     "有香草味，轻半格，酸和涩一样"
+    ],
+    [
+     "w-gran-enemigo-gualtallary",
+     "谷里另一片高地的品丽珠，更酸更涩"
+    ]
+   ],
+   "label": [
+    [
+     "Concreto",
+     "西班牙语“水泥”，说的是酿酒的池子"
+    ],
+    [
+     "Paraje Altamira",
+     "阿尔塔米拉，优克谷里的小产区"
+    ],
+    [
+     "Valle de Uco",
+     "优克谷"
+    ],
+    [
+     "Malbec",
+     "马尔贝克，葡萄名"
+    ]
+   ],
+   "story": [
+    "朱卡迪把它跟另外五款放在一个系列里，系列名的意思是“种葡萄的人酿的酒”。里头几瓶用了家里人的名字，Tito 是祖父阿尔贝托的小名，Emma 是祖母。这瓶没用人名，用了池子的料。"
+   ],
+   "src": [
+    [
+     "朱卡迪官网：这个系列",
+     "https://zuccardiwines.com/es/vinos/vinos-de-viticultor/"
+    ],
+    [
+     "Secret Bottle Shop：标价",
+     "https://www.secretbottleshop.co.uk/search?q=argentina+malbec"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Secret Bottle Shop 标 Jose Zuccardi Concreto Malbec 2024 75cl，31.95 英镑",
+    "https://www.secretbottleshop.co.uk/search?q=argentina+malbec"
+   ],
+   [
+    "BC 省 MALBEC - ZUCCARDI CONCRETO VALLE DE UCO PARAJE ALTAMIRA 0.75 升 59.99 加元，没写年份；SERIE A 24.99",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "100% 马尔贝克，阿尔塔米拉 1100 米，挑石头更多、带石灰质的地块",
+    "https://zuccardiwines.com/es/vinos/vinos-de-viticultor/"
+   ],
+   [
+    "整串发酵，发酵和陈放都在没刷环氧涂层的水泥容器里",
+    "https://zuccardiwines.com/es/vinos/vinos-de-viticultor/"
+   ],
+   [
+    "Vinos de viticultor 系列共六款；Tito 是祖父 Alberto 的小名，Emma 用的是祖母的名字",
+    "https://zuccardiwines.com/es/vinos/vinos-de-viticultor/"
+   ],
+   [
+    "味道按同类写的",
+    ""
+   ],
+   [
+    "酒精度是估的，官网和店页没写",
+    ""
+   ]
+  ],
+  "seq": null,
+  "cls": "",
+  "rk": [],
+  "screw": 0
+ },
+ {
+  "id": "w-masi-passo-doble",
+  "zh": "马西 图蓬加托 双步",
+  "short": "马西双步",
+  "aka": [
+   "Passo Doble",
+   "马西 双步 马尔贝克科维纳"
+  ],
+  "name": "Masi Tupungato Passo Doble Malbec Corvina",
+  "maker": "Masi Tupungato",
+  "mz": "马西酒庄",
+  "reg": "ar-uco-tupungato",
+  "tier": "代表",
+  "gr": [
+   "马尔贝克",
+   "科维纳"
+  ],
+  "abv": "14",
+  "lev": [
+   4,
+   2.5,
+   3,
+   3.5
+  ],
+  "kw": [
+   "熟樱桃",
+   "甜香料",
+   "野浆果"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "ita",
+  "vin": 2023,
+  "y0": 2017,
+  "y1": 2023,
+  "type": "ar-mid",
+  "now": {
+   "p": 17.95,
+   "c": "GBP",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "NY Wines（英国酒铺）",
+   "u": "https://www.nywines.co.uk/search?q=argentina"
+  },
+  "ps": [
+   {
+    "p": 19.95,
+    "c": "GBP",
+    "v": 2023,
+    "d": "2026-12-25",
+    "s": "Secret Bottle Shop（英国酒铺）",
+    "u": "https://www.secretbottleshop.co.uk/search?q=argentina+malbec"
+   },
+   {
+    "p": 19.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "意大利马西家在安第斯山脚做的红酒，马尔贝克里掺了晾过的科维纳。",
+   "what": [
+    "图蓬加托在门多萨城西南，是优克谷里的一片高地，马尔贝克有种到 1500 米上下的。迈普离城近，地势低得多。",
+    "马西是意大利做阿玛罗尼的老牌子，在这儿有一片按有机种的园子。底子用阿根廷的马尔贝克，科维纳是意大利维罗纳那边的葡萄。"
+   ],
+   "money": [
+    "英国两家酒铺都是 2023 年份，一家标 17.95 镑，一家 19.95 镑，差 2 镑，买前比一比。加拿大 BC 省是 19.99 加元，没含税。"
+   ],
+   "now": [
+    "酒庄说趁年轻喝就很好，也放得住。2023 年份今天就能开，先倒出来半个小时；2027 到 2031 年会更顺，再往后放两年是极限。"
+   ],
+   "get": "英国至少两家酒铺在卖，单瓶就能买。",
+   "nose": "熟透的樱桃，带桂皮那类甜香料味。",
+   "mouth": "樱桃、野浆果，味道浓，涩软软的。",
+   "end": "果子味留得不短，后头还有香料。",
+   "cmp": "黄尾袋鼠西拉也是一股熟樱桃味。这瓶重一格，涩、酸、酒劲都多半格，没那么像果酱。",
+   "land": [
+    "图蓬加托靠着安第斯山，越往上越凉。白天太阳晒，夜里降温，葡萄能熟透，酸又不会全掉光，所以酒虽然浓，喝着不腻。"
+   ],
+   "food": [
+    [
+     "糖醋里脊",
+     "菜是酸甜口，它的樱桃味也是。"
+    ],
+    [
+     "烤鸭",
+     "鸭皮油，甜面酱甜，正要这种果味浓的。"
+    ],
+    [
+     "千层面",
+     "肉酱和芝士厚，酒也厚，两边差不多重。"
+    ],
+    [
+     "清蒸鱼（别配）",
+     "酒太浓，鱼的鲜味一口就没了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-masi-campofiorin",
+     "自家在意大利做的，轻一格，更酸"
+    ],
+    [
+     "w-masi-costasera",
+     "自家的阿玛罗尼，比这瓶浓得多"
+    ],
+    [
+     "w-zuccardi-serie-a-malbec",
+     "也在优克谷，纯马尔贝克，轻半格"
+    ]
+   ],
+   "label": [
+    [
+     "Passo Doble",
+     "酒名，字面是“双步”"
+    ],
+    [
+     "Tupungato",
+     "图蓬加托，产区名"
+    ],
+    [
+     "Corvina",
+     "科维纳，做阿玛罗尼的主要葡萄"
+    ],
+    [
+     "Appassimento",
+     "先把葡萄晾蔫再酿的做法"
+    ]
+   ],
+   "story": [
+    "马西在意大利拿手的是先晾葡萄再酿酒，水分跑掉一些，味道就浓。到了阿根廷，他们把这手艺也带了过来，只晾科维纳，晾得轻，晾好了再加进马尔贝克里。"
+   ],
+   "src": [
+    [
+     "马西图蓬加托官网：酒款",
+     "https://www.masitupungato.com/wines"
+    ],
+    [
+     "NY Wines：标价",
+     "https://www.nywines.co.uk/search?q=argentina"
+    ],
+    [
+     "Secret Bottle Shop：标价",
+     "https://www.secretbottleshop.co.uk/search?q=argentina+malbec"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "NY Wines 标 Masi Tupungato Passo Doble Malbec Corvina 2023，17.95 英镑",
+    "https://www.nywines.co.uk/search?q=argentina"
+   ],
+   [
+    "Secret Bottle Shop 标 2023 年份 75cl，19.95 英镑",
+    "https://www.secretbottleshop.co.uk/search?q=argentina+malbec"
+   ],
+   [
+    "BC 省 MALBEC CORVINA - MASI PASSO DOBLE TUPUNGATO ORGANIC，0.75 升 19.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "马尔贝克加科维纳，没写比例；科维纳轻度风干后加入；有机种植；酒精度 14",
+    "https://www.masitupungato.com/wines"
+   ],
+   [
+    "成熟樱桃、甜香料；樱桃、林间浆果；单宁柔和，余味较长；酒庄说年轻时喝就很好，也有陈年潜力",
+    "https://www.masitupungato.com/wines"
+   ],
+   [
+    "图蓬加托在优克谷，Gualtallary 一带马尔贝克种到约 1500 米",
+    "https://en.wikipedia.org/wiki/Argentine_wine"
+   ]
+  ],
+  "seq": null,
+  "cls": "",
+  "rk": [],
+  "screw": 0
+ },
+ {
+  "id": "w-elsa-bianchi-malbec",
+  "zh": "比安奇 艾尔莎 马尔贝克",
+  "short": "比安奇艾尔莎",
+  "aka": [
+   "Elsa Bianchi",
+   "艾尔莎比安奇"
+  ],
+  "name": "Elsa Bianchi Malbec",
+  "maker": "Bodegas Bianchi",
+  "mz": "比安奇酒庄",
+  "reg": "ar-sanrafael",
+  "tier": "平价",
+  "gr": [
+   "马尔贝克"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "酒庄进口商写的，各年一样",
+  "abv": "13.9",
+  "lev": [
+   3,
+   2.5,
+   2.5,
+   3.5
+  ],
+  "kw": [
+   "熟红果",
+   "紫罗兰",
+   "湿泥土"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "mod",
+  "vin": 2024,
+  "y0": 2019,
+  "y1": 2024,
+  "type": "ar-basic",
+  "now": {
+   "p": 15.99,
+   "c": "CAD",
+   "d": "2026-09",
+   "s": "加拿大 BC 省专卖",
+   "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+   "tx": 0
+  },
+  "text": {
+   "one": "门多萨省南边圣拉斐尔的平价马尔贝克，花香足，喝着微微带甜。",
+   "what": [
+    "圣拉斐尔也归门多萨省，可它在省的南头，离出名的卢汉德库约、优克谷很远。它有自己的法定产区，全阿根廷这样的只有两个。",
+    "比安奇的根就在这儿，葡萄全是自家园子里的马尔贝克。酒在不锈钢罐里发酵，装瓶后再放 3 个月。"
+   ],
+   "money": [
+    "加拿大 BC 省标 15.99 加元，没含税。跟同一张价目上的阿拉莫斯马尔贝克一个价。"
+   ],
+   "now": [
+    "2024 年份正是好喝的时候，想喝就开，2028 年以前都行。放久了花香会淡，过了 2029 年就没意思了。"
+   ],
+   "get": "加拿大 BC 省能买到，瓶上找 Elsa Bianchi。",
+   "nose": "熟红果子味，有紫罗兰香，凑近了有一点泥土味。",
+   "mouth": "刚喝到嘴里有点甜，涩不扎嘴，不厚也不薄。",
+   "end": "红果子味淡淡地留一会儿，不发苦。",
+   "cmp": "黄尾袋鼠西拉的轻重和酸，它都一样，涩和酒劲各多半格。那瓶有摩卡味，它是花香。",
+   "land": [
+    "园子在海拔 760 米上下，沙土里混着石灰。圣拉斐尔天气偏暖，好在安第斯山上有凉风下来，葡萄熟得够，也不会太热。"
+   ],
+   "food": [
+    [
+     "鱼香肉丝",
+     "菜里带甜，它也有一点甜，合得来。"
+    ],
+    [
+     "炸鸡",
+     "炸物油，配轻快的果味红就行。"
+    ],
+    [
+     "番茄牛腩",
+     "番茄酸，它的甜味能找补回来。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-alamos-malbec",
+     "一样的价，厚半格，酒劲小半格"
+    ],
+    [
+     "w-bousquet-malbec",
+     "有机的，涩更少，酸多一格"
+    ],
+    [
+     "w-don-david-malbec",
+     "北边高山上的，厚半格，有烟草味"
+    ]
+   ],
+   "label": [
+    [
+     "Elsa Bianchi",
+     "艾尔莎·比安奇，酒庄创始人的太太"
+    ],
+    [
+     "San Rafael",
+     "圣拉斐尔，产区名"
+    ],
+    [
+     "Mendoza",
+     "门多萨省"
+    ],
+    [
+     "Malbec",
+     "马尔贝克，葡萄名"
+    ]
+   ],
+   "story": [
+    "艾尔莎是现在庄主家的祖母，已经过世了。1928 年，酒庄由她和丈夫一起办起来。她最早住的小房子还在，就立在用她名字命名的葡萄园里。"
+   ],
+   "src": [
+    [
+     "进口商 Quintessential：这款酒",
+     "https://www.quintessentialwines.com/elsa-bianchi/wines/elsa-bianchi-malbec/"
+    ],
+    [
+     "进口商 Quintessential：比安奇酒庄",
+     "https://www.quintessentialwines.com/wineries/argentina/bodegas-bianchi/"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "BC 省 MALBEC - ELSA BIANCHI，0.75 升 15.99 加元，没写年份；ALAMOS 同价，见阿拉莫斯那条",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "100% 马尔贝克；2024、2023 年份 13.9，2022 年份 14.1",
+    "https://www.quintessentialwines.com/elsa-bianchi/wines/elsa-bianchi-malbec/"
+   ],
+   [
+    "不锈钢罐发酵，装瓶后再放 3 个月；没提木桶",
+    "https://www.quintessentialwines.com/elsa-bianchi/wines/elsa-bianchi-malbec/"
+   ],
+   [
+    "颜色很深带紫；熟红果、紫罗兰、矿物感；略带甜感，单宁圆，结构中等",
+    "https://www.quintessentialwines.com/elsa-bianchi/wines/elsa-bianchi-malbec/"
+   ],
+   [
+    "自有葡萄园在圣拉斐尔，约 760 米，沙质钙质冲积土；Elsa 是庄主家已故祖母，与丈夫一同创办酒庄，最早的小房子还在园里",
+    "https://www.quintessentialwines.com/elsa-bianchi/wines/elsa-bianchi-malbec/"
+   ],
+   [
+    "1928 年建；圣拉斐尔是阿根廷两个官方认可的 DOC 之一，气候偏暖，沙质土，有安第斯山凉风",
+    "https://www.quintessentialwines.com/wineries/argentina/bodegas-bianchi/"
+   ]
+  ],
+  "seq": null,
+  "cls": "",
+  "rk": [],
+  "screw": 0
+ },
+ {
+  "id": "w-la-riojana-raza-tintas",
+  "zh": "拉里奥哈纳 拉扎 红混酿",
+  "short": "拉扎红混酿",
+  "aka": [
+   "Raza Argentina",
+   "La Riojana"
+  ],
+  "name": "Raza Argentina Blend de Tintas",
+  "maker": "La Riojana",
+  "mz": "拉里奥哈纳合作社",
+  "reg": "ar-larioja-famatina",
+  "tier": "平价",
+  "gr": [
+   "伯纳达",
+   "马尔贝克"
+  ],
+  "pct": [
+   85,
+   15
+  ],
+  "pctv": "合作社网店写的，没分年份",
+  "abv": "12.8",
+  "lev": [
+   3,
+   2.5,
+   3,
+   2.5
+  ],
+  "kw": [
+   "黑樱桃",
+   "李子",
+   "香草"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "mod",
+  "vin": 2024,
+  "y0": 2019,
+  "y1": 2024,
+  "type": "ar-basic",
+  "now": {
+   "p": 12802,
+   "c": "ARS",
+   "d": "2026-12-25",
+   "s": "合作社官网网店（阿根廷）",
+   "u": "https://www.lariojanawinestore.com.ar/productos/raza-argentina-blend-de-tintas/",
+   "k": "整箱折单瓶"
+  },
+  "text": {
+   "one": "阿根廷也有个拉里奥哈，这瓶是当地合作社酿的，主角是伯纳达。",
+   "what": [
+    "拉里奥哈是阿根廷西北的一个省，在门多萨北边，跟西班牙的里奥哈重名。两边隔着大西洋，葡萄也两样：那边靠丹魄，这瓶用的是伯纳达和马尔贝克。",
+    "葡萄来自法玛蒂纳谷。伯纳达占 85%，马尔贝克 15%，在法国橡木桶里放了 12 个月。"
+   ],
+   "money": [
+    "合作社自己的网店按箱卖，6 瓶 76811 比索，合一瓶 12800 上下。"
+   ],
+   "now": [
+    "买的时候看一眼瓶上的年份。是 2024 的，现在喝正合适，2028 年以前随时能开，2029 年收尾。它酒劲小，放不了太久。"
+   ],
+   "get": "认 Raza Argentina 这个牌子，合作社网店有。",
+   "nose": "深色果子味重，像黑樱桃和李子，有一点香草。",
+   "mouth": "果汁感足，不厚，涩轻轻一层。",
+   "end": "果子味留得住，尾巴上有一点木头。",
+   "cmp": "真拿里奥哈来比：瑞格尔侯爵珍藏重半格，涩和酸各多半格，酒劲大一格半，木头味也多。这瓶偏果子味。",
+   "land": [
+    "酒区中心是小城奇莱西托，西边的法玛蒂纳山高到 6250 米左右，东边还有一道贝拉斯科山，葡萄园夹在中间，海拔 1100 米上下。"
+   ],
+   "food": [
+    [
+     "回锅肉",
+     "豆瓣酱咸香，配果味足的红，不抢。"
+    ],
+    [
+     "羊肉串",
+     "伯纳达涩轻，边撸串边喝不费劲。"
+    ],
+    [
+     "肉末粉条",
+     "家常菜，配酒劲小的正好。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-riscal-reserva",
+     "西班牙那个里奥哈，桶味重，更涩"
+    ],
+    [
+     "w-las-moras-shiraz",
+     "南边圣胡安省的西拉，厚半格"
+    ],
+    [
+     "w-trivento-reserve-malbec",
+     "门多萨的马尔贝克，涩和酸都少半格"
+    ]
+   ],
+   "label": [
+    [
+     "Raza Argentina",
+     "牌子名，合作社拿它代表拉里奥哈的酒"
+    ],
+    [
+     "Blend de Tintas",
+     "几种红葡萄混酿"
+    ],
+    [
+     "Bonarda",
+     "伯纳达，葡萄名"
+    ],
+    [
+     "La Riojana",
+     "合作社的名字，意思是“拉里奥哈的”"
+    ]
+   ],
+   "story": [
+    "1940 年，一场冰雹把科尔多瓦的葡萄园打光了。合作社的九个人开着卡车到处找葡萄，最后在法玛蒂纳谷找到了，就在奇莱西托落了脚。",
+    "2006 年，它成了阿根廷头一家拿到公平贸易认证的酒庄。公平贸易就是买家多付一点，钱留给种地的人。蒂利穆基村的饮用水工程就是这么来的，原定两年，八个月完工。现在有 500 多户人家跟着合作社种地。"
+   ],
+   "src": [
+    [
+     "合作社网店：这款酒",
+     "https://www.lariojanawinestore.com.ar/productos/raza-argentina-blend-de-tintas/"
+    ],
+    [
+     "合作社官网：来历",
+     "https://lariojana.com.ar/"
+    ],
+    [
+     "合作社官网：拉扎系列",
+     "https://www.lariojana.com.ar/vinos-y-aceites/raza-argentina/"
+    ],
+    [
+     "维基百科：阿根廷拉里奥哈省",
+     "https://en.wikipedia.org/wiki/La_Rioja_Province,_Argentina"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Caja x 6，每瓶 750 毫升，一箱 76811 比索，折 12802 一瓶；没标年份",
+    "https://www.lariojanawinestore.com.ar/productos/raza-argentina-blend-de-tintas/"
+   ],
+   [
+    "伯纳达 85%、马尔贝克 15%；酒精度 12.8；法国橡木桶 12 个月；深色，果香重",
+    "https://www.lariojanawinestore.com.ar/productos/raza-argentina-blend-de-tintas/"
+   ],
+   [
+    "拉扎这个牌子的葡萄来自法玛蒂纳谷，海拔约 1100 米",
+    "https://www.lariojana.com.ar/vinos-y-aceites/raza-argentina/"
+   ],
+   [
+    "1940 年科尔多瓦遭冰雹，九名社员开卡车找葡萄，落脚奇莱西托；2006 年阿根廷第一家公平贸易认证酒庄；蒂利穆基饮用水工程原定两年、八个月完成；500 多户",
+    "https://lariojana.com.ar/"
+   ],
+   [
+    "法玛蒂纳山在奇莱西托西边，最高约 6250 米；贝拉斯科山在省会和奇莱西托之间",
+    "https://en.wikipedia.org/wiki/La_Rioja_Province,_Argentina"
+   ],
+   [
+    "黑樱桃、李子、香草这几样味道按同类写的",
+    ""
+   ],
+   [
+    "年份是估的，网店没标",
+    ""
+   ]
+  ],
+  "seq": null,
+  "cls": "",
+  "rk": [],
+  "screw": 0
+ },
+ {
+  "id": "w-humberto-canale-malbec",
+  "zh": "卡纳莱 庄园 1909 马尔贝克",
+  "short": "卡纳莱马尔贝克",
+  "aka": [
+   "Humberto Canale",
+   "翁贝托卡纳莱"
+  ],
+  "name": "Humberto Canale Estate 1909 Malbec",
+  "maker": "Humberto Canale",
+  "mz": "卡纳莱酒庄",
+  "reg": "ar-rionegro-altovalle",
+  "tier": "代表",
+  "gr": [
+   "马尔贝克"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "酒庄写的，没分年份",
+  "abv": "13.5–14.5",
+  "lev": [
+   4,
+   3,
+   3,
+   3.5
+  ],
+  "kw": [
+   "红果子",
+   "桉树",
+   "黑胡椒",
+   "香料"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "mod",
+  "vin": 2024,
+  "y0": 2018,
+  "y1": 2024,
+  "type": "ar-mid",
+  "now": {
+   "p": 19700,
+   "c": "ARS",
+   "d": "2026-12-25",
+   "s": "酒庄官网网店（阿根廷）",
+   "u": "https://shop.bodegahcanale.com/productos/malbec-humberto-canale-estate-1909-caja-x-6/",
+   "k": "整箱折单瓶"
+  },
+  "text": {
+   "one": "巴塔哥尼亚河谷里的马尔贝克，桉树和黑胡椒味很明显，喝着厚。",
+   "what": [
+    "从门多萨一直往南，到了巴塔哥尼亚，里奥内格罗河的上游谷地是种葡萄的老地方。这里比门多萨凉，风大，又干，黑皮诺出名，马尔贝克也种。",
+    "酒庄的园子在罗卡将军城，这瓶用的是自家的葡萄，只有马尔贝克一种，进过一点橡木桶。"
+   ],
+   "money": [
+    "酒庄网店一箱 6 瓶 118200 比索，含税，合一瓶 19700。同一系列的黑皮诺贵些，一箱要 153000。"
+   ],
+   "now": [
+    "酒庄说装瓶后多放一年，味道会更浓，一共能放 7 年。2024 年份 2026 年起能喝，2028 到 2031 年正合适，2033 年差不多到头。"
+   ],
+   "get": "酒庄自己的网店有，得整箱买。",
+   "nose": "红果子、黑胡椒，还有桉树叶味，像很淡的风油精。",
+   "mouth": "身子厚，果子味满，涩不轻不重。",
+   "end": "胡椒那点辣留在后头，有一丝凉味。",
+   "cmp": "吉佳乐世家的罗讷河谷红也有黑胡椒味。这瓶重半格，涩和酸一样，酒劲小半格，多一股桉树的凉味。",
+   "land": [
+    "里奥内格罗的土偏白垩，雨少，风大，藤上不容易长霉。天凉，葡萄在藤上待得比北边久，慢慢熟，香气就足。"
+   ],
+   "food": [
+    [
+     "黑胡椒牛肉粒",
+     "胡椒味两边都有，越吃越合。"
+    ],
+    [
+     "红焖羊肉",
+     "羊肉味重，厚一点的酒才跟得上。"
+    ],
+    [
+     "新疆大盘鸡",
+     "花椒、干辣椒的香，它的桉树味接得住。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-chacra-barda",
+     "也在里奥内格罗，黑皮诺，轻得多"
+    ],
+    [
+     "w-norton-reserva-malbec",
+     "门多萨的，轻重涩酸都一样，有香草味"
+    ],
+    [
+     "w-catena-malbec",
+     "轻半格，酸多半格，有紫罗兰香"
+    ]
+   ],
+   "label": [
+    [
+     "Estate 1909",
+     "系列名，1909 是酒庄开办那年，跟酒的年份无关"
+    ],
+    [
+     "Patagonia",
+     "巴塔哥尼亚，阿根廷南部"
+    ],
+    [
+     "Alto Valle de Río Negro",
+     "里奥内格罗上谷，产区名"
+    ],
+    [
+     "Malbec",
+     "马尔贝克，葡萄名"
+    ]
+   ],
+   "story": [
+    "1909 年，翁贝托·卡纳莱办起了这家酒庄，用的就是自己的名字。一百一十多年过去，酒庄还在他家后人手里，传到了第五代。"
+   ],
+   "src": [
+    [
+     "卡纳莱官网：这款酒",
+     "https://bodegahcanale.com/humberto-canale-estate-malbec"
+    ],
+    [
+     "卡纳莱网店：标价",
+     "https://shop.bodegahcanale.com/productos/malbec-humberto-canale-estate-1909-caja-x-6/"
+    ],
+    [
+     "卡纳莱官网",
+     "https://www.bodegahcanale.com/"
+    ],
+    [
+     "维基百科：阿根廷葡萄酒",
+     "https://en.wikipedia.org/wiki/Argentine_wine"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Estate 1909 马尔贝克一箱 6 瓶 118200 比索含税，折 19700 一瓶；没标年份、没标瓶子大小",
+    "https://shop.bodegahcanale.com/productos/malbec-humberto-canale-estate-1909-caja-x-6/"
+   ],
+   [
+    "同系列黑皮诺一箱 6 瓶 153000 比索",
+    "https://shop.bodegahcanale.com/"
+   ],
+   [
+    "100% 马尔贝克，自有葡萄园在里奥内格罗上谷的 General Roca；适度桶陈；瓶中再放一年更浓；页面“GUARDA”（存放）一栏写 7 年，没说是哪个年份",
+    "https://bodegahcanale.com/humberto-canale-estate-malbec"
+   ],
+   [
+    "红果、桉树、香料、黑胡椒；酒体饱满；深宝石红",
+    "https://bodegahcanale.com/humberto-canale-estate-malbec"
+   ],
+   [
+    "1909 年 Humberto Canale 创立，110 多年，第五代",
+    "https://www.bodegahcanale.com/"
+   ],
+   [
+    "里奥内格罗比北边凉，生长季长，土偏白垩，风大、干，黑皮诺出名",
+    "https://en.wikipedia.org/wiki/Argentine_wine"
+   ],
+   [
+    "酒精度是估的，官网和网店没写",
+    ""
+   ],
+   [
+    "年份是估的，网店没标",
+    ""
+   ]
+  ],
+  "seq": null,
+  "cls": "",
+  "rk": [],
+  "screw": 0
+ },
+ {
+  "id": "w-fairview-primo-pinotage",
+  "zh": "锦绣 普里莫 皮诺塔吉",
+  "short": "锦绣皮诺塔吉",
+  "aka": [
+   "Fairview",
+   "Primo Pinotage"
+  ],
+  "name": "Fairview Primo Pinotage",
+  "maker": "Fairview",
+  "mz": "锦绣酒庄",
+  "reg": "za-paarl",
+  "tier": "代表",
+  "gr": [
+   "皮诺塔吉"
+  ],
+  "abv": "14–14.5",
+  "lev": [
+   4,
+   3.5,
+   3,
+   3.5
+  ],
+  "kw": [
+   "红李子",
+   "桑葚",
+   "可可",
+   "香草"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "mod",
+  "vin": 2024,
+  "y0": 2017,
+  "y1": 2024,
+  "type": "za",
+  "now": {
+   "p": 580,
+   "c": "ZAR",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "酒庄官网网店（南非）",
+   "u": "https://fairviewmarketplace.co.za/product/fairview-primo-pinotage"
+  },
+  "text": {
+   "one": "南非帕尔一块旱地里的皮诺塔吉，桑葚味配生可可，涩得明显。",
+   "what": [
+    "帕尔就在斯泰伦博斯北边，名气一直被它盖着。皮诺塔吉是南非自己配出来的葡萄，平价酒里很多，锦绣这瓶是挑着地做的。",
+    "葡萄只来自自家农场的一块地，1998 年种的，藤不搭架子，也不浇水。先在敞口的大橡木桶里发酵，再装桶放 18 个月。"
+   ],
+   "money": [
+    "酒庄网店 2024 年份平常价 580 兰特，会员价 465。陈酒的桶四分之一是新的，还有一成是美国橡木，桶钱不少。"
+   ],
+   "now": [
+    "2024 年份的涩还紧，今天开就先醒半个小时。等到 2028 至 2031 年，涩会松下来。酒庄说存得好能放 8 到 10 年，也就是到 2034 年。"
+   ],
+   "get": "酒庄自家网店有，零买按兰特标价。",
+   "nose": "红李子、桑葚，还有没加糖的可可粉味，木头带来一丝甜。",
+   "mouth": "红浆果，夹一点香草。涩还没软下来，舌头两边发紧。",
+   "end": "一点不甜，咽完嘴里有点发干。",
+   "cmp": "奔富 Bin 389 也有桑葚和巧克力味。这瓶轻半格，涩和酸一样，酒劲小半格，尾巴更干。",
+   "land": [
+    "这块地全靠下雨，不浇水。藤长成一丛一丛的矮棵，根得自己往深处找水，结的果子少，颜色深，味道浓。"
+   ],
+   "food": [
+    [
+     "炭烤羊排",
+     "外头烤焦的香，跟它的可可味很近。"
+    ],
+    [
+     "梅菜扣肉",
+     "肥肉化在嘴里，涩能刮掉那层油。"
+    ],
+    [
+     "酱爆鸭片",
+     "酱甜，鸭子味重，压得住它。"
+    ],
+    [
+     "凉拌黄瓜（别配）",
+     "太清淡，只剩下酒的涩。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-kanonkop-pinotage",
+     "斯泰伦博斯的，570 兰特，酸多半格"
+    ],
+    [
+     "w-stellenbosch-vineyards-pinotage",
+     "105 兰特，轻一格，涩也少"
+    ],
+    [
+     "w-kwv-cafe-culture-pinotage",
+     "79 兰特，咖啡味重，更软"
+    ]
+   ],
+   "label": [
+    [
+     "Primo",
+     "意大利文，头一个的意思"
+    ],
+    [
+     "Pinotage",
+     "皮诺塔吉，葡萄名"
+    ],
+    [
+     "Paarl",
+     "帕尔，产区名"
+    ],
+    [
+     "Fairview",
+     "锦绣的英文名，农场的来历从 1693 年算起"
+    ]
+   ],
+   "story": [
+    "1902 年，查尔斯·巴克从立陶宛来到南非，后来做起了葡萄酒出口。1955 年他去世，两座酒庄分给两个儿子，锦绣归了西里尔。",
+    "1974 年，西里尔开始自己装瓶，还办了开普头一场公开的葡萄酒拍卖。1980 年他又养起奶山羊，后来家里的奶酪跟酒一样出名。1995 年，儿子查尔斯接下整个农场。"
+   ],
+   "src": [
+    [
+     "锦绣网店：这款酒",
+     "https://fairviewmarketplace.co.za/product/fairview-primo-pinotage"
+    ],
+    [
+     "锦绣官网：巴克家族",
+     "https://www.fairview.co.za/back-family/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "网店 2024 年份原价 580 兰特，会员价 465；页面没写瓶子大小",
+    "https://fairviewmarketplace.co.za/product/fairview-primo-pinotage"
+   ],
+   [
+    "产自帕尔；自家农场单一地块矮丛藤，1998 年种，旱作",
+    "https://fairviewmarketplace.co.za/product/fairview-primo-pinotage"
+   ],
+   [
+    "敞口法国橡木大桶发酵，橡木桶 18 个月，25% 新桶，10% 美国橡木",
+    "https://fairviewmarketplace.co.za/product/fairview-primo-pinotage"
+   ],
+   [
+    "深紫红；红李、桑葚、生可可；红浆果、少量香草；单宁年轻紧实，收尾干；存得好可放 8 到 10 年",
+    "https://fairviewmarketplace.co.za/product/fairview-primo-pinotage"
+   ],
+   [
+    "1902 年 Charles Back I 从立陶宛来；1955 年去世，Cyril 得 Fairview；1974 年自行装瓶、开普首场公开葡萄酒拍卖；1980 年养奶山羊；1995 年 Charles Back II 接手",
+    "https://www.fairview.co.za/back-family/"
+   ],
+   [
+    "酒精度是估的，网店没写",
+    ""
+   ],
+   [
+    "官网写农场从 1693 年起就有人照管",
+    "https://www.fairview.co.za/"
+   ]
+  ],
+  "seq": null,
+  "cls": "",
+  "rk": [],
+  "screw": 0
+ },
+ {
+  "id": "w-boekenhoutskloof-franschhoek-cabernet",
+  "zh": "布肯霍斯克鲁夫 弗兰谷 赤霞珠",
+  "short": "弗兰谷赤霞珠",
+  "aka": [
+   "Boekenhoutskloof",
+   "布肯霍茨克鲁夫"
+  ],
+  "name": "Boekenhoutskloof Franschhoek Cabernet Sauvignon",
+  "maker": "Boekenhoutskloof",
+  "mz": "布肯霍斯克鲁夫酒庄",
+  "reg": "za-franschhoek",
+  "tier": "名庄",
+  "gr": [
+   "赤霞珠",
+   "品丽珠"
+  ],
+  "abv": "14.25",
+  "lev": [
+   4,
+   3.5,
+   3.5,
+   3.5
+  ],
+  "kw": [
+   "黑樱桃",
+   "蓝莓",
+   "丁香",
+   "铅笔芯",
+   "雪松"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "mod",
+  "vin": 2023,
+  "y0": 2015,
+  "y1": 2023,
+  "type": "za-top",
+  "now": {
+   "p": 650,
+   "c": "ZAR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "酒庄官网网店（南非）",
+   "u": "https://invincible.wine/shop/boekenhoutskloof-franschhoek-cabernet-sauvignon-2023/"
+  },
+  "text": {
+   "one": "弗兰谷的赤霞珠，黑樱桃味里带雪松，得放几年再开。",
+   "what": [
+    "弗兰谷在开普敦往东 75 公里，挨着斯泰伦博斯。南非的赤霞珠，大家先想到的是斯泰伦博斯；这家两边都做，各装各的瓶，卖一样的价。",
+    "这瓶只用弗兰谷的葡萄，赤霞珠为主，掺一点品丽珠，在法国橡木桶里养过。"
+   ],
+   "money": [
+    "酒庄网店 2023 年份 650 兰特，一人限买 6 瓶。老一年贵 65：2022 年份 715，2021 年份 780，2020 年份 845。"
+   ],
+   "now": [
+    "2023 年份太年轻，最早等到 2027 年，2031 到 2036 年正好。非要今天开，中午倒出来晚上喝。存得好，能留到 2041 年。"
+   ],
+   "get": "酒庄网店能买，几个老年份也摆着卖。",
+   "nose": "黑樱桃、李子、黑莓，有铅笔芯味，还有点香料。",
+   "mouth": "蓝莓、黑莓，带甘草和丁香，喝着滑，涩不粗。",
+   "end": "红醋栗、黑加仑，最后是雪松。",
+   "cmp": "比靓茨伯轻半格，涩少一格，酒劲小半格，酸一样。那瓶烟草味重，这瓶是丁香、蓝莓。",
+   "land": [
+    "河边两块地挨在一起，土是河水冲来的，很厚。自家农场在山谷尽头的坡上，土是花岗岩碎出来的，已经按有机种了 14 年。两处的葡萄合在一起酿。"
+   ],
+   "food": [
+    [
+     "土豆烧牛肉",
+     "肉烂汁浓，涩正好有东西裹着。"
+    ],
+    [
+     "烤羊腿肉",
+     "丁香、甘草跟羊肉常用的香料是一路。"
+    ],
+    [
+     "酱骨架",
+     "骨头边的肉油，涩能清一清嘴。"
+    ],
+    [
+     "硬奶酪",
+     "咸，有脂肪，涩会显得软。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-kanonkop-paul-sauer",
+     "斯泰伦博斯的名家，涩多半格"
+    ],
+    [
+     "w-kwv-cathedral-cellar-cabernet",
+     "也是南非赤霞珠，便宜，酸少半格"
+    ],
+    [
+     "w-porcupine-ridge-syrah",
+     "同一家的平价西拉，开了就喝"
+    ]
+   ],
+   "label": [
+    [
+     "Boekenhoutskloof",
+     "酒庄名，“长着开普榉木的山谷”"
+    ],
+    [
+     "Franschhoek",
+     "弗兰谷，字面是“法国角”"
+    ],
+    [
+     "W.O.",
+     "Wine of Origin，南非的产区标记"
+    ],
+    [
+     "七把椅子",
+     "酒标上的画，敬 18 世纪打家具的木匠"
+    ],
+    [
+     "Cabernet Sauvignon",
+     "赤霞珠，葡萄名"
+    ]
+   ],
+   "story": [
+    "1688 年，在法国待不下去的新教徒坐船到了好望角，有些人就在这条山谷里种起了地。山谷以前象多，老名字叫“象角”，后来才改叫“法国角”。",
+    "酒庄 1776 年就有了，1993 年有人买下来，修好老房子，重新种葡萄。"
+   ],
+   "src": [
+    [
+     "酒庄网店：2023 年份",
+     "https://invincible.wine/shop/boekenhoutskloof-franschhoek-cabernet-sauvignon-2023/"
+    ],
+    [
+     "酒庄网店：各年份标价",
+     "https://invincible.wine/"
+    ],
+    [
+     "布肯霍斯克鲁夫官网",
+     "https://www.boekenhoutskloof.co.za/"
+    ],
+    [
+     "官网：酒标上的椅子",
+     "https://www.boekenhoutskloof.co.za/boekenhoutskloof/"
+    ],
+    [
+     "维基百科：弗兰谷",
+     "https://en.wikipedia.org/wiki/Franschhoek"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2023 年份 650 兰特，酒精度 14.25，W.O. Franschhoek，每人限购 6 瓶；页面没写瓶子大小",
+    "https://invincible.wine/shop/boekenhoutskloof-franschhoek-cabernet-sauvignon-2023/"
+   ],
+   [
+    "2022 年份 715、2021 年份 780、2020 年份 845 兰特；斯泰伦博斯赤霞珠各年份同价",
+    "https://invincible.wine/"
+   ],
+   [
+    "赤霞珠为主，少量品丽珠，没写比例；法国橡木桶，没写多久",
+    "https://invincible.wine/shop/boekenhoutskloof-franschhoek-cabernet-sauvignon-2023/"
+   ],
+   [
+    "两块相邻河谷园，深层冲积土；自有庄园在花岗岩风化土坡上，有机种植 14 年",
+    "https://invincible.wine/shop/boekenhoutskloof-franschhoek-cabernet-sauvignon-2023/"
+   ],
+   [
+    "深色樱桃、李子、黑莓、石墨、香料；蓝莓、黑莓、甘草、丁香；红醋栗、黑加仑、雪松；单宁细腻",
+    "https://invincible.wine/shop/boekenhoutskloof-franschhoek-cabernet-sauvignon-2023/"
+   ],
+   [
+    "1776 年建立；1993 年买下修复、重新种植；农场在弗兰谷最远端",
+    "https://www.boekenhoutskloof.co.za/"
+   ],
+   [
+    "七把椅子敬 18 世纪工匠；boekenhout 是做家具的开普山毛榉",
+    "https://www.boekenhoutskloof.co.za/boekenhoutskloof/"
+   ],
+   [
+    "1688 年胡格诺教徒坐船到好望角（原文“将近 300 人”标着缺出处，正文没写人数）；名字是“法国角”，旧名 Oliphants hoek；离开普敦约 75 公里",
+    "https://en.wikipedia.org/wiki/Franschhoek"
+   ]
+  ],
+  "seq": null,
+  "cls": "",
+  "rk": [],
+  "screw": 0
+ },
+ {
+  "id": "w-lothian-pinot-noir",
+  "zh": "洛锡安 黑皮诺",
+  "short": "洛锡安黑皮诺",
+  "aka": [
+   "Lothian"
+  ],
+  "name": "Lothian Vineyards Pinot Noir",
+  "maker": "Lothian Vineyards",
+  "mz": "洛锡安酒庄",
+  "reg": "za-elgin",
+  "tier": "代表",
+  "gr": [
+   "黑皮诺"
+  ],
+  "abv": "13–13.5",
+  "lev": [
+   2.5,
+   2,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "红樱桃",
+   "草莓",
+   "蘑菇"
+  ],
+  "depth": 2,
+  "shape": "burgundy",
+  "look": "bgn",
+  "vin": 2022,
+  "y0": 2017,
+  "y1": 2022,
+  "type": "za",
+  "now": {
+   "p": 33.95,
+   "c": "GBP",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "Secret Bottle Shop（英国酒铺）",
+   "u": "https://www.secretbottleshop.co.uk/search?q=elgin"
+  },
+  "text": {
+   "one": "南非苹果之乡埃尔金的黑皮诺，山里凉，果子味脆，酸得清爽。",
+   "what": [
+    "从开普敦往东南走 70 公里，翻过一道山，就到了埃尔金。全国六成苹果出在这儿。南非的酒区里它最凉，所以黑皮诺、长相思种得好。",
+    "论黑皮诺，更出名的是再往海边去的天地谷。洛锡安是埃尔金的家族酒庄，照勃艮第的老办法酿。"
+   ],
+   "money": [
+    "英国酒铺标 33.95 镑，2022 年份。同一家店里，天地谷汉密尔顿罗素的黑皮诺 2025 年份要 48.95 镑。"
+   ],
+   "now": [
+    "2022 年份放了四年，刚好进了好喝的时候，2029 年以前都行。再放下去，樱桃味会淡，蘑菇、湿树叶味会出来，到 2032 年就别再等了。"
+   ],
+   "get": "英国有酒铺卖单瓶，店里写的是 Lothian Vineyards。",
+   "nose": "红樱桃、草莓，放久一点有蘑菇味。",
+   "mouth": "身子轻，酸得爽口，涩薄薄一层。",
+   "end": "红果子的酸甜味，清清爽爽就过去了。",
+   "cmp": "跟路易亚都的勃艮第黑皮诺比，它重半格，涩、酸、酒劲都一样。那瓶是覆盆子配李子，它偏红樱桃。",
+   "land": [
+    "埃尔金地势高，离冰凉的大西洋又近，冬天雨水足。葡萄熟得慢，酸掉得少，苹果爱长在这儿也是一个道理。"
+   ],
+   "food": [
+    [
+     "香菇滑鸡",
+     "菌子的鲜，跟它后来的蘑菇味合。"
+    ],
+    [
+     "葱油拌面",
+     "清淡有油，酸一点的红正好解。"
+    ],
+    [
+     "煎三文鱼",
+     "涩少，配鱼不起腥味。"
+    ],
+    [
+     "盐水鸭",
+     "鸭肉咸鲜，轻一点的酒不抢。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-hamilton-russell-pinot-noir",
+     "天地谷的老牌子，涩和酸都多半格"
+    ],
+    [
+     "w-jadot-bourgogne",
+     "法国的，更轻一点，国内好买"
+    ],
+    [
+     "w-chacra-barda",
+     "阿根廷的黑皮诺，更轻，涩更少"
+    ]
+   ],
+   "label": [
+    [
+     "Lothian",
+     "洛锡安，苏格兰地名，这家祖上是苏格兰人"
+    ],
+    [
+     "Elgin",
+     "埃尔金，产区名"
+    ],
+    [
+     "Pinot Noir",
+     "黑皮诺，葡萄名"
+    ]
+   ],
+   "story": [
+    "酒庄是威尔逊家的，三代人都在开普酿酒。家里有人五六十年代就在祖母的葡萄园 Rust en Vrede 长大。这一辈的加文和尤恩两兄弟守着老办法酿，官网把自家叫作“南非埃尔金的一块苏格兰”。"
+   ],
+   "src": [
+    [
+     "洛锡安官网",
+     "https://www.lothianvineyards.com/"
+    ],
+    [
+     "洛锡安官网：酒款",
+     "https://lothianvineyards.com/our-wines/"
+    ],
+    [
+     "Secret Bottle Shop：标价",
+     "https://www.secretbottleshop.co.uk/search?q=elgin"
+    ],
+    [
+     "维基百科：埃尔金",
+     "https://en.wikipedia.org/wiki/Elgin,_Western_Cape"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Secret Bottle Shop 标 Lothian Vineyards Pinot Noir 2022 75cl，33.95 英镑",
+    "https://www.secretbottleshop.co.uk/search?q=elgin"
+   ],
+   [
+    "Hamilton Russell Pinot Noir 2025 75cl，48.95 英镑",
+    "https://www.secretbottleshop.co.uk/search?q=hemel+en+aarde"
+   ],
+   [
+    "威尔逊家族三代都是开普酿酒人，祖上苏格兰；五六十年代在祖母的 Rust en Vrede 园长大；Gavin 和 Ewen 用传统勃艮第做法",
+    "https://www.lothianvineyards.com/"
+   ],
+   [
+    "埃尔金海拔高、离冷的大西洋近；黑皮诺酸亮、果味清爽",
+    "https://lothianvineyards.com/our-wines/"
+   ],
+   [
+    "离开普敦约 70 公里，翻过 Hottentots Holland 山；苹果约占全国 60%；南非最凉的酒区，长相思和黑皮诺受关注；冬季多雨",
+    "https://en.wikipedia.org/wiki/Elgin,_Western_Cape"
+   ],
+   [
+    "味道按同类写的",
+    ""
+   ],
+   [
+    "酒精度是估的，官网和店页没写",
+    ""
+   ]
+  ],
+  "seq": null,
+  "cls": "",
+  "rk": [],
+  "screw": 0
+ },
+ {
+  "id": "w-newton-johnson-family-pinot",
+  "zh": "牛顿约翰逊 家族园 黑皮诺",
+  "short": "牛顿约翰逊",
+  "aka": [
+   "Newton Johnson"
+  ],
+  "name": "Newton Johnson Family Vineyards Pinot Noir",
+  "maker": "Newton Johnson",
+  "mz": "牛顿约翰逊酒庄",
+  "reg": "za-wb-upper",
+  "tier": "代表",
+  "gr": [
+   "黑皮诺"
+  ],
+  "abv": "13–13.5",
+  "lev": [
+   2.5,
+   2.5,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "枸杞",
+   "石榴",
+   "野草莓"
+  ],
+  "depth": 2,
+  "shape": "burgundy",
+  "look": "bgn",
+  "vin": 2024,
+  "y0": 2016,
+  "y1": 2024,
+  "type": "za",
+  "now": {
+   "p": 35.75,
+   "c": "GBP",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "NY Wines（英国酒铺）",
+   "u": "https://www.nywines.co.uk/search?q=south+africa+pinot+noir"
+  },
+  "ps": [
+   {
+    "p": 725,
+    "c": "ZAR",
+    "v": 2024,
+    "d": "2026-12-25",
+    "s": "酒庄官网（南非）",
+    "u": "https://newtonjohnson.com/wines/"
+   }
+  ],
+  "text": {
+   "one": "南非海边山谷里的黑皮诺，不厚但有分量，枸杞、石榴味很鲜。",
+   "what": [
+    "赫曼努斯是看鲸鱼的海边小镇，离开普敦一个半小时车程。镇子背后的山谷叫天地谷，酒标上分成三段写：靠海的天地谷、往里的上天地谷，还有天地岭。",
+    "靠海那段的汉密尔顿罗素名气更大。牛顿约翰逊在上天地谷，自家的园子，自家人酿。"
+   ],
+   "money": [
+    "英国酒铺 2024 年份标 35.75 镑，酒庄自己标 725 兰特。自家还有便宜的，写沃克湾的那款 2025 年份 375 兰特。"
+   ],
+   "now": [
+    "2024 年份 2026 年起能喝，果子味正鲜。想等它顺一点，留到 2028 至 2031 年。过了 2034 年，红果子味就薄了。"
+   ],
+   "get": "英国酒铺有，酒庄官网也按瓶标价。",
+   "nose": "枸杞、石榴、野草莓，闻着很新鲜。",
+   "mouth": "不厚，也不是水一样的轻，喝着清爽，涩像很细的沙子。",
+   "end": "酸酸甜甜的红果子味，走得快。",
+   "cmp": "比路易亚都的勃艮第黑皮诺重半格，涩多半格，酸和酒劲一样。那瓶有李子、甘草味，这瓶是枸杞和石榴。",
+   "land": [
+    "葡萄种在坡上，迎着南边来的风，风从冰凉的大西洋上吹进来，太阳再大，葡萄也熟得不快。土是花岗岩碎出来的。"
+   ],
+   "food": [
+    [
+     "枸杞蒸鸡",
+     "汤里有枸杞，酒里也有枸杞味。"
+    ],
+    [
+     "白切鸭",
+     "鸭肉细，酸能去一去油。"
+    ],
+    [
+     "清炒虾仁",
+     "涩少，海鲜碰上也不发腥。"
+    ],
+    [
+     "重庆火锅（别配）",
+     "又麻又辣，这么轻的酒什么都尝不出。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-hamilton-russell-pinot-noir",
+     "隔壁天地谷的，酸多半格，贵一些"
+    ],
+    [
+     "w-jadot-bourgogne",
+     "轻半格，涩也少半格，国内好买"
+    ],
+    [
+     "w-chacra-barda",
+     "南美的，更轻，涩少一格"
+    ]
+   ],
+   "label": [
+    [
+     "Family Vineyards",
+     "家族葡萄园"
+    ],
+    [
+     "Upper Hemel-en-Aarde Valley",
+     "上天地谷，字面是“天和地”"
+    ],
+    [
+     "Pinot Noir",
+     "黑皮诺，葡萄名"
+    ],
+    [
+     "Wine of Origin",
+     "南非的产区标记"
+    ]
+   ],
+   "story": [
+    "戴夫考“开普酒大师”，论文写的就是黑皮诺。太太费莉西蒂娘家姓牛顿，酒庄名字里两个姓都有。1995 年夫妻俩搬进上天地谷，建酒窖，种葡萄。",
+    "两个儿子贝万和戈登接了班，现在酿酒的是戈登和太太纳迪娅，两人加起来做过三十多个年份。"
+   ],
+   "src": [
+    [
+     "牛顿约翰逊官网：酒款和标价",
+     "https://newtonjohnson.com/wines/"
+    ],
+    [
+     "牛顿约翰逊官网：来历",
+     "https://newtonjohnson.com/about/"
+    ],
+    [
+     "牛顿约翰逊官网",
+     "https://www.newtonjohnson.com/"
+    ],
+    [
+     "NY Wines：标价",
+     "https://www.nywines.co.uk/search?q=south+africa+pinot+noir"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "NY Wines 标 Newton Johnson Family Vineyards Pinot Noir 2024，35.75 英镑",
+    "https://www.nywines.co.uk/search?q=south+africa+pinot+noir"
+   ],
+   [
+    "酒庄官网 2024 年份 750 毫升 725 兰特；沃克湾黑皮诺 2025 年份 375 兰特",
+    "https://newtonjohnson.com/wines/"
+   ],
+   [
+    "有分量又清新，枸杞、石榴、野草莓，单宁颗粒细；20% 整串发酵，29% 新橡木桶",
+    "https://newtonjohnson.com/wines/"
+   ],
+   [
+    "Dave 是开普酒大师，论文研究黑皮诺；妻子 Felicity 娘家姓 Newton；1995 年搬到上天地谷；儿子 Bevan 和 Gordon；花岗岩土；坡地迎着大西洋来的南风",
+    "https://newtonjohnson.com/about/"
+   ],
+   [
+    "酒庄在上天地谷，靠近 Hermanus，离开普敦约一个半小时；酿酒的是 Gordon 和 Nadia，两人合计 30 多个年份",
+    "https://www.newtonjohnson.com/"
+   ],
+   [
+    "余味按同类写的；酒精度是估的，官网和店页没写",
+    ""
+   ],
+   [
+    "酒款页没逐款写产区，按酒庄和葡萄园所在的上天地谷挂",
+    "https://newtonjohnson.com/wines/"
+   ]
+  ],
+  "seq": null,
+  "cls": "",
+  "rk": [],
+  "screw": 0
+ }
+]

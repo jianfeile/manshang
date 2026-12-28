@@ -1,0 +1,3 @@
+{"w":1440,"h":900,"mobile":false,"dpr":2,"url":"/dev/out/hong/index.html","timeout":120000,"steps":[
+{"wait":3500},{"shot":"ht-d1.jpg"},{"ev":"const z=1;APP.go('fr-bordeaux-medoc');"},{"wait":3200},{"shot":"ht-d2.jpg"},{"ev":"scrollTo(0,760)"},{"wait":2500},{"shot":"ht-d3.jpg"},
+{"ev":"const z=1;const b=[...document.querySelectorAll('#grid .card')].find(x=>x.textContent.includes('拉菲古堡'));b.click();return b.dataset.n"},{"wait":5500},{"shot":"ht-d4.jpg"},{"ev":"document.getElementById('kRoll').scrollTo(0,620)"},{"wait":900},{"shot":"ht-d5.jpg"},{"ev":"document.getElementById('kRoll').scrollTo(0,1500)"},{"wait":900},{"shot":"ht-d6.jpg"}]}

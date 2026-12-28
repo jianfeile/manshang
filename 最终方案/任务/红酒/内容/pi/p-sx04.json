@@ -1,0 +1,225 @@
+[
+ {
+  "id": "w-santa-duc-les-aubes",
+  "seq": null,
+  "zh": "圣塔杜克 黎明",
+  "aka": [],
+  "name": "Domaine Santa Duc Vacqueyras Les Aubes",
+  "maker": "Domaine Santa Duc",
+  "reg": "fr-rhone-vacqueyras",
+  "where": "法国 > 罗讷河谷 > 南罗讷 > 瓦给拉斯",
+  "grapes": [
+   "歌海娜",
+   "西拉"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "吉贡达斯隔壁",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-perrin-grand-prebois-rasteau",
+  "seq": null,
+  "zh": "佩兰家族 拉斯多",
+  "aka": [],
+  "name": "Famille Perrin Le Grand Prébois Rasteau",
+  "maker": "Famille Perrin",
+  "reg": "fr-rhone-rasteau",
+  "where": "法国 > 罗讷河谷 > 南罗讷 > 拉斯多",
+  "grapes": [
+   "歌海娜",
+   "西拉"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "早先靠甜酒出名",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-brusset-cairanne-travers",
+  "seq": null,
+  "zh": "布吕塞 凯拉讷",
+  "aka": [],
+  "name": "Domaine Brusset Cairanne Les Travers",
+  "maker": "Domaine Brusset",
+  "reg": "fr-rhone-cairanne",
+  "where": "法国 > 罗讷河谷 > 南罗讷 > 凯拉讷",
+  "grapes": [
+   "歌海娜",
+   "西拉",
+   "慕合怀特"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "2016 年升上来的村",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-rhonea-dom-venitia",
+  "seq": null,
+  "zh": "罗讷亚 维尼提亚",
+  "aka": [],
+  "name": "Rhonéa Dom Venitia Beaumes de Venise",
+  "maker": "Rhonéa",
+  "reg": "fr-rhone-beaumes",
+  "where": "法国 > 罗讷河谷 > 南罗讷 > 博姆-德-威尼斯",
+  "grapes": [
+   "歌海娜",
+   "西拉"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "甜白出名，红的也单独有名号",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-perrin-vinsobres",
+  "seq": null,
+  "zh": "佩兰家族 万索布尔",
+  "aka": [],
+  "name": "Famille Perrin Vinsobres Les Cornuds",
+  "maker": "Famille Perrin",
+  "reg": "fr-rhone-vinsobres",
+  "where": "法国 > 罗讷河谷 > 南罗讷 > 万索布尔",
+  "grapes": [
+   "歌海娜",
+   "西拉"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "博卡斯特尔那家人做的",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-brunel-gardine-lirac",
+  "seq": null,
+  "zh": "布吕内尔 利哈克",
+  "aka": [],
+  "name": "Brunel de la Gardine Lirac",
+  "maker": "Brunel de la Gardine",
+  "reg": "fr-rhone-lirac",
+  "where": "法国 > 罗讷河谷 > 南罗讷 > 利哈克",
+  "grapes": [
+   "歌海娜",
+   "西拉",
+   "慕合怀特"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "跟教皇新堡隔着一条河",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-pesquie-ventoux",
+  "seq": null,
+  "zh": "佩斯基耶 旺度",
+  "aka": [],
+  "name": "Château Pesquié Terrasses Ventoux",
+  "maker": "Château Pesquié",
+  "reg": "fr-rhone-ventoux",
+  "where": "法国 > 罗讷河谷 > 南罗讷 > 旺度",
+  "grapes": [
+   "歌海娜",
+   "西拉"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "旺度山脚下",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-citadelle-artemes",
+  "seq": null,
+  "zh": "西塔黛尔 阿尔泰姆",
+  "aka": [],
+  "name": "Domaine de la Citadelle Les Artèmes Rouge",
+  "maker": "Domaine de la Citadelle",
+  "reg": "fr-rhone-luberon",
+  "where": "法国 > 罗讷河谷 > 南罗讷 > 吕贝隆",
+  "grapes": [
+   "西拉",
+   "歌海娜"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "电影《美好的一年》在这儿拍的",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-mourgues-gres-galets-rouges",
+  "seq": null,
+  "zh": "穆尔格 红卵石",
+  "aka": [],
+  "name": "Château Mourgues du Grès Galets Rouges",
+  "maker": "Château Mourgues du Grès",
+  "reg": "fr-rhone-nimes",
+  "where": "法国 > 罗讷河谷 > 南罗讷 > 尼姆丘",
+  "grapes": [
+   "西拉",
+   "歌海娜"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "罗讷最南头，好价",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-escalette-grand-pas",
+  "seq": null,
+  "zh": "埃斯卡莱特 大步",
+  "aka": [],
+  "name": "Domaine du Pas de l'Escalette Le Grand Pas",
+  "maker": "Domaine du Pas de l'Escalette",
+  "reg": "fr-languedoc-larzac",
+  "where": "法国 > 朗格多克 > 拉尔扎克台地",
+  "grapes": [
+   "西拉",
+   "歌海娜",
+   "慕合怀特"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "朗格多克这些年名声涨得最快的一块",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-hortus-bergerie-pic-saint-loup",
+  "seq": null,
+  "zh": "奥图斯 羊圈",
+  "aka": [],
+  "name": "Bergerie de l'Hortus Rouge Pic Saint-Loup",
+  "maker": "Domaine de l'Hortus",
+  "reg": "fr-languedoc-pic-saint-loup",
+  "where": "法国 > 朗格多克 > 圣卢峰",
+  "grapes": [
+   "西拉",
+   "歌海娜"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "蒙彼利埃北边山脚下",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ }
+]

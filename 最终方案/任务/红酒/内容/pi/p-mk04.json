@@ -1,0 +1,254 @@
+[
+ {
+  "id": "w-gato-negro-cabernet",
+  "seq": null,
+  "zh": "黑猫 赤霞珠",
+  "aka": [
+   "山猫",
+   "嘉图内格罗",
+   "Gato",
+   "GatoNegro"
+  ],
+  "name": "Gato Negro Cabernet Sauvignon",
+  "maker": "Viña San Pedro",
+  "reg": "cl-central",
+  "where": "智利 > 中央山谷",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "标上一只黑猫，全世界超市都有",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-vina-maipo-classic-cabernet",
+  "seq": null,
+  "zh": "麦坡 经典系列 赤霞珠",
+  "aka": [
+   "迈坡酒庄",
+   "迈颇",
+   "Vina Maipo"
+  ],
+  "name": "Viña Maipo Classic Series Cabernet Sauvignon",
+  "maker": "Viña Maipo",
+  "reg": "cl-central",
+  "where": "智利 > 中央山谷",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "干露旗下，国内超市常见",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-tarapaca-gran-reserva-cabernet",
+  "seq": null,
+  "zh": "塔拉帕卡 特级珍藏 赤霞珠",
+  "aka": [
+   "塔拉帕戈",
+   "Gran Reserva Tarapacá"
+  ],
+  "name": "Tarapacá Gran Reserva Cabernet Sauvignon",
+  "maker": "Viña Tarapacá",
+  "reg": "cl-maipo",
+  "where": "智利 > 中央山谷 > 迈坡谷",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "tier": "常见",
+  "cls": "特级珍藏",
+  "why": "迈坡谷老庄",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-undurraga-aliwen-cabernet",
+  "seq": null,
+  "zh": "安杜拉加 阿丽文珍藏 赤霞珠",
+  "aka": [
+   "安都拉加",
+   "Aliwen",
+   "阿利文"
+  ],
+  "name": "Undurraga Aliwen Reserva Cabernet Sauvignon",
+  "maker": "Viña Undurraga",
+  "reg": "cl-central",
+  "where": "智利 > 中央山谷",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "tier": "平价",
+  "cls": "珍藏",
+  "why": "1885 年的老庄，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-viu-manent-gran-reserva-malbec",
+  "seq": null,
+  "zh": "威玛 特级珍藏 马尔贝克",
+  "aka": [
+   "维玛",
+   "维乌马嫩特"
+  ],
+  "name": "Viu Manent Gran Reserva Malbec",
+  "maker": "Viu Manent",
+  "reg": "cl-colchagua",
+  "where": "智利 > 中央山谷 > 科尔查瓜谷",
+  "grapes": [
+   "马尔贝克"
+  ],
+  "tier": "常见",
+  "cls": "特级珍藏",
+  "why": "换下卡利特拉（官网打不开、没有价），同在科尔查瓜谷的家族酒庄",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-montgras-de-vine-cabernet",
+  "seq": null,
+  "zh": "蒙嘉斯 德万珍藏 赤霞珠",
+  "aka": [
+   "蒙特格拉斯",
+   "De Vine",
+   "MontGras 珍藏"
+  ],
+  "name": "MontGras Reserva De Vine Cabernet Sauvignon",
+  "maker": "MontGras",
+  "reg": "cl-central",
+  "where": "智利 > 中央山谷",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "tier": "平价",
+  "cls": "珍藏",
+  "why": "科尔查瓜",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-castillo-de-molina-cabernet",
+  "seq": null,
+  "zh": "莫利纳城堡 赤霞珠",
+  "aka": [
+   "莫莉娜",
+   "莫丽娜城堡",
+   "卡斯蒂略莫利纳"
+  ],
+  "name": "Castillo de Molina Gran Reserva Cabernet Sauvignon",
+  "maker": "Viña San Pedro",
+  "reg": "cl-rapel",
+  "where": "智利 > 中央山谷 > 拉佩尔谷",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "tier": "常见",
+  "cls": "特级珍藏",
+  "why": "圣佩德罗的中间档",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-aresti-trisquel-cabernet",
+  "seq": null,
+  "zh": "阿雷斯蒂 特里斯克 赤霞珠",
+  "aka": [
+   "雅士帝",
+   "Trisquel",
+   "Aresti"
+  ],
+  "name": "Aresti Trisquel Gran Reserva Cabernet Sauvignon",
+  "maker": "Viña Aresti",
+  "reg": "cl-curico",
+  "where": "智利 > 中央山谷 > 库里科谷",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "tier": "常见",
+  "cls": "特级珍藏",
+  "why": "库里科谷",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-santa-helena-cabernet",
+  "seq": null,
+  "zh": "圣海莲娜 赤霞珠",
+  "aka": [
+   "圣海伦娜",
+   "圣赫勒拿",
+   "Santa Helena"
+  ],
+  "name": "Santa Helena Cabernet Sauvignon",
+  "maker": "Viña Santa Helena",
+  "reg": "cl-central",
+  "where": "智利 > 中央山谷",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "国内超市常见",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-lfe-gran-reserva-merlot",
+  "seq": null,
+  "zh": "路易斯爱德华 特级珍藏 梅洛",
+  "aka": [
+   "LFE",
+   "路易菲利普爱德华",
+   "路易斯菲利普爱德华兹"
+  ],
+  "name": "Luis Felipe Edwards Gran Reserva Merlot",
+  "maker": "Luis Felipe Edwards",
+  "reg": "cl-colchagua",
+  "where": "智利 > 中央山谷 > 科尔查瓜谷",
+  "grapes": [
+   "梅洛"
+  ],
+  "tier": "平价",
+  "cls": "特级珍藏",
+  "why": "智利最大的家族酒庄之一，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-argento-estate-malbec",
+  "seq": null,
+  "zh": "阿根托 庄园 有机马尔贝克",
+  "aka": [
+   "银",
+   "银牌",
+   "Argento"
+  ],
+  "name": "Argento Estate Collection Organic Malbec",
+  "maker": "Bodega Argento",
+  "reg": "ar-mendoza",
+  "where": "阿根廷 > 门多萨",
+  "grapes": [
+   "马尔贝克"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "阿根廷出口多的平价马尔贝克",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ }
+]

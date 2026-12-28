@@ -1,0 +1,1505 @@
+[
+ {
+  "id": "w-aalto",
+  "seq": null,
+  "zh": "阿尔托",
+  "short": "阿尔托",
+  "aka": [
+   "Aalto 红"
+  ],
+  "name": "Aalto",
+  "maker": "Aalto Bodegas y Viñedos",
+  "mz": "阿尔托酒庄",
+  "reg": "es-cyl-ribera",
+  "cls": "",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "丹魄"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2024 年份",
+  "abv": "14.5–15",
+  "lev": [
+   4.5,
+   4,
+   3.5,
+   4.5
+  ],
+  "kw": [
+   "黑莓",
+   "甘草",
+   "咖啡",
+   "烟草",
+   "铅笔芯"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "esp",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2016,
+  "y1": 2024,
+  "type": "ribera",
+  "now": {
+   "p": 39.3,
+   "c": "EUR",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "Vinissimus（西班牙网店）",
+   "u": "https://www.vinissimus.fr/fr/vin/aalto/"
+  },
+  "ps": [
+   {
+    "p": 84.8,
+    "c": "EUR",
+    "v": 2023,
+    "d": "2026-12-25",
+    "s": "Vinissimus（西班牙网店）",
+    "u": "https://www.vinissimus.fr/fr/vin/aalto/",
+    "ml": 1500,
+    "k": "1.5 升大瓶"
+   }
+  ],
+  "geo": [
+   41.603,
+   -4.265
+  ],
+  "text": {
+   "one": "从西班牙名庄贝加西西里亚出来的酿酒师，跟人合伙做的红酒。",
+   "what": [
+    "酒庄在杜埃罗河岸的金塔尼利亚村。红酒只用丹魄一种葡萄，当地人管它叫 Tinto Fino。2024 年份用的藤，树龄在 40 到 80 年。发酵完，在法国、美国橡木桶里平均待 17 个月。"
+   ],
+   "money": [
+    "西班牙网店里，2024 年份 39.3 欧一瓶。1.5 升的大瓶是 2023 年份，84.8 欧，比买两瓶小的还贵 6 欧，不请客没必要买大的。"
+   ],
+   "now": [
+    "2024 年份才上市，太年轻，现在开又涩又冲。照这个产区的一般规律，等到 2028 年再开头一瓶，2032 年到 2037 年正合适。手里有 2022 年或者更早的，现在就能开。"
+   ],
+   "get": "西班牙的网店有 2024 年份，2023 的只见到大瓶。Aalto PS 是另一款，别点错。",
+   "nose": "黑果子味很冲，后面有甘草、香草、咖啡，凑近了有点铅笔芯味。",
+   "mouth": "浓，稠，像喝了一口没加糖的黑莓汁。涩不少，可是不扎嘴，也不闷。",
+   "end": "咽下去喉咙有点热，嘴里剩咖啡和烟草味。",
+   "cmp": "奔富 389 有椰子、巧克力的甜气，它没有，换成甘草、咖啡。两瓶一样厚，这瓶的涩和酸各多半格。",
+   "land": [
+    "130 公顷葡萄园切成两百多小块，散在 9 个村子里，海拔从 750 米到 950 米。有的是沙，有的是黏土，有的满地石头。",
+    "2024 年 4 月下旬一场大霜，5 月又下冰雹，这一带有些地方损失不小。9 月 16 日才开始采。"
+   ],
+   "food": [
+    [
+     "孜然羊腿",
+     "羊油厚，涩味正好拿来刮一刮。"
+    ],
+    [
+     "土豆炖牛腩",
+     "肉烂汤浓，压得住 15 度的酒劲。"
+    ],
+    [
+     "酱肘子",
+     "胶质糊在嘴上，涩就不硌了。"
+    ],
+    [
+     "熏火腿、腊肠拼盘",
+     "咸香对上它的烟草味。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-alion",
+     "贝加西西里亚自家的另一款，同一片河岸"
+    ],
+    [
+     "w-emilio-moro",
+     "也是这一带的丹魄，名气没这么大"
+    ],
+    [
+     "w-protos-roble",
+     "同产区的日常款，不用等"
+    ],
+    [
+     "w-vega-sicilia-unico",
+     "老东家的招牌，得多花好多倍的钱"
+    ]
+   ],
+   "label": [
+    [
+     "Aalto",
+     "酒庄名，也是这款酒的名字"
+    ],
+    [
+     "Aalto PS",
+     "同一家的另一款，买的时候看有没有 PS"
+    ],
+    [
+     "Ribera del Duero",
+     "杜埃罗河岸，法定产区名"
+    ],
+    [
+     "Tinto Fino",
+     "丹魄在这一带的本地叫法"
+    ]
+   ],
+   "story": [
+    "马里亚诺·加西亚在贝加西西里亚管酿酒，前后约 30 年。1999 年 2 月，他和哈维尔·萨卡尼尼一起办了阿尔托。自己的酒窖 2005 年才盖好头一期，第二年，马萨维乌和诺萨莱达两个家族入了股。"
+   ],
+   "src": [
+    [
+     "酒庄官网：来历",
+     "https://aalto.es/la-bodega/"
+    ],
+    [
+     "酒庄官网：葡萄园",
+     "https://aalto.es/en/the-vineyards/"
+    ],
+    [
+     "酒庄官网：2024 年份",
+     "https://aalto.es/en/wine-aalto-2024/"
+    ],
+    [
+     "Vinissimus：价钱和口味",
+     "https://www.vinissimus.fr/fr/vin/aalto/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2024 年份 0.75 升 39.30 欧；2023 年份 1.5 升 84.80 欧（页面没单写含不含税，零售页按含税算）",
+    "https://www.vinissimus.fr/fr/vin/aalto/"
+   ],
+   [
+    "丹魄 100%，2024 年份；店页写 14.5 度、桶陈 18 个月；闻着有甘草、香草、咖啡、烟草、石墨",
+    "https://www.vinissimus.fr/fr/vin/aalto/"
+   ],
+   [
+    "酒庄写 2024 年份 15 度，桶里平均 17 个月，藤龄 40 到 80 年；4 月 23 至 24 日大霜，5 月冰雹，9 月 16 日开采；涩味圆",
+    "https://aalto.es/en/wine-aalto-2024/"
+   ],
+   [
+    "1999 年 2 月由马里亚诺·加西亚、哈维尔·萨卡尼尼创立；加西亚在贝加西西里亚约 30 年；2005 年酒窖头一期完工；2006 年 Masaveu、Nozaleda 两家加入",
+    "https://aalto.es/la-bodega/"
+   ],
+   [
+    "130 公顷，200 多块地，分在 9 个村镇，海拔 750 到 950 米，土壤各村不同",
+    "https://aalto.es/en/the-vineyards/"
+   ],
+   [
+    "酒庄现在卖 Aalto、Aalto PS，另有一款白葡萄酒，所以只能说“红酒只用丹魄”",
+    "https://aalto.es/en/the-wines/"
+   ],
+   [
+    "酒庄坐标 41.603, -4.265，在 Quintanilla de Arriba",
+    "https://nominatim.openstreetmap.org/search?q=Bodegas+Aalto&format=json&limit=3"
+   ]
+  ]
+ },
+ {
+  "id": "w-torres-celeste-crianza",
+  "seq": null,
+  "zh": "桃乐丝 精选星空",
+  "short": "桃乐丝星空",
+  "aka": [
+   "星空",
+   "精选星空"
+  ],
+  "name": "Celeste Crianza",
+  "maker": "Pago del Cielo (Familia Torres)",
+  "mz": "桃乐丝",
+  "reg": "es-cyl-ribera",
+  "cls": "陈酿",
+  "rk": [],
+  "tier": "常见",
+  "gr": [
+   "丹魄"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2023 年份",
+  "abv": "14–14.5",
+  "lev": [
+   4,
+   3,
+   3.5,
+   4
+  ],
+  "kw": [
+   "黑莓",
+   "酸樱桃",
+   "香草",
+   "皮革"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "esp",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2015,
+  "y1": 2023,
+  "type": "rioja-crianza",
+  "now": {
+   "p": 16.1,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "Vinissimus（西班牙网店）",
+   "u": "https://www.vinissimus.fr/fr/vin/celeste-crianza/"
+  },
+  "ps": [
+   {
+    "p": 19.18,
+    "c": "EUR",
+    "d": "2026-12-25",
+    "s": "Vinello（德国网店）",
+    "u": "https://www.vinello.eu/celeste-crianza-tempranillo-ribera-del-duero-do-miguel-torres"
+   },
+   {
+    "p": 340,
+    "c": "CNY",
+    "d": "2026-12-25",
+    "s": "买购网",
+    "u": "https://www.maigoo.com/brand/product_24866.html",
+    "k": "参考价"
+   },
+   {
+    "p": 233.17,
+    "c": "CNY",
+    "d": "2026-12-25",
+    "s": "买购网",
+    "u": "https://www.maigoo.com/brand/product_24866.html",
+    "k": "整箱折单瓶"
+   }
+  ],
+  "geo": [
+   41.535,
+   -4.146
+  ],
+  "text": {
+   "one": "桃乐丝家在杜埃罗河岸做的丹魄，葡萄长在快 900 米高的地里。",
+   "what": [
+    "桃乐丝是加泰罗尼亚的大厂，做公牛血的那家。这瓶不在老家做，是到西边的杜埃罗河岸另开了一个酒庄，叫 Pago del Cielo。",
+    "2023 年份全用丹魄，法国、美国橡木桶里放 12 个月，装了瓶再放 12 个月才卖。陈酿这个档次，说的就是这段等的工夫。"
+   ],
+   "money": [
+    "西班牙网店 16.1 欧，德国网店 19.18 欧。国内贵不少，买购网的参考价是单瓶 340 元，一箱六瓶 1399 元，摊下来 233 元一瓶。"
+   ],
+   "now": [
+    "买到 2023 年份不用等，到 2029 年都顺口，2031 年前该喝完。有位买过的人忘了一瓶，第八年才开，说很好喝。"
+   ],
+   "get": "国内有桃乐丝旗舰店，好买。认准陈酿，同名的还有一款珍藏，贵一截。",
+   "nose": "黑莓、酸樱桃打头，跟着是香草，再往后有一点皮革味。",
+   "mouth": "果子味足，厚实。涩味软，喝着不费劲，14 度多的酒劲藏得住。",
+   "end": "留下来的是黑莓味，带点香料的辣。",
+   "cmp": "喝惯瑞格尔珍藏的，会觉得它颜色更黑、身子更厚，酸和涩倒差不多。松针味没了，果子占了上风。",
+   "land": [
+    "园子在丰佩德拉萨村附近，是这个产区里地势高的一头。夏天白天晒，夜里凉得快，葡萄熟了，酸也还在，所以度数不低却不腻。"
+   ],
+   "food": [
+    [
+     "红酒炖鸡",
+     "店家推荐的吃法，酱汁里本来就有红酒，配着顺。"
+    ],
+    [
+     "黑椒牛柳",
+     "胡椒味把酒里那点辣勾出来。"
+    ],
+    [
+     "香煎鸭胸",
+     "鸭皮出油，酸味正好解一解。"
+    ],
+    [
+     "红烧羊排",
+     "肉香重，盖不住这瓶的黑果味。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-tinto-pesquera",
+     "同产区，名气更老的一款陈酿"
+    ],
+    [
+     "w-protos-roble",
+     "同产区，桶里待得短，更直爽"
+    ],
+    [
+     "w-sangre-de-toro",
+     "同一家的日常红，五欧左右"
+    ],
+    [
+     "w-riscal-reserva",
+     "换到里奥哈，木头和香料味更重"
+    ]
+   ],
+   "label": [
+    [
+     "Celeste",
+     "西班牙语，天空的、天蓝色的，中文名“星空”从这儿来"
+    ],
+    [
+     "Crianza",
+     "陈酿，出厂前在桶里、瓶里养过一段"
+    ],
+    [
+     "Ribera del Duero",
+     "杜埃罗河岸，法定产区名"
+    ],
+    [
+     "Pago del Cielo",
+     "桃乐丝在这个产区的酒庄，字面是天空园"
+    ]
+   ],
+   "story": [
+    "桃乐丝约 2003 年开始在杜埃罗河岸酿酒，后来才把这边的酒庄定名叫 Pago del Cielo。官网给星空写的那句话是“星星碰到大地的地方”，说的就是那块高处的园子。"
+   ],
+   "src": [
+    [
+     "桃乐丝官网：星空陈酿",
+     "https://www.torres.es/en/wines/celeste-crianza"
+    ],
+    [
+     "Vinissimus：2023 年份",
+     "https://www.vinissimus.fr/fr/vin/celeste-crianza/"
+    ],
+    [
+     "Vinello：价钱和口味",
+     "https://www.vinello.eu/celeste-crianza-tempranillo-ribera-del-duero-do-miguel-torres"
+    ],
+    [
+     "买购网：国内参考价",
+     "https://www.maigoo.com/brand/product_24866.html"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2023 年份 0.75 升 16.10 欧；丹魄 100%，14.5 度，新旧桶 12 个月；葡萄园接近 900 米；约 2003 年起在此酿酒，酒庄叫 Pago del Cielo；单宁软",
+    "https://www.vinissimus.fr/fr/vin/celeste-crianza/"
+   ],
+   [
+    "0.75 升含税 19.18 欧，页面年份选项有 2022、2023；14 度；黑莓、酸樱桃、皮革、香草，另一段还写了桂皮；配红酒炖鸡、鸭胸",
+    "https://www.vinello.eu/celeste-crianza-tempranillo-ribera-del-duero-do-miguel-torres"
+   ],
+   [
+    "同名珍藏 Celeste Reserva 31.68 欧",
+    "https://www.vinello.eu/miguel-torres"
+   ],
+   [
+    "两个都是参考价：单瓶 340 元（推荐网店是桃乐丝旗舰店）；6 瓶装 1399 元（商品名带“旗舰店”，推荐网店是仁山悦友卖场店），折 233.17 元一瓶；没写年份，也没写陈酿还是珍藏",
+    "https://www.maigoo.com/brand/product_24866.html"
+   ],
+   [
+    "桶里 12 个月、瓶里 12 个月；园子在 Fompedraza 附近，产区里地势高的地带；标语 Where stars meet the earth",
+    "https://www.torres.es/en/wines/celeste-crianza"
+   ],
+   [
+    "一位顾客说忘了一瓶，放到 8 年才开，很好喝",
+    "https://www.vinissimus.fr/fr/vin/celeste-crianza/"
+   ],
+   [
+    "坐标用的是 Fompedraza 村的位置",
+    "https://nominatim.openstreetmap.org/search?q=Fompedraza&format=json&limit=2"
+   ],
+   [
+    "“昼夜温差大、酸留得住”按高海拔产区一般道理写，属同类说法",
+    "同类"
+   ]
+  ]
+ },
+ {
+  "id": "w-cune-ribera",
+  "seq": null,
+  "zh": "库内 杜埃罗河岸 珍藏",
+  "short": "库内杜埃罗",
+  "aka": [
+   "CVNE 杜埃罗河岸珍藏"
+  ],
+  "name": "Cune Ribera del Duero Reserva",
+  "maker": "CVNE",
+  "mz": "CVNE 酒庄",
+  "reg": "es-cyl-ribera",
+  "cls": "珍藏",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "丹魄"
+  ],
+  "abv": "14.5",
+  "lev": [
+   4,
+   3.5,
+   3.5,
+   4
+  ],
+  "kw": [
+   "黑莓",
+   "烟草",
+   "香草",
+   "烤木头"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "esp",
+  "screw": 0,
+  "vin": 2019,
+  "y0": 2016,
+  "y1": 2019,
+  "type": "ribera",
+  "now": {
+   "p": 12.79,
+   "c": "EUR",
+   "v": 2019,
+   "d": "2026-12-25",
+   "s": "Gall & Gall（荷兰连锁酒铺）",
+   "u": "https://www.gall.nl/cune-ribera-del-duero-reserva-rood-75cl-402141.html"
+  },
+  "ps": [],
+  "text": {
+   "one": "里奥哈的老字号跨到杜埃罗河岸做的珍藏，十三欧上下。",
+   "what": [
+    "CVNE 是里奥哈的百年老厂，库内是它家的牌子。这瓶却是在杜埃罗河岸酿的，用的是丹魄。",
+    "珍藏的意思是养够年头才卖：一共放三年，其中一年在橡木桶里。官网上另有一款不写珍藏的库内杜埃罗，桶里只待 5 个月。"
+   ],
+   "money": [
+    "荷兰一家连锁酒铺标 12.79 欧，办了会员再便宜一成。2019 年份，养了三年才上架，比西班牙网店里的桃乐丝星空陈酿还便宜三欧多。"
+   ],
+   "now": [
+    "2019 年份已经能喝，倒出来晾一个钟头，木头味会退一点。不急的话等到 2028 年，再往后五年都正好，2038 年前喝掉。"
+   ],
+   "get": "荷兰的连锁店论瓶、论箱都卖。库内也有里奥哈的珍藏，下单前看清产区。",
+   "nose": "黑果子、烟草、香草一起来，木头味不轻，像刚刨开的木板。",
+   "mouth": "结实，有劲，黑果味浓。涩比超市里的里奥哈明显，配上肉就顺了。",
+   "end": "烟草和木头味收尾，比果味留得久。",
+   "cmp": "靓茨伯那种烟草加烤木头的路子，它有几分像，只是涩轻一格，身子薄半格，没有黑加仑。",
+   "land": [
+    "杜埃罗河岸的丹魄，做出来一般比里奥哈黑，涩也更结实。CVNE 在这儿的园子在布尔戈斯省的比利亚尔瓦村，连成一整片，有 80 来公顷，不写珍藏的那款就用这里的葡萄。"
+   ],
+   "food": [
+    [
+     "羊肉炖萝卜",
+     "店家也推荐配羊肉，酒里的烟草味能盖住膻。"
+    ],
+    [
+     "酱大骨",
+     "啃着吃，满嘴油，正需要一点涩。"
+    ],
+    [
+     "煎小牛排",
+     "肉嫩，配这种有木头香的正合适。"
+    ],
+    [
+     "清炒虾仁（别配）",
+     "虾太鲜太淡，涩味一上来就发腥。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-cvne-cune-reserva",
+     "同一个牌子的里奥哈珍藏，轻一些、红果味"
+    ],
+    [
+     "w-protos-roble",
+     "同产区，桶味少，喝着更鲜"
+    ],
+    [
+     "w-torres-celeste-crianza",
+     "同产区，果味多，涩软"
+    ],
+    [
+     "w-cvne-imperial",
+     "同一家的高一档，只挑好年份做"
+    ]
+   ],
+   "label": [
+    [
+     "Cune",
+     "CVNE 酒庄的牌子，国内叫库内"
+    ],
+    [
+     "Reserva",
+     "珍藏，这瓶一共养三年，一年在桶里"
+    ],
+    [
+     "Ribera del Duero",
+     "杜埃罗河岸。写 Rioja 的是另一款"
+    ],
+    [
+     "Tempranillo",
+     "丹魄，西班牙种得很多的红葡萄"
+    ]
+   ],
+   "story": [
+    "1879 年，埃乌塞比奥·雷亚尔·德阿苏亚跟人合伙办了 CVNE。140 年后的 2019 年，后人在杜埃罗河岸盖了新酒庄，用他女儿索菲娅的小名 Bela 当名字。那家的酒标上画着三颗星，代表索菲娅、奥雷亚、拉蒙三个孩子。"
+   ],
+   "src": [
+    [
+     "Gall & Gall：2019 年份珍藏",
+     "https://www.gall.nl/cune-ribera-del-duero-reserva-rood-75cl-402141.html"
+    ],
+    [
+     "CVNE 官网：Bela 酒庄",
+     "https://cvne.com/en/wineries/bela/"
+    ],
+    [
+     "CVNE 官网：库内杜埃罗河岸",
+     "https://cvne.com/en/wines/cune-ribera-del-duero/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2019 年份 75 厘升平常价 12.79 欧，会员便宜一成；14.5 度；丹魄；三年陈年、其中一年橡木桶；黑果、烟草、香草、木头；配羊肉、小牛肉",
+    "https://www.gall.nl/cune-ribera-del-duero-reserva-rood-75cl-402141.html"
+   ],
+   [
+    "店里按箱（6 瓶）也卖，列表页写 12 欧",
+    "https://www.gall.nl/wijn/rode-wijn/spanje/"
+   ],
+   [
+    "官网的 Cune Ribera del Duero 是 2023 年份，没写珍藏，丹魄 100%，桶里 5 个月，葡萄来自 Villalba de Duero",
+    "https://cvne.com/en/wines/cune-ribera-del-duero/"
+   ],
+   [
+    "Bela 酒庄 2019 年建，在 Villalba de Duero，单片园子约 81、82 公顷；1879 年 Eusebio Real de Asúa 是共同创办人；Bela 是他女儿 Sofía 的小名；三颗星是她和 Áurea、Ramón（英文页写 brothers，Áurea 是女名，所以正文不写“兄弟”）",
+    "https://cvne.com/en/wineries/bela/"
+   ],
+   [
+    "官网杜埃罗河岸一栏没有列珍藏款",
+    "https://cvne.com/en/wines/d-o-ribera-del-duero/"
+   ],
+   [
+    "葡萄比例没查到，pct 没写",
+    "没查到"
+   ]
+  ]
+ },
+ {
+  "id": "w-pintia",
+  "seq": null,
+  "zh": "品蒂亚",
+  "short": "品蒂亚",
+  "aka": [],
+  "name": "Pintia",
+  "maker": "Bodegas y Viñedos Pintia (Vega Sicilia)",
+  "mz": "品蒂亚酒庄（贝加西西里亚）",
+  "reg": "es-cyl-toro",
+  "cls": "",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "丹魄"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2021 年份",
+  "abv": "15",
+  "lev": [
+   4.5,
+   4.5,
+   3,
+   5
+  ],
+  "kw": [
+   "红樱桃",
+   "黑莓",
+   "紫罗兰",
+   "香料"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "esp",
+  "screw": 0,
+  "vin": 2021,
+  "y0": 2016,
+  "y1": 2021,
+  "type": "toro",
+  "now": {
+   "p": 102.8,
+   "c": "EUR",
+   "v": 2021,
+   "d": "2026-12-25",
+   "s": "Vinissimus（西班牙网店）",
+   "u": "https://www.vinissimus.fr/fr/vin/pintia/"
+  },
+  "ps": [
+   {
+    "p": 129.99,
+    "c": "CAD",
+    "v": 2021,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "贝加西西里亚在托罗做的丹魄红酒，15 度，又浓又涩。",
+   "what": [
+    "贝加西西里亚的主场在杜埃罗河岸，这瓶是它到西边的托罗另起的一家。托罗出名的是黑、浓、度数高的红酒。",
+    "葡萄是本地的丹魄，叫 Tinta de Toro。96 公顷，藤龄 40 到 60 年，手工采，进了酒窖再挑一遍，之后在桶里待 12 个月上下。"
+   ],
+   "money": [
+    "2021 年份，西班牙网店 102.8 欧，加拿大 BC 省专卖不含税 129.99 加元。同一家的招牌“唯一”，要价是它的好几倍。"
+   ],
+   "now": [
+    "2021 年份 2026 年刚能开，涩还很冲，非开不可就提前一个钟头倒出来。2032 年到 2040 年更合适，存得好能到 2046 年。"
+   ],
+   "get": "西班牙网店、加拿大 BC 省的专卖都有 2021 年份。国内找做名酒的店问。",
+   "nose": "红果子熟透的香，加上黑莓，混着一点花香。",
+   "mouth": "满口都是，涩抓牙床，像嚼了没泡开的茶叶。好在有股鲜劲顶着。",
+   "end": "喉咙发热，果味和涩味一起赖着不走。",
+   "cmp": "把奔富 389 的甜气抽掉，涩加一格，酒劲再加一格，差不多就是它。两瓶身子一样厚，酸也一样。",
+   "land": [
+    "托罗海拔 600 到 750 米，一年雨水只有三四百毫米，夏天能到 37 度。天干日头毒，葡萄糖分高，酿出来十四五度不稀奇。",
+    "地里沙子多。19 世纪末有种小虫子啃死了欧洲大片葡萄根，在沙里却钻不动，这儿一些老藤就活了下来。"
+   ],
+   "food": [
+    [
+     "烤全羊",
+     "肥、香、有嚼头，这么大的劲得这么配。"
+    ],
+    [
+     "胡萝卜炖牛腱",
+     "炖透的筋裹住舌头，涩味能软一半。"
+    ],
+    [
+     "东坡肉",
+     "一口肥一口酒，甜咸都接得住。"
+    ],
+    [
+     "白灼虾（别配）",
+     "酒太重，虾味一点不剩。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-alion",
+     "同一家，回到杜埃罗河岸的丹魄"
+    ],
+    [
+     "w-aalto",
+     "贝加西西里亚老酿酒师做的，四十欧上下"
+    ],
+    [
+     "w-vega-sicilia-unico",
+     "自家招牌，替你存够年头才卖"
+    ],
+    [
+     "w-clos-mogador",
+     "换到普里奥拉托，多一股甘草、野草味"
+    ]
+   ],
+   "label": [
+    [
+     "Pintia",
+     "酒庄名，也是酒名"
+    ],
+    [
+     "Toro",
+     "托罗，产区名，西班牙语也是公牛"
+    ],
+    [
+     "Tinta de Toro",
+     "丹魄在托罗的叫法"
+    ],
+    [
+     "Vega Sicilia",
+     "母公司，贝加西西里亚"
+    ]
+   ],
+   "story": [
+    "阿尔瓦雷斯家族手里已经有贝加西西里亚，1997 年又到托罗建了品蒂亚。那会儿托罗拿到法定产区的名分刚 10 年。"
+   ],
+   "src": [
+    [
+     "Vinissimus：2021 年份",
+     "https://www.vinissimus.fr/fr/vin/pintia/"
+    ],
+    [
+     "维基百科（英文）：贝加西西里亚",
+     "https://en.wikipedia.org/wiki/Vega_Sicilia"
+    ],
+    [
+     "维基百科（英文）：托罗",
+     "https://en.wikipedia.org/wiki/Toro_(DO)"
+    ],
+    [
+     "维基百科（西文）：托罗",
+     "https://es.wikipedia.org/wiki/Toro_(vino)"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2021 年份 0.75 升 102.80 欧；15 度；Tinta de Toro 100%；桶陈 12 个月，以法国橡木为主；96 公顷，藤龄 40 到 60 年，手工采、二次挑选；红果、花香",
+    "https://www.vinissimus.fr/fr/vin/pintia/"
+   ],
+   [
+    "2021 年份 0.75 升 129.99 加元，不含税",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "1997 年阿尔瓦雷斯家族在托罗建 Pintia",
+    "https://en.wikipedia.org/wiki/Vega_Sicilia"
+   ],
+   [
+    "托罗 1987 年成为法定产区；海拔 600 到 750 米，年雨量约 350 到 400 毫米，红酒 13.5 到 15 度",
+    "https://es.wikipedia.org/wiki/Toro_(vino)"
+   ],
+   [
+    "19 世纪末根瘤蚜没伤到沙地里的藤，还有老园子留着；夏天最高约 37 度",
+    "https://en.wikipedia.org/wiki/Toro_(DO)"
+   ],
+   [
+    "店页引的评语说 2021 年份能长放，没给起止年份，所以没写 win",
+    "https://www.vinissimus.fr/fr/vin/pintia/"
+   ],
+   [
+    "涩和厚的程度一部分按托罗同类写的",
+    "同类"
+   ],
+   [
+    "“唯一”是它的好几倍：照队里已写好的那一款，2016 年份 480.4 欧",
+    "同类：见 w-vega-sicilia-unico"
+   ]
+  ]
+ },
+ {
+  "id": "w-petalos-del-bierzo",
+  "seq": null,
+  "zh": "花瓣 别尔索",
+  "short": "花瓣别尔索",
+  "aka": [
+   "花瓣"
+  ],
+  "name": "Pétalos del Bierzo",
+  "maker": "Descendientes de J. Palacios",
+  "mz": "帕拉西奥后人酒庄",
+  "reg": "es-cyl-bierzo",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "门西亚"
+  ],
+  "pct": [
+   85
+  ],
+  "pctv": "2023 年份，另有 10% 白葡萄、5% 别的红葡萄",
+  "abv": "14",
+  "lev": [
+   3,
+   2.5,
+   3.5,
+   3.5
+  ],
+  "kw": [
+   "紫罗兰",
+   "酸樱桃",
+   "草药",
+   "烟熏",
+   "铅笔芯"
+  ],
+  "depth": 3.5,
+  "shape": "burgundy",
+  "look": "esp",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2016,
+  "y1": 2023,
+  "type": "bierzo",
+  "now": {
+   "p": 19.5,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "Vinissimus（西班牙网店）",
+   "u": "https://www.vinissimus.fr/fr/vin/petalos-del-bierzo/"
+  },
+  "ps": [
+   {
+    "p": 50,
+    "c": "EUR",
+    "v": 2023,
+    "d": "2026-12-25",
+    "s": "Vinissimus（西班牙网店）",
+    "u": "https://www.vinissimus.fr/fr/vin/petalos-del-bierzo/",
+    "ml": 1500,
+    "k": "1.5 升大瓶"
+   },
+   {
+    "p": 37.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "西班牙西北角的红酒，用门西亚葡萄，一股紫罗兰香，二十欧上下。",
+   "what": [
+    "门西亚是别尔索的当家红葡萄。帕拉西奥家拿它做主料，2023 年份占 85%，还掺了一成白葡萄，再进法国橡木桶待 10 个月，装瓶前不过滤。",
+    "阿尔瓦罗·帕拉西奥在普里奥拉托做的莱尔米塔，一瓶上千欧。这瓶也是他们家的，价钱只是零头。"
+   ],
+   "money": [
+    "2023 年份在西班牙网店 19.5 欧。1.5 升大瓶要 50 欧，比买两小瓶多花 11 欧。加拿大 BC 省卖得贵，不含税也要 37.99 加元。"
+   ],
+   "now": [
+    "2023 年份现在正好，花香最足的就是头几年，拖到 2027 年都行。别存过 2029 年，香味跑了，只剩酸。"
+   ],
+   "get": "西班牙网店有 2023 年份，加拿大 BC 省的专卖店也进。国内得找做西班牙酒的问。",
+   "nose": "先是紫罗兰，再是酸樱桃，底下有雨后泥土、草叶子和一点烟熏。",
+   "mouth": "果子鲜，酸得精神，涩很薄，滑得像绸子。有 14 度，喝着倒不觉得沉。",
+   "end": "果味散了，剩一点烟熏和铅笔芯味。",
+   "cmp": "喜欢路易亚都黑皮诺那种轻巧多汁，又想要厚一点的，正好往上挪一步：同样酸，颜色深，多了花香和烟熏。",
+   "land": [
+    "别尔索夹在多雨的加利西亚和干热的卡斯蒂利亚高原中间，一年下 700 多毫米雨，平均气温才 12 度。没有高原上那么热，花香和酸就留得住。",
+    "谷底是红黏土，高坡上是板岩，就是能一片片剥开的那种石头。这款的藤 50 到 110 岁，黏土和板岩上的都有。"
+   ],
+   "food": [
+    [
+     "香菇滑鸡",
+     "菌菇的土香跟它的泥土味是一路。"
+    ],
+    [
+     "葱烧鸭子",
+     "鸭油遇上酸味，吃着不腻。"
+    ],
+    [
+     "干煎羊肉薄片",
+     "肉薄火候浅，配薄薄的涩刚好。"
+    ],
+    [
+     "火腿、萨拉米",
+     "店里也这么推荐，咸香托出花香。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-palacios-camins-del-priorat",
+     "同一位帕拉西奥，换到普里奥拉托，更暖更厚"
+    ],
+    [
+     "w-jadot-bourgogne",
+     "更轻更淡，也是红果子加酸"
+    ],
+    [
+     "w-emilio-moro",
+     "想要黑一点、壮一点的丹魄"
+    ]
+   ],
+   "label": [
+    [
+     "Pétalos",
+     "花瓣，店家说取的是入口的柔滑"
+    ],
+    [
+     "Bierzo",
+     "别尔索，产区名"
+    ],
+    [
+     "Descendientes de J. Palacios",
+     "酒庄名，字面是 J. 帕拉西奥的后人"
+    ],
+    [
+     "Mencía",
+     "门西亚，葡萄名"
+    ]
+   ],
+   "story": [
+    "1999 年，里卡多·佩雷斯·帕拉西奥和阿尔瓦罗·帕拉西奥看上了别尔索的科鲁利翁村，葡萄种在高坡上。帕拉西奥家本来就是做酒的，在里奥哈还有一家酒庄，叫 Palacios Remondo。"
+   ],
+   "src": [
+    [
+     "Vinissimus：2023 年份、酒庄介绍",
+     "https://www.vinissimus.fr/fr/vin/petalos-del-bierzo/"
+    ],
+    [
+     "维基百科（英文）：别尔索",
+     "https://en.wikipedia.org/wiki/Bierzo_(DO)"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2023 年份 0.75 升 19.50 欧，1.5 升 50 欧；14 度；门西亚 85%、白葡萄 10%、别的红葡萄 5%；法国橡木桶 10 个月",
+    "https://www.vinissimus.fr/fr/vin/petalos-del-bierzo/"
+   ],
+   [
+    "0.75 升 37.99 加元，不含税，没标年份",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "1999 年 Ricardo Pérez Palacios 和 Álvaro Palacios 发现 Corullón，葡萄园地势很高；酒庄属帕拉西奥家族，同家族在里奥哈有 Palacios Remondo；没写谁管酒庄；Pétalos 用的藤 50 到 110 岁，沙质黏土和板岩；名字说的是口感柔滑",
+    "https://www.vinissimus.fr/fr/vin/petalos-del-bierzo/"
+   ],
+   [
+    "石墨、腐殖土、草本、紫罗兰、烟熏，口感丝绒一样",
+    "https://www.vinissimus.fr/fr/vin/petalos-del-bierzo/"
+   ],
+   [
+    "店页引的评语说 2021 年份“现在就能喝”，没给 2023 年份的起止，所以没写 win",
+    "https://www.vinissimus.fr/fr/vin/petalos-del-bierzo/"
+   ],
+   [
+    "别尔索年均 12 度，雨量略超 700 毫米；谷底红黏土，高坡板岩；气候介于加利西亚和卡斯蒂利亚之间",
+    "https://en.wikipedia.org/wiki/Bierzo_(DO)"
+   ],
+   [
+    "莱尔米塔价钱照队里已写好的那一款（一千七百多欧）",
+    "同类：见 w-palacios-lermita"
+   ]
+  ]
+ },
+ {
+  "id": "w-casa-albali",
+  "seq": null,
+  "zh": "阿尔巴利之家 丹魄西拉",
+  "short": "阿尔巴利之家",
+  "aka": [],
+  "name": "Casa Albali Tempranillo Shiraz",
+  "maker": "Félix Solís",
+  "mz": "菲利克斯索利斯",
+  "reg": "es-clm-valdepenas",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "丹魄",
+   "西拉"
+  ],
+  "abv": "13",
+  "lev": [
+   2.5,
+   2,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "蓝莓",
+   "红醋栗",
+   "紫罗兰"
+  ],
+  "depth": 3,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2020,
+  "y1": 2023,
+  "type": "es-basic",
+  "win": [
+   0,
+   3
+  ],
+  "winb": "Vinello（德国网店）",
+  "now": {
+   "p": 5.78,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "Vinello（德国网店）",
+   "u": "https://www.vinello.eu/casa-albali-tempranillo-shiraz-valdepenas-do-felix-solis"
+  },
+  "ps": [],
+  "text": {
+   "one": "不到六欧的西班牙红酒，没进过木桶，图的就是蓝莓味新鲜。",
+   "what": [
+    "瓦尔德佩涅斯在马德里南边的高原上，菲利克斯索利斯是那儿的大厂，阿尔巴利之家是它的一个牌子。这瓶是丹魄和西拉混着酿的。",
+    "酿好以后待在不锈钢罐里，不碰橡木桶，所以没有香草、烤木头那些味道，钱也省下来了。"
+   ],
+   "money": [
+    "德国网店 5.78 欧一瓶，另收运费。单买一瓶，运费可能比酒还贵，跟别的酒凑一箱才划算。"
+   ],
+   "now": [
+    "店家说从采收那年算起放 3 年，2023 年份到 2026 年底就到头了。手里有的抓紧开，要买就挑更新的年份。"
+   ],
+   "get": "德国网店有 2023 年份。按外文名 Casa Albali 去搜，中文名没几家用。",
+   "nose": "蓝莓、红醋栗，夹着一点紫罗兰，干干净净的果子味。",
+   "mouth": "圆，滑，酸亮，涩只有一点点。每升 5 克糖，尝得出一丝甜意。",
+   "end": "留一小会儿，果味散了嘴里就干净，接着吃菜正好。",
+   "cmp": "黄尾西拉是甜樱桃果酱，它是没熬过的鲜果子：身子轻半格，酸高一格，香草和摩卡味都没有。",
+   "land": [
+    "这片高原夏天能热到 40 度，冬天冷到零下 10 度，雨很少。底下的石灰质土像海绵，存得住水，葡萄靠它熬过夏天。"
+   ],
+   "food": [
+    [
+     "洋葱炒牛肉",
+     "洋葱的甜和它的果味一路，下饭。"
+    ],
+    [
+     "番茄炖豆子",
+     "番茄酸，酒也酸，谁也不压谁。"
+    ],
+    [
+     "麻辣香锅",
+     "涩少，碰上辣不会更烧嘴，冰一下更好。"
+    ],
+    [
+     "凉拌黄瓜",
+     "店家还真推荐了黄瓜沙拉，清爽对清爽。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-sangre-de-toro",
+     "也是五欧档，草莓味，带点黑胡椒"
+    ],
+    [
+     "w-campo-viejo-tempranillo",
+     "里奥哈的平价丹魄，多一点木头味"
+    ],
+    [
+     "w-borsao-garnacha",
+     "想要更熟更甜的果子，换歌海娜"
+    ],
+    [
+     "w-yellow-tail-shiraz",
+     "更软更甜，国内好买"
+    ]
+   ],
+   "label": [
+    [
+     "Casa",
+     "家、房子，Casa Albali 就是阿尔巴利之家"
+    ],
+    [
+     "Valdepeñas",
+     "瓦尔德佩涅斯，产区名，也是镇名"
+    ],
+    [
+     "Tempranillo Shiraz",
+     "丹魄和西拉，两种葡萄混着酿"
+    ],
+    [
+     "Félix Solís",
+     "酒厂名"
+    ]
+   ],
+   "story": [
+    "1895 年，瓦尔德佩涅斯开了一趟专门的“葡萄酒列车”，把这儿的酒一车车拉去马德里。1911 年虫灾毁了葡萄园，后来把藤接在抗虫的根上，才种回来。阿尔巴利的官网上，写的是 1952 年起家。"
+   ],
+   "src": [
+    [
+     "Vinello：价钱、口味、存放",
+     "https://www.vinello.eu/casa-albali-tempranillo-shiraz-valdepenas-do-felix-solis"
+    ],
+    [
+     "酒厂官网：阿尔巴利之家",
+     "https://felixsolisavantis.com/en/brands/casa-albali/"
+    ],
+    [
+     "维基百科（英文）：瓦尔德佩涅斯",
+     "https://en.wikipedia.org/wiki/Valdepe%C3%B1as_(DO)"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2023 年份 0.75 升含税 5.78 欧，运费另算；13 度；软木塞；不锈钢罐；残糖约 5 克每升",
+    "https://www.vinello.eu/casa-albali-tempranillo-shiraz-valdepenas-do-felix-solis"
+   ],
+   [
+    "蓝莓、红醋栗、紫罗兰；圆、滑、酸亮、收尾中等；配洋葱炖小牛肉、豆子番茄、黄瓜沙拉",
+    "https://www.vinello.eu/casa-albali-tempranillo-shiraz-valdepenas-do-felix-solis"
+   ],
+   [
+    "能放：从采收年算起 3 年",
+    "https://www.vinello.eu/casa-albali-tempranillo-shiraz-valdepenas-do-felix-solis"
+   ],
+   [
+    "官网写 Desde 1952",
+    "https://felixsolisavantis.com/en/brands/casa-albali/"
+   ],
+   [
+    "1895 年葡萄酒列车、1911 年根瘤蚜；夏天 40 度，冬天零下 10 度；石灰质底土存得住水",
+    "https://en.wikipedia.org/wiki/Valdepe%C3%B1as_(DO)"
+   ],
+   [
+    "两种葡萄的比例没查到，pct 没写",
+    "没查到"
+   ]
+  ]
+ },
+ {
+  "id": "w-castillo-de-madax-jumilla",
+  "seq": null,
+  "zh": "马达克斯城堡 胡米亚红",
+  "short": "马达克斯城堡",
+  "aka": [],
+  "name": "Castillo de Madax Jumilla Red Blend",
+  "maker": "Castillo de Madax",
+  "mz": "马达克斯城堡",
+  "reg": "es-murcia-jumilla",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [],
+  "abv": "13.5–14.5",
+  "lev": [
+   3.5,
+   3,
+   2.5,
+   3.5
+  ],
+  "kw": [
+   "黑莓",
+   "李子",
+   "黑胡椒",
+   "草药"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "esp",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2020,
+  "y1": 2024,
+  "type": "es-basic",
+  "now": {
+   "p": 10.99,
+   "c": "CAD",
+   "d": "2026-09",
+   "s": "加拿大 BC 省专卖",
+   "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+   "tx": 0
+  },
+  "ps": [],
+  "text": {
+   "one": "胡米亚的便宜红酒，几种葡萄混着酿，喝的是晒足太阳的黑果子味。",
+   "what": [
+    "胡米亚在西班牙东南，穆尔西亚那一带，又干又晒。当地八成五以上的藤是莫纳斯特雷尔，就是慕合怀特，颜色黑、果味浓。"
+   ],
+   "money": [
+    "加拿大 BC 省专卖 10.99 加元，没含税。同一份价目上还有一款胡米亚红酒，Las Hermanas 的有机莫纳斯特雷尔，14.99 加元，比它贵 4 加元。"
+   ],
+   "now": [
+    "这种酒买回来就能开，图的是果味新鲜。瓶上写 2024 的，2027 年以前喝都行，再放只会越来越淡，别过 2028 年。"
+   ],
+   "get": "加拿大 BC 省的公营酒铺在卖。别处想喝这个味，找标着 Jumilla 的平价红酒。",
+   "nose": "胡米亚的平价红酒，多半是熟黑莓、李子，加一点胡椒和晒干的草味。",
+   "mouth": "这一带的便宜红酒大多果味厚，酸不高，涩有一点，喝着暖乎乎的。",
+   "end": "果味和一点辣，来得直接，去得也快。",
+   "cmp": "喝过吉佳乐世家罗讷河谷红就好懂了：都是热地方的黑果子加胡椒，厚和涩差不多，它的酸更低，酒劲小一点。",
+   "land": [
+    "葡萄园在海拔 400 到 800 米，一年只下 300 毫米雨，还常常一场暴雨就下完。土里有石灰硬壳，水渗下去能存住，藤靠这点水活命。"
+   ],
+   "food": [
+    [
+     "新疆大盘鸡",
+     "土豆吸满了辣油，配这种果味厚的才压得住。"
+    ],
+    [
+     "烤肉串",
+     "孜然、辣椒、炭火味，对上酒里的胡椒。"
+    ],
+    [
+     "红烧茄子",
+     "茄子吃油，酒里那点涩正好收一收。"
+    ],
+    [
+     "生鱼片（别配）",
+     "果味太重，鱼味全没了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-borsao-garnacha",
+     "也是热地方的平价红酒，歌海娜，更甜润"
+    ],
+    [
+     "w-casa-albali",
+     "西班牙中部的便宜货，更轻更酸"
+    ],
+    [
+     "w-guigal-cotes-du-rhone",
+     "法国南部的热地方，酸多一点"
+    ]
+   ],
+   "label": [
+    [
+     "Castillo",
+     "城堡，西班牙酒爱用的名字，不一定真有城堡"
+    ],
+    [
+     "Jumilla",
+     "胡米亚，法定产区名"
+    ],
+    [
+     "Red Blend",
+     "混酿红，几种红葡萄掺着酿"
+    ],
+    [
+     "Monastrell",
+     "莫纳斯特雷尔，就是慕合怀特，当地主力葡萄，背标上有就是掺了它"
+    ]
+   ],
+   "story": [
+    "19 世纪，根瘤蚜把法国的葡萄园啃坏了，胡米亚没染上，法国酒商跑来大批收酒，当地跟着得了好处。这里的藤也一直没嫁接。谁知 1989 年虫子还是来了，五年里产量掉了六成。"
+   ],
+   "src": [
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ],
+    [
+     "维基百科（英文）：胡米亚",
+     "https://en.wikipedia.org/wiki/Jumilla_(DO)"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "JUMILLA - CASTILLO DE MADAX RED BLEND，0.75 升，10.99 加元，不含税，没标年份；同表 JUMILLA MONASTRELL - LAS HERMANAS ORGANIC，0.75 升，14.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "胡米亚海拔 400 到 800 米，年雨量约 300 毫米，莫纳斯特雷尔占八成五以上；石灰硬壳土",
+    "https://en.wikipedia.org/wiki/Jumilla_(DO)"
+   ],
+   [
+    "19 世纪没受根瘤蚜，法国酒商来买酒；1989 年虫害，五年产量降 60%",
+    "https://en.wikipedia.org/wiki/Jumilla_(DO)"
+   ],
+   [
+    "年份是估的",
+    "没查到"
+   ],
+   [
+    "酒精度 13.5–14.5 是估的，按胡米亚平价红一般范围",
+    "估的"
+   ],
+   [
+    "味道按同类写的",
+    "同类"
+   ],
+   [
+    "这瓶到底用哪几种葡萄、哪家公司酿的，没查到，gr 空着",
+    "没查到"
+   ]
+  ]
+ },
+ {
+  "id": "w-aolan-xiaohongmao",
+  "seq": null,
+  "zh": "奥兰小红帽",
+  "short": "奥兰小红帽",
+  "aka": [
+   "小红帽",
+   "奥兰"
+  ],
+  "name": "Torre Oria",
+  "maker": "Torre Oria",
+  "mz": "奥兰酒庄",
+  "reg": "es-valencia",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [],
+  "abv": "12.5",
+  "lev": [
+   2.5,
+   2,
+   2.5,
+   2
+  ],
+  "kw": [
+   "红樱桃",
+   "草莓",
+   "李子"
+  ],
+  "depth": 3,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2020,
+  "y1": 2024,
+  "type": "es-basic",
+  "now": {
+   "p": 46.8,
+   "c": "CNY",
+   "d": "2026-12-10",
+   "s": "抖音商城（什么值得买上看到的）",
+   "u": "https://www.smzdm.com/p/187602844/",
+   "k": "促销价"
+  },
+  "ps": [
+   {
+    "p": 67.9,
+    "c": "CNY",
+    "d": "2026-12-17",
+    "s": "拼多多（什么值得买上看到的）",
+    "u": "https://www.smzdm.com/p/188001219/",
+    "k": "AI135 那款"
+   },
+   {
+    "p": 29.83,
+    "c": "CNY",
+    "d": "2026-07-09",
+    "s": "京东（什么值得买上看到的）",
+    "u": "https://www.smzdm.com/p/178289606/",
+    "k": "陈酿款整箱折"
+   }
+  ],
+  "text": {
+   "one": "国内网店里的便宜西班牙红酒，商家标着低酸低涩，给入门的人喝。",
+   "what": [
+    "奥兰是 Torre Oria 的中文名，西班牙的酒庄，国内的商品名写的是瓦伦西亚干型红葡萄酒。普通款 12.5 度，不甜。",
+    "小红帽其实是一大家子：陈酿、格兰珍藏、橡木桶、果香型西拉，还有几款半甜的。名字都带小红帽，味道差不少。"
+   ],
+   "money": [
+    "12 月单瓶普通款 46.8 元，名字里带 AI135 的一款 67.9 元。7 月陈酿款六瓶一箱 179 元，摊下来不到 30 元一瓶。",
+    "价钱跳得厉害，同一个名字从二三十到六七十都有。想喝得省，等活动按箱买。"
+   ],
+   "now": [
+    "买来就喝，不用存。2024 年份 2025 年到 2027 年喝正好，拖过 2028 年果味就没了。便宜酒囤几箱慢慢放，多半放坏。"
+   ],
+   "get": "京东、拼多多、抖音都有，随手能买。先看清是干红还是半甜。",
+   "nose": "这个价位的西班牙红酒，多是红樱桃、草莓这类直白的果子味。",
+   "mouth": "轻，软，不酸也不涩，没喝惯红酒的人也咽得下去。",
+   "end": "收得快，嘴里清清爽爽，没什么回味。",
+   "cmp": "张裕解百纳还有点青椒味和红茶似的涩，它把这两样都减了，身子也薄，更像果汁那头。",
+   "land": [
+    "瓦伦西亚靠着地中海，海边暖，往里走是高原。奥兰官网上在卖的乌迭尔-雷格纳，就是高原上的产区，平均海拔 700 米，冬夏差得大。"
+   ],
+   "food": [
+    [
+     "可乐鸡翅",
+     "甜口的菜，配不涩的酒才不打架。"
+    ],
+    [
+     "火锅涮肥牛",
+     "酒轻，不抢锅底的味，冰半小时再喝。"
+    ],
+    [
+     "披萨",
+     "番茄酱酸酸甜甜，跟它的果味是一路。"
+    ],
+    [
+     "清蒸石斑（别配）",
+     "再淡的红酒，碰上清蒸鱼也容易出腥味。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-sangre-de-toro",
+     "也是西班牙的日常红酒，多一点黑胡椒味"
+    ],
+    [
+     "w-changyu-noble-dragon",
+     "国产的老牌子，涩和青椒味多一点"
+    ],
+    [
+     "w-yellow-tail-shiraz",
+     "更甜熟，颜色更深"
+    ],
+    [
+     "w-casillero-cabernet",
+     "想试试有点涩的，从它开始"
+    ]
+   ],
+   "label": [
+    [
+     "Torre Oria",
+     "酒庄名，中文叫奥兰"
+    ],
+    [
+     "干红",
+     "糖基本发酵光了，不甜"
+    ],
+    [
+     "半甜",
+     "留着糖，喝着甜，跟干红是两种东西"
+    ],
+    [
+     "Tinto",
+     "西班牙语的红葡萄酒"
+    ],
+    [
+     "原瓶进口",
+     "在西班牙灌好瓶再运来的"
+    ]
+   ],
+   "story": [
+    "Torre Oria 官网说自己是百年酒庄，酒卖到 40 多个国家，里奥哈、杜埃罗河岸、卡瓦气泡酒都做。英文官网的红酒那一栏里，看不到小红帽这个名字。"
+   ],
+   "myth": [
+    [
+     "小红帽就是一款酒。",
+     "同一个名字底下有二三十个商品，干的、半甜的、进过桶的都有，价钱也不一样。照着上回喝的买，得认全名。"
+    ]
+   ],
+   "src": [
+    [
+     "什么值得买：奥兰牌子页",
+     "https://wiki.smzdm.com/hongputaojiu/b_171153/"
+    ],
+    [
+     "什么值得买：12.5 度普通款",
+     "https://www.smzdm.com/p/187602844/"
+    ],
+    [
+     "什么值得买：AI135",
+     "https://www.smzdm.com/p/188001219/"
+    ],
+    [
+     "Torre Oria 官网",
+     "https://www.torreoria.com/"
+    ],
+    [
+     "维基百科（西文）：乌迭尔-雷格纳",
+     "https://es.wikipedia.org/wiki/Utiel-Requena_(vino)"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "普通款 750 毫升 12.5 度，2026-12-10 抖音商城 46.8 元，页面直降价；商品名写“低酸低涩 入门”",
+    "https://www.smzdm.com/p/187602844/"
+   ],
+   [
+    "AI135 款 750 毫升，2026-12-17 拼多多 67.9 元，降价前 79.5 元",
+    "https://www.smzdm.com/p/188001219/"
+   ],
+   [
+    "陈酿款 6 支 179 元（2026 年 7 月 9 日，京东，已过期），折 29.83 元一瓶",
+    "https://www.smzdm.com/p/178289606/"
+   ],
+   [
+    "牌子写作 TORRE ORIA/奥兰，商品名有“瓦伦西亚干型红葡萄酒”；有陈酿、格兰珍藏、橡木桶、果香型西拉、半甜等二三十个商品",
+    "https://wiki.smzdm.com/hongputaojiu/b_171153/"
+   ],
+   [
+    "官网说是百年酒庄，卖到 40 多个国家，有里奥哈、杜埃罗河岸、卢埃达、乌迭尔-雷格纳、卡瓦",
+    "https://www.torreoria.com/"
+   ],
+   [
+    "官网红酒栏没有小红帽这个名字",
+    "https://torreoria.com/categoria_producto/varietal-wines/red-wine/"
+   ],
+   [
+    "乌迭尔-雷格纳平均海拔约 700 米，年温差超过 17 度",
+    "https://es.wikipedia.org/wiki/Utiel-Requena_(vino)"
+   ],
+   [
+    "葡萄没查到，只有“果香型西拉”那款写了西拉，gr 空着",
+    "没查到"
+   ],
+   [
+    "年份是估的",
+    "没查到"
+   ],
+   [
+    "味道一部分按同类写的",
+    "同类"
+   ]
+  ]
+ }
+]

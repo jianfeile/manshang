@@ -1,0 +1,1990 @@
+[
+ {
+  "id": "w-estanilles-faugeres",
+  "seq": null,
+  "zh": "艾斯塔尼 福热尔",
+  "short": "艾斯塔尼福热尔",
+  "aka": [
+   "埃斯塔尼",
+   "Estanilles"
+  ],
+  "name": "Château des Estanilles Faugères",
+  "maker": "Château des Estanilles",
+  "mz": "艾斯塔尼酒庄",
+  "reg": "fr-languedoc-faugeres",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "西拉",
+   "佳丽酿",
+   "歌海娜"
+  ],
+  "abv": "14",
+  "lev": [
+   3.5,
+   2.5,
+   2.5,
+   3.5
+  ],
+  "kw": [
+   "黑莓",
+   "西梅",
+   "紫罗兰",
+   "黑胡椒",
+   "甘草"
+  ],
+  "depth": 4,
+  "shape": "burgundy",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2019,
+  "y1": 2024,
+  "type": "midi",
+  "now": {
+   "p": 5.95,
+   "c": "EUR",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "E.Leclerc（法国超市）",
+   "u": "https://www.e.leclerc/fp/chateau-estanilles-bio-2024-faugeres-aop-rouge-75-cl-3418060000231"
+  },
+  "text": {
+   "one": "朗格多克靠山那边的福热尔红，有机种植，法国超市不到 6 欧。",
+   "what": [
+    "福热尔在朗格多克靠山的一边，七个村，跟圣希尼昂是邻居。圣希尼昂北边片岩、南边石灰，福热尔的地基本全是片岩，这是它单独有个名字的由头。",
+    "酒庄在卡布雷罗勒村的朗泰里克，18 公顷。这瓶拿西拉跟南边常见的葡萄混着酿。"
+   ],
+   "money": [
+    "2024 年份在法国超市 E.Leclerc 标 5.95 欧。那儿的福热尔从 3.99 欧到 19.5 欧都有，写明是哪家酒庄的，多半要 9 欧上下。"
+   ],
+   "now": [
+    "2024 年份 2026 年起进入好时候，黑莓味能一直足到 2028 年。超市写的是 5 年内喝掉，别存到 2030 年以后。"
+   ],
+   "get": "E.Leclerc 网上有。酒庄自己的网店卖的是另外几款，名字对不上别奇怪。",
+   "nose": "紫罗兰和黑莓先出来，再闻有黑胡椒、甘草，还有晒干的野草味。",
+   "mouth": "果子熟，涩圆圆的，不刮舌头，14 度的酒劲在后面。",
+   "end": "野草和胡椒味收在后头。",
+   "cmp": "比吉佳乐世家的罗讷河谷红软一点，涩和酸都少半格，厚薄一样。都有黑胡椒，这瓶多一股紫罗兰。",
+   "land": [
+    "片岩是一层层能掰开的薄石片。白天晒热了，夜里慢慢把热放出来，下雨又能存住水，葡萄熟得透。北边有的山头超过 500 米。"
+   ],
+   "food": [
+    [
+     "孜然羊肉",
+     "推荐的就是配羊肉，孜然跟它的胡椒味接得上。"
+    ],
+    [
+     "地三鲜",
+     "油大味重，果子味能解油。"
+    ],
+    [
+     "煎羊肉肠",
+     "品酒师点名的配法，边上再来一盘普罗旺斯炖菜。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-voulte-gasparets-corbieres",
+     "也在朗格多克，涩多半格，9 欧多"
+    ],
+    [
+     "w-ostal-cazes-minervois",
+     "更厚，酒劲更大，十来欧"
+    ],
+    [
+     "w-guigal-cotes-du-rhone",
+     "罗讷的，涩一点，国内听过的人多"
+    ]
+   ],
+   "label": [
+    [
+     "Faugères",
+     "福热尔，产区名"
+    ],
+    [
+     "Estanilles",
+     "酒庄名"
+    ],
+    [
+     "Agriculture Biologique",
+     "有机种植"
+    ],
+    [
+     "Schiste",
+     "片岩，那种一片片的石头"
+    ]
+   ],
+   "story": [
+    "这块地 1860 年就有人种葡萄，酒庄是 1976 年立的，现在的主人叫朱利安·塞杜。官网上有一款叫 Clos du Fou，意思是“疯子的园子”，只用西拉，酒庄说能放十五年以上。"
+   ],
+   "src": [
+    [
+     "E.Leclerc：标价和口味",
+     "https://www.e.leclerc/fp/chateau-estanilles-bio-2024-faugeres-aop-rouge-75-cl-3418060000231"
+    ],
+    [
+     "艾斯塔尼酒庄官网",
+     "https://www.chateau-estanilles.com/"
+    ],
+    [
+     "维基百科：福热尔产区",
+     "https://fr.wikipedia.org/wiki/Faug%C3%A8res_(AOC)"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "5.95 欧，2024 年份，75cl；酒精度 14；标着有机；页上写最多放 5 年；配羊肉、羊肉肠和普罗旺斯炖菜",
+    "https://www.e.leclerc/fp/chateau-estanilles-bio-2024-faugeres-aop-rouge-75-cl-3418060000231"
+   ],
+   [
+    "葡萄两处说法不一：参数栏写佳丽酿、西拉，品酒师点评写西拉、歌海娜；三样都列了，先后是估的",
+    "https://www.e.leclerc/fp/chateau-estanilles-bio-2024-faugeres-aop-rouge-75-cl-3418060000231"
+   ],
+   [
+    "紫罗兰、甘草、红浆果；黑莓、西梅、黑胡椒、灌木丛；涩柔圆",
+    "https://www.e.leclerc/fp/chateau-estanilles-bio-2024-faugeres-aop-rouge-75-cl-3418060000231"
+   ],
+   [
+    "同页福热尔：Ams Tram Gram 8.90、La Tour Penedesses 9.50 和 11.22、Le Causse 19.50、Prieur Barsanne 3.99 欧",
+    "https://www.e.leclerc/recherche?q=faugeres%20rouge"
+   ],
+   [
+    "朗泰里克（卡布雷罗勒村），18 公顷，片岩；1860 年起种葡萄，1976 年建庄；庄主 Julien Seydoux；Clos du Fou 用西拉，可放十五年以上",
+    "https://www.chateau-estanilles.com/"
+   ],
+   [
+    "7 个村，片岩为主，白天蓄热夜里放，存得住水，北边有山头超过 500 米；1982 年 5 月 5 日成 AOC",
+    "https://fr.wikipedia.org/wiki/Faug%C3%A8res_(AOC)"
+   ],
+   [
+    "圣希尼昂北片岩、南黏土石灰",
+    "https://fr.wikipedia.org/wiki/Saint-chinian_(AOC)"
+   ],
+   [
+    "年份滑条最老一年是估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-clos-bagatelle-origine",
+  "seq": null,
+  "zh": "巴加泰勒 本源",
+  "short": "巴加泰勒 本源",
+  "aka": [
+   "巴加泰尔",
+   "A l’Origine"
+  ],
+  "name": "Clos Bagatelle À l’Origine Saint-Chinian",
+  "maker": "Clos Bagatelle",
+  "mz": "巴加泰勒酒庄",
+  "reg": "fr-languedoc-saint-chinian",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "西拉",
+   "歌海娜",
+   "佳丽酿",
+   "慕合怀特"
+  ],
+  "pct": [
+   30,
+   30,
+   25,
+   15
+  ],
+  "pctv": "酒庄说的配方，没写年份",
+  "abv": "13.5",
+  "lev": [
+   3,
+   2,
+   3,
+   3
+  ],
+  "kw": [
+   "百里香",
+   "黑橄榄",
+   "红浆果"
+  ],
+  "depth": 3.5,
+  "shape": "burgundy",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2018,
+  "y1": 2023,
+  "type": "midi",
+  "now": {
+   "p": 8.5,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "E.Leclerc（法国超市）",
+   "u": "https://www.e.leclerc/fp/bagatelle-a-l-origine-2023-saint-chinian-aop-rouge-75-cl-3554823115917"
+  },
+  "text": {
+   "one": "1623 年就开荒种葡萄的老庄子，八欧多，百里香和黑橄榄味。",
+   "what": [
+    "圣希尼昂在贝济耶城西边二十来公里，二十个村。它跟福热尔挨着，同一年拿到法定产区，差别在地：北边是片岩，南边是黏土石灰，两头的酒喝着不一样。",
+    "这瓶走的是石灰地那一路，西拉、歌海娜各三成，再配佳丽酿和慕合怀特。"
+   ],
+   "money": [
+    "2023 年份在 E.Leclerc 标 8.5 欧。这个超市里的圣希尼昂从 3 欧多到 19.5 欧都有，它在中间偏下。"
+   ],
+   "now": [
+    "手上是 2023 年份的话，这两年就开。超市建议 3 年内喝，算下来正是 2026 年；2027 年还新鲜，2029 年以后百里香味就散了。"
+   ],
+   "get": "法国超市网上能下单，认瓶上的 Bagatelle 和 À l’Origine 两处字。",
+   "nose": "百里香、黑橄榄，像刚走过晒热的野草坡，后头是红浆果。",
+   "mouth": "圆，摊得开，涩很轻，倒出来就顺口。",
+   "end": "熟果子和野草香接着往下走，拖上一阵。",
+   "cmp": "跟木桐嘉棣一样厚、一样酸，涩少半格，酒劲多半格。木桐是酸樱桃和甜香料，这瓶换成百里香、黑橄榄。",
+   "land": [
+    "酒庄的地分成几块，土各不一样。这瓶所在的洛兹地块是黏土石灰地，照这一带的说法，石灰地出的酒清爽，带野草香和红果子味；片岩地出的颜色更深、酸更低。"
+   ],
+   "food": [
+    [
+     "白切鸡",
+     "推荐配禽肉，酒够软，不会盖过鸡的鲜味。"
+    ],
+    [
+     "葱油拌面",
+     "葱油香，酒里的野草香接得上。"
+    ],
+    [
+     "橄榄菜炒四季豆",
+     "一瓶带黑橄榄味的酒，碰上橄榄菜正好。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-clos-des-fees-sorcieres",
+     "鲁西永的，涩多半格，黑加仑味"
+    ],
+    [
+     "w-jadot-bourgogne",
+     "想再轻一点，换黑皮诺"
+    ],
+    [
+     "w-voulte-gasparets-corbieres",
+     "佳丽酿更多，厚一点、涩一格"
+    ]
+   ],
+   "label": [
+    [
+     "Saint-Chinian",
+     "圣希尼昂，产区名"
+    ],
+    [
+     "À l’Origine",
+     "“在最开始”，这款酒的名字"
+    ],
+    [
+     "Clos",
+     "围起来的园子"
+    ],
+    [
+     "Bagatelle",
+     "“小庄园”，酒庄说巴黎的巴加泰勒公园用这名字还在它后头"
+    ]
+   ],
+   "story": [
+    "1623 年，皮埃尔·梅卡迪耶在这儿开荒、采石板，种下头一批葡萄。进了二十世纪，庄子改由母亲传给女儿。1963 年当家的那位母亲把地往外扩，添了种麝香葡萄的地块。如今她的两个孩子搭档：吕克管葡萄园，克里斯蒂娜管卖酒。"
+   ],
+   "src": [
+    [
+     "E.Leclerc：标价和口味",
+     "https://www.e.leclerc/fp/bagatelle-a-l-origine-2023-saint-chinian-aop-rouge-75-cl-3554823115917"
+    ],
+    [
+     "巴加泰勒：洛兹地块的酒",
+     "https://www.closbagatelle.com/lauze.html"
+    ],
+    [
+     "巴加泰勒：母女相传",
+     "https://www.closbagatelle.com/de-mere-en-filles.html"
+    ],
+    [
+     "巴加泰勒：名字来由",
+     "https://www.closbagatelle.com/ses-racines.html"
+    ],
+    [
+     "维基百科：圣希尼昂产区",
+     "https://fr.wikipedia.org/wiki/Saint-chinian_(AOC)"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "8.5 欧，2023 年份，75cl；酒精度 13.5；3 年内喝；配禽肉；百里香、黑橄榄、红浆果；圆，涩软；收尾带熟果和野草香，拖得开",
+    "https://www.e.leclerc/fp/bagatelle-a-l-origine-2023-saint-chinian-aop-rouge-75-cl-3554823115917"
+   ],
+   [
+    "西拉 30、歌海娜 30、佳丽酿 25、慕合怀特 15；洛兹地块，黏土石灰",
+    "https://www.closbagatelle.com/lauze.html"
+   ],
+   [
+    "Luc 管葡萄园，Christine 管卖酒，两人是兄妹或姐弟",
+    "https://www.closbagatelle.com/le-tandem.html"
+   ],
+   [
+    "1623 年 Pierre Mercadier 开荒种葡萄；20 世纪起母传女；1963 年 Christine 和 Luc 的母亲扩地",
+    "https://www.closbagatelle.com/de-mere-en-filles.html"
+   ],
+   [
+    "名字含“小庄园”的意思；先用在圣希尼昂，后来巴黎的公园和城堡也用，只有酒庄这么说",
+    "https://www.closbagatelle.com/ses-racines.html"
+   ],
+   [
+    "1982 年 5 月成 AOC；贝济耶以西约 20 公里；20 个村；北片岩色深酸低，南黏土石灰清爽、有灌木香和红果味",
+    "https://fr.wikipedia.org/wiki/Saint-chinian_(AOC)"
+   ],
+   [
+    "同页圣希尼昂 3.49 到 19.50 欧",
+    "https://www.e.leclerc/recherche?q=saint%20chinian%20rouge"
+   ],
+   [
+    "年份滑条最老一年是估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-hospitalet-la-clape",
+  "seq": null,
+  "zh": "吉哈伯通 乐斯比塔莱",
+  "short": "乐斯比塔莱",
+  "aka": [
+   "乐斯比塔莱 拉克拉普",
+   "奥斯皮塔莱",
+   "L’Hospitalet"
+  ],
+  "name": "Château l’Hospitalet La Clape",
+  "maker": "Gérard Bertrand",
+  "mz": "吉哈伯通",
+  "reg": "fr-languedoc-la-clape",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "西拉",
+   "歌海娜",
+   "慕合怀特",
+   "佳丽酿"
+  ],
+  "abv": "15",
+  "lev": [
+   4,
+   3,
+   2.5,
+   5
+  ],
+  "kw": [
+   "黑樱桃",
+   "红果酱",
+   "甘草",
+   "姜饼",
+   "烤面包"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2018,
+  "y1": 2024,
+  "type": "midi",
+  "now": {
+   "p": 10.95,
+   "c": "EUR",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "E.Leclerc（法国超市）",
+   "u": "https://www.e.leclerc/fp/chateau-l-hospitalet-bio-2024-la-clape-aop-rouge-75-cl-3514123107401"
+  },
+  "ps": [
+   {
+    "p": 11.2,
+    "c": "EUR",
+    "v": 2023,
+    "d": "2026-12-25",
+    "s": "E.Leclerc（法国超市）",
+    "u": "https://www.e.leclerc/recherche?q=chateau%20hospitalet%20la%20clape%20rouge"
+   }
+  ],
+  "text": {
+   "one": "海边一座石头山，古时候是个岛。吉哈伯通在山上有庄子，这瓶 11 欧左右。",
+   "what": [
+    "拉克拉普夹在纳博讷城和地中海中间，山不大，一面城一面海。从前它混在朗格多克大产区里卖，2015 年才单独成了产区。",
+    "乐斯比塔莱是吉哈伯通在这座山上的庄园，还开着酒店。酒用南方常见的四种葡萄混，有机种植。"
+   ],
+   "money": [
+    "E.Leclerc 上 2024 年份 10.95 欧，2023 年份 11.2 欧。同一个庄园还有一款标着 Grand Vin 的，官网把红白两瓶装成礼盒卖 91 欧，别拿错价比。"
+   ],
+   "now": [
+    "2024 年份超市写的是现在就能喝。果酱味最旺的几年是 2026 到 2028 年，最晚留到 2030 年。15 度的酒，凉一点倒出来更舒服。"
+   ],
+   "get": "E.Leclerc 网上有，两个年份都在架上，挑年轻的就行。",
+   "nose": "红果酱、黑樱桃，有烤面包和姜饼的甜香，再后头是甘草。",
+   "mouth": "满口熟果子，涩细，酒劲压在底下，喝快了脸会热。",
+   "end": "橄榄酱、野草和黑莓的味道，留得挺久。",
+   "cmp": "比黄尾袋鼠厚一格，涩也多一格，酒劲大出一截。都是熟樱桃那一路，它多了姜饼、烤面包味。",
+   "land": [
+    "奥德河年年冲泥沙下来，到十四世纪才把这座岛跟陆地连上。山上全是石灰岩，白天晒热，夜里再把热还给葡萄；海又把早晚的温差拉小。名字是当地老话，意思就是“石头堆”。"
+   ],
+   "food": [
+    [
+     "红烧排骨",
+     "甜口的酱汁，跟果酱味是一路。"
+    ],
+    [
+     "培根芝士汉堡",
+     "超市的品酒师就这么配，肉和芝士都够重。"
+    ],
+    [
+     "烤鹿肉",
+     "野味味重，得这么有劲的酒才压得住。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-gerard-bertrand-cigalus",
+     "同一个老板，六种葡萄，贵两倍多"
+    ],
+    [
+     "w-ostal-cazes-minervois",
+     "一样厚、一样有劲，酸多一格"
+    ],
+    [
+     "w-lafage-authentique",
+     "轻半格，涩少半格，9 欧左右"
+    ]
+   ],
+   "label": [
+    [
+     "La Clape",
+     "拉克拉普，产区名，也是那座山"
+    ],
+    [
+     "Château l’Hospitalet",
+     "庄园名"
+    ],
+    [
+     "Gérard Bertrand",
+     "吉哈伯通，老板的名字"
+    ],
+    [
+     "Agriculture Biologique",
+     "有机种植"
+    ]
+   ],
+   "story": [
+    "老板热拉尔·贝特朗 1965 年生在纳博讷，就是山脚下那座城。他给纳博讷队打过橄榄球，退役后回头当过这支球队的主席。葡萄酒是跟父亲乔治学的，如今手里管着十三个庄园，这儿是一处。"
+   ],
+   "src": [
+    [
+     "E.Leclerc：标价和口味",
+     "https://www.e.leclerc/fp/chateau-l-hospitalet-bio-2024-la-clape-aop-rouge-75-cl-3514123107401"
+    ],
+    [
+     "乐斯比塔莱庄园酒店",
+     "https://www.chateau-hospitalet.com/"
+    ],
+    [
+     "吉哈伯通官网",
+     "https://www.gerard-bertrand.com/en/"
+    ],
+    [
+     "维基百科：拉克拉普产区",
+     "https://fr.wikipedia.org/wiki/La_Clape_(AOC)"
+    ],
+    [
+     "维基百科：热拉尔·贝特朗",
+     "https://en.wikipedia.org/wiki/G%C3%A9rard_Bertrand"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "10.95 欧，2024 年份，75cl，有机；酒精度 15；佳丽酿、歌海娜、慕合怀特、西拉（按字母排，没给比例，先后是估的）",
+    "https://www.e.leclerc/fp/chateau-l-hospitalet-bio-2024-la-clape-aop-rouge-75-cl-3514123107401"
+   ],
+   [
+    "2023 年份 11.20 欧",
+    "https://www.e.leclerc/recherche?q=chateau%20hospitalet%20la%20clape%20rouge"
+   ],
+   [
+    "红果酱、黑樱桃、醋栗、甘草、姜饼、烤香；涩细；品酒师说收尾长，有橄榄酱、野草、黑莓；现在就能喝；配鹿肉、培根芝士汉堡",
+    "https://www.e.leclerc/fp/chateau-l-hospitalet-bio-2024-la-clape-aop-rouge-75-cl-3514123107401"
+   ],
+   [
+    "石灰岩白天蓄热夜里放，海调节温差",
+    "https://www.e.leclerc/fp/chateau-l-hospitalet-bio-2024-la-clape-aop-rouge-75-cl-3514123107401"
+   ],
+   [
+    "Grand Vin 红白礼盒 91 欧",
+    "https://www.gerard-bertrand.com/en/"
+   ],
+   [
+    "2015 年成独立 AOC，1985 年起是朗格多克丘里的地名；曾是岛，14 世纪连上陆地；名字是奥克语“石堆”",
+    "https://fr.wikipedia.org/wiki/La_Clape_(AOC)"
+   ],
+   [
+    "1965 年生于纳博讷，纳博讷队打球，后任主席；父亲 Georges；13 个庄园",
+    "https://en.wikipedia.org/wiki/G%C3%A9rard_Bertrand"
+   ],
+   [
+    "庄园有酒店客房 41 间",
+    "https://www.chateau-hospitalet.com/"
+   ],
+   [
+    "年份滑条最老一年是估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-lorgeril-la-liviniere",
+  "seq": null,
+  "zh": "洛热里 拉里维涅特酿",
+  "short": "洛热里拉里维涅",
+  "aka": [
+   "洛尔热里",
+   "Lorgeril"
+  ],
+  "name": "Famille de Lorgeril Grande Cuvée Minervois-La Livinière",
+  "maker": "Maison Lorgeril",
+  "mz": "洛热里家族",
+  "reg": "fr-languedoc-la-liviniere",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "西拉",
+   "歌海娜",
+   "慕合怀特"
+  ],
+  "abv": "14.5",
+  "lev": [
+   4,
+   3.5,
+   3,
+   4
+  ],
+  "kw": [
+   "西梅",
+   "熟樱桃",
+   "松露",
+   "可可",
+   "白胡椒"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "rho",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2017,
+  "y1": 2022,
+  "type": "midi",
+  "now": {
+   "p": 9.35,
+   "c": "EUR",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "E.Leclerc（法国超市）",
+   "u": "https://www.e.leclerc/fp/famille-de-lorgeril-grande-cuvee-2022-minervois-la-liviniere-aop-rouge-75-cl-3454781514572"
+  },
+  "text": {
+   "one": "米内瓦山脚下挑出来的六个村，只准出红酒。这瓶西梅配可可，不到 10 欧。",
+   "what": [
+    "米内瓦产区很大，红、桃红、白都做。最北边靠黑山山脚的六个村规矩更严：只做红的，西拉和慕合怀特加起来得占四成以上。1999 年它们单独立了号，叫拉里维涅。",
+    "洛热里是当地大家族，庄园分在好几个产区。这瓶用三种葡萄，手工摘，带皮泡了二十五天以上。"
+   ],
+   "money": [
+    "E.Leclerc 标 9.35 欧，2022 年份。同一家还有一款 La Croix，17.9 欧；他家在这儿的庄园酒，官网卖 14 欧和 29 欧。这几款里，这瓶便宜。"
+   ],
+   "now": [
+    "2022 年份 2024 到 2026 年是好时候，2027 年开始慢慢走下坡。超市建议 5 年内喝，最多拖到 2028 年。"
+   ],
+   "get": "E.Leclerc 有。认产区名后半截的 La Livinière，别拿成普通米内瓦。",
+   "nose": "西梅干和熟透的酸樱桃，里头夹着可可、松露、白胡椒、丁香。",
+   "mouth": "肉乎乎的，饱满，涩多但是细，木桶味已经化进去了。",
+   "end": "香料味拖得挺久，像嚼了半颗丁香。",
+   "cmp": "跟奔富 Bin 389 比，涩、酸、酒劲都一样，这瓶薄半格。389 有椰子和巧克力的甜香，它换成松露、白胡椒。",
+   "land": [
+    "葡萄种在黑山朝南的坡脚，当地叫小高原，高的地方过 400 米。底下石灰岩、页岩、卵石都有。认下来的地有两千六百公顷，真种着的才三百多公顷。"
+   ],
+   "food": [
+    [
+     "土豆烧牛肉",
+     "汁浓肉烂，正好垫住它的涩。"
+    ],
+    [
+     "酱牛肉",
+     "酱香里有丁香、八角，酒里也有丁香。"
+    ],
+    [
+     "硬奶酪",
+     "法国人的配法，咸香配熟果子。"
+    ],
+    [
+     "蘑菇炖鸡",
+     "蘑菇跟它的松露味合得来。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-ostal-cazes-minervois",
+     "隔壁米内瓦的，涩少半格，更有劲"
+    ],
+    [
+     "w-voulte-gasparets-corbieres",
+     "价一样，轻一点，涩少半格"
+    ],
+    [
+     "w-saint-cosme-gigondas",
+     "罗讷南边的山坡酒，黑莓百里香味"
+    ]
+   ],
+   "label": [
+    [
+     "Minervois-La Livinière",
+     "米内瓦里头的拉里维涅，2022 年起简称 La Livinière"
+    ],
+    [
+     "Grande Cuvée",
+     "“大特酿”，酒庄自己起的名，不算官方档次"
+    ],
+    [
+     "Famille de Lorgeril",
+     "洛热里家族"
+    ],
+    [
+     "Vendanges manuelles",
+     "手工采摘"
+    ]
+   ],
+   "story": [
+    "家里的财产清单上，1580 年就记着葡萄园。1620 年动工盖佩诺捷城堡，一代代传到现在。1701 年，他家的酒端上了国王官员的饭桌。1987 年尼古拉·德·洛热里接手，2000 年前后，家里在拉里维涅添了白石屋庄园。"
+   ],
+   "src": [
+    [
+     "E.Leclerc：标价和口味",
+     "https://www.e.leclerc/fp/famille-de-lorgeril-grande-cuvee-2022-minervois-la-liviniere-aop-rouge-75-cl-3454781514572"
+    ],
+    [
+     "洛热里官网：家族来历",
+     "https://www.lorgeril.wine/notre-histoire/"
+    ],
+    [
+     "洛热里官网：白石屋庄园",
+     "https://www.lorgeril.wine/domaine-de-la-borie-blanche/"
+    ],
+    [
+     "维基百科：拉里维涅产区",
+     "https://fr.wikipedia.org/wiki/Minervois-la-livini%C3%A8re"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "9.35 欧，2022 年份，75cl；酒精度 14.5；歌海娜、慕合怀特、西拉（没给比例，先后是估的）；手摘，分品种酿，浸皮 25 天以上；适饮 5 年",
+    "https://www.e.leclerc/fp/famille-de-lorgeril-grande-cuvee-2022-minervois-la-liviniere-aop-rouge-75-cl-3454781514572"
+   ],
+   [
+    "西梅干、熟酸樱桃、松露、可可、白胡椒、丁香；饱满有肉，涩细密，木桶味融合，收尾长带香料",
+    "https://www.e.leclerc/fp/famille-de-lorgeril-grande-cuvee-2022-minervois-la-liviniere-aop-rouge-75-cl-3454781514572"
+   ],
+   [
+    "La Croix 2022 年份 17.90 欧",
+    "https://www.e.leclerc/fp/comtes-de-lorgeril-la-croix-2022-minervois-la-liviniere-aop-rouge-75-cl-3454781520016"
+   ],
+   [
+    "白石屋庄园：Terroirs d’Altitude 14 欧、Grand Vin 29 欧；16 公顷，最高约 400 米；写 1999 年收购",
+    "https://www.lorgeril.wine/domaine-de-la-borie-blanche/"
+   ],
+   [
+    "1580 年有葡萄园记录，1620 年建佩诺捷城堡，1701 年上国王官员的桌，1987 年 Nicolas 接手，2000 年入驻白石屋（跟庄园页的 1999 对不上，正文写“前后”）",
+    "https://www.lorgeril.wine/notre-histoire/"
+   ],
+   [
+    "1999 年 2 月成 AOC；2022 年 9 月改名 La Livinière；6 个村；只产红；西拉加慕合怀特至少 40%；认定约 2600 公顷，2023 年种 322 公顷；海拔过 400 米",
+    "https://fr.wikipedia.org/wiki/Minervois-la-livini%C3%A8re"
+   ],
+   [
+    "超市瓶上没说葡萄来自哪个庄园，正文没写它出自白石屋",
+    "https://www.e.leclerc/fp/famille-de-lorgeril-grande-cuvee-2022-minervois-la-liviniere-aop-rouge-75-cl-3454781514572"
+   ],
+   [
+    "年份滑条最老一年是估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-voulte-gasparets-romain-pauc",
+  "seq": null,
+  "zh": "拉武尔特-加斯帕雷 罗曼波克",
+  "short": "罗曼波克",
+  "aka": [
+   "Romain Pauc",
+   "罗曼·波克"
+  ],
+  "name": "Château La Voulte-Gasparets Cuvée Romain Pauc Corbières-Boutenac",
+  "maker": "Château La Voulte-Gasparets",
+  "mz": "拉武尔特-加斯帕雷酒庄",
+  "reg": "fr-languedoc-boutenac",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "佳丽酿",
+   "歌海娜",
+   "慕合怀特",
+   "西拉"
+  ],
+  "pct": [
+   50,
+   25,
+   15,
+   10
+  ],
+  "pctv": "酒庄说的配方，没写年份",
+  "abv": "13.5–14.5",
+  "lev": [
+   4,
+   3.5,
+   3.5,
+   3.5
+  ],
+  "kw": [
+   "红浆果",
+   "烤木头",
+   "野香草"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "rho",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2014,
+  "y1": 2023,
+  "type": "midi-top",
+  "now": {
+   "p": 18.4,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "E.Leclerc（法国超市）",
+   "u": "https://www.e.leclerc/fp/chateau-la-voulte-gasparet-cuvee-romain-pauc-2023-corbieres-boutenac-aop-rouge-75-cl-3489720112137",
+   "k": "圣诞酒展价"
+  },
+  "text": {
+   "one": "佳丽酿占一半的南法红，桶里养足一年，酒庄说能放十到十五年。",
+   "what": [
+    "科比埃有八十七个村，中间十个村专拿佳丽酿做主角，单分出来叫布特纳克。规矩是这葡萄至少占三成，还得手摘。隔壁大产区没管这么严，粉的白的都能做。",
+    "这瓶是拉武尔特-加斯帕雷酒庄几款红里唯一标布特纳克的。"
+   ],
+   "money": [
+    "E.Leclerc 圣诞酒展标 18.4 欧，2023 年份。同一个庄的普通科比埃只要 9.35 欧。这瓶标的是布特纳克，又在小橡木桶里养了 12 个月，两成是新桶，价也就翻了一倍。"
+   ],
+   "now": [
+    "2023 年份现在开还早，涩和木头味都冲在前面，2027 年起再动。2031 到 2035 年是它顺的时候，最晚 2039 年。心急就提前一两个小时倒出来。"
+   ],
+   "get": "法国超市网上就有。瓶上找 Romain Pauc 两个词，同庄的便宜款长得像。",
+   "nose": "红果子和木头味搅在一起，不张扬，得多闻两下。",
+   "mouth": "饱满，果味足，涩细但是明显，喝着倒还清爽。",
+   "end": "木头味和红果子一起慢慢退。",
+   "cmp": "比瑞格尔侯爵珍藏厚半格、涩半格，酸一样，酒劲小半格。两瓶都有木头味，那瓶还带着香草、桂皮。",
+   "land": [
+    "村子边上有一条古河道留下的台地，长约七公里，一百万年前的河早没了，剩下满地圆滚滚的石英卵石，水一下就漏走。藤平均 35 岁，有几块过了百岁，结得少，一公顷出酒不超过五千三百瓶。"
+   ],
+   "food": [
+    [
+     "腊肉炒蒜薹",
+     "腊肉又咸又烟，正好碰上它的木头味。"
+    ],
+    [
+     "卤牛腱",
+     "肉紧有嚼头，涩味派得上用场。"
+    ],
+    [
+     "炖野兔或鹅肉",
+     "推荐配野味，鹅肉在国内好买些。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-voulte-gasparets-corbieres",
+     "同一个庄，便宜一半，现在就能喝"
+    ],
+    [
+     "w-tempier-bandol",
+     "普罗旺斯海边的，更涩更耐放，贵一倍多"
+    ],
+    [
+     "w-riscal-reserva",
+     "也有桶味，已经放好了再卖的西班牙酒"
+    ]
+   ],
+   "label": [
+    [
+     "Corbières-Boutenac",
+     "科比埃里头的布特纳克，2022 年起法定名字只剩 Boutenac"
+    ],
+    [
+     "Cuvée Romain Pauc",
+     "这款酒的名字，Pauc 是这家祖上的姓"
+    ],
+    [
+     "Carignan",
+     "佳丽酿，葡萄名"
+    ],
+    [
+     "Élevé en fût de chêne",
+     "在橡木桶里养过"
+    ]
+   ],
+   "story": [
+    "庄子在一家人手里传了大约七代，姓却换过几回：波克、格吕莱、贝尔热，到现在的勒韦迪，当家的是帕特里克、洛朗和保罗。再往前翻，五世纪时这儿是一位罗马贵族孔森提乌斯的庄园。"
+   ],
+   "src": [
+    [
+     "E.Leclerc：标价和口味",
+     "https://www.e.leclerc/fp/chateau-la-voulte-gasparet-cuvee-romain-pauc-2023-corbieres-boutenac-aop-rouge-75-cl-3489720112137"
+    ],
+    [
+     "酒庄官网：罗曼波克",
+     "https://lavoultegasparets.com/nos-vins/cuvee-romain-pauc/"
+    ],
+    [
+     "酒庄官网：来历和土地",
+     "https://lavoultegasparets.com/notre-domaine-histoire-philosophie/"
+    ],
+    [
+     "维基百科：布特纳克产区",
+     "https://fr.wikipedia.org/wiki/Corbi%C3%A8res-boutenac"
+    ]
+   ],
+   "serve": {
+    "air": "提前一两个小时倒出来"
+   }
+  },
+  "fact": [
+   [
+    "酒庄酒款页上，别的几款都标 Corbières",
+    "https://lavoultegasparets.com/nos-vins/"
+   ],
+   [
+    "18.4 欧（圣诞酒展，到 2027-01-03），2023 年份，75cl；桶 12 个月；红果、木头；饱满，涩细；超市写最多放 10 年；配野味；没写酒精度",
+    "https://www.e.leclerc/fp/chateau-la-voulte-gasparet-cuvee-romain-pauc-2023-corbieres-boutenac-aop-rouge-75-cl-3489720112137"
+   ],
+   [
+    "佳丽酿 50、歌海娜 25、慕合怀特 15、西拉 10；手摘，整串浸渍 16 天；桶 12 个月，20% 新桶，80% 用过一到三次；能放 10 到 15 年或更久",
+    "https://lavoultegasparets.com/nos-vins/cuvee-romain-pauc/"
+   ],
+   [
+    "家族约 7 代，姓氏 Pauc、Grulet、Berges、Reverdy；现在是 Patrick、Laurent、Paul Reverdy；5 世纪 Consentius 的庄园；台地长约 7 公里，百万年前河流冲积，石英卵石，排水好；没解释 Romain Pauc 是谁",
+    "https://lavoultegasparets.com/notre-domaine-histoire-philosophie/"
+   ],
+   [
+    "藤平均约 35 年，有百年老藤，每公顷不超过 40 百升（说的是全庄）",
+    "https://www.lavoultegasparets.com/"
+   ],
+   [
+    "布特纳克 2005 年 5 月成 AOC，10 个村，佳丽酿至少 30%、必须手摘，只产红；科比埃 87 个村；2022 年 9 月改名",
+    "https://fr.wikipedia.org/wiki/Corbi%C3%A8res-boutenac"
+   ],
+   [
+    "普通科比埃 2023 年份 9.35 欧（同事已打开过）",
+    "https://www.e.leclerc/fp/chateau-la-voulte-gasparets-2023-corbieres-aop-rouge-75-cl-3489720112120"
+   ],
+   [
+    "酒精度是估的，官网和超市都没写",
+    ""
+   ],
+   [
+    "野香草味、涩和酸的轻重按同类写的；酒庄 10 到 15 年是笼统说的，没点年份，所以没写 win；年份滑条最老一年是估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-bertrand-berge-megalithes",
+  "seq": null,
+  "zh": "贝特朗-贝尔热 巨石",
+  "short": "巨石 菲图",
+  "aka": [
+   "Les Mégalithes",
+   "贝特朗贝尔热 菲图"
+  ],
+  "name": "Domaine Bertrand-Bergé Fitou Les Mégalithes",
+  "maker": "Domaine Bertrand-Bergé",
+  "mz": "贝特朗-贝尔热酒庄",
+  "reg": "fr-languedoc-fitou",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "佳丽酿",
+   "歌海娜"
+  ],
+  "abv": "13.5–14.5",
+  "lev": [
+   3.5,
+   3,
+   3,
+   3.5
+  ],
+  "kw": [
+   "黑加仑",
+   "月桂",
+   "百里香"
+  ],
+  "depth": 4.5,
+  "shape": "burgundy",
+  "look": "rho",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2018,
+  "y1": 2023,
+  "type": "midi",
+  "now": {
+   "p": 16.5,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "酒庄网店",
+   "u": "https://www.bertrand-berge.com/boutique/AOP-Fitou-Les-M%C3%A9galithes-2023-p188308276"
+  },
+  "text": {
+   "one": "山里九十岁上下的老藤佳丽酿，只在罐里养，没进过木桶。",
+   "what": [
+    "菲图 1948 年就有了法定名号，朗格多克的红酒里数它最早。九个村分两块，一块贴着海，一块在科比埃的山里，当中隔着别的产区。",
+    "贝特朗-贝尔热在山里那块的帕济奥勒村，35 公顷，2011 年起改成有机种植。"
+   ],
+   "money": [
+    "酒庄网店 16.5 欧，2023 年份。他家入门的 Origines 11 欧，拿祖宗名字命名的 Jean Sirven 42 欧，这瓶在中间。法国超市里的菲图便宜，三四欧也有。"
+   ],
+   "now": [
+    "2023 年份装瓶时已经在罐里待过 18 个月，买来就能开，2027 年前最顺。酒庄说这款能放 5 到 8 年，家里没有酒柜的，2029 年前喝完更稳。"
+   ],
+   "get": "酒庄自己的网店能零买。法国超市里的菲图多是别家的。",
+   "nose": "黑加仑，旁边是月桂叶、百里香，像炖肉时揭开锅盖那一下。",
+   "mouth": "圆，顺，果子味在前，涩不硬。",
+   "end": "香草叶的味道留得比果子久。",
+   "cmp": "涩和酸都跟红魔鬼赤霞珠一样，厚半格，酒劲多一格。都有黑加仑，那瓶带青椒，这瓶带月桂、百里香。",
+   "land": [
+    "葡萄园里到处是圆石头，白天晒烫，夜里把热还给葡萄。周围全是长香草的野坡，风又常吹，葡萄干爽，少生病。"
+   ],
+   "food": [
+    [
+     "当归羊肉汤",
+     "药草味对药草味，喝着不打架。"
+    ],
+    [
+     "迷迭香烤鸡",
+     "酒里就有这类香草叶子的味。"
+    ],
+    [
+     "梅菜扣肉",
+     "肥肉要点涩来解，黑加仑又带点酸甜。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-voulte-gasparets-corbieres",
+     "厚薄、涩、酸都一样，9 欧多"
+    ],
+    [
+     "w-casillero-cabernet",
+     "也有黑加仑味，轻半格，国内好买"
+    ],
+    [
+     "w-lafage-authentique",
+     "鲁西永的，酸少半格，带香草甜"
+    ]
+   ],
+   "label": [
+    [
+     "Fitou",
+     "菲图，产区名，也是一个村"
+    ],
+    [
+     "Les Mégalithes",
+     "“巨石”，这款酒的名字"
+    ],
+    [
+     "Carignan",
+     "佳丽酿，这瓶用得多的葡萄"
+    ],
+    [
+     "Ecocert",
+     "法国的有机认证机构"
+    ]
+   ],
+   "story": [
+    "十九世纪，祖上的让·西尔旺开始自己把酒直接卖给客人。1900 年巴黎办世界博览会，他的酒拿了金奖。如今这家的热罗姆·贝特朗，得管他叫高祖。这家人种葡萄，前后不止六代。"
+   ],
+   "src": [
+    [
+     "酒庄网店：标价",
+     "https://www.bertrand-berge.com/boutique/AOP-Fitou-Les-M%C3%A9galithes-2023-p188308276"
+    ],
+    [
+     "酒庄官网：巨石",
+     "https://www.bertrand-berge.com/portfolio/les-megalithes/"
+    ],
+    [
+     "酒庄官网：来历",
+     "https://www.bertrand-berge.com/un-domaine-remarquable/"
+    ],
+    [
+     "酒庄官网：葡萄园",
+     "https://www.bertrand-berge.com/les-vignes/"
+    ],
+    [
+     "维基百科：菲图产区",
+     "https://fr.wikipedia.org/wiki/Fitou_(AOC)"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "16.5 欧，2023 年份，用最老的佳丽酿；页面没写瓶子大小（大瓶另列 Magnum），按 750 毫升算",
+    "https://www.bertrand-berge.com/boutique/AOP-Fitou-Les-M%C3%A9galithes-2023-p188308276"
+   ],
+   [
+    "Origines 2024 年份 11 欧、Jean Sirven 2023 年份 42 欧",
+    "https://www.bertrand-berge.com/boutique/"
+   ],
+   [
+    "佳丽酿、黑歌海娜，没给比例；平均约 90 年藤；手摘去梗，浸皮 3 到 4 周；罐里 18 个月，七月初装瓶；能放 5 到 8 年；黑加仑、月桂、百里香；圆顺",
+    "https://www.bertrand-berge.com/portfolio/les-megalithes/"
+   ],
+   [
+    "帕济奥勒，35 公顷；Jean Sirven 19 世纪开始直销，1900 年巴黎世博会金奖，是 Jérôme Bertrand 的高祖",
+    "https://www.bertrand-berge.com/un-domaine-remarquable/"
+   ],
+   [
+    "圆卵石白天蓄热夜里放；风防病；2011 年起有机，Ecocert 认证",
+    "https://www.bertrand-berge.com/les-vignes/"
+   ],
+   [
+    "1948 年 4 月 28 日成 AOC，朗格多克-鲁西永头一个红酒 AOC；9 个村，山里、海边两块",
+    "https://fr.wikipedia.org/wiki/Fitou_(AOC)"
+   ],
+   [
+    "E.Leclerc 上菲图 2.79 到 7.95 欧",
+    "https://www.e.leclerc/recherche?q=fitou"
+   ],
+   [
+    "酒精度是估的，官网没写；年份滑条最老一年也是估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-chapoutier-roussillon-villages",
+  "seq": null,
+  "zh": "莎普蒂尔 鲁西永丘村庄",
+  "short": "莎普蒂尔鲁西永",
+  "aka": [
+   "莎普蒂尔 鲁西永"
+  ],
+  "name": "M. Chapoutier Côtes du Roussillon Villages",
+  "maker": "M. Chapoutier",
+  "mz": "莎普蒂尔酒庄",
+  "reg": "fr-roussillon-villages",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "歌海娜",
+   "佳丽酿",
+   "西拉"
+  ],
+  "abv": "14",
+  "lev": [
+   4,
+   3,
+   2.5,
+   3.5
+  ],
+  "kw": [
+   "黑樱桃",
+   "黑莓",
+   "野香草"
+  ],
+  "depth": 4.5,
+  "shape": "burgundy",
+  "look": "rho",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2019,
+  "y1": 2023,
+  "type": "midi",
+  "now": {
+   "p": 7.5,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "E.Leclerc（法国超市）",
+   "u": "https://www.e.leclerc/fp/m-chapoutier-2023-cotes-du-roussillon-villages-aop-rouge-75-cl-3391184380055"
+  },
+  "text": {
+   "one": "罗讷河名家莎普蒂尔跑到比利牛斯山边做的红，黑樱桃味，七欧半。",
+   "what": [
+    "鲁西永在法国最南头，翻过比利牛斯山就是西班牙。“村庄”两个字不白加：普通的鲁西永丘三种颜色都有，带“村庄”的只准出红的，圈定五十一个村，每公顷的产量也有上限。",
+    "莎普蒂尔老家在罗讷河谷，这瓶是他家在南边的平价酒。"
+   ],
+   "money": [
+    "2023 年份在 E.Leclerc 标 7.5 欧。莎普蒂尔在这个产区还有一款叫 Bila-Haut，加拿大 BC 省卖 16.99 加元，没含税。两瓶名字不一样，比价先看清酒标。"
+   ],
+   "now": [
+    "超市写的是现在就喝。2023 年份到 2027 年果味都旺，之后一年比一年淡，拖过 2029 年就没意思了。"
+   ],
+   "get": "E.Leclerc 有，商品名就是莎普蒂尔加产区，没有别的花名。",
+   "nose": "黑樱桃一股脑冲出来，后头有黑莓，还有晒干的野草味。",
+   "mouth": "浓，肉乎乎的，涩有一点，喝着热，带股野劲。",
+   "end": "黑樱桃的味道退得慢，嗓子里热热的。",
+   "cmp": "跟蒙特斯欧法赤霞珠一样厚、一样涩，酒劲也没差，酸少半格。蒙特斯有咖啡和烟熏味，这瓶是直来直去的黑樱桃。",
+   "land": [
+    "这一带的地很杂，页岩、花岗岩、石灰岩、红黏土都有，共同点是干。地这么旱，酒里的涩反倒是化开的，不扎嘴。"
+   ],
+   "food": [
+    [
+     "回锅肉",
+     "豆瓣咸辣，肉片肥，这酒味冲，跟得上。"
+    ],
+    [
+     "酱爆鸡丁",
+     "甜面酱和黑樱桃，一个咸甜一个酸甜。"
+    ],
+    [
+     "煎牛排",
+     "红肉白肉它都能配，煎得焦一点更搭。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-chapoutier-belleruche",
+     "同一家的罗讷河谷红，薄半格，酸多半格"
+    ],
+    [
+     "w-lafage-authentique",
+     "也是鲁西永的，涩少半格"
+    ],
+    [
+     "w-clos-des-fees-sorcieres",
+     "轻一格，黑加仑和黑胡椒味"
+    ]
+   ],
+   "label": [
+    [
+     "Côtes du Roussillon Villages",
+     "鲁西永丘村庄，产区名，只出红酒"
+    ],
+    [
+     "M. Chapoutier",
+     "莎普蒂尔，酒商的名字"
+    ],
+    [
+     "Grenache",
+     "歌海娜，葡萄名"
+    ],
+    [
+     "瓶标上的小凸点",
+     "盲文，1996 年起他家装瓶的酒都印"
+    ]
+   ],
+   "story": [
+    "莎普蒂尔家 1808 年就在罗讷河边了。1879 年，波利多尔·莎普蒂尔买下头一块葡萄园，才算正经开张。1977 年马克斯退下来，交给儿子；其中的米歇尔把种地和酿酒的法子改了一遍，八十年代末名气传到国外。"
+   ],
+   "src": [
+    [
+     "E.Leclerc：标价和口味",
+     "https://www.e.leclerc/fp/m-chapoutier-2023-cotes-du-roussillon-villages-aop-rouge-75-cl-3391184380055"
+    ],
+    [
+     "维基百科：莎普蒂尔",
+     "https://en.wikipedia.org/wiki/Chapoutier"
+    ],
+    [
+     "维基百科：鲁西永丘村庄",
+     "https://fr.wikipedia.org/wiki/C%C3%B4tes-du-roussillon-villages"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "7.5 欧，2023 年份，75cl；酒精度 14；佳丽酿、歌海娜、西拉（没给比例，先后是估的）；黑樱桃，深石榴红，浓、有架子、热烈带野性；现在就喝；配红肉、白肉、禽肉",
+    "https://www.e.leclerc/fp/m-chapoutier-2023-cotes-du-roussillon-villages-aop-rouge-75-cl-3391184380055"
+   ],
+   [
+    "BC 省 ROUSSILLON VILLAGES - CHAPOUTIER BILA HAUT 0.75 升 16.99 加元，没标年份",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "超市页没提 Bila-Haut，不敢当成同一款，所以把名单里的 Bila-Haut 换成这一瓶",
+    "https://www.e.leclerc/fp/m-chapoutier-2023-cotes-du-roussillon-villages-aop-rouge-75-cl-3391184380055"
+   ],
+   [
+    "1977 年成 AOC；51 个村；只产红；主要是歌海娜、佳丽酿、慕合怀特、西拉；每公顷上限 45 百升；页岩、花岗岩、石灰岩、红黏土，很干，说出来的酒涩是化开的",
+    "https://fr.wikipedia.org/wiki/C%C3%B4tes-du-roussillon-villages"
+   ],
+   [
+    "1808 年家族到罗讷；1879 年 Polydor 买头一块地；1977 年 Max 退休；1994 年起印盲文，1996 年扩到所有装瓶；也做鲁西永的酒",
+    "https://en.wikipedia.org/wiki/Chapoutier"
+   ],
+   [
+    "黑莓、野香草、收尾按同类写的；年份滑条最老一年是估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-paulilles-jules-pams",
+  "seq": null,
+  "zh": "帕利耶园 朱尔帕姆",
+  "short": "帕利耶园",
+  "aka": [
+   "Clos de Paulilles",
+   "保利耶园"
+  ],
+  "name": "Les Clos de Paulilles Cuvée Jules Pams Collioure",
+  "maker": "Les Clos de Paulilles",
+  "mz": "帕利耶园",
+  "reg": "fr-roussillon-collioure",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "歌海娜",
+   "慕合怀特",
+   "西拉"
+  ],
+  "abv": "14.5",
+  "lev": [
+   4,
+   3,
+   3,
+   4
+  ],
+  "kw": [
+   "黑莓",
+   "野浆果",
+   "樱桃酒",
+   "黑橄榄",
+   "香料"
+  ],
+  "depth": 4,
+  "shape": "burgundy",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2017,
+  "y1": 2023,
+  "type": "midi",
+  "now": {
+   "p": 9.8,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "E.Leclerc（法国超市）",
+   "u": "https://www.e.leclerc/fp/les-clos-de-paulilles-cuvee-jules-pams-2023-collioure-aop-rouge-75-cl-3248847701682"
+  },
+  "text": {
+   "one": "挨着西班牙的海边梯田红酒，黑莓里带橄榄酱味，这瓶不到 10 欧。",
+   "what": [
+    "科利乌尔是法国地中海边最靠南的产区，四个村，再走就进西班牙。它跟班努斯用的是同一片坡：做成加酒精的甜酒叫班努斯，做成不甜的就叫科利乌尔。",
+    "帕利耶是这段海岸上的一个小海湾，酒名就从那儿来。"
+   ],
+   "money": [
+    "E.Leclerc 标 9.8 欧，2023 年份。坡陡，葡萄全靠手工摘，摘下来再挑一遍，用不锈钢罐发酵。这么费工，这个价不算高。"
+   ],
+   "now": [
+    "2023 年份眼下正好，2027 年也还行。超市写着能放到 10 年，可这瓶喝的就是汁多、新鲜，2029 年前喝掉更合适。"
+   ],
+   "get": "E.Leclerc 网上能买，搜 Collioure 就出来。",
+   "nose": "熟透的黑莓、林子里的野浆果，带一丝樱桃酒的甜香。",
+   "mouth": "汁水多，入口带一点点辣，接着冒出黑橄榄酱的咸香，不腻。",
+   "end": "收尾厚实，香料和橄榄味留在后头。",
+   "cmp": "比吉佳乐世家罗讷河谷红厚半格，涩、酸、酒劲都一样。那瓶是黑胡椒，这瓶是橄榄酱，更像海边的东西。",
+   "land": [
+    "坡陡得站不住土，几百年来的人用石头垒出六千多公里的矮墙，把山切成一级级梯田。底下的片岩是竖着裂的，葡萄根顺着缝往深处钻。"
+   ],
+   "food": [
+    [
+     "三杯鸡",
+     "酱油、麻油、九层塔味道都重，跟橄榄酱味合得来。"
+    ],
+    [
+     "孜然烤羊腿",
+     "它入口那点辣，正好接孜然和炭火味。"
+    ],
+    [
+     "茄子肉酱千层面",
+     "超市的品酒师配的是牛肉千层面，换茄子也成。"
+    ],
+    [
+     "橄榄炖鸭",
+     "橄榄碰橄榄。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-clos-des-fees-sorcieres",
+     "鲁西永靠内陆的，轻一格，涩少半格"
+    ],
+    [
+     "w-tempier-bandol",
+     "也是海边的，涩一格，能放十几年"
+    ],
+    [
+     "w-guigal-cotes-du-rhone",
+     "葡萄差不多，黑胡椒味，国内好找"
+    ]
+   ],
+   "label": [
+    [
+     "Collioure",
+     "科利乌尔，产区名，也是海边小城"
+    ],
+    [
+     "Clos de Paulilles",
+     "帕利耶园，Paulilles 是海湾名"
+    ],
+    [
+     "Cuvée Jules Pams",
+     "拿政治家朱尔·帕姆起的名"
+    ],
+    [
+     "Vendanges manuelles",
+     "手工采摘"
+    ]
+   ],
+   "story": [
+    "帕利耶湾 1870 年建过炸药厂，办厂的是诺贝尔在法国的合伙人巴尔布，一直开到 1991 年才关。海岸保护局 1998 年把地买下来，2008 年开放给人逛。",
+    "跟酒同名的朱尔·帕姆是佩皮尼昂人，做过农业部长、内政部长，1913 年争总统没争过普恩加莱，后来葬在旁边的旺德尔港。"
+   ],
+   "src": [
+    [
+     "E.Leclerc：标价和口味",
+     "https://www.e.leclerc/fp/les-clos-de-paulilles-cuvee-jules-pams-2023-collioure-aop-rouge-75-cl-3248847701682"
+    ],
+    [
+     "维基百科：科利乌尔产区",
+     "https://fr.wikipedia.org/wiki/Collioure_(AOC)"
+    ],
+    [
+     "维基百科：帕利耶湾",
+     "https://fr.wikipedia.org/wiki/Paulilles"
+    ],
+    [
+     "维基百科：朱尔·帕姆",
+     "https://fr.wikipedia.org/wiki/Jules_Pams"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "9.8 欧，2023 年份，75cl；酒精度 14.5；歌海娜、慕合怀特、西拉（没给比例，先后是估的）；手摘手选，去梗，不锈钢罐，发酵控温 25 度；最多放 10 年；配羊肉、奶酪、烧烤",
+    "https://www.e.leclerc/fp/les-clos-de-paulilles-cuvee-jules-pams-2023-collioure-aop-rouge-75-cl-3248847701682"
+   ],
+   [
+    "熟黑果、野浆果、樱桃白兰地、橄榄酱；多汁、清新、入口微辣、收尾饱满；品酒师点评说的是 2021 年份",
+    "https://www.e.leclerc/fp/les-clos-de-paulilles-cuvee-jules-pams-2023-collioure-aop-rouge-75-cl-3248847701682"
+   ],
+   [
+    "同页另两款科利乌尔红没标价",
+    "https://www.e.leclerc/recherche?q=collioure"
+   ],
+   [
+    "1971 年 12 月成 AOC；班努斯、科利乌尔、旺德尔港、塞尔贝尔四个村；片岩竖裂；干垒石墙 6000 多公里；跟班努斯同一片地，专给不甜的酒立的名",
+    "https://fr.wikipedia.org/wiki/Collioure_(AOC)"
+   ],
+   [
+    "帕利耶在旺德尔港镇，离镇约 3 公里；炸药厂 1870 年建，合伙人 Paul Barbe，1991 年关，1998 年海岸保护局收购，2008 年开放",
+    "https://fr.wikipedia.org/wiki/Paulilles"
+   ],
+   [
+    "1852 到 1930 年；农业部长、内政部长；1913 年总统选举败给普恩加莱；葬在旺德尔港。酒名和他的关系是按同名同地推的",
+    "https://fr.wikipedia.org/wiki/Jules_Pams"
+   ],
+   [
+    "年份滑条最老一年是估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-mas-amiel-maury",
+  "seq": null,
+  "zh": "马斯阿米尔 莫里年份甜红",
+  "short": "马斯阿米尔莫里",
+  "aka": [
+   "马斯阿米尔 莫里",
+   "Mas Amiel Vintage"
+  ],
+  "name": "Mas Amiel Vintage Maury",
+  "maker": "Mas Amiel",
+  "mz": "马斯阿米尔酒庄",
+  "reg": "fr-roussillon-maury",
+  "cls": "天然甜酒",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "歌海娜"
+  ],
+  "abv": "16.5",
+  "lev": [
+   4.5,
+   2.5,
+   2.5,
+   5
+  ],
+  "kw": [
+   "黑樱桃",
+   "红果酱",
+   "黑莓"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2018,
+  "y0": 2014,
+  "y1": 2020,
+  "type": "sweet",
+  "geo": [
+   42.807,
+   2.653
+  ],
+  "now": {
+   "p": 13.95,
+   "c": "EUR",
+   "v": 2018,
+   "d": "2026-12-25",
+   "s": "E.Leclerc（法国超市）",
+   "u": "https://www.e.leclerc/fp/mas-amiel-vintage-bio-2018-maury-vin-doux-naturel-aop-rouge-75-cl-3281540032080",
+   "k": "圣诞酒展价"
+  },
+  "sweet": 1,
+  "text": {
+   "one": "加了酒精的法国甜红，16.5 度，樱桃味很浓，饭后配黑巧克力喝。",
+   "what": [
+    "葡萄汁发酵到一半，往里兑高度酒精，酵母停工，没变成酒的糖就留了下来。莫里 1936 年拿到法定名号，靠的就是这种甜红；2011 年份起，不甜的也准叫莫里。",
+    "这瓶写着 Vintage，意思是单一年份、趁年轻装瓶，保的是鲜果子味。"
+   ],
+   "money": [
+    "2018 年份在 E.Leclerc 圣诞酒展标 13.95 欧。他家还有一路在桶里养老了再卖：10 年的（标 10 ans）20.5 欧，30 年的 37.5 欧，后一款官网要 70 欧。"
+   ],
+   "now": [
+    "2018 年份正是时候，2029 年前樱桃味都旺。甜和酒精都能防坏，放到 2040 年也行，到时候鲜果子味退了，会转成果干、可可那一路。"
+   ],
+   "get": "E.Leclerc 有好几款。要果子味认 Vintage，要陈年味认 10 ans。",
+   "nose": "熟透的樱桃，像刚揭盖的果酱瓶子，还有黑莓。",
+   "mouth": "稠，甜，满嘴樱桃，涩味细细一层，正好让它不腻。",
+   "end": "甜味退了，樱桃还在，喉咙里发热。",
+   "cmp": "跟奔富 Bin 389 一样厚，可那瓶不甜，这瓶是真甜。涩少一格，酸少半格，酒劲再大一格，一次倒小半杯就够。",
+   "land": [
+    "葡萄园在阿格利河谷，两边都是石灰岩山，地里是发黑的页岩。莫里要求葡萄汁里的糖每升至少 252 克，得晒到熟透才摘。酒精只准加葡萄汁的 5% 到 10%，甜味全是葡萄自己的。"
+   ],
+   "food": [
+    [
+     "黑巧克力",
+     "买过的人就这么配，樱桃夹巧克力的味道。"
+    ],
+    [
+     "黑森林蛋糕",
+     "樱桃、巧克力、奶油，跟酒是一套。"
+    ],
+    [
+     "蓝纹奶酪",
+     "法国的洛克福就很合适，又咸又冲，压得住甜。"
+    ],
+    [
+     "豆沙汤圆",
+     "豆沙甜得厚，淡一点的酒会没味。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-tonghua-hongmei",
+     "也是甜红，国产的，山葡萄做的，便宜"
+    ],
+    [
+     "w-lafage-authentique",
+     "也在鲁西永，不甜，配饭喝的"
+    ],
+    [
+     "w-chapoutier-belleruche",
+     "同样有歌海娜，不甜，十来欧"
+    ]
+   ],
+   "label": [
+    [
+     "Maury",
+     "莫里，产区名"
+    ],
+    [
+     "Vin Doux Naturel",
+     "“天然甜酒”，糖来自葡萄，酒精是后加的"
+    ],
+    [
+     "Vintage",
+     "单一年份，早早装瓶"
+    ],
+    [
+     "Grenache Noir",
+     "黑歌海娜，葡萄名"
+    ],
+    [
+     "Mas",
+     "南法的农庄"
+    ]
+   ],
+   "story": [
+    "酒庄说，1816 年，工程师雷蒙·艾蒂安·阿米尔跟佩皮尼昂的主教打牌，把这片庄园赢到了手，那时只有 10 公顷葡萄。",
+    "1907 年银行家夏尔·迪皮伊接手。他儿子让在战后做起甜酒，打出马斯阿米尔这块牌子。1999 年换了东家，庄园已经有 155 公顷葡萄。"
+   ],
+   "src": [
+    [
+     "E.Leclerc：标价和口味",
+     "https://www.e.leclerc/fp/mas-amiel-vintage-bio-2018-maury-vin-doux-naturel-aop-rouge-75-cl-3281540032080"
+    ],
+    [
+     "马斯阿米尔：来历",
+     "https://www.masamiel.fr/pages/histoire"
+    ],
+    [
+     "马斯阿米尔：甜酒怎么酿",
+     "https://www.masamiel.fr/pages/vinification-vins-doux"
+    ],
+    [
+     "马斯阿米尔官网",
+     "https://www.masamiel.fr/"
+    ],
+    [
+     "维基百科：莫里产区",
+     "https://fr.wikipedia.org/wiki/Maury_(AOC)"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "13.95 欧（圣诞酒展，到 2027-01-03），2018 年份，75cl；酒精度 16.5；黑歌海娜；红黑果子、布拉特樱桃，厚而细；能放 10 年以上；买家说配黑巧克力、洛克福奶酪",
+    "https://www.e.leclerc/fp/mas-amiel-vintage-bio-2018-maury-vin-doux-naturel-aop-rouge-75-cl-3281540032080"
+   ],
+   [
+    "10 年 20.50、15 年 22.75、30 年 37.50 欧；Vintage 2014 到 2017 年份、VDN 2020 年份在列但没标价",
+    "https://www.e.leclerc/recherche?q=mas%20amiel%20maury"
+   ],
+   [
+    "30 年官网 70 欧（75cl）；在阿格利河谷，两边石灰岩山；1816 年建",
+    "https://www.masamiel.fr/"
+   ],
+   [
+    "1816 年 Raymond Etienne Amiel 牌局赢自佩皮尼昂主教，10 公顷葡萄；1907 年银行家 Charles Dupuy；儿子 Jean 战后做天然甜酒；1999 年 Olivier Decelle 接手，226 公顷里 155 公顷葡萄；2017 年有机，2020 年生物动力",
+    "https://www.masamiel.fr/pages/histoire"
+   ],
+   [
+    "带皮加酒精；Vintage 浸皮 30 天，罐里过头一个冬天，再装瓶慢慢变；老酒那一路在 60 升大玻璃瓶里露天放一年，再进大桶",
+    "https://www.masamiel.fr/pages/vinification-vins-doux"
+   ],
+   [
+    "1936 年 8 月成 AOC；干红 2011 年份起准许；糖至少 252 克/升；加 5% 到 10% 的 96 度中性酒精；成品 15 到 18 度；黑色页岩",
+    "https://fr.wikipedia.org/wiki/Maury_(AOC)"
+   ],
+   [
+    "黑莓味、放久了的变化按同类写的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-mas-de-la-dame-stele",
+  "seq": null,
+  "zh": "夫人庄 石碑红",
+  "short": "夫人庄 石碑",
+  "aka": [
+   "马斯拉达姆",
+   "La Stèle"
+  ],
+  "name": "Mas de la Dame La Stèle Rouge Les Baux-de-Provence",
+  "maker": "Mas de la Dame",
+  "mz": "夫人庄",
+  "reg": "fr-provence-baux",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "西拉",
+   "赤霞珠",
+   "歌海娜",
+   "慕合怀特"
+  ],
+  "abv": "13.5–14.5",
+  "lev": [
+   4,
+   3.5,
+   3,
+   3.5
+  ],
+  "kw": [
+   "熟果子",
+   "甘草",
+   "烤青椒",
+   "香料"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2017,
+  "y1": 2022,
+  "type": "rhone-s",
+  "now": {
+   "p": 18.5,
+   "c": "EUR",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "酒庄网店",
+   "u": "https://masdeladame.com/p/la-stele-rouge-2022/",
+   "k": "6 瓶起卖"
+  },
+  "text": {
+   "one": "莱博石头城脚下的老庄子，四种葡萄混酿，木桶里养一年，收尾有烤青椒味。",
+   "what": [
+    "莱博在普罗旺斯西头的阿尔皮勒山，山顶是座石头小城，七个村围着山种葡萄。早先它算在艾克斯丘里头，红和桃红 1995 年分出来单过。规矩也不同：赤霞珠最多两成，2023 年起全产区的葡萄都是有机的。",
+    "夫人庄在山的南坡，葡萄连成一整片，还种着橄榄。"
+   ],
+   "money": [
+    "酒庄网店标 18.5 欧，2022 年份，六瓶一组卖；眼下买五送一，92.5 欧拿六瓶，摊下来十五欧多。他家便宜的有 9.8 欧，贵的 40 欧。"
+   ],
+   "now": [
+    "2022 年份刚能喝，涩还紧，2030 到 2033 年才顺。酒庄说这款能放 10 年，那就是 2032 年前后；最晚别过 2036 年。现在开就先倒出来放一个钟头。"
+   ],
+   "get": "酒庄网店六瓶起卖，红酒那一栏里认 La Stèle。",
+   "nose": "香料味冲在前面，熟透的果子、甘草跟在后头。",
+   "mouth": "饱满，涩抓得住舌头，熟果子打底，夹着点甘草的甜。",
+   "end": "最后冒出一点烤青椒味，不生。",
+   "cmp": "跟张裕解百纳一样有青椒味，这瓶是烤过的那种。厚一格，涩一格，酸一样，酒劲大一截。",
+   "land": [
+    "碎石坡是山石风化滚下来的，石灰里掺黏土，水一浇就漏光。当地有股干冷的北风，叫密斯脱拉，一年有一百来天刮得猛，葡萄叶子干得快，不容易得病。"
+   ],
+   "food": [
+    [
+     "虎皮青椒酿肉",
+     "青椒煎出焦边，跟它收尾的味道对上了。"
+    ],
+    [
+     "煎小牛排",
+     "酒庄自己推荐的，还提了卡马格的公牛肉。"
+    ],
+    [
+     "红烧兔肉",
+     "酒庄说秋天的野味也配。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-berne-cotes-de-provence",
+     "普罗旺斯丘的，轻一格，涩少一格，9 欧"
+    ],
+    [
+     "w-saint-cosme-gigondas",
+     "厚薄、涩、酸都一样，百里香味更重"
+    ],
+    [
+     "w-tempier-bandol",
+     "普罗旺斯海边的，涩多半格，41 欧"
+    ]
+   ],
+   "label": [
+    [
+     "Les Baux-de-Provence",
+     "莱博，产区名，也是山顶那座石头城"
+    ],
+    [
+     "La Stèle",
+     "“石碑”，这款酒的名字"
+    ],
+    [
+     "Mas de la Dame",
+     "夫人庄，Mas 是南法的农庄"
+    ],
+    [
+     "Rouge",
+     "红"
+    ]
+   ],
+   "story": [
+    "1903 年，勃艮第酒商奥古斯特·费伊路过这里，看上了这座葡萄园围着的老农庄，留了下来。传到第四代，现在是他的两位曾孙女卡罗琳和安妮在管。酒庄说，梵高画过这里，诺查丹玛斯和波伏娃也都写到过它。"
+   ],
+   "src": [
+    [
+     "夫人庄网店：石碑红",
+     "https://masdeladame.com/p/la-stele-rouge-2022/"
+    ],
+    [
+     "夫人庄网店：红酒价目",
+     "https://www.masdeladame.com/c/vins-rouges/"
+    ],
+    [
+     "夫人庄官网：来历",
+     "https://www.masdeladame.com/le-domaine/"
+    ],
+    [
+     "维基百科：莱博产区",
+     "https://fr.wikipedia.org/wiki/Les-baux-de-provence_(AOC)"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "18.5 欧，2022 年份；6 瓶一组 92.5 欧（5+1）；没写瓶子大小，大瓶另设一栏，按 750 毫升算；AOP Les Baux-de-Provence",
+    "https://masdeladame.com/p/la-stele-rouge-2022/"
+   ],
+   [
+    "以西拉和赤霞珠为主，加歌海娜、慕合怀特，没给比例；橡木桶一年，新桶、用过一回和两回的桶都有；能放 10 年；辛香、熟果、甘草、收尾烤青椒；配小牛排、卡马格公牛、野味",
+    "https://masdeladame.com/p/la-stele-rouge-2022/"
+   ],
+   [
+    "La Gourmande 9.80 欧、L’Infernal 40 欧",
+    "https://www.masdeladame.com/c/vins-rouges/"
+   ],
+   [
+    "1903 年 Auguste Faye；四代；曾孙女 Caroline Missoffe、Anne Poniatowski；官网说诺查丹玛斯、梵高、波伏娃都跟它有关系，没细讲",
+    "https://www.masdeladame.com/le-domaine/"
+   ],
+   [
+    "在阿尔皮勒山南麓，葡萄园 57 公顷连成一片，另有橄榄园",
+    "https://www.masdeladame.com/"
+   ],
+   [
+    "红和桃红 1995 年 4 月成 AOC，白 2011 年；1956 年起属于艾克斯丘；7 个村；赤霞珠最多 20%；风大的日子约 100 天；2023 年起收的葡萄 100% 有机",
+    "https://fr.wikipedia.org/wiki/Les-baux-de-provence_(AOC)"
+   ],
+   [
+    "适饮类型借了“南罗讷各村”那一档：葡萄差不多，头尾也跟酒庄说的 10 年对得上",
+    "https://masdeladame.com/p/la-stele-rouge-2022/"
+   ],
+   [
+    "入口那句按同类写的；酒精度是估的，网店没写；年份滑条最老一年也是估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-vignelaure-rouge",
+  "seq": null,
+  "zh": "维涅罗尔城堡 红",
+  "short": "维涅罗尔",
+  "aka": [
+   "维尼洛尔",
+   "Vignelaure"
+  ],
+  "name": "Château Vignelaure Rouge Coteaux d’Aix-en-Provence",
+  "maker": "Château Vignelaure",
+  "mz": "维涅罗尔城堡",
+  "reg": "fr-provence-aix",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "赤霞珠",
+   "西拉"
+  ],
+  "pct": [
+   50,
+   50
+  ],
+  "pctv": "2019 年份",
+  "abv": "14",
+  "lev": [
+   4,
+   3.5,
+   3.5,
+   3.5
+  ],
+  "kw": [
+   "黑加仑",
+   "黑樱桃",
+   "可可",
+   "野香草",
+   "香料"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0,
+  "vin": 2019,
+  "y0": 2016,
+  "y1": 2019,
+  "type": "midi-top",
+  "now": {
+   "p": 26,
+   "c": "EUR",
+   "v": 2019,
+   "d": "2026-12-25",
+   "s": "酒庄网店",
+   "u": "https://vignelaure.com/produit/rouge-2019-2/"
+  },
+  "ps": [
+   {
+    "p": 27,
+    "c": "EUR",
+    "v": 2018,
+    "d": "2026-12-25",
+    "s": "酒庄网店",
+    "u": "https://vignelaure.com/boutique/"
+   },
+   {
+    "p": 28,
+    "c": "EUR",
+    "v": 2017,
+    "d": "2026-12-25",
+    "s": "酒庄网店",
+    "u": "https://vignelaure.com/boutique/"
+   },
+   {
+    "p": 29,
+    "c": "EUR",
+    "v": 2016,
+    "d": "2026-12-25",
+    "s": "酒庄网店",
+    "u": "https://vignelaure.com/boutique/"
+   }
+  ],
+  "text": {
+   "one": "把波尔多的赤霞珠种到普罗旺斯山上，酒庄先替你放满六年才卖。",
+   "what": [
+    "艾克斯丘围着艾克斯城，四十九个村，八成半的产量是桃红，红的不到一成。维涅罗尔在城北边的山上，1970 年出头一个年份的红酒，走的是耐放的路。",
+    "赤霞珠和西拉各一半，藤平均四十五岁上下，旧桶为主养 24 个月。"
+   ],
+   "money": [
+    "酒庄网店现在能买四个年份：2019 年份 26 欧，2018 年份 27 欧，2017 年份 28 欧，2016 年份 29 欧，老一岁加一欧。价里有一份，是酒庄替你存酒的钱。"
+   ],
+   "now": [
+    "买回来就能开，喝前先倒进醒酒器。2019 年份真正顺的是 2028 到 2032 年。酒庄说至少还能放 10 年，家里存着的，2037 年前开掉。"
+   ],
+   "get": "去酒庄网店买，能单瓶下单，年份自己挑。标着 Le Page 的是便宜款，别点错。",
+   "nose": "黑加仑和黑樱桃，混着晒干的野草香，还有香料和可可。",
+   "mouth": "果味很集中，涩细，酸把它提得清爽，不闷。",
+   "end": "可可和一点草药味，留得不短。",
+   "cmp": "拿靓茨伯比最看得出来：都有黑加仑，这瓶轻半格，涩少一整格，酸一样，酒劲小半格，多了普罗旺斯的野草味。",
+   "land": [
+    "葡萄园在海拔 350 到 480 米，一共 56 公顷，黏土、石灰岩、碎石一块块岔着。南边白天热，到了这个高度夜里就凉下来，葡萄熟得慢，酸才留得住。"
+   ],
+   "food": [
+    [
+     "烤羊排",
+     "酒庄推荐羊肉，羊油配赤霞珠的涩正合适。"
+    ],
+    [
+     "葱烧海参",
+     "汁浓胶质多，它的酸能把嘴里的黏劲冲开。"
+    ],
+    [
+     "啤酒鸭",
+     "酒庄也写了配禽肉，鸭肉肥，要点涩。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-chateau-simone-palette",
+     "也在艾克斯边上，涩和酸一样，59 欧"
+    ],
+    [
+     "w-berne-cotes-de-provence",
+     "普罗旺斯丘的，轻一格，涩少一格，9 欧"
+    ],
+    [
+     "w-montes-alpha-cabernet",
+     "智利赤霞珠，涩少半格，国内好买"
+    ]
+   ],
+   "label": [
+    [
+     "Coteaux d’Aix-en-Provence",
+     "艾克斯丘，产区名"
+    ],
+    [
+     "Château Vignelaure",
+     "维涅罗尔城堡，酒庄名"
+    ],
+    [
+     "Cabernet Sauvignon",
+     "赤霞珠，葡萄名"
+    ],
+    [
+     "Agriculture Biologique",
+     "有机种植，这家的红酒 2018 年起认证"
+    ]
+   ],
+   "story": [
+    "六十年代，波尔多列级庄拉拉贡的老东家乔治·布吕内看中了这片山。1966 年，他从拉拉贡剪来赤霞珠的枝条接上去，酒庄说这在当时算大胆的。",
+    "1972 年，他又在石灰岩里凿出地下酒窖和画廊。2026 年，尼尔·尤特利一家接手，总经理菲利普·布吕留任。"
+   ],
+   "src": [
+    [
+     "维涅罗尔网店：2019 年份红",
+     "https://vignelaure.com/produit/rouge-2019-2/"
+    ],
+    [
+     "维涅罗尔网店：各年份价",
+     "https://vignelaure.com/boutique/"
+    ],
+    [
+     "维涅罗尔官网：来历",
+     "https://vignelaure.com/le-domaine/"
+    ],
+    [
+     "维涅罗尔官网：城堡系列",
+     "https://vignelaure.com/chateau-vignelaure/"
+    ],
+    [
+     "维基百科：艾克斯丘产区",
+     "https://fr.wikipedia.org/wiki/Coteaux-d%27aix-en-provence"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "26 欧一瓶 75cl，含税，2019 年份；AOC Coteaux d’Aix en Provence；酒精度 14；赤霞珠 50、西拉 50；藤平均约 45 年；228 升和 440 升木桶 24 个月，10% 新桶；至少还能放 10 年",
+    "https://vignelaure.com/produit/rouge-2019-2/"
+   ],
+   [
+    "黑加仑、黑樱桃、灌木香草、香料、可可；涩细、集中、酸清新；配野味、禽肉、羊肉、红肉；建议先醒",
+    "https://vignelaure.com/produit/rouge-2019-2/"
+   ],
+   [
+    "2018 年份 27 欧、2017 年份 28 欧、2016 年份 29 欧；Le Page 红 2021 年份 11.90 欧",
+    "https://vignelaure.com/boutique/"
+   ],
+   [
+    "在庄里至少放六年才卖，酒庄笼统说能放 15 到 20 年",
+    "https://vignelaure.com/chateau-vignelaure/"
+   ],
+   [
+    "Georges Brunet 原是拉拉贡（上梅多克三级庄）东家；1966 年从那边取枝条；1970 年头一个红；1972 年地下酒窖和画廊；2026 年 Neil Utley 一家接手，Philippe Bru 续任；56 公顷，350 到 480 米；红的 2018 年起有机认证",
+    "https://vignelaure.com/le-domaine/"
+   ],
+   [
+    "1985 年 12 月成 AOC；49 个村；桃红约 85%，红约 8%；赤霞珠等辅助品种合计不超过 30%（跟这瓶的 50% 对不上，正文照酒庄页写，没提这条规定）",
+    "https://fr.wikipedia.org/wiki/Coteaux-d%27aix-en-provence"
+   ]
+  ]
+ }
+]

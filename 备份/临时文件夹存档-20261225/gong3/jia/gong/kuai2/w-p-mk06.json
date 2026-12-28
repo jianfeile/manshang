@@ -1,0 +1,1767 @@
+[
+ {
+  "seq": null,
+  "id": "w-masciarelli-montepulciano",
+  "zh": "马夏雷利 阿布鲁佐蒙特布查诺",
+  "short": "马夏雷利",
+  "aka": [
+   "玛莎蕾丽"
+  ],
+  "name": "Masciarelli Montepulciano d’Abruzzo",
+  "maker": "Masciarelli",
+  "mz": "马夏雷利酒庄",
+  "reg": "it-abruzzo-montepulciano",
+  "cls": "DOC",
+  "tier": "平价",
+  "gr": [
+   "蒙特布查诺"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "酒庄官网",
+  "abv": "13.5",
+  "lev": [
+   3,
+   2.5,
+   3,
+   3
+  ],
+  "kw": [
+   "黑樱桃",
+   "黑莓",
+   "甘草"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "ita",
+  "vin": 2024,
+  "y0": 2018,
+  "y1": 2024,
+  "type": "it-south",
+  "now": {
+   "p": 7.8,
+   "c": "EUR",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "Bernabei（意大利网店）",
+   "u": "https://www.bernabei.it/montepulciano-d-abruzzo-masciarelli-2022",
+   "k": "促销价"
+  },
+  "text": {
+   "one": "阿布鲁佐的日常红，只用蒙特布查诺，不进木桶，打折时不到 8 欧。",
+   "what": [
+    "意大利中部靠东的阿布鲁佐，这家酒庄 1981 年由詹尼·马夏雷利建起来。这瓶归在它家的“经典系列”，葡萄全是蒙特布查诺。",
+    "酿好了只在不锈钢罐里放着，所以喝不到香草、烤木头那类味道，剩下的就是果子。"
+   ],
+   "money": [
+    "意大利网店 Bernabei 现在 7.8 欧，折前 9.9 欧。同一家店里，这个庄的珍藏款 Marina Cvetic 卖 29 欧，是它的三倍多。"
+   ],
+   "now": [
+    "现在卖的 2024 年份，头三年果味足，也就是 2027 年以前。没进过木桶，放久了只会一年比一年淡，2029 年以前喝掉。"
+   ],
+   "get": "意大利网店买得到。同一个庄瓶子好几样，看准标上没有 Riserva 的那瓶。",
+   "nose": "黑樱桃、黑莓，凑近有点甘草，还有树底下落叶的味道。",
+   "mouth": "不薄，汁水足。涩细细一层，酸刚好够解腻。",
+   "end": "果味和甘草一起退，收得干净。",
+   "cmp": "厚薄和酸跟红魔鬼赤霞珠一样，涩少半格。红魔鬼带香草、咖啡味，它没有，换成了甘草。",
+   "land": [
+    "葡萄从六个村镇收来，海拔 200 到 400 米。酒庄在阿布鲁佐的四个省都有地，加起来六十多块，零零散散的。"
+   ],
+   "food": [
+    [
+     "孜然羊肉",
+     "羊肉膻，它的果味和甘草能盖住一些。"
+    ],
+    [
+     "番茄牛腩",
+     "番茄酸，它也有酸，不会显得发闷。"
+    ],
+    [
+     "肉酱千层面",
+     "意大利人的家常搭法，肉酱够浓。"
+    ],
+    [
+     "卤鸭腿",
+     "卤料里本来就有甘草、桂皮。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-zonin-montepulciano-dabruzzo",
+     "同样的葡萄，价钱挨着，酸再低半格"
+    ],
+    [
+     "w-emidio-pepe-montepulciano",
+     "同产区的名庄，64 欧，更涩"
+    ],
+    [
+     "w-casillero-cabernet",
+     "国内好找，多了香草和咖啡味"
+    ]
+   ],
+   "label": [
+    [
+     "Montepulciano d’Abruzzo",
+     "阿布鲁佐产的蒙特布查诺，前半截是葡萄名"
+    ],
+    [
+     "DOC",
+     "意大利的法定产区，管产地和用什么葡萄"
+    ],
+    [
+     "Linea Classica",
+     "经典系列，这瓶归在这里头"
+    ],
+    [
+     "Marina Cvetic",
+     "同一个庄贵一截的系列，别拿错"
+    ]
+   ],
+   "story": [
+    "詹尼买过两只 700 升的法国大桶，搁在酒窖里，后来被玛丽娜·茨韦蒂奇翻了出来，庄里贵的那个系列用的就是她的名字。2010 年收了葡萄，她拿其中一只养了 30 个月白葡萄酒，起名“詹尼的桶”。"
+   ],
+   "myth": [
+    [
+     "蒙特布查诺就是托斯卡纳那个镇子的酒。",
+     "两回事。这瓶的蒙特布查诺是葡萄名；托斯卡纳那个是镇名，酒主要用桑娇维塞。"
+    ]
+   ],
+   "src": [
+    [
+     "酒庄官网：这款酒",
+     "https://www.masciarelli.it/en/i-vini/montepulciano-dabruzzo-linea-classica/"
+    ],
+    [
+     "酒庄官网：来历",
+     "https://www.masciarelli.it/en/"
+    ],
+    [
+     "Bernabei：标价和度数",
+     "https://www.bernabei.it/montepulciano-d-abruzzo-masciarelli-2022"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Bernabei 2024 年份 0.75 升，现价 7.8 欧（-21%），近 30 天最低 9.9 欧",
+    "https://www.bernabei.it/montepulciano-d-abruzzo-masciarelli-2022"
+   ],
+   [
+    "酒精度 13.5，蒙特布查诺 100%；红果、香料、甘草，单宁柔和；标着现在就能喝",
+    "https://www.bernabei.it/montepulciano-d-abruzzo-masciarelli-2022"
+   ],
+   [
+    "蒙特布查诺 100%，不用木桶，只在不锈钢罐里熟化；海拔约 200–400 米，列了六个村镇",
+    "https://www.masciarelli.it/en/i-vini/montepulciano-dabruzzo-linea-classica/"
+   ],
+   [
+    "深色樱桃、黑莓、黑树莓、林下植物；单宁细，酸适中，中等到饱满",
+    "https://www.masciarelli.it/en/i-vini/montepulciano-dabruzzo-linea-classica/"
+   ],
+   [
+    "1981 年 Gianni Masciarelli 建；四个省、60 多个地块；2010 年两只法国桶的事，酿的是白葡萄酒",
+    "https://www.masciarelli.it/en/"
+   ],
+   [
+    "同店 Marina Cvetic 珍藏 2022 年份 29 欧",
+    "https://www.bernabei.it/catalogsearch/result/?q=masciarelli"
+   ],
+   [
+    "中文名没查到官方写法，照名单写的",
+    ""
+   ]
+  ],
+  "rk": [],
+  "screw": 0
+ },
+ {
+  "seq": null,
+  "id": "w-zaccagnini-tralcetto",
+  "zh": "扎卡尼尼 小树枝",
+  "short": "小树枝红",
+  "aka": [
+   "扎卡尼尼",
+   "Tralcetto"
+  ],
+  "name": "Zaccagnini Il Vino dal Tralcetto Montepulciano d’Abruzzo",
+  "maker": "Cantina Zaccagnini",
+  "mz": "扎卡尼尼酒庄",
+  "reg": "it-abruzzo-montepulciano",
+  "cls": "DOC",
+  "tier": "平价",
+  "gr": [
+   "蒙特布查诺"
+  ],
+  "abv": "12.5–13.5",
+  "lev": [
+   3,
+   2.5,
+   3,
+   2.5
+  ],
+  "kw": [
+   "黑樱桃",
+   "李子",
+   "甘草"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "ita",
+  "vin": 2024,
+  "y0": 2018,
+  "y1": 2024,
+  "type": "it-south",
+  "now": {
+   "p": 8.9,
+   "c": "EUR",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "Xtrawine（意大利网店）",
+   "u": "https://www.xtrawine.com/search?q=zaccagnini",
+   "k": "标着售罄"
+  },
+  "ps": [
+   {
+    "p": 22.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "酒名里带着“小树枝”的阿布鲁佐红，软，黑樱桃味，8.9 欧。",
+   "what": [
+    "扎卡尼尼有个系列叫 Tralcetto，意大利语是葡萄藤上的小枝子。红的这瓶是阿布鲁佐蒙特布查诺，葡萄也叫蒙特布查诺，皮黑，颜色深。同系列还有白的，也有去了酒精的。"
+   ],
+   "money": [
+    "意大利网店 Xtrawine 标 8.9 欧，2024 年份。到了加拿大 BC 省要 22.99 加元，还没算税。",
+    "同系列不含酒精的那瓶红酒，标价 13 欧，比正经有酒精的还贵，下单前看清有没有 Zero Alcol。"
+   ],
+   "now": [
+    "2024 年份买回来就能开，黑樱桃味能鲜到 2027 年。再往后果子味就往下掉，2029 年算到头。"
+   ],
+   "get": "加拿大 BC 省公卖店有。网上搜的时候打 Tralcetto，比打酒庄名准。",
+   "nose": "黑樱桃、李子，后面有点甘草的甜味。",
+   "mouth": "软，果子味占大头。涩不重，有点酸，配油的菜不腻。",
+   "end": "留一点甘草味，不长。",
+   "cmp": "跟木桐嘉棣一个份量，涩、酸、酒劲都对得上。差在味道：木桐是酸樱桃，它的果子更黑、更熟。",
+   "land": [
+    "阿布鲁佐一边是亚得里亚海，一边是亚平宁山，坡地夹在当中。白天晒，晚上山风下来凉，葡萄熟得透，酸还留得住。"
+   ],
+   "food": [
+    [
+     "披萨",
+     "饼上有番茄有奶酪，软一点的红正合适。"
+    ],
+    [
+     "小炒黄牛肉",
+     "有点辣也不怕，它涩轻，不会越喝越烧。"
+    ],
+    [
+     "梅菜扣肉",
+     "肥肉腻，靠它那点酸清一清。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-zonin-montepulciano-dabruzzo",
+     "同产区同葡萄，便宜一欧，酸低半格"
+    ],
+    [
+     "w-doppio-passo-primitivo",
+     "南边普利亚的，也是熟果子一路"
+    ],
+    [
+     "w-mouton-cadet",
+     "份量差不多，国内更好找"
+    ]
+   ],
+   "label": [
+    [
+     "dal Tralcetto",
+     "从小枝子上来的，这个系列的名字"
+    ],
+    [
+     "Montepulciano d’Abruzzo",
+     "阿布鲁佐产的蒙特布查诺"
+    ],
+    [
+     "Zero Alcol",
+     "不含酒精，跟这瓶是两样东西"
+    ],
+    [
+     "Riserva",
+     "珍藏，放的年头更长，这瓶没有这个字"
+    ]
+   ],
+   "story": [
+    "小树枝往上还有一瓶圣克莱门特珍藏，2019 年份 26 欧。阿布鲁佐有座老修道院也叫这个名字，871 年路易二世建的，还的是他被关在贝内文托时许的愿。他是查理大帝的曾孙。"
+   ],
+   "src": [
+    [
+     "维基：圣克莱门特修道院",
+     "https://en.wikipedia.org/wiki/San_Clemente_a_Casauria"
+    ],
+    [
+     "Xtrawine：扎卡尼尼各款标价",
+     "https://www.xtrawine.com/search?q=zaccagnini"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "San Clemente a Casauria 修道院在阿布鲁佐佩斯卡拉省，871 年路易二世建，他是查理大帝曾孙，被关在贝内文托时许的愿；酒跟它同名，酒庄有没有这么说没查到",
+    "https://en.wikipedia.org/wiki/San_Clemente_a_Casauria"
+   ],
+   [
+    "Xtrawine：Tralcetto 2024 年份 8.9 欧；页面没写瓶子大小，显示售罄",
+    "https://www.xtrawine.com/search?q=zaccagnini"
+   ],
+   [
+    "同页：不含酒精的红 13 欧、白 13 欧；Chronicon 2023 年份 12.5 欧；San Clemente Casauria 珍藏 2019 年份 26 欧；同系列白 7.8 欧",
+    "https://www.xtrawine.com/search?q=zaccagnini"
+   ],
+   [
+    "BC 省 MONTEPULCIANO D’ABRUZZO - ZACCAGNINI TRALCETTO 0.75 升 22.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "酒庄官网打开是空的，酒庄来历没查到，瓶颈绑葡萄枝的说法也没查到，正文没写",
+    ""
+   ],
+   [
+    "味道按同类写的",
+    ""
+   ],
+   [
+    "酒精度是估的",
+    ""
+   ],
+   [
+    "葡萄按产区名写的，比例没查到",
+    ""
+   ]
+  ],
+  "rk": [],
+  "screw": 0
+ },
+ {
+  "seq": null,
+  "id": "w-carpineto-farnito-cabernet",
+  "zh": "卡皮内托 法尼托 赤霞珠",
+  "short": "法尼托赤霞珠",
+  "aka": [
+   "卡皮内托",
+   "Farnito"
+  ],
+  "name": "Carpineto Farnito Cabernet Sauvignon Toscana",
+  "maker": "Carpineto",
+  "mz": "卡皮内托酒庄",
+  "reg": "it-toscana-igt",
+  "cls": "托斯卡纳 IGT",
+  "tier": "常见",
+  "gr": [
+   "赤霞珠"
+  ],
+  "abv": "13.5–14",
+  "lev": [
+   4,
+   3.5,
+   3,
+   3.5
+  ],
+  "kw": [
+   "黑加仑",
+   "黑樱桃",
+   "雪松",
+   "烟草"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "ita",
+  "vin": 2020,
+  "y0": 2012,
+  "y1": 2020,
+  "type": "supertuscan",
+  "now": {
+   "p": 26,
+   "c": "EUR",
+   "v": 2020,
+   "d": "2026-12-25",
+   "s": "酒庄官网商城",
+   "u": "https://www.carpineto.com/shop"
+  },
+  "text": {
+   "one": "基安蒂的酒庄拿赤霞珠酿的一瓶红，放了几年才卖，官网 26 欧。",
+   "what": [
+    "卡皮内托的家在经典基安蒂的格雷韦镇，下头一个叫杜达的小村子。铺子里摆的多是桑娇维塞做的酒，这瓶换成了赤霞珠。",
+    "级别写的是托斯卡纳 IGT，管得松，外来葡萄也能单独装瓶。天娜那种贵得多的名酒，写的也是这个级别。"
+   ],
+   "money": [
+    "官网商城 26 欧，2020 年份。同一个铺子里，普通的经典基安蒂 15 欧，特选 54 欧。它家的经典基安蒂珍藏，也是 2020 年份，意大利网店卖 22 欧。"
+   ],
+   "now": [
+    "2020 年份已经能喝，只是涩还冲，倒出来晾一个小时会软不少。2027 到 2032 年更顺，烟草味也会多起来。存得好能放到 2037 年。"
+   ],
+   "get": "酒庄自己的网上铺子有货。同一家的 Dogajolo 是另一个系列，下单看清名字。",
+   "nose": "黑加仑、黑樱桃，带点雪松木头和烟草。",
+   "mouth": "厚，涩得明显，像喝了口浓红茶，要就着肉。",
+   "end": "烟草和木头味留得比果味久。",
+   "cmp": "厚薄、酸、酒劲都赶上蒙特斯欧法，涩还多半格。蒙特斯有烟熏、咖啡味，它换成雪松木头。",
+   "land": [
+    "格雷韦夹在佛罗伦萨和锡耶纳当中，老底子是桑娇维塞的地盘。赤霞珠是后来的，皮厚、颜色深，酿出来比本地葡萄黑，涩也重。"
+   ],
+   "food": [
+    [
+     "炖羊排",
+     "肉肥，涩才不显得扎嘴。"
+    ],
+    [
+     "黑椒牛排",
+     "胡椒和烟草味是一路的。"
+    ],
+    [
+     "酱牛肉",
+     "冷吃有嚼头，配厚一点的红。"
+    ],
+    [
+     "清蒸鱼（别配）",
+     "涩碰上鱼，嘴里发腥。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-villa-antinori-rosso",
+     "同一个级别，便宜约 7 欧，涩少半格"
+    ],
+    [
+     "w-montes-alpha-cabernet",
+     "也是赤霞珠，便宜约 10 欧，涩轻些"
+    ],
+    [
+     "w-santa-cristina",
+     "托斯卡纳的日常款，不到 10 欧"
+    ]
+   ],
+   "label": [
+    [
+     "Farnito",
+     "这个系列的名字"
+    ],
+    [
+     "Cabernet Sauvignon",
+     "赤霞珠"
+    ],
+    [
+     "Toscana IGT",
+     "托斯卡纳产，级别比 DOCG 松，葡萄随酒庄选"
+    ],
+    [
+     "2020",
+     "采收的年份"
+    ]
+   ],
+   "story": [
+    "1967 年，乔瓦尼·卡洛·萨凯特和安东尼奥·马里奥·扎凯奥在杜达合伙建了卡皮内托。现在一年卖三百万瓶上下，约 95% 是红的。酒庄说，红酒大半要放够三年才拿出来卖。"
+   ],
+   "src": [
+    [
+     "卡皮内托官网商城：标价和来历",
+     "https://www.carpineto.com/shop"
+    ],
+    [
+     "Xtrawine：经典基安蒂珍藏标价",
+     "https://www.xtrawine.com/search?q=carpineto"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Farnito Cabernet Sauvignon Toscana IGT 2020 年份 26 欧；页面没写瓶子大小、比例、度数",
+    "https://www.carpineto.com/shop"
+   ],
+   [
+    "同店：经典基安蒂 2024 年份 15 欧（缺货），格雷韦特选 2021 年份 54 欧；满 50 欧免运费",
+    "https://www.carpineto.com/shop"
+   ],
+   [
+    "1967 年 Giovanni Carlo Sacchet 和 Antonio Mario Zaccheo 建，在 Greve in Chianti 的 Dudda",
+    "https://www.carpineto.com/shop"
+   ],
+   [
+    "年产约 300 万瓶，约 95% 是红酒，大部分放三年或更久才卖",
+    "https://www.carpineto.com/shop"
+   ],
+   [
+    "酒精度是估的",
+    ""
+   ],
+   [
+    "味道按同类写的",
+    ""
+   ],
+   [
+    "原名单是 Dogajolo Rosso：酒庄商城里只剩白的，几家店都没有，换成同产区同酒庄这款",
+    "https://www.carpineto.com/shop"
+   ],
+   [
+    "Xtrawine：Carpineto 经典基安蒂珍藏 2020 年份 22 欧",
+    "https://www.xtrawine.com/search?q=carpineto"
+   ]
+  ],
+  "rk": [],
+  "screw": 0
+ },
+ {
+  "seq": null,
+  "id": "w-gabbiano-chianti-classico",
+  "zh": "佳碧诺 经典基安蒂",
+  "short": "佳碧诺",
+  "aka": [
+   "加比亚诺",
+   "加比亚诺城堡"
+  ],
+  "name": "Castello di Gabbiano Chianti Classico",
+  "maker": "Castello di Gabbiano",
+  "mz": "佳碧诺城堡",
+  "reg": "it-toscana-cc",
+  "cls": "DOCG",
+  "rk": [
+   [
+    "docg",
+    1
+   ]
+  ],
+  "tier": "常见",
+  "gr": [
+   "桑娇维塞"
+  ],
+  "abv": "13–14",
+  "lev": [
+   3,
+   3,
+   3.5,
+   3
+  ],
+  "kw": [
+   "樱桃",
+   "李子",
+   "紫罗兰",
+   "淡香料"
+  ],
+  "depth": 3,
+  "shape": "bordeaux",
+  "look": "ita",
+  "vin": 2024,
+  "y0": 2017,
+  "y1": 2024,
+  "type": "chianti-cl",
+  "now": {
+   "p": 22.99,
+   "c": "CAD",
+   "d": "2026-09",
+   "s": "加拿大 BC 省专卖",
+   "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+   "tx": 0
+  },
+  "text": {
+   "one": "佛罗伦萨省一座城堡的经典基安蒂，樱桃味，酸得明显，配番茄菜顺手。",
+   "what": [
+    "城堡在梅尔卡塔莱-瓦尔迪佩萨，门口那条路就用它的名字。这瓶是经典基安蒂，比不带“经典”二字的基安蒂划得更小、管得更严。",
+    "主角是桑娇维塞，托斯卡纳种得最多的红葡萄。"
+   ],
+   "money": [
+    "加拿大 BC 省把这家三档都摆齐了：普通基安蒂 14.99 加元，这瓶 22.99，珍藏 31.99，都没算税。一档差八九块。"
+   ],
+   "now": [
+    "要是 2024 年份，现在刚到能喝的时候，酸有点尖。愿意等就放到 2028 到 2031 年，涩会软下来，果味里多点干花香。再晚别过 2033 年。"
+   ],
+   "get": "加拿大 BC 省公卖店有。标上要有 Classico，没有的是便宜那瓶。",
+   "nose": "红樱桃、李子，一点紫罗兰花香。",
+   "mouth": "不厚，酸先冒头，涩跟在后面，像吃带皮的李子。",
+   "end": "酸和一点香料味收尾，嘴里清爽。",
+   "cmp": "四样都比鲁芬诺公爵珍藏低半格：厚薄、涩、酸、酒劲。公爵有烟草、黑巧克力，它简单，就是樱桃李子。",
+   "land": [
+    "梅尔卡塔莱在经典基安蒂的西北角，离佛罗伦萨近。这一带坡多，葡萄和橄榄挨着种。桑娇维塞天生酸高、颜色浅，所以这瓶倒出来是透亮的红，喝着提神。"
+   ],
+   "food": [
+    [
+     "番茄炒蛋",
+     "番茄的酸跟它的酸碰得上。"
+    ],
+    [
+     "回锅肉",
+     "油多，酸能刮一刮。"
+    ],
+    [
+     "肉丸意面",
+     "红酱酸，肉丸有油，两头它都顾得上。"
+    ],
+    [
+     "盐水鸭",
+     "咸香、不腻，樱桃味不抢鸭子的鲜。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-ricasoli-brolio",
+     "同产区，酸多半格，带点甜香料味"
+    ],
+    [
+     "w-rocca-delle-macie-chianti-classico",
+     "同产区，多一点香草味"
+    ],
+    [
+     "w-ruffino-chianti",
+     "不带“经典”的，便宜些，涩少半格"
+    ]
+   ],
+   "label": [
+    [
+     "Chianti Classico",
+     "经典基安蒂，基安蒂最早的那块地方"
+    ],
+    [
+     "DOCG",
+     "意大利法定产区里管得最严的一级"
+    ],
+    [
+     "Castello",
+     "城堡"
+    ],
+    [
+     "Cavaliere d’Oro",
+     "金骑士，同一家便宜那瓶普通基安蒂的名字"
+    ]
+   ],
+   "story": [
+    "城堡靠葡萄，也靠橄榄：9 公顷地上约两千棵树，采下来在自家的磨坊里榨油。铺子里还卖葡萄汁陈了十年的调味汁、带橙子香的白啤酒，还有一种晾干葡萄做的甜酒 Vinsanto，至少养五年，54 欧。"
+   ],
+   "src": [
+    [
+     "佳碧诺城堡官网",
+     "https://www.castellogabbiano.it/en/"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "BC 省 CHIANTI CLASSICO - CASTELLO DI GABBIANO 0.75 升 22.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "BC 省 CHIANTI - GABBIANO CAVALIERE D’ORO 14.99；CHIANTI CLASSICO RISERVA - GABBIANO 31.99",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "地址 Via di Gabbiano 22, Mercatale Val di Pesa（佛罗伦萨）",
+    "https://www.castellogabbiano.it/en/"
+   ],
+   [
+    "约 9 公顷橄榄园、约 2000 棵树、自家磨坊；Vinsanto 至少五年，54 欧；醋 10 年，47 欧；白啤酒有橙子香气",
+    "https://www.castellogabbiano.it/en/"
+   ],
+   [
+    "ABC Fine Wine & Spirits 标 10.99 美元，标题只写 Gabbiano Chianti，网址写 classico，分不清是哪瓶，没用",
+    "https://abcfws.com/search.php?search_query=gabbiano"
+   ],
+   [
+    "年份是估的",
+    ""
+   ],
+   [
+    "酒精度是估的（BC 省价目上写 14，常有离谱的，只当参考放宽了上限）",
+    ""
+   ],
+   [
+    "味道按同类写的",
+    ""
+   ],
+   [
+    "骑士标、美国卖得多，官网英文首页没提，没查到",
+    "https://www.castellogabbiano.it/en/"
+   ]
+  ],
+  "screw": 0
+ },
+ {
+  "seq": null,
+  "id": "w-leonardo-vitruviano-chianti",
+  "zh": "达芬奇酒庄 维特鲁威 基安蒂",
+  "short": "达芬奇基安蒂",
+  "aka": [
+   "列奥纳多",
+   "达芬奇",
+   "Leonardo"
+  ],
+  "name": "Leonardo da Vinci Vitruviano Chianti",
+  "maker": "Cantine Leonardo da Vinci",
+  "mz": "达芬奇酒庄（合作社）",
+  "reg": "it-toscana-chianti",
+  "cls": "DOCG",
+  "rk": [
+   [
+    "docg",
+    1
+   ]
+  ],
+  "tier": "平价",
+  "gr": [
+   "桑娇维塞"
+  ],
+  "abv": "12.5–13",
+  "lev": [
+   3,
+   2.5,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "樱桃",
+   "李子",
+   "黑胡椒"
+  ],
+  "depth": 3,
+  "shape": "bordeaux",
+  "look": "ita",
+  "vin": 2024,
+  "y0": 2019,
+  "y1": 2024,
+  "type": "chianti",
+  "now": {
+   "p": 9.8,
+   "c": "EUR",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "Xtrawine（意大利网店）",
+   "u": "https://www.xtrawine.com/search?q=leonardo+da+vinci+chianti",
+   "k": "标着售罄"
+  },
+  "text": {
+   "one": "芬奇镇两百多户种葡萄的合伙做的基安蒂，拿达芬奇的画起名。",
+   "what": [
+    "酿它的是一家合作社，叫达芬奇酒庄：各家种各家的葡萄，收下来交到一处酿。达芬奇是芬奇镇人，名字就是这么来的。",
+    "酒名“维特鲁威”说的是他那张素描：一个男人张开手脚，站在圆圈和方框里。"
+   ],
+   "money": [
+    "意大利网店 Xtrawine 标 9.8 欧，2024 年份。同一个名字的珍藏，2021 年份 11.5 欧，多花不到两欧，想放两年的可以上那瓶。"
+   ],
+   "now": [
+    "2024 年份不用等，从现在到 2028 年随便哪天开都行。它图的就是新鲜樱桃味，过了 2029 年只剩酸。"
+   ],
+   "get": "意大利网店有这款，眼下标着售罄。认准瓶上 Vitruviano 这个词。",
+   "nose": "樱桃、李子，尾巴上有点胡椒。",
+   "mouth": "不轻不重，软，酸在前面，涩一会儿就过去。",
+   "end": "一点胡椒味，收得快。",
+   "cmp": "涩、酒劲都跟木桐嘉棣一样，酸多半格。两瓶都有酸樱桃味，它多一点胡椒，少一点甜香料。",
+   "land": [
+    "合作社的地在芬奇镇和切雷托圭迪一带，基安蒂产区的西边，坡朝南。这里不属于“经典基安蒂”，瓶子上看不到那边专用的黑公鸡标志。"
+   ],
+   "food": [
+    [
+     "番茄鸡蛋面",
+     "汤里有酸，酒也有酸，谁也不压谁。"
+    ],
+    [
+     "京酱肉丝",
+     "甜面酱偏甜，配果味足的红。"
+    ],
+    [
+     "香肠披萨",
+     "香肠里的胡椒跟它对得上。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-piccini-chianti",
+     "法国超市不到 5 欧，更轻更软"
+    ],
+    [
+     "w-ruffino-chianti",
+     "老牌子，紫罗兰味多些，贵一点"
+    ],
+    [
+     "w-castiglioni-chianti",
+     "花思蝶家的，多一点丁香味"
+    ]
+   ],
+   "label": [
+    [
+     "Vitruviano",
+     "维特鲁威人，达芬奇的一张素描"
+    ],
+    [
+     "Chianti DOCG",
+     "基安蒂法定产区"
+    ],
+    [
+     "Riserva",
+     "珍藏，同名酒里贵一点的那瓶才有"
+    ],
+    [
+     "Vergine delle Rocce",
+     "岩间圣母，同一家的另一款，别拿混"
+    ]
+   ],
+   "story": [
+    "合作社爱拿画起名。除了维特鲁威，还有一瓶叫“岩间圣母”，2025 年份 10.5 欧。卖到美国的那个牌子干脆叫 DaVinci，葡萄是九成桑娇维塞、一成梅洛。"
+   ],
+   "src": [
+    [
+     "Xtrawine：达芬奇酒庄各款标价",
+     "https://www.xtrawine.com/search?q=leonardo+da+vinci+chianti"
+    ],
+    [
+     "DaVinci 官网：合作社",
+     "https://www.davinciwine.com/wines/chianti"
+    ],
+    [
+     "DaVinci 官网：基安蒂",
+     "https://www.davinciwine.com/chianti.html"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Xtrawine：Vitruviano Chianti 2024 年份 9.8 欧；珍藏 2021 年份 11.5 欧；页面没写瓶子大小，多半显示售罄",
+    "https://www.xtrawine.com/search?q=leonardo+da+vinci+chianti"
+   ],
+   [
+    "Vergine delle Rocce 基安蒂 2025 年份 10.5 欧，珍藏 2023 年份 12.5 欧",
+    "https://www.xtrawine.com/search?q=leonardo+da+vinci+chianti"
+   ],
+   [
+    "超过 200 户种植者组成 Cantine Leonardo da Vinci 合作社",
+    "https://www.davinciwine.com/wines/chianti"
+   ],
+   [
+    "DaVinci 基安蒂：桑娇维塞 90%、梅洛 10%；葡萄来自产区西部、Vinci 和 Cerreto Guidi 附近朝南的坡（这是 DaVinci 那款，不是 Vitruviano）",
+    "https://www.davinciwine.com/chianti.html"
+   ],
+   [
+    "李子、樱桃、尾巴带胡椒，单宁圆，出自 DaVinci 那款；Vitruviano 自己的没查到，味道按同类写的",
+    "https://www.davinciwine.com/chianti.html"
+   ],
+   [
+    "酒精度是估的",
+    ""
+   ],
+   [
+    "Vitruviano 的葡萄比例没查到，按产区写的主角桑娇维塞",
+    ""
+   ]
+  ],
+  "screw": 0
+ },
+ {
+  "seq": null,
+  "id": "w-bolla-valpolicella",
+  "zh": "宝娜 瓦坡里切拉",
+  "short": "宝娜瓦坡里切拉",
+  "aka": [
+   "波拉",
+   "博拉"
+  ],
+  "name": "Bolla Valpolicella Classico",
+  "maker": "Bolla",
+  "mz": "宝娜酒庄",
+  "reg": "it-veneto-valpolicella-doc",
+  "cls": "DOC 经典区",
+  "tier": "平价",
+  "gr": [
+   "科维纳",
+   "科维诺尼",
+   "罗蒂内拉"
+  ],
+  "abv": "12–12.5",
+  "lev": [
+   2,
+   2,
+   3.5,
+   2
+  ],
+  "kw": [
+   "酸樱桃",
+   "红果子",
+   "山楂"
+  ],
+  "depth": 2,
+  "shape": "bordeaux",
+  "look": "ita",
+  "vin": 2024,
+  "y0": 2019,
+  "y1": 2024,
+  "type": "valpolicella",
+  "now": {
+   "p": 15.99,
+   "c": "CAD",
+   "d": "2026-09",
+   "s": "加拿大 BC 省专卖",
+   "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+   "tx": 0
+  },
+  "text": {
+   "one": "维罗纳边上的清淡红，酸樱桃味，稍微冰一下更好喝。",
+   "what": [
+    "酒庄在圣彼得罗因卡里亚诺，瓦坡里切拉老产区的中心，门牌是博拉街 3 号，街名跟牌子同名。现在归意大利葡萄酒集团（GIV）管。",
+    "三样本地葡萄混着酿：科维纳、科维诺尼、罗蒂内拉。阿玛罗尼也用它们，不过那边要先晾干，这瓶不晾。"
+   ],
+   "money": [
+    "加拿大 BC 省 15.99 加元，没算税。同一个牌子的阿玛罗尼要贵得多，意大利网店上 Rhetico 2019 年份 31 欧，Le Origini 珍藏 37 欧。"
+   ],
+   "now": [
+    "越新越好喝。2024 年份的樱桃味到 2027 年都还足，2028 年以前喝完。看到架子上落灰的老年份，别因为便宜就拿。"
+   ],
+   "get": "加拿大能买到。标上写着 Ripasso 或 Amarone 的，是浓得多的酒，别拿混。",
+   "nose": "酸樱桃、红醋栗，有点山楂片的气味。",
+   "mouth": "轻，几乎不涩，酸得清楚，像喝冰过的樱桃汁。",
+   "end": "酸樱桃味，收得很快。",
+   "cmp": "路易亚都的勃艮第黑皮诺也这么轻、这么酸，涩也一样。它酒劲再低半格，果味是酸樱桃，不是草莓。",
+   "land": [
+    "瓦坡里切拉在维罗纳北边的山坡上，西边挨着加尔达湖。最老的那几条山谷叫“经典区”，标上才能写 Classico，圣彼得罗就在里头。"
+   ],
+   "serve": {
+    "c": "13–15"
+   },
+   "food": [
+    [
+     "白切鸡",
+     "肉淡，重酒会压住，这瓶不会。"
+    ],
+    [
+     "鸡蛋火腿三明治",
+     "冷食清淡，配稍微冰过的红刚好。"
+    ],
+    [
+     "凉拌牛肉",
+     "有醋有蒜，酒里的酸跟得上。"
+    ],
+    [
+     "麻婆豆腐",
+     "涩少，碰到辣不会更烧嘴。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-ca-la-bionda-valpolicella",
+     "同一类，小酒庄的经典区酒，15.5 欧"
+    ],
+    [
+     "w-zonin-ripasso",
+     "同产区，厚一格半，酒劲也大"
+    ],
+    [
+     "w-jadot-bourgogne",
+     "同样轻，换成草莓味的黑皮诺"
+    ]
+   ],
+   "label": [
+    [
+     "Valpolicella",
+     "产区名，维罗纳北边的一片山谷"
+    ],
+    [
+     "Classico",
+     "经典区，最早划出来的那几条山谷"
+    ],
+    [
+     "Ripasso",
+     "拿阿玛罗尼的酒渣再泡一遍，更浓；这瓶没有这个字"
+    ],
+    [
+     "Corvina",
+     "科维纳，这一带的主要葡萄"
+    ]
+   ],
+   "story": [
+    "2026 年 3 月，酒庄换了总监，叫克里斯蒂安·里多尔菲。他 1998 年就进过这个集团，两年后出去，在维罗纳好几家酒庄干了十多年，2016 年才回来，先管集团里另一家酒庄 Santi。"
+   ],
+   "src": [
+    [
+     "意大利葡萄酒集团：宝娜",
+     "https://www.gruppoitalianovini.it/it/brand/bolla/"
+    ],
+    [
+     "意大利葡萄酒集团：瓦坡里切拉",
+     "https://www.gruppoitalianovini.it/it/brand/bolla/vini/la-villa/valpolicella-doc"
+    ],
+    [
+     "Xtrawine：宝娜阿玛罗尼标价",
+     "https://www.xtrawine.com/search?q=bolla"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "BC 省 VALPOLICELLA CLASSICO - BOLLA 0.75 升 15.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "酒庄在 San Pietro in Cariano, via A. Bolla 3，经典区中心",
+    "https://www.gruppoitalianovini.it/it/brand/bolla/"
+   ],
+   [
+    "葡萄 Corvina、Corvinone、Rondinella，没写比例；这一页是 Valpolicella DOC，不是 Classico 那瓶",
+    "https://www.gruppoitalianovini.it/it/brand/bolla/vini/la-villa/valpolicella-doc"
+   ],
+   [
+    "Cristian Ridolfi：1994 年入行，1998 年进 GIV（Santi 酒庄），2000–2016 年在维罗纳别家，2016 年 3 月回集团任 Santi 总监，2026 年 3 月起任 Bolla 总监",
+    "https://www.gruppoitalianovini.it/it/brand/bolla/"
+   ],
+   [
+    "Xtrawine：Rhetico 2019 年份 31 欧，Le Origini 珍藏 2019 年份 37 欧",
+    "https://www.xtrawine.com/search?q=bolla"
+   ],
+   [
+    "年份是估的",
+    ""
+   ],
+   [
+    "酒精度是估的",
+    ""
+   ],
+   [
+    "味道按同类写的",
+    ""
+   ],
+   [
+    "“维罗纳的老牌子”建庄年份官网没写，没查到",
+    "https://www.gruppoitalianovini.it/it/brand/bolla/"
+   ]
+  ],
+  "rk": [],
+  "screw": 0
+ },
+ {
+  "seq": null,
+  "id": "w-el-coto-crianza",
+  "zh": "埃尔科托 陈酿",
+  "short": "埃尔科托陈酿",
+  "aka": [
+   "鹿牌"
+  ],
+  "name": "El Coto Crianza",
+  "maker": "El Coto de Rioja",
+  "mz": "埃尔科托酒庄",
+  "reg": "es-rioja",
+  "cls": "陈酿",
+  "rk": [
+   [
+    "rioja",
+    3
+   ]
+  ],
+  "tier": "平价",
+  "gr": [
+   "丹魄"
+  ],
+  "abv": "13–13.5",
+  "lev": [
+   3,
+   2.5,
+   3,
+   3
+  ],
+  "kw": [
+   "红樱桃",
+   "草莓",
+   "香草",
+   "烤木头"
+  ],
+  "depth": 3,
+  "shape": "bordeaux",
+  "look": "esp",
+  "vin": 2022,
+  "y0": 2016,
+  "y1": 2022,
+  "type": "rioja-crianza",
+  "now": {
+   "p": 10.99,
+   "c": "USD",
+   "d": "2026-12-25",
+   "s": "ABC Fine Wine & Spirits（美国佛州连锁）",
+   "u": "https://abcfws.com/search.php?search_query=el+coto",
+   "tx": 0,
+   "k": "促销价"
+  },
+  "text": {
+   "one": "自己有八百多公顷地的里奥哈大户，陈酿这瓶软和，草莓味里带香草。",
+   "what": [
+    "埃尔科托 1970 年建，地散在里奥哈好几个镇子。这瓶用的是丹魄，西班牙种得最多的红葡萄。",
+    "规矩照“陈酿”来：225 升的美国橡木桶里至少 12 个月，装瓶后再放至少 6 个月。"
+   ],
+   "money": [
+    "美国连锁酒铺 ABC 标 10.99 美元，建议零售价 11.99，都没算税。同一个店里，它家的特级珍藏 Coto de Imaz 要 28.99，想喝老一点的再上那瓶。"
+   ],
+   "now": [
+    "桶里、瓶里的功夫酒庄已经做完了，2022 年份拿到手就能开，2029 年以前都合适。再往后草莓味退下去，木头味会冒头，最晚拖到 2031 年。"
+   ],
+   "get": "美国的大连锁有。它家的酒名字都带 Coto，认准后面跟着 Crianza。",
+   "nose": "红樱桃、草莓，盖着一层香草和烤木头味。",
+   "mouth": "滑，不用皱眉头，果味里夹着点甜香料。",
+   "end": "香草味留在后头。",
+   "cmp": "厚薄、涩、酸都比瑞格尔珍藏少半格，酒劲低一格。瑞格尔有松针、桂皮，它就是草莓加香草。",
+   "land": [
+    "葡萄园有的在塞尼塞罗镇，有的在阿拉瓦省，还有一块在奥塞霍，酒庄说那是全里奥哈面积最大的一片。香草味不是地里长的，是美国橡木桶给的。"
+   ],
+   "food": [
+    [
+     "葱爆羊肉",
+     "羊肉和烤木头味是老搭档。"
+    ],
+    [
+     "土豆炖排骨",
+     "肉软汁厚，中等份量的红够用。"
+    ],
+    [
+     "西班牙火腿",
+     "咸，有油，草莓味能调一调。"
+    ],
+    [
+     "宫保鸡丁",
+     "甜口带点辣，配涩轻的酒正好。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-lan-crianza",
+     "同是陈酿，酸多半格，草莓味更明显"
+    ],
+    [
+     "w-ramon-bilbao-crianza",
+     "上里奥哈的陈酿，多点皮革味"
+    ],
+    [
+     "w-cvne-cune-reserva",
+     "升一档到珍藏，酸和涩都多半格"
+    ]
+   ],
+   "label": [
+    [
+     "Crianza",
+     "陈酿，里奥哈按年头分，从低往高数第二档"
+    ],
+    [
+     "El Coto",
+     "科托，西班牙语里指划出来的猎场"
+    ],
+    [
+     "Rioja",
+     "里奥哈，产区名"
+    ],
+    [
+     "Tempranillo",
+     "丹魄，葡萄名"
+    ]
+   ],
+   "story": [
+    "埃尔科托有块园子叫 Carbonera，酒庄说是全里奥哈海拔最高的，种的倒是白葡萄。2019 年份的 Imaz 特级珍藏，被选作里奥哈产区一百周年的纪念酒。"
+   ],
+   "src": [
+    [
+     "埃尔科托官网：陈酿",
+     "https://elcoto.com/productos/el-coto-crianza/"
+    ],
+    [
+     "埃尔科托官网：葡萄园",
+     "https://www.elcoto.com/"
+    ],
+    [
+     "ABC：标价",
+     "https://abcfws.com/search.php?search_query=el+coto"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "ABC：El Coto Rioja Crianza 750 毫升 10.99 美元（标价 11.99）；El Coto de Imaz 特级珍藏 28.99 美元",
+    "https://abcfws.com/search.php?search_query=el+coto"
+   ],
+   [
+    "葡萄 Tempranillo；225 升美国橡木桶至少 12 个月，装瓶后至少 6 个月",
+    "https://elcoto.com/productos/el-coto-crianza/"
+   ],
+   [
+    "口感滑，香料、香草、烤橡木味；果香明显（官网只写新鲜水果，樱桃、草莓按同类写的）",
+    "https://elcoto.com/productos/el-coto-crianza/"
+   ],
+   [
+    "1970 年建，自有葡萄园 800 多公顷；Finca los Almendros（Ausejo）为产区面积最大，Finca Carbonera 海拔最高、种白葡萄",
+    "https://www.elcoto.com/"
+   ],
+   [
+    "2019 年份 Imaz 特级珍藏被选作 D.O.Ca. 里奥哈百年纪念酒",
+    "https://www.elcoto.com/"
+   ],
+   [
+    "年份：官网得奖栏里有 2018、2020、2022 年份，用最新的 2022",
+    "https://elcoto.com/productos/el-coto-crianza/"
+   ],
+   [
+    "酒精度是估的",
+    ""
+   ],
+   [
+    "标上的鹿、卖得最多的说法官网没提，没查到",
+    "https://www.elcoto.com/"
+   ]
+  ],
+  "screw": 0
+ },
+ {
+  "seq": null,
+  "id": "w-beronia-reserva",
+  "zh": "贝隆尼亚 珍藏",
+  "short": "贝隆尼亚珍藏",
+  "aka": [
+   "贝罗尼亚"
+  ],
+  "name": "Beronia Reserva",
+  "maker": "Bodegas Beronia",
+  "mz": "贝隆尼亚酒庄",
+  "reg": "es-rioja-alta",
+  "cls": "珍藏",
+  "rk": [
+   [
+    "rioja",
+    2
+   ]
+  ],
+  "tier": "常见",
+  "gr": [
+   "丹魄",
+   "格拉西亚诺"
+  ],
+  "pct": [
+   95,
+   4
+  ],
+  "pctv": "2016 年份",
+  "abv": "14",
+  "lev": [
+   3.5,
+   3,
+   3.5,
+   3.5
+  ],
+  "kw": [
+   "黑莓",
+   "桂皮",
+   "可可",
+   "烤榛子"
+  ],
+  "depth": 3.5,
+  "shape": "bordeaux",
+  "look": "esp",
+  "vin": 2019,
+  "y0": 2012,
+  "y1": 2019,
+  "type": "rioja-reserva",
+  "now": {
+   "p": 16.75,
+   "c": "GBP",
+   "d": "2026-12-25",
+   "s": "英国 Sainsbury’s（比价网 Trolley 上看到的）",
+   "u": "https://trolley.co.uk/product/beronia-rioja-reserva/SYL550"
+  },
+  "ps": [
+   {
+    "p": 17.5,
+    "c": "GBP",
+    "d": "2026-12-25",
+    "s": "英国 Waitrose（比价网 Trolley 上看到的）",
+    "u": "https://trolley.co.uk/product/beronia-rioja-reserva/SYL550"
+   },
+   {
+    "p": 25.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0,
+    "v": 2019
+   }
+  ],
+  "text": {
+   "one": "英国超市架子上的里奥哈珍藏，出门前已经在酒庄里躺了三年。",
+   "what": [
+    "三年是这么算的：法国、美国橡木混着做的桶里 18 个月，装了瓶再等 18 个月。2016 年份是 95% 丹魄，兑 4% 格拉西亚诺，那是当地一种颜色深、酸高的葡萄。",
+    "酒庄在上里奥哈的奥劳里，另外在鲁埃达还有一处，只酿白的。"
+   ],
+   "money": [
+    "英国 Sainsbury’s 平常价 16.75 英镑，Waitrose 17.5。加拿大 BC 省卖的是 2019 年份，25.99 加元，没算税。"
+   ],
+   "now": [
+    "2019 年份现在就能喝，果子还新鲜。想等它长出皮革、干果味，放到 2028 到 2033 年再开，最晚 2038 年。"
+   ],
+   "get": "英国两家大超市都有，不用抢。旁边那瓶便宜四五镑的是陈酿。",
+   "nose": "黑莓打头，后面是带甜味的桂皮。",
+   "mouth": "涩是软的，黑果子底下有可可和烤榛子味。",
+   "end": "微微一点胡椒味收尾。",
+   "cmp": "跟瑞格尔侯爵珍藏摆一起，厚薄、涩、酸都一样，酒劲低半格。那瓶有松针味，这瓶换成可可和榛子。",
+   "land": [
+    "上里奥哈在产区的西头，离大西洋近些，比东边凉。丹魄熟得慢，酸留得住，才经得起在桶里、瓶里一放三年。"
+   ],
+   "food": [
+    [
+     "烤羊腿",
+     "肉香重，压得住桶里带来的味道。"
+    ],
+    [
+     "红烧肉",
+     "酱油的甜跟桂皮、可可是一路的。"
+    ],
+    [
+     "菌菇炖鸡",
+     "放过几年的酒，跟蘑菇的鲜搭。"
+    ],
+    [
+     "曼彻格奶酪",
+     "硬奶酪的咸和油能把涩磨掉。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-cvne-cune-reserva",
+     "也是英国超市的珍藏，便宜四镑多"
+    ],
+    [
+     "w-muga-reserva",
+     "酒劲再大半格，木桶自己做的"
+    ],
+    [
+     "w-riscal-reserva",
+     "酒劲再大半格，多点松针味"
+    ]
+   ],
+   "label": [
+    [
+     "Reserva",
+     "珍藏，比陈酿老一档，再往上是特级珍藏"
+    ],
+    [
+     "Crianza",
+     "陈酿，同一家便宜些的那瓶"
+    ],
+    [
+     "Rioja",
+     "里奥哈，产区名"
+    ],
+    [
+     "Tempranillo",
+     "丹魄，葡萄名"
+    ]
+   ],
+   "story": [
+    "1973 年，几个因为爱吃才认识的朋友，想要一瓶配得上自己做的菜的酒，就合伙开了这家酒庄。"
+   ],
+   "src": [
+    [
+     "贝隆尼亚官网：珍藏",
+     "https://www.beronia.com/en/wines/unbeatable/reserva"
+    ],
+    [
+     "贝隆尼亚官网：来历",
+     "https://www.beronia.com/en/"
+    ],
+    [
+     "Trolley：英国超市标价",
+     "https://trolley.co.uk/product/beronia-rioja-reserva/SYL550"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Trolley：Sainsbury’s 75 厘升 16.75 英镑（平常价）；Waitrose 17.5 英镑",
+    "https://trolley.co.uk/product/beronia-rioja-reserva/SYL550"
+   ],
+   [
+    "BC 省 RIOJA RESERVA - BERONIA 2019，0.75 升 25.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "2016 年份：Tempranillo 95%、Graciano 4%，14 度；混合橡木桶 18 个月、瓶中 18 个月",
+    "https://www.beronia.com/en/wines/unbeatable/reserva"
+   ],
+   [
+    "黑果、甜肉桂；单宁软，可可、烤榛子、微微胡椒",
+    "https://www.beronia.com/en/wines/unbeatable/reserva"
+   ],
+   [
+    "1973 年一群爱美食的朋友建，想酿配得上自己菜的酒；另有鲁埃达的 Verdejo 酒庄",
+    "https://www.beronia.com/en/"
+   ],
+   [
+    "Trolley 上陈酿 12.25 英镑",
+    "https://www.trolley.co.uk/search/?q=beronia"
+   ],
+   [
+    "官网地点链接写 Ollauri, La Rioja，属上里奥哈；归哪个集团官网没写，没查到",
+    "https://www.beronia.com/en/"
+   ]
+  ],
+  "screw": 0
+ },
+ {
+  "seq": null,
+  "id": "w-raimat-abadia",
+  "zh": "兰玛 修道院 红",
+  "short": "兰玛修道院",
+  "aka": [
+   "瑞美",
+   "Abadia"
+  ],
+  "name": "Raimat Abadia",
+  "maker": "Raimat",
+  "mz": "兰玛酒庄",
+  "reg": "es-catalunya-segre",
+  "cls": "DO",
+  "tier": "平价",
+  "gr": [
+   "赤霞珠",
+   "丹魄"
+  ],
+  "abv": "13.5",
+  "lev": [
+   3.5,
+   3,
+   3,
+   3
+  ],
+  "kw": [
+   "李子酱",
+   "烟草",
+   "黑胡椒",
+   "黑巧克力"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "esp",
+  "vin": 2023,
+  "y0": 2017,
+  "y1": 2023,
+  "type": "es-basic",
+  "now": {
+   "p": 5.95,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "酒庄官方商城 15bodegas",
+   "u": "https://www.15bodegas.com/raimat-abadia-ecologico",
+   "k": "起价"
+  },
+  "text": {
+   "one": "赤霞珠兑丹魄的有机红，官方商城标价不到 6 欧。",
+   "what": [
+    "兰玛在加泰罗尼亚内陆的塞格雷河岸，酒庄说有机认证的葡萄园就有 2245 公顷。这片产区当年是它推着立起来的，“修道院”是产区里资格最老的酒标。",
+    "葡萄就两样，波尔多来的赤霞珠和西班牙自己的丹魄。"
+   ],
+   "money": [
+    "官方商城 5.95 欧起，含税。它还出 50 厘升（半升）的小瓶，标的也是 5.95 欧，酒少了三分之一，下单前看清容量。"
+   ],
+   "now": [
+    "2023 年份已经到了最顺口的尾巴上，买来就开，别囤。拖过 2027 年，果酱味会发闷。"
+   ],
+   "get": "在西班牙的官方商城 15bodegas 上卖，单瓶、六瓶、十二瓶都行。",
+   "nose": "熟李子酱，夹着烟草、胡椒、丁香，还有点香草。",
+   "mouth": "果子熟得发甜，涩和酸都中等，后面冒出黑巧克力味。",
+   "end": "胡椒、丁香那股香料味收尾。",
+   "cmp": "涩和酸都跟红魔鬼赤霞珠一样，身子厚半格，酒劲也多半格。红魔鬼有青椒味，它没有，更像果酱。",
+   "land": [
+    "这里离海远，一年只下 300 毫米上下的雨，算半沙漠。浇地用的是比利牛斯山化下来的雪水，顺着地势自己流。太阳足，葡萄熟得透，所以有股果酱味。"
+   ],
+   "food": [
+    [
+     "酱爆鸡丁",
+     "酱香偏甜，跟李子酱味接得上。"
+    ],
+    [
+     "烤五花肉",
+     "有油有焦边，配胡椒味正好。"
+    ],
+    [
+     "茄子煲",
+     "茄子吸油，靠涩解一解。"
+    ],
+    [
+     "辣味香肠",
+     "香肠里的辣椒粉和它的香料味不打架。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-sangre-de-toro",
+     "也是加泰罗尼亚的五欧红，轻一格"
+    ],
+    [
+     "w-capcanes-mas-donis",
+     "同在加泰罗尼亚，樱桃味，涩轻，8 欧"
+    ],
+    [
+     "w-casillero-cabernet",
+     "国内好找的赤霞珠"
+    ]
+   ],
+   "label": [
+    [
+     "Raimat",
+     "加泰语：raïm 是葡萄，mà 是手"
+    ],
+    [
+     "Abadia",
+     "修道院，这个系列的名字"
+    ],
+    [
+     "Ecológico",
+     "有机"
+    ],
+    [
+     "Costers del Segre",
+     "塞格雷河岸，产区名"
+    ],
+    [
+     "D.O.",
+     "西班牙的法定产区"
+    ]
+   ],
+   "story": [
+    "1914 年，曼努埃尔·拉文托斯买下三千多公顷旱地，上头有座破城堡。城堡大门的盾徽上刻着一串葡萄、一只手，加泰语连起来念就是 Raimat。",
+    "1918 年的老酒庄，是高迪的学生若安·鲁维奥·贝尔韦尔画的图。"
+   ],
+   "src": [
+    [
+     "15bodegas：标价、度数、口味",
+     "https://www.15bodegas.com/raimat-abadia-ecologico"
+    ],
+    [
+     "兰玛官网：来历",
+     "https://www.15bodegas.com/raimat"
+    ],
+    [
+     "15bodegas：酒款总表",
+     "https://www.15bodegas.com/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "页面写“最低 5.95 欧”，含税，可选单瓶、6 瓶、12 瓶；50 厘升的另卖，同样标 5.95 欧；酒精度 13.5；赤霞珠、丹魄，没写比例",
+    "https://www.15bodegas.com/raimat-abadia-ecologico"
+   ],
+   [
+    "黑果、熟李子酱、烟草、胡椒、丁香、香草、黑巧克力；尾巴有香料",
+    "https://www.15bodegas.com/raimat-abadia-ecologico"
+   ],
+   [
+    "总表上写着 2023 年份、75 厘升",
+    "https://www.15bodegas.com/"
+   ],
+   [
+    "1914 年 Manuel Raventós i Domènech 买地，约 3200 公顷（别段写约 3000）；名字来自盾徽上的葡萄和手",
+    "https://www.15bodegas.com/raimat"
+   ],
+   [
+    "1918 年第一座酒庄由 Joan Rubió i Bellver（高迪学生）设计",
+    "https://www.15bodegas.com/raimat"
+   ],
+   [
+    "有机葡萄园 2245 公顷（同页另一段写 3000 多公顷）；年雨量 300 毫米，半沙漠大陆性气候，融雪水重力灌溉；产区的推动者，Abadia 是产区历史最久的酒标",
+    "https://www.15bodegas.com/raimat"
+   ],
+   [
+    "1914 年约 3200 公顷，维基也这么写",
+    "https://en.wikipedia.org/wiki/Raimat"
+   ],
+   [
+    "盐碱地的说法，官网和维基都没写，没用；官网写的是干旱贫瘠",
+    "https://www.15bodegas.com/raimat"
+   ]
+  ],
+  "rk": [],
+  "screw": 0
+ },
+ {
+  "seq": null,
+  "id": "w-castillo-de-almansa-reserva",
+  "zh": "阿尔曼萨城堡 珍藏",
+  "short": "阿尔曼萨城堡",
+  "aka": [
+   "皮克拉斯"
+  ],
+  "name": "Castillo de Almansa Reserva",
+  "maker": "Bodegas Piqueras",
+  "mz": "皮克拉斯酒庄",
+  "reg": "es-clm-almansa",
+  "cls": "珍藏",
+  "tier": "平价",
+  "gr": [
+   "莫纳斯特雷尔",
+   "紫北塞",
+   "丹魄",
+   "西拉"
+  ],
+  "abv": "13.5–14.5",
+  "lev": [
+   3.5,
+   3,
+   3,
+   3.5
+  ],
+  "kw": [
+   "黑莓",
+   "李子",
+   "桂皮",
+   "香草"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "esp",
+  "vin": 2021,
+  "y0": 2016,
+  "y1": 2021,
+  "type": "rioja-crianza",
+  "text": {
+   "one": "西班牙东南内陆的珍藏红，老藤葡萄混着酿，不过滤就装瓶。",
+   "what": [
+    "皮克拉斯酒庄在阿尔曼萨，开了一百来年。1972 年起，“阿尔曼萨城堡”就是它的门面。",
+    "这瓶用了四样葡萄，老藤的莫纳斯特雷尔领头，还有紫北塞、丹魄、西拉。橡木桶里放一年上下。"
+   ],
+   "money": [
+    "同一个系列往下有 Roble 和 Crianza，往上有 Selección，名字都叫这座城堡。比价先看清是哪一档，Reserva 夹在中间。"
+   ],
+   "now": [
+    "买到 2021 年份的，现在到 2027 年正合适，香草味和果子味一样重。往后果子先退，剩下木头味，拖到 2029 年就算晚了。"
+   ],
+   "get": "酒庄说这是自家卖得最多的一款。搜全名，挑标着 Reserva 的。",
+   "nose": "黑莓、李子，带桂皮和一点香草。",
+   "mouth": "果子熟，身子偏厚，涩不扎嘴，酒劲暖暖的。",
+   "end": "木桶的香草、桂皮味慢慢退。",
+   "cmp": "跟吉佳乐世家的罗讷河谷红厚薄、涩、酸都一样，酒劲低半格。那瓶是黑胡椒，这瓶多桂皮和香草。",
+   "land": [
+    "阿尔曼萨在拉曼恰高原的东头，再往东南就下到地中海边。夏天又晒又旱，皮厚的莫纳斯特雷尔不怕，酿出来颜色深，酒劲也足。"
+   ],
+   "food": [
+    [
+     "新疆大盘鸡",
+     "香料多，果子熟的酒压得住。"
+    ],
+    [
+     "烤羊肉串",
+     "孜然、炭火配带桂皮味的红。"
+    ],
+    [
+     "可乐鸡翅",
+     "甜咸口，配熟李子味正合口。"
+    ],
+    [
+     "扁豆炖香肠",
+     "西班牙家常菜，酒也得浓一点。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-laya-almansa",
+     "同产区，果味更冲，不到 7 欧"
+    ],
+    [
+     "w-castillo-de-madax-jumilla",
+     "隔壁胡米亚的便宜红，黑胡椒味多"
+    ],
+    [
+     "w-torres-gran-sangre-de-toro",
+     "也是写着珍藏的平价西班牙红"
+    ]
+   ],
+   "label": [
+    [
+     "Castillo de Almansa",
+     "阿尔曼萨城堡，城里真有这么一座"
+    ],
+    [
+     "Reserva",
+     "珍藏，比 Crianza 放得久"
+    ],
+    [
+     "Monastrell",
+     "莫纳斯特雷尔，法国人叫慕合怀特"
+    ],
+    [
+     "Garnacha Tintorera",
+     "紫北塞的西班牙叫法"
+    ],
+    [
+     "Roble",
+     "橡木，指进桶时间短的那一款"
+    ]
+   ],
+   "story": [
+    "酒庄说自己就在“阿尔曼萨城堡的影子底下”。四代人里头有卖酒的，有酿酒的，有种地的。"
+   ],
+   "src": [
+    [
+     "皮克拉斯官网：阿尔曼萨城堡系列",
+     "https://bodegaspiqueras.com/en/wines/castillo-de-almansa-collection/"
+    ],
+    [
+     "皮克拉斯官网：来历",
+     "https://www.bodegaspiqueras.com/en/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "葡萄：老藤 Monastrell、Garnacha Tintorera、Tempranillo、Syrah（标题只列前三样），没写比例",
+    "https://bodegaspiqueras.com/en/wines/castillo-de-almansa-collection/"
+   ],
+   [
+    "一处写 300 升美国桶一年，一处写法国 Allier 桶 14 个月，两说不一，正文写一年上下；不过滤装瓶",
+    "https://bodegaspiqueras.com/en/wines/castillo-de-almansa-collection/"
+   ],
+   [
+    "系列 1972 年起是酒庄的旗舰；Reserva 是最知名、卖得最多的一款",
+    "https://bodegaspiqueras.com/en/wines/castillo-de-almansa-collection/"
+   ],
+   [
+    "100 年历史、四代人；在阿尔曼萨城堡脚下",
+    "https://www.bodegaspiqueras.com/en/"
+   ],
+   [
+    "现价没查到：Trolley、El Petit Celler、NY Wines 都没有，Vinello、Vinissimus 单品页打不开",
+    ""
+   ],
+   [
+    "年份是估的",
+    ""
+   ],
+   [
+    "酒精度是估的",
+    ""
+   ],
+   [
+    "味道按同类写的",
+    ""
+   ]
+  ],
+  "rk": [],
+  "screw": 0
+ }
+]

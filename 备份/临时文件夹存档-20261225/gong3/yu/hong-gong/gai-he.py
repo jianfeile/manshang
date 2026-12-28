@@ -1,0 +1,10 @@
+# -*- coding: utf-8 -*-
+"""gong3/he 那份合并过的源头里，有两行文案换了（酒标说明、页脚），整行替换的要照新的写。
+   (哪一行开头, 改名以后那一行的 md5, 换成什么)：md5 对不上就不用，gai.py 会报“照新的改一遍”。
+   新添的钥匙单列在 zi/hong-ui-he.json，合并时跟 hong-ui.json 一起翻。"""
+A = lambda u, t: f'<a href="{u}" target="_blank" rel="noopener noreferrer">{t}</a>'
+CC, NAT, BC, OSM = A('https://creativecommons.org/licenses/by/4.0/', 'CC BY 4.0'), A('https://www.nature.com/articles/s41597-022-01513-0', 'Scientific Data, 2022'), A('https://www2.gov.bc.ca/gov/content/data/policy-standards/data-policies/open-data/open-government-licence-bc', 'Open Government Licence – British Columbia'), A('https://www.openstreetmap.org/copyright', '© OpenStreetMap contributors')
+H = [
+ ("  const src = (w, X) =>", "a8073ae92ceda0532b02810fc1130e2a", r'''  const src = (w, X) => { const l = X.src || [], biao = TAG.Z[w.id] ? T('酒标是照真标的样子重新画的，图案简化过，签名、瓶号是示意，以实物为准。') : D.sil[w.reg] ? T`酒标是我们自己排的，不是真标，上面的图案是${esc(R.get(w.reg).zh)}的轮廓，画个大概。真瓶子长什么样，看酒庄官网。¦0 是产区名` : T('酒标是我们自己排的，不是真标。真瓶子长什么样，看酒庄官网。'); return `<p class="fine">${l.length ? `${T('出处')}${COL}${l.map(([a, u]) => u ? link(u, a) : esc(a)).join(GAP)}<br>` : ''}${biao}</p>`; };'''),
+ ("  $('foot').innerHTML = `这里收了", "cb033bc059b6e58e799bc4aff1b3ab0a", r'''  $('foot').innerHTML = [T`这里收了 ${nu(WS.length)} 款，不是市面上的全部。柜子上先摆哪瓶，是我们照名气自己排的，不是评比。`, T('地图的岸线、河、湖照公开资料画。美国、澳大利亚和欧洲的法定产区照公开的边界画，边角简化过；欧洲的是按村镇拼的，比真正种葡萄的地方大。特级园、单一园这样的小地块，还有别处查不到公开边界的产区，拿整个省、州代，或者画个大概。价钱都写着哪天在哪家看到的，会变，买之前再看一眼。能不能喝是按这类酒的脾气和那年的收成估的。'), T('未成年人请勿饮酒。要开车，怀孕、喂奶，正在吃药的，都别喝。'), T`资料出处：地图 ${'Made with Natural Earth'}；澳大利亚的产区 ${'This map utilizes Wine Geographical Indications of Australia by Wine Australia, used under @CC@'}；欧洲的产区边界来自一份公开的研究（${'@NAT@'}），美国的来自 UC Davis 整理的 AVA 边界；加拿大 BC 省的价目 ${'Contains information licensed under the @BC@'}；有一款的价来自 Open Prices（ODbL）；主要币种的汇率来自欧洲央行，${ZH ? D.rate.day : day(D.rate.day)} 的，只供参考；一部分酒庄的位置来自 ${'@OSM@'}。¦0、1、3 是照抄的英文授权声明，2 是论文的链接“Scientific Data, 2022”，4 是日子，5 是 © OpenStreetMap contributors`].join('<br>');'''.replace('@CC@', CC).replace('@NAT@', NAT).replace('@BC@', BC).replace('@OSM@', OSM)),
+]

@@ -1,0 +1,216 @@
+[
+{
+"id": "w-bartolo-mascarello-barolo",
+"seq": null,
+"zh": "巴托洛马斯卡雷略 巴罗洛",
+"aka": [],
+"name": "Bartolo Mascarello Barolo",
+"maker": "Bartolo Mascarello",
+"reg": "it-piemonte-barolo",
+"where": "意大利 > 皮埃蒙特 > 巴罗洛",
+"grapes": [
+"内比奥罗"
+],
+"grapesFrom": "产区规定",
+"tier": "名庄",
+"cls": "DOCG",
+"why": "四块地合着酿、只用大木桶，老派巴罗洛最后的守门人。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://en.wikipedia.org/wiki/Bartolo_Mascarello"
+]
+},
+{
+"id": "w-vietti-castiglione",
+"seq": null,
+"zh": "维耶谛 卡斯蒂廖内巴罗洛",
+"aka": [],
+"name": "Vietti Barolo Castiglione",
+"maker": "Vietti",
+"reg": "it-piemonte-barolo",
+"where": "意大利 > 皮埃蒙特 > 巴罗洛",
+"grapes": [
+"内比奥罗"
+],
+"grapesFrom": "产区规定",
+"tier": "代表",
+"cls": "DOCG",
+"why": "几块名园合着酿的入门巴罗洛，京东上就有一整排这家的。",
+"band": "",
+"note": "京东上卖的是维耶谛的巴罗洛，标题里没写 Castiglione 这个名，是凭记忆对的。",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://www.jd.com/jiage/12259211a7ced781c306b.html",
+"https://www.jd.com/jiage/12259cc751497d76bc8e1.html"
+]
+},
+{
+"id": "w-sandrone-le-vigne",
+"seq": null,
+"zh": "绅洛 乐维涅 巴罗洛",
+"aka": [],
+"name": "Luciano Sandrone Barolo Le Vigne",
+"maker": "Luciano Sandrone",
+"reg": "it-piemonte-barolo",
+"where": "意大利 > 皮埃蒙特 > 巴罗洛",
+"grapes": [
+"内比奥罗"
+],
+"grapesFrom": "产区规定",
+"tier": "名庄",
+"cls": "DOCG",
+"why": "新老两派中间的路子，几个村的地拼一瓶。",
+"band": "",
+"note": "京东上看到的是这家别的酒，中文庄名取自那里。",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://www.jd.com/jiage/12259cc751497d76bc8e1.html"
+]
+},
+{
+"id": "w-pio-cesare-barolo",
+"seq": null,
+"zh": "皮欧切萨雷 巴罗洛",
+"aka": [],
+"name": "Pio Cesare Barolo",
+"maker": "Pio Cesare",
+"reg": "it-piemonte-barolo",
+"where": "意大利 > 皮埃蒙特 > 巴罗洛",
+"grapes": [
+"内比奥罗"
+],
+"grapesFrom": "产区规定",
+"tier": "代表",
+"cls": "DOCG",
+"why": "酒庄还在阿尔巴老城里头，京东上几个年份都有。",
+"band": "",
+"note": "京东上不写中文名，直接写 PIO CESARE。",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.jd.com/jiage/12259cc751497d76bc8e1.html"
+]
+},
+{
+"id": "w-batasiolo-barolo",
+"seq": null,
+"zh": "巴塔西奥洛 巴罗洛",
+"aka": [],
+"name": "Batasiolo Barolo",
+"maker": "Beni di Batasiolo",
+"reg": "it-piemonte-barolo",
+"where": "意大利 > 皮埃蒙特 > 巴罗洛",
+"grapes": [
+"内比奥罗"
+],
+"grapesFrom": "产区规定",
+"tier": "常见",
+"cls": "DOCG",
+"why": "自家地多、铺货广，想花小钱认识巴罗洛的入口之一。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": []
+},
+{
+"id": "w-prunotto-barolo",
+"seq": null,
+"zh": "普鲁诺托 巴罗洛",
+"aka": [],
+"name": "Prunotto Barolo",
+"maker": "Prunotto (Antinori)",
+"reg": "it-piemonte-barolo",
+"where": "意大利 > 皮埃蒙特 > 巴罗洛",
+"grapes": [
+"内比奥罗"
+],
+"grapesFrom": "产区规定",
+"tier": "代表",
+"cls": "DOCG",
+"why": "安东尼世家在皮埃蒙特的牌子，巴罗洛里价算中间。",
+"band": "",
+"note": "国内那篇 2020 年的文章讲的是这家的巴巴莱斯科，中文名取自那里。",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://post.smzdm.com/p/andrnkvp/"
+]
+},
+{
+"id": "w-renato-ratti-marcenasco",
+"seq": null,
+"zh": "雷纳托拉蒂 玛切纳斯科 巴罗洛",
+"aka": [],
+"name": "Renato Ratti Barolo Marcenasco",
+"maker": "Renato Ratti",
+"reg": "it-piemonte-barolo-lamorra",
+"where": "意大利 > 皮埃蒙特 > 巴罗洛 > 拉莫拉",
+"grapes": [
+"内比奥罗"
+],
+"grapesFrom": "产区规定",
+"tier": "代表",
+"cls": "DOCG",
+"why": "头一个按地块画巴罗洛地图的人家，酒偏软、好早喝。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": []
+},
+{
+"id": "w-marchesi-di-barolo",
+"seq": null,
+"zh": "巴罗洛侯爵 传统巴罗洛",
+"aka": [],
+"name": "Marchesi di Barolo Barolo della Tradizione",
+"maker": "Marchesi di Barolo",
+"reg": "it-piemonte-barolo-barolo",
+"where": "意大利 > 皮埃蒙特 > 巴罗洛 > 巴罗洛村",
+"grapes": [
+"内比奥罗"
+],
+"grapesFrom": "产区规定",
+"tier": "代表",
+"cls": "DOCG",
+"why": "巴罗洛这种酒就是从这家的老城堡里做出来的，入门款好找。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": []
+},
+{
+"id": "w-giacomo-conterno-monfortino",
+"seq": null,
+"zh": "孔特诺 蒙弗蒂诺",
+"aka": [
+"大皇帝"
+],
+"name": "Giacomo Conterno Barolo Riserva Monfortino",
+"maker": "Giacomo Conterno",
+"reg": "it-piemonte-barolo-serralunga",
+"where": "意大利 > 皮埃蒙特 > 巴罗洛 > 塞拉伦加-阿尔巴",
+"grapes": [
+"内比奥罗"
+],
+"grapesFrom": "产区规定",
+"tier": "名庄",
+"cls": "DOCG",
+"why": "老派巴罗洛的顶，好年份才出；京东上有卖，店里管它叫“大皇帝”。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://www.jd.com/hprm/12259b6783ae41f59afa1.html",
+"https://www.jd.com/jiage/12259cc751497d76bc8e1.html"
+]
+}
+]

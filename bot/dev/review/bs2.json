@@ -1,0 +1,108 @@
+{
+ "group": "bs2",
+ "bottles": [
+  {
+   "id": "darkrum",
+   "product": "Goslings Black Seal（高斯林黑海豹朗姆）",
+   "builderDoubt": "海豹、木桶是自己画的简化图，没有原标的绘画质感；瓶颈里空的一段酒色比照片略浅。",
+   "photoChecked": true
+  },
+  {
+   "id": "amberrum",
+   "product": "Appleton Estate Signature（现行白标款）",
+   "builderDoubt": "颈标的庄园风景是概括画；软木塞做成比瓶口略大的一圈套在外面，不是真正塞进瓶口里。",
+   "photoChecked": true
+  },
+  {
+   "id": "bourbon",
+   "product": "Maker's Mark",
+   "builderDoubt": "蜡封做成固定造型，去掉瓶盖后红蜡还留在瓶颈上（拆下的只有顶部）。实物约 45 度，和网站的 43 不同，所以标上没写度数。第二轮只对照了第一次看照片时的记录，没重开照片。",
+   "photoChecked": true
+  },
+  {
+   "id": "rye",
+   "product": "Bulleit 95 Rye",
+   "builderDoubt": "标的绿色可能仍比实物稍鲜；背面直接重复了正面标。实物约 45 度，和网站的 43 不同，没写度数。第二轮没重开照片。",
+   "photoChecked": true
+  },
+  {
+   "id": "islay",
+   "product": "Laphroaig 10",
+   "builderDoubt": "徽章只画了三根羽毛加飘带，比原徽简单。实物度数和网站的 43 可能不同（各市场有 40/43），没写度数。",
+   "photoChecked": true
+  },
+  {
+   "id": "cognac",
+   "product": "Hennessy V.S.O.P",
+   "builderDoubt": "手臂握战斧的徽记是简化剪影，比原徽粗；标两侧的葡萄藤花边也较简单。第二轮没重开照片。",
+   "photoChecked": true
+  },
+  {
+   "id": "spicedrum",
+   "product": "Sailor Jerry Spiced",
+   "builderDoubt": "草裙女郎是自己画的复古插画，姿势和线条跟原图不同，近看比整体略偏插画感。第二轮没重开照片。",
+   "photoChecked": true
+  },
+  {
+   "id": "jamrum",
+   "product": "Smith & Cross Traditional Jamaica Rum（57 度）",
+   "builderDoubt": "中间圆环纹样是概括画；软木塞同样是套在瓶口外的做法。",
+   "photoChecked": true
+  },
+  {
+   "id": "oldgrappa",
+   "product": "Nonino Grappa Riserva AnticaCuvée 5 Years",
+   "builderDoubt": "颈标上的 2016 是随意取的年份，小字是通用意大利文说明；瓶身两侧竖排小字很淡；白字在反光处略发灰。",
+   "photoChecked": true
+  },
+  {
+   "id": "calvados",
+   "product": "Père Magloire V.S.O.P（没做 Boulard）",
+   "builderDoubt": "椭圆标里的老人像是简笔画，和原标的版画头像不像同一张脸。",
+   "photoChecked": true
+  },
+  {
+   "id": "jwhisky",
+   "product": "Hibiki Japanese Harmony（响 和风醇韵）",
+   "builderDoubt": "瓶塞实物是透明玻璃，这里只能画出玻璃的明暗，近看偏乳白；24 面的棱线有一部分是印上去的线，不全靠玻璃折光；響字用系统行楷，不是原书法。",
+   "photoChecked": true
+  },
+  {
+   "id": "malt",
+   "product": "Glenfiddich 12（现行三角瓶鹿头款）",
+   "builderDoubt": "鹿头是平的金色印花，实物是瓶身浮雕；玻璃的绿比最亮的照片仍略深。",
+   "photoChecked": true
+  },
+  {
+   "id": "bitters",
+   "product": "Angostura Aromatic Bitters 200ml",
+   "builderDoubt": "奖章改成自画的双人侧面头像，不是原图；密排小字是通用说明文字，不是原文。第二轮没重开照片。",
+   "photoChecked": true
+  },
+  {
+   "id": "obitters",
+   "product": "Regans' Orange Bitters No. 6",
+   "builderDoubt": "颈套徽记原来画偏在一侧，后来改成居中，没再核对实物位置；原标上的签名没有仿，改成了普通文字。实物度数和网站的 35 不同，没写度数。第二轮没重开照片。",
+   "photoChecked": true
+  },
+  {
+   "id": "peychaud",
+   "product": "Peychaud's Aromatic Cocktail Bitters",
+   "builderDoubt": "奖牌和小字是概括画；瓶颈处酒色仍比瓶身浅，略偏粉。第二轮没重开照片。",
+   "photoChecked": true
+  },
+  {
+   "id": "cbitters",
+   "product": "The Bitter Truth Celery Bitters 200ml",
+   "builderDoubt": "两位先生的头像是简化剪影；实物肩颈有几道环形起伏，这里做得较平；中间椭圆里的芹菜叶比原标简单。实物度数和网站的 5 不同，没写度数。",
+   "photoChecked": true
+  },
+  {
+   "id": "gbitters",
+   "product": "Scrappy's Grapefruit Bitters",
+   "builderDoubt": "四角花纹和黑椭圆里的卷草比原标简单；竖封条打开瓶盖后会断成两截（盖上那段随盖拿走）。实物度数和网站的 30 不同，没写度数。",
+   "photoChecked": true
+  }
+ ],
+ "builderNotes": "17 瓶都做完了，id 没改。只写了两个文件：bot/js/b/bs2.js 和 bot/dev/art/bs2.js，node --check 都通过。渲染图在 bot/dev/out/ 下，最终正面图是 bs2-1.jpg 到 bs2-4.jpg；jamrum 之后又把酒色调亮了一点，最新样子在 bs2-6.jpg。另有一个截图小脚本 原临时目录/bs2shot.sh，可以不管。\n\n检查过：正面、转 35 度、背面、开盖倾倒 110 度，还有约 60–100 像素宽的小图。渲染服务没有报错，没看到悬空零件、镜像字或翘起的标，小图都认得出来。开盖倾倒看的是调整前一版；之后只改了颜色、文字和诺尼诺颈标的宽度，没再重看这个角度。\n\n照片：17 款在动手前都看过真瓶大图。改完后又重开照片对照的有 10 款：darkrum、amberrum、islay、jamrum、oldgrappa、calvados、jwhisky、malt、cbitters、gbitters（多数是搜索结果里的中等尺寸图）。其余 7 款（bourbon、rye、cognac、spicedrum、bitters、obitters、peychaud）是对照第一次的记录改的。rounds 指改完并重新出图的轮数，rye、calvados 的第二轮改动较小。\n\n酒标全部是自己画的，没有下载或描摹原稿；密排小字是我写的通用说明，不是原标文字。度数只在和网站一致时才写：darkrum、amberrum、jamrum、calvados、jwhisky、malt、bitters、peychaud。cognac 和 oldgrappa 也没写度数。\n\n没有在真手机上看过，也没有和别组的瓶子同框看过。浏览器只关了我自己的标签页。"
+}

@@ -1,0 +1,244 @@
+[
+ {
+  "id": "w-longting-cabernet-franc",
+  "seq": null,
+  "zh": "龙亭 珍藏 品丽珠",
+  "aka": [],
+  "name": "Longting Vineyard Reserve Cabernet Franc",
+  "maker": "Longting Vineyard",
+  "reg": "cn-penglai",
+  "where": "中国 > 山东 > 烟台 > 蓬莱",
+  "grapes": [
+   "品丽珠"
+  ],
+  "grapesFrom": "网页",
+  "tier": "新锐",
+  "cls": "",
+  "why": "国内专门做品丽珠的不多，它 2019、2020 两个年份都在 Decanter 大赛得过奖；没找到公开的在售页",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "网页",
+  "seen": [
+   "https://www.decanterchina.com/en/wine-reviews/2023-dwwa-award-winning-chinese-wines-gold-and-silver-i/",
+   "https://www.decanterchina.com/en/wine-reviews/2024-dwwa-award-winning-chinese-wines-bronze-iii-86-points/",
+   "https://www.decanterchina.com/zh/美酒美评/2023年decanter世界葡萄酒大赛获奖中国葡萄酒-金奖与银奖-i/"
+  ]
+ },
+ {
+  "id": "w-tonghua-hongmei",
+  "seq": null,
+  "zh": "通化 红梅山葡萄酒（甜）",
+  "aka": [
+   "通化红梅"
+  ],
+  "name": "Tonghua Hongmei Amur Grape Sweet Red",
+  "maker": "Tonghua",
+  "reg": "cn-tonghua",
+  "where": "中国 > 东北 > 通化",
+  "grapes": [
+   "山葡萄"
+  ],
+  "grapesFrom": "网页",
+  "tier": "平价",
+  "cls": "",
+  "why": "东北山葡萄酿的甜红，买购网标 39 元，京东有卖",
+  "band": "cn100",
+  "note": "是甜的，用山葡萄做的，跟一般的干红不是一回事。",
+  "sure": "查过",
+  "sale": "国内在卖",
+  "zhFrom": "网页",
+  "seen": [
+   "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=通化（TONHWA）",
+   "https://www.maigoo.com/news/529762.html"
+  ]
+ },
+ {
+  "id": "w-shangri-la-holy-land",
+  "seq": null,
+  "zh": "香格里拉 圣域 酒庄酒",
+  "aka": [
+   "圣域"
+  ],
+  "name": "Shangri-La Holy Land Cabernet Sauvignon",
+  "maker": "Shangri-La Wine",
+  "reg": "cn-shangrila",
+  "where": "中国 > 云南 > 香格里拉",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "grapesFrom": "网页",
+  "tier": "代表",
+  "cls": "",
+  "why": "2019 年份在 2026 年的 Decanter 大赛拿了金奖，京东在卖 2020 年份",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内在卖",
+  "zhFrom": "网页",
+  "seen": [
+   "https://www.jd.com/tupian/12259440cf5276d4e5467.html?sort_type=sort_good_desc&extAttrValue=expand_name,@210987::19133&electedExtAttrSet=19133,",
+   "https://www.decanterchina.com/zh/美酒美评/2026年decanter世界葡萄酒大赛获奖中国葡萄酒-金奖/香格里拉酒业股份有限公司-香格里拉圣域酒庄酒-德钦-云南-中国-2019",
+   "https://www.decanterchina.com/en/wine-reviews/2026-dwwa-award-winning-chinese-wines-gold"
+  ]
+ },
+ {
+  "id": "w-shangri-la-snow-area",
+  "seq": null,
+  "zh": "香格里拉 雪域高原 赤霞珠",
+  "aka": [],
+  "name": "Shangri-La Snow Area Cabernet Sauvignon",
+  "maker": "Shangri-La Wine",
+  "reg": "cn-shangrila",
+  "where": "中国 > 云南 > 香格里拉",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "grapesFrom": "网页",
+  "tier": "平价",
+  "cls": "",
+  "why": "想花几十块尝尝高原红酒就是它，买购网标 68 元；京东没看到这款，看到的是高原海拔系列",
+  "band": "cn100",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内有标价",
+  "zhFrom": "网页",
+  "seen": [
+   "https://www.maigoo.com/news/529766.html"
+  ]
+ },
+ {
+  "id": "w-yunnan-red-rose-honey",
+  "seq": null,
+  "zh": "云南红 经典 玫瑰蜜",
+  "aka": [
+   "云南红玫瑰蜜全汁干红"
+  ],
+  "name": "Yunnan Red Classic Rose Honey",
+  "maker": "Yunnan Red",
+  "reg": "cn-mile",
+  "where": "中国 > 云南 > 弥勒",
+  "grapes": [
+   "玫瑰蜜"
+  ],
+  "grapesFrom": "网页",
+  "tier": "平价",
+  "cls": "",
+  "why": "别处少见的老品种玫瑰蜜，买购网标 68 元；京东在卖同厂的老树玫瑰蜜",
+  "band": "cn100",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内有标价",
+  "zhFrom": "网页",
+  "seen": [
+   "https://www.maigoo.com/news/557700.html",
+   "https://www.jd.com/tupian/12259440cf5276d4e5467.html?sort_type=sort_good_desc&extAttrValue=expand_name,@210987::19133&electedExtAttrSet=19133,",
+   "https://www.jd.com/tupian/12259440cf5276d4e5467.html?sort_type=sort_good_desc&extAttrValue=expand_name,@210987::19133&electedExtAttrSet=19133,&page=2"
+  ]
+ },
+ {
+  "id": "w-mercian-mariko-omnis",
+  "seq": null,
+  "zh": "美露香 椀子 Omnis",
+  "aka": [],
+  "name": "Château Mercian Mariko Omnis",
+  "maker": "Château Mercian",
+  "reg": "jp-nagano",
+  "where": "日本 > 长野",
+  "grapes": [
+   "梅洛",
+   "赤霞珠",
+   "品丽珠"
+  ],
+  "grapesFrom": "网页",
+  "tier": "名庄",
+  "cls": "",
+  "why": "日本波尔多式混酿的样板，2016、2019 两个年份都拿过国际金奖；国内没查到在卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "自译或凭记忆",
+  "seen": [
+   "https://www.internationalwinechallenge.com/canopy/beverage_details?wid=201765",
+   "https://www.kirinholdings.com/en/newsroom/release/2021/0720_03.html"
+  ]
+ },
+ {
+  "id": "w-iwanohara-muscat-bailey-a",
+  "seq": null,
+  "zh": "岩之原 贝利A麝香",
+  "aka": [],
+  "name": "Iwanohara Wine Muscat Bailey A",
+  "maker": "Iwanohara Vineyard",
+  "reg": "jp-niigata",
+  "where": "日本 > 新潟",
+  "grapes": [
+   "贝利A麝香"
+  ],
+  "grapesFrom": "网页",
+  "tier": "代表",
+  "cls": "",
+  "why": "日本人自己配出来的红葡萄品种，就是在这家酒庄配成的；国内没查到在卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "自译或凭记忆",
+  "seen": [
+   "https://ja.wikipedia.org/wiki/岩の原葡萄園",
+   "https://en.wikipedia.org/wiki/Japanese_wine"
+  ]
+ },
+ {
+  "id": "w-sula-dindori-shiraz",
+  "seq": null,
+  "zh": "苏拉 丁多利珍藏 西拉",
+  "aka": [],
+  "name": "Sula Dindori Reserve Shiraz",
+  "maker": "Sula Vineyards",
+  "reg": "in-nashik",
+  "where": "印度 > 纳西克",
+  "grapes": [
+   "西拉"
+  ],
+  "grapesFrom": "网页",
+  "tier": "代表",
+  "cls": "",
+  "why": "印度西拉的样子；国内没查到在卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "自译或凭记忆",
+  "seen": [
+   "https://en.wikipedia.org/wiki/Sula_Vineyards"
+  ]
+ },
+ {
+  "id": "w-sula-rasa-cabernet",
+  "seq": null,
+  "zh": "苏拉 RASA 赤霞珠",
+  "aka": [],
+  "name": "Sula Rasa Cabernet Sauvignon",
+  "maker": "Sula Vineyards",
+  "reg": "in-nashik",
+  "where": "印度 > 纳西克",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "grapesFrom": "网页",
+  "tier": "代表",
+  "cls": "",
+  "why": "苏拉高一档的赤霞珠，法国橡木桶里放一年多；国内没查到在卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "自译或凭记忆",
+  "seen": [
+   "https://en.wikipedia.org/wiki/Sula_Vineyards"
+  ]
+ }
+]

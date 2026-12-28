@@ -1,0 +1,92 @@
+[
+{
+"id": "w-almaviva",
+"seq": 27,
+"zh": "活灵魂",
+"name": "Almaviva",
+"country": "智利",
+"region": "迈坡谷",
+"sub": "上普恩特",
+"wave": 0
+},
+{
+"id": "w-don-melchor",
+"seq": 28,
+"zh": "魔爵",
+"name": "Don Melchor Cabernet Sauvignon",
+"country": "智利",
+"region": "迈坡谷",
+"sub": "上普恩特",
+"wave": 0
+},
+{
+"id": "w-casillero-cabernet",
+"seq": 45,
+"zh": "红魔鬼 赤霞珠",
+"name": "Casillero del Diablo Cabernet Sauvignon",
+"country": "智利",
+"region": "中央山谷",
+"sub": null,
+"wave": 0
+},
+{
+"id": "w-montes-alpha-cabernet",
+"seq": 46,
+"zh": "蒙特斯 欧法 赤霞珠",
+"name": "Montes Alpha Cabernet Sauvignon",
+"country": "智利",
+"region": "科尔查瓜谷",
+"sub": null,
+"wave": 0
+},
+{
+"id": "w-los-vascos-cabernet",
+"seq": 47,
+"zh": "巴斯克 赤霞珠",
+"name": "Los Vascos Cabernet Sauvignon",
+"country": "智利",
+"region": "科尔查瓜谷",
+"sub": null,
+"wave": 0
+},
+{
+"id": "w-montes-purple-angel",
+"seq": 30,
+"zh": "蒙特斯 紫天使",
+"name": "Montes Purple Angel",
+"country": "智利",
+"region": "科尔查瓜谷",
+"sub": null,
+"wave": 0
+},
+{
+"id": "w-catena-argentino",
+"seq": 29,
+"zh": "卡帝娜 阿根廷马尔贝克",
+"name": "Catena Zapata Malbec Argentino",
+"country": "阿根廷",
+"region": "门多萨",
+"sub": null,
+"wave": 0
+},
+{
+"id": "w-trapiche-oak-cask-malbec",
+"seq": 50,
+"zh": "翠帝 橡木桶系列 马尔贝克",
+"name": "Trapiche Oak Cask Malbec",
+"country": "阿根廷",
+"region": "门多萨",
+"sub": null,
+"wave": 0
+},
+{
+"id": "w-cloudy-bay-pinot-noir",
+"seq": 51,
+"zh": "云雾之湾 黑皮诺",
+"name": "Cloudy Bay Pinot Noir",
+"country": "新西兰",
+"region": "马尔堡",
+"sub": null,
+"wave": 0
+}
+]

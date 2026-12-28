@@ -1,0 +1,1254 @@
+w-lafite | 拉菲古堡 | Château Lafite Rothschild | 法国 > 波尔多 > 梅多克 > 波亚克 | 名庄
+w-latour | 拉图 | Château Latour | 法国 > 波尔多 > 梅多克 > 波亚克 | 名庄
+w-margaux | 玛歌 | Château Margaux | 法国 > 波尔多 > 梅多克 > 玛歌 | 名庄
+w-mouton | 木桐 | Château Mouton Rothschild | 法国 > 波尔多 > 梅多克 > 波亚克 | 名庄
+w-haut-brion | 侯伯王 | Château Haut-Brion | 法国 > 波尔多 > 格拉夫 > 佩萨克-雷奥良 | 名庄
+w-cos-destournel | 爱士图尔 | Château Cos d’Estournel | 法国 > 波尔多 > 梅多克 > 圣埃斯泰夫 | 名庄
+w-palmer | 宝马庄 | Château Palmer | 法国 > 波尔多 > 梅多克 > 玛歌 | 名庄
+w-beychevelle | 龙船 | Château Beychevelle | 法国 > 波尔多 > 梅多克 > 圣朱利安 | 名庄
+w-lynch-bages | 靓茨伯 | Château Lynch-Bages | 法国 > 波尔多 > 梅多克 > 波亚克 | 名庄
+w-carruades | 拉菲珍宝 | Carruades de Lafite | 法国 > 波尔多 > 梅多克 > 波亚克 | 代表
+w-petrus | 柏图斯 | Petrus | 法国 > 波尔多 > 利布尔讷（右岸） > 波美侯 | 名庄
+w-cheval-blanc | 白马 | Château Cheval Blanc | 法国 > 波尔多 > 利布尔讷（右岸） > 圣埃美隆特级园 | 名庄
+w-figeac | 飞卓 | Château Figeac | 法国 > 波尔多 > 利布尔讷（右岸） > 圣埃美隆特级园 | 名庄
+w-romanee-conti | 罗曼尼康帝 | Domaine de la Romanée-Conti · Romanée-Conti Grand Cru | 法国 > 勃艮第 > 夜丘 > 罗曼尼康帝 | 名庄
+w-drouhin-clos-des-mouches | 杜鲁安 博纳一级园 Clos des Mouches 红 | Joseph Drouhin Beaune Premier Cru Clos des Mouches Rouge | 法国 > 勃艮第 > 伯恩丘 > 伯恩 | 名庄
+w-beaucastel | 博卡斯特尔 教皇新堡 | Château de Beaucastel Châteauneuf-du-Pape Rouge | 法国 > 罗讷河谷 > 南罗讷 > 教皇新堡 | 名庄
+w-legende-bordeaux | 拉菲传奇 波尔多红 | Légende R Bordeaux Rouge | 法国 > 波尔多 > 波尔多 AOC 和超级波尔多 | 平价
+w-mouton-cadet | 木桐嘉棣 红 | Mouton Cadet Rouge | 法国 > 波尔多 > 波尔多 AOC 和超级波尔多 | 常见
+w-jp-chenet | 香奈 赤霞珠西拉 | J.P. Chenet Cabernet-Syrah | 法国 > 朗格多克 > 奥克地区餐酒 | 平价
+w-jadot-bourgogne | 路易亚都 勃艮第黑皮诺 | Louis Jadot Bourgogne Pinot Noir “Couvent des Jacobins” | 法国 > 勃艮第 > 勃艮第 AOC（大区级） | 常见
+w-duboeuf-beaujolais-villages | 杜宝夫 博若莱村庄 | Georges Duboeuf Beaujolais-Villages | 法国 > 博若莱 > 博若莱村庄 | 平价
+w-guigal-cotes-du-rhone | 吉佳乐世家 罗讷河谷红 | E. Guigal Côtes du Rhône Rouge | 法国 > 罗讷河谷 > 罗讷河谷丘 | 平价
+w-sassicaia | 西施佳雅 | Sassicaia | 意大利 > 托斯卡纳 > 保格利 > 保格利西施佳雅 | 名庄
+w-tignanello | 天娜 | Tignanello | 意大利 > 托斯卡纳 > 托斯卡纳 IGT（超级托斯卡纳） | 名庄
+w-gaja-barbaresco | 嘉雅 巴巴莱斯科 | Gaja Barbaresco | 意大利 > 皮埃蒙特 > 巴巴莱斯科 > 巴巴莱斯科村 | 名庄
+w-biondi-santi | 碧安帝山迪 布鲁奈罗 | Biondi-Santi Brunello di Montalcino | 意大利 > 托斯卡纳 > 蒙塔奇诺 > 布鲁奈罗-蒙塔奇诺 | 名庄
+w-masi-costasera | 马西 科斯塔塞拉 阿玛罗尼 | Masi Costasera Amarone della Valpolicella Classico | 意大利 > 威尼托 > 瓦坡里切拉 > 阿玛罗尼 | 代表
+w-ruffino-ducale | 鲁芬诺 公爵珍藏 | Ruffino Riserva Ducale Chianti Classico Riserva | 意大利 > 托斯卡纳 > 经典基安蒂 | 代表
+w-vega-sicilia-unico | 贝加西西里亚 “唯一” | Vega Sicilia Único | 西班牙 > 卡斯蒂利亚-莱昂 > 杜埃罗河岸 | 名庄
+w-castillo-ygay | 伊格城堡 特级珍藏 | Marqués de Murrieta Castillo Ygay Gran Reserva Especial | 西班牙 > 里奥哈 > 上里奥哈 | 名庄
+w-sangre-de-toro | 桃乐丝 公牛血 | Torres Sangre de Toro Original | 西班牙 > 加泰罗尼亚 > 加泰罗尼亚 DO | 平价
+w-riscal-reserva | 瑞格尔侯爵 珍藏 | Marqués de Riscal Reserva | 西班牙 > 里奥哈 > 里奥哈阿拉维萨 | 常见
+w-faustino-i | 菲斯特一世 特级珍藏 | Faustino I Gran Reserva | 西班牙 > 里奥哈 > 里奥哈阿拉维萨 | 常见
+w-opus-one | 作品一号 | Opus One | 美国 > 加利福尼亚 > 纳帕谷 > 奥克维尔 | 名庄
+w-stags-leap-slv | 鹿跃酒窖 S.L.V. | Stag's Leap Wine Cellars S.L.V. Cabernet Sauvignon | 美国 > 加利福尼亚 > 纳帕谷 > 鹿跃区 | 名庄
+w-carlo-rossi | 加州乐事 红 | Carlo Rossi California Red | 美国 > 加利福尼亚 | 平价
+w-mondavi-napa-cabernet | 蒙大菲 纳帕谷赤霞珠 | Robert Mondavi Winery Napa Valley Cabernet Sauvignon | 美国 > 加利福尼亚 > 纳帕谷 | 代表
+w-penfolds-grange | 奔富 葛兰许 | Penfolds Grange | 澳大利亚 > 南澳大利亚 | 名庄
+w-penfolds-389 | 奔富 Bin 389 | Penfolds Bin 389 Cabernet Shiraz | 澳大利亚 > 南澳大利亚 | 代表
+w-rawsons-retreat | 奔富 洛神山庄 西拉赤霞珠 | Rawson's Retreat Shiraz Cabernet | 澳大利亚 > 东南澳大利亚 | 平价
+w-yellow-tail-shiraz | 黄尾袋鼠 西拉 | [yellow tail] Shiraz | 澳大利亚 > 东南澳大利亚 | 平价
+w-jacobs-creek | 杰卡斯 经典 西拉赤霞珠 | Jacob's Creek Classic Shiraz Cabernet | 澳大利亚 > 东南澳大利亚 | 平价
+w-almaviva | 活灵魂 | Almaviva | 智利 > 中央山谷 > 迈坡谷 > 上普恩特 | 名庄
+w-don-melchor | 魔爵 | Don Melchor Cabernet Sauvignon | 智利 > 中央山谷 > 迈坡谷 > 上普恩特 | 名庄
+w-casillero-cabernet | 红魔鬼 赤霞珠 | Casillero del Diablo Cabernet Sauvignon | 智利 > 中央山谷 | 平价
+w-montes-alpha-cabernet | 蒙特斯 欧法 赤霞珠 | Montes Alpha Cabernet Sauvignon | 智利 > 中央山谷 > 科尔查瓜谷 | 常见
+w-los-vascos-cabernet | 巴斯克 赤霞珠 | Los Vascos Cabernet Sauvignon | 智利 > 中央山谷 > 科尔查瓜谷 | 平价
+w-montes-purple-angel | 蒙特斯 紫天使 | Montes Purple Angel | 智利 > 中央山谷 > 科尔查瓜谷 | 名庄
+w-catena-argentino | 卡帝娜 阿根廷马尔贝克 | Catena Zapata Malbec Argentino | 阿根廷 > 门多萨 | 名庄
+w-trapiche-oak-cask-malbec | 翠帝 橡木桶系列 马尔贝克 | Trapiche Oak Cask Malbec | 阿根廷 > 门多萨 | 平价
+w-cloudy-bay-pinot-noir | 云雾之湾 黑皮诺 | Cloudy Bay Pinot Noir | 新西兰 > 马尔堡 | 代表
+w-changyu-noble-dragon | 张裕 解百纳（特选级） | Changyu Noble Dragon N158 | 中国 > 山东 > 烟台 | 常见
+w-greatwall-five-star | 长城 五星 赤霞珠 | Great Wall Five Star Cabernet Sauvignon | 中国 > 河北 > 怀来 | 常见
+w-dynasty-dry-red | 王朝 老干红二代 | Dynasty Dry Red | 中国 > 天津 | 平价
+w-changyu-moser-xv | 张裕龙谕 龙12 赤霞珠 | Changyu Longyu Estate Long 12 Cabernet Sauvignon | 中国 > 贺兰山东麓 | 代表
+w-jiabeilan-reserve | 贺兰晴雪 加贝兰 珍藏 | Helan Qingxue Jiabeilan Reserve | 中国 > 贺兰山东麓 | 代表
+w-silver-heights-summit | 银色高地 阙歌 | Silver Heights The Summit | 中国 > 贺兰山东麓 | 名庄
+w-xige-n28 | 西鸽 N28 | Xige Estate N.28 | 中国 > 贺兰山东麓 | 代表
+w-ao-yun | 敖云 | Ao Yun | 中国 > 云南 > 香格里拉 | 名庄
+w-long-dai | 瓏岱 | Long Dai | 中国 > 山东 > 烟台 > 蓬莱 | 名庄
+w-grace-deep-blue | 怡园 深蓝 | Grace Vineyard Deep Blue | 中国 > 山西 > 太谷 | 代表
+w-franco-chinois-marselan | 中法庄园 珍藏马瑟兰 | Domaine Franco-Chinois Réserve Marselan | 中国 > 河北 > 怀来 | 名庄
+w-tiansai-marselan | 天塞 戈壁天际线 特别珍藏马瑟兰 | Tiansai Skyline of Gobi Grand Reserve Marselan | 中国 > 新疆 > 焉耆盆地 | 代表
+w-pichon-baron | 碧尚男爵 | Château Pichon Longueville Baron | 法国 > 波尔多 > 梅多克 > 波亚克 | 名庄
+w-pichon-comtesse | 碧尚女爵 | Château Pichon Longueville Comtesse de Lalande | 法国 > 波尔多 > 梅多克 > 波亚克 | 名庄
+w-pontet-canet | 庞特卡奈 | Château Pontet-Canet | 法国 > 波尔多 > 梅多克 > 波亚克 | 名庄
+w-duhart-milon | 杜哈米隆 | Château Duhart-Milon | 法国 > 波尔多 > 梅多克 > 波亚克 | 名庄
+w-grand-puy-lacoste | 拉古斯 | Château Grand-Puy-Lacoste | 法国 > 波尔多 > 梅多克 > 波亚克 | 代表
+w-armailhac | 达玛雅克 | Château d’Armailhac | 法国 > 波尔多 > 梅多克 > 波亚克 | 代表
+w-leoville-las-cases | 雄狮 | Château Léoville-Las Cases | 法国 > 波尔多 > 梅多克 > 圣朱利安 | 名庄
+w-leoville-barton | 乐夫巴顿 | Château Léoville-Barton | 法国 > 波尔多 > 梅多克 > 圣朱利安 | 名庄
+w-leoville-poyferre | 波菲 | Château Léoville-Poyferré | 法国 > 波尔多 > 梅多克 > 圣朱利安 | 名庄
+w-ducru-beaucaillou | 宝嘉龙 | Château Ducru-Beaucaillou | 法国 > 波尔多 > 梅多克 > 圣朱利安 | 名庄
+w-gruaud-larose | 金玫瑰 | Château Gruaud-Larose | 法国 > 波尔多 > 梅多克 > 圣朱利安 | 名庄
+w-talbot | 大宝 | Château Talbot | 法国 > 波尔多 > 梅多克 > 圣朱利安 | 名庄
+w-branaire-ducru | 周伯通 | Château Branaire-Ducru | 法国 > 波尔多 > 梅多克 > 圣朱利安 | 代表
+w-lagrange-saint-julien | 力关 | Château Lagrange | 法国 > 波尔多 > 梅多克 > 圣朱利安 | 代表
+w-montrose | 玫瑰山 | Château Montrose | 法国 > 波尔多 > 梅多克 > 圣埃斯泰夫 | 名庄
+w-calon-segur | 凯隆世家 | Château Calon-Ségur | 法国 > 波尔多 > 梅多克 > 圣埃斯泰夫 | 名庄
+w-rauzan-segla | 鲁臣世家 | Château Rauzan-Ségla | 法国 > 波尔多 > 梅多克 > 玛歌 | 名庄
+w-brane-cantenac | 布朗康田 | Château Brane-Cantenac | 法国 > 波尔多 > 梅多克 > 玛歌 | 代表
+w-lascombes | 力士金 | Château Lascombes | 法国 > 波尔多 > 梅多克 > 玛歌 | 代表
+w-giscours | 美人鱼 | Château Giscours | 法国 > 波尔多 > 梅多克 > 玛歌 | 代表
+w-issan | 迪仙 | Château d’Issan | 法国 > 波尔多 > 梅多克 > 玛歌 | 代表
+w-la-lagune | 拉拉贡 | Château La Lagune | 法国 > 波尔多 > 梅多克 > 上梅多克 | 代表
+w-cantemerle | 佳得美 | Château Cantemerle | 法国 > 波尔多 > 梅多克 > 上梅多克 | 代表
+w-la-tour-carnet | 拉图嘉利 | Château La Tour Carnet | 法国 > 波尔多 > 梅多克 > 上梅多克 | 常见
+w-la-mission-haut-brion | 美讯侯伯王 | Château La Mission Haut-Brion | 法国 > 波尔多 > 格拉夫 > 佩萨克-雷奥良 | 名庄
+w-pape-clement | 黑教皇 | Château Pape Clément | 法国 > 波尔多 > 格拉夫 > 佩萨克-雷奥良 | 名庄
+w-smith-haut-lafitte | 史密斯拉菲特 | Château Smith Haut Lafitte | 法国 > 波尔多 > 格拉夫 > 佩萨克-雷奥良 | 名庄
+w-haut-bailly | 高柏丽 | Château Haut-Bailly | 法国 > 波尔多 > 格拉夫 > 佩萨克-雷奥良 | 名庄
+w-domaine-de-chevalier | 骑士 | Domaine de Chevalier | 法国 > 波尔多 > 格拉夫 > 佩萨克-雷奥良 | 代表
+w-carbonnieux | 卡尔邦女爵 | Château Carbonnieux | 法国 > 波尔多 > 格拉夫 > 佩萨克-雷奥良 | 代表
+w-pavie | 柏菲 | Château Pavie | 法国 > 波尔多 > 利布尔讷（右岸） > 圣埃美隆特级园 | 名庄
+w-ausone | 欧颂 | Château Ausone | 法国 > 波尔多 > 利布尔讷（右岸） > 圣埃美隆特级园 | 名庄
+w-angelus | 金钟 | Château Angélus | 法国 > 波尔多 > 利布尔讷（右岸） > 圣埃美隆特级园 | 名庄
+w-canon | 卡侬 | Château Canon | 法国 > 波尔多 > 利布尔讷（右岸） > 圣埃美隆特级园 | 名庄
+w-troplong-mondot | 卓龙梦特 | Château Troplong Mondot | 法国 > 波尔多 > 利布尔讷（右岸） > 圣埃美隆特级园 | 名庄
+w-clos-fourtet | 福尔泰 | Clos Fourtet | 法国 > 波尔多 > 利布尔讷（右岸） > 圣埃美隆特级园 | 代表
+w-valandraud | 瓦兰德鲁 | Château Valandraud | 法国 > 波尔多 > 利布尔讷（右岸） > 圣埃美隆特级园 | 代表
+w-fombrauge | 芳宝 | Château Fombrauge | 法国 > 波尔多 > 利布尔讷（右岸） > 圣埃美隆特级园 | 代表
+w-le-pin | 里鹏 | Le Pin | 法国 > 波尔多 > 利布尔讷（右岸） > 波美侯 | 名庄
+w-lafleur | 花堡 | Château Lafleur | 法国 > 波尔多 > 利布尔讷（右岸） > 波美侯 | 名庄
+w-levangile | 乐王吉 | Château L’Évangile | 法国 > 波尔多 > 利布尔讷（右岸） > 波美侯 | 名庄
+w-la-conseillante | 康赛扬 | Château La Conseillante | 法国 > 波尔多 > 利布尔讷（右岸） > 波美侯 | 名庄
+w-vieux-chateau-certan | 老色丹 | Vieux Château Certan | 法国 > 波尔多 > 利布尔讷（右岸） > 波美侯 | 名庄
+w-la-fleur-petrus | 帕图斯之花 | Château La Fleur-Pétrus | 法国 > 波尔多 > 利布尔讷（右岸） > 波美侯 | 名庄
+w-gazin | 嘉仙 | Château Gazin | 法国 > 波尔多 > 利布尔讷（右岸） > 波美侯 | 代表
+w-forts-de-latour | 小拉图 | Les Forts de Latour | 法国 > 波尔多 > 梅多克 > 波亚克 | 代表
+w-pavillon-rouge | 玛歌红亭 | Pavillon Rouge du Château Margaux | 法国 > 波尔多 > 梅多克 > 玛歌 | 代表
+w-petit-mouton | 小木桐 | Le Petit Mouton de Mouton Rothschild | 法国 > 波尔多 > 梅多克 > 波亚克 | 代表
+w-clarence-de-haut-brion | 侯伯王副牌 | Le Clarence de Haut-Brion | 法国 > 波尔多 > 格拉夫 > 佩萨克-雷奥良 | 代表
+w-pagodes-de-cos | 爱士图尔副牌 | Les Pagodes de Cos | 法国 > 波尔多 > 梅多克 > 圣埃斯泰夫 | 代表
+w-saga-bordeaux | 拉菲传说 波尔多红 | Saga R Bordeaux Rouge | 法国 > 波尔多 > 波尔多 AOC 和超级波尔多 | 平价
+w-baron-de-lestac | 莱斯塔克男爵 | Baron de Lestac Bordeaux Rouge | 法国 > 波尔多 > 波尔多 AOC 和超级波尔多 | 平价
+w-thomas-barton-bordeaux | 巴顿嘉斯蒂 托马斯巴顿珍藏 波尔多红 | Thomas Barton Réserve Bordeaux Rouge | 法国 > 波尔多 > 波尔多 AOC 和超级波尔多 | 平价
+w-clarendelle | 克兰朵 波尔多红 | Clarendelle Bordeaux Rouge | 法国 > 波尔多 > 波尔多 AOC 和超级波尔多 | 常见
+w-bad-boy | 坏男孩 | Bad Boy Bordeaux | 法国 > 波尔多 > 波尔多 AOC 和超级波尔多 | 常见
+w-marjosse | 玛久思 | Château Marjosse Rouge | 法国 > 波尔多 > 波尔多 AOC 和超级波尔多 | 常见
+w-maucaillou | 莫卡尤城堡 | Château Maucaillou | 法国 > 波尔多 > 梅多克 > 慕利斯 | 代表
+w-ferrande | 费朗德城堡 | Château Ferrande Rouge | 法国 > 波尔多 > 格拉夫 | 平价
+w-reignac | 雷尼亚克城堡 | Grand Vin de Reignac | 法国 > 波尔多 > 波尔多 AOC 和超级波尔多 | 代表
+w-paradis-casseuil | 凯萨天堂古堡 | Château Paradis Casseuil | 法国 > 波尔多 > 波尔多 AOC 和超级波尔多 | 常见
+w-sociando-mallet | 索西安多马莱 | Château Sociando-Mallet | 法国 > 波尔多 > 梅多克 > 上梅多克 | 代表
+w-chasse-spleen | 忘忧堡 | Château Chasse-Spleen | 法国 > 波尔多 > 梅多克 > 慕利斯 | 代表
+w-poujeaux | 宝捷 | Château Poujeaux | 法国 > 波尔多 > 梅多克 > 慕利斯 | 代表
+w-phelan-segur | 飞龙世家 | Château Phélan Ségur | 法国 > 波尔多 > 梅多克 > 圣埃斯泰夫 | 代表
+w-laffitte-carcasset | 拉斐特卡尔卡塞 | Château Laffitte Carcasset | 法国 > 波尔多 > 梅多克 > 圣埃斯泰夫 | 代表
+w-drc-la-tache | 拉塔希 | Domaine de la Romanée-Conti · La Tâche Grand Cru | 法国 > 勃艮第 > 夜丘 > 踏雪园 | 名庄
+w-drc-richebourg | 里奇堡（罗曼尼康帝酒庄） | Domaine de la Romanée-Conti · Richebourg Grand Cru | 法国 > 勃艮第 > 夜丘 > 里奇堡 | 名庄
+w-drc-romanee-saint-vivant | 罗曼尼-圣维旺（罗曼尼康帝酒庄） | Domaine de la Romanée-Conti · Romanée-Saint-Vivant Grand Cru | 法国 > 勃艮第 > 夜丘 > 罗曼尼-圣维旺 | 名庄
+w-rousseau-chambertin | 卢梭 香贝丹 | Domaine Armand Rousseau Chambertin Grand Cru | 法国 > 勃艮第 > 夜丘 > 香贝丹 | 名庄
+w-rousseau-clos-saint-jacques | 卢梭 圣雅克园 | Domaine Armand Rousseau Gevrey-Chambertin 1er Cru Clos Saint-Jacques | 法国 > 勃艮第 > 夜丘 > 热夫雷-香贝丹 | 名庄
+w-leroy-musigny | 勒桦 慕西尼 | Domaine Leroy Musigny Grand Cru | 法国 > 勃艮第 > 夜丘 > 慕西尼 | 名庄
+w-vogue-musigny | 武戈 慕西尼 老藤 | Domaine Comte Georges de Vogüé Musigny Grand Cru Vieilles Vignes | 法国 > 勃艮第 > 夜丘 > 慕西尼 | 名庄
+w-clos-de-tart | 大德园 | Clos de Tart Grand Cru Monopole | 法国 > 勃艮第 > 夜丘 > 大德园 | 名庄
+w-clos-des-lambrays | 朗贝雷园 | Domaine des Lambrays Clos des Lambrays Grand Cru | 法国 > 勃艮第 > 夜丘 > 朗贝雷园 | 名庄
+w-faiveley-clos-des-cortons | 法维莱 科尔登 法维莱园 | Domaine Faiveley Corton Clos des Cortons Faiveley Grand Cru Monopole | 法国 > 勃艮第 > 伯恩丘 > 科尔登 | 名庄
+w-faiveley-nuits-porets | 法维莱 夜圣乔治 波雷 | Domaine Faiveley Nuits-Saint-Georges 1er Cru Les Porêts Saint-Georges | 法国 > 勃艮第 > 夜丘 > 夜-圣乔治 | 代表
+w-faiveley-mercurey-framboisiere | 法维莱 梅尔居雷 覆盆子园 | Domaine Faiveley Mercurey La Framboisière Monopole | 法国 > 勃艮第 > 夏隆内丘 > 梅尔居雷 | 代表
+w-faiveley-bourgogne | 法维莱 勃艮第黑皮诺 | Joseph Faiveley Bourgogne Pinot Noir | 法国 > 勃艮第 > 勃艮第 AOC（大区级） | 常见
+w-louis-latour-corton-grancey | 路易拉图 科尔登 格兰西 | Louis Latour Château Corton Grancey Grand Cru | 法国 > 勃艮第 > 伯恩丘 > 科尔登 | 名庄
+w-louis-latour-bourgogne | 路易拉图 勃艮第黑皮诺 | Louis Latour Bourgogne Pinot Noir | 法国 > 勃艮第 > 勃艮第 AOC（大区级） | 常见
+w-bichot-clos-de-vougeot | 亚伯必修 伏旧园（弗兰丹庄园） | Albert Bichot Clos de Vougeot Grand Cru Domaine du Clos Frantin | 法国 > 勃艮第 > 夜丘 > 伏旧园 | 名庄
+w-bichot-hautes-cotes-de-nuits | 亚伯必修 上夜丘 | Albert Bichot Bourgogne Hautes-Côtes de Nuits Les Dames Huguettes | 法国 > 勃艮第 > 上夜丘 | 常见
+w-drouhin-gevrey | 杜鲁安 热夫雷-香贝丹 | Joseph Drouhin Gevrey-Chambertin | 法国 > 勃艮第 > 夜丘 > 热夫雷-香贝丹 | 代表
+w-drouhin-cote-de-beaune-villages | 杜鲁安 伯恩丘村庄 | Joseph Drouhin Côte de Beaune-Villages | 法国 > 勃艮第 > 伯恩丘 > 伯恩丘村庄 | 常见
+w-drouhin-bourgogne | 杜鲁安 勃艮第黑皮诺 | Joseph Drouhin Bourgogne Pinot Noir | 法国 > 勃艮第 > 勃艮第 AOC（大区级） | 常见
+w-jadot-clos-des-ursules | 路易亚都 乌苏勒园 | Louis Jadot Beaune 1er Cru Clos des Ursules Monopole | 法国 > 勃艮第 > 伯恩丘 > 伯恩 | 名庄
+w-jadot-marsannay | 路易亚都 马沙内 | Louis Jadot Marsannay Clos du Roy | 法国 > 勃艮第 > 夜丘 > 马沙内 | 代表
+w-bouchard-volnay-caillerets | 宝尚 沃尔奈 卡耶雷 | Bouchard Père & Fils Volnay 1er Cru Caillerets Ancienne Cuvée Carnot | 法国 > 勃艮第 > 伯恩丘 > 沃尔奈 | 代表
+w-bouchard-greves-enfant-jesus | 宝尚 圣婴园 | Bouchard Père & Fils Beaune 1er Cru Grèves Vigne de l’Enfant Jésus | 法国 > 勃艮第 > 伯恩丘 > 伯恩 | 名庄
+w-bouchard-bourgogne | 宝尚 勃艮第黑皮诺 | Bouchard Père & Fils Bourgogne Pinot Noir | 法国 > 勃艮第 > 勃艮第 AOC（大区级） | 常见
+w-michel-gros-clos-des-reas | 米歇尔格罗 雷阿园 | Domaine Michel Gros Vosne-Romanée 1er Cru Clos des Réas | 法国 > 勃艮第 > 夜丘 > 沃恩-罗曼尼 | 名庄
+w-courcel-pommard-rugiens | 库塞尔 波玛 鲁吉安 | Domaine de Courcel Pommard 1er Cru Les Rugiens | 法国 > 勃艮第 > 伯恩丘 > 波玛 | 代表
+w-meo-camuzet-clos-de-vougeot | 美奥卡姿 伏旧园 | Domaine Méo-Camuzet Clos de Vougeot Grand Cru | 法国 > 勃艮第 > 夜丘 > 伏旧园 | 名庄
+w-bouchard-aine-bourgogne | 布夏尔长子 勃艮第黑皮诺 | Bouchard Aîné & Fils Bourgogne Pinot Noir | 法国 > 勃艮第 > 勃艮第 AOC（大区级） | 平价
+w-duboeuf-nouveau | 杜宝夫 博若莱新酒 | Georges Duboeuf Beaujolais Nouveau | 法国 > 博若莱 > 博若莱 AOC | 平价
+w-jadot-combe-aux-jacques | 路易亚都 博若莱村庄 | Louis Jadot Beaujolais-Villages Combe aux Jacques | 法国 > 博若莱 > 博若莱村庄 | 常见
+w-foillard-morgon | 富瓦亚 墨贡 皮丘 | Jean Foillard Morgon Côte du Py | 法国 > 博若莱 > 博若莱特级村 > 墨贡 | 代表
+w-lapierre-morgon | 拉皮埃尔 墨贡 | Marcel Lapierre Morgon | 法国 > 博若莱 > 博若莱特级村 > 墨贡 | 代表
+w-chateau-du-moulin-a-vent | 风车磨坊城堡 | Château du Moulin-à-Vent Couvent des Thorins | 法国 > 博若莱 > 博若莱特级村 > 风车磨坊 | 代表
+w-pierreux-brouilly | 皮埃勒 布鲁伊 | Château de Pierreux Brouilly | 法国 > 博若莱 > 博若莱特级村 > 布鲁伊 | 平价
+w-mommessin-saint-amour | 莫梅森 圣阿穆尔 | Mommessin Grand Caractère Saint-Amour | 法国 > 博若莱 > 博若莱特级村 > 圣阿穆尔 | 平价
+w-marrans-fleurie | 马朗 福乐里 | Domaine des Marrans Fleurie Clos du Pavillon | 法国 > 博若莱 > 博若莱特级村 > 福乐里 | 代表
+w-brun-lancien | 布伦 金土地 老藤博若莱 | Jean-Paul Brun Terres Dorées L’Ancien Beaujolais | 法国 > 博若莱 > 博若莱 AOC | 代表
+w-guigal-la-landonne | 吉佳乐 朗德露 | E. Guigal Côte-Rôtie La Landonne | 法国 > 罗讷河谷 > 北罗讷 > 罗第丘 | 名庄
+w-guigal-brune-et-blonde | 吉佳乐 罗第丘 棕与金 | E. Guigal Côte-Rôtie Brune et Blonde | 法国 > 罗讷河谷 > 北罗讷 > 罗第丘 | 代表
+w-guigal-chateauneuf | 吉佳乐 教皇新堡 | E. Guigal Châteauneuf-du-Pape Rouge | 法国 > 罗讷河谷 > 南罗讷 > 教皇新堡 | 代表
+w-jamet-cote-rotie | 雅梅 罗第丘 | Domaine Jamet Côte-Rôtie | 法国 > 罗讷河谷 > 北罗讷 > 罗第丘 | 名庄
+w-jaboulet-la-chapelle | 嘉伯乐 小教堂 | Paul Jaboulet Aîné Hermitage La Chapelle | 法国 > 罗讷河谷 > 北罗讷 > 埃米塔日 | 名庄
+w-jaboulet-thalabert | 嘉伯乐 塔拉贝尔园 | Paul Jaboulet Aîné Crozes-Hermitage Domaine de Thalabert | 法国 > 罗讷河谷 > 北罗讷 > 克罗兹-埃米塔日 | 代表
+w-jaboulet-parallele-45 | 嘉伯乐 北纬45度 | Paul Jaboulet Aîné Côtes du Rhône Parallèle 45 Rouge | 法国 > 罗讷河谷 > 罗讷河谷丘 | 平价
+w-chapoutier-le-pavillon | 莎普蒂尔 埃米塔日 亭园 | M. Chapoutier Ermitage Le Pavillon | 法国 > 罗讷河谷 > 北罗讷 > 埃米塔日 | 名庄
+w-chapoutier-les-meysonniers | 莎普蒂尔 克罗兹-埃米塔日 | M. Chapoutier Crozes-Hermitage Les Meysonniers | 法国 > 罗讷河谷 > 北罗讷 > 克罗兹-埃米塔日 | 代表
+w-chapoutier-belleruche | 莎普蒂尔 罗讷河谷红 | M. Chapoutier Belleruche Côtes-du-Rhône Rouge | 法国 > 罗讷河谷 > 罗讷河谷丘 | 平价
+w-chave-hermitage | 让路易沙夫 埃米塔日 | Domaine Jean-Louis Chave Hermitage Rouge | 法国 > 罗讷河谷 > 北罗讷 > 埃米塔日 | 名庄
+w-clape-cornas | 克拉普 科尔纳斯 | Domaine Auguste Clape Cornas | 法国 > 罗讷河谷 > 北罗讷 > 科尔纳斯 | 名庄
+w-cave-de-tain-crozes | 坦恩合作社 克罗兹-埃米塔日 | Cave de Tain Crozes-Hermitage Nobles Rives | 法国 > 罗讷河谷 > 北罗讷 > 克罗兹-埃米塔日 | 平价
+w-rayas | 稀雅丝 | Château Rayas Châteauneuf-du-Pape Réservé | 法国 > 罗讷河谷 > 南罗讷 > 教皇新堡 | 名庄
+w-clos-des-papes | 教皇园 | Clos des Papes Châteauneuf-du-Pape Rouge | 法国 > 罗讷河谷 > 南罗讷 > 教皇新堡 | 名庄
+w-vieux-telegraphe | 老电报 | Domaine du Vieux Télégraphe Châteauneuf-du-Pape La Crau Rouge | 法国 > 罗讷河谷 > 南罗讷 > 教皇新堡 | 名庄
+w-la-fiole-du-pape | 芙华 歪脖子教皇新堡 | La Fiole du Pape Châteauneuf-du-Pape Rouge | 法国 > 罗讷河谷 > 南罗讷 > 教皇新堡 | 常见
+w-perrin-reserve | 佩兰家族 罗讷河谷珍藏 | Famille Perrin Côtes du Rhône Réserve Rouge | 法国 > 罗讷河谷 > 罗讷河谷丘 | 平价
+w-saint-cosme-gigondas | 圣科姆 吉贡达斯 | Château de Saint Cosme Gigondas | 法国 > 罗讷河谷 > 南罗讷 > 吉贡达斯 | 代表
+w-la-vieille-ferme | 老农庄 | La Vieille Ferme Rouge | 法国 > 罗讷河谷 > 南罗讷 | 平价
+w-louis-bernard-cotes-du-rhone | 路易贝尔纳 罗讷河谷红 | Louis Bernard Côtes du Rhône Rouge | 法国 > 罗讷河谷 > 罗讷河谷丘 | 平价
+w-vidal-fleury-cotes-du-rhone | 维达弗勒里 罗讷河谷红 | Vidal-Fleury Côtes du Rhône Rouge | 法国 > 罗讷河谷 > 罗讷河谷丘 | 平价
+w-gerard-bertrand-cote-des-roses | 吉哈伯通 玫瑰海岸 黑皮诺 | Gérard Bertrand Côte des Roses Pinot Noir | 法国 > 朗格多克 > 奥克地区餐酒 | 平价
+w-gerard-bertrand-cigalus | 吉哈伯通 西格鲁 | Gérard Bertrand Cigalus Rouge | 法国 > 朗格多克 | 代表
+w-aussieres-a | 奥希耶 经典A | A d’Aussières | 法国 > 朗格多克 > 科比埃 | 常见
+w-voulte-gasparets-corbieres | 拉武尔特-加斯帕雷 科比埃 | Château La Voulte-Gasparets Corbières | 法国 > 朗格多克 > 科比埃 | 代表
+w-clos-des-fees-sorcieres | 精灵园 小女巫 | Domaine du Clos des Fées Les Sorcières | 法国 > 鲁西永 > 鲁西永丘 | 新锐
+w-lafage-authentique | 拉法热 真酿 | Domaine Lafage Cuvée Authentique Côtes du Roussillon Rouge | 法国 > 鲁西永 > 鲁西永丘 | 平价
+w-daumas-gassac | 多玛斯嘉萨 红 | Mas de Daumas Gassac Rouge | 法国 > 朗格多克 | 名庄
+w-roche-mazet | 玛茜 赤霞珠 | Roche Mazet Cabernet Sauvignon | 法国 > 朗格多克 > 奥克地区餐酒 | 平价
+w-arrogant-frog | 傲慢青蛙 赤霞珠梅洛 | Arrogant Frog Cabernet Sauvignon Merlot | 法国 > 朗格多克 > 奥克地区餐酒 | 平价
+w-paul-mas | 保罗马斯 梅洛 | Paul Mas Estate Single Vineyard Collection Merlot | 法国 > 朗格多克 > 奥克地区餐酒 | 平价
+w-ostal-cazes-minervois | 卡兹家 米内瓦 | Domaine L’Ostal Cazes Estibals Minervois | 法国 > 朗格多克 > 米内瓦 | 平价
+w-tempier-bandol | 坦皮耶 邦多勒 | Domaine Tempier Bandol Rouge | 法国 > 普罗旺斯 > 邦多勒 | 名庄
+w-chateau-simone-palette | 西蒙城堡 帕莱特 | Château Simone Palette Rouge | 法国 > 普罗旺斯 > 帕莱特 | 代表
+w-berne-cotes-de-provence | 贝尔纳 普罗旺斯丘红 | Berne Grande Récolte Côtes de Provence Rouge | 法国 > 普罗旺斯 > 普罗旺斯丘 | 平价
+w-canarelli-figari | 卡纳雷利 菲加里 | Clos Canarelli Corse Figari Rouge | 法国 > 科西嘉 > 科西嘉 AOC > 菲加里 | 代表
+w-reserve-du-president-corse | 总统珍藏 科西嘉红 | Réserve du Président Corse Rouge | 法国 > 科西嘉 > 科西嘉 AOC | 平价
+w-montus-madiran | 蒙图斯 马迪朗 | Château Montus Madiran Rouge | 法国 > 西南产区 > 马迪朗 | 名庄
+w-bouscasse-reserve-madiran | 布斯卡塞 马迪朗 珍选 | Alain Brumont La Réserve de Bouscassé Madiran | 法国 > 西南产区 > 马迪朗 | 平价
+w-triguedina-cahors | 特里格迪纳园 卡奥尔 | Clos Triguedina Cahors | 法国 > 西南产区 > 卡奥尔 | 平价
+w-cedre-cahors | 雪松城堡 卡奥尔 | Château du Cèdre Cahors Extra Libre | 法国 > 西南产区 > 卡奥尔 | 代表
+w-mas-del-perie-cahors | 佩里耶庄 卡奥尔 B763 | Mas del Périé Cahors B763 | 法国 > 西南产区 > 卡奥尔 | 新锐
+w-plaimont-saint-mont | 普莱蒙 圣蒙 印记 | Plaimont L’Empreinte de Saint Mont Rouge | 法国 > 西南产区 > 圣蒙 | 平价
+w-bellevue-la-foret-fronton | 贝尔维森林城堡 弗龙东 | Château Bellevue la Forêt Caprice Fronton Rouge | 法国 > 西南产区 > 弗龙东 | 平价
+w-verdots-bergerac | 韦尔多 贝尔热拉克 | Vignoble des Verdots Originel Bergerac Rouge | 法国 > 西南产区 > 贝尔热拉克 | 平价
+w-roches-neuves-saumur-champigny | 新岩酒庄 索米尔-尚皮尼 | Domaine des Roches Neuves Saumur-Champigny | 法国 > 卢瓦尔河谷 > 安茹-索米尔 > 索米尔-尚皮尼 | 代表
+w-bougrier-chinon | 布格里耶 希农 | Famille Bougrier Chinon Confidences | 法国 > 卢瓦尔河谷 > 图赖讷 > 希农 | 平价
+w-taluau-saint-nicolas | 塔吕奥 圣尼古拉-布尔格伊 | Joël Taluau Saint-Nicolas-de-Bourgueil | 法国 > 卢瓦尔河谷 > 图赖讷 > 圣尼古拉-布尔格伊 | 平价
+w-butte-bourgueil | 山丘酒庄 布尔格伊 | Domaine de la Butte Bourgueil Le Pied de la Butte | 法国 > 卢瓦尔河谷 > 图赖讷 > 布尔格伊 | 代表
+w-crochet-sancerre-rouge | 克罗谢 桑塞尔红 | Lucien Crochet Sancerre Rouge La Croix du Roy | 法国 > 卢瓦尔河谷 > 中央产区 > 桑塞尔 | 代表
+w-clos-rougeard | 鲁杰园 索米尔-尚皮尼 | Clos Rougeard Saumur-Champigny Le Bourg | 法国 > 卢瓦尔河谷 > 安茹-索米尔 > 索米尔-尚皮尼 | 名庄
+w-rolet-arbois-trousseau | 罗莱 阿尔布瓦 特鲁索 | Domaine Rolet Arbois Trousseau | 法国 > 汝拉 > 阿尔布瓦 | 代表
+w-cruet-mondeuse | 克吕埃合作社 蒙德斯 | Cave de Cruet Mondeuse Cœur de Combe | 法国 > 萨瓦 > 萨瓦葡萄酒 | 平价
+w-trimbach-pinot-noir | 婷芭克 黑皮诺 珍藏 | Maison Trimbach Alsace Pinot Noir Réserve | 法国 > 阿尔萨斯 > 阿尔萨斯黑皮诺 | 代表
+w-giacomo-conterno-monfortino | 孔特诺 蒙弗蒂诺 | Giacomo Conterno Barolo Riserva Monfortino | 意大利 > 皮埃蒙特 > 巴罗洛 > 塞拉伦加-阿尔巴 | 名庄
+w-giacosa-barbaresco-asili | 嘉科萨 阿斯莉园 | Bruno Giacosa Barbaresco Asili | 意大利 > 皮埃蒙特 > 巴巴莱斯科 > 巴巴莱斯科村 | 名庄
+w-bartolo-mascarello-barolo | 巴托洛马斯卡雷略 巴罗洛 | Bartolo Mascarello Barolo | 意大利 > 皮埃蒙特 > 巴罗洛 | 名庄
+w-aldo-conterno-bussia | 阿尔多孔特诺 布西娅 | Poderi Aldo Conterno Barolo Bussia | 意大利 > 皮埃蒙特 > 巴罗洛 > 蒙福特-阿尔巴 | 名庄
+w-vietti-castiglione | 维耶谛 卡斯蒂廖内巴罗洛 | Vietti Barolo Castiglione | 意大利 > 皮埃蒙特 > 巴罗洛 | 代表
+w-sandrone-le-vigne | 绅洛 乐维涅 巴罗洛 | Luciano Sandrone Barolo Le Vigne | 意大利 > 皮埃蒙特 > 巴罗洛 | 名庄
+w-pio-cesare-barolo | 皮欧切萨雷 巴罗洛 | Pio Cesare Barolo | 意大利 > 皮埃蒙特 > 巴罗洛 | 代表
+w-renato-ratti-marcenasco | 雷纳托拉蒂 玛切纳斯科 巴罗洛 | Renato Ratti Barolo Marcenasco | 意大利 > 皮埃蒙特 > 巴罗洛 > 拉莫拉 | 代表
+w-produttori-del-barbaresco | 巴巴莱斯科酒农合作社 | Produttori del Barbaresco Barbaresco | 意大利 > 皮埃蒙特 > 巴巴莱斯科 > 巴巴莱斯科村 | 代表
+w-ceretto-bernardot | 赛拉图 贝纳多特 巴巴莱斯科 | Ceretto Barbaresco Bernardot | 意大利 > 皮埃蒙特 > 巴巴莱斯科 > 特雷伊索 | 代表
+w-marchesi-di-barolo | 巴罗洛侯爵 传统巴罗洛 | Marchesi di Barolo Barolo della Tradizione | 意大利 > 皮埃蒙特 > 巴罗洛 > 巴罗洛村 | 代表
+w-fontanafredda-barolo | 冷泉酒庄 塞拉伦加巴罗洛 | Fontanafredda Barolo Serralunga d’Alba | 意大利 > 皮埃蒙特 > 巴罗洛 > 塞拉伦加-阿尔巴 | 常见
+w-batasiolo-barolo | 巴塔西奥洛 巴罗洛 | Batasiolo Barolo | 意大利 > 皮埃蒙特 > 巴罗洛 | 常见
+w-prunotto-barolo | 普鲁诺托 巴罗洛 | Prunotto Barolo | 意大利 > 皮埃蒙特 > 巴罗洛 | 代表
+w-braida-bricco-delluccellone | 布莱达 乌切洛内 巴贝拉 | Braida Bricco dell’Uccellone Barbera d’Asti | 意大利 > 皮埃蒙特 > 阿斯蒂巴贝拉 | 代表
+w-san-silvestro-barbera | 圣西尔维斯特罗 阿尔巴巴贝拉 | San Silvestro Barbera d’Alba Superiore | 意大利 > 皮埃蒙特 > 阿尔巴巴贝拉 | 平价
+w-fontanafredda-barbera | 冷泉酒庄 阿尔巴巴贝拉 | Fontanafredda Barbera d’Alba | 意大利 > 皮埃蒙特 > 阿尔巴巴贝拉 | 平价
+w-travaglini-gattinara | 特拉瓦利尼 加蒂纳拉 珍藏 | Travaglini Gattinara Riserva | 意大利 > 皮埃蒙特 > 加蒂纳拉 | 代表
+w-chionetti-dogliani | 奇奥内蒂 多利亚尼 圣路易园 | Chionetti Dogliani San Luigi | 意大利 > 皮埃蒙特 > 多利亚尼 | 代表
+w-solaia | 索拉雅 | Solaia | 意大利 > 托斯卡纳 > 托斯卡纳 IGT（超级托斯卡纳） | 名庄
+w-ornellaia | 奥纳亚 | Ornellaia | 意大利 > 托斯卡纳 > 保格利 | 名庄
+w-masseto | 马赛多 | Masseto | 意大利 > 托斯卡纳 > 托斯卡纳 IGT（超级托斯卡纳） | 名庄
+w-guidalberto | 西施佳雅副牌 | Guidalberto | 意大利 > 托斯卡纳 > 托斯卡纳 IGT（超级托斯卡纳） | 代表
+w-luce | 麓鹊 | Luce | 意大利 > 托斯卡纳 > 托斯卡纳 IGT（超级托斯卡纳） | 名庄
+w-soldera-case-basse | 索德拉 卡塞巴塞 | Soldera Case Basse Sangiovese Toscana | 意大利 > 托斯卡纳 > 蒙塔奇诺 | 名庄
+w-casanova-di-neri-tenuta-nuova | 卡萨诺瓦迪内里 新园 布鲁奈罗 | Casanova di Neri Brunello di Montalcino Tenuta Nuova | 意大利 > 托斯卡纳 > 蒙塔奇诺 > 布鲁奈罗-蒙塔奇诺 | 名庄
+w-banfi-brunello | 班菲 布鲁奈罗 | Castello Banfi Brunello di Montalcino | 意大利 > 托斯卡纳 > 蒙塔奇诺 > 布鲁奈罗-蒙塔奇诺 | 代表
+w-poggio-di-sotto-brunello | 索托丘 布鲁奈罗 | Poggio di Sotto Brunello di Montalcino | 意大利 > 托斯卡纳 > 蒙塔奇诺 > 布鲁奈罗-蒙塔奇诺 | 名庄
+w-altesino-rosso-di-montalcino | 阿特西诺 蒙塔奇诺红 | Altesino Rosso di Montalcino | 意大利 > 托斯卡纳 > 蒙塔奇诺 > 蒙塔奇诺红 | 代表
+w-fontodi-flaccianello | 冯特迪 弗拉恰内洛 | Fontodi Flaccianello della Pieve | 意大利 > 托斯卡纳 > 经典基安蒂 > 潘扎诺 | 名庄
+w-montevertine-pergole-torte | 蒙特维蒂内 佩戈拉托特 | Montevertine Le Pergole Torte | 意大利 > 托斯卡纳 > 经典基安蒂 > 拉达 | 名庄
+w-castello-di-ama | 阿玛城堡 经典基安蒂 | Castello di Ama Chianti Classico Ama | 意大利 > 托斯卡纳 > 经典基安蒂 > 加约莱 | 代表
+w-ricasoli-brolio | 瑞卡索利 布罗里奥 经典基安蒂 | Barone Ricasoli Brolio Chianti Classico | 意大利 > 托斯卡纳 > 经典基安蒂 > 加约莱 | 代表
+w-marchese-antinori-riserva | 安东尼世家 侯爵 经典基安蒂珍藏 | Marchese Antinori Chianti Classico Riserva | 意大利 > 托斯卡纳 > 经典基安蒂 | 代表
+w-villa-antinori-rosso | 安东尼世家 安东尼庄园红 | Villa Antinori Rosso Toscana | 意大利 > 托斯卡纳 > 托斯卡纳 IGT（超级托斯卡纳） | 常见
+w-nipozzano-riserva | 花思蝶 尼波扎诺 鲁菲娜基安蒂珍藏 | Frescobaldi Nipozzano Chianti Rufina Riserva | 意大利 > 托斯卡纳 > 基安蒂 > 基安蒂-鲁菲娜 | 代表
+w-ruffino-chianti | 鲁芬诺 基安蒂 | Ruffino Chianti | 意大利 > 托斯卡纳 > 基安蒂 | 平价
+w-rocca-delle-macie-chianti-classico | 玛奇堡 经典基安蒂 | Rocca delle Macìe Chianti Classico | 意大利 > 托斯卡纳 > 经典基安蒂 > 卡斯特利纳 | 平价
+w-castiglioni-chianti | 花思蝶 卡斯蒂廖尼 基安蒂 | Frescobaldi Castiglioni Chianti | 意大利 > 托斯卡纳 > 基安蒂 | 平价
+w-piccini-chianti | 彼奇尼 基安蒂 | Piccini Chianti | 意大利 > 托斯卡纳 > 基安蒂 | 平价
+w-santa-cristina | 圣克里斯蒂娜 托斯卡纳红 | Santa Cristina Rosso Toscana | 意大利 > 托斯卡纳 > 托斯卡纳 IGT（超级托斯卡纳） | 平价
+w-boscarelli-vino-nobile | 博斯卡雷利 蒙特布查诺贵族酒 | Poderi Boscarelli Vino Nobile di Montepulciano | 意大利 > 托斯卡纳 > 蒙特布查诺 | 代表
+w-le-pupille-morellino | 乐普比勒 莫雷利诺 | Fattoria Le Pupille Morellino di Scansano | 意大利 > 托斯卡纳 > 斯坎萨诺-莫雷利诺 | 代表
+w-quintarelli-amarone | 琨塔莱利 阿玛罗尼 | Giuseppe Quintarelli Amarone della Valpolicella Classico | 意大利 > 威尼托 > 瓦坡里切拉 > 阿玛罗尼 | 名庄
+w-dal-forno-amarone | 达尔福诺 阿玛罗尼 | Dal Forno Romano Amarone della Valpolicella | 意大利 > 威尼托 > 瓦坡里切拉 > 阿玛罗尼 | 名庄
+w-allegrini-amarone | 阿莱格里尼 阿玛罗尼 | Allegrini Amarone della Valpolicella Classico | 意大利 > 威尼托 > 瓦坡里切拉 > 阿玛罗尼 | 代表
+w-bertani-amarone | 贝塔尼 阿玛罗尼 | Bertani Amarone della Valpolicella Classico | 意大利 > 威尼托 > 瓦坡里切拉 > 阿玛罗尼 | 名庄
+w-tommasi-amarone | 托马斯 阿玛罗尼 | Tommasi Amarone della Valpolicella Classico | 意大利 > 威尼托 > 瓦坡里切拉 > 阿玛罗尼 | 代表
+w-masi-campofiorin | 马西 坎波菲奥林 | Masi Campofiorin Rosso del Veronese | 意大利 > 威尼托 | 平价
+w-zonin-ripasso | 卓林 里帕索 | Zonin Valpolicella Ripasso Superiore | 意大利 > 威尼托 > 瓦坡里切拉 > 瓦坡里切拉里帕索 | 平价
+w-zenato-bardolino | 泽纳托 巴多利诺 | Zenato Bardolino | 意大利 > 威尼托 > 巴多利诺 | 平价
+w-doppio-passo-primitivo | 双步 普里米蒂沃 | Doppio Passo Primitivo Puglia | 意大利 > 普利亚 | 平价
+w-san-marzano-sessantanni | 圣马扎诺 六十年老藤 普里米蒂沃 | San Marzano Sessantanni Primitivo di Manduria | 意大利 > 普利亚 > 曼杜里亚-普里米蒂沃 | 代表
+w-varvaglione-papale | 瓦尔瓦廖内 教皇 曼杜里亚 | Varvaglione Papale Primitivo di Manduria | 意大利 > 普利亚 > 曼杜里亚-普里米蒂沃 | 平价
+w-tormaresca-neprica | 托玛雷斯卡 奈普利卡 | Tormaresca Neprica Primitivo Puglia | 意大利 > 普利亚 | 平价
+w-mastroberardino-radici-taurasi | 马斯特罗贝拉迪诺 根源 图拉西 | Mastroberardino Radici Taurasi | 意大利 > 坎帕尼亚 > 图拉西 | 名庄
+w-feudi-san-gregorio-rubrato | 圣格雷戈里奥 鲁布拉托 艾格尼科 | Feudi di San Gregorio Rubrato Aglianico | 意大利 > 坎帕尼亚 > 伊尔皮尼亚 | 平价
+w-planeta-la-segreta | 普拉内塔 秘密 黑达沃拉 | Planeta La Segreta Nero d’Avola | 意大利 > 西西里 > 西西里 DOC | 平价
+w-cusumano-nero-davola | 库苏玛诺 黑达沃拉 | Cusumano Nero d’Avola Terre Siciliane | 意大利 > 西西里 | 平价
+w-donnafugata-mille-e-una-notte | 多娜佳塔 一千零一夜 | Donnafugata Mille e una Notte | 意大利 > 西西里 > 西西里 DOC | 名庄
+w-tasca-rosso-del-conte | 塔斯卡 伯爵红 | Tasca d’Almerita Rosso del Conte Tenuta Regaleali | 意大利 > 西西里 | 名庄
+w-terre-nere-etna-rosso | 黑土庄 埃特纳红 | Tenuta delle Terre Nere Etna Rosso | 意大利 > 西西里 > 埃特纳 | 代表
+w-sella-mosca-cannonau | 塞拉莫斯卡 卡诺娜 珍藏 | Sella & Mosca Cannonau di Sardegna Riserva | 意大利 > 撒丁岛 > 撒丁岛卡诺娜 | 平价
+w-emidio-pepe-montepulciano | 埃米迪奥佩佩 阿布鲁佐蒙特布查诺 | Emidio Pepe Montepulciano d’Abruzzo | 意大利 > 阿布鲁佐 > 阿布鲁佐-蒙特布查诺 | 名庄
+w-zonin-montepulciano-dabruzzo | 卓林 阿布鲁佐蒙特布查诺 | Zonin Montepulciano d’Abruzzo | 意大利 > 阿布鲁佐 > 阿布鲁佐-蒙特布查诺 | 平价
+w-lungarotti-rubesco-monticchio | 露加罗迪 蒙蒂奇奥园 | Lungarotti Rubesco Vigna Monticchio Torgiano Rosso Riserva | 意大利 > 翁布里亚 > 托尔吉亚诺珍藏红 | 代表
+w-foradori-teroldego | 芙拉多里 特洛迪歌 | Foradori Teroldego Vigneti delle Dolomiti | 意大利 > 特伦蒂诺-上阿迪杰 > 罗塔利亚诺特洛迪歌 | 代表
+w-san-leonardo | 圣莱昂纳多 | San Leonardo Vigneti delle Dolomiti | 意大利 > 特伦蒂诺-上阿迪杰 > 特伦蒂诺 | 名庄
+w-arpepe-valtellina | 阿尔佩佩 知更鸟 超级瓦尔泰利纳 | ARPEPE Valtellina Superiore Il Pettirosso | 意大利 > 伦巴第 > 瓦尔泰利纳 > 超级瓦尔泰利纳 | 代表
+w-lopez-de-heredia-tondonia | 洛佩兹埃雷蒂亚 通多尼亚园 珍藏 | R. López de Heredia Viña Tondonia Reserva | 西班牙 > 里奥哈 > 上里奥哈 | 名庄
+w-la-rioja-alta-904 | 橡树河畔 904 特级珍藏 | La Rioja Alta Gran Reserva 904 | 西班牙 > 里奥哈 > 上里奥哈 | 名庄
+w-cvne-imperial | CVNE 帝国 特级珍藏 | CVNE Imperial Gran Reserva | 西班牙 > 里奥哈 > 上里奥哈 | 名庄
+w-cvne-cune-reserva | 库内 珍藏 | Cune Reserva | 西班牙 > 里奥哈 > 上里奥哈 | 平价
+w-muga-reserva | 慕佳 珍藏 | Muga Reserva | 西班牙 > 里奥哈 > 上里奥哈 | 代表
+w-roda-reserva | 罗达 珍藏 | Roda Reserva | 西班牙 > 里奥哈 > 上里奥哈 | 代表
+w-ramon-bilbao-crianza | 拉蒙毕尔巴鄂 陈酿 | Ramón Bilbao Crianza | 西班牙 > 里奥哈 > 上里奥哈 | 平价
+w-marques-de-caceres-crianza | 卡塞里侯爵 陈酿 | Marqués de Cáceres Crianza | 西班牙 > 里奥哈 > 上里奥哈 | 常见
+w-campo-viejo-tempranillo | 帝国田园 丹魄 | Campo Viejo Rioja Tempranillo | 西班牙 > 里奥哈 | 平价
+w-lan-crianza | 兰 陈酿 | LAN Crianza | 西班牙 > 里奥哈 > 上里奥哈 | 平价
+w-faustino-vii | 菲斯特七世 | Faustino VII | 西班牙 > 里奥哈 > 里奥哈阿拉维萨 | 平价
+w-alion | 阿利昂 | Alión | 西班牙 > 卡斯蒂利亚-莱昂 > 杜埃罗河岸 | 名庄
+w-pingus | 宾古斯 | Pingus | 西班牙 > 卡斯蒂利亚-莱昂 > 杜埃罗河岸 | 名庄
+w-tinto-pesquera | 佩斯科拉 | Tinto Pesquera Crianza | 西班牙 > 卡斯蒂利亚-莱昂 > 杜埃罗河岸 | 代表
+w-protos-roble | 普罗托斯 橡木桶 | Protos Roble | 西班牙 > 卡斯蒂利亚-莱昂 > 杜埃罗河岸 | 常见
+w-emilio-moro | 埃米利奥莫罗 | Emilio Moro | 西班牙 > 卡斯蒂利亚-莱昂 > 杜埃罗河岸 | 代表
+w-aalto | 阿尔托 | Aalto | 西班牙 > 卡斯蒂利亚-莱昂 > 杜埃罗河岸 | 名庄
+w-torres-celeste-crianza | 桃乐丝 精选星空 | Torres Celeste Crianza | 西班牙 > 卡斯蒂利亚-莱昂 > 杜埃罗河岸 | 常见
+w-cune-ribera | 库内 杜埃罗河岸 珍藏 | Cune Ribera del Duero Reserva | 西班牙 > 卡斯蒂利亚-莱昂 > 杜埃罗河岸 | 平价
+w-palacios-lermita | 帕拉西奥 莱尔米塔 | Álvaro Palacios L’Ermita | 西班牙 > 加泰罗尼亚 > 普里奥拉托 | 名庄
+w-palacios-camins-del-priorat | 帕拉西奥 普里奥拉托之路 | Álvaro Palacios Camins del Priorat | 西班牙 > 加泰罗尼亚 > 普里奥拉托 | 代表
+w-clos-mogador | 莫加多尔园 | Clos Mogador | 西班牙 > 加泰罗尼亚 > 普里奥拉托 | 名庄
+w-torres-salmos | 桃乐丝 圣咏 | Torres Salmos | 西班牙 > 加泰罗尼亚 > 普里奥拉托 | 代表
+w-scala-dei-cartoixa | 斯卡拉黛伊 修道院 | Scala Dei Cartoixa | 西班牙 > 加泰罗尼亚 > 普里奥拉托 | 代表
+w-torres-gran-sangre-de-toro | 桃乐丝 特选公牛血 | Torres Sangre de Toro Reserva | 西班牙 > 加泰罗尼亚 > 加泰罗尼亚 DO | 平价
+w-torres-mas-la-plana | 桃乐丝 黑牌 玛斯拉普拉纳 | Torres Mas La Plana | 西班牙 > 加泰罗尼亚 > 佩内德斯 | 名庄
+w-aolan-xiaohongmao | 奥兰小红帽 | Torre Oria（奥兰小红帽） | 西班牙 > 瓦伦西亚大区 | 平价
+w-borsao-garnacha | 博尔萨 精选歌海娜 | Borsao Selección Joven | 西班牙 > 阿拉贡 > 博尔哈 | 平价
+w-petalos-del-bierzo | 花瓣 别尔索 | Pétalos del Bierzo | 西班牙 > 卡斯蒂利亚-莱昂 > 别尔索 | 代表
+w-pintia | 品蒂亚 | Pintia | 西班牙 > 卡斯蒂利亚-莱昂 > 托罗 | 名庄
+w-casa-albali | 阿尔巴利之家 丹魄西拉 | Casa Albali Tempranillo Shiraz | 西班牙 > 卡斯蒂利亚-拉曼恰 > 瓦尔德佩涅斯 | 平价
+w-enate-tempranillo | 埃纳特 丹魄 | Enate Tempranillo | 西班牙 > 阿拉贡 > 索蒙塔诺 | 平价
+w-castillo-de-madax-jumilla | 马达克斯城堡 胡米亚红 | Castillo de Madax Jumilla Red Blend | 西班牙 > 穆尔西亚 > 胡米亚 | 平价
+w-mucho-mas-tinto | 更多更多 红 | Mucho Más Tinto | 西班牙 | 平价
+w-barca-velha | 老船 巴卡维拉 | Casa Ferreirinha Barca Velha | 葡萄牙 > 杜罗河谷 | 名庄
+w-vale-meao | 瓦勒梅奥酒庄 | Quinta do Vale Meão | 葡萄牙 > 杜罗河谷 | 名庄
+w-noval-passa | 火鸟庄园 帕萨 | Passa Tinto Douro | 葡萄牙 > 杜罗河谷 | 平价
+w-roquette-cazes | 罗凯特与卡兹 | Roquette & Cazes | 葡萄牙 > 杜罗河谷 | 代表
+w-niepoort-fabelhaft | 尼伯特 寓言 | Niepoort Fabelhaft Tinto | 葡萄牙 > 杜罗河谷 | 平价
+w-altano-douro | 阿尔塔诺 杜罗红 | Altano Douro | 葡萄牙 > 杜罗河谷 | 平价
+w-porca-de-murca | 穆尔萨母猪 杜罗红 | Porca de Murça Tinto | 葡萄牙 > 杜罗河谷 | 平价
+w-grao-vasco-dao | 格朗瓦斯科 杜奥红 | Grão Vasco Dão | 葡萄牙 > 杜奥 | 平价
+w-luis-pato-baga | 路易帕托 巴加 | Luis Pato Baga Touriga Nacional | 葡萄牙 > 百拉达 | 代表
+w-esporao-reserva | 埃斯波朗 珍藏红 | Esporão Reserva Tinto | 葡萄牙 > 阿连特茹 | 代表
+w-monte-velho | 老山 阿连特茹红 | Monte Velho Tinto | 葡萄牙 > 阿连特茹 | 平价
+w-periquita | 小鹦鹉 | Periquita Tinto | 葡萄牙 > 塞图巴尔半岛 | 平价
+w-casa-santos-lima | 桑托斯利玛 麦穗红 | Casa Santos Lima Espiga Tinto | 葡萄牙 > 里斯本 | 平价
+w-pera-manca | 佩拉曼卡 红 | Pêra-Manca Tinto | 葡萄牙 > 阿连特茹 | 名庄
+w-meyer-naekel-spaetburgunder | 迈耶奈克 黑皮诺 | Meyer-Näkel Spätburgunder trocken | 德国 > 阿尔 | 代表
+w-markus-molitor-haus-klosterberg | 马库斯莫利托 修道院山 黑皮诺 | Markus Molitor Pinot Noir Haus Klosterberg | 德国 > 摩泽尔 | 代表
+w-knipser-gaudenz | 克尼普瑟 高登兹 混酿红 | Knipser Cuvée Gaudenz trocken | 德国 > 法尔兹 | 常见
+w-markus-schneider-ursprung | 马库斯施耐德 起源 | Markus Schneider Ursprung Rotwein trocken | 德国 > 法尔兹 | 新锐
+w-balthasar-ress-spaetburgunder | 巴塔萨雷斯 莱茵高黑皮诺 | Balthasar Ress Rheingau Pinot Noir trocken | 德国 > 莱茵高 | 代表
+w-kollwentz-blaufraenkisch | 科尔文茨 石灰岩 蓝佛朗克 | Kollwentz Blaufränkisch Leithakalk | 奥地利 > 布尔根兰 | 代表
+w-markowitsch-carnuntum | 马科维奇 卡农图姆 混酿红 | Markowitsch Carnuntum Cuvée | 奥地利 > 卡农图姆 | 常见
+w-pfaffl-zweigelt | 普法夫尔 自家 茨威格 | Pfaffl Vom Haus Zweigelt | 奥地利 > 威非尔特 | 平价
+w-tuzko-kekfrankos | 安东尼世家 图兹科 蓝佛朗克 | Tűzkő Kékfrankos | 匈牙利 > 托尔瑙 | 平价
+w-egri-bikaver | 圣安德烈 埃格尔公牛血 | St. Andrea Egri Bikavér | 匈牙利 > 埃格尔 | 代表
+w-boutari-naoussa | 布塔利 纳乌萨 | Boutari Naoussa | 希腊 > 希腊马其顿 > 纳乌萨 | 代表
+w-kir-yianni-kali-riza | 基尔雅尼 老藤 黑喜诺 | Kir-Yianni Kali Riza Amyndeon Xinomavro | 希腊 > 希腊马其顿 > 阿敏德奥 | 代表
+w-skouras-nemea | 斯库拉斯 圣乔治 内梅亚 | Domaine Skouras Saint George Nemea | 希腊 > 伯罗奔尼撒 > 内梅亚 | 平价
+w-alpha-estate-xinomavro | 阿尔法酒庄 老藤 黑喜诺 | Alpha Estate Xinomavro Reserve Vieilles Vignes “Barba Yannis” | 希腊 > 希腊马其顿 > 阿敏德奥 | 新锐
+w-teliani-saperavi | 捷利阿尼谷 萨别拉维 不过滤 | Teliani Valley Saperavi Unfiltered | 格鲁吉亚 > 卡赫季 | 平价
+w-teliani-kindzmarauli | 捷利阿尼谷 金兹玛拉乌里 | Teliani Valley Kindzmarauli | 格鲁吉亚 > 卡赫季 > 金兹玛拉乌里 | 平价
+w-mukhrani-saperavi | 穆赫拉尼城堡 萨别拉维 | Château Mukhrani Saperavi Supérieur | 格鲁吉亚 > 卡特利 | 代表
+w-recas-feteasca-neagra | 雷卡什 黑姑娘 | Cramele Recaș Solevari Fetească Neagră | 罗马尼亚 > 巴纳特 > 雷卡什 | 平价
+w-stirbey-negru-de-dragasani | 斯蒂尔贝亲王 德勒格沙尼黑 | Prince Știrbey Negru de Drăgășani | 罗马尼亚 > 奥尔特尼亚 > 德勒格沙尼 | 新锐
+w-purcari-negru | 普卡里 黑普卡里 | Negru de Purcari | 摩尔多瓦 > 斯特凡大公 > 普卡里 | 名庄
+w-radacini-feteasca-neagra | 拉达奇尼 花 黑姑娘 | Radacini Fiori Fetească Neagră | 摩尔多瓦 | 平价
+w-stina-plavac-mali | 斯蒂纳 小兰珍 | Stina Plavac Mali Majstor | 克罗地亚 > 达尔马提亚 > 布拉奇岛 | 代表
+w-plantaze-vranac | 普兰塔热 威尔娜 | Plantaže Vranac | 黑山 > 斯库台湖盆地 > 波德戈里察 | 代表
+w-buzbag | 布兹巴 | Buzbağ | 土耳其 > 埃拉泽 | 代表
+w-tikves-vranec | 蒂克韦什 威尔娜 | Tikveš Vranec (T’ga za Jug) | 北马其顿 > 瓦尔达尔河谷 > 蒂克韦什 | 代表
+w-jiabeilan-estate | 贺兰晴雪 加贝兰 庄园 | Helan Qingxue Jia Bei Lan Estate | 中国 > 贺兰山东麓 | 代表
+w-silver-heights-emmas-reserve | 银色高地 爱玛私家珍藏 | Silver Heights Emma's Reserve | 中国 > 贺兰山东麓 > 贺兰金山 | 名庄
+w-xige-jade-dove-gernischt | 西鸽 玉鸽 单一园 蛇龙珠 | Xige Estate Jade Dove Single Vineyard Cabernet Gernischt | 中国 > 贺兰山东麓 | 代表
+w-kanaan-pretty-pony | 迦南美地 小马驹 | Kanaan Winery Pretty Pony | 中国 > 贺兰山东麓 | 代表
+w-kanaan-wild-pony | 迦南美地 小野马 | Kanaan Winery Wild Pony | 中国 > 贺兰山东麓 | 常见
+w-legacy-peak-marselan | 留世 蘭羽 马瑟兰 | Legacy Peak Lan Yu Marselan | 中国 > 贺兰山东麓 | 代表
+w-yuanshi-soul-of-mountain | 源石 山之魂 | Yuanshi Vineyard Soul of Mountain | 中国 > 贺兰山东麓 | 名庄
+w-hedong-root-syrah | 贺东庄园 根系列 西拉 | Chateau Hedong Root Syrah | 中国 > 贺兰山东麓 | 代表
+w-mihope-reserve | 美贺 珍藏 | Chateau Mihope Reserve | 中国 > 贺兰山东麓 | 代表
+w-greatwall-terroir-1266 | 长城天赋 1266 赤霞珠 | Greatwall Chateau Terroir 1266 Cabernet Sauvignon | 中国 > 贺兰山东麓 | 代表
+w-changyu-long-8 | 张裕龙谕 龙8 赤霞珠美乐 | Changyu Longyu Estate Long 8 Cabernet Sauvignon Merlot | 中国 > 贺兰山东麓 | 常见
+w-helan-mountain-classic | 贺兰山 经典 赤霞珠 | Helan Mountain Classic Red | 中国 > 贺兰山东麓 | 平价
+w-helan-mountain-premium | 贺兰山 特选级 赤霞珠 | Helan Mountain Premium Collection Cabernet Sauvignon | 中国 > 贺兰山东麓 | 平价
+w-helan-mountain-xiaofeng | 贺兰山 霄峰 赤霞珠 | Helan Mountain Xiao Feng Cabernet Sauvignon | 中国 > 贺兰山东麓 | 代表
+w-pushang-marselan | 蒲尚 马瑟兰 | Domaine Pushang Marselan | 中国 > 贺兰山东麓 | 代表
+w-lisi-family-reserve | 利思 家族典藏 赤霞珠 | Li's Estate Family Reserve Cabernet Sauvignon | 中国 > 贺兰山东麓 | 代表
+w-helan-hong-classic | 贺兰红 经典 赤霞珠 | Helan Hong Classic Cabernet Sauvignon | 中国 > 贺兰山东麓 | 平价
+w-copower-jade-marselan | 长和翡翠 珍藏 马瑟兰 | Chateau Copower Jade Fei Tswei Reserve Marselan | 中国 > 贺兰山东麓 | 代表
+w-lilan-lancui-grand-cru | 立兰 览翠 特级园 | Lilan Winery Lancui Grand Cru | 中国 > 贺兰山东麓 | 代表
+w-xixia-king-1984 | 西夏王 开元1984 赤霞珠 | Xixia King Kaiyuan 1984 Cabernet Sauvignon | 中国 > 贺兰山东麓 | 常见
+w-xixia-king-balcony-01 | 西夏王 阳台01 赤霞珠 | Xixia King Balcony 01 Cabernet Sauvignon | 中国 > 贺兰山东麓 | 平价
+w-bagesi-jiajing-merlot | 巴格斯 佳境 美乐 | Chateau Bacchus Jiajing Merlot | 中国 > 贺兰山东麓 | 代表
+w-tiansai-t50-syrah | 天塞 T50 西拉 | Tiansai T50 Syrah | 中国 > 新疆 > 焉耆盆地 | 代表
+w-zhongfei-marselan | 中菲 橡木桶陈酿 马瑟兰 | Chateau Zhong Fei Barrel-Aged Marselan | 中国 > 新疆 > 焉耆盆地 | 代表
+w-niya-legend-marselan | 尼雅 传奇 马瑟兰混酿 | Citic Niya Legend Marselan Blend | 中国 > 新疆 > 天山北麓 | 代表
+w-niya-tianshan-cabernet | 尼雅 天山系列 赤霞珠 | Citic Niya Tianshan Cabernet Sauvignon | 中国 > 新疆 > 天山北麓 | 常见
+w-puchang-saperavi | 蒲昌 沙布拉维 | Puchang Vineyard Saperavi | 中国 > 新疆 > 吐哈盆地 | 代表
+w-silk-road-birds-nest-petit-verdot | 丝路酒庄 鸟巢 小味儿多 | Silk Road Vineyards Bird's Nest Petit Verdot | 中国 > 新疆 > 伊犁河谷 | 新锐
+w-xiangdu-anthony-cabernet | 乡都 安东尼 赤霞珠 | Xiangdu Anthony Cabernet Sauvignon | 中国 > 新疆 > 焉耆盆地 | 代表
+w-loulan-xiaogubao | 楼兰 小古堡 赤霞珠 | Chateau Loulan Xiaogubao Cabernet Sauvignon | 中国 > 新疆 > 吐哈盆地 | 常见
+w-changyu-xinjiang-cabernet | 张裕 赤霞珠 13 度（新疆葡萄园） | Changyu Cabernet Sauvignon | 中国 > 新疆 | 平价
+w-changyu-noble-dragon-n118 | 张裕 解百纳 N118（第八代） | Changyu Noble Dragon N118 | 中国 > 山东 > 烟台 | 平价
+w-changyu-duomingli | 张裕 多名利 赤霞珠 | Changyu Duomingli Cabernet Sauvignon | 中国 > 山东 > 烟台 | 平价
+w-changyu-youxuan-cabernet | 张裕 优选级 赤霞珠 | Changyu Selected Cabernet Sauvignon | 中国 > 山东 > 烟台 | 平价
+w-changyu-texuan-cabernet | 张裕 特选级 赤霞珠（圆筒） | Changyu Special Selected Cabernet Sauvignon | 中国 > 山东 > 烟台 | 平价
+w-changyu-castel-gernischt | 张裕卡斯特 特选级 蛇龙珠 | Chateau Changyu Castel Premium Cabernet Gernischt | 中国 > 山东 > 烟台 | 代表
+w-runaway-cow-marselan | 逃牛岭 木澜魂 马瑟兰 | Runaway Cow Mulan Soul Marselan | 中国 > 山东 > 烟台 > 蓬莱 | 新锐
+w-nine-peaks-qi | 九顶庄园 氣 | Chateau Nine Peaks Qi | 中国 > 山东 > 青岛 | 代表
+w-junding-selection | 君顶 优选级 | Chateau Junding Junding Selection | 中国 > 山东 > 烟台 > 蓬莱 | 代表
+w-longting-cabernet-franc | 龙亭 珍藏 品丽珠 | Longting Vineyard Reserve Cabernet Franc | 中国 > 山东 > 烟台 > 蓬莱 | 新锐
+w-weilong-21-year-gernischt | 威龙 21 年树龄 蛇龙珠 | Weilong 21-Year-Old Vine Cabernet Gernischt | 中国 > 山东 > 烟台 | 平价
+w-weilong-93-gernischt | 威龙 93 珍藏 蛇龙珠 | Weilong 93 Reserve Cabernet Gernischt | 中国 > 山东 > 烟台 | 平价
+w-greatwall-classic-3-jiebaina | 长城 特酿 3 年 解百纳 | Great Wall 3-Year Jiebaina | 中国 > 河北 | 平价
+w-greatwall-classic-6-jiebaina | 长城 特酿 6 年 解百纳 | Great Wall 6-Year Jiebaina | 中国 > 河北 | 平价
+w-greatwall-red-label-jiebaina | 长城 经典红标 解百纳 | Great Wall Classic Red Label Jiebaina | 中国 > 河北 | 平价
+w-greatwall-gold-label-cabernet | 长城 经典金标 赤霞珠 | Great Wall Classic Gold Label Cabernet Sauvignon | 中国 > 河北 | 平价
+w-greatwall-north-37 | 长城 北纬37 解百纳 | Great Wall North 37° Jiebaina | 中国 > 河北 | 平价
+w-greatwall-huaxia-92 | 长城 华夏九二 | Great Wall Huaxia 92 Reserve Cabernet Sauvignon | 中国 > 河北 > 昌黎 | 平价
+w-greatwall-huaxia-95 | 长城 华夏葡园九五 赤霞珠 | Great Wall Huaxia Vineyard 95 Cabernet Sauvignon | 中国 > 河北 > 昌黎 | 平价
+w-sungod-syrah | 长城桑干 西拉 | Chateau Sungod Syrah | 中国 > 河北 > 怀来 | 代表
+w-amethyst-classic-marselan | 紫晶庄园 晶典 马瑟兰 | Amethyst Manor Amethyard Classic Marselan | 中国 > 河北 > 怀来 | 代表
+w-langes-coast-marselan | 朗格斯 海岸庄园 马瑟兰 | Château Langes Coast Estate Marselan | 中国 > 河北 > 昌黎 | 代表
+w-canaan-mastery-merlot | 诗百篇 特选 美乐 | Canaan Winery Chapter and Verse Mastery Merlot | 中国 > 河北 > 怀来 | 代表
+w-moutai-519-red | 茅台 519 红标 干红 | Moutai 519 Red Label | 中国 > 河北 > 昌黎 | 平价
+w-moutai-barrel-5 | 茅台 橡木桶 陈酿 5 | Moutai Oak Barrel Series 5 | 中国 > 河北 > 昌黎 | 平价
+w-grace-tasya-marselan | 怡园 德熙珍藏 马瑟兰 | Grace Vineyard Tasya's Reserve Marselan | 中国 > 山西 > 太谷 | 代表
+w-grace-recalling-the-year | 怡园 年华 | Grace Vineyard Recalling the Year | 中国 > 山西 | 常见
+w-rongzi-young-black | 戎子 小戎子 黑标 | Chateau Rongzi Young Rongzi Black Label | 中国 > 山西 > 乡宁 | 常见
+w-shangri-la-holy-land | 香格里拉 圣域 酒庄酒 | Shangri-La Holy Land Cabernet Sauvignon | 中国 > 云南 > 香格里拉 | 代表
+w-shangri-la-snow-area | 香格里拉 雪域高原 赤霞珠 | Shangri-La Snow Area Cabernet Sauvignon | 中国 > 云南 > 香格里拉 | 平价
+w-yunnan-red-rose-honey | 云南红 经典 玫瑰蜜 | Yunnan Red Classic Rose Honey | 中国 > 云南 > 弥勒 | 平价
+w-mogao-18-year-pinot-noir | 莫高 18 年树龄 黑皮诺 | Mogao 18-Year-Old Vine Pinot Noir | 中国 > 河西走廊 > 武威 | 常见
+w-guofeng-max-cabernet | 国风 赤霞珠 MAX | Guofeng Manor Max Cabernet Sauvignon | 中国 > 河西走廊 > 张掖 | 新锐
+w-qilian-legend-pinot-noir | 祁连传奇 庄园 黑比诺 | Qilian Legend Estate Pinot Noir | 中国 > 河西走廊 > 张掖 | 代表
+w-weilong-desert-oasis-marselan | 威龙 沙漠绿洲 马瑟兰 | Weilong Desert Oasis Marselan | 中国 > 河西走廊 > 武威 | 平价
+w-changyu-rena-r388-syrah | 张裕瑞那城堡 R388 西拉 | Chateau Changyu Rena R388 Syrah | 中国 > 陕西 | 代表
+w-changyu-afip-a8 | 张裕爱斐堡 A8 赤霞珠 | Chateau Changyu Afip A8 Cabernet Sauvignon | 中国 > 北京 | 代表
+w-bolongbao-organic | 波龙堡 有机干红 | Bolongbao Reserve Organic | 中国 > 北京 > 房山 | 代表
+w-dragon-seal-estate-cabernet | 龙徽 庄园优选 赤霞珠 | Dragon Seal Estate Selection Cabernet Sauvignon | 中国 > 北京 | 平价
+w-dynasty-cellar-six-jiebaina | 王朝 窖藏六 解百纳 | Dynasty Cellar 6 Jiebaina | 中国 > 天津 | 平价
+w-dynasty-late-harvest-cabernet | 王朝 迟采优酿 赤霞珠 | Dynasty Late-Harvest Cabernet Sauvignon | 中国 > 天津 | 平价
+w-tonghua-hongmei | 通化 红梅山葡萄酒（甜） | Tonghua Hongmei Amur Grape Sweet Red | 中国 > 东北 > 通化 | 平价
+w-hansen-desert-five-star | 汉森 沙漠窖藏 五星 | Hansen Desert Cellar Five Star | 中国 > 乌海 | 常见
+w-polinryuu-dalian | 宝盈龙 干红 | Polinryuu Winery Limited Edition | 中国 > 东北 | 新锐
+w-penfolds-2 | 奔富 Bin 2 | Penfolds Bin 2 Shiraz Mataro | 澳大利亚 > 南澳大利亚 | 常见
+w-penfolds-8 | 奔富 Bin 8 | Penfolds Bin 8 Cabernet Shiraz | 澳大利亚 > 南澳大利亚 | 常见
+w-penfolds-28 | 奔富 Bin 28 | Penfolds Bin 28 Kalimna Shiraz | 澳大利亚 > 南澳大利亚 | 代表
+w-penfolds-128 | 奔富 Bin 128 | Penfolds Bin 128 Coonawarra Shiraz | 澳大利亚 > 南澳大利亚 > 库纳瓦拉 | 代表
+w-penfolds-138 | 奔富 Bin 138 | Penfolds Bin 138 Barossa Valley Grenache Shiraz Mataro | 澳大利亚 > 南澳大利亚 > 巴罗萨谷 | 代表
+w-penfolds-150 | 奔富 Bin 150 | Penfolds Bin 150 Marananga Shiraz | 澳大利亚 > 南澳大利亚 > 巴罗萨谷 | 代表
+w-penfolds-407 | 奔富 Bin 407 | Penfolds Bin 407 Cabernet Sauvignon | 澳大利亚 > 南澳大利亚 | 代表
+w-penfolds-707 | 奔富 Bin 707 | Penfolds Bin 707 Cabernet Sauvignon | 澳大利亚 > 南澳大利亚 | 名庄
+w-penfolds-rwt-798 | 奔富 RWT Bin 798 | Penfolds RWT Bin 798 Barossa Valley Shiraz | 澳大利亚 > 南澳大利亚 > 巴罗萨谷 | 名庄
+w-penfolds-st-henri | 奔富 圣亨利 设拉子 | Penfolds St Henri Shiraz | 澳大利亚 > 南澳大利亚 | 名庄
+w-penfolds-koonunga-hill | 奔富 蔻兰山 设拉子赤霞珠 | Penfolds Koonunga Hill Shiraz Cabernet | 澳大利亚 > 南澳大利亚 | 常见
+w-penfolds-maxs | 奔富 麦克斯 设拉子赤霞珠 | Penfolds Max's Shiraz Cabernet | 澳大利亚 > 南澳大利亚 | 常见
+w-yellow-tail-cabernet | 黄尾袋鼠 赤霞珠 | [yellow tail] Cabernet Sauvignon | 澳大利亚 > 东南澳大利亚 | 平价
+w-yellow-tail-merlot | 黄尾袋鼠 梅洛 | [yellow tail] Merlot | 澳大利亚 > 东南澳大利亚 | 平价
+w-yellow-tail-chile-merlot | 黄尾袋鼠 缤纷系列 梅洛（智利版） | [yellow tail] Merlot（Chile） | 智利 > 中央山谷 | 平价
+w-jacobs-creek-winemakers-selection | 杰卡斯 酿酒师臻选 西拉赤霞珠 | Jacob's Creek Winemaker's Selection Shiraz Cabernet | 澳大利亚 > 东南澳大利亚 | 平价
+w-jacobs-creek-aoyi-merlot | 杰卡斯 澳意 梅洛 | Jacob's Creek Merlot（澳意系列） | 澳大利亚 > 东南澳大利亚 | 平价
+w-jacobs-creek-aoyi-shiraz-cabernet | 杰卡斯 澳意 西拉加本纳 | Jacob's Creek Shiraz Cabernet（澳意系列） | 澳大利亚 > 东南澳大利亚 | 平价
+w-jacobs-creek-double-barrel-shiraz | 杰卡斯 金桶 西拉 | Jacob's Creek Double Barrel Shiraz | 澳大利亚 > 南澳大利亚 > 巴罗萨谷 | 常见
+w-wolf-blass-yellow-cabernet | 纷赋 黄牌 赤霞珠 | Wolf Blass Yellow Label Cabernet Sauvignon | 澳大利亚 > 南澳大利亚 | 平价
+w-yellow-tail-up-shiraz | 黄尾袋鼠 UP 跃系列 西拉 | [yellow tail] UP Shiraz | 澳大利亚 > 东南澳大利亚 | 平价
+w-henschke-hill-of-grace | 翰斯科 神恩山 西拉 | Henschke Hill of Grace Shiraz | 澳大利亚 > 南澳大利亚 > 伊顿谷 | 名庄
+w-henschke-mount-edelstone | 翰斯科 宝石山 西拉 | Henschke Mount Edelstone Shiraz | 澳大利亚 > 南澳大利亚 > 伊顿谷 | 名庄
+w-torbreck-woodcutters | 托布雷 伐木工 西拉 | Torbreck Woodcutter's Shiraz | 澳大利亚 > 南澳大利亚 > 巴罗萨谷 | 代表
+w-torbreck-runrig | 托布雷 龙恩 西拉 | Torbreck RunRig Shiraz Viognier | 澳大利亚 > 南澳大利亚 > 巴罗萨谷 | 名庄
+w-peter-lehmann-barossan | 彼得利蒙 巴罗萨人 西拉 | Peter Lehmann The Barossan Shiraz | 澳大利亚 > 南澳大利亚 > 巴罗萨谷 | 平价
+w-peter-lehmann-stonewell | 彼得利蒙 石井 西拉 | Peter Lehmann Stonewell Shiraz | 澳大利亚 > 南澳大利亚 > 巴罗萨谷 | 名庄
+w-darenberg-dead-arm | 黛伦堡 枯藤 西拉 | d'Arenberg The Dead Arm Shiraz | 澳大利亚 > 南澳大利亚 > 麦克拉伦谷 | 代表
+w-leeuwin-art-series-cabernet | 露纹 艺术系列 赤霞珠 | Leeuwin Estate Art Series Cabernet Sauvignon | 澳大利亚 > 西澳大利亚 > 玛格丽特河 | 名庄
+w-cape-mentelle-cabernet | 曼达岬 赤霞珠 | Cape Mentelle Cabernet Sauvignon | 澳大利亚 > 西澳大利亚 > 玛格丽特河 | 代表
+w-moss-wood-cabernet | 慕丝森林 赤霞珠 | Moss Wood Cabernet Sauvignon | 澳大利亚 > 西澳大利亚 > 玛格丽特河 | 名庄
+w-cullen-diana-madeline | 库伦 戴安娜·玛德琳 | Cullen Diana Madeline | 澳大利亚 > 西澳大利亚 > 玛格丽特河 | 名庄
+w-vasse-felix-cabernet | 菲历士 赤霞珠 | Vasse Felix Cabernet Sauvignon | 澳大利亚 > 西澳大利亚 > 玛格丽特河 | 代表
+w-wynns-black-label | 酝思 黑牌 赤霞珠 | Wynns Coonawarra Estate Black Label Cabernet Sauvignon | 澳大利亚 > 南澳大利亚 > 库纳瓦拉 | 代表
+w-wynns-john-riddoch | 酝思 约翰·里多克 赤霞珠 | Wynns John Riddoch Limited Release Cabernet Sauvignon | 澳大利亚 > 南澳大利亚 > 库纳瓦拉 | 名庄
+w-tarrawarra-pinot-noir | 泰拉若拉 黑皮诺 | TarraWarra Estate Pinot Noir | 澳大利亚 > 维多利亚 > 雅拉谷 | 代表
+w-tolpuddle-pinot-noir | 托帕德 黑皮诺 | Tolpuddle Vineyard Pinot Noir | 澳大利亚 > 塔斯马尼亚 | 代表
+w-brokenwood-graveyard | 恋木传奇 墓园 西拉 | Brokenwood Graveyard Vineyard Shiraz | 澳大利亚 > 新南威尔士 > 猎人谷 | 名庄
+w-clonakilla-shiraz-viognier | 五克拉 西拉维欧尼 | Clonakilla Shiraz Viognier | 澳大利亚 > 新南威尔士 > 堪培拉区 | 名庄
+w-jim-barry-armagh | 金百利 阿玛 西拉 | Jim Barry The Armagh Shiraz | 澳大利亚 > 南澳大利亚 > 克莱尔谷 | 名庄
+w-yalumba-signature | 御兰堡 署名 赤霞珠西拉 | Yalumba The Signature Cabernet Sauvignon Shiraz | 澳大利亚 > 南澳大利亚 > 巴罗萨谷 | 代表
+w-two-hands-angels-share | 双掌 天使之选 西拉 | Two Hands Angels' Share Shiraz | 澳大利亚 > 南澳大利亚 > 麦克拉伦谷 | 代表
+w-nineteen-crimes-cabernet | 19 宗罪 赤霞珠 | 19 Crimes Cabernet Sauvignon | 澳大利亚 > 南澳大利亚 > 石灰岩海岸 | 平价
+w-lindemans-bin-45 | 利达民 Bin 45 赤霞珠 | Lindeman's Bin 45 Cabernet Sauvignon | 澳大利亚 > 东南澳大利亚 | 平价
+w-jacobs-creek-aojin-cabernet | 杰卡斯 澳金 赤霞珠 | Jacob's Creek Cabernet Sauvignon（澳金系列） | 澳大利亚 > 东南澳大利亚 | 平价
+w-auswan-consul-30 | 天鹅庄 领事30 赤霞珠 | Auswan Creek Consul 30 Cabernet Sauvignon | 澳大利亚 > 南澳大利亚 | 平价
+w-cloudy-bay-te-wahi | 云雾之湾 缇华怡 黑皮诺 | Cloudy Bay Te Wahi Pinot Noir | 新西兰 > 中奥塔哥 | 名庄
+w-felton-road-bannockburn | 飞腾路 班诺克本 黑皮诺 | Felton Road Bannockburn Pinot Noir | 新西兰 > 中奥塔哥 > 班诺克本 | 名庄
+w-escarpment-kupe | 屹诺山 库佩 单一园 黑皮诺 | Escarpment Kupe Single Vineyard Pinot Noir | 新西兰 > 怀拉拉帕 > 马丁堡 | 代表
+w-te-mata-coleraine | 德迈 科尔雷恩 | Te Mata Estate Coleraine | 新西兰 > 霍克斯湾 | 名庄
+w-villa-maria-private-bin-pinot-noir | 新玛利 珍匣 黑皮诺 | Villa Maria Private Bin Pinot Noir | 新西兰 > 马尔堡 | 常见
+w-oyster-bay-pinot-noir | 蚝湾 黑皮诺 | Oyster Bay Pinot Noir | 新西兰 > 马尔堡 | 平价
+w-kim-crawford-pinot-noir | 金凯福 黑皮诺 | Kim Crawford Pinot Noir | 新西兰 | 平价
+w-pegasus-bay-pinot-noir | 飞马湾 黑皮诺 | Pegasus Bay Pinot Noir | 新西兰 > 北坎特伯雷 | 代表
+w-ata-rangi-crimson-pinot-noir | 阿塔兰基 胭脂 黑皮诺 | Ata Rangi Crimson Pinot Noir | 新西兰 > 怀拉拉帕 > 马丁堡 | 代表
+w-caymus-napa-cabernet | 佳慕 纳帕谷 赤霞珠 | Caymus Vineyards Napa Valley Cabernet Sauvignon | 美国 > 加利福尼亚 > 纳帕谷 | 名庄
+w-silver-oak-napa | 银色橡树 纳帕谷 赤霞珠 | Silver Oak Napa Valley Cabernet Sauvignon | 美国 > 加利福尼亚 > 纳帕谷 | 名庄
+w-joseph-phelps-insignia | 约瑟夫·菲尔普斯 徽章 | Joseph Phelps Insignia | 美国 > 加利福尼亚 > 纳帕谷 | 名庄
+w-dominus | 多明纳斯 | Dominus Estate | 美国 > 加利福尼亚 > 纳帕谷 > 扬特维尔 | 名庄
+w-quintessa | 昆特莎 | Quintessa | 美国 > 加利福尼亚 > 纳帕谷 > 卢瑟福 | 名庄
+w-far-niente-cabernet | 法尼恩特 奥克维尔 赤霞珠 | Far Niente Oakville Cabernet Sauvignon | 美国 > 加利福尼亚 > 纳帕谷 > 奥克维尔 | 名庄
+w-shafer-hillside-select | 谢弗 精选山坡 赤霞珠 | Shafer Hillside Select Cabernet Sauvignon | 美国 > 加利福尼亚 > 纳帕谷 > 鹿跃区 | 名庄
+w-inglenook-rubicon | 炉边 卢比孔 | Inglenook Rubicon | 美国 > 加利福尼亚 > 纳帕谷 > 卢瑟福 | 名庄
+w-bv-georges-de-latour | 美丽园 乔治拉图 私家珍藏 赤霞珠 | Beaulieu Vineyard Georges de Latour Private Reserve Cabernet Sauvignon | 美国 > 加利福尼亚 > 纳帕谷 > 卢瑟福 | 名庄
+w-paul-hobbs-coombsville | 保罗霍布斯 库姆斯维尔 赤霞珠 | Paul Hobbs Coombsville Cabernet Sauvignon | 美国 > 加利福尼亚 > 纳帕谷 > 库姆斯维尔 | 名庄
+w-heitz-marthas-vineyard | 海茨 玛莎园 赤霞珠 | Heitz Cellar Martha's Vineyard Cabernet Sauvignon | 美国 > 加利福尼亚 > 纳帕谷 > 奥克维尔 | 名庄
+w-duckhorn-napa-merlot | 杜克霍恩 纳帕谷 梅洛 | Duckhorn Vineyards Napa Valley Merlot | 美国 > 加利福尼亚 > 纳帕谷 | 代表
+w-screaming-eagle | 啸鹰 赤霞珠 | Screaming Eagle Cabernet Sauvignon | 美国 > 加利福尼亚 > 纳帕谷 > 奥克维尔 | 名庄
+w-harlan-estate | 哈兰酒庄 | Harlan Estate | 美国 > 加利福尼亚 > 纳帕谷 > 奥克维尔 | 名庄
+w-chateau-montelena-cabernet | 蒙特莱那酒庄 赤霞珠 | Chateau Montelena Estate Cabernet Sauvignon | 美国 > 加利福尼亚 > 纳帕谷 > 卡利斯托加 | 名庄
+w-the-prisoner | 囚徒 红混酿 | The Prisoner Red Blend | 美国 > 加利福尼亚 | 代表
+w-opus-one-overture | 作品一号 序曲 | Overture by Opus One | 美国 > 加利福尼亚 > 纳帕谷 > 奥克维尔 | 名庄
+w-silver-oak-alexander-valley | 银色橡树 亚历山大谷 赤霞珠 | Silver Oak Alexander Valley Cabernet Sauvignon | 美国 > 加利福尼亚 > 索诺玛县 > 亚历山大谷 | 代表
+w-ridge-lytton-springs | 山脊 利顿泉 仙粉黛混酿 | Ridge Lytton Springs | 美国 > 加利福尼亚 > 索诺玛县 > 干溪谷 | 代表
+w-jordan-cabernet | 乔丹 亚历山大谷 赤霞珠 | Jordan Alexander Valley Cabernet Sauvignon | 美国 > 加利福尼亚 > 索诺玛县 > 亚历山大谷 | 代表
+w-verite-la-joie | 真理酒庄 愉悦 | Vérité La Joie | 美国 > 加利福尼亚 > 索诺玛县 | 名庄
+w-kendall-jackson-vintners-reserve-cabernet | 肯道杰克逊 酿酒师珍藏 赤霞珠 | Kendall-Jackson Vintner's Reserve Cabernet Sauvignon | 美国 > 加利福尼亚 > 索诺玛县 | 常见
+w-beringer-knights-valley | 贝灵哲 骑士谷 赤霞珠 | Beringer Knights Valley Cabernet Sauvignon | 美国 > 加利福尼亚 > 索诺玛县 > 骑士谷 | 代表
+w-ridge-monte-bello | 山脊 蒙特贝罗 | Ridge Monte Bello | 美国 > 加利福尼亚 > 圣克鲁斯山 | 名庄
+w-barefoot-cabernet | 赤足 赤霞珠 | Barefoot Cabernet Sauvignon | 美国 > 加利福尼亚 | 平价
+w-josh-cabernet | 乔西 赤霞珠 | Josh Cellars Cabernet Sauvignon | 美国 > 加利福尼亚 | 平价
+w-apothic-red | 亚皮思 红混酿 | Apothic Red | 美国 > 加利福尼亚 | 平价
+w-bogle-old-vine-zinfandel | 博格 老藤仙粉黛 | Bogle Old Vine Zinfandel | 美国 > 加利福尼亚 | 平价
+w-woodbridge-cabernet | 木桥 赤霞珠 | Woodbridge by Robert Mondavi Cabernet Sauvignon | 美国 > 加利福尼亚 | 平价
+w-menage-a-trois-red | 三人行 红混酿 | Ménage à Trois California Red Blend | 美国 > 加利福尼亚 | 平价
+w-sutter-home-cabernet | 舒特家族 赤霞珠 | Sutter Home Cabernet Sauvignon | 美国 > 加利福尼亚 | 平价
+w-mondavi-private-selection-cabernet | 蒙大菲 私家精选 赤霞珠 | Robert Mondavi Private Selection Cabernet Sauvignon | 美国 > 加利福尼亚 | 平价
+w-beringer-founders-estate-merlot | 贝灵哲 创始者庄园 梅洛 | Beringer Founders' Estate Merlot | 美国 > 加利福尼亚 | 平价
+w-meiomi-pinot-noir | 美欧米 黑皮诺 | Meiomi Pinot Noir | 美国 > 加利福尼亚 | 常见
+w-j-lohr-seven-oaks | 杰洛 七橡园 赤霞珠 | J. Lohr Seven Oaks Cabernet Sauvignon | 美国 > 加利福尼亚 > 帕索罗布尔斯 | 常见
+w-drouhin-oregon-pinot-noir | 杜鲁安 俄勒冈 邓迪山 黑皮诺 | Domaine Drouhin Oregon Dundee Hills Pinot Noir | 美国 > 俄勒冈 > 威拉米特谷 > 邓迪山 | 代表
+w-domaine-serene-evenstad | 宁静酒庄 埃文斯塔德珍藏 黑皮诺 | Domaine Serene Evenstad Reserve Pinot Noir | 美国 > 俄勒冈 > 威拉米特谷 | 名庄
+w-beaux-freres-vineyard | 美丽兄弟 黑皮诺 | Beaux Frères The Beaux Frères Vineyard Pinot Noir | 美国 > 俄勒冈 > 威拉米特谷 > 丝带岭 | 名庄
+w-a-to-z-pinot-noir | A to Z 黑皮诺 | A to Z Wineworks Oregon Pinot Noir | 美国 > 俄勒冈 | 常见
+w-erath-pinot-noir | 伊拉斯 黑皮诺 | Erath Oregon Pinot Noir | 美国 > 俄勒冈 | 常见
+w-quilceda-creek-cabernet | 奎西达溪 赤霞珠 | Quilceda Creek Columbia Valley Cabernet Sauvignon | 美国 > 华盛顿州 > 哥伦比亚谷 | 名庄
+w-ste-michelle-indian-wells-cabernet | 圣密夕 印第安井 赤霞珠 | Chateau Ste. Michelle Indian Wells Cabernet Sauvignon | 美国 > 华盛顿州 > 哥伦比亚谷 | 常见
+w-columbia-crest-grand-estates-cabernet | 哥伦比亚山峰 大庄园 赤霞珠 | Columbia Crest Grand Estates Cabernet Sauvignon | 美国 > 华盛顿州 > 哥伦比亚谷 | 平价
+w-fourteen-hands-hot-to-trot | 14 只手 红混酿 | 14 Hands Hot to Trot Red Blend | 美国 > 华盛顿州 > 哥伦比亚谷 | 平价
+w-k-vintners-powerline-syrah | K 酒庄 动力线 西拉 | K Vintners Powerline Estate Syrah | 美国 > 华盛顿州 > 哥伦比亚谷 > 瓦拉瓦拉谷 | 代表
+w-mission-hill-oculus | 使命山 奥酷乐 | Mission Hill Oculus | 加拿大 > 不列颠哥伦比亚 > 奥肯那根谷 | 名庄
+w-black-hills-nota-bene | 黑山 诺塔贝内 | Black Hills Estate Nota Bene | 加拿大 > 不列颠哥伦比亚 > 奥肯那根谷 | 代表
+w-casa-madero-shiraz | 马德罗之家 西拉 | Casa Madero Shiraz | 墨西哥 > 科阿韦拉 > 帕拉斯谷 | 代表
+w-almaviva-epu | 活灵魂 副牌 EPU | Epu | 智利 > 中央山谷 > 迈坡谷 > 上普恩特 | 代表
+w-sena | 桑雅 | Seña | 智利 > 阿空加瓜大区 > 阿空加瓜谷 | 名庄
+w-vinedo-chadwick | 查德威克 | Viñedo Chadwick | 智利 > 中央山谷 > 迈坡谷 > 上普恩特 | 名庄
+w-montes-alpha-m | 蒙特斯 欧法 M | Montes Alpha M | 智利 > 中央山谷 > 科尔查瓜谷 > 阿帕塔 | 名庄
+w-montes-folly | 蒙特斯 富乐 西拉 | Montes Folly | 智利 > 中央山谷 > 科尔查瓜谷 > 阿帕塔 | 名庄
+w-montes-classic-cabernet | 蒙特斯 经典 赤霞珠 | Montes Classic Series Cabernet Sauvignon | 智利 > 中央山谷 > 科尔查瓜谷 | 平价
+w-montes-classic-merlot | 蒙特斯 经典 梅洛 | Montes Classic Series Merlot | 智利 > 中央山谷 > 科尔查瓜谷 | 平价
+w-montes-red-angel-merlot | 蒙特斯 红天使珍藏 梅洛 | Montes Red Angel Reserva Merlot | 智利 > 中央山谷 > 科尔查瓜谷 | 平价
+w-montes-red-angel-cabernet | 蒙特斯 红天使珍藏 赤霞珠 | Montes Red Angel Reserva Cabernet Sauvignon | 智利 > 中央山谷 > 科尔查瓜谷 | 平价
+w-montes-family-reserve | 蒙特斯 家族珍藏 赤霞珠佳美娜 | Montes Family Reserve Cabernet Sauvignon Carmenère | 智利 > 中央山谷 > 科尔查瓜谷 | 平价
+w-casillero-carmenere | 红魔鬼 佳美娜 | Casillero del Diablo Carmenère | 智利 > 中央山谷 | 平价
+w-casillero-merlot | 红魔鬼 梅洛 | Casillero del Diablo Merlot | 智利 > 中央山谷 | 平价
+w-casillero-shiraz | 红魔鬼 西拉 | Casillero del Diablo Shiraz | 智利 > 中央山谷 | 平价
+w-marques-casa-concha-cabernet | 干露 侯爵 赤霞珠 | Marqués de Casa Concha Cabernet Sauvignon | 智利 > 中央山谷 > 迈坡谷 | 代表
+w-terrunyo-cabernet | 干露 园中园 赤霞珠 | Terrunyo Cabernet Sauvignon | 智利 > 中央山谷 > 迈坡谷 | 代表
+w-frontera-cabernet | 缘峰 赤霞珠 | Frontera Cabernet Sauvignon | 智利 > 中央山谷 | 平价
+w-concha-y-toro-reserva-cabernet | 干露 珍藏 赤霞珠 | Concha y Toro Reserva Cabernet Sauvignon | 智利 > 中央山谷 | 平价
+w-concha-y-toro-diancang-cabernet | 干露 典藏 赤霞珠 | Concha y Toro Gran Reserva Cabernet Sauvignon | 智利 > 中央山谷 | 平价
+w-santa-rita-casa-real | 圣丽塔 真实家园 赤霞珠 | Santa Rita Casa Real Cabernet Sauvignon | 智利 > 中央山谷 > 迈坡谷 | 名庄
+w-santa-rita-120-cabernet | 圣丽塔 120 赤霞珠 | Santa Rita 120 Cabernet Sauvignon | 智利 > 中央山谷 | 平价
+w-clos-apalta | 阿帕塔园 | Clos Apalta | 智利 > 中央山谷 > 科尔查瓜谷 > 阿帕塔 | 名庄
+w-lapostolle-cuvee-alexandre-cabernet | 蓝宝堂 亚历山大 赤霞珠 | Lapostolle Cuvée Alexandre Cabernet Sauvignon | 智利 > 中央山谷 > 科尔查瓜谷 > 阿帕塔 | 代表
+w-los-vascos-le-dix | 巴斯克 十世 | Los Vascos Le Dix | 智利 > 中央山谷 > 科尔查瓜谷 | 代表
+w-cono-sur-bicicleta-pinot-noir | 柯诺苏 自行车 黑皮诺 | Cono Sur Bicicleta Pinot Noir | 智利 > 中央山谷 | 平价
+w-errazuriz-max-cabernet | 伊拉苏 马克西 赤霞珠 | Errázuriz Max Reserva Cabernet Sauvignon | 智利 > 阿空加瓜大区 > 阿空加瓜谷 | 平价
+w-ventisquero-explorador-cabernet | 冰川酒庄 探索者珍藏 赤霞珠 | Ventisquero Explorador Reserva Cabernet Sauvignon | 智利 > 中央山谷 | 平价
+w-vik | 维克 正牌 | VIK | 智利 > 中央山谷 > 卡恰波阿尔谷 | 名庄
+w-emiliana-coyam | 艾米利亚纳 科雅 | Emiliana Coyam | 智利 > 中央山谷 > 科尔查瓜谷 | 代表
+w-santa-carolina-winemakers-cabernet | 胜卡罗 酿酒师之选 赤霞珠 | Santa Carolina Winemaker's Selection Cabernet Sauvignon | 智利 > 中央山谷 | 平价
+w-san-pedro-1865-carmenere | 圣醅罗 1865 佳美娜 | San Pedro 1865 Single Vineyard Carmenère | 智利 > 中央山谷 > 莫莱谷 | 代表
+w-santa-rita-tres-medallas-cabernet | 圣丽塔 三勋章 赤霞珠 | Santa Rita Tres Medallas Cabernet Sauvignon | 智利 > 中央山谷 | 平价
+w-leyda-reserva-pinot-noir | 蕾妲 珍藏 黑皮诺 | Leyda Reserva Pinot Noir | 智利 > 阿空加瓜大区 > 圣安东尼奥谷 > 莱达谷 | 平价
+w-carmen-gran-reserva-cabernet | 卡乐门 格兰珍藏 赤霞珠 | Carmen Gran Reserva Cabernet Sauvignon | 智利 > 中央山谷 > 迈坡谷 | 平价
+w-de-martino-legado-carmenere | 德马丁诺 传承 佳美娜 | De Martino Legado Carmenère | 智利 > 中央山谷 > 迈坡谷 | 代表
+w-nicolas-catena-zapata | 卡帝娜 尼古拉斯 | Nicolás Catena Zapata | 阿根廷 > 门多萨 | 名庄
+w-catena-alta-malbec | 卡帝娜 阿尔塔 马尔贝克 | Catena Alta Malbec | 阿根廷 > 门多萨 | 代表
+w-catena-malbec | 卡帝娜 高山葡萄园 马尔贝克 | Catena High Mountain Vines Malbec | 阿根廷 > 门多萨 | 代表
+w-alamos-malbec | 阿拉莫斯 马尔贝克 | Alamos Malbec | 阿根廷 > 门多萨 | 平价
+w-trapiche-iscay | 翠帝 伊斯凯 马尔贝克品丽珠 | Trapiche Iscay Malbec Cabernet Franc | 阿根廷 > 门多萨 | 代表
+w-trivento-reserve-malbec | 风之语 珍酿 马尔贝克 | Trivento Reserve Malbec | 阿根廷 > 门多萨 | 平价
+w-terrazas-reserva-malbec | 台阶 典藏 马尔贝克 | Terrazas de los Andes Reserva Malbec | 阿根廷 > 门多萨 | 代表
+w-cheval-des-andes | 安第斯白马 | Cheval des Andes | 阿根廷 > 门多萨 | 名庄
+w-zuccardi-serie-a-malbec | 朱卡迪 A 系列 马尔贝克 | Zuccardi Serie A Malbec | 阿根廷 > 门多萨 > 优克谷 | 代表
+w-luigi-bosca-malbec | 路易吉博斯卡 马尔贝克 | Luigi Bosca Malbec | 阿根廷 > 门多萨 | 代表
+w-caro | 凯洛 | Caro | 阿根廷 > 门多萨 | 名庄
+w-gran-enemigo-gualtallary | 大敌 瓜塔雅里 品丽珠 | Gran Enemigo Gualtallary Single Vineyard Cabernet Franc | 阿根廷 > 门多萨 > 优克谷 > 瓜塔雅里 | 名庄
+w-clos-de-los-siete | 七园 | Clos de los Siete | 阿根廷 > 门多萨 > 优克谷 | 代表
+w-norton-porteno-malbec | 诺藤庄园 港湾 马尔贝克 | Norton Porteño Malbec | 阿根廷 > 门多萨 | 平价
+w-trapiche-melodias-malbec | 翠帝 乐章 马尔贝克 | Trapiche Melodías Malbec | 阿根廷 > 门多萨 | 平价
+w-don-david-malbec | 唐大卫 珍藏 马尔贝克 | Don David Reserve Malbec | 阿根廷 > 萨尔塔 > 卡法亚特 | 平价
+w-chacra-barda | 施语花 巴尔达 黑皮诺 | Chacra Barda Pinot Noir | 阿根廷 > 巴塔哥尼亚 > 里奥内格罗 | 代表
+w-norton-reserva-malbec | 诺顿 珍藏 马尔贝克 | Norton Reserva Malbec | 阿根廷 > 门多萨 > 卢汉德库约 | 常见
+w-kaiken-malbec | 开垦一号 马尔贝克 | Kaiken Malbec | 阿根廷 > 门多萨 | 常见
+w-bousquet-malbec | 布斯克 有机 马尔贝克 | Domaine Bousquet Organic Malbec | 阿根廷 > 门多萨 | 平价
+w-garzon-tannat-reserva | 加尔松 珍藏 丹娜 | Bodega Garzón Tannat Reserva | 乌拉圭 > 马尔多纳多 | 代表
+w-garzon-balasto | 加尔松 巴拉斯托 | Garzón Balasto | 乌拉圭 > 马尔多纳多 | 名庄
+w-bouza-tannat-pan-de-azucar | 布萨 糖面包山 丹娜 | Bouza Tannat Pan de Azúcar | 乌拉圭 > 马尔多纳多 | 代表
+w-miolo-lote-43 | 米奥罗 43 号地块 | Miolo Lote 43 | 巴西 > 南里奥格兰德 > 高乔山谷 > 葡萄园谷 | 代表
+w-kanonkop-paul-sauer | 炮鸣之地 保罗绍尔 | Kanonkop Paul Sauer | 南非 > 沿海区 > 斯泰伦博斯 | 名庄
+w-kanonkop-pinotage | 炮鸣之地 皮诺塔吉 | Kanonkop Pinotage | 南非 > 沿海区 > 斯泰伦博斯 | 代表
+w-kanonkop-kadette | 炮鸣之地 卡德特 开普混酿 | Kanonkop Kadette Cape Blend | 南非 > 沿海区 > 斯泰伦博斯 | 常见
+w-the-chocolate-block | 巧克力板 | The Chocolate Block | 南非 > 沿海区 > 黑地 | 代表
+w-the-wolftrap | 捕狼器 红混酿 | The Wolftrap Red | 南非 > 西开普 | 平价
+w-porcupine-ridge-syrah | 豪猪岭 西拉 | Porcupine Ridge Syrah | 南非 > 西开普 | 平价
+w-kwv-cathedral-cellar-cabernet | KWV 大教堂酒窖 赤霞珠 | KWV Cathedral Cellar Cabernet Sauvignon | 南非 > 西开普 | 代表
+w-stellenbosch-vineyards-pinotage | 斯泰伦博斯酒庄 蓝标 皮诺塔吉 | Stellenbosch Vineyards Pinotage | 南非 > 沿海区 > 斯泰伦博斯 | 平价
+w-roodeberg-classic | 路德堡 经典 红混酿 | Roodeberg Classic Red Blend | 南非 > 西开普 | 平价
+w-kwv-cafe-culture-pinotage | KWV 咖啡皮诺塔吉 | KWV Café Culture Pinotage | 南非 > 西开普 | 平价
+w-kleine-zalze-cabernet | 柯林茨酒窖 精选 赤霞珠 | Kleine Zalze Cellar Selection Cabernet Sauvignon | 南非 > 沿海区 > 斯泰伦博斯 | 平价
+w-vilafonte-seriously-old-dirt | 维拉方特 老土 | Vilafonté Seriously Old Dirt | 南非 > 沿海区 > 帕尔 | 代表
+w-hamilton-russell-pinot-noir | 汉密尔顿罗素 黑皮诺 | Hamilton Russell Vineyards Pinot Noir | 南非 > 开普南海岸 > 沃克湾 > 天地谷 | 代表
+w-meerlust-rubicon | 美蕾 卢比肯 | Meerlust Rubicon | 南非 > 沿海区 > 斯泰伦博斯 | 名庄
+w-rupert-rothschild-classique | 罗伯乐富齐 经典 红混酿 | Rupert & Rothschild Classique | 南非 > 西开普 | 代表
+w-chateau-musar | 睦纱酒庄 红 | Château Musar Red | 黎巴嫩 > 贝卡谷地 | 名庄
+w-ksara-reserve-du-couvent | 卡萨拉 修道院珍藏 | Château Ksara Réserve du Couvent | 黎巴嫩 > 贝卡谷地 | 常见
+w-chateau-kefraya | 凯弗拉亚酒庄 红 | Château Kefraya | 黎巴嫩 > 贝卡谷地 | 代表
+w-galil-mountain-cabernet | 加利利山 赤霞珠 | Galil Mountain Cabernet Sauvignon | 以色列 > 加利利 | 常见
+w-syrocco | 西罗科 西拉 | Syrocco Syrah | 摩洛哥 > 拉巴特-卡萨布兰卡 | 代表
+w-kefraya-breteches | 凯弗拉亚 布雷泰什 | Château Kefraya Les Bretèches | 黎巴嫩 > 贝卡谷地 | 平价
+w-doluca-tugra-okuzgozu | 多卢贾 图拉 奥古斯阁主 | Doluca Tuğra Öküzgözü | 土耳其 > 埃拉泽 | 代表
+w-sula-dindori-shiraz | 苏拉 丁多利珍藏 西拉 | Sula Dindori Reserve Shiraz | 印度 > 纳西克 | 代表
+w-sula-rasa-cabernet | 苏拉 RASA 赤霞珠 | Sula Rasa Cabernet Sauvignon | 印度 > 纳西克 | 代表
+w-mercian-mariko-omnis | 美露香 椀子 Omnis | Château Mercian Mariko Omnis | 日本 > 长野 | 名庄
+w-iwanohara-muscat-bailey-a | 岩之原 贝利A麝香 | Iwanohara Wine Muscat Bailey A | 日本 > 新潟 | 代表
+w-felluga-vertigo | 里维奥费鲁伽 眩晕 | Livio Felluga Vertigo | 意大利 > 弗留利-威尼斯朱利亚 | 代表
+w-cialla-schioppettino | 切拉 斯奇派蒂诺 | Ronchi di Cialla Schioppettino di Cialla | 意大利 > 弗留利-威尼斯朱利亚 > 弗留利东山 | 名庄
+w-cretes-torrette | 莱克雷特 托雷特 | Les Crêtes Torrette | 意大利 > 瓦莱达奥斯塔 > 托雷特 | 代表
+w-terre-bianche-rossese | 白土庄 多尔切阿夸 | Terre Bianche Rossese di Dolceacqua | 意大利 > 利古里亚 > 多尔切阿夸罗塞斯 | 代表
+w-cesari-liano | 翁贝托切萨里 利亚诺 | Umberto Cesari Liano | 意大利 > 艾米利亚-罗马涅 | 代表
+w-umani-ronchi-cumaro | 乌曼尼隆基 库马罗 | Umani Ronchi Cùmaro Conero Riserva | 意大利 > 马尔凯 > 科内罗 | 代表
+w-velenosi-roggio | 维勒诺西 菲拉雷 | Velenosi Roggio del Filare Rosso Piceno Superiore | 意大利 > 马尔凯 > 皮切诺红 | 代表
+w-cotarella-montiano | 科塔雷拉 蒙蒂亚诺 | Famiglia Cotarella Montiano | 意大利 > 拉齐奥 | 名庄
+w-dimajo-norante | 迪马约诺兰特 拉米泰洛 | Di Majo Norante Ramitello Biferno Rosso | 意大利 > 莫利塞 > 比费尔诺 | 平价
+w-elena-fucci-titolo | 埃琳娜福奇 蒂托洛 | Elena Fucci Titolo Aglianico del Vulture | 意大利 > 巴西利卡塔 > 武尔图雷-艾格尼科 | 名庄
+w-librandi-ciro-rosso | 利布兰迪 奇罗红 | Librandi Segno Cirò Rosso Classico | 意大利 > 卡拉布里亚 > 奇罗 > 经典奇罗 | 代表
+w-chiarlo-nizza-cipressi | 米凯莱恰洛 尼扎 柏树 | Michele Chiarlo Cipressi Nizza | 意大利 > 皮埃蒙特 > 尼扎 | 代表
+w-capezzana-carmignano | 卡佩扎纳 卡尔米尼亚诺 | Capezzana Villa di Capezzana Carmignano | 意大利 > 托斯卡纳 > 卡尔米尼亚诺 | 名庄
+w-tua-rita-redigaffi | 图阿丽塔 雷迪加菲 | Tua Rita Redigaffi | 意大利 > 托斯卡纳 > 托斯卡纳 IGT（超级托斯卡纳） | 名庄
+w-monchiero-carbone-sru | 蒙基耶罗卡博内 斯吕 罗埃洛 | Monchiero Carbone Roero Srü | 意大利 > 皮埃蒙特 > 罗埃洛 | 代表
+w-roc-de-cambes | 康宝石 布尔丘 | Roc de Cambes Côtes de Bourg | 法国 > 波尔多 > 布尔丘 | 名庄
+w-aiguilhe-castillon | 艾吉尔城堡 卡斯蒂永 | Château d'Aiguilhe Castillon Côtes de Bordeaux | 法国 > 波尔多 > 波尔多丘 > 卡斯蒂永 | 代表
+w-dampt-irancy | 当普兄弟 伊朗西 | Vignoble Dampt Irancy | 法国 > 勃艮第 > 约讷（欧塞尔一带） > 伊朗西 | 代表
+w-pouillon-mareuil-rouge | 普永父子 马勒伊 香槟产区红酒 | R. Pouillon & Fils Coteaux Champenois Mareuil Rouge | 法国 > 香槟 > 香槟丘静酒 | 代表
+w-cellier-dauphins-signature-villages | 太子酒窖 签名 罗讷河谷村庄 | Cellier des Dauphins Signature Côtes du Rhône Villages | 法国 > 罗讷河谷 > 罗讷河谷村庄 | 平价
+w-chivite-gran-feudo | 希维特 大封地 珍藏 | Gran Feudo Reserva | 西班牙 > 纳瓦拉 | 平价
+w-santa-cruz-de-artazu | 阿塔苏 圣十字 | Santa Cruz de Artazu | 西班牙 > 纳瓦拉 | 名庄
+w-guimaro-tinto | 吉马罗 红 | Guímaro Tinto | 西班牙 > 加利西亚 > 萨克拉河岸 | 代表
+w-comando-g-bruja | G 突击队 罗萨斯女巫 | Comando G La Bruja de Rozas | 西班牙 > 马德里 > 圣马丁-德瓦尔德伊格莱西亚斯 | 名庄
+w-habla-del-silencio | 哈布拉 寂静之语 | Habla del Silencio | 西班牙 > 埃斯特雷马杜拉 | 常见
+w-melonera-payoya-negra | 瓜田庄园 黑帕约亚 | Payoya Negra | 西班牙 > 安达卢西亚 > 马拉加山脉 | 代表
+w-anima-negra-an2 | 黑色灵魂 AN/2 | Ànima Negra ÀN/2 | 西班牙 > 巴利阿里群岛 | 代表
+w-suertes-7-fuentes | 侯爵之运 七泉 | Suertes del Marqués 7 Fuentes | 西班牙 > 加那利群岛 > 奥罗塔瓦谷 | 代表
+w-valle-pradinhos | 普拉迪纽斯谷 珍藏红 | Valle Pradinhos Reserva Tinto | 葡萄牙 > 后山 | 代表
+w-alorna-tinto | 阿洛娜庄园 红 | Quinta da Alorna Colheita Tinto | 葡萄牙 > 特茹 | 平价
+w-heger-merdinger-buhl | 黑格尔 梅尔丁根山丘 黑皮诺 | Weinhaus Heger Merdinger Bühl Spätburgunder trocken | 德国 > 巴登 | 平价
+w-schnaitmann-simonroth | 施奈特曼 西蒙罗特 蓝佛朗克 | Schnaitmann Simonroth Lemberger | 德国 > 符腾堡 | 代表
+w-battenfeld-spanier-pinot | 巴滕费尔德-施帕尼尔 珍藏 黑皮诺 | Battenfeld-Spanier Spätburgunder Réserve trocken | 德国 > 莱茵黑森 | 代表
+w-walter-burgstadter-berg | 约瑟夫瓦尔特 比格施塔特山 黑皮诺 | Josef Walter Bürgstadter Berg Spätburgunder | 德国 > 弗兰肯 | 代表
+w-reinisch-holzspur | 雷尼施 霍尔茨普尔园 圣罗兰 | Johanneshof Reinisch Ried Holzspur St. Laurent | 奥地利 > 温泉区 | 代表
+w-romane-dole | 罗曼 瓦莱多乐 | Romane Dôle du Valais AOC | 瑞士 > 瓦莱 | 平价
+w-clavien-humagne-rouge | 克拉维安 胡玛尼红 | Clavien Humagne Rouge | 瑞士 > 瓦莱 | 代表
+w-valsangiacomo-rubro | 瓦尔桑贾科莫 鲁布罗 梅洛 珍藏 | Valsangiacomo Rubro Merlot Ticino DOC Riserva | 瑞士 > 提契诺 | 代表
+w-von-salis-malanser | 冯萨利斯 马兰斯 黑皮诺 | von Salis Malanser Pinot Noir | 瑞士 > 瑞士德语区 > 格劳宾登 | 常见
+w-auvernier-pinot | 欧韦尼耶城堡 黑皮诺 | Château d'Auvernier Pinot Noir | 瑞士 > 三湖区 | 代表
+w-gere-kopar | 盖莱 科帕尔 | Gere Attila Villányi Kopar Cuvée | 匈牙利 > 维拉尼 | 名庄
+w-bock-cuvee | 博克 混酿 | Bock Cuvée Villány | 匈牙利 > 维拉尼 | 代表
+w-szekszard-bikaver | 塔克勒 塞克萨德公牛血 | Takler Szekszárdi Bikavér | 匈牙利 > 塞克萨德 | 代表
+w-znovin-andre | 兹诺文 石头山 安德烈 | Znovín André z Kamenného vrchu, pozdní sběr | 捷克 > 摩拉维亚 > 兹诺伊莫 | 代表
+w-slovakia-frankovka | 喀尔巴阡明珠 蓝佛朗克 | Karpatská perla Frankovka modrá | 斯洛伐克 > 小喀尔巴阡 | 代表
+w-serve-charlotte | 塞尔韦 夏洛特 | SERVE Cuvée Charlotte | 罗马尼亚 > 蒙特尼亚 > 大丘 | 名庄
+w-bessa-enira | 贝萨谷 埃尼拉 | Bessa Valley Enira | 保加利亚 > 色雷斯低地 | 代表
+w-melnik | 梅尔尼克庄园 宽叶梅尔尼克 | Villa Melnik Aplauz Shiroka Melnik Reserve | 保加利亚 > 斯特鲁马河谷 > 梅尔尼克 | 代表
+w-movia-veliko-rdece | 莫维亚 大红 | Movia Veliko Rdeče | 斯洛文尼亚 > 滨海地区 > 布尔达 | 名庄
+w-istria-teran | 本韦努蒂 利维奥 特朗 | Benvenuti Livio Benvenuti Teran | 克罗地亚 > 伊斯特拉 | 代表
+w-douloufakis-dafnios | 杜卢法基斯 达夫尼奥斯 红 | Douloufakis Dafnios Red | 希腊 > 克里特 > 达夫内斯 | 代表
+w-dougos-rapsani | 杜戈斯 拉普萨尼 | Dougos Rapsani PDO | 希腊 > 色萨利 > 拉普萨尼 | 代表
+w-zambartas-maratheftiko | 赞巴塔斯 玛拉思迪克 | Zambartas Maratheftiko | 塞浦路斯 > 利马索尔酒村 | 代表
+w-aleksandrovic-prokupac | 亚历山德罗维奇 普罗库帕茨 | Aleksandrović Prokupac | 塞尔维亚 > 舒马迪亚 | 代表
+w-tvrdos-vranac | 特夫尔多什修道院 威尔娜 | Tvrdoš Vranac | 波黑 > 特雷比涅 | 代表
+w-kavaklidere-kalecik-karasi | 卡瓦克勒代雷 特选 卡莱吉克卡拉斯 | Kavaklıdere Prestige Kalecik Karası | 土耳其 > 中安纳托利亚 > 卡莱吉克 | 代表
+w-khvanchkara | 布盖乌利 赫万奇卡拉 | Bugeuli Khvanchkara | 格鲁吉亚 > 拉恰-列其呼米 > 赫万奇卡拉 | 代表
+w-zorah-karasi | 佐拉 卡拉西 阿列尼 | Zorah Karasi Areni Noir | 亚美尼亚 > 瓦约茨佐尔 | 名庄
+w-mars-hosaka-bailey-a | 玛尔斯山梨 穗坂 贝利 A 麝香 | Mars Hosaka Muscat Bailey A Cold Maceration | 日本 > 山梨 | 平价
+w-monsoon-valley-shiraz | 季风谷 西拉 | Monsoon Valley Premium Shiraz | 泰国 > 华欣 | 代表
+w-danbury-ridge-pinot | 丹伯里岭 黑皮诺 | Danbury Ridge Pinot Noir | 英国 > 埃塞克斯 | 新锐
+w-dr-frank-cabernet-franc | 弗兰克博士 手指湖 品丽珠 | Dr. Konstantin Frank Cabernet Franc | 美国 > 纽约州 > 手指湖 | 代表
+w-barboursville-octagon | 巴伯斯维尔 八角 | Barboursville Vineyards Octagon | 美国 > 弗吉尼亚 > 蒙蒂塞洛 | 名庄
+w-7-deadly-zins | 七宗罪 仙粉黛 | 7 Deadly Zins Old Vine Zinfandel Lodi | 美国 > 加利福尼亚 > 洛代 | 代表
+w-henry-of-pelham-baco | 亨利佩勒姆 黑巴科 | Henry of Pelham Baco Noir | 加拿大 > 安大略 | 代表
+w-falernia-carmenere-gran-reserva | 法莱尼亚 佳美娜 特级珍藏 | Viña Falernia Carmenère Gran Reserva | 智利 > 科金博 > 艾尔基谷 | 代表
+w-viejas-tinajas-cinsault | 德马丁诺 老陶罐 神索 | De Martino Viejas Tinajas Tinto Cinsault | 智利 > 南部大区 > 伊塔塔谷 | 代表
+w-manso-de-velasco | 桃乐丝 曼索 赤霞珠 | Miguel Torres Manso de Velasco Cabernet Sauvignon | 智利 > 中央山谷 > 库里科谷 | 名庄
+w-las-moras-shiraz | 拉斯莫拉斯 黑标 西拉 | Finca Las Moras Black Label Syrah | 阿根廷 > 圣胡安 | 代表
+w-el-esteco-chanar-punco | 艾斯德科 查尼亚蓬科 | El Esteco Chañar Punco | 阿根廷 > 卡塔马卡 | 名庄
+w-tacama-tannat-petit-verdot | 塔卡马 特选 丹娜小维多 | Tacama Triunfo Selección Especial Tannat Petit Verdot | 秘鲁 > 伊卡 | 代表
+w-aranjuez-tannat | 阿兰胡埃斯 丹娜 | Bodega Aranjuez Tannat | 玻利维亚 > 塔里哈 | 代表
+w-cederberg-shiraz | 塞德堡 西拉 | Cederberg Shiraz | 南非 > 塞德堡 | 代表
+w-shaw-smith-shiraz | 邵史密斯 西拉 | Shaw + Smith Shiraz Adelaide Hills | 澳大利亚 > 南澳大利亚 > 阿德莱德山 | 代表
+w-jasper-hill-georgias-paddock | 贾斯珀山 乔治娅园 西拉 | Jasper Hill Georgia's Paddock Shiraz | 澳大利亚 > 维多利亚 > 西斯寇特 | 名庄
+w-kooyong-massale-pinot-noir | 库勇 玛萨尔 黑皮诺 | Kooyong Massale Pinot Noir | 澳大利亚 > 维多利亚 > 莫宁顿半岛 | 代表
+w-mount-langi-cliff-edge-shiraz | 朗节山 崖边 西拉 | Mount Langi Ghiran Cliff Edge Shiraz | 澳大利亚 > 维多利亚 > 格兰屏 | 代表
+w-bannockburn-pinot | 班诺克本 黑皮诺 | Bannockburn Vineyards Pinot Noir Geelong | 澳大利亚 > 维多利亚 > 吉朗 | 名庄
+w-stonyridge-larose | 石脊 拉罗斯 | Stonyridge Larose | 新西兰 > 奥克兰 > 激流岛 | 名庄
+w-neudorf-toms-block-pinot | 诺多夫 汤姆园 黑皮诺 | Neudorf Tom's Block Pinot Noir Moutere | 新西兰 > 尼尔森 | 代表
+w-springfield-whole-berry-cabernet | 斯普林菲尔德 整粒 赤霞珠 | Springfield Estate Whole Berry Cabernet Sauvignon | 南非 > 布里厄河谷 > 罗伯逊 | 平价
+w-dourthe-saint-emilion | 杜夫 圣埃美隆 | Dourthe Saint-Émilion | 法国 > 波尔多 > 利布尔讷（右岸） > 圣埃美隆 | 常见
+w-fleur-de-bouard | 花宝庄 | La Fleur de Boüard | 法国 > 波尔多 > 利布尔讷（右岸） > 拉朗德-波美侯 | 代表
+w-dauphine-fronsac | 太子妃庄 | Château de La Dauphine | 法国 > 波尔多 > 利布尔讷（右岸） > 弗龙萨克 | 代表
+w-baudon-terres-brunes | 博东 棕土 | Domaine Baudon Terres Brunes Montagne-Saint-Émilion | 法国 > 波尔多 > 利布尔讷（右岸） > 蒙塔涅-圣埃美隆 | 新锐
+w-laurets-puisseguin | 洛雷庄 | Château des Laurets | 法国 > 波尔多 > 利布尔讷（右岸） > 普瑟冈-圣埃美隆 | 代表
+w-clarke-listrac | 克拉克庄 | Château Clarke | 法国 > 波尔多 > 梅多克 > 利斯特拉克-梅多克 | 代表
+w-petit-boyer-blaye | 小博耶庄 | Château Petit Boyer Blaye | 法国 > 波尔多 > 波尔多丘 > 布莱 | 平价
+w-puygueraud | 普吉罗庄 | Château Puygueraud | 法国 > 波尔多 > 波尔多丘 > 弗朗 | 平价
+w-gelin-fixin | 热兰 菲克桑 | Domaine Pierre Gelin Fixin | 法国 > 勃艮第 > 夜丘 > 菲克桑 | 代表
+w-dujac-morey | 杜雅克 莫雷-圣丹尼 | Domaine Dujac Morey-Saint-Denis | 法国 > 勃艮第 > 夜丘 > 莫雷-圣丹尼 | 名庄
+w-amiot-servelle-chambolle | 阿米奥-赛韦勒 香波-慕西尼 | Domaine Amiot-Servelle Chambolle-Musigny | 法国 > 勃艮第 > 夜丘 > 香波-慕西尼 | 代表
+w-ponsot-clos-de-la-roche | 彭寿 洛奇园 | Domaine Ponsot Clos de la Roche Vieilles Vignes | 法国 > 勃艮第 > 夜丘 > 莫雷-圣丹尼 > 洛奇园 | 名庄
+w-vogue-bonnes-mares | 武戈 邦马尔 | Domaine Comte Georges de Vogüé Bonnes-Mares | 法国 > 勃艮第 > 夜丘 > 香波-慕西尼 > 邦马尔 | 名庄
+w-drc-grands-echezeaux | 大埃雪索（罗曼尼康帝酒庄） | Domaine de la Romanée-Conti · Grands-Échezeaux Grand Cru | 法国 > 勃艮第 > 夜丘 > 沃恩-罗曼尼 > 大埃雪索 | 名庄
+w-mongeard-echezeaux | 蒙雅穆涅雷 埃雪索 | Domaine Mongeard-Mugneret Échezeaux Grand Cru | 法国 > 勃艮第 > 夜丘 > 沃恩-罗曼尼 > 埃雪索 | 名庄
+w-liger-belair-la-romanee | 里贝伯爵 罗曼尼园 | Domaine du Comte Liger-Belair La Romanée | 法国 > 勃艮第 > 夜丘 > 沃恩-罗曼尼 > 罗曼尼园 | 名庄
+w-faiveley-clos-de-beze | 法维莱 香贝丹-贝日园 | Domaine Faiveley Chambertin-Clos de Bèze Grand Cru | 法国 > 勃艮第 > 夜丘 > 热夫雷-香贝丹 > 香贝丹-贝日园 | 名庄
+w-arlaud-charmes-chambertin | 阿尔洛 香牡-香贝丹 | Domaine Arlaud Charmes-Chambertin Grand Cru | 法国 > 勃艮第 > 夜丘 > 热夫雷-香贝丹 > 香牡-香贝丹 | 名庄
+w-drouhin-cote-de-nuits-villages | 杜鲁安 夜丘村庄 | Joseph Drouhin Côte de Nuits-Villages | 法国 > 勃艮第 > 夜丘 > 夜丘村庄 | 代表
+w-bize-savigny | 西蒙毕兹 萨维尼-伯恩 | Domaine Simon Bize et Fils Savigny-lès-Beaune | 法国 > 勃艮第 > 伯恩丘 > 萨维尼-伯恩 | 代表
+w-latour-aloxe-corton | 路易拉图 阿罗克斯-科尔登 | Louis Latour Aloxe-Corton Domaine Latour | 法国 > 勃艮第 > 伯恩丘 > 阿罗克斯-科尔登 | 代表
+w-tollot-beaut-chorey | 托洛博 绍黑-伯恩 | Domaine Tollot-Beaut Chorey-lès-Beaune | 法国 > 勃艮第 > 伯恩丘 > 绍黑-伯恩 | 代表
+w-jadot-santenay-clos-de-malte | 路易亚都 桑特奈 马尔特园 | Louis Jadot Santenay Clos de Malte Rouge | 法国 > 勃艮第 > 伯恩丘 > 桑特奈 | 代表
+w-fontaine-gagnard-chassagne-rouge | 方丹-加尼亚 夏山-蒙哈榭 红 | Domaine Fontaine-Gagnard Chassagne-Montrachet Rouge | 法国 > 勃艮第 > 伯恩丘 > 夏山-蒙哈榭 | 代表
+w-joblot-givry-preface | 若布洛 日夫里 序言 | Domaine Joblot Givry Préface Rouge | 法国 > 勃艮第 > 夏隆内丘 > 日夫里 | 代表
+w-antonin-rodet-rully-rouge | 安东尼罗代 吕利 红 | Antonin Rodet Rully Rouge | 法国 > 勃艮第 > 夏隆内丘 > 吕利 | 代表
+w-lapalus-macon-pierreclos | 拉帕吕 马孔-皮埃克洛 红 | Domaine Lapalus Mâcon-Pierreclos Rouge | 法国 > 勃艮第 > 马孔 | 平价
+w-chateau-de-julienas-1582 | 朱丽娜城堡 1582 | Château de Juliénas Cuvée 1582 Juliénas | 法国 > 博若莱 > 博若莱特级村 > 朱丽娜 | 代表
+w-thillardon-chenas-vibrations | 蒂亚尔东 谢纳 振动 | Domaine Thillardon Chénas Vibrations | 法国 > 博若莱 > 博若莱特级村 > 谢纳 | 代表
+w-javernand-chiroubles-vieilles-vignes | 雅韦尔南 希露柏勒 老藤 | Château de Javernand Chiroubles Vieilles Vignes | 法国 > 博若莱 > 博若莱特级村 > 希露柏勒 | 代表
+w-hospices-de-beaujeu-regnie | 博热济贫院 雷妮 | Hospices de Beaujeu Régnié | 法国 > 博若莱 > 博若莱特级村 > 雷妮 | 平价
+w-thivin-cote-de-brouilly | 蒂文堡 布鲁伊丘 | Château Thivin Côte de Brouilly Les Sept Vignes | 法国 > 博若莱 > 博若莱特级村 > 布鲁伊丘 | 代表
+w-guigal-saint-joseph | 吉佳乐 圣约瑟夫 红 | E. Guigal Saint-Joseph Rouge | 法国 > 罗讷河谷 > 北罗讷 > 圣约瑟夫 | 代表
+w-santa-duc-les-aubes | 圣塔杜克 黎明 | Domaine Santa Duc Vacqueyras Les Aubes | 法国 > 罗讷河谷 > 南罗讷 > 瓦给拉斯 | 代表
+w-perrin-grand-prebois-rasteau | 佩兰家族 拉斯多 | Famille Perrin Le Grand Prébois Rasteau | 法国 > 罗讷河谷 > 南罗讷 > 拉斯多 | 平价
+w-brusset-cairanne-travers | 布吕塞 凯拉讷 | Domaine Brusset Cairanne Les Travers | 法国 > 罗讷河谷 > 南罗讷 > 凯拉讷 | 代表
+w-rhonea-dom-venitia | 罗讷亚 维尼提亚 | Rhonéa Dom Venitia Beaumes de Venise | 法国 > 罗讷河谷 > 南罗讷 > 博姆-德-威尼斯 | 代表
+w-perrin-vinsobres | 佩兰家族 万索布尔 | Famille Perrin Vinsobres Les Cornuds | 法国 > 罗讷河谷 > 南罗讷 > 万索布尔 | 代表
+w-brunel-gardine-lirac | 布吕内尔 利哈克 | Brunel de la Gardine Lirac | 法国 > 罗讷河谷 > 南罗讷 > 利哈克 | 平价
+w-pesquie-ventoux | 佩斯基耶 旺度 | Château Pesquié Terrasses Ventoux | 法国 > 罗讷河谷 > 南罗讷 > 旺度 | 平价
+w-citadelle-artemes | 西塔黛尔 阿尔泰姆 | Domaine de la Citadelle Les Artèmes Rouge | 法国 > 罗讷河谷 > 南罗讷 > 吕贝隆 | 代表
+w-mourgues-gres-galets-rouges | 穆尔格 红卵石 | Château Mourgues du Grès Galets Rouges | 法国 > 罗讷河谷 > 南罗讷 > 尼姆丘 | 平价
+w-escalette-grand-pas | 埃斯卡莱特 大步 | Domaine du Pas de l'Escalette Le Grand Pas | 法国 > 朗格多克 > 拉尔扎克台地 | 代表
+w-hortus-bergerie-pic-saint-loup | 奥图斯 羊圈 | Bergerie de l'Hortus Rouge Pic Saint-Loup | 法国 > 朗格多克 > 圣卢峰 | 代表
+w-estanilles-faugeres | 艾斯塔尼 福热尔 | Château des Estanilles Faugères | 法国 > 朗格多克 > 福热尔 | 平价
+w-clos-bagatelle-origine | 巴加泰勒 本源 | Clos Bagatelle À l’Origine Saint-Chinian | 法国 > 朗格多克 > 圣希尼昂 | 平价
+w-hospitalet-la-clape | 吉哈伯通 乐斯比塔莱 | Château l’Hospitalet La Clape | 法国 > 朗格多克 > 拉克拉普 | 代表
+w-lorgeril-la-liviniere | 洛热里 拉里维涅特酿 | Famille de Lorgeril Grande Cuvée Minervois-La Livinière | 法国 > 朗格多克 > 米内瓦 > 拉里维涅 | 代表
+w-voulte-gasparets-romain-pauc | 拉武尔特-加斯帕雷 罗曼波克 | Château La Voulte-Gasparets Cuvée Romain Pauc Corbières-Boutenac | 法国 > 朗格多克 > 科比埃 > 科比埃-布特纳克 | 代表
+w-bertrand-berge-megalithes | 贝特朗-贝尔热 巨石 | Domaine Bertrand-Bergé Fitou Les Mégalithes | 法国 > 朗格多克 > 菲图 | 代表
+w-chapoutier-roussillon-villages | 莎普蒂尔 鲁西永丘村庄 | M. Chapoutier Côtes du Roussillon Villages | 法国 > 鲁西永 > 鲁西永丘村庄 | 平价
+w-paulilles-jules-pams | 帕利耶园 朱尔帕姆 | Les Clos de Paulilles Cuvée Jules Pams Collioure | 法国 > 鲁西永 > 科利乌尔 | 代表
+w-mas-amiel-maury | 马斯阿米尔 莫里年份甜红 | Mas Amiel Vintage Maury | 法国 > 鲁西永 > 莫里 | 代表
+w-mas-de-la-dame-stele | 夫人庄 石碑红 | Mas de la Dame La Stèle Rouge Les Baux-de-Provence | 法国 > 普罗旺斯 > 莱博 | 代表
+w-vignelaure-rouge | 维涅罗尔城堡 红 | Château Vignelaure Rouge Coteaux d’Aix-en-Provence | 法国 > 普罗旺斯 > 艾克斯丘 | 代表
+w-arena-grotte-di-sole | 阿雷纳 太阳洞 帕特里莫尼奥红 | Domaine Jean-Baptiste Arena Patrimonio Grotte di Sole Rouge | 法国 > 科西嘉 > 帕特里莫尼奥 | 代表
+w-vaccelli-ajaccio | 瓦切利 阿雅克肖红 | Domaine de Vaccelli Ajaccio Rouge | 法国 > 科西嘉 > 阿雅克肖 | 代表
+w-tiregand-pecharmant | 提尔冈庄 佩夏蒙 | Château de Tiregand Pécharmant | 法国 > 西南产区 > 贝尔热拉克 > 佩夏蒙 | 代表
+w-baron-ardeuil-buzet | 阿尔德伊男爵 布泽红 | Baron d’Ardeuil Buzet Rouge | 法国 > 西南产区 > 布泽 | 平价
+w-rotier-renaissance-gaillac | 罗捷 加亚克 文艺复兴红 | Domaine Rotier Gaillac Renaissance Rouge | 法国 > 西南产区 > 加亚克 | 代表
+w-laurens-marcillac-flars | 洛朗斯 马西亚克 弗拉尔斯红 | Domaine Laurens Marcillac Flars Rouge | 法国 > 西南产区 > 马西亚克 | 代表
+w-arretxea-irouleguy | 阿雷切亚 伊鲁莱吉 传统红 | Domaine Arretxea Irouléguy Tradition Rouge | 法国 > 西南产区 > 伊鲁莱吉 | 代表
+w-elian-da-ros-chante-coucou | 埃利安达罗斯 布谷啼 马芒德丘红 | Domaine Elian Da Ros Côtes du Marmandais Chante Coucou Rouge | 法国 > 西南产区 > 马芒德丘 | 代表
+w-plaisance-grand-lopin-anjou | 普莱桑斯城堡 大块地 安茹红 | Château de Plaisance Anjou Rouge Grand Lopin | 法国 > 卢瓦尔河谷 > 安茹-索米尔 > 安茹 | 新锐
+w-guiberteau-les-moulins-saumur | 吉贝托 磨坊 索米尔红 | Domaine Guiberteau Saumur Rouge Les Moulins | 法国 > 卢瓦尔河谷 > 安茹-索米尔 > 索米尔 | 代表
+w-marionnet-touraine-gamay | 马里奥内 图赖讷佳美 | Henry Marionnet Domaine de la Charmoise Touraine Gamay | 法国 > 卢瓦尔河谷 > 图赖讷 > 图赖讷 AOC | 代表
+w-saint-verny-privilege | 圣韦尔尼 特选 奥弗涅丘 | Desprat Saint-Verny Privilège Rouge Côtes d’Auvergne | 法国 > 奥弗涅 > 奥弗涅丘 | 代表
+w-produttori-langhe-nebbiolo | 巴巴莱斯科酒农合作社 朗格内比奥罗 | Produttori del Barbaresco Langhe Nebbiolo | 意大利 > 皮埃蒙特 > 朗格 | 代表
+w-pio-cesare-dolcetto | 皮欧切萨雷 阿尔巴多姿桃 | Pio Cesare Dolcetto d’Alba | 意大利 > 皮埃蒙特 > 阿尔巴多姿桃 | 平价
+w-montalbera-ruche | 蒙塔贝拉 鲁凯 | Montalbera Ruchè di Castagnole Monferrato La Tradizione | 意大利 > 皮埃蒙特 > 鲁凯 | 代表
+w-ioppa-ghemme | 约帕 盖梅 | Ioppa Ghemme | 意大利 > 皮埃蒙特 > 盖梅 | 代表
+w-produttori-carema | 卡雷马酒农合作社 卡雷马 | Cantina Produttori Nebbiolo di Carema Carema | 意大利 > 皮埃蒙特 > 卡雷马 | 代表
+w-nino-negri-sfursat | 尼诺内格里 卡洛内格里 风干红 | Nino Negri Carlo Negri Sfursat di Valtellina | 意大利 > 伦巴第 > 瓦尔泰利纳 > 瓦尔泰利纳风干红 | 名庄
+w-novacella-lagrein | 诺瓦切拉修道院 勒格瑞 | Abbazia di Novacella Alto Adige Lagrein | 意大利 > 特伦蒂诺-上阿迪杰 > 上阿迪杰 | 代表
+w-ca-la-bionda-valpolicella | 卡拉比昂达 经典瓦坡里切拉 | Ca’ La Bionda Valpolicella Classico | 意大利 > 威尼托 > 瓦坡里切拉 > 瓦坡里切拉 DOC | 代表
+w-cesari-recioto | 切萨里 瓦坡里切拉甜红 | Cesari Recioto della Valpolicella Classico | 意大利 > 威尼托 > 瓦坡里切拉 > 瓦坡里切拉甜红 | 代表
+w-cavicchioli-sorbara | 卡维奇奥利 基督园 蓝布鲁斯科 | Cavicchioli Vigna del Cristo Lambrusco di Sorbara | 意大利 > 艾米利亚-罗马涅 > 蓝布鲁斯科 > 索尔巴拉蓝布鲁斯科 | 平价
+w-condello-predappio | 基娅拉康德洛 普雷达皮奥 桑娇维塞 | Chiara Condello Romagna Sangiovese Predappio | 意大利 > 艾米利亚-罗马涅 > 罗马涅桑娇维塞 | 代表
+w-poliziano-rosso | 波利齐亚诺 蒙特布查诺红 | Poliziano Rosso di Montepulciano | 意大利 > 托斯卡纳 > 蒙特布查诺 > 蒙特布查诺红 | 平价
+w-caprai-sagrantino | 卡普拉伊 科莱皮亚诺 萨格兰蒂诺 | Arnaldo Caprai Collepiano Montefalco Sagrantino | 意大利 > 翁布里亚 > 蒙特法尔科-萨格兰蒂诺 | 名庄
+w-antonelli-montefalco-rosso | 安东内利 蒙特法尔科红 | Antonelli San Marco Montefalco Rosso | 意大利 > 翁布里亚 > 蒙特法尔科红 | 代表
+w-braccesca-bramasole | 拉布拉切斯卡 布拉马索莱 西拉 | La Braccesca Bramasole Cortona Syrah | 意大利 > 托斯卡纳 > 科尔托纳 | 代表
+w-ioria-torre-del-piano | 约里亚农庄 平原塔 切萨内赛 | Casale della Ioria Torre del Piano Cesanese del Piglio Superiore | 意大利 > 拉齐奥 > 皮利奥-切萨内赛 | 代表
+w-monaci-aiace | 莫纳奇城堡 埃阿斯 萨利切-萨伦蒂诺珍藏 | Castello Monaci Aiace Salice Salentino Riserva | 意大利 > 普利亚 > 萨利切-萨伦蒂诺 | 代表
+w-altemura-negroamaro | 阿尔特穆拉庄 萨伦托黑曼罗 | Masseria Altemura Salento Negroamaro | 意大利 > 普利亚 > 萨伦托 IGT | 平价
+w-rivera-il-falcone | 里维拉 猎鹰 蒙特堡珍藏 | Rivera Il Falcone Castel del Monte Rosso Riserva | 意大利 > 普利亚 > 蒙特堡 > 蒙特堡珍藏红 | 代表
+w-planeta-cerasuolo-vittoria | 普拉内塔 维多利亚-切拉索罗 | Planeta Cerasuolo di Vittoria | 意大利 > 西西里 > 维多利亚-切拉索罗 | 代表
+w-santadi-rocca-rubia | 桑塔迪 红岩 佳丽酿珍藏 | Santadi Rocca Rubia Carignano del Sulcis Riserva | 意大利 > 撒丁岛 > 苏尔奇斯-佳丽酿 | 代表
+w-fiamberti-solenga | 菲安贝蒂 喷火 索伦加园 | Fiamberti Buttafuoco Storico Vigna Solenga | 意大利 > 伦巴第 > 帕维亚波河南岸 | 代表
+w-capcanes-mas-donis | 卡普萨内斯 马斯多尼斯 | Mas Donís Negre | 西班牙 > 加泰罗尼亚 > 蒙桑特 | 平价
+w-atteca-garnacha | 阿特卡 歌海娜 | Atteca | 西班牙 > 阿拉贡 > 卡拉塔尤 | 代表
+w-care-carinena | 凯尔 佳丽酿 | Care Cariñena Nativa | 西班牙 > 阿拉贡 > 卡利涅纳 | 平价
+w-perelada-5-finques | 佩雷拉达 五园 珍藏 | Perelada 5 Finques Reserva | 西班牙 > 加泰罗尼亚 > 恩波尔达 | 代表
+w-torres-purgatori | 桃乐丝 炼狱 | Torres Purgatori | 西班牙 > 加泰罗尼亚 > 塞格雷河岸 | 代表
+w-cesar-principe | 塞萨尔普林西佩 | César Príncipe | 西班牙 > 卡斯蒂利亚-莱昂 > 希加雷斯 | 代表
+w-pegaso-zeta | 飞马 泽塔 | Pegaso Zeta | 西班牙 > 卡斯蒂利亚-莱昂 > 塞布雷罗斯 | 新锐
+w-gaba-do-xil-mencia | 加巴希尔 门西亚 | Gaba do Xil Mencía | 西班牙 > 加利西亚 > 瓦尔德奥拉斯 | 代表
+w-el-vinculo-crianza | 纽带 陈酿 | El Vínculo Crianza | 西班牙 > 卡斯蒂利亚-拉曼恰 > 拉曼恰 | 代表
+w-ponce-clos-lojen | 庞塞 洛亨园 | Ponce Clos Lojen | 西班牙 > 卡斯蒂利亚-拉曼恰 > 曼丘埃拉 | 新锐
+w-laya-almansa | 拉雅 阿尔曼萨红 | Laya | 西班牙 > 卡斯蒂利亚-拉曼恰 > 阿尔曼萨 | 平价
+w-mano-a-mano-tempranillo | 手挽手 丹魄 | Mano a Mano | 西班牙 > 卡斯蒂利亚-拉曼恰 > 卡斯蒂利亚地区餐酒 | 平价
+w-lar-de-barros-crianza | 巴罗斯之家 陈酿 | Lar de Barros Crianza | 西班牙 > 埃斯特雷马杜拉 > 瓜迪亚纳河岸 | 平价
+w-castano-monastrell | 卡斯塔诺 莫纳斯特雷尔 | Castaño Monastrell Ecológico | 西班牙 > 穆尔西亚 > 耶克拉 | 平价
+w-la-del-terreno-bullas | 本乡种 布利亚斯红 | La del Terreno | 西班牙 > 穆尔西亚 > 布利亚斯 | 新锐
+w-sericis-bobal | 塞里西斯 老藤博巴尔 | Sericis Cepas Viejas Bobal | 西班牙 > 瓦伦西亚大区 > 乌迭尔-雷格纳 | 代表
+w-el-seque-alicante | 埃尔塞克 阿利坎特 | El Sequé | 西班牙 > 瓦伦西亚大区 > 阿利坎特 | 代表
+w-sta-manto-negro | 圣卡塔琳娜 曼托内格罗 | Sta Manto Negro | 西班牙 > 巴利阿里群岛 > 比尼萨莱姆 | 代表
+w-flor-de-la-mar-palmela | 海之花 帕尔梅拉红 | Flor de la Mar Tinto | 葡萄牙 > 塞图巴尔半岛 > 帕尔梅拉 | 平价
+w-aphros-vinhao | 阿芙罗斯 维毫 红绿酒 | Aphros Vinhão | 葡萄牙 > 绿酒产区 | 代表
+w-portalegre-doc-reserva | 波塔莱格雷酒窖 珍藏红 | Portalegre DOC Tinto Reserva | 葡萄牙 > 阿连特茹 > 波塔莱格雷 | 代表
+w-casal-santa-maria-ramisco | 圣玛丽亚庄园 拉米斯科 | Casal Sta. Maria DOC Colares Ramisco | 葡萄牙 > 里斯本 > 科拉雷斯 | 代表
+w-salwey-oberrotweil-spaetburgunder | 萨尔威 上罗特韦尔 黑皮诺 | Salwey Oberrotweil Spätburgunder VDP.Ortswein trocken | 德国 > 巴登 > 凯撒施图尔 | 代表
+w-kesseler-hoellenberg | 凯瑟勒 赫伦贝格 黑皮诺 | August Kesseler Assmannshausen Höllenberg Pinot Noir GG | 德国 > 莱茵高 > 阿斯曼豪森 | 名庄
+w-kistler-russian-river-pinot | 奇斯乐 俄罗斯河谷 黑皮诺 | Kistler Russian River Valley Pinot Noir | 美国 > 加利福尼亚 > 索诺玛县 > 俄罗斯河谷 | 名庄
+w-la-crema-sonoma-coast | 拉克莱玛 索诺玛海岸 黑皮诺 | La Crema Sonoma Coast Pinot Noir | 美国 > 加利福尼亚 > 索诺玛县 > 索诺玛海岸 | 常见
+w-etude-carneros-pinot | 练习曲 卡内罗斯 黑皮诺 | Etude Carneros Pinot Noir | 美国 > 加利福尼亚 > 纳帕谷 > 卡内罗斯 | 代表
+w-spottswoode-estate-cabernet | 斯波茨伍德 庄园 赤霞珠 | Spottswoode Estate Cabernet Sauvignon | 美国 > 加利福尼亚 > 纳帕谷 > 圣海伦娜 | 名庄
+w-dunn-howell-mountain | 邓恩 豪厄尔山 赤霞珠 | Dunn Vineyards Howell Mountain Cabernet Sauvignon | 美国 > 加利福尼亚 > 纳帕谷 > 豪厄尔山 | 名庄
+w-cain-five | 凯恩 五号 | Cain Five | 美国 > 加利福尼亚 > 纳帕谷 > 春山 | 名庄
+w-mayacamas-mount-veeder-cabernet | 玛雅卡玛斯 维德山 赤霞珠 | Mayacamas Vineyards Mount Veeder Cabernet Sauvignon | 美国 > 加利福尼亚 > 纳帕谷 > 维德山 | 名庄
+w-bonterra-estate-cabernet | 邦特拉 庄园系列 赤霞珠 | Bonterra Estate Collection Cabernet Sauvignon | 美国 > 加利福尼亚 > 门多西诺 | 常见
+w-hedges-red-mountain | 赫奇斯 红山 | Hedges Family Estate Red Mountain | 美国 > 华盛顿州 > 哥伦比亚谷 > 红山 | 代表
+w-au-bon-climat-santa-maria | 欧邦克里玛 圣玛丽亚 黑皮诺 | Au Bon Climat Santa Maria Pinot Noir | 美国 > 加利福尼亚 > 圣巴巴拉县 > 圣玛丽亚谷 | 代表
+w-cayuse-cailloux-syrah | 卡尤斯 石子园 西拉 | Cayuse Vineyards Cailloux Vineyard Syrah | 美国 > 俄勒冈 > 密尔顿-弗里沃特岩石区 | 名庄
+w-paumanok-merlot | 帕马诺克 梅洛 | Paumanok Vineyards Merlot | 美国 > 纽约州 > 长岛 | 代表
+w-telaya-block-46-syrah | 特拉亚 46 号地 西拉 | Telaya Wine Co. Syrah Block 46 | 美国 > 爱达荷 > 斯内克河谷 | 新锐
+w-bleasdale-mainsail-malbec | 布里斯代尔 主帆 马尔贝克 | Bleasdale Mainsail Malbec | 澳大利亚 > 南澳大利亚 > 兰好乐溪 | 代表
+w-morambro-creek-shiraz | 莫兰布罗溪 西拉 | Morambro Creek Shiraz | 澳大利亚 > 南澳大利亚 > 帕史维 | 代表
+w-all-saints-durif | 诸圣酒庄 杜瑞夫 | All Saints Estate Durif | 澳大利亚 > 维多利亚 > 路斯格兰 | 代表
+w-tahbilk-shiraz | 塔比克 西拉 | Tahbilk Nagambie Lakes Shiraz | 澳大利亚 > 维多利亚 > 高宝谷 > 纳甘比湖 | 代表
+w-castagna-genesis-syrah | 卡斯塔尼亚 创世 西拉 | Castagna Genesis Syrah | 澳大利亚 > 维多利亚 > 比曲尔斯 | 名庄
+w-bloodwood-syrah | 血木 西拉 | Bloodwood Syrah | 澳大利亚 > 新南威尔士 > 奥兰治 | 代表
+w-clonakilla-hilltops | 五克拉 希托扑斯 西拉 | Clonakilla Hilltops Shiraz | 澳大利亚 > 新南威尔士 > 希托扑斯 | 代表
+w-frankland-isolation-ridge-syrah | 法兰克兰庄园 孤岭 西拉 | Frankland Estate Isolation Ridge Vineyard Syrah | 澳大利亚 > 西澳大利亚 > 大南区 > 法兰克兰河 | 代表
+w-calabria-three-bridges-durif | 卡拉布里亚 三桥 杜瑞夫 | Calabria Three Bridges Durif | 澳大利亚 > 新南威尔士 > 滨海沿岸 | 平价
+w-curly-flat-pinot | 卷毛平地 黑皮诺 | Curly Flat Estate Pinot Noir | 澳大利亚 > 维多利亚 > 马斯顿山区 | 代表
+w-bass-phillip-estate | 巴斯菲利普 庄园 黑皮诺 | Bass Phillip Estate Pinot Noir | 澳大利亚 > 维多利亚 > 吉普史地 | 名庄
+w-tabali-talinay-pai | 塔巴利 塔利奈 Pai 黑皮诺 | Tabalí Talinay Pai Pinot Noir | 智利 > 科金博 > 利马里谷 | 代表
+w-casas-del-bosque-botanic-pinot | 卡萨博斯克 植物系列 黑皮诺 | Casas del Bosque Botanic Series Pinot Noir | 智利 > 阿空加瓜大区 > 卡萨布兰卡谷 | 平价
+w-terrunyo-carmenere | 干露 园中园 佳美娜 | Terrunyo Carmenere | 智利 > 中央山谷 > 卡恰波阿尔谷 > 佩乌莫 | 代表
+w-pascual-toso-estate-malbec | 帕斯夸尔托索 庄园 马尔贝克 | Pascual Toso Estate Malbec | 阿根廷 > 门多萨 > 迈普 > 巴兰卡斯 | 平价
+w-decero-cabernet | 德塞罗 赤霞珠 | Finca Decero Signature Cabernet Sauvignon | 阿根廷 > 门多萨 > 卢汉德库约 > 阿格雷洛 | 代表
+w-zuccardi-concreto | 朱卡迪 水泥池 马尔贝克 | Zuccardi Concreto Malbec | 阿根廷 > 门多萨 > 优克谷 > 阿尔塔米拉 | 代表
+w-masi-passo-doble | 马西 图蓬加托 双步 | Masi Tupungato Passo Doble Malbec Corvina | 阿根廷 > 门多萨 > 优克谷 > 图蓬加托 | 代表
+w-elsa-bianchi-malbec | 比安奇 艾尔莎 马尔贝克 | Elsa Bianchi Malbec | 阿根廷 > 门多萨 > 圣拉斐尔 | 平价
+w-la-riojana-raza-tintas | 拉里奥哈纳 拉扎 红混酿 | Raza Argentina Blend de Tintas | 阿根廷 > 拉里奥哈 > 法玛蒂纳谷 | 平价
+w-humberto-canale-malbec | 卡纳莱 庄园 1909 马尔贝克 | Humberto Canale Estate 1909 Malbec | 阿根廷 > 巴塔哥尼亚 > 里奥内格罗 > 里奥内格罗上谷 | 代表
+w-fairview-primo-pinotage | 锦绣 普里莫 皮诺塔吉 | Fairview Primo Pinotage | 南非 > 沿海区 > 帕尔 | 代表
+w-boekenhoutskloof-franschhoek-cabernet | 布肯霍斯克鲁夫 弗兰谷 赤霞珠 | Boekenhoutskloof Franschhoek Cabernet Sauvignon | 南非 > 沿海区 > 弗兰谷 | 名庄
+w-lothian-pinot-noir | 洛锡安 黑皮诺 | Lothian Vineyards Pinot Noir | 南非 > 开普南海岸 > 埃尔金 | 代表
+w-newton-johnson-family-pinot | 牛顿约翰逊 家族园 黑皮诺 | Newton Johnson Family Vineyards Pinot Noir | 南非 > 开普南海岸 > 沃克湾 > 上天地谷 | 代表
+w-quartz-reef-pinot | 石英礁 本迪戈 黑皮诺 | Quartz Reef Pinot Noir | 新西兰 > 中奥塔哥 > 本迪戈 | 代表
+w-two-paddocks-first-paddock | 双围场 第一围场 黑皮诺 | Two Paddocks Proprietor's Reserve The First Paddock Gibbston Pinot Noir | 新西兰 > 中奥塔哥 > 吉布斯顿 | 代表
+w-guanyi-marselan | 冠颐 马瑟兰 | Guanyi Marselan | 中国 > 新疆 > 和硕 | 代表
+w-dongfang-yuxing-marselan | 东方裕兴 戈蕊红 马瑟兰 | Dongfang Yuxing Geruihong Marselan | 中国 > 贺兰山东麓 > 红寺堡 | 新锐
+w-rauzan-gassies | 露仙歌 | Château Rauzan-Gassies | 法国 > 波尔多 > 梅多克 > 玛歌 | 名庄
+w-durfort-vivens | 度韦 | Château Durfort-Vivens | 法国 > 波尔多 > 梅多克 > 玛歌 | 名庄
+w-kirwan | 麒麟 | Château Kirwan | 法国 > 波尔多 > 梅多克 > 玛歌 | 名庄
+w-malescot-st-exupery | 马利哥 | Château Malescot St. Exupéry | 法国 > 波尔多 > 梅多克 > 玛歌 | 名庄
+w-boyd-cantenac | 贝卡塔纳 | Château Boyd-Cantenac | 法国 > 波尔多 > 梅多克 > 玛歌 | 名庄
+w-cantenac-brown | 肯德布朗 | Château Cantenac Brown | 法国 > 波尔多 > 梅多克 > 玛歌 | 名庄
+w-desmirail | 狄士美 | Château Desmirail | 法国 > 波尔多 > 梅多克 > 玛歌 | 名庄
+w-ferriere | 费里埃 | Château Ferrière | 法国 > 波尔多 > 梅多克 > 玛歌 | 名庄
+w-marquis-dalesme | 碧加侯爵 | Château Marquis d’Alesme | 法国 > 波尔多 > 梅多克 > 玛歌 | 名庄
+w-pouget | 宝爵 | Château Pouget | 法国 > 波尔多 > 梅多克 > 玛歌 | 名庄
+w-prieure-lichine | 荔仙 | Château Prieuré-Lichine | 法国 > 波尔多 > 梅多克 > 玛歌 | 名庄
+w-marquis-de-terme | 德达侯爵 | Château Marquis de Terme | 法国 > 波尔多 > 梅多克 > 玛歌 | 名庄
+w-dauzac | 杜扎克 | Château Dauzac | 法国 > 波尔多 > 梅多克 > 玛歌 | 名庄
+w-du-tertre | 杜特 | Château du Tertre | 法国 > 波尔多 > 梅多克 > 玛歌 | 名庄
+w-langoa-barton | 丽冠巴顿 | Château Langoa Barton | 法国 > 波尔多 > 梅多克 > 圣朱利安 | 名庄
+w-saint-pierre | 圣皮尔 | Château Saint-Pierre | 法国 > 波尔多 > 梅多克 > 圣朱利安 | 名庄
+w-lafon-rochet | 拉科鲁锡 | Château Lafon-Rochet | 法国 > 波尔多 > 梅多克 > 圣埃斯泰夫 | 名庄
+w-cos-labory | 科斯拉柏丽 | Château Cos Labory | 法国 > 波尔多 > 梅多克 > 圣埃斯泰夫 | 名庄
+w-belgrave | 百家富 | Château Belgrave | 法国 > 波尔多 > 梅多克 > 上梅多克 | 名庄
+w-camensac | 卡门萨克 | Château de Camensac | 法国 > 波尔多 > 梅多克 > 上梅多克 | 名庄
+w-siran | 西航 | Château Siran | 法国 > 波尔多 > 梅多克 > 玛歌 | 代表
+w-labegorce | 拉贝格 | Château Labégorce | 法国 > 波尔多 > 梅多克 > 玛歌 | 代表
+w-batailley | 巴特利 | Château Batailley | 法国 > 波尔多 > 梅多克 > 波亚克 | 名庄
+w-haut-batailley | 奥巴特利 | Château Haut-Batailley | 法国 > 波尔多 > 梅多克 > 波亚克 | 名庄
+w-grand-puy-ducasse | 杜卡斯 | Château Grand-Puy Ducasse | 法国 > 波尔多 > 梅多克 > 波亚克 | 名庄
+w-lynch-moussas | 浪琴慕沙 | Château Lynch-Moussas | 法国 > 波尔多 > 梅多克 > 波亚克 | 名庄
+w-haut-bages-liberal | 奥巴里奇 | Château Haut-Bages Libéral | 法国 > 波尔多 > 梅多克 > 波亚克 | 名庄
+w-pedesclaux | 百德诗歌 | Château Pédesclaux | 法国 > 波尔多 > 梅多克 > 波亚克 | 名庄
+w-clerc-milon | 克拉米伦 | Château Clerc Milon | 法国 > 波尔多 > 梅多克 > 波亚克 | 名庄
+w-croizet-bages | 歌碧 | Château Croizet-Bages | 法国 > 波尔多 > 梅多克 > 波亚克 | 名庄
+w-malartic-lagraviere | 马拉狄 | Château Malartic-Lagravière | 法国 > 波尔多 > 格拉夫 > 佩萨克-雷奥良 | 名庄
+w-fieuzal | 佛泽尔 | Château de Fieuzal | 法国 > 波尔多 > 格拉夫 > 佩萨克-雷奥良 | 代表
+w-latour-martillac | 拉图玛蒂雅克 | Château Latour-Martillac | 法国 > 波尔多 > 格拉夫 > 佩萨克-雷奥良 | 代表
+w-olivier | 奥莉薇 | Château Olivier | 法国 > 波尔多 > 格拉夫 > 佩萨克-雷奥良 | 代表
+w-bouscaut | 宝斯高 | Château Bouscaut | 法国 > 波尔多 > 格拉夫 > 佩萨克-雷奥良 | 代表
+w-carmes-haut-brion | 卡门红颜容 | Château Les Carmes Haut-Brion | 法国 > 波尔多 > 格拉夫 > 佩萨克-雷奥良 | 名庄
+w-beau-sejour-becot | 博塞留贝戈 | Château Beau-Séjour Bécot | 法国 > 波尔多 > 利布尔讷（右岸） > 圣埃美隆特级园 | 名庄
+w-beausejour-duffau | 博塞留 | Château Beauséjour (héritiers Duffau-Lagarrosse) | 法国 > 波尔多 > 利布尔讷（右岸） > 圣埃美隆特级园 | 名庄
+w-belair-monange | 宝雅 | Château Bélair-Monange | 法国 > 波尔多 > 利布尔讷（右岸） > 圣埃美隆特级园 | 名庄
+w-canon-la-gaffeliere | 卡农嘉芙丽 | Château Canon La Gaffelière | 法国 > 波尔多 > 利布尔讷（右岸） > 圣埃美隆特级园 | 名庄
+w-larcis-ducasse | 拉斯杜卡斯 | Château Larcis Ducasse | 法国 > 波尔多 > 利布尔讷（右岸） > 圣埃美隆特级园 | 名庄
+w-la-mondotte | 拉梦多 | La Mondotte | 法国 > 波尔多 > 利布尔讷（右岸） > 圣埃美隆特级园 | 名庄
+w-pavie-macquin | 柏菲玛凯 | Château Pavie Macquin | 法国 > 波尔多 > 利布尔讷（右岸） > 圣埃美隆特级园 | 名庄
+w-trottevieille | 卓特威 | Château Trotte Vieille | 法国 > 波尔多 > 利布尔讷（右岸） > 圣埃美隆特级园 | 名庄
+w-tertre-roteboeuf | 罗特伯夫 | Tertre Rôteboeuf | 法国 > 波尔多 > 利布尔讷（右岸） > 圣埃美隆特级园 | 名庄
+w-fleur-cardinale | 芙蕾卡迪娜 | Château Fleur Cardinale | 法国 > 波尔多 > 利布尔讷（右岸） > 圣埃美隆特级园 | 代表
+w-soutard | 苏塔 | Château Soutard | 法国 > 波尔多 > 利布尔讷（右岸） > 圣埃美隆特级园 | 代表
+w-trotanoy | 卓龙 | Château Trotanoy | 法国 > 波尔多 > 利布尔讷（右岸） > 波美侯 | 名庄
+w-eglise-clinet | 克里奈教堂 | Château L’Église-Clinet | 法国 > 波尔多 > 利布尔讷（右岸） > 波美侯 | 名庄
+w-clinet | 克里奈 | Château Clinet | 法国 > 波尔多 > 利布尔讷（右岸） > 波美侯 | 名庄
+w-nenin | 列兰 | Château Nénin | 法国 > 波尔多 > 利布尔讷（右岸） > 波美侯 | 名庄
+w-petit-village | 小村庄 | Château Petit-Village | 法国 > 波尔多 > 利布尔讷（右岸） > 波美侯 | 名庄
+w-beauregard-pomerol | 博雷加德 | Château Beauregard | 法国 > 波尔多 > 利布尔讷（右岸） > 波美侯 | 代表
+w-hosanna | 欧莎娜 | Hosanna | 法国 > 波尔多 > 利布尔讷（右岸） > 波美侯 | 名庄
+w-latour-a-pomerol | 拉图波美侯 | Château Latour à Pomerol | 法国 > 波尔多 > 利布尔讷（右岸） > 波美侯 | 名庄
+w-rouget | 鲁热 | Château Rouget | 法国 > 波尔多 > 利布尔讷（右岸） > 波美侯 | 代表
+w-croix-de-gay | 格加十字 | Château La Croix de Gay | 法国 > 波尔多 > 利布尔讷（右岸） > 波美侯 | 代表
+w-meyney | 美妮 | Château Meyney | 法国 > 波尔多 > 梅多克 > 圣埃斯泰夫 | 代表
+w-haut-marbuzet | 奥马布泽 | Château Haut-Marbuzet | 法国 > 波尔多 > 梅多克 > 圣埃斯泰夫 | 代表
+w-ormes-de-pez | 奥得比斯 | Château Ormes de Pez | 法国 > 波尔多 > 梅多克 > 圣埃斯泰夫 | 代表
+w-de-pez | 德佩兹 | Château de Pez | 法国 > 波尔多 > 梅多克 > 圣埃斯泰夫 | 代表
+w-potensac | 波坦萨 | Château Potensac | 法国 > 波尔多 > 梅多克 | 代表
+w-tour-de-by | 比尔塔 | Château La Tour de By | 法国 > 波尔多 > 梅多克 | 常见
+w-gloria | 歌丽雅 | Château Gloria | 法国 > 波尔多 > 梅多克 > 圣朱利安 | 代表
+w-citran | 西特兰 | Château Citran | 法国 > 波尔多 > 梅多克 > 上梅多克 | 常见
+w-fourcas-hosten | 富卡奥斯丹 | Château Fourcas Hosten | 法国 > 波尔多 > 梅多克 > 利斯特拉克-梅多克 | 代表
+w-chateau-bonnet-rouge | 宝奈 | Château Bonnet Rouge | 法国 > 波尔多 > 波尔多 AOC 和超级波尔多 | 平价
+w-thieuley | 蒂洛伊 | Château Thieuley Rouge | 法国 > 波尔多 > 波尔多 AOC 和超级波尔多 | 平价
+w-mont-perat | 蒙佩拉 | Château Mont-Pérat Rouge | 法国 > 波尔多 > 波尔多 AOC 和超级波尔多 | 代表
+w-pey-la-tour | 佩拉图 | Château Pey La Tour Réserve du Château | 法国 > 波尔多 > 波尔多 AOC 和超级波尔多 | 平价
+w-tour-de-mirambeau | 米兰宝塔 | Château Tour de Mirambeau Rouge | 法国 > 波尔多 > 波尔多 AOC 和超级波尔多 | 平价
+w-canon-pecresse | 卡农佩克雷斯 | Château Canon Pécresse | 法国 > 波尔多 > 利布尔讷（右岸） > 卡农-弗龙萨克 | 代表
+w-chateau-de-lussac | 吕萨克庄 | Château de Lussac | 法国 > 波尔多 > 利布尔讷（右岸） > 吕萨克-圣埃美隆 | 代表
+w-chateau-saint-georges | 圣乔治庄 | Château Saint-Georges | 法国 > 波尔多 > 利布尔讷（右岸） > 圣乔治-圣埃美隆 | 代表
+w-reynon-cadillac | 雷农庄 | Château Reynon Rouge | 法国 > 波尔多 > 波尔多丘 > 卡迪亚克 | 代表
+w-martet-reserve-famille | 马尔泰 家族珍藏 | Château Martet La Réserve de Famille | 法国 > 波尔多 > 波尔多丘 > 圣富瓦 | 代表
+w-cantelaudette | 康特洛黛 | Château Cantelaudette Rouge | 法国 > 波尔多 > 两海之间 > 韦雷-格拉夫 | 平价
+w-huadong-cellar-five-cabernet | 华东 窖藏五年 赤霞珠 | Huadong Cabernet Sauvignon（窖藏五年） | 中国 > 山东 > 青岛 | 常见
+w-fengshou-huailai-cabernet | 丰收 怀来精选级 赤霞珠 | Fengshou Huailai Cabernet Sauvignon | 中国 > 河北 > 怀来 | 平价
+w-yuma-rongyao-cabernet | 御马 荣耀 赤霞珠 | Yuma Rongyao Cabernet Sauvignon | 中国 > 贺兰山东麓 | 常见
+w-leirenshou-r5-gernischt | 类人首 R5 蛇龙珠 | Leirenshou R5 Cabernet Gernischt | 中国 > 贺兰山东麓 | 常见
+w-taiyanghun-meili-cabernet | 太阳魂 梅里 赤霞珠 | Taiyanghun Meili Cabernet Sauvignon | 中国 > 云南 > 香格里拉 | 常见
+w-guofei-cabernet | 国菲 赤霞珠 | Guofei Cabernet Sauvignon | 中国 > 新疆 > 和硕 | 代表
+w-fangxiang-merlot | 芳香庄园 梅洛 | Chateau Aroma Merlot | 中国 > 新疆 > 焉耆盆地 | 代表
+w-xiaoling-sentiers | 霄岭 Sentiers | Sentiers de XiaoLing | 中国 > 云南 > 香格里拉 | 新锐
+w-wunvshan-jiqing | 五女山 吉庆 山葡萄酒（甜） | Wunvshan Jiqing Amur Grape Sweet Red | 中国 > 东北 > 桓仁 | 平价
+w-yajianggu-beibinghong-icewine | 鸭江谷 北冰红 冰酒（甜） | Yajianggu Icewine Beibinghong | 中国 > 东北 > 集安 | 新锐
+w-jiadi-hyacinth | 嘉地酒园 风信子 | Jade Vineyard Hyacinth | 中国 > 贺兰山东麓 > 贺兰金山 | 新锐
+w-maison-castel-cabernet | 卡思黛乐 赤霞珠 | Maison Castel Cabernet Sauvignon IGP Pays d’Oc | 法国 > 朗格多克 > 奥克地区餐酒 | 平价
+w-fat-bastard-pinot-noir | 胖杂种 黑皮诺 | Fat Bastard Pinot Noir | 法国 > 朗格多克 | 平价
+w-calvet-prestige-bordeaux | 嘉威 Prestige 波尔多红 | Calvet Prestige Bordeaux Rouge | 法国 > 波尔多 > 波尔多 AOC 和超级波尔多 | 平价
+w-malesan-bordeaux | 马勒桑 波尔多红 | Malesan Bordeaux Rouge | 法国 > 波尔多 > 波尔多 AOC 和超级波尔多 | 平价
+w-delas-saint-esprit | 德拉斯 圣灵 罗讷河谷红 | Delas Saint-Esprit Côtes-du-Rhône Rouge | 法国 > 罗讷河谷 > 罗讷河谷丘 | 平价
+w-ogier-artesis | 奥吉尔 阿泰西斯 有机红 | Ogier Artésis Côtes du Rhône Rouge Bio | 法国 > 罗讷河谷 > 罗讷河谷丘 | 平价
+w-chanson-clos-des-feves | 香颂 蚕豆园 伯恩一级园 | Chanson Beaune 1er Cru Clos des Fèves Monopole | 法国 > 勃艮第 > 伯恩丘 > 伯恩 | 代表
+w-boisset-ursulines | 布瓦塞 于尔叙勒 勃艮第黑皮诺 | Jean-Claude Boisset Bourgogne Pinot Noir Les Ursulines | 法国 > 勃艮第 > 勃艮第 AOC（大区级） | 常见
+w-rosemount-diamond-shiraz | 玫瑰山庄 钻石 西拉 | Rosemount Diamond Selection Shiraz | 澳大利亚 > 东南澳大利亚 | 平价
+w-hardys-stamp-shiraz-cabernet | 夏迪 邮票 西拉赤霞珠 | Hardys Stamp Shiraz Cabernet | 澳大利亚 > 东南澳大利亚 | 平价
+w-mcguigan-black-label-shiraz | 麦格根 黑牌 西拉 | McGuigan Black Label Shiraz | 澳大利亚 > 东南澳大利亚 | 平价
+w-george-wyndham-bin-555 | 云咸 Bin 555 西拉 | George Wyndham Bin 555 Shiraz | 澳大利亚 > 东南澳大利亚 | 平价
+w-st-hugo-cabernet | 圣雨果 库纳瓦拉 赤霞珠 | St Hugo Coonawarra Cabernet Sauvignon | 澳大利亚 > 南澳大利亚 > 库纳瓦拉 | 代表
+w-grant-burge-barossa-ink | 格兰特伯爵 巴罗萨墨水 西拉 | Grant Burge Barossa Ink Shiraz | 澳大利亚 > 南澳大利亚 > 巴罗萨谷 | 常见
+w-mcwilliams-alternis-nero-davola | 麦克威廉 黑达沃拉 | McWilliam’s Alternis Nero d’Avola | 澳大利亚 > 新南威尔士 > 滨海沿岸 | 常见
+w-taylors-estate-cabernet | 泰勒斯 庄园 赤霞珠 | Taylors Estate Cabernet Sauvignon | 澳大利亚 > 南澳大利亚 > 克莱尔谷 | 常见
+w-brown-brothers-tarrango | 布琅兄弟 塔兰戈 | Brown Brothers Tarrango | 澳大利亚 > 维多利亚 | 常见
+w-tyrrells-hunter-shiraz | 天瑞 猎人谷 西拉 | Tyrrell’s Shiraz | 澳大利亚 > 新南威尔士 > 猎人谷 | 常见
+w-gato-negro-cabernet | 黑猫 赤霞珠 | Gato Negro Cabernet Sauvignon | 智利 > 中央山谷 | 平价
+w-vina-maipo-classic-cabernet | 麦坡 经典系列 赤霞珠 | Viña Maipo Classic Series Cabernet Sauvignon | 智利 > 中央山谷 | 平价
+w-tarapaca-gran-reserva-cabernet | 塔拉帕卡 特级珍藏 赤霞珠 | Tarapacá Gran Reserva Cabernet Sauvignon | 智利 > 中央山谷 > 迈坡谷 | 常见
+w-undurraga-aliwen-cabernet | 安杜拉加 阿丽文珍藏 赤霞珠 | Undurraga Aliwen Reserva Cabernet Sauvignon | 智利 > 中央山谷 | 平价
+w-viu-manent-gran-reserva-malbec | 威玛 特级珍藏 马尔贝克 | Viu Manent Gran Reserva Malbec | 智利 > 中央山谷 > 科尔查瓜谷 | 常见
+w-montgras-de-vine-cabernet | 蒙嘉斯 德万珍藏 赤霞珠 | MontGras Reserva De Vine Cabernet Sauvignon | 智利 > 中央山谷 | 平价
+w-castillo-de-molina-cabernet | 莫利纳城堡 赤霞珠 | Castillo de Molina Gran Reserva Cabernet Sauvignon | 智利 > 中央山谷 > 拉佩尔谷 | 常见
+w-aresti-trisquel-cabernet | 阿雷斯蒂 特里斯克 赤霞珠 | Aresti Trisquel Gran Reserva Cabernet Sauvignon | 智利 > 中央山谷 > 库里科谷 | 常见
+w-santa-helena-cabernet | 圣海莲娜 赤霞珠 | Santa Helena Cabernet Sauvignon | 智利 > 中央山谷 | 平价
+w-lfe-gran-reserva-merlot | 路易斯爱德华 特级珍藏 梅洛 | Luis Felipe Edwards Gran Reserva Merlot | 智利 > 中央山谷 > 科尔查瓜谷 | 平价
+w-argento-estate-malbec | 阿根托 庄园 有机马尔贝克 | Argento Estate Collection Organic Malbec | 阿根廷 > 门多萨 | 平价
+w-cupcake-red-velvet | 纸杯蛋糕 红丝绒 | Cupcake Vineyards Red Velvet | 美国 > 加利福尼亚 | 平价
+w-blossom-hill-soft-fruity-red | 百花山 柔顺果味红 | Blossom Hill Soft & Fruity Red | 美国 > 加利福尼亚 | 平价
+w-decoy-california-cabernet | 诱饵 加州 赤霞珠 | Decoy California Cabernet Sauvignon | 美国 > 加利福尼亚 | 常见
+w-conundrum-red | 谜题 红混酿 | Conundrum Red Blend | 美国 > 加利福尼亚 | 常见
+w-rodney-strong-sonoma-cabernet | 罗德尼斯壮 索诺玛县 赤霞珠 | Rodney Strong Sonoma County Cabernet Sauvignon | 美国 > 加利福尼亚 > 索诺玛县 | 常见
+w-wente-southern-hills-cabernet | 温蒂 南山 赤霞珠 | Wente Vineyards Southern Hills Cabernet Sauvignon | 美国 > 加利福尼亚 > 中央海岸 | 常见
+w-cline-old-vine-zinfandel | 克莱恩 洛代 老藤仙粉黛 | Cline Old Vine Zinfandel Lodi | 美国 > 加利福尼亚 > 洛代 | 平价
+w-carnivor-cabernet | 食肉者 赤霞珠 | Carnivor Cabernet Sauvignon | 美国 > 加利福尼亚 | 平价
+w-freakshow-cabernet | 怪人秀 赤霞珠 | Freakshow Cabernet Sauvignon | 美国 > 加利福尼亚 | 常见
+w-belle-glos-clark-telephone | 美丽格洛斯 克拉克与电话园 黑皮诺 | Belle Glos Clark & Telephone Vineyard Pinot Noir | 美国 > 加利福尼亚 > 圣巴巴拉县 > 圣玛丽亚谷 | 代表
+w-orin-swift-papillon | 奥林斯威夫特 蝴蝶 | Orin Swift Papillon | 美国 > 加利福尼亚 > 纳帕谷 | 代表
+w-masciarelli-montepulciano | 马夏雷利 阿布鲁佐蒙特布查诺 | Masciarelli Montepulciano d’Abruzzo | 意大利 > 阿布鲁佐 > 阿布鲁佐-蒙特布查诺 | 平价
+w-zaccagnini-tralcetto | 扎卡尼尼 小树枝 | Zaccagnini Il Vino dal Tralcetto Montepulciano d’Abruzzo | 意大利 > 阿布鲁佐 > 阿布鲁佐-蒙特布查诺 | 平价
+w-carpineto-farnito-cabernet | 卡皮内托 法尼托 赤霞珠 | Carpineto Farnito Cabernet Sauvignon Toscana | 意大利 > 托斯卡纳 > 托斯卡纳 IGT（超级托斯卡纳） | 常见
+w-gabbiano-chianti-classico | 佳碧诺 经典基安蒂 | Castello di Gabbiano Chianti Classico | 意大利 > 托斯卡纳 > 经典基安蒂 | 常见
+w-leonardo-vitruviano-chianti | 达芬奇酒庄 维特鲁威 基安蒂 | Leonardo da Vinci Vitruviano Chianti | 意大利 > 托斯卡纳 > 基安蒂 | 平价
+w-bolla-valpolicella | 宝娜 瓦坡里切拉 | Bolla Valpolicella Classico | 意大利 > 威尼托 > 瓦坡里切拉 > 瓦坡里切拉 DOC | 平价
+w-el-coto-crianza | 埃尔科托 陈酿 | El Coto Crianza | 西班牙 > 里奥哈 | 平价
+w-beronia-reserva | 贝隆尼亚 珍藏 | Beronia Reserva | 西班牙 > 里奥哈 > 上里奥哈 | 常见
+w-raimat-abadia | 兰玛 修道院 红 | Raimat Abadia | 西班牙 > 加泰罗尼亚 > 塞格雷河岸 | 平价
+w-castillo-de-almansa-reserva | 阿尔曼萨城堡 珍藏 | Castillo de Almansa Reserva | 西班牙 > 卡斯蒂利亚-拉曼恰 > 阿尔曼萨 | 平价
+w-babich-marlborough-pinot-noir | 百祺 马尔堡 黑皮诺 | Babich Marlborough Pinot Noir | 新西兰 > 马尔堡 | 平价
+w-whitehaven-pinot-noir | 怀特黑文 黑皮诺 | Whitehaven Marlborough Pinot Noir | 新西兰 > 马尔堡 | 常见
+w-stoneleigh-pinot-noir | 石伦 黑皮诺 | Stoneleigh Classic Marlborough Pinot Noir | 新西兰 > 马尔堡 | 平价
+w-nederburg-cabernet | 尼德堡 赤霞珠 | Nederburg 1791 Cabernet Sauvignon | 南非 > 西开普 | 平价
+w-goats-do-roam-red | 山羊漫步 红 | Goats do Roam Red | 南非 > 沿海区 | 平价
+w-spier-signature-merlot | 斯皮尔 签名系列 梅洛 | Spier Signature Merlot | 南非 > 西开普 | 平价
+w-mulderbosch-faithful-hound | 穆尔德博斯 忠犬 | Mulderbosch Faithful Hound | 南非 > 沿海区 > 斯泰伦博斯 | 代表
+w-cricova-rara-neagra | 克里科瓦 地下城 黑巴贝斯卡 | Cricova Orașul Subteran Rară Neagră | 摩尔多瓦 > 图拉真墙 | 常见
+w-marani-saperavi-cabernet | 玛拉尼 萨别拉维赤霞珠 | Marani Saperavi-Cabernet | 格鲁吉亚 > 卡赫季 | 常见
+w-kavaklidere-selection | 卡瓦克勒代雷 精选 红 | Kavaklıdere Selection Öküzgözü-Boğazkere | 土耳其 | 代表
+w-massaya-gold-reserve | 马萨雅 金标珍藏 | Massaya Gold Reserve | 黎巴嫩 > 贝卡谷地 | 代表
+w-roumier-chambolle | 卢米 香波-慕西尼 | Domaine Georges Roumier Chambolle-Musigny | 法国 > 勃艮第 > 夜丘 > 香波-慕西尼 | 名庄
+w-mugnier-marechale | 慕尼耶 元帅园 | Jacques-Frédéric Mugnier Nuits-Saint-Georges 1er Cru Clos de la Maréchale Monopole | 法国 > 勃艮第 > 夜丘 > 夜-圣乔治 | 名庄
+w-grivot-vosne | 格里沃 沃恩-罗曼尼 | Domaine Jean Grivot Vosne-Romanée | 法国 > 勃艮第 > 夜丘 > 沃恩-罗曼尼 | 名庄
+w-lamarche-grande-rue | 拉玛舍 大街园 | Domaine Nicole Lamarche La Grande Rue Grand Cru Monopole | 法国 > 勃艮第 > 夜丘 > 沃恩-罗曼尼 > 大街园 | 名庄
+w-cathiard-vosne | 卡蒂亚 沃恩-罗曼尼 奥尔沃 | Domaine Sylvain Cathiard Vosne-Romanée 1er Cru En Orveaux | 法国 > 勃艮第 > 夜丘 > 沃恩-罗曼尼 | 名庄
+w-arnoux-lachaux | 阿诺-拉夏 夜-圣乔治 普瓦塞 | Domaine Arnoux-Lachaux Nuits-Saint-Georges Les Poisets | 法国 > 勃艮第 > 夜丘 > 夜-圣乔治 | 名庄
+w-emmanuel-rouget | 胡杰 埃雪索 | Emmanuel Rouget Échezeaux Grand Cru | 法国 > 勃艮第 > 夜丘 > 沃恩-罗曼尼 > 埃雪索 | 名庄
+w-eugenie-vosne | 欧仁妮 沃恩-罗曼尼 | Domaine d’Eugénie Vosne-Romanée | 法国 > 勃艮第 > 夜丘 > 沃恩-罗曼尼 | 名庄
+w-hudelot-noellat | 乌德罗-诺拉 香波-慕西尼 | Domaine Hudelot-Noëllat Chambolle-Musigny | 法国 > 勃艮第 > 夜丘 > 香波-慕西尼 | 代表
+w-mugneret-gibourg-ruchottes | 慕吉兰-吉布 卢索-香贝丹 | Domaine Georges Mugneret-Gibourg Ruchottes-Chambertin Grand Cru | 法国 > 勃艮第 > 夜丘 > 热夫雷-香贝丹 > 卢索-香贝丹 | 名庄
+w-dujac-clos-saint-denis | 杜雅克 圣丹尼园 | Domaine Dujac Clos Saint-Denis Grand Cru | 法国 > 勃艮第 > 夜丘 > 莫雷-圣丹尼 > 圣丹尼园 | 名庄
+w-vougeraie-clos-du-prieure | 伏旧雷 修院园 | Domaine de la Vougeraie Vougeot Clos du Prieuré Monopole Rouge | 法国 > 勃艮第 > 夜丘 > 伏旧 | 代表
+w-claude-dugat | 克劳德杜卡 热夫雷-香贝丹 | Claude Dugat Gevrey-Chambertin | 法国 > 勃艮第 > 夜丘 > 热夫雷-香贝丹 | 名庄
+w-dugat-py | 杜卡-派 国王之心 | Domaine Dugat-Py Gevrey-Chambertin Cœur de Roy Très Vieilles Vignes | 法国 > 勃艮第 > 夜丘 > 热夫雷-香贝丹 | 名庄
+w-denis-mortet | 丹尼斯莫泰 五块地 | Domaine Denis Mortet Gevrey-Chambertin Mes Cinq Terroirs | 法国 > 勃艮第 > 夜丘 > 热夫雷-香贝丹 | 名庄
+w-laurent-ponsot-griotte | 洛朗彭寿 格厘特-香贝丹 | Laurent Ponsot Griotte-Chambertin Grand Cru Cuvée du Saule | 法国 > 勃艮第 > 夜丘 > 热夫雷-香贝丹 > 格厘特-香贝丹 | 名庄
+w-trapet-chapelle | 塔佩 教堂-香贝丹 | Domaine Trapet Père & Fils Chapelle-Chambertin Grand Cru | 法国 > 勃艮第 > 夜丘 > 热夫雷-香贝丹 > 教堂-香贝丹 | 名庄
+w-rossignol-trapet-latricieres | 罗西诺-塔佩 拉提歇尔-香贝丹 | Domaine Rossignol-Trapet Latricières-Chambertin Grand Cru | 法国 > 勃艮第 > 夜丘 > 热夫雷-香贝丹 > 拉提歇尔-香贝丹 | 名庄
+w-henri-richard-mazoyeres | 亨利理查 马索耶-香贝丹 | Domaine Henri Richard Mazoyères-Chambertin Grand Cru | 法国 > 勃艮第 > 夜丘 > 热夫雷-香贝丹 > 马索耶-香贝丹 | 名庄
+w-rebourseau-mazis | 亨利雷布索 马兹-香贝丹 | Domaine Henri Rebourseau Mazis-Chambertin Grand Cru | 法国 > 勃艮第 > 夜丘 > 热夫雷-香贝丹 > 马兹-香贝丹 | 名庄
+w-perrot-minot | 佩罗-米诺 维吉路 | Domaine Perrot-Minot Morey-Saint-Denis En la Rue de Vergy | 法国 > 勃艮第 > 夜丘 > 莫雷-圣丹尼 | 名庄
+w-hubert-lignier | 于贝尔利涅 三部曲 | Domaine Hubert Lignier Morey-Saint-Denis Trilogie | 法国 > 勃艮第 > 夜丘 > 莫雷-圣丹尼 | 名庄
+w-robert-chevillon | 罗伯特舍维永 夜-圣乔治 老藤 | Domaine Robert Chevillon Nuits-Saint-Georges Vieilles Vignes | 法国 > 勃艮第 > 夜丘 > 夜-圣乔治 | 名庄
+w-henri-gouges | 亨利古日 夜-圣乔治 | Domaine Henri Gouges Nuits-Saint-Georges | 法国 > 勃艮第 > 夜丘 > 夜-圣乔治 | 名庄
+w-angerville-volnay | 安吉维尔侯爵 沃尔奈 公爵园 | Domaine Marquis d’Angerville Volnay 1er Cru Clos des Ducs | 法国 > 勃艮第 > 伯恩丘 > 沃尔奈 | 名庄
+w-lafarge-volnay | 拉法吉 沃尔奈 | Domaine Michel Lafarge Volnay | 法国 > 勃艮第 > 伯恩丘 > 沃尔奈 | 名庄
+w-montille | 蒙蒂耶 沃尔奈 米当园 | Domaine de Montille Volnay 1er Cru Les Mitans | 法国 > 勃艮第 > 伯恩丘 > 沃尔奈 | 名庄
+w-pousse-dor | 金芽庄 沃尔奈 布斯多园 | Domaine de la Pousse d’Or Volnay 1er Cru Clos de la Bousse d’Or Monopole | 法国 > 勃艮第 > 伯恩丘 > 沃尔奈 | 名庄
+w-comte-armand-epeneaux | 阿曼伯爵 埃佩诺园 | Domaine du Comte Armand Pommard 1er Cru Clos des Epeneaux Monopole | 法国 > 勃艮第 > 伯恩丘 > 波玛 | 名庄
+w-chandon-briailles-pernand | 尚东-布里艾 佩尔南 韦热莱斯岛 | Domaine Chandon de Briailles Pernand-Vergelesses 1er Cru Île des Vergelesses Rouge | 法国 > 勃艮第 > 伯恩丘 > 佩尔南-韦热莱斯 | 代表
+w-claire-naudin-ladoix | 克莱尔诺丹 拉都瓦 科尔维园 | Claire Naudin Ladoix 1er Cru La Corvée Rouge | 法国 > 勃艮第 > 伯恩丘 > 拉都瓦 | 代表
+w-hubert-lignier-monthelie | 于贝尔利涅 蒙蝶利 上村园 | Domaine Hubert Lignier Monthelie 1er Cru Sur la Velle | 法国 > 勃艮第 > 伯恩丘 > 蒙蝶利 | 代表
+w-comte-armand-auxey | 阿曼伯爵 欧克塞-迪雷斯 | Domaine du Comte Armand Auxey-Duresses Rouge | 法国 > 勃艮第 > 伯恩丘 > 欧克塞-迪雷斯 | 代表
+w-buisson-saint-romain | 布伊松 圣罗曼 岩下园 | Domaine Henri & Gilles Buisson Saint-Romain Sous Roche Rouge | 法国 > 勃艮第 > 伯恩丘 > 圣罗曼 | 代表
+w-bachelet-monnot-maranges | 巴舍莱-莫诺 马朗日 弗西耶园 | Domaine Bachelet-Monnot Maranges 1er Cru La Fussière Rouge | 法国 > 勃艮第 > 伯恩丘 > 马朗日 | 代表
+w-nicolas-potel-hautes-beaune | 尼古拉波特 上伯恩丘 | Nicolas Potel Bourgogne Hautes-Côtes de Beaune Rouge | 法国 > 勃艮第 > 上伯恩丘 | 平价
+w-rostaing-ampodium | 罗斯坦 安波迪姆 | Domaine Rostaing Côte-Rôtie Ampodium | 法国 > 罗讷河谷 > 北罗讷 > 罗第丘 | 名庄
+w-ogier-cote-rotie | 奥吉耶 我的村庄 罗第丘 | Stéphane Ogier Côte-Rôtie Mon Village | 法国 > 罗讷河谷 > 北罗讷 > 罗第丘 | 名庄
+w-gerin-champin | 热兰 尚潘 | Domaine Jean-Michel Gerin Côte-Rôtie Champin le Seigneur | 法国 > 罗讷河谷 > 北罗讷 > 罗第丘 | 代表
+w-allemand-cornas | 阿勒芒 科尔纳斯 夏约 | Thierry Allemand Cornas Chaillot | 法国 > 罗讷河谷 > 北罗讷 > 科尔纳斯 | 名庄
+w-voge-cornas | 沃日 科尔纳斯 | Domaine Alain Voge Cornas Les Chailles | 法国 > 罗讷河谷 > 北罗讷 > 科尔纳斯 | 代表
+w-colombo-cornas | 高隆博 科尔纳斯 | Jean-Luc Colombo Cornas | 法国 > 罗讷河谷 > 北罗讷 > 科尔纳斯 | 代表
+w-gonon-saint-joseph | 戈农 圣约瑟夫 | Pierre Gonon Saint-Joseph Rouge | 法国 > 罗讷河谷 > 北罗讷 > 圣约瑟夫 | 名庄
+w-cuilleron-saint-joseph | 屈勒龙 圣约瑟夫 | Yves Cuilleron Saint-Joseph Les Serines | 法国 > 罗讷河谷 > 北罗讷 > 圣约瑟夫 | 代表
+w-pegau-reservee | 佩高 珍藏 | Domaine du Pégau Châteauneuf-du-Pape Cuvée Réservée Rouge | 法国 > 罗讷河谷 > 南罗讷 > 教皇新堡 | 名庄
+w-janasse-cdp | 贾纳斯 教皇新堡 | Domaine de la Janasse Châteauneuf-du-Pape Rouge | 法国 > 罗讷河谷 > 南罗讷 > 教皇新堡 | 名庄
+w-nerthe-cdp | 奈尔特 教皇新堡 | Château La Nerthe Châteauneuf-du-Pape Rouge | 法国 > 罗讷河谷 > 南罗讷 > 教皇新堡 | 代表
+w-mont-redon-cdp | 蒙特雷东 教皇新堡 | Château Mont-Redon Châteauneuf-du-Pape Rouge | 法国 > 罗讷河谷 > 南罗讷 > 教皇新堡 | 代表
+w-rinaldi-brunate | 里纳尔迪 布鲁纳特 巴罗洛 | Giuseppe Rinaldi Barolo Brunate | 意大利 > 皮埃蒙特 > 巴罗洛 > 巴罗洛村 | 名庄
+w-scavino-barolo | 斯卡维诺 巴罗洛 | Paolo Scavino Barolo | 意大利 > 皮埃蒙特 > 巴罗洛 | 名庄
+w-altare-arborina | 阿尔塔雷 阿尔博丽娜 | Elio Altare Barolo Arborina | 意大利 > 皮埃蒙特 > 巴罗洛 > 拉莫拉 | 名庄
+w-clerico-ciabot | 克莱里科 恰博门汀 | Domenico Clerico Barolo Ciabot Mentin | 意大利 > 皮埃蒙特 > 巴罗洛 > 蒙福特-阿尔巴 | 名庄
+w-voerzio-barolo | 沃尔奇奥 拉塞拉 巴罗洛 | Roberto Voerzio Barolo La Serra | 意大利 > 皮埃蒙特 > 巴罗洛 > 拉莫拉 | 名庄
+w-spinetta-barbaresco | 斯皮内塔 斯塔德里 巴巴莱斯科 | La Spinetta Barbaresco Starderi | 意大利 > 皮埃蒙特 > 巴巴莱斯科 > 内韦 | 名庄
+w-massolino-barolo | 马索里诺 巴罗洛 | Massolino Barolo | 意大利 > 皮埃蒙特 > 巴罗洛 > 塞拉伦加-阿尔巴 | 代表
+w-mascarello-monprivato | 朱塞佩马斯卡雷略 蒙普利瓦托 | Giuseppe Mascarello e Figlio Barolo Monprivato | 意大利 > 皮埃蒙特 > 巴罗洛 > 卡斯蒂廖内-法列托 | 名庄
+w-burlotto-pelaverga | 布洛托 佩拉维加 | Comm. G.B. Burlotto Verduno Pelaverga | 意大利 > 皮埃蒙特 > 维尔杜诺佩拉维加 | 代表
+w-gresy-martinenga | 格雷西 玛汀内加 巴巴莱斯科 | Marchesi di Grésy Barbaresco Martinenga | 意大利 > 皮埃蒙特 > 巴巴莱斯科 > 巴巴莱斯科村 | 代表
+w-borgogno-barolo | 博尔戈诺 巴罗洛 | Borgogno Barolo | 意大利 > 皮埃蒙特 > 巴罗洛 > 巴罗洛村 | 代表
+w-damilano-lecinquevigne | 达米拉诺 五园 巴罗洛 | Damilano Barolo Lecinquevigne | 意大利 > 皮埃蒙特 > 巴罗洛 | 常见
+w-guado-al-tasso | 古道探索 | Guado al Tasso Bolgheri Superiore | 意大利 > 托斯卡纳 > 保格利 | 名庄
+w-grattamacco | 格拉塔玛可 | Grattamacco Bolgheri Superiore | 意大利 > 托斯卡纳 > 保格利 | 名庄
+w-macchiole-paleo | 玛奇奥勒 帕雷欧 | Le Macchiole Paleo Rosso | 意大利 > 托斯卡纳 > 托斯卡纳 IGT（超级托斯卡纳） | 名庄
+w-petrolo-galatrona | 佩特罗洛 嘉乐托纳 | Petrolo Galatrona | 意大利 > 托斯卡纳 | 名庄
+w-san-giusto-chianti | 圣朱斯托 经典基安蒂 | San Giusto a Rentennano Chianti Classico | 意大利 > 托斯卡纳 > 经典基安蒂 > 加约莱 | 代表
+w-felsina-berardenga | 费希娜 经典基安蒂 | Fèlsina Berardenga Chianti Classico | 意大利 > 托斯卡纳 > 经典基安蒂 > 卡斯特尔诺沃-贝拉登加 | 代表
+w-fonterutoli-cc | 凤都 经典基安蒂 | Fonterutoli Chianti Classico | 意大利 > 托斯卡纳 > 经典基安蒂 > 卡斯特利纳 | 代表
+w-querciabella-cc | 奎西亚贝拉 经典基安蒂 | Querciabella Chianti Classico | 意大利 > 托斯卡纳 > 经典基安蒂 > 格雷韦 | 代表
+w-castellare-sodi | 卡斯特拉雷 圣尼古拉 | Castellare di Castellina I Sodi di San Niccolò | 意大利 > 托斯卡纳 > 托斯卡纳 IGT（超级托斯卡纳） | 名庄
+w-isole-olena-cepparello | 奥莱娜岛 赛普莱诺 | Isole e Olena Cepparello | 意大利 > 托斯卡纳 > 托斯卡纳 IGT（超级托斯卡纳） | 名庄
+w-selvapiana-rufina | 塞尔瓦皮亚纳 鲁菲娜基安蒂 | Selvapiana Chianti Rufina | 意大利 > 托斯卡纳 > 基安蒂 > 基安蒂-鲁菲娜 | 代表
+w-volpaia-cc | 沃尔帕亚 经典基安蒂 | Castello di Volpaia Chianti Classico | 意大利 > 托斯卡纳 > 经典基安蒂 > 拉达 | 代表
+w-poggione-brunello | 伊波奇奥 布鲁奈罗 | Il Poggione Brunello di Montalcino | 意大利 > 托斯卡纳 > 蒙塔奇诺 > 布鲁奈罗-蒙塔奇诺 | 代表
+w-col-dorcia-brunello | 奥希亚山 布鲁奈罗 | Col d’Orcia Brunello di Montalcino | 意大利 > 托斯卡纳 > 蒙塔奇诺 > 布鲁奈罗-蒙塔奇诺 | 代表
+w-argiano-brunello | 阿吉亚诺 布鲁奈罗 | Argiano Brunello di Montalcino | 意大利 > 托斯卡纳 > 蒙塔奇诺 > 布鲁奈罗-蒙塔奇诺 | 代表
+w-ciacci-brunello | 恰奇皮科洛米尼 布鲁奈罗 | Ciacci Piccolomini d’Aragona Brunello di Montalcino | 意大利 > 托斯卡纳 > 蒙塔奇诺 > 布鲁奈罗-蒙塔奇诺 | 代表
+w-mastrojanni-brunello | 马斯特罗贾尼 布鲁奈罗 | Mastrojanni Brunello di Montalcino | 意大利 > 托斯卡纳 > 蒙塔奇诺 > 布鲁奈罗-蒙塔奇诺 | 代表
+w-fuligni-brunello | 富利尼 布鲁奈罗 | Fuligni Brunello di Montalcino | 意大利 > 托斯卡纳 > 蒙塔奇诺 > 布鲁奈罗-蒙塔奇诺 | 名庄
+w-avignonesi-nobile | 阿维尼奥内西 蒙特布查诺贵族酒 | Avignonesi Vino Nobile di Montepulciano | 意大利 > 托斯卡纳 > 蒙特布查诺 | 代表
+w-tedeschi-amarone | 泰德斯基 阿玛罗尼 | Tedeschi Amarone della Valpolicella Marne 180 | 意大利 > 威尼托 > 瓦坡里切拉 > 阿玛罗尼 | 代表
+w-speri-amarone | 斯佩里 圣乌尔巴诺 阿玛罗尼 | Speri Amarone della Valpolicella Classico Sant’Urbano | 意大利 > 威尼托 > 瓦坡里切拉 > 阿玛罗尼 | 代表
+w-argiolas-turriga | 阿吉奥拉斯 图丽佳 | Argiolas Turriga | 意大利 > 撒丁岛 | 名庄
+w-benanti-etna | 贝南蒂 埃特纳红 | Benanti Etna Rosso | 意大利 > 西西里 > 埃特纳 | 代表
+w-passopisciaro | 帕索皮夏罗 帕索罗索 埃特纳红 | Passopisciaro Passorosso Etna Rosso | 意大利 > 西西里 > 埃特纳 | 代表
+w-contino-reserva | 康蒂诺 珍藏 | Contino Reserva | 西班牙 > 里奥哈 > 里奥哈阿拉维萨 | 代表
+w-remelluri-reserva | 雷美露丽 珍藏 | La Granja Nuestra Señora de Remelluri Reserva | 西班牙 > 里奥哈 > 里奥哈阿拉维萨 | 代表
+w-remirez-ganuza | 雷米雷兹加努萨 珍藏 | Remírez de Ganuza Reserva | 西班牙 > 里奥哈 > 里奥哈阿拉维萨 | 名庄
+w-predicador | 布道者 | Predicador | 西班牙 > 里奥哈 > 上里奥哈 | 代表
+w-san-vicente | 圣维森特 | San Vicente | 西班牙 > 里奥哈 > 上里奥哈 | 名庄
+w-allende | 阿连德 | Finca Allende Tinto | 西班牙 > 里奥哈 > 上里奥哈 | 代表
+w-marques-vargas | 巴尔加斯侯爵 珍藏 | Marqués de Vargas Reserva | 西班牙 > 里奥哈 > 上里奥哈 | 代表
+w-luis-canas | 路易斯卡尼亚斯 陈酿 | Luis Cañas Crianza | 西班牙 > 里奥哈 > 里奥哈阿拉维萨 | 常见
+w-baigorri | 百歌丽 陈酿 | Baigorri Crianza | 西班牙 > 里奥哈 > 里奥哈阿拉维萨 | 代表
+w-ysios | 伊修斯 逐粒丹魄 | Ysios Grano a Grano | 西班牙 > 里奥哈 > 里奥哈阿拉维萨 | 代表
+w-montesa | 拉蒙特莎 | Palacios Remondo La Montesa | 西班牙 > 里奥哈 > 东里奥哈 | 代表
+w-artadi-gain | 阿塔迪 加因 | Artadi Viñas de Gain | 西班牙 | 名庄
+w-hacienda-monasterio | 修道院庄园 | Hacienda Monasterio | 西班牙 > 卡斯蒂利亚-莱昂 > 杜埃罗河岸 | 名庄
+w-perez-pascuas-pedrosa | 佩雷斯帕斯夸斯 佩德罗萨园 陈酿 | Viña Pedrosa Crianza | 西班牙 > 卡斯蒂利亚-莱昂 > 杜埃罗河岸 | 代表
+w-arzuaga-crianza | 阿祖阿加 陈酿 | Arzuaga Crianza | 西班牙 > 卡斯蒂利亚-莱昂 > 杜埃罗河岸 | 常见
+w-matarromera-crianza | 玛塔罗梅拉 陈酿 | Matarromera Crianza | 西班牙 > 卡斯蒂利亚-莱昂 > 杜埃罗河岸 | 代表
+w-carmelo-rodero | 卡梅洛罗德罗 陈酿 | Carmelo Rodero Crianza | 西班牙 > 卡斯蒂利亚-莱昂 > 杜埃罗河岸 | 代表
+w-pago-capellanes | 卡佩兰园 陈酿 | Pago de los Capellanes Crianza | 西班牙 > 卡斯蒂利亚-莱昂 > 杜埃罗河岸 | 代表
+w-abadia-retuerta | 雷图埃塔修道院 特选 | Abadía Retuerta Selección Especial | 西班牙 > 卡斯蒂利亚-莱昂 > 雷图埃塔修道院园 | 代表
+w-mauro | 茂罗 | Mauro | 西班牙 > 卡斯蒂利亚-莱昂 > 卡斯蒂利亚-莱昂地区餐酒 | 名庄
+w-numanthia | 努曼西亚 | Numanthia | 西班牙 > 卡斯蒂利亚-莱昂 > 托罗 | 名庄
+w-san-roman-toro | 圣罗曼 托罗 | San Román | 西班牙 > 卡斯蒂利亚-莱昂 > 托罗 | 代表
+w-ultreia-saint-jacques | 乌尔特雷亚 圣雅克 | Ultreia Saint Jacques | 西班牙 > 卡斯蒂利亚-莱昂 > 别尔索 | 平价
+w-cepa-21 | 塞帕 21 | Cepa 21 | 西班牙 > 卡斯蒂利亚-莱昂 > 杜埃罗河岸 | 代表
+w-colgin | 寇金 九号园 | Colgin IX Estate Napa Valley Red Wine | 美国 > 加利福尼亚 > 纳帕谷 | 名庄
+w-bryant-family | 布莱恩特家族 赤霞珠 | Bryant Family Vineyard Cabernet Sauvignon | 美国 > 加利福尼亚 > 纳帕谷 | 名庄
+w-bond | 邦德 奎拉 | BOND Quella Napa Valley Red Wine | 美国 > 加利福尼亚 > 纳帕谷 | 名庄
+w-schrader | 施拉德 RBS 赤霞珠 | Schrader Cellars RBS Beckstoffer To Kalon Vineyard Cabernet Sauvignon | 美国 > 加利福尼亚 > 纳帕谷 > 奥克维尔 | 名庄
+w-hundred-acre | 百亩 凯莉摩根园 赤霞珠 | Hundred Acre Kayli Morgan Vineyard Cabernet Sauvignon | 美国 > 加利福尼亚 > 纳帕谷 | 名庄
+w-abreu | 阿布鲁 托雷维洛斯 | Abreu Vineyards Thorevilos Napa Valley | 美国 > 加利福尼亚 > 纳帕谷 | 名庄
+w-eisele | 艾瑟尔园 赤霞珠 | Eisele Vineyard Cabernet Sauvignon | 美国 > 加利福尼亚 > 纳帕谷 > 卡利斯托加 | 名庄
+w-dalla-valle-maya | 达拉瓦勒 玛雅 | Dalla Valle Vineyards Maya Proprietary Red | 美国 > 加利福尼亚 > 纳帕谷 > 奥克维尔 | 名庄
+w-scarecrow | 稻草人 赤霞珠 | Scarecrow Cabernet Sauvignon | 美国 > 加利福尼亚 > 纳帕谷 > 卢瑟福 | 名庄
+w-continuum | 延续 | Continuum Napa Valley Proprietary Red | 美国 > 加利福尼亚 > 纳帕谷 | 名庄
+w-diamond-creek | 钻石溪 火山坡 赤霞珠 | Diamond Creek Volcanic Hill Cabernet Sauvignon | 美国 > 加利福尼亚 > 纳帕谷 > 钻石山 | 名庄
+w-corison | 科里森 纳帕谷 赤霞珠 | Corison Napa Valley Cabernet Sauvignon | 美国 > 加利福尼亚 > 纳帕谷 | 代表
+w-cakebread-cabernet | 蛋糕面包 纳帕谷 赤霞珠 | Cakebread Cellars Napa Valley Cabernet Sauvignon | 美国 > 加利福尼亚 > 纳帕谷 | 代表
+w-groth-cabernet | 格罗斯 奥克维尔 赤霞珠 | Groth Oakville Cabernet Sauvignon | 美国 > 加利福尼亚 > 纳帕谷 > 奥克维尔 | 代表
+w-nickel-nickel | 尼克尔 苏伦格园 赤霞珠 | Nickel & Nickel John C. Sullenger Vineyard Cabernet Sauvignon | 美国 > 加利福尼亚 > 纳帕谷 > 奥克维尔 | 代表
+w-staglin | 斯塔格林 庄园 赤霞珠 | Staglin Family Vineyard Estate Cabernet Sauvignon | 美国 > 加利福尼亚 > 纳帕谷 > 卢瑟福 | 名庄
+w-freemark-abbey | 自由马克修道院 纳帕谷 赤霞珠 | Freemark Abbey Napa Valley Cabernet Sauvignon | 美国 > 加利福尼亚 > 纳帕谷 | 代表
+w-hess-cabernet | 赫斯 阿洛米园 赤霞珠 | Hess Allomi Vineyard Napa Valley Cabernet Sauvignon | 美国 > 加利福尼亚 > 纳帕谷 | 常见
+w-clos-du-val | 杜瓦尔 纳帕谷 赤霞珠 | Clos Du Val Napa Valley Cabernet Sauvignon | 美国 > 加利福尼亚 > 纳帕谷 | 代表
+w-trefethen | 特雷费森 橡树丘 赤霞珠 | Trefethen Oak Knoll District Cabernet Sauvignon | 美国 > 加利福尼亚 > 纳帕谷 > 橡树丘 | 代表
+w-simi-cabernet | 西蜜 赤霞珠 | SIMI Cabernet Sauvignon | 美国 > 加利福尼亚 > 索诺玛县 | 常见
+w-seghesio-zinfandel | 塞格西奥 索诺玛 仙粉黛 | Seghesio Sonoma County Zinfandel | 美国 > 加利福尼亚 > 索诺玛县 | 代表
+w-chateau-st-jean | 圣让堡 五种葡萄 | Chateau St. Jean Cinq Cépages | 美国 > 加利福尼亚 > 索诺玛县 | 代表
+w-daou-cabernet | 道乌 帕索罗布尔斯 赤霞珠 | DAOU Paso Robles Cabernet Sauvignon | 美国 > 加利福尼亚 > 帕索罗布尔斯 | 常见
+w-clarendon-hills | 克拉伦登山 莉安德拉 西拉 | Clarendon Hills Liandra Syrah | 澳大利亚 > 南澳大利亚 > 麦克拉伦谷 | 名庄
+w-mollydooker-boxer | 左撇子 拳击手 西拉 | Mollydooker The Boxer Shiraz | 澳大利亚 > 南澳大利亚 | 代表
+w-elderton | 艾尔德顿 巴罗萨西拉 | Elderton Barossa Shiraz | 澳大利亚 > 南澳大利亚 > 巴罗萨谷 | 代表
+w-rockford-basket | 洛克福德 筐式压榨 西拉 | Rockford Basket Press Shiraz | 澳大利亚 > 南澳大利亚 > 巴罗萨谷 | 名庄
+w-kalleske | 卡拉斯科 格林诺克 西拉 | Kalleske Greenock Shiraz | 澳大利亚 > 南澳大利亚 > 巴罗萨谷 | 代表
+w-charles-melton-nine | 查尔斯梅尔顿 九教皇 | Charles Melton Nine Popes | 澳大利亚 > 南澳大利亚 > 巴罗萨谷 | 代表
+w-turkey-flat | 火鸡平地 西拉 | Turkey Flat Shiraz | 澳大利亚 > 南澳大利亚 > 巴罗萨谷 | 代表
+w-langmeil | 朗美 谷底 西拉 | Langmeil Valley Floor Shiraz | 澳大利亚 > 南澳大利亚 > 巴罗萨谷 | 代表
+w-st-hallett | 圣哈雷特 信念 西拉 | St Hallett Faith Shiraz | 澳大利亚 > 南澳大利亚 > 巴罗萨谷 | 常见
+w-glaetzer | 格莱佐 阿蒙拉 西拉 | Glaetzer Amon-Ra Shiraz | 澳大利亚 > 南澳大利亚 > 巴罗萨谷 | 名庄
+w-katnook-cabernet | 嘉诺 酒庄 赤霞珠 | Katnook Estate Cabernet Sauvignon | 澳大利亚 > 南澳大利亚 > 库纳瓦拉 | 代表
+w-majella-cabernet | 玛杰拉 赤霞珠 | Majella Coonawarra Cabernet Sauvignon | 澳大利亚 > 南澳大利亚 > 库纳瓦拉 | 代表
+w-parker-estate | 派克酒庄 First Growth | Parker Coonawarra Estate First Growth Cabernet Sauvignon | 澳大利亚 > 南澳大利亚 > 库纳瓦拉 | 代表
+w-kilikanoon | 凯利卡努 杀手跑道 赤霞珠 | Kilikanoon Killerman’s Run Cabernet Sauvignon | 澳大利亚 > 南澳大利亚 > 克莱尔谷 | 常见
+w-wirra-wirra-church | 维拉维拉 教堂园 赤霞珠西拉梅洛 | Wirra Wirra Church Block Cabernet Sauvignon Shiraz Merlot | 澳大利亚 > 南澳大利亚 > 麦克拉伦谷 | 常见
+w-coriole | 可利 庄园西拉 | Coriole Estate Shiraz | 澳大利亚 > 南澳大利亚 > 麦克拉伦谷 | 代表
+w-yarra-yering-no1 | 雅拉耶林 一号干红 | Yarra Yering Dry Red Wine No. 1 | 澳大利亚 > 维多利亚 > 雅拉谷 | 名庄
+w-mount-mary-quintet | 玛丽山 五重奏 | Mount Mary Quintet | 澳大利亚 > 维多利亚 > 雅拉谷 | 名庄
+w-yering-station | 雅伦 黑皮诺 | Yering Station Pinot Noir | 澳大利亚 > 维多利亚 > 雅拉谷 | 代表
+w-coldstream-hills | 冷溪山 雅拉谷黑皮诺 | Coldstream Hills Yarra Valley Pinot Noir | 澳大利亚 > 维多利亚 > 雅拉谷 | 常见
+w-giaconda | 贾康达 比曲尔斯西拉 | Giaconda Beechworth Shiraz | 澳大利亚 > 维多利亚 > 比曲尔斯 | 名庄
+w-voyager-cabernet | 旅行者 赤霞珠 | Voyager Estate Cabernet Sauvignon | 澳大利亚 > 西澳大利亚 > 玛格丽特河 | 代表
+w-plantagenet-lancaster-shiraz | 金雀花 兰开斯特 西拉 | Plantagenet Lancaster Shiraz | 澳大利亚 > 西澳大利亚 > 大南区 > 贝克山 | 代表
+w-taltarni-pyrenees-shiraz | 塔尔塔尼 宝丽丝西拉 | Taltarni Pyrenees Shiraz | 澳大利亚 > 维多利亚 > 宝丽丝 | 代表
+w-achaval-ferrer | 阿查瓦尔费雷尔 马尔贝克 | Achaval-Ferrer Malbec Mendoza | 阿根廷 > 门多萨 | 代表
+w-rutini-malbec | 路迪尼 马尔贝克 | Rutini Malbec | 阿根廷 > 门多萨 > 优克谷 | 常见
+w-salentein | 萨兰亭 珍藏 马尔贝克 | Salentein Reserve Malbec | 阿根廷 > 门多萨 > 优克谷 | 代表
+w-susana-balbo | 苏珊娜巴尔博 克里奥斯 马尔贝克 | Susana Balbo Crios Malbec | 阿根廷 > 门多萨 | 平价
+w-dona-paula | 宝拉夫人 庄园 马尔贝克 | Doña Paula Estate Malbec | 阿根廷 > 门多萨 > 优克谷 | 常见
+w-noemia-a-lisa | 诺埃米亚 丽莎 | Bodega Noemía A Lisa | 阿根廷 > 巴塔哥尼亚 > 里奥内格罗 > 里奥内格罗上谷 | 名庄
+w-colome-estate | 科洛梅 庄园 马尔贝克 | Colomé Estate Malbec | 阿根廷 > 萨尔塔 > 卡奇-莫利诺斯 | 代表
+w-saurus-malbec | 施罗德家族 Saurus 马尔贝克 | Saurus Malbec | 阿根廷 > 巴塔哥尼亚 > 内乌肯 > 圣帕特里西奥德尔查尼亚尔 | 代表
+w-flichman | 弗里曼 珍藏 马尔贝克 | Finca Flichman Reserva Malbec | 阿根廷 > 门多萨 | 平价
+w-bramare-malbec | 科沃斯 布拉马雷 马尔贝克 | Viña Cobos Bramare Malbec Luján de Cuyo | 阿根廷 > 门多萨 > 卢汉德库约 | 名庄
+w-weinert | 威纳特 单一园 马尔贝克 | Weinert Single Vineyard Malbec | 阿根廷 > 门多萨 > 卢汉德库约 | 代表
+w-nieto-don-nicanor | 涅托 唐尼卡诺 马尔贝克 | Nieto Senetiner Don Nicanor Malbec | 阿根廷 > 门多萨 | 代表
+w-pibarnon-bandol | 皮巴农 邦多勒 | Château de Pibarnon Bandol Rouge | 法国 > 普罗旺斯 > 邦多勒 | 名庄
+w-trevallon | 特雷瓦隆 | Domaine de Trévallon Rouge | 法国 > 普罗旺斯 | 名庄
+w-grange-des-peres | 神父谷仓 | Domaine de la Grange des Pères Rouge | 法国 > 朗格多克 | 名庄
+w-mas-jullien | 朱利安庄 容基耶尔周围 | Mas Jullien Autour de Jonquières | 法国 > 朗格多克 > 拉尔扎克台地 | 代表
+w-gauby-vieilles | 高比 老藤 | Domaine Gauby Vieilles Vignes Rouge | 法国 > 鲁西永 > 鲁西永丘 | 代表
+w-joguet-dioterie | 乔杰特 迪奥特利园 | Charles Joguet Chinon Clos de la Dioterie | 法国 > 卢瓦尔河谷 > 图赖讷 > 希农 | 代表
+w-baudry-grezeaux | 博德里 希农 格雷佐 | Bernard Baudry Chinon Les Grézeaux | 法国 > 卢瓦尔河谷 > 图赖讷 > 希农 | 代表
+w-santa-duc-gigondas | 圣塔杜克 吉贡达斯 | Domaine Santa Duc Gigondas Aux Lieux-Dits | 法国 > 罗讷河谷 > 南罗讷 > 吉贡达斯 | 代表
+w-brunely-cairanne | 布吕内利 凯拉讷 | Domaine Brunely Cairanne Rouge | 法国 > 罗讷河谷 > 南罗讷 > 凯拉讷 | 平价
+w-grand-cour-fleurie | 大庭院 福乐里 | Domaine de la Grand’Cour Fleurie Clos de la Grand’Cour | 法国 > 博若莱 > 博若莱特级村 > 福乐里 | 代表
+w-tissot-poulsard | 蒂索 老藤普萨 | Domaine Stéphane Tissot Arbois Poulsard Vieilles Vignes | 法国 > 汝拉 > 阿尔布瓦 | 代表
+w-ganevat | 加内瓦 我的红 | Anne & Jean-François Ganevat Mon Rouge | 法国 > 汝拉 | 名庄
+w-gianfranco-fino-es | 吉安弗兰科菲诺 Es | Gianfranco Fino Es Primitivo Salento | 意大利 > 普利亚 > 萨伦托 IGT | 名庄
+w-leone-de-castris | 卡斯特里斯 第五十季 萨利切珍藏 | Leone de Castris 50° Vendemmia Salice Salentino Riserva | 意大利 > 普利亚 > 萨利切-萨伦蒂诺 | 代表
+w-taurino-patriglione | 陶里诺 帕特里廖内 | Cosimo Taurino Patriglione | 意大利 > 普利亚 > 萨伦托 IGT | 代表
+w-montevetrano | 蒙特维特拉诺 | Montevetrano | 意大利 > 坎帕尼亚 | 名庄
+w-occhipinti | 奥基平蒂 弗莱帕托 | Arianna Occhipinti Il Frappato Terre Siciliane | 意大利 > 西西里 | 代表
+w-palari-faro | 帕拉里 法罗 | Palari Faro | 意大利 > 西西里 > 法罗 | 代表
+w-maurizio-zanella | 毛里齐奥赞内拉 | Ca’ del Bosco Maurizio Zanella Sebino | 意大利 > 伦巴第 | 代表
+w-graci-etna | 格拉奇 埃特纳红 | Graci Etna Rosso | 意大利 > 西西里 > 埃特纳 | 代表
+w-cantine-notaio | 公证人酒窖 登记簿 | Cantine del Notaio Il Repertorio Aglianico del Vulture | 意大利 > 巴西利卡塔 > 武尔图雷-艾格尼科 | 代表
+w-finca-dofi | 帕拉西奥 多菲园 | Álvaro Palacios Finca Dofí | 西班牙 > 加泰罗尼亚 > 普里奥拉托 | 名庄
+w-clos-erasmus-laurel | 伊拉斯姆斯 劳蕾尔 | Clos i Terrasses Laurel | 西班牙 > 加泰罗尼亚 > 普里奥拉托 | 代表
+w-clos-obac | 欧巴克园 | Clos de l’Obac | 西班牙 > 加泰罗尼亚 > 普里奥拉托 | 名庄
+w-alto-moncayo-veraton | 上蒙卡约 维拉顿 | Alto Moncayo Veraton | 西班牙 > 阿拉贡 > 博尔哈 | 代表
+w-juan-gil-plata | 胡安吉尔 银标 | Juan Gil Etiqueta Plata | 西班牙 > 穆尔西亚 > 胡米亚 | 常见
+w-el-nido-clio | 艾尼多 克里奥 | Bodegas El Nido Clio | 西班牙 > 穆尔西亚 > 胡米亚 | 代表
+w-casa-castillo | 卡萨卡斯蒂略 | Casa Castillo Monastrell | 西班牙 > 穆尔西亚 > 胡米亚 | 代表
+w-finca-terrerazo | 特雷拉索园 | Mustiguillo Finca Terrerazo | 西班牙 > 瓦伦西亚大区 > 特雷拉索园 | 代表
+w-crasto-douro | 克拉斯托庄园 老藤珍藏 | Quinta do Crasto Reserva Vinhas Velhas | 葡萄牙 > 杜罗河谷 > 上科尔戈 | 代表
+w-vallado-douro | 瓦拉多 杜罗红 | Quinta do Vallado Tinto | 葡萄牙 > 杜罗河谷 > 下科尔戈 | 代表
+w-chryseia-post-scriptum | 克里塞亚 附言 | Post Scriptum de Chryseia | 葡萄牙 > 杜罗河谷 | 代表
+w-mouchao | 穆尚 | Mouchão Tinto | 葡萄牙 > 阿连特茹 | 名庄
+w-williams-selyem | 威廉斯塞勒姆 俄罗斯河谷 黑皮诺 | Williams Selyem Russian River Valley Pinot Noir | 美国 > 加利福尼亚 > 索诺玛县 > 俄罗斯河谷 | 名庄
+w-kosta-browne | 科斯塔布朗 索诺玛海岸 黑皮诺 | Kosta Browne Sonoma Coast Pinot Noir | 美国 > 加利福尼亚 > 索诺玛县 > 索诺玛海岸 | 名庄
+w-merry-edwards | 梅里爱德华兹 索诺玛海岸 黑皮诺 | Merry Edwards Sonoma Coast Pinot Noir | 美国 > 加利福尼亚 > 索诺玛县 > 索诺玛海岸 | 代表
+w-flowers-pinot | 花酒庄 索诺玛海岸 黑皮诺 | Flowers Sonoma Coast Pinot Noir | 美国 > 加利福尼亚 > 索诺玛县 > 索诺玛海岸 | 代表
+w-peter-michael-pavots | 彼得迈克尔 罂粟园 | Peter Michael Les Pavots | 美国 > 加利福尼亚 > 索诺玛县 > 骑士谷 | 名庄
+w-saxum | 萨克斯姆 詹姆斯贝里园 | Saxum James Berry Vineyard | 美国 > 加利福尼亚 > 帕索罗布尔斯 > 柳溪 | 名庄
+w-tablas-creek | 塔布拉斯溪 精神 | Tablas Creek Vineyard Esprit de Tablas | 美国 > 加利福尼亚 > 帕索罗布尔斯 > 阿德莱达 | 代表
+w-justin-isosceles | 贾斯汀 等腰三角 | JUSTIN Isosceles | 美国 > 加利福尼亚 > 帕索罗布尔斯 | 代表
+w-turley-zinfandel | 特利 少年 仙粉黛 | Turley Juvenile Zinfandel | 美国 > 加利福尼亚 | 代表
+w-hahn-pinot | 哈恩 蒙特雷 黑皮诺 | Hahn Founders Pinot Noir | 美国 > 加利福尼亚 > 蒙特雷 | 平价
+w-stonecroft-syrah | 斯通克罗夫特 西拉 | Stonecroft Syrah | 新西兰 > 霍克斯湾 > 吉布利特砾石区 | 代表
+w-nga-waka-lease-block | 纳瓦卡 租地园 黑皮诺 | Nga Waka Lease Block Pinot Noir | 新西兰 > 怀拉拉帕 > 马丁堡 | 代表
+w-martinborough-te-tera | 马丁堡庄园 特特拉 黑皮诺 | Martinborough Vineyard Te Tera Pinot Noir | 新西兰 > 怀拉拉帕 > 马丁堡 | 代表
+w-greywacke-pinot | 灰瓦岩 黑皮诺 | Greywacke Pinot Noir | 新西兰 > 马尔堡 | 代表
+w-rippon | 里彭 老藤 黑皮诺 | Rippon ‘Rippon’ Mature Vine Pinot Noir | 新西兰 > 中奥塔哥 > 瓦纳卡 | 代表
+w-black-estate-home-pinot | 布莱克庄园 家园 黑皮诺 | Black Estate Home Pinot Noir | 新西兰 > 北坎特伯雷 > 怀帕拉谷 | 代表
+w-rust-en-vrede | 安宁和平 庄园混酿 | Rust en Vrede Estate | 南非 > 沿海区 > 斯泰伦博斯 | 代表
+w-thelema-merlot | 泰勒玛 梅洛 | Thelema Merlot | 南非 > 沿海区 > 斯泰伦博斯 | 代表
+w-bouchard-finlayson | 布沙尔芬莱森 加尔平峰 黑皮诺 | Bouchard Finlayson Galpin Peak Pinot Noir | 南非 > 开普南海岸 > 沃克湾 > 天地谷 | 代表
+w-columella | 萨迪家族 科卢梅拉 | Sadie Family Columella | 南非 > 沿海区 > 黑地 | 名庄
+w-mullineux | 穆利诺 克鲁夫街 红 | Mullineux Kloof Street Rouge | 南非 > 沿海区 > 黑地 | 常见
+w-warwick-trilogy | 沃里克 三部曲 | Warwick Trilogy | 南非 > 沿海区 > 斯泰伦博斯 > 西蒙斯贝格-斯泰伦博斯 | 代表
+w-viu-manent | 威玛 意外 佳美娜 | Viu Manent El Incidente Gran Carménère | 智利 > 中央山谷 > 科尔查瓜谷 | 代表
+w-caballo-loco-apalta | 瓦尔迪维索 疯马 阿帕塔 | Valdivieso Caballo Loco Grand Cru Apalta | 智利 > 中央山谷 > 科尔查瓜谷 > 阿帕塔 | 代表
+w-koyle | 科伊尔 皇家 佳美娜 | Koyle Royale Carménère | 智利 > 中央山谷 > 科尔查瓜谷 | 代表
+w-maquis-lien | 玛基斯 连恩 | Maquis Lien | 智利 > 中央山谷 > 科尔查瓜谷 | 代表
+w-perez-cruz | 佩雷斯克鲁斯 特级珍藏 赤霞珠 | Pérez Cruz Gran Reserva Cabernet Sauvignon | 智利 > 中央山谷 > 迈坡谷 | 代表
+w-cousino-macul-antiguas | 库奇诺马库 古老珍藏 赤霞珠 | Cousiño-Macul Antiguas Reservas Cabernet Sauvignon | 智利 > 中央山谷 > 迈坡谷 | 代表
+w-domus-aurea | 金宫 赤霞珠 | Domus Aurea | 智利 > 中央山谷 > 迈坡谷 | 名庄
+w-altair-sideral | 圣醅罗 星辰 | Sideral | 智利 > 中央山谷 > 卡恰波阿尔谷 | 代表
+w-matetic-eq | 马泰蒂克 EQ 西拉 | Matetic EQ Cool Climate Syrah | 智利 > 阿空加瓜大区 > 圣安东尼奥谷 | 代表
+w-neyen | 尼扬 阿帕塔之魂 | Neyen Espíritu de Apalta | 智利 > 中央山谷 > 科尔查瓜谷 > 阿帕塔 | 名庄
+w-herencia-carmenere | 胜卡罗 遗产 佳美娜 | Santa Carolina Herencia Carmenère | 智利 > 中央山谷 > 卡恰波阿尔谷 | 名庄
+w-huber-alte-burg | 胡贝尔 老城堡 黑皮诺 | Bernhard Huber Köndringer Alte Burg Spätburgunder | 德国 > 巴登 > 布赖斯高 | 名庄
+w-furst-centgrafenberg | 福斯特 岑特格拉芬贝格 黑皮诺 | Rudolf Fürst Centgrafenberg Spätburgunder GG | 德国 > 弗兰肯 | 名庄
+w-steintal-klingenberg | 石谷 克林根贝格 老藤黑皮诺 | Weingut Steintal Klingenberg Spätburgunder Alte Reben | 德国 > 弗兰肯 > 克林根贝格 | 代表
+w-becker-spatburgunder | 贝克 黑皮诺 | Friedrich Becker Spätburgunder trocken | 德国 > 法尔兹 | 代表
+w-diel-pinot-reserve | 迪尔 珍藏 黑皮诺 | Schlossgut Diel Pinot Noir Réserve Spätburgunder trocken | 德国 > 纳厄 | 代表
+w-wackerbarth-frauenkirche | 瓦克巴特宫 圣母教堂 混酿红 | Schloss Wackerbarth Edition Frauenkirche Rotwein trocken | 德国 > 萨克森 | 代表
+w-gesellmann-creitzer | 格塞尔曼 克罗伊茨人 珍藏 蓝佛朗克 | Gesellmann Blaufränkisch Creitzer Reserve Mittelburgenland DAC | 奥地利 > 布尔根兰 > 中布尔根兰 | 代表
+w-heinrich-zweigelt | 海因里希 茨威格 | Heinrich Zweigelt | 奥地利 > 布尔根兰 | 代表
+w-umathum | 乌玛图姆 茨威格 | Umathum Zweigelt | 奥地利 > 布尔根兰 | 代表
+w-krutzler-eisenberg | 克鲁茨勒 艾森贝格 蓝佛朗克 | Krutzler Blaufränkisch Eisenberg | 奥地利 > 布尔根兰 > 艾森贝格 | 代表
+w-fischer-rosalia | 菲舍尔 罗莎莉亚 蓝佛朗克 | Fischer Blaufränkisch Rosalia DAC | 奥地利 > 布尔根兰 > 罗莎莉亚 | 平价

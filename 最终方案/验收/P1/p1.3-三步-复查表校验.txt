@@ -1,0 +1,20 @@
+逐瓶复查.json 校验（P1.3 写进网站以后填的，2026-12-24）
+145 条；字段名和顺序没变；前六栏一样；状态、分数、复查照片没动。填过的一共 59 瓶。
+动了的 16 瓶：
+  triple：改动、剩余差异、证据
+  bitters：改动、剩余差异、证据
+  pineapple：改动、剩余差异、证据
+  grapefruit：剩余差异
+  cream：改动、剩余差异、证据
+  wholeegg：改动、剩余差异、证据
+  syrup：改动、剩余差异、证据
+  grenadine：改动、剩余差异、证据
+  agave：改动、剩余差异、证据
+  buttergin：剩余差异
+  gingersy：改动、剩余差异、证据
+  pandan：剩余差异
+  cocosy：剩余差异
+  spicran：剩余差异
+  spicesy：剩余差异
+  lavhoney：剩余差异
+证据图都在。

@@ -1,0 +1,208 @@
+[
+ {
+  "id": "w-beaux-freres-vineyard",
+  "seq": null,
+  "zh": "美丽兄弟 黑皮诺",
+  "aka": [],
+  "name": "Beaux Frères The Beaux Frères Vineyard Pinot Noir",
+  "maker": "Beaux Frères",
+  "reg": "us-willamette-ribbon",
+  "where": "美国 > 俄勒冈 > 威拉米特谷 > 丝带岭",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "grapesFrom": "网页",
+  "tier": "名庄",
+  "cls": "",
+  "why": "2018 年份是 Wine Spectator 2020 年度第 9；国内没查到在卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "自译或凭记忆",
+  "seen": [
+   "https://top100.winespectator.com/2020/wine/9-beaux-freres/"
+  ]
+ },
+ {
+  "id": "w-quilceda-creek-cabernet",
+  "seq": null,
+  "zh": "奎西达溪 赤霞珠",
+  "aka": [],
+  "name": "Quilceda Creek Columbia Valley Cabernet Sauvignon",
+  "maker": "Quilceda Creek",
+  "reg": "us-columbia",
+  "where": "美国 > 华盛顿州 > 哥伦比亚谷",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "grapesFrom": "网页",
+  "tier": "名庄",
+  "cls": "",
+  "why": "华盛顿州名气大的赤霞珠，2018 年份是 Wine Spectator 2022 年度第 9；国内没查到在卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "自译或凭记忆",
+  "seen": [
+   "https://top100.winespectator.com/2022/wine/wine-no-9-quilceda-creek/"
+  ]
+ },
+ {
+  "id": "w-ste-michelle-indian-wells-cabernet",
+  "seq": null,
+  "zh": "圣密夕 印第安井 赤霞珠",
+  "aka": [],
+  "name": "Chateau Ste. Michelle Indian Wells Cabernet Sauvignon",
+  "maker": "Chateau Ste. Michelle",
+  "reg": "us-columbia",
+  "where": "美国 > 华盛顿州 > 哥伦比亚谷",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "grapesFrom": "网页",
+  "tier": "常见",
+  "cls": "",
+  "why": "华盛顿州的大厂，2021 年美国销量前二十的牌子，官网有 2022 年份；国内没查到在卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "自译或凭记忆",
+  "seen": [
+   "https://www.ste-michelle.com/our-wines",
+   "https://sg.finance.yahoo.com/news/20-best-selling-wine-brands-152705198.html"
+  ]
+ },
+ {
+  "id": "w-columbia-crest-grand-estates-cabernet",
+  "seq": null,
+  "zh": "哥伦比亚山峰 大庄园 赤霞珠",
+  "aka": [],
+  "name": "Columbia Crest Grand Estates Cabernet Sauvignon",
+  "maker": "Columbia Crest",
+  "reg": "us-columbia",
+  "where": "美国 > 华盛顿州 > 哥伦比亚谷",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "grapesFrom": "网页",
+  "tier": "平价",
+  "cls": "",
+  "why": "华盛顿州的便宜样板，官网在列；国内没查到在卖",
+  "band": "ca",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "自译或凭记忆",
+  "seen": [
+   "https://www.columbiacrest.com/our-wines"
+  ]
+ },
+ {
+  "id": "w-fourteen-hands-hot-to-trot",
+  "seq": null,
+  "zh": "14 掌 红混酿",
+  "aka": [],
+  "name": "14 Hands Hot to Trot Red Blend",
+  "maker": "14 Hands",
+  "reg": "us-columbia",
+  "where": "美国 > 华盛顿州 > 哥伦比亚谷",
+  "grapes": [
+   "梅洛",
+   "西拉",
+   "赤霞珠"
+  ],
+  "grapesFrom": "凭记忆",
+  "tier": "平价",
+  "cls": "",
+  "why": "华盛顿州的便宜红混酿，官网在列；国内没查到在卖",
+  "band": "",
+  "note": "“hands”是量马有多高的单位，不是手，中文名是自己译的；酒庄网页只说是红混酿，葡萄是凭记忆写的。",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "自译或凭记忆",
+  "seen": [
+   "https://www.14hands.com/"
+  ]
+ },
+ {
+  "id": "w-mission-hill-oculus",
+  "seq": null,
+  "zh": "使命山 奥酷乐",
+  "aka": [],
+  "name": "Mission Hill Oculus",
+  "maker": "Mission Hill Family Estate",
+  "reg": "ca-bc-okanagan",
+  "where": "加拿大 > 不列颠哥伦比亚 > 奥肯那根谷",
+  "grapes": [
+   "梅洛",
+   "赤霞珠",
+   "品丽珠",
+   "小维多"
+  ],
+  "grapesFrom": "网页",
+  "tier": "名庄",
+  "cls": "",
+  "why": "加拿大波尔多式混酿里名气大的一瓶，BC 省的公营酒类店有 2020 年份",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "自译或凭记忆",
+  "seen": [
+   "https://en.wikipedia.org/wiki/Mission_Hill_Family_Estate"
+  ]
+ },
+ {
+  "id": "w-black-hills-nota-bene",
+  "seq": null,
+  "zh": "黑山 诺塔贝内",
+  "aka": [],
+  "name": "Black Hills Estate Nota Bene",
+  "maker": "Black Hills Estate",
+  "reg": "ca-bc-okanagan",
+  "where": "加拿大 > 不列颠哥伦比亚 > 奥肯那根谷",
+  "grapes": [
+   "赤霞珠",
+   "梅洛",
+   "品丽珠"
+  ],
+  "grapesFrom": "凭记忆",
+  "tier": "代表",
+  "cls": "",
+  "why": "奥肯那根谷的代表混酿，BC 省的公营酒类店有 2022 年份",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "自译或凭记忆",
+  "seen": []
+ },
+ {
+  "id": "w-casa-madero-shiraz",
+  "seq": null,
+  "zh": "马德罗之家 西拉",
+  "aka": [],
+  "name": "Casa Madero Shiraz",
+  "maker": "Casa Madero",
+  "reg": "mx-coahuila-parras",
+  "where": "墨西哥 > 科阿韦拉 > 帕拉斯谷",
+  "grapes": [
+   "西拉"
+  ],
+  "grapesFrom": "网页",
+  "tier": "代表",
+  "cls": "",
+  "why": "给墨西哥留一个位置，这家的西拉得过奖；国内没查到在卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "自译或凭记忆",
+  "seen": [
+   "https://en.wikipedia.org/wiki/Mexican_wine"
+  ]
+ }
+]

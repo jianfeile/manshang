@@ -1,0 +1,214 @@
+[
+ {
+  "id": "w-condello-predappio",
+  "seq": null,
+  "zh": "基娅拉康德洛 普雷达皮奥 桑娇维塞",
+  "aka": [],
+  "name": "Chiara Condello Romagna Sangiovese Predappio",
+  "maker": "Chiara Condello",
+  "reg": "it-romagna-sangiovese",
+  "where": "意大利 > 艾米利亚-罗马涅 > 罗马涅桑娇维塞",
+  "grapes": [
+   "桑娇维塞"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-poliziano-rosso",
+  "seq": null,
+  "zh": "波利齐亚诺 蒙特布查诺红",
+  "aka": [],
+  "name": "Poliziano Rosso di Montepulciano",
+  "maker": "Poliziano",
+  "reg": "it-toscana-rosso-montepulciano",
+  "where": "意大利 > 托斯卡纳 > 蒙特布查诺 > 蒙特布查诺红",
+  "grapes": [
+   "桑娇维塞"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "贵族酒的小弟；跟蒙特布查诺葡萄不是一回事",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-caprai-sagrantino",
+  "seq": null,
+  "zh": "卡普拉伊 科莱皮亚诺 萨格兰蒂诺",
+  "aka": [],
+  "name": "Arnaldo Caprai Collepiano Montefalco Sagrantino",
+  "maker": "Arnaldo Caprai",
+  "reg": "it-umbria-sagrantino",
+  "where": "意大利 > 翁布里亚 > 蒙特法尔科-萨格兰蒂诺",
+  "grapes": [
+   "萨格兰蒂诺"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "涩得出了名的葡萄",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-antonelli-montefalco-rosso",
+  "seq": null,
+  "zh": "安东内利 蒙特法尔科红",
+  "aka": [],
+  "name": "Antonelli San Marco Montefalco Rosso",
+  "maker": "Antonelli San Marco",
+  "reg": "it-umbria-montefalco",
+  "where": "意大利 > 翁布里亚 > 蒙特法尔科红",
+  "grapes": [
+   "桑娇维塞",
+   "萨格兰蒂诺"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-braccesca-bramasole",
+  "seq": null,
+  "zh": "拉布拉切斯卡 布拉马索莱 西拉",
+  "aka": [],
+  "name": "La Braccesca Bramasole Cortona Syrah",
+  "maker": "La Braccesca (Marchesi Antinori)",
+  "reg": "it-toscana-cortona",
+  "where": "意大利 > 托斯卡纳 > 科尔托纳",
+  "grapes": [
+   "西拉"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "《托斯卡纳艳阳下》那座小城",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-ioria-torre-del-piano",
+  "seq": null,
+  "zh": "约里亚农庄 平原塔 切萨内赛",
+  "aka": [],
+  "name": "Casale della Ioria Torre del Piano Cesanese del Piglio Superiore",
+  "maker": "Casale della Ioria",
+  "reg": "it-lazio-piglio",
+  "where": "意大利 > 拉齐奥 > 皮利奥-切萨内赛",
+  "grapes": [
+   "切萨内赛"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "罗马附近的本地葡萄",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-monaci-aiace",
+  "seq": null,
+  "zh": "莫纳奇城堡 埃阿斯 萨利切-萨伦蒂诺珍藏",
+  "aka": [],
+  "name": "Castello Monaci Aiace Salice Salentino Riserva",
+  "maker": "Castello Monaci",
+  "reg": "it-puglia-salice",
+  "where": "意大利 > 普利亚 > 萨利切-萨伦蒂诺",
+  "grapes": [
+   "黑曼罗"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "意大利靴子跟",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-altemura-negroamaro",
+  "seq": null,
+  "zh": "阿尔特穆拉庄 萨伦托黑曼罗",
+  "aka": [],
+  "name": "Masseria Altemura Salento Negroamaro",
+  "maker": "Masseria Altemura",
+  "reg": "it-puglia-salento",
+  "where": "意大利 > 普利亚 > 萨伦托 IGT",
+  "grapes": [
+   "黑曼罗"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-rivera-il-falcone",
+  "seq": null,
+  "zh": "里维拉 猎鹰 蒙特堡珍藏",
+  "aka": [],
+  "name": "Rivera Il Falcone Castel del Monte Rosso Riserva",
+  "maker": "Rivera",
+  "reg": "it-puglia-castel",
+  "where": "意大利 > 普利亚 > 蒙特堡",
+  "grapes": [
+   "黑托雅",
+   "蒙特布查诺"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "腓特烈二世的八角城堡脚下",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-planeta-cerasuolo-vittoria",
+  "seq": null,
+  "zh": "普拉内塔 维多利亚-切拉索罗",
+  "aka": [],
+  "name": "Planeta Cerasuolo di Vittoria",
+  "maker": "Planeta",
+  "reg": "it-sicilia-cerasuolo",
+  "where": "意大利 > 西西里 > 维多利亚-切拉索罗",
+  "grapes": [
+   "黑珍珠",
+   "弗莱帕托"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "西西里唯一的 DOCG",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-santadi-rocca-rubia",
+  "seq": null,
+  "zh": "桑塔迪 红岩 佳丽酿珍藏",
+  "aka": [],
+  "name": "Santadi Rocca Rubia Carignano del Sulcis Riserva",
+  "maker": "Cantina di Santadi",
+  "reg": "it-sardegna-sulcis",
+  "where": "意大利 > 撒丁岛 > 苏尔奇斯-佳丽酿",
+  "grapes": [
+   "佳丽酿"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "撒丁岛沙地上的老藤",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ }
+]

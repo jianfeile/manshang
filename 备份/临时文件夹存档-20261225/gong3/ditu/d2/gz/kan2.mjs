@@ -1,0 +1,2 @@
+/* 画压好的成品：node kan2.mjs 名 id id…（第一个画底，别的叠上） */
+import { readFileSync } from 'fs'; import { HERE } from './lib.mjs'; import { pic, HUE } from './pic.mjs'; import { toR } from './shou.mjs'; const Z = JSON.parse(readFileSync(HERE + 'zhen-eu.tmp.json')), [, , name, ...ids] = process.argv; pic(name, ids.map((id, i) => ({ rings: toR(Z[id].g[0][0] === '=' ? Z[Z[id].g[0].slice(1)].g : Z[id].g), fill: HUE[i % 12], stroke: i ? '#222' : '#c03030', lw: i ? 1 : 3, a: i ? .5 : .35 })), ids.slice(1).map(id => [...Z[id].c, id.split('-').pop()]), undefined, { w: 1000, h: 1000 });

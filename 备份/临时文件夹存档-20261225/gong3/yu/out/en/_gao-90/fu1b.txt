@@ -1,0 +1,9 @@
+fr-bordeaux-margaux.one	A touch less tannic than its neighbours, fruity and fine in texture. The scent keeps growing with age.
+fr-bordeaux-castillon.one	Deep red, fruity, quite muscular. Four to nine years old is about right.
+fr-bourgogne-pommard.one	The burliest, most tannic Côte de Beaune: dark colour, dark fruit. It needs a few years.
+fr-bourgogne-volnay.one	Pommard’s next-door opposite: light, fine, all flowers and red berries.
+fr-bourgogne-beaune-villages.one	Deep-coloured, fairly full: red and black fruit, medium tannin. Good for a few years.
+fr-bourgogne-hautes-nuits.one	Cooler on the hilltops, so lighter, brisker. Red berries; drink it within a few years.
+fr-languedoc-paysdoc.known	Some 900 million bottles a year, from France’s most widely planted IGP. The label says Pays d’Oc.
+fr-sudouest-cahors.one	Purple-black, all blackberry and spice, very tannic when young. For grilled meat or braised duck.
+it-toscana-chianti-senesi.one	Delicately floral, soft, balanced, a bit savoury, lightly tannic. One to drink young.

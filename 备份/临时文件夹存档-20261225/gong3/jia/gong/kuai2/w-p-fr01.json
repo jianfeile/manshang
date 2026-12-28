@@ -1,0 +1,1682 @@
+[
+ {
+  "id": "w-saga-bordeaux",
+  "seq": null,
+  "zh": "拉菲传说 波尔多红",
+  "short": "拉菲传说",
+  "aka": [
+   "传说波尔多",
+   "Saga R"
+  ],
+  "name": "Saga R Bordeaux Rouge",
+  "maker": "Domaines Barons de Rothschild (Lafite)",
+  "mz": "拉菲集团",
+  "reg": "fr-bordeaux-aoc",
+  "cls": "波尔多 AOC",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "梅洛",
+   "赤霞珠"
+  ],
+  "abv": "12.5–13.5",
+  "lev": [
+   2.5,
+   2,
+   3,
+   2.5
+  ],
+  "kw": [
+   "覆盆子",
+   "红醋栗",
+   "樱桃"
+  ],
+  "depth": 3,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2017,
+  "y1": 2024,
+  "type": "bdx-basic",
+  "now": {
+   "p": 99,
+   "c": "CNY",
+   "d": "2026-12-25",
+   "s": "买购网上列的单瓶价",
+   "u": "https://www.maigoo.com/brand/product_19167.html",
+   "k": "参考价"
+  },
+  "text": {
+   "one": "拉菲集团不进木桶的平价波尔多，99 元，图的是新鲜红果子味。",
+   "what": [
+    "跟“传奇”是一家人，价钱也差不多，路子不同：传奇的赤霞珠更重，还有一小部分进过木桶；这瓶梅洛更多，一滴都不进桶。怕涩、怕木头味的，挑传说。",
+    "葡萄收自两海之间，那是波尔多两条河中间的一大片地，跟拉菲古堡所在的波亚克不挨着。"
+   ],
+   "money": [
+    "买购网上单瓶标 99 元，旁边的传奇也标 99 元，页面没写是哪一天的价，也没写年份。标上有“拉菲”，瓶里是大区酒，按大区酒的价付钱就对了。"
+   ],
+   "now": [
+    "没进过木桶的酒，喝的就是头几年的果子味。2024 年份现在开正好，别拖过 2030 年。放久了红果子味先没，只剩下酸。"
+   ],
+   "get": "国内网店有，跟传奇常摆在一起，中文名就差一个字，下单前再看一眼。",
+   "nose": "覆盆子、红醋栗，像刚洗好的一碗小红果。找不着香草味、烤木头味，因为没进过桶。",
+   "mouth": "圆，软，果子味直接，涩只有一点点。",
+   "end": "收得快，留一点红果子的酸。",
+   "cmp": "跟木桐嘉棣一样是红果子味、一样酸，比它再轻一点，涩也少一点。木桐嘉棣多一层甜香料，传说没有。",
+   "land": [
+    "加龙河在南，多尔多涅河在北，中间夹着的就是两海之间。这里出的红葡萄酒，标上多半只写 Bordeaux，所以你在瓶子上找不到“两海之间”。"
+   ],
+   "food": [
+    [
+     "番茄炒蛋",
+     "都是酸甜口，果子味接得上。"
+    ],
+    [
+     "白切鸡",
+     "肉清淡，酒也轻，谁也不压谁。"
+    ],
+    [
+     "牛肉馅饼",
+     "有点油，它的酸能解一解。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-legende-bordeaux",
+     "同一家的，赤霞珠多，有木桶味，涩一些"
+    ],
+    [
+     "w-mouton-cadet",
+     "木桐家的，也是红果子味，多点甜香料"
+    ],
+    [
+     "w-paradis-casseuil",
+     "同一个集团，有自己园子的小庄"
+    ]
+   ],
+   "label": [
+    [
+     "Saga",
+     "传说，一家子的长故事"
+    ],
+    [
+     "Domaines Barons de Rothschild (Lafite)",
+     "拉菲罗斯柴尔德集团，不等于拉菲古堡"
+    ],
+    [
+     "Bordeaux",
+     "葡萄可以来自整个波尔多"
+    ]
+   ],
+   "story": [
+    "这家人 1868 年起在波尔多做酒，1999 年才开了“传说”这条线。同一个系列还有白的，红的另有梅多克、圣埃美隆、波亚克三款，那三款都进木桶，八个月到一年。买的时候看清标上写的是哪儿。"
+   ],
+   "myth": [
+    [
+     "传说是拉菲古堡的副牌",
+     "古堡在波亚克，传说波尔多红的葡萄从两海之间收，两块地。古堡的副牌叫拉菲珍宝。"
+    ]
+   ],
+   "src": [
+    [
+     "拉菲集团官网：传说系列",
+     "https://www.lafite.com/fr/saga-r/"
+    ],
+    [
+     "拉菲集团官网：传奇系列",
+     "https://www.lafite.com/fr/les-legendes-r/"
+    ],
+    [
+     "买购网：拉菲产品和参考价",
+     "https://www.maigoo.com/brand/product_19167.html"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "单瓶 750ml 标 99 元，页面没写日期和年份；同页传奇单瓶也是 99 元",
+    "https://www.maigoo.com/brand/product_19167.html"
+   ],
+   [
+    "1999 年创立；波尔多红梅洛占比更高，配赤霞珠；不用橡木桶；覆盆子、醋栗；葡萄来自两海之间；同系列梅多克桶陈 8 个月、圣埃美隆和波亚克 12 个月；家族 1868 年起在波尔多酿酒",
+    "https://www.lafite.com/fr/saga-r/"
+   ],
+   [
+    "传奇以赤霞珠为主，部分进木桶",
+    "https://www.lafite.com/fr/les-legendes-r/"
+   ],
+   [
+    "系列里有 Bordeaux、Pauillac、Médoc、Saint-Emilion",
+    "https://winedirectory.lafite.com/fr/le-repertoire-des-vins"
+   ],
+   [
+    "两海之间在加龙河、多尔多涅河之间，红酒多半标成 Bordeaux 或 Bordeaux Supérieur",
+    "https://en.wikipedia.org/wiki/Entre-Deux-Mers"
+   ],
+   [
+    "酒精度没查到，范围是估的",
+    ""
+   ],
+   [
+    "年份是估的，买购网没标年份",
+    ""
+   ],
+   [
+    "名单里把赤霞珠排在前头，官网说梅洛更多，按官网改了",
+    "https://www.lafite.com/fr/saga-r/"
+   ],
+   [
+    "樱桃味按同类写的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-baron-de-lestac",
+  "seq": null,
+  "zh": "莱斯塔克男爵",
+  "short": "莱斯塔克男爵",
+  "aka": [
+   "Lestac"
+  ],
+  "name": "Baron de Lestac Bordeaux Rouge",
+  "maker": "Castel",
+  "mz": "卡斯特集团",
+  "reg": "fr-bordeaux-aoc",
+  "cls": "波尔多 AOC",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "赤霞珠",
+   "梅洛"
+  ],
+  "abv": "12–13",
+  "lev": [
+   3,
+   3,
+   3,
+   2
+  ],
+  "kw": [
+   "黑加仑",
+   "李子",
+   "香草",
+   "烤面包"
+  ],
+  "depth": 3.5,
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2017,
+  "y1": 2024,
+  "type": "bdx-basic",
+  "text": {
+   "one": "卡斯特集团走量的波尔多，带点木桶味，除了瓶装还有大盒装。",
+   "what": [
+    "一个酒商的牌子，名字里有男爵，可别当成哪座城堡。红的用赤霞珠和梅洛兑，官网说在橡木桶里养过，标的是普通波尔多。大盒装叫盒中袋，纸盒里套着个带龙头的酒袋。",
+    "这牌子还有白的。往上有一款叫 Les Hauts de Lestac，标的是上梅多克，名字像，别拿混。"
+   ],
+   "money": [
+    "走量的普通波尔多，价钱照着法国超市去量：E.Leclerc 里别的牌子的超级波尔多，便宜的标 4.25 欧，贵一点的 8.90 欧。高出一大截的别买。"
+   ],
+   "now": [
+    "走量的波尔多，趁新鲜喝，2024 年份放到 2030 年前就该喝掉了。搁久了果子味散光，只剩木头味和一点干涩。"
+   ],
+   "get": "国内碰上了，先看背标的进口商，再看是瓶装还是盒装。",
+   "nose": "黑加仑、李子，加上木桶带来的香草和烤面包味。",
+   "mouth": "不轻不重，涩有一点，像放凉的浓茶，不难入口。",
+   "end": "果味先走，木头味多待一会儿，总共也没几秒。",
+   "cmp": "厚薄、涩、酸都跟红魔鬼差不多。红魔鬼的果子更熟，带咖啡味；它素一些，多的是烤面包味。",
+   "land": [
+    "牌子酒不靠哪一块地。Bordeaux 这一级准许从整个大区收葡萄，哪年哪边长得好，就多收哪边，兑出来年年一个味。你买的是稳，尝不出村子。"
+   ],
+   "food": [
+    [
+     "蒜苔炒肉",
+     "肉丝有油，蒜苔有青味，跟赤霞珠合得来。"
+    ],
+    [
+     "酱牛肉",
+     "咸香紧实，那点涩有肉可抓。"
+    ],
+    [
+     "芝士焗饭",
+     "奶味一裹，木头味就柔了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-mouton-cadet",
+     "也是大牌子，红果子味多，涩轻"
+    ],
+    [
+     "w-legende-bordeaux",
+     "拉菲集团的，国内好买，八十多块"
+    ],
+    [
+     "w-thomas-barton-bordeaux",
+     "爱尔兰人开的老酒商，李子味带烟熏"
+    ]
+   ],
+   "label": [
+    [
+     "Baron",
+     "男爵，这里只是牌子名的一半"
+    ],
+    [
+     "Bordeaux",
+     "波尔多大区级，不限村子"
+    ],
+    [
+     "Élevé en fût de chêne",
+     "标上有这行，就是在橡木桶里放过"
+    ],
+    [
+     "Bag-in-Box",
+     "盒中袋，开了能多放些日子"
+    ]
+   ],
+   "story": [
+    "2007 年它卖了大约 900 万瓶，在波尔多的牌子里排第三，前头是木桐嘉棣和 Malesan，后面这个也是卡斯特自家的。卡斯特 1949 年由皮埃尔·卡斯特创办，2015 年一年出了 6.4 亿瓶酒。这牌子已经出过四十周年的限量瓶。"
+   ],
+   "src": [
+    [
+     "莱斯塔克男爵官网",
+     "https://www.barondelestac.com/"
+    ],
+    [
+     "维基百科：卡斯特集团",
+     "https://en.wikipedia.org/wiki/Castel_Group"
+    ],
+    [
+     "E.Leclerc（法国超市）：同级酒的价",
+     "https://www.e.leclerc/recherche?q=reignac"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "红的是赤霞珠和梅洛，带橡木味，波尔多 AOC；另有白的；瓶装和盒中袋；高一档的 Les Hauts de Lestac 是上梅多克 AOC",
+    "https://en.wikipedia.org/wiki/Castel_Group"
+   ],
+   [
+    "2007 年约 75 万箱、900 万瓶，第三，仅次于 Mouton Cadet、Malesan，增长最快",
+    "https://en.wikipedia.org/wiki/Castel_Group"
+   ],
+   [
+    "Castel 1949 年 Pierre Castel 创立，总部波尔多，2015 年产 6.4 亿瓶，非洲 1600 公顷葡萄园",
+    "https://en.wikipedia.org/wiki/Castel_Group"
+   ],
+   [
+    "E.Leclerc 搜 baron de lestac，没有这款；Vinello、BC 省也没有",
+    "https://www.e.leclerc/recherche?q=baron+de+lestac"
+   ],
+   [
+    "同店 2026-12-25：Château Reignac de Tizac 2025 标 4.25 欧，Château de Reignac 2024 标 8.90 欧，都是超级波尔多",
+    "https://www.e.leclerc/recherche?q=reignac"
+   ],
+   [
+    "官网说做了将近四十年，出了四十周年限量版",
+    "https://www.barondelestac.com/"
+   ],
+   [
+    "年份是估的，没有店页可以对",
+    ""
+   ],
+   [
+    "酒精度 12–13 是照普通波尔多估的",
+    ""
+   ],
+   [
+    "官网写梅洛、赤霞珠、品丽珠三种葡萄，美国橡木桶 6 个月；木香、红果，涩圆软。英文维基只写赤霞珠和梅洛，gr 没动",
+    "https://www.barondelestac.com/fr/nos-vins/bordeaux-rouge"
+   ],
+   [
+    "味道多半按同类写的，木桶味有出处",
+    "https://www.barondelestac.com/"
+   ]
+  ]
+ },
+ {
+  "id": "w-thomas-barton-bordeaux",
+  "seq": null,
+  "zh": "巴顿嘉斯蒂 托马斯巴顿珍藏 波尔多红",
+  "short": "托马斯巴顿",
+  "aka": [
+   "B&G 托马斯巴顿",
+   "巴顿嘉斯蒂珍藏"
+  ],
+  "name": "Thomas Barton Réserve Bordeaux Rouge",
+  "maker": "Barton & Guestier",
+  "mz": "巴顿嘉斯蒂",
+  "reg": "fr-bordeaux-aoc",
+  "cls": "波尔多 AOC",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "梅洛",
+   "赤霞珠"
+  ],
+  "abv": "13.5",
+  "lev": [
+   3.5,
+   3,
+   3,
+   3
+  ],
+  "kw": [
+   "李子",
+   "紫罗兰",
+   "烟熏"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0,
+  "vin": 2018,
+  "y0": 2017,
+  "y1": 2022,
+  "type": "bdx-cru",
+  "now": {
+   "p": 13.88,
+   "c": "EUR",
+   "d": "2026-12-25",
+   "s": "Vinello（德国网店）",
+   "u": "https://www.vinello.eu/thomas-barton-rouge-bordeaux-reserve-barton-und-guestier"
+  },
+  "text": {
+   "one": "拿爱尔兰创始人名字做招牌的波尔多，进过木桶，李子味带点烟熏。",
+   "what": [
+    "巴顿嘉斯蒂是波尔多的老酒商，自己挑葡萄、挑酒来兑。托马斯巴顿珍藏是它家进木桶的一个系列，这瓶只标大区，是里头便宜的，梅洛配赤霞珠，酒精度 13.5。",
+    "同一个系列还有梅多克、玛歌、圣朱利安，名字只差产区那几个字，价能差出一倍多，看准再付钱。"
+   ],
+   "money": [
+    "德国网店 Vinello 含税 13.88 欧，没写这是 2017 还是 2018 年份的价。同店同系列的梅多克 16.18 欧，玛歌和圣朱利安都是 31.98 欧。你多付的钱，付在产区名字上。"
+   ],
+   "now": [
+    "网店页面上能选 2017 和 2018 两个年份。2018 年份现在喝正合适，到 2032 年都在好时候，2037 年前喝完。酒庄说这个系列经得住放，不过这瓶只是大区酒，别当名庄那样存。"
+   ],
+   "get": "德国网店有货。认准 Thomas Barton 这几个字。",
+   "nose": "李子打头，后面有紫罗兰，再闻是一缕烟熏味。",
+   "mouth": "比一般大区酒厚一点，李子是熟透的，涩很细，木头味不抢。",
+   "end": "果味退了，烟熏味还在舌根上待一会儿。",
+   "cmp": "跟吉佳乐世家那瓶罗讷河谷红差不多厚、差不多涩。罗讷那瓶黑胡椒味冲，酒劲大一截；这瓶是李子加烟熏，喝着不烧。",
+   "land": [
+    "标上只写了 Bordeaux，没说葡萄从哪几个村来。酒庄讲的是另一头：产量压低，葡萄挑得严，发酵完再进木桶。所以这瓶的味道，多半是酒窖里做出来的。"
+   ],
+   "food": [
+    [
+     "葱爆羊肉",
+     "羊肉的膻，有烟熏味盖着。"
+    ],
+    [
+     "黑椒牛柳",
+     "酱汁浓，这酒的身子扛得住。"
+    ],
+    [
+     "香菇烧鸡",
+     "菌菇的鲜跟木桶味是一路的。"
+    ],
+    [
+     "洋葱汤",
+     "甜洋葱、烤奶酪，正好垫住那点涩。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-leoville-barton",
+     "也姓巴顿的圣朱利安二级庄，贵得多"
+    ],
+    [
+     "w-baron-de-lestac",
+     "卡斯特集团的牌子，也有橡木味"
+    ],
+    [
+     "w-riscal-reserva",
+     "西班牙的，木头味更重，带桂皮、香草"
+    ]
+   ],
+   "label": [
+    [
+     "Barton & Guestier",
+     "巴顿和嘉斯蒂，两家人的姓"
+    ],
+    [
+     "Réserve",
+     "珍藏。在法国这个词没有法定标准"
+    ],
+    [
+     "Thomas Barton",
+     "创始人的名字"
+    ],
+    [
+     "Bordeaux",
+     "波尔多大区级"
+    ]
+   ],
+   "story": [
+    "1725 年，托马斯·巴顿从爱尔兰来到波尔多做酒买卖。官网说，他后来成了城里分量很重的酒商。这家公司一直开到现在，2025 年刚过了 300 岁。"
+   ],
+   "src": [
+    [
+     "巴顿嘉斯蒂官网：托马斯巴顿珍藏",
+     "https://www.barton-guestier.com/our-wines/aoc-wines-thomas-barton-reserve/"
+    ],
+    [
+     "巴顿嘉斯蒂官网",
+     "https://www.barton-guestier.com/"
+    ],
+    [
+     "Vinello：单品页",
+     "https://www.vinello.eu/thomas-barton-rouge-bordeaux-reserve-barton-und-guestier"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "0.75 升含税 13.88 欧，不含运费；酒精度 13.5；梅洛和赤霞珠（页面每次都把梅洛写前头），没给比例；李子、紫罗兰、烟熏；年份可选 2017、2018，没说价是哪一年的",
+    "https://www.vinello.eu/thomas-barton-rouge-bordeaux-reserve-barton-und-guestier"
+   ],
+   [
+    "同店梅多克 16.18 欧，玛歌、圣朱利安 31.98 欧",
+    "https://www.vinello.eu/barton-guestier"
+   ],
+   [
+    "1725 年托马斯·巴顿从爱尔兰到波尔多，成为重要酒商；系列产量低、严格分选、发酵后进橡木桶；酒庄说有陈年潜力",
+    "https://www.barton-guestier.com/our-wines/aoc-wines-thomas-barton-reserve/"
+   ],
+   [
+    "2025 年 300 周年",
+    "https://www.barton-guestier.com/"
+   ],
+   [
+    "木桶这事：Vinello 正文说法国橡木桶约 12 个月，参数栏又写不锈钢罐，两处打架，所以没写几个月；以官网“进橡木桶”为准",
+    "https://www.vinello.eu/thomas-barton-rouge-bordeaux-reserve-barton-und-guestier"
+   ],
+   [
+    "适饮类型按“中级庄、村级”套的，凭官网说经得住放；年份滑条的 2022 是估的",
+    "https://www.barton-guestier.com/our-wines/aoc-wines-thomas-barton-reserve/"
+   ],
+   [
+    "涩、轻重按同类写的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-clarendelle",
+  "seq": null,
+  "zh": "克兰朵 波尔多红",
+  "short": "克兰朵",
+  "aka": [
+   "克兰朵帝龙",
+   "侯伯王克兰朵"
+  ],
+  "name": "Clarendelle Bordeaux Rouge",
+  "maker": "Clarence Dillon Wines",
+  "mz": "克拉伦斯·狄龙酒业",
+  "reg": "fr-bordeaux-aoc",
+  "cls": "波尔多 AOC",
+  "rk": [],
+  "tier": "常见",
+  "gr": [
+   "梅洛",
+   "赤霞珠",
+   "品丽珠"
+  ],
+  "abv": "13–14",
+  "lev": [
+   3.5,
+   3,
+   3,
+   3
+  ],
+  "kw": [
+   "李子",
+   "红果子",
+   "雪松",
+   "甘草"
+  ],
+  "depth": 3.5,
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0,
+  "vin": 2021,
+  "y0": 2014,
+  "y1": 2021,
+  "type": "bdx-cru",
+  "now": {
+   "p": 99.5,
+   "c": "CNY",
+   "d": "2026-12-23",
+   "s": "京东（什么值得买上看到的）",
+   "u": "https://www.smzdm.com/p/187884043/",
+   "k": "清仓价，买两件"
+  },
+  "ps": [
+   {
+    "p": 35.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "侯伯王的东家另做的一个牌子，标的是普通波尔多，喝着细，不冲。",
+   "what": [
+    "用梅洛、赤霞珠、品丽珠三样兑。官网说得明白，要的是匀称、细致，不是力气。",
+    "官网列着 2003 到 2021 十几个年份，中间缺 2008 和 2020，是没做还是没列，页面没说。它也有白的，买时看清 Rouge 这个词。"
+   ],
+   "money": [
+    "京东活动价标 599 元，十二月下旬领券买两件，合 99.5 元一瓶。底下有人说这是清仓，新年份要贵得多，别拿它当平常价。加拿大 BC 省的公开价目上是 35.99 加元，税另算。"
+   ],
+   "now": [
+    "官网最新列到 2021 年份，现在喝正好，2035 年前喝完就行。清仓便宜的那种多半年头老，下单前问清是哪一年，太老的果子味就薄了。"
+   ],
+   "get": "国内京东有，价钱跳得厉害。先看年份再看价，清仓货早点喝。",
+   "nose": "李子和红果子，带一点雪松、甘草。凑近了才闻得全。",
+   "mouth": "滑，细，厚薄适中。涩有一点，不硌嘴。",
+   "end": "慢慢淡下去，留点木头和甘草。",
+   "cmp": "靓茨伯结实，涩和劲都足，嚼得出来。它收着来，涩少一大截，也薄一些，不用等上十年。",
+   "land": [
+    "葡萄出自哪几块地，官网没说。三样葡萄各干各的活：梅洛管圆润，赤霞珠管涩劲，品丽珠添点香。大区酒能这么跨着村子搭，名庄反倒受自家园子的限。"
+   ],
+   "food": [
+    [
+     "啤酒鸭",
+     "鸭肉有油有嚼头，涩味正好有处使。"
+    ],
+    [
+     "土豆炖牛腩",
+     "炖得软，跟酒的滑劲儿对得上。"
+    ],
+    [
+     "蘑菇炒肉片",
+     "菌子的土味把雪松味勾出来。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-clarence-de-haut-brion",
+     "这才是侯伯王的副牌，贵得多"
+    ],
+    [
+     "w-mouton-cadet",
+     "木桐家的牌子酒，果味直白，国内好买"
+    ],
+    [
+     "w-la-lagune",
+     "想尝列级庄，这家四十来欧"
+    ]
+   ],
+   "label": [
+    [
+     "Clarendelle",
+     "牌子名，克兰朵"
+    ],
+    [
+     "Clarence Dillon",
+     "克拉伦斯·狄龙，人名，也是公司名"
+    ],
+    [
+     "Bordeaux",
+     "波尔多大区级"
+    ],
+    [
+     "Rouge",
+     "红葡萄酒"
+    ]
+   ],
+   "story": [
+    "1935 年，纽约银行家克拉伦斯·狄龙买下侯伯王。过了 70 年，2005 年，卢森堡的罗伯特亲王开了克兰朵这个牌子。头一款是 2002 年份的红酒，压了三年，2005 年底才拿出来卖。"
+   ],
+   "myth": [
+    [
+     "克兰朵是侯伯王的副牌",
+     "东家一样，酒是两路。侯伯王的副牌叫 Le Clarence de Haut-Brion，标佩萨克-雷奥良；它只标 Bordeaux。"
+    ]
+   ],
+   "src": [
+    [
+     "克兰朵官网：来历",
+     "https://www.clarendelle.com/"
+    ],
+    [
+     "克兰朵官网：波尔多红",
+     "https://www.clarendelle.com/les-vins/bordeaux-rouge/"
+    ],
+    [
+     "什么值得买：京东价",
+     "https://www.smzdm.com/p/187884043/"
+    ],
+    [
+     "BC 省专卖公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "京东活动价 599 元，满 1 件减 100，再用 1198-899 的券，买 2 件折 99.5 元一瓶，2026-12-23；没标年份，标题写清仓，评论说新年份贵得多",
+    "https://www.smzdm.com/p/187884043/"
+   ],
+   [
+    "BC 省 35.99 加元，0.75 升，没标年份",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "卢森堡罗伯特亲王 2005 年创立，首款 2002 年份波尔多红 2005 年底上市",
+    "https://www.clarendelle.com/"
+   ],
+   [
+    "赤霞珠、梅洛、品丽珠，没给比例；列出的年份 2003 到 2021，没有 2008 和 2020；风格讲匀称细致，不求力量",
+    "https://www.clarendelle.com/les-vins/bordeaux-rouge/"
+   ],
+   [
+    "1935 年克拉伦斯·狄龙买下侯伯王（队里别人打开过的网页）",
+    "https://www.haut-brion.com/en/history/"
+   ],
+   [
+    "葡萄先后次序没查到，是估的",
+    ""
+   ],
+   [
+    "酒精度没查到，范围是估的",
+    ""
+   ],
+   [
+    "味道词按同类写的，“细、不求力量”来自官网",
+    "https://www.clarendelle.com/les-vins/bordeaux-rouge/"
+   ],
+   [
+    "适饮类型按“中级庄、村级”套，依据是它放三年才上市",
+    "https://www.clarendelle.com/"
+   ]
+  ]
+ },
+ {
+  "id": "w-bad-boy",
+  "seq": null,
+  "zh": "坏男孩",
+  "short": "坏男孩",
+  "aka": [
+   "坏小子",
+   "图内文坏男孩"
+  ],
+  "name": "Bad Boy Bordeaux",
+  "maker": "Thunevin",
+  "mz": "图内文酒庄",
+  "reg": "fr-bordeaux-aoc",
+  "cls": "波尔多 AOC",
+  "rk": [],
+  "tier": "常见",
+  "gr": [
+   "梅洛"
+  ],
+  "abv": "13–14.5",
+  "lev": [
+   3.5,
+   3,
+   3,
+   3.5
+  ],
+  "kw": [
+   "黑樱桃",
+   "李子",
+   "可可",
+   "香草"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2016,
+  "y0": 2006,
+  "y1": 2019,
+  "type": "bdx-cru",
+  "now": {
+   "p": 186,
+   "c": "CNY",
+   "v": 2016,
+   "d": "2026-12-13",
+   "s": "京东（什么值得买上看到的）",
+   "u": "https://www.smzdm.com/p/187758802/",
+   "k": "促销价"
+  },
+  "ps": [
+   {
+    "p": 118,
+    "c": "CNY",
+    "d": "2026-12-10",
+    "s": "京东（什么值得买上看到的）",
+    "u": "https://www.smzdm.com/p/187025196/",
+    "k": "两件折单瓶，已过期"
+   }
+  ],
+  "text": {
+   "one": "圣埃美隆“车库酒”的老板图内文做的大区酒，名字不正经，果子熟，肉头厚。",
+   "what": [
+    "图内文（Thunevin）是圣埃美隆的酒商，自家名庄叫瓦兰德鲁。坏男孩是他挂自己名字卖的波尔多，不标村子。买过的人说，酒标上几种葡萄，梅洛写在前头；各占多少，官网没写。"
+   ],
+   "money": [
+    "十二月的京东，2016 年份促销 186 元一瓶；没标年份的那条，满两件打七折，合 118 元一瓶，已经过期。两条差出近七十块，不急就等打折。"
+   ],
+   "now": [
+    "2016 年份放了十来年，现在喝正好，2035 年前喝完。什么值得买上喝过的人说，2016 的匀称，2018 的更肥，2019 的还嫩，涩得明显。网上还有 2006 年的，按年头算已经老了，别碰。"
+   ],
+   "get": "国内京东常见，几个年份混着卖，下单前把年份看清楚。",
+   "nose": "熟黑樱桃、李子，带点可可和香草。",
+   "mouth": "肉多，果子熟，涩在后头跟着，年份越新越明显。",
+   "end": "果味厚，尾巴上有点烘烤的苦香。",
+   "cmp": "黄尾西拉软得像果酱，几乎不涩。坏男孩也是熟果子，可厚一些，涩和酸都多一截，没那么甜。",
+   "land": [
+    "图内文的本钱在圣埃美隆，那是右岸，梅洛的老家。坏男孩只标 Bordeaux，葡萄出自哪些村，官网页面上没写。喝着圆、果子熟，是梅洛的脾气。"
+   ],
+   "food": [
+    [
+     "糖醋排骨",
+     "酱汁酸甜，熟果子味顶得住。"
+    ],
+    [
+     "铁板牛肉",
+     "有油有焦香，跟烘烤味一路。"
+    ],
+    [
+     "汉堡",
+     "肉饼的油刚好解涩，也不用讲究。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-valandraud",
+     "图内文自家的名庄，圣埃美隆，贵得多"
+    ],
+    [
+     "w-marjosse",
+     "也是梅洛多的大区酒，更清爽"
+    ],
+    [
+     "w-montes-alpha-cabernet",
+     "智利的，更稠，咖啡烟草味重"
+    ]
+   ],
+   "label": [
+    [
+     "Bad Boy",
+     "坏男孩，英文直接当了酒名"
+    ],
+    [
+     "Thunevin",
+     "图内文，做酒的人的姓"
+    ],
+    [
+     "Merlot",
+     "梅洛，葡萄名，排在前头的一般用得多"
+    ],
+    [
+     "Bordeaux",
+     "波尔多大区级"
+    ]
+   ],
+   "story": [
+    "1989 年，图内文和妻子在圣埃美隆买了 0.6 公顷地，比一个足球场还小，酿酒就在旧车库里，“车库酒”是这么来的。1991 年头一回出酒，1500 瓶，维基百科记的价是 13 欧，到 1997 年已经 91 欧。那是瓦兰德鲁，不是坏男孩。"
+   ],
+   "src": [
+    [
+     "图内文官网：坏男孩",
+     "https://www.thunevin.com/en/bad-boy/"
+    ],
+    [
+     "维基百科：图内文",
+     "https://en.wikipedia.org/wiki/Jean-Luc_Thunevin"
+    ],
+    [
+     "什么值得买：2016 年份",
+     "https://www.smzdm.com/p/187758802/"
+    ],
+    [
+     "什么值得买：促销和年份评论",
+     "https://www.smzdm.com/p/187025196/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "京东 2016 年份 750ml 促销 186 元一件，2026-12-13",
+    "https://www.smzdm.com/p/187758802/"
+   ],
+   [
+    "京东活动价 168.57 元，满 2 件 7 折，2 件约 236 元，合 118 元一瓶，2026-12-10，已过期，没标年份",
+    "https://www.smzdm.com/p/187025196/"
+   ],
+   [
+    "喝过的网友说 2016 均衡、2018 肥美、2019 年轻涩感明显；2006 有人说贵 10 元、是晚装瓶；一位网友说酒标把梅洛排在前头，比例没标",
+    "https://www.smzdm.com/p/187025196/"
+   ],
+   [
+    "Thunevin 出品，地址在圣埃美隆，官网没写比例和度数",
+    "https://www.thunevin.com/en/bad-boy/"
+   ],
+   [
+    "1989 年与妻子在圣埃美隆买 0.6 公顷，旧车库改酒窖；1991 年首个年份 1500 瓶，13 欧，1997 年 91 欧（说的是 Valandraud）；车库酒先驱",
+    "https://en.wikipedia.org/wiki/Jean-Luc_Thunevin"
+   ],
+   [
+    "名单里写有品丽珠，只有一条网友评论提到“梅洛、赤霞珠、品丽珠”，官网没写，没采用",
+    "https://www.smzdm.com/p/187025196/"
+   ],
+   [
+    "滑条年份 2006 到 2019，是照网友提到的年份写的",
+    "https://www.smzdm.com/p/187025196/"
+   ],
+   [
+    "酒精度没查到，范围是估的",
+    ""
+   ],
+   [
+    "口味词按同类写的",
+    ""
+   ],
+   [
+    "适饮类型是估的，按网友说“2016 正好”套的",
+    "https://www.smzdm.com/p/187025196/"
+   ],
+   [
+    "名单说酒标上有黑绵羊，没打开到能证实的网页，正文没写",
+    "没查到"
+   ]
+  ]
+ },
+ {
+  "id": "w-marjosse",
+  "seq": null,
+  "zh": "玛久思",
+  "short": "玛久思",
+  "aka": [
+   "玛久思庄园"
+  ],
+  "name": "Château Marjosse Rouge",
+  "maker": "Château Marjosse",
+  "mz": "玛久思酒庄",
+  "reg": "fr-bordeaux-aoc",
+  "cls": "波尔多 AOC",
+  "rk": [],
+  "tier": "常见",
+  "gr": [
+   "梅洛",
+   "赤霞珠",
+   "品丽珠",
+   "马尔贝克"
+  ],
+  "abv": "13–14.5",
+  "lev": [
+   3,
+   2.5,
+   3,
+   3.5
+  ],
+  "kw": [
+   "红果子",
+   "紫罗兰",
+   "李子"
+  ],
+  "depth": 3.5,
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0,
+  "vin": 2020,
+  "y0": 2018,
+  "y1": 2021,
+  "type": "bdx-cru",
+  "now": {
+   "p": 12.5,
+   "c": "EUR",
+   "v": 2020,
+   "d": "2026-12-25",
+   "s": "Chateaunet（波尔多酒商）",
+   "u": "https://www.chateaunet.com/chateau-marjosse-1143150-chateau-marjosse-bordeaux-rouge-2021-075",
+   "k": "起价"
+  },
+  "ps": [
+   {
+    "p": 10,
+    "c": "EUR",
+    "v": 2021,
+    "d": "2026-12-25",
+    "s": "Chateaunet（波尔多酒商）",
+    "u": "https://www.chateaunet.com/chateau-marjosse-1143150-chateau-marjosse-bordeaux-rouge-2021-075",
+    "k": "按升价折"
+   },
+   {
+    "p": 140,
+    "c": "CNY",
+    "v": 2019,
+    "d": "2026-12-01",
+    "s": "京东（什么值得买上看到的）",
+    "u": "https://www.smzdm.com/p/187081519/",
+    "k": "促销价"
+   },
+   {
+    "p": 30,
+    "c": "CAD",
+    "v": 2018,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "白马庄掌门人自己家的园子，标着普通波尔多，十来欧。",
+   "what": [
+    "庄主皮埃尔·吕顿自己的产业。一共 71 公顷，红葡萄约 50 公顷，种着梅洛、赤霞珠、品丽珠和马尔贝克。这家还出白的，标的是两海之间。"
+   ],
+   "money": [
+    "波尔多酒商 Chateaunet 上，2020 年份 12.50 欧起，2021 年份折下来 10 欧。京东上 2019 年份促销 140 元，比法国贵一半多，底下有人说以前活动价才六十来块。"
+   ],
+   "now": [
+    "2020 年份现在能喝，2028 到 2033 年最好，最晚留到 2038 年。Chateaunet 说 2021 年份也能开了，可以放到 2033 年。两年差得明显：2020 有 14.5 度，2021 只有 13 度。"
+   ],
+   "get": "国内京东有，多半是往年的。法国的酒商网上，2020、2021 两个年份都有。",
+   "nose": "花香和果香都有，像紫罗兰挨着一碗红果子。",
+   "mouth": "滑，清爽，涩很软，木桶味不显。",
+   "end": "干净利落，最后是一点花香。",
+   "cmp": "张裕解百纳有股青椒味，它没有，换成了花香。两瓶厚薄、涩都差不多，它的酒劲大一截。",
+   "land": [
+    "园子底下是石灰岩，里头嵌着海星的化石，当地就叫海星石灰岩。石灰岩地偏凉，酿出来的酒多半清爽，这瓶也是这个路子。"
+   ],
+   "food": [
+    [
+     "清炖狮子头",
+     "肉嫩汤清，它也清爽，不压鲜味。"
+    ],
+    [
+     "宫保鸡丁",
+     "花生香、一点甜辣，果子味接得住。"
+    ],
+    [
+     "烤鸡",
+     "皮脆肉嫩，用不着更重的酒。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-cheval-blanc",
+     "同一个人管着的名庄，几十倍的价"
+    ],
+    [
+     "w-reignac",
+     "超级波尔多，更厚更涩，十七欧上下"
+    ],
+    [
+     "w-jadot-bourgogne",
+     "换成黑皮诺，更轻，酸更亮"
+    ]
+   ],
+   "label": [
+    [
+     "Château Marjosse",
+     "玛久思，酒庄名"
+    ],
+    [
+     "Pierre Lurton",
+     "皮埃尔·吕顿，庄主"
+    ],
+    [
+     "Bordeaux",
+     "波尔多大区级"
+    ],
+    [
+     "Mis en bouteille au château",
+     "在酒庄里装的瓶"
+    ]
+   ],
+   "story": [
+    "九十年代中期，吕顿在这儿落了脚。他手里的总裁头衔有三个：白马、滴金，还有阿根廷的安第斯白马。上班管一瓶几千块的酒，回家酿十来欧的，这日子挺有意思。"
+   ],
+   "src": [
+    [
+     "Chateaunet：2021 年份",
+     "https://www.chateaunet.com/chateau-marjosse-1143150-chateau-marjosse-bordeaux-rouge-2021-075"
+    ],
+    [
+     "Chateaunet：2020 年份",
+     "https://www.chateaunet.com/chateau-marjosse-1137609-chateau-marjosse-bordeaux-rouge-2020-075"
+    ],
+    [
+     "什么值得买：2019 年份",
+     "https://www.smzdm.com/p/187081519/"
+    ],
+    [
+     "BC 省专卖公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2020 年份“Dès 12,50€ TTC”，写在 2021 年份的单品页上；2020 年份自己的页只写每升 17.20 欧，折 12.90 欧一瓶，两个数差四毛，取了明写的起价",
+    "https://www.chateaunet.com/chateau-marjosse-1143150-chateau-marjosse-bordeaux-rouge-2021-075"
+   ],
+   [
+    "每升 17.20 欧；酒精度 14.5，2020 年份",
+    "https://www.chateaunet.com/chateau-marjosse-1137609-chateau-marjosse-bordeaux-rouge-2020-075"
+   ],
+   [
+    "酒精度 13，2021 年份；梅洛、赤霞珠、品丽珠、马尔贝克，没给比例；花香果香、丝滑清爽、涩柔、木桶味低；现在到 2033 年都能喝",
+    "https://www.chateaunet.com/chateau-marjosse-1143150-chateau-marjosse-bordeaux-rouge-2021-075"
+   ],
+   [
+    "Pierre Lurton 自家产业，他是滴金、白马、安第斯白马的总裁；九十年代中期来到这里；海星石灰岩（calcaire à astéries）；71 公顷，红葡萄约 50 公顷",
+    "https://www.chateaunet.com/chateau-marjosse-1143150-chateau-marjosse-bordeaux-rouge-2021-075"
+   ],
+   [
+    "京东 2019 年份 750ml 促销 140 元，2026-12-01；评论说以前活动价约 60 元",
+    "https://www.smzdm.com/p/187081519/"
+   ],
+   [
+    "BC 省 2018 年份 0.75 升 30 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "2021 年份店家说能喝到 2033 年，说的不是 2020，所以没写 win；适饮类型改按“中级庄、村级”套，跟这个说法对得上",
+    "https://www.chateaunet.com/chateau-marjosse-1143150-chateau-marjosse-bordeaux-rouge-2021-075"
+   ],
+   [
+    "葡萄先后次序照店家写的，没说谁多",
+    "https://www.chateaunet.com/chateau-marjosse-1143150-chateau-marjosse-bordeaux-rouge-2021-075"
+   ],
+   [
+    "2021 年份每升 13.33 欧，折 10 欧一瓶",
+    "https://www.chateaunet.com/chateau-marjosse-1143150-chateau-marjosse-bordeaux-rouge-2021-075"
+   ]
+  ]
+ },
+ {
+  "id": "w-reignac",
+  "seq": null,
+  "zh": "雷尼亚克城堡",
+  "short": "雷尼亚克城堡",
+  "aka": [
+   "雷尼亚克"
+  ],
+  "name": "Grand Vin de Reignac",
+  "maker": "Château de Reignac",
+  "mz": "雷尼亚克酒庄",
+  "reg": "fr-bordeaux-aoc",
+  "cls": "超级波尔多",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "梅洛",
+   "赤霞珠",
+   "品丽珠"
+  ],
+  "abv": "14",
+  "lev": [
+   4,
+   3.5,
+   3,
+   3.5
+  ],
+  "kw": [
+   "黑樱桃",
+   "覆盆子",
+   "甜香料"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2017,
+  "y1": 2024,
+  "type": "bdx-cru",
+  "now": {
+   "p": 16.95,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "E.Leclerc（法国超市）",
+   "u": "https://www.e.leclerc/fp/grand-vin-de-reignac-2023-bordeaux-superieur-aop-rouge-75-cl-3492744075234"
+  },
+  "ps": [
+   {
+    "p": 17.95,
+    "c": "EUR",
+    "v": 2024,
+    "d": "2026-12-25",
+    "s": "E.Leclerc（法国超市）",
+    "u": "https://www.e.leclerc/fp/grand-vin-de-reignac-2024-bordeaux-superieur-aop-rouge-75-cl-3492744075241"
+   },
+   {
+    "p": 39.5,
+    "c": "EUR",
+    "v": 2020,
+    "ml": 1500,
+    "d": "2026-12-25",
+    "s": "E.Leclerc（法国超市）",
+    "u": "https://www.e.leclerc/recherche?q=reignac",
+    "k": "1.5 升大瓶"
+   }
+  ],
+  "text": {
+   "one": "级别不高的超级波尔多，蒙着酒标比过一回，排在了好几家一级庄前头。",
+   "what": [
+    "酒庄在圣卢贝村，属两海之间。整个庄园约 150 公顷，种葡萄的约 77 公顷。用梅洛、赤霞珠、品丽珠兑。超级波尔多比普通波尔多高一档，还是大区酒。",
+    "同一家有两款容易拿混：标着 Grand Vin 的是这瓶，光写 Château de Reignac 的是便宜那款。"
+   ],
+   "money": [
+    "法国超市 E.Leclerc，2023 年份 16.95 欧，2024 年份 17.95 欧。便宜那款 2024 年份 8.90 欧，差不多一半。便宜得离谱的，先找标上的 Grand Vin。"
+   ],
+   "now": [
+    "2023 年份刚到能喝的时候，2030 到 2035 年间更顺。超市页面写着能放十年以上。现在就想开，提前一小时倒出来，不然涩味挡在前头，黑樱桃味出不来。"
+   ],
+   "get": "法国大超市的网站上就有，好几个年份。",
+   "nose": "黑樱桃、覆盆子，后头跟着一点甜香料。",
+   "mouth": "厚，果子有劲，压得住 14 度的酒劲，涩还没全化开。",
+   "end": "香料味收尾，舌头两边留一层细涩。",
+   "cmp": "跟蒙特斯欧法一样厚、酒劲一样大。咖啡、烟熏味换成了黑樱桃、覆盆子，涩多一点，得配肉。",
+   "land": [
+    "地里两种土，一种黏土混石灰，一种黏土混砾石。黏土存水，养梅洛；砾石漏水、晒得热，赤霞珠才熟得透。一个庄里两样都有，兑起来就有得挑。"
+   ],
+   "food": [
+    [
+     "孜然羊排",
+     "香料碰香料，羊油把涩化掉。"
+    ],
+    [
+     "红烧鸭子",
+     "鸭肉味重，14 度的酒撑得起来。"
+    ],
+    [
+     "炭烤牛排",
+     "焦边的苦香配黑樱桃，合适。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-marjosse",
+     "也是两海之间的，更轻更清爽，京东上有"
+    ],
+    [
+     "w-angelus",
+     "那场盲品排在它前头的那一家"
+    ],
+    [
+     "w-lynch-bages",
+     "想要更硬更有嚼头的，上波亚克"
+    ]
+   ],
+   "label": [
+    [
+     "Grand Vin",
+     "这家的正牌，便宜那款没有这两个词"
+    ],
+    [
+     "Bordeaux Supérieur",
+     "超级波尔多，大区酒里高一档"
+    ],
+    [
+     "Mis en bouteille au château",
+     "在酒庄里装的瓶"
+    ],
+    [
+     "Reignac",
+     "雷尼亚克，庄名"
+    ]
+   ],
+   "story": [
+    "1990 年，伊夫·瓦特洛和妻子买下这座庄园，他是发明电动脱毛器的。2009 年，欧洲大评审团办了场盲品，就是蒙住酒标比。它的 2001 年份排第二，前头只有金钟，排在它后头的有柏图斯、玛歌、拉菲、拉图、侯伯王。"
+   ],
+   "src": [
+    [
+     "E.Leclerc：2023 年份",
+     "https://www.e.leclerc/fp/grand-vin-de-reignac-2023-bordeaux-superieur-aop-rouge-75-cl-3492744075234"
+    ],
+    [
+     "E.Leclerc：这家酒庄的几款",
+     "https://www.e.leclerc/recherche?q=reignac"
+    ],
+    [
+     "维基百科（法文）：雷尼亚克",
+     "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Reignac_(Gironde)"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2023 年份 16.95 欧，酒精度 14；品丽珠、赤霞珠、梅洛，没给比例；黑樱桃、覆盆子、香料；写着可放十年以上；17°C；配野味、烤肉、红肉",
+    "https://www.e.leclerc/fp/grand-vin-de-reignac-2023-bordeaux-superieur-aop-rouge-75-cl-3492744075234"
+   ],
+   [
+    "2024 年份 17.95 欧；便宜那款 Château de Reignac 2024 年份 8.90 欧；2020 年份 1.5 升 39.50 欧",
+    "https://www.e.leclerc/recherche?q=reignac"
+   ],
+   [
+    "圣卢贝，两海之间；约 77 公顷葡萄，庄园约 150 公顷；黏土石灰、黏土砾石；Yves Vatelot（电动脱毛器 Silk Epil 的发明人）夫妇 1990 年买下",
+    "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Reignac_(Gironde)"
+   ],
+   [
+    "2009 年 Grand jury européen 盲品，2001 年份第二，仅次于 Angélus，在 Petrus、Margaux、Lafite、Latour、Haut-Brion 之前",
+    "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Reignac_(Gironde)"
+   ],
+   [
+    "葡萄先后次序是估的，没查到谁多",
+    ""
+   ],
+   [
+    "适饮类型按“中级庄、村级”套，依据是超市写能放十年以上",
+    "https://www.e.leclerc/fp/grand-vin-de-reignac-2023-bordeaux-superieur-aop-rouge-75-cl-3492744075234"
+   ],
+   [
+    "黏土养梅洛、砾石养赤霞珠是一般道理，不是酒庄原话",
+    "估"
+   ]
+  ]
+ },
+ {
+  "id": "w-paradis-casseuil",
+  "seq": null,
+  "zh": "凯萨天堂古堡",
+  "short": "凯萨天堂古堡",
+  "aka": [
+   "凯萨天堂",
+   "天堂古堡"
+  ],
+  "name": "Château Paradis Casseuil",
+  "maker": "Domaines Barons de Rothschild (Lafite)",
+  "mz": "拉菲集团",
+  "reg": "fr-bordeaux-aoc",
+  "cls": "波尔多 AOC",
+  "rk": [],
+  "tier": "常见",
+  "gr": [
+   "梅洛",
+   "赤霞珠",
+   "品丽珠"
+  ],
+  "abv": "13–14",
+  "lev": [
+   3,
+   2.5,
+   3,
+   3
+  ],
+  "kw": [
+   "红果子",
+   "甜香料",
+   "李子"
+  ],
+  "depth": 3.5,
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2017,
+  "y1": 2024,
+  "type": "bdx-basic",
+  "now": {
+   "p": 223.8,
+   "c": "CNY",
+   "d": "2026-12-25",
+   "s": "买购网上列的单支价",
+   "u": "https://www.maigoo.com/brand/product_19167.html",
+   "k": "礼盒装，参考价"
+  },
+  "text": {
+   "one": "拉菲集团名下有自己园子的小庄，在加龙河边的山坡上，随和好入口。",
+   "what": [
+    "传奇和传说是牌子酒，这一家是实打实的酒庄，有自己的地。在两海之间，山坡底下就是加龙河。红的用梅洛、赤霞珠、品丽珠兑，不锈钢罐控着温度发酵，涩味提得轻，再加一点木桶味。"
+   ],
+   "money": [
+    "买购网上，单支礼盒标 223.8 元，没写日期和年份。另一款名字里多了“珍酿”两个字，六瓶整箱 2000 元，合一瓶 333 元，是不是同一种酒，页面没说。同页的拉菲传奇 99 元。"
+   ],
+   "now": [
+    "管葡萄园的人说它随和、好聊天，意思就是别供着。2024 年份现在就能开，2028 年前喝正是时候，2030 年前喝完。开瓶倒杯里晃两下就行。"
+   ],
+   "get": "国内网店有，常装成礼盒卖。自己喝就找裸瓶，省下盒子钱。",
+   "nose": "熟的红果子，带一点甜香料和淡淡的木桶味，不冲。",
+   "mouth": "软和，不厚，涩轻轻一层，头一口就能喝惯。",
+   "end": "不长，果子味退得干净。",
+   "cmp": "用的也是靓茨伯那几样葡萄，靓茨伯硬、涩、要等。它薄一大截，涩少一大截，今天买今天开也不扎嘴。",
+   "land": [
+    "地里黏土多，底下的石灰岩嵌着海星化石。这种石头有细孔，藤根扎得下去，大热天底下也凉，葡萄不容易晒蔫。名字里的“天堂”从哪来，酒庄说没人知道。"
+   ],
+   "food": [
+    [
+     "梅菜扣肉",
+     "肥肉配软和的酒，酸能解油。"
+    ],
+    [
+     "烧鹅",
+     "皮脆油足，红果子味像蘸了酸梅酱。"
+    ],
+    [
+     "肉末茄子",
+     "茄子吸油，酒轻一点反倒顺口。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-legende-bordeaux",
+     "同集团的牌子酒，八十多块"
+    ],
+    [
+     "w-saga-bordeaux",
+     "更便宜，不进桶，红果子味直接"
+    ],
+    [
+     "w-lafite",
+     "真正的拉菲古堡，几千块"
+    ]
+   ],
+   "label": [
+    [
+     "Paradis",
+     "天堂。来历连酒庄也说不清"
+    ],
+    [
+     "Casseuil",
+     "卡瑟伊，国内译成凯萨"
+    ],
+    [
+     "Domaines Barons de Rothschild (Lafite)",
+     "拉菲罗斯柴尔德集团，东家"
+    ],
+    [
+     "Bordeaux",
+     "波尔多大区级"
+    ]
+   ],
+   "story": [
+    "2013 年，这里买进 30 公顷老藤，种的是赤霞珠和梅洛，凑成 53 公顷。2023 年 12 月，拿到讲环保和用工的 B Corp 认证。2024 年 1 月又添了约 20 公顷，连带一座酿酒房和酒窖。官网说园子在转有机，还种了一公里多的树篱。"
+   ],
+   "myth": [
+    [
+     "凯萨天堂是拉菲古堡的副牌",
+     "古堡在波亚克，这家在两海之间，只是同一个东家。拉菲古堡的副牌叫拉菲珍宝。"
+    ]
+   ],
+   "src": [
+    [
+     "拉菲集团官网：凯萨天堂",
+     "https://www.lafite.com/fr/domaines/chateau-paradis-casseuil-fr/lire/"
+    ],
+    [
+     "拉菲集团官网：凯萨天堂的酒",
+     "https://www.lafite.com/domaines/chateau-paradis-casseuil/taste/"
+    ],
+    [
+     "买购网：拉菲产品和参考价",
+     "https://www.maigoo.com/brand/product_19167.html"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "单支 750ml 礼盒 223.8 元；“珍酿”750ml 六瓶整箱 2000 元；页面没写日期和年份；同页传奇 99 元",
+    "https://www.maigoo.com/brand/product_19167.html"
+   ],
+   [
+    "两海之间，加龙河上方的山坡；2013 年买 30 公顷赤霞珠、梅洛老藤，合计 53 公顷；2024 年 1 月加约 20 公顷和酿酒房、酒窖；2023 年 12 月 B Corp；转有机（没写完成没有）；一公里多树篱；名字来历不明",
+    "https://www.lafite.com/fr/domaines/chateau-paradis-casseuil-fr/lire/"
+   ],
+   [
+    "阿让磨拉石（molasse）和含海星化石的石灰岩，黏土和钙多，孔隙好、根扎得深，热天凉",
+    "https://www.lafite.com/fr/domaines/chateau-paradis-casseuil-fr/lire/"
+   ],
+   [
+    "红的是梅洛、赤霞珠、品丽珠，不锈钢控温发酵，“finement boisé”（淡淡的木桶味），熟红果、柔和香料、涩软",
+    "https://www.lafite.com/fr/domaines/chateau-paradis-casseuil-fr/lire/"
+   ],
+   [
+    "葡萄园经理说这酒 welcoming、conversational",
+    "https://www.lafite.com/domaines/chateau-paradis-casseuil/taste/"
+   ],
+   [
+    "酒精度没查到，范围是估的",
+    ""
+   ],
+   [
+    "年份是估的，买购网没标年份",
+    ""
+   ],
+   [
+    "味道词照官网，只有李子是按同类写的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-la-lagune",
+  "seq": null,
+  "zh": "拉拉贡",
+  "short": "拉拉贡",
+  "aka": [
+   "拉拉贡庄园",
+   "拉拉贡城堡"
+  ],
+  "name": "Château La Lagune",
+  "maker": "Château La Lagune",
+  "mz": "拉拉贡酒庄",
+  "reg": "fr-bordeaux-haut-medoc",
+  "cls": "1855 三级庄",
+  "rk": [
+   [
+    "1855",
+    3
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "赤霞珠",
+   "梅洛",
+   "小维多"
+  ],
+  "pct": [
+   60,
+   30,
+   10
+  ],
+  "pctv": "葡萄园里种的大概比例",
+  "abv": "13–14",
+  "lev": [
+   4,
+   3.5,
+   3.5,
+   3
+  ],
+  "kw": [
+   "黑莓",
+   "雪松",
+   "烟草",
+   "甜香料"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2000,
+  "y1": 2023,
+  "type": "bdx-gcc",
+  "now": {
+   "p": 44,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=la+lagune"
+  },
+  "ps": [
+   {
+    "p": 29.88,
+    "c": "EUR",
+    "v": 2025,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=la+lagune",
+    "k": "期酒，还没交货"
+   },
+   {
+    "p": 100,
+    "c": "CAD",
+    "v": 2021,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   },
+   {
+    "p": 100,
+    "c": "CAD",
+    "v": 2019,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "1855 三级庄，四十来欧就能买到，喝的是细，不是块头。",
+   "what": [
+    "在上梅多克的吕东村。种着 77 公顷，赤霞珠六成上下，梅洛三成，小维多一成左右。不过 2023 年份，酒行写的是赤霞珠 65%、梅洛 35%，没有小维多。一年出 15 万瓶上下。",
+    "年轻藤的葡萄做副牌，叫 Moulin de La Lagune。还有第三款，叫 Mademoiselle L。"
+   ],
+   "money": [
+    "法国的酒行 La Cave du Château，2023 年份 44 欧。2025 年份 29.88 欧，那是期酒：酒还在桶里就先付钱，过一两年才拿到。两个数别混着比。"
+   ],
+   "now": [
+    "2023 年份别急着动，2028 年起再开，2033 到 2040 年间正当年。卖它的酒行说 2026 年就能喝，真想现在开，先倒出来醒两小时。嫌等，就找 2019 年以前的。"
+   ],
+   "get": "法国的酒行能订到，也卖期酒。国内网上能见到，问清年份和来路。",
+   "nose": "黑莓一类的黑果子，加上雪松、烟草、甜香料。",
+   "mouth": "不靠猛劲，涩是滑的，酸挺着，年轻时稍微收着。",
+   "end": "烟草和雪松味慢慢散，嘴里清清爽爽。",
+   "cmp": "奔富 389 是满口熟果子加椰子味。拉拉贡薄一点，果子没那么甜，雪松、烟草味多，酸也高一点。",
+   "land": [
+    "地上是冰川时期留下的细砾石。石头存不住水，白天晒热了夜里还往外散，赤霞珠熟得晚，就靠这点热。园里的藤平均 35 岁。"
+   ],
+   "food": [
+    [
+     "萝卜炖羊肉",
+     "羊肉的膻有雪松味盖着，汤也不腻。"
+    ],
+    [
+     "酱烧排骨",
+     "酱香碰烟草味，涩味给肉汁冲软。"
+    ],
+    [
+     "烤羊腿",
+     "肉厚，正好对付它那股涩。"
+    ],
+    [
+     "陈年硬奶酪",
+     "咸鲜一托，黑果子味就出来了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-cantemerle",
+     "同在上梅多克的五级庄，可以对着尝"
+    ],
+    [
+     "w-la-tour-carnet",
+     "上梅多克的四级庄，换一家尝尝"
+    ],
+    [
+     "w-reignac",
+     "超级波尔多，十七欧，先练练手"
+    ]
+   ],
+   "label": [
+    [
+     "Grand Cru Classé en 1855",
+     "1855 年分级里的列级庄"
+    ],
+    [
+     "Haut-Médoc",
+     "上梅多克，产区名"
+    ],
+    [
+     "Moulin de La Lagune",
+     "看到 Moulin 打头，那是副牌"
+    ],
+    [
+     "Mis en bouteille au château",
+     "在酒庄里装的瓶"
+    ]
+   ],
+   "story": [
+    "1958 年，乔治·布吕内接手的时候，园子只剩 4 公顷葡萄，他动手把庄子修了起来。1962 年，香槟厂 Ayala 买下它，管了将近四十年。",
+    "2000 年换成弗雷家，2005 年起卡罗琳·弗雷当家，2008 年改用不打化学药的生物动力法。2018、2019 年，法国那个选大厨的电视节目还来这里拍了两季。"
+   ],
+   "src": [
+    [
+     "La Cave du Château：现价",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=la+lagune"
+    ],
+    [
+     "La Cave du Château：2023 年份",
+     "https://www.lacaveduchateau.com/chateau-la-lagune-2023-rouge-vlaguhamerc23b7ccu1.html"
+    ],
+    [
+     "维基百科（法文）：拉拉贡",
+     "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_La_Lagune"
+    ],
+    [
+     "酒庄官网：葡萄品种",
+     "https://chateau-lalagune.com/fr/massal-selection/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2023 年份 75 厘升含税 44 欧；2025 年份期酒 29.88 欧",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=la+lagune"
+   ],
+   [
+    "2023 年份单品页写赤霞珠 65%、梅洛 35%，法国橡木桶 12 到 14 个月，约一半新桶，2026 年起能喝；黑果子、雪松、烟草、香料",
+    "https://www.lacaveduchateau.com/chateau-la-lagune-2023-rouge-vlaguhamerc23b7ccu1.html"
+   ],
+   [
+    "葡萄园种 77 公顷，赤霞珠 58%、梅洛 28%、小维多 14%，藤平均 35 岁；年产约 15 万瓶；敏德冰期细砾石；副牌 Moulin de La Lagune，第三款 Mademoiselle L",
+    "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_La_Lagune"
+   ],
+   [
+    "1855 三级庄；1958 年 Georges Brunet 修复，只剩 4 公顷；1962 年 Ayala；2000 年 Frey 家；2005 年 Caroline Frey；2008 年生物动力法；2018、2019 年 Objectif Top Chef 拍摄",
+    "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_La_Lagune"
+   ],
+   [
+    "BC 省 2021、2019 年份都是 100 加元，0.75 升",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "名单里 E.Leclerc 2024 年份 28.95 欧，我重开那一页没看到，没写进价格",
+    "https://www.e.leclerc/cat/vins-de-bordeaux?page=3"
+   ],
+   [
+    "上市价没查到，bordoverview 按名字查没有结果",
+    "https://www.bordoverview.com/?wine=La-Lagune"
+   ],
+   [
+    "酒精度没查到，范围是估的",
+    ""
+   ],
+   [
+    "年份滑条起点 2000 是估的",
+    ""
+   ],
+   [
+    "2026-12-25 核过：官网讲葡萄品种的那页写赤霞珠 60%、梅洛 30%、小维多 10%。UGCB 写 75 公顷、58/35/7，两处都跟原来写的梅洛 28、小维多 14 对不上。原来那组数是旧的，正文和比例照官网",
+    "https://chateau-lalagune.com/fr/massal-selection/"
+   ]
+  ],
+  "补": "2026-12-25"
+ }
+]

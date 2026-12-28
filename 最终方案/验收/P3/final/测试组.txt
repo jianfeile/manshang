@@ -1,0 +1,8 @@
+打包工具说：{"组":"zt","起始页":900,"瓶":2,"图":2,"拼图":1,"拼图KB":2,"清晰图KB":3,"缺图":[],"没用到":[]}
+页面报错：["LOG Failed to load resource: the server responded with a status of 404 (Not Found) http://127.0.0.1:18790/labels/sheet-900.webp","LOG Failed to load resource: the server responded with a status of 404 (Not Found) http://127.0.0.1:18790/labels/zt_a.webp","LOG Failed to load resource: the server responded with a status of 404 (Not Found) http://127.0.0.1:18790/labels/zt_b.webp","LOG Failed to load
+重画了 3 张：一字不差 0 张，内容有差 0 张，大小变了 0 张，现在没有的 3 张。
+位置表 js/labels-zt.js：不一样　/* 打包程序生成（栏目 zt）：并进已有的位置表，不改 n */
+Object.assign(BOT.maps.lo, {"zt_a-main":[900,0.00195,0.02083,0.08594,0.91667],"zt_b-main":[900,0.0918,0.02083,0.08594,0.91667]});
+Object.assign(BOT.maps.hi, {"zt_a":{"zt_a-main":[0.00781,0.00877,0.875,0.98246]},"zt_b":{"zt_b-main":[0.00781,0.00877,0.875,0.98246]}});
+
+写进 bot/dev/out/p3v：labels/sheet-900.webp、labels/zt_a.webp、labels/zt_b.webp、js/labels-zt.js

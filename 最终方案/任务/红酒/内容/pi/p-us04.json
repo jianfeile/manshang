@@ -1,0 +1,226 @@
+[
+ {
+  "id": "w-harlan-estate",
+  "seq": null,
+  "zh": "哈兰酒庄",
+  "aka": [],
+  "name": "Harlan Estate",
+  "maker": "Harlan Estate",
+  "reg": "us-napa-oakville",
+  "where": "美国 > 加利福尼亚 > 纳帕谷 > 奥克维尔",
+  "grapes": [
+   "赤霞珠",
+   "梅洛",
+   "品丽珠",
+   "小维多"
+  ],
+  "grapesFrom": "凭记忆",
+  "tier": "名庄",
+  "cls": "",
+  "why": "跟啸鹰齐名的膜拜酒；国内没查到在卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "自译或凭记忆",
+  "seen": [
+   "https://en.wikipedia.org/wiki/Harlan_Estate"
+  ]
+ },
+ {
+  "id": "w-opus-one-overture",
+  "seq": null,
+  "zh": "作品一号 序曲",
+  "aka": [
+   "作品一号副牌"
+  ],
+  "name": "Overture by Opus One",
+  "maker": "Opus One",
+  "reg": "us-napa-oakville",
+  "where": "美国 > 加利福尼亚 > 纳帕谷 > 奥克维尔",
+  "grapes": [
+   "赤霞珠",
+   "品丽珠",
+   "梅洛",
+   "马尔贝克",
+   "小维多"
+  ],
+  "grapesFrom": "凭记忆",
+  "tier": "名庄",
+  "cls": "",
+  "why": "作品一号的副牌，京东有 2022 年份",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内在卖",
+  "zhFrom": "网页",
+  "seen": [
+   "https://www.jd.com/tupian/12259440cf5276d4e5467.html?sort_type=sort_good_desc&extAttrValue=expand_name,@211030::19133&electedExtAttrSet=19133,",
+   "https://en.wikipedia.org/wiki/Opus_One_Winery"
+  ]
+ },
+ {
+  "id": "w-quintessa",
+  "seq": null,
+  "zh": "昆特莎",
+  "aka": [],
+  "name": "Quintessa",
+  "maker": "Quintessa",
+  "reg": "us-napa-rutherford",
+  "where": "美国 > 加利福尼亚 > 纳帕谷 > 卢瑟福",
+  "grapes": [
+   "赤霞珠",
+   "梅洛",
+   "品丽珠",
+   "小维多",
+   "佳美娜"
+  ],
+  "grapesFrom": "网页",
+  "tier": "名庄",
+  "cls": "",
+  "why": "卢瑟福一整块庄园只出这一款正牌，官网在列；国内没查到在卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "自译或凭记忆",
+  "seen": [
+   "https://quintessa.com/"
+  ]
+ },
+ {
+  "id": "w-inglenook-rubicon",
+  "seq": null,
+  "zh": "炉边 卢比孔",
+  "aka": [
+   "英格诺"
+  ],
+  "name": "Inglenook Rubicon",
+  "maker": "Inglenook",
+  "reg": "us-napa-rutherford",
+  "where": "美国 > 加利福尼亚 > 纳帕谷 > 卢瑟福",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "grapesFrom": "凭记忆",
+  "tier": "名庄",
+  "cls": "",
+  "why": "卢瑟福的老名庄，官网在列；国内没查到在卖。南非也有一款叫 Rubicon 的，不是一家",
+  "band": "",
+  "note": "南非美蕾酒庄也有一款叫 Rubicon，两家没关系。",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "自译或凭记忆",
+  "seen": [
+   "https://www.inglenook.com/",
+   "https://en.wikipedia.org/wiki/Inglenook_(winery)"
+  ]
+ },
+ {
+  "id": "w-bv-georges-de-latour",
+  "seq": null,
+  "zh": "美丽园 乔治拉图 私家珍藏 赤霞珠",
+  "aka": [
+   "柏里欧"
+  ],
+  "name": "Beaulieu Vineyard Georges de Latour Private Reserve Cabernet Sauvignon",
+  "maker": "Beaulieu Vineyard",
+  "reg": "us-napa-rutherford",
+  "where": "美国 > 加利福尼亚 > 纳帕谷 > 卢瑟福",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "grapesFrom": "网页",
+  "tier": "名庄",
+  "cls": "",
+  "why": "纳帕资格很老的赤霞珠，2021 年份是 Wine Spectator 2024 年度第 2，加拿大有卖；国内没查到在卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "自译或凭记忆",
+  "seen": [
+   "https://top100.winespectator.com/2024/wine/wine-no-2-2/",
+   "https://en.wikipedia.org/wiki/Beaulieu_Vineyard"
+  ]
+ },
+ {
+  "id": "w-chateau-montelena-cabernet",
+  "seq": null,
+  "zh": "蒙特莱那酒庄 赤霞珠",
+  "aka": [],
+  "name": "Chateau Montelena Estate Cabernet Sauvignon",
+  "maker": "Chateau Montelena",
+  "reg": "us-napa-calistoga",
+  "where": "美国 > 加利福尼亚 > 纳帕谷 > 卡利斯托加",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "grapesFrom": "网页",
+  "tier": "名庄",
+  "cls": "",
+  "why": "给纳帕最北头的卡利斯托加留一个位置；国内没查到在卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "自译或凭记忆",
+  "seen": [
+   "https://en.wikipedia.org/wiki/Chateau_Montelena"
+  ]
+ },
+ {
+  "id": "w-verite-la-joie",
+  "seq": null,
+  "zh": "真理酒庄 愉悦",
+  "aka": [],
+  "name": "Vérité La Joie",
+  "maker": "Vérité",
+  "reg": "us-sonoma",
+  "where": "美国 > 加利福尼亚 > 索诺玛县",
+  "grapes": [
+   "赤霞珠",
+   "梅洛",
+   "品丽珠"
+  ],
+  "grapesFrom": "凭记忆",
+  "tier": "名庄",
+  "cls": "",
+  "why": "索诺玛的名酒，京东有 2006 年份，官网列到 2021 年份",
+  "band": "",
+  "note": "官网那一页没写葡萄，“赤霞珠为主”是凭记忆写的。",
+  "sure": "查过",
+  "sale": "国内在卖",
+  "zhFrom": "网页",
+  "seen": [
+   "https://www.jd.com/tupian/12259440cf5276d4e5467.html?sort_type=sort_good_desc&extAttrValue=expand_name,@211030::19133&electedExtAttrSet=19133,",
+   "https://www.veritewines.com/"
+  ]
+ },
+ {
+  "id": "w-kendall-jackson-vintners-reserve-cabernet",
+  "seq": null,
+  "zh": "肯道杰克逊 酿酒师珍藏 赤霞珠",
+  "aka": [],
+  "name": "Kendall-Jackson Vintner's Reserve Cabernet Sauvignon",
+  "maker": "Kendall-Jackson",
+  "reg": "us-sonoma",
+  "where": "美国 > 加利福尼亚 > 索诺玛县",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "grapesFrom": "网页",
+  "tier": "常见",
+  "cls": "",
+  "why": "美国卖得多的牌子，2021 年销量前二十，官网标 20 美元；国内没查到在卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "自译或凭记忆",
+  "seen": [
+   "https://www.kj.com/wines/red-wine",
+   "https://sg.finance.yahoo.com/news/20-best-selling-wine-brands-152705198.html"
+  ]
+ }
+]

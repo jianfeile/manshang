@@ -1,0 +1,2130 @@
+[
+ {
+  "id": "w-almaviva",
+  "seq": 27,
+  "zh": "活灵魂",
+  "short": "活灵魂",
+  "aka": [
+   "活灵魂正牌",
+   "智利活灵魂"
+  ],
+  "name": "Almaviva",
+  "maker": "Almaviva",
+  "mz": "活灵魂酒庄",
+  "reg": "cl-maipo-puentealto",
+  "cls": "",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "赤霞珠",
+   "佳美娜",
+   "品丽珠",
+   "小维多"
+  ],
+  "pct": [
+   71,
+   22,
+   5,
+   2
+  ],
+  "pctv": "2021 年份",
+  "abv": "14–15",
+  "lev": [
+   4.5,
+   3.5,
+   3,
+   4
+  ],
+  "kw": [
+   "黑加仑",
+   "覆盆子",
+   "紫罗兰",
+   "铅笔芯",
+   "雪松"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2021,
+  "y0": 1996,
+  "y1": 2024,
+  "type": "chile-top",
+  "now": {
+   "p": 1099,
+   "c": "CNY",
+   "v": 2021,
+   "d": "2026-12-25",
+   "s": "京东（什么值得买上看到的）",
+   "u": "https://wiki.smzdm.com/p/yn10nop/"
+  },
+  "ps": [
+   {
+    "p": 253.7,
+    "c": "EUR",
+    "v": 2021,
+    "d": "2026-12-25",
+    "s": "Vinissimus（西班牙网店）",
+    "u": "https://www.vinissimus.fr/fr/vin/almaviva/"
+   },
+   {
+    "p": 77,
+    "c": "GBP",
+    "v": 2023,
+    "d": "2026-12-25",
+    "s": "Farr Vintners（伦敦酒商）",
+    "u": "https://www.farrvintners.com/wine.php?wine=112772",
+    "tx": 0,
+    "k": "英国保税价"
+   },
+   {
+    "p": 289.99,
+    "c": "CAD",
+    "v": 2021,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "法国木桐和智利干露合伙酿的，葡萄长在安第斯山脚下，国内一千块上下。",
+   "what": [
+    "木桐是波尔多的名庄，干露是智利的大酒商，红魔鬼就是它家的。1997 年两家签约，在首都圣地亚哥边上的上普恩特单划出 65 公顷，专给这款酒种葡萄。",
+    "配方是波尔多那一套：赤霞珠领头，2021 年份占 71%，品丽珠、小维多打下手。多出来的一样是佳美娜，占两成多，这是智利的特色。"
+   ],
+   "money": [
+    "2021 年份，京东标 1,099 元，会员 999 元；一家西班牙酒商的法国站标 253.70 欧，折 1,800 多元。国内买反而便宜一大截。",
+    "贵在费工：果子先挑串、再挑粒，酒要在法国橡木桶里放 20 个月，桶全用新的。不急就等活动，2026 年 8 月底京东用券到过 788 元，下单前问清是哪年的。"
+   ],
+   "now": [
+    "2021 年份还早，香味闷着，木头味抢在前头。伦敦老酒商 Berry Bros 写的是 2027 到 2043 年喝。真要现在开，提前两个小时倒进醒酒器。想一开就顺口，找 2012 到 2017 年份。"
+   ],
+   "get": "京东有卖。EPU 是它家便宜些的副牌，别拿混。2018 年份起有防伪标，官网能对。",
+   "nose": "黑加仑、覆盆子在前，带一丝紫罗兰，后头是铅笔芯和雪松。",
+   "mouth": "厚，可是不扎嘴。果子是熟的，涩磨得很细，像泡浓的红茶放温了再喝。",
+   "end": "烟草和雪松味留得久，嘴里微微发干，不苦。",
+   "cmp": "木桐嘉棣也是木桐那家的，路子两样：嘉棣中等厚，涩薄薄一层，开了就喝；这瓶厚得多，黑果更熟，酒劲高出一截。",
+   "land": [
+    "上普恩特海拔 650 米，背靠安第斯山，是迈坡谷里偏冷的一块。白天晒得透，夜里山风下来就凉，果味攒得浓，酸也没跑掉。",
+    "地是河水冲出来的，石头多，土瘦，雨水漏得快。一年只下 300 毫米上下的雨，多半在冬天，葡萄成熟那阵子干爽，不容易烂。"
+   ],
+   "food": [
+    [
+     "土豆炖牛腩",
+     "肉炖出胶来，涩裹在里头就不显了。"
+    ],
+    [
+     "孜然羊排",
+     "孜然的香，跟它的雪松味是一路。"
+    ],
+    [
+     "黑椒牛排",
+     "胡椒冲，它也浓，卖它的酒商配的就是这道。"
+    ],
+    [
+     "干煸菌菇",
+     "没肉也行，菌子的土味接得上烟草味。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-don-melchor",
+     "隔壁的地，赤霞珠占九成多"
+    ],
+    [
+     "w-opus-one",
+     "木桐在加州跟人合伙的那瓶"
+    ],
+    [
+     "w-montes-alpha-cabernet",
+     "先花一百多，认认智利赤霞珠"
+    ]
+   ],
+   "label": [
+    [
+     "Almaviva",
+     "《费加罗的婚礼》里的伯爵；拆开看，alma 是灵魂，viva 是活的"
+    ],
+    [
+     "Puente Alto",
+     "上普恩特，葡萄园所在的区"
+    ],
+    [
+     "Viña",
+     "葡萄园，在智利也当酒庄讲"
+    ],
+    [
+     "2021",
+     "采收那年。南半球三四月收葡萄，比同年的波尔多早半年"
+    ]
+   ],
+   "story": [
+    "名字是从法国戏里借的。博马舍写《费加罗的婚礼》，里头有位阿尔马维瓦伯爵，后来莫扎特谱成了歌剧。酒标上那行字照的是博马舍自己的笔迹，旁边三个图案，画的是智利先民眼里的大地和宇宙。",
+    "签约的两个人，一位是木桐的菲丽嫔·罗斯柴尔德女男爵，一位是干露董事长爱德华多·吉利萨斯蒂。头一个年份 1998 年上市，酒庄的房子 2000 年才落成，屋顶起起伏伏，学的是安第斯山。"
+   ],
+   "myth": [
+    [
+     "活灵魂是官方评的“智利十八罗汉”之一",
+     "这是国内网店标题里的叫法。智利酒法管的是产区边界和酒标怎么写，没给酒庄排过座次。"
+    ]
+   ],
+   "src": [
+    [
+     "酒庄官网·来历",
+     "https://www.almavivawinery.com/history"
+    ],
+    [
+     "酒庄官网·历年配方",
+     "https://www.almavivawinery.com/the-wine"
+    ],
+    [
+     "酒庄官网·葡萄园",
+     "https://www.almavivawinery.com/terroir"
+    ],
+    [
+     "什么值得买（京东标价）",
+     "https://wiki.smzdm.com/p/yn10nop/"
+    ],
+    [
+     "Berry Bros & Rudd（英国酒商）",
+     "https://www.bbr.com/products-20211083246-2021-almaviva-maipo-valley-chile"
+    ]
+   ],
+   "serve": {
+    "air": "提前两个小时倒进醒酒器，没有就倒进大杯"
+   }
+  },
+  "fact": [
+   [
+    "京东 2021 年份标 1,099 元，PLUS 价 999 元；同一页有条 08-28 用券 787.96 元的爆料，没写那瓶是哪一年；日期没带年份，这个网站往年的爆料会写年份，所以算 2026 年；标题里有“智利十八罗汉”",
+    "https://wiki.smzdm.com/p/yn10nop/"
+   ],
+   [
+    "Vinissimus 2021 年份 253.70 欧（2020 是 239.30，2019 是 224.80），页面写 14.0 度，配鹿肉、牛肝菌、胡椒牛排；副牌 EPU 2021 是 70.10 欧",
+    "https://www.vinissimus.fr/fr/vin/almaviva/"
+   ],
+   [
+    "Farr Vintners 2023 年份 6 瓶 462 镑保税，合 77 镑一瓶",
+    "https://www.farrvintners.com/wine.php?wine=112772"
+   ],
+   [
+    "BC 省 2021 年份 289.99 加元，15 度",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "2021 年份：赤霞珠 71%、佳美娜 22%、品丽珠 5%、小维多 2%，新法国桶 20 个月；紫罗兰、石墨、覆盆子，单宁磨得细。年份从 1996 列到 2024",
+    "https://www.almavivawinery.com/the-wine"
+   ],
+   [
+    "1997 年签约（菲丽嫔·罗斯柴尔德、爱德华多·吉利萨斯蒂），头一个年份 1998 年上市；名字出自博马舍的戏，酒标用他的笔迹，图案讲先民的宇宙观。手工先挑串再挑粒；酒庄 1998 年建、2000 年落成，屋顶起伏像安第斯山，见 https://www.almavivawinery.com/winemaking",
+    "https://www.almavivawinery.com/history"
+   ],
+   [
+    "上普恩特 65 公顷专属，海拔 650 米，年雨量约 300 毫米、多在冬天，石头多的贫瘠冲积土，迈坡谷里偏冷，老藤 1978 年种。酒庄坐标见 https://nominatim.openstreetmap.org/search?q=Vi%C3%B1a+Almaviva&format=json&limit=3",
+    "https://www.almavivawinery.com/terroir"
+   ],
+   [
+    "2018 年份起，每瓶封套上有带气泡花纹的防伪标，附二维码和编号，可以跟官网上的图对",
+    "https://www.almavivawinery.com/authenticate-you-bottle"
+   ],
+   [
+    "Berry Bros 给 2021 年份写着“还没到时候”，2027–2043 年喝，15 度；给 2019 年份写的是 2025–2041 年。两份都是第 6 到第 22 年，win 照这个填",
+    "https://www.bbr.com/products-20211083246-2021-almaviva-maipo-valley-chile"
+   ],
+   [
+    "智利酒法 1995 年起生效，管的是产区边界和标签规矩",
+    "https://en.wikipedia.org/wiki/Chilean_wine"
+   ]
+  ],
+  "win": [
+   6,
+   22
+  ],
+  "winb": "Berry Bros & Rudd（英国酒商）",
+  "geo": [
+   -33.608,
+   -70.622
+  ]
+ },
+ {
+  "id": "w-don-melchor",
+  "seq": 28,
+  "zh": "魔爵",
+  "short": "魔爵",
+  "aka": [
+   "干露魔爵",
+   "唐梅尔乔"
+  ],
+  "name": "Don Melchor Cabernet Sauvignon",
+  "maker": "Viña Don Melchor",
+  "mz": "魔爵酒庄（干露）",
+  "reg": "cl-maipo-puentealto",
+  "cls": "",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "赤霞珠",
+   "品丽珠",
+   "梅洛",
+   "小维多"
+  ],
+  "pct": [
+   94,
+   3,
+   2,
+   1
+  ],
+  "pctv": "2022 年份",
+  "abv": "14.8–15",
+  "lev": [
+   4.5,
+   4,
+   3.5,
+   4.5
+  ],
+  "kw": [
+   "黑加仑",
+   "红莓",
+   "铅笔芯",
+   "烟草",
+   "黑巧克力"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 1987,
+  "y1": 2022,
+  "type": "chile-top",
+  "now": {
+   "p": 999,
+   "c": "CNY",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "京东（什么值得买上看到的）",
+   "u": "https://wiki.smzdm.com/p/yoe863p/"
+  },
+  "ps": [
+   {
+    "p": 149.95,
+    "c": "USD",
+    "v": 2022,
+    "d": "2026-12-25",
+    "s": "Fame Lounge（美国酒商）",
+    "u": "https://www.famelounge-ps.com/wine/don-melchor-cabernet-sauvignon-2022/",
+    "tx": 0
+   },
+   {
+    "p": 147.98,
+    "c": "EUR",
+    "v": 2021,
+    "d": "2026-12-25",
+    "s": "Vinello（德国网店）",
+    "u": "https://www.vinello.eu/don-melchor-cabernet-sauvignon-concha-y-toro",
+    "k": "暂缺货"
+   },
+   {
+    "p": 164.99,
+    "c": "USD",
+    "v": 2021,
+    "d": "2026-12-25",
+    "s": "Vintage Wine Cellars（美国酒铺）",
+    "u": "https://store.vintagewinecellars.net/don-melchor-cabernet-sauvignon-2021-750ml.html",
+    "tx": 0
+   },
+   {
+    "p": 259.89,
+    "c": "CAD",
+    "d": "2026-12-25",
+    "s": "Marquis Wine Cellars（温哥华酒铺）",
+    "u": "https://www.marquis-wines.com/don-melchor-2021-cabernet-sauvignon-750ml/",
+    "k": "含税价"
+   }
+  ],
+  "text": {
+   "one": "做红魔鬼的干露压箱底的酒，山脚下一块老园子，几乎全是赤霞珠。",
+   "what": [
+    "酒名是个人名：唐·梅尔乔·孔查-托罗，干露的创始人。园子在首都圣地亚哥边上的上普恩特，跟活灵魂是同一片地。",
+    "125 公顷切成 151 小块，种的主要是赤霞珠。2022 年份用了 94%，剩下是一点品丽珠、梅洛和小维多，在法国橡木桶里放了 15 个月，一共酿了 17,800 箱。"
+   ],
+   "money": [
+    "2022 年份京东标 999 元，跟活灵魂是一个价位。美国一家店卖 149.95 美元，没算税就折 1,000 元；德国网店 2021 年份含税 147.98 欧，折 1,057 元。",
+    "国内外差不多一个价，就近买。温哥华一家含税要 259.89 加元，折 1,200 元，那就算买贵了。"
+   ],
+   "now": [
+    "市面上多是 2021、2022 年份，还嫩，涩抓舌头。卖它的美国酒商给 2022 年份写的是 2028 到 2040 年喝，等不及就早点倒进醒酒器。家里存着 2012 到 2017 年份的，先开那些。"
+   ],
+   "get": "京东单瓶、两瓶装都有。2022 年份起瓶口有防伪标，编号上官网能验。",
+   "nose": "黑加仑、黑莓，夹一点红莓的酸香，往后是铅笔芯、烟草叶、黑巧克力。",
+   "mouth": "一口下去很满，涩抓得住舌头，酸也顶得上，所以厚归厚，不腻。",
+   "end": "拖得长，黑巧克力和干草药的味道轮着来。",
+   "cmp": "红魔鬼是同一家的日常款。这瓶浓出一大截，涩也重得多，酒劲高两度上下，青椒味换成了铅笔芯和干草药。",
+   "land": [
+    "上普恩特住着 56 万多人，坐地铁 45 分钟就到首都市中心。这么有名的葡萄园就贴着城边，一头是楼，一头是安第斯山。",
+    "酒庄把园子分成 7 片来记味道：1 号地出红果，涩也软；2 号地是黑果、烟草、巧克力，涩得厉害；5 号地带香料和铅笔芯味。哪片放多少，试过再定。"
+   ],
+   "food": [
+    [
+     "红烧牛尾",
+     "胶多油厚，几口下去，涩就不抓舌头了。"
+    ],
+    [
+     "酱大骨",
+     "啃完满嘴油，喝一口正好刮干净。"
+    ],
+    [
+     "炭烤羊腿",
+     "烤出来的焦香，顶得住它的浓。"
+    ],
+    [
+     "陈年硬奶酪",
+     "又咸又油，能把涩压下去一半。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-almaviva",
+     "隔壁那瓶，掺了佳美娜，更软"
+    ],
+    [
+     "w-casillero-cabernet",
+     "同一家，几十块，平常能开"
+    ],
+    [
+     "w-lynch-bages",
+     "换到波尔多，更涩，酒劲小一点"
+    ]
+   ],
+   "label": [
+    [
+     "Don Melchor",
+     "创始人的名字。Don 是尊称，好比喊一声“先生”"
+    ],
+    [
+     "Cabernet Sauvignon",
+     "赤霞珠，配方里占九成多"
+    ],
+    [
+     "Puente Alto",
+     "上普恩特，葡萄全从这一处来"
+    ],
+    [
+     "Viña Don Melchor",
+     "2019 年起单独立的酒庄名，东家还是干露"
+    ]
+   ],
+   "story": [
+    "1883 年，唐·梅尔乔从波尔多带回葡萄藤，种在安第斯山脚下的皮尔克。1984 年，法国酿酒师埃米尔·佩诺尝到上普恩特的赤霞珠，认定那是块好地，叫搭档雅克·布瓦瑟诺来主持这款酒。",
+    "头一个年份是 1987。布瓦瑟诺一直帮到 2013 年份，接班的是他儿子埃里克。酒庄这头，恩里克·蒂拉多从 1997 年起就专管这一款酒，管了快三十年。"
+   ],
+   "serve": {
+    "air": "提前一个半到两个小时倒进醒酒器，没有就倒进大杯"
+   },
+   "myth": [
+    [
+     "魔爵是红魔鬼的高配版",
+     "东家一样，酒是两回事。红魔鬼收的是整个中央山谷的葡萄，魔爵只用上普恩特这一块地。"
+    ]
+   ],
+   "src": [
+    [
+     "酒庄官网·来历",
+     "https://donmelchor.com/en/story/"
+    ],
+    [
+     "酒庄官网·地块",
+     "https://donmelchor.com/en/terroir/"
+    ],
+    [
+     "什么值得买（京东标价）",
+     "https://wiki.smzdm.com/p/yoe863p/"
+    ],
+    [
+     "Fame Lounge（美国酒商）",
+     "https://www.famelounge-ps.com/wine/don-melchor-cabernet-sauvignon-2022/"
+    ],
+    [
+     "维基百科·上普恩特",
+     "https://en.wikipedia.org/wiki/Puente_Alto"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "京东 2022 年份 750 毫升标 999 元，PLUS 价 996 元；同一页的规格里还有 2021 年份单瓶",
+    "https://wiki.smzdm.com/p/yoe863p/"
+   ],
+   [
+    "Fame Lounge 2022 年份 149.95 美元，15 度；赤霞珠 94%、品丽珠 3%、梅洛 2%、小维多 1%；法国桶 15 个月；写 2028–2040 年喝，醒 90–120 分钟；限量 17,800 箱；黑加仑、黑莓、红果、石墨、烟叶、干草药、黑巧克力。win 照这个填：第 6 到第 18 年",
+    "https://www.famelounge-ps.com/wine/don-melchor-cabernet-sauvignon-2022/"
+   ],
+   [
+    "Vintage Wine Cellars 2021 年份 164.99 美元，14.8 度，剩 2 瓶；赤霞珠 93%、品丽珠 4%、梅洛 3%",
+    "https://store.vintagewinecellars.net/don-melchor-cabernet-sauvignon-2021-750ml.html"
+   ],
+   [
+    "ABC 139.99 美元，没标年份；页面写 13.5 度，跟别处的 14.8、15 对不上，价和度数都没采用",
+    "https://abcfws.com/concha-y-toro-don-melchor-cabernet-sauvignon/145205"
+   ],
+   [
+    "Marquis 259.89 加元含税（225.99 不含税），年份写的是 2021/2022。BC 省专卖也是 225.99 加元，14.8 度，没标年份，见 https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "https://www.marquis-wines.com/don-melchor-2021-cabernet-sauvignon-750ml/"
+   ],
+   [
+    "Vinello 2021 年份 147.98 欧含税，0.75 升，软木塞，15 度，页面写着眼下没货；它写 100% 赤霞珠，跟别家说的掺了品丽珠、梅洛对不上，没采用",
+    "https://www.vinello.eu/don-melchor-cabernet-sauvignon-concha-y-toro"
+   ],
+   [
+    "1883 年创立干露、种在皮尔克；1984 年佩诺和布瓦瑟诺；头一个年份 1987；1997 年蒂拉多专管；布瓦瑟诺做到 2013 年份；2019 年单独立酒庄；活灵魂和它同一片地",
+    "https://donmelchor.com/en/story/"
+   ],
+   [
+    "7 个地块各有各的味道（1、2、5 号的描述）；园子 125 公顷、151 小块，见 https://donmelchor.com/en/vina-don-melchor-presents-the-unprecedented-sundial-vineyard-project/ 。园子坐标见 https://nominatim.openstreetmap.org/search?q=Don+Melchor+Puente+Alto&format=json&limit=3",
+    "https://donmelchor.com/en/terroir/"
+   ],
+   [
+    "2022 年份起，封套上有防伪标，编号可以上官网验",
+    "https://donmelchor.com/en/prooftag/"
+   ],
+   [
+    "上普恩特 2024 年普查 568,086 人，地铁 4 号线约 45 分钟到圣地亚哥市中心",
+    "https://en.wikipedia.org/wiki/Puente_Alto"
+   ],
+   [
+    "京东列表页上有 2022 年份单瓶、2021 年份两瓶装，不显示价钱",
+    "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=%E5%B9%B2%E9%9C%B2%EF%BC%88Concha%20y%20Toro%EF%BC%89"
+   ]
+  ],
+  "win": [
+   6,
+   18
+  ],
+  "winb": "Fame Lounge（美国酒商）",
+  "geo": [
+   -33.61,
+   -70.612
+  ]
+ },
+ {
+  "id": "w-casillero-cabernet",
+  "seq": 45,
+  "zh": "红魔鬼 赤霞珠",
+  "short": "红魔鬼赤霞珠",
+  "aka": [
+   "红魔鬼",
+   "干露红魔鬼",
+   "魔鬼的酒窖"
+  ],
+  "name": "Casillero del Diablo Cabernet Sauvignon",
+  "maker": "Concha y Toro",
+  "mz": "干露",
+  "reg": "cl-central",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "赤霞珠",
+   "西拉",
+   "小维多",
+   "小西拉",
+   "品丽珠"
+  ],
+  "pct": [
+   86,
+   6,
+   3,
+   3,
+   2
+  ],
+  "pctv": "2024 年份，挪威在卖的那版",
+  "abv": "12.5–13.5",
+  "lev": [
+   3,
+   3,
+   3,
+   2.5
+  ],
+  "kw": [
+   "黑加仑",
+   "樱桃",
+   "青椒",
+   "香草",
+   "咖啡"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 1,
+  "vin": 2024,
+  "y0": 2017,
+  "y1": 2024,
+  "type": "cl-basic",
+  "now": {
+   "p": 8.35,
+   "c": "EUR",
+   "d": "2026-12-25",
+   "s": "E.Leclerc（法国超市）",
+   "u": "https://www.e.leclerc/fp/casillero-del-diablo-2019-chili-rouge-75-cl-7804320303178"
+  },
+  "ps": [
+   {
+    "p": 75,
+    "c": "CNY",
+    "d": "2026-12-25",
+    "s": "京东（什么值得买上看到的）",
+    "u": "https://wiki.smzdm.com/p/gx7wnn8/"
+   },
+   {
+    "p": 8.5,
+    "c": "GBP",
+    "d": "2026-12-25",
+    "s": "英国乐购 Tesco（比价网 Trolley 上看到的）",
+    "u": "https://www.trolley.co.uk/product/casillero-del-diablo-cabernet-sauvignon/CXL175"
+   },
+   {
+    "p": 14.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "智利干露的日常赤霞珠，几十块一瓶，名字是“魔鬼的酒窖”的意思。",
+   "what": [
+    "干露 1966 年推出的牌子。西班牙语维基百科说，现在一年卖近 600 万箱，140 多个国家都有。大厂货，图的就是哪儿都买得到。",
+    "葡萄从中央山谷各处收来。智利出口的酒，一种葡萄够 85% 就能只写它的名字；挪威在卖的 2024 年份，赤霞珠占 86%，刚过线，剩下掺了西拉、小维多几样。"
+   ],
+   "money": [
+    "法国超市 8.35 欧，折 60 元；国内京东标 75 元，会员 59 元，两边差不多，犯不着从国外往回背。",
+    "酒标上印着 Reserva（珍藏），别因为这个多掏钱，它家常规款都这么印。高一档的要写 Reserva Especial 或 Reserva Privada。"
+   ],
+   "now": [
+    "买来就喝。法国超市写的是 5 年内喝完，挑年份新的拿，2021 年份和更早的别要了。放久了果味先退，剩下木头味和干巴巴的涩。"
+   ],
+   "get": "超市、网店常年有货，打折是常事，赶上了再拎，不用整箱囤。",
+   "nose": "黑加仑、樱桃，混着一点青椒和香草味。智利赤霞珠常带这股青味，没坏。",
+   "mouth": "不轻不重，果子是熟的，涩来得快去得也快，酸不扎人。",
+   "end": "短，留一点烤面包和咖啡味。",
+   "cmp": "拿张裕解百纳对着喝：青椒味两边都有，这瓶果子更熟更甜，颜色深，涩也明显一点。",
+   "land": [
+    "中央山谷夹在安第斯山和海岸山中间，从首都一路往南。夏天又干又晒，葡萄容易熟，也不容易烂，便宜酒也能做得干净。",
+    "还有一样省钱的地方：啃葡萄根的根瘤蚜没进智利，好多藤不用嫁接，插下去就能长。"
+   ],
+   "food": [
+    [
+     "青椒肉丝",
+     "它自己就带点青椒味，跟这盘菜合得来。"
+    ],
+    [
+     "红烧排骨",
+     "酱汁带甜，配它熟透的果味。"
+    ],
+    [
+     "羊肉串",
+     "孜然味它顶得住；辣椒面少撒，越辣越显涩。"
+    ],
+    [
+     "披萨",
+     "奶酪油，借它的涩刮一刮。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-los-vascos-cabernet",
+     "没进过桶，光是果味，酸得明显"
+    ],
+    [
+     "w-montes-alpha-cabernet",
+     "贵一倍，厚一圈，木桶味重"
+    ],
+    [
+     "w-yellow-tail-shiraz",
+     "怕涩就换它，甜软得多"
+    ]
+   ],
+   "label": [
+    [
+     "Casillero del Diablo",
+     "西班牙语，魔鬼的酒窖"
+    ],
+    [
+     "Reserva",
+     "珍藏，在这儿只是常规款的写法"
+    ],
+    [
+     "Valle Central",
+     "中央山谷，从这一大片地方收的葡萄"
+    ],
+    [
+     "Cabernet Sauvignon",
+     "赤霞珠，葡萄的名字"
+    ],
+    [
+     "Concha y Toro",
+     "干露，酒庄名，也是创始人的姓"
+    ]
+   ],
+   "story": [
+    "一百多年前，干露创始人唐·梅尔乔在自家地窖的铁栅栏后面藏了一批好酒，瓶子老是少。他就放话出去，说窖里住着魔鬼。镇上人本来就信这些，夜里有点响动，越传越真。",
+    "西班牙语维基上的版本更损：他夜里放一头公牛出来，专吓小偷。2010 年，这牌子跟英超的曼联签了合作。曼联外号“红魔”，两个魔鬼算是凑到了一块儿。"
+   ],
+   "src": [
+    [
+     "红魔鬼官网·传说",
+     "https://www.casillerodeldiablo.com/the-legend/"
+    ],
+    [
+     "红魔鬼官网·赤霞珠",
+     "https://www.casillerodeldiablo.com/wine/reserva-cabernet-sauvignon/"
+    ],
+    [
+     "E.Leclerc（法国超市）",
+     "https://www.e.leclerc/fp/casillero-del-diablo-2019-chili-rouge-75-cl-7804320303178"
+    ],
+    [
+     "什么值得买（京东标价）",
+     "https://wiki.smzdm.com/p/gx7wnn8/"
+    ],
+    [
+     "西班牙语维基百科",
+     "https://es.wikipedia.org/wiki/Casillero_del_Diablo"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "E.Leclerc 8.35 欧一瓶（75 厘升），13.5 度；标题写 2019、规格栏写 2024，对不上，所以价钱没写年份，网页默认摆 2024；页面写 5 年内喝，有烤面包、咖啡味",
+    "https://www.e.leclerc/fp/casillero-del-diablo-2019-chili-rouge-75-cl-7804320303178"
+   ],
+   [
+    "京东标 75 元，PLUS 价 59 元，没标年份；页面写橡木桶 6–8 个月",
+    "https://wiki.smzdm.com/p/gx7wnn8/"
+   ],
+   [
+    "BC 省 14.99 加元，13.5 度",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "挪威卖的 2024 年份：12.5 度；赤霞珠 86%、西拉 6%、小维多 3%、小西拉 3%、品丽珠 2%；螺旋盖；黑加仑、甜椒、香草植物、烟草",
+    "https://www.vinmonopolet.no/p/260501"
+   ],
+   [
+    "英国 Tesco、Morrisons 8.50 镑，Asda、Sainsbury's 促销 7.50 镑，Waitrose 9.25 镑，没标年份",
+    "https://www.trolley.co.uk/product/casillero-del-diablo-cabernet-sauvignon/CXL175"
+   ],
+   [
+    "1966 年推出这个牌子，见 https://en.wikipedia.org/wiki/Concha_y_Toro ；现在一年近 600 万箱，140 多个国家有卖；夜里放公牛吓贼的说法，维基自己写的是“所谓的传说”",
+    "https://es.wikipedia.org/wiki/Casillero_del_Diablo"
+   ],
+   [
+    "创始人把好酒锁在铁栅栏后面，放话说窖里有魔鬼。坐标是干露在皮尔克的葡萄园，见 https://nominatim.openstreetmap.org/search?q=Concha+y+Toro+Pirque&format=json&limit=3",
+    "https://www.casillerodeldiablo.com/the-legend/"
+   ],
+   [
+    "2010 年起跟曼联合作",
+    "https://www.casillerodeldiablo.com/?p=33"
+   ],
+   [
+    "智利出口酒：标葡萄名要够 85%；智利没有根瘤蚜，好多藤不用嫁接",
+    "https://en.wikipedia.org/wiki/Chilean_wine"
+   ],
+   [
+    "官网这款就叫 Reserva，另有 Reserva Especial、Reserva Privada；樱桃、黑加仑、一点香草，中等酒体，单宁明显",
+    "https://www.casillerodeldiablo.com/wine/reserva-cabernet-sauvignon/"
+   ]
+  ],
+  "geo": [
+   -33.637,
+   -70.582
+  ]
+ },
+ {
+  "id": "w-montes-alpha-cabernet",
+  "seq": 46,
+  "zh": "蒙特斯 欧法 赤霞珠",
+  "short": "蒙特斯欧法",
+  "aka": [
+   "蒙特斯阿尔法",
+   "欧法赤霞珠"
+  ],
+  "name": "Montes Alpha Cabernet Sauvignon",
+  "maker": "Montes",
+  "mz": "蒙特斯酒庄",
+  "reg": "cl-colchagua",
+  "cls": "",
+  "rk": [],
+  "tier": "常见",
+  "gr": [
+   "赤霞珠",
+   "梅洛"
+  ],
+  "abv": "14",
+  "lev": [
+   4,
+   3,
+   3,
+   3.5
+  ],
+  "kw": [
+   "黑加仑",
+   "黑樱桃",
+   "咖啡",
+   "烟草",
+   "烟熏"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2012,
+  "y1": 2023,
+  "type": "chile-mid",
+  "now": {
+   "p": 15.88,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "Vinello（德国网店）",
+   "u": "https://www.vinello.eu/montes-alpha-cabernet-sauvignon-montes-weine"
+  },
+  "ps": [
+   {
+    "p": 158,
+    "c": "CNY",
+    "d": "2026-12-25",
+    "s": "京东（什么值得买上看到的）",
+    "u": "https://wiki.smzdm.com/p/xmm47z3/"
+   },
+   {
+    "p": 169,
+    "c": "CNY",
+    "d": "2026-12-25",
+    "s": "天猫国际（什么值得买上看到的）",
+    "u": "https://wiki.smzdm.com/p/xmm47z3/"
+   },
+   {
+    "p": 27.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "蒙特斯起家的赤霞珠，果子熟、带烟熏味，国内一百多块就能开。",
+   "what": [
+    "蒙特斯在智利的科尔查瓜谷，酒分好几档：经典系列垫底，紫天使那几款在上头，欧法居中。",
+    "葡萄主要是赤霞珠，掺了些梅洛。酿好了在法国橡木桶里放 12 个月，咖啡、烟熏那股味就是桶给的。"
+   ],
+   "money": [
+    "德国网店 2023 年份卖 15.88 欧，折 113 元。京东标 158 元，会员价低到 140.6 元；天猫国际 169 元。国内贵出三五十块，还算公道。",
+    "容易买错：蒙特斯还有一款“经典 中央山谷赤霞珠”，62 块多，葡萄一样，名字也像。瓶上写着 Montes Alpha 的才是欧法。"
+   ],
+   "now": [
+    "想喝 2023 年份，倒出来晾上个把小时；不急就放到 2027 年以后，更顺。酒庄有间老酒窖专存老年份的欧法，拿出来让客人跟新的对着尝。过了十年，果味就退成皮革、烟草味了。"
+   ],
+   "get": "京东、天猫国际都有，不用抢。京东会员价能省十几块。",
+   "nose": "黑加仑、黑樱桃打头，带点草莓的甜，后面是咖啡、烟熏，还有淡淡的皮革味。",
+   "mouth": "稠得像全脂牛奶，先甜后涩。涩很细，摸不到颗粒，酸也不抢。",
+   "end": "烟熏味留一会儿，咽下去嘴里有点回甜。",
+   "cmp": "张裕解百纳圆乎乎的，带青椒味，喝着不费劲。这瓶稠一大圈，黑加仑熟透了，烟熏、咖啡味重，酒劲高一度半。",
+   "land": [
+    "科尔查瓜谷里，蒙特斯有两块地。阿帕塔夹在河和山中间，土里尽是河卵石和山上滚下来的碎石；那儿日头不毒，葡萄熟得慢，熟得也透。",
+    "另一块叫马奇圭，挨着太平洋，海边凉快，红葡萄的酸留得住。"
+   ],
+   "food": [
+    [
+     "葱爆牛肉",
+     "官网点名的“蒙古牛肉”，做法跟它差不离。"
+    ],
+    [
+     "肉酱意面",
+     "也是官网点的，番茄的酸解它的甜熟。"
+    ],
+    [
+     "蒜香羊排",
+     "羊排油厚，薄酒压不住，它够稠。"
+    ],
+    [
+     "红烧狮子头",
+     "肉圆子软烂油润，跟它的稠劲对得上。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-casillero-cabernet",
+     "便宜一半，薄一圈，家常吃饭够用"
+    ],
+    [
+     "w-montes-purple-angel",
+     "同一家的佳美娜，胡椒香重，价翻几倍"
+    ],
+    [
+     "w-penfolds-389",
+     "更浓，桑葚味重，带股椰子香"
+    ]
+   ],
+   "label": [
+    [
+     "Montes Alpha",
+     "Alpha 是希腊字母的头一个，“欧法”照着音翻的"
+    ],
+    [
+     "Cabernet Sauvignon",
+     "赤霞珠，葡萄名"
+    ],
+    [
+     "Colchagua",
+     "科尔查瓜，产区名。网店常写成“空加瓜”，是同一个地方"
+    ],
+    [
+     "D.O.",
+     "法定产区的缩写，后头跟着的是葡萄的产地"
+    ]
+   ],
+   "story": [
+    "1987 年，奥雷利奥·蒙特斯和搭档道格拉斯·穆雷收了头一批赤霞珠，后来就成了欧法。第二年公司开张，名字起得直白，叫 Discover Wines（发现葡萄酒），头一批欧法运去了美国。",
+    "地是后来慢慢置的：1995 年买下阿帕塔，2001 年买下马奇圭。2004 年阿帕塔的酒庄落成，按风水布置，进门先过水塘上的木桥；酿酒不用泵，酒顺着高低差自己往下走。"
+   ],
+   "src": [
+    [
+     "酒庄官网·来历",
+     "https://www.monteswines.com/EN/historia"
+    ],
+    [
+     "Vinello（德国网店）",
+     "https://www.vinello.eu/montes-alpha-cabernet-sauvignon-montes-weine"
+    ],
+    [
+     "酒庄官网·科尔查瓜",
+     "https://www.monteswines.com/EN/valles/colchagua"
+    ],
+    [
+     "酒庄官网·阿帕塔酒庄",
+     "https://www.monteswines.com/EN/bodega"
+    ],
+    [
+     "什么值得买（京东标价）",
+     "https://wiki.smzdm.com/p/xmm47z3/"
+    ]
+   ],
+   "serve": {
+    "air": "倒出来晾上个把小时"
+   }
+  },
+  "fact": [
+   [
+    "京东划线价 158 元，PLUS 价有 148 和 140.6 两条；天猫国际 169 元；14 度，橡木桶 12 个月，没标年份。味道取自这一页的介绍和买家评论（黑醋栗、黑樱桃、草莓、咖啡、烟熏、皮革、烟草，回甜）",
+    "https://wiki.smzdm.com/p/xmm47z3/"
+   ],
+   [
+    "BC 省 27.99 加元，14 度，没标年份",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "Vinello 2023 年份 15.88 欧含税，0.75 升，软木塞；葡萄写赤霞珠、梅洛，没给比例；法国小桶 12 个月；酒精度一处写 14.0、一处写 14.5，按京东、BC 省都写的 14",
+    "https://www.vinello.eu/montes-alpha-cabernet-sauvignon-montes-weine"
+   ],
+   [
+    "1987 年头一批赤霞珠；1988 年公司成立，原名 Discover Wines，头一批欧法发往美国；1995 年买阿帕塔，2001 年买马奇圭",
+    "https://www.monteswines.com/EN/historia"
+   ],
+   [
+    "官网给赤霞珠的配菜：红肉、蒙古牛肉、肉酱意面、羊排、蘑菇；说欧法是“一切的开头”",
+    "https://www.monteswines.com/EN/vinos/alpha"
+   ],
+   [
+    "阿帕塔在河和山之间，砾石、河卵石、山上的碎石；马奇圭靠太平洋，凉；没写欧法用哪块地",
+    "https://www.monteswines.com/EN/valles/colchagua"
+   ],
+   [
+    "阿帕塔酒庄 2004 年 12 月落成，按风水布置，不用泵，欧法就在这儿酿；坐标来自官网联系页的地图链接 https://www.monteswines.com/EN/contacto",
+    "https://www.monteswines.com/EN/bodega"
+   ],
+   [
+    "酒庄的老年份酒窖专存欧法，品酒给三杯老年份、一杯当年的",
+    "https://www.monteswines.com/EN/tour/tastings/MONTES_ALPHA_LEGACY"
+   ],
+   [
+    "同牌子的“经典 中央山谷赤霞珠”单瓶 62.7 元起",
+    "https://wiki.smzdm.com/hongputaojiu/b_7733/"
+   ],
+   [
+    "赤霞珠、梅洛各占多少没查到：官网技术页是空的，细表只有 PDF，没打开",
+    ""
+   ]
+  ],
+  "geo": [
+   -34.616,
+   -71.274
+  ]
+ },
+ {
+  "id": "w-los-vascos-cabernet",
+  "seq": 47,
+  "zh": "巴斯克 赤霞珠",
+  "short": "巴斯克赤霞珠",
+  "aka": [
+   "拉菲巴斯克",
+   "巴斯克酒庄",
+   "巴斯克精选"
+  ],
+  "name": "Los Vascos Cabernet Sauvignon",
+  "maker": "Los Vascos",
+  "mz": "巴斯克酒庄",
+  "reg": "cl-colchagua",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "赤霞珠"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2023 年份",
+  "abv": "14",
+  "lev": [
+   3,
+   3,
+   4,
+   3.5
+  ],
+  "kw": [
+   "覆盆子",
+   "酸樱桃",
+   "草莓",
+   "黑胡椒",
+   "月桂叶"
+  ],
+  "depth": 3,
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2017,
+  "y1": 2024,
+  "type": "cl-basic",
+  "now": {
+   "p": 99,
+   "c": "CNY",
+   "d": "2026-12-25",
+   "s": "京东（什么值得买上看到的）",
+   "u": "https://wiki.smzdm.com/p/8wnv58p/"
+  },
+  "ps": [
+   {
+    "p": 12.5,
+    "c": "EUR",
+    "v": 2023,
+    "d": "2026-12-25",
+    "s": "Xtrawine（意大利网店）",
+    "u": "https://www.xtrawine.com/search?q=los+vascos"
+   },
+   {
+    "p": 92,
+    "c": "CNY",
+    "v": 2020,
+    "d": "2026-12-25",
+    "s": "天猫超市（什么值得买上看到的）",
+    "u": "https://wiki.smzdm.com/p/e567m33/"
+   },
+   {
+    "p": 148,
+    "c": "CNY",
+    "d": "2026-12-25",
+    "s": "京东（什么值得买上看到的）",
+    "u": "https://wiki.smzdm.com/p/m9j5pqo/",
+    "k": "整箱折单瓶"
+   }
+  ],
+  "text": {
+   "one": "拉菲那家在智利酿的赤霞珠，没进过橡木桶，喝的就是鲜果味。",
+   "what": [
+    "巴斯克酒庄在科尔查瓜谷，首都圣地亚哥往南 200 公里，1988 年起归拉菲罗斯柴尔德集团。庄园 3,600 公顷，种了葡萄的只有 640 公顷，将近七成是赤霞珠。",
+    "这款只用赤霞珠，在不锈钢罐里发酵，再放 3 个月就装瓶。同一家进桶的另有几款：珍藏放 12 个月，十世放 18 个月。"
+   ],
+   "money": [
+    "京东单瓶有标 99 元的，也有标 149 元的，挑便宜的下单。意大利网店 2023 年份 12.50 欧，折 89 元。天猫超市 92 元那瓶是 2020 年份，已经偏老，别贪便宜。",
+    "整箱也别急着搬：京东六瓶 888 元，摊下来 148 元一瓶，比 99 元的贵出一半。进过桶的珍藏款两瓶 230 元起，合 115 元一瓶。"
+   ],
+   "now": [
+    "没进桶的酒图个新鲜，2023、2024 年份买来就开，喝前冰箱里放一刻钟更爽口。2023 年份最晚 2027 年喝完，再放，覆盆子那股鲜劲没了，光剩酸。"
+   ],
+   "get": "京东、天猫超市都有单瓶，国内叫“巴斯克精选”。写“珍藏”“十世”的是另外两款。",
+   "nose": "覆盆子、酸樱桃、石榴，凑近了有炖肉那种香叶味，还有点黑胡椒。",
+   "mouth": "酸打头，口水跟着就来。不轻不重，涩细细的，果味直来直去。",
+   "end": "酸果子味挂一会儿，末了有点胡椒的麻。",
+   "cmp": "红魔鬼也是智利赤霞珠，进过桶，有咖啡、香草味，喝着软；这瓶没进桶，红果味直白，酸得明显，酒劲也大一点。",
+   "land": [
+    "庄园在海岸山脚下，离太平洋 40 公里，算科尔查瓜谷里凉快的一头。白天晒、夜里凉，葡萄熟得慢，酸就留下来了。",
+    "这款用的是庄园里的老地块，上头是粘土，底下压着一层硬壳，当地叫 tosca，是火山灰结成的。"
+   ],
+   "food": [
+    [
+     "番茄炖牛腩",
+     "它本来就酸，番茄汤再酸也盖不住它。"
+    ],
+    [
+     "宫保鸡丁",
+     "酒里那点黑胡椒味，跟花椒搭得上。"
+    ],
+    [
+     "回锅肉",
+     "肥肉片油大，它的酸往下一冲就不腻。"
+    ],
+    [
+     "火腿夹面包",
+     "火腿咸，酒酸，一块儿吃不腻。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-casillero-cabernet",
+     "进过桶，酸低一截，超市就能拎到"
+    ],
+    [
+     "w-montes-alpha-cabernet",
+     "同一条山谷，贵一些，厚一截，带桶味"
+    ],
+    [
+     "w-legende-bordeaux",
+     "同一个东家，在波尔多酿的"
+    ]
+   ],
+   "label": [
+    [
+     "Los Vascos",
+     "西班牙语，“巴斯克人”"
+    ],
+    [
+     "Domaines Barons de Rothschild (Lafite)",
+     "拉菲罗斯柴尔德集团，看到这行就知道东家是谁"
+    ],
+    [
+     "Cabernet Sauvignon",
+     "赤霞珠，这瓶里没有别的葡萄"
+    ],
+    [
+     "Gran Reserva",
+     "写着这两个词的是进过桶的珍藏款，别跟这瓶弄混"
+    ],
+    [
+     "Colchagua",
+     "科尔查瓜谷，网店还有“科查瓜”“空加瓜”两种写法"
+    ]
+   ],
+   "story": [
+    "巴斯克是西班牙北边的一块地方。1750 年前后，从那儿来的埃切尼克一家在这条山谷种下葡萄，到了 1850 年，又引来头一批法国品种。",
+    "1970 年智利搞土地改革，地被收走了。后来家里人把园子买了回来，1981 年给酒庄定名“巴斯克”，记的是先人从哪儿来。过了七年，拉菲那家买下了它。"
+   ],
+   "myth": [
+    [
+     "巴斯克就是“智利拉菲”，喝它等于喝拉菲",
+     "东家是一家，别的都不一样：地在智利，藤在智利，酿法也简单，连橡木桶都没进。"
+    ]
+   ],
+   "src": [
+    [
+     "拉菲官网·巴斯克酒庄",
+     "https://www.lafite.com/?p=2023"
+    ],
+    [
+     "拉菲官网·2023 年份",
+     "https://winedirectory.lafite.com/en/the-wine-directory/product-RTI15E-cabernet-sauvignon/"
+    ],
+    [
+     "什么值得买（京东单瓶价）",
+     "https://wiki.smzdm.com/p/8wnv58p/"
+    ],
+    [
+     "什么值得买（京东整箱价）",
+     "https://wiki.smzdm.com/p/m9j5pqo/"
+    ],
+    [
+     "什么值得买·巴斯克的来历",
+     "https://pinpai.smzdm.com/5049/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "京东 750 毫升标 99 元（PLUS 价 89.1 元），同一页另一条京东标 149 元（PLUS 价 146 元）；没标年份",
+    "https://wiki.smzdm.com/p/8wnv58p/"
+   ],
+   [
+    "2020 年份 750 毫升：天猫超市 92 元，京东 200 元（PLUS 价 180 元），14 度；没当现价",
+    "https://wiki.smzdm.com/p/e567m33/"
+   ],
+   [
+    "Xtrawine 2023 年份 12.50 欧，14 度。单品页打不开，看的是站内搜索页；货况看不准，所以没当现价",
+    "https://www.xtrawine.com/search?q=los+vascos"
+   ],
+   [
+    "京东 6 瓶整箱标 888 元，PLUS 价 828 元，合 148 和 138 元一瓶；标题没有“珍藏”，没标年份；同一页列着珍藏款两瓶 230 元起",
+    "https://wiki.smzdm.com/p/m9j5pqo/"
+   ],
+   [
+    "14 度，果香型，15–17 度喝",
+    "https://wiki.smzdm.com/p/lw39m8/"
+   ],
+   [
+    "1988 年拉菲那家买下；3,600 公顷，种了 640；赤霞珠占 68%；离太平洋 40 公里，圣地亚哥往南约 200 公里；这款不进桶，Cromas（珍藏）12 个月，十世 18 个月。酒庄坐标见 https://nominatim.openstreetmap.org/search?q=Vi%C3%B1a+Los+Vascos&format=json&limit=3",
+    "https://www.lafite.com/?p=2023"
+   ],
+   [
+    "2023 年份：100% 赤霞珠，不锈钢罐发酵，罐里放 3 个月；酸樱桃、覆盆子、石榴、黑加仑，酸度明显；老地块，粘壤土，底下是火山灰岩层 tosca；官网年份从 2015 列到 2024",
+    "https://winedirectory.lafite.com/en/the-wine-directory/product-RTI15E-cabernet-sauvignon/"
+   ],
+   [
+    "2024 年份：草莓、覆盆子、熟李子，一点月桂叶和黑胡椒；官网说它放得住，正文的年头是按没进桶的平价酒估的",
+    "https://winedirectory.lafite.com/en/the-wine-directory/product-27QMEE-cabernet-sauvignon"
+   ],
+   [
+    "2022 年份：单宁细，酸度好",
+    "https://winedirectory.lafite.com/en/the-wine-directory/product-L31S1E-los-vascos-cabernet-sauvignon"
+   ],
+   [
+    "约 1750 年埃切尼克家开始种，1850 年引进头一批法国品种，1970 年土改没收、后来买回，1981 年定名，1988 年拉菲那家收购",
+    "https://pinpai.smzdm.com/5049/"
+   ],
+   [
+    "京东列表页有单瓶“巴斯克精选 赤霞珠”，另两款是珍藏、十世，所以当成这一款；列表页不显示价钱",
+    "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=LOS%20VASCOS"
+   ]
+  ],
+  "geo": [
+   -34.484,
+   -71.533
+  ]
+ },
+ {
+  "id": "w-montes-purple-angel",
+  "seq": 30,
+  "zh": "蒙特斯 紫天使",
+  "short": "紫天使",
+  "aka": [
+   "蒙特斯紫天使",
+   "三剑客紫天使"
+  ],
+  "name": "Montes Purple Angel",
+  "maker": "Montes",
+  "mz": "蒙特斯酒庄",
+  "reg": "cl-colchagua",
+  "cls": "",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "佳美娜",
+   "小维多"
+  ],
+  "pct": [
+   92,
+   8
+  ],
+  "pctv": "2021 年份",
+  "abv": "14.5–15",
+  "lev": [
+   4.5,
+   3.5,
+   2.5,
+   4.5
+  ],
+  "kw": [
+   "蓝莓",
+   "黑莓",
+   "胡椒",
+   "咖啡",
+   "烟草"
+  ],
+  "depth": 5,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2021,
+  "y0": 2003,
+  "y1": 2022,
+  "type": "chile-top",
+  "now": {
+   "p": 76.95,
+   "c": "GBP",
+   "v": 2021,
+   "d": "2026-12-25",
+   "s": "NY Wines（英国酒铺）",
+   "u": "https://www.nywines.co.uk/search?q=purple+angel"
+  },
+  "ps": [
+   {
+    "p": 109.99,
+    "c": "CAD",
+    "v": 2021,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   },
+   {
+    "p": 711.3,
+    "c": "CNY",
+    "d": "2026-12-25",
+    "s": "天猫超市六瓶装 4268 元折的",
+    "u": "https://wiki.smzdm.com/p/g8gwm9q/",
+    "k": "整箱折单瓶"
+   },
+   {
+    "p": 112.99,
+    "c": "USD",
+    "d": "2026-12-25",
+    "s": "ABC Fine Wine & Spirits（美国佛州连锁）",
+    "u": "https://abcfws.com/purple-angel-by-montes-carmenere-petite-verdot/912055",
+    "tx": 0
+   },
+   {
+    "p": 559,
+    "c": "CNY",
+    "d": "2025-02-20",
+    "s": "京东（什么值得买上看到的）",
+    "u": "https://www.smzdm.com/p/141599108/",
+    "k": "旧促销价"
+   }
+  ],
+  "text": {
+   "one": "蒙特斯用佳美娜酿的厚酒，颜色黑紫，带一股甜丝丝的胡椒香。",
+   "what": [
+    "主角佳美娜是波尔多来的老葡萄，如今种它的多半在智利。它摘早了一股冲鼻的青椒味，得在藤上挂到熟透，才有蓝莓和胡椒香。",
+    "这瓶佳美娜占 92%，剩下 8% 是小维多，用来添颜色、添涩。酿好了在法国橡木桶里放 16 到 18 个月。"
+   ],
+   "money": [
+    "英国一家店 2021 年份含税卖 76.95 镑，折 650 多元。酒庄说，每公顷只收 3.5 到 4 吨葡萄，橡木桶七成是新的，两样都费钱。",
+    "国内整箱买，天猫超市六瓶标 4,268 元，一瓶合 711 元。单瓶赶上促销更划算：京东 2024 年 8 月到过 390 多元，2025 年 2 月是 559 元。"
+   ],
+   "now": [
+    "2021 年份能开了，木桶味还压着果味，得在醒酒器里待一个小时。放到 2031 年以后，涩软下来，胡椒香更清楚。马上想喝顺的，找 2013 到 2017 年份的。"
+   ],
+   "get": "京东单瓶、整箱都有，标题常写“天使秘密 紫天使”。几十块的“金天使”是另一款。",
+   "nose": "黑莓、蓝莓熟透了，夹着带甜味的胡椒香，后头是咖啡、烟草。",
+   "mouth": "满口黑果，又稠又滑。涩不轻，可是软，不抓舌头，酸很淡。",
+   "end": "胡椒和烟草味拖得长，咽下去喉咙发热。",
+   "cmp": "同一家的欧法赤霞珠是黑加仑配烟熏；这瓶蓝莓、胡椒味冲在前头，颜色更黑，涩重一点，酸低一点，度数高半度到一度。",
+   "land": [
+    "佳美娜熟得晚，收葡萄前碰上连阴雨就坏了。智利这边葡萄长的那几个月少雨，能让它慢慢挂到熟；水也不能多浇，一多，青椒味就上来。",
+    "智利北边是沙漠，东边是雪山，西边是大洋。当年毁了欧洲葡萄园的根瘤蚜（啃根的小虫）没闯进来，佳美娜在这儿躲过一劫。"
+   ],
+   "food": [
+    [
+     "小炒黄牛肉",
+     "官网说配香草多、微辣的菜，香菜多放，小米椒少放。"
+    ],
+    [
+     "糖醋排骨",
+     "官网点了酸甜口的烤肉，糖醋排骨也算。"
+    ],
+    [
+     "酱烤茄子",
+     "不吃肉的换这个，焦甜接得住胡椒香。"
+    ],
+    [
+     "焗意面卷",
+     "奶酪又咸又油，正好配这么稠的酒。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-montes-alpha-cabernet",
+     "同一家的赤霞珠，一百多块"
+    ],
+    [
+     "w-almaviva",
+     "佳美娜只占两成，赤霞珠当家，雪松味重"
+    ],
+    [
+     "w-catena-argentino",
+     "也黑也厚，多的是紫罗兰香"
+    ]
+   ],
+   "label": [
+    [
+     "Purple Angel",
+     "紫天使。蒙特斯好几款酒的名字里都有天使"
+    ],
+    [
+     "Carmenère",
+     "佳美娜，葡萄名，è 上那一撇是法文写法"
+    ],
+    [
+     "Petit Verdot",
+     "小维多，掺了 8% 的那种葡萄"
+    ],
+    [
+     "Colchagua",
+     "科尔查瓜谷，京东标题写成“空加瓜谷”"
+    ]
+   ],
+   "story": [
+    "佳美娜十九世纪从波尔多带到智利，此后一直被当成梅洛，混着种，混着收。1994 年，法国葡萄专家让·布尔西科在地里认出了它，那会儿大家都以为它绝种了。1998 年，智利农业部门才正式承认。",
+    "蒙特斯 2003 年做出头一个年份的紫天使，2022 是第 20 个。酒养在阿帕塔的酒窖里，800 多只橡木桶围成半圆，一年 365 天放格里高利圣咏（教堂里的老歌），酒庄说那节奏像呼吸，听着松快。"
+   ],
+   "myth": [
+    [
+     "佳美娜是智利本地的葡萄",
+     "老家在波尔多，跟赤霞珠、梅洛是同乡。只是法国后来不怎么种了，才成了智利的招牌。"
+    ]
+   ],
+   "src": [
+    [
+     "酒庄官网·第 20 个年份",
+     "https://www.monteswines.com/purple-angel-20-vintage"
+    ],
+    [
+     "酒庄官网·阿帕塔酒庄",
+     "https://www.monteswines.com/EN/bodega"
+    ],
+    [
+     "ABC Fine Wine & Spirits（美国连锁酒铺）",
+     "https://abcfws.com/purple-angel-by-montes-carmenere-petite-verdot/912055"
+    ],
+    [
+     "维基百科·佳美娜",
+     "https://en.wikipedia.org/wiki/Carm%C3%A9n%C3%A8re"
+    ],
+    [
+     "什么值得买（天猫超市标价）",
+     "https://wiki.smzdm.com/p/g8gwm9q/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "NY Wines 2021 年份 76.95 镑，没标售罄；单品页打不开，看的是站内搜索页",
+    "https://www.nywines.co.uk/search?q=purple+angel"
+   ],
+   [
+    "BC 省 2021 年份 109.99 加元，14.5 度（2020 年份 104.99）",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "ABC 112.99 美元，没标年份，15.1 度；黑莓蓝莓类果味、甜香料、粉红胡椒、咖啡、烟草；软木塞",
+    "https://abcfws.com/purple-angel-by-montes-carmenere-petite-verdot/912055"
+   ],
+   [
+    "京东旧促销：2025-02-20 单瓶 559 元；2024-08-19 用券 392.91 元，见 https://www.smzdm.com/p/122712021/",
+    "https://www.smzdm.com/p/141599108/"
+   ],
+   [
+    "天猫超市“6 瓶*750ml 套装”标 4,268 元，折 711.3 元一瓶；同一页的主价格框写 3,268 元起，没写哪家；没标年份；14.5 度",
+    "https://wiki.smzdm.com/p/g8gwm9q/"
+   ],
+   [
+    "2021 年份：佳美娜 92%、小维多 8%，14.5 度，软木塞；单宁融进去了，现在能喝也能放",
+    "https://www.vinmonopolet.no/p/3516701"
+   ],
+   [
+    "头一个年份 2003，2022 是第 20 个；法国桶 16–18 个月，70% 新桶；每公顷 3.5–4 吨",
+    "https://www.monteswines.com/purple-angel-20-vintage"
+   ],
+   [
+    "酒窖 800 多只法国橡木桶围成半圆，一年 365 天放格里高利圣咏。酒庄坐标来自官网联系页的地图链接 https://www.monteswines.com/EN/contacto",
+    "https://www.monteswines.com/EN/bodega"
+   ],
+   [
+    "官网配菜：带香草、有点辣的菜，香料或酸甜口的烤肉，焗意面卷",
+    "https://www.monteswines.com/EN/vinos/purple-angel"
+   ],
+   [
+    "十九世纪带到智利，被当成梅洛；1994 年布尔西科认出，1998 年农业部门承认；浇水多青椒味重；智利靠天然屏障挡住根瘤蚜；种植面积智利居首",
+    "https://en.wikipedia.org/wiki/Carm%C3%A9n%C3%A8re"
+   ],
+   [
+    "京东、天猫上紫天使的标题就写“天使秘密 紫天使”；同牌子的金天使梅洛单瓶 89 元起",
+    "https://wiki.smzdm.com/hongputaojiu/b_7733/"
+   ]
+  ],
+  "geo": [
+   -34.616,
+   -71.274
+  ]
+ },
+ {
+  "id": "w-catena-argentino",
+  "seq": 29,
+  "zh": "卡帝娜 阿根廷马尔贝克",
+  "short": "卡帝娜马尔贝克",
+  "aka": [
+   "卡蒂娜",
+   "卡帝那",
+   "卡氏家族",
+   "萨帕塔",
+   "使徒马尔贝克"
+  ],
+  "name": "Catena Zapata Malbec Argentino",
+  "maker": "Bodega Catena Zapata",
+  "mz": "卡帝娜",
+  "reg": "ar-mendoza",
+  "cls": "",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "马尔贝克"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2023 年份",
+  "abv": "13.6–14",
+  "lev": [
+   4.5,
+   3.5,
+   3.5,
+   3
+  ],
+  "kw": [
+   "紫罗兰",
+   "黑莓",
+   "李子",
+   "可可"
+  ],
+  "depth": 5,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2004,
+  "y1": 2023,
+  "type": "ar-top",
+  "now": {
+   "p": 91.85,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "Vinissimus（西班牙网店）",
+   "u": "https://www.vinissimus.fr/fr/vin/catena-zapata-malbec-argentino/"
+  },
+  "ps": [
+   {
+    "p": 149.99,
+    "c": "CAD",
+    "v": 2022,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "阿根廷老酒庄拿两块自家园子的马尔贝克拼出来的，颜色黑，花香足。",
+   "what": [
+    "卡帝娜酒庄在门多萨。这瓶只用马尔贝克，取自两块园子：一块海拔 920 米，藤是 1930 年前后种的；一块 1,095 米，1996 年种的。",
+    "如今名酒流行一瓶只装一块地的葡萄，它偏要拼，酒庄说早年间就是这么做的。2023 年份在大橡木桶和水泥罐里放了 15 到 18 个月，所以木头味轻。"
+   ],
+   "money": [
+    "2023 年份，一家西班牙酒商的法国站含税卖 91.85 欧，折 656 元。加拿大 BC 省 2022 年份标 149.99 加元，没算税就折到 700 元上下。",
+    "贵在那块老园子：藤快一百岁了，枝条还是根瘤蚜（啃葡萄根的虫）闹灾以前传下来的，酒庄说这样的老种在欧洲已经没有了。"
+   ],
+   "now": [
+    "酒庄说它一出厂就能喝。不过 2023 年份还嫩，急着开就提前两个小时倒出来，不急就放到 2033 年以后。2011 到 2016 年份的现在正好，花香里会多出皮革和可可味。"
+   ],
+   "get": "京东上叫“使徒马尔贝克”的，多半就是它。认准画着四个女人的酒标。",
+   "nose": "紫罗兰先出来，接着是黑莓和熟李子，底下垫一点可可。",
+   "mouth": "满嘴黑果，厚，酸又把它提起来，不发腻；涩有分量，像绒布蹭过舌头。",
+   "end": "花香和黑巧克力味退得很慢。",
+   "cmp": "奔富 389 也是又浓又黑，涩差不多重。389 带一股椰子味，这瓶没有，多出来的是紫罗兰香；酸明显一点，酒劲低一截。",
+   "land": [
+    "门多萨在安第斯山脚下，算半个沙漠，浇地靠山上化下来的冰川水。海拔高，日头毒，夜里又冷，葡萄皮长得厚，颜色深，酸还留着。",
+    "两块地，低的挨着一条干河床，土里有砾石有粘土；高的土浅，碎石铺在面上。一低一高拼起来，熟果味和酸就都有了。"
+   ],
+   "food": [
+    [
+     "炭烤牛排",
+     "阿根廷人就这么配，油和涩互相解。"
+    ],
+    [
+     "红烧羊肉",
+     "酱香重，它的黑果味压得住。"
+    ],
+    [
+     "东坡肉",
+     "肥肉软糯，酒里有酸有涩，一口下去不腻。"
+    ],
+    [
+     "酱牛肉",
+     "冷切也行，越嚼，它的花香越明显。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-catena-malbec",
+     "同一家的，十几欧，先从这瓶认起"
+    ],
+    [
+     "w-trapiche-oak-cask-malbec",
+     "国外六十多块的马尔贝克，先看合不合口"
+    ],
+    [
+     "w-almaviva",
+     "智利的，赤霞珠领头，黑加仑、雪松味"
+    ],
+    [
+     "w-tiansai-marselan",
+     "国产马瑟兰，也是又黑又香"
+    ]
+   ],
+   "label": [
+    [
+     "Malbec Argentino",
+     "阿根廷马尔贝克，酒名就这么直白"
+    ],
+    [
+     "Catena Zapata",
+     "酒庄名，也是庄主的全名：尼古拉斯·卡帝娜·萨帕塔"
+    ],
+    [
+     "Mendoza",
+     "门多萨，阿根廷的大产区"
+    ],
+    [
+     "2023",
+     "采收年份，阿根廷是三四月摘葡萄"
+    ]
+   ],
+   "story": [
+    "1898 年，尼古拉·卡帝娜从意大利来到阿根廷，四年后种下家里头一片马尔贝克。到了孙子尼古拉斯，八十年代初他在美国伯克利当访问学者，去纳帕看了几家酒庄，回来就琢磨往高处、凉处种葡萄。",
+    "酒标上画着四个女人，2015 年份就有了，讲的是马尔贝克的身世：阿基坦的埃莉诺代表法国老家，一位移民带它过海，根瘤蚜夫人毁了旧大陆的园子，末一位是家里的女儿阿德里安娜。"
+   ],
+   "src": [
+    [
+     "酒庄官网·2023 年份",
+     "https://catenazapata.com/catena-zapata-malbec-argentino-2023/"
+    ],
+    [
+     "酒标专页",
+     "https://www.malbecargentino.com/"
+    ],
+    [
+     "Vinissimus（法国站）",
+     "https://www.vinissimus.fr/fr/vin/catena-zapata-malbec-argentino/"
+    ],
+    [
+     "维基百科·卡帝娜",
+     "https://en.wikipedia.org/wiki/Bodega_Catena_Zapata"
+    ],
+    [
+     "维基百科·门多萨葡萄酒",
+     "https://en.wikipedia.org/wiki/Mendoza_wine"
+    ]
+   ],
+   "serve": {
+    "air": "提前两个小时倒进醒酒器，没有就倒进大杯"
+   }
+  },
+  "fact": [
+   [
+    "Vinissimus 2023 年份 91.85 欧，0.75 升；页面写 13.8 度、桶里 24 个月，跟官网的 13.6 度、15–18 个月不一样，正文按官网；说它有紫罗兰香、果味足。Vinello 也有它，212.98 欧那瓶是 2022 年份 1.5 升大瓶，没拿来当价",
+    "https://www.vinissimus.fr/fr/vin/catena-zapata-malbec-argentino/"
+   ],
+   [
+    "BC 省 2022 年份 149.99 加元，14 度",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "2023 年份：100% 马尔贝克，13.6 度，酸 6.1 克/升；尼卡西亚园 1,095 米、1996 年种，安赫利卡园 920 米、约 1930 年种；2,000 升大橡木桶和 3,000 升水泥罐 15–18 个月；官网年份从 2004 列到 2023",
+    "https://catenazapata.com/catena-zapata-malbec-argentino-2023/"
+   ],
+   [
+    "2022 年份 13.8 度",
+    "https://catenazapata.com/catena-zapata-malbec-argentino-2022/"
+   ],
+   [
+    "2015 年份那款已经是这张酒标，四个女人各是谁；不走单一园的路子，回到老早的拼法；页面说它 open and ready（出厂就能喝）",
+    "https://www.malbecargentino.com/"
+   ],
+   [
+    "1898 年移民，1902 年种下头一片马尔贝克；八十年代初伯克利访问学者、去纳帕看酒庄；阿德里安娜是尼古拉斯的小女儿。酒庄坐标见 https://nominatim.openstreetmap.org/search?q=Catena+Zapata+Mendoza&format=json&limit=3",
+    "https://en.wikipedia.org/wiki/Bodega_Catena_Zapata"
+   ],
+   [
+    "庄主全名 Nicolás Catena Zapata；酒庄说，这些马尔贝克的老种在欧洲已经没有了；八十年代初认定要往凉处、高处种",
+    "https://catenazapata.com/nicolas-catena-zapata/"
+   ],
+   [
+    "门多萨是半沙漠，用安第斯山的冰川水浇地",
+    "https://en.wikipedia.org/wiki/Mendoza_wine"
+   ],
+   [
+    "黑莓、李子、可可、皮革这几样味道按同类写的；官网没给品酒描述",
+    ""
+   ],
+   [
+    "京东列表页上叫“卡帝娜使徒马尔贝克”，有 2022、2023 年份；同一家店另一款叫“赤霞珠诞生”，对得上官网的 Birth of Cabernet，所以这一款当成 Malbec Argentino，是推断；不显示价钱",
+    "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=CATENA"
+   ]
+  ],
+  "geo": [
+   -33.168,
+   -68.904
+  ]
+ },
+ {
+  "id": "w-trapiche-oak-cask-malbec",
+  "seq": 50,
+  "zh": "翠帝 橡木桶系列 马尔贝克",
+  "short": "翠帝马尔贝克",
+  "aka": [
+   "翠碧",
+   "翠帝橡木桶"
+  ],
+  "name": "Trapiche Oak Cask Malbec",
+  "maker": "Trapiche",
+  "mz": "翠帝酒庄",
+  "reg": "ar-mendoza",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "马尔贝克"
+  ],
+  "abv": "13.5",
+  "lev": [
+   3.5,
+   2.5,
+   2.5,
+   3
+  ],
+  "kw": [
+   "黑莓",
+   "李子",
+   "香草",
+   "烟熏"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2018,
+  "y1": 2025,
+  "type": "ar-basic",
+  "now": {
+   "p": 8.58,
+   "c": "EUR",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "Vinello（德国网店）",
+   "u": "https://www.vinello.eu/trapiche-oak-cask-malbec-bodegas-trapiche"
+  },
+  "ps": [
+   {
+    "p": 9.99,
+    "c": "USD",
+    "d": "2026-12-25",
+    "s": "ABC Fine Wine & Spirits（美国佛州连锁）",
+    "u": "https://abcfws.com/trapiche-oak-cask-malbec/890405",
+    "tx": 0,
+    "k": "促销价"
+   },
+   {
+    "p": 9.98,
+    "c": "USD",
+    "v": 2025,
+    "d": "2026-12-25",
+    "s": "Marketview Liquor（美国纽约州的酒铺）",
+    "u": "https://www.marketviewliquor.com/product/trapiche-oak-cask-malbec-750-ml",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "阿根廷老牌子的入门马尔贝克，国外六十多块一瓶，黑果味里带点香草。",
+   "what": [
+    "翠帝是阿根廷的大厂，在门多萨有一千多公顷葡萄园，酒分好些系列。Oak Cask 是其中一个，字面就是“橡木桶”，说明酒进过桶。",
+    "酒在小橡木桶里放 12 个月，香草、烟熏味就这么来的。葡萄是马尔贝克，皮厚，酿出来黑得不透光，涩倒不重。"
+   ],
+   "money": [
+    "德国网店 2024 年份卖 8.58 欧，含税，折 61 元。美国佛州的连锁店标 9.99 美元，平时 10.99；纽约州一家 2025 年份标 9.98，都没算税，折 67 元上下。",
+    "国外就是超市价。在国内碰上，拿六十多块当尺子，贵出一倍就不划算了。"
+   ],
+   "now": [
+    "买来就开，越新越好，2024、2025 年份都正当时。桶味、果味这会儿搭着走，放上四五年，果味先散，只剩木头味。2020 年份和更早的，打折也别要。"
+   ],
+   "get": "京东有单支，也有两支、六支装。写着 Reserve 的是另一款，度数低一度。",
+   "nose": "黑莓、李子，甜甜的，夹着香草和一点烟熏。",
+   "mouth": "果味顶在前头，偏厚，涩是软的，酸不明显。",
+   "end": "黑果味慢慢退，最后留一点木头香。",
+   "cmp": "黄尾袋鼠西拉跟它一个价位。黄尾软，像樱桃果酱；这瓶颜色更黑，李子味重，涩多一点，更像吃肉时喝的。",
+   "land": [
+    "阿根廷的酒，将近三分之二出在门多萨。葡萄园多在海拔 600 到 1,100 米的山脚，天干得像沙漠，全靠雪山水，有些引水渠十六世纪就挖好了。",
+    "当地人夏天怕的是冰雹，给它起了个外号叫“石头”。别的倒省心：又干又晒，葡萄颜色攒得深，这么便宜的酒也黑得发紫。"
+   ],
+   "food": [
+    [
+     "烤五花肉",
+     "五花肉油多，它果味足，涩又软，吃着不累。"
+    ],
+    [
+     "牛肉锅贴",
+     "阿根廷人爱吃牛肉馅的烤饺子，一个路子。"
+    ],
+    [
+     "京酱肉丝",
+     "甜面酱的甜咸，碰上李子味正好。"
+    ],
+    [
+     "芝士汉堡",
+     "十美元的酒，配它不用端着。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-catena-argentino",
+     "舍得花钱，看看马尔贝克能厚到哪儿"
+    ],
+    [
+     "w-casillero-cabernet",
+     "同一个价位，换成赤霞珠，有青椒味"
+    ],
+    [
+     "w-yellow-tail-shiraz",
+     "更甜更软，几乎不涩"
+    ]
+   ],
+   "label": [
+    [
+     "Trapiche",
+     "西班牙语里的榨汁机、碾子"
+    ],
+    [
+     "Oak Cask",
+     "橡木桶，这个系列的名字"
+    ],
+    [
+     "Malbec",
+     "马尔贝克，葡萄名"
+    ],
+    [
+     "Mendoza",
+     "门多萨，省名，也是产区名"
+    ]
+   ],
+   "story": [
+    "1883 年，蒂武西奥·贝内加斯在门多萨买下一处带小葡萄园的庄子，叫“埃尔·特拉皮切”，后来一路扩到 6,653 公顷。1908 年他去世，儿子佩德罗接着酿。",
+    "往后换过几回东家：1971 年归了普伦塔家，2010 年归了本贝格家。酒庄一直用着老庄子的名字，算到今天一百四十多年。"
+   ],
+   "myth": [
+    [
+     "马尔贝克是阿根廷本地的葡萄",
+     "老家在法国，卡奥尔现在还规定红酒里它至少占七成。1868 年，一位法国农学家把它带到了阿根廷。"
+    ]
+   ],
+   "src": [
+    [
+     "维基百科·翠帝酒庄",
+     "https://en.wikipedia.org/wiki/Trapiche_(winery)"
+    ],
+    [
+     "ABC Fine Wine & Spirits（美国连锁酒铺）",
+     "https://abcfws.com/trapiche-oak-cask-malbec/890405"
+    ],
+    [
+     "Vinello（德国网店）",
+     "https://www.vinello.eu/trapiche-oak-cask-malbec-bodegas-trapiche"
+    ],
+    [
+     "维基百科·门多萨葡萄酒",
+     "https://en.wikipedia.org/wiki/Mendoza_wine"
+    ],
+    [
+     "维基百科·马尔贝克",
+     "https://en.wikipedia.org/wiki/Malbec"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Vinello 2024 年份 8.58 欧含税，0.75 升，13.5 度，软木塞，小橡木桶 12 个月；黑莓、李子干、酸樱桃、香草、甘草、烟熏",
+    "https://www.vinello.eu/trapiche-oak-cask-malbec-bodegas-trapiche"
+   ],
+   [
+    "ABC 促销价 9.99 美元，原价 10.99，没标年份；13.5 度，软木塞；黑莓、黑加仑",
+    "https://abcfws.com/trapiche-oak-cask-malbec/890405"
+   ],
+   [
+    "Marketview 2025 年份 9.98 美元，13.5 度；黑莓、李子，桶带来一点香草和烟熏；页面有到货通知，可能断货",
+    "https://www.marketviewliquor.com/product/trapiche-oak-cask-malbec-750-ml"
+   ],
+   [
+    "1883 年贝内加斯创立，庄子叫 El Trapiche，扩到 6,653 公顷；1908 年去世，儿子接手；1971 年归 Pulenta 家，2010 年归 Bemberg 家；现有一千多公顷；Oak Cask 是它的一个系列。酒庄坐标见 https://nominatim.openstreetmap.org/search?q=Bodega+Trapiche+Mendoza&format=json&limit=3",
+    "https://en.wikipedia.org/wiki/Trapiche_(winery)"
+   ],
+   [
+    "Trapiche 在西班牙语里是榨汁机、碾子",
+    "https://en.wiktionary.org/wiki/trapiche"
+   ],
+   [
+    "门多萨占全国近三分之二；葡萄园平均海拔 600–1,100 米；半荒漠，靠安第斯冰川水；有的水渠是十六世纪的；夏天冰雹叫 La Piedra",
+    "https://en.wikipedia.org/wiki/Mendoza_wine"
+   ],
+   [
+    "皮厚色深；卡奥尔规定至少 70%；1868 年法国农学家 Michel Pouget 带到阿根廷；阿根廷的更软",
+    "https://en.wikipedia.org/wiki/Malbec"
+   ],
+   [
+    "挪威卖的 Trapiche Reserve 2024 年份：12.5 度，螺旋盖，桶里 9 个月；Oak Cask 同一年份是 13.5 度、软木塞、12 个月，所以当成两款。英国比价网上 Reserve 那一页的网址还带着 oak-cask，分不清是不是改过名，英国的价没用",
+    "https://www.vinmonopolet.no/p/4236301"
+   ],
+   [
+    "马尔贝克占多少、国内的标价都没查到；y0 写 2018 是照平价酒七八年估的",
+    ""
+   ],
+   [
+    "京东列表页有翠帝橡木桶系列马尔贝克单支、两支、六支装，不显示价钱",
+    "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=TRAPICHE"
+   ]
+  ],
+  "geo": [
+   -32.972,
+   -68.747
+  ]
+ },
+ {
+  "id": "w-cloudy-bay-pinot-noir",
+  "seq": 51,
+  "zh": "云雾之湾 黑皮诺",
+  "short": "云雾之湾",
+  "aka": [
+   "云雾之湾黑比诺",
+   "云雾湾"
+  ],
+  "name": "Cloudy Bay Pinot Noir",
+  "maker": "Cloudy Bay",
+  "mz": "云雾之湾酒庄",
+  "reg": "nz-marlborough",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "黑皮诺"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2023 年份",
+  "abv": "13.5",
+  "lev": [
+   2.5,
+   2,
+   3.5,
+   3
+  ],
+  "kw": [
+   "草莓",
+   "樱桃",
+   "李子",
+   "香草",
+   "烤面包"
+  ],
+  "depth": 2,
+  "shape": "burgundy",
+  "look": "aus",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2014,
+  "y1": 2024,
+  "type": "nz",
+  "now": {
+   "p": 43.95,
+   "c": "GBP",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "Secret Bottle Shop（英国酒铺）",
+   "u": "https://www.secretbottleshop.co.uk/search?q=cloudy+bay+pinot+noir"
+  },
+  "ps": [
+   {
+    "p": 39,
+    "c": "GBP",
+    "d": "2026-12-25",
+    "s": "英国 Sainsbury’s（比价网 Trolley 上看到的）",
+    "u": "https://www.trolley.co.uk/product/cloudy-bay-pinot-noir/IEH011"
+   },
+   {
+    "p": 46,
+    "c": "EUR",
+    "v": 2023,
+    "d": "2026-12-25",
+    "s": "Xtrawine（意大利网店）",
+    "u": "https://www.xtrawine.com/search?q=cloudy+bay"
+   },
+   {
+    "p": 40.99,
+    "c": "USD",
+    "v": 2023,
+    "d": "2026-12-25",
+    "s": "Wine Anthology（美国酒铺）",
+    "u": "https://wineanthology.com/29649-cloudy-bay-pinot-noir-2023",
+    "tx": 0,
+    "k": "促销价"
+   },
+   {
+    "p": 45,
+    "c": "USD",
+    "v": 2023,
+    "d": "2026-12-25",
+    "s": "Bird Rock Fine Wine（美国酒铺）",
+    "u": "https://www.birdrockfinewine.com/cloudy-bay-pinot-noir-marlborough-2023.html",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "做长相思出名的云雾之湾酿的黑皮诺，颜色浅，草莓味足，要凉一点喝。",
+   "what": [
+    "云雾之湾在新西兰南岛的马尔堡，东家是 LVMH，也就是路易威登那个集团。它的招牌是一瓶白的长相思，红的黑皮诺晚了九年才有。",
+    "葡萄全是黑皮诺，大半去了梗，掺一些整串的一起发酵，再进法国橡木桶放 11 个月。"
+   ],
+   "money": [
+    "英国网上酒铺 2023 年份标 43.95 镑，折 375 元；超市 Sainsbury's 标 39 镑，折 333 元。美国有店从 54.99 降到 40.99 美元，没算税，折 274 元。",
+    "当心拿错：Te Wāhi（京东叫“缇华怡”）也是它家的黑皮诺，产在中奥塔哥，要贵一倍。白的长相思便宜些，英国网店卖 31.95 镑。"
+   ],
+   "now": [
+    "2023 年份买来就能开，草莓味正鲜；想再顺一点，放到 2027 年以后，2033 年前喝完。放得太久，草莓、樱桃会慢慢变成枯叶、蘑菇味，爱老酒的才等。"
+   ],
+   "get": "京东有单支，看清“黑皮诺”三个字，它家更出名的是那瓶白的。英国超市里就有。",
+   "nose": "草莓、红樱桃在前，放一放出来李子味，底下垫着香草和烤面包。",
+   "mouth": "喝着轻，涩只有薄薄一层，酸得清脆，像咬开一颗红醋栗（小酸果）。",
+   "end": "收得干净，红果味里带一丝烤木头香。",
+   "cmp": "路易亚都的勃艮第黑皮诺也轻，涩也少，酸差不多。差在果味：亚都素，带点甘草；这瓶果子更熟，草莓、香草味更明显。",
+   "land": [
+    "新西兰的酒，四分之三出在马尔堡，种的多半是长相思。夏天晒得暖，夜里海风一吹就凉，葡萄熟归熟，酸还在。",
+    "酒庄的地分两样：河边石头多，漏水快，给长相思；南边几条山谷粘土重，留得住水，黑皮诺就种在那儿。"
+   ],
+   "food": [
+    [
+     "北京烤鸭",
+     "官网点名配鸭子，皮上的油靠它的酸解。"
+    ],
+    [
+     "蜜汁叉烧",
+     "肉带甜，碰上草莓味，像多刷了一层果酱。"
+    ],
+    [
+     "香煎三文鱼",
+     "涩少，碰上鱼不起腥味。"
+    ],
+    [
+     "炭烤蔬菜",
+     "官网也提了，焦香跟桶味合得来。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-oyster-bay-pinot-noir",
+     "也是马尔堡的，十来镑，酸轻一点"
+    ],
+    [
+     "w-jadot-bourgogne",
+     "黑皮诺老家勃艮第的，更素，也便宜些"
+    ],
+    [
+     "w-drouhin-clos-des-mouches",
+     "勃艮第一级园，往上走一步"
+    ],
+    [
+     "w-duboeuf-beaujolais-villages",
+     "也是轻的，换成佳美，更便宜"
+    ]
+   ],
+   "label": [
+    [
+     "Cloudy Bay",
+     "直译是多云的海湾，酒庄跟着那片海湾起的名"
+    ],
+    [
+     "Marlborough",
+     "马尔堡，新西兰南岛的产区"
+    ],
+    [
+     "Pinot Noir",
+     "黑皮诺，皮薄色浅的红葡萄"
+    ]
+   ],
+   "story": [
+    "1770 年 2 月 7 日，库克船长到了新西兰南岛边上，给这片海湾起了名。毛利人早有自己的叫法，说的是先人库佩在湾里捞牡蛎。2014 年，官方地名把两个名字并排写上了。",
+    "酒庄晚得多。1983 年，澳大利亚人大卫·霍南尝到新西兰的长相思，两年后跟酿酒师凯文·贾德做出了自己的。1990 年他请凯歌香槟的人来看，凯歌跟着就买了地，2003 年又把他剩下的股份接了过去。"
+   ],
+   "serve": {
+    "c": "12–15"
+   },
+   "src": [
+    [
+     "酒庄官网·黑皮诺",
+     "https://www.cloudybay.com/en-nz/product/pinot-noir"
+    ],
+    [
+     "酒庄官网·来历",
+     "https://www.cloudybay.com/en-nz/about-us"
+    ],
+    [
+     "Wine Anthology（美国酒铺）",
+     "https://wineanthology.com/29649-cloudy-bay-pinot-noir-2023"
+    ],
+    [
+     "维基百科·云雾之湾酒庄",
+     "https://en.wikipedia.org/wiki/Cloudy_Bay_Vineyards"
+    ],
+    [
+     "维基百科·云雾之湾",
+     "https://en.wikipedia.org/wiki/Cloudy_Bay"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Xtrawine 2023 年份 46 欧，Te Wāhi 2021 年份 94 欧。单品页打不开，看的是站内搜索页；货况看不准，所以没当现价",
+    "https://www.xtrawine.com/search?q=cloudy+bay"
+   ],
+   [
+    "英国 Sainsbury's 39 镑，会员 33 镑，0.75 升，没标年份",
+    "https://www.trolley.co.uk/product/cloudy-bay-pinot-noir/IEH011"
+   ],
+   [
+    "Secret Bottle Shop 2023 年份 43.95 镑，有现货，剩 4 瓶（图注写 2022，标题写 2023）；Te Wāhi 84.95 镑，长相思 31.95 镑",
+    "https://www.secretbottleshop.co.uk/search?q=cloudy+bay+pinot+noir"
+   ],
+   [
+    "Wine Anthology 2023 年份 40.99 美元，原价 54.99，13.5 度，有货。Bird Rock 2023 年份 45 美元，有货，见 https://www.birdrockfinewine.com/cloudy-bay-pinot-noir-marlborough-2023.html",
+    "https://wineanthology.com/29649-cloudy-bay-pinot-noir-2023"
+   ],
+   [
+    "官网 2024 年份：13.5 度，去梗、掺一些整串，法国桶 11 个月；草莓、樱桃、香草、烤面包、李子，酸像红醋栗；12–15 度喝；配鸭、兔、羊、烤蔬菜；同页还列 2023、2022",
+    "https://www.cloudybay.com/en-nz/product/pinot-noir"
+   ],
+   [
+    "2023 年份：100% 黑皮诺，13.5 度，现在能喝也能放",
+    "https://www.vinmonopolet.no/p/5090801"
+   ],
+   [
+    "1983 年霍南尝到新西兰长相思，1985 年和贾德做出头一批，1990 年请凯歌的 Joseph Henriot 来，凯歌买地，1994 年推出黑皮诺；河边石头地给长相思，南边山谷粘土给黑皮诺和霞多丽",
+    "https://www.cloudybay.com/en-nz/about-us"
+   ],
+   [
+    "2003 年霍南把剩下的股份卖给凯歌，归了 LVMH。1770 年 2 月 7 日库克起名、2014 年 8 月官方名改成 Te Koko-o-Kupe / Cloudy Bay，见 https://en.wikipedia.org/wiki/Cloudy_Bay ；酒庄坐标见 https://nominatim.openstreetmap.org/search?q=Cloudy+Bay+Jacksons+Road&format=json&limit=3",
+    "https://en.wikipedia.org/wiki/Cloudy_Bay_Vineyards"
+   ],
+   [
+    "京东列表页有黑皮诺 750 毫升单支（2,000 多条评论），Te Wāhi 写作“缇华怡”，不显示价钱",
+    "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=%E4%BA%91%E9%9B%BE%E4%B9%8B%E6%B9%BE%EF%BC%88Cloudy%20Bay%EF%BC%89"
+   ],
+   [
+    "马尔堡 2020 年约占全国产量四分之三；长相思 2018 年 23,102 公顷；夜里有海风。放久了的枯叶、蘑菇味按同类写的；封口没查到",
+    "https://en.wikipedia.org/wiki/Marlborough_wine_region"
+   ]
+  ],
+  "geo": [
+   -41.492,
+   173.879
+  ]
+ }
+]

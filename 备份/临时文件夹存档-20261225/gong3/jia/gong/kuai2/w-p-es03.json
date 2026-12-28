@@ -1,0 +1,1671 @@
+[
+ {
+  "id": "w-torres-salmos",
+  "zh": "桃乐丝 圣咏",
+  "short": "桃乐丝圣咏",
+  "aka": [],
+  "name": "Torres Salmos",
+  "maker": "Familia Torres",
+  "mz": "桃乐丝",
+  "reg": "es-catalunya-priorat",
+  "tier": "代表",
+  "gr": [
+   "佳丽酿",
+   "歌海娜"
+  ],
+  "abv": "13.5–14",
+  "lev": [
+   4,
+   3.5,
+   3,
+   3
+  ],
+  "kw": [
+   "黑加仑",
+   "李子干",
+   "紫罗兰",
+   "可可"
+  ],
+  "depth": 4.5,
+  "vin": 2022,
+  "y0": 2016,
+  "y1": 2022,
+  "type": "priorat",
+  "now": {
+   "p": 23.5,
+   "c": "EUR",
+   "d": "2026-12-25",
+   "s": "El Petit Celler（西班牙酒商）",
+   "u": "https://www.petitceller.com/es/bodegas/familia-torres",
+   "v": 2022
+  },
+  "ps": [
+   {
+    "p": 21.15,
+    "c": "EUR",
+    "d": "2026-12-25",
+    "s": "El Petit Celler（西班牙酒商）",
+    "u": "https://www.petitceller.com/es/bodegas/familia-torres",
+    "v": 2022,
+    "k": "促销价"
+   },
+   {
+    "p": 31.68,
+    "c": "EUR",
+    "d": "2026-12-25",
+    "s": "Vinello（德国网店）",
+    "u": "https://www.vinello.eu/miguel-torres-salmos-priorat",
+    "v": 2020
+   }
+  ],
+  "text": {
+   "one": "大厂桃乐丝到普里奥拉托的黑石板坡上做的红酒，二十来欧一瓶。",
+   "what": [
+    "桃乐丝的老家在佩内德斯，这瓶是它跑到普里奥拉托做的。西班牙评到高档那一级的产区只有两个，里奥哈和这儿。葡萄是佳丽酿配歌海娜，德国店里的 2020 年份还标着西拉。"
+   ],
+   "money": [
+    "西班牙酒商的 2022 年份平常卖 23.5 欧，打折时 21.15 欧。德国网店的 2020 年份要 31.68 欧。年份差两年，价差出 8 欧，买前多翻两家。"
+   ],
+   "now": [
+    "2022 年份已经能开，放到 2028 年更顺，一直好到 2033 年，2036 年前喝掉。眼下就开的话，先倒出来晾一个小时，涩会软一点。"
+   ],
+   "get": "西班牙、德国的网店都有现货。还有款更便宜的 Secret del Priorat，别点错。",
+   "nose": "黑加仑果酱、李子干，凑近了有紫罗兰，还有点雨后石板的味道。",
+   "mouth": "有力气，满口黑果子，稠。涩有分量，不过滑溜溜的，像焖透的红茶。",
+   "end": "果子味收得慢，临了冒出一点可可味。",
+   "cmp": "喝过吉佳乐世家的罗讷河谷红，再喝它会觉得更黑、更厚，涩也多一点，胡椒味换成了李子干味。酒劲反倒小些。",
+   "land": [
+    "主要的园子叫拉吉贝拉，在波雷拉镇，一层层的梯田。地上是黑板岩，夹着云母小片，当地人叫 llicorella。白天晒热了，夜里慢慢放出来，藤根得往石缝深处钻才喝得着水。"
+   ],
+   "food": [
+    [
+     "孜然烤羊腿",
+     "羊油和孜然都冲，它的黑果味顶得上去。"
+    ],
+    [
+     "梅干菜扣肉",
+     "梅干菜的咸甜跟李子干味合得来，肥肉又裹得住涩。"
+    ],
+    [
+     "洋葱炒猪肝",
+     "猪肝有股铁味，跟它的石板味合得到一块。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-scala-dei-cartoixa",
+     "修道院边上的老庄，同一个产区，贵一截"
+    ],
+    [
+     "w-torres-gran-sangre-de-toro",
+     "自家的，也有这两样葡萄，便宜些"
+    ],
+    [
+     "w-guigal-cotes-du-rhone",
+     "法国南边的，也有劲，胡椒味重些"
+    ]
+   ],
+   "label": [
+    [
+     "Salmos",
+     "西班牙语的圣诗，教堂里唱的那种"
+    ],
+    [
+     "DOQ Priorat",
+     "普里奥拉托产区。DOQ 是加泰罗尼亚语的写法，跟里奥哈同一级"
+    ],
+    [
+     "Cariñena、Garnacha",
+     "佳丽酿、歌海娜"
+    ],
+    [
+     "Familia Torres",
+     "桃乐丝家族，酒庄的牌子"
+    ]
+   ],
+   "story": [
+    "1194 年，加尔都西会的修士来普里奥拉托建修道院，把葡萄也种了下来，酒名“圣诗”就是向他们致意。桃乐丝到得晚，1990 年代中才在波雷拉和埃尔约阿尔种藤。有几块地，硬是等了至少十年才拿来酿酒。"
+   ],
+   "src": [
+    [
+     "桃乐丝官网",
+     "https://www.torres.es/vinos/familia-torres/salmos"
+    ],
+    [
+     "El Petit Celler：2022 年份",
+     "https://www.petitceller.com/es/vino/salmos-2022"
+    ],
+    [
+     "Vinello：2020 年份",
+     "https://www.vinello.eu/miguel-torres-salmos-priorat"
+    ],
+    [
+     "维基百科：普里奥拉托",
+     "https://en.wikipedia.org/wiki/Priorat_(DOQ)"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2022 年份平常价 23.50 欧、特价 21.15 欧，在列表页上；没写含不含税，按西班牙零售习惯当含税",
+    "https://www.petitceller.com/es/bodegas/familia-torres"
+   ],
+   [
+    "2022 年份 75cl，13.5 度，歌海娜和佳丽酿；黑醋栗果酱、李干、矿物味，涩滑",
+    "https://www.petitceller.com/es/vino/salmos-2022"
+   ],
+   [
+    "2020 年份 0.75 升含税 31.68 欧，14 度，佳丽酿、歌海娜、西拉，桶 16 个月；黑莓、酸樱桃、紫罗兰、香草、可可",
+    "https://www.vinello.eu/miguel-torres-salmos-priorat"
+   ],
+   [
+    "官网：佳丽酿和歌海娜；主园 La Giberga 在 Porrera，梯田、llicorella；1990 年代中在 Porrera 和 El Lloar 种藤，有的地块等了至少十年；名字向 1194 年来的修士致意",
+    "https://www.torres.es/vinos/familia-torres/salmos"
+   ],
+   [
+    "llicorella 是夹云母的红黑板岩，存热、逼根往下扎；DO 升到最高一级，2009 年中央政府确认",
+    "https://en.wikipedia.org/wiki/Priorat_(DOQ)"
+   ],
+   [
+    "最老年份写 2016，是因为德国网店的评语里提到 2016 年份",
+    "https://www.vinello.eu/miguel-torres-salmos-priorat"
+   ],
+   [
+    "Secret del Priorat 2023 年份 18.95 欧，比它便宜",
+    "https://www.petitceller.com/es/vino/alion-2022"
+   ],
+   [
+    "名单里写三十来欧，西班牙实际 23.5 欧；西拉只有德国网店的 2020 年份标了，官网和 2022 年份都没有",
+    "https://www.torres.es/vinos/familia-torres/salmos"
+   ]
+  ],
+  "seq": null,
+  "rk": [],
+  "cls": "",
+  "shape": "bordeaux",
+  "look": "esp",
+  "screw": 0
+ },
+ {
+  "id": "w-scala-dei-cartoixa",
+  "zh": "斯卡拉黛伊 修道院",
+  "short": "斯卡拉黛伊",
+  "aka": [],
+  "name": "Scala Dei Cartoixa",
+  "maker": "Cellers de Scala Dei",
+  "mz": "斯卡拉黛伊酒庄",
+  "reg": "es-catalunya-priorat",
+  "tier": "代表",
+  "gr": [],
+  "abv": "14–15",
+  "lev": [
+   4,
+   3.5,
+   3,
+   4
+  ],
+  "kw": [
+   "黑莓",
+   "熟樱桃",
+   "石板",
+   "甘草"
+  ],
+  "depth": 4,
+  "vin": 2019,
+  "y0": 2015,
+  "y1": 2019,
+  "type": "priorat",
+  "now": {
+   "p": 69.99,
+   "c": "CAD",
+   "d": "2026-09",
+   "s": "加拿大 BC 省专卖",
+   "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+   "v": 2019,
+   "tx": 0
+  },
+  "text": {
+   "one": "普里奥拉托修道院旧址边上的老庄子，酒名写的就是“修道院”。",
+   "what": [
+    "酒庄在埃斯卡拉黛伊村，用的是一座 14 世纪的老房子，从前归修道院。这一带的红酒多半拿歌海娜和佳丽酿来做，这家自己爱讲的，是蒙桑特山高处那些歌海娜。"
+   ],
+   "money": [
+    "加拿大 BC 省专卖店的 2019 年份标 69.99 加元，税另算。这片地一公顷收得少，2008 年平均才 2.7 吨葡萄，连法定上限的一半都不到，酒就便宜不了。"
+   ],
+   "now": [
+    "2019 年份从 2024 年起就能喝，2028 到 2032 年正是时候，2036 年前喝完。开瓶倒进大杯，等上一个小时，黑果子味会散开些。"
+   ],
+   "get": "加拿大 BC 省的专卖店有 2019 年份，酒庄自己也开着网店。",
+   "nose": "黑莓、熟樱桃，加一点甘草，底下是晒热的石板味。",
+   "mouth": "厚，暖，果子味浓，涩有分量，酸不高不低。",
+   "end": "咽下去嗓子眼发热，甘草味跟在后头。",
+   "cmp": "奔富 389 更厚，有椰子和巧克力的甜气。这瓶甜气少，多一股晒热的石板味，涩差不多，喝着更干。",
+   "land": [
+    "普里奥拉托这个名字，是从修道院院长来的：当年院长像领主一样管着七个村子。",
+    "葡萄种在 100 到 700 米的坡上，夏天能热到 35 度，冬天冷到零下 4 度，一年只下 400 到 600 毫米雨。太阳足、水少，果子就小而浓。"
+   ],
+   "food": [
+    [
+     "红焖羊肉",
+     "羊肉炖得浓，它的厚度刚好对上。"
+    ],
+    [
+     "腊味煲仔饭",
+     "腊肠的咸甜油香，配它的熟果子味正好。"
+    ],
+    [
+     "小鸡炖蘑菇",
+     "蘑菇的土腥香跟石板味搭得上。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-torres-salmos",
+     "同产区，桃乐丝做的，二十来欧就能买"
+    ],
+    [
+     "w-palacios-camins-del-priorat",
+     "同产区另一家做的，可以对着喝"
+    ],
+    [
+     "w-guigal-cotes-du-rhone",
+     "想先尝尝暖和地方的红酒，从这瓶起"
+    ]
+   ],
+   "label": [
+    [
+     "Cartoixa",
+     "加泰罗尼亚语，加尔都西会的修道院"
+    ],
+    [
+     "Scala Dei",
+     "拉丁语，上帝的梯子，修道院的名字"
+    ],
+    [
+     "Priorat",
+     "普里奥拉托，产区名"
+    ],
+    [
+     "Escaladei",
+     "村名，跟修道院的名字是一个词变来的"
+    ]
+   ],
+   "story": [
+    "修道院 1194 年建起来，这一带的葡萄就是修士带来的，种到 1835 年，地被国家没收拍卖。佩拉家买下一部分，接着种藤酿酒，到 1974 年正式办起酒庄。现在归科多纽集团打理，集团也有股份。"
+   ],
+   "src": [
+    [
+     "维基百科（加泰罗尼亚文）：酒庄",
+     "https://ca.wikipedia.org/wiki/Cellers_de_Scala_Dei"
+    ],
+    [
+     "维基百科：普里奥拉托",
+     "https://en.wikipedia.org/wiki/Priorat_(DOQ)"
+    ],
+    [
+     "酒庄官网",
+     "https://www.cellersdescaladei.com/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "BC 省 2026-09：2019 年份 0.75 升 69.99 加元，没含税",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "酒庄 1974 年成立，14 世纪的老房子；1835 年土地拍卖，Peyra 家买下一部分；现在 Codorníu 管理、也是股东",
+    "https://ca.wikipedia.org/wiki/Cellers_de_Scala_Dei"
+   ],
+   [
+    "修道院 1194 年建，最早带来葡萄，1835 年被没收；院长管七个村，产区名由此来",
+    "https://en.wikipedia.org/wiki/Priorat_(DOQ)"
+   ],
+   [
+    "100 到 700 米；最高 35 度、最低零下 4 度；年雨 400 到 600 毫米；2008 年每公顷约 2700 公斤，上限 6000 公斤；歌海娜占 41.1%，佳丽酿第二",
+    "https://en.wikipedia.org/wiki/Priorat_(DOQ)"
+   ],
+   [
+    "官网说用蒙桑特山高处的歌海娜，说的是酒庄，没点名是这一款",
+    "https://www.cellersdescaladei.com/"
+   ],
+   [
+    "葡萄没查到：这一款用哪几样没有打开过的网页说，gr 空着；名单里的歌海娜加佳丽酿是凭记忆写的",
+    "没查到"
+   ],
+   [
+    "酒精度 14–15 是估的，照产区一般的写",
+    "估的"
+   ],
+   [
+    "味道按同类写的，照普里奥拉托一般的样子",
+    "味道按同类写的"
+   ],
+   [
+    "年份滑条的头 2015 是估的",
+    "估的"
+   ]
+  ],
+  "seq": null,
+  "rk": [],
+  "cls": "",
+  "shape": "bordeaux",
+  "look": "esp",
+  "screw": 0
+ },
+ {
+  "id": "w-torres-mas-la-plana",
+  "zh": "桃乐丝 黑牌 玛斯拉普拉纳",
+  "short": "桃乐丝黑牌",
+  "aka": [
+   "黑牌",
+   "玛斯拉普拉纳"
+  ],
+  "name": "Torres Mas La Plana",
+  "maker": "Familia Torres",
+  "mz": "桃乐丝",
+  "reg": "es-catalunya-penedes",
+  "tier": "名庄",
+  "gr": [
+   "赤霞珠"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "德国网店标的，2019、2020 年份",
+  "abv": "14–14.5",
+  "lev": [
+   4.5,
+   4,
+   3,
+   4
+  ],
+  "kw": [
+   "黑加仑",
+   "黑莓",
+   "桉树",
+   "巧克力",
+   "桂皮"
+  ],
+  "depth": 4.5,
+  "vin": 2020,
+  "y0": 2007,
+  "y1": 2020,
+  "type": "coonawarra",
+  "now": {
+   "p": 82,
+   "c": "EUR",
+   "d": "2026-12-25",
+   "s": "El Petit Celler（西班牙酒商）",
+   "u": "https://www.petitceller.com/es/bodegas/familia-torres",
+   "v": 2020
+  },
+  "ps": [
+   {
+    "p": 78.58,
+    "c": "EUR",
+    "d": "2026-12-25",
+    "s": "Vinello（德国网店）",
+    "u": "https://www.vinello.eu/mas-la-plana-cabernet-sauvignon-miguel-torres"
+   },
+   {
+    "p": 77.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "桃乐丝家的招牌赤霞珠，葡萄全来自老家佩内德斯的一块园子。",
+   "what": [
+    "佩内德斯挨着巴塞罗那，桃乐丝在这儿起的家。整瓶都是赤霞珠，没掺本地葡萄，在法国橡木桶里待 18 个月。酒名就是园子的名字。"
+   ],
+   "money": [
+    "西班牙酒商的 2020 年份标 82 欧，德国网店 78.58 欧。加拿大 BC 省专卖店 77.99 加元，没标年份，税另算，折成欧元还是那边便宜。",
+    "跟同门十来欧的特选公牛血比，它的价是人家的七倍上下。"
+   ],
+   "now": [
+    "2020 年份从 2023 年起能开，2027 到 2031 年是好时候，最晚放到 2035 年。德国网店说得紧一点：从采收那年算能存 12 年，也就是到 2032 年。放老了，黑果子味会退，木头和香料味冒上来。"
+   ],
+   "get": "西班牙、德国、加拿大都有卖的。西班牙酒商还留着 2007 年的大瓶。",
+   "nose": "黑莓、黑加仑、桑葚一起上来，后头有桉树的凉气和烤过的木头味。",
+   "mouth": "稠，涩得明显，颗粒倒细，像含了一口没放糖的热可可。",
+   "end": "桂皮和可可豆的味道，过好一会儿还在。",
+   "cmp": "蒙特斯欧法也是赤霞珠，那瓶先甜后涩，像全脂牛奶。这瓶更厚更涩，甜气少，多一股桉树似的凉味。",
+   "land": [
+    "园子 29 公顷，切成 10 块，夹在福伊克斯河和一条小溪中间，分高低两层。低处是黏土，高处是泥灰岩，也就是带石灰的泥巴石头。老藤是 1960 年代种的。"
+   ],
+   "food": [
+    [
+     "黑椒牛仔骨",
+     "黑胡椒碰上桉树味很提神，牛油把涩化开。"
+    ],
+    [
+     "番茄炖牛腩",
+     "牛腩软烂，番茄的酸能把厚劲冲淡。"
+    ],
+    [
+     "板栗烧鸡",
+     "板栗粉糯带甜，垫在涩味底下。"
+    ],
+    [
+     "清蒸鱼（别配）",
+     "涩重的红酒碰上鱼，嘴里容易发腥。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-montes-alpha-cabernet",
+     "智利的赤霞珠，好找，也更容易入口"
+    ],
+    [
+     "w-lynch-bages",
+     "波尔多的，涩更有劲，得多花几十欧"
+    ],
+    [
+     "w-torres-gran-sangre-de-toro",
+     "同一家做的，十来欧，换成歌海娜这一路"
+    ]
+   ],
+   "label": [
+    [
+     "Mas La Plana",
+     "园子名。Mas 是农庄，Plana 是平地"
+    ],
+    [
+     "Penedès",
+     "佩内德斯，产区名"
+    ],
+    [
+     "Cabernet Sauvignon",
+     "赤霞珠，波尔多那边来的葡萄"
+    ],
+    [
+     "Familia Torres",
+     "桃乐丝家族"
+    ],
+    [
+     "Etiqueta Negra",
+     "黑标。早年的瓶上有这个词，“黑牌”从这儿来"
+    ]
+   ],
+   "story": [
+    "1966 年，桃乐丝开始种外来的葡萄，头两样就是霞多丽和赤霞珠。这款酒的头一个年份是 1970 年，当时标上写的是 Etiqueta Negra，西班牙语的“黑标”，“黑牌”就是这么来的。",
+    "1979 年，法国的 Gault & Millau 在巴黎办了一场“葡萄酒奥运会”。桃乐丝说，1970 年份在那儿赢过了各国有名的赤霞珠，名气就是那回打出去的。"
+   ],
+   "src": [
+    [
+     "桃乐丝官网",
+     "https://www.torres.es/vinos/familia-torres/mas-la-plana"
+    ],
+    [
+     "El Petit Celler（西班牙酒商）",
+     "https://www.petitceller.com/es/bodegas/familia-torres"
+    ],
+    [
+     "Vinello（德国网店）",
+     "https://www.vinello.eu/mas-la-plana-cabernet-sauvignon-miguel-torres"
+    ],
+    [
+     "维基百科：桃乐丝",
+     "https://en.wikipedia.org/wiki/Bodegas_Torres"
+    ],
+    [
+     "桃乐丝官网（来历）",
+     "https://www.torres.es/es/nuestra-historia"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2020 年份 82.00 欧，2007 年份大瓶 165.70 欧；列表页没标容量，也没写含不含税，按平常瓶、含税算",
+    "https://www.petitceller.com/es/bodegas/familia-torres"
+   ],
+   [
+    "含税 78.58 欧，0.75 升，2019 和 2020 两个年份可选，没标价是哪一年的",
+    "https://www.vinello.eu/mas-la-plana-cabernet-sauvignon-miguel-torres"
+   ],
+   [
+    "100% 赤霞珠，法国橡木桶 18 个月；酒精度一处写 14、参数表写 14.5；从年份起能存 12 年；黑莓、黑加仑、桑葚、桉树、桂皮、可可",
+    "https://www.vinello.eu/mas-la-plana-cabernet-sauvignon-miguel-torres"
+   ],
+   [
+    "BC 省 2026-09：0.75 升 77.99 加元，没标年份",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "29 公顷，10 块，两层；下黏土、上泥灰岩；藤 1960 年代种；Foix 河和 Llitrà 溪",
+    "https://www.torres.es/vinos/familia-torres/mas-la-plana"
+   ],
+   [
+    "1979 年在巴黎 Gault & Millau 葡萄酒奥运会上，1970 年头一个年份赢过各国赤霞珠。是酒庄自己说的，没提拉图，也没说是盲品",
+    "https://www.torres.es/vinos/familia-torres/mas-la-plana"
+   ],
+   [
+    "1966 年开始种外来葡萄，先是霞多丽和赤霞珠",
+    "https://en.wikipedia.org/wiki/Bodegas_Torres"
+   ],
+   [
+    "适饮类型里没有佩内德斯赤霞珠，借了时间最接近 12 年的那一档，年份是估的",
+    "估的"
+   ],
+   [
+    "官网时间轴：1970 年是 Gran Coronas Etiqueta Negra 的头一个年份，用的是 Mas La Plana 园子的果子。Etiqueta Negra 就是黑标，中文“黑牌”从这儿来是推的",
+    "https://www.torres.es/es/nuestra-historia"
+   ]
+  ],
+  "seq": null,
+  "rk": [],
+  "cls": "",
+  "shape": "bordeaux",
+  "look": "esp",
+  "screw": 0
+ },
+ {
+  "id": "w-torres-gran-sangre-de-toro",
+  "zh": "桃乐丝 特选公牛血",
+  "short": "特选公牛血",
+  "aka": [
+   "公牛血特选"
+  ],
+  "name": "Torres Sangre de Toro Reserva",
+  "maker": "Familia Torres",
+  "mz": "桃乐丝",
+  "reg": "es-catalunya-do",
+  "cls": "珍藏",
+  "tier": "平价",
+  "gr": [
+   "佳丽酿",
+   "歌海娜",
+   "西拉"
+  ],
+  "abv": "14–14.5",
+  "lev": [
+   3.5,
+   3,
+   3,
+   3.5
+  ],
+  "kw": [
+   "黑莓",
+   "酸樱桃",
+   "桂皮",
+   "红茶"
+  ],
+  "depth": 4,
+  "vin": 2021,
+  "y0": 2016,
+  "y1": 2021,
+  "type": "rioja-crianza",
+  "now": {
+   "p": 11.68,
+   "c": "EUR",
+   "d": "2026-12-25",
+   "s": "Vinello（德国网店）",
+   "u": "https://www.vinello.eu/gran-sangre-de-toro-catalunya-miguel-torres"
+  },
+  "ps": [
+   {
+    "p": 138,
+    "c": "CNY",
+    "d": "2026-12-25",
+    "s": "买购网",
+    "u": "https://www.maigoo.com/goomai/249730.html",
+    "k": "参考价"
+   }
+  ],
+  "text": {
+   "one": "公牛血的珍藏款，多加了西拉，在小橡木桶里待满 12 个月。",
+   "what": [
+    "桃乐丝的公牛血不止一款，瓶上多了 Reserva 这个词的是它。三样葡萄兑着酿：佳丽酿、歌海娜、西拉。Reserva 是珍藏，说的是出厂前存过些日子。"
+   ],
+   "money": [
+    "德国网店 11.68 欧一瓶，含税，运费另算。国内买购网给“特选公牛血”的参考价是 138 元。下单前看清标上有没有 Reserva，没有就是别的款。"
+   ],
+   "now": [
+    "市面上是 2020、2021 年份。2021 的从 2024 年起就能喝，到 2027 年都新鲜，2029 年前喝掉。十来欧的酒别往柜子里藏，果子味一走，剩下的就是木头味。"
+   ],
+   "get": "京东有整箱 6 瓶的，写着新老批次随机，到手先看瓶上的年份。",
+   "nose": "黑莓、酸樱桃，带烤过的木头味，过一会儿有红茶和桂皮。",
+   "mouth": "稠，软，果子味满，涩刚刚够，酒劲不小。",
+   "end": "可可豆那种微苦留得不短，夹一点香草。",
+   "cmp": "黄尾西拉像樱桃果酱，软乎乎的。这瓶没那么甜，多了桂皮和木头味，身子厚一点，涩也多一点。",
+   "land": [
+    "标上的产区是加泰罗尼亚 DO，圈得很大，好几处的葡萄能兑到一块。歌海娜出酒劲和红果子味，佳丽酿给颜色和酸，西拉添黑果子味。"
+   ],
+   "food": [
+    [
+     "青椒酿肉",
+     "青椒清爽，肉馅有油，它的果味两头都接得住。"
+    ],
+    [
+     "红烧排骨",
+     "酱汁带甜，酒里的桂皮味像多放了一味料。"
+    ],
+    [
+     "蒜蓉烤茄子",
+     "蒜味和炭火味重，清淡的酒会被盖住，它不会。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-sangre-de-toro",
+     "普通款，桶味很淡，身子更轻，草莓味更鲜"
+    ],
+    [
+     "w-guigal-cotes-du-rhone",
+     "法国南边的，也有歌海娜和西拉，更辛辣"
+    ],
+    [
+     "w-torres-celeste-crianza",
+     "同一家，换成丹魄，产区也换了"
+    ]
+   ],
+   "label": [
+    [
+     "Sangre de Toro",
+     "西班牙语，公牛的血。跟托罗产区没关系"
+    ],
+    [
+     "Reserva",
+     "珍藏。没这个词的是普通款"
+    ],
+    [
+     "DO Catalunya",
+     "加泰罗尼亚产区"
+    ],
+    [
+     "Cariñena、Garnacha、Syrah",
+     "佳丽酿、歌海娜、西拉"
+    ]
+   ],
+   "story": [
+    "1870 年，桃乐丝家兄弟俩在佩内德斯开了酒庄，一心想往外国卖。1939 年酒庄挨了炸，1942 年才重建起来。公牛血这个牌子是 1954 年上市的。如今桃乐丝的酒卖到 140 多个国家。"
+   ],
+   "src": [
+    [
+     "Vinello（德国网店）",
+     "https://www.vinello.eu/gran-sangre-de-toro-catalunya-miguel-torres"
+    ],
+    [
+     "买购网（国内参考价）",
+     "https://www.maigoo.com/goomai/249730.html"
+    ],
+    [
+     "京东：桃乐丝特选公牛血",
+     "https://www.jd.com/chanpin/3278685.html"
+    ],
+    [
+     "维基百科：桃乐丝",
+     "https://en.wikipedia.org/wiki/Bodegas_Torres"
+    ],
+    [
+     "桃乐丝官网（来历）",
+     "https://www.torres.es/es/nuestra-historia"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "0.75 升含税 11.68 欧，2020、2021 两个年份可选，没标价是哪一年的；vin 按在卖的写 2021",
+    "https://www.vinello.eu/gran-sangre-de-toro-catalunya-miguel-torres"
+   ],
+   [
+    "国内参考价 138 元，750ml 单瓶装，没写更新日期、也没写英文名；“特选”对 Reserva 是按名字推的",
+    "https://www.maigoo.com/goomai/249730.html"
+   ],
+   [
+    "京东有“公牛血特选”750ml 6 瓶整箱，新老批次随机，页面没标价",
+    "https://www.jd.com/chanpin/3278685.html"
+   ],
+   [
+    "佳丽酿、歌海娜、西拉，没写比例；225 升小橡木桶 12 个月；黑莓、酸樱桃、红茶、桂皮、可可",
+    "https://www.vinello.eu/gran-sangre-de-toro-catalunya-miguel-torres"
+   ],
+   [
+    "酒精度页面一处写 14、参数表写 14.5",
+    "https://www.vinello.eu/gran-sangre-de-toro-catalunya-miguel-torres"
+   ],
+   [
+    "Vinello 单品页标的产区是 Catalunya DO；名单说它归到托罗，这一页上没有",
+    "https://www.vinello.eu/gran-sangre-de-toro-catalunya-miguel-torres"
+   ],
+   [
+    "1870 年建庄，140 多个国家；维基百科把公牛血写在 1940 年重建那阵子，自己标着“待引证”，跟官网对不上，正文按官网",
+    "https://en.wikipedia.org/wiki/Bodegas_Torres"
+   ],
+   [
+    "y0 写 2016，是因为店页提到 2016 年份得过奖",
+    "https://www.vinello.eu/gran-sangre-de-toro-catalunya-miguel-torres"
+   ],
+   [
+    "适饮类型里没有加泰罗尼亚进桶款，借了陈酿那一档，年份是估的",
+    "估的"
+   ],
+   [
+    "1870 年兄弟俩建庄，一开始就冲着出口；1939 年被炸，1942 年重建；1954 年推出 Sangre de Toro",
+    "https://www.torres.es/es/nuestra-historia"
+   ]
+  ],
+  "seq": null,
+  "rk": [],
+  "shape": "bordeaux",
+  "look": "esp",
+  "screw": 0
+ },
+ {
+  "id": "w-alion",
+  "zh": "阿利昂",
+  "short": "阿利昂",
+  "aka": [],
+  "name": "Alión",
+  "maker": "Bodegas y Viñedos Alión (Vega Sicilia)",
+  "mz": "阿利昂酒庄（贝加西西里亚）",
+  "reg": "es-cyl-ribera",
+  "tier": "名庄",
+  "gr": [
+   "丹魄"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "英国酒铺标的，2021 年份",
+  "abv": "14–15",
+  "lev": [
+   4.5,
+   3.5,
+   3,
+   4.5
+  ],
+  "kw": [
+   "黑莓",
+   "李子",
+   "香草",
+   "咖啡"
+  ],
+  "depth": 4.5,
+  "vin": 2022,
+  "y0": 2016,
+  "y1": 2022,
+  "type": "ribera",
+  "now": {
+   "p": 179.99,
+   "c": "CAD",
+   "d": "2026-09",
+   "s": "加拿大 BC 省专卖",
+   "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+   "v": 2022,
+   "tx": 0
+  },
+  "ps": [
+   {
+    "p": 89.95,
+    "c": "GBP",
+    "d": "2026-12-25",
+    "s": "Secret Bottle Shop（英国酒铺）",
+    "u": "https://www.secretbottleshop.co.uk/search?q=ribera+del+duero",
+    "v": 2021,
+    "k": "促销价，已售罄"
+   }
+  ],
+  "text": {
+   "one": "贝加西西里亚家的第二座庄，全用丹魄，走新派路子。",
+   "what": [
+    "1991 年，阿尔瓦雷斯家在贝加西西里亚隔壁另起了一座酒庄，就是它。丹魄在当地叫 Tinto Fino。养酒的法国橡木桶全是新的，木头味给得足。"
+   ],
+   "money": [
+    "加拿大 BC 省专卖店的 2022 年份标 179.99 加元，税另算。英国酒铺的 2021 年份原价 99.95 镑，后来降到 89.95 镑。隔壁老庄的“唯一”，西班牙酒商要 480 欧。"
+   ],
+   "now": [
+    "2022 年份 2026 年起能喝，2031 到 2036 年更好，2041 年是头。现在开，新木桶味还冲在前头，倒进醒酒器晾一个小时，黑果子才出得来。"
+   ],
+   "get": "加拿大 BC 省的专卖店有 2022 年份，英国酒铺的 2021 年份已经卖空。",
+   "nose": "黑莓、李子在前，新木桶带来的香草和咖啡味紧跟着。",
+   "mouth": "厚，满口黑果子，涩密密一层，酒劲热乎乎的。",
+   "end": "咖啡味留得久，嗓子眼微微发热。",
+   "cmp": "奔富 389 有椰子和巧克力的甜气，阿利昂干一些，木头味是咖啡、香草那种。两瓶一样厚，涩也差不多。",
+   "land": [
+    "它有 70 公顷地，多半在杜埃罗河冲出来的台地上。土很深，颜色发白发红，混着大量石英小石子，水漏得快，又留得住一点，葡萄熟得早。"
+   ],
+   "food": [
+    [
+     "东坡肉",
+     "肥肉软糯，把涩裹住，酒又替它解腻。"
+    ],
+    [
+     "葱烧海参",
+     "葱油香浓，海参软滑，不跟它的木头味抢。"
+    ],
+    [
+     "炭烤牛舌",
+     "炭香接上咖啡味，牛舌的脆油正好垫底。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-emilio-moro",
+     "同产区，也全用丹魄，二十来欧"
+    ],
+    [
+     "w-vega-sicilia-unico",
+     "隔壁老庄的头牌，差不多放 10 年才卖"
+    ],
+    [
+     "w-tinto-pesquera",
+     "同产区，美国桶，草莓味更明显"
+    ]
+   ],
+   "label": [
+    [
+     "Alión",
+     "酒庄名，也是酒名"
+    ],
+    [
+     "Bodegas y Viñedos Alión",
+     "酒庄的全名：酒窖和葡萄园"
+    ],
+    [
+     "Ribera del Duero",
+     "杜埃罗河岸，产区名"
+    ]
+   ],
+   "story": [
+    "阿尔瓦雷斯家 1982 年起管贝加西西里亚，杜埃罗河岸也是那一年评上法定产区的。九年后他们才另做了阿利昂。如今酒庄的地图上标着 29 个地块，名字五花八门，有两块就叫“墓地”（Cementerio）。"
+   ],
+   "src": [
+    [
+     "酒庄官网（土地）",
+     "https://www.temposvegasicilia.com/en/terroirs/4/alion"
+    ],
+    [
+     "酒庄官网（地块图）",
+     "https://www.temposvegasicilia.com/en/terroirvinmap/2/alion"
+    ],
+    [
+     "维基百科：贝加西西里亚",
+     "https://en.wikipedia.org/wiki/Vega_Sicilia"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "BC 省 2026-09：2022 年份 0.75 升 179.99 加元，没含税",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "2021 年份 75cl 原价 99.95 镑、现价 89.95 镑，标着售罄；100% Tinto Fino，也就是丹魄",
+    "https://www.secretbottleshop.co.uk/search?q=ribera+del+duero"
+   ],
+   [
+    "酒精度 15 来自这家店的网址（那是 2017 年份），14–15 的范围是估的",
+    "https://www.secretbottleshop.co.uk/search?q=ribera+del+duero"
+   ],
+   [
+    "1991 年由 Álvarez 家族在 Vega Sicilia 隔壁创立，新法国橡木桶；1982 年起家族拥有，同年产区拿到 DO",
+    "https://en.wikipedia.org/wiki/Vega_Sicilia"
+   ],
+   [
+    "70 公顷；河流冲积的台地；深土、发白发红、石英砾石多；葡萄熟得早",
+    "https://www.temposvegasicilia.com/en/terroirs/4/alion"
+   ],
+   [
+    "地图上 29 个地块，有 Cementerio 1 和 2；年份资料从 2016 列到 2025，所以 y0 写 2016",
+    "https://www.temposvegasicilia.com/en/terroirvinmap/2/alion"
+   ],
+   [
+    "“唯一”2016 年份 480.40 欧",
+    "https://www.petitceller.com/es/bodegas/bodegas-vega-sicilia"
+   ],
+   [
+    "味道按同类写的，照杜埃罗河岸加新橡木桶的一般样子",
+    "味道按同类写的"
+   ]
+  ],
+  "seq": null,
+  "rk": [],
+  "cls": "",
+  "shape": "bordeaux",
+  "look": "esp",
+  "screw": 0
+ },
+ {
+  "id": "w-pingus",
+  "zh": "宾古斯",
+  "short": "宾古斯",
+  "aka": [
+   "平古斯"
+  ],
+  "name": "Pingus",
+  "maker": "Dominio de Pingus",
+  "mz": "宾古斯酒庄",
+  "reg": "es-cyl-ribera",
+  "tier": "名庄",
+  "gr": [
+   "丹魄"
+  ],
+  "abv": "14–15",
+  "lev": [
+   5,
+   4,
+   3,
+   4.5
+  ],
+  "kw": [
+   "黑莓",
+   "黑樱桃",
+   "咖啡",
+   "甘草"
+  ],
+  "depth": 5,
+  "vin": 2020,
+  "y0": 1995,
+  "y1": 2024,
+  "type": "ribera-top",
+  "now": {
+   "p": 1619.95,
+   "c": "EUR",
+   "v": 2020,
+   "d": "2026-12-25",
+   "s": "Vinissimus（西班牙网店）",
+   "u": "https://www.vinissimus.fr/fr/vin/pingus/"
+  },
+  "ps": [
+   {
+    "p": 1270.7,
+    "c": "EUR",
+    "v": 2024,
+    "d": "2026-12-25",
+    "s": "Vinissimus（西班牙网店）",
+    "u": "https://www.vinissimus.fr/fr/domaine/dominio-de-pingus/",
+    "k": "剩 2 瓶"
+   },
+   {
+    "p": 1786.25,
+    "c": "EUR",
+    "v": 2023,
+    "d": "2026-12-25",
+    "s": "Vinissimus（西班牙网店）",
+    "u": "https://www.vinissimus.fr/fr/vin/pingus/"
+   },
+   {
+    "p": 1771.75,
+    "c": "EUR",
+    "v": 2022,
+    "d": "2026-12-25",
+    "s": "Vinissimus（西班牙网店）",
+    "u": "https://www.vinissimus.fr/fr/vin/pingus/"
+   }
+  ],
+  "text": {
+   "one": "丹麦人在西班牙做的红酒，一年通常不到 500 箱，贵得出名。",
+   "what": [
+    "丹麦酿酒师彼得·西塞克 1995 年在杜埃罗河岸办的小酒庄。只用两块老园子的丹魄，加起来 4 公顷，藤都超过 65 岁。碰上差年景，可能一瓶也不出。"
+   ],
+   "money": [
+    "西班牙网店 2020 年份 1619.95 欧，2022、2023 年份都过了 1770 欧，新出的 2024 年份反倒低，1270.7 欧。1995 年头一个年份，定价是 200 美元。",
+    "同门的 Flor de Pingus，同一家店 141.2 欧，PSI 40.3 欧。便宜的“宾古斯”多半是这两款，看清瓶上的字。"
+   ],
+   "now": [
+    "2020 年份还早，2028 年起才松口，2037 到 2048 年正当年，放到 2055 年都行。非要现在开，醒上两个钟头，喝到的多半还是一团浓黑果子和木头味。"
+   ],
+   "get": "西班牙网店有现货，京东也挂过 2020 年份。一年只有几千瓶，来路要问清。",
+   "nose": "黑莓、黑樱桃，浓得像熬过，后面是咖啡和甘草。",
+   "mouth": "又厚又密，涩多，却磨得细，果子味把它裹在里头。",
+   "end": "咖啡和黑果子味拖得很长，酒劲在喉咙里热一阵。",
+   "cmp": "靓茨伯的涩更冲，烟草味也清楚。宾古斯更厚、颜色更黑，酸低一些，酒劲再大一点。",
+   "land": [
+    "两块园子，一块叫巴罗索，2.5 公顷；一块叫圣克里斯托瓦尔，1.5 公顷。老藤剪成矮墩，不搭架子，一公顷只出 12 百升，合 1600 瓶上下。",
+    "2000 年起照生物动力法种，就是不用化肥农药、跟着节气干活。西塞克说，这些老藤从来没施过肥、没打过药。"
+   ],
+   "food": [
+    [
+     "炭烤羊排",
+     "焦边和羊油够重，压得住这么浓的酒。"
+    ],
+    [
+     "红酒炖牛尾",
+     "牛尾的胶质黏嘴，跟它的稠劲是一回事。"
+    ],
+    [
+     "黑松露炒蛋",
+     "留给老年份，蛋软，松露香，不跟酒较劲。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-alion",
+     "同产区的名庄，也全用丹魄，好买得多"
+    ],
+    [
+     "w-vega-sicilia-unico",
+     "同产区的老牌，掺一点赤霞珠，存得更久"
+    ],
+    [
+     "w-emilio-moro",
+     "二十来欧，先尝尝这个产区的路数"
+    ]
+   ],
+   "label": [
+    [
+     "Pingus",
+     "正牌就这一个词"
+    ],
+    [
+     "Dominio de Pingus",
+     "酒庄名。Dominio 是领地"
+    ],
+    [
+     "Flor de Pingus",
+     "二号酒，一年约 4000 箱"
+    ],
+    [
+     "PSI",
+     "跟当地葡萄农合做的酒，2007 年份开始有"
+    ],
+    [
+     "Ribera del Duero",
+     "杜埃罗河岸，产区名"
+    ]
+   ],
+   "story": [
+    "1995 年头一个年份只做了 325 箱。1997 年 11 月，有 75 箱装船运往美国，在亚速尔群岛附近的海上连船带酒没了踪影。消息传开，美国那边的价从 200 美元蹿到了 495 美元。"
+   ],
+   "src": [
+    [
+     "维基百科：宾古斯酒庄",
+     "https://en.wikipedia.org/wiki/Dominio_de_Pingus"
+    ],
+    [
+     "Vinissimus（西班牙网店）：宾古斯",
+     "https://www.vinissimus.fr/fr/vin/pingus/"
+    ],
+    [
+     "京东：宾古斯 2020 年份",
+     "https://www.jd.com/tupian/122596d1e74fb4918a0bb.html"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "别处没查到正牌：El Petit Celler 只有 Flor 和 PSI，Hedonism、Slurp、La Cave du Château、NY Wines 都没有，BC 省价目里也没有",
+    "没查到"
+   ],
+   [
+    "1995 年 Peter Sisseck 创立；Barrosso 2.5 公顷、65 岁以上，San Cristobal 1.5 公顷、70 岁以上；每公顷约 12 百升；年产通常不到 500 箱，差年份可能不出",
+    "https://en.wikipedia.org/wiki/Dominio_de_Pingus"
+   ],
+   [
+    "头年 325 箱、每瓶 200 美元；1997 年 11 月 75 箱在亚速尔群岛附近失踪，涨到 495 美元；均价 811 美元，没写是哪年的",
+    "https://en.wikipedia.org/wiki/Dominio_de_Pingus"
+   ],
+   [
+    "2000 年起生物动力法；Flor 约 4000 箱；PSI 2006 年创立、2007 年头一个年份",
+    "https://en.wikipedia.org/wiki/Dominio_de_Pingus"
+   ],
+   [
+    "Flor de Pingus 2024 年份 155.60 欧，PSI 2024 年份 43.30 欧，都是 75cl",
+    "https://www.petitceller.com/es/bodegas/dominio-de-pingus"
+   ],
+   [
+    "京东图片页有宾古斯 2020 年 750ml，没标价；vin 照它写 2020，y1 照西班牙网店在卖的 2024 写",
+    "https://www.jd.com/tupian/122596d1e74fb4918a0bb.html"
+   ],
+   [
+    "12 百升合 1600 瓶是算出来的：1200 升除以 0.75",
+    "https://en.wikipedia.org/wiki/Dominio_de_Pingus"
+   ],
+   [
+    "酒精度 14–15 是估的，照产区一般的写",
+    "估的"
+   ],
+   [
+    "味道按同类写的，照杜埃罗河岸老藤丹魄的样子",
+    "味道按同类写的"
+   ],
+   [
+    "维基百科只说正牌用老藤 Tinto Fino（丹魄），没给比例，所以不写 pct；PSI 是用 Bodegas y Viñedos Alnardo 的名字卖的",
+    "https://en.wikipedia.org/wiki/Dominio_de_Pingus"
+   ],
+   [
+    "Vinissimus：2020 年份 1619.95 欧，有现货；2022 年份 1771.75 欧，2023 年份 1786.25 欧；都是 0.75 升；酒精度写 14.0，全用丹魄；页面没写含不含税",
+    "https://www.vinissimus.fr/fr/vin/pingus/"
+   ],
+   [
+    "同一家店：Pingus 2024 年份 1270.70 欧，剩 2 瓶；Flor de Pingus 2023 年份 141.20 欧，PSI 2024 年份 40.30 欧",
+    "https://www.vinissimus.fr/fr/domaine/dominio-de-pingus/"
+   ]
+  ],
+  "seq": null,
+  "rk": [],
+  "cls": "",
+  "shape": "bordeaux",
+  "look": "esp",
+  "screw": 0
+ },
+ {
+  "id": "w-tinto-pesquera",
+  "zh": "佩斯科拉",
+  "short": "佩斯科拉",
+  "aka": [],
+  "name": "Tinto Pesquera Crianza",
+  "maker": "Alejandro Fernández Tinto Pesquera",
+  "mz": "佩斯科拉酒庄",
+  "reg": "es-cyl-ribera",
+  "cls": "陈酿",
+  "tier": "代表",
+  "gr": [
+   "丹魄"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2021 年份",
+  "abv": "14.5",
+  "lev": [
+   3.5,
+   3.5,
+   3,
+   4
+  ],
+  "kw": [
+   "草莓",
+   "红果子",
+   "甘草",
+   "香草"
+  ],
+  "depth": 3.5,
+  "vin": 2021,
+  "y0": 2015,
+  "y1": 2021,
+  "type": "ribera",
+  "now": {
+   "p": 21.58,
+   "c": "EUR",
+   "d": "2026-12-25",
+   "s": "酒庄官网",
+   "u": "https://www.familiafernandezrivera.com/en/wines/tinto-pesquera-crianza/",
+   "v": 2021
+  },
+  "text": {
+   "one": "杜埃罗河岸的老牌子，带草莓味的陈酿，酒名就是庄主老家的村名。",
+   "what": [
+    "村子叫 Pesquera de Duero，在杜埃罗河岸产区里。这瓶只用丹魄一种葡萄，在美国橡木桶里至少放 12 个月，装瓶后再歇一阵才卖。标上的 Crianza 就是陈酿，比珍藏年轻一档。"
+   ],
+   "money": [
+    "酒庄网站上 2021 年份卖 21.58 欧。同村的埃米利奥莫罗 20.95 欧，两家差不到一欧，挑哪瓶看口味就行。"
+   ],
+   "now": [
+    "酒庄说买来就是时候，再搁几年也行。2021 年份从 2025 年起能喝，2030 到 2035 年会更圆，过了 2040 年就别指望了。放久了，草莓味淡下去，甘草、烤木头味重起来。"
+   ],
+   "get": "酒庄网站能直接下单。同门还有珍藏和 Janus，认准 Crianza。",
+   "nose": "熟草莓，带甘草和香草，还有一丝松脂似的清凉味。",
+   "mouth": "进口滑，酸跟果子搭得好。涩不粗，一直都在。",
+   "end": "草莓味又回来一下，后面是香草和烤木头。",
+   "cmp": "瑞格尔侯爵珍藏的木头味占一半，酸更亮。这瓶果子更靠前，是草莓那一路，涩稍多一点。",
+   "land": [
+    "葡萄园一共 200 公顷，就在村子周围，朝南，海拔 800 米往上。土以黏土为主，夹着些石灰石。地势高，夜里凉，葡萄晒熟了，酸也没丢。"
+   ],
+   "food": [
+    [
+     "羊肉串",
+     "酒庄自己也拿炭烤小羊排配它，路子一样。"
+    ],
+    [
+     "凉拌牛肉",
+     "酒庄推荐生牛肉薄片，换成这个一样清爽。"
+    ],
+    [
+     "腊肉炒饭",
+     "米饭吸了油香，配草莓味不腻。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-emilio-moro",
+     "同一个村的，黑果子味多一些"
+    ],
+    [
+     "w-protos-roble",
+     "同产区，桶里只待半年，便宜几欧"
+    ],
+    [
+     "w-riscal-reserva",
+     "里奥哈的，国内更好找"
+    ]
+   ],
+   "label": [
+    [
+     "Tinto Pesquera",
+     "Tinto 是红，Pesquera 是村名"
+    ],
+    [
+     "Crianza",
+     "陈酿，进过桶、存过年头的"
+    ],
+    [
+     "Ribera del Duero",
+     "杜埃罗河岸，产区名"
+    ],
+    [
+     "Tempranillo",
+     "丹魄，西班牙种得很多的红葡萄"
+    ]
+   ],
+   "serve": {
+    "c": "12–14"
+   },
+   "story": [
+    "1972 年，阿莱汉德罗·费尔南德斯和妻子埃斯佩兰萨·里韦拉卖掉一项专利，拿赚来的钱买下一座 16 世纪的小石头酒窖。1975 年，头一批酒上市，那会儿离杜埃罗河岸评上法定产区还有 7 年。2019 年起，管事的换成了他们的几个孙女。"
+   ],
+   "src": [
+    [
+     "酒庄官网（酒款）",
+     "https://www.familiafernandezrivera.com/en/wines/tinto-pesquera-crianza/"
+    ],
+    [
+     "酒庄官网（历史）",
+     "https://www.familiafernandezrivera.com/en/history/"
+    ],
+    [
+     "埃米利奥莫罗官网（比价）",
+     "https://www.emiliomoro.com/en/wines/emilio-moro/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2021 年份 21.58 欧，酒庄网站；页面没写容量和含不含税，大瓶另有一款，按 750 毫升、含税算",
+    "https://www.familiafernandezrivera.com/en/wines/tinto-pesquera-crianza/"
+   ],
+   [
+    "100% 丹魄，14.5 度，美国橡木桶至少 12 个月，2021 年份",
+    "https://www.familiafernandezrivera.com/en/wines/tinto-pesquera-crianza/"
+   ],
+   [
+    "酒庄说买来就是最佳时候，也能放几年再开；建议 12 到 14 度喝",
+    "https://www.familiafernandezrivera.com/en/wines/tinto-pesquera-crianza/"
+   ],
+   [
+    "200 公顷，朝南，海拔 800 米以上，黏壤土夹石灰石",
+    "https://www.familiafernandezrivera.com/en/wines/tinto-pesquera-crianza/"
+   ],
+   [
+    "草莓、甘草、香草、香脂味；配炭烤羊排、生牛肉薄片",
+    "https://www.familiafernandezrivera.com/en/wines/tinto-pesquera-crianza/"
+   ],
+   [
+    "1972 年卖专利买下 16 世纪石头酒窖，1975 年头一批上市，1982 年产区拿到 DO，2019 年孙女辈接手",
+    "https://www.familiafernandezrivera.com/en/history/"
+   ],
+   [
+    "埃米利奥莫罗 2024 年份 20.95 欧，地址也在 Pesquera de Duero",
+    "https://www.emiliomoro.com/en/wines/emilio-moro/"
+   ],
+   [
+    "年份滑条的头 2015 是估的",
+    "估的"
+   ]
+  ],
+  "seq": null,
+  "rk": [],
+  "shape": "bordeaux",
+  "look": "esp",
+  "screw": 0
+ },
+ {
+  "id": "w-protos-roble",
+  "zh": "普罗托斯 橡木桶",
+  "short": "普罗托斯",
+  "aka": [
+   "普罗托斯 Roble"
+  ],
+  "name": "Protos Roble",
+  "maker": "Bodegas Protos",
+  "mz": "普罗托斯酒庄",
+  "reg": "es-cyl-ribera",
+  "cls": "Roble",
+  "tier": "常见",
+  "gr": [
+   "丹魄"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "德国网店标的，2025 年份",
+  "abv": "14.5",
+  "lev": [
+   3.5,
+   3,
+   3,
+   4
+  ],
+  "kw": [
+   "黑莓",
+   "覆盆子",
+   "香草",
+   "皮革"
+  ],
+  "depth": 4,
+  "vin": 2025,
+  "y0": 2019,
+  "y1": 2025,
+  "type": "ribera-joven",
+  "now": {
+   "p": 14.48,
+   "c": "EUR",
+   "d": "2026-12-25",
+   "s": "Vinello（德国网店）",
+   "u": "https://www.vinello.eu/roble-bodegas-protos",
+   "v": 2025
+  },
+  "text": {
+   "one": "杜埃罗河岸老酒庄的年轻款，进过一小阵木桶，十几欧一瓶。",
+   "what": [
+    "酒庄在佩尼亚菲耶尔镇，葡萄只用丹魄。Roble 是西班牙语的橡木，标上写它，说明进过桶，可时间短，够不上陈酿。这瓶在美国橡木小桶里待了 6 个月。"
+   ],
+   "money": [
+    "德国网店的 2025 年份 14.48 欧。同一家的陈酿 26.98 欧，珍藏 39.48 欧，一档比一档存得久，价也跟着上去。"
+   ],
+   "now": [
+    "2025 年份 2026 年就能开，2027 到 2029 年果子味更圆，2030 年前喝光。它图的就是新鲜，搁久了覆盆子味先没。"
+   ],
+   "get": "德国网店有现货。1.5 升的大瓶 26.98 欧，折下来还便宜 1 欧。",
+   "nose": "黑莓、覆盆子，加上香草和桂皮，后面有点皮革味。",
+   "mouth": "滑，圆，有点厚度。涩轻轻一层，尝不出甜。",
+   "end": "不长不短，收在红茶味上。",
+   "cmp": "红魔鬼有青椒味，这瓶没有，多的是覆盆子和香草。身子厚一点，涩一样，14.5 度的酒劲明显更大。",
+   "land": [
+    "葡萄长在黏土和石灰岩上。新酒窖和老酒窖之间挖了两条隧道，酿酒、养酒都在地底下。"
+   ],
+   "food": [
+    [
+     "酿甜椒",
+     "甜椒的甜和肉馅的咸，配它的红果子味刚好。"
+    ],
+    [
+     "胡萝卜炖羊肉",
+     "汤汁清甜，酒里的桂皮味能压膻。"
+    ],
+    [
+     "夫妻肺片（别配）",
+     "14.5 度碰上红油，辣得更厉害。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-tinto-pesquera",
+     "同产区的陈酿，桶里待满一年"
+    ],
+    [
+     "w-campo-viejo-tempranillo",
+     "里奥哈的丹魄，更轻，更便宜"
+    ],
+    [
+     "w-emilio-moro",
+     "同产区，更厚，得多等几年"
+    ]
+   ],
+   "label": [
+    [
+     "Protos",
+     "希腊语，头一个"
+    ],
+    [
+     "Roble",
+     "橡木，指在桶里短短待过"
+    ],
+    [
+     "Ribera del Duero",
+     "杜埃罗河岸，产区名"
+    ],
+    [
+     "Peñafiel",
+     "佩尼亚菲耶尔，酒庄所在的镇"
+    ]
+   ],
+   "story": [
+    "1927 年，11 个种葡萄的人凑成一个合作社。两年后，他们头两个年份的酒在巴塞罗那国际博览会上拿了金奖。",
+    "酒庄原先就叫 Ribera del Duero。1982 年产区成立管委会，后来它把这个名字让出去当产区名，自己改叫 Protos。2010 年落成的新酒窖，是英国建筑师理查德·罗杰斯那家事务所设计的。"
+   ],
+   "src": [
+    [
+     "Vinello（德国网店）",
+     "https://www.vinello.eu/roble-bodegas-protos"
+    ],
+    [
+     "Vinello：普罗托斯各款",
+     "https://www.vinello.eu/bodegas-protos"
+    ],
+    [
+     "维基百科（西班牙文）",
+     "https://es.wikipedia.org/wiki/Bodegas_Protos"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2025 年份 0.75 升 14.48 欧，不含运费",
+    "https://www.vinello.eu/roble-bodegas-protos"
+   ],
+   [
+    "14.5 度，单一丹魄，美国橡木小桶 6 个月；黑莓、覆盆子、皮革、香草、桂皮、红茶；黏土和石灰岩",
+    "https://www.vinello.eu/roble-bodegas-protos"
+   ],
+   [
+    "陈酿 26.98 欧，珍藏 39.48 欧（另一条列的是 37.88 欧），Roble 1.5 升 26.98 欧",
+    "https://www.vinello.eu/bodegas-protos"
+   ],
+   [
+    "1927 年 11 个葡萄农成立；1929 年巴塞罗那博览会，1927 和 1928 年份得金奖",
+    "https://es.wikipedia.org/wiki/Bodegas_Protos"
+   ],
+   [
+    "原名 Bodegas Ribera del Duero，把名字让给产区；Protos 是希腊语“第一”；1982 年管委会成立；同一页另一处把改名写成 1980 年代",
+    "https://es.wikipedia.org/wiki/Bodegas_Protos"
+   ],
+   [
+    "新酒窖 2004 年动工、2010 年落成，Rogers Stirk Harbour + Partners 设计，两条隧道连着老酒窖",
+    "https://es.wikipedia.org/wiki/Bodegas_Protos"
+   ],
+   [
+    "y0 写 2019，是因为店页提到 2019 年份得过奖",
+    "https://www.vinello.eu/roble-bodegas-protos"
+   ],
+   [
+    "酒庄官网报 403，没打开",
+    "没查到"
+   ],
+   [
+    "维基百科说它是产区头一家酒庄，但标着“需要引用”，贝加西西里亚更早，正文不写",
+    "https://es.wikipedia.org/wiki/Bodegas_Protos"
+   ]
+  ],
+  "seq": null,
+  "rk": [],
+  "shape": "bordeaux",
+  "look": "esp",
+  "screw": 0
+ },
+ {
+  "id": "w-emilio-moro",
+  "zh": "埃米利奥莫罗",
+  "short": "埃米利奥莫罗",
+  "aka": [
+   "埃米利奥·莫罗"
+  ],
+  "name": "Emilio Moro",
+  "maker": "Bodegas Emilio Moro",
+  "mz": "埃米利奥莫罗酒庄",
+  "reg": "es-cyl-ribera",
+  "tier": "代表",
+  "gr": [
+   "丹魄"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2024 年份",
+  "abv": "14–14.5",
+  "lev": [
+   4,
+   3.5,
+   3,
+   3.5
+  ],
+  "kw": [
+   "李子",
+   "野莓",
+   "烤面包",
+   "甜香料"
+  ],
+  "depth": 4,
+  "vin": 2024,
+  "y0": 2017,
+  "y1": 2024,
+  "type": "ribera",
+  "now": {
+   "p": 20.95,
+   "c": "EUR",
+   "d": "2026-12-25",
+   "s": "酒庄官网",
+   "u": "https://www.emiliomoro.com/en/wines/emilio-moro/",
+   "v": 2024
+  },
+  "ps": [
+   {
+    "p": 28,
+    "c": "EUR",
+    "d": "2026-12-25",
+    "s": "Xtrawine（意大利网店）",
+    "u": "https://www.xtrawine.com/search?q=emilio+moro",
+    "v": 2023,
+    "k": "已售罄"
+   }
+  ],
+  "text": {
+   "one": "莫罗家的看家酒，拿创始人的名字当酒名，全用丹魄。",
+   "what": [
+    "酒庄在佩斯科拉村，家里四代人种葡萄，跟酒名就叫佩斯科拉的那家是邻居。酒在法国桶、美国桶里混着养，两样各用多少，看当年的天气定。"
+   ],
+   "money": [
+    "酒庄网站上 2024 年份 20.95 欧起。意大利网店的 2023 年份标 28 欧，隔了一个年份、一个国家，差出 7 欧。"
+   ],
+   "now": [
+    "2024 年份还早，要到 2028 年才能喝得舒服，2032 到 2037 年正好，最晚留到 2041 年。想现在就开，找 2021 年前后的，或者先在醒酒器里晾上一两个小时。"
+   ],
+   "get": "酒庄网站直接卖。意大利网店进过货，卖空了。",
+   "nose": "熟透的黑果子、李子、野莓，加上烤面包和甜香料味。",
+   "mouth": "满口都是，圆，涩不少，可是不刮舌头。",
+   "end": "李子味和木桶味一块儿慢慢退下去。",
+   "cmp": "比张裕解百纳重得多：颜色深，果子熟，涩多一层，没有青椒味。酸差不多，酒劲大出一截。",
+   "land": [
+    "葡萄园在杜埃罗河谷和上头的高原之间，是半坡上的台地。土不算肥，壤土掺黏土。酒庄挑葡萄专挑不一样的：不同的土、朝向、高度，兑到一块。"
+   ],
+   "food": [
+    [
+     "孜然牛肉",
+     "孜然碰上酒里的甜香料味，越嚼越香。"
+    ],
+    [
+     "红烧肉",
+     "油润带甜，把涩味盖下去一半。"
+    ],
+    [
+     "干锅土豆片",
+     "焦边有烟火气，跟烤面包味是一家的。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-tinto-pesquera",
+     "同村的，红果子味多，现在就能开"
+    ],
+    [
+     "w-protos-roble",
+     "同产区的年轻款，十几欧，不用等"
+    ],
+    [
+     "w-alion",
+     "同产区的名庄，更厚，价高好几倍"
+    ]
+   ],
+   "label": [
+    [
+     "Emilio Moro",
+     "创始人的名字，也是酒庄名"
+    ],
+    [
+     "Ribera del Duero",
+     "杜埃罗河岸，产区名"
+    ],
+    [
+     "Pesquera de Duero",
+     "酒庄所在的村"
+    ],
+    [
+     "Tempranillo",
+     "丹魄"
+    ]
+   ],
+   "story": [
+    "1989 年，酒庄头一回挂着杜埃罗河岸的产区名做酒，做的就是这一款，自家管它叫“母酒”。酒名里的埃米利奥·莫罗是创始人。现在这家人也去了西北边的别尔索，在那儿另有一处酒庄。"
+   ],
+   "src": [
+    [
+     "酒庄官网（酒款）",
+     "https://www.emiliomoro.com/en/wines/emilio-moro/"
+    ],
+    [
+     "佩斯科拉官网（同村的邻居）",
+     "https://www.familiafernandezrivera.com/en/history/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "酒庄网站 2024 年份标 20.95 到 125.70 欧，后一个数正好是前一个的 6 倍，所以把 20.95 当一瓶的价；没写含不含税",
+    "https://www.emiliomoro.com/en/wines/emilio-moro/"
+   ],
+   [
+    "2023 年份 28.00 欧，标着售罄，列表页没写容量，按 750 毫升算",
+    "https://www.xtrawine.com/search?q=emilio+moro"
+   ],
+   [
+    "100% 丹魄；法国桶和美国桶混用，比例看当年气候；没写几个月",
+    "https://www.emiliomoro.com/en/wines/emilio-moro/"
+   ],
+   [
+    "1989 年推出，也是头一回在产区名下做酒；“母酒”；名字取自创始人；四代人",
+    "https://www.emiliomoro.com/en/wines/emilio-moro/"
+   ],
+   [
+    "葡萄园在河谷和高原之间的台地，壤土到黏壤土，肥力中等",
+    "https://www.emiliomoro.com/en/wines/emilio-moro/"
+   ],
+   [
+    "黑果子、李子、野莓、烘烤、甜香料",
+    "https://www.emiliomoro.com/en/wines/emilio-moro/"
+   ],
+   [
+    "酒庄地址在 Pesquera de Duero，另一处在 El Bierzo 的 Ponferrada",
+    "https://www.emiliomoro.com/en/wines/emilio-moro/"
+   ],
+   [
+    "酒精度 14–14.5 是估的，官网没写",
+    "估的"
+   ],
+   [
+    "y0 写 2017，是因为官网奖项里列到 2017 年份",
+    "https://www.emiliomoro.com/en/wines/emilio-moro/"
+   ]
+  ],
+  "seq": null,
+  "rk": [],
+  "cls": "",
+  "shape": "bordeaux",
+  "look": "esp",
+  "screw": 0
+ }
+]

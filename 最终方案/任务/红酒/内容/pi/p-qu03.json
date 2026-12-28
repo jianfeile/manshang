@@ -1,0 +1,198 @@
+[
+ {
+  "id": "w-chivite-gran-feudo",
+  "seq": null,
+  "zh": "希维特 大封地 珍藏",
+  "aka": [],
+  "name": "J. Chivite Gran Feudo Reserva",
+  "maker": "Chivite",
+  "reg": "es-navarra",
+  "where": "西班牙 > 纳瓦拉",
+  "grapes": [
+   "丹魄",
+   "赤霞珠"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "纳瓦拉卖得最广的一瓶",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-santa-cruz-de-artazu",
+  "seq": null,
+  "zh": "阿塔苏 圣十字",
+  "aka": [],
+  "name": "Santa Cruz de Artazu",
+  "maker": "Artazu (Artadi)",
+  "reg": "es-navarra",
+  "where": "西班牙 > 纳瓦拉",
+  "grapes": [
+   "歌海娜"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "纳瓦拉老藤歌海娜",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-guimaro-tinto",
+  "seq": null,
+  "zh": "吉马罗 红",
+  "aka": [],
+  "name": "Guímaro Tinto Ribeira Sacra",
+  "maker": "Guímaro",
+  "reg": "es-galicia",
+  "where": "西班牙 > 加利西亚",
+  "grapes": [
+   "门西亚"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "河谷陡坡上的门西亚",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-comando-g-bruja",
+  "seq": null,
+  "zh": "G 突击队 罗萨斯女巫",
+  "aka": [],
+  "name": "Comando G La Bruja de Rozas",
+  "maker": "Comando G",
+  "reg": "es-madrid",
+  "where": "西班牙 > 马德里",
+  "grapes": [
+   "歌海娜"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "马德里旁边山里的歌海娜；归哪个产区以产区表为准",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-habla-del-silencio",
+  "seq": null,
+  "zh": "哈布拉 寂静之语",
+  "aka": [],
+  "name": "Habla del Silencio",
+  "maker": "Bodegas Habla",
+  "reg": "es-extremadura",
+  "where": "西班牙 > 埃斯特雷马杜拉",
+  "grapes": [
+   "西拉",
+   "赤霞珠",
+   "丹魄"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "西班牙超市常见，黑瓶子",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-melonera-payoya-negra",
+  "seq": null,
+  "zh": "瓜田庄园 黑帕约亚",
+  "aka": [],
+  "name": "Payoya Negra",
+  "maker": "Finca La Melonera",
+  "reg": "es-andalucia",
+  "where": "西班牙 > 安达卢西亚",
+  "grapes": [
+   "小维多",
+   "西拉"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "隆达山里的红，安达卢西亚不只有雪莉",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-anima-negra-an2",
+  "seq": null,
+  "zh": "黑色灵魂 AN/2",
+  "aka": [],
+  "name": "Ànima Negra ÀN/2",
+  "maker": "Ànima Negra",
+  "reg": "es-baleares",
+  "where": "西班牙 > 巴利阿里群岛",
+  "grapes": [
+   "黑卡莱特"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "马略卡岛的本地葡萄",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-suertes-7-fuentes",
+  "seq": null,
+  "zh": "侯爵之运 七泉",
+  "aka": [],
+  "name": "Suertes del Marqués 7 Fuentes",
+  "maker": "Suertes del Marqués",
+  "reg": "es-canarias",
+  "where": "西班牙 > 加那利群岛",
+  "grapes": [
+   "黑丽诗丹"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "加那利火山岛",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-valle-pradinhos",
+  "seq": null,
+  "zh": "普拉迪纽斯谷 红",
+  "aka": [],
+  "name": "Valle Pradinhos Reserva Tinto",
+  "maker": "Casal de Valle Pradinhos",
+  "reg": "pt-trasosmontes",
+  "where": "葡萄牙 > 后山",
+  "grapes": [
+   "国产多瑞加",
+   "赤霞珠"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "葡萄牙东北角",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-alorna-tinto",
+  "seq": null,
+  "zh": "阿洛娜庄园 红",
+  "aka": [],
+  "name": "Quinta da Alorna Tinto",
+  "maker": "Quinta da Alorna",
+  "reg": "pt-tejo",
+  "where": "葡萄牙 > 特茹",
+  "grapes": [
+   "国产多瑞加",
+   "卡斯特劳"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "特茹河边的老庄",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ }
+]

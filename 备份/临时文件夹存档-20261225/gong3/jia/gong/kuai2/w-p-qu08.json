@@ -1,0 +1,1290 @@
+[
+ {
+  "id": "w-falernia-carmenere-gran-reserva",
+  "seq": null,
+  "zh": "法莱尼亚 佳美娜 特级珍藏",
+  "short": "法莱尼亚佳美娜",
+  "aka": [
+   "Falernia"
+  ],
+  "name": "Viña Falernia Carmenère Gran Reserva",
+  "maker": "Viña Falernia",
+  "mz": "法莱尼亚",
+  "reg": "cl-elqui",
+  "cls": "特级珍藏",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "佳美娜"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "酒庄说的",
+  "abv": "14.5",
+  "lev": [
+   4,
+   2.5,
+   3,
+   4
+  ],
+  "kw": [
+   "熟果子",
+   "香草",
+   "白巧克力"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2017,
+  "y0": 2015,
+  "y1": 2023,
+  "type": "chile-mid",
+  "now": {
+   "p": 19.99,
+   "c": "CAD",
+   "v": 2017,
+   "d": "2026-09",
+   "s": "加拿大 BC 省专卖",
+   "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+   "tx": 0
+  },
+  "text": {
+   "one": "沙漠边上长的佳美娜，收得晚，又浓又滑，有香草和白巧克力香。",
+   "what": [
+    "法莱尼亚在智利北边的艾尔基谷，再往北就是阿塔卡马沙漠。这瓶只用佳美娜，智利的招牌葡萄。",
+    "葡萄分两拨收：四成照常摘，六成留在藤上多挂两个月左右，水分晒掉一些再酿，所以又浓又甜香。"
+   ],
+   "money": [
+    "加拿大 BC 省的专卖店标 19.99 加元，2017 年份，税另算。同一家的珍藏西拉，2015 年份标 16.99 加元。",
+    "贵在两处：在藤上晒过的葡萄出汁少，酿一瓶要的果子多；有六成酒还得进美国橡木桶，待 8 到 10 个月。"
+   ],
+   "now": [
+    "2017 年份的好时候是 2021 到 2024 年，拖到 2026 年就该喝完了，手里有就开。再放，香草和果子味先散掉，剩下木头味。新买的话，挑 2021 年份往后的。"
+   ],
+   "get": "酒庄在艾尔基谷的公路边开着酒铺，自驾路过能买。加拿大也有卖。",
+   "nose": "香草先冒出来，接着是白巧克力，底下垫着一层熟透的果子。",
+   "mouth": "厚，滑，像摸着绒布。果子熟，把涩盖住了大半。",
+   "end": "甜香散得慢，喉咙里有点热。",
+   "cmp": "红魔鬼赤霞珠有股青椒味，涩来得快去得快。这瓶厚一截，酒劲也大，青椒味让位给香草和白巧克力。",
+   "land": [
+    "谷里天干，没有根瘤蚜，就是专啃葡萄根的虫子。别处的葡萄藤多半得嫁接在美国藤的根上防虫，这儿不用，枝条插进土里就长。",
+    "它家的园子高低差得多：有的在 600 多米，有的才 350 米。怪的是，350 米那块反倒是谷里凉快的地方，拿来种怕热的黑皮诺。"
+   ],
+   "food": [
+    [
+     "红烧排骨",
+     "糖色甜，肉也肥，跟它的甜香一路。"
+    ],
+    [
+     "叉烧",
+     "蜜汁碰上香草味，不打架。"
+    ],
+    [
+     "酱烧茄子",
+     "茄子软，酱味重，压不垮它。"
+    ],
+    [
+     "清蒸鱼（别配）",
+     "酒太厚，鱼的鲜味一口就没了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-casillero-carmenere",
+     "便宜好买，先认认佳美娜"
+    ],
+    [
+     "w-de-martino-legado-carmenere",
+     "迈坡谷的佳美娜，轻半格，酒劲小一格"
+    ],
+    [
+     "w-san-pedro-1865-carmenere",
+     "莫莱谷的佳美娜，换个地方尝"
+    ]
+   ],
+   "label": [
+    [
+     "Carmenère",
+     "佳美娜，葡萄名"
+    ],
+    [
+     "Gran Reserva",
+     "特级珍藏，它家比 Reserva 高一档"
+    ],
+    [
+     "Valle del Elqui",
+     "艾尔基谷，葡萄的来处"
+    ],
+    [
+     "Viña",
+     "西班牙语，葡萄园、酒庄"
+    ]
+   ],
+   "story": [
+    "1998 年，阿尔多·奥利维尔·格拉莫拉看准了这条半干旱的谷能出好葡萄酒，办起了法莱尼亚。酒庄在 41 号公路 52 公里的路口，挨着小镇维库尼亚。"
+   ],
+   "src": [
+    [
+     "法莱尼亚官网：酒款",
+     "https://falernia.com/falernia-wines/"
+    ],
+    [
+     "法莱尼亚官网：首页",
+     "https://www.falernia.com/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "现价：BC 省公开价目 CARMENERE - FALERNIA GRAN RESERVA ELQUI VALLEY 2017，0.75 升，19.99 加元，不含税；同家 SYRAH RESERVA ELQUI 2015 是 16.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "100% 佳美娜，60% 的葡萄在藤上多挂约 2 个月；60% 进美国橡木桶 8 到 10 个月；酒精度 14.5；软木塞；深紫、香草、白巧克力、非常柔顺",
+    "https://falernia.com/falernia-wines/"
+   ],
+   [
+    "园子 El Tambo 600–640 米；Titon 350 米，在谷里最凉的地方，种黑皮诺、霞多丽；艾尔基是阿塔卡马沙漠的南边界",
+    "https://falernia.com/falernia-wines/"
+   ],
+   [
+    "1998 年建庄，Aldo Olivier Gramola；没有根瘤蚜，不用嫁接；Ruta 41 Km 52，靠近 Vicuña；酒铺在 Km 51",
+    "https://www.falernia.com/"
+   ],
+   [
+    "名单里写的是 Reserva（14 度，三成进桶 4 个月），那一款没有价，换成了 Gran Reserva",
+    "https://falernia.com/falernia-wines/"
+   ],
+   [
+    "喉咙发热、涩被盖住是味道按同类写的；滑条两头的年份是估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-viejas-tinajas-cinsault",
+  "seq": null,
+  "zh": "德马丁诺 老陶罐 神索",
+  "short": "老陶罐神索",
+  "aka": [
+   "Viejas Tinajas",
+   "德马丁诺 陶罐"
+  ],
+  "name": "De Martino Viejas Tinajas Tinto Cinsault",
+  "maker": "De Martino",
+  "mz": "德马丁诺",
+  "reg": "cl-itata",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "神索"
+  ],
+  "abv": "13.5",
+  "lev": [
+   2,
+   2,
+   3.5,
+   3
+  ],
+  "kw": [
+   "花香",
+   "红果子",
+   "白胡椒"
+  ],
+  "depth": 2,
+  "shape": "burgundy",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2018,
+  "y1": 2024,
+  "type": "chile-mid",
+  "win": [
+   1,
+   10
+  ],
+  "winb": "酒庄",
+  "now": {
+   "p": 31490,
+   "c": "CLP",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "酒庄官网",
+   "u": "https://demartino.cl/producto/viejas-tinajas-tinto/"
+  },
+  "text": {
+   "one": "在上百年的老陶罐里酿、老陶罐里养的神索，轻，有花香。",
+   "what": [
+    "德马丁诺用智利南部伊塔塔谷的老藤神索做的。神索这种葡萄酿出来颜色浅，涩味轻，喝着像冰过的红莓汁。",
+    "Viejas Tinajas 就是“老陶罐”，你可以想成腌菜的大缸。葡萄在罐里发酵，压完汁再倒回原来的罐子，养 9 个月。"
+   ],
+   "money": [
+    "酒庄官网卖 31490 智利比索，2024 年份。它家入门的赤霞珠一瓶 9440 比索，这瓶抵得上三瓶还多。"
+   ],
+   "now": [
+    "酒庄说年轻时就能喝，往后 5 到 10 年还会变。2024 年份现在开，图的是花香和鲜果子味。2027 到 2031 年更顺，2034 年以前喝完，再放果子味就淡了。"
+   ],
+   "get": "酒庄网店有 750 毫升的，也有双倍大的。同名的还有一款白的，看准 Tinto。",
+   "nose": "花香扑鼻，跟着是刚洗过的红莓、樱桃，再有一点白胡椒。",
+   "mouth": "清爽，酸得活泼，涩细得差点觉不出来。",
+   "end": "香味拖得挺长，嘴里干净。",
+   "cmp": "路易亚都的勃艮第黑皮诺也这么轻、这么酸，可它有李子和甘草味。陶罐神索换成了花香和白胡椒，酒劲稍大。",
+   "land": [
+    "园子在瓜里利韦镇，靠海，冷。藤都老了，没人浇水，喝的全是雨水，脚下是花岗岩土。",
+    "按酒庄的说法，伊塔塔谷 16 世纪就种上了葡萄，在整个美洲都算老酒乡。"
+   ],
+   "food": [
+    [
+     "韭菜盒子",
+     "酒庄推荐配智利馅饼，咱们的带馅面食也行。"
+    ],
+    [
+     "香菇滑鸡",
+     "菌菇的鲜、鸡肉的嫩，都不会被它盖住。"
+    ],
+    [
+     "香煎三文鱼",
+     "鱼肥，酸味解腻，涩轻，不会发腥。"
+    ],
+    [
+     "火腿、酱鸭拼盘",
+     "咸香的冷切，喝口酸的正好。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-jadot-bourgogne",
+     "也轻也酸，黑皮诺的路子"
+    ],
+    [
+     "w-leyda-reserva-pinot-noir",
+     "智利海边的黑皮诺"
+    ],
+    [
+     "w-de-martino-legado-carmenere",
+     "同一家的佳美娜，厚一些"
+    ]
+   ],
+   "label": [
+    [
+     "Viejas Tinajas",
+     "老陶罐"
+    ],
+    [
+     "Tinto",
+     "红的；写 Blanco 的是白葡萄酒"
+    ],
+    [
+     "Cinsault",
+     "神索，葡萄名"
+    ],
+    [
+     "Valle de Itata",
+     "伊塔塔谷，智利南部"
+    ],
+    [
+     "Secano",
+     "旱地，不浇水，靠天下雨"
+    ]
+   ],
+   "story": [
+    "德马丁诺 1934 年建庄，传到了第四代。酿这瓶的法子很老派：12% 的葡萄连梗整串丢进罐子，剩下的去梗；不加现成的酵母，等野酵母自己发起来，发完再连皮泡 10 天。"
+   ],
+   "src": [
+    [
+     "德马丁诺官网：老陶罐",
+     "https://demartino.cl/producto/viejas-tinajas-tinto/"
+    ],
+    [
+     "德马丁诺官网：伊塔塔系列",
+     "https://demartino.cl/vinos/itata-series/"
+    ],
+    [
+     "德马丁诺网店",
+     "https://demartino.cl/tienda/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "现价 31490 智利比索，2024 年份，750 毫升（页面没写含不含税，按零售价当含税）；酒精度 13.5",
+    "https://demartino.cl/producto/viejas-tinajas-tinto/"
+   ],
+   [
+    "Guarilihue，冷的沿海气候，花岗岩土，老藤，旱作；百年陶罐发酵、养 9 个月；12% 整串，88% 去梗；野酵母 15–24℃；发酵后泡 10 天",
+    "https://demartino.cl/producto/viejas-tinajas-tinto/"
+   ],
+   [
+    "花香、红果、白胡椒，酸度活泼，单宁细，余味长；年轻即可喝，未来 5 到 10 年还会变；配馅饼、熟食、油多的鱼、菌菇",
+    "https://demartino.cl/producto/viejas-tinajas-tinto/"
+   ],
+   [
+    "16 世纪起种葡萄，美洲很老的产区之一，酒庄说的",
+    "https://demartino.cl/producto/viejas-tinajas-tinto/"
+   ],
+   [
+    "347 Vineyards 赤霞珠 9440 比索",
+    "https://demartino.cl/tienda/"
+   ],
+   [
+    "同名白葡萄酒用麝香；另有 Magnum 大瓶",
+    "https://demartino.cl/vinos/itata-series/"
+   ],
+   [
+    "1934 年起，四代人（队里别的酒查过）",
+    "https://www.demartino.cl/"
+   ],
+   [
+    "神索“颜色浅、涩味轻、像红莓汁”照产区表里伊塔塔谷的说法，味道按同类写的；瓶型、滑条最老年份是估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-manso-de-velasco",
+  "seq": null,
+  "zh": "桃乐丝 曼索 赤霞珠",
+  "short": "桃乐丝曼索",
+  "aka": [
+   "Manso de Velasco",
+   "曼索德维拉斯科"
+  ],
+  "name": "Miguel Torres Manso de Velasco Cabernet Sauvignon",
+  "maker": "Miguel Torres Chile",
+  "mz": "桃乐丝智利",
+  "reg": "cl-curico",
+  "cls": "单一园",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "赤霞珠"
+  ],
+  "abv": "13.5–14.5",
+  "lev": [
+   4,
+   4,
+   3,
+   3.5
+  ],
+  "kw": [
+   "黑莓",
+   "红莓",
+   "月桂叶",
+   "马鞭草"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "esp",
+  "screw": 0,
+  "vin": 2021,
+  "y0": 2012,
+  "y1": 2022,
+  "type": "chile-top",
+  "text": {
+   "one": "桃乐丝在智利做的头一款高端酒，1985 年起就有，用赤霞珠。",
+   "what": [
+    "西班牙桃乐丝在智利的酒庄出的，葡萄来自库里科谷，在首都圣地亚哥往南。官网管它叫 Vino de Pago，意思是只用一块园子的葡萄。"
+   ],
+   "money": [
+    "它先在新橡木桶里放，装了瓶还得接着放，才拿出来卖。新桶贵，压着货也占钱，跟它家那些平价赤霞珠不能按一个价想。"
+   ],
+   "now": [
+    "2021 年份到 2026 年才算能喝，涩还冒头，开了先倒出来晾一两个小时。2031 到 2035 年正好，最晚到 2040 年。放老了，果子味退下去，草叶和木头味走到前面。"
+   ],
+   "get": "酒庄官网的购买按钮，通到拉美的网购平台 MercadoLibre。",
+   "nose": "黑莓、红莓，中间夹着月桂叶和柠檬马鞭草那种清香。",
+   "mouth": "饱满，涩明显，把舌头整个裹住，可是不糙。",
+   "end": "果子、香料一样样退，末了是细细的木头味。",
+   "cmp": "都是智利赤霞珠，蒙特斯欧法先甜后涩，有咖啡和烟草味。曼索的涩更重，香气偏草叶。",
+   "land": [
+    "中央山谷夏天又干又热，雨都攒到冬天下，库里科谷在它偏南的一段。这谷里白葡萄也多，长相思比赤霞珠种得还多一点。",
+    "智利的好赤霞珠，大家先想到首都边上的迈坡谷。酒庄说，迈坡谷以外的好赤霞珠没几款，这瓶算一个。"
+   ],
+   "food": [
+    [
+     "酱骨头",
+     "肉厚筋多，把那层涩磨平。"
+    ],
+    [
+     "黑椒牛柳",
+     "胡椒辣，酒里的香料味跟得上。"
+    ],
+    [
+     "香叶炖牛肉",
+     "香叶就是月桂叶，酒里正好也有。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-montes-alpha-cabernet",
+     "也是智利赤霞珠，软，好买"
+    ],
+    [
+     "w-marques-casa-concha-cabernet",
+     "干露的赤霞珠，换一家比比"
+    ],
+    [
+     "w-torres-mas-la-plana",
+     "桃乐丝在西班牙的赤霞珠"
+    ]
+   ],
+   "label": [
+    [
+     "Manso de Velasco",
+     "酒名，跟建库里科城的总督同姓"
+    ],
+    [
+     "Vino de Pago",
+     "单一园的酒，葡萄出自一块地"
+    ],
+    [
+     "Valle de Curicó",
+     "库里科谷"
+    ],
+    [
+     "Miguel Torres",
+     "桃乐丝，酒庄名，也是人名"
+    ]
+   ],
+   "story": [
+    "曼索·德维拉斯科是个真人：1737 到 1744 年当智利总督，1743 年建了库里科城。这酒的葡萄就长在库里科谷，酒名跟他同姓。酒庄说，新桶加瓶里陈放这套做法，在智利是这瓶酒带起来的。"
+   ],
+   "src": [
+    [
+     "桃乐丝智利官网：曼索",
+     "https://migueltorres.cl/en/wines/manso-de-velasco-cabernet-sauvignon/"
+    ],
+    [
+     "桃乐丝智利官网：全部酒款",
+     "https://migueltorres.cl/en/our-wines/"
+    ],
+    [
+     "维基百科：曼索·德维拉斯科",
+     "https://en.wikipedia.org/wiki/Jos%C3%A9_Manso_de_Velasco,_1st_Count_of_Superunda"
+    ]
+   ],
+   "serve": {
+    "air": "倒出来晾一两个小时"
+   }
+  },
+  "fact": [
+   [
+    "1985 年创立，酒庄在智利的头一款高端酒；Vino de Pago；新橡木桶加瓶中陈放是它引进的；迈坡谷以外少数的好赤霞珠之一；名气大、得奖多，都是酒庄说的",
+    "https://migueltorres.cl/en/our-wines/"
+   ],
+   [
+    "José Manso de Velasco 1737–1744 年任智利总督，1743 年建库里科城；酒名来自他是按同名、同地推的，酒庄两页没明说",
+    "https://en.wikipedia.org/wiki/Jos%C3%A9_Manso_de_Velasco,_1st_Count_of_Superunda"
+   ],
+   [
+    "黑莓、红莓、柠檬马鞭草、月桂叶，单宁明显、包裹感强，收尾有细木头味；产区写 Curicó Valley；购买按钮通到 MercadoLibre",
+    "https://migueltorres.cl/en/wines/manso-de-velasco-cabernet-sauvignon/"
+   ],
+   [
+    "库里科谷长相思 4570 公顷、赤霞珠 4461 公顷（队里写产区时查过）",
+    "https://www.winesofchile.org/wine-regions-map/"
+   ],
+   [
+    "中央山谷夏天干热、雨在冬天（队里写产区时查过）",
+    "https://en.wikipedia.org/wiki/Chilean_wine"
+   ],
+   [
+    "价钱没查到：BC 省价目、Hedonism 都没有这款",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "名单里写“百年老藤”，官网两页都没提，没查到，正文没写",
+    "https://migueltorres.cl/en/our-wines/"
+   ],
+   [
+    "年份是估的，按还在瓶里陈放推成 2021；酒精度是估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-las-moras-shiraz",
+  "seq": null,
+  "zh": "拉斯莫拉斯 黑标 西拉",
+  "short": "拉斯莫拉斯黑标",
+  "aka": [
+   "Las Moras",
+   "黑标西拉"
+  ],
+  "name": "Finca Las Moras Black Label Syrah",
+  "maker": "Finca Las Moras",
+  "mz": "拉斯莫拉斯",
+  "reg": "ar-sanjuan",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "西拉"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "酒庄说的",
+  "abv": "13.5–14",
+  "lev": [
+   3.5,
+   2.5,
+   2.5,
+   3
+  ],
+  "kw": [
+   "红果子",
+   "黑胡椒",
+   "香草"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2018,
+  "y1": 2024,
+  "type": "ar-mid",
+  "text": {
+   "one": "阿根廷的西拉，红果子里撒了一点黑胡椒，涩不重。",
+   "what": [
+    "说起阿根廷，多数人只知道马尔贝克。拉斯莫拉斯的黑标系列有六款，红的白的都有，这瓶是百分之百的西拉。标上写 Syrah，跟澳洲的 Shiraz 是一种葡萄。"
+   ],
+   "money": [
+    "它家的酒分好几层：黑标跟珍藏、有机几款排在一起，再往上有专门的高档酒。高档里也有一款西拉，叫 Gran Syrah，付钱前看准是哪一瓶。"
+   ],
+   "now": [
+    "现在开 2024 年份正赶上果子味鲜。放到 2028 至 2031 年，木头味化进酒里，更圆。过了 2033 年就别指望它了。"
+   ],
+   "get": "瓶上认准 Black Label 和 Syrah。同系列有六款，容易拿错。",
+   "nose": "红果子在前，黑胡椒只有一小撮，香草淡淡的。",
+   "mouth": "果子味和木头味一样重，谁也没压住谁，涩不多。",
+   "end": "留一点胡椒的辛味，收得快。",
+   "cmp": "黄尾袋鼠西拉是樱桃果酱那种甜软。黑标没那么甜，涩多一点，还有胡椒味提着。",
+   "land": [
+    "圣胡安挨着门多萨，比门多萨还热还干，浇地靠雪水。西拉在这儿晒得熟，果味足，好入口。论产量，它在阿根廷排在门多萨后头，占了全国约五分之一的葡萄园。"
+   ],
+   "food": [
+    [
+     "香辣牛肉",
+     "酒庄就推荐配辣酱汁，涩轻，不会越喝越辣。"
+    ],
+    [
+     "孜然羊肉",
+     "孜然和黑胡椒是一路的味。"
+    ],
+    [
+     "回锅肉",
+     "豆瓣酱咸辣，果子味正好缓一缓。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-yellow-tail-shiraz",
+     "更甜更软，到处有"
+    ],
+    [
+     "w-casillero-shiraz",
+     "智利的平价西拉"
+    ],
+    [
+     "w-don-david-malbec",
+     "阿根廷高山上的马尔贝克"
+    ]
+   ],
+   "label": [
+    [
+     "Black Label",
+     "黑标，系列名"
+    ],
+    [
+     "Syrah",
+     "西拉，澳洲人写成 Shiraz"
+    ],
+    [
+     "Finca",
+     "西班牙语，庄园"
+    ],
+    [
+     "Las Moras",
+     "酒庄名，mora 是桑葚、黑莓"
+    ]
+   ],
+   "story": [
+    "酒庄有款高档酒叫 Sagrado Pedernal。佩德纳尔是圣胡安的一条高山谷，写南美酒的行家说，那儿的酒能跟门多萨的优克谷比一比。圣胡安早先只图量大，如今也往山上找好地。"
+   ],
+   "src": [
+    [
+     "拉斯莫拉斯官网：黑标",
+     "https://www.fincalasmoras.com/en/blacklabel/"
+    ],
+    [
+     "拉斯莫拉斯官网：全部酒款",
+     "https://www.fincalasmoras.com/en/"
+    ],
+    [
+     "南美葡萄酒指南：阿根廷产区",
+     "https://southamericawineguide.com/blogs/articles/guide-to-the-wine-regions-of-argentina"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "100% 西拉；果子和橡木相当，少许黑胡椒、红果、淡香草；配红肉、辣酱汁、熟成干酪；16–18℃；系列六款：伯纳达、赤霞珠、霞多丽、马尔贝克、长相思、西拉",
+    "https://www.fincalasmoras.com/en/blacklabel/"
+   ],
+   [
+    "高档酒里有 Sagrado Pedernal、Gran Syrah；黑标跟珍藏、有机同在 Specialities 一栏",
+    "https://www.fincalasmoras.com/en/"
+   ],
+   [
+    "圣胡安产量仅次于门多萨，约占全国五分之一葡萄园（31,960 公顷）；佩德纳尔的酒可比优克谷",
+    "https://southamericawineguide.com/blogs/articles/guide-to-the-wine-regions-of-argentina"
+   ],
+   [
+    "圣胡安比门多萨更热更干，靠雪水灌溉（队里写产区时查过）",
+    "https://en.wikipedia.org/wiki/Argentine_wine"
+   ],
+   [
+    "待核：官网没写黑标的葡萄出自圣胡安。同一家的 Gran Syrah 是圣胡安图卢姆、宗达、佩德纳尔几处混的，黑标照这个挂圣胡安",
+    "https://southamericawineguide.com/blogs/articles/the-ultimate-guide-to-syrah-in-south-america"
+   ],
+   [
+    "价钱没查到：BC 省价目只有同家的霞多丽和丹娜，ABC Fine Wine 没有",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "年份是估的，酒精度是估的；涩、收尾按同类写的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-el-esteco-chanar-punco",
+  "seq": null,
+  "zh": "艾斯德科 查尼亚蓬科",
+  "short": "查尼亚蓬科",
+  "aka": [
+   "Chañar Punco"
+  ],
+  "name": "El Esteco Chañar Punco",
+  "maker": "El Esteco",
+  "mz": "艾斯德科酒庄",
+  "reg": "ar-catamarca",
+  "cls": "",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "马尔贝克",
+   "赤霞珠",
+   "梅洛"
+  ],
+  "abv": "14–15",
+  "lev": [
+   5,
+   4,
+   3,
+   4
+  ],
+  "kw": [
+   "李子",
+   "葡萄干",
+   "巧克力",
+   "香料"
+  ],
+  "depth": 5,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2018,
+  "y0": 2016,
+  "y1": 2018,
+  "type": "ar-top",
+  "text": {
+   "one": "两千米高的一块园子，三种葡萄混着酿，颜色黑得不透光。",
+   "what": [
+    "艾斯德科的酒庄在萨尔塔省的卡法亚特，这块园子却在隔壁的卡塔马卡省，圣玛丽亚县。查尼亚蓬科是当地的地名，直接拿来当了酒名。马尔贝克排在前头，配上赤霞珠和梅洛。"
+   ],
+   "money": [
+    "法国橡木桶里 18 个月，再搁一年才出门，光等就是两年半。同一家的唐大卫马尔贝克，桶里只待 9 个月。"
+   ],
+   "now": [
+    "酒庄说这酒有放 20 年的底子。2018 年份现在能开，先醒一两个小时；2027 到 2034 年正好，过了 2039 年就晚了。开早了劲太冲，放久了葡萄干味会更重。"
+   ],
+   "get": "量小。酒庄网站上提到的是 2016、2017、2018 三个年份，碰见先看年份。",
+   "nose": "熟李子和葡萄干，一股烤木头味，再加点香料。",
+   "mouth": "进口就有力气，涩多，但不糙，稠得有点像甜酒，带巧克力味。",
+   "end": "巧克力和木头味一起留着，散得慢。",
+   "cmp": "奔富 389 也厚，也有黑巧克力味。查尼亚蓬科颜色更黑，涩多一点，椰子味换成了葡萄干。",
+   "land": [
+    "园子在卡尔查基谷地，海拔 2000 米，比卡法亚特的酒庄还高出 300 来米。白天晒，夜里冷，葡萄的颜色和酸都攒得住。这片地原先是荒的，种上葡萄才二十来年。",
+    "这条谷南北 500 多公里，从萨尔塔往南，过图库曼，一直伸进卡塔马卡。"
+   ],
+   "food": [
+    [
+     "炖羊排",
+     "羊油厚，接得住它的劲。"
+    ],
+    [
+     "酱牛腱子",
+     "酱香浓，跟巧克力味不冲突。"
+    ],
+    [
+     "东坡肉",
+     "肉肥带甜，喝一口正好刮油。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-don-david-malbec",
+     "同一家的，先尝尝高山味"
+    ],
+    [
+     "w-catena-malbec",
+     "门多萨的马尔贝克，好买"
+    ],
+    [
+     "w-penfolds-389",
+     "差不多厚，换成澳洲的路子"
+    ]
+   ],
+   "label": [
+    [
+     "Chañar Punco",
+     "园子的地名，也是酒名"
+    ],
+    [
+     "El Esteco",
+     "艾斯德科，酒庄名"
+    ],
+    [
+     "Valles Calchaquíes",
+     "卡尔查基谷地，跨三个省"
+    ]
+   ],
+   "story": [
+    "1892 年，法国来的米歇尔兄弟，大卫和萨尔瓦多，办起了艾斯德科。如今酿酒师叫亚历杭德罗·佩帕。酒庄把一句话挂在网站上：“离什么都远，离天很近。”"
+   ],
+   "src": [
+    [
+     "艾斯德科官网：查尼亚蓬科",
+     "https://www.elesteco.com.ar/vinos/chanar-punco"
+    ],
+    [
+     "艾斯德科官网：首页",
+     "https://www.elesteco.com.ar/"
+    ],
+    [
+     "南美葡萄酒指南：卡尔查基谷地",
+     "https://southamericawineguide.com/blogs/articles/ultimate-guide-to-the-calchaqui-valleys-wine-region"
+    ]
+   ],
+   "serve": {
+    "air": "先醒一两个小时"
+   }
+  },
+  "fact": [
+   [
+    "马尔贝克、赤霞珠、梅洛（没写比例）；葡萄来源地 Chañar Punco，卡尔查基谷地，海拔 2000 米；限量；法国橡木桶 18 个月，再放 12 个月；能放 20 年（没说哪个年份，所以不写 win）",
+    "https://www.elesteco.com.ar/vinos/chanar-punco"
+   ],
+   [
+    "深黑带紫边；熟果、葡萄干、李子、橡木、香料、巧克力，像利口酒的质感；2016、2017、2018 年份有奖",
+    "https://www.elesteco.com.ar/vinos/chanar-punco"
+   ],
+   [
+    "酒庄在萨尔塔省卡法亚特，约 1700 米，昼夜温差大；酿酒师 Alejandro Pepa；口号 Lejos de todo, cerca del cielo",
+    "https://www.elesteco.com.ar/"
+   ],
+   [
+    "唐大卫马尔贝克桶里 9 个月（队里已查）",
+    "https://elesteco.com.ar/don-david/malbec/"
+   ],
+   [
+    "卡尔查基谷地南北 520 公里，跨萨尔塔、图库曼、卡塔马卡（队里写产区时查过）",
+    "https://es.wikipedia.org/wiki/Valles_Calchaqu%C3%ADes"
+   ],
+   [
+    "查尼亚蓬科在卡塔马卡省圣玛丽亚县；葡萄种下才二十来年；酒庄 1892 年由 David、Salvador Michel 兄弟创办",
+    "https://southamericawineguide.com/blogs/articles/ultimate-guide-to-the-calchaqui-valleys-wine-region"
+   ],
+   [
+    "价钱没查到：BC 省价目没有，Slurp、NY Wines 也没有",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "酒精度是估的",
+    ""
+   ],
+   [
+    "Chañar Punco 是卡塔马卡省圣玛丽亚县的一个村镇",
+    "https://es.wikipedia.org/wiki/Cha%C3%B1ar_Punco"
+   ]
+  ]
+ },
+ {
+  "id": "w-tacama-tannat-petit-verdot",
+  "seq": null,
+  "zh": "塔卡马 特选 丹娜小维多",
+  "short": "塔卡马丹娜",
+  "aka": [
+   "Tacama",
+   "塔卡马 特选"
+  ],
+  "name": "Tacama Triunfo Selección Especial Tannat Petit Verdot",
+  "maker": "Viña Tacama",
+  "mz": "塔卡马",
+  "reg": "pe-ica",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "丹娜",
+   "小维多"
+  ],
+  "abv": "13–14",
+  "lev": [
+   3.5,
+   3,
+   3,
+   3
+  ],
+  "kw": [
+   "黑果子",
+   "无花果",
+   "黑胡椒",
+   "甘草",
+   "丁香"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "esp",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2019,
+  "y1": 2024,
+  "type": "tannat",
+  "now": {
+   "p": 52.05,
+   "c": "PEN",
+   "d": "2026-12-25",
+   "s": "酒庄官网",
+   "u": "https://www.tacama.com/product/triunfo-seleccion-especial-tannat-petit-verdot/"
+  },
+  "text": {
+   "one": "秘鲁沙漠绿洲里长出来的红酒，丹娜兑小维多，带丁香味。",
+   "what": [
+    "塔卡马在秘鲁南边的伊卡，画着巨幅地画的纳斯卡也在这个大区。秘鲁的葡萄六成多当水果吃，两成多蒸成一种叫皮斯科的烈酒，酿葡萄酒的不到一成。",
+    "丹娜本来涩得厉害，头一回喝容易皱眉。这瓶兑了小维多，酒庄往圆里做，涩变得像丝绒。"
+   ],
+   "money": [
+    "酒庄网店卖 52.05 索尔，索尔是秘鲁的钱。同系列的马尔贝克也是这个价。它家便宜的马尔贝克兑丹娜，20.90 索尔就能买到。"
+   ],
+   "now": [
+    "2024 年份眼下刚到能喝的时候，果子味正冲。等到 2028 至 2030 年更顺，留到 2033 年算到头。放久了，无花果、坚果那种熟味会多起来。"
+   ],
+   "get": "酒庄网店直接卖，伊卡城里能送上门，首都利马不少区也送。",
+   "nose": "熟透的红果子、黑果子，还有无花果干和坚果。",
+   "mouth": "圆，顺，进口不扎，慢慢冒出胡椒、甘草、丁香。",
+   "end": "香料味留得久，丁香走在末尾。",
+   "cmp": "想着吉佳乐罗讷河谷红就对了：分量差不多，都有黑胡椒和甘草。塔卡马酒劲小点，多了丁香和无花果。",
+   "land": [
+    "伊卡在海边沙漠里，是块绿洲，又晒又干。葡萄不愁熟，酒的颜色深，果味直来直去。丹娜在塔卡马的园子里已经种了五十多年。"
+   ],
+   "food": [
+    [
+     "土豆炖牛肉",
+     "秘鲁也有道炖牛肉，酒庄就推荐这么配。"
+    ],
+    [
+     "肉酱面",
+     "番茄肉酱酸甜，圆乎乎的酒接得上。"
+    ],
+    [
+     "五香酱肉",
+     "卤料里有丁香，酒里也有。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-garzon-tannat-reserva",
+     "乌拉圭的丹娜，丹娜的老根据地"
+    ],
+    [
+     "w-guigal-cotes-du-rhone",
+     "也有胡椒、甘草味，好买"
+    ],
+    [
+     "w-bouscasse-reserve-madiran",
+     "法国老家的丹娜，涩得多"
+    ]
+   ],
+   "label": [
+    [
+     "Selección Especial",
+     "特选，酒庄自己的叫法"
+    ],
+    [
+     "Triunfo",
+     "系列名，西班牙语是胜利"
+    ],
+    [
+     "Tannat",
+     "丹娜，葡萄名"
+    ],
+    [
+     "Petit Verdot",
+     "小维多，波尔多来的葡萄"
+    ]
+   ],
+   "story": [
+    "塔卡马自称是新大陆还在用的葡萄园里很老的一座，1540 年代由弗朗西斯科·德卡拉万特斯建起来。如今园子里还开着餐馆 Tambo de Tacama，2026 年拿了秘鲁美食奖 Summum 的伊卡地区奖。"
+   ],
+   "src": [
+    [
+     "塔卡马官网：这款酒",
+     "https://www.tacama.com/product/triunfo-seleccion-especial-tannat-petit-verdot/"
+    ],
+    [
+     "塔卡马官网：首页",
+     "https://www.tacama.com/"
+    ],
+    [
+     "南美葡萄酒指南：秘鲁",
+     "https://southamericawineguide.com/blogs/articles/guide-to-wine-regions-wines-of-peru"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "现价 52.05 索尔，750 毫升，没标年份（没写含不含税，按零售价当含税）",
+    "https://www.tacama.com/product/triunfo-seleccion-especial-tannat-petit-verdot/"
+   ],
+   [
+    "深紫；熟透的红黑果、无花果、坚果；圆润，单宁像丝绒，胡椒、甘草、丁香，余味长；配红肉、牛肉酱、seco de res；丹娜在塔卡马有 50 多年",
+    "https://www.tacama.com/product/triunfo-seleccion-especial-tannat-petit-verdot/"
+   ],
+   [
+    "同系列马尔贝克 52.05 索尔；Gran Tinto Las Tablas 马尔贝克丹娜 20.90 索尔；送货列了伊卡市和利马许多区；Tambo de Tacama 获 Premios Summum 2026 伊卡地区奖",
+    "https://www.tacama.com/"
+   ],
+   [
+    "自称新大陆还在用的最老葡萄园，1540 年代由 Francisco de Carabantes 建；秘鲁葡萄用途：鲜食 65%、皮斯科 27%、葡萄酒不到 7%",
+    "https://southamericawineguide.com/blogs/articles/guide-to-wine-regions-wines-of-peru"
+   ],
+   [
+    "比例、酒精度那两栏是空的，酒精度是估的",
+    "https://www.tacama.com/product/triunfo-seleccion-especial-tannat-petit-verdot/"
+   ],
+   [
+    "年份是估的；纳斯卡在伊卡大区是地理常识，没查到单独的网页",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-aranjuez-tannat",
+  "seq": null,
+  "zh": "阿兰胡埃斯 丹娜",
+  "short": "阿兰胡埃斯丹娜",
+  "aka": [
+   "Aranjuez",
+   "玻利维亚丹娜"
+  ],
+  "name": "Bodega Aranjuez Tannat",
+  "maker": "Bodega Aranjuez",
+  "mz": "阿兰胡埃斯",
+  "reg": "bo-tarija",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "丹娜"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "南美葡萄酒指南说的",
+  "abv": "13.5–14.5",
+  "lev": [
+   4.5,
+   4,
+   3.5,
+   3.5
+  ],
+  "kw": [
+   "黑果子",
+   "皮革",
+   "烟草",
+   "香草"
+  ],
+  "depth": 5,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2019,
+  "y1": 2024,
+  "type": "tannat",
+  "text": {
+   "one": "玻利维亚也出红酒：两千米高的山谷里，长得好的是丹娜。",
+   "what": [
+    "塔里哈在玻利维亚南边，靠近阿根廷，全国的酿酒葡萄九成多在这儿。阿兰胡埃斯是当地卡斯特利亚诺斯一家的酒庄，这瓶只用丹娜，在全新的法国橡木桶里待了 6 个月。"
+   ],
+   "money": [
+    "同一家还有便宜路子的 Duo Tinto，丹娜和梅洛各一半，当日常酒卖。纯丹娜这瓶用的是新桶，两瓶别按一个价比。"
+   ],
+   "now": [
+    "2024 年份 2026 年刚够喝，涩还硬，得配肉。2028 到 2030 年松下来，2033 年以后就走下坡了。急着开，就提前一个小时倒进大杯里晾着。"
+   ],
+   "get": "瓶上找 Tannat 和 Tarija 两个词。写 Duo 的是兑了梅洛的那款。",
+   "nose": "熟透的黑果子，后面是皮革、烟草，新桶带来一点香草。",
+   "mouth": "满满一口，涩多，但不糙，酸把它撑着，不闷。",
+   "end": "烟草和香料味收尾，牙床有点发干。",
+   "cmp": "靓茨伯也厚也涩，也有烟草味，可它是黑加仑打头。这瓶果子更熟，涩和酒劲都稍轻一点。",
+   "land": [
+    "塔里哈海拔 2000 米上下，纬度又低，紫外线比低处强得多，葡萄皮长得厚，颜色和涩都足。夏天暖，夜里山风凉，酸留得住。",
+    "西班牙人刚来时摸索过，葡萄得种到 1500 米以上的山谷里才行。"
+   ],
+   "food": [
+    [
+     "羊肉汤锅",
+     "天冷炖一锅，肉香汤浓，涩就软了。"
+    ],
+    [
+     "烤羊腿",
+     "油脂多，跟丹娜是老搭档。"
+    ],
+    [
+     "葱爆牛肉",
+     "火大油香，盖得住它的硬劲。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-garzon-tannat-reserva",
+     "乌拉圭的丹娜，靠海，好买些"
+    ],
+    [
+     "w-montus-madiran",
+     "丹娜老家马迪朗的名庄"
+    ],
+    [
+     "w-lynch-bages",
+     "波尔多的，也涩也带烟草味"
+    ]
+   ],
+   "label": [
+    [
+     "Tannat",
+     "丹娜，葡萄名，法国西南来的"
+    ],
+    [
+     "Tarija",
+     "塔里哈，玻利维亚南部的产区"
+    ],
+    [
+     "Bodega",
+     "西班牙语，酒庄、酒窖"
+    ]
+   ],
+   "story": [
+    "卡斯特利亚诺斯家先种的是赤霞珠、梅洛、霞多丽，活是活了，酒没什么性格。他们又试了一批西班牙和法国的葡萄。1999 年，试验园里头一回种下丹娜，结果就数它长得好。"
+   ],
+   "src": [
+    [
+     "南美葡萄酒指南：玻利维亚的酒",
+     "https://southamericawineguide.com/blogs/articles/wine-in-bolivia-bolivian-wine-varieties"
+    ],
+    [
+     "维基百科：玻利维亚葡萄酒",
+     "https://en.wikipedia.org/wiki/Bolivian_wine"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "100% 丹娜，全新法国橡木桶 6 个月；深色熟果、皮革、烟草、香草、香料，单宁饱满但成熟；配炖菜、烤羊、烤牛肉",
+    "https://southamericawineguide.com/blogs/articles/wine-in-bolivia-bolivian-wine-varieties"
+   ],
+   [
+    "Castellanos 家族；赤霞珠、梅洛、霞多丽没个性；1999 年在试验园头一次种丹娜，表现最好",
+    "https://southamericawineguide.com/blogs/articles/wine-in-bolivia-bolivian-wine-varieties"
+   ],
+   [
+    "塔里哈约 2000 米、南纬 21.5 度、半干旱、夏季有雨；高海拔低纬度紫外线多约 30%（泛说高海拔）；葡萄要种在 1500 米以上",
+    "https://southamericawineguide.com/blogs/articles/wine-in-bolivia-bolivian-wine-varieties"
+   ],
+   [
+    "Duo Tinto 丹娜、梅洛约各一半，日常酒",
+    "https://southamericawineguide.com/blogs/articles/wine-in-bolivia-bolivian-wine-varieties"
+   ],
+   [
+    "全国约 93% 的酿酒葡萄在塔里哈（队里写产区时查过，这一页我没重开）",
+    "https://en.wikipedia.org/wiki/Bolivian_wine"
+   ],
+   [
+    "没查到：酒庄官网没找到（试的那个网址不存在），价钱也没有；Campos de Solana 官网只有年龄确认页",
+    "https://www.camposdesolana.com/"
+   ],
+   [
+    "年份是估的，酒精度是估的；涩硬、牙床发干按同类写的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-cederberg-shiraz",
+  "seq": null,
+  "zh": "塞德堡 西拉",
+  "short": "塞德堡西拉",
+  "aka": [
+   "Cederberg",
+   "雪松山西拉"
+  ],
+  "name": "Cederberg Shiraz",
+  "maker": "Cederberg Private Cellar",
+  "mz": "塞德堡酒庄",
+  "reg": "za-cederberg",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "西拉"
+  ],
+  "abv": "14–14.5",
+  "lev": [
+   4,
+   3,
+   3,
+   4
+  ],
+  "kw": [
+   "黑莓",
+   "李子",
+   "黑胡椒",
+   "香料"
+  ],
+  "depth": 4.5,
+  "shape": "burgundy",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2018,
+  "y1": 2024,
+  "type": "za",
+  "text": {
+   "one": "南非荒山保护区里的一家酒庄，葡萄种得高，西拉有胡椒味。",
+   "what": [
+    "酒庄在开普敦往北的塞德堡山里，四周是荒野保护区。农场有 5500 公顷，种葡萄的才 74 公顷。Shiraz 就是西拉，瓶上的 Cederberg 既是山名，也是酒庄名。"
+   ],
+   "money": [
+    "先分清再掏钱：同一家还有 Five Generations、Ghost Corner 几个系列，这瓶是本牌，瓶上写 Cederberg。"
+   ],
+   "now": [
+    "2024 年份眼下能喝，果子和胡椒味都冲，开瓶先放半个小时。2028 到 2030 年涩化开了，更顺口，再往后留到 2033 年为止。"
+   ],
+   "get": "酒庄官网自己开着店，本牌和别的系列分开摆。",
+   "nose": "黑莓、李子，黑胡椒味比平地种的西拉明显。",
+   "mouth": "厚，果子熟，涩中等，酸够，不会喝着发腻。",
+   "end": "胡椒和一点甜香料，热乎乎地留着。",
+   "cmp": "同样是西拉，黄尾袋鼠甜软，像果酱。塞德堡厚一截，涩和酒劲都上了一个台阶，胡椒味盖过甜味。",
+   "land": [
+    "南非葡萄酒协会说，塞德堡的葡萄园在全国数得着的偏、数得着的高。山上长的是当地特有的灌木 fynbos，再过去就是半沙漠。"
+   ],
+   "food": [
+    [
+     "黑椒牛排",
+     "胡椒对胡椒，肉汁再把涩冲淡。"
+    ],
+    [
+     "新疆大盘鸡",
+     "香料多，辣得不凶，它顶得住。"
+    ],
+    [
+     "烤羊肉串",
+     "炭火和孜然，正合西拉的脾气。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-porcupine-ridge-syrah",
+     "南非的平价西拉，好买"
+    ],
+    [
+     "w-the-chocolate-block",
+     "也是南非的，西拉为主的混酿"
+    ],
+    [
+     "w-penfolds-28",
+     "澳洲的西拉，更甜更厚"
+    ]
+   ],
+   "label": [
+    [
+     "Shiraz",
+     "西拉，跟 Syrah 是一种葡萄"
+    ],
+    [
+     "Cederberg",
+     "塞德堡，产区名，也是酒庄名"
+    ],
+    [
+     "Wine of Origin",
+     "南非的原产地标志，葡萄全出自那儿"
+    ]
+   ],
+   "story": [
+    "1893 年，纽沃特一家搬进这座叫 Dwarsrivier 的农场，种水果和烟草。1965 年听朋友劝，种了鲜吃的葡萄。爷爷波利拿它给农场工人酿酒喝，这才起了头。",
+    "酿酒葡萄 1973 年才种下，1977 年有了头一个红酒年份。1997 年，第五代的大卫接手。他家 2018 年份的西拉，2021 年在 Syrah du Monde 西拉大赛上拿了金奖。"
+   ],
+   "src": [
+    [
+     "塞德堡酒庄官网：来历",
+     "https://www.cederbergwine.com/our-history/"
+    ],
+    [
+     "塞德堡酒庄官网：首页",
+     "https://www.cederbergwine.com/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "1893 年 Nieuwoudt 家迁入 Dwarsrivier；水果和烟草；1965 年鲜食葡萄，1973 年酿酒葡萄，1977 年头一个红酒年份；Oom Pollie 给农场工人酿酒起步；David 是第五代，1997 年接手酿酒",
+    "https://www.cederbergwine.com/our-history/"
+   ],
+   [
+    "农场约 5500 公顷，葡萄 74 公顷，在塞德堡荒野保护区里；fynbos，挨着多肉卡鲁生物群落",
+    "https://www.cederbergwine.com/our-history/"
+   ],
+   [
+    "2018 年份西拉 2021 年在 Syrah du Monde 得金奖",
+    "https://www.cederbergwine.com/our-history/"
+   ],
+   [
+    "系列有 Cederberg、Five Generations、Ghost Corner 等；高海拔葡萄园；五代人",
+    "https://www.cederbergwine.com/"
+   ],
+   [
+    "南非最偏、最高的一些葡萄园在塞德堡（队里写产区时查过）",
+    "https://www.wosa.co.za/The-Industry/Winegrowing-Areas/Winelands-of-South-Africa/"
+   ],
+   [
+    "标 W.O. 加地名，葡萄 100% 出自那里（队里写产区时查过）",
+    "https://www.wosa.co.za/The-Industry/Wines-Of-Origin/Wine-Of-Origin-Scheme/"
+   ],
+   [
+    "价钱没查到：BC 省价目没有，NY Wines 没有，南非两家网店打不开；官网酒款页读出来是空的",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "味道按同类写的（塞德堡西拉一般是黑莓、胡椒味）；年份是估的，酒精度是估的，瓶型也是估的",
+    ""
+   ]
+  ]
+ }
+]

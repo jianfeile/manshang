@@ -1,0 +1,214 @@
+[
+{
+"id": "w-aussieres-a",
+"seq": null,
+"zh": "奥希耶 经典A",
+"aka": [
+"拉菲奥希耶"
+],
+"name": "A d’Aussières",
+"maker": "Domaines Barons de Rothschild (Lafite)",
+"reg": "fr-languedoc-corbieres",
+"where": "法国 > 朗格多克 > 科比埃",
+"grapes": [
+"西拉",
+"歌海娜",
+"慕合怀特",
+"佳丽酿"
+],
+"grapesFrom": "记忆",
+"tier": "常见",
+"cls": "",
+"why": "拉菲集团在南法的庄，国内一百二十来块，比“传奇”有骨架。",
+"band": "cn100",
+"note": "原文名 A d’Aussières 是凭记忆对的，中文页上只写“奥希耶经典A”。价：Maigoo 列 123.8 元。",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://www.maigoo.com/brand/product_19167.html",
+"https://www.maigoo.com/news/644095.html",
+"https://www.jd.com/tupian/1225914f2738b1ca18a87.html",
+"https://www.maigoo.com/brand/19167.html"
+]
+},
+{
+"id": "w-voulte-gasparets-corbieres",
+"seq": null,
+"zh": "拉武尔特-加斯帕雷 科比埃",
+"aka": [],
+"name": "Château La Voulte-Gasparets Corbières",
+"maker": "Château La Voulte-Gasparets",
+"reg": "fr-languedoc-corbieres",
+"where": "法国 > 朗格多克 > 科比埃",
+"grapes": [
+"佳丽酿",
+"歌海娜",
+"西拉"
+],
+"grapesFrom": "记忆",
+"tier": "代表",
+"cls": "",
+"why": "科比埃的老牌子庄，法国超市红酒第一页就有，不到十欧；上面还有一款十八欧多的老藤。",
+"band": "eu5-15、cn100?",
+"note": "价：E.Leclerc 2026-12-25 标 9.35 欧（2023 年份）；贵的那款叫 Cuvée Romain Pauc，标 18.40 欧。",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.e.leclerc/cat/vins-rouges",
+"https://www.e.leclerc/cat/vins-du-languedoc-roussillon"
+]
+},
+{
+"id": "w-clos-des-fees-sorcieres",
+"seq": null,
+"zh": "精灵园 小女巫",
+"aka": [],
+"name": "Domaine du Clos des Fées Les Sorcières",
+"maker": "Domaine du Clos des Fées",
+"reg": "fr-roussillon-cdr",
+"where": "法国 > 鲁西永 > 鲁西永丘",
+"grapes": [
+"西拉",
+"歌海娜",
+"佳丽酿"
+],
+"grapesFrom": "记忆",
+"tier": "新锐",
+"cls": "",
+"why": "比利牛斯山脚下的小庄，入门款也做得有劲，酒标讨喜。",
+"band": "eu5-15",
+"note": "价：E.Leclerc 2026-12-25 标 12.95 欧（2025 年份）。",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.e.leclerc/cat/vins-rouges",
+"https://www.e.leclerc/cat/vins-du-languedoc-roussillon"
+]
+},
+{
+"id": "w-lafage-authentique",
+"seq": null,
+"zh": "拉法热 真酿",
+"aka": [],
+"name": "Domaine Lafage Cuvée Authentique Côtes du Roussillon Rouge",
+"maker": "Domaine Lafage",
+"reg": "fr-roussillon-cdr",
+"where": "法国 > 鲁西永 > 鲁西永丘",
+"grapes": [
+"西拉",
+"歌海娜",
+"佳丽酿"
+],
+"grapesFrom": "记忆",
+"tier": "平价",
+"cls": "",
+"why": "鲁西永阳光足、老藤多，德国网店 8.98 欧。",
+"band": "eu5-15、cn100?",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.vinello.eu/domaine-lafage"
+]
+},
+{
+"id": "w-berne-cotes-de-provence",
+"seq": null,
+"zh": "贝尔纳 普罗旺斯丘红",
+"aka": [],
+"name": "Berne Grande Récolte Côtes de Provence Rouge",
+"maker": "Château de Berne",
+"reg": "fr-provence-cdp",
+"where": "法国 > 普罗旺斯 > 普罗旺斯丘",
+"grapes": [
+"西拉",
+"歌海娜"
+],
+"grapesFrom": "记忆",
+"tier": "平价",
+"cls": "",
+"why": "普罗旺斯以粉红酒出名，红的少；这瓶在法国超市九欧上下。",
+"band": "eu5-15、cn100?",
+"note": "价：E.Leclerc 2026-12-25 标 9.10 欧（2024 年份）。",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.e.leclerc/cat/vins-de-provence"
+]
+},
+{
+"id": "w-tempier-bandol",
+"seq": null,
+"zh": "坦皮耶 邦多勒",
+"aka": [],
+"name": "Domaine Tempier Bandol Rouge",
+"maker": "Domaine Tempier",
+"reg": "fr-provence-bandol",
+"where": "法国 > 普罗旺斯 > 邦多勒",
+"grapes": [
+"慕合怀特",
+"歌海娜",
+"神索"
+],
+"grapesFrom": "产区规定",
+"tier": "名庄",
+"cls": "",
+"why": "把慕合怀特救回来的一家，邦多勒的红常要放十年以上。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://fr.wikipedia.org/wiki/Bandol_(AOC)"
+]
+},
+{
+"id": "w-chateau-simone-palette",
+"seq": null,
+"zh": "西蒙城堡 帕莱特",
+"aka": [],
+"name": "Château Simone Palette Rouge",
+"maker": "Château Simone",
+"reg": "fr-provence-palette",
+"where": "法国 > 普罗旺斯 > 帕莱特",
+"grapes": [
+"歌海娜",
+"慕合怀特",
+"神索"
+],
+"grapesFrom": "记忆",
+"tier": "代表",
+"cls": "",
+"why": "帕莱特小到只有几家，它一家占大头，塞尚画的山就在旁边。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": []
+},
+{
+"id": "w-reserve-du-president-corse",
+"seq": null,
+"zh": "总统珍藏 科西嘉红",
+"aka": [],
+"name": "Réserve du Président Corse Rouge",
+"maker": "Réserve du Président",
+"reg": "fr-corse-aoc",
+"where": "法国 > 科西嘉 > 科西嘉 AOC",
+"grapes": [
+"涅露秋",
+"歌海娜"
+],
+"grapesFrom": "记忆",
+"tier": "平价",
+"cls": "",
+"why": "法国超市里的科西嘉牌子，不到六欧，先尝个岛味。",
+"band": "eu5-15、cn100?",
+"note": "价：E.Leclerc 2026-12-25 标 5.80 欧（2024 年份，标科西嘉 AOP；另有一款标美丽岛地区餐酒，别混）。",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.e.leclerc/cat/vins-de-corse"
+]
+}
+]

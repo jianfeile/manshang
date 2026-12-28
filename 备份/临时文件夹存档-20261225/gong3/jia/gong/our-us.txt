@@ -1,0 +1,110 @@
+B apothic-red | Apothic Red <Apothic（E. & J. Gallo）>
+O barefoot-cabernet | Barefoot Cabernet Sauvignon <Barefoot（E. & J. Gallo）>
+O beringer-founders-estate-merlot | Beringer Founders' Estate Merlot
+O blossom-hill-soft-fruity-red | Blossom Hill Soft & Fruity Red
+O bogle-old-vine-zinfandel | Bogle Old Vine Zinfandel <Bogle Vineyards>
+B carlo-rossi | Carlo Rossi California Red <Carlo Rossi (E. & J. Gallo Winery)>
+B carnivor-cabernet | Carnivor Cabernet Sauvignon <Carnivor (E. & J. Gallo Winery)>
+B conundrum-red | Conundrum Red Blend <Conundrum (Wagner Family of Wine)>
+N cupcake-red-velvet | Cupcake Vineyards Red Velvet
+B decoy-california-cabernet | Decoy California Cabernet Sauvignon <Decoy (The Duckhorn Portfolio)>
+B josh-cabernet | Josh Cellars Cabernet Sauvignon
+B meiomi-pinot-noir | Meiomi Pinot Noir
+B menage-a-trois-red | Ménage à Trois California Red Blend
+O freakshow-cabernet | Freakshow Cabernet Sauvignon <Michael David Winery>
+O mondavi-private-selection-cabernet | Robert Mondavi Private Selection Cabernet Sauvignon
+O sutter-home-cabernet | Sutter Home Cabernet Sauvignon
+B the-prisoner | The Prisoner Red Blend <The Prisoner Wine Company>
+O turley-zinfandel | Turley Juvenile Zinfandel <Turley Wine Cellars>
+B woodbridge-cabernet | Woodbridge by Robert Mondavi Cabernet Sauvignon
+B wente-southern-hills-cabernet | Wente Vineyards Southern Hills Cabernet Sauvignon
+O ste-michelle-indian-wells-cabernet | Chateau Ste. Michelle Indian Wells Cabernet Sauvignon
+B columbia-crest-grand-estates-cabernet | Columbia Crest Grand Estates Cabernet Sauvignon
+O quilceda-creek-cabernet | Quilceda Creek Columbia Valley Cabernet Sauvignon
+O telaya-block-46-syrah | Telaya Wine Co. Syrah Block 46
+B 7-deadly-zins | 7 Deadly Zins Old Vine Zinfandel Lodi <7 Deadly Wines>
+B cline-old-vine-zinfandel | Cline Old Vine Zinfandel Lodi <Cline Cellars>
+O bonterra-estate-cabernet | Bonterra Estate Collection Cabernet Sauvignon <Bonterra Organic Estates>
+B hahn-pinot | Hahn Founders Pinot Noir <Hahn Family Wines>
+O abreu | Abreu Vineyards Thorevilos Napa Valley
+B bond | BOND Quella Napa Valley Red Wine <BOND Estates>
+N bryant-family | Bryant Family Vineyard Cabernet Sauvignon
+B cakebread-cabernet | Cakebread Cellars Napa Valley Cabernet Sauvignon
+B caymus-napa-cabernet | Caymus Vineyards Napa Valley Cabernet Sauvignon
+O clos-du-val | Clos Du Val Napa Valley Cabernet Sauvignon
+B colgin | Colgin IX Estate Napa Valley Red Wine <Colgin Cellars>
+O continuum | Continuum Napa Valley Proprietary Red <Continuum Estate>
+N corison | Corison Napa Valley Cabernet Sauvignon <Corison Winery>
+B duckhorn-napa-merlot | Duckhorn Vineyards Napa Valley Merlot
+B freemark-abbey | Freemark Abbey Napa Valley Cabernet Sauvignon
+O hess-cabernet | Hess Allomi Vineyard Napa Valley Cabernet Sauvignon <Hess Persson Estates>
+O hundred-acre | Hundred Acre Kayli Morgan Vineyard Cabernet Sauvignon
+O joseph-phelps-insignia | Joseph Phelps Insignia <Joseph Phelps Vineyards>
+O orin-swift-papillon | Orin Swift Papillon <Orin Swift Cellars>
+B mondavi-napa-cabernet | Robert Mondavi Winery Napa Valley Cabernet Sauvignon
+O silver-oak-napa | Silver Oak Napa Valley Cabernet Sauvignon
+O chateau-montelena-cabernet | Chateau Montelena Estate Cabernet Sauvignon
+O eisele | Eisele Vineyard Cabernet Sauvignon <Eisele Vineyard Estate>
+O etude-carneros-pinot | Etude Carneros Pinot Noir <Etude Wines>
+O paul-hobbs-coombsville | Paul Hobbs Coombsville Cabernet Sauvignon <Paul Hobbs Winery>
+O diamond-creek | Diamond Creek Volcanic Hill Cabernet Sauvignon <Diamond Creek Vineyards>
+B dunn-howell-mountain | Dunn Vineyards Howell Mountain Cabernet Sauvignon
+O trefethen | Trefethen Oak Knoll District Cabernet Sauvignon <Trefethen Family Vineyards>
+O dalla-valle-maya | Dalla Valle Vineyards Maya Proprietary Red
+O far-niente-cabernet | Far Niente Oakville Cabernet Sauvignon
+O groth-cabernet | Groth Oakville Cabernet Sauvignon <Groth Vineyards & Winery>
+O harlan-estate | Harlan Estate
+O heitz-marthas-vineyard | Heitz Cellar Martha's Vineyard Cabernet Sauvignon
+O nickel-nickel | Nickel & Nickel John C. Sullenger Vineyard Cabernet Sauvignon
+B opus-one | Opus One
+O opus-one-overture | Overture by Opus One
+B schrader | Schrader Cellars RBS Beckstoffer To Kalon Vineyard Cabernet Sauvignon
+B screaming-eagle | Screaming Eagle Cabernet Sauvignon
+B bv-georges-de-latour | Beaulieu Vineyard Georges de Latour Private Reserve Cabernet Sauvignon
+O inglenook-rubicon | Inglenook Rubicon
+O quintessa | Quintessa
+N scarecrow | Scarecrow Cabernet Sauvignon
+O staglin | Staglin Family Vineyard Estate Cabernet Sauvignon
+N cain-five | Cain Five <Cain Vineyard & Winery>
+O shafer-hillside-select | Shafer Hillside Select Cabernet Sauvignon <Shafer Vineyards>
+O stags-leap-slv | Stag's Leap Wine Cellars S.L.V. Cabernet Sauvignon
+B spottswoode-estate-cabernet | Spottswoode Estate Cabernet Sauvignon <Spottswoode Estate Vineyard & Winery>
+O mayacamas-mount-veeder-cabernet | Mayacamas Vineyards Mount Veeder Cabernet Sauvignon
+B dominus | Dominus Estate
+N dr-frank-cabernet-franc | Dr. Konstantin Frank Cabernet Franc
+O paumanok-merlot | Paumanok Vineyards Merlot
+B a-to-z-pinot-noir | A to Z Wineworks Oregon Pinot Noir
+O erath-pinot-noir | Erath Oregon Pinot Noir
+N cayuse-cailloux-syrah | Cayuse Vineyards Cailloux Vineyard Syrah
+B daou-cabernet | DAOU Paso Robles Cabernet Sauvignon <DAOU Vineyards>
+B j-lohr-seven-oaks | J. Lohr Seven Oaks Cabernet Sauvignon
+O justin-isosceles | JUSTIN Isosceles <JUSTIN Vineyards & Winery>
+N tablas-creek | Tablas Creek Vineyard Esprit de Tablas
+N saxum | Saxum James Berry Vineyard <Saxum Vineyards>
+O ridge-monte-bello | Ridge Monte Bello <Ridge Vineyards>
+O au-bon-climat-santa-maria | Au Bon Climat Santa Maria Pinot Noir
+B belle-glos-clark-telephone | Belle Glos Clark & Telephone Vineyard Pinot Noir
+O chateau-st-jean | Chateau St. Jean Cinq Cépages
+O kendall-jackson-vintners-reserve-cabernet | Kendall-Jackson Vintner's Reserve Cabernet Sauvignon
+B rodney-strong-sonoma-cabernet | Rodney Strong Sonoma County Cabernet Sauvignon <Rodney Strong Vineyards>
+B seghesio-zinfandel | Seghesio Sonoma County Zinfandel <Seghesio Family Vineyards>
+O simi-cabernet | SIMI Cabernet Sauvignon <SIMI Winery>
+O verite-la-joie | Vérité La Joie
+O jordan-cabernet | Jordan Alexander Valley Cabernet Sauvignon <Jordan Vineyard & Winery>
+B silver-oak-alexander-valley | Silver Oak Alexander Valley Cabernet Sauvignon
+B flowers-pinot | Flowers Sonoma Coast Pinot Noir <Flowers Vineyards & Winery>
+O kosta-browne | Kosta Browne Sonoma Coast Pinot Noir
+O la-crema-sonoma-coast | La Crema Sonoma Coast Pinot Noir
+O merry-edwards | Merry Edwards Sonoma Coast Pinot Noir
+O ridge-lytton-springs | Ridge Lytton Springs <Ridge Vineyards>
+B beringer-knights-valley | Beringer Knights Valley Cabernet Sauvignon
+N peter-michael-pavots | Peter Michael Les Pavots <Peter Michael Winery>
+B kistler-russian-river-pinot | Kistler Russian River Valley Pinot Noir <Kistler Vineyards>
+N williams-selyem | Williams Selyem Russian River Valley Pinot Noir
+O barboursville-octagon | Barboursville Vineyards Octagon
+O fourteen-hands-hot-to-trot | 14 Hands Hot to Trot Red Blend
+O hedges-red-mountain | Hedges Family Estate Red Mountain
+N k-vintners-powerline-syrah | K Vintners Powerline Estate Syrah
+O domaine-serene-evenstad | Domaine Serene Evenstad Reserve Pinot Noir
+B drouhin-oregon-pinot-noir | Domaine Drouhin Oregon Dundee Hills Pinot Noir
+O beaux-freres-vineyard | Beaux Frères The Beaux Frères Vineyard Pinot Noir

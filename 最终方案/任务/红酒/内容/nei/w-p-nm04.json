@@ -1,0 +1,2302 @@
+[
+ {
+  "rk": [],
+  "shape": "rhone",
+  "look": "rho",
+  "screw": 0,
+  "seq": null,
+  "id": "w-rostaing-ampodium",
+  "zh": "罗斯坦 安波迪姆",
+  "short": "罗斯坦安波迪姆",
+  "aka": [
+   "罗斯汀",
+   "勒内罗斯坦",
+   "罗斯坦 罗第丘",
+   "Ampodium"
+  ],
+  "name": "Domaine Rostaing Côte-Rôtie Ampodium",
+  "maker": "Domaine Rostaing",
+  "mz": "罗斯坦酒庄",
+  "reg": "fr-rhone-cote-rotie",
+  "cls": "罗第丘 AOC",
+  "tier": "名庄",
+  "gr": [
+   "西拉"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "法国酒行页上 2023 年份",
+  "abv": "13–13.5",
+  "lev": [
+   3,
+   3,
+   3.5,
+   3
+  ],
+  "kw": [
+   "黑莓",
+   "皮革",
+   "香草"
+  ],
+  "depth": 3.5,
+  "vin": 2023,
+  "y0": 2010,
+  "y1": 2023,
+  "type": "rhone-n-top",
+  "win": [
+   1,
+   15
+  ],
+  "winb": "法国酒行 La Cave du Château",
+  "now": {
+   "p": 68,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=cote+rotie"
+  },
+  "ps": [
+   {
+    "p": 29.17,
+    "c": "GBP",
+    "v": 2022,
+    "d": "2026-12-25",
+    "s": "Farr Vintners（伦敦酒商）",
+    "u": "https://www.farrvintners.com/winelist.php?region=7",
+    "tx": 0,
+    "k": "英国保税价，整箱折单瓶"
+   },
+   {
+    "p": 149.99,
+    "c": "CAD",
+    "v": 2019,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "十三块地的西拉兑成一瓶，罗斯坦家几款罗第丘里开得早的那款。",
+   "what": [
+    "罗斯坦在昂皮村，葡萄园一共十公顷上下，坡很陡，收得也不多。除了罗第丘，孔德里约也有一小块地，做白葡萄酒。",
+    "好地块他家单独装瓶，标上写棕坡、金坡、朗德露。这瓶只用西拉，在大小木桶里养 22 个月左右，新桶顶多占一成，木头味不重。"
+   ],
+   "money": [
+    "2023 年份在法国卖 68 欧。同一年、同一家店，他家的朗德露 147 欧，金坡 165 欧，棕坡 239 欧。",
+    "伦敦酒商按 12 瓶一箱出 2022 年份，折下来一瓶 29 英镑多，关税和增值税另算。"
+   ],
+   "now": [
+    "这瓶 2023 年的不用等，眼下果子鲜，涩也明显。2028 到 2034 年喝着更顺。法国的酒行说它能放 10 到 15 年，算下来别拖过 2038 年。"
+   ],
+   "get": "法国的酒行论瓶卖。加拿大 BC 省的架上是 2019 年份。",
+   "nose": "黑莓和别的黑果子走在前面，后头有皮革，还有一点香草。",
+   "mouth": "不厚，黑果子味，涩和酸都有，哪样都不冲。",
+   "end": "果味先退，留一点皮革味。",
+   "cmp": "红魔鬼赤霞珠跟它一样重、一样涩。酸和酒劲它各高半格，青椒味没有，换成了黑莓和皮革。",
+   "land": [
+    "罗第丘的坡分两种。棕坡是云母片岩，风化出来的土颜色深、带铁；金坡底下是浅色的片麻岩，土也浅，有些地方盖着黄土。罗斯坦两边都有地，还各装一瓶，想尝出差别可以摆一起喝。"
+   ],
+   "food": [
+    [
+     "黑椒牛柳",
+     "肉嫩汁浓，带点胡椒味正合西拉。"
+    ],
+    [
+     "酱鸭",
+     "咸里带甜，黑莓味压得住油。"
+    ],
+    [
+     "蘑菇炖小鸡",
+     "菌子的土香跟皮革味靠得近。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-guigal-brune-et-blonde",
+     "便宜十几欧，也是两边坡兑的，稍厚"
+    ],
+    [
+     "w-jamet-cote-rotie",
+     "带梗酿的老派做法，更涩更酸"
+    ],
+    [
+     "w-chapoutier-les-meysonniers",
+     "二十来欧的西拉，先认认这个味"
+    ]
+   ],
+   "label": [
+    [
+     "Ampodium",
+     "这一款的名字，用的地有 4 公顷左右"
+    ],
+    [
+     "Côte-Rôtie",
+     "罗第丘，字面意思是“烤热的山坡”"
+    ],
+    [
+     "Domaine",
+     "自己有地、自己酿酒的庄子"
+    ],
+    [
+     "La Landonne、Côte Blonde",
+     "他家另外两款，写着这些字的要贵一倍多"
+    ]
+   ],
+   "story": [
+    "酒庄是勒内·罗斯坦办起来的，如今儿子皮埃尔接了班。父亲的名字没撤，还跟儿子的并排挂着。"
+   ],
+   "src": [
+    [
+     "La Cave du Château：这款酒",
+     "https://www.lacaveduchateau.com/domaine-rostaing-ampodium-2023-rouge-vrostcramrc23b7ccu1.html"
+    ],
+    [
+     "La Cave du Château：罗第丘标价",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=cote+rotie"
+    ],
+    [
+     "罗斯坦官网",
+     "https://www.domainerostaing.com/"
+    ],
+    [
+     "维基百科：罗第丘",
+     "https://fr.wikipedia.org/wiki/C%C3%B4te-r%C3%B4tie_(AOC)"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "La Cave du Château 标 2023 年份 75cl 68 欧；同页 La Landonne 2023 147 欧、Côte Blonde 2023 165 欧、Côte Brune 2023 239 欧",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=cote+rotie"
+   ],
+   [
+    "Farr 2022 年份 12×75cl 350 英镑保税，折 29.17",
+    "https://www.farrvintners.com/winelist.php?region=7"
+   ],
+   [
+    "BC 省 Ampodium 2019 149.99 加元，0.75 升",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "西拉 100%；13 个地块；大小木桶约 22 个月，新桶最多 5%–10%；黑莓、黑果、皮革、香草",
+    "https://www.lacaveduchateau.com/domaine-rostaing-ampodium-2023-rouge-vrostcramrc23b7ccu1.html"
+   ],
+   [
+    "2024 年起能喝，店页说能放 10–15 年；酒庄约 10 公顷，这一款约 4 公顷；另有孔德里约 La Bonnette 1.2 公顷；René 创立，儿子 Pierre 经营",
+    "https://www.lacaveduchateau.com/domaine-rostaing-ampodium-2023-rouge-vrostcramrc23b7ccu1.html"
+   ],
+   [
+    "官网并列 Pierre & René Rostaing，在 Ampuis",
+    "https://www.domainerostaing.com/"
+   ],
+   [
+    "Côte Brune 云母片岩含铁，Côte Blonde 浅色片麻岩、部分盖黄土",
+    "https://fr.wikipedia.org/wiki/C%C3%B4te-r%C3%B4tie_(AOC)"
+   ],
+   [
+    "酒精度是估的，店页和官网都没写",
+    ""
+   ]
+  ]
+ },
+ {
+  "rk": [],
+  "shape": "rhone",
+  "look": "rho",
+  "screw": 0,
+  "seq": null,
+  "id": "w-ogier-cote-rotie",
+  "zh": "奥吉耶 我的村庄 罗第丘",
+  "short": "奥吉耶 罗第丘",
+  "aka": [
+   "斯蒂芬奥吉耶",
+   "奥吉耶 罗第丘",
+   "Mon Village"
+  ],
+  "name": "Stéphane Ogier Côte-Rôtie Mon Village",
+  "maker": "Domaine Stéphane Ogier",
+  "mz": "奥吉耶酒庄",
+  "reg": "fr-rhone-cote-rotie",
+  "cls": "罗第丘 AOC",
+  "tier": "名庄",
+  "gr": [
+   "西拉"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "法国酒行页上 2021 年份",
+  "abv": "12.5–13.5",
+  "lev": [
+   3,
+   3,
+   3.5,
+   3
+  ],
+  "kw": [
+   "覆盆子",
+   "黑加仑",
+   "香料"
+  ],
+  "depth": 3.5,
+  "vin": 2021,
+  "y0": 2012,
+  "y1": 2022,
+  "type": "rhone-n-top",
+  "now": {
+   "p": 76,
+   "c": "EUR",
+   "v": 2021,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=cote+rotie"
+  },
+  "ps": [
+   {
+    "p": 48.33,
+    "c": "GBP",
+    "v": 2022,
+    "d": "2026-12-25",
+    "s": "Farr Vintners（伦敦酒商）",
+    "u": "https://www.farrvintners.com/wine.php?wine=108420",
+    "tx": 0,
+    "k": "英国保税价，整箱折单瓶"
+   }
+  ],
+  "text": {
+   "one": "酒名叫“我的村庄”，奥吉耶家的罗第丘里产得多、装瓶早的一款。",
+   "what": [
+    "奥吉耶家在昂皮村住了七代。斯蒂芬 1997 年回来帮父亲米歇尔，之前他在勃艮第干过活，路子偏细，不往浓里做。",
+    "每块地的葡萄先各酿各的，到时候再看年份决定怎么兑。有酒评说，这款差不多占他家产量的一半，在桶里养一年。"
+   ],
+   "money": [
+    "法国一家酒行标 76 欧，2021 年份。他家的单一地块酒“美丽的海伦”，2018 年份在同一家店要 420 欧。",
+    "2022 年份在伦敦六瓶一箱，合一瓶 48 英镑出头，还没加税。"
+   ],
+   "now": [
+    "2021 年又冷又湿，这一年的红酒偏瘦，不用等太久。法国店里说 2026 年起可以喝，开瓶先醒一个小时。2028 到 2035 年喝更合适，别过 2039 年。"
+   ],
+   "get": "2021 年份法国能买单瓶，2022 年份在伦敦论箱走。",
+   "nose": "红果子，覆盆子多，再闻有黑加仑和香料。",
+   "mouth": "果子新鲜，酸挺清楚，涩有，但是细。",
+   "end": "收得干净，最后有点辛香。",
+   "cmp": "喝惯木桐嘉棣的，换它一点不费劲：一样重，涩、酸、酒劲各多半格，都有覆盆子味，它多一股香料气。",
+   "land": [
+    "罗第丘一共三个村：昂皮、圣西尔、蒂潘-瑟蒙，2024 年加起来才 340 公顷。地少，又多在陡坡上，酒就便宜不下来。"
+   ],
+   "food": [
+    [
+     "葱爆羊肉",
+     "葱香和香料味合得来。"
+    ],
+    [
+     "烤牛肉",
+     "切薄片蘸点盐，覆盆子味更清楚。"
+    ],
+    [
+     "番茄炖牛腩",
+     "番茄酸，它也酸，谁也不显得淡。"
+    ],
+    [
+     "腊味合蒸",
+     "咸香重，覆盆子味正好解腻。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-guigal-brune-et-blonde",
+     "同一个坡，53.99 欧，略厚，好找"
+    ],
+    [
+     "w-jamet-cote-rotie",
+     "也在这片坡上，涩和酸都多半格"
+    ],
+    [
+     "w-guigal-saint-joseph",
+     "二十来欧，先试试纯西拉合不合口"
+    ]
+   ],
+   "label": [
+    [
+     "Mon Village",
+     "我的村庄，这一款的名字"
+    ],
+    [
+     "Stéphane Ogier",
+     "庄主的名字，现在就用它当牌子"
+    ],
+    [
+     "Ampuis",
+     "昂皮，酒庄所在的村"
+    ],
+    [
+     "La Belle Hélène",
+     "他家另一款，价钱差着好几倍，别看混"
+    ]
+   ],
+   "story": [
+    "斯蒂芬接手以后，酒庄的地慢慢越出了昂皮，去别处找新坡。伦敦酒商手里有一箱他家的 2020 年份，九瓶罗第丘，一瓶一个地块，喝的就是坡跟坡的差别。"
+   ],
+   "myth": [
+    [
+     "奥吉耶就是奥吉尔",
+     "两家。酒商奥吉尔在教皇新堡，也出一款罗第丘，叫 La Serine，标上只写 Ogier；这家前面带着 Stéphane。"
+    ]
+   ],
+   "src": [
+    [
+     "奥吉耶官网",
+     "https://www.stephaneogier.fr/"
+    ],
+    [
+     "Farr Vintners：2022 年份",
+     "https://www.farrvintners.com/wine.php?wine=108420"
+    ],
+    [
+     "La Cave du Château：这款酒",
+     "https://www.lacaveduchateau.com/stephane-ogier-mon-village-2021-rouge-vogiecrmvrc21b7ccu1.html"
+    ],
+    [
+     "La Cave du Château：罗第丘标价",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=cote+rotie"
+    ],
+    [
+     "维基百科：罗第丘",
+     "https://fr.wikipedia.org/wiki/C%C3%B4te-r%C3%B4tie_(AOC)"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "La Cave du Château 标 Mon Village 2021 75cl 76 欧；La Belle Hélène 2018 420 欧",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=cote+rotie"
+   ],
+   [
+    "Farr 2022 年份 6×75cl 290 英镑保税，折 48.33；约占产量一半，最早装瓶，桶里一年",
+    "https://www.farrvintners.com/wine.php?wine=108420"
+   ],
+   [
+    "西拉 100%；红果、辛香、覆盆子、黑加仑；2026 年起喝，醒 1 小时，配红肉、烤牛肉",
+    "https://www.lacaveduchateau.com/stephane-ogier-mon-village-2021-rouge-vogiecrmvrc21b7ccu1.html"
+   ],
+   [
+    "Stéphane 1997 年加入，父亲 Michel，家族七代，在勃艮第工作过，各地块分开酿",
+    "https://www.stephaneogier.fr/"
+   ],
+   [
+    "Farr 有 2020 年份九款地块混装箱 9×75cl",
+    "https://www.farrvintners.com/winelist.php?region=7"
+   ],
+   [
+    "罗第丘三个村，2024 年约 340 公顷",
+    "https://fr.wikipedia.org/wiki/C%C3%B4te-r%C3%B4tie_(AOC)"
+   ],
+   [
+    "酒精度是估的，店页没写",
+    ""
+   ],
+   [
+    "酒商 Ogier 1859 年创立，在教皇新堡，酒单里有 Côte-Rôtie La Serine",
+    "https://www.ogier.fr/"
+   ]
+  ]
+ },
+ {
+  "rk": [],
+  "shape": "rhone",
+  "look": "rho",
+  "screw": 0,
+  "seq": null,
+  "id": "w-gerin-champin",
+  "zh": "热兰 尚潘",
+  "short": "热兰 尚潘",
+  "aka": [
+   "让米歇尔吉兰",
+   "让-米歇尔热兰",
+   "尚潘领主",
+   "Champin le Seigneur"
+  ],
+  "name": "Domaine Jean-Michel Gerin Côte-Rôtie Champin le Seigneur",
+  "maker": "Domaine Jean-Michel Gerin",
+  "mz": "热兰酒庄",
+  "reg": "fr-rhone-cote-rotie",
+  "cls": "罗第丘 AOC",
+  "tier": "代表",
+  "gr": [
+   "西拉",
+   "维欧尼"
+  ],
+  "pct": [
+   95,
+   5
+  ],
+  "pctv": "法国酒行页上 2022 年份",
+  "abv": "13–14",
+  "lev": [
+   4,
+   3.5,
+   3,
+   3.5
+  ],
+  "kw": [
+   "黑莓",
+   "紫罗兰",
+   "烤木头",
+   "黑胡椒"
+  ],
+  "depth": 4.5,
+  "vin": 2022,
+  "y0": 2012,
+  "y1": 2022,
+  "type": "rhone-n-top",
+  "win": [
+   3,
+   16
+  ],
+  "winb": "法国酒行 La Cave du Château",
+  "now": {
+   "p": 55,
+   "c": "EUR",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=cote+rotie"
+  },
+  "text": {
+   "one": "西拉里掺 5% 白葡萄维欧尼的罗第丘，新木桶用到三成，55 欧。",
+   "what": [
+    "热兰家在昂皮村种了六代葡萄，如今地有将近 20 公顷，管事的是米卡埃尔和亚历克西。2020 年他们决定全改有机，2023 年份起拿到了认证。",
+    "掺一点维欧尼是罗第丘的老做法，为的是添花香。这款在橡木桶里待 22 个月，木头味比少用新桶的邻居罗斯坦明显。"
+   ],
+   "money": [
+    "55 欧买 2022 年份，在法国的酒行的罗第丘里算靠下的价。他家单一地块的“大广场”2021 年份要 136 欧，贵出一倍还多。"
+   ],
+   "now": [
+    "法国的酒行给 2022 年份划的日子是 2025 到 2038 年。现在开得了，木头味还顶在前头；等到 2028 到 2034 年，果子和木桶味才合到一处。"
+   ],
+   "get": "法国的酒行有 2022 年份，除了平常瓶，还有三升的大瓶。",
+   "nose": "黑莓、紫罗兰，加上新木桶带来的烤木头味。",
+   "mouth": "满口都是，黑果子熟，涩明显，得配着肉喝。",
+   "end": "胡椒味和木头味一块儿留着，有一阵子。",
+   "cmp": "重量、酸、酒劲都跟蒙特斯欧法赤霞珠一个样，涩多半格。那瓶是咖啡、烟草，它是黑莓和花香。",
+   "land": [
+    "罗第丘的坡陡到什么地步？有的梯田窄得一排种不下几棵，一层顶多六棵藤。热兰家 2003 年新开的 La Viallière 那块地，坡度从 40% 到将近 60%，干活全靠人爬。"
+   ],
+   "food": [
+    [
+     "煎牛排",
+     "有嚼劲的肉接得住涩。"
+    ],
+    [
+     "烤乳鸽",
+     "皮脆肉香，花香一衬更鲜。"
+    ],
+    [
+     "黑椒猪里脊",
+     "胡椒味两头都有。"
+    ],
+    [
+     "清蒸鲈鱼（别配）",
+     "鱼太淡，喝完只剩木头味。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-guigal-brune-et-blonde",
+     "价钱挨着，也掺维欧尼，轻一些"
+    ],
+    [
+     "w-jamet-cote-rotie",
+     "少用新桶的那一路，瘦一格，酸多一格"
+    ],
+    [
+     "w-montes-alpha-cabernet",
+     "爱木桶香的，这瓶便宜又好找"
+    ]
+   ],
+   "label": [
+    [
+     "Champin le Seigneur",
+     "这一款的名字，Seigneur 是“领主”"
+    ],
+    [
+     "Jean-Michel Gerin",
+     "建庄的人，牌子就是他的名字"
+    ],
+    [
+     "Les Grandes Places",
+     "他家单独装瓶的一块地，更贵"
+    ],
+    [
+     "Agriculture Biologique",
+     "有机，2023 年份起才会有"
+    ]
+   ],
+   "story": [
+    "让-米歇尔·热兰 1983 年买下头一块葡萄园，1987 年装出自己的第一瓶，接过了祖父马塞尔、父亲阿尔弗雷德的地。",
+    "他说过一句旧事：1960 年代，一公斤杏子比一升葡萄酒还贵。爬这么陡的坡种葡萄，那时候根本不划算。"
+   ],
+   "src": [
+    [
+     "热兰官网",
+     "https://domaine-gerin.fr/"
+    ],
+    [
+     "La Cave du Château：这款酒",
+     "https://www.lacaveduchateau.com/domaine-jean-michel-gerin-champin-le-seigneur-2022-rouge-vjmgecrchrc22b7ccu1.html"
+    ],
+    [
+     "La Cave du Château：罗第丘标价",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=cote+rotie"
+    ],
+    [
+     "维基百科：罗第丘",
+     "https://fr.wikipedia.org/wiki/C%C3%B4te-r%C3%B4tie_(AOC)"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "La Cave du Château 标 2022 年份 75cl 55 欧；Les Grandes Places 2021 136 欧；另有 2022 双倍大瓶 273 欧",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=cote+rotie"
+   ],
+   [
+    "西拉 95%、维欧尼 5%；橡木桶 22 个月，新桶 30%；2025–2038 年喝；配牛排、烤鸽、猪里脊",
+    "https://www.lacaveduchateau.com/domaine-jean-michel-gerin-champin-le-seigneur-2022-rouge-vjmgecrchrc22b7ccu1.html"
+   ],
+   [
+    "六代；1983 年买头一块地，1987 年第一瓶；祖父 Marcel、父亲 Alfred；近 20 公顷；2003 年种 La Viallière，坡度约 40%–60%；2020 年决定转有机，2023 年份起认证；Michaël 和 Alexis 管理",
+    "https://domaine-gerin.fr/"
+   ],
+   [
+    "有的梯田不超过六棵藤；引 Gérin 的话：1960 年代一公斤杏子比一升酒贵",
+    "https://fr.wikipedia.org/wiki/C%C3%B4te-r%C3%B4tie_(AOC)"
+   ],
+   [
+    "店页只说酒庄的酒饱满，味道按同类写的",
+    "https://www.lacaveduchateau.com/domaine-jean-michel-gerin-champin-le-seigneur-2022-rouge-vjmgecrchrc22b7ccu1.html"
+   ],
+   [
+    "酒精度是估的，店页和官网没写",
+    ""
+   ]
+  ]
+ },
+ {
+  "rk": [],
+  "shape": "burgundy",
+  "look": "rho",
+  "screw": 0,
+  "seq": null,
+  "id": "w-allemand-cornas",
+  "zh": "阿勒芒 科尔纳斯 夏约",
+  "short": "阿勒芒 夏约",
+  "aka": [
+   "蒂埃里阿勒芒",
+   "阿勒芒 科尔纳斯",
+   "Chaillot"
+  ],
+  "name": "Thierry Allemand Cornas Chaillot",
+  "maker": "Thierry Allemand",
+  "mz": "阿勒芒酒庄",
+  "reg": "fr-rhone-cornas",
+  "cls": "科尔纳斯 AOC",
+  "tier": "名庄",
+  "gr": [
+   "西拉"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "产区规定只许用西拉",
+  "abv": "13–14",
+  "lev": [
+   4,
+   4,
+   3.5,
+   3.5
+  ],
+  "kw": [
+   "黑莓",
+   "樱桃",
+   "紫罗兰",
+   "烟熏",
+   "黑橄榄"
+  ],
+  "depth": 4.5,
+  "vin": 2015,
+  "y0": 2006,
+  "y1": 2022,
+  "type": "rhone-n-top",
+  "now": {
+   "p": 133.33,
+   "c": "GBP",
+   "v": 2015,
+   "d": "2026-12-25",
+   "s": "Farr Vintners（伦敦酒商）",
+   "u": "https://www.farrvintners.com/wine.php?wine=50080",
+   "tx": 0,
+   "k": "英国保税价，整箱折单瓶"
+  },
+  "text": {
+   "one": "科尔纳斯的小酒农，不过滤就装瓶，一瓶上百英镑还论箱卖。",
+   "what": [
+    "蒂埃里·阿勒芒的科尔纳斯常见两款，各用一片地的名字：夏约和雷纳尔。这瓶是夏约。",
+    "他家有很老的藤，收得少，按老办法酿，装瓶不过滤，瓶底有渣很平常。"
+   ],
+   "money": [
+    "2015 年份六瓶一箱 800 英镑，合一瓶 133 英镑，税另算。",
+    "雷纳尔还要贵。同是 2013 年份，夏约一箱 800 英镑，雷纳尔 1,000；雷纳尔的 2010 年份涨到一箱 1,900。"
+   ],
+   "now": [
+    "2015 年白天热、夜里凉，是北罗讷的好年份。现在能喝了，2027 到 2034 年更顺，2040 年以后就别等了。开之前先站一夜，让渣沉下去。"
+   ],
+   "get": "难买。伦敦酒商手里是 2010 到 2015 年的老年份，一箱六瓶起。",
+   "nose": "烟熏和香料冲在前面，跟着是黑莓、樱桃酒、紫罗兰，放一会儿出来点橄榄味。",
+   "mouth": "稠，深色果子像熬过的果酱，涩藏在后头，要过几秒才出来。",
+   "end": "蓝莓那样的甜味留很久，滑滑的。",
+   "cmp": "靓茨伯更重：这瓶轻重、涩、酒劲都低半格，酸一样。黑加仑换成黑莓，烤木头换成烟熏和橄榄。",
+   "land": [
+    "夏约在科尔纳斯靠北的一头，土里有一些白垩，多的还是沙和石头，颜色红褐。雷纳尔是朝阳的花岗岩坡，海拔三百米上下。整个产区就一个村，2024 年只有 163 公顷。"
+   ],
+   "food": [
+    [
+     "孜然烤羊腿",
+     "烟熏味跟炭火味是一家的。"
+    ],
+    [
+     "红烧牛尾",
+     "胶多肉烂，涩味一碰就软了。"
+    ],
+    [
+     "腊肉炒笋",
+     "咸香带烟，跟酒里的烟熏味很像。"
+    ],
+    [
+     "橄榄炖鸡",
+     "酒里有橄榄味，菜里也放几颗。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-clape-cornas",
+     "同村的老庄，更厚更涩，便宜几十英镑"
+    ],
+    [
+     "w-guigal-saint-joseph",
+     "二十来欧，先尝尝北罗讷的西拉"
+    ],
+    [
+     "w-jaboulet-thalabert",
+     "25 欧，轻半格，涩也少一格"
+    ]
+   ],
+   "label": [
+    [
+     "Chaillot",
+     "夏约，地块名"
+    ],
+    [
+     "Reynard",
+     "雷纳尔，他家另一片地，标上写的是它就贵一截"
+    ],
+    [
+     "Cornas",
+     "村名，也是产区名"
+    ],
+    [
+     "Thierry Allemand",
+     "酿酒的人，牌子就是他自己的名字"
+    ]
+   ],
+   "story": [
+    "美国酒铺 Chambers Street 2006 年写过一篇短文，说他已经有了一帮铁杆酒迷，还猜是因为科尔纳斯本来就小，年轻又酿得好的人更少。拿来跟他并排写的，是罗第丘的雅梅。"
+   ],
+   "src": [
+    [
+     "Farr Vintners：夏约 2015 年份",
+     "https://www.farrvintners.com/wine.php?wine=50080"
+    ],
+    [
+     "Farr Vintners：雷纳尔 2013 年份",
+     "https://www.farrvintners.com/wine.php?wine=51712"
+    ],
+    [
+     "Chambers Street Wines：阿勒芒和雅梅",
+     "https://www.chambersstwines.com/blogs/articles/allemand-and-jamet-cornas-and-cote-rotie"
+    ],
+    [
+     "维基百科：科尔纳斯",
+     "https://en.wikipedia.org/wiki/Cornas_AOC"
+    ],
+    [
+     "法文维基百科：科尔纳斯",
+     "https://fr.wikipedia.org/wiki/Cornas_(AOC)"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Farr 夏约 2015 年份 6×75cl 保税，页上两个数 880 和 800 叠着，没写哪个是现价，取低的 800，折 133.33",
+    "https://www.farrvintners.com/wine.php?wine=50080"
+   ],
+   [
+    "Farr 夏约 2013 一箱 800 英镑",
+    "https://www.farrvintners.com/wine.php?wine=51713"
+   ],
+   [
+    "Farr 雷纳尔 2013 一箱 1,000 英镑",
+    "https://www.farrvintners.com/wine.php?wine=51712"
+   ],
+   [
+    "Farr 雷纳尔 2010 一箱 1,900 英镑",
+    "https://www.farrvintners.com/wine.php?wine=46860"
+   ],
+   [
+    "烟熏、香料、黑莓、樱桃利口酒、紫罗兰、橄榄；余味长而滑，涩到后段才出来",
+    "https://www.farrvintners.com/wine.php?wine=50080"
+   ],
+   [
+    "老藤、低产、传统酿法、不过滤；比雅梅更有一批铁杆，因为科尔纳斯小、好的年轻酒农少（2006 年的文章）",
+    "https://www.chambersstwines.com/blogs/articles/allemand-and-jamet-cornas-and-cote-rotie"
+   ],
+   [
+    "夏约在北边，有白垩，以沙和石头为主，红褐色；雷纳尔朝阳，花岗岩，约 300 米",
+    "https://en.wikipedia.org/wiki/Cornas_AOC"
+   ],
+   [
+    "科尔纳斯只许用西拉，单一村，2024 年 163 公顷",
+    "https://fr.wikipedia.org/wiki/Cornas_(AOC)"
+   ],
+   [
+    "酒精度是估的；市面上最新的年份没查到，y1 是估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "rk": [],
+  "shape": "rhone",
+  "look": "rho",
+  "screw": 0,
+  "seq": null,
+  "id": "w-voge-cornas",
+  "zh": "沃日 科尔纳斯",
+  "short": "沃日 科尔纳斯",
+  "aka": [
+   "阿兰沃格",
+   "阿兰沃日",
+   "Les Chailles"
+  ],
+  "name": "Domaine Alain Voge Cornas Les Chailles",
+  "maker": "Domaine Alain Voge",
+  "mz": "沃日酒庄",
+  "reg": "fr-rhone-cornas",
+  "cls": "科尔纳斯 AOC",
+  "tier": "代表",
+  "gr": [
+   "西拉"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2023 年份",
+  "abv": "13–14",
+  "lev": [
+   4,
+   3.5,
+   3.5,
+   3
+  ],
+  "kw": [
+   "覆盆子",
+   "黑加仑",
+   "紫罗兰",
+   "黑胡椒"
+  ],
+  "depth": 4,
+  "vin": 2023,
+  "y0": 2015,
+  "y1": 2023,
+  "type": "rhone-n-top",
+  "win": [
+   2,
+   12
+  ],
+  "winb": "法国酒行 La Cave du Château",
+  "now": {
+   "p": 43,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=cornas"
+  },
+  "ps": [
+   {
+    "p": 40,
+    "c": "EUR",
+    "v": 2023,
+    "d": "2026-12-25",
+    "s": "酒庄官网",
+    "u": "https://www.alain-voge.com/fr/cornas/les-chailles",
+    "k": "运费另算"
+   }
+  ],
+  "text": {
+   "one": "科尔纳斯山脚下的西拉，果味脆，带胡椒，不用等上十年。",
+   "what": [
+    "沃日酒庄在科尔纳斯村，也在隔壁的圣佩雷做白的和起泡的。他家的科尔纳斯分几款，这瓶用山脚的葡萄，藤四十岁上下；再往坡上走，有老藤那款。",
+    "葡萄大半去梗，只靠葡萄皮上自带的酵母发酵，然后在 228 升的旧桶里养 18 个月，新桶一只不用。"
+   ],
+   "money": [
+    "酒庄官网 40 欧，法国的酒行 43 欧，不过官网运费另算。老藤那款官网标 58.5 欧，新桶占一成，养 20 个月，酒庄说能放 20 年。"
+   ],
+   "now": [
+    "法国的酒行说 2023 年份 2025 到 2035 年喝。眼下开了，果子脆，涩还有点紧；2028 到 2032 年会松下来。酒庄也说它是自家科尔纳斯里等得少的。"
+   ],
+   "get": "酒庄官网直接卖，法国的酒行单瓶、大瓶都摆着。",
+   "nose": "覆盆子、黑加仑、紫罗兰，底下压着一层黑胡椒。",
+   "mouth": "果味脆生生的，酸味清楚，涩明显，不苦。",
+   "end": "胡椒的辛味收尾，清爽。",
+   "cmp": "涩跟鲁芬诺公爵珍藏一样，它厚半格，酸和酒劲都少半格。樱桃、烟草换成了覆盆子和胡椒。",
+   "land": [
+    "山脚的花岗岩土比坡上肥，藤长得旺，结得也多一点，所以酒软些、早喝些。村北有座石灰岩山，附近的土里夹着一种很硬的石头疙瘩，叫 chailles，酒名就是这么来的。"
+   ],
+   "food": [
+    [
+     "火腿拼盘",
+     "咸香一引，果味更足。"
+    ],
+    [
+     "小炒黄牛肉",
+     "有辣有香，胡椒味跟得上。"
+    ],
+    [
+     "油淋乳鸽",
+     "皮油肉细，酸能解腻。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-clape-cornas",
+     "同村，整串带梗，又厚又涩，要等"
+    ],
+    [
+     "w-guigal-saint-joseph",
+     "便宜一半，轻半格，涩少半格"
+    ],
+    [
+     "w-saint-cosme-gigondas",
+     "换到南边的歌海娜，一样涩，酒劲大一格"
+    ]
+   ],
+   "label": [
+    [
+     "Les Chailles",
+     "地里的硬石头疙瘩，也是这款的名字"
+    ],
+    [
+     "Les Vieilles Vignes",
+     "老藤，是他家另一款，更贵也更耐放"
+    ],
+    [
+     "Cornas",
+     "村名，这个村只许做西拉红酒"
+    ],
+    [
+     "Agriculture Biologique",
+     "有机，酒庄 2016 年份起有认证"
+    ]
+   ],
+   "story": [
+    "酒庄说自家的历史从 1900 年算起，牌子上的名字是阿兰·沃日。法国的酒行的介绍说，1962 年换他接手，之前家里的酒都交给合作社。后来山坡上荒掉的花岗岩地，酒庄又一块块种了回来。",
+    "2003 年份以前这瓶没有自己的名字，就叫“科尔纳斯”，那年才改叫 Les Chailles。"
+   ],
+   "src": [
+    [
+     "沃日官网：Les Chailles",
+     "https://www.alain-voge.com/fr/cornas/les-chailles"
+    ],
+    [
+     "沃日官网：老藤",
+     "https://www.alain-voge.com/fr/cornas/les-vieilles-vignes"
+    ],
+    [
+     "La Cave du Château：这款酒",
+     "https://www.lacaveduchateau.com/domaine-alain-voge-les-chailles-2023-rouge-vvogecochrc23b7ccu1.html"
+    ],
+    [
+     "La Cave du Château：科尔纳斯标价",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=cornas"
+    ],
+    [
+     "沃日官网",
+     "https://www.alain-voge.com/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "La Cave du Château 标 Les Chailles 2023 75cl 43 欧",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=cornas"
+   ],
+   [
+    "官网 75cl 40 欧含税，运费另算；山脚花岗岩土更肥；藤约 40 岁；大半去梗；228 升旧桶 18 个月，无新桶；2003 年份起叫 Les Chailles；2016 年份起有机认证；10 年陈年潜力",
+    "https://www.alain-voge.com/fr/cornas/les-chailles"
+   ],
+   [
+    "老藤 2023 58.5 欧；20 个月，10% 新桶；可放 20 年",
+    "https://www.alain-voge.com/fr/cornas/les-vieilles-vignes"
+   ],
+   [
+    "2025–2035 年喝；西拉 100%；覆盆子、黑加仑、薰衣草、胡椒；配塞拉诺火腿、烤乳鸽；1962 年接手，此前交合作社",
+    "https://www.lacaveduchateau.com/domaine-alain-voge-les-chailles-2023-rouge-vvogecochrc23b7ccu1.html"
+   ],
+   [
+    "Depuis 1900；做科尔纳斯、圣佩雷（含起泡 Les Bulles d’Alain）",
+    "https://www.alain-voge.com/"
+   ],
+   [
+    "酒精度是估的，官网和店页都没写",
+    ""
+   ]
+  ]
+ },
+ {
+  "rk": [],
+  "shape": "rhone",
+  "look": "rho",
+  "screw": 0,
+  "seq": null,
+  "id": "w-colombo-cornas",
+  "zh": "高隆博 科尔纳斯",
+  "short": "高隆博科尔纳斯",
+  "aka": [
+   "科伦坡",
+   "让吕克高隆博",
+   "让吕克科伦坡"
+  ],
+  "name": "Jean-Luc Colombo Cornas",
+  "maker": "Jean-Luc Colombo",
+  "mz": "让吕克高隆博",
+  "reg": "fr-rhone-cornas",
+  "cls": "科尔纳斯 AOC",
+  "tier": "代表",
+  "gr": [
+   "西拉"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2023 年份",
+  "abv": "13",
+  "lev": [
+   3.5,
+   3.5,
+   3,
+   2.5
+  ],
+  "kw": [
+   "咖啡",
+   "黑加仑",
+   "甘草",
+   "紫罗兰"
+  ],
+  "depth": 4.5,
+  "vin": 2023,
+  "y0": 2016,
+  "y1": 2023,
+  "type": "rhone-n",
+  "now": {
+   "p": 25.89,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "E.Leclerc（法国超市）",
+   "u": "https://www.e.leclerc/fp/vins-jean-luc-colombo-bio-2023-cornas-aop-rouge-75-cl-3760026100784",
+   "k": "促销价"
+  },
+  "text": {
+   "one": "酿酒顾问自己做的科尔纳斯，法国超市圣诞促销不到 26 欧。",
+   "what": [
+    "高隆博两口子原来是替别人出主意的，后来在科尔纳斯买了地，自己也酿。这瓶全是西拉，手工摘，去掉梗，发酵三个星期左右。",
+    "之后在旧橡木桶里待一年，这些桶已经装过 2 到 5 轮酒。桶旧，木头味就淡，果子留得多。标上带有机认证。"
+   ],
+   "money": [
+    "25.89 欧是 E.Leclerc 的圣诞促销价，到 2027 年 1 月 3 日为止。另一家法国的酒行里，科尔纳斯便宜的也要 43 欧，平时买这瓶不一定还是这个数。"
+   ],
+   "now": [
+    "2023 年份想现在开也行，2029 到 2032 年更圆一些。E.Leclerc 说 7 年之内喝，算下来就是 2030 年。存得好也别过 2035 年。"
+   ],
+   "get": "法国 E.Leclerc 网站上就有。他家也做别的产区，看准 Cornas。",
+   "nose": "先是咖啡和黑果子，再有甘草，凑近了是紫罗兰、鸢尾花。",
+   "mouth": "圆的，满口黑加仑，涩有一些，不扎嘴。",
+   "end": "果味和甘草一起退下去。",
+   "cmp": "张裕解百纳也有黑加仑和紫罗兰，酸一样。它厚半格，涩多一整格，酒劲多半格，另外带咖啡味。",
+   "land": [
+    "科尔纳斯的坡从上到下是三样土：高处是花岗岩碎成的沙，中间是老河滩留下的卵石，底下是山上滚落的石灰岩碎块。村子离瓦朗斯七公里，罗讷河右岸。"
+   ],
+   "food": [
+    [
+     "孜然羊肉",
+     "膻味有甘草和咖啡味压着。"
+    ],
+    [
+     "啤酒鸭",
+     "酱香重，咖啡味不会被盖住。"
+    ],
+    [
+     "炖野兔",
+     "野味香重，西拉的黑果子味不怕它。"
+    ],
+    [
+     "红烧狮子头",
+     "肉嫩汁多，圆一点的酒正合适。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-clape-cornas",
+     "同村老派，更厚更涩，得等"
+    ],
+    [
+     "w-chapoutier-les-meysonniers",
+     "便宜几欧，涩少半格，紫罗兰味也有"
+    ],
+    [
+     "w-guigal-saint-joseph",
+     "超市也有，21.95 欧，涩少半格"
+    ]
+   ],
+   "label": [
+    [
+     "Jean-Luc Colombo",
+     "人名，也是牌子"
+    ],
+    [
+     "Cornas",
+     "科尔纳斯村，这个村的红酒全用西拉"
+    ],
+    [
+     "Bio",
+     "有机"
+    ],
+    [
+     "HVE 3",
+     "法国的环保种植认证"
+    ]
+   ],
+   "story": [
+    "让-吕克·高隆博是马赛人，在蒙彼利埃大学拿了两张文凭，一张药学，一张酿酒。1984 年他跟太太安妮在科尔纳斯开了间酿酒咨询所，起初还是副业。1987 年，两人在村里买下八公顷葡萄园。后来科尔纳斯兴起果味更足的做法，他带的头。"
+   ],
+   "src": [
+    [
+     "E.Leclerc：标价和介绍",
+     "https://www.e.leclerc/fp/vins-jean-luc-colombo-bio-2023-cornas-aop-rouge-75-cl-3760026100784"
+    ],
+    [
+     "英文维基百科：高隆博",
+     "https://en.wikipedia.org/wiki/Jean-Luc_Colombo"
+    ],
+    [
+     "英文维基百科：科尔纳斯",
+     "https://en.wikipedia.org/wiki/Cornas_AOC"
+    ],
+    [
+     "法文维基百科：科尔纳斯",
+     "https://fr.wikipedia.org/wiki/Cornas_(AOC)"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "E.Leclerc 标 2023 年份 75cl 25.89 欧，CAVE DE NOËL 促销到 2027-01-03",
+    "https://www.e.leclerc/fp/vins-jean-luc-colombo-bio-2023-cornas-aop-rouge-75-cl-3760026100784"
+   ],
+   [
+    "酒精度 13；西拉；手工采，去梗，约 3 周；装过 2–5 轮酒的旧橡木桶（fûts de 2 à 5 vins）1 年；有机，HVE3；最多存 7 年；配羊肉、野味",
+    "https://www.e.leclerc/fp/vins-jean-luc-colombo-bio-2023-cornas-aop-rouge-75-cl-3760026100784"
+   ],
+   [
+    "咖啡、黑果、甘草、紫罗兰、鸢尾、黑加仑；饱满圆润；颜色深",
+    "https://www.e.leclerc/fp/vins-jean-luc-colombo-bio-2023-cornas-aop-rouge-75-cl-3760026100784"
+   ],
+   [
+    "马赛人，药学和酿酒学位都是蒙彼利埃大学的；1984 年与妻子 Anne 开咨询公司；1987 年在科尔纳斯买约 8 公顷",
+    "https://en.wikipedia.org/wiki/Jean-Luc_Colombo"
+   ],
+   [
+    "推动果味更足的风格",
+    "https://en.wikipedia.org/wiki/Cornas_AOC"
+   ],
+   [
+    "科尔纳斯三类土；离瓦朗斯 7 公里；只许西拉",
+    "https://fr.wikipedia.org/wiki/Cornas_(AOC)"
+   ],
+   [
+    "别家科尔纳斯 43 欧起",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=cornas"
+   ],
+   [
+    "名单写的 Terres Brûlées、Les Ruchets 没查到；超市页只写 Cornas，没写是哪一款，官网几个网址都打不开",
+    "https://www.e.leclerc/fp/vins-jean-luc-colombo-bio-2023-cornas-aop-rouge-75-cl-3760026100784"
+   ]
+  ]
+ },
+ {
+  "rk": [],
+  "shape": "burgundy",
+  "look": "rho",
+  "screw": 0,
+  "seq": null,
+  "id": "w-gonon-saint-joseph",
+  "zh": "戈农 圣约瑟夫",
+  "short": "戈农 圣约瑟夫",
+  "aka": [
+   "皮埃尔戈农",
+   "贡农"
+  ],
+  "name": "Pierre Gonon Saint-Joseph Rouge",
+  "maker": "Domaine Pierre Gonon",
+  "mz": "戈农酒庄",
+  "reg": "fr-rhone-saint-joseph",
+  "cls": "圣约瑟夫 AOC",
+  "tier": "名庄",
+  "gr": [
+   "西拉"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "伦敦酒商页上 2023 年份",
+  "abv": "12.5–13.5",
+  "lev": [
+   3.5,
+   3,
+   3.5,
+   3
+  ],
+  "kw": [
+   "玫瑰",
+   "桑葚",
+   "黑加仑",
+   "黑胡椒"
+  ],
+  "depth": 4,
+  "vin": 2023,
+  "y0": 2010,
+  "y1": 2023,
+  "type": "rhone-n-top",
+  "win": [
+   6,
+   20
+  ],
+  "winb": "Wine Advocate 酒评（Farr Vintners 页上引的）",
+  "now": {
+   "p": 83.33,
+   "c": "GBP",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "Farr Vintners（伦敦酒商）",
+   "u": "https://www.farrvintners.com/wine.php?wine=115800",
+   "tx": 0,
+   "k": "英国保税价，整箱折单瓶"
+  },
+  "text": {
+   "one": "圣约瑟夫多是二三十欧的酒，戈农兄弟这瓶在伦敦要八十多英镑。",
+   "what": [
+    "让和皮埃尔兄弟俩当家，十公顷上下的地，分在莫夫、图尔农和圣让德米佐勒三个村。家里 1950 年代开始在莫夫种葡萄。",
+    "地按有机种，酒养在 600 升的旧橡木桶里，桶大又旧，木头味很少。带不带梗，两份酒评说的不一样：一份说多半去梗，一份说 2023 年份有八成葡萄整串下缸。"
+   ],
+   "money": [
+    "伦敦酒商 12 瓶一箱卖 1,000 英镑，2022 和 2023 年份同价，合一瓶 83 英镑，不含税。同是圣约瑟夫，吉佳乐那瓶才 21.95 欧。",
+    "老年份更贵，2016 年份六瓶就要 690 英镑。"
+   ],
+   "now": [
+    "2023 年份偏轻、偏鲜。两份酒评说法不一：一份说 2025 年就能喝，一份说等到 2029 年，喝到 2043 年。求稳就 2033 到 2039 年间开。"
+   ],
+   "get": "伦敦酒商一卖就是 12 瓶一箱，想买单瓶得去别家碰。",
+   "nose": "玫瑰和桑葚很香，还有黑加仑、一点胡椒。",
+   "mouth": "不算厚，黑樱桃味，涩细，收得有点紧，还年轻。",
+   "end": "留得久，胡椒和紫罗兰味，带一丝野味。",
+   "cmp": "吉佳乐罗讷河谷红也是黑加仑加胡椒，一样厚、一样涩。它的酸多半格，酒劲少一整格，还多了玫瑰香。",
+   "land": [
+    "现在叫圣约瑟夫的酒，早先就叫“莫夫的酒”。圣约瑟夫本来是图尔农南边一片十来公顷的坡，17 世纪归耶稣会的修士，后来才成了整个产区的名字。"
+   ],
+   "food": [
+    [
+     "葱油鸡",
+     "鸡肉清淡，玫瑰香闻得清楚。"
+    ],
+    [
+     "京酱肉丝",
+     "甜面酱的甜和桑葚味接得上。"
+    ],
+    [
+     "炭烤羊排",
+     "撒点胡椒就够，跟酒里的味道一样。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-guigal-saint-joseph",
+     "同产区，21.95 欧，厚薄差不多"
+    ],
+    [
+     "w-jaboulet-thalabert",
+     "25 欧，也是紫罗兰和胡椒，酒劲小半格"
+    ],
+    [
+     "w-clape-cornas",
+     "差不多的价，更厚，涩多一格半"
+    ]
+   ],
+   "label": [
+    [
+     "Saint-Joseph",
+     "圣约瑟夫，产区名"
+    ],
+    [
+     "Pierre Gonon",
+     "家里的名字，现在兄弟俩里也有一个叫皮埃尔"
+    ],
+    [
+     "Mauves",
+     "莫夫，酒庄所在的村"
+    ],
+    [
+     "Rouge",
+     "红的。同一个标也有白的，别拿错"
+    ]
+   ],
+   "story": [
+    "有位老酒农叫雷蒙·特罗拉，在这一带名气很大。2011 年，戈农兄弟买下他的老葡萄园，里头有 1915 年种在圣埃皮讷坡上的老藤。如今这瓶红酒，主要就靠这批老藤的葡萄。"
+   ],
+   "src": [
+    [
+     "Farr Vintners：2023 年份",
+     "https://www.farrvintners.com/wine.php?wine=115800"
+    ],
+    [
+     "Farr Vintners：2022 年份",
+     "https://www.farrvintners.com/wine.php?wine=111542"
+    ],
+    [
+     "维基百科：圣约瑟夫",
+     "https://fr.wikipedia.org/wiki/Saint-joseph_(AOC)"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Farr 2023 年份 12×75cl 1,000 英镑保税，折 83.33",
+    "https://www.farrvintners.com/wine.php?wine=115800"
+   ],
+   [
+    "Farr 2022 年份 12×75cl 1,000 英镑保税",
+    "https://www.farrvintners.com/wine.php?wine=111542"
+   ],
+   [
+    "Farr 2016 年份 6×75cl 690 英镑",
+    "https://www.farrvintners.com/winelist.php?region=7"
+   ],
+   [
+    "Jean 和 Pierre Gonon；1950 年代在 Mauves 开始；约 10 公顷；2011 年买 Raymond Trollat 老藤，含 1915 年 Saint-Épine 的 Aubert 老藤；有机，天然酵母，600 升旧桶；Dunnuck 说多去梗，Wine Advocate 说 2023 年份 80% 整串",
+    "https://www.farrvintners.com/wine.php?wine=115800"
+   ],
+   [
+    "适饮期两说：2029–2043（Wine Advocate），2025–2035",
+    "https://www.farrvintners.com/wine.php?wine=115800"
+   ],
+   [
+    "玫瑰、桑葚、黑加仑、香料；黑樱桃、胡椒、紫罗兰、野味；2023 年份偏轻鲜",
+    "https://www.farrvintners.com/wine.php?wine=115800"
+   ],
+   [
+    "圣约瑟夫早先以 Mauves 出名；耶稣会；图尔农南边约十公顷",
+    "https://fr.wikipedia.org/wiki/Saint-joseph_(AOC)"
+   ],
+   [
+    "吉佳乐圣约瑟夫 21.95 欧（本站已有的一款）",
+    "https://www.e.leclerc/fp/e-guigal-2022-saint-joseph-aop-rouge-75-cl-3536650901000"
+   ],
+   [
+    "酒精度是估的，页上没写",
+    ""
+   ]
+  ]
+ },
+ {
+  "rk": [],
+  "shape": "burgundy",
+  "look": "rho",
+  "screw": 0,
+  "seq": null,
+  "id": "w-cuilleron-saint-joseph",
+  "zh": "屈勒龙 圣约瑟夫",
+  "short": "屈勒龙圣约瑟夫",
+  "aka": [
+   "古耶隆",
+   "伊夫屈勒龙",
+   "伊夫古耶隆",
+   "Les Serines"
+  ],
+  "name": "Yves Cuilleron Saint-Joseph Les Serines",
+  "maker": "Yves Cuilleron",
+  "mz": "屈勒龙酒庄",
+  "reg": "fr-rhone-saint-joseph",
+  "cls": "圣约瑟夫 AOC",
+  "tier": "代表",
+  "gr": [
+   "西拉"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "酒庄和法国酒行都这么写",
+  "abv": "12.5–13.5",
+  "lev": [
+   3,
+   2.5,
+   3.5,
+   3
+  ],
+  "kw": [
+   "黑樱桃",
+   "紫罗兰",
+   "黑胡椒"
+  ],
+  "depth": 4,
+  "vin": 2023,
+  "y0": 2015,
+  "y1": 2023,
+  "type": "rhone-n",
+  "win": [
+   0,
+   7
+  ],
+  "winb": "法国酒行 La Cave du Château",
+  "now": {
+   "p": 44,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=cuilleron"
+  },
+  "text": {
+   "one": "屈勒龙家三款圣约瑟夫红里挑老藤的那一款，不厚，涩也轻。",
+   "what": [
+    "伊夫·屈勒龙在圣约瑟夫有 21 公顷红葡萄，出三款红酒。北边几块地兑的叫 Les Pierres Sèches，只用沙瓦奈村的叫 Cavanos。",
+    "这一款 Les Serines 专挑好地块和老藤。Serine 是当地人对西拉的叫法，他从自家老藤里挑好的剪枝，再接着种下去。"
+   ],
+   "money": [
+    "2023 和 2021 两个年份，法国的酒行都标 44 欧。同一家店里，他家的罗第丘 2023 年份 61 欧，多花 17 欧就跨到名气更大的产区了。"
+   ],
+   "now": [
+    "法国的酒行写的是 2023 到 2030 年喝。现在开正是时候，果子鲜，涩也不重。图鲜就 2028 年以前喝，别把它当能压箱底的酒。"
+   ],
+   "get": "法国的酒行没现货，得先订，六个工作日内到店里取。",
+   "nose": "黑樱桃，带一点紫罗兰和胡椒。",
+   "mouth": "果子熟，涩细，身子不重，酸让它喝着清爽。",
+   "end": "胡椒味淡淡地留一会儿。",
+   "cmp": "喝路易亚都的黑皮诺，想再浓一点，可以试它：酸一样，厚一整格，涩和酒劲只多半格，红果子换成黑樱桃。",
+   "land": [
+    "屈勒龙起家的地有一部分在沙瓦奈，圣约瑟夫的北头，花岗岩里夹着亮晶晶的云母。这里跟孔德里约重叠，种白葡萄能标孔德里约，种红的就标圣约瑟夫。"
+   ],
+   "food": [
+    [
+     "香肠焖饭",
+     "香肠咸香出油，酸一冲就不腻。"
+    ],
+    [
+     "口水鸡",
+     "微辣带麻，涩不重，不会打架。"
+    ],
+    [
+     "煎鸭胸",
+     "鸭皮有油，酸来得正好。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-guigal-saint-joseph",
+     "便宜一半，厚半格，木头味重"
+    ],
+    [
+     "w-chapoutier-les-meysonniers",
+     "对岸的西拉，21 欧，稍厚一点"
+    ],
+    [
+     "w-jadot-bourgogne",
+     "想再轻一格，就喝它"
+    ]
+   ],
+   "label": [
+    [
+     "Les Serines",
+     "这一款的名字，当地话里的西拉"
+    ],
+    [
+     "Les Pierres Sèches",
+     "他家另一款，北边几块地兑的"
+    ],
+    [
+     "Saint-Joseph",
+     "圣约瑟夫，产区名"
+    ],
+    [
+     "Yves Cuilleron",
+     "庄主的名字"
+    ]
+   ],
+   "story": [
+    "酒庄是祖父克洛德 1920 年办的，1960 年传给叔叔安托万。1987 年伊夫接过来，手里只有三公顷半。那时候荒掉的地没人要，还便宜，他一块块买下来，现在有 77 公顷，从罗第丘一直到圣佩雷都有地。"
+   ],
+   "src": [
+    [
+     "屈勒龙官网：各产区的酒",
+     "https://www.cuilleron.com/fr/appellations"
+    ],
+    [
+     "屈勒龙官网：来历",
+     "https://www.cuilleron.com/fr/histoire-de-cave-cuilleron"
+    ],
+    [
+     "La Cave du Château：这款酒",
+     "https://www.lacaveduchateau.com/domaine-yves-cuilleron-les-serines-2023-rouge-vcuilsjserc23b7ccu1.html"
+    ],
+    [
+     "La Cave du Château：标价",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=cuilleron"
+    ],
+    [
+     "维基百科：圣约瑟夫",
+     "https://fr.wikipedia.org/wiki/Saint-joseph_(AOC)"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "La Cave du Château 标 Les Serines 2023、2021 75cl 都是 44 欧；罗第丘 Madinière 2023 61 欧",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=cuilleron"
+   ],
+   [
+    "圣约瑟夫红 21 公顷；三款红都是西拉 100%；Les Serines 选好地块、老藤，serine 选择性留种",
+    "https://www.cuilleron.com/fr/appellations"
+   ],
+   [
+    "1920 年 Claude 创立，1960 年叔叔 Antoine，1987 年 Yves 接手，3.5 公顷",
+    "https://www.cuilleron.com/fr/histoire-de-cave-cuilleron"
+   ],
+   [
+    "现有 77 公顷，早年收了许多荒掉的地，当时还便宜；2023–2030 年喝；店里无现货，可订，6 个工作日内",
+    "https://www.lacaveduchateau.com/domaine-yves-cuilleron-les-serines-2023-rouge-vcuilsjserc23b7ccu1.html"
+   ],
+   [
+    "沙瓦奈也在孔德里约产区里（1987 年接手时的地在孔德里约和沙瓦奈，见官网来历页）",
+    "https://fr.wikipedia.org/wiki/Saint-joseph_(AOC)"
+   ],
+   [
+    "Cavanos 在沙瓦奈，花岗岩含白云母，黑樱桃味，配香肠烩饭（官网该页混进了赌博网站的外链，没放进 src）",
+    "https://www.cuilleron.com/fr/product/2/rouge/23/saint-joseph-rouge"
+   ],
+   [
+    "店页只说是精细一路的西拉，味道按同类写的",
+    "https://www.lacaveduchateau.com/domaine-yves-cuilleron-les-serines-2023-rouge-vcuilsjserc23b7ccu1.html"
+   ],
+   [
+    "名单上的 Les Pierres Sèches 没查到价，换成 Les Serines",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=cuilleron"
+   ],
+   [
+    "酒精度是估的，店页没写",
+    ""
+   ]
+  ]
+ },
+ {
+  "rk": [],
+  "shape": "rhone",
+  "look": "rho",
+  "screw": 0,
+  "seq": null,
+  "id": "w-pegau-reservee",
+  "zh": "佩高 珍藏",
+  "short": "佩高 珍藏",
+  "aka": [
+   "贝高",
+   "佩古",
+   "佩高酒庄 教皇新堡"
+  ],
+  "name": "Domaine du Pégau Châteauneuf-du-Pape Cuvée Réservée Rouge",
+  "maker": "Domaine du Pégau",
+  "mz": "佩高酒庄",
+  "reg": "fr-rhone-chateauneuf",
+  "cls": "教皇新堡 AOC",
+  "tier": "名庄",
+  "gr": [
+   "歌海娜",
+   "西拉",
+   "慕合怀特"
+  ],
+  "abv": "14–15",
+  "lev": [
+   4.5,
+   4,
+   3,
+   4.5
+  ],
+  "kw": [
+   "熟樱桃",
+   "干草药",
+   "皮革",
+   "黑胡椒"
+  ],
+  "depth": 4,
+  "vin": 2023,
+  "y0": 2003,
+  "y1": 2023,
+  "type": "cdp",
+  "now": {
+   "p": 48,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "酒庄官网",
+   "u": "https://pegau.com/boutique-chateau-domaine-pegau/",
+   "tx": 0,
+   "k": "条款写不含税"
+  },
+  "ps": [
+   {
+    "p": 55,
+    "c": "EUR",
+    "v": 2022,
+    "d": "2026-12-25",
+    "s": "酒庄官网",
+    "u": "https://pegau.com/boutique-chateau-domaine-pegau/",
+    "tx": 0,
+    "k": "条款写不含税"
+   },
+   {
+    "p": 98.99,
+    "c": "USD",
+    "d": "2026-12-25",
+    "s": "ABC Fine Wine & Spirits（美国佛州连锁）",
+    "u": "https://abcfws.com/domaine-du-pegau-chateauneuf-du-pape-cuvee-reservee-rouge/311355",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "葡萄连梗一起酿、在老木桶里养两年的教皇新堡，又厚又涩。",
+   "what": [
+    "佩高是费罗家的庄子，教皇新堡的红葡萄有 21 公顷。主角是歌海娜，再兑西拉、慕合怀特，剩下的零碎品种一起凑齐 13 种。",
+    "葡萄整串下缸，几个品种在水泥缸里一块儿发酵，再倒进大木桶。桶的年纪从二十岁到一百多岁都有，酒至少待两年。"
+   ],
+   "money": [
+    "酒庄官网上 2023、2021 年份 48 欧，2022 年份 55 欧，条款里写的是不含税价。美国佛罗里达的连锁店卖 98.99 美元，没标年份，也没算税，贵出一大截。"
+   ],
+   "now": [
+    "2023 年份 2026 年起可以开，带梗酿的酒年轻时涩得明显，先醒一个小时。2031 到 2036 年喝更舒服，放到 2040 年为止。"
+   ],
+   "get": "酒庄自己的网店卖，三个年份随便挑，美国也有连锁店在卖。",
+   "nose": "熟樱桃、干草药，放一阵子出来皮革味。",
+   "mouth": "厚，酒劲足，涩抓舌头，草药味从头跟到尾。",
+   "end": "嗓子发热，留着胡椒和一点甘草。",
+   "cmp": "奔富 389 跟它一样厚，酸也一样，涩和酒劲它再多半格。389 是甜甜的椰子巧克力，它是草药加皮革，不甜。",
+   "land": [
+    "佩高的地散在好些地方，拉克劳、皮尼昂、索利蒂德都有。卵石地上的歌海娜浓，能放；沙地出来的细，涩也软；黏土加砂岩那种，铁多。几样兑到一瓶里，厚的细的都占一点。"
+   ],
+   "food": [
+    [
+     "手抓羊肉",
+     "肉肥味足，正需要涩来解腻。"
+    ],
+    [
+     "普罗旺斯炖牛肉",
+     "本地菜，草药味和酒里的一样。"
+    ],
+    [
+     "卤牛腱",
+     "香料多，跟胡椒味顺。"
+    ],
+    [
+     "小龙虾（别配）",
+     "又辣又咸，酒劲大，越喝越烧。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-guigal-chateauneuf",
+     "35.8 欧，轻半格，涩少一整格"
+    ],
+    [
+     "w-la-fiole-du-pape",
+     "买来就能开的教皇新堡，软得多"
+    ],
+    [
+     "w-beaucastel",
+     "也是十三种葡萄，贵一倍，涩少半格"
+    ]
+   ],
+   "label": [
+    [
+     "Pégau",
+     "佩高，酒庄名"
+    ],
+    [
+     "Cuvée Réservée",
+     "珍藏款，这一瓶的名字"
+    ],
+    [
+     "Châteauneuf-du-Pape",
+     "教皇新堡，意思是教皇的新城堡"
+    ],
+    [
+     "Château Pegau",
+     "同一家在索尔格买的另一处庄子，酒便宜得多"
+    ]
+   ],
+   "story": [
+    "1964 年，保罗·费罗头一回把酒装瓶写上自己的名字，一年两千来瓶。1987 年，女儿洛朗丝跟父母一起另立门户，地只有五公顷，起名佩高，那是 14 世纪教皇还住在阿维尼翁时用的一种酒壶。"
+   ],
+   "src": [
+    [
+     "佩高官网：来历",
+     "https://pegau.com/histoire-domaine-chateau/"
+    ],
+    [
+     "佩高官网：怎么酿",
+     "https://pegau.com/savoir-faire-traditionnel/"
+    ],
+    [
+     "佩高官网：地",
+     "https://pegau.com/terroir-chateauneuf-du-pape/"
+    ],
+    [
+     "佩高网店",
+     "https://pegau.com/boutique-chateau-domaine-pegau/"
+    ],
+    [
+     "ABC Fine Wine：标价",
+     "https://abcfws.com/domaine-du-pegau-chateauneuf-du-pape-cuvee-reservee-rouge/311355"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "酒庄网店标 2023 年份 48 欧、2022 年份 55 欧、2021 年份 48 欧；没写瓶子大小，按 75cl 算",
+    "https://pegau.com/boutique-chateau-domaine-pegau/"
+   ],
+   [
+    "销售条款写“价格不含税”",
+    "https://pegau.com/conditions-generales-de-vente/"
+   ],
+   [
+    "ABC 标 98.99 美元，750 毫升，没标年份",
+    "https://abcfws.com/domaine-du-pegau-chateauneuf-du-pape-cuvee-reservee-rouge/311355"
+   ],
+   [
+    "13 种葡萄兑的，歌海娜、西拉、慕合怀特为主，没写比例",
+    "https://pegau.com/p/cuvee-reservee-rouge-2023/"
+   ],
+   [
+    "整串不去梗；水泥缸里几种葡萄一起发酵；二十年到一百多年的大木桶，红的至少两年",
+    "https://pegau.com/savoir-faire-traditionnel/"
+   ],
+   [
+    "1964 年 Paul Féraud 约 2000 瓶；1987 年 Laurence 与父母 Paul、Odette 建庄，5 公顷；Pégau 是 14 世纪陶壶；教皇新堡红 21 公顷；2012 年买 41 公顷叫 Château Pegau",
+    "https://pegau.com/histoire-domaine-chateau/"
+   ],
+   [
+    "卵石、沙、黏土加砂岩三类土",
+    "https://pegau.com/terroir-chateauneuf-du-pape/"
+   ],
+   [
+    "店页没有口味描述，味道按同类写的",
+    "https://pegau.com/p/cuvee-reservee-rouge-2023/"
+   ],
+   [
+    "酒精度是估的，官网没写",
+    ""
+   ]
+  ]
+ },
+ {
+  "rk": [],
+  "shape": "rhone",
+  "look": "rho",
+  "screw": 0,
+  "seq": null,
+  "id": "w-janasse-cdp",
+  "zh": "贾纳斯 教皇新堡",
+  "short": "贾纳斯教皇新堡",
+  "aka": [
+   "贾纳斯",
+   "佳娜丝",
+   "嘉娜斯"
+  ],
+  "name": "Domaine de la Janasse Châteauneuf-du-Pape Rouge",
+  "maker": "Domaine de la Janasse",
+  "mz": "贾纳斯酒庄",
+  "reg": "fr-rhone-chateauneuf",
+  "cls": "教皇新堡 AOC",
+  "tier": "名庄",
+  "gr": [
+   "歌海娜",
+   "西拉",
+   "慕合怀特",
+   "神索"
+  ],
+  "pct": [
+   65,
+   20,
+   10,
+   5
+  ],
+  "pctv": "法国酒行页上 2022 年份",
+  "abv": "14–15",
+  "lev": [
+   4.5,
+   3,
+   3,
+   4.5
+  ],
+  "kw": [
+   "黑莓",
+   "黑加仑",
+   "紫罗兰"
+  ],
+  "depth": 4,
+  "vin": 2022,
+  "y0": 2007,
+  "y1": 2022,
+  "type": "cdp",
+  "win": [
+   3,
+   13
+  ],
+  "winb": "法国酒行 La Cave du Château",
+  "now": {
+   "p": 47,
+   "c": "EUR",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=janasse"
+  },
+  "text": {
+   "one": "老藤歌海娜打底的教皇新堡，黑莓加紫罗兰味，又浓又滑。",
+   "what": [
+    "贾纳斯是萨邦家的庄子，在库尔泰宗镇。他家的教皇新堡红酒分好几款，这瓶是普通款，几个品种兑的。",
+    "歌海娜占 65%，西拉 20%，主要在大木桶里养。桶大，木头味进得少，果子留得住。"
+   ],
+   "money": [
+    "2022 年份 47 欧，大瓶 99 欧。往上走是 Chaupin，全用沙地上的歌海娜，2021 年份 72 欧。再往上还有老藤款和 XXL。"
+   ],
+   "now": [
+    "法国的酒行给的日子是 2025 到 2035 年。2022 年又热又旱，酒偏浓，先醒一个小时；2028 到 2032 年喝，浓劲会顺下来。"
+   ],
+   "get": "法国的酒行有现成的，单瓶和 1.5 升大瓶都卖。",
+   "nose": "黑莓、黑加仑，紫罗兰味很清楚。",
+   "mouth": "很浓，也滑，熟果子味重，涩被果味盖住一半。",
+   "end": "果味留得长，最后有点热。",
+   "cmp": "爱喝黄尾袋鼠那股熟果子味的，可以试试它：果味一样足，厚一格半，涩多一格，酒劲大一格半。",
+   "land": [
+    "葡萄一部分种在沙地，一部分种在大圆石头地。沙地排水快，出来的酒细、软；圆石头地出来的浓。这瓶两样都掺。Chaupin 那块沙地上，有些藤是 1912 年种的。"
+   ],
+   "food": [
+    [
+     "红烧排骨",
+     "甜咸口，熟果子味接得上。"
+    ],
+    [
+     "酱爆鸭丁",
+     "酱香浓，酒也浓，分量相当。"
+    ],
+    [
+     "烤羊肩",
+     "肥瘦都有，酒劲压得住膻。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-guigal-chateauneuf",
+     "便宜十来欧，轻半格，涩一样"
+    ],
+    [
+     "w-clos-des-papes",
+     "贵一倍，涩多半格，草药味重"
+    ],
+    [
+     "w-perrin-vinsobres",
+     "不到 15 欧，也有黑加仑和紫罗兰"
+    ]
+   ],
+   "label": [
+    [
+     "La Janasse",
+     "贾纳斯，酒庄名"
+    ],
+    [
+     "Chaupin",
+     "全用歌海娜的那款，别拿成这一瓶"
+    ],
+    [
+     "Vieilles Vignes",
+     "老藤款，更贵更耐放"
+    ],
+    [
+     "Grenache",
+     "歌海娜，这瓶的主角"
+    ]
+   ],
+   "story": [
+    "1973 年，埃梅和海伦·萨邦办起酒庄。后来克里斯托夫和伊莎贝尔兄妹接过来，现在又添了朱丽叶，她是克里斯托夫的大女儿。"
+   ],
+   "src": [
+    [
+     "贾纳斯官网",
+     "https://www.lajanasse.com/"
+    ],
+    [
+     "贾纳斯官网：教皇新堡",
+     "https://www.lajanasse.com/chateauneuf-du-pape-2/"
+    ],
+    [
+     "La Cave du Château：这款酒",
+     "https://www.lacaveduchateau.com/domaine-de-la-janasse-2022-rouge-vjanachnprc22b7ccu1.html"
+    ],
+    [
+     "La Cave du Château：标价",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=janasse"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "La Cave du Château 标 2022 年份 75cl 47 欧，大瓶 99 欧；Chaupin 2021 72 欧",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=janasse"
+   ],
+   [
+    "歌海娜 65%、西拉 20%、慕合怀特 10%、神索 5%；黑莓、黑加仑、紫罗兰；2025–2035 年喝",
+    "https://www.lacaveduchateau.com/domaine-de-la-janasse-2022-rouge-vjanachnprc22b7ccu1.html"
+   ],
+   [
+    "老藤歌海娜为主，沙和卵石，主要在大木桶里养；黑果、紫罗兰，滑，留得久；Chaupin 100% 歌海娜，沙地，部分 1912 年种",
+    "https://www.lajanasse.com/chateauneuf-du-pape-2/"
+   ],
+   [
+    "1973 年起；Aimé 和 Hélène Sabon 创立；Christophe 和 Isabelle 兄妹经营；Juliette 是 Christophe 长女；库尔泰宗",
+    "https://www.lajanasse.com/"
+   ],
+   [
+    "XXL 和老藤款在 Farr 的单子上",
+    "https://www.farrvintners.com/winelist.php?region=7"
+   ],
+   [
+    "酒精度是估的，店页没写",
+    ""
+   ]
+  ]
+ },
+ {
+  "rk": [],
+  "shape": "rhone",
+  "look": "rho",
+  "screw": 0,
+  "seq": null,
+  "id": "w-nerthe-cdp",
+  "zh": "奈尔特 教皇新堡",
+  "short": "奈尔特教皇新堡",
+  "aka": [
+   "拉内特",
+   "娜特",
+   "拉奈特城堡",
+   "奈尔特酒庄"
+  ],
+  "name": "Château La Nerthe Châteauneuf-du-Pape Rouge",
+  "maker": "Château La Nerthe",
+  "mz": "奈尔特酒庄",
+  "reg": "fr-rhone-chateauneuf",
+  "cls": "教皇新堡 AOC",
+  "tier": "代表",
+  "gr": [
+   "歌海娜",
+   "西拉",
+   "慕合怀特",
+   "神索"
+  ],
+  "pct": [
+   37,
+   29,
+   25,
+   7
+  ],
+  "pctv": "2016 年份，另有 2% 别的品种",
+  "abv": "15",
+  "lev": [
+   4,
+   3.5,
+   3,
+   5
+  ],
+  "kw": [
+   "黑加仑",
+   "黑樱桃",
+   "皮革",
+   "胡椒",
+   "甘草"
+  ],
+  "depth": 4.5,
+  "vin": 2016,
+  "y0": 2010,
+  "y1": 2023,
+  "type": "cdp",
+  "win": [
+   2,
+   14
+  ],
+  "winb": "Farr Vintners 页上引的酒评",
+  "now": {
+   "p": 35,
+   "c": "GBP",
+   "v": 2016,
+   "d": "2026-12-25",
+   "s": "Farr Vintners（伦敦酒商）",
+   "u": "https://www.farrvintners.com/wine.php?wine=96973",
+   "tx": 0,
+   "k": "英国保税价，整箱折单瓶"
+  },
+  "ps": [
+   {
+    "p": 100,
+    "c": "EUR",
+    "v": 2016,
+    "d": "2026-12-25",
+    "s": "酒庄官网",
+    "u": "https://www.domainesrichard.fr/chateau-la-nerthe/boutique/"
+   }
+  ],
+  "text": {
+   "one": "带城堡的教皇新堡老庄，酒色深，有皮革和草药味，酒劲到了 15 度。",
+   "what": [
+    "奈尔特 1985 年起归里夏尔家族，葡萄园从 60 公顷扩到了 90 公顷。1998 年拿到有机认证。",
+    "歌海娜在这儿只占三成多，西拉、慕合怀特加起来过半，跟别家让歌海娜挑大梁不一样。所以颜色深，涩也多一点。"
+   ],
+   "money": [
+    "同是 2016 年份，两个价差得远：伦敦酒商六瓶一箱 210 英镑，合一瓶 35 英镑，没加税；酒庄官网上单瓶 100 欧，含税，是庄里自己留着的老酒。"
+   ],
+   "now": [
+    "2016 年日头暖、夜里凉，在南罗讷是好年份。伦敦酒商引的酒评说 2018 到 2030 年喝，现在开刚好。放了十年，瓶底可能有渣，慢点倒。"
+   ],
+   "get": "伦敦酒商卖整箱，酒庄官网能单买。官网上还列着 2021 到 2023 年份。",
+   "nose": "黑加仑、熟透的黑樱桃，还有新皮子味、胡椒和干草药。",
+   "mouth": "厚，味道集中，15 度的酒劲喝得出来。",
+   "end": "樱桃味里带一点烤木头和香草。",
+   "cmp": "瑞格尔侯爵珍藏也带香草和木头味。它厚半格，涩多半格，酸少半格，酒劲再大一格，樱桃换成黑的。",
+   "land": [
+    "教皇新堡的地拢共三千一百多公顷，分在五个镇上。卵石、砾石、沙、黏土都有。大圆石头白天吸热，夜里慢慢放，像铺了一地暖水袋。"
+   ],
+   "food": [
+    [
+     "红酒烩牛肉",
+     "酱汁浓，酒也得浓才跟得上。"
+    ],
+    [
+     "梅菜扣肉",
+     "肥肉和咸菜，正好用酒劲冲一冲。"
+    ],
+    [
+     "三分熟牛排",
+     "肉汁多，涩就不那么显了。"
+    ],
+    [
+     "烧茄子",
+     "油润，不吃肉的人也有得配。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-guigal-chateauneuf",
+     "歌海娜占七成的教皇新堡，好找，涩少半格"
+    ],
+    [
+     "w-vieux-telegraphe",
+     "也是 15 度，厚半格，酸更低"
+    ],
+    [
+     "w-saint-cosme-gigondas",
+     "换个产区，厚和涩一样，酒劲小一格"
+    ]
+   ],
+   "label": [
+    [
+     "Château La Nerthe",
+     "奈尔特城堡，酒庄名"
+    ],
+    [
+     "Cuvée des Cadettes",
+     "他家另一款教皇新堡，别看混"
+    ],
+    [
+     "Mis en bouteille au château",
+     "在酒庄里装的瓶"
+    ],
+    [
+     "15% vol",
+     "酒精度，2016 年份写的就是 15"
+    ]
+   ],
+   "story": [
+    "1560 年，图勒·德·维勒弗朗什家买下这里，18 世纪在中世纪酒窖上头盖了城堡。1943 年，德国人占过这里。",
+    "1877 年，葡萄根瘤蚜把园子毁了，少校约瑟夫·杜科斯接手，出钱重种、嫁接。村子原来叫 Châteauneuf-Calcernier，也是他推着改成“教皇新堡”的。"
+   ],
+   "src": [
+    [
+     "奈尔特官网（里夏尔家族）",
+     "https://www.domainesrichard.fr/chateau-la-nerthe"
+    ],
+    [
+     "奈尔特网店",
+     "https://www.domainesrichard.fr/chateau-la-nerthe/boutique/"
+    ],
+    [
+     "Farr Vintners：2016 年份",
+     "https://www.farrvintners.com/wine.php?wine=96973"
+    ],
+    [
+     "维基百科：教皇新堡",
+     "https://fr.wikipedia.org/wiki/Ch%C3%A2teauneuf-du-pape_(AOC)"
+    ],
+    [
+     "奈尔特官网：2023 年份",
+     "https://www.domainesrichard.fr/chateau-la-nerthe/vin/chateau-la-nerthe-2023-2/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Farr 2016 年份 6×75cl 210 英镑保税，折 35",
+    "https://www.farrvintners.com/wine.php?wine=96973"
+   ],
+   [
+    "酒庄网店 2016 年份 75cl 100 欧含税，酒精度 15；2021–2023 年份没显示价，都是 14.5 度",
+    "https://www.domainesrichard.fr/chateau-la-nerthe/boutique/"
+   ],
+   [
+    "2016 年份：歌海娜 37%、西拉 29%、慕合怀特 25%、神索 7%、其他 2%；2018–2030 年喝，另一位说放 15–20 年；黑加仑、黑樱桃、皮革、胡椒草药；烤木头、香草",
+    "https://www.farrvintners.com/wine.php?wine=96973"
+   ],
+   [
+    "1560 年 11 月 25 日文书；Tulle de Villefranche 家族；1877 年 Joseph Ducos；1943 年被征用；1985 年 Richard 家族；60 扩到 90 公顷；1998 年有机",
+    "https://www.domainesrichard.fr/chateau-la-nerthe"
+   ],
+   [
+    "Ducos 出资重种嫁接，推动改村名",
+    "https://fr.wikipedia.org/wiki/Ch%C3%A2teauneuf-du-pape_(AOC)"
+   ],
+   [
+    "教皇新堡 2024 年约 3,159 公顷，五个镇；卵石夜里放热",
+    "https://fr.wikipedia.org/wiki/Ch%C3%A2teauneuf-du-pape_(AOC)"
+   ],
+   [
+    "黑樱桃、甘草、香料；慕合怀特多，涩细而紧；配带血的肉、普罗旺斯菜、带汁的菜",
+    "https://www.domainesrichard.fr/chateau-la-nerthe/vin/chateau-la-nerthe-2023-2/"
+   ]
+  ]
+ },
+ {
+  "rk": [],
+  "shape": "rhone",
+  "look": "rho",
+  "screw": 0,
+  "seq": null,
+  "id": "w-mont-redon-cdp",
+  "zh": "蒙特雷东 教皇新堡",
+  "short": "蒙特雷东",
+  "aka": [
+   "红山庄",
+   "蒙勒东",
+   "蒙雷东"
+  ],
+  "name": "Château Mont-Redon Châteauneuf-du-Pape Rouge",
+  "maker": "Château Mont-Redon",
+  "mz": "蒙特雷东酒庄",
+  "reg": "fr-rhone-chateauneuf",
+  "cls": "教皇新堡 AOC",
+  "tier": "代表",
+  "gr": [
+   "歌海娜",
+   "西拉",
+   "慕合怀特"
+  ],
+  "abv": "14–15",
+  "lev": [
+   4,
+   3,
+   3,
+   4
+  ],
+  "kw": [
+   "黑莓",
+   "李子",
+   "香料"
+  ],
+  "depth": 3.5,
+  "vin": 2022,
+  "y0": 2010,
+  "y1": 2022,
+  "type": "cdp",
+  "now": {
+   "p": 52.3,
+   "c": "EUR",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "酒庄官网商城",
+   "u": "https://boutique.familleabeillefabre.fr/cave/tous-les-vins/millesimes/2022/chateauneuf-du-pape-rouge-2022-chateau-mont-redon/"
+  },
+  "ps": [
+   {
+    "p": 54.8,
+    "c": "EUR",
+    "v": 2018,
+    "d": "2026-12-25",
+    "s": "酒庄官网商城",
+    "u": "https://boutique.familleabeillefabre.fr/cave/tous-les-vins/millesimes/2018/chateauneuf-du-pape-rouge-2018-chateau-mont-redon/"
+   }
+  ],
+  "text": {
+   "one": "葡萄园一百公顷连成一片的教皇新堡，早年的主人里有位诗人。",
+   "what": [
+    "蒙特雷东现在的主人是普朗坦家的后人，姓阿贝耶、法布尔，传到第四代。附近的利哈克、凯拉讷、瓦给拉斯，他家这些年也陆续买了庄子。",
+    "红的以歌海娜、西拉、慕合怀特为主，再兑一点老品种。还有一款叫 Le Plateau，单拿老藤做，跟这瓶分开卖。"
+   ],
+   "money": [
+    "酒庄自己的商城卖 52.3 欧，2022 年份。多加两欧半，能拿到放了八年的 2018 年份，54.8 欧，想马上喝的，买老的划算。"
+   ],
+   "now": [
+    "2022 年份眼下就开得了。酒庄说采收后第 5 到第 8 年是头一段好时候，也就是 2027 到 2030 年。存得好，2030 到 2035 年照样在状态，最多放到 2039 年。"
+   ],
+   "get": "酒庄商城按瓶卖，也能凑六瓶一箱。还有 2010、2015、2020 三瓶一套的。",
+   "nose": "黑果子为主，李子、黑莓，后面有香料。",
+   "mouth": "厚实，涩不扎人，果子和酒劲都够。",
+   "end": "辛香味轻轻地挂着。",
+   "cmp": "比吉佳乐的罗讷河谷红只多半格厚，涩、酸、酒劲全一样。",
+   "land": [
+    "名字从拉丁文 Montem Rotundum 来，意思是圆圆的山。罗马人就在这儿种过葡萄，1344 年它归教皇，专给教廷酿酒。红葡萄酒的规矩很松，许用的葡萄有十三种，把不同颜色的分开数是十八种，可多数庄子还是靠歌海娜。"
+   ],
+   "food": [
+    [
+     "油封鸭",
+     "鸭腿肥，酒劲化得开。"
+    ],
+    [
+     "羊腿",
+     "烤到外焦里嫩，香料味跟酒对得上。"
+    ],
+    [
+     "土豆烧牛肉",
+     "软烂带汁，配涩不重的酒正好。"
+    ],
+    [
+     "糖醋里脊",
+     "酸甜口，熟李子味搭得上。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-guigal-chateauneuf",
+     "轻重、涩、酸、酒劲都一样，便宜十几欧"
+    ],
+    [
+     "w-la-fiole-du-pape",
+     "不到 30 欧，不标年份，买来就喝"
+    ],
+    [
+     "w-saint-cosme-gigondas",
+     "吉贡达斯的，涩多半格，草药味重"
+    ]
+   ],
+   "label": [
+    [
+     "Mont-Redon",
+     "蒙特雷东，圆圆的山"
+    ],
+    [
+     "Le Plateau",
+     "他家用老藤做的那款"
+    ],
+    [
+     "Châteauneuf-du-Pape Contrôlée",
+     "教皇新堡法定产区"
+    ],
+    [
+     "Famille Abeille-Fabre",
+     "阿贝耶-法布尔家，现在的主人"
+    ]
+   ],
+   "story": [
+    "18 世纪它归阿斯蒂耶-马蒂厄家，出了位普罗旺斯诗人安塞尔姆·马蒂厄，自封“蒙特雷东侯爵”，守着园子到 19 世纪末。",
+    "1923 年亨利·普朗坦买下它，根瘤蚜刚过，葡萄只剩两公顷半。一百公顷是后来一点点种回来的。"
+   ],
+   "src": [
+    [
+     "蒙特雷东官网：来历",
+     "https://www.chateaumontredon.com/histoire-famille/"
+    ],
+    [
+     "蒙特雷东官网：酒款",
+     "https://www.chateaumontredon.com/nos-vins/"
+    ],
+    [
+     "酒庄商城：2022 年份",
+     "https://boutique.familleabeillefabre.fr/cave/tous-les-vins/millesimes/2022/chateauneuf-du-pape-rouge-2022-chateau-mont-redon/"
+    ],
+    [
+     "酒庄商城：2018 年份",
+     "https://boutique.familleabeillefabre.fr/cave/tous-les-vins/millesimes/2018/chateauneuf-du-pape-rouge-2018-chateau-mont-redon/"
+    ],
+    [
+     "维基百科：教皇新堡",
+     "https://fr.wikipedia.org/wiki/Ch%C3%A2teauneuf-du-pape_(AOC)"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "酒庄商城 2022 年份 75cl 52.3 欧含税",
+    "https://boutique.familleabeillefabre.fr/cave/tous-les-vins/millesimes/2022/chateauneuf-du-pape-rouge-2022-chateau-mont-redon/"
+   ],
+   [
+    "酒庄商城 2018 年份 75cl 54.8 欧含税；另有 2010、2015、2020 三瓶装 205 欧",
+    "https://boutique.familleabeillefabre.fr/cave/tous-les-vins/millesimes/2018/chateauneuf-du-pape-rouge-2018-chateau-mont-redon/"
+   ],
+   [
+    "歌海娜、西拉、慕合怀特加传统品种，没写比例；黑果，涩细，收尾带辛香；第 5–8 年头一段成熟期；配油封鸭、羊腿、牛排",
+    "https://boutique.familleabeillefabre.fr/cave/tous-les-vins/millesimes/2022/chateauneuf-du-pape-rouge-2022-chateau-mont-redon/"
+   ],
+   [
+    "罗马人种过；Montem Rotundum；1344 年属教皇；诗人 Anselme Mathieu 自称侯爵；1923 年 Henri Plantin，2.5 公顷；扩到连片 100 公顷；第四代",
+    "https://www.chateaumontredon.com/histoire-famille/"
+   ],
+   [
+    "有 Le Plateau 红",
+    "https://www.chateaumontredon.com/nos-vins/"
+   ],
+   [
+    "教皇新堡准用 18 个品种，歌海娜约 74%",
+    "https://fr.wikipedia.org/wiki/Ch%C3%A2teauneuf-du-pape_(AOC)"
+   ],
+   [
+    "酒精度是估的，商城没写；名单说的“十三种葡萄都种”官网没这么写，没用",
+    ""
+   ]
+  ]
+ }
+]

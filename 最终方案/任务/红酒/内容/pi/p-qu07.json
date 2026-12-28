@@ -1,0 +1,99 @@
+[
+ {
+  "id": "w-danbury-ridge-pinot",
+  "seq": null,
+  "zh": "丹伯里岭 黑皮诺",
+  "aka": [],
+  "name": "Danbury Ridge Pinot Noir",
+  "maker": "Danbury Ridge",
+  "reg": "gb-essex",
+  "where": "英国 > 埃塞克斯",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "新锐",
+  "cls": "",
+  "why": "英国；也可以换 Gusbourne（肯特）",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-dr-frank-cabernet-franc",
+  "seq": null,
+  "zh": "弗兰克博士 手指湖 品丽珠",
+  "aka": [],
+  "name": "Dr. Konstantin Frank Cabernet Franc",
+  "maker": "Dr. Konstantin Frank",
+  "reg": "us-ny",
+  "where": "美国 > 纽约州",
+  "grapes": [
+   "品丽珠"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "纽约州",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-barboursville-octagon",
+  "seq": null,
+  "zh": "巴伯斯维尔 八角",
+  "aka": [],
+  "name": "Barboursville Vineyards Octagon",
+  "maker": "Barboursville",
+  "reg": "us-va",
+  "where": "美国 > 弗吉尼亚",
+  "grapes": [
+   "梅洛",
+   "小维多",
+   "品丽珠"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "弗吉尼亚，杰斐逊当年想种葡萄的地方",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-7-deadly-zins",
+  "seq": null,
+  "zh": "七宗罪 仙粉黛",
+  "aka": [],
+  "name": "7 Deadly Zins Old Vine Zinfandel Lodi",
+  "maker": "Michael David Winery",
+  "reg": "us-lodi",
+  "where": "美国 > 加利福尼亚 > 洛代",
+  "grapes": [
+   "仙粉黛"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "洛代卖得最红的仙粉黛",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-henry-of-pelham-baco",
+  "seq": null,
+  "zh": "亨利佩勒姆 黑巴科",
+  "aka": [],
+  "name": "Henry of Pelham Baco Noir",
+  "maker": "Henry of Pelham",
+  "reg": "ca-on",
+  "where": "加拿大 > 安大略",
+  "grapes": [
+   "黑巴科"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "安大略；耐冻的杂交葡萄",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ }
+]

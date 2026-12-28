@@ -1,0 +1,238 @@
+[
+ {
+  "id": "w-babich-marlborough-pinot-noir",
+  "seq": null,
+  "zh": "百祺 马尔堡 黑皮诺",
+  "aka": [
+   "马图阿"
+  ],
+  "name": "Babich Marlborough Pinot Noir",
+  "maker": "Babich Wines",
+  "reg": "nz-marlborough",
+  "where": "新西兰 > 马尔堡",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "新西兰头一个出长相思的庄，要核；这里要它的黑皮诺",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-whitehaven-pinot-noir",
+  "seq": null,
+  "zh": "怀特黑文 黑皮诺",
+  "aka": [
+   "蒙大拿"
+  ],
+  "name": "Whitehaven Marlborough Pinot Noir",
+  "maker": "Whitehaven",
+  "reg": "nz-marlborough",
+  "where": "新西兰 > 马尔堡",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "马尔堡头一片园子就是它家种的，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-stoneleigh-pinot-noir",
+  "seq": null,
+  "zh": "石伦 黑皮诺",
+  "aka": [
+   "斯通利"
+  ],
+  "name": "Stoneleigh Classic Marlborough Pinot Noir",
+  "maker": "Stoneleigh",
+  "reg": "nz-wairau",
+  "where": "新西兰 > 马尔堡 > 怀劳谷",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "怀劳谷，地里全是晒热的石头",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-nederburg-cabernet",
+  "seq": null,
+  "zh": "尼德堡 赤霞珠",
+  "aka": [
+   "内德堡"
+  ],
+  "name": "Nederburg 1791 Cabernet Sauvignon",
+  "maker": "Nederburg",
+  "reg": "za-westerncape",
+  "where": "南非 > 西开普",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "tier": "常见",
+  "cls": "",
+  "why": "南非老牌子",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-goats-do-roam-red",
+  "seq": null,
+  "zh": "山羊漫步 红",
+  "aka": [
+   "羊群漫步"
+  ],
+  "name": "Goats do Roam Red",
+  "maker": "Fairview",
+  "reg": "za-coastal",
+  "where": "南非 > 沿海区",
+  "grapes": [
+   "西拉",
+   "歌海娜"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "拿 Côtes du Rhône 的读音开玩笑，打过官司，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-spier-signature-merlot",
+  "seq": null,
+  "zh": "斯皮尔 签名系列 梅洛",
+  "aka": [
+   "施皮尔"
+  ],
+  "name": "Spier Signature Merlot",
+  "maker": "Spier",
+  "reg": "za-westerncape",
+  "where": "南非 > 西开普",
+  "grapes": [
+   "皮诺塔吉"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "1692 年的老庄园，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-mulderbosch-faithful-hound",
+  "seq": null,
+  "zh": "穆尔德博斯 忠犬",
+  "aka": [
+   "穆尔德博斯"
+  ],
+  "name": "Mulderbosch Faithful Hound",
+  "maker": "Mulderbosch",
+  "reg": "za-stellenbosch",
+  "where": "南非 > 沿海区 > 斯泰伦博斯",
+  "grapes": [
+   "赤霞珠",
+   "梅洛",
+   "小味儿多"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "酒标上是一条守着空房子的狗，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-cricova-rara-neagra",
+  "seq": null,
+  "zh": "克里科瓦 地下城 黑巴贝斯卡",
+  "aka": [
+   "克利科瓦"
+  ],
+  "name": "Cricova Orașul Subteran Rară Neagră",
+  "maker": "Cricova",
+  "reg": "md-codru",
+  "where": "摩尔多瓦 > 科德鲁",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "tier": "常见",
+  "cls": "",
+  "why": "地下酒窖能开汽车",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-marani-saperavi-cabernet",
+  "seq": null,
+  "zh": "玛拉尼 萨别拉维赤霞珠",
+  "aka": [
+   "马拉尼"
+  ],
+  "name": "Marani Saperavi-Cabernet",
+  "maker": "Telavi Wine Cellar",
+  "reg": "ge-kakheti",
+  "where": "格鲁吉亚 > 卡赫季",
+  "grapes": [
+   "萨别拉维"
+  ],
+  "tier": "常见",
+  "cls": "",
+  "why": "格鲁吉亚出口多的牌子",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-kavaklidere-selection",
+  "seq": null,
+  "zh": "卡瓦克勒代雷 精选 红",
+  "aka": [
+   "卡瓦克勒代雷"
+  ],
+  "name": "Kavaklıdere Selection Öküzgözü-Boğazkere",
+  "maker": "Kavaklıdere",
+  "reg": "tr-anatolia",
+  "where": "土耳其 > 中安纳托利亚",
+  "grapes": [
+   "厄库兹格祖"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "土耳其最老的私人酒厂之一，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-massaya-gold-reserve",
+  "seq": null,
+  "zh": "马萨雅 金标珍藏",
+  "aka": [
+   "玛萨雅"
+  ],
+  "name": "Massaya Gold Reserve",
+  "maker": "Massaya",
+  "reg": "lb-bekaa",
+  "where": "黎巴嫩 > 贝卡谷地",
+  "grapes": [
+   "歌海娜",
+   "神索",
+   "赤霞珠"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "黎巴嫩兄弟跟法国酒庄合办的，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ }
+]

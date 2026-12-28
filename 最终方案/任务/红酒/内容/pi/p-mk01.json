@@ -1,0 +1,233 @@
+[
+ {
+  "id": "w-huadong-cellar-five-cabernet",
+  "seq": null,
+  "zh": "华东 窖藏五年 赤霞珠",
+  "aka": [
+   "华东百利"
+  ],
+  "name": "Huadong Cabernet Sauvignon（窖藏五年）",
+  "maker": "Huadong Winery",
+  "reg": "cn-qingdao",
+  "where": "中国 > 山东 > 青岛",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "tier": "常见",
+  "cls": "",
+  "why": "青岛的老牌子，早年跟英国人合办，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-fengshou-huailai-cabernet",
+  "seq": null,
+  "zh": "丰收 怀来精选级 赤霞珠",
+  "aka": [
+   "丰收干红"
+  ],
+  "name": "Fengshou Huailai Cabernet Sauvignon",
+  "maker": "Fengshou",
+  "reg": "cn-beijing",
+  "where": "中国 > 北京",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "北京的老牌子",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-yuma-rongyao-cabernet",
+  "seq": null,
+  "zh": "御马 荣耀 赤霞珠",
+  "aka": [
+   "宁夏御马"
+  ],
+  "name": "Yuma Rongyao Cabernet Sauvignon",
+  "maker": "Yuma Winery",
+  "reg": "cn-helan-qingtongxia",
+  "where": "中国 > 贺兰山东麓 > 青铜峡",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "tier": "常见",
+  "cls": "",
+  "why": "宁夏早年的大厂",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-leirenshou-r5-gernischt",
+  "seq": null,
+  "zh": "类人首 R5 蛇龙珠",
+  "aka": [
+   "宁夏类人首"
+  ],
+  "name": "Leirenshou R5 Cabernet Gernischt",
+  "maker": "Leirenshou",
+  "reg": "cn-helan",
+  "where": "中国 > 贺兰山东麓",
+  "grapes": [
+   "蛇龙珠"
+  ],
+  "tier": "常见",
+  "cls": "",
+  "why": "名字取自贺兰山岩画，要核；产区挂到最细那级",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-taiyanghun-meili-cabernet",
+  "seq": null,
+  "zh": "太阳魂 梅里 赤霞珠",
+  "aka": [
+   "云南太阳魂"
+  ],
+  "name": "Taiyanghun Meili Cabernet Sauvignon",
+  "maker": "Taiyanghun",
+  "reg": "cn-shangrila",
+  "where": "中国 > 云南 > 香格里拉",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "tier": "常见",
+  "cls": "",
+  "why": "云南高原上的老牌子",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-guofei-cabernet",
+  "seq": null,
+  "zh": "国菲 赤霞珠",
+  "aka": [
+   "国菲酒庄"
+  ],
+  "name": "Guofei Cabernet Sauvignon",
+  "maker": "Rui Tai Qing Lin",
+  "reg": "cn-heshuo",
+  "where": "中国 > 新疆 > 和硕",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "和硕县",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-fangxiang-merlot",
+  "seq": null,
+  "zh": "芳香庄园 梅洛",
+  "aka": [
+   "和硕芳香庄园"
+  ],
+  "name": "Chateau Aroma Merlot",
+  "maker": "Chateau Aroma",
+  "reg": "cn-heshuo",
+  "where": "中国 > 新疆 > 和硕",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "和硕县，走有机的路子，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-xiaoling-sentiers",
+  "seq": null,
+  "zh": "霄岭 Sentiers",
+  "aka": [
+   "霄岭酒庄"
+  ],
+  "name": "Sentiers de XiaoLing",
+  "maker": "Xiaoling Estate",
+  "reg": "cn-shangrila",
+  "where": "中国 > 云南 > 香格里拉",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "tier": "新锐",
+  "cls": "",
+  "why": "澜沧江边的小庄，跟敖云是邻居，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-wunvshan-jiqing",
+  "seq": null,
+  "zh": "五女山 吉庆 山葡萄酒（甜）",
+  "aka": [
+   "五女山冰红"
+  ],
+  "name": "Wunvshan Jiqing Amur Grape Sweet Red",
+  "maker": "Wunvshan",
+  "reg": "cn-huanren",
+  "where": "中国 > 东北 > 桓仁",
+  "grapes": [
+   "北冰红"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "山葡萄冻在藤上再压，甜的冰红",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-yajianggu-beibinghong-icewine",
+  "seq": null,
+  "zh": "鸭江谷 北冰红 冰酒（甜）",
+  "aka": [
+   "鸭江谷冰红"
+  ],
+  "name": "Yajianggu Icewine Beibinghong",
+  "maker": "Yajianggu Winery",
+  "reg": "cn-jian",
+  "where": "中国 > 东北 > 集安",
+  "grapes": [
+   "北冰红"
+  ],
+  "tier": "新锐",
+  "cls": "",
+  "why": "鸭绿江边的冰红，甜的；这家查不到就换集安别的酒庄",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-jiadi-hyacinth",
+  "seq": null,
+  "zh": "嘉地酒园 风信子",
+  "aka": [
+   "嘉地酒园"
+  ],
+  "name": "Jade Vineyard Hyacinth",
+  "maker": "Jade Vineyard",
+  "reg": "cn-helan",
+  "where": "中国 > 贺兰山东麓",
+  "grapes": [
+   "马瑟兰"
+  ],
+  "tier": "新锐",
+  "cls": "",
+  "why": "宁夏小酒庄；产区挂到最细那级",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ }
+]

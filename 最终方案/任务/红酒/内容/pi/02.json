@@ -1,0 +1,152 @@
+[
+{
+"id": "w-romanee-conti",
+"seq": 14,
+"zh": "罗曼尼康帝",
+"name": "Domaine de la Romanée-Conti · Romanée-Conti Grand Cru",
+"country": "法国",
+"region": "勃艮第",
+"sub": "沃恩-罗曼尼",
+"wave": 0
+},
+{
+"id": "w-drouhin-clos-des-mouches",
+"seq": 15,
+"zh": "杜鲁安 博纳一级园 Clos des Mouches 红",
+"name": "Joseph Drouhin Beaune Premier Cru Clos des Mouches Rouge",
+"country": "法国",
+"region": "勃艮第",
+"sub": "博纳",
+"wave": 0
+},
+{
+"id": "w-beaucastel",
+"seq": 16,
+"zh": "博卡斯特尔 教皇新堡",
+"name": "Château de Beaucastel Châteauneuf-du-Pape Rouge",
+"country": "法国",
+"region": "罗讷河谷南部",
+"sub": "教皇新堡",
+"wave": 0
+},
+{
+"id": "w-legende-bordeaux",
+"seq": 31,
+"zh": "拉菲传奇 波尔多红",
+"name": "Légende R Bordeaux Rouge",
+"country": "法国",
+"region": "波尔多",
+"sub": null,
+"wave": 0
+},
+{
+"id": "w-mouton-cadet",
+"seq": 32,
+"zh": "木桐嘉棣 红",
+"name": "Mouton Cadet Rouge",
+"country": "法国",
+"region": "波尔多",
+"sub": null,
+"wave": 0
+},
+{
+"id": "w-jp-chenet",
+"seq": 33,
+"zh": "香奈 赤霞珠西拉",
+"name": "J.P. Chenet Cabernet-Syrah",
+"country": "法国",
+"region": "朗格多克",
+"sub": null,
+"wave": 0
+},
+{
+"id": "w-jadot-bourgogne",
+"seq": 34,
+"zh": "路易亚都 勃艮第黑皮诺",
+"name": "Louis Jadot Bourgogne Pinot Noir “Couvent des Jacobins”",
+"country": "法国",
+"region": "勃艮第",
+"sub": null,
+"wave": 0
+},
+{
+"id": "w-duboeuf-beaujolais-villages",
+"seq": 35,
+"zh": "杜宝夫 博若莱村庄",
+"name": "Georges Duboeuf Beaujolais-Villages",
+"country": "法国",
+"region": "博若莱",
+"sub": null,
+"wave": 0
+},
+{
+"id": "w-guigal-cotes-du-rhone",
+"seq": 36,
+"zh": "吉佳乐世家 罗讷河谷红",
+"name": "E. Guigal Côtes du Rhône Rouge",
+"country": "法国",
+"region": "罗讷河谷",
+"sub": null,
+"wave": 0
+},
+{
+"id": "w-sassicaia",
+"seq": 17,
+"zh": "西施佳雅",
+"name": "Sassicaia",
+"country": "意大利",
+"region": "托斯卡纳",
+"sub": "保格利",
+"wave": 0
+},
+{
+"id": "w-tignanello",
+"seq": 18,
+"zh": "天娜",
+"name": "Tignanello",
+"country": "意大利",
+"region": "托斯卡纳",
+"sub": null,
+"wave": 0
+},
+{
+"id": "w-gaja-barbaresco",
+"seq": 19,
+"zh": "嘉雅 巴巴莱斯科",
+"name": "Gaja Barbaresco",
+"country": "意大利",
+"region": "皮埃蒙特",
+"sub": "巴巴莱斯科",
+"wave": 0
+},
+{
+"id": "w-biondi-santi",
+"seq": 20,
+"zh": "碧安帝山迪 布鲁奈罗",
+"name": "Biondi-Santi Brunello di Montalcino",
+"country": "意大利",
+"region": "托斯卡纳",
+"sub": "蒙塔奇诺",
+"wave": 0
+},
+{
+"id": "w-masi-costasera",
+"seq": 21,
+"zh": "马西 科斯塔塞拉 阿玛罗尼",
+"name": "Masi Costasera Amarone della Valpolicella Classico",
+"country": "意大利",
+"region": "威尼托",
+"sub": "瓦波利切拉",
+"wave": 0
+},
+{
+"id": "w-ruffino-ducale",
+"seq": 40,
+"zh": "鲁芬诺 公爵珍藏",
+"name": "Ruffino Riserva Ducale Chianti Classico Riserva",
+"country": "意大利",
+"region": "托斯卡纳",
+"sub": "经典基安蒂",
+"wave": 0
+}
+]

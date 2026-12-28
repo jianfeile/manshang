@@ -1,0 +1,4 @@
+import { readFileSync } from 'fs'; import { wineDist, REG, cc } from './lu.mjs'; import { radius, boxOf } from './jihe.mjs'; const T=new URL('./tmp/',import.meta.url).pathname; const L=JSON.parse(readFileSync(T+'lakes.json')); 
+const o=[]; for(const f of L){ const p=f.p[0].slice(0,-1), r=radius(p), b=boxOf(p), c=[(b[0]+b[2])/2,(b[1]+b[3])/2], d=Math.min(...p.filter((_,i)=>i%Math.ceil(p.length/40)===0).map(a=>wineDist(...a))); o.push({n:f.n,sr:f.r,c:f.c,r,at:c,d,k:p.length}); }
+console.log('总',o.length); console.log('大的（半径>0.35°）：'+o.filter(x=>x.r>.35).sort((a,b)=>b.r-a.r).map(x=>`${x.n||'?'}${x.sr}(${x.r.toFixed(2)},${x.k}点,离酒${x.d.toFixed(1)})`).join(' '));
+console.log('近产区（<1.2°）：'+o.filter(x=>x.d<1.2&&x.r<=.35).sort((a,b)=>b.r-a.r).map(x=>`${x.n||'?'}${x.sr}@${x.at.map(v=>v.toFixed(1))}(${x.r.toFixed(2)},${x.k})`).join(' '));

@@ -1,0 +1,229 @@
+[
+ {
+  "id": "w-estanilles-faugeres",
+  "seq": null,
+  "zh": "艾斯塔尼 福热尔",
+  "aka": [],
+  "name": "Château des Estanilles Faugères",
+  "maker": "Château des Estanilles",
+  "reg": "fr-languedoc-faugeres",
+  "where": "法国 > 朗格多克 > 福热尔",
+  "grapes": [
+   "西拉",
+   "歌海娜",
+   "佳丽酿"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "片岩山坡",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-clos-bagatelle-origine",
+  "seq": null,
+  "zh": "巴加泰勒 本源",
+  "aka": [],
+  "name": "Clos Bagatelle À l’Origine Saint-Chinian",
+  "maker": "Clos Bagatelle",
+  "reg": "fr-languedoc-saint-chinian",
+  "where": "法国 > 朗格多克 > 圣希尼昂",
+  "grapes": [
+   "西拉",
+   "歌海娜",
+   "佳丽酿"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "朗格多克",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-hospitalet-la-clape",
+  "seq": null,
+  "zh": "吉哈伯通 乐斯比塔莱",
+  "aka": [],
+  "name": "Château l’Hospitalet La Clape",
+  "maker": "Gérard Bertrand",
+  "reg": "fr-languedoc-la-clape",
+  "where": "法国 > 朗格多克 > 拉克拉普",
+  "grapes": [
+   "西拉",
+   "歌海娜",
+   "慕合怀特"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "橄榄球手吉哈伯通的家底",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-lorgeril-la-liviniere",
+  "seq": null,
+  "zh": "洛热里 拉里维涅特酿",
+  "aka": [],
+  "name": "Famille de Lorgeril Grande Cuvée Minervois-La Livinière",
+  "maker": "Maison Lorgeril",
+  "reg": "fr-languedoc-la-liviniere",
+  "where": "法国 > 朗格多克 > 米内瓦 > 拉里维涅",
+  "grapes": [
+   "西拉",
+   "歌海娜",
+   "佳丽酿"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "米内瓦里挑出来的一块",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-voulte-gasparets-romain-pauc",
+  "seq": null,
+  "zh": "拉武尔特-加斯帕雷 罗曼波克",
+  "aka": [],
+  "name": "Château La Voulte-Gasparets Cuvée Romain Pauc Corbières-Boutenac",
+  "maker": "Château La Voulte-Gasparets",
+  "reg": "fr-languedoc-boutenac",
+  "where": "法国 > 朗格多克 > 科比埃 > 科比埃-布特纳克",
+  "grapes": [
+   "佳丽酿",
+   "歌海娜"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "老藤佳丽酿",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-bertrand-berge-megalithes",
+  "seq": null,
+  "zh": "贝特朗-贝尔热 巨石",
+  "aka": [],
+  "name": "Domaine Bertrand-Bergé Fitou Les Mégalithes",
+  "maker": "Domaine Bertrand-Bergé",
+  "reg": "fr-languedoc-fitou",
+  "where": "法国 > 朗格多克 > 菲图",
+  "grapes": [
+   "佳丽酿",
+   "歌海娜"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "朗格多克头一个红酒法定产区",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-chapoutier-roussillon-villages",
+  "seq": null,
+  "zh": "莎普蒂尔 鲁西永丘村庄",
+  "aka": [],
+  "name": "M. Chapoutier Côtes du Roussillon Villages",
+  "maker": "M. Chapoutier",
+  "reg": "fr-roussillon-villages",
+  "where": "法国 > 鲁西永 > 鲁西永丘村庄",
+  "grapes": [
+   "西拉",
+   "歌海娜",
+   "佳丽酿"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "国内也常见",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-paulilles-jules-pams",
+  "seq": null,
+  "zh": "帕利耶园 朱尔帕姆",
+  "aka": [],
+  "name": "Les Clos de Paulilles Cuvée Jules Pams Collioure",
+  "maker": "Les Clos de Paulilles",
+  "reg": "fr-roussillon-collioure",
+  "where": "法国 > 鲁西永 > 科利乌尔",
+  "grapes": [
+   "歌海娜",
+   "西拉",
+   "慕合怀特"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "马蒂斯画过的海边小城",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-mas-amiel-maury",
+  "seq": null,
+  "zh": "马斯阿米尔 莫里年份甜红",
+  "aka": [],
+  "name": "Mas Amiel Vintage Maury",
+  "maker": "Mas Amiel",
+  "reg": "fr-roussillon-maury",
+  "where": "法国 > 鲁西永 > 莫里",
+  "grapes": [
+   "黑歌海娜"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "加烈甜红，配巧克力；也有干的",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-mas-de-la-dame-stele",
+  "seq": null,
+  "zh": "夫人庄 石碑红",
+  "aka": [],
+  "name": "Mas de la Dame La Stèle Rouge Les Baux-de-Provence",
+  "maker": "Mas de la Dame",
+  "reg": "fr-provence-baux",
+  "where": "法国 > 普罗旺斯 > 莱博",
+  "grapes": [
+   "歌海娜",
+   "西拉",
+   "赤霞珠"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "梵高画过的阿尔皮勒山",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-vignelaure-rouge",
+  "seq": null,
+  "zh": "维涅罗尔城堡 红",
+  "aka": [],
+  "name": "Château Vignelaure Rouge Coteaux d’Aix-en-Provence",
+  "maker": "Château Vignelaure",
+  "reg": "fr-provence-aix",
+  "where": "法国 > 普罗旺斯 > 艾克斯丘",
+  "grapes": [
+   "歌海娜",
+   "西拉",
+   "赤霞珠"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "普罗旺斯",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ }
+]

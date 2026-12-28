@@ -1,0 +1,157 @@
+872 5068 156
+0.59   recas-feteasca-neagra | Cramele Recaș Solevari Fetească Neagră | FETEASCA NEAGRA - NAVIGO COMPAS | FETEASCA NEAGRA 359193 30.99
+0.59   radacini-feteasca-neagra | Radacini Fiori Fetească Neagră | FETEASCA NEAGRA - NAVIGO COMPAS | FETEASCA NEAGRA 359193 30.99
+0.59 # bichot-clos-de-vougeot | Albert Bichot Clos de Vougeot Grand Cru Domaine du Clos Frantin | FIXIN 1ER CLOS DE LA PERRIERE MONOPOLE - ALBERT BICHOT | ALBERT BICHOT CLOS 224439 105.99
+0.59   manso-de-velasco | Miguel Torres Manso de Velasco Cabernet Sauvignon | CARMENERE - MIGUEL TORRES LOCO DE PIEDRA | MIGUEL TORRES 304320 16.99
+0.59 # liger-belair-la-romanee | Domaine du Comte Liger-Belair La Romanée | NUITS ST. GEORGES - THIBAULT LIGER BELAIR 1ER LES SAINT | BELAIR LIGER 406722 269.99
+0.59   monaci-aiace | Castello Monaci Aiace Salice Salentino Riserva | SALICE SALENTINO - LUCIO LEUCI TERRA GUANIANI KOSHER | SALENTINO SALICE 186200 21.99
+0.58   rousseau-clos-saint-jacques | Domaine Armand Rousseau Gevrey-Chambertin 1er Cru Clos Saint-Jacques | GEVREY CHAMBERTIN 1ER LAVAUX SAINT-JACQUES - FAIVELEY | CHAMBERTIN GEVREY JACQUES 448793 295.99
+0.58   rousseau-clos-saint-jacques | Domaine Armand Rousseau Gevrey-Chambertin 1er Cru Clos Saint-Jacques | GEVREY CHAMBERTIN 1ER ESTOURNELLES ST JACQUES - DOM JADOT | CHAMBERTIN GEVREY JACQUES 204248 165.99
+0.58   dujac-morey | Domaine Dujac Morey-Saint-Denis | MOREY SAINT DENIS - GEANTET PANSIOT | DENIS MOREY 388666 110.99
+0.58   dujac-morey | Domaine Dujac Morey-Saint-Denis | MOREY ST DENIS 1ER LES BROCS - DAVID DUBAND | DENIS MOREY 243952 145.99
+0.58   dujac-morey | Domaine Dujac Morey-Saint-Denis | MOREY SAINT DENIS - GERARD RAPHET | DENIS MOREY 153850 145.99
+0.57   doppio-passo-primitivo | Doppio Passo Primitivo Puglia | PUGLIA PRIMITIVO - FANTINI | PRIMITIVO PUGLIA 619163 12.99
+0.57   doppio-passo-primitivo | Doppio Passo Primitivo Puglia | PUGLIA PRIMITIVO - LUCCARELLI | PRIMITIVO PUGLIA 9266 16.99
+0.57   tormaresca-neprica | Tormaresca Neprica Primitivo Puglia | PUGLIA PRIMITIVO - FANTINI | PRIMITIVO PUGLIA 619163 12.99
+0.57   tormaresca-neprica | Tormaresca Neprica Primitivo Puglia | PUGLIA PRIMITIVO - LUCCARELLI | PRIMITIVO PUGLIA 9266 16.99
+0.56   gaja-barbaresco | Gaja Barbaresco | TOSCANA - GAJA CAMARCANDA PROMIS | GAJA 211210 88.99
+0.56   gaja-barbaresco | Gaja Barbaresco | BAROLO - DAGROMIS GAJA | GAJA 83264 189.99
+0.56   gaja-barbaresco | Gaja Barbaresco | BRUNELLO DI MONTALCINO - GAJA PIEVE SANTA RESTITUTA | GAJA 83256 149.99
+0.56   greatwall-five-star | Great Wall Five Star Cabernet Sauvignon | FIVE VINEYARDS - CABERNET MERLOT | FIVE 257816 19.99
+0.56   hansen-desert-five-star | Hansen Desert Cellar Five Star | FIVE VINEYARDS - CABERNET MERLOT | FIVE 257816 19.99
+0.56   cave-de-tain-crozes | Cave de Tain Crozes-Hermitage Nobles Rives | CROZES HERMITAGE - ALAIN GRAILLOT | CROZES HERMITAGE 880609 79.99
+0.56   cave-de-tain-crozes | Cave de Tain Crozes-Hermitage Nobles Rives | CROZES-HERMITAGE - TARDIEU-LAURENT VIEILLES VIGNES | CROZES HERMITAGE 663260 53.99
+0.56   bellevue-la-foret-fronton | Château Bellevue la Forêt Caprice Fronton Rouge | HAUT MEDOC - CHATEAU BELLEVUE | BELLEVUE 50030 45
+0.56   bellevue-la-foret-fronton | Château Bellevue la Forêt Caprice Fronton Rouge | ST EMILION - CHATEAU BELLEVUE | BELLEVUE 316260 110
+0.56   fontanafredda-barbera | Fontanafredda Barbera d’Alba | BAROLO - FONTANAFREDDA | FONTANAFREDDA 20214 42.99
+0.56   brown-brothers-tarrango | Brown Brothers Tarrango | PESSAC LEOGNAN - CHATEAU BROWN ROUGE | BROWN 362409 75
+0.56   brown-brothers-tarrango | Brown Brothers Tarrango | CHATEAU BROWN ROUGE | BROWN 720748 50
+0.56   rossignol-trapet-latricieres | Domaine Rossignol-Trapet Latricières-Chambertin Grand Cru | LATRICIERES CHAMBERTIN - DOMAINE FAIVELEY GRAND CRU | CHAMBERTIN LATRICIERES 157873 700
+0.56   rossignol-trapet-latricieres | Domaine Rossignol-Trapet Latricières-Chambertin Grand Cru | LATRICIERES CHAMBERTIN - DOMAINE FAIVELEY | CHAMBERTIN LATRICIERES 390255 370.99
+0.56   salentein | Salentein Reserve Malbec | CABERNET FRANC - BODEGAS SALENTEIN RESERVE | SALENTEIN 444953 21.99
+0.56   salentein | Salentein Reserve Malbec | CABERNET SAUVIGNON - BODEGAS SALENTEIN KILLKA | SALENTEIN 163533 19.99
+0.56   salentein | Salentein Reserve Malbec | PINOT NOIR - SALENTEIN PORTILLO UCO VALLEY VEGAN | SALENTEIN 386631 17.99
+0.56   baudry-grezeaux | Bernard Baudry Chinon Les Grézeaux | BORDEAUX - CHATEAU SAINT BERNARD | BERNARD 60892 25
+0.56   fontaine-gagnard-chassagne-rouge | Domaine Fontaine-Gagnard Chassagne-Montrachet Rouge | CHASSAGNE MONTRACHET 1ER CLOS ST JEAN - DOMAINE BLAIN GAGNA | CHASSAGNE MONTRACHET 389949 115.99
+0.56   fontaine-gagnard-chassagne-rouge | Domaine Fontaine-Gagnard Chassagne-Montrachet Rouge | CHASSAGNE MONTRACHET - PHILIPPE COLIN LES CHENES PINOT NOIR | CHASSAGNE MONTRACHET 446190 56.99
+0.56   fontaine-gagnard-chassagne-rouge | Domaine Fontaine-Gagnard Chassagne-Montrachet Rouge | CHASSAGNE MONTRACHET - PHILIPPE COLIN CHAMPS MORJOT | CHASSAGNE MONTRACHET 373112 79.99
+0.56   cain-five | Cain Five | FIVE VINEYARDS - CABERNET MERLOT | FIVE 257816 19.99
+0.55   bichot-hautes-cotes-de-nuits | Albert Bichot Bourgogne Hautes-Côtes de Nuits Les Dames Huguettes | BEAUNE 1ER - BICHOT HOSPICE DE BEAUNE DAMES HOSPITALIERS | BICHOT DAMES 196306 189.99
+0.55   guigal-brune-et-blonde | E. Guigal Côte-Rôtie Brune et Blonde | COTE ROTIE - RENE ROSTAING COTE BLONDE | BLONDE ROTIE 31393 305.99
+0.54   jadot-marsannay | Louis Jadot Marsannay Clos du Roy | CLOS SAINT DENIS GRAND CRU - LOUIS JADOT DOMAINE GAGEY | CLOS JADOT LOUIS 32926 520
+0.54   jadot-marsannay | Louis Jadot Marsannay Clos du Roy | SAVIGNY LES BEAUNE 1ER CLOS DES GUETTES - LOUIS JADOT | CLOS JADOT LOUIS 20941 79.99
+0.54   jadot-marsannay | Louis Jadot Marsannay Clos du Roy | GEVREY CHAMBERTIN 1ER CRU CLOS SAINT JACQUES - LOUIS JADOT | CLOS JADOT LOUIS 547505 329.99
+0.54   taluau-saint-nicolas | Joël Taluau Saint-Nicolas-de-Bourgueil | SAINT NICOLAS DE BOURGUEIL - DOMAINE DU MORTIER LES SABLES O | BOURGUEIL NICOLAS 339273 31.99
+0.54   taluau-saint-nicolas | Joël Taluau Saint-Nicolas-de-Bourgueil | ST NICOLAS DE BOURGUEIL - VIGNOBLE DE LA JARNOTERIE ELEGANTE | BOURGUEIL NICOLAS 221669 35.99
+0.54 # cantine-notaio | Cantine del Notaio Il Repertorio Aglianico del Vulture | AGLIANICO DEL VULTURE - BASILISCO TEODOSIO | AGLIANICO VULTURE 783498 24.99
+0.54 # cantine-notaio | Cantine del Notaio Il Repertorio Aglianico del Vulture | AGLIANICO DEL VULTURE - SIIR SAN MARTINO | AGLIANICO VULTURE 282263 35.99
+0.54 # elena-fucci-titolo | Elena Fucci Titolo Aglianico del Vulture | AGLIANICO DEL VULTURE - BASILISCO TEODOSIO | AGLIANICO VULTURE 783498 24.99
+0.54 # elena-fucci-titolo | Elena Fucci Titolo Aglianico del Vulture | AGLIANICO DEL VULTURE - SIIR SAN MARTINO | AGLIANICO VULTURE 282263 35.99
+0.54   jadot-santenay-clos-de-malte | Louis Jadot Santenay Clos de Malte Rouge | CLOS SAINT DENIS GRAND CRU - LOUIS JADOT DOMAINE GAGEY | CLOS JADOT LOUIS 32926 520
+0.54   jadot-santenay-clos-de-malte | Louis Jadot Santenay Clos de Malte Rouge | SAVIGNY LES BEAUNE 1ER CLOS DES GUETTES - LOUIS JADOT | CLOS JADOT LOUIS 20941 79.99
+0.54   jadot-santenay-clos-de-malte | Louis Jadot Santenay Clos de Malte Rouge | GEVREY CHAMBERTIN 1ER CRU CLOS SAINT JACQUES - LOUIS JADOT | CLOS JADOT LOUIS 547505 329.99
+0.53   paul-mas | Paul Mas Estate Single Vineyard Collection Merlot | PAYS D'OC GRENACHE - PAUL MAS NOIR | MAS PAUL 154757 15.99
+0.53   paul-mas | Paul Mas Estate Single Vineyard Collection Merlot | PAYS D'OC MALBEC - PAUL MAS ESTATE | MAS PAUL 644336 16.99
+0.52 # jadot-marsannay | Louis Jadot Marsannay Clos du Roy | MARSANNAY - LOUIS LATOUR | LOUIS MARSANNAY 313534 61.99
+0.52   san-marzano-sessantanni | San Marzano Sessantanni Primitivo di Manduria | PRIMITIVO DI MANDURIA - SAN GEORGIO FEUDO CROCE IMPERIO | MANDURIA PRIMITIVO 409581 33.99
+0.52   varvaglione-papale | Varvaglione Papale Primitivo di Manduria | PRIMITIVO DI MANDURIA - SAN GEORGIO FEUDO CROCE IMPERIO | MANDURIA PRIMITIVO 409581 33.99
+0.51   bichot-clos-de-vougeot | Albert Bichot Clos de Vougeot Grand Cru Domaine du Clos Frantin | FIXIN - ALBERT BICHOT | ALBERT BICHOT 250732 68.99
+0.51   bichot-clos-de-vougeot | Albert Bichot Clos de Vougeot Grand Cru Domaine du Clos Frantin | COTE DE BEAUNE VILLAGES - ALBERT BICHOT | ALBERT BICHOT 250726 61.99
+0.51   bichot-clos-de-vougeot | Albert Bichot Clos de Vougeot Grand Cru Domaine du Clos Frantin | SANTENAY - ALBERT BICHOT | ALBERT BICHOT 250741 67.99
+0.51   bichot-hautes-cotes-de-nuits | Albert Bichot Bourgogne Hautes-Côtes de Nuits Les Dames Huguettes | FIXIN - ALBERT BICHOT | ALBERT BICHOT 250732 68.99
+0.51   bichot-hautes-cotes-de-nuits | Albert Bichot Bourgogne Hautes-Côtes de Nuits Les Dames Huguettes | COTE DE BEAUNE VILLAGES - ALBERT BICHOT | ALBERT BICHOT 250726 61.99
+0.51   bichot-hautes-cotes-de-nuits | Albert Bichot Bourgogne Hautes-Côtes de Nuits Les Dames Huguettes | SANTENAY - ALBERT BICHOT | ALBERT BICHOT 250741 67.99
+0.51   aldo-conterno-bussia | Poderi Aldo Conterno Barolo Bussia | BAROLO RISERVA - PODERI COLLA BUSSIA BEPPE COLLA | BUSSIA PODERI 683188 399.99
+0.51   aldo-conterno-bussia | Poderi Aldo Conterno Barolo Bussia | BAROLO - PODERI COLLA BUSSIA DARDI LE ROSE | BUSSIA PODERI 480117 93.99
+0.51   santa-duc-gigondas | Domaine Santa Duc Gigondas Aux Lieux-Dits | GIGONDAS - SANTA DUC LES HAUTE GARRIGUES | DUC GIGONDAS 207501 125.99
+0.51   finca-dofi | Álvaro Palacios Finca Dofí | PRIORAT - ALVARO PALACIOS GRATALLOPS VI DE VILA | ALVARO PALACIOS 155526 73.99
+0.51   wynns-john-riddoch | Wynns John Riddoch Limited Release Cabernet Sauvignon | VINTAGE INK - WHISKY BARREL AGED RED LIMITED RELEASE | LIMITED RELEASE 656833 17.99
+0.5   duboeuf-beaujolais-villages | Georges Duboeuf Beaujolais-Villages | BEAUJOLAIS VILLAGES - DOMAINE ANDRE COLONGE ET FILS LANCIE | BEAUJOLAIS VILLAGES 284222 21.99
+0.5   duboeuf-beaujolais-villages | Georges Duboeuf Beaujolais-Villages | BEAUJOLAIS - VILLAGES LES 3 MADONES | BEAUJOLAIS VILLAGES 313922 23.99
+0.5   jacobs-creek | Jacob's Creek Classic Shiraz Cabernet | CABERNET SAUVIGNON - JACOB'S CREEK DOUBLE BARREL COONAWARRA | CREEK JACOB 111342 19.99
+0.5   gerard-bertrand-cigalus | Gérard Bertrand Cigalus Rouge | PAYS D'OC - GERARD BERTRAND COTE DES ROSES LIGHT | BERTRAND GERARD 297016 18.97
+0.5   gerard-bertrand-cigalus | Gérard Bertrand Cigalus Rouge | LANGUEDOC ROUSSILLON - GERARD BERTRAND L'HOSPITALITAS | BERTRAND GERARD 151633 90.99
+0.5   gerard-bertrand-cigalus | Gérard Bertrand Cigalus Rouge | CORBIERES AN 806 GRENACHE SYRAH MOURVEDRE - GERARD BERTRAND | BERTRAND GERARD 261008 22.99
+0.5   gerard-bertrand-cigalus | Gérard Bertrand Cigalus Rouge | ROUSSILLON LES ASPRES AN 1886 - GERARD BERTRAND GRAND TERROI | BERTRAND GERARD 14963 27.99
+0.5   gerard-bertrand-cigalus | Gérard Bertrand Cigalus Rouge | CORBIERES BOUTENAC LA FORGE - GERARD BERTRAND | BERTRAND GERARD 193839 90.99
+0.5   gerard-bertrand-cigalus | Gérard Bertrand Cigalus Rouge | CORBIERES BOUTENAC - GERARD BERTRAND CHAT. DE VILLEMAJOU | BERTRAND GERARD 319046 44.97
+0.5   gerard-bertrand-cigalus | Gérard Bertrand Cigalus Rouge | CORBIERES - GERARD BERTRAND HERESIE | BERTRAND GERARD 257686 23.99
+0.5   gerard-bertrand-cigalus | Gérard Bertrand Cigalus Rouge | CORBIERES - GERARD BERTRAND CUVEE 100 LES ARBOUSIERS | BERTRAND GERARD 349983 79.99
+0.5   gerard-bertrand-cigalus | Gérard Bertrand Cigalus Rouge | CAHORS MALBEC - GERARD BERTRAND HERITAGE AN 1152 | BERTRAND GERARD 366159 29.99
+0.5   gerard-bertrand-cote-des-roses | Gérard Bertrand Côte des Roses Pinot Noir | LANGUEDOC ROUSSILLON - GERARD BERTRAND L'HOSPITALITAS | BERTRAND GERARD 151633 90.99
+0.5   gerard-bertrand-cote-des-roses | Gérard Bertrand Côte des Roses Pinot Noir | CORBIERES AN 806 GRENACHE SYRAH MOURVEDRE - GERARD BERTRAND | BERTRAND GERARD 261008 22.99
+0.5   gerard-bertrand-cote-des-roses | Gérard Bertrand Côte des Roses Pinot Noir | ROUSSILLON LES ASPRES AN 1886 - GERARD BERTRAND GRAND TERROI | BERTRAND GERARD 14963 27.99
+0.5   gerard-bertrand-cote-des-roses | Gérard Bertrand Côte des Roses Pinot Noir | CORBIERES BOUTENAC LA FORGE - GERARD BERTRAND | BERTRAND GERARD 193839 90.99
+0.5   gerard-bertrand-cote-des-roses | Gérard Bertrand Côte des Roses Pinot Noir | CORBIERES BOUTENAC - GERARD BERTRAND CHAT. DE VILLEMAJOU | BERTRAND GERARD 319046 44.97
+0.5   gerard-bertrand-cote-des-roses | Gérard Bertrand Côte des Roses Pinot Noir | CORBIERES - GERARD BERTRAND HERESIE | BERTRAND GERARD 257686 23.99
+0.5   gerard-bertrand-cote-des-roses | Gérard Bertrand Côte des Roses Pinot Noir | CORBIERES - GERARD BERTRAND CUVEE 100 LES ARBOUSIERS | BERTRAND GERARD 349983 79.99
+0.5   gerard-bertrand-cote-des-roses | Gérard Bertrand Côte des Roses Pinot Noir | CAHORS MALBEC - GERARD BERTRAND HERITAGE AN 1152 | BERTRAND GERARD 366159 29.99
+0.5   eugenie-vosne | Domaine d’Eugénie Vosne-Romanée | VOSNE-ROMANEE - JEROME CHEZEAUX | ROMANEE VOSNE 407385 135.99
+0.5   eugenie-vosne | Domaine d’Eugénie Vosne-Romanée | VOSNE ROMANEE - LOUIS LATOUR | ROMANEE VOSNE 459217 145.99
+0.5   eugenie-vosne | Domaine d’Eugénie Vosne-Romanée | VOSNE ROMANEE 1ER PETITS MONTS - LUCIEN LE MOINE | ROMANEE VOSNE 79649 279.99
+0.5   eugenie-vosne | Domaine d’Eugénie Vosne-Romanée | VOSNE ROMANEE 1ER LES PETITS MONTS - JOSEPH DROUHIN | ROMANEE VOSNE 140830 552
+0.5   eugenie-vosne | Domaine d’Eugénie Vosne-Romanée | VOSNE ROMANEE - ALBERT BICHOT | ROMANEE VOSNE 250744 145.99
+0.5   eugenie-vosne | Domaine d’Eugénie Vosne-Romanée | VOSNE ROMANEE 1ER SUCHOTS - LUCIEN LE MOINE | ROMANEE VOSNE 82189 259.99
+0.5   eugenie-vosne | Domaine d’Eugénie Vosne-Romanée | VOSNE ROMANEE - DOMAINE MICHEL GROS | ROMANEE VOSNE 239892 195.99
+0.5   jacobs-creek-winemakers-selection | Jacob's Creek Winemaker's Selection Shiraz Cabernet | CABERNET SAUVIGNON - JACOB'S CREEK DOUBLE BARREL COONAWARRA | CREEK JACOB 111342 19.99
+0.5   arlaud-charmes-chambertin | Domaine Arlaud Charmes-Chambertin Grand Cru | CHARMES CHAMBERTIN - TAUPENOT MERME | CHAMBERTIN CHARMES 365797 590
+0.5   arlaud-charmes-chambertin | Domaine Arlaud Charmes-Chambertin Grand Cru | CHARMES CHAMBERTIN GRAND CRU - DUGAT PY | CHAMBERTIN CHARMES 199334 680
+0.5   arlaud-charmes-chambertin | Domaine Arlaud Charmes-Chambertin Grand Cru | CHARMES CHAMBERTIN - THIBAULT LIGER BELAIR | CHAMBERTIN CHARMES 86830 525
+0.48   tour-de-by | Château La Tour de By | ST EMILION - CHATEAU LA TOUR FIGEAC | TOUR 434250 90
+0.48   tour-de-by | Château La Tour de By | CHATEAU TOUR DE MONS | TOUR 160966 50
+0.48   tour-de-by | Château La Tour de By | BORDEAUX - CHATEAU PEY LA TOUR | TOUR 264986 20.99
+0.48   silk-road-birds-nest-petit-verdot | Silk Road Vineyards Bird's Nest Petit Verdot | GOOD NATURED - PETIT VERDOT MERLOT | PETIT VERDOT 397260 13.99
+0.48   drouhin-gevrey | Joseph Drouhin Gevrey-Chambertin | BEAUNE 1ER CRAS - JOSEPH DROUHIN | DROUHIN JOSEPH 221589 135.99
+0.48   drouhin-gevrey | Joseph Drouhin Gevrey-Chambertin | RULLY - JOSEPH DROUHIN | DROUHIN JOSEPH 545822 69.99
+0.48   drouhin-gevrey | Joseph Drouhin Gevrey-Chambertin | BEAUNE 1ER GREVES - JOSEPH DROUHIN | DROUHIN JOSEPH 886192 185.99
+0.48   drouhin-cote-de-beaune-villages | Joseph Drouhin Côte de Beaune-Villages | BEAUNE 1ER CRAS - JOSEPH DROUHIN | DROUHIN JOSEPH 221589 135.99
+0.48   drouhin-cote-de-beaune-villages | Joseph Drouhin Côte de Beaune-Villages | VOSNE ROMANEE 1ER LES PETITS MONTS - JOSEPH DROUHIN | DROUHIN JOSEPH 140830 552
+0.48   drouhin-cote-de-beaune-villages | Joseph Drouhin Côte de Beaune-Villages | RULLY - JOSEPH DROUHIN | DROUHIN JOSEPH 545822 69.99
+0.48   drouhin-cote-de-beaune-villages | Joseph Drouhin Côte de Beaune-Villages | BEAUNE 1ER GREVES - JOSEPH DROUHIN | DROUHIN JOSEPH 886192 185.99
+0.48   drouhin-cote-de-beaune-villages | Joseph Drouhin Côte de Beaune-Villages | CLOS DE VOUGEOT - JOSEPH DROUHIN | DROUHIN JOSEPH 744821 635
+0.48 # santa-carolina-winemakers-cabernet | Santa Carolina Winemaker's Selection Cabernet Sauvignon | CABERNET SAUVIGNON - SANTA CAROLINA GRAN RESERVA | CAROLINA 310092 14.99
+0.48   chandon-briailles-pernand | Domaine Chandon de Briailles Pernand-Vergelesses 1er Cru Île des Vergelesses Rouge | PERNAND VERGELESSES ROUGE - SIMON ROLLIN | PERNAND VERGELESSES 407037 71.99
+0.48   chandon-briailles-pernand | Domaine Chandon de Briailles Pernand-Vergelesses 1er Cru Île des Vergelesses Rouge | PERNAND-VERGELESSES 1ER LES FICHOTS - J.B. BOUDIER | PERNAND VERGELESSES 392545 70.99
+0.48   chandon-briailles-pernand | Domaine Chandon de Briailles Pernand-Vergelesses 1er Cru Île des Vergelesses Rouge | PERNAND VERGELESSES 1ER - MAISON A GOICHOT EN CARADEUX | PERNAND VERGELESSES 421429 77.99
+0.48   herencia-carmenere | Santa Carolina Herencia Carmenère | CABERNET SAUVIGNON - SANTA CAROLINA GRAN RESERVA | CAROLINA 310092 14.99
+0.48   tacama-tannat-petit-verdot | Tacama Triunfo Selección Especial Tannat Petit Verdot | GOOD NATURED - PETIT VERDOT MERLOT | PETIT VERDOT 397260 13.99
+0.48   latour-aloxe-corton | Louis Latour Aloxe-Corton Domaine Latour | BEAUNE 1ER VIGNES FRANCHES - LOUIS LATOUR | LATOUR LOUIS 407919 155.99
+0.48   latour-aloxe-corton | Louis Latour Aloxe-Corton Domaine Latour | BOURGOGNE GAMAY - LOUIS LATOUR | LATOUR LOUIS 822809 28.99
+0.48   latour-aloxe-corton | Louis Latour Aloxe-Corton Domaine Latour | MARSANNAY - LOUIS LATOUR | LATOUR LOUIS 313534 61.99
+0.47   jadot-marsannay | Louis Jadot Marsannay Clos du Roy | CLOS VOUGEOT - CHATEAU DE MARSANNAY | CLOS MARSANNAY 318168 525
+0.47   leone-de-castris | Leone de Castris 50° Vendemmia Salice Salentino Riserva | SALICE SALENTINO - LUCIO LEUCI TERRA GUANIANI KOSHER | SALENTINO SALICE 186200 21.99
+0.46   rongzi-young-black | Chateau Rongzi Young Rongzi Black Label | CABERNET SAUVIGNON - MCGUIGAN BLACK LABEL | BLACK LABEL 81565 12.99
+0.46   la-rioja-alta-904 | La Rioja Alta Gran Reserva 904 | CABERNET SAUVIGNON - CATENA ALTA | ALTA 521831 64.99
+0.46   la-rioja-alta-904 | La Rioja Alta Gran Reserva 904 | RIOJA RESERVA - LA RIOJA ALTA VINA ARDANZA | ALTA 256180 68.99
+0.46   la-rioja-alta-904 | La Rioja Alta Gran Reserva 904 | BRUNELLO DI MONTALCINO SANGIOVESE - TENUTA BUON TEMPO ALTA | ALTA 725047 129.99
+0.46   la-rioja-alta-904 | La Rioja Alta Gran Reserva 904 | PRIORAT - MAS ALTA ELS PIC | ALTA 261159 39.99
+0.46   la-rioja-alta-904 | La Rioja Alta Gran Reserva 904 | RIOJA RESERVA - LA RIOJA ALTA VINA ALBERDI | ALTA 255901 36.99
+0.46   montes-red-angel-merlot | Montes Merlot | CABERNET SAUVIGNON - MONTES LA FINCA COLCHAGUA | MONTES 166342 16.49
+0.46   montes-red-angel-merlot | Montes Merlot | CABERNET SAUVIGNON - MONTES MUSE | MONTES 668059 199.99
+0.46   montes-red-angel-cabernet | Montes Cabernet Sauvignon | CABERNET SAUVIGNON - MONTES LA FINCA COLCHAGUA | MONTES 166342 16.49
+0.46   montes-red-angel-cabernet | Montes Cabernet Sauvignon | CABERNET SAUVIGNON - MONTES MUSE | MONTES 668059 199.99
+0.46   mcguigan-black-label-shiraz | McGuigan Black Label Shiraz | SHIRAZ - BERTON METAL LABEL BLACK | BLACK LABEL 616730 16.99
+0.46   mcguigan-black-label-shiraz | McGuigan Black Label Shiraz | CABERNET SAUVIGNON - COPPOLA BLACK LABEL CLARET | BLACK LABEL 521021 25.49
+0.46   chandon-briailles-pernand | Domaine Chandon de Briailles Pernand-Vergelesses 1er Cru Île des Vergelesses Rouge | SAVIGNY LES BEAUNE 1ER LAVIERES - CHANDON DE BRIAILLES | BRIAILLES CHANDON 276301 155.99
+0.46   chandon-briailles-pernand | Domaine Chandon de Briailles Pernand-Vergelesses 1er Cru Île des Vergelesses Rouge | CORTON BRESSANDES - CHANDON DE BRIAILLES | BRIAILLES CHANDON 305637 309.99
+0.46   chandon-briailles-pernand | Domaine Chandon de Briailles Pernand-Vergelesses 1er Cru Île des Vergelesses Rouge | CORTON BRESSANDES GRAND CRU - CHANDON DE BRIAILLES | BRIAILLES CHANDON 489388 245.99
+0.46   chandon-briailles-pernand | Domaine Chandon de Briailles Pernand-Vergelesses 1er Cru Île des Vergelesses Rouge | SAVIGNY 1ER LAVIERES - CHANDON DE BRIAILLES | BRIAILLES CHANDON 713333 159.99
+0.46   chandon-briailles-pernand | Domaine Chandon de Briailles Pernand-Vergelesses 1er Cru Île des Vergelesses Rouge | CORTON MARECHAUDES GRAND CRU - CHANDON DE BRIAILLES | BRIAILLES CHANDON 489366 219.99
+0.46   las-moras-shiraz | Finca Las Moras Black Label Syrah | CABERNET SAUVIGNON - MCGUIGAN BLACK LABEL | BLACK LABEL 81565 12.99
+0.46   latour-aloxe-corton | Louis Latour Aloxe-Corton Domaine Latour | ALOXE CORTON 1ER LES VALOZIERES - GERARD JULIEN | ALOXE CORTON 423076 105.99
+0.45   emidio-pepe-montepulciano | Emidio Pepe Montepulciano d’Abruzzo | MONTEPULCIANO DABRUZZO - CITRA NIRO | DABRUZZO MONTEPULCIANO 216589 18.99
+0.45   roumier-chambolle | Domaine Georges Roumier Chambolle-Musigny | CHAMBOLLE MUSIGNY 1ER LES CHARMES - DOMAINE FAIVELEY | CHAMBOLLE MUSIGNY 467280 295.99
+0.45   roumier-chambolle | Domaine Georges Roumier Chambolle-Musigny | CHAMBOLLE MUSIGNY - GENOT-BOULANGER | CHAMBOLLE MUSIGNY 411221 189.99
+0.45   roumier-chambolle | Domaine Georges Roumier Chambolle-Musigny | CHAMBOLLE MUSIGNY 1ER - DOMAINE COMTE GEORGES DE VOGUE | CHAMBOLLE MUSIGNY 84772 750
+0.45   roumier-chambolle | Domaine Georges Roumier Chambolle-Musigny | CHAMBOLLE MUSIGNY 1ER FEUSSELOTTES - LUCIEN LE MOINE | CHAMBOLLE MUSIGNY 82175 199.99
+0.45   roumier-chambolle | Domaine Georges Roumier Chambolle-Musigny | CHAMBOLLE MUSIGNY - COMTE GEORGE DE VOGUE | CHAMBOLLE MUSIGNY 229396 465.99
+0.45   roumier-chambolle | Domaine Georges Roumier Chambolle-Musigny | CHAMBOLLE MUSIGNY - DAVID DUBAND | CHAMBOLLE MUSIGNY 243970 165.99
+0.45   roumier-chambolle | Domaine Georges Roumier Chambolle-Musigny | CHAMBOLLE MUSIGNY 1ER BAUDES - LUCIEN LE MOINE | CHAMBOLLE MUSIGNY 79646 195.99
+0.45   roumier-chambolle | Domaine Georges Roumier Chambolle-Musigny | CHAMBOLLE MUSIGNY 1ER - COMTE GEORGE DE VOGUE | CHAMBOLLE MUSIGNY 229399 472.99
+0.45   roumier-chambolle | Domaine Georges Roumier Chambolle-Musigny | CHAMBOLLE MUSIGNY - TAUPENOT MERME | CHAMBOLLE MUSIGNY 338564 179.99
+0.45   roumier-chambolle | Domaine Georges Roumier Chambolle-Musigny | CHAMBOLLE MUSIGNY 1ER - COMTE GEORGE DE VOGUE LES AMOUREUSES | CHAMBOLLE MUSIGNY 229404 1350
+0.45   roumier-chambolle | Domaine Georges Roumier Chambolle-Musigny | CHAMBOLLE MUSIGNY- COMTE GEORGES DE VOGUE | CHAMBOLLE MUSIGNY 547612 375.99
+0.45   roumier-chambolle | Domaine Georges Roumier Chambolle-Musigny | CHAMBOLLE MUSIGNY 1ER AMOUREUSES - COMTE GEORGES DE VOGUE | CHAMBOLLE MUSIGNY 881979 800
+0.45   roumier-chambolle | Domaine Georges Roumier Chambolle-Musigny | CHAMBOLLE MUSIGNY 1ER LES NOIROTS - DOM ROBLOT MARCHAND | CHAMBOLLE MUSIGNY 719484 119.99
+0.45   roumier-chambolle | Domaine Georges Roumier Chambolle-Musigny | CHAMBOLLE MUSIGNY - COMTE GEORGES DE VOGUE | CHAMBOLLE MUSIGNY 315358 525
+0.45   rossignol-trapet-latricieres | Domaine Rossignol-Trapet Latricières-Chambertin Grand Cru | GEVREY CHAMBERTIN - DOMAINE TRAPET OSTREA | CHAMBERTIN TRAPET 344496 185.9

@@ -1,0 +1,2389 @@
+{
+ "fr-bordeaux-medoc": {
+  "y": {
+   "1978": [
+    4,
+    "春夏都凉，八月起转热救回来，早就熟透了"
+   ],
+   "1979": [
+    3,
+    "春天冷湿，赤霞珠没全熟，早该喝了"
+   ],
+   "1980": [
+    2,
+    "又冷又湿，酒轻，多半过了头"
+   ],
+   "1981": [
+    3,
+    "匀称、不浓，多半已经走下坡"
+   ],
+   "1982": [
+    5,
+    "又热又熟，浓而圆，好的现在正好喝"
+   ],
+   "1983": [
+    4,
+    "夏天湿热，秋天放晴，玛歌村最好，早熟了"
+   ],
+   "1984": [
+    2,
+    "收获时遇上风暴，酒又生又硬，早过了"
+   ],
+   "1985": [
+    4,
+    "九月又暖又干，匀称软和，熟透了，别再放"
+   ],
+   "1986": [
+    5,
+    "又浓又涩，波亚克村最出彩，好的现在正当喝"
+   ],
+   "1987": [
+    2,
+    "夏末下雨，酒淡，早过了头"
+   ],
+   "1988": [
+    4,
+    "夏天干热，酒偏硬偏涩，现在熟了，该喝"
+   ],
+   "1989": [
+    5,
+    "热，收得特别早，浓，底子厚，正是喝的时候"
+   ],
+   "1990": [
+    5,
+    "天热，收得顺，又熟又圆，现在正好喝"
+   ],
+   "1991": [
+    2,
+    "春霜冻掉大半收成，酒薄，多半过了"
+   ],
+   "1992": [
+    2,
+    "酒淡、简单，熟得早，早过了头"
+   ],
+   "1993": [
+    3,
+    "九月起一直下雨，酒被冲淡，多半过了"
+   ],
+   "1994": [
+    3,
+    "夏天热，九月连着下雨，偏硬，该喝了"
+   ],
+   "1995": [
+    5,
+    "夏天又热又干，结实匀称，好的还能放"
+   ],
+   "1996": [
+    5,
+    "赤霞珠特别好，结实硬朗，现在正好喝"
+   ],
+   "1997": [
+    3,
+    "八月热又下雨，酒轻软，早就熟了"
+   ],
+   "1998": [
+    3,
+    "收获时下雨，赤霞珠吃亏，偏瘦，现在能喝"
+   ],
+   "1999": [
+    3,
+    "九月下旬下雨，不浓不淡，有的带青味，能喝了"
+   ]
+  },
+  "src": [
+   [
+    "《葡萄酒观察家》年份表·波尔多 1995 年以前",
+    "https://www.winespectator.com/vintage-charts/region/bordeaux-vintage-reds-pre-1995"
+   ],
+   [
+    "《葡萄酒观察家》年份表·波尔多左岸",
+    "https://www.winespectator.com/vintage-charts/region/bordeaux-left-bank-reds-medoc-pessac-leognan"
+   ],
+   [
+    "贝瑞兄弟（英国老酒商）年份表",
+    "https://bbr.com/vintages"
+   ],
+   [
+    "Vintage Wine Gifts（英国老酒商）年份表",
+    "https://www.vintagewinegifts.co.uk/acatalog/vintage_wine_chart.html"
+   ],
+   [
+    "一份九十年代的老年份表（网页存档）",
+    "https://www.oocities.org/moriches/vintagechart.html"
+   ],
+   [
+    "The Wine Independent 波尔多 1983",
+    "https://thewineindependent.com/1983-bordeaux/"
+   ],
+   [
+    "The Wine Independent 波尔多 1984",
+    "https://thewineindependent.com/1984-bordeaux/"
+   ],
+   [
+    "The Wine Independent 波尔多 1986",
+    "https://thewineindependent.com/1986-bordeaux/"
+   ],
+   [
+    "The Wine Independent 波尔多 1993",
+    "https://thewineindependent.com/1993-bordeaux/"
+   ],
+   [
+    "K&L（美国酒商）波尔多年份表",
+    "http://onthetrail.klwines.com/vintage-guides/bordeaux"
+   ],
+   [
+    "Tastingbook 1978 年份页",
+    "https://tastingbook.com/vintage/1978?language=en"
+   ],
+   [
+    "Tastingbook 1979 年份页",
+    "https://tastingbook.com/vintage/1979?language=en"
+   ],
+   [
+    "Tastingbook 1980 年份页",
+    "https://tastingbook.com/vintage/1980?language=en"
+   ],
+   [
+    "Tastingbook 1981 年份页",
+    "https://tastingbook.com/vintage/1981?language=en"
+   ],
+   [
+    "Tastingbook 1982 年份页",
+    "https://tastingbook.com/vintage/1982?language=en"
+   ],
+   [
+    "Tastingbook 1983 年份页",
+    "https://tastingbook.com/vintage/1983?language=en"
+   ],
+   [
+    "Tastingbook 1984 年份页",
+    "https://tastingbook.com/vintage/1984?language=en"
+   ],
+   [
+    "Tastingbook 1985 年份页",
+    "https://tastingbook.com/vintage/1985?language=en"
+   ],
+   [
+    "Tastingbook 1986 年份页",
+    "https://tastingbook.com/vintage/1986?language=en"
+   ],
+   [
+    "Tastingbook 1987 年份页",
+    "https://tastingbook.com/vintage/1987?language=en"
+   ],
+   [
+    "Tastingbook 1988 年份页",
+    "https://tastingbook.com/vintage/1988?language=en"
+   ],
+   [
+    "Tastingbook 1989 年份页",
+    "https://tastingbook.com/vintage/1989?language=en"
+   ],
+   [
+    "Tastingbook 1990 年份页",
+    "https://tastingbook.com/vintage/1990?language=en"
+   ],
+   [
+    "Tastingbook 1991 年份页",
+    "https://tastingbook.com/vintage/1991?language=en"
+   ],
+   [
+    "Tastingbook 1992 年份页",
+    "https://tastingbook.com/vintage/1992?language=en"
+   ],
+   [
+    "Tastingbook 1993 年份页",
+    "https://tastingbook.com/vintage/1993?language=en"
+   ],
+   [
+    "Tastingbook 1994 年份页",
+    "https://tastingbook.com/vintage/1994?language=en"
+   ],
+   [
+    "Tastingbook 1995 年份页",
+    "https://tastingbook.com/vintage/1995?language=en"
+   ],
+   [
+    "Tastingbook 1996 年份页",
+    "https://tastingbook.com/vintage/1996?language=en"
+   ],
+   [
+    "Tastingbook 1997 年份页",
+    "https://tastingbook.com/vintage/1997?language=en"
+   ],
+   [
+    "Tastingbook 1998 年份页",
+    "https://tastingbook.com/vintage/1998?language=en"
+   ],
+   [
+    "Tastingbook 1999 年份页",
+    "https://tastingbook.com/vintage/1999?language=en"
+   ]
+  ],
+  "note": "1983：《葡萄酒观察家》86 分、Vintage Wine Gifts 说一般，The Wine Independent 给左岸 93 分，取中间写 4。1991、1992：有的打到 59、72 分，有的给五到六成，写 2。1993：The Wine Independent 只给 72 分，别家说中等，写 3。Tastingbook 有几年左右岸的分数像是填反了，左右岸谁好不照它。"
+ },
+ "fr-bordeaux-libournais": {
+  "y": {
+   "1978": [
+    4,
+    "前头凉，八月起转热救回来，早就熟透了"
+   ],
+   "1979": [
+    3,
+    "梅洛比左岸的赤霞珠熟得好，早该喝了"
+   ],
+   "1980": [
+    2,
+    "又冷又湿，酒轻，多半过了头"
+   ],
+   "1981": [
+    3,
+    "夏天干热，收尾有雨，不浓，多半走下坡"
+   ],
+   "1982": [
+    5,
+    "又热又熟，浓而甜美，好的现在正好喝"
+   ],
+   "1983": [
+    4,
+    "湿热闹霉病，波美侯还有好酒，早就熟了"
+   ],
+   "1984": [
+    1,
+    "梅洛开花就落，收获又遇飓风，差，早过了"
+   ],
+   "1985": [
+    4,
+    "九月又暖又干，梅洛熟得正好，早就熟透"
+   ],
+   "1986": [
+    4,
+    "九月下旬遇暴雨，不如左岸，现在该喝了"
+   ],
+   "1987": [
+    2,
+    "收获时下雨、有烂果，酒软，早过了头"
+   ],
+   "1988": [
+    4,
+    "夏天干热，酒香、结实，现在熟了，该喝"
+   ],
+   "1989": [
+    5,
+    "特别热，收得极早，丰满柔和，正好喝"
+   ],
+   "1990": [
+    5,
+    "梅洛熟透，浓而有劲，现在正好喝"
+   ],
+   "1991": [
+    1,
+    "春霜几乎冻光，好些名庄没出酒，早过了"
+   ],
+   "1992": [
+    2,
+    "雨多有烂果，酒淡，早过了头"
+   ],
+   "1993": [
+    3,
+    "九月连着下雨，梅洛还行，多半过了"
+   ],
+   "1994": [
+    3,
+    "夏天热，九月下雨，中等偏硬，该喝了"
+   ],
+   "1995": [
+    5,
+    "又热又干，浓而结实，好的还能放"
+   ],
+   "1996": [
+    3,
+    "被雨冲淡了些，不如左岸，多半过了"
+   ],
+   "1997": [
+    3,
+    "又湿又热，酒软，好亲近，多半过了"
+   ],
+   "1998": [
+    5,
+    "八月酷热，梅洛赶在雨前收完，浓，还能放"
+   ],
+   "1999": [
+    3,
+    "香而轻，适合早喝，现在别再放"
+   ]
+  },
+  "src": [
+   [
+    "《葡萄酒观察家》年份表·波尔多 1995 年以前",
+    "https://www.winespectator.com/vintage-charts/region/bordeaux-vintage-reds-pre-1995"
+   ],
+   [
+    "《葡萄酒观察家》年份表·波尔多右岸",
+    "https://www.winespectator.com/vintage-charts/region/bordeaux-right-bank-reds-pomerol-st-emilion"
+   ],
+   [
+    "贝瑞兄弟（英国老酒商）年份表",
+    "https://bbr.com/vintages"
+   ],
+   [
+    "Vintage Wine Gifts（英国老酒商）年份表",
+    "https://www.vintagewinegifts.co.uk/acatalog/vintage_wine_chart.html"
+   ],
+   [
+    "The Wine Independent 波尔多 1983",
+    "https://thewineindependent.com/1983-bordeaux/"
+   ],
+   [
+    "The Wine Independent 波尔多 1984",
+    "https://thewineindependent.com/1984-bordeaux/"
+   ],
+   [
+    "The Wine Independent 波尔多 1986",
+    "https://thewineindependent.com/1986-bordeaux/"
+   ],
+   [
+    "The Wine Independent 波尔多 1993",
+    "https://thewineindependent.com/1993-bordeaux/"
+   ],
+   [
+    "Bottles With History 波美侯年份",
+    "https://bottleswithhistory.com/blogs/new-arrivals/pomerol-best-vintages"
+   ],
+   [
+    "K&L（美国酒商）波尔多年份表",
+    "http://onthetrail.klwines.com/vintage-guides/bordeaux"
+   ],
+   [
+    "Tastingbook 1978 年份页",
+    "https://tastingbook.com/vintage/1978?language=en"
+   ],
+   [
+    "Tastingbook 1979 年份页",
+    "https://tastingbook.com/vintage/1979?language=en"
+   ],
+   [
+    "Tastingbook 1980 年份页",
+    "https://tastingbook.com/vintage/1980?language=en"
+   ],
+   [
+    "Tastingbook 1981 年份页",
+    "https://tastingbook.com/vintage/1981?language=en"
+   ],
+   [
+    "Tastingbook 1982 年份页",
+    "https://tastingbook.com/vintage/1982?language=en"
+   ],
+   [
+    "Tastingbook 1983 年份页",
+    "https://tastingbook.com/vintage/1983?language=en"
+   ],
+   [
+    "Tastingbook 1984 年份页",
+    "https://tastingbook.com/vintage/1984?language=en"
+   ],
+   [
+    "Tastingbook 1985 年份页",
+    "https://tastingbook.com/vintage/1985?language=en"
+   ],
+   [
+    "Tastingbook 1986 年份页",
+    "https://tastingbook.com/vintage/1986?language=en"
+   ],
+   [
+    "Tastingbook 1987 年份页",
+    "https://tastingbook.com/vintage/1987?language=en"
+   ],
+   [
+    "Tastingbook 1988 年份页",
+    "https://tastingbook.com/vintage/1988?language=en"
+   ],
+   [
+    "Tastingbook 1989 年份页",
+    "https://tastingbook.com/vintage/1989?language=en"
+   ],
+   [
+    "Tastingbook 1990 年份页",
+    "https://tastingbook.com/vintage/1990?language=en"
+   ],
+   [
+    "Tastingbook 1991 年份页",
+    "https://tastingbook.com/vintage/1991?language=en"
+   ],
+   [
+    "Tastingbook 1992 年份页",
+    "https://tastingbook.com/vintage/1992?language=en"
+   ],
+   [
+    "Tastingbook 1993 年份页",
+    "https://tastingbook.com/vintage/1993?language=en"
+   ],
+   [
+    "Tastingbook 1994 年份页",
+    "https://tastingbook.com/vintage/1994?language=en"
+   ],
+   [
+    "Tastingbook 1995 年份页",
+    "https://tastingbook.com/vintage/1995?language=en"
+   ],
+   [
+    "Tastingbook 1996 年份页",
+    "https://tastingbook.com/vintage/1996?language=en"
+   ],
+   [
+    "Tastingbook 1997 年份页",
+    "https://tastingbook.com/vintage/1997?language=en"
+   ],
+   [
+    "Tastingbook 1998 年份页",
+    "https://tastingbook.com/vintage/1998?language=en"
+   ],
+   [
+    "Tastingbook 1999 年份页",
+    "https://tastingbook.com/vintage/1999?language=en"
+   ]
+  ],
+  "note": "1978 到 1981 多数年份表把左右岸合在一起说，右岸单独的说法少，拿得没那么准。1993：The Wine Independent 给 75 分，别家说中等、梅洛还行，写 3。1991：各家都说差，只是差多少不一样，右岸霜冻更重，写 1。Tastingbook 有几年左右岸的分数像是填反了，左右岸谁好不照它。"
+ },
+ "fr-bourgogne": {
+  "y": {
+   "1978": [
+    5,
+    "夏天不晴，靠九月又暖又晴，细致，早已熟透"
+   ],
+   "1979": [
+    3,
+    "六月冰雹砸了夜丘，酒细巧，早该喝了"
+   ],
+   "1980": [
+    3,
+    "前头冷雨有烂果，九月放晴，多半过了"
+   ],
+   "1981": [
+    2,
+    "酒又轻又薄，早过了头"
+   ],
+   "1982": [
+    2,
+    "产量太大，酒软而淡，多半过了"
+   ],
+   "1983": [
+    3,
+    "夏末下雨有烂果，又涩又硬，好坏差得多"
+   ],
+   "1984": [
+    2,
+    "又冷又湿，没熟，酒轻而酸，早过了"
+   ],
+   "1985": [
+    5,
+    "又熟又软，匀称，现在熟透了，好的正好喝"
+   ],
+   "1986": [
+    3,
+    "秋雨带来烂果，酒偏轻，多半过了"
+   ],
+   "1987": [
+    3,
+    "夏天凉，酒淡、酸高，早就熟了"
+   ],
+   "1988": [
+    4,
+    "夏天干热，颜色深、偏涩，好的现在正好喝"
+   ],
+   "1989": [
+    4,
+    "又暖又早，熟而讨喜，现在熟透了"
+   ],
+   "1990": [
+    5,
+    "天气特别好，浓而圆，好的现在还很好喝"
+   ],
+   "1991": [
+    4,
+    "春霜减产，剩下的浓，夜丘最好，该喝了"
+   ],
+   "1992": [
+    3,
+    "酒轻软，熟得早，多半过了"
+   ],
+   "1993": [
+    4,
+    "八月又热又干，结实，慢慢才放开，现在能喝"
+   ],
+   "1994": [
+    2,
+    "九月初大雨，好坏不齐，早该喝了"
+   ],
+   "1995": [
+    4,
+    "春霜减产，酒紧实，现在熟了，好的还行"
+   ],
+   "1996": [
+    5,
+    "酸特别足，鲜亮，好的现在喝着还新鲜"
+   ],
+   "1997": [
+    3,
+    "天暖，酒圆、酸低，早就熟了"
+   ],
+   "1998": [
+    4,
+    "霜、雹、烂果都有，好的偏涩，现在能喝"
+   ],
+   "1999": [
+    5,
+    "又熟又健康，量也足，浓，好的还能放"
+   ]
+  },
+  "src": [
+   [
+    "贝瑞兄弟（英国老酒商）年份表",
+    "https://bbr.com/vintages"
+   ],
+   [
+    "WineFi 勃艮第年份表（转引《葡萄酒观察家》）",
+    "https://winefi.co/learn/burgundy-vintage-chart"
+   ],
+   [
+    "《葡萄酒观察家》年份表·夜丘红",
+    "https://www.winespectator.com/vintage-charts/region/burgundy-cotes-de-nuits-reds"
+   ],
+   [
+    "《葡萄酒观察家》年份表·伯恩丘红",
+    "https://www.winespectator.com/vintage-charts/region/burgundy-cotes-de-beaune-reds"
+   ],
+   [
+    "Vintage Wine Gifts（英国老酒商）年份表",
+    "https://www.vintagewinegifts.co.uk/acatalog/vintage_wine_chart.html"
+   ],
+   [
+    "一份九十年代的老年份表（网页存档）",
+    "https://www.oocities.org/moriches/vintagechart.html"
+   ],
+   [
+    "IntoWine 勃艮第红年份表",
+    "https://www.intowine.com/burgrvin.html"
+   ],
+   [
+    "Tastingbook 1978 年份页",
+    "https://tastingbook.com/vintage/1978?language=en"
+   ],
+   [
+    "Tastingbook 1979 年份页",
+    "https://tastingbook.com/vintage/1979?language=en"
+   ],
+   [
+    "Tastingbook 1980 年份页",
+    "https://tastingbook.com/vintage/1980?language=en"
+   ],
+   [
+    "Tastingbook 1981 年份页",
+    "https://tastingbook.com/vintage/1981?language=en"
+   ],
+   [
+    "Tastingbook 1982 年份页",
+    "https://tastingbook.com/vintage/1982?language=en"
+   ],
+   [
+    "Tastingbook 1983 年份页",
+    "https://tastingbook.com/vintage/1983?language=en"
+   ],
+   [
+    "Tastingbook 1984 年份页",
+    "https://tastingbook.com/vintage/1984?language=en"
+   ],
+   [
+    "Tastingbook 1985 年份页",
+    "https://tastingbook.com/vintage/1985?language=en"
+   ],
+   [
+    "Tastingbook 1986 年份页",
+    "https://tastingbook.com/vintage/1986?language=en"
+   ],
+   [
+    "Tastingbook 1987 年份页",
+    "https://tastingbook.com/vintage/1987?language=en"
+   ],
+   [
+    "Tastingbook 1988 年份页",
+    "https://tastingbook.com/vintage/1988?language=en"
+   ],
+   [
+    "Tastingbook 1989 年份页",
+    "https://tastingbook.com/vintage/1989?language=en"
+   ],
+   [
+    "Tastingbook 1990 年份页",
+    "https://tastingbook.com/vintage/1990?language=en"
+   ],
+   [
+    "Tastingbook 1991 年份页",
+    "https://tastingbook.com/vintage/1991?language=en"
+   ],
+   [
+    "Tastingbook 1992 年份页",
+    "https://tastingbook.com/vintage/1992?language=en"
+   ],
+   [
+    "Tastingbook 1993 年份页",
+    "https://tastingbook.com/vintage/1993?language=en"
+   ],
+   [
+    "Tastingbook 1994 年份页",
+    "https://tastingbook.com/vintage/1994?language=en"
+   ],
+   [
+    "Tastingbook 1995 年份页",
+    "https://tastingbook.com/vintage/1995?language=en"
+   ],
+   [
+    "Tastingbook 1996 年份页",
+    "https://tastingbook.com/vintage/1996?language=en"
+   ],
+   [
+    "Tastingbook 1997 年份页",
+    "https://tastingbook.com/vintage/1997?language=en"
+   ],
+   [
+    "Tastingbook 1998 年份页",
+    "https://tastingbook.com/vintage/1998?language=en"
+   ],
+   [
+    "Tastingbook 1999 年份页",
+    "https://tastingbook.com/vintage/1999?language=en"
+   ]
+  ],
+  "note": "几家说法打架的：1983（贝瑞 7 分、老年份表 8 分，《葡萄酒观察家》79 分）写 3；1986（Vintage Wine Gifts 说很好，《葡萄酒观察家》79 分、Tastingbook 70 分）写 3；1991（贝瑞 8 分，Vintage Wine Gifts 说好坏不齐）写 4；1992（IntoWine 88 分，别家 78、79 分）写 3；1993（贝瑞 9 分、《葡萄酒观察家》91 分，IntoWine 82 分、老年份表 6 分）写 4。"
+ },
+ "fr-rhone-nord": {
+  "y": {
+   "1978": [
+    5,
+    "开花晚，夏秋特别好，传奇年份，存得好还行"
+   ],
+   "1979": [
+    4,
+    "埃米塔日最好，别处稍轻，早就熟透了"
+   ],
+   "1980": [
+    3,
+    "埃米塔日好些，整体中等，多半过了"
+   ],
+   "1981": [
+    3,
+    "几家打分都是中等偏下，多半过了"
+   ],
+   "1982": [
+    4,
+    "又干又热，酒浓而熟，早该喝了"
+   ],
+   "1983": [
+    4,
+    "埃米塔日最出色，罗蒂丘也好，存得好还能喝"
+   ],
+   "1984": [
+    2,
+    "没熟透，酒轻，早过了头"
+   ],
+   "1985": [
+    5,
+    "又熟又圆，罗蒂丘最好，现在熟透了"
+   ],
+   "1986": [
+    3,
+    "罗蒂丘有些浓而有劲，别处平平，该喝完了"
+   ],
+   "1987": [
+    3,
+    "夏天多雨，罗蒂丘出奇地好，别处早过了"
+   ],
+   "1988": [
+    5,
+    "结实、慢熟，罗蒂丘出色，好的正好喝"
+   ],
+   "1989": [
+    4,
+    "又热又干，香而熟，多半过了最好的时候"
+   ],
+   "1990": [
+    5,
+    "夏天大旱，浓而有劲，现在熟透，正好喝"
+   ],
+   "1991": [
+    4,
+    "罗蒂丘特别好，别处轻些，现在该喝了"
+   ],
+   "1992": [
+    2,
+    "酒稀，带青味，早过了头"
+   ],
+   "1993": [
+    2,
+    "酒又硬又薄，早过了头"
+   ],
+   "1994": [
+    3,
+    "稳当，埃米塔日不错，该喝了"
+   ],
+   "1995": [
+    4,
+    "量少，浓，余味长，现在正好喝"
+   ],
+   "1996": [
+    4,
+    "产量大、酸高，好的细致，现在该喝了"
+   ],
+   "1997": [
+    4,
+    "软和，罗蒂丘和埃米塔日最好，早就熟了"
+   ],
+   "1998": [
+    4,
+    "夏天又暖又干，结实，现在正好喝"
+   ],
+   "1999": [
+    5,
+    "熟得特别足，罗蒂丘出众，现在正好喝"
+   ]
+  },
+  "src": [
+   [
+    "贝瑞兄弟（英国老酒商）年份表",
+    "https://bbr.com/vintages"
+   ],
+   [
+    "《葡萄酒观察家》年份表·北罗讷",
+    "https://www.winespectator.com/vintage-charts/region/rhone-northern"
+   ],
+   [
+    "Vintage Wine Gifts（英国老酒商）年份表",
+    "https://www.vintagewinegifts.co.uk/acatalog/vintage_wine_chart.html"
+   ],
+   [
+    "一份九十年代的老年份表（网页存档）",
+    "https://www.oocities.org/moriches/vintagechart.html"
+   ],
+   [
+    "SoDivin（法国酒商）年份表",
+    "https://www.sodivin.co.uk/content/8-vintage-chart"
+   ],
+   [
+    "IntoWine 北罗讷年份表",
+    "https://www.intowine.com/rhonnvin.html"
+   ],
+   [
+    "法国酒友论坛 LPV 罗讷年份表",
+    "https://www.lapassionduvin.com/rhone/16717-carte-des-millesimes-lpv"
+   ],
+   [
+    "Lebendige Weine（德国酒商）罗讷年份",
+    "https://www.lebendigeweine.de/en/weinwissen/rhone-jahrgaenge/"
+   ],
+   [
+    "Tastingbook 1978 年份页",
+    "https://tastingbook.com/vintage/1978?language=en"
+   ],
+   [
+    "Tastingbook 1979 年份页",
+    "https://tastingbook.com/vintage/1979?language=en"
+   ],
+   [
+    "Tastingbook 1980 年份页",
+    "https://tastingbook.com/vintage/1980?language=en"
+   ],
+   [
+    "Tastingbook 1981 年份页",
+    "https://tastingbook.com/vintage/1981?language=en"
+   ],
+   [
+    "Tastingbook 1982 年份页",
+    "https://tastingbook.com/vintage/1982?language=en"
+   ],
+   [
+    "Tastingbook 1983 年份页",
+    "https://tastingbook.com/vintage/1983?language=en"
+   ],
+   [
+    "Tastingbook 1984 年份页",
+    "https://tastingbook.com/vintage/1984?language=en"
+   ],
+   [
+    "Tastingbook 1985 年份页",
+    "https://tastingbook.com/vintage/1985?language=en"
+   ],
+   [
+    "Tastingbook 1986 年份页",
+    "https://tastingbook.com/vintage/1986?language=en"
+   ],
+   [
+    "Tastingbook 1987 年份页",
+    "https://tastingbook.com/vintage/1987?language=en"
+   ],
+   [
+    "Tastingbook 1988 年份页",
+    "https://tastingbook.com/vintage/1988?language=en"
+   ],
+   [
+    "Tastingbook 1989 年份页",
+    "https://tastingbook.com/vintage/1989?language=en"
+   ],
+   [
+    "Tastingbook 1990 年份页",
+    "https://tastingbook.com/vintage/1990?language=en"
+   ],
+   [
+    "Tastingbook 1991 年份页",
+    "https://tastingbook.com/vintage/1991?language=en"
+   ],
+   [
+    "Tastingbook 1992 年份页",
+    "https://tastingbook.com/vintage/1992?language=en"
+   ],
+   [
+    "Tastingbook 1993 年份页",
+    "https://tastingbook.com/vintage/1993?language=en"
+   ],
+   [
+    "Tastingbook 1994 年份页",
+    "https://tastingbook.com/vintage/1994?language=en"
+   ],
+   [
+    "Tastingbook 1995 年份页",
+    "https://tastingbook.com/vintage/1995?language=en"
+   ],
+   [
+    "Tastingbook 1996 年份页",
+    "https://tastingbook.com/vintage/1996?language=en"
+   ],
+   [
+    "Tastingbook 1997 年份页",
+    "https://tastingbook.com/vintage/1997?language=en"
+   ],
+   [
+    "Tastingbook 1998 年份页",
+    "https://tastingbook.com/vintage/1998?language=en"
+   ],
+   [
+    "Tastingbook 1999 年份页",
+    "https://tastingbook.com/vintage/1999?language=en"
+   ]
+  ],
+  "note": "1983：贝瑞 9 分、Vintage Wine Gifts 说出众，Tastingbook 84 分，写 4。1987：Vintage Wine Gifts 说糟透了，SoDivin 给 17 分（满分 20），《品醇客》说罗蒂丘特别好，写 3。1993：贝瑞给整个罗讷 8 分，IntoWine 只给北边 70 分，酒友也打得低，写 2。1986：贝瑞 8 分，别家说一般，写 3。贝瑞、老年份表、Tastingbook 是南北合在一起打分的。《品醇客》的年份页正文打不开，只在搜索摘要里看到，没列进出处。复核：1980、1982、1986、1987 的说法只在搜索摘要里看到，正文打不开。"
+ },
+ "fr-rhone-sud": {
+  "y": {
+   "1985": [
+    4,
+    "产量大，酒圆而熟，多半过了最好的时候"
+   ],
+   "1986": [
+    3,
+    "年轻时又硬又涩，几家评得一般，多半过了"
+   ],
+   "1987": [
+    2,
+    "又凉又湿，酒又薄又淡，早过了头"
+   ],
+   "1988": [
+    4,
+    "结实、能放，现在熟透了，该喝"
+   ],
+   "1989": [
+    5,
+    "熟透、浓，有劲，好的现在正好喝"
+   ],
+   "1990": [
+    5,
+    "又干又热，浓而甜美，好的现在正好喝"
+   ],
+   "1991": [
+    2,
+    "天偏冷，酒比前三年轻，早过了头"
+   ],
+   "1992": [
+    2,
+    "收获时遇暴雨，酒稀，早过了头"
+   ],
+   "1993": [
+    3,
+    "夏天干热，收获末尾变天，中等，多半过了"
+   ],
+   "1994": [
+    3,
+    "夏天酷热，赶在雨前收的才好，该喝了"
+   ],
+   "1995": [
+    4,
+    "量少，偏涩，教皇新堡越放越好，现在能喝"
+   ],
+   "1996": [
+    3,
+    "夏天不稳、收获时凉，酒轻，早喝，已经过了"
+   ],
+   "1997": [
+    3,
+    "酒软、酸低，适合早喝，多半过了"
+   ],
+   "1998": [
+    5,
+    "歌海娜熟得特别好，浓，现在正好喝"
+   ],
+   "1999": [
+    4,
+    "九月有雨，西拉比歌海娜好，现在该喝了"
+   ]
+  },
+  "src": [
+   [
+    "贝瑞兄弟（英国老酒商）年份表",
+    "https://bbr.com/vintages"
+   ],
+   [
+    "《葡萄酒观察家》年份表·南罗讷",
+    "https://www.winespectator.com/vintage-charts/region/rhone-southern"
+   ],
+   [
+    "Vintage Wine Gifts（英国老酒商）年份表",
+    "https://www.vintagewinegifts.co.uk/acatalog/vintage_wine_chart.html"
+   ],
+   [
+    "一份九十年代的老年份表（网页存档）",
+    "https://www.oocities.org/moriches/vintagechart.html"
+   ],
+   [
+    "SoDivin（法国酒商）年份表",
+    "https://www.sodivin.co.uk/content/8-vintage-chart"
+   ],
+   [
+    "IntoWine 南罗讷年份表",
+    "https://www.intowine.com/rhonsvin.html"
+   ],
+   [
+    "法国酒友论坛 LPV 罗讷年份表",
+    "https://www.lapassionduvin.com/rhone/16717-carte-des-millesimes-lpv"
+   ],
+   [
+    "Lebendige Weine（德国酒商）罗讷年份",
+    "https://www.lebendigeweine.de/en/weinwissen/rhone-jahrgaenge/"
+   ],
+   [
+    "Tastingbook 1985 年份页",
+    "https://tastingbook.com/vintage/1985?language=en"
+   ],
+   [
+    "Tastingbook 1986 年份页",
+    "https://tastingbook.com/vintage/1986?language=en"
+   ],
+   [
+    "Tastingbook 1987 年份页",
+    "https://tastingbook.com/vintage/1987?language=en"
+   ],
+   [
+    "Tastingbook 1988 年份页",
+    "https://tastingbook.com/vintage/1988?language=en"
+   ],
+   [
+    "Tastingbook 1989 年份页",
+    "https://tastingbook.com/vintage/1989?language=en"
+   ],
+   [
+    "Tastingbook 1990 年份页",
+    "https://tastingbook.com/vintage/1990?language=en"
+   ],
+   [
+    "Tastingbook 1991 年份页",
+    "https://tastingbook.com/vintage/1991?language=en"
+   ],
+   [
+    "Tastingbook 1992 年份页",
+    "https://tastingbook.com/vintage/1992?language=en"
+   ],
+   [
+    "Tastingbook 1993 年份页",
+    "https://tastingbook.com/vintage/1993?language=en"
+   ],
+   [
+    "Tastingbook 1994 年份页",
+    "https://tastingbook.com/vintage/1994?language=en"
+   ],
+   [
+    "Tastingbook 1995 年份页",
+    "https://tastingbook.com/vintage/1995?language=en"
+   ],
+   [
+    "Tastingbook 1996 年份页",
+    "https://tastingbook.com/vintage/1996?language=en"
+   ],
+   [
+    "Tastingbook 1997 年份页",
+    "https://tastingbook.com/vintage/1997?language=en"
+   ],
+   [
+    "Tastingbook 1998 年份页",
+    "https://tastingbook.com/vintage/1998?language=en"
+   ],
+   [
+    "Tastingbook 1999 年份页",
+    "https://tastingbook.com/vintage/1999?language=en"
+   ],
+   [
+    "拉加尔丁酒庄（教皇新堡）1992 年资料",
+    "https://www.gardine.com/en/actualites/chateauneuf-du-pape-vintage/vintage-1992"
+   ],
+   [
+    "拉加尔丁酒庄（教皇新堡）1993 年资料",
+    "https://www.gardine.com/en/actualites/chateauneuf-du-pape-vintage/vintage-1993"
+   ],
+   [
+    "拉加尔丁酒庄（教皇新堡）1994 年资料",
+    "https://www.gardine.com/en/actualites/chateauneuf-du-pape-vintage/vintage-1994"
+   ],
+   [
+    "Vinography：博卡斯特酒庄的难年份（讲 1991 年偏冷）",
+    "https://www.vinography.com/2014/04/chateau_de_beaucastel_the_diff"
+   ]
+  ],
+  "note": "1987：Vintage Wine Gifts 说糟透了，贝瑞给整个罗讷 5 分，写 2。1993：贝瑞 8 分、SoDivin 19 分（满分 20，像是填错列），IntoWine 71 分、酒友只给 1 星，写 3。1994：SoDivin 17 分，IntoWine 82 分，写 3。1995：IntoWine 只给 80 分，《葡萄酒观察家》90 分、贝瑞 9 分，写 4。《品醇客》的年份页正文打不开，只在搜索摘要里看到，没列进出处。复核：1986、1987 的说法和 1992 的收获暴雨，出自另一家年份表的搜索摘要，正文打不开；1994 拉加尔丁酒庄夸成大年，别家说中等，仍写 3。"
+ },
+ "it-piemonte": {
+  "y": {
+   "1982": [
+    5,
+    "天热、收得顺，又大又结实，存得好还行"
+   ],
+   "1983": [
+    3,
+    "开花时下雨，秋天干，中等，多半过了"
+   ],
+   "1984": [
+    2,
+    "冷，秋天多雨，偏弱，早过了头"
+   ],
+   "1985": [
+    5,
+    "冬天极冷，春秋暖干，匀称，现在熟透了"
+   ],
+   "1986": [
+    4,
+    "冰雹砸了一片，剩下的不错，早就熟了"
+   ],
+   "1987": [
+    3,
+    "中等，几家说法差得远，早该喝了"
+   ],
+   "1988": [
+    4,
+    "夏天干热，收时有雨，量少，好的正好喝"
+   ],
+   "1989": [
+    5,
+    "六月冰雹减产，秋天晴，结实，存得好还行"
+   ],
+   "1990": [
+    5,
+    "夏天干热、夜里凉，丰满匀称，现在正好喝"
+   ],
+   "1991": [
+    3,
+    "春天冷湿，秋雨不断，酒轻酸高，早该喝了"
+   ],
+   "1992": [
+    2,
+    "收获时大雨，酒薄，有的名家没出酒"
+   ],
+   "1993": [
+    3,
+    "夏天暖干，九月下雨，中等，早该喝了"
+   ],
+   "1994": [
+    2,
+    "九月中起一直下雨，酒轻，早过了头"
+   ],
+   "1995": [
+    4,
+    "八月冰雹减产，好坏看各家，现在能喝"
+   ],
+   "1996": [
+    5,
+    "慢慢熟透，结实、酸足，好的还能放"
+   ],
+   "1997": [
+    4,
+    "天热早熟，圆润讨喜，酸低，现在该喝了"
+   ],
+   "1998": [
+    4,
+    "香、顺滑，涩得细，现在正好喝"
+   ],
+   "1999": [
+    5,
+    "结实、匀称，果味亮，好的还能放"
+   ]
+  },
+  "src": [
+   [
+    "Italy’s Finest Wines 巴罗洛年份星级",
+    "https://italysfinestwines.it/en/barolo-vintages-chart/"
+   ],
+   [
+    "Italy’s Finest Wines 巴巴莱斯科年份星级",
+    "https://www.italysfinestwines.it/en/classifica-migliori-annate-barbaresco/"
+   ],
+   [
+    "丰塔纳弗雷达酒庄百年年份表（The Wine Gourd 转载）",
+    "https://winegourd.blogspot.com/2016/09/a-century-of-barolo-vintages.html?m=0"
+   ],
+   [
+    "《葡萄酒观察家》年份表·皮埃蒙特",
+    "https://www.winespectator.com/vintage-charts/region/piedmont"
+   ],
+   [
+    "Vintage Wine Gifts（英国老酒商）年份表",
+    "https://www.vintagewinegifts.co.uk/acatalog/vintage_wine_chart.html"
+   ],
+   [
+    "K&L（美国酒商）巴罗洛年份表",
+    "http://onthetrail.klwines.com/vintage-guides/barolo"
+   ],
+   [
+    "Tastingbook 1982 年份页",
+    "https://tastingbook.com/vintage/1982?language=en"
+   ],
+   [
+    "Tastingbook 1983 年份页",
+    "https://tastingbook.com/vintage/1983?language=en"
+   ],
+   [
+    "Tastingbook 1984 年份页",
+    "https://tastingbook.com/vintage/1984?language=en"
+   ],
+   [
+    "Tastingbook 1985 年份页",
+    "https://tastingbook.com/vintage/1985?language=en"
+   ],
+   [
+    "Tastingbook 1986 年份页",
+    "https://tastingbook.com/vintage/1986?language=en"
+   ],
+   [
+    "Tastingbook 1987 年份页",
+    "https://tastingbook.com/vintage/1987?language=en"
+   ],
+   [
+    "Tastingbook 1988 年份页",
+    "https://tastingbook.com/vintage/1988?language=en"
+   ],
+   [
+    "Tastingbook 1989 年份页",
+    "https://tastingbook.com/vintage/1989?language=en"
+   ],
+   [
+    "Tastingbook 1990 年份页",
+    "https://tastingbook.com/vintage/1990?language=en"
+   ],
+   [
+    "Tastingbook 1991 年份页",
+    "https://tastingbook.com/vintage/1991?language=en"
+   ],
+   [
+    "Tastingbook 1992 年份页",
+    "https://tastingbook.com/vintage/1992?language=en"
+   ],
+   [
+    "Tastingbook 1993 年份页",
+    "https://tastingbook.com/vintage/1993?language=en"
+   ],
+   [
+    "Tastingbook 1994 年份页",
+    "https://tastingbook.com/vintage/1994?language=en"
+   ],
+   [
+    "Tastingbook 1995 年份页",
+    "https://tastingbook.com/vintage/1995?language=en"
+   ],
+   [
+    "Tastingbook 1996 年份页",
+    "https://tastingbook.com/vintage/1996?language=en"
+   ],
+   [
+    "Tastingbook 1997 年份页",
+    "https://tastingbook.com/vintage/1997?language=en"
+   ],
+   [
+    "Tastingbook 1998 年份页",
+    "https://tastingbook.com/vintage/1998?language=en"
+   ],
+   [
+    "Tastingbook 1999 年份页",
+    "https://tastingbook.com/vintage/1999?language=en"
+   ]
+  ],
+  "note": "1987：酒庄年份表说差、星级表两星，K&L 说好，写 3。1988：星级表五星，酒庄年份表只说好，写 4。1989：Vintage Wine Gifts 说好坏不齐，别家都说出色，写 5。1991：Vintage Wine Gifts 说很棒，别家说中等偏弱，写 3。1983、1986 也各差一档多。协会自己的星级页没找到能打开的，用的是别人整理的星级表。"
+ },
+ "it-toscana-montalcino": {
+  "y": {
+   "1980": [
+    3,
+    "夏天凉、秋天暖，当时评价高，早就熟透了"
+   ],
+   "1981": [
+    3,
+    "中等，好入口，早过了头"
+   ],
+   "1982": [
+    4,
+    "又暖又干，匀称，能放，现在熟透了"
+   ],
+   "1983": [
+    4,
+    "春天暖干、熟得早，收获时变天，该喝完了"
+   ],
+   "1984": [
+    1,
+    "开头冷、秋天多雨，差年份，早过了"
+   ],
+   "1985": [
+    5,
+    "天气特别好，熟而匀称，好的现在还行"
+   ],
+   "1986": [
+    3,
+    "中等，熟得早，早该喝了"
+   ],
+   "1987": [
+    3,
+    "趁下雨前收的还行，中等，早就熟了"
+   ],
+   "1988": [
+    5,
+    "夏天干热、量极少，匀称结实，好的正好喝"
+   ],
+   "1989": [
+    2,
+    "有的地方雨、有的地方旱，酒轻，早就熟了"
+   ],
+   "1990": [
+    5,
+    "热而干，浓、匀称，很能放，现在正好喝"
+   ],
+   "1991": [
+    3,
+    "收获时下雨，几家说法差得远，早该喝了"
+   ],
+   "1992": [
+    2,
+    "夏末暴雨，偏弱，早过了头"
+   ],
+   "1993": [
+    4,
+    "夏天暖干，匀称结实，现在熟透了"
+   ],
+   "1994": [
+    3,
+    "九月下雨，酒软、好亲近，早就熟了"
+   ],
+   "1995": [
+    5,
+    "开头凉湿，十月暖干救回来，结实，好的还行"
+   ],
+   "1996": [
+    3,
+    "雨多，酒薄而软，不耐放，早该喝了"
+   ],
+   "1997": [
+    5,
+    "又热又干，浓而圆，各瓶老得不一样快"
+   ],
+   "1998": [
+    4,
+    "热而干，香、好入口，现在该喝了"
+   ],
+   "1999": [
+    5,
+    "暖而匀称，又浓又细，好的还能放"
+   ]
+  },
+  "src": [
+   [
+    "Italy’s Finest Wines 布鲁内罗年份星级",
+    "https://italysfinestwines.it/en/migliori-annate-brunello-di-montalcino/"
+   ],
+   [
+    "K&L（美国酒商）布鲁内罗年份表",
+    "http://onthetrail.klwines.com/vintage-guides/brunello-di-montalcino"
+   ],
+   [
+    "《葡萄酒观察家》年份表·布鲁内罗",
+    "https://www.winespectator.com/vintage-charts/region/tuscany-brunello-di-montalcino"
+   ],
+   [
+    "Vintage Wine Gifts（英国老酒商）年份表",
+    "https://www.vintagewinegifts.co.uk/acatalog/vintage_wine_chart.html"
+   ],
+   [
+    "Tastingbook 1980 年份页",
+    "https://tastingbook.com/vintage/1980?language=en"
+   ],
+   [
+    "Tastingbook 1981 年份页",
+    "https://tastingbook.com/vintage/1981?language=en"
+   ],
+   [
+    "Tastingbook 1982 年份页",
+    "https://tastingbook.com/vintage/1982?language=en"
+   ],
+   [
+    "Tastingbook 1983 年份页",
+    "https://tastingbook.com/vintage/1983?language=en"
+   ],
+   [
+    "Tastingbook 1984 年份页",
+    "https://tastingbook.com/vintage/1984?language=en"
+   ],
+   [
+    "Tastingbook 1985 年份页",
+    "https://tastingbook.com/vintage/1985?language=en"
+   ],
+   [
+    "Tastingbook 1986 年份页",
+    "https://tastingbook.com/vintage/1986?language=en"
+   ],
+   [
+    "Tastingbook 1987 年份页",
+    "https://tastingbook.com/vintage/1987?language=en"
+   ],
+   [
+    "Tastingbook 1988 年份页",
+    "https://tastingbook.com/vintage/1988?language=en"
+   ],
+   [
+    "Tastingbook 1989 年份页",
+    "https://tastingbook.com/vintage/1989?language=en"
+   ],
+   [
+    "Tastingbook 1990 年份页",
+    "https://tastingbook.com/vintage/1990?language=en"
+   ],
+   [
+    "Tastingbook 1991 年份页",
+    "https://tastingbook.com/vintage/1991?language=en"
+   ],
+   [
+    "Tastingbook 1992 年份页",
+    "https://tastingbook.com/vintage/1992?language=en"
+   ],
+   [
+    "Tastingbook 1993 年份页",
+    "https://tastingbook.com/vintage/1993?language=en"
+   ],
+   [
+    "Tastingbook 1994 年份页",
+    "https://tastingbook.com/vintage/1994?language=en"
+   ],
+   [
+    "Tastingbook 1995 年份页",
+    "https://tastingbook.com/vintage/1995?language=en"
+   ],
+   [
+    "Tastingbook 1996 年份页",
+    "https://tastingbook.com/vintage/1996?language=en"
+   ],
+   [
+    "Tastingbook 1997 年份页",
+    "https://tastingbook.com/vintage/1997?language=en"
+   ],
+   [
+    "Tastingbook 1998 年份页",
+    "https://tastingbook.com/vintage/1998?language=en"
+   ],
+   [
+    "Tastingbook 1999 年份页",
+    "https://tastingbook.com/vintage/1999?language=en"
+   ]
+  ],
+  "note": "协会官网那页没有列出老年份的星级，用的是别人整理的星级表。星级偏大方：1980（四星，Vintage Wine Gifts 说差）写 3；1991（四星、K&L 说出色，Tastingbook 给整个托斯卡纳 69 分）写 3；1994（四星，Tastingbook 75 分）写 3。1989 年星级表只给两星，Vintage Wine Gifts 说这年意大利数布鲁内罗最好，写 2。1983：Tastingbook 说收获时天气不好，星级表四星、K&L 说结实，写 4。《品醇客》的年份页正文打不开，只在搜索摘要里看到，没列进出处。"
+ },
+ "it-toscana-bolgheri": {
+  "y": {
+   "1985": [
+    5,
+    "夏天热而晴，西施佳雅一举成名，好的还行"
+   ],
+   "1986": [
+    4,
+    "干，收获前转热，果子健康，早就熟透了"
+   ],
+   "1987": [
+    3,
+    "天气平稳，八月猛热一阵，中等，早该喝了"
+   ],
+   "1988": [
+    5,
+    "又热又晴，熟透，涩得细，好的正好喝"
+   ],
+   "1989": [
+    3,
+    "夏天很干，九月底下雨拖了收成，早就熟了"
+   ],
+   "1990": [
+    5,
+    "热到入秋，收得早，色深、浓，好的还行"
+   ],
+   "1991": [
+    3,
+    "忽冷忽热，好坏看各家，早该喝了"
+   ],
+   "1992": [
+    2,
+    "收获时大雨，整个托斯卡纳都差，早过了"
+   ],
+   "1993": [
+    3,
+    "含蓄匀称，中等往上，现在熟透了"
+   ],
+   "1994": [
+    4,
+    "春天雨、八月酷热，皮厚偏涩，现在该喝了"
+   ],
+   "1995": [
+    4,
+    "夏天凉又多雨，晚熟，酸足，现在熟了"
+   ],
+   "1996": [
+    4,
+    "夏末转凉，清爽匀称，现在该喝了"
+   ],
+   "1997": [
+    5,
+    "夏秋一直晴暖，丰满结实，现在正好喝"
+   ],
+   "1998": [
+    5,
+    "几乎整季没雨，收得早，浓，现在正好喝"
+   ],
+   "1999": [
+    4,
+    "夏天干热，顺滑鲜活，现在正好喝"
+   ]
+  },
+  "src": [
+   [
+    "圣圭托酒庄（西施佳雅）1985 年资料",
+    "https://tenutasanguido.com/en/sassicaia-1985-en"
+   ],
+   [
+    "圣圭托酒庄（西施佳雅）1986 年资料",
+    "https://www.tenutasanguido.com/en/sassicaia-1986-en"
+   ],
+   [
+    "圣圭托酒庄（西施佳雅）1987 年资料",
+    "https://www.tenutasanguido.com/en/sassicaia-1987-en"
+   ],
+   [
+    "圣圭托酒庄（西施佳雅）1988 年资料",
+    "https://www.tenutasanguido.com/en/sassicaia-1988-en"
+   ],
+   [
+    "圣圭托酒庄（西施佳雅）1989 年资料",
+    "https://www.tenutasanguido.com/en/sassicaia-1989-en"
+   ],
+   [
+    "圣圭托酒庄（西施佳雅）1990 年资料",
+    "https://www.tenutasanguido.com/en/sassicaia-1990-en"
+   ],
+   [
+    "圣圭托酒庄（西施佳雅）1991 年资料",
+    "https://www.tenutasanguido.com/en/sassicaia-1991-en"
+   ],
+   [
+    "圣圭托酒庄（西施佳雅）1992 年资料",
+    "https://www.tenutasanguido.com/en/sassicaia-1992-en"
+   ],
+   [
+    "圣圭托酒庄（西施佳雅）1993 年资料",
+    "https://www.tenutasanguido.com/en/sassicaia-1993-en"
+   ],
+   [
+    "圣圭托酒庄（西施佳雅）1994 年资料",
+    "https://www.tenutasanguido.com/en/sassicaia-1994-en"
+   ],
+   [
+    "圣圭托酒庄（西施佳雅）1995 年资料",
+    "https://www.tenutasanguido.com/en/sassicaia-1995-en"
+   ],
+   [
+    "圣圭托酒庄（西施佳雅）1996 年资料",
+    "https://www.tenutasanguido.com/en/sassicaia-1996-en"
+   ],
+   [
+    "圣圭托酒庄（西施佳雅）1997 年资料",
+    "https://www.tenutasanguido.com/en/sassicaia-1997-en"
+   ],
+   [
+    "圣圭托酒庄（西施佳雅）1998 年资料",
+    "https://www.tenutasanguido.com/en/sassicaia-1998-en"
+   ],
+   [
+    "圣圭托酒庄（西施佳雅）1999 年资料",
+    "https://www.tenutasanguido.com/en/sassicaia-1999-en"
+   ],
+   [
+    "《葡萄酒观察家》年份表·保格利和海边",
+    "https://www.winespectator.com/vintage-charts/region/tuscany-bolgheri-maremma"
+   ],
+   [
+    "Vintage Wine Gifts（英国老酒商）年份表",
+    "https://www.vintagewinegifts.co.uk/acatalog/vintage_wine_chart.html"
+   ],
+   [
+    "Tastingbook 1985 年份页",
+    "https://tastingbook.com/vintage/1985?language=en"
+   ],
+   [
+    "Tastingbook 1986 年份页",
+    "https://tastingbook.com/vintage/1986?language=en"
+   ],
+   [
+    "Tastingbook 1987 年份页",
+    "https://tastingbook.com/vintage/1987?language=en"
+   ],
+   [
+    "Tastingbook 1988 年份页",
+    "https://tastingbook.com/vintage/1988?language=en"
+   ],
+   [
+    "Tastingbook 1989 年份页",
+    "https://tastingbook.com/vintage/1989?language=en"
+   ],
+   [
+    "Tastingbook 1990 年份页",
+    "https://tastingbook.com/vintage/1990?language=en"
+   ],
+   [
+    "Tastingbook 1991 年份页",
+    "https://tastingbook.com/vintage/1991?language=en"
+   ],
+   [
+    "Tastingbook 1992 年份页",
+    "https://tastingbook.com/vintage/1992?language=en"
+   ],
+   [
+    "Tastingbook 1993 年份页",
+    "https://tastingbook.com/vintage/1993?language=en"
+   ],
+   [
+    "Tastingbook 1994 年份页",
+    "https://tastingbook.com/vintage/1994?language=en"
+   ],
+   [
+    "Tastingbook 1995 年份页",
+    "https://tastingbook.com/vintage/1995?language=en"
+   ],
+   [
+    "Tastingbook 1996 年份页",
+    "https://tastingbook.com/vintage/1996?language=en"
+   ],
+   [
+    "Tastingbook 1997 年份页",
+    "https://tastingbook.com/vintage/1997?language=en"
+   ],
+   [
+    "Tastingbook 1998 年份页",
+    "https://tastingbook.com/vintage/1998?language=en"
+   ],
+   [
+    "Tastingbook 1999 年份页",
+    "https://tastingbook.com/vintage/1999?language=en"
+   ]
+  ],
+  "note": "1985 到 1995 没有专门给保格利打分的年份表。天气用的是圣圭托酒庄自己的说法（只代表一家，难免往好里说），档次参照整个托斯卡纳的年份表。1991（《品醇客》四星，Tastingbook 69 分）写 3；1994（《品醇客》说保格利很好，Tastingbook 给整个托斯卡纳 75 分）写 4。1992：酒庄说自家没事，也承认整个托斯卡纳都差，写 2。《品醇客》的年份页正文打不开，只在搜索摘要里看到，没列进出处。"
+ },
+ "it-toscana-cc": {
+  "y": {
+   "1985": [
+    5,
+    "天气特别好，又熟又浓，现在熟透了"
+   ],
+   "1986": [
+    4,
+    "基安蒂比山南边好，熟得早，早该喝了"
+   ],
+   "1987": [
+    3,
+    "收获时下雨，好坏不齐，早过了头"
+   ],
+   "1988": [
+    5,
+    "夏天干热、量极少，匀称，好的还行"
+   ],
+   "1989": [
+    3,
+    "有的地方雨、有的地方旱，酒轻，早过了"
+   ],
+   "1990": [
+    5,
+    "又熟又浓，匀称，珍藏款存得好还行"
+   ],
+   "1991": [
+    3,
+    "收获时下雨，酒偏轻，早过了头"
+   ],
+   "1992": [
+    2,
+    "夏末暴雨，偏弱，早过了头"
+   ],
+   "1993": [
+    4,
+    "夏天暖干，匀称结实，早就熟透了"
+   ],
+   "1994": [
+    3,
+    "九月中起下雨，酒轻软，早该喝了"
+   ],
+   "1995": [
+    4,
+    "收获前晴了一个多月，结实，现在该喝了"
+   ],
+   "1996": [
+    4,
+    "夏天熟得好、秋天凉，匀称，早该喝了"
+   ],
+   "1997": [
+    5,
+    "丰满结实，酸也够，现在该喝了"
+   ],
+   "1998": [
+    4,
+    "比预想的好，果味足，涩得软，早就熟了"
+   ],
+   "1999": [
+    5,
+    "暖，赶在秋雨前收完，匀称鲜活，现在该喝"
+   ]
+  },
+  "src": [
+   [
+    "《葡萄酒观察家》年份表·基安蒂",
+    "https://www.winespectator.com/vintage-charts/region/tuscany-chianti-and-chianti-classico"
+   ],
+   [
+    "Italy’s Finest Wines 经典基安蒂年份星级",
+    "https://www.italysfinestwines.it/en/chianti-vintage-chart/"
+   ],
+   [
+    "Vintage Wine Gifts（英国老酒商）年份表",
+    "https://www.vintagewinegifts.co.uk/acatalog/vintage_wine_chart.html"
+   ],
+   [
+    "Tastingbook 1985 年份页",
+    "https://tastingbook.com/vintage/1985?language=en"
+   ],
+   [
+    "Tastingbook 1986 年份页",
+    "https://tastingbook.com/vintage/1986?language=en"
+   ],
+   [
+    "Tastingbook 1987 年份页",
+    "https://tastingbook.com/vintage/1987?language=en"
+   ],
+   [
+    "Tastingbook 1988 年份页",
+    "https://tastingbook.com/vintage/1988?language=en"
+   ],
+   [
+    "Tastingbook 1989 年份页",
+    "https://tastingbook.com/vintage/1989?language=en"
+   ],
+   [
+    "Tastingbook 1990 年份页",
+    "https://tastingbook.com/vintage/1990?language=en"
+   ],
+   [
+    "Tastingbook 1991 年份页",
+    "https://tastingbook.com/vintage/1991?language=en"
+   ],
+   [
+    "Tastingbook 1992 年份页",
+    "https://tastingbook.com/vintage/1992?language=en"
+   ],
+   [
+    "Tastingbook 1993 年份页",
+    "https://tastingbook.com/vintage/1993?language=en"
+   ],
+   [
+    "Tastingbook 1994 年份页",
+    "https://tastingbook.com/vintage/1994?language=en"
+   ],
+   [
+    "Tastingbook 1995 年份页",
+    "https://tastingbook.com/vintage/1995?language=en"
+   ],
+   [
+    "Tastingbook 1996 年份页",
+    "https://tastingbook.com/vintage/1996?language=en"
+   ],
+   [
+    "Tastingbook 1997 年份页",
+    "https://tastingbook.com/vintage/1997?language=en"
+   ],
+   [
+    "Tastingbook 1998 年份页",
+    "https://tastingbook.com/vintage/1998?language=en"
+   ],
+   [
+    "Tastingbook 1999 年份页",
+    "https://tastingbook.com/vintage/1999?language=en"
+   ]
+  ],
+  "note": "1985 到 1994 多是整个托斯卡纳的说法，专讲基安蒂的少。1991（《品醇客》四星，Tastingbook 69 分）写 3；1994（《品醇客》四星，Tastingbook 75 分）写 3；1993（Tastingbook 90 分，Vintage Wine Gifts 说一般）写 4。协会自己的老年份星级没找到。《品醇客》的年份页正文打不开，只在搜索摘要里看到，没列进出处。"
+ },
+ "es-rioja": {
+  "y": {
+   "1978": [
+    4,
+    "夏天温和、秋天晴，特级珍藏存得好还行"
+   ],
+   "1979": [
+    2,
+    "官方评得低，酒轻，多半过了"
+   ],
+   "1980": [
+    3,
+    "夏天凉、收获时有雨，酒轻，早就熟了"
+   ],
+   "1981": [
+    4,
+    "老牌酒庄的特级珍藏出名，存得好还行"
+   ],
+   "1982": [
+    5,
+    "春天干、夏天长而暖，酒细致，好的还行"
+   ],
+   "1983": [
+    3,
+    "又热又干，酒结实，多半该喝完了"
+   ],
+   "1984": [
+    2,
+    "又凉又湿，酒轻，早过了头"
+   ],
+   "1985": [
+    3,
+    "夏天暖晴，收得顺，产量大，早就熟透了"
+   ],
+   "1986": [
+    3,
+    "夏天酷热，颜色深、偏涩，多半该喝完了"
+   ],
+   "1987": [
+    4,
+    "春雨减产，夏天不热，酒细致，特级珍藏还行"
+   ],
+   "1988": [
+    3,
+    "夏天热，浓而涩，现在熟透了"
+   ],
+   "1989": [
+    3,
+    "夏天暖晴，熟而软和，早就熟了"
+   ],
+   "1990": [
+    3,
+    "中等，官方评“好”，早就熟了"
+   ],
+   "1991": [
+    4,
+    "春霜，秋天不稳赶着收，特级珍藏该喝了"
+   ],
+   "1992": [
+    3,
+    "官方评“好”，别家打分平平，多半过了"
+   ],
+   "1993": [
+    3,
+    "又凉又湿，收获时大雨，酒轻，早该喝了"
+   ],
+   "1994": [
+    5,
+    "夏天干热、夜里凉，结实能放，正好喝"
+   ],
+   "1995": [
+    5,
+    "天旱、量少，浓，很能放，现在正好喝"
+   ],
+   "1996": [
+    4,
+    "凉、十月才收，酸足，现在正好喝"
+   ],
+   "1997": [
+    3,
+    "夏天凉湿，酒轻软，多半早就熟了"
+   ],
+   "1998": [
+    4,
+    "夏天干热，九月有雨，好的现在正好喝"
+   ],
+   "1999": [
+    3,
+    "春天凉、九月有雨，清爽，早就熟了"
+   ]
+  },
+  "src": [
+   [
+    "里奥哈官方评级一览（西班牙语维基百科）",
+    "https://es.wikipedia.org/wiki/Rioja_(vino)"
+   ],
+   [
+    "里奥哈官方评级一览（Añadas DO）",
+    "https://www.anadas-do.com/54/anadas-denominacion-de-origen-rioja/"
+   ],
+   [
+    "Trinor 整理的官方评级 1981–2000",
+    "https://www.trinor.es/5000-varios/5200-vinos-de-rioja-y-navarra/5250-calificacion-oficial-de-las-anadas-de-rioja-y-navarra/5252-calificacion-anadas-rioja-y-navarra-1981-2000/"
+   ],
+   [
+    "Monumental Vinos 整理的官方评级",
+    "https://www.monumentalvinos.com/index.php/anadas"
+   ],
+   [
+    "Tastingbook 1978 年份页",
+    "https://tastingbook.com/vintage/1978?language=en"
+   ],
+   [
+    "Tastingbook 1979 年份页",
+    "https://tastingbook.com/vintage/1979?language=en"
+   ],
+   [
+    "Tastingbook 1980 年份页",
+    "https://tastingbook.com/vintage/1980?language=en"
+   ],
+   [
+    "Tastingbook 1981 年份页",
+    "https://tastingbook.com/vintage/1981?language=en"
+   ],
+   [
+    "Tastingbook 1982 年份页",
+    "https://tastingbook.com/vintage/1982?language=en"
+   ],
+   [
+    "Tastingbook 1983 年份页",
+    "https://tastingbook.com/vintage/1983?language=en"
+   ],
+   [
+    "Tastingbook 1984 年份页",
+    "https://tastingbook.com/vintage/1984?language=en"
+   ],
+   [
+    "Tastingbook 1985 年份页",
+    "https://tastingbook.com/vintage/1985?language=en"
+   ],
+   [
+    "Tastingbook 1986 年份页",
+    "https://tastingbook.com/vintage/1986?language=en"
+   ],
+   [
+    "Tastingbook 1987 年份页",
+    "https://tastingbook.com/vintage/1987?language=en"
+   ],
+   [
+    "Tastingbook 1988 年份页",
+    "https://tastingbook.com/vintage/1988?language=en"
+   ],
+   [
+    "Tastingbook 1989 年份页",
+    "https://tastingbook.com/vintage/1989?language=en"
+   ],
+   [
+    "Tastingbook 1990 年份页",
+    "https://tastingbook.com/vintage/1990?language=en"
+   ],
+   [
+    "Tastingbook 1991 年份页",
+    "https://tastingbook.com/vintage/1991?language=en"
+   ],
+   [
+    "Tastingbook 1992 年份页",
+    "https://tastingbook.com/vintage/1992?language=en"
+   ],
+   [
+    "Tastingbook 1993 年份页",
+    "https://tastingbook.com/vintage/1993?language=en"
+   ],
+   [
+    "Tastingbook 1994 年份页",
+    "https://tastingbook.com/vintage/1994?language=en"
+   ],
+   [
+    "Tastingbook 1995 年份页",
+    "https://tastingbook.com/vintage/1995?language=en"
+   ],
+   [
+    "Tastingbook 1996 年份页",
+    "https://tastingbook.com/vintage/1996?language=en"
+   ],
+   [
+    "Tastingbook 1997 年份页",
+    "https://tastingbook.com/vintage/1997?language=en"
+   ],
+   [
+    "Tastingbook 1998 年份页",
+    "https://tastingbook.com/vintage/1998?language=en"
+   ],
+   [
+    "Tastingbook 1999 年份页",
+    "https://tastingbook.com/vintage/1999?language=en"
+   ]
+  ],
+  "note": "档次照法定产区委员会的评级换：优 5、很好 4、好 3、一般 2。委员会官网那页只显示 2001 年以后，老年份抄自四家整理的表，四家一致。官方评的是刚酿好的新酒，也偏大方：1993 官方说好，《品醇客》说收获时大雨、葡萄没熟，仍照官方写 3。1997 官方说好，Tastingbook 93 分，写 3。Tastingbook 把 1983、1986 的官方评级写高了一档，没照它。"
+ },
+ "es-cyl-ribera": {
+  "y": {
+   "1982": [
+    4,
+    "春天干、夏天暖，颜色深、有劲，现在熟透了"
+   ],
+   "1983": [
+    4,
+    "夏天酷热、秋天干，浓，多半该喝完了"
+   ],
+   "1984": [
+    2,
+    "又凉又阴，秋天潮，早过了头"
+   ],
+   "1985": [
+    4,
+    "夏天暖晴，收得顺，现在熟透了"
+   ],
+   "1986": [
+    5,
+    "夏天酷热，果粒小，浓而结实，现在熟透了"
+   ],
+   "1987": [
+    3,
+    "春雨减产，季节凉而长，酒结实，多半该喝了"
+   ],
+   "1988": [
+    3,
+    "收获时天好，酒紧实，早就熟了"
+   ],
+   "1989": [
+    5,
+    "日热夜凉，皮厚色深，现在熟透了"
+   ],
+   "1990": [
+    4,
+    "官方评“好”，别家评得更高，现在该喝了"
+   ],
+   "1991": [
+    4,
+    "春霜减产，酒偏紧偏涩，现在熟透了"
+   ],
+   "1992": [
+    3,
+    "官方评“好”，别家打分平平，早就熟了"
+   ],
+   "1993": [
+    2,
+    "又凉又湿，收获时下雨，酒淡，早过了"
+   ],
+   "1994": [
+    4,
+    "夏天干热、夜里凉，结实，现在正好喝"
+   ],
+   "1995": [
+    5,
+    "天旱、量少，浓而结实，好的还能放"
+   ],
+   "1996": [
+    5,
+    "凉、熟得晚，酸足，好的现在正好喝"
+   ],
+   "1997": [
+    3,
+    "夏天凉湿，酒偏软，早就熟了"
+   ],
+   "1998": [
+    4,
+    "有冰雹，九月下雨，十月放晴，现在正好喝"
+   ],
+   "1999": [
+    5,
+    "春天凉、夏天暖，匀称清爽，现在正好喝"
+   ]
+  },
+  "src": [
+   [
+    "杜埃罗河岸法定产区委员会历年评级",
+    "https://www.riberadelduero.es/en/node/2464"
+   ],
+   [
+    "西班牙语维基百科（引委员会评级）",
+    "https://es.wikipedia.org/wiki/Ribera_del_Duero_(vino)"
+   ],
+   [
+    "《葡萄酒观察家》年份表·杜埃罗河岸（只点名好年份）",
+    "https://www.winespectator.com/vintage-charts/region/ribera-del-duero"
+   ],
+   [
+    "Tastingbook 1982 年份页",
+    "https://tastingbook.com/vintage/1982?language=en"
+   ],
+   [
+    "Tastingbook 1983 年份页",
+    "https://tastingbook.com/vintage/1983?language=en"
+   ],
+   [
+    "Tastingbook 1984 年份页",
+    "https://tastingbook.com/vintage/1984?language=en"
+   ],
+   [
+    "Tastingbook 1985 年份页",
+    "https://tastingbook.com/vintage/1985?language=en"
+   ],
+   [
+    "Tastingbook 1986 年份页",
+    "https://tastingbook.com/vintage/1986?language=en"
+   ],
+   [
+    "Tastingbook 1987 年份页",
+    "https://tastingbook.com/vintage/1987?language=en"
+   ],
+   [
+    "Tastingbook 1988 年份页",
+    "https://tastingbook.com/vintage/1988?language=en"
+   ],
+   [
+    "Tastingbook 1989 年份页",
+    "https://tastingbook.com/vintage/1989?language=en"
+   ],
+   [
+    "Tastingbook 1990 年份页",
+    "https://tastingbook.com/vintage/1990?language=en"
+   ],
+   [
+    "Tastingbook 1991 年份页",
+    "https://tastingbook.com/vintage/1991?language=en"
+   ],
+   [
+    "Tastingbook 1992 年份页",
+    "https://tastingbook.com/vintage/1992?language=en"
+   ],
+   [
+    "Tastingbook 1993 年份页",
+    "https://tastingbook.com/vintage/1993?language=en"
+   ],
+   [
+    "Tastingbook 1994 年份页",
+    "https://tastingbook.com/vintage/1994?language=en"
+   ],
+   [
+    "Tastingbook 1995 年份页",
+    "https://tastingbook.com/vintage/1995?language=en"
+   ],
+   [
+    "Tastingbook 1996 年份页",
+    "https://tastingbook.com/vintage/1996?language=en"
+   ],
+   [
+    "Tastingbook 1997 年份页",
+    "https://tastingbook.com/vintage/1997?language=en"
+   ],
+   [
+    "Tastingbook 1998 年份页",
+    "https://tastingbook.com/vintage/1998?language=en"
+   ],
+   [
+    "Tastingbook 1999 年份页",
+    "https://tastingbook.com/vintage/1999?language=en"
+   ]
+  ],
+  "note": "档次照法定产区委员会的评级换：优 5、很好 4、好 3、一般 2。1990：官方只评“好”，《葡萄酒观察家》把它列进老年份里的好年份，Tastingbook 90 分，写 4。1997：官方“好”，Tastingbook 94 分，写 3。1999：官方“优”，Tastingbook 86 分，写 5。1990、1992 没查到天气。1982 年才正式成立产区，那时酒庄很少。"
+ },
+ "us-napa": {
+  "y": {
+   "1985": [
+    4,
+    "凉而稳，当时捧得高，至今还偏硬，该喝了"
+   ],
+   "1986": [
+    4,
+    "冬天发大水、夏天暖，收得早，现在熟透了"
+   ],
+   "1987": [
+    4,
+    "暖、收得早，刚出来偏涩，后来变好，该喝了"
+   ],
+   "1988": [
+    2,
+    "夏天凉又阴，酒偏瘦，多半过了"
+   ],
+   "1989": [
+    3,
+    "收获时连着下雨，好坏不齐，该喝了"
+   ],
+   "1990": [
+    5,
+    "夏天长而温和，量少，浓，好的正好喝"
+   ],
+   "1991": [
+    4,
+    "季节长、偏凉，结实匀称，现在正好喝"
+   ],
+   "1992": [
+    4,
+    "六月下雨，后来暖干，圆润匀称，该喝了"
+   ],
+   "1993": [
+    4,
+    "开花时下雨减产，柔和匀称，该喝了"
+   ],
+   "1994": [
+    5,
+    "熟、圆、浓，现在正好喝，别再久放"
+   ],
+   "1995": [
+    5,
+    "春天多灾，秋天长而暖，匀称，现在正好喝"
+   ],
+   "1996": [
+    5,
+    "花期下雨减产，九月凉，浓而匀，正好喝"
+   ],
+   "1997": [
+    4,
+    "又熟又浓，有的熟过头，不少已过最好时候"
+   ],
+   "1998": [
+    3,
+    "又凉又湿，有的带青味，轻，早该喝了"
+   ],
+   "1999": [
+    5,
+    "凉，熟得慢，浓而偏涩，好的还能放"
+   ]
+  },
+  "src": [
+   [
+    "《葡萄酒观察家》年份表·加州赤霞珠",
+    "https://www.winespectator.com/vintage-charts/region/california-cabernet-napa"
+   ],
+   [
+    "Napa Valley Focus 五十年回顾",
+    "https://napavalleyfocus.substack.com/p/wine-chronicles-five-decades-of-napa"
+   ],
+   [
+    "Tastingbook 1985 年份页",
+    "https://tastingbook.com/vintage/1985?language=en"
+   ],
+   [
+    "Tastingbook 1986 年份页",
+    "https://tastingbook.com/vintage/1986?language=en"
+   ],
+   [
+    "Tastingbook 1987 年份页",
+    "https://tastingbook.com/vintage/1987?language=en"
+   ],
+   [
+    "Tastingbook 1988 年份页",
+    "https://tastingbook.com/vintage/1988?language=en"
+   ],
+   [
+    "Tastingbook 1989 年份页",
+    "https://tastingbook.com/vintage/1989?language=en"
+   ],
+   [
+    "Tastingbook 1990 年份页",
+    "https://tastingbook.com/vintage/1990?language=en"
+   ],
+   [
+    "Tastingbook 1991 年份页",
+    "https://tastingbook.com/vintage/1991?language=en"
+   ],
+   [
+    "Tastingbook 1992 年份页",
+    "https://tastingbook.com/vintage/1992?language=en"
+   ],
+   [
+    "Tastingbook 1993 年份页",
+    "https://tastingbook.com/vintage/1993?language=en"
+   ],
+   [
+    "Tastingbook 1994 年份页",
+    "https://tastingbook.com/vintage/1994?language=en"
+   ],
+   [
+    "Tastingbook 1995 年份页",
+    "https://tastingbook.com/vintage/1995?language=en"
+   ],
+   [
+    "Tastingbook 1996 年份页",
+    "https://tastingbook.com/vintage/1996?language=en"
+   ],
+   [
+    "Tastingbook 1997 年份页",
+    "https://tastingbook.com/vintage/1997?language=en"
+   ],
+   [
+    "Tastingbook 1998 年份页",
+    "https://tastingbook.com/vintage/1998?language=en"
+   ],
+   [
+    "Tastingbook 1999 年份页",
+    "https://tastingbook.com/vintage/1999?language=en"
+   ]
+  ],
+  "note": "1989：《品醇客》两星，Napa Valley Focus 说很多赤霞珠现在还好，写 3。1997：《葡萄酒观察家》93 分、Tastingbook 96 分，Napa Valley Focus 说采得太晚、熟过头，写 4。1998：《葡萄酒观察家》84 分，Napa Valley Focus 说反而耐放，写 3。1999：《葡萄酒观察家》97 分，Tastingbook 89 分，写 5。《品醇客》的年份页正文打不开，只在搜索摘要里看到，没列进出处。"
+ },
+ "au-barossa": {
+  "y": {
+   "1985": [
+    2,
+    "澳洲各地好坏不齐，这里偏弱，早过了头"
+   ],
+   "1986": [
+    4,
+    "又干又暖，酒浓而大方，现在熟透了"
+   ],
+   "1987": [
+    3,
+    "冰雹加风暴减产，天凉，酒轻而细，多半过了"
+   ],
+   "1988": [
+    3,
+    "雨少、有冰雹减产，中等，早该喝了"
+   ],
+   "1989": [
+    3,
+    "天气反复，多数平平，个别出色，多半过了"
+   ],
+   "1990": [
+    5,
+    "雨水够、天不太热，酒浓，好的还行"
+   ],
+   "1991": [
+    5,
+    "又暖又干，收得早，酒很浓，好的正好喝"
+   ],
+   "1992": [
+    3,
+    "又凉又干，匀称但不够厚，早就熟了"
+   ],
+   "1993": [
+    3,
+    "又凉又湿，闹霉病，收得晚，偏酸，该喝了"
+   ],
+   "1994": [
+    4,
+    "季节长、偏凉，没什么病，浓而细，现在熟了"
+   ],
+   "1995": [
+    3,
+    "春霜加大旱减产，几家说法差得远，早该喝了"
+   ],
+   "1996": [
+    5,
+    "雨水正好、天暖，又熟又大，现在正好喝"
+   ],
+   "1997": [
+    4,
+    "开头凉、后来暖干，西拉好，早就熟了"
+   ],
+   "1998": [
+    5,
+    "又暖又干，几乎没病，浓，好的正好喝"
+   ],
+   "1999": [
+    3,
+    "又热又干，三月下旬有雨，酒轻，早该喝了"
+   ]
+  },
+  "src": [
+   [
+    "Winetitles 巴罗萨 1996 年份报告",
+    "https://winetitles.com.au/vintage-reports/1996-vintage-report-for-barossa-valley-south-australia/"
+   ],
+   [
+    "Winetitles 巴罗萨 1997 年份报告",
+    "https://winetitles.com.au/vintage-reports/1997-vintage-report-for-barossa-valley-south-australia/"
+   ],
+   [
+    "Winetitles 巴罗萨 1998 年份报告",
+    "https://winetitles.com.au/vintage-reports/1998-vintage-report-for-barossa-valley-south-australia/"
+   ],
+   [
+    "Winetitles 巴罗萨 1999 年份报告",
+    "https://winetitles.com.au/vintage-reports/1999-vintage-report-for-barossa-valley-south-australia/"
+   ],
+   [
+    "Caviste 巴罗萨年份表",
+    "https://cavisteapp.com/vintages/barossa-valley.html"
+   ],
+   [
+    "维基百科·奔富葛兰许",
+    "https://en.wikipedia.org/wiki/Penfolds_Grange"
+   ],
+   [
+    "Tastingbook 1985 年份页",
+    "https://tastingbook.com/vintage/1985?language=en"
+   ],
+   [
+    "Tastingbook 1986 年份页",
+    "https://tastingbook.com/vintage/1986?language=en"
+   ],
+   [
+    "Tastingbook 1987 年份页",
+    "https://tastingbook.com/vintage/1987?language=en"
+   ],
+   [
+    "Tastingbook 1988 年份页",
+    "https://tastingbook.com/vintage/1988?language=en"
+   ],
+   [
+    "Tastingbook 1989 年份页",
+    "https://tastingbook.com/vintage/1989?language=en"
+   ],
+   [
+    "Tastingbook 1990 年份页",
+    "https://tastingbook.com/vintage/1990?language=en"
+   ],
+   [
+    "Tastingbook 1991 年份页",
+    "https://tastingbook.com/vintage/1991?language=en"
+   ],
+   [
+    "Tastingbook 1992 年份页",
+    "https://tastingbook.com/vintage/1992?language=en"
+   ],
+   [
+    "Tastingbook 1993 年份页",
+    "https://tastingbook.com/vintage/1993?language=en"
+   ],
+   [
+    "Tastingbook 1994 年份页",
+    "https://tastingbook.com/vintage/1994?language=en"
+   ],
+   [
+    "Tastingbook 1995 年份页",
+    "https://tastingbook.com/vintage/1995?language=en"
+   ],
+   [
+    "Tastingbook 1996 年份页",
+    "https://tastingbook.com/vintage/1996?language=en"
+   ],
+   [
+    "Tastingbook 1997 年份页",
+    "https://tastingbook.com/vintage/1997?language=en"
+   ],
+   [
+    "Tastingbook 1998 年份页",
+    "https://tastingbook.com/vintage/1998?language=en"
+   ],
+   [
+    "Tastingbook 1999 年份页",
+    "https://tastingbook.com/vintage/1999?language=en"
+   ]
+  ],
+  "note": "这一区最不牢。1985 到 1995 真打开的主要是 Tastingbook，多是整个澳洲的分数；另一家是巴罗萨官方年份报告和《品醇客》，都只在搜索摘要里看到，正文打不开，没列进出处。1985：《品醇客》说南澳红酒多半差，Tastingbook 说澳洲收得顺，写 2。1989：官方报告说二月酷热、酒像烤过，Tastingbook 却说又凉又湿，写 3。1995：《品醇客》说差，官方报告说西拉不错，写 3。复核：1987、1989、1990、1993、1994、1995 的天气仍多靠搜索摘要。1985 有人说不错、有人说差，档次最没把握；1989 年是热是凉说法相反，改写成“天气反复”。"
+ }
+}

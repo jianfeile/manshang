@@ -1,0 +1,223 @@
+[
+ {
+  "id": "w-kanonkop-pinotage",
+  "seq": null,
+  "zh": "炮鸣之地 皮诺塔吉",
+  "aka": [],
+  "name": "Kanonkop Pinotage",
+  "maker": "Kanonkop",
+  "reg": "za-stellenbosch",
+  "where": "南非 > 沿海区 > 斯泰伦博斯",
+  "grapes": [
+   "皮诺塔吉"
+  ],
+  "grapesFrom": "网页",
+  "tier": "代表",
+  "cls": "",
+  "why": "皮诺塔吉是南非自己的葡萄，这家 1941 年就种上了；国内没查到在卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "自译或凭记忆",
+  "seen": [
+   "https://www.kanonkop.co.za/",
+   "https://en.wikipedia.org/wiki/Pinotage"
+  ]
+ },
+ {
+  "id": "w-kanonkop-kadette",
+  "seq": null,
+  "zh": "炮鸣之地 卡德特 开普混酿",
+  "aka": [],
+  "name": "Kanonkop Kadette Cape Blend",
+  "maker": "Kanonkop",
+  "reg": "za-stellenbosch",
+  "where": "南非 > 沿海区 > 斯泰伦博斯",
+  "grapes": [
+   "皮诺塔吉",
+   "赤霞珠",
+   "梅洛",
+   "品丽珠"
+  ],
+  "grapesFrom": "凭记忆",
+  "tier": "常见",
+  "cls": "",
+  "why": "炮鸣之地便宜的一款，“开普混酿”里头要有三到七成皮诺塔吉；国内没查到在卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "自译或凭记忆",
+  "seen": [
+   "https://www.kanonkop.co.za/",
+   "https://en.wikipedia.org/wiki/Pinotage"
+  ]
+ },
+ {
+  "id": "w-stellenbosch-vineyards-pinotage",
+  "seq": null,
+  "zh": "斯泰伦博斯酒庄 蓝标 皮诺塔吉",
+  "aka": [],
+  "name": "Stellenbosch Vineyards Pinotage",
+  "maker": "Stellenbosch Vineyards",
+  "reg": "za-stellenbosch",
+  "where": "南非 > 沿海区 > 斯泰伦博斯",
+  "grapes": [
+   "皮诺塔吉"
+  ],
+  "grapesFrom": "网页",
+  "tier": "平价",
+  "cls": "",
+  "why": "想尝南非自己的葡萄，国内这款好找，京东有卖",
+  "band": "cn100?",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内在卖",
+  "zhFrom": "网页",
+  "seen": [
+   "https://www.jd.com/tupian/12259440cf5276d4e5467.html?sort_type=sort_good_desc&extAttrValue=expand_name,@210993::19133&electedExtAttrSet=19133,"
+  ]
+ },
+ {
+  "id": "w-kleine-zalze-cabernet",
+  "seq": null,
+  "zh": "柯林茨酒窖 精选 赤霞珠",
+  "aka": [],
+  "name": "Kleine Zalze Cellar Selection Cabernet Sauvignon",
+  "maker": "Kleine Zalze",
+  "reg": "za-stellenbosch",
+  "where": "南非 > 沿海区 > 斯泰伦博斯",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "grapesFrom": "网页",
+  "tier": "平价",
+  "cls": "",
+  "why": "斯泰伦博斯的酒庄，国内买得到的南非赤霞珠，京东有卖",
+  "band": "cn100?",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内在卖",
+  "zhFrom": "网页",
+  "seen": [
+   "https://www.jd.com/tupian/12259440cf5276d4e5467.html?sort_type=sort_good_desc&extAttrValue=expand_name,@210993::19133&electedExtAttrSet=19133,"
+  ]
+ },
+ {
+  "id": "w-meerlust-rubicon",
+  "seq": null,
+  "zh": "美蕾 卢比肯",
+  "aka": [],
+  "name": "Meerlust Rubicon",
+  "maker": "Meerlust",
+  "reg": "za-stellenbosch",
+  "where": "南非 > 沿海区 > 斯泰伦博斯",
+  "grapes": [
+   "赤霞珠",
+   "梅洛",
+   "品丽珠"
+  ],
+  "grapesFrom": "凭记忆",
+  "tier": "名庄",
+  "cls": "",
+  "why": "南非波尔多式混酿的老名字，跟美国 Inglenook 的 Rubicon 不是一家；国内没查到在卖",
+  "band": "",
+  "note": "美国炉边酒庄（Inglenook）也有一款叫 Rubicon，两家没关系。",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "自译或凭记忆",
+  "seen": [
+   "https://www.meerlust.co.za/",
+   "https://en.wikipedia.org/wiki/Meerlust"
+  ]
+ },
+ {
+  "id": "w-vilafonte-seriously-old-dirt",
+  "seq": null,
+  "zh": "维拉方特 古老土地",
+  "aka": [],
+  "name": "Vilafonté Seriously Old Dirt",
+  "maker": "Vilafonté",
+  "reg": "za-paarl",
+  "where": "南非 > 沿海区 > 帕尔",
+  "grapes": [
+   "赤霞珠",
+   "梅洛",
+   "马尔贝克"
+  ],
+  "grapesFrom": "凭记忆",
+  "tier": "代表",
+  "cls": "",
+  "why": "帕尔的波尔多式混酿，官网在列；国内没查到在卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "自译或凭记忆",
+  "seen": [
+   "https://vilafonte.com/"
+  ]
+ },
+ {
+  "id": "w-the-chocolate-block",
+  "seq": null,
+  "zh": "巧克力板",
+  "aka": [
+   "巧克力块"
+  ],
+  "name": "The Chocolate Block",
+  "maker": "Boekenhoutskloof",
+  "reg": "za-swartland",
+  "where": "南非 > 沿海区 > 黑地",
+  "grapes": [
+   "西拉",
+   "歌海娜",
+   "赤霞珠",
+   "神索",
+   "维欧尼"
+  ],
+  "grapesFrom": "凭记忆",
+  "tier": "代表",
+  "cls": "",
+  "why": "名字好记的南非混酿，加拿大有 2019 年份；国内没查到在卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "自译或凭记忆",
+  "seen": [
+   "https://www.boekenhoutskloof.co.za/"
+  ]
+ },
+ {
+  "id": "w-chateau-musar",
+  "seq": null,
+  "zh": "睦纱酒庄 红",
+  "aka": [
+   "穆萨酒庄"
+  ],
+  "name": "Château Musar Red",
+  "maker": "Château Musar",
+  "reg": "lb-bekaa",
+  "where": "黎巴嫩 > 贝卡谷地",
+  "grapes": [
+   "赤霞珠",
+   "神索",
+   "佳丽酿"
+  ],
+  "grapesFrom": "网页",
+  "tier": "名庄",
+  "cls": "",
+  "why": "黎巴嫩名气大的一瓶，2026 年全球受推崇酒庄第 35，加拿大有 2015 年份；国内没查到在卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "自译或凭记忆",
+  "seen": [
+   "https://en.wikipedia.org/wiki/Chateau_Musar",
+   "https://www.vinetur.com/en/amp/2026032698211/catena-zapata-wins-worlds-most-admired-wine-brand-for-second-year-in-a-row.html"
+  ]
+ }
+]

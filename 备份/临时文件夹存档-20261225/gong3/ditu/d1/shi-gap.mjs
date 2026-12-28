@@ -1,0 +1,10 @@
+const _lu = p => decodeURIComponent(new URL(p + '/', import.meta.url).pathname).replace(/\/$/, ''), _BAO = _lu('../../../../..'), _CAO = _lu('../../..');
+/* 试几种水纹的粗细：直接在页面里换 trace 的参数量时间 */
+import { ui } from '../../../../../最终方案/工具/逐瓶复查/公用.mjs'; import { readFileSync, writeFileSync } from 'fs';
+const src = readFileSync('./map.js', 'utf8'), OUT = (_BAO + '/bot/dev/out/hong-d1/js/map.js');
+const R = (s, a, b) => { if (s.split(a).length !== 2) throw Error('没换上 ' + a); return s.replace(a, b); };
+const C = '    coast(.5, 0); c.lineWidth', FL = 'trace(c, x, lod, true, false, .3); flip(c, x); }', SM = 'if (R * x.r > .7 && seen(x)) T.push(x);';
+const V = { '现在': s => s, '岸1填1': s => R(R(s, C, '    coast(1, 0); c.lineWidth'), FL, 'trace(c, x, lod, true, false, 1); flip(c, x); }'), '岸1填2': s => R(R(s, C, '    coast(1, 0); c.lineWidth'), FL, 'trace(c, x, lod, true, false, 2); flip(c, x); }'), '小岛1.2': s => R(s, SM, 'if (R * x.r > 1.2 && seen(x)) T.push(x);'), '岸1填2小岛1.2': s => R(R(R(s, C, '    coast(1, 0); c.lineWidth'), FL, 'trace(c, x, lod, true, false, 2); flip(c, x); }'), SM, 'if (R * x.r > 1.2 && seen(x)) T.push(x);'), '再来现在': s => s };
+const code = id => `const z=1;const w8=t=>new Promise(r=>setTimeout(r,t));scrollTo(0,0);APP.go('${id === 'w' ? '' : id}',{now:true,force:true});await w8(1300);MAP.spin(0);const V=MAP.V,cv=document.getElementById('mTop'),cx=cv.getContext('2d'),lon0=V.lon,B=[];const st='${id}'==='w'?7.8:.6*386/V.k/60;for(let i=0;i<46;i++){V.lon=lon0+('${id}'==='w'?i*7.8-180:i*st);const t0=performance.now();MAP.draw();cx.getImageData(5,5,1,1);if(i>5)B.push(performance.now()-t0);if(i%6===5)await w8(8);}V.lon=lon0;MAP.wake();B.sort((a,b)=>a-b);return +B[B.length>>1].toFixed(2)`;
+for (const k in V) { writeFileSync(OUT, V[k](src)); const r = await ui({ w: 386, h: 492, dpr: 2, mobile: true, url: `/dev/out/hong-d1/index.html?${encodeURIComponent(k)}`, timeout: 250000, steps: [{ wait: 2600 }, ...['w', 'fr', 'gr', 'hr'].map(i => ({ ev: code(i) }))] }); console.log(k, r.out.map(x => x.ev).join(' ')); }
+writeFileSync(OUT, src);

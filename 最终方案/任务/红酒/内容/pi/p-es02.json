@@ -1,0 +1,233 @@
+[
+{
+"id": "w-ramon-bilbao-crianza",
+"seq": null,
+"zh": "拉蒙毕尔巴鄂 陈酿",
+"aka": [],
+"name": "Ramón Bilbao Crianza",
+"maker": "Bodegas Ramón Bilbao",
+"reg": "es-rioja-alta",
+"where": "西班牙 > 里奥哈 > 上里奥哈",
+"grapes": [
+"丹魄"
+],
+"grapesFrom": "记忆",
+"tier": "平价",
+"cls": "陈酿",
+"why": "德国网店 8.98 欧；牌子 2026 年“全球最受敬佩”第 31 名，这价里少见。",
+"band": "eu5-15、cn100?",
+"note": "上里奥哈还是阿拉维萨是凭记忆写的，网页只写里奥哈。",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.vinello.eu/ramon-bilbao",
+"https://winenews.it/?p=586228"
+]
+},
+{
+"id": "w-marques-de-caceres-crianza",
+"seq": null,
+"zh": "卡塞里侯爵 陈酿",
+"aka": [],
+"name": "Marqués de Cáceres Crianza",
+"maker": "Marqués de Cáceres",
+"reg": "es-rioja-alta",
+"where": "西班牙 > 里奥哈 > 上里奥哈",
+"grapes": [
+"丹魄",
+"歌海娜",
+"格拉西亚诺"
+],
+"grapesFrom": "记忆",
+"tier": "常见",
+"cls": "陈酿",
+"why": "海外餐馆酒单上的老面孔；牌子 2026 年“全球最受敬佩”第 25 名。",
+"band": "cn100?",
+"note": "上里奥哈还是阿拉维萨是凭记忆写的，网页只写里奥哈。",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": [
+"https://winenews.it/?p=586228"
+]
+},
+{
+"id": "w-lan-crianza",
+"seq": null,
+"zh": "兰 陈酿",
+"aka": [],
+"name": "LAN Crianza",
+"maker": "Bodegas LAN",
+"reg": "es-rioja-alta",
+"where": "西班牙 > 里奥哈 > 上里奥哈",
+"grapes": [
+"丹魄",
+"佳丽酿"
+],
+"grapesFrom": "记忆",
+"tier": "平价",
+"cls": "陈酿",
+"why": "德国网店 9.78 欧，常被拿来当里奥哈陈酿的入门样。",
+"band": "eu5-15、cn100?",
+"note": "上里奥哈还是阿拉维萨是凭记忆写的，网页只写里奥哈。",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.vinello.eu/bodegas-lan"
+]
+},
+{
+"id": "w-faustino-vii",
+"seq": null,
+"zh": "菲斯特七世",
+"aka": [],
+"name": "Faustino VII",
+"maker": "Bodegas Faustino",
+"reg": "es-rioja-alavesa",
+"where": "西班牙 > 里奥哈 > 里奥哈阿拉维萨",
+"grapes": [
+"丹魄"
+],
+"grapesFrom": "记忆",
+"tier": "平价",
+"cls": "",
+"why": "一世的小弟弟，荷兰连锁店平时 7.99 欧、打折 5 欧，天天喝不心疼。",
+"band": "eu5-15、cn100?",
+"note": "上里奥哈还是阿拉维萨是凭记忆写的，网页只写里奥哈。",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": [
+"https://www.gall.nl/wijn/rode-wijn/spanje/",
+"https://www.vinello.eu/bodegas-faustino",
+"https://winenews.it/?p=586228"
+]
+},
+{
+"id": "w-borsao-garnacha",
+"seq": null,
+"zh": "博尔萨 精选歌海娜",
+"aka": [],
+"name": "Borsao Selección Joven",
+"maker": "Bodegas Borsao",
+"reg": "es-aragon-borja",
+"where": "西班牙 > 阿拉贡 > 博尔哈",
+"grapes": [
+"歌海娜",
+"西拉",
+"丹魄"
+],
+"grapesFrom": "记忆",
+"tier": "平价",
+"cls": "",
+"why": "老藤歌海娜的白菜价样板，德国网店 8.88 欧。",
+"band": "eu5-15、cn100?",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.vinello.eu/bodegas-borsao"
+]
+},
+{
+"id": "w-enate-tempranillo",
+"seq": null,
+"zh": "埃纳特 丹魄",
+"aka": [],
+"name": "Enate Tempranillo",
+"maker": "Enate",
+"reg": "es-aragon-somontano",
+"where": "西班牙 > 阿拉贡 > 索蒙塔诺",
+"grapes": [
+"丹魄"
+],
+"grapesFrom": "网页",
+"tier": "平价",
+"cls": "",
+"why": "比利牛斯山脚的庄，酒标都是画家的画，德国网店 7 到 8 欧。",
+"band": "eu5-15、cn100?",
+"note": "",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": [
+"https://www.vinello.eu/enate"
+]
+},
+{
+"id": "w-palacios-lermita",
+"seq": null,
+"zh": "帕拉西奥 莱尔米塔",
+"aka": [
+"隐士"
+],
+"name": "Álvaro Palacios L’Ermita",
+"maker": "Álvaro Palacios",
+"reg": "es-catalunya-priorat",
+"where": "西班牙 > 加泰罗尼亚 > 普里奥拉托",
+"grapes": [
+"歌海娜",
+"佳丽酿"
+],
+"grapesFrom": "记忆",
+"tier": "名庄",
+"cls": "",
+"why": "1993 年头一年做，用很老的藤，把穷山沟变成西班牙最贵的产区之一。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": [
+"https://en.wikipedia.org/wiki/Priorat_(DOQ)"
+]
+},
+{
+"id": "w-palacios-camins-del-priorat",
+"seq": null,
+"zh": "帕拉西奥 普里奥拉托之路",
+"aka": [],
+"name": "Álvaro Palacios Camins del Priorat",
+"maker": "Álvaro Palacios",
+"reg": "es-catalunya-priorat",
+"where": "西班牙 > 加泰罗尼亚 > 普里奥拉托",
+"grapes": [
+"歌海娜",
+"佳丽酿",
+"西拉",
+"赤霞珠"
+],
+"grapesFrom": "记忆",
+"tier": "代表",
+"cls": "",
+"why": "同一个人做的入门款，二十来欧认识黑板岩山坡是什么味。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": []
+},
+{
+"id": "w-clos-mogador",
+"seq": null,
+"zh": "莫加多尔园",
+"aka": [],
+"name": "Clos Mogador",
+"maker": "Clos Mogador",
+"reg": "es-catalunya-priorat",
+"where": "西班牙 > 加泰罗尼亚 > 普里奥拉托",
+"grapes": [
+"歌海娜",
+"佳丽酿",
+"赤霞珠",
+"西拉"
+],
+"grapesFrom": "记忆",
+"tier": "名庄",
+"cls": "",
+"why": "当年五个人合伙复兴这片山，它是领头那家；1992 年起单独装瓶。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": [
+"https://en.wikipedia.org/wiki/Priorat_(DOQ)"
+]
+}
+]

@@ -1,0 +1,229 @@
+[
+{
+"id": "w-cheval-des-andes",
+"seq": null,
+"zh": "安第斯白马",
+"aka": [],
+"name": "Cheval des Andes",
+"maker": "Cheval des Andes",
+"reg": "ar-mendoza",
+"where": "阿根廷 > 门多萨",
+"grapes": [
+"马尔贝克",
+"赤霞珠",
+"小维多"
+],
+"grapesFrom": "网页",
+"tier": "名庄",
+"cls": "",
+"why": "波尔多白马庄合伙做的阿根廷酒，官网在列；国内没查到在卖",
+"band": "",
+"note": "",
+"sure": "查过",
+"sale": "国内没查到在卖",
+"zhFrom": "自译或凭记忆",
+"seen": [
+"https://www.chevaldesandes.com/"
+]
+},
+{
+"id": "w-luigi-bosca-malbec",
+"seq": null,
+"zh": "路易吉博斯卡 马尔贝克",
+"aka": [],
+"name": "Luigi Bosca Malbec",
+"maker": "Luigi Bosca",
+"reg": "ar-mendoza",
+"where": "阿根廷 > 门多萨",
+"grapes": [
+"马尔贝克"
+],
+"grapesFrom": "网页",
+"tier": "代表",
+"cls": "",
+"why": "门多萨的老酒庄，加拿大有 2024 年份；国内没查到在卖",
+"band": "",
+"note": "",
+"sure": "查过",
+"sale": "国内没查到在卖",
+"zhFrom": "自译或凭记忆",
+"seen": []
+},
+{
+"id": "w-caro",
+"seq": null,
+"zh": "凯洛",
+"aka": [],
+"name": "Caro",
+"maker": "Bodegas Caro",
+"reg": "ar-mendoza",
+"where": "阿根廷 > 门多萨",
+"grapes": [
+"赤霞珠",
+"马尔贝克"
+],
+"grapesFrom": "凭记忆",
+"tier": "名庄",
+"cls": "",
+"why": "拉菲集团和卡帝娜合伙做的酒，京东有卖正牌，也有副牌",
+"band": "",
+"note": "",
+"sure": "查过",
+"sale": "国内在卖",
+"zhFrom": "网页",
+"seen": [
+"https://www.jd.com/tupian/12259440cf5276d4e5467.html?sort_type=sort_good_desc&extAttrValue=expand_name,@210984::19133&electedExtAttrSet=19133,"
+]
+},
+{
+"id": "w-norton-porteno-malbec",
+"seq": null,
+"zh": "诺藤庄园 港湾 马尔贝克",
+"aka": [
+"诺顿 港湾"
+],
+"name": "Norton Porteño Malbec",
+"maker": "Bodega Norton",
+"reg": "ar-mendoza",
+"where": "阿根廷 > 门多萨",
+"grapes": [
+"马尔贝克"
+],
+"grapesFrom": "网页",
+"tier": "平价",
+"cls": "",
+"why": "门多萨老酒庄便宜的那一档，京东上不止一家在卖",
+"band": "cn100?",
+"note": "",
+"sure": "查过",
+"sale": "国内在卖",
+"zhFrom": "网页",
+"seen": [
+"https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=NORTON"
+]
+},
+{
+"id": "w-trapiche-melodias-malbec",
+"seq": null,
+"zh": "翠帝 乐章 马尔贝克",
+"aka": [],
+"name": "Trapiche Melodías Malbec",
+"maker": "Trapiche",
+"reg": "ar-mendoza",
+"where": "阿根廷 > 门多萨",
+"grapes": [
+"马尔贝克"
+],
+"grapesFrom": "网页",
+"tier": "平价",
+"cls": "",
+"why": "翠帝平常喝的一档，比橡木桶系列便宜些，京东有六瓶装",
+"band": "cn100?",
+"note": "",
+"sure": "查过",
+"sale": "国内在卖",
+"zhFrom": "网页",
+"seen": [
+"https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=TRAPICHE"
+]
+},
+{
+"id": "w-kaiken-malbec",
+"seq": null,
+"zh": "开垦一号 马尔贝克",
+"aka": [],
+"name": "Kaiken Malbec",
+"maker": "Kaiken（Montes）",
+"reg": "ar-mendoza",
+"where": "阿根廷 > 门多萨",
+"grapes": [
+"马尔贝克"
+],
+"grapesFrom": "网页",
+"tier": "常见",
+"cls": "",
+"why": "智利的蒙特斯跑到阿根廷做的酒，京东有卖",
+"band": "",
+"note": "",
+"sure": "查过",
+"sale": "国内在卖",
+"zhFrom": "网页",
+"seen": [
+"https://www.jd.com/tupian/12259440cf5276d4e5467.html?sort_type=sort_good_desc&extAttrValue=expand_name,@210984::19133&electedExtAttrSet=19133,",
+"https://www.kaikenwines.com/"
+]
+},
+{
+"id": "w-bousquet-malbec",
+"seq": null,
+"zh": "布斯克 有机 马尔贝克",
+"aka": [],
+"name": "Domaine Bousquet Organic Malbec",
+"maker": "Domaine Bousquet",
+"reg": "ar-mendoza",
+"where": "阿根廷 > 门多萨",
+"grapes": [
+"马尔贝克"
+],
+"grapesFrom": "网页",
+"tier": "平价",
+"cls": "",
+"why": "有机种植的便宜马尔贝克，加拿大有卖；国内没查到在卖",
+"band": "ca",
+"note": "",
+"sure": "查过",
+"sale": "国内没查到在卖",
+"zhFrom": "自译或凭记忆",
+"seen": []
+},
+{
+"id": "w-don-david-malbec",
+"seq": null,
+"zh": "唐大卫 珍藏 马尔贝克",
+"aka": [],
+"name": "Don David Reserve Malbec",
+"maker": "El Esteco（Michel Torino）",
+"reg": "ar-salta-cafayate",
+"where": "阿根廷 > 萨尔塔 > 卡法亚特",
+"grapes": [
+"马尔贝克"
+],
+"grapesFrom": "网页",
+"tier": "平价",
+"cls": "",
+"why": "给北边高原的萨尔塔留一个位置，加拿大有卖；国内没查到在卖",
+"band": "ca",
+"note": "",
+"sure": "查过",
+"sale": "国内没查到在卖",
+"zhFrom": "自译或凭记忆",
+"seen": []
+},
+{
+"id": "w-norton-reserva-malbec",
+"seq": null,
+"zh": "诺顿 珍藏 马尔贝克",
+"aka": [
+"诺藤庄园"
+],
+"name": "Norton Reserva Malbec",
+"maker": "Bodega Norton",
+"reg": "ar-lujan",
+"where": "阿根廷 > 门多萨 > 卢汉德库约",
+"grapes": [
+"马尔贝克"
+],
+"grapesFrom": "网页",
+"tier": "常见",
+"cls": "",
+"why": "门多萨的老酒庄，官网有 2021 年份；京东叫“诺藤庄园”，有卖同厂的几款马尔贝克",
+"band": "",
+"note": "",
+"sure": "查过",
+"sale": "国内只看到同厂别的酒",
+"zhFrom": "网页",
+"seen": [
+"https://www.norton.com.ar/en/"
+]
+}
+]

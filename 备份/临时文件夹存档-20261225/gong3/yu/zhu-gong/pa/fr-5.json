@@ -1,0 +1,4286 @@
+{
+ "页": "yu-zhu/fr",
+ "屏幕": "360x740t",
+ "几屏": 2622,
+ "几条字": 99610,
+ "没走完的": [],
+ "出错": [],
+ "漏网的汉字": [],
+ "漏网几处": 0,
+ "画布上的汉字": [],
+ "没译的": [
+  "〔名词表〕miel"
+ ],
+ "格子柜里截掉的名字": [],
+ "撑破的": {
+  "#auto 按钮两行": {
+   "n": 2229,
+   "li": [
+    "调 negroni 第 1 步｜Tout mettre",
+    "调 negroni 第 1 步 过 3｜Faire à ma place"
+   ]
+  },
+  "#skip 按钮两行": {
+   "n": 239,
+   "li": [
+    "调 mojito 第 1 步 松手｜Laisser comme ça"
+   ]
+  },
+  "#hold 按钮两行": {
+   "n": 206,
+   "li": [
+    "调 espresso-martini 第 6 步｜Maintenir pour secouer"
+   ]
+  },
+  "#rNext 按钮两行": {
+   "n": 13,
+   "li": [
+    "调完 dark-n-stormy｜Ensuite : Attaboy’s Dark ’n’ Stormy",
+    "调完 yuzu-negroni｜Ensuite : The Connaught Martini",
+    "调完 montana-daiquiri｜Ensuite : Strawberry Compressed",
+    "调 tiki-pirus 第 8 步｜Ensuite : Sherbet & Lemon Drop",
+    "调完 kemuri｜Ensuite : Smoke and Mirrors No.1"
+   ]
+  }
+ },
+ "字": {
+  "调 negroni 第 1 步": [
+   "@aria-label Comptoir. Maintenez la barre d’espace pour verser",
+   "@aria-label Quitter le comptoir",
+   "（藏）Quitter",
+   "Negroni",
+   "@aria-label Étape 1 sur 6",
+   "@aria-label Son",
+   "（藏）Son",
+   "Son activé",
+   "（藏）Son coupé",
+   "Plus de glace,",
+   "moins d’eau",
+   "Ajoutez des glaçons, Un appui, un glaçon. Maintenez pour continuer",
+   "Étape 1 sur 6",
+   "Ajoutez des glaçons",
+   "Un appui, un glaçon. Maintenez pour continuer",
+   "0",
+   "/ 3",
+   "Un glaçon",
+   "Tout mettre",
+   "Passer",
+   "（藏）Secouer le téléphone",
+   "（藏）Ajoutez des glaçons",
+   "（藏）3 glaçons",
+   "（藏）Gin",
+   "（藏）30 ml",
+   "（藏）Campari",
+   "（藏）Vermouth doux",
+   "（藏）Remuez",
+   "（藏）Posez la tranche d’orange",
+   "（藏）Ou clic maintenu sur l’image, ou barre d’espace. Entrée pour passer",
+   "（藏）@aria-label Catégories d’ingrédients",
+   "（藏）@aria-label Ingrédients",
+   "（藏）Tous",
+   "（藏）Maintenir pour verser",
+   "（藏）C’est prêt",
+   "（藏）Annuler",
+   "（藏）Glaçons",
+   "（藏）@aria-label Remuer",
+   "（藏）Remuer",
+   "（藏）@aria-label Frapper au shaker",
+   "（藏）Shaker",
+   "（藏）Verre",
+   "（藏）Vider",
+   "（藏）Ou clic maintenu sur l’image, ou barre d’espace",
+   "M",
+   "标题 Negroni, en préparation"
+  ],
+  "调 negroni 第 1 步 过 1": [
+   "2"
+  ],
+  "调 negroni 第 1 步 过 2": [
+   "3"
+  ],
+  "调 negroni 第 1 步 过 3": [
+   "30 ml",
+   "Sans trembler",
+   "Versez le gin, 30 ml. Maintenez appuyé pour verser, relâchez pour arrêter",
+   "Étape 2 sur 6",
+   "Versez le gin",
+   "Maintenez appuyé pour verser, relâchez pour arrêter",
+   "/ 30 ml",
+   "Maintenir pour verser",
+   "Faire à ma place"
+  ],
+  "调 negroni 第 2 步": [
+   "@aria-label Étape 2 sur 6"
+  ],
+  "调 negroni 第 2 步 过 1": [
+   "5"
+  ],
+  "调 negroni 第 2 步 过 2": [
+   "11"
+  ],
+  "调 negroni 第 2 步 过 3": [
+   "18"
+  ],
+  "调 negroni 第 3 步": [
+   "@aria-label Étape 3 sur 6",
+   "Les yeux",
+   "sur le repère",
+   "Versez le Campari, 30 ml. Maintenez appuyé pour verser, relâchez pour arrêter",
+   "Étape 3 sur 6",
+   "Versez le Campari",
+   "Pile la dose"
+  ],
+  "调 negroni 第 4 步": [
+   "@aria-label Étape 4 sur 6",
+   "Versez le vermouth doux, 30 ml. Maintenez appuyé pour verser, relâchez pour arrêter",
+   "Étape 4 sur 6",
+   "Versez le vermouth doux"
+  ],
+  "调 negroni 第 5 步": [
+   "@aria-label Étape 5 sur 6",
+   "Dos de cuillère",
+   "contre le verre",
+   "Remuez, Tracez des cercles sur le verre, quelques tours suffisent",
+   "Étape 5 sur 6",
+   "Remuez",
+   "Tracez des cercles sur le verre, quelques tours suffisent",
+   "%",
+   "Maintenir pour remuer",
+   "（藏）Ou barre d’espace maintenue. Entrée pour passer"
+  ],
+  "调 negroni 第 5 步 过 1": [
+   "28"
+  ],
+  "调 negroni 第 5 步 过 2": [
+   "55"
+  ],
+  "调 negroni 第 5 步 过 3": [
+   "82"
+  ],
+  "调 negroni 第 6 步": [
+   "@aria-label Étape 6 sur 6",
+   "Touche finale",
+   "Posez la tranche d’orange, Un appui et c’est posé",
+   "Étape 6 sur 6",
+   "Posez la tranche d’orange",
+   "Un appui et c’est posé",
+   "Poser"
+  ],
+  "调 negroni 第 6 步 过 1": [
+   "Negroni : c’est prêt. Vous avez vu le geste ? À vous de verser",
+   "（藏）Étape 6 sur 6",
+   "（藏）Un appui et c’est posé",
+   "（藏）Poser",
+   "（藏）Tout mettre",
+   "（藏）Passer"
+  ],
+  "调完 negroni": [
+   "Negroni : c’est prêt",
+   "Démo",
+   "Vous avez vu le geste ? À vous de verser",
+   "Gin",
+   "30 / 30 ml",
+   "Campari",
+   "Vermouth doux",
+   "Environ 24 % vol. et 18,9 g d’alcool pur, glace fondue comprise",
+   "Verser moi-même",
+   "Envoyer à un ami",
+   "Enregistrer en image",
+   "Voir la recette",
+   "Retour à la carte",
+   "Dans le même genre",
+   "Boulevardier",
+   "Americano",
+   "Manhattan",
+   "Un cran plus loin",
+   "Last Word",
+   "Sixty Forty"
+  ],
+  "调 tequila-sunrise 第 1 步": [
+   "Tequila Sunrise",
+   "/ 4",
+   "（藏）4 glaçons",
+   "（藏）Tequila",
+   "（藏）45 ml",
+   "（藏）Jus d’orange",
+   "（藏）90 ml",
+   "（藏）Grenadine",
+   "（藏）15 ml",
+   "（藏）Posez la cerise",
+   "（藏）Negroni : c’est prêt",
+   "（藏）Démo",
+   "（藏）Vous avez vu le geste ? À vous de verser",
+   "（藏）30 / 30 ml",
+   "（藏）Environ 24 % vol. et 18,9 g d’alcool pur, glace fondue comprise",
+   "（藏）Verser moi-même",
+   "（藏）Envoyer à un ami",
+   "（藏）Enregistrer en image",
+   "（藏）Voir la recette",
+   "（藏）Retour à la carte",
+   "（藏）Dans le même genre",
+   "（藏）Boulevardier",
+   "（藏）Americano",
+   "（藏）Manhattan",
+   "（藏）Un cran plus loin",
+   "（藏）Last Word",
+   "（藏）Sixty Forty",
+   "标题 Tequila Sunrise, en préparation"
+  ],
+  "调 tequila-sunrise 第 2 步": [
+   "45 ml",
+   "Versez la tequila, 45 ml. Maintenez appuyé pour verser, relâchez pour arrêter",
+   "Versez la tequila",
+   "/ 45 ml"
+  ],
+  "调 tequila-sunrise 第 3 步": [
+   "90 ml",
+   "Bien frais,",
+   "c’est meilleur",
+   "Versez le jus d’orange, 90 ml. Maintenez appuyé pour verser, relâchez pour arrêter",
+   "Versez le jus d’orange",
+   "/ 90 ml"
+  ],
+  "调 tequila-sunrise 第 4 步": [
+   "15 ml",
+   "Ça descend",
+   "tout seul",
+   "Versez la grenadine, 15 ml. Versez doucement : ça descend tout seul. Ne remuez pas",
+   "Versez la grenadine",
+   "Versez doucement : ça descend tout seul. Ne remuez pas",
+   "/ 15 ml"
+  ],
+  "调 tequila-sunrise 第 6 步": [
+   "Posez la cerise, Un appui et c’est posé",
+   "Posez la cerise"
+  ],
+  "调完 tequila-sunrise": [
+   "Tequila Sunrise : c’est prêt. 0 point. Tequila : 45 ml de moins, on sentira moins l’alcool",
+   "Tequila Sunrise : c’est prêt",
+   "Tequila : 45 ml de moins, on sentira moins l’alcool",
+   "Tequila",
+   "0 / 45 ml",
+   "Jus d’orange",
+   "0 / 90 ml",
+   "Grenadine",
+   "0 / 15 ml",
+   "Ce cocktail est sans alcool",
+   "Ensuite : Mimosa",
+   "Refaire",
+   "Mimosa",
+   "Shirley Temple",
+   "Bramble",
+   "Boozeless Margarita",
+   "Margarita"
+  ],
+  "调完 tequila-sunrise 看配方": [
+   "@aria-label Fermer",
+   "Verre highball · Env. 11 % vol.",
+   "@aria-label Unité",
+   "ml",
+   "oz",
+   "À défaut : mezcal, avec un goût fumé en plus",
+   "45 ml",
+   "À défaut : jus de mandarine",
+   "90 ml",
+   "À défaut : 1 part de jus de grenade et 1 part de sucre, à feu doux jusqu’à ce que le sucre fonde",
+   "15 ml",
+   "Garniture",
+   "Tranche d’orange, cerise",
+   "Préparation",
+   "Remplissez le verre highball de glaçons",
+   "Tequila et jus d’orange : versez dans cet ordre",
+   "Versez doucement la grenadine le long de la paroi et laissez descendre au fond, sans remuer",
+   "Tranche d’orange et cerise en garniture",
+   "La grenadine coule au fond du verre, et le jour se lève.",
+   "Source des doses : IBA. Environ 14,2 g d’alcool pur.",
+   "Préparer",
+   "Copier la recette"
+  ],
+  "调 mojito 第 1 步": [
+   "Mojito",
+   "@aria-label Étape 1 sur 9",
+   "10 ml",
+   "Lourd, le sirop",
+   "file au fond",
+   "Versez le sirop de sucre, 10 ml. Maintenez appuyé pour verser, relâchez pour arrêter",
+   "Étape 1 sur 9",
+   "Versez le sirop de sucre",
+   "/ 10 ml",
+   "（藏）Sirop de sucre",
+   "（藏）env. 10 ml",
+   "（藏）Jus de citron vert",
+   "（藏）20 ml",
+   "（藏）Pilez la menthe",
+   "（藏）Rhum blanc",
+   "（藏）Eau gazeuse",
+   "（藏）env. 100 ml",
+   "（藏）Posez la tranche de citron vert",
+   "（藏）Posez le brin de menthe",
+   "（藏）Tequila Sunrise : c’est prêt",
+   "（藏）0",
+   "（藏）Tequila : 45 ml de moins, on sentira moins l’alcool",
+   "（藏）0 / 45 ml",
+   "（藏）0 / 90 ml",
+   "（藏）0 / 15 ml",
+   "（藏）Ce cocktail est sans alcool",
+   "（藏）Ensuite : Mimosa",
+   "（藏）Refaire",
+   "（藏）Mimosa",
+   "（藏）Shirley Temple",
+   "（藏）Bramble",
+   "（藏）Boozeless Margarita",
+   "（藏）Margarita",
+   "标题 Mojito, en préparation"
+  ],
+  "调 mojito 第 1 步 松手": [
+   "10",
+   "Laisser comme ça"
+  ],
+  "调 mojito 第 1 步 过 2": [
+   "20 ml",
+   "Pressé minute",
+   "Versez le jus de citron vert, 20 ml. Maintenez appuyé pour verser, relâchez pour arrêter",
+   "Étape 2 sur 9",
+   "Versez le jus de citron vert",
+   "/ 20 ml"
+  ],
+  "调 mojito 第 2 步": [
+   "@aria-label Étape 2 sur 9"
+  ],
+  "调 mojito 第 2 步 松手": [
+   "10 ml versés, encore 10 ml"
+  ],
+  "调 mojito 第 2 步 又松手": [
+   "16 ml versés, encore 4 ml",
+   "16"
+  ],
+  "调 mojito 第 3 步": [
+   "@aria-label Étape 3 sur 9",
+   "Ça sent bon ?",
+   "Arrêtez",
+   "Pilez la menthe, Pressez à peine, juste pour le parfum, sans écraser",
+   "Étape 3 sur 9",
+   "Pilez la menthe",
+   "Pressez à peine, juste pour le parfum, sans écraser",
+   "/ 5 coups",
+   "Presser"
+  ],
+  "调 mojito 第 3 步 点了 1 下": [
+   "Avancement : 1 / 5 coups",
+   "1"
+  ],
+  "调 mojito 第 3 步 点了 2 下": [
+   "Avancement : 2 / 5 coups"
+  ],
+  "调 mojito 第 3 步 过 1": [
+   "Étape 4 sur 9"
+  ],
+  "调 mojito 第 4 步": [
+   "@aria-label Étape 4 sur 9"
+  ],
+  "调 mojito 第 4 步 点了 1 下": [
+   "Avancement : 1 / 4"
+  ],
+  "调 mojito 第 4 步 点了 2 下": [
+   "Avancement : 2 / 4"
+  ],
+  "调 mojito 第 4 步 过 1": [
+   "Avancement : 3 / 4",
+   "4"
+  ],
+  "调 mojito 第 4 步 过 2": [
+   "Versez le rhum blanc, 45 ml. Maintenez appuyé pour verser, relâchez pour arrêter",
+   "Étape 5 sur 9",
+   "Versez le rhum blanc"
+  ],
+  "调 mojito 第 5 步": [
+   "@aria-label Étape 5 sur 9"
+  ],
+  "调 mojito 第 5 步 松手": [
+   "44"
+  ],
+  "调 mojito 第 5 步 过 2": [
+   "100 ml",
+   "Doucement,",
+   "pour les bulles",
+   "Versez l’eau gazeuse, 100 ml. Maintenez appuyé pour verser, relâchez pour arrêter",
+   "Étape 6 sur 9",
+   "Versez l’eau gazeuse",
+   "/ 100 ml"
+  ],
+  "调 mojito 第 6 步": [
+   "@aria-label Étape 6 sur 9"
+  ],
+  "调 mojito 第 6 步 松手": [
+   "50 ml versés, encore 50 ml",
+   "51"
+  ],
+  "调 mojito 第 6 步 又松手": [
+   "81 ml versés, encore 19 ml"
+  ],
+  "调 mojito 第 7 步": [
+   "@aria-label Étape 7 sur 9",
+   "Étape 7 sur 9"
+  ],
+  "调 mojito 第 7 步 按着": [
+   "38"
+  ],
+  "调 mojito 第 7 步 松开": [
+   "Avancement : 38%"
+  ],
+  "调 mojito 第 7 步 过 1": [
+   "66"
+  ],
+  "调 mojito 第 7 步 过 2": [
+   "93"
+  ],
+  "调 mojito 第 7 步 过 3": [
+   "100"
+  ],
+  "调 mojito 第 8 步": [
+   "@aria-label Étape 8 sur 9",
+   "Posez la tranche de citron vert, Un appui et c’est posé",
+   "Étape 8 sur 9",
+   "Posez la tranche de citron vert"
+  ],
+  "调 mojito 第 8 步 过 1": [
+   "Posez le brin de menthe, Un appui et c’est posé",
+   "Étape 9 sur 9",
+   "Posez le brin de menthe"
+  ],
+  "调 mojito 第 9 步": [
+   "@aria-label Étape 9 sur 9"
+  ],
+  "调 mojito 第 9 步 过 1": [
+   "Mojito : c’est prêt. 86 points. Eau gazeuse : 17,9 ml de moins, ça manquera de bulles",
+   "（藏）Étape 9 sur 9"
+  ],
+  "调完 mojito": [
+   "Mojito : c’est prêt",
+   "86",
+   "Eau gazeuse : 17,9 ml de moins, ça manquera de bulles",
+   "Sirop de sucre",
+   "9,9 / 10 ml",
+   "Jus de citron vert",
+   "16,4 / 20 ml",
+   "Rhum blanc",
+   "44,4 / 45 ml",
+   "Eau gazeuse",
+   "82,1 / 100 ml",
+   "Environ 11 % vol. et 14 g d’alcool pur, glace fondue comprise",
+   "Ensuite : Daiquiri",
+   "Daiquiri",
+   "Pandan-quiri",
+   "John Collins",
+   "Eastern Promises",
+   "Montana Daiquiri"
+  ],
+  "调完 mojito 发给朋友": [
+   "Copié, prêt à coller",
+   "[clip] Mojito\nMenthe 6 brins\nSirop de sucre env. 10 ml\nJus de citron vert 20 ml\nRhum blanc 45 ml\nEau gazeuse env. 100 ml\nGarniture : Tranche de citron vert, brin de menthe\nPréparation : Sirop de sucre et jus de citron vert, menthe (6 brins) : pressez doucement au fond du verre pour en tirer le goût. Remplissez le verre highball de glaçons. Rhum blanc et eau gazeuse : versez dans cet ordre. Remuez doucement, quelques tours. Tranche de citron vert et brin de menthe en garniture\nCode de partage 满上 : 6pf39q9wyqojafq7flrzb1yq1xnqv815u7habiiq1u9wal58mrjauqhskni0lom166jtixx9gw1fvsyxfg5bfcpmq19npbyday5s0ugvp3ghq4wx74nv1i902fp5svn0jmlk"
+  ],
+  "调 espresso-martini 第 1 步": [
+   "Espresso Martini",
+   "@aria-label Étape 1 sur 8",
+   "50 ml",
+   "Versez la vodka, 50 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Étape 1 sur 8",
+   "Versez la vodka",
+   "Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "/ 50 ml",
+   "（藏）Vodka",
+   "（藏）50 ml",
+   "（藏）Liqueur de café",
+   "（藏）10 ml",
+   "（藏）Espresso",
+   "（藏）env. 30 ml",
+   "（藏）Des glaçons dans le shaker",
+   "（藏）Frappez au shaker",
+   "（藏）Filtrez dans le verre",
+   "（藏）Posez les trois grains de café",
+   "（藏）Mojito : c’est prêt",
+   "（藏）86",
+   "（藏）Eau gazeuse : 17,9 ml de moins, ça manquera de bulles",
+   "（藏）9,9 / 10 ml",
+   "（藏）16,4 / 20 ml",
+   "（藏）44,4 / 45 ml",
+   "（藏）82,1 / 100 ml",
+   "（藏）Environ 11 % vol. et 14 g d’alcool pur, glace fondue comprise",
+   "（藏）Ensuite : Daiquiri",
+   "（藏）Daiquiri",
+   "（藏）Pandan-quiri",
+   "（藏）John Collins",
+   "（藏）Eastern Promises",
+   "（藏）Montana Daiquiri",
+   "标题 Espresso Martini, en préparation"
+  ],
+  "调 espresso-martini 第 1 步 过 1": [
+   "8"
+  ],
+  "调 espresso-martini 第 1 步 过 2": [
+   "19"
+  ],
+  "调 espresso-martini 第 1 步 过 3": [
+   "30"
+  ],
+  "调 espresso-martini 第 2 步": [
+   "@aria-label Étape 2 sur 8",
+   "Versez la liqueur de café, 30 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Étape 2 sur 8",
+   "Versez la liqueur de café"
+  ],
+  "调 espresso-martini 第 3 步": [
+   "@aria-label Étape 3 sur 8",
+   "Versez le sirop de sucre, 10 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Étape 3 sur 8"
+  ],
+  "调 espresso-martini 第 3 步 过 2": [
+   "6"
+  ],
+  "调 espresso-martini 第 4 步": [
+   "@aria-label Étape 4 sur 8",
+   "Versez l’espresso, 30 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Étape 4 sur 8",
+   "Versez l’espresso"
+  ],
+  "调 espresso-martini 第 5 步": [
+   "@aria-label Étape 5 sur 8",
+   "Des glaçons dans le shaker, Un appui, un glaçon. Maintenez pour continuer",
+   "Étape 5 sur 8",
+   "Des glaçons dans le shaker"
+  ],
+  "调 espresso-martini 第 6 步": [
+   "@aria-label Étape 6 sur 8",
+   "Frappez au shaker, Secouez le shaker de haut en bas : plus vite, plus froid",
+   "Étape 6 sur 8",
+   "Frappez au shaker",
+   "Secouez le shaker de haut en bas : plus vite, plus froid",
+   "Maintenir pour secouer"
+  ],
+  "调 espresso-martini 第 6 步 过 1": [
+   "14"
+  ],
+  "调 espresso-martini 第 7 步": [
+   "@aria-label Étape 7 sur 8",
+   "Sans la glace",
+   "Filtrez dans le verre, Maintenez pour verser : la glace reste dans le shaker",
+   "Étape 7 sur 8",
+   "Filtrez dans le verre",
+   "Maintenez pour verser : la glace reste dans le shaker",
+   "Le shaker est givré"
+  ],
+  "调 espresso-martini 第 7 步 过 1": [
+   "13"
+  ],
+  "调 espresso-martini 第 7 步 过 2": [
+   "32"
+  ],
+  "调 espresso-martini 第 7 步 过 3": [
+   "52"
+  ],
+  "调 espresso-martini 第 8 步": [
+   "@aria-label Étape 8 sur 8",
+   "Posez les trois grains de café, Un appui et c’est posé",
+   "Étape 8 sur 8",
+   "Posez les trois grains de café"
+  ],
+  "调 espresso-martini 第 8 步 过 1": [
+   "Espresso Martini : c’est prêt. Vous avez vu le geste ? À vous de verser",
+   "（藏）Étape 8 sur 8"
+  ],
+  "调完 espresso-martini": [
+   "Espresso Martini : c’est prêt",
+   "Vodka",
+   "50 / 50 ml",
+   "Liqueur de café",
+   "10 / 10 ml",
+   "Espresso",
+   "Environ 17 % vol. et 19,6 g d’alcool pur, glace fondue comprise",
+   "Ben 90 Espresso",
+   "Black Russian",
+   "Old Fashioned",
+   "Long Island Iced Tea",
+   "Whiskey Sour"
+  ],
+  "调完 espresso-martini 接着": [
+   "（藏）Espresso Martini : c’est prêt",
+   "（藏）50 / 50 ml",
+   "（藏）10 / 10 ml",
+   "（藏）Environ 17 % vol. et 19,6 g d’alcool pur, glace fondue comprise",
+   "（藏）Ben 90 Espresso",
+   "（藏）Black Russian",
+   "（藏）Old Fashioned",
+   "（藏）Long Island Iced Tea",
+   "（藏）Whiskey Sour"
+  ],
+  "调 aperol-spritz 第 1 步": [
+   "Aperol Spritz",
+   "（藏）Prosecco",
+   "（藏）Aperol",
+   "（藏）60 ml",
+   "标题 Aperol Spritz, en préparation"
+  ],
+  "调 aperol-spritz 第 2 步": [
+   "Versez le prosecco, 90 ml. Maintenez appuyé pour verser, relâchez pour arrêter",
+   "Versez le prosecco"
+  ],
+  "调 aperol-spritz 第 3 步": [
+   "60 ml",
+   "Versez l’Aperol, 60 ml. Maintenez appuyé pour verser, relâchez pour arrêter",
+   "Versez l’Aperol",
+   "/ 60 ml"
+  ],
+  "调 aperol-spritz 第 4 步": [
+   "Versez l’eau gazeuse, 30 ml. Maintenez appuyé pour verser, relâchez pour arrêter"
+  ],
+  "调完 aperol-spritz": [
+   "Aperol Spritz : c’est prêt. 0 point. Prosecco : 90 ml de moins, ça manquera de bulles",
+   "Aperol Spritz : c’est prêt",
+   "Prosecco : 90 ml de moins, ça manquera de bulles",
+   "Prosecco",
+   "Aperol",
+   "0 / 60 ml",
+   "0 / 30 ml",
+   "Betty Is Back",
+   "Paper Plane"
+  ],
+  "调完 aperol-spritz 再来": [
+   "（藏）Aperol Spritz : c’est prêt",
+   "（藏）Prosecco : 90 ml de moins, ça manquera de bulles",
+   "（藏）0 / 60 ml",
+   "（藏）0 / 30 ml",
+   "（藏）Betty Is Back",
+   "（藏）Paper Plane"
+  ],
+  "调 blue-lagoon 第 1 步": [
+   "Blue Lagoon",
+   "（藏）40 ml",
+   "（藏）Curaçao bleu",
+   "（藏）Limonade",
+   "（藏）75 ml",
+   "标题 Blue Lagoon, en préparation"
+  ],
+  "调 blue-lagoon 第 1 步 过 2": [
+   "40 ml",
+   "Versez la vodka, 40 ml. Maintenez appuyé pour verser, relâchez pour arrêter",
+   "/ 40 ml"
+  ],
+  "调 blue-lagoon 第 2 步 松手": [
+   "20 ml versés, encore 20 ml",
+   "21"
+  ],
+  "调 blue-lagoon 第 2 步 又松手": [
+   "32 ml versés, encore 8 ml",
+   "33"
+  ],
+  "调 blue-lagoon 第 3 步": [
+   "Versez le curaçao bleu, 30 ml. Maintenez appuyé pour verser, relâchez pour arrêter",
+   "Versez le curaçao bleu"
+  ],
+  "调 blue-lagoon 第 3 步 松手": [
+   "Un peu trop ? Remettez-en dans la bouteille, ou laissez comme ça",
+   "46",
+   "Remettre",
+   "15,2 ml de trop"
+  ],
+  "调 blue-lagoon 第 4 步 松手": [
+   "20"
+  ],
+  "调 blue-lagoon 第 4 步 过 2": [
+   "75 ml",
+   "Versez la limonade, 75 ml. Maintenez appuyé pour verser, relâchez pour arrêter",
+   "Versez la limonade",
+   "/ 75 ml"
+  ],
+  "调 blue-lagoon 第 5 步 松手": [
+   "74"
+  ],
+  "调 blue-lagoon 第 8 步 过 1": [
+   "Blue Lagoon : c’est prêt. 90 points. Vodka : 7,2 ml de moins, on sentira moins l’alcool"
+  ],
+  "调完 blue-lagoon": [
+   "Blue Lagoon : c’est prêt",
+   "90",
+   "Vodka : 7,2 ml de moins, on sentira moins l’alcool",
+   "32,8 / 40 ml",
+   "Curaçao bleu",
+   "auto 30 / 30 ml",
+   "19,7 / 20 ml",
+   "Limonade",
+   "74 / 75 ml",
+   "Environ 11 % vol. et 15,3 g d’alcool pur, glace fondue comprise",
+   "Ensuite : Cosmopolitan",
+   "Cosmopolitan",
+   "Paloma",
+   "Reality Check"
+  ],
+  "调 margarita 第 1 步": [
+   "Un coup salé,",
+   "un coup acide",
+   "Givrez le bord au sel, Suivez le bord du verre : un demi-tour suffit",
+   "Givrez le bord au sel",
+   "Suivez le bord du verre : un demi-tour suffit",
+   "Maintenir pour givrer",
+   "（藏）Givrez le bord au sel",
+   "（藏）Triple sec",
+   "（藏）Blue Lagoon : c’est prêt",
+   "（藏）90",
+   "（藏）Vodka : 7,2 ml de moins, on sentira moins l’alcool",
+   "（藏）32,8 / 40 ml",
+   "（藏）auto 30 / 30 ml",
+   "（藏）19,7 / 20 ml",
+   "（藏）74 / 75 ml",
+   "（藏）Environ 11 % vol. et 15,3 g d’alcool pur, glace fondue comprise",
+   "（藏）Ensuite : Cosmopolitan",
+   "（藏）Cosmopolitan",
+   "（藏）Paloma",
+   "（藏）Mojito",
+   "（藏）Reality Check",
+   "标题 Margarita, en préparation"
+  ],
+  "调 margarita 第 1 步 过 2": [
+   "56"
+  ],
+  "调 margarita 第 1 步 过 3": [
+   "83"
+  ],
+  "调 margarita 第 2 步": [
+   "Versez la tequila, 50 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "On met le verre de côté"
+  ],
+  "调 margarita 第 3 步": [
+   "Versez le triple sec, 20 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Versez le triple sec"
+  ],
+  "调 margarita 第 3 步 过 3": [
+   "12"
+  ],
+  "调 margarita 第 4 步": [
+   "Versez le jus de citron vert, 15 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter"
+  ],
+  "调 margarita 第 6 步 过 2": [
+   "31"
+  ],
+  "调 margarita 第 6 步 过 3": [
+   "45"
+  ],
+  "调 margarita 第 8 步 过 1": [
+   "Margarita : c’est prêt. Vous avez vu le geste ? À vous de verser"
+  ],
+  "调完 margarita": [
+   "Margarita : c’est prêt",
+   "Triple sec",
+   "20 / 20 ml",
+   "15 / 15 ml",
+   "Environ 26 % vol. et 21,8 g d’alcool pur, glace fondue comprise",
+   "Tiki Pirus",
+   "Mai Tai",
+   "Disgruntled Mai Tai"
+  ],
+  "调完 margarita 看配方": [
+   "Coupe · Env. 26 % vol.",
+   "50 ml",
+   "À défaut : une autre liqueur d’orange",
+   "20 ml",
+   "À défaut : jus de citron",
+   "Sel",
+   "sur le bord du verre",
+   "Tranche de citron vert",
+   "Mettez d’abord la coupe quelques minutes au congélateur",
+   "Frottez la moitié du bord du verre avec du citron vert, puis trempez-la dans le sel",
+   "Tequila, triple sec et jus de citron vert : frappez fort avec des glaçons, jusqu’à ce que le shaker givre",
+   "Filtrez dans la coupe glacée",
+   "Tranche de citron vert en garniture",
+   "Le sel d’abord, puis l’acidité, et la tequila pour finir.",
+   "Source des doses : IBA. Environ 21,8 g d’alcool pur."
+  ],
+  "调 whiskey-sour 第 1 步": [
+   "Versez le bourbon, 45 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Versez le bourbon",
+   "（藏）Bourbon",
+   "（藏）Jus de citron",
+   "（藏）25 ml",
+   "（藏）Blanc d’œuf",
+   "（藏）env. 5 ml",
+   "（藏）Posez le zeste d’orange",
+   "（藏）Margarita : c’est prêt",
+   "（藏）20 / 20 ml",
+   "（藏）15 / 15 ml",
+   "（藏）Environ 26 % vol. et 21,8 g d’alcool pur, glace fondue comprise",
+   "（藏）Tiki Pirus",
+   "（藏）Mai Tai",
+   "（藏）Disgruntled Mai Tai",
+   "标题 Whiskey Sour, en préparation"
+  ],
+  "调 whiskey-sour 第 2 步": [
+   "25 ml",
+   "Versez le jus de citron, 25 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Versez le jus de citron",
+   "/ 25 ml"
+  ],
+  "调 whiskey-sour 第 3 步": [
+   "Versez le sirop de sucre, 20 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter"
+  ],
+  "调 whiskey-sour 第 4 步": [
+   "5 ml",
+   "Secouez bien,",
+   "ça mousse",
+   "Versez le blanc d’œuf, 5 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Versez le blanc d’œuf",
+   "/ 5 ml"
+  ],
+  "调 whiskey-sour 第 7 步": [
+   "Posez le zeste d’orange, Un appui et c’est posé",
+   "Posez le zeste d’orange"
+  ],
+  "调完 whiskey-sour": [
+   "Whiskey Sour : c’est prêt. 6 points. Bourbon : 45 ml de moins, on sentira moins l’alcool",
+   "Whiskey Sour : c’est prêt",
+   "Bourbon : 45 ml de moins, on sentira moins l’alcool",
+   "Bourbon",
+   "Jus de citron",
+   "0 / 25 ml",
+   "0 / 20 ml",
+   "Blanc d’œuf",
+   "0 / 5 ml",
+   "Ensuite : Harvest Sour",
+   "Harvest Sour",
+   "Olive Oil Sour",
+   "Midnight Stinger",
+   "Penicillin"
+  ],
+  "调完 whiskey-sour 发给朋友": [
+   "[clip] Whiskey Sour\nBourbon 45 ml\nJus de citron 25 ml\nSirop de sucre 20 ml\nBlanc d’œuf env. 5 ml\nGarniture : Zeste d’orange, cerise\nPréparation : Le blanc d’œuf se consomme cru : prenez des œufs extra-frais ou du blanc pasteurisé en brique ; dans le doute, faites sans. Mettez d’abord la coupe quelques minutes au congélateur. Bourbon, jus de citron, sirop de sucre et blanc d’œuf : frappez fort avec des glaçons, jusqu’à ce que le shaker givre. Filtrez dans la coupe glacée. Zeste d’orange et cerise en garniture\nCode de partage 满上 : o647cojikf8qff3r43nf76a8fbaty8ehck0eb6rzs4l1yn296kio5fshc9x6ifft6lqmoyijc6q9v66clzdgzp76vo69tux9qul7zy8724egd1h16sdur7v6ab3olfv"
+  ],
+  "调 cosmopolitan 第 1 步": [
+   "Versez la vodka citron, 40 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Versez la vodka citron",
+   "（藏）Vodka citron",
+   "（藏）Jus de cranberry",
+   "（藏）Posez le zeste de citron",
+   "（藏）Whiskey Sour : c’est prêt",
+   "（藏）6",
+   "（藏）Bourbon : 45 ml de moins, on sentira moins l’alcool",
+   "（藏）0 / 25 ml",
+   "（藏）0 / 20 ml",
+   "（藏）0 / 5 ml",
+   "（藏）Ensuite : Harvest Sour",
+   "（藏）Harvest Sour",
+   "（藏）Olive Oil Sour",
+   "（藏）Midnight Stinger",
+   "（藏）Penicillin",
+   "标题 Cosmopolitan, en préparation"
+  ],
+  "调 cosmopolitan 第 1 步 松手": [
+   "39"
+  ],
+  "调 cosmopolitan 第 1 步 过 2": [
+   "Versez le triple sec, 15 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter"
+  ],
+  "调 cosmopolitan 第 2 步 松手": [
+   "8 ml versés, encore 7 ml"
+  ],
+  "调 cosmopolitan 第 2 步 又松手": [
+   "12 ml versés, encore 3 ml"
+  ],
+  "调 cosmopolitan 第 3 步 松手": [
+   "23",
+   "7,6 ml de trop"
+  ],
+  "调 cosmopolitan 第 4 步": [
+   "Versez le jus de cranberry, 30 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Versez le jus de cranberry"
+  ],
+  "调 cosmopolitan 第 6 步 按着": [
+   "25"
+  ],
+  "调 cosmopolitan 第 6 步 松开": [
+   "Avancement : 25%"
+  ],
+  "调 cosmopolitan 第 6 步 过 1": [
+   "42"
+  ],
+  "调 cosmopolitan 第 6 步 过 3": [
+   "71"
+  ],
+  "调 cosmopolitan 第 7 步 松开": [
+   "Avancement : 20%"
+  ],
+  "调 cosmopolitan 第 7 步 过 1": [
+   "34"
+  ],
+  "调 cosmopolitan 第 7 步 过 2": [
+   "53"
+  ],
+  "调 cosmopolitan 第 7 步 过 3": [
+   "73"
+  ],
+  "调 cosmopolitan 第 8 步": [
+   "Posez le zeste de citron, Un appui et c’est posé",
+   "Posez le zeste de citron"
+  ],
+  "调 cosmopolitan 第 8 步 过 1": [
+   "Cosmopolitan : c’est prêt. 91 points. Triple sec : 2,7 ml de moins, on sentira moins l’alcool"
+  ],
+  "调完 cosmopolitan": [
+   "Cosmopolitan : c’est prêt",
+   "91",
+   "Triple sec : 2,7 ml de moins, on sentira moins l’alcool",
+   "Vodka citron",
+   "39,5 / 40 ml",
+   "12,3 / 15 ml",
+   "auto 15 / 15 ml",
+   "Jus de cranberry",
+   "29,6 / 30 ml",
+   "Environ 17 % vol. et 16,1 g d’alcool pur, glace fondue comprise",
+   "Ensuite : Tiki Pirus",
+   "The Best Daiquiri in the World",
+   "Malecon"
+  ],
+  "调完 cosmopolitan 接着": [
+   "Versez l’eau-de-vie de poire, 30 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Versez l’eau-de-vie de poire",
+   "（藏）Eau-de-vie de poire",
+   "（藏）Sirop d’orgeat",
+   "（藏）Ajoutez la glace pilée",
+   "（藏）Cosmopolitan : c’est prêt",
+   "（藏）91",
+   "（藏）Triple sec : 2,7 ml de moins, on sentira moins l’alcool",
+   "（藏）39,5 / 40 ml",
+   "（藏）12,3 / 15 ml",
+   "（藏）auto 15 / 15 ml",
+   "（藏）29,6 / 30 ml",
+   "（藏）Environ 17 % vol. et 16,1 g d’alcool pur, glace fondue comprise",
+   "（藏）Ensuite : Tiki Pirus",
+   "（藏）The Best Daiquiri in the World",
+   "（藏）Malecon",
+   "标题 Tiki Pirus, en préparation"
+  ],
+  "调 old-fashioned 第 1 步": [
+   "@aria-label Étape 1 sur 7",
+   "Versez le sirop de sucre, 5 ml. Maintenez appuyé pour verser, relâchez pour arrêter",
+   "Étape 1 sur 7",
+   "（藏）Bitters",
+   "（藏）2 traits",
+   "（藏）Posez un gros glaçon",
+   "标题 Old Fashioned, en préparation"
+  ],
+  "调 old-fashioned 第 2 步": [
+   "@aria-label Étape 2 sur 7",
+   "Un rien suffit",
+   "Ajoutez les bitters, Bouteille tête en bas : un appui, un trait",
+   "Étape 2 sur 7",
+   "Ajoutez les bitters",
+   "Bouteille tête en bas : un appui, un trait",
+   "/ 2 traits",
+   "Un trait"
+  ],
+  "调 old-fashioned 第 2 步 过 3": [
+   "Un gros glaçon",
+   "fond lentement",
+   "Posez un gros glaçon, Un appui et c’est posé",
+   "Étape 3 sur 7",
+   "Posez un gros glaçon",
+   "Poser le glaçon"
+  ],
+  "调 old-fashioned 第 3 步": [
+   "@aria-label Étape 3 sur 7"
+  ],
+  "调 old-fashioned 第 3 步 过 2": [
+   "Versez le bourbon, 45 ml. Maintenez appuyé pour verser, relâchez pour arrêter",
+   "Étape 4 sur 7"
+  ],
+  "调 old-fashioned 第 4 步": [
+   "@aria-label Étape 4 sur 7"
+  ],
+  "调 old-fashioned 第 4 步 过 1": [
+   "7"
+  ],
+  "调 old-fashioned 第 4 步 过 2": [
+   "17"
+  ],
+  "调 old-fashioned 第 4 步 过 3": [
+   "27"
+  ],
+  "调 old-fashioned 第 5 步": [
+   "@aria-label Étape 5 sur 7",
+   "Étape 5 sur 7"
+  ],
+  "调 old-fashioned 第 6 步": [
+   "@aria-label Étape 6 sur 7",
+   "Étape 6 sur 7"
+  ],
+  "调 old-fashioned 第 6 步 过 1": [
+   "Étape 7 sur 7"
+  ],
+  "调 old-fashioned 第 7 步": [
+   "@aria-label Étape 7 sur 7"
+  ],
+  "调 old-fashioned 第 7 步 过 1": [
+   "Old Fashioned : c’est prêt. Vous avez vu le geste ? À vous de verser",
+   "（藏）Étape 7 sur 7"
+  ],
+  "调完 old-fashioned": [
+   "Old Fashioned : c’est prêt",
+   "5 / 5 ml",
+   "45 / 45 ml",
+   "Environ 35 % vol. et 16 g d’alcool pur, glace fondue comprise",
+   "The Capotavola",
+   "Snowball Old Fashioned",
+   "Kemuri",
+   "Smoke and Mirrors No.1"
+  ],
+  "调完 old-fashioned 再来": [
+   "（藏）Old Fashioned : c’est prêt",
+   "（藏）5 / 5 ml",
+   "（藏）45 / 45 ml",
+   "（藏）Environ 35 % vol. et 16 g d’alcool pur, glace fondue comprise",
+   "（藏）The Capotavola",
+   "（藏）Snowball Old Fashioned",
+   "（藏）Kemuri",
+   "（藏）Smoke and Mirrors No.1"
+  ],
+  "调 gin-tonic 第 1 步": [
+   "Gin Tonic",
+   "@aria-label Étape 1 sur 5",
+   "Étape 1 sur 5",
+   "（藏）Tonic",
+   "（藏）120 ml",
+   "标题 Gin Tonic, en préparation"
+  ],
+  "调 gin-tonic 第 2 步": [
+   "@aria-label Étape 2 sur 5",
+   "Versez le gin, 50 ml. Maintenez appuyé pour verser, relâchez pour arrêter",
+   "Étape 2 sur 5"
+  ],
+  "调 gin-tonic 第 3 步": [
+   "@aria-label Étape 3 sur 5",
+   "120 ml",
+   "Versez le tonic, 120 ml. Maintenez appuyé pour verser, relâchez pour arrêter",
+   "Étape 3 sur 5",
+   "Versez le tonic",
+   "/ 120 ml"
+  ],
+  "调 gin-tonic 第 4 步": [
+   "@aria-label Étape 4 sur 5",
+   "Étape 4 sur 5"
+  ],
+  "调 gin-tonic 第 5 步": [
+   "@aria-label Étape 5 sur 5",
+   "Étape 5 sur 5"
+  ],
+  "调完 gin-tonic": [
+   "Gin Tonic : c’est prêt. 0 point. Gin : 50 ml de moins, on sentira moins l’alcool",
+   "（藏）Étape 5 sur 5",
+   "Gin Tonic : c’est prêt",
+   "Gin & Tonic",
+   "Gin : 50 ml de moins, on sentira moins l’alcool",
+   "0 / 50 ml",
+   "Tonic",
+   "0 / 120 ml",
+   "Ensuite : French 75",
+   "French 75",
+   "Yuzu Negroni",
+   "Faraway Collins",
+   "The Connaught Martini"
+  ],
+  "调 daiquiri 第 1 步": [
+   "Versez le rhum blanc, 60 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "（藏）Gin Tonic : c’est prêt",
+   "（藏）Gin & Tonic",
+   "（藏）Gin : 50 ml de moins, on sentira moins l’alcool",
+   "（藏）0 / 50 ml",
+   "（藏）0 / 120 ml",
+   "（藏）Ensuite : French 75",
+   "（藏）French 75",
+   "（藏）Yuzu Negroni",
+   "（藏）Faraway Collins",
+   "（藏）The Connaught Martini",
+   "标题 Daiquiri, en préparation"
+  ],
+  "调 daiquiri 第 1 步 松手": [
+   "59"
+  ],
+  "调 daiquiri 第 1 步 过 2": [
+   "Versez le jus de citron vert, 20 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter"
+  ],
+  "调 daiquiri 第 3 步 松手": [
+   "15",
+   "5,2 ml de trop"
+  ],
+  "调 daiquiri 第 5 步 按着": [
+   "22"
+  ],
+  "调 daiquiri 第 5 步 松开": [
+   "Avancement : 22%"
+  ],
+  "调 daiquiri 第 5 步 过 1": [
+   "37"
+  ],
+  "调 daiquiri 第 5 步 过 3": [
+   "65"
+  ],
+  "调完 daiquiri": [
+   "Daiquiri : c’est prêt. 86 points. Jus de citron vert : 3,6 ml de moins, ça manquera d’acidité",
+   "（藏）Maintenez pour verser : la glace reste dans le shaker",
+   "（藏）100",
+   "（藏）%",
+   "（藏）Faire à ma place",
+   "Daiquiri : c’est prêt",
+   "Jus de citron vert : 3,6 ml de moins, ça manquera d’acidité",
+   "59,2 / 60 ml",
+   "auto 10 / 10 ml",
+   "Environ 22 % vol. et 18,7 g d’alcool pur, glace fondue comprise",
+   "Ensuite : Caipirinha",
+   "Caipirinha",
+   "Mulata Daisy"
+  ],
+  "调完 daiquiri 看配方": [
+   "Coupe · Env. 21 % vol.",
+   "À défaut : cachaça ou vodka",
+   "60 ml",
+   "À défaut : 1 part de sucre et 1 part d’eau chaude, bien remuées",
+   "env. 10 ml",
+   "Rhum blanc, jus de citron vert et sirop de sucre : frappez fort avec des glaçons, jusqu’à ce que le shaker givre",
+   "Pour se tester entre eux, les barmans commandent souvent celui-là.",
+   "Source des doses : IBA. Environ 18,9 g d’alcool pur. Votre record : 86 points."
+  ],
+  "调 dry-martini 第 1 步": [
+   "Dry Martini",
+   "Versez le gin, 60 ml. Maintenez pour verser dans le verre à mélange, puis relâchez",
+   "Maintenez pour verser dans le verre à mélange, puis relâchez",
+   "（藏）Vermouth sec",
+   "（藏）Des glaçons dans le verre à mélange",
+   "（藏）Posez l’olive verte",
+   "（藏）Daiquiri : c’est prêt",
+   "（藏）Jus de citron vert : 3,6 ml de moins, ça manquera d’acidité",
+   "（藏）59,2 / 60 ml",
+   "（藏）auto 10 / 10 ml",
+   "（藏）Environ 22 % vol. et 18,7 g d’alcool pur, glace fondue comprise",
+   "（藏）Ensuite : Caipirinha",
+   "（藏）Caipirinha",
+   "（藏）Mulata Daisy",
+   "标题 Dry Martini, en préparation"
+  ],
+  "调 dry-martini 第 1 步 过 3": [
+   "36"
+  ],
+  "调 dry-martini 第 2 步": [
+   "Versez le vermouth sec, 10 ml. Maintenez pour verser dans le verre à mélange, puis relâchez",
+   "Versez le vermouth sec"
+  ],
+  "调 dry-martini 第 3 步": [
+   "Des glaçons dans le verre à mélange, Un appui, un glaçon. Maintenez pour continuer",
+   "Des glaçons dans le verre à mélange"
+  ],
+  "调 dry-martini 第 4 步": [
+   "Remuez, Tracez des cercles sur le verre, jusqu’à ce qu’il soit glacé",
+   "Tracez des cercles sur le verre, jusqu’à ce qu’il soit glacé"
+  ],
+  "调 dry-martini 第 4 步 过 3": [
+   "54"
+  ],
+  "调 dry-martini 第 5 步": [
+   "Filtrez dans le verre, Maintenez pour verser : la glace reste dans le verre à mélange",
+   "Maintenez pour verser : la glace reste dans le verre à mélange"
+  ],
+  "调 dry-martini 第 6 步": [
+   "Posez l’olive verte, Un appui et c’est posé",
+   "Posez l’olive verte"
+  ],
+  "调 dry-martini 第 6 步 过 1": [
+   "Dry Martini : c’est prêt. Vous avez vu le geste ? À vous de verser"
+  ],
+  "调完 dry-martini": [
+   "Dry Martini : c’est prêt",
+   "60 / 60 ml",
+   "Vermouth sec",
+   "Environ 31 % vol. et 20,4 g d’alcool pur, glace fondue comprise",
+   "Leone Martini",
+   "Cobble Hill"
+  ],
+  "调完 dry-martini 发给朋友": [
+   "[clip] Dry Martini\nGin 60 ml\nVermouth sec 10 ml\nGarniture : Olive verte\nPréparation : Mettez d’abord le verre à martini quelques minutes au congélateur. Gin et vermouth sec : remuez avec des glaçons dans le verre à mélange, jusqu’à ce que le mélange soit bien froid. Filtrez dans le verre à martini glacé. Olive verte en garniture\nCode de partage 满上 : 8pyd72a0e1dr8emy1sldzmytu21s6wfzmla1pf0btz75a126rw9sgk1q73xs8kfjifmy7j5quatu39v5n71rgr5jclfksew85eek826etpn1kwr3g67zuc"
+  ],
+  "调 pina-colada 第 1 步": [
+   "Piña Colada",
+   "Versez le rhum blanc, 50 ml. Maintenez pour verser dans le blender, relâchez pour arrêter",
+   "Maintenez pour verser dans le blender, relâchez pour arrêter",
+   "（藏）Crème de coco",
+   "（藏）Jus d’ananas",
+   "（藏）Des glaçons dans le blender",
+   "（藏）Mixez en granité",
+   "（藏）Versez dans le verre",
+   "（藏）Posez la tranche d’ananas",
+   "（藏）Dry Martini : c’est prêt",
+   "（藏）60 / 60 ml",
+   "（藏）Environ 31 % vol. et 20,4 g d’alcool pur, glace fondue comprise",
+   "（藏）Leone Martini",
+   "（藏）Cobble Hill",
+   "标题 Piña Colada, en préparation"
+  ],
+  "调 pina-colada 第 2 步": [
+   "Versez la crème de coco, 30 ml. Maintenez pour verser dans le blender, relâchez pour arrêter",
+   "Versez la crème de coco"
+  ],
+  "调 pina-colada 第 3 步": [
+   "Versez le jus d’ananas, 50 ml. Maintenez pour verser dans le blender, relâchez pour arrêter",
+   "Versez le jus d’ananas"
+  ],
+  "调 pina-colada 第 4 步": [
+   "Des glaçons dans le blender, Un appui, un glaçon. Maintenez pour continuer",
+   "Des glaçons dans le blender"
+  ],
+  "调 pina-colada 第 5 步": [
+   "Mixez en granité, Maintenez jusqu’à ce qu’il n’y ait plus d’éclats de glace",
+   "Mixez en granité",
+   "Maintenez jusqu’à ce qu’il n’y ait plus d’éclats de glace",
+   "Maintenir pour mixer"
+  ],
+  "调 pina-colada 第 6 步": [
+   "D’une traite",
+   "Versez dans le verre, Maintenez pour tout verser, sans rien laisser",
+   "Versez dans le verre",
+   "Maintenez pour tout verser, sans rien laisser"
+  ],
+  "调 pina-colada 第 7 步": [
+   "Posez la tranche d’ananas, Un appui et c’est posé",
+   "Posez la tranche d’ananas"
+  ],
+  "调完 pina-colada": [
+   "Piña Colada : c’est prêt. 0 point. Rhum blanc : 50 ml de moins, on sentira moins l’alcool",
+   "Piña Colada : c’est prêt",
+   "Rhum blanc : 50 ml de moins, on sentira moins l’alcool",
+   "Crème de coco",
+   "Jus d’ananas",
+   "Ensuite : Eastern Promises"
+  ],
+  "调完 pina-colada 接着": [
+   "@aria-label Étape 1 sur 10",
+   "Étape 1 sur 10",
+   "（藏）Sirop de sucre épais",
+   "（藏）Bitters Peychaud",
+   "（藏）Piña Colada : c’est prêt",
+   "（藏）Rhum blanc : 50 ml de moins, on sentira moins l’alcool",
+   "（藏）Ensuite : Eastern Promises",
+   "（藏）Tequila Sunrise",
+   "标题 Eastern Promises, en préparation"
+  ],
+  "调 cuba-libre 第 1 步": [
+   "Cuba Libre",
+   "（藏）Cola",
+   "标题 Cuba Libre, en préparation"
+  ],
+  "调 cuba-libre 第 1 步 过 2": [
+   "Versez le jus de citron vert, 10 ml. Maintenez appuyé pour verser, relâchez pour arrêter"
+  ],
+  "调 cuba-libre 第 2 步 松手": [
+   "5 ml versés, encore 5 ml"
+  ],
+  "调 cuba-libre 第 3 步": [
+   "Versez le rhum blanc, 50 ml. Maintenez appuyé pour verser, relâchez pour arrêter"
+  ],
+  "调 cuba-libre 第 3 步 松手": [
+   "76",
+   "25,3 ml de trop"
+  ],
+  "调 cuba-libre 第 4 步": [
+   "Versez le cola, 120 ml. Maintenez appuyé pour verser, relâchez pour arrêter",
+   "Versez le cola"
+  ],
+  "调 cuba-libre 第 4 步 松手": [
+   "119"
+  ],
+  "调 cuba-libre 第 6 步 过 1": [
+   "Cuba Libre : c’est prêt. 88 points. Jus de citron vert : 1,8 ml de moins, ça manquera d’acidité"
+  ],
+  "调完 cuba-libre": [
+   "Cuba Libre : c’est prêt",
+   "88",
+   "Jus de citron vert : 1,8 ml de moins, ça manquera d’acidité",
+   "8,2 / 10 ml",
+   "auto 50 / 50 ml",
+   "Cola",
+   "118,5 / 120 ml",
+   "Environ 10 % vol. et 15,8 g d’alcool pur, glace fondue comprise",
+   "Ensuite : Pandan-quiri",
+   "Attaboy’s Dark ’n’ Stormy"
+  ],
+  "调完 cuba-libre 再来": [
+   "（藏）Cuba Libre : c’est prêt",
+   "（藏）88",
+   "（藏）Jus de citron vert : 1,8 ml de moins, ça manquera d’acidité",
+   "（藏）8,2 / 10 ml",
+   "（藏）auto 50 / 50 ml",
+   "（藏）118,5 / 120 ml",
+   "（藏）Environ 10 % vol. et 15,8 g d’alcool pur, glace fondue comprise",
+   "（藏）Ensuite : Pandan-quiri",
+   "（藏）Attaboy’s Dark ’n’ Stormy",
+   "（藏）Blue Lagoon"
+  ],
+  "调 last-word 第 1 步": [
+   "22,5 ml",
+   "Versez le gin, 22,5 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "/ 22,5 ml",
+   "（藏）22,5 ml",
+   "（藏）Chartreuse verte",
+   "（藏）Marasquin",
+   "标题 Last Word, en préparation"
+  ],
+  "调 last-word 第 2 步": [
+   "Versez la Chartreuse verte, 22,5 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Versez la Chartreuse verte"
+  ],
+  "调 last-word 第 3 步": [
+   "Versez le marasquin, 22,5 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Versez le marasquin"
+  ],
+  "调 last-word 第 4 步": [
+   "Versez le jus de citron vert, 22,5 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter"
+  ],
+  "调 last-word 第 8 步 过 1": [
+   "Last Word : c’est prêt. Vous avez vu le geste ? À vous de verser"
+  ],
+  "调完 last-word": [
+   "Last Word : c’est prêt",
+   "22,5 / 22,5 ml",
+   "Chartreuse verte",
+   "Marasquin",
+   "Environ 25 % vol. et 22,5 g d’alcool pur, glace fondue comprise",
+   "Man About Town",
+   "Aviation"
+  ],
+  "调 paloma 第 1 步": [
+   "（藏）5 ml",
+   "（藏）Soda au pamplemousse",
+   "（藏）100 ml",
+   "（藏）Last Word : c’est prêt",
+   "（藏）22,5 / 22,5 ml",
+   "（藏）Environ 25 % vol. et 22,5 g d’alcool pur, glace fondue comprise",
+   "（藏）Man About Town",
+   "（藏）Aviation",
+   "（藏）Negroni",
+   "标题 Paloma, en préparation"
+  ],
+  "调 paloma 第 2 步": [
+   "Versez la tequila, 50 ml. Maintenez appuyé pour verser, relâchez pour arrêter"
+  ],
+  "调 paloma 第 3 步": [
+   "Versez le jus de citron vert, 5 ml. Maintenez appuyé pour verser, relâchez pour arrêter"
+  ],
+  "调 paloma 第 4 步": [
+   "Versez le soda au pamplemousse, 100 ml. Maintenez appuyé pour verser, relâchez pour arrêter",
+   "Versez le soda au pamplemousse"
+  ],
+  "调完 paloma": [
+   "Paloma : c’est prêt. 8 points. Tequila : 50 ml de moins, on sentira moins l’alcool",
+   "Paloma : c’est prêt",
+   "Tequila : 50 ml de moins, on sentira moins l’alcool",
+   "Soda au pamplemousse",
+   "0 / 100 ml",
+   "Ensuite : Sea Breeze",
+   "Sea Breeze",
+   "This is Monkey"
+  ],
+  "调完 paloma 看配方": [
+   "Verre highball · Env. 12 % vol.",
+   "5 ml",
+   "À défaut : jus de pamplemousse et eau gazeuse",
+   "100 ml",
+   "une pincée",
+   "Remplissez le verre highball de glaçons. Ajoutez une pincée de sel",
+   "Tequila, jus de citron vert et soda au pamplemousse : versez dans cet ordre",
+   "Remuez doucement, quelques tours",
+   "Soda au pamplemousse et tequila : une pointe d’amertume, désaltérant, on y revient.",
+   "Source des doses : IBA. Environ 15,8 g d’alcool pur. Votre record : 8 points."
+  ],
+  "调 manhattan 第 1 步": [
+   "Versez le whiskey de seigle, 50 ml. Maintenez pour verser dans le verre à mélange, puis relâchez",
+   "Versez le whiskey de seigle",
+   "（藏）Whiskey de seigle",
+   "（藏）1 trait",
+   "（藏）Paloma : c’est prêt",
+   "（藏）8",
+   "（藏）Tequila : 50 ml de moins, on sentira moins l’alcool",
+   "（藏）0 / 100 ml",
+   "（藏）Ensuite : Sea Breeze",
+   "（藏）Sea Breeze",
+   "（藏）This is Monkey",
+   "标题 Manhattan, en préparation"
+  ],
+  "调 manhattan 第 1 步 松手": [
+   "49"
+  ],
+  "调 manhattan 第 1 步 过 2": [
+   "Versez le vermouth doux, 20 ml. Maintenez pour verser dans le verre à mélange, puis relâchez"
+  ],
+  "调 manhattan 第 3 步": [
+   "/ 1 trait"
+  ],
+  "调 manhattan 第 5 步 过 1": [
+   "43"
+  ],
+  "调 manhattan 第 5 步 过 2": [
+   "61"
+  ],
+  "调 manhattan 第 5 步 过 3": [
+   "79"
+  ],
+  "调 manhattan 第 7 步 过 1": [
+   "Manhattan : c’est prêt. 87 points. Vermouth doux : 3,6 ml de moins, le goût sera plus léger"
+  ],
+  "调完 manhattan": [
+   "Manhattan : c’est prêt",
+   "87",
+   "Vermouth doux : 3,6 ml de moins, le goût sera plus léger",
+   "Whiskey de seigle",
+   "49,4 / 50 ml",
+   "Environ 30 % vol. et 19 g d’alcool pur, glace fondue comprise",
+   "Ensuite : Norman Conquest",
+   "Norman Conquest",
+   "Globetrotter"
+  ],
+  "调完 manhattan 发给朋友": [
+   "[clip] Manhattan\nWhiskey de seigle 50 ml\nVermouth doux 20 ml\nBitters 1 trait (env. 1 ml)\nGarniture : Cerise\nPréparation : Mettez d’abord le verre à martini quelques minutes au congélateur. Whiskey de seigle, vermouth doux et bitters : remuez avec des glaçons dans le verre à mélange, jusqu’à ce que le mélange soit bien froid. Filtrez dans le verre à martini glacé. Cerise en garniture\nCode de partage 满上 : vfigo5dakror4uwcdtj4sse5rtf4pkdii2qjykjvt03dlu0p3f8lb6p2szcsq8hglu1uk4xrqldgdaah6cmoi980uwxm6lp294nd3gyb1eo7y88z1"
+  ],
+  "调 mai-tai 第 1 步": [
+   "@aria-label Étape 1 sur 12",
+   "Versez le rhum ambré, 30 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Étape 1 sur 12",
+   "Versez le rhum ambré",
+   "（藏）Rhum ambré",
+   "（藏）Rhum brun",
+   "（藏）7,5 ml",
+   "（藏）Manhattan : c’est prêt",
+   "（藏）87",
+   "（藏）Vermouth doux : 3,6 ml de moins, le goût sera plus léger",
+   "（藏）49,4 / 50 ml",
+   "（藏）Environ 30 % vol. et 19 g d’alcool pur, glace fondue comprise",
+   "（藏）Ensuite : Norman Conquest",
+   "（藏）Norman Conquest",
+   "（藏）Globetrotter",
+   "标题 Mai Tai, en préparation"
+  ],
+  "调 mai-tai 第 2 步": [
+   "@aria-label Étape 2 sur 12",
+   "Versez le rhum brun, 30 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Étape 2 sur 12",
+   "Versez le rhum brun"
+  ],
+  "调 mai-tai 第 3 步": [
+   "@aria-label Étape 3 sur 12",
+   "Étape 3 sur 12"
+  ],
+  "调 mai-tai 第 4 步": [
+   "@aria-label Étape 4 sur 12",
+   "Versez le sirop d’orgeat, 15 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Étape 4 sur 12",
+   "Versez le sirop d’orgeat"
+  ],
+  "调 mai-tai 第 5 步": [
+   "@aria-label Étape 5 sur 12",
+   "Versez le jus de citron vert, 30 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Étape 5 sur 12"
+  ],
+  "调 mai-tai 第 6 步": [
+   "@aria-label Étape 6 sur 12",
+   "7,5 ml",
+   "Versez le sirop de sucre, 7,5 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Étape 6 sur 12",
+   "/ 7,5 ml"
+  ],
+  "调 mai-tai 第 7 步": [
+   "@aria-label Étape 7 sur 12",
+   "Étape 7 sur 12"
+  ],
+  "调 mai-tai 第 8 步": [
+   "@aria-label Étape 8 sur 12",
+   "Étape 8 sur 12"
+  ],
+  "调 mai-tai 第 8 步 过 3": [
+   "40"
+  ],
+  "调 mai-tai 第 9 步": [
+   "@aria-label Étape 9 sur 12",
+   "Étape 9 sur 12"
+  ],
+  "调 mai-tai 第 9 步 过 3": [
+   "Étape 10 sur 12"
+  ],
+  "调 mai-tai 第 10 步": [
+   "@aria-label Étape 10 sur 12"
+  ],
+  "调 mai-tai 第 11 步": [
+   "@aria-label Étape 11 sur 12",
+   "Étape 11 sur 12"
+  ],
+  "调 mai-tai 第 11 步 过 1": [
+   "Étape 12 sur 12"
+  ],
+  "调 mai-tai 第 12 步": [
+   "@aria-label Étape 12 sur 12"
+  ],
+  "调 mai-tai 第 12 步 过 1": [
+   "Mai Tai : c’est prêt. Vous avez vu le geste ? À vous de verser",
+   "（藏）Étape 12 sur 12"
+  ],
+  "调完 mai-tai": [
+   "Mai Tai : c’est prêt",
+   "Rhum ambré",
+   "Rhum brun",
+   "Sirop d’orgeat",
+   "7,5 / 7,5 ml",
+   "Environ 19 % vol. et 23,4 g d’alcool pur, glace fondue comprise",
+   "Sidecar"
+  ],
+  "调完 mai-tai 接着": [
+   "（藏）Mai Tai : c’est prêt",
+   "（藏）7,5 / 7,5 ml",
+   "（藏）Environ 19 % vol. et 23,4 g d’alcool pur, glace fondue comprise",
+   "（藏）Sidecar"
+  ],
+  "调 aviation 第 1 步": [
+   "Versez le gin, 45 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "（藏）Crème de violette",
+   "标题 Aviation, en préparation"
+  ],
+  "调 aviation 第 2 步": [
+   "Versez le marasquin, 15 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter"
+  ],
+  "调 aviation 第 3 步": [
+   "Versez le jus de citron, 15 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter"
+  ],
+  "调 aviation 第 4 步": [
+   "Versez la crème de violette, 5 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Versez la crème de violette"
+  ],
+  "调完 aviation": [
+   "Aviation : c’est prêt. 6 points. Gin : 45 ml de moins, on sentira moins l’alcool",
+   "Aviation : c’est prêt",
+   "Gin : 45 ml de moins, on sentira moins l’alcool",
+   "Crème de violette",
+   "Ensuite : Act of Violets",
+   "Act of Violets",
+   "Clover Club"
+  ],
+  "调完 aviation 再来": [
+   "（藏）Aviation : c’est prêt",
+   "（藏）Gin : 45 ml de moins, on sentira moins l’alcool",
+   "（藏）Ensuite : Act of Violets",
+   "（藏）Act of Violets",
+   "（藏）Clover Club"
+  ],
+  "调 dark-n-stormy 第 1 步": [
+   "Dark ’n’ Stormy",
+   "@aria-label Étape 1 sur 4",
+   "Étape 1 sur 4",
+   "（藏）Ginger beer",
+   "标题 Dark ’n’ Stormy, en préparation"
+  ],
+  "调 dark-n-stormy 第 1 步 过 2": [
+   "Versez la ginger beer, 100 ml. Maintenez appuyé pour verser, relâchez pour arrêter",
+   "Étape 2 sur 4",
+   "Versez la ginger beer"
+  ],
+  "调 dark-n-stormy 第 2 步": [
+   "@aria-label Étape 2 sur 4"
+  ],
+  "调 dark-n-stormy 第 3 步": [
+   "@aria-label Étape 3 sur 4",
+   "Sur le dos",
+   "de la cuillère",
+   "Versez le rhum brun, 60 ml. Versez tout doucement : ça doit rester au-dessus",
+   "Étape 3 sur 4",
+   "Versez tout doucement : ça doit rester au-dessus"
+  ],
+  "调 dark-n-stormy 第 3 步 松手": [
+   "30,2 ml de trop"
+  ],
+  "调 dark-n-stormy 第 4 步": [
+   "@aria-label Étape 4 sur 4",
+   "Étape 4 sur 4"
+  ],
+  "调 dark-n-stormy 第 4 步 过 1": [
+   "Dark ’n’ Stormy : c’est prêt. 70 points. Ginger beer : 17,9 ml de moins, ça manquera de bulles",
+   "（藏）Étape 4 sur 4"
+  ],
+  "调完 dark-n-stormy": [
+   "Dark ’n’ Stormy : c’est prêt",
+   "70",
+   "Ginger beer : 17,9 ml de moins, ça manquera de bulles",
+   "Ginger beer",
+   "auto 60 / 60 ml",
+   "Environ 15 % vol. et 18,9 g d’alcool pur, glace fondue comprise",
+   "Ensuite : Attaboy’s Dark ’n’ Stormy",
+   "Rum N Coke Float"
+  ],
+  "调 clover-club 第 1 步": [
+   "（藏）Sirop de framboise",
+   "（藏）Posez les framboises",
+   "（藏）Dark ’n’ Stormy : c’est prêt",
+   "（藏）70",
+   "（藏）Ginger beer : 17,9 ml de moins, ça manquera de bulles",
+   "（藏）auto 60 / 60 ml",
+   "（藏）Environ 15 % vol. et 18,9 g d’alcool pur, glace fondue comprise",
+   "（藏）Ensuite : Attaboy’s Dark ’n’ Stormy",
+   "（藏）Rum N Coke Float",
+   "（藏）Cuba Libre",
+   "标题 Clover Club, en préparation"
+  ],
+  "调 clover-club 第 2 步": [
+   "Versez le sirop de framboise, 15 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Versez le sirop de framboise"
+  ],
+  "调 clover-club 第 8 步": [
+   "Posez les framboises, Un appui et c’est posé",
+   "Posez les framboises"
+  ],
+  "调 clover-club 第 8 步 过 1": [
+   "Clover Club : c’est prêt. Vous avez vu le geste ? À vous de verser"
+  ],
+  "调完 clover-club": [
+   "Clover Club : c’est prêt",
+   "Sirop de framboise",
+   "Environ 18 % vol. et 14,2 g d’alcool pur, glace fondue comprise",
+   "Green Park"
+  ],
+  "调完 clover-club 看配方": [
+   "Coupe · Env. 18 % vol.",
+   "À défaut : vodka infusée avec quelques baies de genièvre écrasées",
+   "À défaut : confiture de framboises délayée à l’eau chaude, puis filtrée",
+   "À défaut : jus de citron vert",
+   "À défaut : on peut s’en passer, ou prendre le jus d’une boîte de pois chiches",
+   "env. 5 ml",
+   "Framboises",
+   "Le blanc d’œuf se consomme cru : prenez des œufs extra-frais ou du blanc pasteurisé en brique ; dans le doute, faites sans",
+   "Gin, sirop de framboise, jus de citron et blanc d’œuf : frappez fort avec des glaçons, jusqu’à ce que le shaker givre",
+   "Framboises en garniture",
+   "Framboise et blanc d’œuf : un nuage rose."
+  ],
+  "调 french-75 第 1 步": [
+   "Versez le gin, 30 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "（藏）Champagne",
+   "（藏）Clover Club : c’est prêt",
+   "（藏）Environ 18 % vol. et 14,2 g d’alcool pur, glace fondue comprise",
+   "（藏）Green Park",
+   "标题 French 75, en préparation"
+  ],
+  "调 french-75 第 3 步": [
+   "Versez le sirop de sucre, 15 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter"
+  ],
+  "调 french-75 第 6 步": [
+   "Versez le champagne, 60 ml. Maintenez appuyé pour verser, relâchez pour arrêter",
+   "Versez le champagne"
+  ],
+  "调完 french-75": [
+   "French 75 : c’est prêt. 0 point. Gin : 30 ml de moins, on sentira moins l’alcool",
+   "French 75 : c’est prêt",
+   "Gin : 30 ml de moins, on sentira moins l’alcool",
+   "Champagne",
+   "Ensuite : London Calling",
+   "London Calling"
+  ],
+  "调完 french-75 发给朋友": [
+   "[clip] French 75\nGin 30 ml\nJus de citron 15 ml\nSirop de sucre 15 ml\nChampagne 60 ml\nGarniture : Zeste de citron\nPréparation : Mettez d’abord la flûte quelques minutes au congélateur. Gin, jus de citron et sirop de sucre : frappez fort avec des glaçons, jusqu’à ce que le shaker givre. Filtrez dans la flûte glacée. Complétez avec du champagne. Zeste de citron en garniture\nCode de partage 满上 : 6pfm96b4s6g1y6auzp4bcc36o5de1e5pc4j1drzihn2ccp2x16teusahzszm2jq333zs7vq6m8ereyz2ctm8e5phzqt4pkcbmaw9r62qb81as4qc24mdv71qz4u455hkrims"
+  ],
+  "调 boulevardier 第 1 步": [
+   "Versez le bourbon, 45 ml. Maintenez pour verser dans le verre à mélange, puis relâchez",
+   "（藏）French 75 : c’est prêt",
+   "（藏）Gin : 30 ml de moins, on sentira moins l’alcool",
+   "（藏）Ensuite : London Calling",
+   "（藏）London Calling",
+   "标题 Boulevardier, en préparation"
+  ],
+  "调 boulevardier 第 1 步 过 2": [
+   "Versez le Campari, 30 ml. Maintenez pour verser dans le verre à mélange, puis relâchez"
+  ],
+  "调 boulevardier 第 2 步 松手": [
+   "15 ml versés, encore 15 ml"
+  ],
+  "调 boulevardier 第 2 步 又松手": [
+   "24 ml versés, encore 6 ml"
+  ],
+  "调 boulevardier 第 3 步": [
+   "Versez le vermouth doux, 30 ml. Maintenez pour verser dans le verre à mélange, puis relâchez"
+  ],
+  "调 boulevardier 第 7 步 过 1": [
+   "Boulevardier : c’est prêt. 86 points. Campari : 5,4 ml de moins, ça manquera d’amertume"
+  ],
+  "调完 boulevardier": [
+   "Boulevardier : c’est prêt",
+   "Campari : 5,4 ml de moins, ça manquera d’amertume",
+   "24,6 / 30 ml",
+   "Environ 25 % vol. et 23,5 g d’alcool pur, glace fondue comprise",
+   "Ensuite : Americano"
+  ],
+  "调完 boulevardier 接着": [
+   "（藏）Boulevardier : c’est prêt",
+   "（藏）Campari : 5,4 ml de moins, ça manquera d’amertume",
+   "（藏）24,6 / 30 ml",
+   "（藏）Environ 25 % vol. et 23,5 g d’alcool pur, glace fondue comprise",
+   "（藏）Ensuite : Americano",
+   "标题 Americano, en préparation"
+  ],
+  "调 bramble 第 1 步": [
+   "Versez le gin, 50 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "（藏）12,5 ml",
+   "（藏）Crème de mûre",
+   "（藏）Posez la mûre",
+   "（藏）Posez la tranche de citron",
+   "标题 Bramble, en préparation"
+  ],
+  "调 bramble 第 2 步": [
+   "@aria-label Étape 2 sur 10",
+   "Étape 2 sur 10"
+  ],
+  "调 bramble 第 2 步 过 2": [
+   "9"
+  ],
+  "调 bramble 第 3 步": [
+   "@aria-label Étape 3 sur 10",
+   "12,5 ml",
+   "Versez le sirop de sucre, 12,5 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Étape 3 sur 10",
+   "/ 12,5 ml"
+  ],
+  "调 bramble 第 4 步": [
+   "@aria-label Étape 4 sur 10",
+   "Étape 4 sur 10"
+  ],
+  "调 bramble 第 5 步": [
+   "@aria-label Étape 5 sur 10",
+   "Étape 5 sur 10"
+  ],
+  "调 bramble 第 6 步": [
+   "@aria-label Étape 6 sur 10",
+   "Ajoutez la glace pilée, Un appui, une poignée. Maintenez pour continuer",
+   "Étape 6 sur 10",
+   "Ajoutez la glace pilée",
+   "Un appui, une poignée. Maintenez pour continuer",
+   "/ 20",
+   "Une poignée"
+  ],
+  "调 bramble 第 7 步": [
+   "@aria-label Étape 7 sur 10",
+   "Étape 7 sur 10"
+  ],
+  "调 bramble 第 8 步": [
+   "@aria-label Étape 8 sur 10",
+   "Versez la crème de mûre, 15 ml. Versez doucement : ça descend tout seul. Ne remuez pas",
+   "Étape 8 sur 10",
+   "Versez la crème de mûre"
+  ],
+  "调 bramble 第 9 步": [
+   "@aria-label Étape 9 sur 10",
+   "Posez la mûre, Un appui et c’est posé",
+   "Étape 9 sur 10",
+   "Posez la mûre"
+  ],
+  "调 bramble 第 9 步 过 1": [
+   "Posez la tranche de citron, Un appui et c’est posé",
+   "Étape 10 sur 10",
+   "Posez la tranche de citron"
+  ],
+  "调 bramble 第 10 步": [
+   "@aria-label Étape 10 sur 10"
+  ],
+  "调 bramble 第 10 步 过 1": [
+   "Bramble : c’est prêt. Vous avez vu le geste ? À vous de verser",
+   "（藏）Étape 10 sur 10"
+  ],
+  "调完 bramble": [
+   "Bramble : c’est prêt",
+   "25 / 25 ml",
+   "12,5 / 12,5 ml",
+   "Crème de mûre",
+   "Environ 17 % vol. et 17,6 g d’alcool pur, glace fondue comprise",
+   "White Lady"
+  ],
+  "调完 bramble 再来": [
+   "（藏）Bramble : c’est prêt",
+   "（藏）25 / 25 ml",
+   "（藏）12,5 / 12,5 ml",
+   "（藏）Environ 17 % vol. et 17,6 g d’alcool pur, glace fondue comprise",
+   "（藏）White Lady"
+  ],
+  "调 long-island 第 1 步": [
+   "@aria-label Étape 1 sur 11",
+   "Étape 1 sur 11",
+   "（藏）env. 60 ml",
+   "标题 Long Island Iced Tea, en préparation"
+  ],
+  "调 long-island 第 2 步": [
+   "@aria-label Étape 2 sur 11",
+   "Versez la vodka, 15 ml. Maintenez appuyé pour verser, relâchez pour arrêter",
+   "Étape 2 sur 11"
+  ],
+  "调 long-island 第 3 步": [
+   "@aria-label Étape 3 sur 11",
+   "Versez la tequila, 15 ml. Maintenez appuyé pour verser, relâchez pour arrêter",
+   "Étape 3 sur 11"
+  ],
+  "调 long-island 第 4 步": [
+   "@aria-label Étape 4 sur 11",
+   "Versez le rhum blanc, 15 ml. Maintenez appuyé pour verser, relâchez pour arrêter",
+   "Étape 4 sur 11"
+  ],
+  "调 long-island 第 5 步": [
+   "@aria-label Étape 5 sur 11",
+   "Versez le gin, 15 ml. Maintenez appuyé pour verser, relâchez pour arrêter",
+   "Étape 5 sur 11"
+  ],
+  "调 long-island 第 6 步": [
+   "@aria-label Étape 6 sur 11",
+   "Versez le triple sec, 15 ml. Maintenez appuyé pour verser, relâchez pour arrêter",
+   "Étape 6 sur 11"
+  ],
+  "调 long-island 第 7 步": [
+   "@aria-label Étape 7 sur 11",
+   "Versez le jus de citron, 25 ml. Maintenez appuyé pour verser, relâchez pour arrêter",
+   "Étape 7 sur 11"
+  ],
+  "调 long-island 第 8 步": [
+   "@aria-label Étape 8 sur 11",
+   "Versez le sirop de sucre, 30 ml. Maintenez appuyé pour verser, relâchez pour arrêter",
+   "Étape 8 sur 11"
+  ],
+  "调 long-island 第 9 步": [
+   "@aria-label Étape 9 sur 11",
+   "Versez le cola, 60 ml. Maintenez appuyé pour verser, relâchez pour arrêter",
+   "Étape 9 sur 11"
+  ],
+  "调 long-island 第 10 步": [
+   "@aria-label Étape 10 sur 11",
+   "Étape 10 sur 11"
+  ],
+  "调 long-island 第 11 步": [
+   "@aria-label Étape 11 sur 11",
+   "Étape 11 sur 11"
+  ],
+  "调完 long-island": [
+   "Long Island Iced Tea : c’est prêt. 0 point. Vodka : 15 ml de moins, on sentira moins l’alcool",
+   "（藏）Étape 11 sur 11",
+   "Long Island Iced Tea : c’est prêt",
+   "Vodka : 15 ml de moins, on sentira moins l’alcool",
+   "Ensuite : John Collins"
+  ],
+  "调 sidecar 第 1 步": [
+   "Versez le cognac, 50 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Versez le cognac",
+   "（藏）Cognac",
+   "（藏）Long Island Iced Tea : c’est prêt",
+   "（藏）Vodka : 15 ml de moins, on sentira moins l’alcool",
+   "（藏）Ensuite : John Collins",
+   "标题 Sidecar, en préparation"
+  ],
+  "调 sidecar 第 3 步": [
+   "Versez le jus de citron, 20 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter"
+  ],
+  "调 sidecar 第 3 步 松手": [
+   "10,1 ml de trop"
+  ],
+  "调 sidecar 第 5 步 过 3": [
+   "67"
+  ],
+  "调 sidecar 第 7 步 过 1": [
+   "Sidecar : c’est prêt. 87 points. Triple sec : 3,6 ml de moins, on sentira moins l’alcool"
+  ],
+  "调完 sidecar": [
+   "Sidecar : c’est prêt",
+   "Triple sec : 3,6 ml de moins, on sentira moins l’alcool",
+   "Cognac",
+   "auto 20 / 20 ml",
+   "Environ 24 % vol. et 20,5 g d’alcool pur, glace fondue comprise",
+   "Breakfast Martini"
+  ],
+  "调完 sidecar 看配方": [
+   "Coupe · Env. 25 % vol.",
+   "À défaut : un autre brandy",
+   "Zeste d’orange",
+   "Cognac, triple sec et jus de citron : frappez fort avec des glaçons, jusqu’à ce que le shaker givre",
+   "Zeste d’orange en garniture",
+   "Une Margarita au cognac, plus chaleureuse.",
+   "Source des doses : IBA. Environ 21,8 g d’alcool pur. Votre record : 87 points."
+  ],
+  "调 caipirinha 第 1 步": [
+   "Versez le sirop de sucre, 25 ml. Maintenez appuyé pour verser, relâchez pour arrêter",
+   "（藏）env. 25 ml",
+   "（藏）Pilez le citron vert",
+   "（藏）Cachaça",
+   "（藏）Sidecar : c’est prêt",
+   "（藏）Triple sec : 3,6 ml de moins, on sentira moins l’alcool",
+   "（藏）auto 20 / 20 ml",
+   "（藏）Environ 24 % vol. et 20,5 g d’alcool pur, glace fondue comprise",
+   "（藏）Breakfast Martini",
+   "标题 Caipirinha, en préparation"
+  ],
+  "调 caipirinha 第 2 步": [
+   "Faites sortir",
+   "le jus",
+   "Pilez le citron vert, Quelques pressions pour faire sortir le goût",
+   "Pilez le citron vert",
+   "Quelques pressions pour faire sortir le goût"
+  ],
+  "调 caipirinha 第 3 步": [
+   "/ 18"
+  ],
+  "调 caipirinha 第 4 步": [
+   "Versez la cachaça, 60 ml. Maintenez appuyé pour verser, relâchez pour arrêter",
+   "Versez la cachaça"
+  ],
+  "调 caipirinha 第 6 步 过 1": [
+   "Caipirinha : c’est prêt. Vous avez vu le geste ? À vous de verser"
+  ],
+  "调完 caipirinha": [
+   "Caipirinha : c’est prêt",
+   "Cachaça",
+   "Environ 19 % vol. et 18,9 g d’alcool pur, glace fondue comprise"
+  ],
+  "调完 caipirinha 发给朋友": [
+   "[clip] Caipirinha\nCitron vert 1, en quartiers\nSirop de sucre env. 25 ml\nCachaça 60 ml\nGarniture : Tranche de citron vert\nPréparation : Sirop de sucre, citron vert (1, en quartiers) : pressez doucement au fond du verre pour en tirer le goût. Remplissez le verre old fashioned de glace pilée. Versez la cachaça. Remuez doucement, quelques tours. Tranche de citron vert en garniture\nCode de partage 满上 : 2f3tbz1xu0t6w43oxcl8l0jyp27v1y1l53wxka8enfup5r2l6ezos1wpkltd6su6047udaaspjp28ff3ja5d3hkvql1kdfdsvvf1ysywa8xb3euxmcgo8kcf20m"
+  ],
+  "调 mimosa 第 1 步": [
+   "Versez le jus d’orange, 75 ml. Maintenez appuyé pour verser, relâchez pour arrêter",
+   "（藏）Caipirinha : c’est prêt",
+   "（藏）Environ 19 % vol. et 18,9 g d’alcool pur, glace fondue comprise",
+   "标题 Mimosa, en préparation"
+  ],
+  "调 mimosa 第 2 步": [
+   "Versez le prosecco, 75 ml. Maintenez appuyé pour verser, relâchez pour arrêter"
+  ],
+  "调完 mimosa": [
+   "Mimosa : c’est prêt. 0 point. Jus d’orange : 75 ml de moins, le goût sera plus léger",
+   "Mimosa : c’est prêt",
+   "Jus d’orange : 75 ml de moins, le goût sera plus léger",
+   "0 / 75 ml",
+   "Ensuite : Betty Is Back"
+  ],
+  "调完 mimosa 接着": [
+   "Versez l’Aperol, 15 ml. Maintenez pour verser dans le verre à mélange, puis relâchez",
+   "（藏）Liqueur de sureau",
+   "（藏）Mimosa : c’est prêt",
+   "（藏）Jus d’orange : 75 ml de moins, le goût sera plus léger",
+   "（藏）0 / 75 ml",
+   "（藏）Ensuite : Betty Is Back",
+   "（藏）Aperol Spritz",
+   "标题 Betty Is Back, en préparation"
+  ],
+  "调 penicillin 第 1 步": [
+   "Pilez le gingembre, Quelques pressions pour faire sortir le goût",
+   "Pilez le gingembre",
+   "（藏）Pilez le gingembre",
+   "（藏）Whisky écossais",
+   "（藏）Sirop de miel",
+   "（藏）Whisky d’Islay",
+   "（藏）Posez le gingembre confit",
+   "标题 Penicillin, en préparation"
+  ],
+  "调 penicillin 第 1 步 过 1": [
+   "Versez le whisky écossais, 60 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Versez le whisky écossais"
+  ],
+  "调 penicillin 第 2 步 松手": [
+   "30 ml versés, encore 30 ml"
+  ],
+  "调 penicillin 第 2 步 又松手": [
+   "48 ml versés, encore 12 ml"
+  ],
+  "调 penicillin 第 3 步": [
+   "Versez le jus de citron, 22,5 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter"
+  ],
+  "调 penicillin 第 3 步 松手": [
+   "11,4 ml de trop"
+  ],
+  "调 penicillin 第 4 步": [
+   "Versez le sirop de miel, 22,5 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Versez le sirop de miel"
+  ],
+  "调 penicillin 第 6 步 松开": [
+   "Avancement : 23%"
+  ],
+  "调 penicillin 第 6 步 过 3": [
+   "68"
+  ],
+  "调 penicillin 第 9 步": [
+   "Versez le whisky d’Islay, 7,5 ml. Versez tout doucement : ça doit rester au-dessus",
+   "Versez le whisky d’Islay"
+  ],
+  "调 penicillin 第 9 步 过 2": [
+   "Posez le gingembre confit, Un appui et c’est posé",
+   "Posez le gingembre confit"
+  ],
+  "调 penicillin 第 10 步 过 1": [
+   "Penicillin : c’est prêt. 90 points. Whisky écossais : 10,7 ml de moins, on sentira moins l’alcool"
+  ],
+  "调完 penicillin": [
+   "Penicillin : c’est prêt",
+   "Whisky écossais : 10,7 ml de moins, on sentira moins l’alcool",
+   "Whisky écossais",
+   "49,3 / 60 ml",
+   "auto 22,5 / 22,5 ml",
+   "Sirop de miel",
+   "22,2 / 22,5 ml",
+   "Whisky d’Islay",
+   "7,4 / 7,5 ml",
+   "Environ 18 % vol. et 18,1 g d’alcool pur, glace fondue comprise",
+   "Ensuite : One Night",
+   "One Night"
+  ],
+  "调完 penicillin 再来": [
+   "（藏）Penicillin : c’est prêt",
+   "（藏）Whisky écossais : 10,7 ml de moins, on sentira moins l’alcool",
+   "（藏）49,3 / 60 ml",
+   "（藏）auto 22,5 / 22,5 ml",
+   "（藏）22,2 / 22,5 ml",
+   "（藏）7,4 / 7,5 ml",
+   "（藏）Environ 18 % vol. et 18,1 g d’alcool pur, glace fondue comprise",
+   "（藏）Ensuite : One Night",
+   "（藏）One Night"
+  ],
+  "调 white-lady 第 1 步": [
+   "Versez le gin, 40 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "标题 White Lady, en préparation"
+  ],
+  "调 white-lady 第 1 步 过 3": [
+   "24"
+  ],
+  "调 white-lady 第 2 步": [
+   "Versez le triple sec, 30 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter"
+  ],
+  "调 white-lady 第 7 步 过 1": [
+   "White Lady : c’est prêt. Vous avez vu le geste ? À vous de verser"
+  ],
+  "调完 white-lady": [
+   "White Lady : c’est prêt",
+   "40 / 40 ml",
+   "Environ 24 % vol. et 21,6 g d’alcool pur, glace fondue comprise"
+  ],
+  "调 black-russian 第 1 步": [
+   "（藏）White Lady : c’est prêt",
+   "（藏）40 / 40 ml",
+   "（藏）Environ 24 % vol. et 21,6 g d’alcool pur, glace fondue comprise",
+   "标题 Black Russian, en préparation"
+  ],
+  "调 black-russian 第 2 步": [
+   "Versez la vodka, 50 ml. Maintenez appuyé pour verser, relâchez pour arrêter"
+  ],
+  "调 black-russian 第 3 步": [
+   "Versez la liqueur de café, 20 ml. Maintenez appuyé pour verser, relâchez pour arrêter"
+  ],
+  "调完 black-russian": [
+   "Black Russian : c’est prêt. 0 point. Vodka : 50 ml de moins, on sentira moins l’alcool",
+   "（藏）Tracez des cercles sur le verre, quelques tours suffisent",
+   "（藏）Maintenir pour remuer",
+   "Black Russian : c’est prêt",
+   "Vodka : 50 ml de moins, on sentira moins l’alcool",
+   "Ensuite : Ben 90 Espresso",
+   "One Sip Martini",
+   "Sherbet & Lemon Drop"
+  ],
+  "调完 black-russian 看配方": [
+   "Verre old fashioned · Env. 30 % vol.",
+   "À défaut : rhum blanc au goût léger",
+   "À défaut : café serré, sucre roux et rhum",
+   "Remplissez le verre old fashioned de glaçons",
+   "Vodka et liqueur de café : versez dans cet ordre",
+   "Un café glacé et sucré, avec du nerf. Deux ingrédients suffisent.",
+   "Source des doses : IBA. Environ 18,3 g d’alcool pur."
+  ],
+  "调 americano 第 1 步": [
+   "（藏）Black Russian : c’est prêt",
+   "（藏）Vodka : 50 ml de moins, on sentira moins l’alcool",
+   "（藏）Ensuite : Ben 90 Espresso",
+   "（藏）Espresso Martini",
+   "（藏）One Sip Martini",
+   "（藏）Sherbet & Lemon Drop"
+  ],
+  "调 americano 第 1 步 点了 1 下": [
+   "Avancement : 1 / 3"
+  ],
+  "调 americano 第 1 步 点了 2 下": [
+   "Avancement : 2 / 3"
+  ],
+  "调 americano 第 6 步 过 1": [
+   "Americano : c’est prêt. 86 points. Campari : 5,4 ml de moins, ça manquera d’amertume"
+  ],
+  "调完 americano": [
+   "Americano : c’est prêt",
+   "Environ 12 % vol. et 8,4 g d’alcool pur, glace fondue comprise"
+  ],
+  "调完 americano 发给朋友": [
+   "[clip] Americano\nCampari 30 ml\nVermouth doux 30 ml\nEau gazeuse env. 30 ml\nGarniture : Tranche d’orange\nPréparation : Remplissez le verre old fashioned de glaçons. Campari, vermouth doux et eau gazeuse : versez dans cet ordre. Remuez doucement, quelques tours. Tranche d’orange en garniture\nCode de partage 满上 : 8pxoetypf97p1r2d9g6dklee8ux7ag1ilemmld6ku4amqm22b61t0ww9naxovt1yye65dul282p632rostwyl159ngv8nhehj9qc3sjxfpjrdg94mkzxc3"
+  ],
+  "调 john-collins 第 1 步": [
+   "（藏）Americano : c’est prêt",
+   "（藏）Environ 12 % vol. et 8,4 g d’alcool pur, glace fondue comprise",
+   "标题 John Collins, en préparation"
+  ],
+  "调 john-collins 第 2 步": [
+   "Versez le gin, 45 ml. Maintenez appuyé pour verser, relâchez pour arrêter"
+  ],
+  "调 john-collins 第 3 步": [
+   "Versez le jus de citron, 30 ml. Maintenez appuyé pour verser, relâchez pour arrêter"
+  ],
+  "调 john-collins 第 4 步": [
+   "Versez le sirop de sucre, 15 ml. Maintenez appuyé pour verser, relâchez pour arrêter"
+  ],
+  "调 john-collins 第 5 步": [
+   "Versez l’eau gazeuse, 60 ml. Maintenez appuyé pour verser, relâchez pour arrêter"
+  ],
+  "调 john-collins 第 8 步 过 1": [
+   "John Collins : c’est prêt. Vous avez vu le geste ? À vous de verser"
+  ],
+  "调完 john-collins": [
+   "John Collins : c’est prêt",
+   "Environ 11 % vol. et 14,2 g d’alcool pur, glace fondue comprise"
+  ],
+  "调完 john-collins 接着": [
+   "（藏）John Collins : c’est prêt",
+   "（藏）Environ 11 % vol. et 14,2 g d’alcool pur, glace fondue comprise"
+  ],
+  "调 sea-breeze 第 1 步": [
+   "（藏）Jus de pamplemousse",
+   "标题 Sea Breeze, en préparation"
+  ],
+  "调 sea-breeze 第 3 步": [
+   "Versez le jus de cranberry, 120 ml. Maintenez appuyé pour verser, relâchez pour arrêter"
+  ],
+  "调 sea-breeze 第 4 步": [
+   "Versez le jus de pamplemousse, 30 ml. Maintenez appuyé pour verser, relâchez pour arrêter",
+   "Versez le jus de pamplemousse"
+  ],
+  "调完 sea-breeze": [
+   "Sea Breeze : c’est prêt. 0 point. Vodka : 40 ml de moins, on sentira moins l’alcool",
+   "Sea Breeze : c’est prêt",
+   "Vodka : 40 ml de moins, on sentira moins l’alcool",
+   "0 / 40 ml",
+   "Jus de pamplemousse",
+   "Ensuite : G. G and G",
+   "G. G and G"
+  ],
+  "调完 sea-breeze 再来": [
+   "（藏）Sea Breeze : c’est prêt",
+   "（藏）Vodka : 40 ml de moins, on sentira moins l’alcool",
+   "（藏）0 / 40 ml",
+   "（藏）Ensuite : G. G and G",
+   "（藏）G. G and G"
+  ],
+  "调 shirley-temple 第 1 步": [
+   "（藏）Ginger ale",
+   "（藏）165 ml",
+   "标题 Shirley Temple, en préparation"
+  ],
+  "调 shirley-temple 第 1 步 过 2": [
+   "Versez le jus de citron, 10 ml. Maintenez appuyé pour verser, relâchez pour arrêter"
+  ],
+  "调 shirley-temple 第 3 步": [
+   "165 ml",
+   "Versez le ginger ale, 165 ml. Maintenez appuyé pour verser, relâchez pour arrêter",
+   "Versez le ginger ale",
+   "/ 165 ml"
+  ],
+  "调 shirley-temple 第 3 步 松手": [
+   "226",
+   "61 ml de trop"
+  ],
+  "调 shirley-temple 第 3 步 过 3": [
+   "63"
+  ],
+  "调 shirley-temple 第 4 步": [
+   "Versez la grenadine, 7,5 ml. Versez doucement : ça descend tout seul. Ne remuez pas"
+  ],
+  "调 shirley-temple 第 6 步 过 1": [
+   "Shirley Temple : c’est prêt. 89 points. Jus de citron : 1,8 ml de moins, ça manquera d’acidité"
+  ],
+  "调完 shirley-temple": [
+   "Shirley Temple : c’est prêt",
+   "89",
+   "Jus de citron : 1,8 ml de moins, ça manquera d’acidité",
+   "Ginger ale",
+   "auto 165 / 165 ml",
+   "Ensuite : Olive Oil Sour",
+   "Flower Power"
+  ],
+  "调 olive-oil-sour 第 1 步": [
+   "Versez le bourbon, 30 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "（藏）Xérès oloroso",
+   "（藏）Huile d’olive",
+   "（藏）1 cuillère à café",
+   "（藏）env. 15 ml",
+   "（藏）Saupoudrez de muscade râpée",
+   "（藏）Shirley Temple : c’est prêt",
+   "（藏）89",
+   "（藏）Jus de citron : 1,8 ml de moins, ça manquera d’acidité",
+   "（藏）auto 165 / 165 ml",
+   "（藏）Ensuite : Olive Oil Sour",
+   "（藏）Dark ’n’ Stormy",
+   "（藏）Flower Power",
+   "标题 Olive Oil Sour, en préparation"
+  ],
+  "调 olive-oil-sour 第 2 步": [
+   "Versez le cognac, 20 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter"
+  ],
+  "调 olive-oil-sour 第 3 步": [
+   "Versez le xérès oloroso, 10 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Versez le xérès oloroso"
+  ],
+  "调 olive-oil-sour 第 4 步": [
+   "Versez le sirop de miel, 15 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter"
+  ],
+  "调 olive-oil-sour 第 6 步": [
+   "Versez l’huile d’olive, 5 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Versez l’huile d’olive"
+  ],
+  "调 olive-oil-sour 第 7 步": [
+   "Versez le blanc d’œuf, 15 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter"
+  ],
+  "调 olive-oil-sour 第 11 步": [
+   "Saupoudrez de muscade râpée, Un appui et c’est posé",
+   "Saupoudrez de muscade râpée"
+  ],
+  "调 olive-oil-sour 第 11 步 过 1": [
+   "Olive Oil Sour : c’est prêt. Vous avez vu le geste ? À vous de verser"
+  ],
+  "调完 olive-oil-sour": [
+   "Olive Oil Sour : c’est prêt",
+   "Xérès oloroso",
+   "Huile d’olive",
+   "Environ 17 % vol. et 17,9 g d’alcool pur, glace fondue comprise"
+  ],
+  "调完 olive-oil-sour 看配方": [
+   "Coupe · Env. 17 % vol.",
+   "À défaut : whiskey de seigle",
+   "30 ml",
+   "À défaut : marsala sec",
+   "10 ml",
+   "À défaut : miel délayé dans autant d’eau chaude",
+   "À défaut : une autre huile végétale douce, la note d’herbe en moins",
+   "1 cuillère à café (5 ml)",
+   "env. 15 ml",
+   "Muscade râpée",
+   "Bourbon, cognac, xérès oloroso, sirop de miel, jus de citron, huile d’olive et blanc d’œuf : frappez d’abord sans glace pour faire mousser, puis ajoutez des glaçons et frappez fort, jusqu’à ce que le shaker givre",
+   "L’huile d’olive vierge extra lui donne du corps, avec une note d’herbe en finale.",
+   "Créé par Lorenzo Antinori. Source des doses : ",
+   "Imbibe",
+   ". L’original utilise un brandy italien et un sirop de miel plus épais que d’habitude (3 parts de miel pour 1 d’eau). Il compte 1 blanc d’œuf entier ; ici, les 15 ml de Difford’s Guide. Doses d’origine en onces, converties ici (1 once = 30 ml). Environ 17,9 g d’alcool pur."
+  ],
+  "调 yuzu-negroni 第 1 步": [
+   "Versez le gin, 30 ml. Maintenez pour verser dans le verre à mélange, puis relâchez",
+   "（藏）Suze",
+   "（藏）Quinquina blanc",
+   "（藏）Saké au yuzu",
+   "（藏）Olive Oil Sour : c’est prêt",
+   "（藏）Environ 17 % vol. et 17,9 g d’alcool pur, glace fondue comprise",
+   "标题 Yuzu Negroni, en préparation"
+  ],
+  "调 yuzu-negroni 第 2 步": [
+   "Versez la Suze, 22,5 ml. Maintenez pour verser dans le verre à mélange, puis relâchez",
+   "Versez la Suze"
+  ],
+  "调 yuzu-negroni 第 3 步": [
+   "Versez le quinquina blanc, 15 ml. Maintenez pour verser dans le verre à mélange, puis relâchez",
+   "Versez le quinquina blanc"
+  ],
+  "调 yuzu-negroni 第 4 步": [
+   "Versez le saké au yuzu, 7,5 ml. Maintenez pour verser dans le verre à mélange, puis relâchez",
+   "Versez le saké au yuzu"
+  ],
+  "调完 yuzu-negroni": [
+   "Yuzu Negroni : c’est prêt. 0 point. Gin : 30 ml de moins, on sentira moins l’alcool",
+   "Yuzu Negroni : c’est prêt",
+   "Suze",
+   "0 / 22,5 ml",
+   "Quinquina blanc",
+   "Saké au yuzu",
+   "0 / 7,5 ml",
+   "Ensuite : The Connaught Martini"
+  ],
+  "调完 yuzu-negroni 发给朋友": [
+   "[clip] Yuzu Negroni\nGin 30 ml\nSuze 22,5 ml\nQuinquina blanc 15 ml\nSaké au yuzu 7,5 ml\nGarniture : Zeste de citron\nPréparation : Gin, Suze, quinquina blanc et saké au yuzu : remuez avec des glaçons dans le verre à mélange, jusqu’à ce que le mélange soit bien froid. Filtrez dans le verre old fashioned, sur un gros glaçon. Zeste de citron en garniture\nCode de partage 满上 : 1uzfk4cg1mbmxuooyl6ml6efcwnx2eatvgzgwcq1usa56r7x1hg7xjts7kr78m98r723ovmd5mo8ykx9a8uol3xfmugao3437v96x40ek8pout2fbjp2065nwvcrpuko3jq6m55ni"
+  ],
+  "调 leone-martini 第 1 步": [
+   "Versez le gin, 50 ml. Maintenez pour verser dans le verre à mélange, puis relâchez",
+   "（藏）Marsala sec",
+   "（藏）Eau de fleur d’oranger",
+   "（藏）2 gouttes",
+   "（藏）Yuzu Negroni : c’est prêt",
+   "（藏）0 / 22,5 ml",
+   "（藏）0 / 7,5 ml",
+   "（藏）Ensuite : The Connaught Martini",
+   "（藏）Gin Tonic",
+   "标题 Leone Martini, en préparation"
+  ],
+  "调 leone-martini 第 1 步 过 2": [
+   "Versez le vermouth sec, 15 ml. Maintenez pour verser dans le verre à mélange, puis relâchez"
+  ],
+  "调 leone-martini 第 3 步": [
+   "Versez le marsala sec, 10 ml. Maintenez pour verser dans le verre à mélange, puis relâchez",
+   "Versez le marsala sec"
+  ],
+  "调 leone-martini 第 4 步": [
+   "Ajoutez l’eau de fleur d’oranger, Un appui, une goutte",
+   "Ajoutez l’eau de fleur d’oranger",
+   "Un appui, une goutte",
+   "/ 2 gouttes",
+   "Une goutte"
+  ],
+  "调 leone-martini 第 4 步 点了 1 下": [
+   "Avancement : 1 / 2 gouttes"
+  ],
+  "调 leone-martini 第 8 步 过 1": [
+   "Leone Martini : c’est prêt. 87 points. Vermouth sec : 2,7 ml de moins, le goût sera plus léger"
+  ],
+  "调完 leone-martini": [
+   "Leone Martini : c’est prêt",
+   "Vermouth sec : 2,7 ml de moins, le goût sera plus léger",
+   "Marsala sec",
+   "Environ 28 % vol. et 18,7 g d’alcool pur, glace fondue comprise"
+  ],
+  "调完 leone-martini 接着": [
+   "（藏）Leone Martini : c’est prêt",
+   "（藏）Vermouth sec : 2,7 ml de moins, le goût sera plus léger",
+   "（藏）Environ 28 % vol. et 18,7 g d’alcool pur, glace fondue comprise",
+   "（藏）Dry Martini",
+   "标题 The Connaught Martini, en préparation"
+  ],
+  "调 golden-boy 第 1 步": [
+   "Golden Boy",
+   "Versez le xérès fino, 40 ml. Maintenez pour verser dans le verre à mélange, puis relâchez",
+   "Versez le xérès fino",
+   "（藏）Xérès fino",
+   "（藏）Pisco",
+   "（藏）Bitters à l’orange",
+   "（藏）Solution saline",
+   "标题 Golden Boy, en préparation"
+  ],
+  "调 golden-boy 第 2 步": [
+   "Versez la liqueur de sureau, 30 ml. Maintenez pour verser dans le verre à mélange, puis relâchez",
+   "Versez la liqueur de sureau"
+  ],
+  "调 golden-boy 第 3 步": [
+   "Versez le pisco, 5 ml. Maintenez pour verser dans le verre à mélange, puis relâchez",
+   "Versez le pisco"
+  ],
+  "调 golden-boy 第 4 步": [
+   "Versez le jus de citron, 10 ml. Maintenez pour verser dans le verre à mélange, puis relâchez"
+  ],
+  "调 golden-boy 第 5 步": [
+   "Ajoutez les bitters à l’orange, Bouteille tête en bas : un appui, un trait",
+   "Ajoutez les bitters à l’orange"
+  ],
+  "调 golden-boy 第 5 步 过 2": [
+   "Ajoutez la solution saline, Un appui, une goutte",
+   "Ajoutez la solution saline"
+  ],
+  "调 golden-boy 第 10 步 过 1": [
+   "Golden Boy : c’est prêt. Vous avez vu le geste ? À vous de verser"
+  ],
+  "调完 golden-boy": [
+   "Golden Boy : c’est prêt",
+   "Xérès fino",
+   "Liqueur de sureau",
+   "Pisco",
+   "Environ 14 % vol. et 11,3 g d’alcool pur, glace fondue comprise",
+   "Jasmine Gimlet"
+  ],
+  "调完 golden-boy 再来": [
+   "（藏）Golden Boy : c’est prêt",
+   "（藏）Environ 14 % vol. et 11,3 g d’alcool pur, glace fondue comprise",
+   "（藏）Jasmine Gimlet"
+  ],
+  "调 montana-daiquiri 第 1 步": [
+   "Versez le rhum blanc, 50 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "（藏）Eau glacée",
+   "（藏）Eau-de-vie de framboise",
+   "（藏）2,5 ml",
+   "标题 Montana Daiquiri, en préparation"
+  ],
+  "调 montana-daiquiri 第 3 步": [
+   "Versez le sirop de sucre épais, 10 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Versez le sirop de sucre épais"
+  ],
+  "调 montana-daiquiri 第 4 步": [
+   "Versez le marasquin, 5 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter"
+  ],
+  "调 montana-daiquiri 第 5 步": [
+   "Versez l’eau glacée, 5 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Versez l’eau glacée"
+  ],
+  "调 montana-daiquiri 第 9 步": [
+   "2,5 ml",
+   "Versez l’eau-de-vie de framboise, 2,5 ml. Versez tout doucement : ça doit rester au-dessus",
+   "Versez l’eau-de-vie de framboise",
+   "/ 2,5 ml"
+  ],
+  "调完 montana-daiquiri": [
+   "Montana Daiquiri : c’est prêt. 19 points. Rhum blanc : 50 ml de moins, on sentira moins l’alcool",
+   "Montana Daiquiri : c’est prêt",
+   "Sirop de sucre épais",
+   "0 / 10 ml",
+   "Eau glacée",
+   "Eau-de-vie de framboise",
+   "0 / 2,5 ml",
+   "Ensuite : Strawberry Compressed",
+   "Strawberry Compressed"
+  ],
+  "调 globetrotter 第 1 步": [
+   "Versez le bourbon, 25 ml. Maintenez pour verser dans le verre à mélange, puis relâchez",
+   "（藏）Calvados",
+   "（藏）Liqueur de cerise",
+   "（藏）8 ml",
+   "（藏）Sauce soja",
+   "（藏）1 goutte",
+   "（藏）Montana Daiquiri : c’est prêt",
+   "（藏）19",
+   "（藏）0 / 10 ml",
+   "（藏）0 / 2,5 ml",
+   "（藏）Ensuite : Strawberry Compressed",
+   "（藏）Strawberry Compressed",
+   "标题 Globetrotter, en préparation"
+  ],
+  "调 globetrotter 第 1 步 过 2": [
+   "Versez le calvados, 25 ml. Maintenez pour verser dans le verre à mélange, puis relâchez",
+   "Versez le calvados"
+  ],
+  "调 globetrotter 第 2 步 松手": [
+   "13 ml versés, encore 12 ml"
+  ],
+  "调 globetrotter 第 2 步 又松手": [
+   "20 ml versés, encore 5 ml"
+  ],
+  "调 globetrotter 第 3 步": [
+   "Versez le vermouth doux, 25 ml. Maintenez pour verser dans le verre à mélange, puis relâchez"
+  ],
+  "调 globetrotter 第 3 步 松手": [
+   "12,7 ml de trop"
+  ],
+  "调 globetrotter 第 4 步": [
+   "8 ml",
+   "Versez la liqueur de cerise, 8 ml. Maintenez pour verser dans le verre à mélange, puis relâchez",
+   "Versez la liqueur de cerise",
+   "/ 8 ml"
+  ],
+  "调 globetrotter 第 5 步 过 1": [
+   "Ajoutez la sauce soja, Un appui, une goutte",
+   "Ajoutez la sauce soja",
+   "/ 1 goutte"
+  ],
+  "调 globetrotter 第 11 步 过 1": [
+   "Globetrotter : c’est prêt. 91 points. Calvados : 4,5 ml de moins, on sentira moins l’alcool"
+  ],
+  "调完 globetrotter": [
+   "Globetrotter : c’est prêt",
+   "Calvados : 4,5 ml de moins, on sentira moins l’alcool",
+   "24,7 / 25 ml",
+   "Calvados",
+   "20,5 / 25 ml",
+   "auto 25 / 25 ml",
+   "Liqueur de cerise",
+   "8 / 8 ml",
+   "Environ 26 % vol. et 19,6 g d’alcool pur, glace fondue comprise"
+  ],
+  "调完 globetrotter 看配方": [
+   "Verre old fashioned · Env. 27 % vol.",
+   "25 ml",
+   "À défaut : cognac et un peu de jus de pomme",
+   "À défaut : porto et deux traits de bitters",
+   "À défaut : crème de mûre",
+   "8 ml",
+   "Bitters à l’orange",
+   "À défaut : bitters",
+   "1 trait (env. 1 ml)",
+   "Sauce soja",
+   "Prenez simplement votre sauce soja habituelle",
+   "1 goutte",
+   "Bourbon, calvados, vermouth doux, liqueur de cerise, bitters à l’orange et sauce soja : remuez avec des glaçons dans le verre à mélange, jusqu’à ce que le mélange soit bien froid",
+   "Filtrez dans le verre old fashioned, sur un gros glaçon",
+   "Une goutte de sauce soja, et son umami relie tous les alcools.",
+   "Difford's Guide",
+   ". L’original ajoute un zeste de citron. Environ 21,1 g d’alcool pur. Votre record : 91 points."
+  ],
+  "调 equal-opportunity 第 1 步": [
+   "Equal Opportunity",
+   "Versez l’aquavit, 45 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Versez l’aquavit",
+   "（藏）Aquavit",
+   "（藏）Globetrotter : c’est prêt",
+   "（藏）Calvados : 4,5 ml de moins, on sentira moins l’alcool",
+   "（藏）24,7 / 25 ml",
+   "（藏）20,5 / 25 ml",
+   "（藏）auto 25 / 25 ml",
+   "（藏）8 / 8 ml",
+   "（藏）Environ 26 % vol. et 19,6 g d’alcool pur, glace fondue comprise",
+   "标题 Equal Opportunity, en préparation"
+  ],
+  "调 equal-opportunity 第 2 步": [
+   "Versez la liqueur de cerise, 15 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter"
+  ],
+  "调 equal-opportunity 第 3 步": [
+   "Versez le xérès fino, 15 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter"
+  ],
+  "调 equal-opportunity 第 4 步": [
+   "Versez le jus de pamplemousse, 15 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter"
+  ],
+  "调 equal-opportunity 第 6 步 过 3": [
+   "41"
+  ],
+  "调 equal-opportunity 第 8 步 过 1": [
+   "Equal Opportunity : c’est prêt. Vous avez vu le geste ? À vous de verser"
+  ],
+  "调完 equal-opportunity": [
+   "Equal Opportunity : c’est prêt",
+   "Aquavit",
+   "Environ 22 % vol. et 19,4 g d’alcool pur, glace fondue comprise",
+   "649East",
+   "Christmopolitan",
+   "Rising to the Sky"
+  ],
+  "调完 equal-opportunity 发给朋友": [
+   "[clip] Equal Opportunity\nAquavit 45 ml\nLiqueur de cerise 15 ml\nXérès fino 15 ml\nJus de pamplemousse 15 ml\nGarniture : Zeste d’orange\nPréparation : Mettez d’abord le verre old fashioned quelques minutes au congélateur. Aquavit, liqueur de cerise, xérès fino et jus de pamplemousse : frappez fort avec des glaçons, jusqu’à ce que le shaker givre. Filtrez dans le verre old fashioned glacé. Zeste d’orange en garniture\nCode de partage 满上 : 2f3tbh2ipegeqom1dr1swgaltyu8grsw3ed4zboonzogl7qvwn5cjz3fkfdkps7nlj25abccgs9z9j4fmqceb8vw1t0uk9732bn0q8g3hzmcwn02msh4wb4xrp4"
+  ],
+  "调 jasmine-gimlet 第 1 步": [
+   "Versez la grappa, 30 ml. Maintenez pour verser dans le verre à mélange, puis relâchez",
+   "Versez la grappa",
+   "（藏）Grappa",
+   "（藏）Liqueur de jasmin",
+   "（藏）Cordial",
+   "（藏）Equal Opportunity : c’est prêt",
+   "（藏）Environ 22 % vol. et 19,4 g d’alcool pur, glace fondue comprise",
+   "（藏）649East",
+   "（藏）Christmopolitan",
+   "（藏）Rising to the Sky",
+   "标题 Jasmine Gimlet, en préparation"
+  ],
+  "调 jasmine-gimlet 第 2 步": [
+   "Versez le xérès fino, 15 ml. Maintenez pour verser dans le verre à mélange, puis relâchez"
+  ],
+  "调 jasmine-gimlet 第 3 步": [
+   "Versez la liqueur de jasmin, 15 ml. Maintenez pour verser dans le verre à mélange, puis relâchez",
+   "Versez la liqueur de jasmin"
+  ],
+  "调 jasmine-gimlet 第 4 步": [
+   "Versez le cordial, 15 ml. Maintenez pour verser dans le verre à mélange, puis relâchez",
+   "Versez le cordial"
+  ],
+  "调 jasmine-gimlet 第 5 步": [
+   "Versez l’eau glacée, 25 ml. Maintenez pour verser dans le verre à mélange, puis relâchez"
+  ],
+  "调 jasmine-gimlet 第 6 步": [
+   "Versez le jus de citron vert, 2,5 ml. Maintenez pour verser dans le verre à mélange, puis relâchez"
+  ],
+  "调 jasmine-gimlet 第 10 步": [
+   "Jasmine Gimlet : c’est prêt. 11 points. Grappa : 30 ml de moins, on sentira moins l’alcool",
+   "（藏）Maintenez pour verser : la glace reste dans le verre à mélange",
+   "Jasmine Gimlet : c’est prêt",
+   "Grappa : 30 ml de moins, on sentira moins l’alcool",
+   "Grappa",
+   "Liqueur de jasmin",
+   "Cordial",
+   "Ensuite : Credo Sour"
+  ],
+  "调完 jasmine-gimlet 接着": [
+   "Credo Sour",
+   "Versez la vodka, 15 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "（藏）Cordial au petit-lait",
+   "（藏）Jasmine Gimlet : c’est prêt",
+   "（藏）11",
+   "（藏）Grappa : 30 ml de moins, on sentira moins l’alcool",
+   "（藏）Ensuite : Credo Sour",
+   "（藏）Golden Boy",
+   "标题 Credo Sour, en préparation"
+  ],
+  "调 credo-sour 第 1 步 过 2": [
+   "Versez l’aquavit, 15 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter"
+  ],
+  "调 credo-sour 第 3 步": [
+   "Versez le quinquina blanc, 30 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter"
+  ],
+  "调 credo-sour 第 4 步": [
+   "Versez le cordial au petit-lait, 30 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Versez le cordial au petit-lait"
+  ],
+  "调 credo-sour 第 6 步 松开": [
+   "Avancement : 21%"
+  ],
+  "调完 credo-sour": [
+   "Credo Sour : c’est prêt. 92 points. Aquavit : 2,7 ml de moins, on sentira moins l’alcool",
+   "Credo Sour : c’est prêt",
+   "92",
+   "Aquavit : 2,7 ml de moins, on sentira moins l’alcool",
+   "14,9 / 15 ml",
+   "Cordial au petit-lait",
+   "Environ 15 % vol. et 12,6 g d’alcool pur, glace fondue comprise"
+  ],
+  "调完 credo-sour 再来": [
+   "（藏）Credo Sour : c’est prêt",
+   "（藏）92",
+   "（藏）Aquavit : 2,7 ml de moins, on sentira moins l’alcool",
+   "（藏）14,9 / 15 ml",
+   "（藏）Environ 15 % vol. et 12,6 g d’alcool pur, glace fondue comprise"
+  ],
+  "调 butter-martini 第 1 步": [
+   "Butter Martini",
+   "Versez le gin au beurre, 60 ml. Maintenez pour verser dans le verre à mélange, puis relâchez",
+   "Versez le gin au beurre",
+   "（藏）Gin au beurre",
+   "（藏）Vermouth bianco",
+   "标题 Butter Martini, en préparation"
+  ],
+  "调 butter-martini 第 2 步": [
+   "Versez le vermouth bianco, 15 ml. Maintenez pour verser dans le verre à mélange, puis relâchez",
+   "Versez le vermouth bianco"
+  ],
+  "调完 butter-martini": [
+   "Butter Martini : c’est prêt. Vous avez vu le geste ? À vous de verser",
+   "Butter Martini : c’est prêt",
+   "Gin au beurre",
+   "Vermouth bianco",
+   "Environ 29 % vol. et 20,7 g d’alcool pur, glace fondue comprise",
+   "L’Alligator C’est Vert"
+  ],
+  "调 one-sip-martini 第 1 步": [
+   "Versez la vodka, 30 ml. Maintenez pour verser dans le verre à mélange, puis relâchez",
+   "（藏）Butter Martini : c’est prêt",
+   "（藏）Environ 29 % vol. et 20,7 g d’alcool pur, glace fondue comprise",
+   "（藏）L’Alligator C’est Vert",
+   "标题 One Sip Martini, en préparation"
+  ],
+  "调 one-sip-martini 第 3 步": [
+   "Versez le xérès fino, 5 ml. Maintenez pour verser dans le verre à mélange, puis relâchez"
+  ],
+  "调完 one-sip-martini": [
+   "One Sip Martini : c’est prêt. 8 points. Vodka : 30 ml de moins, on sentira moins l’alcool",
+   "One Sip Martini : c’est prêt",
+   "Vodka : 30 ml de moins, on sentira moins l’alcool"
+  ],
+  "调完 one-sip-martini 看配方": [
+   "Verre à martini · Env. 25 % vol.",
+   "À défaut : vermouth sec et un peu de sirop de sucre",
+   "À défaut : vermouth sec",
+   "Olive verte",
+   "Mettez d’abord le verre à martini quelques minutes au congélateur",
+   "Vodka, vermouth bianco et xérès fino : remuez avec des glaçons dans le verre à mélange, jusqu’à ce que le mélange soit bien froid",
+   "Filtrez dans le verre à martini glacé",
+   "Olive verte en garniture",
+   "Une seule gorgée : pas le temps de tiédir.",
+   "Créé par Monica Berg. Source des doses : ",
+   "Punch",
+   ". Créé avec Alex Kratena. L’original se sert dans un tout petit verre, avec du vermouth Ambrato et une olive farcie au bleu ; il compte un peu plus de 1 once de vodka. Doses d’origine en onces, converties ici (1 once = 30 ml). Environ 11,8 g d’alcool pur. Votre record : 8 points."
+  ],
+  "调 ben-90 第 1 步": [
+   "Versez la grappa, 40 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "（藏）One Sip Martini : c’est prêt",
+   "（藏）Vodka : 30 ml de moins, on sentira moins l’alcool",
+   "标题 Ben 90 Espresso, en préparation"
+  ],
+  "调 ben-90 第 1 步 过 2": [
+   "Versez la liqueur de café, 15 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter"
+  ],
+  "调 ben-90 第 4 步": [
+   "Versez l’espresso, 25 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter"
+  ],
+  "调完 ben-90": [
+   "Ben 90 Espresso : c’est prêt. 91 points. Liqueur de café : 2,7 ml de moins, le goût sera plus léger",
+   "Ben 90 Espresso : c’est prêt",
+   "Liqueur de café : 2,7 ml de moins, le goût sera plus léger",
+   "Environ 17 % vol. et 14,3 g d’alcool pur, glace fondue comprise"
+  ],
+  "调完 ben-90 发给朋友": [
+   "[clip] Ben 90 Espresso\nGrappa 40 ml\nLiqueur de café 15 ml\nSirop de sucre épais 10 ml\nEspresso 25 ml\nPréparation : Mettez d’abord le verre à martini quelques minutes au congélateur. Grappa, liqueur de café, sirop de sucre épais et espresso : frappez fort avec des glaçons, jusqu’à ce que le shaker givre. Filtrez dans le verre à martini glacé\nCode de partage 满上 : 1jn70n1mjhoq8jqd52hlnczc2bhqiazi65u2jzssk3gq46c9mlpr39nsakb23o0ji8hr5xy94waz9nq16nq5om1tpbtxrjiprmq6ttzbzc2psnfnbgwoldmvt4jzzjz5iruul1qlgomuyr9upns9czqoupna5oj7sbrexepl"
+  ],
+  "调 eastern-promises 第 1 步": [
+   "（藏）Ben 90 Espresso : c’est prêt",
+   "（藏）Liqueur de café : 2,7 ml de moins, le goût sera plus léger",
+   "（藏）Environ 17 % vol. et 14,3 g d’alcool pur, glace fondue comprise"
+  ],
+  "调 eastern-promises 第 2 步": [
+   "Versez le vermouth doux, 15 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter"
+  ],
+  "调 eastern-promises 第 3 步": [
+   "Versez le jus d’orange, 30 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter"
+  ],
+  "调 eastern-promises 第 4 步": [
+   "Versez le jus de citron vert, 10 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter"
+  ],
+  "调 eastern-promises 第 6 步": [
+   "Ajoutez les bitters Peychaud, Bouteille tête en bas : un appui, un trait",
+   "Ajoutez les bitters Peychaud"
+  ],
+  "调 eastern-promises 第 8 步 过 2": [
+   "29"
+  ],
+  "调 eastern-promises 第 10 步 过 1": [
+   "Eastern Promises : c’est prêt. Vous avez vu le geste ? À vous de verser"
+  ],
+  "调完 eastern-promises": [
+   "Eastern Promises : c’est prêt",
+   "Environ 17 % vol. et 21,3 g d’alcool pur, glace fondue comprise"
+  ],
+  "调完 eastern-promises 接着": [
+   "（藏）Eastern Promises : c’est prêt",
+   "（藏）Environ 17 % vol. et 21,3 g d’alcool pur, glace fondue comprise"
+  ],
+  "调 savile-row 第 1 步": [
+   "Savile Row Martini",
+   "Versez la liqueur de bergamote, 50 ml. Maintenez pour verser dans le verre à mélange, puis relâchez",
+   "Versez la liqueur de bergamote",
+   "（藏）Liqueur de bergamote",
+   "（藏）Bitter blanc",
+   "标题 Savile Row Martini, en préparation"
+  ],
+  "调 savile-row 第 2 步": [
+   "Versez le xérès fino, 25 ml. Maintenez pour verser dans le verre à mélange, puis relâchez"
+  ],
+  "调 savile-row 第 3 步": [
+   "Versez le bitter blanc, 5 ml. Maintenez pour verser dans le verre à mélange, puis relâchez",
+   "Versez le bitter blanc"
+  ],
+  "调 savile-row 第 7 步": [
+   "Savile Row Martini : c’est prêt. 8 points. Liqueur de bergamote : 50 ml de moins, le goût sera plus léger",
+   "Savile Row Martini : c’est prêt",
+   "Liqueur de bergamote : 50 ml de moins, le goût sera plus léger",
+   "Liqueur de bergamote",
+   "Bitter blanc",
+   "Ensuite : Voodoo Chile",
+   "Voodoo Chile"
+  ],
+  "调完 savile-row 再来": [
+   "（藏）Savile Row Martini : c’est prêt",
+   "（藏）Liqueur de bergamote : 50 ml de moins, le goût sera plus léger",
+   "（藏）Ensuite : Voodoo Chile",
+   "（藏）Voodoo Chile"
+  ],
+  "调 capotavola 第 1 步": [
+   "Versez le bourbon, 50 ml. Maintenez pour verser dans le verre à mélange, puis relâchez",
+   "（藏）Lager",
+   "标题 The Capotavola, en préparation"
+  ],
+  "调 capotavola 第 1 步 过 2": [
+   "Versez le sirop de sucre, 5 ml. Maintenez pour verser dans le verre à mélange, puis relâchez"
+  ],
+  "调 capotavola 第 3 步 点了 1 下": [
+   "Avancement : 1 / 2 traits"
+  ],
+  "调 capotavola 第 8 步": [
+   "Versez la lager, 40 ml. Maintenez appuyé pour verser, relâchez pour arrêter",
+   "Versez la lager"
+  ],
+  "调 capotavola 第 9 步 过 1": [
+   "The Capotavola : c’est prêt. 98 points. Toutes les doses sont justes"
+  ],
+  "调完 capotavola": [
+   "The Capotavola : c’est prêt",
+   "98",
+   "Toutes les doses sont justes",
+   "4,2 / 5 ml",
+   "Lager",
+   "Environ 21 % vol. et 19 g d’alcool pur, glace fondue comprise",
+   "Ensuite : Reality Check"
+  ],
+  "调 reality-check 第 1 步": [
+   "Pilez les framboises, Quelques pressions pour faire sortir le goût",
+   "Pilez les framboises",
+   "（藏）Pilez les framboises",
+   "（藏）Becherovka",
+   "（藏）82,5 ml",
+   "（藏）Posez le zeste de citron vert",
+   "（藏）The Capotavola : c’est prêt",
+   "（藏）98",
+   "（藏）Toutes les doses sont justes",
+   "（藏）4,2 / 5 ml",
+   "（藏）Environ 21 % vol. et 19 g d’alcool pur, glace fondue comprise",
+   "（藏）Ensuite : Reality Check",
+   "标题 Reality Check, en préparation"
+  ],
+  "调 reality-check 第 2 步": [
+   "Versez la vodka, 20 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter"
+  ],
+  "调 reality-check 第 3 步": [
+   "Versez la Becherovka, 20 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Versez la Becherovka"
+  ],
+  "调 reality-check 第 4 步": [
+   "Versez le jus de citron vert, 7,5 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter"
+  ],
+  "调 reality-check 第 8 步 过 3": [
+   "47"
+  ],
+  "调 reality-check 第 11 步": [
+   "82,5 ml",
+   "Versez la lager, 82,5 ml. Maintenez appuyé pour verser, relâchez pour arrêter",
+   "/ 82,5 ml"
+  ],
+  "调 reality-check 第 12 步": [
+   "Posez le zeste de citron vert, Un appui et c’est posé",
+   "Posez le zeste de citron vert"
+  ],
+  "调 reality-check 第 12 步 过 1": [
+   "Reality Check : c’est prêt. Vous avez vu le geste ? À vous de verser"
+  ],
+  "调完 reality-check": [
+   "Reality Check : c’est prêt",
+   "Becherovka",
+   "82,5 / 82,5 ml",
+   "Environ 11 % vol. et 15,9 g d’alcool pur, glace fondue comprise"
+  ],
+  "调完 reality-check 看配方": [
+   "À défaut : Bénédictine, plus sucrée",
+   "7,5 ml",
+   "Maison : 2 parts de sucre, 1 part d’eau chaude, bien remuées. Avec du sirop ordinaire, comptez 40 % de plus.",
+   "Bitters",
+   "À défaut : d’autres bitters aromatiques, ou des bitters à l’orange",
+   "À défaut : n’importe quelle bière blonde",
+   "82,5 ml",
+   "Zeste de citron vert",
+   "Pilez les framboises (5) dans le shaker pour en tirer le goût",
+   "Vodka, Becherovka, jus de citron vert, sirop de sucre épais et bitters : frappez fort avec des glaçons, jusqu’à ce que le shaker givre",
+   "Filtrez dans le verre highball rempli de glaçons",
+   "Complétez avec de la lager",
+   "Zeste de citron vert en garniture",
+   "Framboise et bière, façon été.",
+   "Créé par Simone Caporale. Source des doses : version adaptée par ",
+   ". L’original est versé d’un shaker à l’autre, bière comprise, et servi dans un mug tiki en forme de tonneau ou une pinte. Ici, on frappe d’abord, puis on ajoute la bière. Environ 15,9 g d’alcool pur."
+  ],
+  "调 tiki-pirus 第 1 步": [
+   "（藏）Reality Check : c’est prêt",
+   "（藏）82,5 / 82,5 ml",
+   "（藏）Environ 11 % vol. et 15,9 g d’alcool pur, glace fondue comprise"
+  ],
+  "调 tiki-pirus 第 8 步": [
+   "Tiki Pirus : c’est prêt. 0 point. Eau-de-vie de poire : 30 ml de moins, on sentira moins l’alcool",
+   "Tiki Pirus : c’est prêt",
+   "Eau-de-vie de poire : 30 ml de moins, on sentira moins l’alcool",
+   "Eau-de-vie de poire",
+   "Ensuite : Sherbet & Lemon Drop"
+  ],
+  "调完 tiki-pirus 发给朋友": [
+   "[clip] Tiki Pirus\nEau-de-vie de poire 30 ml\nTriple sec 20 ml\nSirop d’orgeat 15 ml\nJus de citron vert 20 ml\nPréparation : Contient des amandes : à éviter en cas d’allergie. Eau-de-vie de poire, triple sec, sirop d’orgeat et jus de citron vert : frappez fort avec des glaçons, jusqu’à ce que le shaker givre. Filtrez dans le verre old fashioned rempli de glace pilée\nCode de partage 满上 : vffzftzwp3sfda5ohoh2j2117k2hpajgbwnimm1gepnr549vgl6w7j7y3d0ke5mje21cgy5lbujs0o6tshhqe30kbv827xyrudxnenne2b0e9fmhh"
+  ],
+  "调 sherbet-lemon 第 1 步": [
+   "35 ml",
+   "Versez la vodka, 35 ml. Maintenez pour verser dans le verre à mélange, puis relâchez",
+   "/ 35 ml",
+   "（藏）35 ml",
+   "（藏）Sherbet au citron",
+   "（藏）Tiki Pirus : c’est prêt",
+   "（藏）Eau-de-vie de poire : 30 ml de moins, on sentira moins l’alcool",
+   "（藏）Ensuite : Sherbet & Lemon Drop",
+   "标题 Sherbet & Lemon Drop, en préparation"
+  ],
+  "调 sherbet-lemon 第 1 步 松手": [
+   "35"
+  ],
+  "调 sherbet-lemon 第 1 步 过 2": [
+   "Versez le vermouth sec, 25 ml. Maintenez pour verser dans le verre à mélange, puis relâchez"
+  ],
+  "调 sherbet-lemon 第 3 步": [
+   "Versez le sherbet au citron, 30 ml. Maintenez pour verser dans le verre à mélange, puis relâchez",
+   "Versez le sherbet au citron"
+  ],
+  "调完 sherbet-lemon": [
+   "Sherbet & Lemon Drop : c’est prêt. 86 points. Vermouth sec : 4,5 ml de moins, le goût sera plus léger",
+   "Sherbet & Lemon Drop : c’est prêt",
+   "Vermouth sec : 4,5 ml de moins, le goût sera plus léger",
+   "34,5 / 35 ml",
+   "Sherbet au citron",
+   "Environ 17 % vol. et 13,8 g d’alcool pur, glace fondue comprise",
+   "Ensuite : Christmopolitan"
+  ],
+  "调完 sherbet-lemon 接着": [
+   "Vaporisez l’absinthe, Un appui : un voile sur les parois du verre",
+   "Vaporisez l’absinthe",
+   "Un appui : un voile sur les parois du verre",
+   "Vaporiser",
+   "（藏）Absinthe",
+   "（藏）1 pulvérisation",
+   "（藏）Sauce cranberry épicée",
+   "（藏）Sherbet & Lemon Drop : c’est prêt",
+   "（藏）Vermouth sec : 4,5 ml de moins, le goût sera plus léger",
+   "（藏）34,5 / 35 ml",
+   "（藏）Environ 17 % vol. et 13,8 g d’alcool pur, glace fondue comprise",
+   "（藏）Ensuite : Christmopolitan",
+   "标题 Christmopolitan, en préparation"
+  ],
+  "调 strawberry-compressed 第 1 步": [
+   "Versez le cognac, 35 ml. Maintenez pour verser dans le verre à mélange, puis relâchez",
+   "（藏）Jus de fraise clarifié",
+   "标题 Strawberry Compressed, en préparation"
+  ],
+  "调 strawberry-compressed 第 2 步": [
+   "Versez le xérès fino, 35 ml. Maintenez pour verser dans le verre à mélange, puis relâchez"
+  ],
+  "调 strawberry-compressed 第 3 步": [
+   "Versez le jus de fraise clarifié, 75 ml. Maintenez pour verser dans le verre à mélange, puis relâchez",
+   "Versez le jus de fraise clarifié"
+  ],
+  "调完 strawberry-compressed": [
+   "Strawberry Compressed : c’est prêt. Vous avez vu le geste ? À vous de verser",
+   "Strawberry Compressed : c’est prêt",
+   "35 / 35 ml",
+   "Jus de fraise clarifié",
+   "75 / 75 ml",
+   "Environ 11 % vol. et 15,2 g d’alcool pur, glace fondue comprise"
+  ],
+  "调完 strawberry-compressed 再来": [
+   "（藏）Strawberry Compressed : c’est prêt",
+   "（藏）35 / 35 ml",
+   "（藏）75 / 75 ml",
+   "（藏）Environ 11 % vol. et 15,2 g d’alcool pur, glace fondue comprise"
+  ],
+  "调 silent-cellar 第 1 步": [
+   "Silent Cellar",
+   "Versez la grappa vieillie, 30 ml. Maintenez appuyé pour verser, relâchez pour arrêter",
+   "Versez la grappa vieillie",
+   "（藏）Grappa vieillie",
+   "（藏）Sirop d’érable",
+   "（藏）Verjus",
+   "标题 Silent Cellar, en préparation"
+  ],
+  "调 silent-cellar 第 2 步": [
+   "Versez le xérès oloroso, 40 ml. Maintenez appuyé pour verser, relâchez pour arrêter"
+  ],
+  "调 silent-cellar 第 3 步": [
+   "Versez le sirop d’érable, 10 ml. Maintenez appuyé pour verser, relâchez pour arrêter",
+   "Versez le sirop d’érable"
+  ],
+  "调 silent-cellar 第 4 步": [
+   "Versez le verjus, 5 ml. Maintenez appuyé pour verser, relâchez pour arrêter",
+   "Versez le verjus"
+  ],
+  "调完 silent-cellar": [
+   "Silent Cellar : c’est prêt. 6 points. Grappa vieillie : 30 ml de moins, on sentira moins l’alcool",
+   "Silent Cellar : c’est prêt",
+   "Grappa vieillie : 30 ml de moins, on sentira moins l’alcool",
+   "Grappa vieillie",
+   "Sirop d’érable",
+   "Verjus"
+  ],
+  "调 speak-low 第 1 步": [
+   "Speak Low",
+   "Versez le rhum blanc, 30 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "（藏）Xérès Pedro Ximénez",
+   "（藏）Matcha",
+   "（藏）Silent Cellar : c’est prêt",
+   "（藏）Grappa vieillie : 30 ml de moins, on sentira moins l’alcool",
+   "标题 Speak Low, en préparation"
+  ],
+  "调 speak-low 第 3 步": [
+   "Versez le xérès Pedro Ximénez, 15 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Versez le xérès Pedro Ximénez"
+  ],
+  "调 speak-low 第 4 步": [
+   "Ajoutez le matcha, 5 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Ajoutez le matcha"
+  ],
+  "调完 speak-low": [
+   "Speak Low : c’est prêt. 91 points. Rhum ambré : 5,4 ml de moins, on sentira moins l’alcool",
+   "Speak Low : c’est prêt",
+   "Rhum ambré : 5,4 ml de moins, on sentira moins l’alcool",
+   "Xérès Pedro Ximénez",
+   "Matcha",
+   "5,2 / 5 ml",
+   "Environ 26 % vol. et 19,1 g d’alcool pur, glace fondue comprise",
+   "Ensuite : Monet’s Moment",
+   "Monet’s Moment"
+  ],
+  "调完 speak-low 看配方": [
+   "À défaut : rhum blanc et un peu de rhum brun",
+   "À défaut : porto et un peu de sirop de sucre roux",
+   "À défaut : thé vert en poudre. Infusé, le thé vert est trop léger, ça ne marche pas.",
+   "1 cuillère à café",
+   "Mettez d’abord le verre old fashioned quelques minutes au congélateur",
+   "Battez le matcha dans le rhum blanc au fouet à thé, sans grumeaux. Ajoutez le rhum ambré, le xérès Pedro Ximénez et des glaçons, puis frappez fort jusqu’à ce que le shaker givre",
+   "Filtrez dans le verre old fashioned glacé",
+   "Deux rhums et du matcha : champion du monde en 2012.",
+   "Créé par Shingo Gokan. Source des doses : ",
+   "le communiqué du concours sur PR Newswire",
+   ". Le communiqué donne 1 part, 1 part et 0,5 part ; ici, une part fait 30 ml. Il ne dit pas s’il faut de la glace dans le verre. Pour finir, pressez un zeste de yuzu au-dessus. Environ 20,9 g d’alcool pur. Votre record : 91 points."
+  ],
+  "调 sixty-forty 第 1 步": [
+   "（藏）Seedlip Spice 94",
+   "（藏）Seedlip Garden 108",
+   "（藏）Speak Low : c’est prêt",
+   "（藏）Rhum ambré : 5,4 ml de moins, on sentira moins l’alcool",
+   "（藏）5,2 / 5 ml",
+   "（藏）Environ 26 % vol. et 19,1 g d’alcool pur, glace fondue comprise",
+   "（藏）Ensuite : Monet’s Moment",
+   "（藏）Monet’s Moment",
+   "标题 Sixty Forty, en préparation"
+  ],
+  "调 sixty-forty 第 2 步": [
+   "Versez le whiskey de seigle, 10 ml. Maintenez pour verser dans le verre à mélange, puis relâchez"
+  ],
+  "调 sixty-forty 第 4 步": [
+   "Versez le vermouth doux, 10 ml. Maintenez pour verser dans le verre à mélange, puis relâchez"
+  ],
+  "调 sixty-forty 第 5 步": [
+   "Versez le Seedlip Spice 94, 5 ml. Maintenez pour verser dans le verre à mélange, puis relâchez",
+   "Versez le Seedlip Spice 94"
+  ],
+  "调 sixty-forty 第 6 步": [
+   "Ajoutez le Seedlip Garden 108, Bouteille tête en bas : un appui, un trait",
+   "Ajoutez le Seedlip Garden 108"
+  ],
+  "调 sixty-forty 第 11 步 过 1": [
+   "Sixty Forty : c’est prêt. Vous avez vu le geste ? À vous de verser"
+  ],
+  "调完 sixty-forty": [
+   "Sixty Forty : c’est prêt",
+   "Seedlip Spice 94",
+   "Environ 27 % vol. et 24,9 g d’alcool pur, glace fondue comprise"
+  ],
+  "调完 sixty-forty 发给朋友": [
+   "[clip] Sixty Forty\nGin 60 ml\nWhiskey de seigle 10 ml\nVermouth sec 10 ml\nVermouth doux 10 ml\nSeedlip Spice 94 5 ml\nSeedlip Garden 108 2 traits (env. 2 ml)\nGarniture : Olive verte, cerise\nPréparation : Mettez d’abord le verre à martini quelques minutes au congélateur. Gin, whiskey de seigle, vermouth sec, vermouth doux, Seedlip Spice 94 et Seedlip Garden 108 : remuez avec des glaçons dans le verre à mélange, jusqu’à ce que le mélange soit bien froid. Filtrez dans le verre à martini glacé. Olive verte et cerise en garniture\nCode de partage 满上 : 35a1nerrrew2zbmjmmhijfb5dzil93f8v4wd2siw5kvli0iieykl95cniftrf2bcoutdenaa8m4csuqm28djb7qs2fx6lr2ns652dz3ol4j8x"
+  ],
+  "调 gokan-yuzu 第 1 步": [
+   "Yuzu",
+   "Givrez le bord au sel au shiso, Suivez le bord du verre : un demi-tour suffit",
+   "Givrez le bord au sel au shiso",
+   "（藏）Givrez le bord au sel au shiso",
+   "（藏）Sirop d’agave",
+   "（藏）21 ml",
+   "（藏）Jus de yuzu",
+   "（藏）23 ml",
+   "（藏）Sixty Forty : c’est prêt",
+   "（藏）Environ 27 % vol. et 24,9 g d’alcool pur, glace fondue comprise",
+   "标题 Yuzu, en préparation"
+  ],
+  "调 gokan-yuzu 第 2 步": [
+   "Versez la tequila, 45 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter"
+  ],
+  "调 gokan-yuzu 第 3 步": [
+   "21 ml",
+   "Versez le sirop d’agave, 21 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Versez le sirop d’agave",
+   "/ 21 ml"
+  ],
+  "调 gokan-yuzu 第 4 步": [
+   "23 ml",
+   "Versez le jus de yuzu, 23 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Versez le jus de yuzu",
+   "/ 23 ml"
+  ],
+  "调 gokan-yuzu 第 8 步": [
+   "Yuzu : c’est prêt. 0 point. Tequila : 45 ml de moins, on sentira moins l’alcool",
+   "Yuzu : c’est prêt",
+   "Sirop d’agave",
+   "0 / 21 ml",
+   "Jus de yuzu",
+   "0 / 23 ml"
+  ],
+  "调完 gokan-yuzu 接着": [
+   "（藏）Sirop de pandan",
+   "（藏）Yuzu : c’est prêt",
+   "（藏）0 / 21 ml",
+   "（藏）0 / 23 ml",
+   "标题 Pandan-quiri, en préparation"
+  ],
+  "调 kemuri 第 1 步": [
+   "Versez le whisky japonais, 30 ml. Maintenez pour verser dans le verre à mélange, puis relâchez",
+   "Versez le whisky japonais",
+   "（藏）Whisky japonais",
+   "（藏）Bénédictine",
+   "（藏）Saké kijoshu",
+   "标题 Kemuri, en préparation"
+  ],
+  "调 kemuri 第 1 步 过 2": [
+   "Versez la Bénédictine, 10 ml. Maintenez pour verser dans le verre à mélange, puis relâchez",
+   "Versez la Bénédictine"
+  ],
+  "调 kemuri 第 3 步": [
+   "Versez le xérès oloroso, 10 ml. Maintenez pour verser dans le verre à mélange, puis relâchez"
+  ],
+  "调 kemuri 第 4 步": [
+   "Versez le saké kijoshu, 10 ml. Maintenez pour verser dans le verre à mélange, puis relâchez",
+   "Versez le saké kijoshu"
+  ],
+  "调完 kemuri": [
+   "Kemuri : c’est prêt. 93 points. Bénédictine : 1,8 ml de moins, on sentira moins l’alcool",
+   "Kemuri : c’est prêt",
+   "Bénédictine : 1,8 ml de moins, on sentira moins l’alcool",
+   "Whisky japonais",
+   "Bénédictine",
+   "Saké kijoshu",
+   "Environ 28 % vol. et 15,7 g d’alcool pur, glace fondue comprise",
+   "Ensuite : Smoke and Mirrors No.1",
+   "Rum ’n’ It"
+  ],
+  "调完 kemuri 再来": [
+   "（藏）Kemuri : c’est prêt",
+   "（藏）93",
+   "（藏）Bénédictine : 1,8 ml de moins, on sentira moins l’alcool",
+   "（藏）Environ 28 % vol. et 15,7 g d’alcool pur, glace fondue comprise",
+   "（藏）Ensuite : Smoke and Mirrors No.1",
+   "（藏）Rum ’n’ It"
+  ],
+  "调 mulata-daisy 第 1 步": [
+   "Le bord aussi",
+   "fait la recette",
+   "Givrez le bord au cacao en poudre, Suivez le bord du verre : un demi-tour suffit",
+   "Givrez le bord au cacao en poudre",
+   "（藏）Givrez le bord au cacao en poudre",
+   "（藏）Crème de cacao",
+   "（藏）Galliano",
+   "标题 Mulata Daisy, en préparation"
+  ],
+  "调 mulata-daisy 第 4 步": [
+   "Versez la crème de cacao, 15 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Versez la crème de cacao"
+  ],
+  "调 mulata-daisy 第 5 步": [
+   "Versez le Galliano, 10 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Versez le Galliano"
+  ],
+  "调 mulata-daisy 第 6 步": [
+   "Versez le sirop de sucre, 5 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter"
+  ],
+  "调完 mulata-daisy": [
+   "Mulata Daisy : c’est prêt. Vous avez vu le geste ? À vous de verser",
+   "Mulata Daisy : c’est prêt",
+   "Crème de cacao",
+   "Galliano",
+   "Environ 22 % vol. et 22 g d’alcool pur, glace fondue comprise",
+   "Spicy Fifty"
+  ],
+  "调 connaught-martini 第 1 步": [
+   "（藏）Mulata Daisy : c’est prêt",
+   "（藏）Environ 22 % vol. et 22 g d’alcool pur, glace fondue comprise",
+   "（藏）Spicy Fifty"
+  ],
+  "调 connaught-martini 第 3 步": [
+   "Versez le gin, 75 ml. Maintenez pour verser dans le verre à mélange, puis relâchez"
+  ],
+  "调完 connaught-martini": [
+   "The Connaught Martini : c’est prêt. 0 point. Vermouth sec : 15 ml de moins, le goût sera plus léger",
+   "The Connaught Martini : c’est prêt",
+   "Vermouth sec : 15 ml de moins, le goût sera plus léger",
+   "Ensuite : Cobble Hill"
+  ],
+  "调完 connaught-martini 看配方": [
+   "Verre à martini · Env. 30 % vol.",
+   "2 traits (env. 2 ml)",
+   "À défaut : xérès sec ou vin blanc sec",
+   "75 ml",
+   "Zeste de citron",
+   "Versez les bitters sur la paroi du verre bien froid, puis faites tourner pour la napper",
+   "Vermouth sec et gin : remuez avec des glaçons dans le verre à mélange, jusqu’à ce que le mélange soit bien froid",
+   "Zeste de citron en garniture",
+   "Versé de haut, en un long filet, dans un verre parfumé aux bitters.",
+   "Signature du Connaught Bar, publiée dans le livre d’Agostino Perrone. Source des doses : ",
+   "The Caterer",
+   ". C’est la version simplifiée du livre, pour la maison ; les bitters sont au choix. L’original mélange plusieurs vermouths, mais la source ne donne pas les proportions : ici, du vermouth sec. Environ 26,5 g d’alcool pur."
+  ],
+  "调 connaught-mary 第 1 步": [
+   "Connaught Bar Bloody Mary",
+   "Versez la vodka, 50 ml. Maintenez pour verser dans le verre à mélange, puis relâchez",
+   "（藏）Jus de tomate",
+   "（藏）Sauce Bloody Mary",
+   "（藏）The Connaught Martini : c’est prêt",
+   "（藏）Vermouth sec : 15 ml de moins, le goût sera plus léger",
+   "（藏）Ensuite : Cobble Hill",
+   "标题 Connaught Bar Bloody Mary, en préparation"
+  ],
+  "调 connaught-mary 第 1 步 过 2": [
+   "Versez le jus de tomate, 100 ml. Maintenez pour verser dans le verre à mélange, puis relâchez",
+   "Versez le jus de tomate"
+  ],
+  "调 connaught-mary 第 3 步": [
+   "Versez la sauce Bloody Mary, 20 ml. Maintenez pour verser dans le verre à mélange, puis relâchez",
+   "Versez la sauce Bloody Mary"
+  ],
+  "调 connaught-mary 第 7 步 松开": [
+   "Avancement : 19%"
+  ],
+  "调 connaught-mary 第 8 步 过 1": [
+   "Connaught Bar Bloody Mary : c’est prêt. 90 points. Jus de tomate : 17,9 ml de moins, le goût sera plus léger"
+  ],
+  "调完 connaught-mary": [
+   "Connaught Bar Bloody Mary : c’est prêt",
+   "Jus de tomate : 17,9 ml de moins, le goût sera plus léger",
+   "Jus de tomate",
+   "Sauce Bloody Mary",
+   "Environ 10 % vol. et 15,6 g d’alcool pur, glace fondue comprise"
+  ],
+  "调完 connaught-mary 发给朋友": [
+   "[clip] Connaught Bar Bloody Mary\nVodka 50 ml\nJus de tomate 100 ml\nSauce Bloody Mary 20 ml\nJus de citron 10 ml\nGarniture : Muscade râpée\nPréparation : Contient du poisson (anchois de la sauce Worcestershire), du soja, du gluten (blé, orge) et de la moutarde : à éviter en cas d’allergie. Mettez d’abord le verre old fashioned quelques minutes au congélateur. Vodka, jus de tomate, sauce Bloody Mary et jus de citron : remuez avec des glaçons dans le verre à mélange, jusqu’à ce que le mélange soit bien froid. Filtrez dans le verre old fashioned glacé. Recouvrez d’une mousse de céleri. Saupoudrez de muscade râpée\nCode de partage 满上 : 55nbkdrzvt53ju85qnn7alfvcwax6jtmuspklwdbqsy62ffoef1yyiw2uaebpytqgqsistswd6la1f31h08z5048g5q2zg82qclyvs7elrtl1p8doaed8ejxwmytfik217cjmil9yxdozo92yf"
+  ],
+  "调 betty-is-back 第 1 步": [
+   "（藏）Connaught Bar Bloody Mary : c’est prêt",
+   "（藏）Jus de tomate : 17,9 ml de moins, le goût sera plus léger",
+   "（藏）Environ 10 % vol. et 15,6 g d’alcool pur, glace fondue comprise",
+   "（藏）Credo Sour"
+  ],
+  "调 betty-is-back 第 2 步": [
+   "Versez la liqueur de sureau, 5 ml. Maintenez pour verser dans le verre à mélange, puis relâchez"
+  ],
+  "调 betty-is-back 第 3 步": [
+   "Versez le jus de citron, 5 ml. Maintenez pour verser dans le verre à mélange, puis relâchez"
+  ],
+  "调 betty-is-back 第 7 步": [
+   "Versez le champagne, 100 ml. Maintenez appuyé pour verser, relâchez pour arrêter"
+  ],
+  "调 betty-is-back 第 8 步 过 1": [
+   "Betty Is Back : c’est prêt. Vous avez vu le geste ? À vous de verser"
+  ],
+  "调完 betty-is-back": [
+   "Betty Is Back : c’est prêt",
+   "100 / 100 ml",
+   "Environ 10 % vol. et 11,6 g d’alcool pur, glace fondue comprise"
+  ],
+  "调完 betty-is-back 接着": [
+   "（藏）Betty Is Back : c’est prêt",
+   "（藏）100 / 100 ml",
+   "（藏）Environ 10 % vol. et 11,6 g d’alcool pur, glace fondue comprise"
+  ],
+  "调 faraway-collins 第 1 步": [
+   "（藏）Sirop d’eucalyptus",
+   "（藏）Soda à la salsepareille",
+   "标题 Faraway Collins, en préparation"
+  ],
+  "调 faraway-collins 第 2 步": [
+   "Versez le sirop d’eucalyptus, 20 ml. Maintenez pour verser dans le verre à mélange, puis relâchez",
+   "Versez le sirop d’eucalyptus"
+  ],
+  "调 faraway-collins 第 3 步": [
+   "Versez le jus de yuzu, 20 ml. Maintenez pour verser dans le verre à mélange, puis relâchez"
+  ],
+  "调 faraway-collins 第 7 步": [
+   "Versez le soda à la salsepareille, 100 ml. Maintenez appuyé pour verser, relâchez pour arrêter",
+   "Versez le soda à la salsepareille"
+  ],
+  "调完 faraway-collins": [
+   "Faraway Collins : c’est prêt. 0 point. Gin : 50 ml de moins, on sentira moins l’alcool",
+   "Faraway Collins : c’est prêt",
+   "Sirop d’eucalyptus",
+   "Soda à la salsepareille"
+  ],
+  "调完 faraway-collins 再来": [
+   "（藏）Faraway Collins : c’est prêt"
+  ],
+  "调 ggg 第 1 步": [
+   "（藏）Bitters au pamplemousse",
+   "（藏）Posez le zeste de pamplemousse",
+   "标题 G. G and G, en préparation"
+  ],
+  "调 ggg 第 1 步 过 2": [
+   "Versez le Galliano, 20 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter"
+  ],
+  "调 ggg 第 3 步": [
+   "Versez le jus de pamplemousse, 30 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter"
+  ],
+  "调 ggg 第 4 步": [
+   "Ajoutez les bitters au pamplemousse, Bouteille tête en bas : un appui, un trait",
+   "Ajoutez les bitters au pamplemousse"
+  ],
+  "调 ggg 第 6 步 松开": [
+   "26"
+  ],
+  "调 ggg 第 9 步": [
+   "Posez le zeste de pamplemousse, Un appui et c’est posé",
+   "Posez le zeste de pamplemousse"
+  ],
+  "调 ggg 第 9 步 过 1": [
+   "G. G and G : c’est prêt. 87 points. Galliano : 3,6 ml de moins, on sentira moins l’alcool"
+  ],
+  "调完 ggg": [
+   "G. G and G : c’est prêt",
+   "Galliano : 3,6 ml de moins, on sentira moins l’alcool",
+   "Environ 22 % vol. et 20 g d’alcool pur, glace fondue comprise",
+   "Ensuite : Breakfast Martini"
+  ],
+  "调 three-storm-flip 第 1 步": [
+   "Three Storm Flip",
+   "Versez le rhum ambré, 50 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "（藏）Falernum",
+   "（藏）Œuf entier",
+   "（藏）1",
+   "（藏）G. G and G : c’est prêt",
+   "（藏）Galliano : 3,6 ml de moins, on sentira moins l’alcool",
+   "（藏）Environ 22 % vol. et 20 g d’alcool pur, glace fondue comprise",
+   "（藏）Ensuite : Breakfast Martini",
+   "（藏）Equal Opportunity",
+   "标题 Three Storm Flip, en préparation"
+  ],
+  "调 three-storm-flip 第 2 步": [
+   "Versez le falernum, 25 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Versez le falernum"
+  ],
+  "调 three-storm-flip 第 3 步 过 3": [
+   "Versez le whisky d’Islay, 5 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter"
+  ],
+  "调 three-storm-flip 第 5 步": [
+   "Ajoutez l’œuf entier, 45 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Ajoutez l’œuf entier"
+  ],
+  "调 three-storm-flip 第 9 步 过 1": [
+   "Three Storm Flip : c’est prêt. Vous avez vu le geste ? À vous de verser"
+  ],
+  "调完 three-storm-flip": [
+   "Three Storm Flip : c’est prêt",
+   "Falernum",
+   "Œuf entier",
+   "Environ 16 % vol. et 20,2 g d’alcool pur, glace fondue comprise"
+  ],
+  "调完 three-storm-flip 看配方": [
+   "Coupe · Env. 16 % vol.",
+   "À défaut : sirop d’orgeat, zeste de citron vert et girofle (contient aussi de l’amande)",
+   "À défaut : n’importe quel whisky très tourbé",
+   "À défaut : on peut s’en passer, mais la texture sera plus légère",
+   "1 (environ 45 ml)",
+   "Sel et poivre",
+   "Contient des amandes : à éviter en cas d’allergie",
+   "L’œuf se consomme cru : prenez-le extra-frais ; dans le doute, faites sans",
+   "Rhum ambré, falernum, bitters à l’orange, whisky d’Islay et Œuf entier, plus sel et poivre : frappez fort avec des glaçons, jusqu’à ce que le shaker givre",
+   "Un œuf entier passe au shaker : on dirait un lait de poule.",
+   "Créé par Ryan Chetiyawardana. Source des doses : ",
+   ". Environ 20,2 g d’alcool pur."
+  ],
+  "调 act-of-violets 第 1 步": [
+   "Versez le gin, 60 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "（藏）Crème Yvette",
+   "（藏）Three Storm Flip : c’est prêt",
+   "（藏）Environ 16 % vol. et 20,2 g d’alcool pur, glace fondue comprise",
+   "标题 Act of Violets, en préparation"
+  ],
+  "调 act-of-violets 第 2 步": [
+   "Versez le vermouth sec, 10 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter"
+  ],
+  "调 act-of-violets 第 3 步": [
+   "Versez la Crème Yvette, 20 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Versez la Crème Yvette"
+  ],
+  "调完 act-of-violets": [
+   "Act of Violets : c’est prêt. 0 point. Gin : 60 ml de moins, on sentira moins l’alcool",
+   "Act of Violets : c’est prêt",
+   "Gin : 60 ml de moins, on sentira moins l’alcool",
+   "Crème Yvette",
+   "Ensuite : Rum N Coke Float"
+  ],
+  "调完 act-of-violets 发给朋友": [
+   "[clip] Act of Violets\nGin 60 ml\nVermouth sec 10 ml\nCrème Yvette 20 ml\nJus de citron 20 ml\nBitters 2 traits (env. 2 ml)\nBlanc d’œuf 15 ml\nGarniture : Muscade râpée\nPréparation : Le blanc d’œuf se consomme cru : prenez des œufs extra-frais ou du blanc pasteurisé en brique ; dans le doute, faites sans. Mettez d’abord la coupe quelques minutes au congélateur. Gin, vermouth sec, Crème Yvette, jus de citron, bitters et blanc d’œuf : frappez fort avec des glaçons jusqu’à ce que le shaker givre, retirez la glace, puis frappez encore une fois à sec pour faire mousser. Filtrez dans la coupe glacée. Saupoudrez de muscade râpée\nCode de partage 满上 : 6pfcqs128lpaw3s0evuglhra384mb4vabexflkx10snznj5lcel3bsq0didpm76uf20ejsjvrny75xx7y18lo590h60nr54716g3gzwy3j0furh2ud5u5zhedrv4xstbic05"
+  ],
+  "调 rum-coke-float 第 1 步": [
+   "（藏）Sirop de cola",
+   "（藏）Act of Violets : c’est prêt",
+   "（藏）Gin : 60 ml de moins, on sentira moins l’alcool",
+   "（藏）Ensuite : Rum N Coke Float",
+   "标题 Rum N Coke Float, en préparation"
+  ],
+  "调 rum-coke-float 第 1 步 过 2": [
+   "Versez le sirop de cola, 20 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Versez le sirop de cola"
+  ],
+  "调 rum-coke-float 第 3 步": [
+   "Versez le blanc d’œuf, 20 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter"
+  ],
+  "调 rum-coke-float 第 8 步 过 1": [
+   "Rum N Coke Float : c’est prêt. 87 points. Sirop de cola : 3,6 ml de moins, ça manquera de sucre"
+  ],
+  "调完 rum-coke-float": [
+   "Rum N Coke Float : c’est prêt",
+   "Sirop de cola : 3,6 ml de moins, ça manquera de sucre",
+   "Sirop de cola",
+   "Environ 18 % vol. et 15,6 g d’alcool pur, glace fondue comprise"
+  ],
+  "调完 rum-coke-float 接着": [
+   "Versez le rhum brun, 60 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "（藏）Jus de gingembre sucré",
+   "（藏）Rum N Coke Float : c’est prêt",
+   "（藏）Sirop de cola : 3,6 ml de moins, ça manquera de sucre",
+   "（藏）Environ 18 % vol. et 15,6 g d’alcool pur, glace fondue comprise",
+   "（藏）Three Storm Flip",
+   "标题 Attaboy’s Dark ’n’ Stormy, en préparation"
+  ],
+  "调 london-calling 第 1 步": [
+   "标题 London Calling, en préparation"
+  ],
+  "调 london-calling 第 3 步": [
+   "Versez le xérès fino, 20 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter"
+  ],
+  "调 london-calling 第 9 步 过 1": [
+   "London Calling : c’est prêt. Vous avez vu le geste ? À vous de verser"
+  ],
+  "调完 london-calling": [
+   "London Calling : c’est prêt",
+   "Environ 17 % vol. et 15,7 g d’alcool pur, glace fondue comprise"
+  ],
+  "调完 london-calling 再来": [
+   "（藏）London Calling : c’est prêt",
+   "（藏）Environ 17 % vol. et 15,7 g d’alcool pur, glace fondue comprise"
+  ],
+  "调 boozeless-margarita 第 1 步": [
+   "Versez le Seedlip Spice 94, 30 ml. Maintenez pour verser dans le blender, relâchez pour arrêter",
+   "（藏）Purée de patate douce",
+   "（藏）Jus de pomme",
+   "（藏）miel",
+   "标题 Boozeless Margarita, en préparation"
+  ],
+  "调 boozeless-margarita 第 2 步": [
+   "Ajoutez la purée de patate douce, 30 ml. Maintenez pour verser dans le blender, relâchez pour arrêter",
+   "Ajoutez la purée de patate douce"
+  ],
+  "调 boozeless-margarita 第 3 步": [
+   "Versez le jus de citron vert, 30 ml. Maintenez pour verser dans le blender, relâchez pour arrêter"
+  ],
+  "调 boozeless-margarita 第 4 步": [
+   "Versez le jus de pomme, 60 ml. Maintenez pour verser dans le blender, relâchez pour arrêter",
+   "Versez le jus de pomme"
+  ],
+  "调 boozeless-margarita 第 5 步": [
+   "Versez le miel, 15 ml. Maintenez pour verser dans le blender, relâchez pour arrêter",
+   "Versez le miel"
+  ],
+  "调完 boozeless-margarita": [
+   "Boozeless Margarita : c’est prêt. 0 point. Seedlip Spice 94 : 30 ml de moins, le goût sera plus léger",
+   "（藏）Maintenez pour tout verser, sans rien laisser",
+   "Boozeless Margarita : c’est prêt",
+   "Seedlip Spice 94 : 30 ml de moins, le goût sera plus léger",
+   "Purée de patate douce",
+   "Jus de pomme",
+   "miel",
+   "Ensuite : Green Park"
+  ],
+  "调 green-park 第 1 步": [
+   "Pilez le basilic, Pressez à peine, juste pour le parfum, sans écraser",
+   "Pilez le basilic",
+   "（藏）Pilez le basilic",
+   "（藏）Gin Old Tom",
+   "（藏）Bitters au céleri",
+   "（藏）3 traits",
+   "（藏）Posez le basilic",
+   "（藏）Boozeless Margarita : c’est prêt",
+   "（藏）Seedlip Spice 94 : 30 ml de moins, le goût sera plus léger",
+   "（藏）Ensuite : Green Park",
+   "标题 Green Park, en préparation"
+  ],
+  "调 green-park 第 1 步 过 1": [
+   "Versez le gin Old Tom, 50 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Versez le gin Old Tom"
+  ],
+  "调 green-park 第 2 步 松手": [
+   "25 ml versés, encore 25 ml"
+  ],
+  "调 green-park 第 2 步 又松手": [
+   "40 ml versés, encore 10 ml"
+  ],
+  "调 green-park 第 3 步": [
+   "Versez le jus de citron, 30 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter"
+  ],
+  "调 green-park 第 4 步": [
+   "Versez le sirop de sucre épais, 15 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter"
+  ],
+  "调 green-park 第 4 步 过 2": [
+   "Ajoutez les bitters au céleri, Bouteille tête en bas : un appui, un trait",
+   "Ajoutez les bitters au céleri",
+   "/ 3 traits"
+  ],
+  "调 green-park 第 5 步 点了 1 下": [
+   "Avancement : 1 / 3 traits"
+  ],
+  "调 green-park 第 5 步 点了 2 下": [
+   "Avancement : 2 / 3 traits"
+  ],
+  "调 green-park 第 8 步 过 3": [
+   "75"
+  ],
+  "调 green-park 第 10 步": [
+   "Posez le basilic, Un appui et c’est posé",
+   "Posez le basilic"
+  ],
+  "调 green-park 第 10 步 过 1": [
+   "Green Park : c’est prêt. 82 points. Gin Old Tom : 8,9 ml de moins, on sentira moins l’alcool"
+  ],
+  "调完 green-park": [
+   "Green Park : c’est prêt",
+   "Gin Old Tom : 8,9 ml de moins, on sentira moins l’alcool",
+   "Gin Old Tom",
+   "41,1 / 50 ml",
+   "Environ 14 % vol. et 14 g d’alcool pur, glace fondue comprise"
+  ],
+  "调完 green-park 看配方": [
+   "Coupe · Env. 15 % vol.",
+   "Basilic",
+   "6 feuilles",
+   "À défaut : gin et quelques gouttes de sirop de sucre",
+   "Bitters au céleri",
+   "À défaut : une pincée de sel de céleri",
+   "3 traits (env. 3 ml)",
+   "Pilez le basilic (6 feuilles) dans le shaker pour en tirer le goût",
+   "Gin Old Tom, jus de citron, sirop de sucre épais, bitters au céleri et blanc d’œuf : frappez fort avec des glaçons jusqu’à ce que le shaker givre, retirez la glace, puis frappez encore une fois à sec pour faire mousser",
+   "Basilic en garniture",
+   "Du basilic à peine pilé, et tout le verre sent la feuille fraîche.",
+   "Créé par Erik Lorincz. Source des doses : ",
+   ". Environ 16,8 g d’alcool pur. Votre record : 82 points."
+  ],
+  "调 one-night 第 1 步": [
+   "Versez le whisky single malt, 45 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Versez le whisky single malt",
+   "（藏）Whisky single malt",
+   "（藏）Pimento dram",
+   "（藏）Green Park : c’est prêt",
+   "（藏）82",
+   "（藏）Gin Old Tom : 8,9 ml de moins, on sentira moins l’alcool",
+   "（藏）41,1 / 50 ml",
+   "（藏）Environ 14 % vol. et 14 g d’alcool pur, glace fondue comprise",
+   "标题 One Night, en préparation"
+  ],
+  "调 one-night 第 2 步": [
+   "Versez le pimento dram, 10 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Versez le pimento dram"
+  ],
+  "调完 one-night": [
+   "One Night : c’est prêt. Vous avez vu le geste ? À vous de verser",
+   "One Night : c’est prêt",
+   "Whisky single malt",
+   "Pimento dram",
+   "Environ 15 % vol. et 16 g d’alcool pur, glace fondue comprise"
+  ],
+  "调完 one-night 发给朋友": [
+   "[clip] One Night\nWhisky single malt 45 ml\nPimento dram 10 ml\nJus de citron 30 ml\nSirop de sucre 15 ml\nBlanc d’œuf env. 5 ml\nPréparation : Le blanc d’œuf se consomme cru : prenez des œufs extra-frais ou du blanc pasteurisé en brique ; dans le doute, faites sans. Mettez d’abord la coupe quelques minutes au congélateur. Whisky single malt, pimento dram, jus de citron, sirop de sucre et blanc d’œuf : frappez fort avec des glaçons, jusqu’à ce que le shaker givre. Filtrez dans la coupe glacée\nCode de partage 满上 : vfhuanp5bc6ny6bu9g0u61dy71ae8ntijwz5u5cvnqf6yofnagnwexowzwj8pxsaqau1lxuzg45eqyidygymx3wmjesj9artecuuvvk28jaoihm93"
+  ],
+  "调 rum-n-it 第 1 步": [
+   "Versez le rhum épicé, 45 ml. Maintenez pour verser dans le verre à mélange, puis relâchez",
+   "Versez le rhum épicé",
+   "（藏）Rhum épicé",
+   "（藏）Cordial au sarrasin",
+   "（藏）One Night : c’est prêt",
+   "（藏）Environ 15 % vol. et 16 g d’alcool pur, glace fondue comprise",
+   "标题 Rum ’n’ It, en préparation"
+  ],
+  "调 rum-n-it 第 3 步": [
+   "Versez le marasquin, 10 ml. Maintenez pour verser dans le verre à mélange, puis relâchez"
+  ],
+  "调 rum-n-it 第 4 步": [
+   "Versez le cordial au sarrasin, 10 ml. Maintenez pour verser dans le verre à mélange, puis relâchez",
+   "Versez le cordial au sarrasin"
+  ],
+  "调完 rum-n-it": [
+   "Rum ’n’ It : c’est prêt. 0 point. Rhum épicé : 45 ml de moins, on sentira moins l’alcool",
+   "Rum ’n’ It : c’est prêt",
+   "Rhum épicé : 45 ml de moins, on sentira moins l’alcool",
+   "Rhum épicé",
+   "Cordial au sarrasin",
+   "Ensuite : Rising to the Sky"
+  ],
+  "调完 rum-n-it 接着": [
+   "（藏）Rum ’n’ It : c’est prêt",
+   "（藏）Rhum épicé : 45 ml de moins, on sentira moins l’alcool",
+   "（藏）Ensuite : Rising to the Sky",
+   "标题 Rising to the Sky, en préparation"
+  ],
+  "调 rising-to-the-sky 第 1 步 过 2": [
+   "Versez le xérès fino, 10 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter"
+  ],
+  "调 rising-to-the-sky 第 3 步": [
+   "Versez le jus de yuzu, 10 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter"
+  ],
+  "调 rising-to-the-sky 第 5 步 过 2": [
+   "Versez le jus d’ananas, 20 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter"
+  ],
+  "调 rising-to-the-sky 第 8 步 过 2": [
+   "57"
+  ],
+  "调 rising-to-the-sky 第 8 步 过 3": [
+   "69"
+  ],
+  "调完 rising-to-the-sky": [
+   "Rising to the Sky : c’est prêt. 90 points. Jus d’ananas : 3,6 ml de moins, le goût sera plus léger",
+   "Rising to the Sky : c’est prêt",
+   "Jus d’ananas : 3,6 ml de moins, le goût sera plus léger",
+   "Environ 13 % vol. et 15 g d’alcool pur, glace fondue comprise",
+   "Ensuite : Malecon"
+  ],
+  "调完 rising-to-the-sky 再来": [
+   "（藏）Rising to the Sky : c’est prêt",
+   "（藏）Jus d’ananas : 3,6 ml de moins, le goût sera plus léger",
+   "（藏）Environ 13 % vol. et 15 g d’alcool pur, glace fondue comprise",
+   "（藏）Ensuite : Malecon"
+  ],
+  "调 malecon 第 1 步": [
+   "（藏）Porto ruby",
+   "标题 Malecon, en préparation"
+  ],
+  "调 malecon 第 2 步": [
+   "Versez le porto ruby, 15 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Versez le porto ruby"
+  ],
+  "调完 malecon": [
+   "Malecon : c’est prêt. Vous avez vu le geste ? À vous de verser",
+   "Malecon : c’est prêt",
+   "Porto ruby",
+   "Environ 17 % vol. et 19,8 g d’alcool pur, glace fondue comprise"
+  ],
+  "调 monets-moment 第 1 步": [
+   "Versez le cognac, 45 ml. Maintenez pour verser dans le verre à mélange, puis relâchez",
+   "（藏）Quinquina rouge",
+   "（藏）Malecon : c’est prêt",
+   "（藏）Environ 17 % vol. et 19,8 g d’alcool pur, glace fondue comprise",
+   "标题 Monet’s Moment, en préparation"
+  ],
+  "调 monets-moment 第 2 步": [
+   "Versez le quinquina rouge, 30 ml. Maintenez pour verser dans le verre à mélange, puis relâchez",
+   "Versez le quinquina rouge"
+  ],
+  "调 monets-moment 第 3 步": [
+   "Versez l’absinthe, 5 ml. Maintenez pour verser dans le verre à mélange, puis relâchez",
+   "Versez l’absinthe"
+  ],
+  "调 monets-moment 第 4 步": [
+   "Versez le sirop de sucre épais, 7,5 ml. Maintenez pour verser dans le verre à mélange, puis relâchez"
+  ],
+  "调 monets-moment 第 9 步": [
+   "Monet’s Moment : c’est prêt. 6 points. Cognac : 45 ml de moins, on sentira moins l’alcool",
+   "Monet’s Moment : c’est prêt",
+   "Cognac : 45 ml de moins, on sentira moins l’alcool",
+   "Quinquina rouge",
+   "Absinthe",
+   "Ensuite : This is Monkey"
+  ],
+  "调完 monets-moment 看配方": [
+   "Verre à vin · Env. 25 % vol.",
+   "À défaut : vermouth doux",
+   "À défaut : pastis",
+   "Bitters Peychaud",
+   "Cognac, quinquina rouge, absinthe, sirop de sucre épais et bitters Peychaud : remuez avec des glaçons dans le verre à mélange, jusqu’à ce que le mélange soit bien froid",
+   "Filtrez dans le verre à vin, sur un gros glaçon",
+   "Pressez un zeste d’orange au-dessus du verre pour son huile, sans le mettre dedans",
+   "Inspiré d’un tableau de la suite Monet, à l’hôtel Savoy.",
+   ". Environ 20,7 g d’alcool pur. Votre record : 6 points."
+  ],
+  "调 this-is-monkey 第 1 步": [
+   "Versez le whisky non vieilli, 45 ml. Maintenez pour verser dans le verre à mélange, puis relâchez",
+   "Versez le whisky non vieilli",
+   "（藏）Whisky non vieilli",
+   "（藏）Soda à la rhubarbe",
+   "（藏）Monet’s Moment : c’est prêt",
+   "（藏）Cognac : 45 ml de moins, on sentira moins l’alcool",
+   "（藏）Ensuite : This is Monkey",
+   "（藏）Speak Low",
+   "标题 This is Monkey, en préparation"
+  ],
+  "调 this-is-monkey 第 3 步": [
+   "Versez le jus d’ananas, 20 ml. Maintenez pour verser dans le verre à mélange, puis relâchez"
+  ],
+  "调 this-is-monkey 第 4 步": [
+   "Versez le verjus, 15 ml. Maintenez pour verser dans le verre à mélange, puis relâchez"
+  ],
+  "调 this-is-monkey 第 9 步": [
+   "Versez le soda à la rhubarbe, 50 ml. Maintenez appuyé pour verser, relâchez pour arrêter",
+   "Versez le soda à la rhubarbe"
+  ],
+  "调 this-is-monkey 第 9 步 过 2": [
+   "This is Monkey : c’est prêt. 94 points. Marasquin : 1,8 ml de moins, on sentira moins l’alcool",
+   "（藏）Versez le soda à la rhubarbe",
+   "（藏）Maintenez appuyé pour verser, relâchez pour arrêter",
+   "（藏）49",
+   "（藏）/ 50 ml",
+   "（藏）Laisser comme ça"
+  ],
+  "调完 this-is-monkey": [
+   "This is Monkey : c’est prêt",
+   "94",
+   "Marasquin : 1,8 ml de moins, on sentira moins l’alcool",
+   "Whisky non vieilli",
+   "Soda à la rhubarbe",
+   "Environ 12 % vol. et 16,1 g d’alcool pur, glace fondue comprise"
+  ],
+  "调完 this-is-monkey 发给朋友": [
+   "[clip] This is Monkey\nWhisky non vieilli 45 ml\nMarasquin 10 ml\nJus d’ananas 20 ml\nVerjus 15 ml\nSoda à la rhubarbe 50 ml\nPréparation : Whisky non vieilli, marasquin, jus d’ananas et verjus : remuez avec des glaçons dans le verre à mélange, jusqu’à ce que le mélange soit bien froid. Filtrez dans le verre highball rempli de glaçons. Complétez avec du soda à la rhubarbe\nCode de partage 满上 : o63953y9wsvn53l0sws2eyq2gw0e220kqvtqvjaojl5jdr3yhkre8acq016cwnrzqexbe0s4x4xye9h4tzwabepv9l15ohsd0040sso0ij79x8f08bvkty2pqxpfeks"
+  ],
+  "调 smoke-and-mirrors 第 1 步": [
+   "Versez le whisky d’Islay, 22,5 ml. Maintenez pour verser dans le verre à mélange, puis relâchez",
+   "（藏）This is Monkey : c’est prêt",
+   "（藏）94",
+   "（藏）Marasquin : 1,8 ml de moins, on sentira moins l’alcool",
+   "（藏）Environ 12 % vol. et 16,1 g d’alcool pur, glace fondue comprise",
+   "标题 Smoke and Mirrors No.1, en préparation"
+  ],
+  "调 smoke-and-mirrors 第 2 步": [
+   "Versez le whisky écossais, 22,5 ml. Maintenez pour verser dans le verre à mélange, puis relâchez"
+  ],
+  "调 smoke-and-mirrors 第 3 步": [
+   "Versez la Bénédictine, 15 ml. Maintenez pour verser dans le verre à mélange, puis relâchez"
+  ],
+  "调 smoke-and-mirrors 第 4 步": [
+   "Versez le quinquina rouge, 15 ml. Maintenez pour verser dans le verre à mélange, puis relâchez"
+  ],
+  "调 smoke-and-mirrors 第 9 步 过 1": [
+   "Smoke and Mirrors No.1 : c’est prêt. Vous avez vu le geste ? À vous de verser"
+  ],
+  "调完 smoke-and-mirrors": [
+   "Smoke and Mirrors No.1 : c’est prêt",
+   "Environ 30 % vol. et 22,3 g d’alcool pur, glace fondue comprise"
+  ],
+  "调完 smoke-and-mirrors 接着": [
+   "（藏）Smoke and Mirrors No.1 : c’est prêt",
+   "（藏）Environ 30 % vol. et 22,3 g d’alcool pur, glace fondue comprise"
+  ],
+  "调 norman-conquest 第 1 步": [
+   "Versez le calvados, 30 ml. Maintenez pour verser dans le verre à mélange, puis relâchez",
+   "标题 Norman Conquest, en préparation"
+  ],
+  "调 norman-conquest 第 2 步": [
+   "Versez le bourbon, 30 ml. Maintenez pour verser dans le verre à mélange, puis relâchez"
+  ],
+  "调完 norman-conquest": [
+   "Norman Conquest : c’est prêt. 0 point. Calvados : 30 ml de moins, on sentira moins l’alcool",
+   "Norman Conquest : c’est prêt",
+   "Calvados : 30 ml de moins, on sentira moins l’alcool"
+  ],
+  "调完 norman-conquest 再来": [
+   "（藏）Norman Conquest : c’est prêt",
+   "（藏）Calvados : 30 ml de moins, on sentira moins l’alcool"
+  ],
+  "调 alligator 第 1 步": [
+   "Versez l’absinthe, 30 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "（藏）Lait de coco",
+   "标题 L’Alligator C’est Vert, en préparation"
+  ],
+  "调 alligator 第 1 步 过 2": [
+   "Versez le lait de coco, 30 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Versez le lait de coco"
+  ],
+  "调 alligator 第 3 步": [
+   "Versez le sirop de pandan, 30 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Versez le sirop de pandan"
+  ],
+  "调 alligator 第 8 步 过 1": [
+   "L’Alligator C’est Vert : c’est prêt. 91 points. Lait de coco : 5,4 ml de moins, le goût sera plus léger"
+  ],
+  "调完 alligator": [
+   "L’Alligator C’est Vert : c’est prêt",
+   "Lait de coco : 5,4 ml de moins, le goût sera plus léger",
+   "Lait de coco",
+   "Sirop de pandan",
+   "Environ 13 % vol. et 15,9 g d’alcool pur, glace fondue comprise"
+  ],
+  "调 pandan-quiri 第 1 步": [
+   "（藏）L’Alligator C’est Vert : c’est prêt",
+   "（藏）Lait de coco : 5,4 ml de moins, le goût sera plus léger",
+   "（藏）Environ 13 % vol. et 15,9 g d’alcool pur, glace fondue comprise",
+   "（藏）Butter Martini"
+  ],
+  "调 pandan-quiri 第 3 步": [
+   "Versez le sirop de pandan, 22,5 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter"
+  ],
+  "调完 pandan-quiri": [
+   "Pandan-quiri : c’est prêt. Vous avez vu le geste ? À vous de verser",
+   "Pandan-quiri : c’est prêt",
+   "Environ 18 % vol. et 18,9 g d’alcool pur, glace fondue comprise"
+  ],
+  "调完 pandan-quiri 看配方": [
+   "22,5 ml",
+   "Maison : mixez 1 litre de sirop avec 10 feuilles de pandan, puis filtrez.",
+   "Rhum blanc, jus de citron vert et sirop de pandan : frappez fort avec des glaçons, jusqu’à ce que le shaker givre",
+   "On change juste le sirop du Daiquiri, et c’est l’Asie du Sud-Est.",
+   "Créé par Nico de Soto. Source des doses : ",
+   ". Doses d’origine en onces, converties ici (1 once = 30 ml). Environ 18,9 g d’alcool pur."
+  ],
+  "调 best-daiquiri 第 1 步": [
+   "Versez le rhum coco, 30 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Versez le rhum coco",
+   "（藏）Rhum coco",
+   "（藏）Liqueur de pandan",
+   "（藏）Sirop coco-shio koji",
+   "（藏）Pandan-quiri : c’est prêt",
+   "（藏）Environ 18 % vol. et 18,9 g d’alcool pur, glace fondue comprise",
+   "（藏）Yuzu",
+   "标题 The Best Daiquiri in the World, en préparation"
+  ],
+  "调 best-daiquiri 第 2 步": [
+   "Versez la liqueur de pandan, 30 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Versez la liqueur de pandan"
+  ],
+  "调 best-daiquiri 第 3 步": [
+   "Versez le jus de citron vert, 25 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter"
+  ],
+  "调 best-daiquiri 第 4 步": [
+   "Versez le sirop coco-shio koji, 15 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Versez le sirop coco-shio koji"
+  ],
+  "调 best-daiquiri 第 7 步": [
+   "The Best Daiquiri in the World : c’est prêt. 0 point. Rhum coco : 30 ml de moins, on sentira moins l’alcool",
+   "The Best Daiquiri in the World : c’est prêt",
+   "Rhum coco : 30 ml de moins, on sentira moins l’alcool",
+   "Rhum coco",
+   "Liqueur de pandan",
+   "Sirop coco-shio koji",
+   "Ensuite : 649East"
+  ],
+  "调完 best-daiquiri 发给朋友": [
+   "[clip] The Best Daiquiri in the World\nRhum coco 30 ml\nLiqueur de pandan 30 ml\nJus de citron vert 25 ml\nSirop coco-shio koji 15 ml\nPréparation : Mettez d’abord la coupe quelques minutes au congélateur. Rhum coco, liqueur de pandan, jus de citron vert et sirop coco-shio koji : frappez fort avec des glaçons, jusqu’à ce que le shaker givre. Filtrez dans la coupe glacée\nCode de partage 满上 : il47y6z28v4ik3mr9gjrllyt1qpz89stxmz0q7lzgwu3uf5rmsziefc8im4s3i9j77ppk47uok239e459chna32ni2reeagownulnvshvxekbhcn8fnmjuas0cwqow9wbvjo75nu8vyvd"
+  ],
+  "调 649-east 第 1 步": [
+   "Versez l’aquavit, 60 ml. Maintenez pour verser dans le verre à mélange, puis relâchez",
+   "（藏）Jus de betterave",
+   "（藏）The Best Daiquiri in the World : c’est prêt",
+   "（藏）Rhum coco : 30 ml de moins, on sentira moins l’alcool",
+   "（藏）Ensuite : 649East",
+   "标题 649East, en préparation"
+  ],
+  "调 649-east 第 1 步 过 2": [
+   "Versez la liqueur de cerise, 15 ml. Maintenez pour verser dans le verre à mélange, puis relâchez"
+  ],
+  "调 649-east 第 3 步": [
+   "Versez le xérès oloroso, 7,5 ml. Maintenez pour verser dans le verre à mélange, puis relâchez"
+  ],
+  "调 649-east 第 3 步 松手": [
+   "3,9 ml de trop"
+  ],
+  "调 649-east 第 4 步": [
+   "Versez le jus de betterave, 7,5 ml. Maintenez pour verser dans le verre à mélange, puis relâchez",
+   "Versez le jus de betterave"
+  ],
+  "调 649-east 第 8 步 过 1": [
+   "649East : c’est prêt. 91 points. Liqueur de cerise : 2,7 ml de moins, le goût sera plus léger"
+  ],
+  "调完 649-east": [
+   "649East : c’est prêt",
+   "Liqueur de cerise : 2,7 ml de moins, le goût sera plus léger",
+   "auto 7,5 / 7,5 ml",
+   "Jus de betterave",
+   "7,6 / 7,5 ml",
+   "Environ 28 % vol. et 22,8 g d’alcool pur, glace fondue comprise"
+  ],
+  "调完 649-east 接着": [
+   "（藏）649East : c’est prêt",
+   "（藏）Liqueur de cerise : 2,7 ml de moins, le goût sera plus léger",
+   "（藏）auto 7,5 / 7,5 ml",
+   "（藏）7,6 / 7,5 ml",
+   "（藏）Environ 28 % vol. et 22,8 g d’alcool pur, glace fondue comprise",
+   "（藏）Silent Cellar"
+  ],
+  "调 christmopolitan 第 1 步 过 2": [
+   "Versez la vodka, 60 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter"
+  ],
+  "调 christmopolitan 第 3 步": [
+   "Versez la sauce cranberry épicée, 30 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Versez la sauce cranberry épicée"
+  ],
+  "调 christmopolitan 第 5 步": [
+   "Versez la liqueur de sureau, 15 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter"
+  ],
+  "调 christmopolitan 第 6 步": [
+   "Versez le vermouth sec, 7,5 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter"
+  ],
+  "调完 christmopolitan": [
+   "Christmopolitan : c’est prêt. Vous avez vu le geste ? À vous de verser",
+   "Christmopolitan : c’est prêt",
+   "Sauce cranberry épicée",
+   "Environ 17 % vol. et 22,5 g d’alcool pur, glace fondue comprise"
+  ],
+  "调完 christmopolitan 再来": [
+   "（藏）Christmopolitan : c’est prêt",
+   "（藏）Environ 17 % vol. et 22,5 g d’alcool pur, glace fondue comprise"
+  ],
+  "调 snowball-old-fashioned 第 1 步": [
+   "52,5 ml",
+   "Versez le bourbon, 52,5 ml. Maintenez pour verser dans le verre à mélange, puis relâchez",
+   "/ 52,5 ml",
+   "（藏）52,5 ml",
+   "（藏）Liqueur de noix",
+   "（藏）Sirop aux épices",
+   "标题 Snowball Old Fashioned, en préparation"
+  ],
+  "调 snowball-old-fashioned 第 2 步": [
+   "Versez la Becherovka, 15 ml. Maintenez pour verser dans le verre à mélange, puis relâchez"
+  ],
+  "调 snowball-old-fashioned 第 3 步": [
+   "Versez la liqueur de noix, 7,5 ml. Maintenez pour verser dans le verre à mélange, puis relâchez",
+   "Versez la liqueur de noix"
+  ],
+  "调 snowball-old-fashioned 第 4 步": [
+   "Versez le sirop aux épices, 7,5 ml. Maintenez pour verser dans le verre à mélange, puis relâchez",
+   "Versez le sirop aux épices"
+  ],
+  "调 snowball-old-fashioned 第 9 步": [
+   "Snowball Old Fashioned : c’est prêt. 0 point. Bourbon : 52,5 ml de moins, on sentira moins l’alcool",
+   "Snowball Old Fashioned : c’est prêt",
+   "Bourbon : 52,5 ml de moins, on sentira moins l’alcool",
+   "0 / 52,5 ml",
+   "Liqueur de noix",
+   "Sirop aux épices",
+   "Ensuite : Paper Plane"
+  ],
+  "调 paper-plane 第 1 步": [
+   "Versez le bourbon, 22,5 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "（藏）Amaro Nonino",
+   "（藏）Snowball Old Fashioned : c’est prêt",
+   "（藏）Bourbon : 52,5 ml de moins, on sentira moins l’alcool",
+   "（藏）0 / 52,5 ml",
+   "（藏）Ensuite : Paper Plane",
+   "标题 Paper Plane, en préparation"
+  ],
+  "调 paper-plane 第 1 步 过 2": [
+   "Versez l’Amaro Nonino, 22,5 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Versez l’Amaro Nonino"
+  ],
+  "调 paper-plane 第 2 步 松手": [
+   "11 ml versés, encore 11 ml"
+  ],
+  "调 paper-plane 第 2 步 又松手": [
+   "18 ml versés, encore 4 ml"
+  ],
+  "调 paper-plane 第 3 步": [
+   "Versez l’Aperol, 22,5 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter"
+  ],
+  "调 paper-plane 第 6 步 松开": [
+   "Avancement : 24%"
+  ],
+  "调完 paper-plane": [
+   "Paper Plane : c’est prêt. 91 points. Amaro Nonino : 4 ml de moins, ça manquera d’amertume",
+   "Paper Plane : c’est prêt",
+   "Amaro Nonino : 4 ml de moins, ça manquera d’amertume",
+   "Amaro Nonino",
+   "18,5 / 22,5 ml",
+   "Environ 17 % vol. et 14,6 g d’alcool pur, glace fondue comprise"
+  ],
+  "调完 paper-plane 看配方": [
+   "À défaut : Amaro Montenegro",
+   "À défaut : moitié Campari, moitié jus d’orange",
+   "Bourbon, Amaro Nonino, Aperol et jus de citron : frappez fort avec des glaçons, jusqu’à ce que le shaker givre",
+   "Quatre ingrédients à parts égales : acide, sucré et amer font match nul.",
+   "Créé par Sam Ross. Source des doses : ",
+   ". Doses d’origine en onces, converties ici (1 once = 30 ml). Environ 15,8 g d’alcool pur. Votre record : 91 points."
+  ],
+  "调 mosquito 第 1 步": [
+   "Mosquito",
+   "Versez le mezcal, 22,5 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Versez le mezcal",
+   "（藏）Mezcal",
+   "（藏）Paper Plane : c’est prêt",
+   "（藏）Amaro Nonino : 4 ml de moins, ça manquera d’amertume",
+   "（藏）18,5 / 22,5 ml",
+   "（藏）Environ 17 % vol. et 14,6 g d’alcool pur, glace fondue comprise",
+   "标题 Mosquito, en préparation"
+  ],
+  "调 mosquito 第 2 步": [
+   "Versez le Campari, 22,5 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter"
+  ],
+  "调 mosquito 第 4 步": [
+   "Versez le jus de gingembre sucré, 22,5 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Versez le jus de gingembre sucré"
+  ],
+  "调 mosquito 第 8 步 过 1": [
+   "Mosquito : c’est prêt. Vous avez vu le geste ? À vous de verser"
+  ],
+  "调完 mosquito": [
+   "Mosquito : c’est prêt",
+   "Mezcal",
+   "Jus de gingembre sucré",
+   "Environ 13 % vol. et 11,9 g d’alcool pur, glace fondue comprise"
+  ],
+  "调完 mosquito 发给朋友": [
+   "[clip] Mosquito\nMezcal 22,5 ml\nCampari 22,5 ml\nJus de citron 22,5 ml\nJus de gingembre sucré 22,5 ml\nGarniture : Gingembre confit\nPréparation : Mettez d’abord la coupe quelques minutes au congélateur. Mezcal, Campari, jus de citron et jus de gingembre sucré : frappez fort avec des glaçons, jusqu’à ce que le shaker givre. Filtrez dans la coupe glacée. Gingembre confit en garniture\nCode de partage 满上 : 2f3ygsaudt8fo01va2pa90zgn00q9jx7rdlii3zuzmafq9iry3t440ervzyek6q49h3l0flynbl6ckcy3pgyh8upbseakrjfes3hcw11w16958m1jawtiicr2q8"
+  ],
+  "调 midnight-stinger 第 1 步": [
+   "（藏）Fernet-Branca",
+   "（藏）Mosquito : c’est prêt",
+   "（藏）Environ 13 % vol. et 11,9 g d’alcool pur, glace fondue comprise",
+   "标题 Midnight Stinger, en préparation"
+  ],
+  "调 midnight-stinger 第 2 步": [
+   "Versez le Fernet-Branca, 30 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Versez le Fernet-Branca"
+  ],
+  "调 midnight-stinger 第 4 步": [
+   "Versez le sirop de sucre, 22,5 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter"
+  ],
+  "调完 midnight-stinger": [
+   "Midnight Stinger : c’est prêt. 0 point. Bourbon : 30 ml de moins, on sentira moins l’alcool",
+   "Midnight Stinger : c’est prêt",
+   "Bourbon : 30 ml de moins, on sentira moins l’alcool",
+   "Fernet-Branca"
+  ],
+  "调完 midnight-stinger 接着": [
+   "Versez le whiskey de seigle, 30 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "（藏）Midnight Stinger : c’est prêt",
+   "（藏）Bourbon : 30 ml de moins, on sentira moins l’alcool",
+   "标题 Harvest Sour, en préparation"
+  ],
+  "调 attaboy-stormy 第 8 步": [
+   "Versez l’eau gazeuse, 90 ml. Maintenez appuyé pour verser, relâchez pour arrêter"
+  ],
+  "调 attaboy-stormy 第 9 步 过 1": [
+   "Attaboy’s Dark ’n’ Stormy : c’est prêt. 90 points. Jus de gingembre sucré : 4 ml de moins, ça manquera de sucre"
+  ],
+  "调完 attaboy-stormy": [
+   "Attaboy’s Dark ’n’ Stormy : c’est prêt",
+   "Jus de gingembre sucré : 4 ml de moins, ça manquera de sucre",
+   "88,8 / 90 ml",
+   "Environ 10 % vol. et 18,7 g d’alcool pur, glace fondue comprise"
+  ],
+  "调完 attaboy-stormy 再来": [
+   "（藏）Attaboy’s Dark ’n’ Stormy : c’est prêt",
+   "（藏）Jus de gingembre sucré : 4 ml de moins, ça manquera de sucre",
+   "（藏）88,8 / 90 ml",
+   "（藏）Environ 10 % vol. et 18,7 g d’alcool pur, glace fondue comprise"
+  ],
+  "调 harvest-sour 第 2 步": [
+   "Versez le calvados, 30 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter"
+  ],
+  "调完 harvest-sour": [
+   "Harvest Sour : c’est prêt. Vous avez vu le geste ? À vous de verser",
+   "Harvest Sour : c’est prêt"
+  ],
+  "调 cobble-hill 第 1 步": [
+   "Pilez le concombre, Quelques pressions pour faire sortir le goût",
+   "Pilez le concombre",
+   "（藏）Pilez le concombre",
+   "（藏）Amaro Montenegro",
+   "（藏）Harvest Sour : c’est prêt",
+   "标题 Cobble Hill, en préparation"
+  ],
+  "调 cobble-hill 第 2 步": [
+   "Versez le whiskey de seigle, 60 ml. Maintenez pour verser dans le verre à mélange, puis relâchez"
+  ],
+  "调 cobble-hill 第 4 步": [
+   "Versez l’Amaro Montenegro, 15 ml. Maintenez pour verser dans le verre à mélange, puis relâchez",
+   "Versez l’Amaro Montenegro"
+  ],
+  "调完 cobble-hill": [
+   "Cobble Hill : c’est prêt. 0 point. Whiskey de seigle : 60 ml de moins, on sentira moins l’alcool",
+   "Cobble Hill : c’est prêt",
+   "Whiskey de seigle : 60 ml de moins, on sentira moins l’alcool",
+   "Amaro Montenegro",
+   "Ensuite : Disgruntled Mai Tai"
+  ],
+  "调完 cobble-hill 看配方": [
+   "Coupe · Env. 30 % vol.",
+   "Concombre",
+   "2 tranches",
+   "À défaut : bourbon",
+   "À défaut : Amaro Nonino",
+   "Pilez le concombre (2 tranches) dans le verre à mélange pour en tirer le goût",
+   "Whiskey de seigle, vermouth sec et Amaro Montenegro : remuez avec des glaçons dans le verre à mélange, jusqu’à ce que le mélange soit bien froid",
+   "Une base de Manhattan, rafraîchie par deux tranches de concombre pilées.",
+   ". Doses d’origine en onces, converties ici (1 once = 30 ml). Environ 25,2 g d’alcool pur."
+  ],
+  "调 disgruntled-mai-tai 第 1 步": [
+   "Versez le rhum fort de Jamaïque, 30 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Versez le rhum fort de Jamaïque",
+   "（藏）Rhum fort de Jamaïque",
+   "（藏）Curaçao orange",
+   "（藏）Underberg",
+   "（藏）Cobble Hill : c’est prêt",
+   "（藏）Whiskey de seigle : 60 ml de moins, on sentira moins l’alcool",
+   "（藏）Ensuite : Disgruntled Mai Tai",
+   "标题 Disgruntled Mai Tai, en préparation"
+  ],
+  "调 disgruntled-mai-tai 第 1 步 过 2": [
+   "Versez l’Aperol, 30 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter"
+  ],
+  "调 disgruntled-mai-tai 第 4 步 过 2": [
+   "Versez le curaçao orange, 15 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Versez le curaçao orange"
+  ],
+  "调 disgruntled-mai-tai 第 8 步 点了 1 下": [
+   "Avancement : 6 / 20"
+  ],
+  "调 disgruntled-mai-tai 第 8 步 点了 2 下": [
+   "Avancement : 12 / 20"
+  ],
+  "调 disgruntled-mai-tai 第 8 步 过 1": [
+   "Avancement : 18 / 20"
+  ],
+  "调 disgruntled-mai-tai 第 10 步": [
+   "Versez l’Underberg, 20 ml. Versez tout doucement : ça doit rester au-dessus",
+   "Versez l’Underberg"
+  ],
+  "调 disgruntled-mai-tai 第 12 步 过 1": [
+   "Disgruntled Mai Tai : c’est prêt. 89 points. Underberg : 3,8 ml de moins, ça manquera d’amertume"
+  ],
+  "调完 disgruntled-mai-tai": [
+   "Disgruntled Mai Tai : c’est prêt",
+   "Underberg : 3,8 ml de moins, ça manquera d’amertume",
+   "Rhum fort de Jamaïque",
+   "Curaçao orange",
+   "Underberg",
+   "16,2 / 20 ml",
+   "Environ 20 % vol. et 25,8 g d’alcool pur, glace fondue comprise"
+  ],
+  "调完 disgruntled-mai-tai 发给朋友": [
+   "[clip] Disgruntled Mai Tai\nRhum fort de Jamaïque 30 ml\nAperol 30 ml\nJus de citron vert 30 ml\nSirop d’orgeat 15 ml\nCuraçao orange 15 ml\nUnderberg 20 ml\nGarniture : Brin de menthe, tranche de citron vert\nPréparation : Contient des amandes : à éviter en cas d’allergie. Frappez d’abord sans glace le rhum de Jamaïque, l’Aperol, le jus de citron vert, le sirop d’orgeat et le curaçao orange. Ajoutez quelques petits glaçons, frappez le temps qu’ils fondent. Filtrez dans le verre old fashioned rempli de glace pilée. Ouvrez la bouteille d’Underberg et plantez-la goulot en bas dans la glace pilée : elle se vide seule. Brin de menthe et tranche de citron vert en garniture\nCode de partage 满上 : 55nbjwplbtm637nvek23bb0x5d38n07gfxbz3udq8418r6d3l9fxd7e9xrpeiwfujjeucqr1xe87ftvrmpy32me0dq3i1qpgulfvkfgrvlubdia7v64gkknv5vuek3a4hcm5x271hf7iibhb99"
+  ],
+  "调 breakfast-martini 第 1 步": [
+   "（藏）Marmelade d’orange",
+   "（藏）1 cuillère de bar bien pleine",
+   "（藏）Disgruntled Mai Tai : c’est prêt",
+   "（藏）Underberg : 3,8 ml de moins, ça manquera d’amertume",
+   "（藏）16,2 / 20 ml",
+   "（藏）Environ 20 % vol. et 25,8 g d’alcool pur, glace fondue comprise",
+   "标题 Breakfast Martini, en préparation"
+  ],
+  "调 breakfast-martini 第 4 步": [
+   "Ajoutez la marmelade d’orange, 5 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Ajoutez la marmelade d’orange"
+  ],
+  "调 breakfast-martini 第 8 步 过 1": [
+   "Breakfast Martini : c’est prêt. Vous avez vu le geste ? À vous de verser"
+  ],
+  "调完 breakfast-martini": [
+   "Breakfast Martini : c’est prêt",
+   "Marmelade d’orange",
+   "Environ 24 % vol. et 20,3 g d’alcool pur, glace fondue comprise"
+  ],
+  "调完 breakfast-martini 接着": [
+   "（藏）Breakfast Martini : c’est prêt",
+   "（藏）Environ 24 % vol. et 20,3 g d’alcool pur, glace fondue comprise"
+  ],
+  "调 spicy-fifty 第 1 步": [
+   "Versez la vodka vanille, 50 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Versez la vodka vanille",
+   "（藏）Vodka vanille",
+   "（藏）Sirop de sureau",
+   "（藏）Posez le petit piment rouge",
+   "标题 Spicy Fifty, en préparation"
+  ],
+  "调 spicy-fifty 第 2 步": [
+   "Versez le sirop de sureau, 15 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Versez le sirop de sureau"
+  ],
+  "调 spicy-fifty 第 4 步": [
+   "Versez le sirop de miel, 10 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter"
+  ],
+  "调 spicy-fifty 第 7 步": [
+   "Posez le petit piment rouge, Un appui et c’est posé",
+   "Posez le petit piment rouge"
+  ],
+  "调完 spicy-fifty": [
+   "Spicy Fifty : c’est prêt. 0 point. Vodka vanille : 50 ml de moins, on sentira moins l’alcool",
+   "Spicy Fifty : c’est prêt",
+   "Vodka vanille : 50 ml de moins, on sentira moins l’alcool",
+   "Vodka vanille",
+   "Sirop de sureau",
+   "Ensuite : Flower Power"
+  ],
+  "调完 spicy-fifty 再来": [
+   "（藏）Spicy Fifty : c’est prêt",
+   "（藏）Vodka vanille : 50 ml de moins, on sentira moins l’alcool",
+   "（藏）Ensuite : Flower Power"
+  ],
+  "调 flower-power 第 1 步": [
+   "（藏）Infusion de pois bleu",
+   "（藏）Sirop miel-lavande",
+   "（藏）Jus de litchi",
+   "标题 Flower Power, en préparation"
+  ],
+  "调 flower-power 第 1 步 过 2": [
+   "Versez l’infusion de pois bleu, 50 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Versez l’infusion de pois bleu"
+  ],
+  "调 flower-power 第 3 步": [
+   "Versez le sirop miel-lavande, 15 ml. Maintenez pour verser dans le shaker, relâchez pour arrêter",
+   "Versez le sirop miel-lavande"
+  ],
+  "调 flower-power 第 8 步": [
+   "Versez le jus de litchi, 20 ml. Versez tout doucement : ça doit rester au-dessus",
+   "Versez le jus de litchi"
+  ],
+  "调 flower-power 第 8 步 过 2": [
+   "Versez le jus de citron, 10 ml. Versez tout doucement : ça doit rester au-dessus"
+  ],
+  "调 flower-power 第 9 步 过 2": [
+   "Flower Power : c’est prêt. 93 points. Infusion de pois bleu : 8,9 ml de moins, le goût sera plus léger",
+   "（藏）Versez le jus de citron",
+   "（藏）Versez tout doucement : ça doit rester au-dessus",
+   "（藏）10",
+   "（藏）/ 10 ml"
+  ],
+  "调完 flower-power": [
+   "Flower Power : c’est prêt",
+   "Infusion de pois bleu : 8,9 ml de moins, le goût sera plus léger",
+   "Infusion de pois bleu",
+   "Sirop miel-lavande",
+   "Jus de litchi",
+   "19,6 / 20 ml",
+   "Environ 12 % vol. et 15,6 g d’alcool pur, glace fondue comprise"
+  ],
+  "调 voodoo-chile 第 1 步": [
+   "（藏）Jus d’orange sanguine",
+   "（藏）3 ml",
+   "（藏）2 ml",
+   "（藏）Flower Power : c’est prêt",
+   "（藏）Infusion de pois bleu : 8,9 ml de moins, le goût sera plus léger",
+   "（藏）19,6 / 20 ml",
+   "（藏）Environ 12 % vol. et 15,6 g d’alcool pur, glace fondue comprise",
+   "标题 Voodoo Chile, en préparation"
+  ],
+  "调 voodoo-chile 第 2 步": [
+   "Versez le xérès fino, 20 ml. Maintenez pour verser dans le verre à mélange, puis relâchez"
+  ],
+  "调 voodoo-chile 第 3 步": [
+   "Versez la liqueur de bergamote, 15 ml. Maintenez pour verser dans le verre à mélange, puis relâchez"
+  ],
+  "调 voodoo-chile 第 4 步": [
+   "Versez le jus d’orange sanguine, 5 ml. Maintenez pour verser dans le verre à mélange, puis relâchez",
+   "Versez le jus d’orange sanguine"
+  ],
+  "调 voodoo-chile 第 5 步": [
+   "3 ml",
+   "Versez le sirop de sucre, 3 ml. Maintenez pour verser dans le verre à mélange, puis relâchez",
+   "/ 3 ml"
+  ],
+  "调 voodoo-chile 第 6 步": [
+   "2 ml",
+   "Versez le jus de citron vert, 2 ml. Maintenez pour verser dans le verre à mélange, puis relâchez",
+   "/ 2 ml"
+  ],
+  "调完 voodoo-chile": [
+   "Voodoo Chile : c’est prêt. Vous avez vu le geste ? À vous de verser",
+   "Voodoo Chile : c’est prêt",
+   "Jus d’orange sanguine",
+   "3 / 3 ml",
+   "2 / 2 ml",
+   "Environ 15 % vol. et 10,7 g d’alcool pur, glace fondue comprise"
+  ],
+  "调完 voodoo-chile 看配方": [
+   "Verre old fashioned · Env. 15 % vol.",
+   "À défaut : Aperol, moins amer et plus de deux fois moins fort",
+   "À défaut : liqueur de sureau et un zeste de citron",
+   "À défaut : jus d’orange",
+   "3 ml",
+   "2 ml",
+   "Campari, xérès fino, liqueur de bergamote, jus d’orange sanguine, sirop de sucre et jus de citron vert : remuez avec des glaçons dans le verre à mélange, jusqu’à ce que le mélange soit bien froid",
+   "Campari et xérès : une amertume qui finit net.",
+   "Publié sur le site de Salvatore Calabrese, sans nom d’auteur. Source des doses : ",
+   "son site officiel",
+   ". Environ 10,7 g d’alcool pur."
+  ],
+  "调 man-about-town 第 1 步": [
+   "（藏）Tequila reposado",
+   "（藏）Sherbet à l’aneth",
+   "（藏）Voodoo Chile : c’est prêt",
+   "（藏）3 / 3 ml",
+   "（藏）2 / 2 ml",
+   "（藏）Environ 15 % vol. et 10,7 g d’alcool pur, glace fondue comprise",
+   "（藏）Savile Row Martini",
+   "标题 Man About Town, en préparation"
+  ],
+  "调 man-about-town 第 2 步": [
+   "Versez la tequila reposado, 50 ml. Maintenez appuyé pour verser, relâchez pour arrêter",
+   "Versez la tequila reposado"
+  ],
+  "调 man-about-town 第 3 步": [
+   "Versez le mezcal, 10 ml. Maintenez appuyé pour verser, relâchez pour arrêter"
+  ],
+  "调 man-about-town 第 4 步": [
+   "Versez le sherbet à l’aneth, 20 ml. Maintenez appuyé pour verser, relâchez pour arrêter",
+   "Versez le sherbet à l’aneth"
+  ],
+  "调 man-about-town 第 5 步": [
+   "Versez l’Amaro Montenegro, 15 ml. Maintenez appuyé pour verser, relâchez pour arrêter"
+  ],
+  "调完 man-about-town": [
+   "Man About Town : c’est prêt. 5 points. Tequila reposado : 50 ml de moins, on sentira moins l’alcool",
+   "Man About Town : c’est prêt",
+   "Tequila reposado : 50 ml de moins, on sentira moins l’alcool",
+   "Tequila reposado",
+   "Sherbet à l’aneth",
+   "Ensuite : Negroni"
+  ],
+  "调完 man-about-town 发给朋友": [
+   "[clip] Man About Town\nTequila reposado 50 ml\nMezcal 10 ml\nSherbet à l’aneth 20 ml\nAmaro Montenegro 15 ml\nJus de citron vert 5 ml\nPréparation : Remplissez le verre old fashioned de glace pilée. Tequila reposado, mezcal, sherbet à l’aneth, Amaro Montenegro et jus de citron vert : versez dans cet ordre. Remuez doucement, quelques tours\nCode de partage 满上 : 1fidtpwr50bm7p9b3tnpwuos1yrpuz7eu5dqwapa8p52qsj4vys69eg1mliy0dk2u7lqsgc0xnrx7vf6eeqrgv3xz04lz9a4gzjipmlqo2a8edsbv4pnv4h0ly88r3mkwn3due1bkaona882s3p9dw6"
+  ]
+ }
+}

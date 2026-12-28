@@ -1,0 +1,31 @@
+N cederberg-shiraz | Cederberg Shiraz <Cederberg Private Cellar>
+O goats-do-roam-red | Goats do Roam Red <Fairview>
+O rupert-rothschild-classique | Rupert & Rothschild Classique <Rupert & Rothschild Vignerons>
+O lothian-pinot-noir | Lothian Vineyards Pinot Noir
+O boekenhoutskloof-franschhoek-cabernet | Boekenhoutskloof Franschhoek Cabernet Sauvignon
+O fairview-primo-pinotage | Fairview Primo Pinotage
+O springfield-whole-berry-cabernet | Springfield Estate Whole Berry Cabernet Sauvignon
+O kanonkop-paul-sauer | Kanonkop Paul Sauer
+O kanonkop-pinotage | Kanonkop Pinotage
+O warwick-trilogy | Warwick Trilogy <Warwick Estate>
+O kanonkop-kadette | Kanonkop Kadette Cape Blend
+O kleine-zalze-cabernet | Kleine Zalze Cellar Selection Cabernet Sauvignon
+O meerlust-rubicon | Meerlust Rubicon
+O mulderbosch-faithful-hound | Mulderbosch Faithful Hound
+N rust-en-vrede | Rust en Vrede Estate
+O stellenbosch-vineyards-pinotage | Stellenbosch Vineyards Pinotage
+O thelema-merlot | Thelema Merlot <Thelema Mountain Vineyards>
+B the-chocolate-block | The Chocolate Block <Boekenhoutskloof>
+O mullineux | Mullineux Kloof Street Rouge <Mullineux & Leeu Family Wines>
+O columella | Sadie Family Columella <The Sadie Family Wines>
+N bouchard-finlayson | Bouchard Finlayson Galpin Peak Pinot Noir
+O hamilton-russell-pinot-noir | Hamilton Russell Vineyards Pinot Noir
+O newton-johnson-family-pinot | Newton Johnson Family Vineyards Pinot Noir
+B the-wolftrap | The Wolftrap Red <Boekenhoutskloof>
+O porcupine-ridge-syrah | Porcupine Ridge Syrah <Boekenhoutskloof>
+B kwv-cathedral-cellar-cabernet | KWV Cathedral Cellar Cabernet Sauvignon
+O kwv-cafe-culture-pinotage | KWV Café Culture Pinotage
+O nederburg-cabernet | Nederburg 1791 Cabernet Sauvignon
+O roodeberg-classic | Roodeberg Classic Red Blend <Roodeberg（KWV）>
+B spier-signature-merlot | Spier Signature Merlot
+O vilafonte-seriously-old-dirt | Vilafonté Seriously Old Dirt

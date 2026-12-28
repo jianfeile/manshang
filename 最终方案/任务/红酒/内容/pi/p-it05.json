@@ -1,0 +1,226 @@
+[
+{
+"id": "w-villa-antinori-rosso",
+"seq": null,
+"zh": "安东尼世家 安东尼庄园红",
+"aka": [],
+"name": "Villa Antinori Rosso Toscana",
+"maker": "Marchesi Antinori",
+"reg": "it-toscana-igt",
+"where": "意大利 > 托斯卡纳 > 托斯卡纳 IGT（超级托斯卡纳）",
+"grapes": [
+"桑娇维塞",
+"赤霞珠",
+"梅洛"
+],
+"grapesFrom": "记忆",
+"tier": "常见",
+"cls": "IGT",
+"why": "安东尼世家的日常款，各国酒铺常年都有，二十欧上下。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.vinello.eu/marchesi-antinori"
+]
+},
+{
+"id": "w-santa-cristina",
+"seq": null,
+"zh": "圣克里斯蒂娜 托斯卡纳红",
+"aka": [],
+"name": "Santa Cristina Rosso Toscana",
+"maker": "Santa Cristina (Antinori)",
+"reg": "it-toscana-igt",
+"where": "意大利 > 托斯卡纳 > 托斯卡纳 IGT（超级托斯卡纳）",
+"grapes": [
+"桑娇维塞",
+"梅洛"
+],
+"grapesFrom": "记忆",
+"tier": "平价",
+"cls": "IGT",
+"why": "安东尼世家的平价牌子，德国网店 9.88 欧，意大利超市里到处是。",
+"band": "eu5-15、cn100?",
+"note": "",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": [
+"https://www.vinello.eu/azienda-santa-cristina-antinori"
+]
+},
+{
+"id": "w-ruffino-chianti",
+"seq": null,
+"zh": "鲁芬诺 基安蒂",
+"aka": [],
+"name": "Ruffino Chianti",
+"maker": "Ruffino",
+"reg": "it-toscana-chianti",
+"where": "意大利 > 托斯卡纳 > 基安蒂",
+"grapes": [
+"桑娇维塞"
+],
+"grapesFrom": "产区规定",
+"tier": "平价",
+"cls": "DOCG",
+"why": "从草篓瓶时代卖到今天的大牌子，便宜基安蒂的标准样。",
+"band": "cn100?",
+"note": "",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": []
+},
+{
+"id": "w-castiglioni-chianti",
+"seq": null,
+"zh": "花思蝶 卡斯蒂廖尼 基安蒂",
+"aka": [],
+"name": "Frescobaldi Castiglioni Chianti",
+"maker": "Marchesi de’ Frescobaldi",
+"reg": "it-toscana-chianti",
+"where": "意大利 > 托斯卡纳 > 基安蒂",
+"grapes": [
+"桑娇维塞"
+],
+"grapesFrom": "产区规定",
+"tier": "平价",
+"cls": "DOCG",
+"why": "七百年老户的入门款，德国网店 11.98 欧。",
+"band": "eu5-15、cn100?",
+"note": "",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": [
+"https://www.vinello.eu/frescobaldi"
+]
+},
+{
+"id": "w-piccini-chianti",
+"seq": null,
+"zh": "彼奇尼 基安蒂",
+"aka": [
+"彼奇尼 奇安蒂"
+],
+"name": "Piccini Chianti",
+"maker": "Piccini",
+"reg": "it-toscana-chianti",
+"where": "意大利 > 托斯卡纳 > 基安蒂",
+"grapes": [
+"桑娇维塞"
+],
+"grapesFrom": "产区规定",
+"tier": "平价",
+"cls": "DOCG",
+"why": "橙色酒标，国内进得多，2020 年底国内卖 118 元、打完折七十来块。",
+"band": "eu<5、cn100",
+"note": "价：E.Leclerc 2026-12-25 标 4.95 欧（2022 年份）。国内的价是 2020 年 12 月的旧文，现在多少要另查。",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://www.e.leclerc/cat/vins-du-monde",
+"https://www.e.leclerc/cat/vins-italiens",
+"https://post.smzdm.com/p/andrnkvp/"
+]
+},
+{
+"id": "w-nipozzano-riserva",
+"seq": null,
+"zh": "花思蝶 尼波扎诺 鲁菲娜基安蒂珍藏",
+"aka": [],
+"name": "Frescobaldi Nipozzano Chianti Rufina Riserva",
+"maker": "Marchesi de’ Frescobaldi",
+"reg": "it-toscana-chianti-rufina",
+"where": "意大利 > 托斯卡纳 > 基安蒂 > 基安蒂-鲁菲娜",
+"grapes": [
+"桑娇维塞"
+],
+"grapesFrom": "产区规定",
+"tier": "代表",
+"cls": "DOCG",
+"why": "鲁菲娜是基安蒂里最凉、最耐放的一块；京东有卖，牌子 2026 年“全球最受敬佩”第 32 名。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://www.jd.com/jiage/12259e2d72d7eb0f7a641.html",
+"https://www.vinello.eu/frescobaldi",
+"https://winenews.it/?p=586228"
+]
+},
+{
+"id": "w-marchese-antinori-riserva",
+"seq": null,
+"zh": "安东尼世家 侯爵 经典基安蒂珍藏",
+"aka": [
+"侯爵基安蒂"
+],
+"name": "Marchese Antinori Chianti Classico Riserva",
+"maker": "Marchesi Antinori",
+"reg": "it-toscana-cc",
+"where": "意大利 > 托斯卡纳 > 经典基安蒂",
+"grapes": [
+"桑娇维塞",
+"赤霞珠"
+],
+"grapesFrom": "记忆",
+"tier": "代表",
+"cls": "DOCG",
+"why": "京东上评论上千条的基安蒂珍藏；东家 2026 年“全球最受敬佩”第 2 名。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://www.jd.com/jiage/12259e2d72d7eb0f7a641.html",
+"https://www.vinello.eu/marchesi-antinori",
+"https://winenews.it/?p=586228"
+]
+},
+{
+"id": "w-fontodi-flaccianello",
+"seq": null,
+"zh": "冯特迪 弗拉恰内洛",
+"aka": [],
+"name": "Fontodi Flaccianello della Pieve",
+"maker": "Fontodi",
+"reg": "it-toscana-cc-panzano",
+"where": "意大利 > 托斯卡纳 > 经典基安蒂 > 潘扎诺",
+"grapes": [
+"桑娇维塞"
+],
+"grapesFrom": "记忆",
+"tier": "名庄",
+"cls": "IGT",
+"why": "全用桑娇维塞的超级托斯卡纳，潘扎诺那片向阳坡的代表。",
+"band": "",
+"note": "酒标写 Colli della Toscana Centrale IGT，园子在经典基安蒂的潘扎诺。",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": []
+},
+{
+"id": "w-montevertine-pergole-torte",
+"seq": null,
+"zh": "蒙特维蒂内 佩戈拉托特",
+"aka": [],
+"name": "Montevertine Le Pergole Torte",
+"maker": "Montevertine",
+"reg": "it-toscana-cc-radda",
+"where": "意大利 > 托斯卡纳 > 经典基安蒂 > 拉达",
+"grapes": [
+"桑娇维塞"
+],
+"grapesFrom": "记忆",
+"tier": "名庄",
+"cls": "IGT",
+"why": "标上一张女人脸，退出协会单干，纯桑娇维塞的老样板。",
+"band": "",
+"note": "",
+"sure": "凭记忆",
+"zhFrom": "通行（凭记忆）",
+"seen": []
+}
+]

@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>满上：用在哪儿，值钱在哪儿</title>
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:#fbfbfa;color:#1b1b1a;font-family:"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;font-size:11.5pt;line-height:1.75;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.p{width:210mm;height:297mm;padding:20mm 19mm 16mm;page-break-after:always;position:relative;overflow:hidden}
+.p:last-child{page-break-after:auto}
+h1,h2,h3,h4,.s{font-family:"Noto Serif CJK SC","Songti SC","STSong",serif;font-weight:700}
+h2{font-size:25pt;margin:0 0 3mm;line-height:1.25}
+h3{font-size:14pt;margin:5mm 0 2mm}
+.k{color:#9c4122;font-size:10pt;letter-spacing:.2em;margin-bottom:2mm}
+.lead{font-size:12.3pt;color:#3a3a38;margin:0 0 5mm;line-height:1.7}
+p{margin:0 0 3mm}
+.ft{position:absolute;left:19mm;right:19mm;bottom:9mm;font-size:8.5pt;color:#8a8a86;display:flex;justify-content:space-between;border-top:.3mm solid #e4e2dd;padding-top:2mm}
+table{width:100%;border-collapse:collapse;font-size:10.3pt;line-height:1.55}
+th{text-align:left;font-weight:600;color:#8a8a86;font-size:9pt;padding:1.5mm 2mm;border-bottom:.4mm solid #1b1b1a}
+td{padding:2mm 2mm;border-bottom:.2mm solid #e4e2dd;vertical-align:top}
+td b{font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:11.3pt}
+.g{display:grid;gap:4mm}
+.n{border:.25mm solid #e4e2dd;background:#fff;border-radius:2mm;padding:3.4mm 3.6mm 2.6mm}
+.n .s{font-size:20pt;color:#9c4122;line-height:1.15}
+.n span{font-size:9.2pt;color:#5a5a57;line-height:1.5;display:block;margin-top:1mm}
+figure{margin:0}
+figure img{width:100%;display:block;border:.25mm solid #e4e2dd;border-radius:1.5mm}
+figcaption{font-size:8.8pt;color:#8a8a86;margin-top:1.4mm;line-height:1.45}
+.note{font-size:9.3pt;color:#6b6b68;line-height:1.6}
+ul{margin:0 0 3mm;padding-left:5mm}li{margin-bottom:1.2mm}
+.cover{padding:0;background:#fbfbfa}
+.cover img{width:100%;height:125mm;object-fit:cover;object-position:50% 50%;display:block}
+.cover .t{padding:20mm 19mm 0}
+.cover h1{font-size:42pt;margin:0;line-height:1.18}
+.cover .sub{font-size:15pt;color:#3a3a38;margin-top:5mm;font-family:"Noto Serif CJK SC","Songti SC",serif}
+.cover .d{position:absolute;left:19mm;bottom:16mm;font-size:10pt;color:#8a8a86;line-height:1.7}
+.num{display:inline-block;flex:none;width:7mm;height:7mm;border-radius:50%;background:#9c4122;color:#fff;text-align:center;line-height:7mm;font-size:10pt;margin-right:2.2mm;font-family:"PingFang SC",sans-serif;font-weight:600}
+sup{font-size:6.6pt;color:#9c4122;margin-left:.2mm;font-family:"PingFang SC",sans-serif;font-weight:400;line-height:0}
+.cl{display:grid;grid-template-columns:9.2mm 1fr;margin-bottom:3.6mm}
+.cl h4{margin:0 0 .4mm;font-size:13.4pt;line-height:1.5}
+.cl p{margin:0;font-size:11.1pt;line-height:1.66;color:#3a3a38}
+.q{border-left:1.2mm solid #9c4122;padding:1.5mm 0 1.5mm 5mm;margin:5mm 0 2mm;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:13pt;line-height:1.7}
+.st{display:grid;grid-template-columns:1fr 6mm 1fr 6mm 1fr;align-items:stretch;margin-top:5mm}
+.st .n h4{margin:0 0 1mm;font-size:12.5pt;color:#9c4122}
+.st .n p{margin:0;font-size:9.8pt;line-height:1.55;color:#3a3a38}
+.st .ar{display:flex;align-items:center;justify-content:center;color:#9c4122;font-size:13pt}
+.tight td{padding:1.5mm 2mm}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:6mm}
+.col h4{margin:0 0 1.5mm;font-size:12.5pt;padding-bottom:1.2mm;border-bottom:.4mm solid #1b1b1a}
+.it{font-size:10.4pt;line-height:1.55;padding:1.7mm 0;border-bottom:.2mm solid #e4e2dd}
+.it b{font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:11.3pt}
+.it i{font-style:normal;color:#8a8a86}
+.sm li{font-size:10.4pt;line-height:1.62;margin-bottom:1.4mm}
+.sc{border:.25mm solid #e4e2dd;background:#fff;border-radius:2mm;padding:3.4mm 4.5mm 3mm;margin-bottom:3mm}
+.sc h4{margin:0 0 1.2mm;font-size:13pt;display:flex;align-items:center;line-height:1.3}
+.sc dl{margin:0;display:grid;grid-template-columns:16mm 1fr;gap:.5mm 2mm;font-size:10.4pt;line-height:1.55}
+.sc dt{color:#8a8a86}.sc dd{margin:0}
+.ev{margin-left:auto;font-family:"PingFang SC",sans-serif;font-size:8.4pt;color:#8a8a86;font-weight:400;white-space:nowrap}
+.ev i{display:inline-block;width:2.4mm;height:2.4mm;border-radius:50%;background:#e4e2dd;margin-left:.8mm;vertical-align:-.2mm}
+.ev i.on{background:#9c4122}
+.v{background:#f7f1ec;border-radius:1.5mm;padding:1.5mm 3mm;margin-top:1.6mm;font-size:10.4pt;line-height:1.55}
+.v b{color:#9c4122;font-weight:600}
+.box{background:#f7f1ec;border-radius:2mm;padding:4mm 5mm 2.5mm;font-size:10.6pt;line-height:1.62}
+.box p{margin:0 0 2mm}
+.box b{font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:11pt}
+.tri{display:grid;grid-template-columns:1fr 1fr 1fr;gap:3.5mm}
+.tri .n{padding:3.4mm 3.8mm 2.4mm}
+.tri h4{margin:0;font-size:15pt;color:#9c4122;line-height:1.3}
+.tri small{display:block;font-size:8.6pt;color:#8a8a86;margin-bottom:1.6mm}
+.tri p{font-size:9.6pt;line-height:1.56;margin:0 0 1.5mm}
+.tri p b{color:#1b1b1a;font-weight:600}
+.src{columns:2;column-gap:7mm;font-size:7.9pt;line-height:1.5;color:#3a3a38}
+.src p{margin:0 0 .9mm;break-inside:avoid;padding-left:5.5mm;text-indent:-5.5mm}
+.src a{color:#9c4122;text-decoration:none;white-space:nowrap}
+.nw{white-space:nowrap}
+.n span.nw{display:inline;margin:0}
+.src h5{margin:2.6mm 0 1mm;font-size:8.8pt;color:#1b1b1a;break-after:avoid;font-family:"PingFang SC",sans-serif}
+.src h5:first-child{margin-top:0}
+</style></head><body>
+
+<!-- 封面 -->
+<section class="p cover">
+<img src="图/fa2-1.jpg" alt="">
+<div class="t"><div class="k">应用场景和商业价值研究 · 第二版</div>
+<h1>满上：用在哪儿，<br>值钱在哪儿</h1>
+<div class="sub">这类应用谁在用，谁肯掏钱，钱在哪一头</div></div>
+<div class="d">2026 年 12 月 25 日<br>联网分九路查的资料，要用的数字又打开原网页核了一遍。<br>正文里的小号码，对着最后一页的出处。</div>
+</section>
+
+<!-- 1 结论 -->
+<section class="p">
+<div class="k">一页看完</div>
+<h2>先说结论</h2>
+<p class="lead">这一版把同类产品、市场、收费和规矩都联网查了。六句话说完，后面每一页是这六句的依据。</p>
+
+<div class="cl"><span class="num">1</span><div><h4>用的人多，肯为它掏钱的人少</h4>
+<p>调酒应用一年收二十来美<span class="nw">元<sup>27</sup>，</span>记藏酒的工具一年四十美元<span class="nw">起<sup>14</sup>。</span>个人这头收得到钱，只够贴补。</p></div></div>
+
+<div class="cl"><span class="num">2</span><div><h4>掏大钱的是卖酒的人和酒类品牌</h4>
+<p>酒庄网店软件一个月 59 到 1,249 美<span class="nw">元<sup>31</sup>。</span>从头定制一个带 3D 的网站，一家工作室自己的报价是两万到二十万美<span class="nw">元<sup>33</sup>。</span>跟个人那头差着两三个零。可这些钱眼下付给的是网店软件和做网站的工作室；肯不肯付给满上这样的东西，这次没查到一个公开的例子，得去问。</p></div></div>
+
+<div class="cl"><span class="num">3</span><div><h4>酒整体越喝越少，调酒这一头在涨</h4>
+<p>2025 年全世界葡萄酒的量跌 5%，烈酒跌 3%，开瓶就能喝的预调鸡尾酒涨 3<span class="nw">%<sup>1</sup>。</span>中国进口葡萄酒少了 26.9<span class="nw">%<sup>4</sup>。</span>满上的调酒台站在涨的一头，红酒栏目站在跌的一头。</p></div></div>
+
+<div class="cl"><span class="num">4</span><div><h4>“做内容，再自己卖酒”这条路，摔的人多</h4>
+<p>红酒世界十年累计亏损超过 3.5 亿元，后来终止挂<span class="nw">牌<sup>19</sup>。</span>Uber 花 11 亿美元买下的送酒平台 Drizly，三年后关<span class="nw">停<sup>17</sup>。</span>还站着的多半不碰货：向酒商收费的比价站，让用户记自己藏酒的工具。</p></div></div>
+
+<div class="cl"><span class="num">5</span><div><h4>满上值钱的地方，在“3D 能动手、三种语言、做得便宜”这套本事上</h4>
+<p>这次没搜到带 3D 酒瓶、能倒酒的同类应用。酒的资料别家也有，这套做法这次没在别家见到。</p></div></div>
+
+<div class="cl"><span class="num">6</span><div><h4>所以顺序我改了：先当招牌去问，再定靠哪条腿，自己卖酒不碰</h4>
+<p>头半年免费上线，量出有多少人用；同时拿着链接去问五家商家，给其中一家做个小样。问得出价钱，就接定制，按我的估算，做成一单顶得上导购好几年。问不出，就走个人会员这条腿，证据硬，钱小。自己开店，看了第 4 条，我建议不碰。</p></div></div>
+
+<div class="st">
+<div class="n"><h4>先</h4><p>免费上线，量人气。拿链接去问五家商家，给一家做小样。</p></div><div class="ar">→</div>
+<div class="n"><h4>再</h4><p>看问出来的结果：接定制，或者卖个人会员，或者两样都走。导购当配角。</p></div><div class="ar">→</div>
+<div class="n"><h4>远</h4><p>把这套做法换到别的品类。自己开店卖酒，不碰。</p></div>
+</div>
+<p class="note" style="margin-top:5mm">这份东西是做生意的分析，不是法律意见，也不是投资建议。没查到的地方都写了“没查到”，集中在第 13 页。带“未核实”的数字，是只在搜索摘要里见过、原网页没能打开的。</p>
+<div class="ft"><span>满上 · 用在哪儿，值钱在哪儿</span><span>1 / 14</span></div>
+</section>
+
+<!-- 2 市场 -->
+<section class="p">
+<div class="k">一 · 大盘</div>
+<h2>酒越喝越少，调酒在涨</h2>
+<p class="lead">先看水往哪边流。下面是 2025 年全世界各类酒比上一年的变化。</p>
+
+<figure><svg viewBox="0 0 688 214" style="width:100%;display:block" font-family="PingFang SC, Hiragino Sans GB, sans-serif">
+<g font-size="13" fill="#1b1b1a">
+<text x="0" y="27">无酒精啤酒</text><text x="0" y="61">网上卖酒（按金额）</text><text x="0" y="95">预调鸡尾酒</text>
+<text x="0" y="129">各类酒合计</text><text x="0" y="163">烈酒</text><text x="0" y="197">葡萄酒</text></g>
+<g fill="#9c4122"><rect x="350" y="12" width="272" height="20" rx="2"/><rect x="350" y="46" width="136" height="20" rx="2"/><rect x="350" y="80" width="102" height="20" rx="2"/></g>
+<g fill="#a9a69e"><rect x="282" y="114" width="68" height="20" rx="2"/><rect x="248" y="148" width="102" height="20" rx="2"/><rect x="180" y="182" width="170" height="20" rx="2"/></g>
+<line x1="350" y1="4" x2="350" y2="210" stroke="#1b1b1a" stroke-width="1"/>
+<g font-size="13" font-weight="600">
+<text x="630" y="27" fill="#9c4122">+8%</text><text x="494" y="61" fill="#9c4122">+4%</text><text x="460" y="95" fill="#9c4122">+3%</text>
+<text x="274" y="129" text-anchor="end" fill="#5a5a57">−2%</text><text x="240" y="163" text-anchor="end" fill="#5a5a57">−3%</text><text x="172" y="197" text-anchor="end" fill="#5a5a57">−5%</text></g>
+</svg>
+<figcaption>来源：IWSR 的 2025 年数字，按量<span class="nw">算<sup>1</sup>；</span>“网上卖酒”一项按金额算，不含白酒这类本国烈<span class="nw">酒<sup>2</sup>。</span></figcaption></figure>
+
+<div class="g" style="grid-template-columns:repeat(4,1fr);gap:3mm;margin:4.5mm 0 4mm">
+<div class="n"><div class="s">2.07 亿升</div><span>2025 年中国进口葡萄酒，比上年少 26.9%；法国酒的量少 36.1<span class="nw">%<sup>4</sup>。</span>上一年是 2.83 亿<span class="nw">升<sup>5</sup></span></span></div>
+<div class="n"><div class="s">143 亿欧</div><span>2025 年法国葡萄酒和烈酒出口，少 7.9%；卖到中国 7.67 亿欧，少 19.5<span class="nw">%<sup>6</sup></span></span></div>
+<div class="n"><div class="s">−11.5%</div><span>2025 年前十个月中国白酒产<span class="nw">量<sup>7</sup>；</span>2026 年前三季度 19 家白酒上市公司营收少 7.61<span class="nw">%<sup>8</sup></span></span></div>
+<div class="n"><div class="s">−2.7%</div><span>2025 年全世界喝掉的葡萄酒，共 2.08 亿百升；中国少 13%，法国少 3.2<span class="nw">%<sup>3</sup></span></span></div>
+</div>
+
+<p style="font-size:10.8pt">往后十年，IWSR 的预测是：2025 到 2035 年葡萄酒再少 14%，预调鸡尾酒多 17%；中国按“喝了多少份”算，少 19<span class="nw">%<sup>1</sup>。</span>网上卖酒占全部酒类销售的 3.9%，预计 2030 年到 4.4<span class="nw">%<sup>2</sup>。</span>美国说自己喝酒的成年人 2026 年是 54%，1939 年有记录以来的低<span class="nw">点<sup>9</sup>。</span></p>
+
+<h3>这对满上意味着什么（我的判断）</h3>
+<ul class="sm">
+<li><b>调酒台顺风。</b>喝的总量在少，预调和鸡尾酒在多。人喝得少了，更愿意弄明白自己喝的是什么。</li>
+<li><b>红酒栏目逆风，可是有人要。</b>量在跌，一年还有两亿升进口酒要<span class="nw">卖<sup>4</sup>。</span>卖的人更难卖，买的人更怕买错，帮人“买对”、帮卖家“被看见”，这时候更有人要。</li>
+<li><b>别指望搭着大盘涨。</b>到 2025 年 6 月的一年里，法国葡萄酒业进破产程序的有 255 家，比上年多 49<span class="nw">%<sup>10</sup>。</span>小酒庄手头紧，找它们收钱要有准备。</li>
+</ul>
+<div class="ft"><span>满上 · 用在哪儿，值钱在哪儿</span><span>2 / 14</span></div>
+</section>
+
+<!-- 3 同行 -->
+<section class="p">
+<div class="k">二 · 同行</div>
+<h2>站着的轻，倒下的重</h2>
+<p class="lead">把查得到下落的同类产品排成两边。左边还在做；右边关了、缩了，或者冷了。</p>
+<div class="two">
+<div class="col"><h4>还站着的</h4>
+<div class="it"><b>Wine-Searcher</b> <i>查酒比价</i><br>自报 6,000 万用户，一年 2.5 亿次搜索，3.5 万家零售商挂在上面。2026 年 5 月被收购，价钱没公<span class="nw">布<sup>11</sup>。</span>它向酒商收上架费，向个人卖高级会员；价目这次没能打开官网核到。</div>
+<div class="it"><b>CellarTracker</b> <i>记自己的藏酒</i><br>免费能用。付费一年 40 美元起，藏酒越多档越<span class="nw">高<sup>14</sup>。</span></div>
+<div class="it"><b>Difford's Guide</b> <i>调酒配方站</i><br>会员每周不到 1 英镑，买的是“按手头的酒搜配方”、去广告、存自己的配<span class="nw">方<sup>26</sup>。</span>另外向酒类品牌卖广告<span class="nw">位<sup>25</sup>。</span></div>
+<div class="it"><b>iDealwine</b> <i>法国，拍卖加网店</i><br>2025 年卖了 5,830 万欧，其中拍卖 3,390 万；六成二的生意来自法国以<span class="nw">外<sup>16</sup>。</span>它是真卖酒的，主业是拍卖。</div>
+<div class="it" style="border-bottom:0"><b>Vivino</b> <i>扫酒标看评分</i><br>自报 7,840 万用<span class="nw">户<sup>12</sup>。</span>2021 年融了 1.55 亿美<span class="nw">元<sup>13</sup>，</span>此后的收入和盈亏没有公布。人多，挣没挣到钱，外面看不出。</div>
+</div>
+<div class="col"><h4>关了、缩了、冷了的</h4>
+<div class="it"><b>Drizly</b> <i>美国，送酒上门</i><br>Uber 2021 年花 11 亿美元买下，2024 年 1 月宣布关<span class="nw">停<sup>17</sup>。</span></div>
+<div class="it"><b>Drinks&amp;Co</b> <i>保乐力加旗下的网上酒铺</i><br>2023 年 5 月关停，原因没公<span class="nw">布<sup>18</sup>。</span></div>
+<div class="it"><b>红酒世界</b> <i>内容加卖酒</i><br>十年累计亏损超过 3.5 亿元。2024 年营收少了四成，剩 7,856 万元，同年停牌，后来终止挂<span class="nw">牌<sup>19</sup>。</span></div>
+<div class="it"><b>醉鹅娘</b> <i>内容带货</i><br>高峰时一年卖过 3.5 亿元以上。2024 年负债约 5,600 万元，2026 年上半年抖音销售明显下<span class="nw">滑<sup>20</sup>。</span></div>
+<div class="it"><b>酒便利、华致酒行、海伦司</b> <i>连锁</i><br>2025 年：酒便利营收少 39.71%，亏 1.61 亿<span class="nw">元<sup>21</sup>；</span>华致酒行亏 3.69 亿元，上市以来头一回全年亏<span class="nw">损<sup>22</sup>；</span>小酒馆海伦司营收少 28.3<span class="nw">%<sup>23</sup>。</span></div>
+<div class="it" style="border-bottom:0"><b>巽风数字世界</b> <i>茅台的虚拟世界</i><br>2023 年元旦上线，首日用户超过 55 万。十天后应用商店评分不到 1.7 <span class="nw">星<sup>24</sup>。</span></div>
+</div>
+</div>
+<h3>看得出的规律（我的归纳）</h3>
+<ul class="sm">
+<li><b>倒下的多半“重”。</b>要囤货，要送货，要花大钱买客人。市场一缩，先撑不住。</li>
+<li><b>冷掉的多半是“新鲜一阵”。</b>好玩，玩过一次没有再来的理由。满上的 3D 也要防这一条。</li>
+<li><b>站着的多半“轻”。</b>不碰货，钱从酒商那头收；或者让用户把自己的东西存在里面，藏酒、配方，越存越离不开。</li>
+</ul>
+<div class="ft"><span>满上 · 用在哪儿，值钱在哪儿</span><span>3 / 14</span></div>
+</section>
+
+<!-- 4 价位 -->
+<section class="p">
+<div class="k">三 · 钱在哪头</div>
+<h2>个人掏几十，商家掏几千，品牌掏几万</h2>
+<p class="lead">把查到的价钱，按“一年或一个项目花多少”排在一把尺子上。尺子每一格是十倍。</p>
+
+<figure><svg viewBox="0 0 688 372" style="width:100%;display:block" font-family="PingFang SC, Hiragino Sans GB, sans-serif">
+<g stroke="#e4e2dd" stroke-width="1"><line x1="260" y1="24" x2="260" y2="346"/><line x1="342" y1="24" x2="342" y2="346"/><line x1="424" y1="24" x2="424" y2="346"/><line x1="506" y1="24" x2="506" y2="346"/><line x1="588" y1="24" x2="588" y2="346"/><line x1="670" y1="24" x2="670" y2="346"/></g>
+<g font-size="10.5" fill="#8a8a86" text-anchor="middle"><text x="260" y="362">10</text><text x="342" y="362">100</text><text x="424" y="362">1,000</text><text x="506" y="362">1 万</text><text x="588" y="362">10 万</text><text x="664" y="362">100 万</text></g>
+
+<text x="0" y="18" font-size="11.5" font-weight="600" fill="#9c4122">个人掏的 · 一年</text>
+<g font-size="12.3" fill="#1b1b1a" text-anchor="end">
+<text x="250" y="42">调酒应用 Cocktail Flow</text><text x="250" y="66">记藏酒 CellarTracker</text><text x="250" y="90">调酒站会员 Difford's</text>
+<text x="250" y="114">调酒应用买断 Make Me a Cocktail</text><text x="250" y="138">葡萄酒课会员 Wine Folly+</text><text x="250" y="162">线上调酒课全套 EBS</text></g>
+<g fill="#9c4122"><circle cx="292.6" cy="38" r="5"/><circle cx="309.4" cy="62" r="5"/><circle cx="318.7" cy="86" r="5"/><circle cx="329.3" cy="110" r="5"/><circle cx="341.6" cy="134" r="5"/><circle cx="380.6" cy="158" r="5"/></g>
+<g font-size="12" font-weight="600" fill="#9c4122">
+<text x="302" y="42">$24.99</text><text x="319" y="66">$40 起</text><text x="328" y="90">不到 £52</text><text x="339" y="114">£69.99</text><text x="351" y="138">$99</text><text x="390" y="162">$295.99</text></g>
+
+<text x="0" y="190" font-size="11.5" font-weight="600" fill="#5a5a57">商家掏的 · 一年</text>
+<g font-size="12.3" fill="#1b1b1a" text-anchor="end"><text x="250" y="214">餐厅电子菜单</text><text x="250" y="238">给商品加 3D 的工具 Zakeke</text><text x="250" y="262">酒庄网店软件 Commerce7</text></g>
+<g fill="#77746d"><rect x="371.3" y="205" width="40.4" height="10" rx="5"/><rect x="411.7" y="229" width="52.1" height="10" rx="5"/><rect x="411.7" y="253" width="108.7" height="10" rx="5"/></g>
+<g font-size="12" font-weight="600" fill="#5a5a57"><text x="420" y="214">€228–708</text><text x="472" y="238">$708–3,060，另加抽成</text><text x="529" y="262">$708–14,988</text></g>
+
+<text x="0" y="290" font-size="11.5" font-weight="600" fill="#7a202c">品牌和机构掏的 · 一个项目</text>
+<g font-size="12.3" fill="#1b1b1a" text-anchor="end"><text x="250" y="314">官方的中国推广套餐（未核实）</text><text x="250" y="338">从头定制带 3D 的网站</text></g>
+<g fill="#7a202c"><rect x="477.6" y="305" width="28.4" height="10" rx="5"/><rect x="530.7" y="329" width="82" height="10" rx="5"/></g>
+<line x1="506" y1="310" x2="536" y2="310" stroke="#7a202c" stroke-width="2" stroke-dasharray="3 3"/>
+<g font-size="12" font-weight="600" fill="#7a202c"><text x="544" y="314">€4,500–1 万起</text><text x="522" y="338" text-anchor="end">$2 万–20 万</text></g>
+</svg>
+<figcaption>美元、欧元、英镑没有换算，位置只看量级。出处：Cocktail Flo<span class="nw">w<sup>27</sup>、</span>CellarTracke<span class="nw">r<sup>14</sup>、</span>Difford'<span class="nw">s<sup>26</sup>、</span>Make Me a Cocktai<span class="nw">l<sup>28</sup>、</span>Wine Folly<span class="nw">+<sup>15</sup>、</span>欧洲调酒师学<span class="nw">校<sup>29</sup>、</span>电子菜<span class="nw">单<sup>30</sup>、</span>Zakek<span class="nw">e<sup>32</sup>、</span>Commerce<span class="nw">7<sup>31</sup>、</span>工作室报<span class="nw">价<sup>33</sup>。</span>按月的价钱都乘了十二。</figcaption></figure>
+
+<h3>这把尺子说了三件事</h3>
+<ul class="sm">
+<li><b>个人这头收得到钱，价位在一年 25 到 100 之间。</b>卖得动的是“我自己的东西”：我的酒柜、我的藏酒、我存的配方。再往上，是带证书的课。</li>
+<li><b>商家按月付，一年几百到一万多。</b>买的是天天要用的工具：酒单、网店、收银。</li>
+<li><b>品牌和机构按项目付，一笔几千到几十万。</b>三头里只有这一头单笔够大。工作室那个价是卖方自己写的，成交价会低，但量级在那儿。</li>
+</ul>
+<p class="note">尺子上没有的：酒类品牌付给外面的调酒工具多少钱。这次没查到一个公开的例子。品牌的钱更多花在自己办的免费平台上，见第 7 页。</p>
+<div class="ft"><span>满上 · 用在哪儿，值钱在哪儿</span><span>4 / 14</span></div>
+</section>
+
+<!-- 5 导购 -->
+<section class="p">
+<div class="k">四 · 导购</div>
+<h2>导购能挣，挣的是小钱</h2>
+<p class="lead">导购就是在酒旁边放一个“去买”。客人到别人的店里下了单，店家分一点给你。这次把账算了一遍。</p>
+
+<h3 style="margin-top:0">查到的分成</h3>
+<table class="tight">
+<tr><th style="width:52mm">店</th><th style="width:38mm">分多少</th><th>备注</th></tr>
+<tr><td><b>Vinatis</b><br>法国网店的英国站</td><td>新客 9%，老客 5%</td><td>点了链接 15 天内下单才<span class="nw">算<sup>36</sup></span></td></tr>
+<tr><td><b>Millésima</b><br>波尔多酒商的美国站</td><td>现货 5%，期酒 3%</td><td>自称平均一单超过 800 美元，卖的是高价<span class="nw">酒<sup>37</sup></span></td></tr>
+<tr><td><b>The Whisky Exchange</b><br>英国</td><td>约 1.6%（未核实）</td><td>只在第三方页面见到，官网没能打开</td></tr>
+<tr><td><b>京东联盟、淘宝联盟</b><br>酒类</td><td>没查到</td><td>没找到公开的页面，得去联盟后台查</td></tr>
+</table>
+
+<h3>带成一单能分多少</h3>
+<p style="font-size:10.8pt">先要知道平均一单多少钱。有报道说法国酒商网店 2024 年平均一单 142 欧，原文没能打开，未核实。核到的只有法国电商全品类的平均数：67 <span class="nw">欧<sup>38</sup>。</span>按一单 70 到 140 欧、分 5% 到 9% 算，带成一单挣 3.5 到 12.6 欧。</p>
+
+<h3>要多少人来才像样（我的估算）</h3>
+<table class="tight">
+<tr><th>每月来多少人</th><th>点“去买”的</th><th>真下单的</th><th>每月分到</th></tr>
+<tr><td>1 万</td><td>300</td><td>15</td><td><b>约 120 欧</b></td></tr>
+<tr><td>10 万</td><td>3,000</td><td>150</td><td><b>约 1,200 欧</b></td></tr>
+<tr><td>100 万</td><td>30,000</td><td>1,500</td><td><b>约 12,000 欧</b></td></tr>
+</table>
+<p class="note" style="margin-top:2mm">前提：来的人里 3% 点“去买”，点了的人里 5% 真下单，一单分 8 欧。前两个比例是我假设的，没有出处；真数要上线以后自己量。</p>
+
+<div class="box" style="margin-top:3mm"><p><b>我的判断：</b>导购值得挂。不碰货，不压钱，还看得出客人对哪些酒动心。可要一个月十万人来，它才抵得上一份零工的钱。拿它当量人气的尺子正合适，当饭碗不够。</p>
+<p>挂了“去买”，在法国多半要按酒类广告来管（我的推断），在中国要标“广告”。见第 12 页。</p></div>
+<div class="ft"><span>满上 · 用在哪儿，值钱在哪儿</span><span>5 / 14</span></div>
+</section>
+
+<!-- 6 场景一 -->
+<section class="p">
+<div class="k">五 · 应用场景（一）</div>
+<h2>个人这头：人从这儿来</h2>
+<p class="lead" style="font-size:11.3pt;margin-bottom:4mm">一共十个场景，分三页。右上角的圆点是证据有多硬：三个点，查到同样的东西有人付钱；两个点，查到相近的东西有人付钱；一个点，只有旁证。</p>
+
+<div class="sc"><h4><span class="num">1</span>在家调酒<span class="ev">证据<i class="on"></i><i class="on"></i><i class="on"></i></span></h4>
+<dl><dt>场合</dt><dd>家里有几瓶酒的人，周末或朋友来之前，打开看“我这几瓶能调什么”，跟着一步步做。</dd>
+<dt>谁付钱</dt><dd>用的人付小钱；酒类品牌付广告钱。</dd>
+<dt>查到的</dt><dd>Cocktail Flow 一年 24.99 美<span class="nw">元<sup>27</sup>。</span>Difford's 每周不到 1 英镑，卖的正是“按手头的酒搜配方<span class="nw">”<sup>26</sup>。</span>预调鸡尾酒 2025 年涨 3%，往后十年预测涨 17<span class="nw">%<sup>1</sup>。</span></dd></dl>
+<div class="v"><b>我的判断：</b>来人的主场。挣不到大钱，可别的场景要的人气都从这儿来。满上已经有“我有哪些酒”，会员就卖它的加强版。</div></div>
+
+<div class="sc"><h4><span class="num">2</span>挑酒、看懂一瓶酒<span class="ev">证据<i class="on"></i><i class="on"></i><i></i></span></h4>
+<dl><dt>场合</dt><dd>站在酒架前、刷到一瓶酒、要送礼的人，想知道哪儿产的、值不值这个价、现在能不能喝。</dd>
+<dt>谁付钱</dt><dd>卖酒的人，付上架费和导购分成。</dd>
+<dt>查到的</dt><dd>Wine-Searcher 自报一年 2.5 亿次搜索、3.5 万家零售<span class="nw">商<sup>11</sup>。</span>Vivino 自报 7,840 万用<span class="nw">户<sup>12</sup>。</span></dd></dl>
+<div class="v"><b>我的判断：</b>要的人多，大站也都挤在这儿。比全比不过；比得过的是中文讲得清、地图看得懂、法国产区讲得细。</div></div>
+
+<div class="sc"><h4><span class="num">3</span>在法国的华人和中国游客<span class="ev">证据<i class="on"></i><i></i><i></i></span></h4>
+<dl><dt>场合</dt><dd>留学生、在法华人在超市酒架前不知道拿哪瓶；游客去产区、去酒庄之前想先看懂。</dd>
+<dt>谁付钱</dt><dd>法国网店的导购分成，酒庄参观预订平台的分成，本地酒商。</dd>
+<dt>查到的</dt><dd>法国 2023 年有 1,200 万人做葡萄酒旅游，外国人占 540 <span class="nw">万<sup>43</sup>。</span>波尔多葡萄酒城 2025 年 39 万人次，五成五是外国<span class="nw">人<sup>44</sup>。</span>其中有多少中国人，没查到。</dd></dl>
+<div class="v"><b>我的判断：</b>人群小，但找得准，现成的中文资料又少。如果在法国做，这是顺手的起点。</div></div>
+<div class="two" style="gap:4mm;margin-top:1mm">
+<figure><img src="图/fa3-0.jpg" alt="" style="height:40mm;object-fit:cover"><figcaption>红酒栏目：在地球上点产区。</figcaption></figure>
+<figure><img src="图/fa4-0.jpg" alt="" style="height:40mm;object-fit:cover;object-position:50% 30%"><figcaption>一款酒点开：现价、现在能不能喝、口味。</figcaption></figure>
+</div>
+<div class="ft"><span>满上 · 用在哪儿，值钱在哪儿</span><span>6 / 14</span></div>
+</section>
+
+<!-- 7 场景二 -->
+<section class="p">
+<div class="k">五 · 应用场景（二）</div>
+<h2>商家这头：钱在这儿</h2>
+
+<div class="sc"><h4><span class="num">4</span>酒类品牌、进口商做活动<span class="ev">证据<i class="on"></i><i class="on"></i><i></i></span></h4>
+<dl><dt>场合</dt><dd>新品上市、过节，品牌要一个能玩、能转发的互动页，里面摆的全是自家的酒。</dd>
+<dt>谁付钱</dt><dd>品牌，按项目付。</dd>
+<dt>查到的</dt><dd>帝亚吉欧的口味测试 What's Your Whisky 有一百多万人做完；后来的 What's Your Cocktail 做完直接带去自家网<span class="nw">站<sup>39</sup>。</span>它的 World Class 项目带过五十多万名调酒<span class="nw">师<sup>40</sup>。</span>一家工作室给带 3D 的网站报价两万到二十万美<span class="nw">元<sup>33</sup>。</span>反面例子：巽风首日 55 万人，十天就冷<span class="nw">了<sup>24</sup>。</span></dd></dl>
+<div class="v"><b>我的判断：</b>单笔的数目大。难处是大品牌爱自己做，这次没查到哪家把钱付给外面的调酒工具。得先有一两个拿得出手的样品。</div></div>
+
+<div class="sc"><h4><span class="num">5</span>法国酒庄、酒商给中国买家看<span class="ev">证据<i class="on"></i><i></i><i></i></span></h4>
+<dl><dt>场合</dt><dd>给中国客户发一个中文的 3D 展示页；展会摊位上摆一块能点的屏。</dd>
+<dt>谁付钱</dt><dd>酒庄、酒商、产区协会，按项目付；有一部分也许报得了补贴。</dd>
+<dt>查到的</dt><dd>法国有一项向欧盟以外市场做推广的补贴，2026 年这一轮 11 月 4 日截止，公关、广告、展会都能<span class="nw">报<sup>45</sup>；</span>补几成、网页算不算，没核到。法国旅游发展署卖给酒庄的中国网红体验套餐，说是 4,500 欧起（未核实）。逆风：2025 年法国酒进中国的量少了 36.1<span class="nw">%<sup>4</sup>。</span></dd></dl>
+<div class="v"><b>我的判断：</b>有预算的口子，可客人正过苦日子。找一两家熟的先试，不铺开。</div></div>
+
+<div class="sc"><h4><span class="num">6</span>酒吧、餐厅的电子酒单<span class="ev">证据<i class="on"></i><i class="on"></i><i></i></span></h4>
+<dl><dt>场合</dt><dd>客人扫码看酒单，点之前先看这杯是怎么调出来的；新来的店员照着学。</dd>
+<dt>谁付钱</dt><dd>店家，按月付。</dd>
+<dt>查到的</dt><dd>法国通用的电子菜单工具，一个月 19 到 59 <span class="nw">欧<sup>30</sup>。</span>专做酒单的那几家，价钱没在官网核到。</dd></dl>
+<div class="v"><b>我的判断：</b>价低，对手多，不当主路。可以放进定制项目里当搭头。</div></div>
+<div class="box" style="margin-top:1mm"><p><b>去敲商家的门，带三样东西（我的建议）</b></p>
+<p><span class="num">1</span>现在的链接。让人自己点，自己倒一杯。</p>
+<p><span class="num">2</span>一页纸。写明换成你们的酒要几天，你们要给什么素材，做完归谁。</p>
+<p><span class="num">3</span>一个问题：“这样一个东西，你们肯出多少？”先听价，不先报价。</p></div>
+<div class="ft"><span>满上 · 用在哪儿，值钱在哪儿</span><span>7 / 14</span></div>
+</section>
+
+<!-- 8 场景三 -->
+<section class="p">
+<div class="k">五 · 应用场景（三）</div>
+<h2>网店、教学，和更远的</h2>
+
+<div class="sc"><h4><span class="num">7</span>卖酒的网店、商超的酒架<span class="ev">证据<i class="on"></i><i class="on"></i><i></i></span></h4>
+<dl><dt>场合</dt><dd>商品页上放一瓶能转着看的酒；酒架上贴个码，扫了看讲解。</dd>
+<dt>谁付钱</dt><dd>店家。</dd>
+<dt>查到的</dt><dd>酒庄网店软件 Commerce7 一个月 59 到 1,249 美<span class="nw">元<sup>31</sup>。</span>给商品加 3D 的工具 Zakeke 一个月 59 到 255 美元，另抽每笔 1.5% 到 1.9<span class="nw">%<sup>32</sup>。</span>常被引用的“加了 3D，成交多 94%”，出处只是 Shopify 2022 年的一条更新说明，没给算<span class="nw">法<sup>34</sup>；</span>它列的两个商家案例是商家自<span class="nw">报<sup>35</sup>。</span>我不拿这个数当依据。</dd></dl>
+<div class="v"><b>我的判断：</b>有人为这类工具按月付钱。可做成通用工具是另一门生意，要客服、要对接各家系统。眼下只按项目做。</div></div>
+
+<div class="sc"><h4><span class="num">8</span>调酒教学<span class="ev">证据<i class="on"></i><i class="on"></i><i></i></span></h4>
+<dl><dt>场合</dt><dd>调酒学校、酒店管理专业、带新人的酒吧。摸真酒之前，先在屏幕上把量酒、摇、搅、兑练熟，不费酒。</dd>
+<dt>谁付钱</dt><dd>学员为证书和真人课付钱；学校为教具付钱；品牌出钱办免费培训。</dd>
+<dt>查到的</dt><dd>葡萄酒证书 WSET 2023/24 学年全球 13.4 万人报<span class="nw">考<sup>41</sup>。</span>中国是它前三大市场之一，大陆 82 家授权机构，学员价一级一千多元、二级约五千元、三级过万；这块近年在<span class="nw">缩<sup>42</sup>。</span>欧洲调酒师学校的线上全套课标价 295.99 美<span class="nw">元<sup>29</sup>。</span></dd></dl>
+<div class="v"><b>我的判断：</b>“能动手”在教学里是实打实的不同。跟学校和老师合作，不自己办学。学校肯为教具出多少，没查到，得去问。</div></div>
+
+<div class="box">
+<p><span class="num">9</span><b>团建、品鉴会、展会。</b>线上团建一起跟着调一杯；展会上摆一块大家能点的屏。美国还有公司在卖线上调酒团建课，一人 35 到 160 美元（只见搜索摘要，未核实）。展会互动屏的预算没查到。碰上了就接，不专门去找。</p>
+<p><span class="num">10</span><b>同一套做法换个品类。</b>威士忌、茶、咖啡、香水，都是要讲解、要挑的东西。一格一格的 3D 柜子、点开看讲解、动手试，这套做法搬得过去。没有直接证据，等酒这边有了案例再说。</p>
+<p>还有一样更远的：用的人多了，哪类口味有人喜欢、家里常备什么酒，会攒成一份数据，品牌会想要。这要先有量，还要守住隐私，现在不排。</p>
+</div>
+<div class="ft"><span>满上 · 用在哪儿，值钱在哪儿</span><span>8 / 14</span></div>
+</section>
+
+<!-- 9 排队 -->
+<section class="p">
+<div class="k">六 · 排个队</div>
+<h2>十个场景放在一张图上</h2>
+<p class="lead">横着看证据有多硬，竖着看一笔钱有多大。</p>
+
+<figure><svg viewBox="0 0 688 400" style="width:100%;display:block" font-family="PingFang SC, Hiragino Sans GB, sans-serif">
+<rect x="120" y="24" width="550" height="96" fill="#f6eef0"/>
+<rect x="300" y="236" width="370" height="120" fill="#f7f1ec"/>
+<text x="662" y="42" font-size="11" fill="#7a202c" text-anchor="end">单笔大，证据还薄</text>
+<text x="662" y="348" font-size="11" fill="#9c4122" text-anchor="end">证据硬，钱小：用来聚人气</text>
+<line x1="120" y1="20" x2="120" y2="356" stroke="#1b1b1a"/><line x1="120" y1="356" x2="672" y2="356" stroke="#1b1b1a"/>
+<g font-size="10.5" fill="#8a8a86" text-anchor="end">
+<text x="112" y="68">一个项目</text><text x="112" y="82">几千到几万</text>
+<text x="112" y="196">一家店一年</text><text x="112" y="210">几百到几千</text>
+<text x="112" y="306">一人一年</text><text x="112" y="320">几十</text></g>
+<g font-size="10.5" fill="#8a8a86" text-anchor="middle"><text x="195" y="374">只有旁证</text><text x="395" y="374">相近的东西有人付钱</text><text x="585" y="374">同样的东西有人付钱</text></g>
+<text x="672" y="394" font-size="10.5" fill="#5a5a57" text-anchor="end">证据有多硬 →</text>
+<text x="124" y="14" font-size="10.5" fill="#5a5a57">↑ 一笔钱有多大</text>
+<g fill="#9c4122">
+<circle cx="585" cy="312" r="12"/><circle cx="430" cy="300" r="12"/><circle cx="185" cy="318" r="12"/><circle cx="365" cy="262" r="12"/>
+<circle cx="440" cy="205" r="12"/><circle cx="355" cy="168" r="12"/><circle cx="195" cy="250" r="12"/><circle cx="205" cy="150" r="12"/></g>
+<g fill="#7a202c"><circle cx="410" cy="75" r="12"/><circle cx="185" cy="70" r="12"/></g>
+<g font-size="11.5" font-weight="600" fill="#fff" text-anchor="middle">
+<text x="585" y="316">1</text><text x="430" y="304">2</text><text x="185" y="322">3</text><text x="410" y="79">4</text><text x="205" y="154">5</text>
+<text x="365" y="266">6</text><text x="440" y="209">7</text><text x="355" y="172">8</text><text x="195" y="254">9</text><text x="185" y="74" font-size="10">10</text></g>
+<g font-size="12.3" fill="#1b1b1a">
+<text x="602" y="316">在家调酒</text><text x="447" y="304">挑酒看酒</text><text x="202" y="322">在法华人和游客</text><text x="427" y="79">品牌做活动</text><text x="222" y="154">酒庄给中国买家看</text>
+<text x="382" y="266">电子酒单</text><text x="457" y="209">网店和酒架</text><text x="372" y="172">调酒教学</text><text x="212" y="254">团建和展会</text><text x="202" y="74">换个品类</text></g>
+</svg>
+<figcaption>位置是我照前三页查到的东西估着摆的。</figcaption></figure>
+
+<h3>怎么用这张图</h3>
+<ul class="sm">
+<li><b>右下角的 1、2、6：</b>证据硬，钱小。用来聚人气，别指望它们养家。</li>
+<li><b>上面的 4、10：</b>钱大，证据还薄。要靠样品和案例去换。</li>
+<li><b>中间一带的 5、7、8：</b>一笔几百到上万，有人在为相近的东西付钱。这几样现在就可以拿着链接去问人。</li>
+<li><b>左下的 3、9：</b>顺手做，不单为它们花力气。</li>
+</ul>
+<p style="font-size:10.8pt;margin-top:4mm">连起来看是一条线：<b>用 1、2 把人聚起来，拿聚起来的人气和做出来的样子，去换 4、5、8 的项目。</b>换不换得来，得先去问。第 11 页按这条线排了近、中、远三步。</p>
+<div class="ft"><span>满上 · 用在哪儿，值钱在哪儿</span><span>9 / 14</span></div>
+</section>
+
+<!-- 10 满上自己 -->
+<section class="p">
+<div class="k">七 · 满上自己</div>
+<h2>手里有什么，缺什么</h2>
+<div class="two" style="margin-top:5mm">
+<div class="col"><h4>有的</h4>
+<div class="it"><b>3D 能动手，浏览器里直接开。</b>不用装应用。这次没搜到带 3D 酒瓶、能倒酒的同类应用。</div>
+<div class="it"><b>三种语言一起出。</b>那家工作室的报价里，每多一种语言加价三到五<span class="nw">成<sup>33</sup>。</span></div>
+<div class="it"><b>内容有量。</b>145 瓶 3D 酒，98 杯配方，1,254 款红酒，44 个国家的产区地图。</div>
+<div class="it"><b>做得便宜。</b>一个人加 AI 做出来的。别人要融资才撑得住的事，这儿有小收入就养得活。</div>
+<div class="it" style="border-bottom:0"><b>给品牌做定制，酒标的麻烦反倒没了。</b>摆的是人家自己的牌子，素材人家给。</div>
+</div>
+<div class="col"><h4>缺的</h4>
+<div class="it"><b>还没人知道。</b>没有访问量，前面的账都是空的。</div>
+<div class="it"><b>没有公司和资质。</b>钱进不来，合同签不了。</div>
+<div class="it"><b>价钱会过期。</b>1,118 款的现价得有人一直更新。</div>
+<div class="it"><b>有没核完的地方。</b>酒标没对过真瓶；法文、英文只冷读了一小半；1,198 款长介绍还没翻。</div>
+<div class="it"><b>只有一个人。</b>接了项目，做得过来的数有限。</div>
+<div class="it" style="border-bottom:0"><b>像游戏。</b>3D 互动天生招孩子，酒类广告偏偏忌讳对着未成年人，见第 12 页。</div>
+</div>
+</div>
+<div class="two" style="margin-top:7mm;gap:4mm">
+<figure><img src="图/fa1-0.jpg" alt="" style="height:50mm;object-fit:cover"><figcaption>首页。白底、留白、宋体标题，这副样子本身就是给品牌看的样品。</figcaption></figure>
+<figure><img src="图/yu.jpg" alt="" style="height:50mm;object-fit:cover;object-position:50% 20%"><figcaption>法文和英文的手机页面。三种语言是现成的。</figcaption></figure>
+</div>
+<p style="font-size:10.8pt;margin-top:6mm">把两边对着看：有的那一栏，是“做东西的本事”；缺的那一栏，是“做买卖的条件”。本事已经在了，条件要一样一样补，头两样是访问量和一个能签合同的名义。</p>
+<div class="ft"><span>满上 · 用在哪儿，值钱在哪儿</span><span>10 / 14</span></div>
+</section>
+
+<!-- 11 商业价值 -->
+<section class="p">
+<div class="k">八 · 商业价值</div>
+<h2>近处问清楚，中间两条腿，远处卖做法</h2>
+<div class="tri" style="margin-top:5mm">
+<div class="n"><h4>近</h4><small>上线后半年</small>
+<p><b>做什么：</b>免费公开上线；装一个不记个人信息的访问统计；酒旁边挂“去买”。同时拿着链接去问五家商家，给其中一家做个小样。</p>
+<p><b>钱：</b>很少。导购每月一百来欧到一千多欧，看来多少人，算法在第 5 页。</p>
+<p><b>要拿到的：</b>两个答案。多少人在用；商家肯不肯为定制版出钱，出多少。</p></div>
+<div class="n"><h4>中</h4><small>半年到一年半</small>
+<p><b>一条腿，个人会员：</b>一年二三十欧，卖“多存几个酒柜、更多配方”。同类都明码标价，证据硬，钱小。</p>
+<p><b>另一条腿，接定制：</b>品牌的互动页，酒商的中文展示页，调酒学校的练习版。我估一单几千到一两万欧：工作室从头做是两万美元<span class="nw">起<sup>33</sup>，</span>满上是在现成的东西上换内容，又没有案例，要价得低一截。钱大，证据薄。</p>
+<p><b>偏重哪条：</b>看近处问出来的结果。</p></div>
+<div class="n"><h4>远</h4><small>一年半以后</small>
+<p><b>做什么：</b>把这套做法换到别的品类；攒下来的口味数据；多家酒商进来的平台。</p>
+<p><b>钱：</b>说不准。这次查不到依据。</p>
+<p><b>自己开店卖酒：</b>不碰。第 3 页倒下的那一排，多半倒在这上头。</p></div>
+</div>
+
+<h3>同样做一年，三条路各挣多少（我的估算）</h3>
+<figure><svg viewBox="0 0 688 172" style="width:100%;display:block" font-family="PingFang SC, Hiragino Sans GB, sans-serif">
+<line x1="250" y1="4" x2="250" y2="164" stroke="#1b1b1a"/>
+<g font-size="12.5" fill="#1b1b1a"><text x="0" y="22">个人会员</text><text x="0" y="62">导购</text><text x="0" y="102">导购</text><text x="0" y="142">定制项目</text></g>
+<g font-size="10" fill="#8a8a86"><text x="0" y="36">1 万人用，1% 付费，一年 25 欧</text><text x="0" y="76">每月 1 万人来</text><text x="0" y="116">每月 10 万人来</text><text x="0" y="156">一年 3 单，一单 5,000 到 15,000 欧</text></g>
+<g fill="#c9a48f"><rect x="250" y="12" width="23" height="18" rx="2"/><rect x="250" y="52" width="13.2" height="18" rx="2"/><rect x="250" y="92" width="132.5" height="18" rx="2"/></g>
+<rect x="250" y="132" width="414" height="18" rx="2" fill="#e9cfc3"/><rect x="250" y="132" width="138" height="18" rx="2" fill="#9c4122"/>
+<g font-size="12" font-weight="600" fill="#5a5a57"><text x="281" y="26">约 2,500 欧</text><text x="271" y="66">约 1,400 欧</text><text x="390" y="106">约 14,400 欧</text></g>
+<text x="398" y="146" font-size="12" font-weight="600" fill="#7a202c">15,000 到 45,000 欧</text>
+</svg>
+<figcaption>全是假设出来的数，只为看出谁大谁小。付费的比例、点击的比例都没有出处。</figcaption></figure>
+
+<h3>一句话说它值多少</h3>
+<p style="font-size:10.9pt">照这次查到的，这类应用很难长成融大钱的平台：融过大钱的两家里，Vivino 此后没公布过收入，Drizly 关了。它长得成的样子是一个花钱很少、自己养得活自己的小买卖；定制那条腿要是问得通，它还是一张能带来活儿的招牌。对一个人做出来的东西，这个结果不差。往上还有没有更大的可能，要等第 13 页那几件事问出结果才说得准。</p>
+<div class="ft"><span>满上 · 用在哪儿，值钱在哪儿</span><span>11 / 14</span></div>
+</section>
+
+<!-- 12 规矩 -->
+<section class="p">
+<div class="k">九 · 规矩</div>
+<h2>查到的规矩</h2>
+<p class="lead" style="font-size:11.3pt;margin-bottom:4mm">这一页只转述官方页面和报道写了什么，不是法律意见。真要开张，得请当地懂行的人看一遍。</p>
+<div class="two">
+<div class="col"><h4>法国</h4>
+<div class="it">网上卖酒算“带走”那一类，要办带走型的卖酒执照，办法是事先申报。晚上十点到早上八点卖，还要另外受<span class="nw">训<sup>46</sup>。</span></div>
+<div class="it">发货只能走“已缴税”。每一单要附一张商业单据，写明是远程销售的应税<span class="nw">酒<sup>47</sup>。</span></div>
+<div class="it">网上可以做酒类广告。不许放在主要给年轻人看的网站和体育组织的网站上，不许弹窗、插<span class="nw">播<sup>48</sup>。</span></div>
+<div class="it">网红带酒也要守这部法（Evin 法）。政府 2024 年底的答复是这么说<span class="nw">的<sup>49</sup>。</span></div>
+<div class="it"><b>没核到的：</b>多少度以上才算；那句健康提示的官方原文；广告里能说哪些内容的清单。那句提示，法文页脚已经放了。</div>
+<div class="it" style="border-bottom:0"><b>没查到的：</b>只挂“去买”、自己不卖，要不要执照。这一条要问。</div>
+</div>
+<div class="col"><h4>中国大陆</h4>
+<div class="it">第一版写过的仍然算数：个人名义卖不了酒；微信小店的酒类只收企业店；带购买链接的测评要标“广告”；不许向未成年人卖酒。</div>
+<div class="it">抖音开酒类店只收企业，保证金 15 万元。知名白酒牌子还要一级授权；要授权的牌子有多少个，两篇报道说的不一样，一篇 15 个，一篇 27 <span class="nw">个<sup>50, 51</sup>。</span></div>
+<div class="it"><b>没查到的：</b>京东联盟、淘宝联盟的酒类分成；小红书、微信小程序对酒类内容的规定。</div>
+<h4 style="margin-top:5mm">英国、苹果商店</h4>
+<div class="it">英国：看的人里未成年超过四分之一的地方，不许投酒类广告；广告不许特别招未成年人喜<span class="nw">欢<sup>52</sup>。</span></div>
+<div class="it" style="border-bottom:0">苹果商店审核指南第 1.4.3 条写明禁止的，是鼓励多喝、鼓励未成年人喝的应用；这次读到的部分里，没见到禁止酒类应用的<span class="nw">话<sup>53</sup>。</span></div>
+</div>
+</div>
+<div class="q">法国、英国、中国、苹果商店，四处的规矩有一条是一样的：别对着未成年人。</div>
+<h3 style="margin-top:3mm">对满上要紧的三条</h3>
+<ul class="sm">
+<li><b>公开上线以前，</b>进门的年龄确认、每页的理性饮酒提示要配齐。</li>
+<li><b>3D 互动像游戏。</b>画面和文案都别往孩子喜欢的样子上做。这一条各国的规矩是一个方向。</li>
+<li><b>接法国品牌的活以前，</b>把“广告里能说什么”的清单弄到手，照着写文案。</li>
+</ul>
+<div class="ft"><span>满上 · 用在哪儿，值钱在哪儿</span><span>12 / 14</span></div>
+</section>
+
+<!-- 13 没查到 -->
+<section class="p">
+<div class="k">十 · 空白</div>
+<h2>没查到的，和该去问谁</h2>
+<div class="two" style="margin-top:5mm">
+<div class="col"><h4>这次没查到的</h4>
+<div class="it">酒类品牌付给外面的调酒工具多少钱。没有公开的例子。</div>
+<div class="it">调酒学校、酒店管理专业肯为教具出多少。</div>
+<div class="it">展会互动屏、酒庄互动展项的预算。</div>
+<div class="it">去法国酒庄的中国游客有多少。</div>
+<div class="it">京东、淘宝联盟的酒类分成；法国各家网店的分成。</div>
+<div class="it">点了“去买”以后，有多少人真下单。</div>
+<div class="it">小红书、抖音上“在家调酒”到底多热。有报道说上百亿次浏览，原文没能打开核实。</div>
+<div class="it" style="border-bottom:0">带 3D 的调酒应用，是没人做，还是做了没人要。这次分不出来。</div>
+</div>
+<div class="col"><h4>三件花不了什么钱的事</h4>
+<div class="it"><span class="num">1</span><b>上线以后看三个月的数。</b><br>每月来多少人，哪些酒点得多，“去买”点了几次。导购那张表里我假设的两个比例，就换成真的了。</div>
+<div class="it"><span class="num">2</span><b>拿现在的链接去问五个人。</b><br>一家酒商，一家酒庄，一家酒吧，一所调酒学校，一个品牌或进口商的人。只问两句：换成你们的酒，你要不要？肯出多少？</div>
+<div class="it" style="border-bottom:0"><span class="num">3</span><b>给其中一家做一个小样。</b><br>免费或者低价，换一个讲得出去的案例。有了头一个案例，后面的价才开得上去。</div>
+</div>
+</div>
+<h3>第一版留给你定的四件事，这次查完我的看法</h3>
+<table>
+<tr><th style="width:38mm">要定的事</th><th>查完以后我的看法</th></tr>
+<tr><td><b>在哪经营、给谁看</b></td><td>中国那头大盘在跌，规矩紧；法国那头酒庄日子难，可中文资料少、来旅游的人多。两头都能起步，从你人在的那头做起省事。</td></tr>
+<tr><td><b>用什么名义</b></td><td>接定制的活，得有一个能开票、能签合同的主体，这一步绕不开。按常理它比卖酒的资质简单，具体要问。</td></tr>
+<tr><td><b>先走哪条路</b></td><td>第一版建议“导购，加上给卖酒的做页面”。查完以后：导购降成配角；“做页面”先别当成收入，先当成要去问的问题；个人会员提到“有了人气就试”。第一版的第三步是自己开店，现在不碰。</td></tr>
+<tr><td><b>碰不碰货</b></td><td>不碰。</td></tr>
+</table>
+<div class="ft"><span>满上 · 用在哪儿，值钱在哪儿</span><span>13 / 14</span></div>
+</section>
+
+<!-- 14 出处 -->
+<section class="p">
+<div class="k">出处</div>
+<h2 style="font-size:20pt">数字是从哪儿来的</h2>
+<p class="note" style="margin-bottom:4mm">下面每一条都是打开过网页、看到了那个数的。点得开。带“转述”的，是没能打开原机构的页面，看的是转述它的报道。完整的研究底稿另有一份，里面还有没用进正文的资料。</p>
+<div class="src">
+<h5>大盘</h5>
+<p>1　IWSR 新闻稿：2025 年各类酒的涨跌、十年预测　<a href="https://www.theiwsr.com/insight/press-release/global-beverage-alcohol-to-drop-further-before-recovering/">theiwsr.com</a></p>
+<p>2　Drinks Intel 转述 IWSR：网上卖酒　<a href="https://drinks-intel.com/cross-category/e-commerce-set-to-outpace-alcohol-growth-to-2030-as-beer-leads-the-way-consumer-intel/">drinks-intel.com</a></p>
+<p>3　Yahoo Finance 转述 OIV：2025 年世界葡萄酒消费　<a href="https://finance.yahoo.com/markets/commodities/articles/wine-consumption-fell-again-2025-111527712.html">finance.yahoo.com</a></p>
+<p>4　China Briefing：2025 年中国进口葡萄酒　<a href="https://www.china-briefing.com/news/chinas-wine-market-2026-import-data-european-producers/">china-briefing.com</a></p>
+<p>5　Vinetur：2024 年中国进口葡萄酒　<a href="https://www.vinetur.com/en/2025022785244/china-s-wine-import-value-jumps-nearly-40.html">vinetur.com</a></p>
+<p>6　Pleinchamp 转述 FEVS：2025 年法国酒出口　<a href="https://www.pleinchamp.com/actualite/en-2025-les-exportations-de-vins-et-spiritueux-en-recul-de-7-9-a-14-3-milliards-d-euros">pleinchamp.com</a></p>
+<p>7　中证网：2025 年 1 至 10 月白酒产量　<a href="https://cs.com.cn/cj2020/202512/t20251202_6526178.html">cs.com.cn</a></p>
+<p>8　东方财富：2026 年前三季度白酒上市公司　<a href="https://finance.eastmoney.com/a/202611033920496031.html">eastmoney.com</a></p>
+<p>9　Gallup：2026 年美国成年人喝酒的比例　<a href="https://news.gallup.com/poll/713534/americans-drinking-remains-at-record-low.aspx">gallup.com</a></p>
+<p>10　Vinetur 转述 Altares：法国葡萄酒业破产程序　<a href="https://www.vinetur.com/en/2025071789765/french-wine-sector-sees-surge-in-business-failures-as-small-producers-face-mounting-financial-pressure.html">vinetur.com</a></p>
+<h5>同行</h5>
+<p>11　Vinetur：Wine-Searcher 被收购、自报规模　<a href="https://www.vinetur.com/en/20260520100970/french-billionaire-buys-wine-searcher.html">vinetur.com</a></p>
+<p>12　Vivino 官网　<a href="https://www.vivino.com/en/about">vivino.com</a></p>
+<p>13　TechCrunch：Vivino 2021 年融资　<a href="https://techcrunch.com/2021/02/03/vivino-raises-155-million-for-wine-recommendation-and-marketplace-app">techcrunch.com</a></p>
+<p>14　CellarTracker 价目　<a href="https://www.cellartracker.com/pricing/">cellartracker.com</a></p>
+<p>15　PR Newswire：Wine Folly+　<a href="https://www.prnewswire.com/news-releases/wine-folly-expands-its-wine-education-offerings-with-the-launch-of-wine-folly-subscription-302330652.html">prnewswire.com</a></p>
+<p>16　iDealwine：2025 年业绩，公司自报　<a href="https://www.idealwine.net/2025-une-nouvelle-annee-record-pour-idealwine-et-les-encheres-de-vin/">idealwine.net</a></p>
+<p>17　TechCrunch：Drizly 关停　<a href="https://techcrunch.com/2024/01/16/uber-is-closing-alcohol-delivery-service-drizly-three-years-after-acquistion">techcrunch.com</a></p>
+<p>18　Just Drinks：Drinks&amp;Co 关停　<a href="https://www.just-drinks.com/?p=153004">just-drinks.com</a></p>
+<p>19　界面新闻：红酒世界　<a href="https://m.jiemian.com/article/14263136.html">jiemian.com</a></p>
+<p>20　界面新闻：醉鹅娘，销售为经销商口径的估计　<a href="https://m.jiemian.com/article/15063284.html">jiemian.com</a></p>
+<p>21　虎嗅：酒便利　<a href="https://m.huxiu.com/article/4856267.html">huxiu.com</a></p>
+<p>22　新浪财经：华致酒行　<a href="https://cj.sina.com.cn/articles/view/5617041192/14ecd3f2802001m8ms">sina.com.cn</a></p>
+<p>23　虎嗅：海伦司　<a href="https://m.huxiu.com/article/4848842.html">huxiu.com</a></p>
+<p>24　钛媒体：巽风数字世界　<a href="https://www.tmtpost.com/6375870.html">tmtpost.com</a></p>
+<p>25　Difford's Guide 广告合作页　<a href="https://www.diffordsguide.com/g/1097/diffords-guide/advertising-on-diffords-guide">diffordsguide.com</a></p>
+<h5>价钱</h5>
+<p>26　Difford's Guide 会员页　<a href="https://www.diffordsguide.com/g/1263/membership/premium">diffordsguide.com</a></p>
+<p>27　App Store：Cocktail Flow　<a href="https://apps.apple.com/us/app/-/id486811622">apps.apple.com</a></p>
+<p>28　App Store：Make Me a Cocktail　<a href="https://apps.apple.com/gb/app/make-me-a-cocktail/id1541820377">apps.apple.com</a></p>
+<p>29　European Bartender School 线上课　<a href="https://www.barschool.net/courses/online-bartending-course">barschool.net</a></p>
+<p>30　tool-advisor：法国电子菜单工具比价　<a href="https://www.tool-advisor.fr/logiciel-de-caisse/comparatif/menu-digital-restaurant/">tool-advisor.fr</a></p>
+<p>31　Commerce7 价目　<a href="https://commerce7.com/pricing">commerce7.com</a></p>
+<p>32　Zakeke 价目　<a href="https://admin.zakeke.com/en-US/pricing">zakeke.com</a></p>
+<p>33　Utsubo 工作室的报价指南，卖方自己写的　<a href="https://www.utsubo.com/blog/premium-website-cost-budget-guide">utsubo.com</a></p>
+<p>34　Shopify 更新说明，“94%”的出处　<a href="https://changelog.shopify.com/posts/shop-adds-3d-and-augmented-reality-ar-previews">changelog.shopify.com</a></p>
+<p>35　Shopify：两个商家案例　<a href="https://www.shopify.com/enterprise/augmented-reality-ecommerce-shopping">shopify.com</a></p>
+<p>36　Tradedoubler：Vinatis UK 的分成　<a href="https://directory.tradedoubler.com/en/programs/353828-Vinatis-UK">tradedoubler.com</a></p>
+<p>37　Millésima USA 联盟计划　<a href="https://www.millesima-usa.com/affiliation-program.html">millesima-usa.com</a></p>
+<p>38　Siècle Digital 转述 Fevad：法国电商平均一单　<a href="https://siecledigital.fr/2025/09/18/e-commerce-les-ventes-en-ligne-repartent-a-la-hausse-malgre-un-panier-moyen-en-baisse/">siecledigital.fr</a></p>
+<h5>品牌、教学、旅游</h5>
+<p>39　Diageo 新闻稿：What's Your Cocktail 和 What's Your Whisky　<a href="https://www.diageo.com/en/news-and-media/press-releases/2024/diageo-expands-flavour-profiling-capabilities-into-cocktails-including-the-launch-of-what-s-your">diageo.com</a></p>
+<p>40　Diageo：World Class　<a href="https://www.diageo.com/en/news-and-media/stories/2026/raising-the-bar-how-world-class-shapes-a-vibrant-hospitality-industry">diageo.com</a></p>
+<p>41　Wine Industry Advisor：WSET 考生数　<a href="https://wineindustryadvisor.com/2024/09/18/rise-in-number-of-diploma-students-as-wset-celebrates-55th-anniversary/">wineindustryadvisor.com</a></p>
+<p>42　Vino Joy：WSET 在中国　<a href="https://vino-joy.com/2025/03/04/wset-slashes-fees-in-china-as-wine-education-market-shrinks/">vino-joy.com</a></p>
+<p>43　Pleinchamp 转述 Atout France：法国葡萄酒旅游　<a href="https://www.pleinchamp.com/actualite/la-france-a-accueilli-12-millions-d-aenotouristes-en-2023">pleinchamp.com</a></p>
+<p>44　Harpers：波尔多葡萄酒城 2025 年　<a href="https://harpers.co.uk/news/fullstory.php/aid/35311/Cit_E9_du_Vin_takes_stock_as_it_enters_10th_anniversary_year.html">harpers.co.uk</a></p>
+<p>45　FranceAgriMer：向欧盟以外市场推广的补贴，2026 年征集　<a href="https://www.franceagrimer.fr/aides/promotion-pays-tiers-appel-projets-2026">franceagrimer.fr</a></p>
+<h5>规矩</h5>
+<p>46　法国政府企业服务网：卖酒的执照　<a href="https://entreprendre.service-public.gouv.fr/vosdroits/F22379?language=fr">entreprendre.service-public.gouv.fr</a></p>
+<p>47　法国海关：网上卖酒的申报　<a href="https://www.douane.gouv.fr/demarche/declarer-vos-ventes-en-ligne-dalcool-ou-boissons-alcooliques-vente-distance-vad">douane.gouv.fr</a></p>
+<p>48　公共卫生法典 L3323-2，非官方英译　<a href="https://french-business-law.com/french-legislation-art/article-l3323-2-of-the-french-public-health-code">french-business-law.com</a></p>
+<p>49　法国国民议会：书面质询 1571 号的政府答复　<a href="https://questions.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE1571">assemblee-nationale.fr</a></p>
+<p>50　钛媒体：抖音酒类开店规则　<a href="https://www.tmtpost.com/7177524.html">tmtpost.com</a></p>
+<p>51　网易：抖音酒类开店规则，另一种说法　<a href="https://www.163.com/dy/article/ISI343D305429OWB.html">163.com</a></p>
+<p>52　英国广告标准局：广告守则第 18 节　<a href="https://www.asa.org.uk/advertising-codes/non-broadcast-html/section-18-alcohol.aspx">asa.org.uk</a></p>
+<p>53　苹果 App Store 审核指南　<a href="https://developer.apple.com/app-store/review/guidelines/">developer.apple.com</a></p>
+</div>
+<p class="note" style="margin-top:5mm">中国大陆卖酒的规矩（第 12 页右栏头一条）出自 12 月 23 日的那次调研，在项目里的“最终方案 / 附录 / D1”。</p>
+<div class="ft"><span>满上 · 用在哪儿，值钱在哪儿</span><span>14 / 14</span></div>
+</section>
+
+<script>
+window.addEventListener('load',function(){var r=[];document.querySelectorAll('.p').forEach(function(s,i){var ft=s.querySelector('.ft');var lim=ft?ft.getBoundingClientRect().top:s.getBoundingClientRect().bottom;var mx=0;Array.prototype.forEach.call(s.children,function(e){if(e!==ft&&!e.classList.contains('d')){mx=Math.max(mx,e.getBoundingClientRect().bottom)}});r.push(i+':'+Math.round((lim-mx)/3.78))});document.body.setAttribute('data-fit',r.join(' '))});
+</script>
+</body></html>

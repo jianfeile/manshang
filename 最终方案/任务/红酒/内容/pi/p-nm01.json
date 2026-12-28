@@ -1,0 +1,276 @@
+[
+ {
+  "id": "w-roumier-chambolle",
+  "seq": null,
+  "zh": "卢米 香波-慕西尼",
+  "aka": [
+   "卢米埃",
+   "乔治卢米",
+   "Roumier"
+  ],
+  "name": "Domaine Georges Roumier Chambolle-Musigny",
+  "maker": "Domaine Georges Roumier",
+  "reg": "fr-bourgogne-chambolle",
+  "where": "法国 > 勃艮第 > 夜丘 > 香波-慕西尼",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "名庄",
+  "cls": "村级",
+  "why": "香波村最难买的名字之一，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-mugnier-marechale",
+  "seq": null,
+  "zh": "慕尼耶 元帅园",
+  "aka": [
+   "慕尼尔",
+   "穆尼尔",
+   "Mugnier"
+  ],
+  "name": "Jacques-Frédéric Mugnier Nuits-Saint-Georges 1er Cru Clos de la Maréchale Monopole",
+  "maker": "Domaine Jacques-Frédéric Mugnier",
+  "reg": "fr-bourgogne-nsg",
+  "where": "法国 > 勃艮第 > 夜丘 > 夜-圣乔治",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "名庄",
+  "cls": "一级园",
+  "why": "这块地租给别家几十年，2004 年才收回来自己酿，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-grivot-vosne",
+  "seq": null,
+  "zh": "格里沃 沃恩-罗曼尼",
+  "aka": [
+   "让格里沃",
+   "Grivot"
+  ],
+  "name": "Domaine Jean Grivot Vosne-Romanée",
+  "maker": "Domaine Jean Grivot",
+  "reg": "fr-bourgogne-vosne",
+  "where": "法国 > 勃艮第 > 夜丘 > 沃恩-罗曼尼",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "名庄",
+  "cls": "村级",
+  "why": "沃恩村老庄",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-lamarche-grande-rue",
+  "seq": null,
+  "zh": "拉玛舍 大街园",
+  "aka": [
+   "拉马尔什",
+   "拉马舍",
+   "Lamarche"
+  ],
+  "name": "Domaine Nicole Lamarche La Grande Rue Grand Cru Monopole",
+  "maker": "Domaine Nicole Lamarche",
+  "reg": "fr-bourgogne-la-grande-rue",
+  "where": "法国 > 勃艮第 > 夜丘 > 大街园",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "名庄",
+  "cls": "特级园",
+  "why": "夹在康帝和踏雪中间的一长条，全归这一家；1992 年才升特级，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-cathiard-vosne",
+  "seq": null,
+  "zh": "卡蒂亚 沃恩-罗曼尼 奥尔沃",
+  "aka": [
+   "卡西亚德",
+   "西尔万卡蒂亚",
+   "En Orveaux",
+   "Cathiard"
+  ],
+  "name": "Domaine Sylvain Cathiard Vosne-Romanée 1er Cru En Orveaux",
+  "maker": "Domaine Sylvain Cathiard",
+  "reg": "fr-bourgogne-vosne",
+  "where": "法国 > 勃艮第 > 夜丘 > 沃恩-罗曼尼",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "名庄",
+  "cls": "一级园",
+  "why": "产量小，价钱这些年翻得快，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-arnoux-lachaux",
+  "seq": null,
+  "zh": "阿诺-拉夏 夜-圣乔治 普瓦塞",
+  "aka": [
+   "阿诺拉夏",
+   "阿尔努",
+   "Les Poisets"
+  ],
+  "name": "Domaine Arnoux-Lachaux Nuits-Saint-Georges Les Poisets",
+  "maker": "Domaine Arnoux-Lachaux",
+  "reg": "fr-bourgogne-nsg",
+  "where": "法国 > 勃艮第 > 夜丘 > 夜-圣乔治",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "名庄",
+  "cls": "村级",
+  "why": "葡萄藤不剪尖，留得很高，要核；产区看挑的那款挂",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-emmanuel-rouget",
+  "seq": null,
+  "zh": "胡杰 埃雪索",
+  "aka": [
+   "伊曼纽尔胡杰",
+   "胡格",
+   "Rouget"
+  ],
+  "name": "Emmanuel Rouget Échezeaux Grand Cru",
+  "maker": "Domaine Emmanuel Rouget",
+  "reg": "fr-bourgogne-echezeaux",
+  "where": "法国 > 勃艮第 > 夜丘 > 沃恩-罗曼尼 > 埃雪索",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "名庄",
+  "cls": "特级园",
+  "why": "亨利·贾耶的外甥，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-eugenie-vosne",
+  "seq": null,
+  "zh": "欧仁妮 沃恩-罗曼尼",
+  "aka": [
+   "尤金妮",
+   "Eugénie"
+  ],
+  "name": "Domaine d’Eugénie Vosne-Romanée",
+  "maker": "Domaine d’Eugénie",
+  "reg": "fr-bourgogne-vosne",
+  "where": "法国 > 勃艮第 > 夜丘 > 沃恩-罗曼尼",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "名庄",
+  "cls": "村级",
+  "why": "拉图东家 2006 年买下的老庄，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-hudelot-noellat",
+  "seq": null,
+  "zh": "乌德罗-诺拉 香波-慕西尼",
+  "aka": [
+   "于德洛诺拉",
+   "Hudelot"
+  ],
+  "name": "Domaine Hudelot-Noëllat Chambolle-Musigny",
+  "maker": "Domaine Hudelot-Noëllat",
+  "reg": "fr-bourgogne-chambolle",
+  "where": "法国 > 勃艮第 > 夜丘 > 香波-慕西尼",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "代表",
+  "cls": "村级",
+  "why": "香波和沃恩两头都有好地，产区看挑的那款挂",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-mugneret-gibourg-ruchottes",
+  "seq": null,
+  "zh": "慕吉兰-吉布 卢索-香贝丹",
+  "aka": [
+   "吉布尔",
+   "慕尼尔吉布",
+   "Mugneret-Gibourg"
+  ],
+  "name": "Domaine Georges Mugneret-Gibourg Ruchottes-Chambertin Grand Cru",
+  "maker": "Domaine Georges Mugneret-Gibourg",
+  "reg": "fr-bourgogne-ruchottes-chambertin",
+  "where": "法国 > 勃艮第 > 夜丘 > 卢索-香贝丹",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "名庄",
+  "cls": "特级园",
+  "why": "母女姐妹接手的庄，要核；这块地上还没有酒",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-dujac-clos-saint-denis",
+  "seq": null,
+  "zh": "杜雅克 圣丹尼园",
+  "aka": [
+   "圣德尼园",
+   "Dujac",
+   "Clos Saint-Denis"
+  ],
+  "name": "Domaine Dujac Clos Saint-Denis Grand Cru",
+  "maker": "Domaine Dujac",
+  "reg": "fr-bourgogne-clos-saint-denis",
+  "where": "法国 > 勃艮第 > 夜丘 > 圣丹尼园",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "名庄",
+  "cls": "特级园",
+  "why": "地图上这块特级园还没有酒",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-vougeraie-clos-du-prieure",
+  "seq": null,
+  "zh": "伏旧雷 修院园",
+  "aka": [
+   "小修院园",
+   "Clos du Prieuré",
+   "Vougeraie"
+  ],
+  "name": "Domaine de la Vougeraie Vougeot Clos du Prieuré Monopole Rouge",
+  "maker": "Domaine de la Vougeraie",
+  "reg": "fr-bourgogne-vougeot",
+  "where": "法国 > 勃艮第 > 夜丘 > 伏旧",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "代表",
+  "cls": "村级",
+  "why": "伏旧村里不在特级园那圈墙里的酒",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ }
+]

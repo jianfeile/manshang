@@ -1,0 +1,1 @@
+for (const [k, col] of [['zt_a-main', '#fdfcf8'], ['zt_b-main', '#f2e6c8']]) ART.add(k, 400, 400, (c, w, h) => { ART.fill(c, col, 0, 0, w, h); ART.box(c, 30, 30, w - 60, h - 60, { st: 6, stc: '#b5532e' }); });

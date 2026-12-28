@@ -1,0 +1,207 @@
+[
+ {
+  "id": "w-mondavi-private-selection-cabernet",
+  "seq": null,
+  "zh": "蒙大菲 私家精选 赤霞珠",
+  "aka": [],
+  "name": "Robert Mondavi Private Selection Cabernet Sauvignon",
+  "maker": "Robert Mondavi Private Selection",
+  "reg": "us-ca",
+  "where": "美国 > 加利福尼亚",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "grapesFrom": "网页",
+  "tier": "平价",
+  "cls": "",
+  "why": "蒙大菲便宜的那条线，国内买得到，京东有卖",
+  "band": "cn100?",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内在卖",
+  "zhFrom": "网页",
+  "seen": [
+   "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&page=2",
+   "https://finance.yahoo.com/news/30-most-popular-wine-brands-164859853.html"
+  ]
+ },
+ {
+  "id": "w-beringer-founders-estate-merlot",
+  "seq": null,
+  "zh": "贝灵哲 创始者庄园 梅洛",
+  "aka": [],
+  "name": "Beringer Founders' Estate Merlot",
+  "maker": "Beringer",
+  "reg": "us-ca",
+  "where": "美国 > 加利福尼亚",
+  "grapes": [
+   "梅洛"
+  ],
+  "grapesFrom": "网页",
+  "tier": "平价",
+  "cls": "",
+  "why": "国内买得到的便宜加州梅洛，京东有卖",
+  "band": "cn100?",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内在卖",
+  "zhFrom": "网页",
+  "seen": [
+   "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=贝灵哲（Beringer）",
+   "https://www.jd.com/tupian/12259440cf5276d4e5467.html?sort_type=sort_good_desc&extAttrValue=expand_name,@211030::19133&electedExtAttrSet=19133,"
+  ]
+ },
+ {
+  "id": "w-meiomi-pinot-noir",
+  "seq": null,
+  "zh": "美欧米 黑皮诺",
+  "aka": [],
+  "name": "Meiomi Pinot Noir",
+  "maker": "Meiomi",
+  "reg": "us-ca",
+  "where": "美国 > 加利福尼亚",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "grapesFrom": "网页",
+  "tier": "常见",
+  "cls": "",
+  "why": "又浓又圆的加州黑皮诺路子，牌子很红；国内没查到在卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "自译或凭记忆",
+  "seen": [
+   "https://www.meiomi.com/our-wines"
+  ]
+ },
+ {
+  "id": "w-a-to-z-pinot-noir",
+  "seq": null,
+  "zh": "A to Z 黑皮诺",
+  "aka": [],
+  "name": "A to Z Wineworks Oregon Pinot Noir",
+  "maker": "A to Z Wineworks",
+  "reg": "us-or",
+  "where": "美国 > 俄勒冈",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "grapesFrom": "网页",
+  "tier": "常见",
+  "cls": "",
+  "why": "便宜好买的俄勒冈黑皮诺，官网在列；国内没查到在卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "网页",
+  "seen": [
+   "https://www.atozwineworks.com/"
+  ]
+ },
+ {
+  "id": "w-erath-pinot-noir",
+  "seq": null,
+  "zh": "伊拉斯 黑皮诺",
+  "aka": [],
+  "name": "Erath Oregon Pinot Noir",
+  "maker": "Erath",
+  "reg": "us-or",
+  "where": "美国 > 俄勒冈",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "grapesFrom": "网页",
+  "tier": "常见",
+  "cls": "",
+  "why": "俄勒冈的老酒庄，入门款，官网有 2022 年份；国内没查到在卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "自译或凭记忆",
+  "seen": [
+   "https://www.erath.com/"
+  ]
+ },
+ {
+  "id": "w-k-vintners-powerline-syrah",
+  "seq": null,
+  "zh": "K 酒庄 动力线 西拉",
+  "aka": [],
+  "name": "K Vintners Powerline Estate Syrah",
+  "maker": "K Vintners",
+  "reg": "us-wa-wallawalla",
+  "where": "美国 > 华盛顿州 > 哥伦比亚谷 > 瓦拉瓦拉谷",
+  "grapes": [
+   "西拉"
+  ],
+  "grapesFrom": "网页",
+  "tier": "代表",
+  "cls": "",
+  "why": "华盛顿州西拉的样子，2014 年份是 Wine Spectator 2017 年度第 2；国内没查到在卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "自译或凭记忆",
+  "seen": [
+   "https://top100.winespectator.com/2017/wine/2-k/"
+  ]
+ },
+ {
+  "id": "w-caymus-napa-cabernet",
+  "seq": null,
+  "zh": "佳慕 纳帕谷 赤霞珠",
+  "aka": [],
+  "name": "Caymus Vineyards Napa Valley Cabernet Sauvignon",
+  "maker": "Caymus Vineyards",
+  "reg": "us-napa",
+  "where": "美国 > 加利福尼亚 > 纳帕谷",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "grapesFrom": "网页",
+  "tier": "名庄",
+  "cls": "",
+  "why": "又熟又圆的纳帕路子，好懂，京东有 2022 年份；这家两次拿过 Wine Spectator 年度头名",
+  "band": "",
+  "note": "还有一款写“加州”的佳慕，加拿大的价目表上比纳帕谷这款便宜，买的时候看清产地。",
+  "sure": "查过",
+  "sale": "国内在卖",
+  "zhFrom": "网页",
+  "seen": [
+   "https://www.jd.com/tupian/12259440cf5276d4e5467.html?sort_type=sort_good_desc&extAttrValue=expand_name,@211030::19133&electedExtAttrSet=19133,",
+   "https://en.wikipedia.org/wiki/Caymus_Vineyards",
+   "https://www.caymus.com/"
+  ]
+ },
+ {
+  "id": "w-silver-oak-napa",
+  "seq": null,
+  "zh": "银色橡树 纳帕谷 赤霞珠",
+  "aka": [],
+  "name": "Silver Oak Napa Valley Cabernet Sauvignon",
+  "maker": "Silver Oak",
+  "reg": "us-napa",
+  "where": "美国 > 加利福尼亚 > 纳帕谷",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "grapesFrom": "网页",
+  "tier": "名庄",
+  "cls": "",
+  "why": "这家只做赤霞珠，这是纳帕谷那一款，官网有 2019 年份；国内没查到在卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "网页",
+  "seen": [
+   "https://www.silveroak.com/",
+   "https://en.wikipedia.org/wiki/Silver_Oak_Cellars"
+  ]
+ }
+]

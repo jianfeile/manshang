@@ -1,0 +1,7 @@
+/* 我自己看图用：MS_PORT=18792 node kan.mjs <图名> <款,逗号> <放大> <窗宽> <窗高> [年份|-|KONG] [左移] [上移] [dpr]
+   年份 KONG = 空字符串。左移、上移是滚到哪儿 */
+import { ui } from '../../../../../最终方案/工具/逐瓶复查/公用.mjs';
+const [pre, ids = '', z = '1.4', w = '1500', h = '1000', vin = '-', sx = '0', sy = '0', dpr = '1.5'] = process.argv.slice(2);
+const js = `const V=${JSON.stringify(vin)}; if (V !== '-') { const g = document.getElementById('g'); g.innerHTML = ''; for (const id of ${JSON.stringify(ids.split(',').filter(Boolean))}) { const o = TAG.Z[id], v = V === 'KONG' ? '' : V; for (const [k, W] of [[id, o.w || 7.9], ...(o.more || []).map(m => [id + '~' + m.id, m.w])]) { TAG.add(k, { ...TAG.get(k), vin: v }); const c = TAG.draw(k + '@'); c.style.width = W * 40 * ${z} + 'px'; const d = document.createElement('div'); d.append(c, k); g.append(d); } } } scrollTo(${sx}, ${sy}); return { err: window.ERR, n: document.querySelectorAll('canvas').length, 宽: document.documentElement.scrollWidth, 高: document.body.scrollHeight };`;
+const r = await ui({ w: +w, h: +h, mobile: false, dpr: +dpr, url: `/dev/out/biao/index.html?f=b3&only=${ids}&z=${z}`, timeout: 120000, steps: [{ until: 'window.OK===1', ms: 40000 }, { ev: `const a = document.body.style.width = 'max-content'; return 1;` }, { ev: js }, { wait: 400 }, { shot: `${pre}.jpg` }] });
+console.log(JSON.stringify(r.out.filter(x => x && x.ev !== undefined || x && x.error)), (r.logs || []).slice(0, 5));

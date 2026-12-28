@@ -1,0 +1,196 @@
+[
+ {
+  "id": "w-felluga-vertigo",
+  "seq": null,
+  "zh": "里维奥费鲁伽 眩晕",
+  "aka": [],
+  "name": "Livio Felluga Vertigo",
+  "maker": "Livio Felluga",
+  "reg": "it-friuli",
+  "where": "意大利 > 弗留利-威尼斯朱利亚",
+  "grapes": [
+   "梅洛",
+   "赤霞珠"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "弗留利的老牌大庄，瓶上印着老地图",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-cialla-schioppettino",
+  "seq": null,
+  "zh": "切拉 斯奇派蒂诺",
+  "aka": [],
+  "name": "Ronchi di Cialla Schioppettino di Cialla",
+  "maker": "Ronchi di Cialla",
+  "reg": "it-friuli",
+  "where": "意大利 > 弗留利-威尼斯朱利亚",
+  "grapes": [
+   "斯奇派蒂诺"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "把快绝种的本地葡萄救回来的那家",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-cretes-torrette",
+  "seq": null,
+  "zh": "莱克雷特 托雷特",
+  "aka": [],
+  "name": "Les Crêtes Torrette",
+  "maker": "Les Crêtes",
+  "reg": "it-aosta",
+  "where": "意大利 > 瓦莱达奥斯塔",
+  "grapes": [
+   "小胭脂红"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "阿尔卑斯山里的小产区，也可以换 Grosjean",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-terre-bianche-rossese",
+  "seq": null,
+  "zh": "白土庄 多尔切阿夸",
+  "aka": [],
+  "name": "Terre Bianche Rossese di Dolceacqua",
+  "maker": "Terre Bianche",
+  "reg": "it-liguria",
+  "where": "意大利 > 利古里亚",
+  "grapes": [
+   "罗塞思"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "利古里亚最有名的红",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-cesari-liano",
+  "seq": null,
+  "zh": "翁贝托切萨里 利亚诺",
+  "aka": [],
+  "name": "Umberto Cesari Liano",
+  "maker": "Umberto Cesari",
+  "reg": "it-emilia-romagna",
+  "where": "意大利 > 艾米利亚-罗马涅",
+  "grapes": [
+   "桑娇维塞",
+   "赤霞珠"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "罗马涅卖得最广的红之一",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-umani-ronchi-cumaro",
+  "seq": null,
+  "zh": "乌曼尼隆基 库马罗",
+  "aka": [],
+  "name": "Umani Ronchi Cùmaro Conero Riserva",
+  "maker": "Umani Ronchi",
+  "reg": "it-marche",
+  "where": "意大利 > 马尔凯",
+  "grapes": [
+   "蒙特布查诺"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "科内罗山的代表",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-velenosi-roggio",
+  "seq": null,
+  "zh": "维勒诺西 菲拉雷",
+  "aka": [],
+  "name": "Velenosi Roggio del Filare Rosso Piceno Superiore",
+  "maker": "Velenosi",
+  "reg": "it-marche",
+  "where": "意大利 > 马尔凯",
+  "grapes": [
+   "蒙特布查诺",
+   "桑娇维塞"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "皮切诺红的代表",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-cotarella-montiano",
+  "seq": null,
+  "zh": "科塔雷拉 蒙蒂亚诺",
+  "aka": [],
+  "name": "Famiglia Cotarella Montiano",
+  "maker": "Famiglia Cotarella",
+  "reg": "it-lazio",
+  "where": "意大利 > 拉齐奥",
+  "grapes": [
+   "梅洛"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "罗马附近最有名的梅洛；也可以换成一款切萨内赛",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-dimajo-norante",
+  "seq": null,
+  "zh": "迪马约诺兰特 拉米泰洛",
+  "aka": [],
+  "name": "Di Majo Norante Ramitello Biferno Rosso",
+  "maker": "Di Majo Norante",
+  "reg": "it-molise",
+  "where": "意大利 > 莫利塞",
+  "grapes": [
+   "蒙特布查诺",
+   "艾格尼科"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "莫利塞几乎只有它出得了远门，两款挑好查的那款",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-elena-fucci-titolo",
+  "seq": null,
+  "zh": "埃琳娜福奇 蒂托洛",
+  "aka": [],
+  "name": "Elena Fucci Titolo Aglianico del Vulture",
+  "maker": "Elena Fucci",
+  "reg": "it-basilicata",
+  "where": "意大利 > 巴西利卡塔",
+  "grapes": [
+   "艾格尼科"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "火山坡上的艾格尼科",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ }
+]

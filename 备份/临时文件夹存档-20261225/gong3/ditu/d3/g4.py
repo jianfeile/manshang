@@ -1,0 +1,52 @@
+# 第四刀：骨架和样式
+import re
+def load(p): return open('旧-0600/'+p,encoding='utf-8').read()
+def mk(p,reps):
+    s=load(p)
+    for a,b in reps:
+        assert s.count(a)==1,(p,s.count(a),a[:110]); s=s.replace(a,b)
+    open(p,'w',encoding='utf-8').write(s); print(p,len(s))
+mk('index.html',[
+ ('autocomplete="off" enterkeyhint="search"></label>','autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><button id="qx" type="button" aria-label="清掉" hidden><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17"/></svg></button></label>'),
+ ('<h1 id="rName"></h1><p id="rEn" class="en"></p>','<h1 id="rName"></h1><p id="rEn" class="en"></p><div id="quick" role="group" aria-label="快一点找"></div>'),
+ ('<div id="tabs" role="group" aria-label="筛选"></div><div id="opts" role="group" hidden></div></div>','<div id="tabs" role="group" aria-label="筛选"></div></div><div id="opts" role="group" hidden></div>'),
+ ('<p id="cnt" aria-live="polite"></p>','<div id="cnt" aria-live="polite"></div>'),
+ ('<div class="txt"><h2 id="kName"','<button id="kBack" type="button" hidden></button><div class="txt"><h2 id="kName"'),
+ ('<div class="act"><button id="kGo" class="main" type="button">在地图上看</button><button id="kMine" class="sub" type="button">我有这瓶</button>','<p id="kToast" role="status" hidden></p><div class="act"><button id="kWant" class="main" type="button" aria-pressed="false">先记着</button><button id="kMine" class="sub" type="button" aria-pressed="false">我有这瓶</button>'),
+])
+mk('hong.css',[
+ ("#q:focus{outline:0}","#q:focus{outline:0}#q::-webkit-search-cancel-button{display:none}#qx{flex:none;width:36px;height:44px;margin-right:-8px;display:grid;place-items:center;color:var(--mute)}"),
+ ("#sug button:last-child{border-bottom:0}","#sug button:last-child{border-bottom:0}#sug em{grid-column:1;font:italic 400 16px/1.35 var(--en);color:var(--soft);overflow-wrap:anywhere}#sug .no{margin:14px 0 4px;font-size:15px;line-height:1.7;color:var(--ink)}"),
+ ("#sug i{grid-column:2;grid-row:1/span 2;align-self:center;font:italic 400 19px/1.1 var(--en);white-space:nowrap}","#sug i{grid-column:2;grid-row:1/span 3;align-self:center;text-align:right;font-size:14px;line-height:1.4;color:var(--ink);white-space:nowrap}#sug i small{display:block;font-size:12.5px;color:var(--acc)}"),
+ ("#mTop{touch-action:none;","#mTop{touch-action:pan-y;"),
+ ("#rKnown{margin-top:6px;","#quick{display:flex;flex-wrap:wrap;gap:0 22px;margin:2px 0 -2px}#quick:empty{display:none}#quick button{min-height:44px;color:var(--acc);text-decoration:underline;text-decoration-color:#d9b7a8;text-decoration-thickness:1px;text-underline-offset:7px}\n#rKnown{margin-top:6px;"),
+ ("#tabs,#opts{display:flex;overflow-x:auto;scrollbar-width:none;padding:0 calc(var(--r) - 10px) 0 calc(var(--l) - 10px)}#tabs::-webkit-scrollbar,#opts::-webkit-scrollbar{display:none}","#tabs{display:flex;overflow-x:auto;scrollbar-width:none;padding:0 34px 0 calc(var(--l) - 10px);-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 44px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 44px),transparent)}#tabs::-webkit-scrollbar{display:none}"),
+ ("#tabs [data-k=mine]::after,#tabs [data-k=clear]::after{content:none}","#tabs [data-k=mine]::after,#tabs [data-k=want]::after{content:none}"),
+ ("#tabs [data-k=clear]{color:var(--mute)}",""),
+ ("#opts{border-top:1px solid var(--line)}#opts button{flex:none;min-height:46px;padding:0 11px;color:var(--soft);white-space:nowrap}","#opts{display:flex;flex-wrap:wrap;background:var(--paper);padding:3px calc(var(--r) - 10px) 4px calc(var(--l) - 10px);border-bottom:1px solid var(--line)}#opts p{flex:1 0 100%;padding:2px 11px 9px;font-size:13.5px;line-height:1.65;color:var(--mute);max-width:52em}#opts .all{color:var(--acc)}#opts button{flex:none;min-height:44px;padding:0 11px;color:var(--soft);white-space:nowrap}"),
+ ("#opts button:disabled{color:#b9b9b4}","#opts button:disabled,#opts button:disabled i{color:#a3a39e}"),
+ ("#cnt{background:var(--paper);padding:12px var(--r) 4px var(--l);font-size:14px;color:var(--mute)}#cnt button{margin-left:16px;min-height:32px;","#cnt{background:var(--paper);padding:10px var(--r) 4px var(--l);font-size:14px;line-height:1.7;color:var(--mute)}#cnt .pth{display:block}#cnt .pth>*+*::before{content:\"›\";display:inline-block;margin:0 8px;color:var(--mute)}#cnt .pth b{font-weight:400;color:var(--ink)}#cnt .pth button{margin:0!important}#none button{margin-left:10px;min-height:44px;color:var(--acc);text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}#cnt button{margin-left:16px;min-height:36px;"),
+ ("#tabs,#opts{padding-left:calc(var(--l) - 11px)}#cnt{padding-top:18px}","#tabs,#opts{padding-left:calc(var(--l) - 11px)}#cnt{padding-top:14px}"),
+ ("#kInfo{position:absolute;z-index:2;left:0;right:0;bottom:0;top:26%;","#kInfo{position:absolute;z-index:2;left:0;right:0;bottom:0;top:0;"),
+ ("#kGap{height:24vh;height:24dvh;","#kGap{height:50vh;height:50dvh;"),
+ (".act{background:var(--paper);box-shadow:0 -1px 0 var(--line);padding:8px var(--r) calc(var(--b) + 8px) var(--l);display:flex;align-items:center;gap:4px 18px}.act .main{flex:1 0 auto;padding:0 10px}",".act{position:relative;background:var(--paper);box-shadow:0 -1px 0 var(--line);padding:8px var(--r) calc(var(--b) + 8px) var(--l);display:flex;flex-wrap:wrap;align-items:center;gap:4px 18px}.act .main{flex:0 1 auto;min-width:7.4em;padding:0 22px}.act .main[aria-pressed=true]{background:none;color:var(--acc);box-shadow:inset 0 0 0 1px var(--acc)}.act .sub[aria-pressed=true]{color:var(--acc)}\n#kToast{position:absolute;z-index:4;left:50%;bottom:calc(var(--b) + 76px);transform:translateX(-50%);width:max-content;max-width:calc(100% - 32px);padding:10px 18px;border-radius:24px;background:var(--ink);color:var(--white);font-size:15px;line-height:1.55;box-shadow:0 10px 30px rgb(27 27 26/.22)}#kToast button{min-height:28px;margin-left:14px;color:#f0c9b8;text-decoration:underline;text-underline-offset:4px}\n#kBack{min-height:40px;margin:-8px 0 2px;color:var(--acc)}"),
+ ("#kTri em.cjk{font:400 19px/34px var(--disp);white-space:normal}","#kTri em s{font:400 13px/1 var(--body);margin:0 3px 0 0;color:var(--soft)}#kTri em s+s,#kTri em s:last-child{margin:0 0 0 4px}#kTri u{color:var(--acc)}#kTri em.cjk{font:400 19px/34px var(--disp);white-space:normal}"),
+ (".jump{position:sticky;top:0;z-index:2;display:flex;overflow-x:auto;scrollbar-width:none;margin:20px calc(var(--r)*-1) 0 calc(var(--l)*-1);padding:0 calc(var(--r) - 10px) 0 calc(var(--l) - 10px);",".jump{position:sticky;top:0;z-index:2;display:flex;overflow-x:auto;scrollbar-width:none;margin:20px calc(var(--r)*-1) 0 calc(var(--l)*-1);padding:var(--t) 62px 0 calc(var(--l) - 10px);-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 78px),transparent calc(100% - 52px));mask-image:linear-gradient(90deg,#000 calc(100% - 78px),transparent calc(100% - 52px));"),
+ (".life label{display:block;font:400 17px/1.7 var(--disp)}.life label span{white-space:nowrap;margin-left:8px;color:var(--acc)}.life label b{font:italic 400 26px/1 var(--en)}",".ask{font:400 17px/1.7 var(--disp)}.ask span{white-space:nowrap;margin-left:8px;color:var(--acc)}.ask b{font:italic 400 28px/1 var(--en)}#kMore #yHead{font:400 21px/1.5 var(--disp);margin:0}#nowT h4{margin:22px 0 4px;font:400 16px/1.6 var(--disp);color:var(--mute)}\n.yr{display:flex;align-items:center;gap:4px;margin:2px 0 0}.yr button{flex:none;min-height:44px;padding:0 4px;font-size:14px;color:var(--soft)}.yr button:disabled{color:#b9b9b4}"),
+ ("#kMap{display:block;",".tips{list-style:none}.tips li{position:relative;padding:3px 0 3px 18px;line-height:1.85}.tips li::before{content:\"\";position:absolute;left:2px;top:16px;width:6px;height:6px;border-radius:50%;background:var(--wine)}.tag .me td:first-child{color:var(--acc)}#kMore section[data-k=di]>.sub{margin:-6px 0 4px}\n#kMap{display:block;"),
+ ("#kMore>.jump{max-width:none;margin-right:0;padding-right:0}","#kMore>.jump{max-width:none;margin-right:0;padding-right:62px}"),
+ ("{#kGap{height:calc(24dvh - 34px)}","{#kGap{height:calc(50dvh - 34px)}"),
+])
+s=open('hong.css',encoding='utf-8').read()
+i=s.index("#kYear{-webkit-appearance:none"); j=s.index("#bar{position:relative"); s=s[:i]+"#kYear{position:relative;flex:1;height:48px;touch-action:pan-y;cursor:pointer;-webkit-user-select:none;user-select:none}#kYear::before{content:\"\";position:absolute;left:11px;right:11px;top:23px;height:2px;background:linear-gradient(90deg,var(--ink) calc(var(--v,.5)*100%),#cfcfca 0)}#kYear i{position:absolute;top:13px;left:calc(11px + var(--v,.5)*(100% - 22px));width:22px;height:22px;margin-left:-11px;border-radius:50%;background:var(--paper);box-shadow:inset 0 0 0 1.5px var(--ink)}\n"+s[j:]
+a="#bar{position:relative;height:74px;margin:14px 0 8px}#bar i{position:absolute;top:26px;height:20px;border-right:2px solid var(--paper);overflow:hidden;font-size:12px;line-height:20px;"
+assert s.count(a)==1; s=s.replace(a,"#bar{position:relative;height:calc(26px + 3.7em);margin:12px 0 6px;font-size:13px}#bar i{position:absolute;top:26px;height:1.7em;border-right:2px solid var(--paper);overflow:hidden;font-size:12px;line-height:1.7em;")
+a="#bar u{position:absolute;top:18px;width:2px;height:36px;"; assert s.count(a)==1; s=s.replace(a,"#bar u{position:absolute;top:17px;width:2px;height:9px;")
+a="top:-20px;transform:translateX(-50%);font-size:13px"; assert s.count(a)==1; s=s.replace(a,"top:-19px;transform:translateX(-50%);font-size:13px")
+a="#bar small{position:absolute;left:0;top:52px;"; assert s.count(a)==1; s=s.replace(a,"#bar small{position:absolute;left:0;top:calc(26px + 1.9em);")
+open('hong.css','w',encoding='utf-8').write(s); print('样式好了',len(s))
+h=open('hong.js',encoding='utf-8').read(); a="$('q').addEventListener('input', () => { clearTimeout(qT);"; assert h.count(a)==1
+h=h.replace(a,"$('qx').onclick = () => { $('q').value = ''; $('qx').hidden = true; sugg(); $('q').focus(); }; $('q').addEventListener('input', () => { $('qx').hidden = !$('q').value; clearTimeout(qT);")
+h=h.replace("$('q').value = '';","setQ('');").replace("$('qx').onclick = () => { setQ('');","$('qx').onclick = () => { $('q').value = '';")
+a="  const top_ = () =>"; assert h.count(a)==1; h=h.replace(a,"  function setQ(v) { $('q').value = v; $('qx').hidden = !v; }\n"+a)
+open('hong.js','w',encoding='utf-8').write(h)

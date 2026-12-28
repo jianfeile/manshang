@@ -1,0 +1,5 @@
+/* 量每一款画一遍要多久：缩小到一半（柜子里用）和放大三倍（点开用） */
+import { ui } from '../../../../../最终方案/工具/逐瓶复查/公用.mjs';
+const js = `const out = {}; for (const id of Object.keys(TAG.Z)) { const o = TAG.Z[id], L = { name: '', maker: '', app: '', vin: '', zh: '' }; const r = []; for (const s of [.5, 3]) { const go = (W, H, q) => { const c = document.createElement('canvas'); c.width = W * 40 * s; c.height = H * 40 * s; const x = c.getContext('2d', { willReadFrequently: true }); x.scale(s, s); const t = performance.now(); q.draw(x, W * 40, H * 40, L, TAG.U); x.getImageData(0, 0, 1, 1); return performance.now() - t; }; go(o.w, o.y[1] - o.y[0], o); r.push(Math.round(go(o.w, o.y[1] - o.y[0], o))); } out[id] = r.join(' / '); } return out;`;
+const r = await ui({ w: 600, h: 400, mobile: false, dpr: 1, url: '/dev/out/biao/index.html?f=b3&only=w-gaja-barbaresco&z=.3', timeout: 120000, steps: [{ until: 'window.OK===1', ms: 40000 }, { ev: js }] });
+console.log(JSON.stringify(r.out, null, 1).slice(0, 3000), (r.logs || []).slice(0, 5));

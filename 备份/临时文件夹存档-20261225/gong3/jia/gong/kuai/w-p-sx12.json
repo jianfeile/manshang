@@ -1,0 +1,1386 @@
+[
+ {
+  "id": "w-hedges-red-mountain",
+  "seq": null,
+  "zh": "赫奇斯 红山",
+  "short": "赫奇斯 红山",
+  "aka": [
+   "赫吉斯",
+   "Hedges"
+  ],
+  "name": "Hedges Family Estate Red Mountain",
+  "maker": "Hedges Family Estate",
+  "mz": "赫奇斯酒庄",
+  "reg": "us-wa-redmountain",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "赤霞珠",
+   "梅洛"
+  ],
+  "abv": "13.5–14.5",
+  "lev": [
+   4,
+   3.5,
+   3,
+   3.5
+  ],
+  "kw": [
+   "黑加仑",
+   "李子",
+   "鼠尾草",
+   "可可"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2015,
+  "y1": 2023,
+  "type": "washington",
+  "now": {
+   "p": 30,
+   "c": "USD",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "酒庄官网",
+   "u": "https://hedgesfamilyestate.orderport.net/product-details/1015/2023-hedges-family-estate-red-mountain",
+   "tx": 0
+  },
+  "text": {
+   "one": "华盛顿州红山出的红酒，涩得明显，种葡萄、酿酒的都是赫奇斯一家。",
+   "what": [
+    "红山在华盛顿州东边的旱地上，是哥伦比亚谷里很小的一块。那儿更热，风也大，葡萄粒长得小，酒就比谷里普通的更浓、更涩，所以酒标上会单写“红山”。",
+    "赫奇斯家的房子和园子都在山上，种的多是波尔多那边的葡萄。这瓶用了四块地：Hedges 占 40%，Bel’ Villa 占 29%，Jolet 占 28%，剩下 3% 来自 Les Gosses。"
+   ],
+   "money": [
+    "酒庄自己的网店，2023 年份 30 美元。旁边的 CMS 红 20 美元，赤霞珠 40 美元，La Haute Cuvée 要 75 美元。CMS 的产区写的是哥伦比亚谷，别拿它当这瓶。"
+   ],
+   "now": [
+    "2023 年份 2026 年起能喝，现在开要配肉，不然涩味抢戏。2032 到 2037 年喝正合适，酒庄自己也说再过 5 到 10 年到顶。最迟别过 2043 年。"
+   ],
+   "get": "酒庄网店就能下单，认准瓶上有 Red Mountain 两个词。",
+   "nose": "黑加仑、李子，跟着是鼠尾草和香菜籽，像打开了调料柜。",
+   "mouth": "口感厚实，涩得明显，带一点辣香料的味道。",
+   "end": "可可粉、榛子，最后有点太妃糖味。",
+   "cmp": "拿蒙特斯欧法来对：厚薄、酸、酒劲都一样，涩是这瓶多半格。那瓶一股咖啡、烟熏味，这瓶是干香草和可可。",
+   "land": [
+    "红山一年才 130 毫米上下的雨，不浇水，葡萄活不了。种的六成是赤霞珠。白天晒得狠，夜里最多能降 22 度，果子熟了，酸还留着。"
+   ],
+   "food": [
+    [
+     "酱牛腱子",
+     "肉紧，越嚼越香，涩的酒配它反倒顺了。"
+    ],
+    [
+     "孜然羊排",
+     "酒里本来就有香料味，跟孜然接得上。"
+    ],
+    [
+     "蒜香排骨",
+     "油炸过的肉，要点涩味来清嘴。"
+    ],
+    [
+     "清蒸鲈鱼（别配）",
+     "鱼太细，几口就只剩酒味了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-ste-michelle-indian-wells-cabernet",
+     "同在哥伦比亚谷，便宜 10 美元，涩和酸都少半格"
+    ],
+    [
+     "w-quilceda-creek-cabernet",
+     "也是华盛顿州的，更厚更涩，要 200 美元"
+    ],
+    [
+     "w-montes-alpha-cabernet",
+     "一样厚，涩轻半格，国内买得到"
+    ]
+   ],
+   "label": [
+    [
+     "Red Mountain",
+     "红山，葡萄出在这个产区"
+    ],
+    [
+     "Hedges Family Estate",
+     "赫奇斯家族的庄园"
+    ],
+    [
+     "2023",
+     "葡萄是哪年收的"
+    ],
+    [
+     "Washington State",
+     "华盛顿州，在美国西北角，不是首都那个华盛顿"
+    ]
+   ],
+   "story": [
+    "汤姆和安妮-玛丽·赫奇斯 1986 年搬到华盛顿州，第二年做成头一单生意：把一批赤霞珠梅洛混酿卖到瑞典。1989 年他们在红山买下 50 英亩地（约 20 公顷），大半种上了葡萄。",
+    "1995 年动工盖庄园。2008 年，头一块园子改用生物动力法来种，不碰化学农药，干农活要看节气和月亮；到 2019 年，五块园子全改了。现在管酿酒的是女儿莎拉。"
+   ],
+   "src": [
+    [
+     "赫奇斯网店：这款酒",
+     "https://hedgesfamilyestate.orderport.net/product-details/1015/2023-hedges-family-estate-red-mountain"
+    ],
+    [
+     "赫奇斯网店：在售的酒",
+     "https://hedgesfamilyestate.orderport.net/wines/all-current-releases"
+    ],
+    [
+     "赫奇斯官网：来历",
+     "https://hedgesfamilyestate.com/farm-and-family"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2023 年份 30 美元，没写瓶子大小（按 750 毫升）、没写含不含税",
+    "https://hedgesfamilyestate.orderport.net/product-details/1015/2023-hedges-family-estate-red-mountain"
+   ],
+   [
+    "葡萄来自四块地：Hedges 40%、Bel’ Villa 29%、Jolet 28%、Les Gosses 3%",
+    "https://hedgesfamilyestate.orderport.net/product-details/1015/2023-hedges-family-estate-red-mountain"
+   ],
+   [
+    "全在橡木桶里养，新桶 44%；黑加仑、李子、香菜籽、鼠尾草、榛子、可可粉、太妃糖；肉感、辛香、有嚼头",
+    "https://hedgesfamilyestate.orderport.net/product-details/1015/2023-hedges-family-estate-red-mountain"
+   ],
+   [
+    "酒庄说现在配菜就好喝，大概 5 到 10 年后到顶",
+    "https://hedgesfamilyestate.orderport.net/product-details/1015/2023-hedges-family-estate-red-mountain"
+   ],
+   [
+    "CMS Red 2021 年份 20 美元（归在 Columbia Valley AVA 一栏），赤霞珠 2022 年份 40 美元，La Haute Cuvée 2019 年份 75 美元",
+    "https://hedgesfamilyestate.orderport.net/wines/all-current-releases"
+   ],
+   [
+    "1986 年到华盛顿州；1987 年卖酒到瑞典；1989 年红山 50 英亩、种 40 英亩；1995 年 2 月动工；2008 年 Hedges 园改生物动力法，2019 年五块园子全改；Sarah 2015 年任首席酿酒师",
+    "https://hedgesfamilyestate.com/farm-and-family"
+   ],
+   [
+    "红山又小又热，风大粒小、涩味重，赤霞珠占六成；年雨约 5 英寸（约 127 毫米），夜里最多降 40 华氏度（约 22 摄氏度）",
+    "https://www.washingtonwine.org/resource/red-mountain/"
+   ],
+   [
+    "华盛顿州东边不浇水种不了葡萄（队里查过的）",
+    "https://en.wikipedia.org/wiki/Washington_wine"
+   ],
+   [
+    "酒精度是估的，页面没写",
+    ""
+   ],
+   [
+    "葡萄品种没查到这一年的配方，页面只列了地块；赤霞珠、梅洛是照酒庄种的波尔多品种和早年混酿写的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-au-bon-climat-santa-maria",
+  "seq": null,
+  "zh": "欧邦克里玛 圣玛丽亚 黑皮诺",
+  "short": "欧邦克里玛",
+  "aka": [
+   "ABC 黑皮诺",
+   "Au Bon Climat"
+  ],
+  "name": "Au Bon Climat Santa Maria Pinot Noir",
+  "maker": "Au Bon Climat",
+  "mz": "欧邦克里玛酒庄",
+  "reg": "us-sb-santamaria",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "黑皮诺"
+  ],
+  "abv": "13–13.5",
+  "lev": [
+   2.5,
+   2,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "红樱桃",
+   "覆盆子",
+   "桂皮"
+  ],
+  "depth": 2,
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2016,
+  "y1": 2023,
+  "type": "us-pinot",
+  "now": {
+   "p": 34.95,
+   "c": "GBP",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "NY Wines（英国酒铺）",
+   "u": "https://www.nywines.co.uk/search?q=au+bon+climat"
+  },
+  "text": {
+   "one": "加州靠海的一条凉山谷里，照着法国勃艮第的样子做的黑皮诺。",
+   "what": [
+    "圣玛丽亚谷在洛杉矶西北边，圣巴巴拉县的北头。地方靠南，夏天却凉，早上的雾要好几个钟头才散。黑皮诺怕热，种在这儿正合适。",
+    "酒庄就开在圣玛丽亚，只做黑皮诺、霞多丽这几样勃艮第常见的葡萄，一年光黑皮诺就有十来款。葡萄主要来自一个叫 Bien Nacido 的园子。"
+   ],
+   "money": [
+    "英国酒铺标 34.95 英镑，2022 和 2023 年份一个价。整箱六瓶 189 英镑，合 31.5 英镑一瓶。同一家还有款叫 Isabelle 的，要 67.25 英镑，下单前看清名字。"
+   ],
+   "now": [
+    "2023 年份现在开，喝的是新鲜果子味。放到 2028 到 2031 年，会多出一点蘑菇、落叶的气味，酸也圆了。2034 年以后果味就薄了，别拖过去。"
+   ],
+   "get": "NY Wines 这家英国酒铺，单瓶、整箱都有货。",
+   "nose": "红樱桃、覆盆子，带一丝桂皮似的甜香料味。",
+   "mouth": "身子轻，酸在前头，涩只有薄薄一层。",
+   "end": "果味先散，酸味多留一会儿，嘴里清爽。",
+   "cmp": "路易亚都的勃艮第黑皮诺也走这条路子，酸、涩、酒劲都一样，这瓶厚半格，果子也更熟些。",
+   "land": [
+    "加州的山多半南北走，挡着海风。圣巴巴拉这一段偏偏是横的，谷口又朝西敞着，冷风和雾顺着往里钻。圣玛丽亚谷夏天平均 24 度上下，葡萄熟得慢，酸掉得也慢。"
+   ],
+   "food": [
+    [
+     "烤鸭",
+     "鸭皮的油要酸来解，黑皮诺正好不缺酸。"
+    ],
+    [
+     "香煎三文鱼",
+     "鱼肉肥，酒不涩，碰在一起不发腥。"
+    ],
+    [
+     "菌菇炒肉片",
+     "菌子鲜，轻一点的酒不会盖住它。"
+    ],
+    [
+     "水煮牛肉（别配）",
+     "又麻又辣，这么轻的酒喝不出味了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-jadot-bourgogne",
+     "勃艮第的，再轻半格，到处有卖"
+    ],
+    [
+     "w-meiomi-pinot-noir",
+     "也是加州的，更厚更甜熟，酸少一格"
+    ],
+    [
+     "w-drouhin-oregon-pinot-noir",
+     "俄勒冈的，厚一点，多了咖啡味"
+    ]
+   ],
+   "label": [
+    [
+     "Au Bon Climat",
+     "法语，大意是“在一块好地上”，勃艮第人管一小块葡萄园叫 climat"
+    ],
+    [
+     "Santa Maria",
+     "圣玛丽亚，葡萄出在这条山谷"
+    ],
+    [
+     "Pinot Noir",
+     "黑皮诺"
+    ]
+   ],
+   "story": [
+    "1982 年，亚当·托尔马克和吉姆·克伦德南合伙开了这家酒庄。1990 年托尔马克走了，自己去办了 Ojai 酒庄，酒庄归了克伦德南，从那以后老板、酿酒师他一个人当。"
+   ],
+   "src": [
+    [
+     "NY Wines：标价",
+     "https://www.nywines.co.uk/search?q=au+bon+climat"
+    ],
+    [
+     "维基百科：Au Bon Climat",
+     "https://en.wikipedia.org/wiki/Au_Bon_Climat"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "NY Wines 标价 34.95 英镑，2023 年份，单瓶；2022 年份同价；2023 年份六瓶箱 189 英镑；没写瓶子大小（按 750 毫升）",
+    "https://www.nywines.co.uk/search?q=au+bon+climat"
+   ],
+   [
+    "Isabelle 2024 年份 67.25 英镑，2023 年份 72.95 英镑",
+    "https://www.nywines.co.uk/search?q=au+bon+climat"
+   ],
+   [
+    "1982 年 Adam Tolmach 和 Jim Clendenen 创办，1990 年 Tolmach 离开办 Ojai",
+    "https://en.wikipedia.org/wiki/Au_Bon_Climat"
+   ],
+   [
+    "只做勃艮第路子的酒；每年约 10 款黑皮诺；主要用 Bien Nacido 园；在圣玛丽亚",
+    "https://en.wikipedia.org/wiki/Au_Bon_Climat"
+   ],
+   [
+    "圣玛丽亚谷夏天平均约 24 度，山谷东西走向、谷口朝西对太平洋，早雾要好几个钟头才散",
+    "https://en.wikipedia.org/wiki/Santa_Maria_Valley_AVA"
+   ],
+   [
+    "产区按店里写的 Santa Maria 挂在圣玛丽亚谷，酒标原样没查到",
+    ""
+   ],
+   [
+    "酒精度是估的，店页没写",
+    ""
+   ],
+   [
+    "味道按同类写的，没找到这一款的描述",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-cayuse-cailloux-syrah",
+  "seq": null,
+  "zh": "卡尤斯 石子园 西拉",
+  "short": "卡尤斯石子园",
+  "aka": [
+   "卡尤斯 西拉",
+   "Cayuse Cailloux"
+  ],
+  "name": "Cayuse Vineyards Cailloux Vineyard Syrah",
+  "maker": "Cayuse Vineyards",
+  "mz": "卡尤斯酒庄",
+  "reg": "us-or-rocks",
+  "cls": "",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "西拉"
+  ],
+  "abv": "14–14.5",
+  "lev": [
+   4,
+   3,
+   3,
+   4
+  ],
+  "kw": [
+   "黑橄榄",
+   "烟熏肉",
+   "黑莓",
+   "紫罗兰"
+  ],
+  "depth": 4.5,
+  "shape": "burgundy",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2010,
+  "y1": 2023,
+  "type": "washington",
+  "text": {
+   "one": "美国西北一片满是石头的地，法国人在上面种出了带肉味的西拉。",
+   "what": [
+    "石子园在俄勒冈东北角，贴着华盛顿州，是瓦拉瓦拉谷南头的一块。西北别处的西拉果味足，这片石头地上的偏咸鲜，有肉味、橄榄味。",
+    "卡尤斯一共五块园子，约 19 公顷。这瓶只用石子园的葡萄，那块地约 4 公顷，1997 年种下，酒庄把它当招牌。"
+   ],
+   "money": [
+    "葡萄收得少，五块园子平均下来，折成国内的算法，一亩地才 300 公斤上下。酒还没发货，酒庄就先让名单上的老客人订了。"
+   ],
+   "now": [
+    "按 2023 年份算，2026 年才刚能喝，眼下开了，酒劲和涩都冲在前头。有耐心就等到 2033 到 2039 年，肉味、橄榄味会更足。最晚 2045 年。"
+   ],
+   "get": "难买。酒庄的客人名单已经满了，得在官网登记排队。",
+   "nose": "黑橄榄、烟熏肉，后面才是黑莓和一点紫罗兰。",
+   "mouth": "厚，咸鲜味比果味抢眼，涩不扎嘴。",
+   "end": "肉味和橄榄味留得久，不发甜。",
+   "cmp": "同样是西拉，黄尾袋鼠像樱桃果酱，这瓶像橄榄配熏肉，厚一格，涩一格，酸也多半格。",
+   "land": [
+    "地上铺满棒球那么大的玄武岩石头，水漏得快，养分也少，葡萄藤长得费劲，果子的味道反而浓。美国按一种地貌、一种土来划的产区，只有这一个。"
+   ],
+   "food": [
+    [
+     "烤羊腿",
+     "羊肉的膻香和酒里的肉味是一路的。"
+    ],
+    [
+     "腊味煲仔饭",
+     "腊肠咸香，酒也咸鲜，越吃越合。"
+    ],
+    [
+     "黑胡椒牛排",
+     "肉够厚，才接得住这么重的酒。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-k-vintners-powerline-syrah",
+     "也在瓦拉瓦拉谷，一样重，涩多半格，60 美元"
+    ],
+    [
+     "w-shaw-smith-shiraz",
+     "也有黑橄榄味，轻一格，酸多半格"
+    ],
+    [
+     "w-guigal-cotes-du-rhone",
+     "法国罗讷河谷的，8 欧出头，轻半格"
+    ]
+   ],
+   "label": [
+    [
+     "Cailloux",
+     "法语，石子，也是园子的名字"
+    ],
+    [
+     "Cayuse",
+     "卡尤斯，酒庄的名字"
+    ],
+    [
+     "Syrah",
+     "西拉，澳大利亚写成 Shiraz"
+    ],
+    [
+     "Walla Walla",
+     "瓦拉瓦拉，酒庄官网报的是这个大产区，没单写石头地那一小块"
+    ]
+   ],
+   "story": [
+    "克里斯托夫·巴龙是法国来的种葡萄人。他在瓦拉瓦拉买下几英亩铺满石头的地，那地看着什么也种不了。石子园是他在那儿的头一块园子。",
+    "这款西拉 1998 年份叫 Cobblestone，英文的鹅卵石。1999 年改成 Cailloux，换成法语，还是石子。"
+   ],
+   "src": [
+    [
+     "卡尤斯官网",
+     "https://www.cayusevineyards.com/"
+    ],
+    [
+     "卡尤斯官网：酒单",
+     "https://cayusevineyards.com/static/wines-list.aspx"
+    ],
+    [
+     "卡尤斯官网：葡萄园",
+     "https://cayusevineyards.com/static/vineyards-overview.aspx"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Cailloux 园 1997 年种，10 英亩，西拉，酒庄当招牌；五块园子共 47 英亩，平均一英亩约两吨（按美吨折算，一亩约 300 公斤）；Cailloux 是他在瓦拉瓦拉谷的头一块园子，在 Milton Freewater 的石头地里",
+    "https://cayusevineyards.com/static/vineyards-overview.aspx"
+   ],
+   [
+    "Cailloux Vineyard Syrah 从 1999 年份做到现在；1998 年份叫 Cobblestone Vineyard Syrah，1999 年改名",
+    "https://cayusevineyards.com/static/wines-list.aspx"
+   ],
+   [
+    "Christophe Baron 是法国种葡萄人，买下看着没用的石头地，官网写的产区是 Walla Walla；期酒名单已满，可以排候补",
+    "https://www.cayusevineyards.com/"
+   ],
+   [
+    "石头地在俄勒冈，属瓦拉瓦拉谷，玄武岩石头棒球大小，漏水快、养分少，西拉咸鲜盖过果味",
+    "https://en.wikipedia.org/wiki/The_Rocks_District_of_Milton-Freewater_AVA"
+   ],
+   [
+    "美国唯一按一种地貌、一种土划的产区；西拉有花香、肉味、橄榄味（队里产区表查过的）",
+    "https://www.oregonwine.org/regions/walla-walla-valley/rocks-district-of-milton-freewater-ava/"
+   ],
+   [
+    "年份是估的：官网没写在卖哪年，同一片地的 Saviah 酒庄 2024 年份西拉要到 2027 年 2 月才出，所以写 2023",
+    "https://www.saviahcellars.com/wine/estate/"
+   ],
+   [
+    "酒精度是估的，官网没写",
+    ""
+   ],
+   [
+    "味道按同类写的，照这个产区的西拉",
+    ""
+   ],
+   [
+    "现价没查到：官网不标价，BC 省价目、Hedonism 都没有",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-paumanok-merlot",
+  "seq": null,
+  "zh": "帕马诺克 梅洛",
+  "short": "帕马诺克梅洛",
+  "aka": [
+   "Paumanok"
+  ],
+  "name": "Paumanok Vineyards Merlot",
+  "maker": "Paumanok Vineyards",
+  "mz": "帕马诺克酒庄",
+  "reg": "us-ny-longisland",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "梅洛"
+  ],
+  "abv": "12.5–13.5",
+  "lev": [
+   3.5,
+   3,
+   3,
+   2.5
+  ],
+  "kw": [
+   "黑樱桃",
+   "李子",
+   "西梅",
+   "湿泥土"
+  ],
+  "depth": 3.5,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2015,
+  "y1": 2023,
+  "type": "bdx-cotes",
+  "now": {
+   "p": 36,
+   "c": "USD",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "酒庄官网",
+   "u": "https://www.paumanok.com/store/p/merlot",
+   "tx": 0
+  },
+  "text": {
+   "one": "纽约市往东的海岛上，土豆地改成的葡萄园，出一瓶带泥土味的梅洛。",
+   "what": [
+    "长岛从纽约市往东伸进大西洋，四面是海，天气温和，梅洛、品丽珠在这儿熟得了。同州更有名的手指湖在内陆，冷得多，拿手的是白葡萄雷司令。",
+    "帕马诺克在岛东头靠北那条岔出去的半岛上，村子叫阿奎博格。现在酿酒的卡里姆·马苏德是创始人的下一代。"
+   ],
+   "money": [
+    "酒庄官网 2023 年份 36 美元。便宜的有 Festival Red，24 美元；赤霞珠 38 美元；几样葡萄兑的 Assemblage，2022 年份 75 美元。"
+   ],
+   "now": [
+    "2023 年份不用等，买来配顿肉就能开。2028 到 2032 年涩味会更软，西梅味更浓。过了 2035 年果味撑不住，只剩泥土味。"
+   ],
+   "get": "酒庄官网单瓶卖，2023 年份眼下有货。",
+   "nose": "黑樱桃、李子、西梅干，底下有泥土味，还带点花香。",
+   "mouth": "中等偏厚，涩是软的，但喝得出来。",
+   "end": "果味过去，留下一点香料味。",
+   "cmp": "跟木桐嘉棣是一个路数，酸和酒劲一样，这瓶厚半格、涩半格，李子味更重。",
+   "land": [
+    "岛上多是沙土，雨水存不住，一下就漏下去了。海水冬天捂着、夏天凉着，天气不走极端，葡萄能在藤上慢慢挂到熟。"
+   ],
+   "food": [
+    [
+     "红烧排骨",
+     "肉汁带甜，梅洛的李子味跟得上。"
+    ],
+    [
+     "烤鸭胸",
+     "鸭肉有点铁味，配带泥土味的酒正好。"
+    ],
+    [
+     "茄子煲",
+     "酱香、软烂，配不太涩的酒刚好。"
+    ],
+    [
+     "蘑菇披萨",
+     "菌子本来就带点土气，跟这酒合得来。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-dr-frank-cabernet-franc",
+     "手指湖的品丽珠，轻半格，酸多一点"
+    ],
+    [
+     "w-duckhorn-napa-merlot",
+     "加州的梅洛，更厚，酒劲大不少"
+    ],
+    [
+     "w-mouton-cadet",
+     "波尔多平价红，轻半格，涩少半格"
+    ]
+   ],
+   "label": [
+    [
+     "Merlot",
+     "梅洛，葡萄名"
+    ],
+    [
+     "Long Island",
+     "长岛"
+    ],
+    [
+     "North Fork",
+     "北叉，长岛东头靠北的那条半岛"
+    ],
+    [
+     "Paumanok",
+     "帕马诺克，酒庄的名字"
+    ]
+   ],
+   "story": [
+    "1983 年，乌尔苏拉和查尔斯·马苏德夫妇买下一片种过土豆的地，改种葡萄。2015 年他们出了头一款不额外加二氧化硫的酒（多数酒会加一点，防变质），2017 年起用电全靠太阳能。"
+   ],
+   "src": [
+    [
+     "帕马诺克官网：这款酒",
+     "https://www.paumanok.com/store/p/merlot"
+    ],
+    [
+     "帕马诺克官网：酒单和标价",
+     "https://www.paumanok.com/store"
+    ],
+    [
+     "帕马诺克官网：来历",
+     "https://www.paumanok.com/land-and-legacy"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2023 年份 36 美元，没写瓶子大小（按 750 毫升）、没写含不含税",
+    "https://www.paumanok.com/store/p/merlot"
+   ],
+   [
+    "黑樱桃、李子、西梅，泥土、香料、花香；中等到厚，涩柔和但结实",
+    "https://www.paumanok.com/store/p/merlot"
+   ],
+   [
+    "Festival Red 2024 年份 24 美元，赤霞珠 2022 年份 38 美元，Assemblage 2022 年份 75 美元",
+    "https://www.paumanok.com/store"
+   ],
+   [
+    "1983 年 Ursula 和 Charles Massoud 创办，原来是土豆地；在 Aquebogue，北叉；海洋气候，沙土；酿酒师 Kareem Massoud",
+    "https://www.paumanok.com/land-and-legacy"
+   ],
+   [
+    "2015 年头一款不加二氧化硫的酒；2017 年起全用太阳能",
+    "https://www.paumanok.com/land-and-legacy"
+   ],
+   [
+    "长岛气候温和，沙土（队里产区表查过的）",
+    "https://en.wikipedia.org/wiki/Long_Island_AVA"
+   ],
+   [
+    "酒精度是估的，官网没写",
+    ""
+   ],
+   [
+    "葡萄比例没查到，只知道标的是梅洛",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-telaya-block-46-syrah",
+  "seq": null,
+  "zh": "特拉亚 46 号地 西拉",
+  "short": "特拉亚 西拉",
+  "aka": [
+   "Telaya"
+  ],
+  "name": "Telaya Wine Co. Syrah Block 46",
+  "maker": "Telaya Wine Co.",
+  "mz": "特拉亚酒庄",
+  "reg": "us-id-snake",
+  "cls": "",
+  "rk": [],
+  "tier": "新锐",
+  "gr": [
+   "西拉"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2023 年份",
+  "abv": "13.3",
+  "lev": [
+   3.5,
+   2.5,
+   2.5,
+   3
+  ],
+  "kw": [
+   "熏肉",
+   "李子",
+   "熟莓果",
+   "皮革",
+   "湿泥土"
+  ],
+  "depth": 3,
+  "shape": "burgundy",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2016,
+  "y1": 2023,
+  "type": "rhone-n",
+  "now": {
+   "p": 42,
+   "c": "USD",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "酒庄官网",
+   "u": "https://telayawine.orderport.net/product-details/2304/2023-syrah-block-46",
+   "tx": 0
+  },
+  "text": {
+   "one": "种土豆出名的爱达荷也出红酒，这瓶西拉 13.3 度，闻着有熏肉味。",
+   "what": [
+    "斯内克河谷在爱达荷西南。美国西北做西拉，名气大的是瓦拉瓦拉谷，在这儿西北边三百公里。",
+    "全用西拉，葡萄来自锯齿园（Sawtooth）的第 46 号地块。在法国橡木桶里待了 31 个月，新桶只占四分之一。"
+   ],
+   "money": [
+    "官网 42 美元，2023 年份一共做了 350 箱。同一家的马尔贝克也是 42 美元，赤霞珠 50 美元，西拉在里头算平常价。"
+   ],
+   "now": [
+    "酒庄先替你在桶里养了两年半多，2023 年份到手就能喝。想再等等，2028 到 2031 年皮革味会更明显。它酸不高，不是久放的料，2034 年前喝掉。"
+   ],
+   "get": "酒庄自己的网店里正在卖。",
+   "nose": "熏肉、熟莓果，还有旧皮具那种味道。",
+   "mouth": "李子带着烟熏味，有一点泥土气，酸很柔。",
+   "end": "收得滑，不长不短。",
+   "cmp": "吉佳乐世家的罗讷河谷红也有西拉的底子，两瓶一样厚。这瓶涩和酸都少半格，酒劲小一格，胡椒味换成了熏肉味。",
+   "land": [
+    "这儿离海远，雨少，葡萄靠斯内克河的水养着。白天热，太阳一落就凉，昼夜差得大。"
+   ],
+   "food": [
+    [
+     "腊肉炒蒜苗",
+     "酒里自带熏肉味，跟腊肉凑一桌正合适。"
+    ],
+    [
+     "卤牛肉",
+     "卤料香，酒又不涩，凉着切片也行。"
+    ],
+    [
+     "土豆烧牛肉",
+     "土豆吸满肉汁，软糯，配酸不重的酒舒服。"
+    ],
+    [
+     "手撕烤猪肉",
+     "烟熏甜酱，配果子熟的红酒。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-k-vintners-powerline-syrah",
+     "瓦拉瓦拉谷的西拉，更重更涩，60 美元"
+    ],
+    [
+     "w-shaw-smith-shiraz",
+     "澳大利亚凉地方的西拉，轻半格，酸多一格"
+    ],
+    [
+     "w-guigal-cotes-du-rhone",
+     "一样厚，酒劲大一格，便宜很多"
+    ]
+   ],
+   "label": [
+    [
+     "Block 46",
+     "第 46 号地块"
+    ],
+    [
+     "Snake River Valley",
+     "斯内克河谷，产区名，也有人直译成蛇河谷"
+    ],
+    [
+     "Syrah",
+     "西拉"
+    ],
+    [
+     "Sawtooth Vineyards",
+     "锯齿园，葡萄是从那里来的"
+    ]
+   ],
+   "story": [
+    "厄尔和凯莉·沙利文夫妇 2008 年做了头一批酒，只有 50 箱，葡萄还是从华盛顿州运来的，2012 年才用上爱达荷自己的。",
+    "酒庄名是拼出来的：前半截取自蒂顿山（Tetons），后半截是西班牙语的“海滩”（la playa），两处都是夫妻俩爱去的地方。2016 年 2 月，博伊西河边的新酒庄开了门。"
+   ],
+   "src": [
+    [
+     "特拉亚网店：这款酒",
+     "https://telayawine.orderport.net/product-details/2304/2023-syrah-block-46"
+    ],
+    [
+     "特拉亚网店：在售的酒",
+     "https://telayawine.orderport.net/wines/Current-Releases"
+    ],
+    [
+     "特拉亚官网：来历",
+     "https://telayawine.com/our-story/the-journey/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2023 年份 42 美元，750 毫升，没写含不含税",
+    "https://telayawine.orderport.net/product-details/2304/2023-syrah-block-46"
+   ],
+   [
+    "酒精度 13.30，西拉 100%，Sawtooth Vineyards，产区 Snake River Valley",
+    "https://telayawine.orderport.net/product-details/2304/2023-syrah-block-46"
+   ],
+   [
+    "法国橡木桶 31 个月，约四分之一新桶；350 箱",
+    "https://telayawine.orderport.net/product-details/2304/2023-syrah-block-46"
+   ],
+   [
+    "中等深的宝石红；熏肉、熟的红色果子、旧皮革、烟熏李子、泥土；酸柔，收口滑，中等长",
+    "https://telayawine.orderport.net/product-details/2304/2023-syrah-block-46"
+   ],
+   [
+    "马尔贝克 2023 年份 42 美元，赤霞珠 Discovery 2023 年份 50 美元",
+    "https://telayawine.orderport.net/wines/Current-Releases"
+   ],
+   [
+    "Earl 和 Carrie Sullivan；2008 年 50 箱；早先用哥伦比亚谷的葡萄，2012 年开始用爱达荷的；名字是 Tetons 加 la playa；2016 年 2 月开业",
+    "https://telayawine.com/our-story/the-journey/"
+   ],
+   [
+    "斯内克河谷是内陆旱地，靠河水浇，昼夜温差大（队里产区表查过的）",
+    "https://en.wikipedia.org/wiki/Snake_River_Valley_AVA"
+   ],
+   [
+    "三百公里是按产区表里两地的坐标量的，直线约 300 公里，估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-bleasdale-mainsail-malbec",
+  "seq": null,
+  "zh": "布里斯代尔 主帆 马尔贝克",
+  "short": "布里斯代尔主帆",
+  "aka": [
+   "Bleasdale",
+   "Mainsail"
+  ],
+  "name": "Bleasdale Mainsail Malbec",
+  "maker": "Bleasdale Vineyards",
+  "mz": "布里斯代尔酒庄",
+  "reg": "au-langhorne",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "马尔贝克"
+  ],
+  "abv": "14–14.5",
+  "lev": [
+   4,
+   3,
+   3,
+   3.5
+  ],
+  "kw": [
+   "李子",
+   "蓝莓",
+   "紫罗兰",
+   "甘草"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "aus",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2016,
+  "y1": 2022,
+  "type": "ar-mid",
+  "text": {
+   "one": "澳大利亚也出马尔贝克，这瓶来自南澳一家 1850 年起家的酒庄。",
+   "what": [
+    "兰好乐溪在阿德莱德东南五十多公里，往西隔着山就是麦克拉伦谷。那边靠西拉出名，外面人都知道；这边名气小，赤霞珠果味厚，年轻就顺口，还一直种着马尔贝克。",
+    "说起马尔贝克，多半先想到阿根廷。布里斯代尔 1961 年头一回拿单一葡萄装红酒，用的就是它。主帆归在 Premium 那一档，往上还有 Flagship（旗舰）。"
+   ],
+   "money": [
+    "同一家的马尔贝克不止一款，另有写着 Single Vineyard（单一园）的，比价钱的时候，先对准瓶上有没有 Mainsail 这个词。"
+   ],
+   "now": [
+    "眼下开 2022 年份，果味正冲。2027 到 2030 年最顺口，涩味再退一层。2033 年以前开掉，放过头了，蓝莓、紫罗兰那股香先没。"
+   ],
+   "get": "2022 年份摆在酒庄官网的首页，从那儿找最快。",
+   "nose": "李子、蓝莓打头，凑近了有紫罗兰的花香。",
+   "mouth": "果子熟，厚，涩是圆的，不刮舌头。",
+   "end": "果味慢慢退，剩一点甘草的甜。",
+   "cmp": "跟红魔鬼赤霞珠比，涩和酸一样，厚一格，酒劲大一格。红魔鬼里有青椒味，这瓶换成了李子和花香。",
+   "land": [
+    "镇边上有条布雷默河，会发大水。1939 年，波茨家在河上修了拦水坝，装上闸门，把洪水管起来，灌进葡萄园当浇地的水。"
+   ],
+   "food": [
+    [
+     "梅菜扣肉",
+     "肥肉配熟果子味，咸甜都接得上。"
+    ],
+    [
+     "烤牛肋条",
+     "油多，要厚一点的酒。"
+    ],
+    [
+     "红烧狮子头",
+     "肉软汁浓，不涩的红酒刚好。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-catena-malbec",
+     "阿根廷高山上的，轻半格，酸多一点"
+    ],
+    [
+     "w-norton-reserva-malbec",
+     "阿根廷的，轻重涩酸都一样，拿来对着喝"
+    ],
+    [
+     "w-peter-lehmann-barossan",
+     "同在南澳，巴罗萨的西拉，酸少半格"
+    ]
+   ],
+   "label": [
+    [
+     "Mainsail",
+     "主帆，帆船上那面大帆"
+    ],
+    [
+     "Malbec",
+     "马尔贝克"
+    ],
+    [
+     "Langhorne Creek",
+     "兰好乐溪，产区名"
+    ],
+    [
+     "Bleasdale",
+     "布里斯代尔，酒庄名"
+    ]
+   ],
+   "story": [
+    "弗兰克·波茨生在英国，1836 年坐“水牛号”到南澳。1850 年 4 月，他在兰好乐溪买下头一块地，几年后种上西拉和华帝露，开了当地第一家酒庄。",
+    "酒庄里有台红桉木做的老榨汁机，前后用了大约 70 年，1960 年代末才歇下。"
+   ],
+   "src": [
+    [
+     "布里斯代尔官网",
+     "https://www.bleasdale.com.au/"
+    ],
+    [
+     "布里斯代尔官网：年表",
+     "https://bleasdale.com.au/history-timeline/"
+    ],
+    [
+     "澳大利亚葡萄酒：兰好乐溪",
+     "https://www.australianwine.com/our-places/south-australia/langhorne-creek-wine-region"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "官网首页在推 2022 年份 Mainsail Malbec，写着 Premium Langhorne Creek Malbec，另有 Flagship 一档；另有 Single Vineyard Malbec",
+    "https://www.bleasdale.com.au/"
+   ],
+   [
+    "1815 年 Frank Potts 出生；1836 年 12 月 28 日乘 HMS Buffalo 到南澳；1850 年 4 月 4 日买下头一块地",
+    "https://bleasdale.com.au/history-timeline/"
+   ],
+   [
+    "几年后种西拉、华帝露，当地第一家酒庄；马尔贝克是 1880 到 1948 年之间加种的",
+    "https://bleasdale.com.au/history-timeline/"
+   ],
+   [
+    "头一款单一葡萄的红酒是 1961 年的马尔贝克",
+    "https://bleasdale.com.au/history-timeline/"
+   ],
+   [
+    "红桉木榨汁机用了约 70 年，1960 年代末退役；1939 年 A.B. Potts 在布雷默河上修坝装闸，是灌溉的一部分",
+    "https://bleasdale.com.au/history-timeline/"
+   ],
+   [
+    "兰好乐溪赤霞珠果味厚，年轻就好喝；澳洲最老的产区之一（队里产区表查过的）",
+    "https://www.australianwine.com/our-places/south-australia/langhorne-creek-wine-region"
+   ],
+   [
+    "酒精度是估的，页面没写",
+    ""
+   ],
+   [
+    "味道按同类写的，没找到这一款的描述",
+    ""
+   ],
+   [
+    "现价没查到：官网的价没显示出来；Slurp 没有，The Bottle Club 搜到一条但看不到是哪款；BC 省只有 2019 年份 Wild Plum 赤霞珠梅洛，19.99 加元，不是这款",
+    ""
+   ],
+   [
+    "离阿德莱德五十多公里是按产区表的坐标量的，直线约 57 公里，估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-morambro-creek-shiraz",
+  "seq": null,
+  "zh": "莫兰布罗溪 西拉",
+  "short": "莫兰布罗溪西拉",
+  "aka": [
+   "Morambro Creek",
+   "布赖森家族"
+  ],
+  "name": "Morambro Creek Shiraz",
+  "maker": "Morambro Creek",
+  "mz": "莫兰布罗溪酒庄",
+  "reg": "au-padthaway",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "西拉"
+  ],
+  "abv": "14–14.5",
+  "lev": [
+   3.5,
+   3,
+   3,
+   3.5
+  ],
+  "kw": [
+   "熟莓果",
+   "李子",
+   "黑胡椒"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "aus",
+  "screw": 0,
+  "vin": 2021,
+  "y0": 2016,
+  "y1": 2021,
+  "type": "shiraz",
+  "now": {
+   "p": 38,
+   "c": "AUD",
+   "v": 2021,
+   "d": "2026-12-25",
+   "s": "酒庄官网",
+   "u": "https://brysonwines.com.au/pages/morambro-creek",
+   "k": "六瓶一箱卖"
+  },
+  "text": {
+   "one": "库纳瓦拉北边的帕史维，种了六代地的布赖森家做的西拉。",
+   "what": [
+    "帕史维在阿德莱德往南约 300 公里，再往南走八十来公里就是库纳瓦拉。两边都偏凉，都有红土，库纳瓦拉靠赤霞珠成了名，帕史维外人听说的多是白葡萄酒，红的得专门找。",
+    "除了西拉，布赖森家还做赤霞珠和霞多丽。橡木桶是从十家桶匠那里分头挑的。"
+   ],
+   "money": [
+    "家里的网店标 38 澳元一瓶，按六瓶一箱卖，赤霞珠也是这个价。圣诞有个 12 瓶的套装卖 380 澳元，平时 456 澳元，折下来一瓶不到 32 澳元。"
+   ],
+   "now": [
+    "2021 年份放了五年，现在开不算早。买了一箱的话，先喝两瓶，剩下的留到 2028 至 2033 年，胡椒味会和果味融在一起。2036 年前清空。"
+   ],
+   "get": "到布赖森家的网店（Bryson Wines）找，按箱卖，也有自己配箱的页面。",
+   "nose": "熟莓果、李子，再有一小撮黑胡椒。",
+   "mouth": "不算稠，涩和酸都适中，果味一直都在。",
+   "end": "胡椒味留一会儿，嘴里干净。",
+   "cmp": "黄尾袋鼠西拉顺口带甜；这瓶厚半格，涩多一格，酸也多半格，胡椒味明显，配肉吃更合适。",
+   "land": [
+    "大酒厂也用这儿的葡萄。奔富的 Bin 28 和圣亨利是好几处产区兑出来的，配方里都列着帕史维。"
+   ],
+   "food": [
+    [
+     "黑椒牛柳",
+     "胡椒味对得上，果味还能解点油。"
+    ],
+    [
+     "葱爆羊肉",
+     "葱香冲，要有点果味的红酒接。"
+    ],
+    [
+     "干锅排骨",
+     "香料多，酒太轻压不住。"
+    ],
+    [
+     "烤香肠",
+     "又咸又油，带果味的酒一冲就清爽。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-penfolds-128",
+     "库纳瓦拉的西拉，更涩更酸，75 澳元"
+    ],
+    [
+     "w-mount-langi-cliff-edge-shiraz",
+     "维多利亚的，也有胡椒味，酸多半格"
+    ],
+    [
+     "w-peter-lehmann-barossan",
+     "巴罗萨的，更厚，带巧克力味"
+    ]
+   ],
+   "label": [
+    [
+     "Morambro Creek",
+     "莫兰布罗溪，流过园子的那条小溪"
+    ],
+    [
+     "Padthaway",
+     "帕史维，产区名"
+    ],
+    [
+     "Shiraz",
+     "西拉，澳大利亚人的写法"
+    ],
+    [
+     "Bryson",
+     "布赖森，做酒的这家人"
+    ]
+   ],
+   "story": [
+    "布赖森家 1855 年起就在南澳种地。莫兰布罗溪全长 42 公里，从他们的地里穿过去，几代人都靠它。1994 年，这家人才做起葡萄酒生意，到现在还是自己家的。"
+   ],
+   "src": [
+    [
+     "布赖森家网店：莫兰布罗溪",
+     "https://brysonwines.com.au/pages/morambro-creek"
+    ],
+    [
+     "澳大利亚葡萄酒：帕史维",
+     "https://www.australianwine.com/our-places/south-australia/padthaway-wine-region"
+    ],
+    [
+     "奔富官网：Bin 28",
+     "https://www.penfolds.com/en-au/bin-28-shiraz-2024-8118166.html"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "西拉 2021 年份 38 澳元一瓶，六瓶一箱；网页标题写 2021，网址里写的是 2020，按标题算",
+    "https://brysonwines.com.au/pages/morambro-creek"
+   ],
+   [
+    "赤霞珠 2021 年份 38 澳元；12 瓶圣诞套装 380 澳元，原价 456 澳元，里头装哪几款没写；页面有 Build Your Case",
+    "https://brysonwines.com.au/pages/morambro-creek"
+   ],
+   [
+    "布赖森家 1855 年起在南澳种地，六代；1994 年办酒庄；帕史维在阿德莱德以南约 300 公里，偏凉；溪长 42 公里；红土；10 家桶匠",
+    "https://brysonwines.com.au/pages/morambro-creek"
+   ],
+   [
+    "帕史维的西拉是熟莓果加胡椒味（队里产区表查过的）",
+    "https://www.australianwine.com/our-places/south-australia/padthaway-wine-region"
+   ],
+   [
+    "帕史维白葡萄酒更出名（队里查过的）",
+    "https://en.wikipedia.org/wiki/South_Australian_wine"
+   ],
+   [
+    "库纳瓦拉、帕史维都在石灰岩海岸，偏凉（队里查过的）",
+    "https://en.wikipedia.org/wiki/Limestone_Coast"
+   ],
+   [
+    "Bin 28 2024 年份的产区里有帕史维（队里查过的）",
+    "https://www.penfolds.com/en-au/bin-28-shiraz-2024-8118166.html"
+   ],
+   [
+    "圣亨利 2023 年份的产区里有帕史维（队里查过的）",
+    "https://www.penfolds.com/en-au/st-henri-shiraz-2023-8123697.html"
+   ],
+   [
+    "酒精度是估的，单品页一直报 429，没打开",
+    ""
+   ],
+   [
+    "味道按同类写的，照帕史维西拉一般的样子",
+    ""
+   ],
+   [
+    "离库纳瓦拉八十来公里是按产区表的坐标量的，直线约 82 公里，估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-all-saints-durif",
+  "seq": null,
+  "zh": "诸圣酒庄 杜瑞夫",
+  "short": "诸圣 杜瑞夫",
+  "aka": [
+   "All Saints Durif"
+  ],
+  "name": "All Saints Estate Durif",
+  "maker": "All Saints Estate",
+  "mz": "诸圣酒庄",
+  "reg": "au-rutherglen",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "小西拉"
+  ],
+  "abv": "14.5",
+  "lev": [
+   4,
+   4,
+   3.5,
+   4
+  ],
+  "kw": [
+   "覆盆子",
+   "巧克力",
+   "蓝莓",
+   "黑胡椒"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "aus",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2016,
+  "y1": 2023,
+  "type": "rhone-n",
+  "now": {
+   "p": 42,
+   "c": "AUD",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "酒庄官网",
+   "u": "https://www.allsaintswine.com.au/wine/23-all-saints-estate-durif"
+  },
+  "text": {
+   "one": "杜瑞夫在法国老家快绝迹了，在澳大利亚的路斯格兰还有老藤。",
+   "what": [
+    "路斯格兰在维多利亚州东北角，离墨尔本两百多公里。外面人多半冲着它加了烈酒的甜麝香酒来。不甜的红酒里，杜瑞夫是这儿的特产，比南澳的西拉更黑、更涩。",
+    "杜瑞夫就是美国人说的小西拉。这瓶是诸圣酒庄的普通款，酒庄自己说做得偏细巧，颜色深，喝着却新鲜。"
+   ],
+   "money": [
+    "官网 42 澳元。上面还有一款 Family Cellar 杜瑞夫，90 澳元，在桶里养了 18 个月，三分之一用新桶。跟西拉兑着做的那瓶 33 澳元。"
+   ],
+   "now": [
+    "现在开 2023 年份，果味鲜亮，涩也重，得配炖肉。2029 到 2032 年涩味松下来，正是时候。酒庄说能存 7 到 9 年，算下来是 2030 到 2032 年。再晚也别过 2035 年。"
+   ],
+   "get": "酒庄官网单瓶卖。澳大利亚酒专卖店里可以报 Durif 这个词问。",
+   "nose": "覆盆子糖和巧克力，甜香冲得很。",
+   "mouth": "果味亮，酸提着，涩来得重，舌头两边发紧。",
+   "end": "涩味慢慢松开，剩巧克力和黑胡椒。",
+   "cmp": "奔富 Bin 389 更厚半格，可论涩和酸，这瓶都多半格，酒劲一样。389 有椰子味，这瓶是覆盆子和巧克力。",
+   "land": [
+    "杜瑞夫果子粒小，皮多汁少，涩味和颜色都在皮上，所以酒又黑又紧。它挂果挤成一团，碰上下雨容易烂，得种在干爽的地方。"
+   ],
+   "food": [
+    [
+     "红烧羊肉",
+     "酒庄推荐炖羊肉，酱油红烧的也对路。"
+    ],
+    [
+     "番茄炖牛尾",
+     "胶多肉烂，涩味一碰就软了。"
+    ],
+    [
+     "炭烤羊排",
+     "焦香配巧克力味，肥油压得住涩。"
+    ],
+    [
+     "白灼虾（别配）",
+     "涩的酒碰海鲜，容易泛腥。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-jasper-hill-georgias-paddock",
+     "同在维多利亚，西拉，更厚酒劲更大，92 澳元"
+    ],
+    [
+     "w-penfolds-389",
+     "厚半格，涩和酸都少半格"
+    ],
+    [
+     "w-peter-lehmann-barossan",
+     "巴罗萨西拉，一样厚，涩和酸都少一格"
+    ]
+   ],
+   "label": [
+    [
+     "Durif",
+     "杜瑞夫，葡萄名，美国多写成 Petite Sirah"
+    ],
+    [
+     "Rutherglen",
+     "路斯格兰，产区名"
+    ],
+    [
+     "All Saints Estate",
+     "诸圣酒庄"
+    ],
+    [
+     "Family Cellar",
+     "家族酒窖，更贵的那一款才有这个词"
+    ]
+   ],
+   "story": [
+    "法国人弗朗索瓦·杜瑞夫在蒂兰（Tullins）的家里有个葡萄苗圃，圃里自己杂交出一种新葡萄。1868 年，研究葡萄的维克托·皮利亚认出它，用苗圃主人的名字来叫。",
+    "它不怕霜霉病，20 世纪初在法国东南种了不少，后来嫌它酒质不高，种的人越来越少。"
+   ],
+   "myth": [
+    [
+     "小西拉就是个头小的西拉",
+     "小的是果粒。1997 年加州大学戴维斯分校验过 DNA，它是西拉跟另一种法国葡萄 Peloursin 杂交出来的。"
+    ]
+   ],
+   "src": [
+    [
+     "诸圣酒庄官网：这款酒",
+     "https://www.allsaintswine.com.au/wine/23-all-saints-estate-durif"
+    ],
+    [
+     "诸圣酒庄官网：Family Cellar",
+     "https://www.allsaintswine.com.au/wine/24-all-saints-estate-family-cellar-durif"
+    ],
+    [
+     "维基百科：小西拉",
+     "https://en.wikipedia.org/wiki/Petite_Sirah"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2023 年份 42 澳元，750 毫升，酒精度 14.5",
+    "https://www.allsaintswine.com.au/wine/23-all-saints-estate-durif"
+   ],
+   [
+    "深红宝石色；覆盆子糖、巧克力；明亮新鲜；配炖羊肉、炖牛膝、羊肩；能放 7 到 9 年",
+    "https://www.allsaintswine.com.au/wine/23-all-saints-estate-durif"
+   ],
+   [
+    "Family Cellar 2024 年份 90 澳元，桶陈 18 个月，新桶 33%；Shiraz Durif 2022 年份 33 澳元",
+    "https://www.allsaintswine.com.au/wine/24-all-saints-estate-family-cellar-durif"
+   ],
+   [
+    "酒庄说杜瑞夫几乎只在维多利亚东北部长得好",
+    "https://www.allsaintswine.com.au/wine/24-all-saints-estate-family-cellar-durif"
+   ],
+   [
+    "François Durif 在 Tullins 的苗圃，Victor Pulliat 1868 年命名；1997 年戴维斯分校 DNA，西拉和 Peloursin",
+    "https://en.wikipedia.org/wiki/Petite_Sirah"
+   ],
+   [
+    "抗霜霉病，20 世纪初在 Isère、Ardèche 种得多，现在法国几乎没有；粒小皮多，很涩，果串紧，遇雨易烂；路斯格兰有老藤",
+    "https://en.wikipedia.org/wiki/Petite_Sirah"
+   ],
+   [
+    "杜瑞夫浓黑厚重，西拉粗壮；加强型甜麝香酒有名（队里产区表查过的）",
+    "https://www.australianwine.com/our-places/victoria/rutherglen-wine-region"
+   ],
+   [
+    "离墨尔本两百多公里是按坐标量的，直线约 236 公里，估的",
+    ""
+   ]
+  ]
+ }
+]

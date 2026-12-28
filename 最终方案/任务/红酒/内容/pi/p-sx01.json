@@ -1,0 +1,220 @@
+[
+ {
+  "id": "w-dourthe-saint-emilion",
+  "seq": null,
+  "zh": "杜夫 圣埃美隆",
+  "aka": [],
+  "name": "Dourthe Saint-Émilion",
+  "maker": "Dourthe",
+  "reg": "fr-bordeaux-saint-emilion",
+  "where": "法国 > 波尔多 > 利布尔讷（右岸） > 圣埃美隆",
+  "grapes": [
+   "梅洛",
+   "品丽珠"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "不带“特级园”三个字的圣埃美隆，法国超市里常见",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-fleur-de-bouard",
+  "seq": null,
+  "zh": "花宝庄",
+  "aka": [],
+  "name": "La Fleur de Boüard",
+  "maker": "La Fleur de Boüard",
+  "reg": "fr-bordeaux-lalande",
+  "where": "法国 > 波尔多 > 利布尔讷（右岸） > 拉朗德-波美侯",
+  "grapes": [
+   "梅洛",
+   "品丽珠"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "金钟庄那一家人在波美侯隔壁做的",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-dauphine-fronsac",
+  "seq": null,
+  "zh": "太子妃庄",
+  "aka": [],
+  "name": "Château de La Dauphine",
+  "maker": "Château de La Dauphine",
+  "reg": "fr-bordeaux-fronsac",
+  "where": "法国 > 波尔多 > 利布尔讷（右岸） > 弗龙萨克",
+  "grapes": [
+   "梅洛",
+   "品丽珠"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "弗龙萨克里名气最大的几家之一",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-baudon-terres-brunes",
+  "seq": null,
+  "zh": "博东 棕土",
+  "aka": [],
+  "name": "Domaine Baudon Terres Brunes Montagne-Saint-Émilion",
+  "maker": "Domaine Baudon",
+  "reg": "fr-bordeaux-montagne",
+  "where": "法国 > 波尔多 > 利布尔讷（右岸） > 蒙塔涅-圣埃美隆",
+  "grapes": [
+   "梅洛",
+   "品丽珠"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "圣埃美隆的“卫星”村",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-laurets-puisseguin",
+  "seq": null,
+  "zh": "洛雷庄",
+  "aka": [],
+  "name": "Château des Laurets",
+  "maker": "Edmond de Rothschild Heritage",
+  "reg": "fr-bordeaux-puisseguin",
+  "where": "法国 > 波尔多 > 利布尔讷（右岸） > 普瑟冈-圣埃美隆",
+  "grapes": [
+   "梅洛",
+   "品丽珠"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "罗斯柴尔德另一支家族的",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-clarke-listrac",
+  "seq": null,
+  "zh": "克拉克庄",
+  "aka": [],
+  "name": "Château Clarke",
+  "maker": "Edmond de Rothschild Heritage",
+  "reg": "fr-bordeaux-listrac",
+  "where": "法国 > 波尔多 > 梅多克 > 利斯特拉克-梅多克",
+  "grapes": [
+   "梅洛",
+   "赤霞珠"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "利斯特拉克最出名的一家",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-petit-boyer-blaye",
+  "seq": null,
+  "zh": "小博耶庄",
+  "aka": [],
+  "name": "Château Petit Boyer Blaye",
+  "maker": "Château Petit Boyer",
+  "reg": "fr-bordeaux-blaye",
+  "where": "法国 > 波尔多 > 波尔多丘 > 布莱",
+  "grapes": [
+   "梅洛",
+   "赤霞珠"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "隔着吉伦特河跟梅多克对望，便宜",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-puygueraud",
+  "seq": null,
+  "zh": "普吉罗庄",
+  "aka": [],
+  "name": "Château Puygueraud",
+  "maker": "Thienpont",
+  "reg": "fr-bordeaux-francs",
+  "where": "法国 > 波尔多 > 波尔多丘 > 弗朗",
+  "grapes": [
+   "梅洛",
+   "品丽珠",
+   "马尔贝克"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "里鹏、老色丹那个家族在小产区做的",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-gelin-fixin",
+  "seq": null,
+  "zh": "热兰 菲克桑",
+  "aka": [],
+  "name": "Domaine Pierre Gelin Fixin",
+  "maker": "Domaine Pierre Gelin",
+  "reg": "fr-bourgogne-fixin",
+  "where": "法国 > 勃艮第 > 夜丘 > 菲克桑",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "夜丘最北头的村",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-dujac-morey",
+  "seq": null,
+  "zh": "杜雅克 莫雷-圣丹尼",
+  "aka": [],
+  "name": "Domaine Dujac Morey-Saint-Denis",
+  "maker": "Domaine Dujac",
+  "reg": "fr-bourgogne-morey",
+  "where": "法国 > 勃艮第 > 夜丘 > 莫雷-圣丹尼",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "这个村最出名的一家",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-amiot-servelle-chambolle",
+  "seq": null,
+  "zh": "阿米奥-赛韦勒 香波-慕西尼",
+  "aka": [],
+  "name": "Domaine Amiot-Servelle Chambolle-Musigny",
+  "maker": "Domaine Amiot-Servelle",
+  "reg": "fr-bourgogne-chambolle",
+  "where": "法国 > 勃艮第 > 夜丘 > 香波-慕西尼",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "夜丘里出了名的细；挑法国买得到、查得到价的一家",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ }
+]

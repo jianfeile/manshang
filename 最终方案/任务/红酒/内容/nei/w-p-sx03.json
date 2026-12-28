@@ -1,0 +1,1997 @@
+[
+ {
+  "id": "w-jadot-santenay-clos-de-malte",
+  "seq": null,
+  "zh": "路易亚都 桑特奈 马尔特园",
+  "short": "亚都 桑特奈",
+  "aka": [
+   "路易亚都 桑特奈",
+   "Clos de Malte"
+  ],
+  "name": "Louis Jadot Santenay Clos de Malte Rouge",
+  "maker": "Maison Louis Jadot",
+  "mz": "路易亚都",
+  "reg": "fr-bourgogne-santenay",
+  "cls": "村级",
+  "rk": [
+   [
+    "burg",
+    3
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "黑皮诺"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2022 年份",
+  "abv": "13.5",
+  "lev": [
+   2.5,
+   2.5,
+   3.5,
+   3
+  ],
+  "kw": [
+   "黑莓",
+   "蓝莓",
+   "榛子",
+   "杏仁"
+  ],
+  "depth": 2.5,
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2016,
+  "y1": 2022,
+  "type": "burg-vil",
+  "now": {
+   "p": 33.95,
+   "c": "EUR",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "E.Leclerc（法国超市）",
+   "u": "https://www.e.leclerc/fp/louis-jadot-clos-de-malte-2022-santenay-aop-rouge-75-cl-3535921480107"
+  },
+  "geo": [
+   46.912,
+   4.7
+  ],
+  "text": {
+   "one": "伯恩丘快到南头的村子，隔壁靠白葡萄酒出名，它自己主要出红的。",
+   "what": [
+    "桑特奈往北就是夏山-蒙哈榭，那边七成多的地酿白葡萄酒。过了村界正好反过来：260 公顷酿红的，白的只有 73 公顷。",
+    "马尔特园是村里一块有名字的地，路易亚都拿它单独装瓶。算村级，全用黑皮诺。"
+   ],
+   "money": [
+    "法国超市 E.Leclerc 标 33.95 欧，2022 年份。同一家店里别家的桑特奈，2025 年份 16.6 欧就有。亚都这瓶贵一倍，多了个大牌子，也多了块写得出名字的地。"
+   ],
+   "now": [
+    "2022 年六月一场雨解了旱，葡萄熟得匀。照村级酒一般的走法，2028 年起开，2032 到 2035 年最顺，2039 年是最后期限。超市的说明却叫人 4 年内喝掉，想现在喝也行，倒出来晾半个小时。"
+   ],
+   "get": "法国超市里就摆着卖，找酒标上的 Clos de Malte。",
+   "nose": "黑莓、蓝莓这类野果子味很浓，里头夹着榛子和杏仁。",
+   "mouth": "滑，涩味细。一口下去全是熟莓子，身子却不重。",
+   "end": "莓子味退得慢，最后有点干果的香。",
+   "cmp": "跟同一家的勃艮第黑皮诺比，它厚半格、涩半格，酒劲也大半格。那瓶是覆盆子、草莓，这瓶颜色更深的莓子多。",
+   "land": [
+    "坡往上走是灰色的石灰岩，往下换了一种，像鱼子那样的小圆粒粘成的石灰岩。两种石头上头，盖的都是黏土。"
+   ],
+   "food": [
+    [
+     "煎牛排",
+     "超市的说明就推荐红肉，它的涩刚够解油。"
+    ],
+    [
+     "炭烤羊排",
+     "焦香碰上黑莓味，不打架。"
+    ],
+    [
+     "酱牛肉",
+     "凉着切片，酱香和那点榛子味接得上。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-jadot-bourgogne",
+     "同一家的大区级，厚和涩都少半格"
+    ],
+    [
+     "w-drouhin-cote-de-beaune-villages",
+     "伯恩丘几个村拼的，酒劲小半格"
+    ],
+    [
+     "w-courcel-pommard-rugiens",
+     "往北的波玛一级园，厚一格，涩多一格半"
+    ]
+   ],
+   "label": [
+    [
+     "Santenay",
+     "桑特奈，村名，也是法定产区名"
+    ],
+    [
+     "Clos",
+     "围起来的园子，老时候多半砌着墙"
+    ],
+    [
+     "Clos de Malte",
+     "马尔特园，这块地的名字"
+    ],
+    [
+     "Louis Jadot",
+     "路易亚都，酒商的名字"
+    ]
+   ],
+   "story": [
+    "1936 年 12 月 8 日的法令，把桑特奈定成法定产区，村名从此能单独印上酒标，红的白的都行。过了它再往西南，伯恩丘只剩马朗日一个产区。"
+   ],
+   "src": [
+    [
+     "E.Leclerc：单品页",
+     "https://www.e.leclerc/fp/louis-jadot-clos-de-malte-2022-santenay-aop-rouge-75-cl-3535921480107"
+    ],
+    [
+     "E.Leclerc：桑特奈各款标价",
+     "https://www.e.leclerc/recherche?q=santenay+rouge"
+    ],
+    [
+     "维基百科（法文）：桑特奈产区",
+     "https://fr.wikipedia.org/wiki/Santenay_(AOC)"
+    ],
+    [
+     "维基百科（法文）：夏山-蒙哈榭产区",
+     "https://fr.wikipedia.org/wiki/Chassagne-montrachet_(AOC)"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "E.Leclerc 标 33.95 欧，2022 年份，75 cl；酒精度 13.5；黑皮诺",
+    "https://www.e.leclerc/fp/louis-jadot-clos-de-malte-2022-santenay-aop-rouge-75-cl-3535921480107"
+   ],
+   [
+    "黑莓、蓝莓、榛子、杏仁，口感柔滑，涩细，尾巴长；页面写 4 年内喝；配烧烤、红肉",
+    "https://www.e.leclerc/fp/louis-jadot-clos-de-malte-2022-santenay-aop-rouge-75-cl-3535921480107"
+   ],
+   [
+    "Aurèle Leduc 桑特奈 2025 年份 16.60 欧",
+    "https://www.e.leclerc/recherche?q=santenay+rouge"
+   ],
+   [
+    "2023 年申报红 259.86 公顷、白 73.33 公顷；1936 年 12 月 8 日法令（同页信息框写 1937）；灰色石灰岩和鲕状石灰岩、黏土；西南是 Maranges",
+    "https://fr.wikipedia.org/wiki/Santenay_(AOC)"
+   ],
+   [
+    "夏山-蒙哈榭 2023 年红 84.6、白 222.8 公顷，白占 72%",
+    "https://fr.wikipedia.org/wiki/Chassagne-montrachet_(AOC)"
+   ],
+   [
+    "亚都官网两个猜的网址都只有标题，没读到内容，所以没写独占园、面积，正文没提",
+    "没查到"
+   ]
+  ]
+ },
+ {
+  "id": "w-fontaine-gagnard-chassagne-rouge",
+  "seq": null,
+  "zh": "方丹-加尼亚 夏山-蒙哈榭 红",
+  "short": "夏山红 方丹",
+  "aka": [
+   "方丹加尼亚",
+   "芳田 夏瑟尼-蒙哈榭 红"
+  ],
+  "name": "Domaine Fontaine-Gagnard Chassagne-Montrachet Rouge",
+  "maker": "Domaine Fontaine-Gagnard",
+  "mz": "方丹-加尼亚酒庄",
+  "reg": "fr-bourgogne-chassagne",
+  "cls": "村级",
+  "rk": [
+   [
+    "burg",
+    3
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "黑皮诺"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2023 年份",
+  "abv": "12.5–13.5",
+  "lev": [
+   3,
+   3,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "酸樱桃",
+   "红醋栗",
+   "野草莓",
+   "香料"
+  ],
+  "depth": 2.5,
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2016,
+  "y1": 2024,
+  "type": "burg-vil",
+  "now": {
+   "p": 39,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=chassagne+rouge"
+  },
+  "ps": [
+   {
+    "p": 39,
+    "c": "EUR",
+    "v": 2024,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=chassagne+rouge"
+   }
+  ],
+  "geo": [
+   46.936,
+   4.727
+  ],
+  "text": {
+   "one": "名字带着“蒙哈榭”，听着像白葡萄酒，可这村早年种的多是红葡萄。",
+   "what": [
+    "夏山-蒙哈榭在伯恩丘南段，南边挨着桑特奈。“蒙哈榭”是跨着两个村的一块特级园，出白葡萄酒，名气太大，把村里的红酒盖住了。",
+    "方丹-加尼亚有 12 公顷上下的地，多半在这个村，做白的为主。这瓶是村级的红，全用黑皮诺。"
+   ],
+   "money": [
+    "法国的酒行 La Cave du Château 标 39 欧，2023、2024 两个年份一个价。同一家店里别家的村级红，35 欧起。这个庄的一级园 Morgeot 红要 76 欧。"
+   ],
+   "now": [
+    "酒行写着 2023 年份从 2028 年起喝。2032 到 2035 年正好，过了 2038 年就晚了。酒庄倒是说自家的酒年轻时就好入口，想早尝一瓶也行，配着肉吃。"
+   ],
+   "get": "这个村白的多得多，下单前看清有没有 Rouge 这个词。",
+   "nose": "酸樱桃、红醋栗、野草莓，后头跟着一点香料味。",
+   "mouth": "在黑皮诺里算厚实的，涩味明显，酸把果子味提得很亮。",
+   "end": "酸樱桃味收尾，牙床上还有点发涩。",
+   "cmp": "厚薄、酒劲跟木桐嘉棣一样，涩和酸各高半格。两瓶都有酸樱桃味，它还多了红醋栗和野草莓。",
+   "land": [
+    "地在海拔 220 到 325 米的坡上，黏土里掺着石灰石，有的地方碎石多，有的泥更重。2023 年报上来的面积，白的 223 公顷，红的 85 公顷。"
+   ],
+   "food": [
+    [
+     "黑椒牛柳",
+     "香料味对上黑胡椒，涩也压得住牛肉。"
+    ],
+    [
+     "红烧排骨",
+     "酱汁带甜，靠它的酸解一解。"
+    ],
+    [
+     "香煎鸭胸",
+     "鸭皮油厚，酸樱桃味正好去腻。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-drouhin-cote-de-beaune-villages",
+     "也在伯恩丘，厚和涩都少半格"
+    ],
+    [
+     "w-faiveley-mercurey-framboisiere",
+     "厚薄一样，涩少半格，莓子味冲"
+    ],
+    [
+     "w-courcel-pommard-rugiens",
+     "波玛一级园，厚半格，涩多一格"
+    ]
+   ],
+   "label": [
+    [
+     "Chassagne-Montrachet",
+     "夏山-蒙哈榭，村名，红白都用它"
+    ],
+    [
+     "Rouge",
+     "红。没这个词就得问清楚"
+    ],
+    [
+     "Domaine",
+     "自己种葡萄自己酿的酒庄"
+    ],
+    [
+     "Fontaine-Gagnard",
+     "两个人的姓：方丹和加尼亚"
+    ]
+   ],
+   "story": [
+    "1831 年有人记下村里种什么，写的是黑皮诺、佳美这些红葡萄。1879 年，“蒙哈榭”加进了村名。后来白的一路多起来，反过来压过了红的。",
+    "酒庄是 1985 年理查德·方丹和洛朗丝·加尼亚办的。塞琳 2007 年加入，丈夫弗雷德里克 2018 年也来了。村级酒在橡木桶里养 12 到 18 个月，新桶不超过两成。"
+   ],
+   "src": [
+    [
+     "La Cave du Château：夏山红标价",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=chassagne+rouge"
+    ],
+    [
+     "La Cave du Château：这款 2023",
+     "https://www.lacaveduchateau.com/domaine-fontaine-gagnard-2023-rouge-vfogachmorc23b7ccu1.html"
+    ],
+    [
+     "酒庄官网",
+     "https://www.domaine-fontaine-gagnard.com/"
+    ],
+    [
+     "维基百科（法文）：夏山-蒙哈榭产区",
+     "https://fr.wikipedia.org/wiki/Chassagne-montrachet_(AOC)"
+    ],
+    [
+     "维基百科（法文）：夏山-蒙哈榭村",
+     "https://fr.wikipedia.org/wiki/Chassagne-montrachet"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "La Cave du Château 含税标价：村级红 2023、2024 年份都是 39 欧；Morgeot 红 2022 年份 76 欧；别家村级红 75 cl 从 35（Marc Colin）到 64 欧（Alex Moreau、Henri Germain）",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=chassagne+rouge"
+   ],
+   [
+    "村级，黑皮诺 100%，2028 年起适饮；约 12 公顷，白的为主；村级新桶 15–20%，12–18 个月",
+    "https://www.lacaveduchateau.com/domaine-fontaine-gagnard-2023-rouge-vfogachmorc23b7ccu1.html"
+   ],
+   [
+    "1985 年 Richard 和 Laurence 创立，Céline 2007 年、Frédéric 2018 年加入；沃尔奈、波玛也有地；年轻时就易入口",
+    "https://www.domaine-fontaine-gagnard.com/"
+   ],
+   [
+    "1937 年 7 月 31 日成为 AOC；2023 年红 84.6、白 222.8 公顷；海拔 220–325 米；1831 年记的是黑皮诺、佳美等红葡萄",
+    "https://fr.wikipedia.org/wiki/Chassagne-montrachet_(AOC)"
+   ],
+   [
+    "1879 年村名加上 Montrachet；邻村有 Puligny、Saint-Aubin、Santenay",
+    "https://fr.wikipedia.org/wiki/Chassagne-montrachet"
+   ],
+   [
+    "味道按同类写的：照维基上夏山红的描述（酸樱桃、红醋栗、覆盆子、野草莓、辛香，涩较明显）",
+    "https://fr.wikipedia.org/wiki/Chassagne-montrachet_(AOC)"
+   ],
+   [
+    "酒精度是估的，官网、店页都没写",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-joblot-givry-preface",
+  "seq": null,
+  "zh": "若布洛 日夫里 序言",
+  "short": "若布洛 日夫里",
+  "aka": [
+   "乔布洛 日夫里",
+   "Préface"
+  ],
+  "name": "Domaine Joblot Givry Préface Rouge",
+  "maker": "Domaine Joblot",
+  "mz": "若布洛酒庄",
+  "reg": "fr-bourgogne-givry",
+  "cls": "村级",
+  "rk": [
+   [
+    "burg",
+    3
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "黑皮诺"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2023 年份",
+  "abv": "12.5–13.5",
+  "lev": [
+   2.5,
+   2.5,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "红樱桃",
+   "覆盆子",
+   "甘草"
+  ],
+  "depth": 2.5,
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2016,
+  "y1": 2023,
+  "type": "burg-vil",
+  "now": {
+   "p": 37,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=givry"
+  },
+  "geo": [
+   46.782,
+   4.744
+  ],
+  "text": {
+   "one": "传说法国国王亨利四世爱喝这个村的酒，村里八成的地种红葡萄。",
+   "what": [
+    "从伯恩往南，出了金丘就是夏隆内丘，从北往南数，先过吕利和梅尔居雷，才到日夫里。吕利白的多，日夫里相反，红的 244 公顷，白的 58 公顷。",
+    "若布洛在村里种 11 公顷上下。Préface 是村级，全用黑皮诺，意思是书的“序言”，再往上还有他家的一级园。"
+   ],
+   "money": [
+    "法国的酒行 La Cave du Château 标 37 欧，2023 年份。他家的一级园 Servoisine 47 欧，多花 10 欧。法国超市也有别家的日夫里，15.95 欧。"
+   ],
+   "now": [
+    "酒行说 2023 年份 2025 年就能喝。照村级酒一般的走法，2028 年起才算放开，2032 到 2035 年正好，2038 年到头。急着喝，就先倒出来晾半小时。"
+   ],
+   "get": "名字像的有两款：Préface 是红，Prélude 是白，下单看仔细。",
+   "nose": "红樱桃、覆盆子，凑近了有一丝甘草。",
+   "mouth": "果子水灵，酸得有精神，涩薄薄一层贴在牙上。",
+   "end": "樱桃味淡下去以后，舌头两边还酸着。",
+   "cmp": "张裕解百纳有青椒味，它没有，闻着全是红果子。涩一样，身子轻半格，酸和酒劲各多半格。",
+   "land": [
+    "底下是石灰岩，坡上头土薄石头多，坡脚土深泥重。村里的一级园 1997 年是 26 块，2011 年加到 38 块，种红葡萄的地快有一半算一级园。"
+   ],
+   "food": [
+    [
+     "北京烤鸭",
+     "鸭皮油，酸能冲开，樱桃味配甜面酱也顺。"
+    ],
+    [
+     "蘑菇炖小鸡",
+     "菌子的鲜和黑皮诺合得来，肉也不抢味。"
+    ],
+    [
+     "糖醋里脊",
+     "酸甜口的菜，得配酸一点的酒。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-faiveley-mercurey-framboisiere",
+     "隔壁梅尔居雷，厚半格，野莓味重"
+    ],
+    [
+     "w-drouhin-cote-de-beaune-villages",
+     "轻重酸涩都一样，产地换到伯恩丘"
+    ],
+    [
+     "w-jadot-bourgogne",
+     "大区级，厚和涩都少半格"
+    ]
+   ],
+   "label": [
+    [
+     "Givry",
+     "日夫里，村名，也是法定产区名"
+    ],
+    [
+     "Préface",
+     "序言，这款酒的名字"
+    ],
+    [
+     "Domaine Joblot",
+     "若布洛酒庄，Joblot 是一家人的姓"
+    ],
+    [
+     "Givry 1er Cru",
+     "多了 1er Cru 就是一级园，这瓶没有"
+    ]
+   ],
+   "story": [
+    "亨利四世爱喝日夫里，克洛德·库尔泰佩在书里写过，村里的酒农也这么讲，真假没法查，当传说听就好。",
+    "若布洛这边，2012 年起由朱丽叶·若布洛管酿酒，接的是父亲让-马克和叔叔的班，酒的路子没改。"
+   ],
+   "src": [
+    [
+     "La Cave du Château：日夫里标价",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=givry"
+    ],
+    [
+     "La Cave du Château：若布洛各款",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=joblot"
+    ],
+    [
+     "La Cave du Château：序言 2023",
+     "https://www.lacaveduchateau.com/domaine-joblot-preface-2023-rouge-vjoblprefrc23b7ccu1.html"
+    ],
+    [
+     "维基百科（法文）：日夫里产区",
+     "https://fr.wikipedia.org/wiki/Givry_(AOC)"
+    ],
+    [
+     "E.Leclerc：日夫里标价",
+     "https://www.e.leclerc/recherche?q=givry"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Préface 2023 红 75 cl 含税 37 欧；Servoisine 2023 红 47 欧",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=givry"
+   ],
+   [
+    "Prélude 2023 是白，37 欧；Servoisine 归在日夫里一级园",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=joblot"
+   ],
+   [
+    "村级，黑皮诺 100%，2025 年起适饮；约 11 公顷；2012 年起 Juliette Joblot 负责，延续父亲 Jean-Marc 和叔叔的风格",
+    "https://www.lacaveduchateau.com/domaine-joblot-preface-2023-rouge-vjoblprefrc23b7ccu1.html"
+   ],
+   [
+    "2023 年红 126.6+117.8 公顷、白 40+18.4 公顷；1946 年成为 AOC；一级园 1997 年 26 块、2011 年 38 块；亨利四世的说法出自 Claude Courtépée 和当地酒农，没证实",
+    "https://fr.wikipedia.org/wiki/Givry_(AOC)"
+   ],
+   [
+    "Bertrand de Monceny 日夫里 2023 年份 15.95 欧",
+    "https://www.e.leclerc/recherche?q=givry"
+   ],
+   [
+    "味道按同类写的：店页没有描述，酒庄官网打不开",
+    ""
+   ],
+   [
+    "酒精度是估的，店页没写",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-antonin-rodet-rully-rouge",
+  "seq": null,
+  "zh": "安东尼罗代 吕利 红",
+  "short": "罗代 吕利红",
+  "aka": [
+   "安东宁罗岱",
+   "罗代 吕利"
+  ],
+  "name": "Antonin Rodet Rully Rouge",
+  "maker": "Antonin Rodet",
+  "mz": "安东尼罗代",
+  "reg": "fr-bourgogne-rully",
+  "cls": "村级",
+  "rk": [
+   [
+    "burg",
+    3
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "黑皮诺"
+  ],
+  "abv": "13",
+  "lev": [
+   2,
+   2,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "覆盆子",
+   "红果子",
+   "红醋栗"
+  ],
+  "depth": 2,
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2018,
+  "y1": 2022,
+  "type": "burg-basic",
+  "now": {
+   "p": 17.95,
+   "c": "EUR",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "E.Leclerc（法国超市）",
+   "u": "https://www.e.leclerc/fp/antonin-rodet-2022-rully-aop-rouge-75-cl-3271360043359"
+  },
+  "geo": [
+   46.876,
+   4.744
+  ],
+  "text": {
+   "one": "吕利这村以白葡萄酒和气泡酒为主，这瓶是红的，轻，酸得爽口。",
+   "what": [
+    "吕利在夏隆内丘北边，离金丘不远。村里白的 217 公顷，红的 123 公顷，另外每年还出 150 多万升气泡酒，红的不算主角。",
+    "安东尼罗代是 1875 年起家的酒商。这瓶没写地块，是普通村级，用黑皮诺。"
+   ],
+   "money": [
+    "法国超市 E.Leclerc 标 17.95 欧，2022 年份。店里另一款红吕利 18.75 欧，罗代自己的日夫里 17.99 欧，三款都在 18 欧上下。"
+   ],
+   "now": [
+    "现在开没问题，2027 到 2029 年喝正合适，搁到 2033 年就到头了。超市的说明叫人 5 年内喝掉，也就是 2027 年前后。身子轻的酒，早喝不亏。"
+   ],
+   "get": "E.Leclerc 网上搜 Rully，红的就两款，这是便宜的那款。",
+   "nose": "小红果子味，覆盆子最清楚。",
+   "mouth": "一口红莓，酸得清爽。身子轻，味道倒不寡。",
+   "end": "覆盆子的酸留一小会儿，嘴里干净。",
+   "cmp": "轻重、酸、涩跟路易亚都的勃艮第黑皮诺一样，覆盆子味更直，少了那点李子和甘草。",
+   "land": [
+    "土多半是黏土混石灰石。吕利的一级园有 23 块，21 块在本村，两块在隔壁的沙尼镇，买的时候看酒标上有没有 1er Cru，就知道是哪一档。"
+   ],
+   "food": [
+    [
+     "白切鸡",
+     "超市说配鸡鸭，鸡肉淡，它也不重。"
+    ],
+    [
+     "盐水鸭",
+     "咸鲜口，喝一口酸的正好。"
+    ],
+    [
+     "蒜蓉烤茄子",
+     "蒜香足，酒轻也不会被菜盖住。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-bouchard-aine-bourgogne",
+     "便宜 7 欧，酸少半格，黑莓蓝莓味"
+    ],
+    [
+     "w-faiveley-bourgogne",
+     "大区级，厚和涩都多半格"
+    ],
+    [
+     "w-louis-latour-bourgogne",
+     "轻重酸涩一样，多一点甘草味"
+    ]
+   ],
+   "label": [
+    [
+     "Rully",
+     "吕利，村名，也是法定产区名"
+    ],
+    [
+     "Antonin Rodet",
+     "酒商的名字，也是第二代主人的名字"
+    ],
+    [
+     "Rouge",
+     "红。吕利白的更多，看清这个词"
+    ],
+    [
+     "13% vol",
+     "酒精度"
+    ]
+   ],
+   "story": [
+    "罗代是父子俩做起来的：父亲安托万做买卖，儿子安东尼跑出口、打广告。1887 年他们买下头一批葡萄园，1900 年带酒去巴黎世博会，拿回一块银奖。"
+   ],
+   "src": [
+    [
+     "E.Leclerc：单品页",
+     "https://www.e.leclerc/fp/antonin-rodet-2022-rully-aop-rouge-75-cl-3271360043359"
+    ],
+    [
+     "E.Leclerc：吕利各款标价",
+     "https://www.e.leclerc/recherche?q=rully"
+    ],
+    [
+     "罗代官网：家族故事",
+     "https://www.rodet.com/fr/depuis-1875.r-59/une-famille-de-visionnaires.r-182/"
+    ],
+    [
+     "维基百科（法文）：吕利产区",
+     "https://fr.wikipedia.org/wiki/Rully_(AOC)"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "17.95 欧，2022 年份，75 cl；13 度；黑皮诺；覆盆子等小红果，酸清爽，结构好；5 年内喝；配禽肉",
+    "https://www.e.leclerc/fp/antonin-rodet-2022-rully-aop-rouge-75-cl-3271360043359"
+   ],
+   [
+    "Vincent Daux 吕利红 2023 年份 18.75 欧，全店红吕利两款",
+    "https://www.e.leclerc/recherche?q=rully"
+   ],
+   [
+    "罗代日夫里 2024 年份 17.99 欧",
+    "https://www.e.leclerc/recherche?q=givry"
+   ],
+   [
+    "1939 年 6 月 13 日成为 AOC；2023 年白 217、红 123 公顷；每年 15000 百升以上起泡酒；一级园 23 块，2 块在 Chagny",
+    "https://fr.wikipedia.org/wiki/Rully_(AOC)"
+   ],
+   [
+    "1875 年起；Antoine 和儿子 Antonin；1887 年买头一批葡萄园；1900 年巴黎世博会银奖",
+    "https://www.rodet.com/fr/depuis-1875.r-59/une-famille-de-visionnaires.r-182/"
+   ],
+   [
+    "适饮类型挂在 burg-basic：它虽是村级，超市说 5 年内喝，按村级算（2028 年才能喝）对不上",
+    "https://www.e.leclerc/fp/antonin-rodet-2022-rully-aop-rouge-75-cl-3271360043359"
+   ]
+  ]
+ },
+ {
+  "id": "w-lapalus-macon-pierreclos",
+  "seq": null,
+  "zh": "拉帕吕 马孔-皮埃克洛 红",
+  "short": "拉帕吕 马孔红",
+  "aka": [
+   "马孔红",
+   "皮埃尔克洛"
+  ],
+  "name": "Domaine Lapalus Mâcon-Pierreclos Rouge",
+  "maker": "Domaine Lapalus",
+  "mz": "拉帕吕酒庄",
+  "reg": "fr-bourgogne-macon",
+  "cls": "马孔 AOC",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "佳美"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2025 年份",
+  "abv": "12.5",
+  "lev": [
+   2,
+   1.5,
+   3.5,
+   2
+  ],
+  "kw": [
+   "覆盆子",
+   "樱桃",
+   "黑加仑"
+  ],
+  "depth": 2.5,
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "vin": 2025,
+  "y0": 2020,
+  "y1": 2025,
+  "type": "beaujolais",
+  "now": {
+   "p": 9.15,
+   "c": "EUR",
+   "v": 2025,
+   "d": "2026-12-25",
+   "s": "E.Leclerc（法国超市）",
+   "u": "https://www.e.leclerc/fp/domaine-lapalus-2025-macon-pierreclos-aop-rouge-75-cl-3379810087271"
+  },
+  "geo": [
+   46.334,
+   4.688
+  ],
+  "text": {
+   "one": "马孔十瓶里九瓶是白的，这瓶偏是红的，用佳美酿，9 欧出头。",
+   "what": [
+    "马孔在勃艮第最南一段，再往南就进了博若莱。4400 公顷葡萄园，红的只有三百来公顷。",
+    "普通的马孔红，黑皮诺、佳美都许用。像这瓶一样后头跟着村名的，就只能用佳美，产量也管得更紧。所以它喝着更像南边的博若莱。"
+   ],
+   "money": [
+    "法国超市 E.Leclerc 标 9.15 欧，2025 年份。同一家店里没带村名的马孔红 8.25 欧，多写一个村名，贵不到 1 欧。"
+   ],
+   "now": [
+    "2025 年的这瓶买来就能开，2026 到 2028 年果子味正鲜，2029 年前喝光。超市的说明也是叫人 4 年内喝掉。"
+   ],
+   "get": "法国超市有。写着 Mâcon 的多是白的，要红的就看 Rouge 这个词。",
+   "nose": "覆盆子、樱桃、黑加仑，黑果子味更冲一点。",
+   "mouth": "圆，酸得清爽，涩几乎觉不出来。",
+   "end": "黑加仑味留一会儿，末了是酸的。",
+   "cmp": "黄尾西拉像樱桃果酱，这瓶像没加糖的黑加仑汁：轻一格，酸高一格，酒劲小一格。",
+   "land": [
+    "马孔的土杂，有石灰岩，有泥灰，也有黏土和偏沙的地。皮埃克洛是其中一个村，红、白、桃红都准挂它的名字。"
+   ],
+   "food": [
+    [
+     "羊肉串",
+     "超市就推荐配烧烤，稍微冰一下更爽口。"
+    ],
+    [
+     "卤味拼盘",
+     "卤水咸香，配个轻的、带酸的。"
+    ],
+    [
+     "番茄炒蛋",
+     "番茄酸，它也酸，谁也不压谁。"
+    ],
+    [
+     "炸鸡排",
+     "油大，靠酸来刮一刮。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-duboeuf-beaujolais-villages",
+     "南边邻居，也是佳美，轻重酸涩都一样"
+    ],
+    [
+     "w-jadot-combe-aux-jacques",
+     "佳美，厚半格，酸低半格"
+    ],
+    [
+     "w-jadot-bourgogne",
+     "想试黑皮诺换它，涩多半格"
+    ]
+   ],
+   "label": [
+    [
+     "Mâcon",
+     "马孔，产区名，也是城名"
+    ],
+    [
+     "Pierreclos",
+     "皮埃克洛，村名，跟在马孔后头写"
+    ],
+    [
+     "Gamay",
+     "佳美，酿这瓶的葡萄"
+    ],
+    [
+     "Rouge",
+     "红"
+    ]
+   ],
+   "story": [
+    "马孔 1937 年定成法定产区。如今准跟在“马孔”后头写的村名有 27 个，皮埃克洛是一个，吕尼也是一个。酿这瓶的一家，公司名就叫“莫里斯·拉帕吕父子”。"
+   ],
+   "src": [
+    [
+     "E.Leclerc：单品页",
+     "https://www.e.leclerc/fp/domaine-lapalus-2025-macon-pierreclos-aop-rouge-75-cl-3379810087271"
+    ],
+    [
+     "E.Leclerc：马孔红各款标价",
+     "https://www.e.leclerc/recherche?q=macon+rouge"
+    ],
+    [
+     "维基百科（法文）：马孔产区",
+     "https://fr.wikipedia.org/wiki/Mâcon_(AOC)"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "9.15 欧，2025 年份，75 cl；12.5 度；佳美；生产商 Maurice Lapalus & Fils",
+    "https://www.e.leclerc/fp/domaine-lapalus-2025-macon-pierreclos-aop-rouge-75-cl-3379810087271"
+   ],
+   [
+    "黑果、覆盆子、樱桃、黑加仑；圆润，酸清爽，尾巴长；4 年内喝；配烧烤",
+    "https://www.e.leclerc/fp/domaine-lapalus-2025-macon-pierreclos-aop-rouge-75-cl-3379810087271"
+   ],
+   [
+    "Nicolas Potel 马孔红 2023、2022 年份 8.25 欧",
+    "https://www.e.leclerc/recherche?q=macon+rouge"
+   ],
+   [
+    "2023 年约 4406 公顷，白约 3922、红 317 公顷；1937 年；普通马孔红可用黑皮诺或佳美，带村名的只能用佳美，要求更严；27 个地名",
+    "https://fr.wikipedia.org/wiki/Mâcon_(AOC)"
+   ],
+   [
+    "酒庄官网打不开，来历没查到，正文只写了公司名",
+    "https://www.e.leclerc/fp/domaine-lapalus-2025-macon-pierreclos-aop-rouge-75-cl-3379810087271"
+   ]
+  ]
+ },
+ {
+  "id": "w-chateau-de-julienas-1582",
+  "seq": null,
+  "zh": "朱丽娜城堡 1582",
+  "short": "朱丽娜 1582",
+  "aka": [
+   "朱丽娜堡",
+   "于连纳斯城堡",
+   "Juliénas"
+  ],
+  "name": "Château de Juliénas Cuvée 1582 Juliénas",
+  "maker": "Château de Juliénas",
+  "mz": "朱丽娜城堡",
+  "reg": "fr-beaujolais-julienas",
+  "cls": "博若莱特级村",
+  "rk": [
+   [
+    "bojo",
+    1
+   ]
+  ],
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "tier": "代表",
+  "gr": [
+   "佳美"
+  ],
+  "abv": "12.5–13.5",
+  "lev": [
+   2.5,
+   2,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "红醋栗",
+   "樱桃",
+   "牡丹",
+   "胡椒"
+  ],
+  "depth": 2.5,
+  "vin": 2024,
+  "y0": 2018,
+  "y1": 2024,
+  "type": "beaujolais-cru",
+  "now": {
+   "p": 11.3,
+   "c": "EUR",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "酒庄官网",
+   "u": "https://www.chateaudejulienas.com/product-page/julienas-cuvee-1582",
+   "k": "6 瓶一箱卖"
+  },
+  "geo": [
+   46.238,
+   4.706
+  ],
+  "text": {
+   "one": "博若莱北头的朱丽娜，城堡是 1582 年盖的，酒就拿这年当名字。",
+   "what": [
+    "博若莱有十个村子够格只写村名，叫特级村。朱丽娜是靠北的一个，挨着圣阿穆尔，地跨四个村，有一个已经归了北边的省。",
+    "城堡名下 40 公顷，主人自己种 15 公顷，2022 年拿到有机认证。葡萄是佳美，这款是几块地混在一起的老配法。"
+   ],
+   "money": [
+    "酒庄网店 11.3 欧一瓶，按箱卖，6 瓶 67.8 欧。他家 Bessay 和 Les Brebis 两款，一箱 83.4 欧，摊下来一瓶贵 2.6 欧。"
+   ],
+   "now": [
+    "2024 年博若莱雨多、太阳少，酒偏轻，现在就能开。2026 到 2030 年正合适。酒庄说最多放 7 年，算到 2031 年，再晚也别过 2032 年。"
+   ],
+   "get": "酒庄自己的网店有，一箱 6 瓶起，看准酒标上的 1582。",
+   "nose": "红醋栗这类小红果，凑近了有牡丹、康乃馨和胡椒。",
+   "mouth": "脆生生的，樱桃味为主，涩味滑，带一丝薄荷的凉。",
+   "end": "剩下胡椒和一点香草味。",
+   "cmp": "红魔鬼赤霞珠的涩来得快，它少一格，酸高半格。樱桃味两边都有，青椒那股味换成了牡丹和胡椒。",
+   "land": [
+    "地在 250 到 470 米，底下是花岗岩，上头那层烂成了沙，当地管它叫“烂石头”，留不住水，也不肥。村子东边坡低，泥就重了。"
+   ],
+   "food": [
+    [
+     "宫保鸡丁",
+     "花椒辣椒的香，和它的胡椒味是一路。"
+    ],
+    [
+     "小炒肉",
+     "有点辣，配个涩味轻的才不烧嘴。"
+    ],
+    [
+     "烤香肠",
+     "肉肥，靠酒的酸来解油。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-mommessin-saint-amour",
+     "隔壁圣阿穆尔，厚和涩都少半格"
+    ],
+    [
+     "w-marrans-fleurie",
+     "福乐里，轻重酸涩一样，黑莓味多些"
+    ],
+    [
+     "w-chateau-du-moulin-a-vent",
+     "风车磨坊，涩多半格"
+    ]
+   ],
+   "label": [
+    [
+     "Juliénas",
+     "朱丽娜，村名，也是特级村的名字"
+    ],
+    [
+     "1582",
+     "城堡盖起来的那一年"
+    ],
+    [
+     "Château de Juliénas",
+     "朱丽娜城堡，酒庄名"
+    ],
+    [
+     "Cru du Beaujolais",
+     "博若莱特级村"
+    ]
+   ],
+   "story": [
+    "1907 年，里昂一个开染坊的克洛德·孔德米纳买下城堡，酒窖的石拱顶 1744 年就在了。2010 年轮到蒂埃里·孔德米纳接手。这款酒还放在上百年的大橡木桶里养，为的是把涩养软。"
+   ],
+   "myth": [
+    [
+     "朱丽娜就是凯撒（Jules）的名字变来的。",
+     "只能说有可能。凯撒的军队占过这一带，村名也许由此来，没有定论。"
+    ]
+   ],
+   "src": [
+    [
+     "朱丽娜城堡：1582",
+     "https://www.chateaudejulienas.com/product-page/julienas-cuvee-1582"
+    ],
+    [
+     "朱丽娜城堡：网店",
+     "https://www.chateaudejulienas.com/shop"
+    ],
+    [
+     "朱丽娜城堡：我们是谁",
+     "https://www.chateaudejulienas.com/quisommesnous"
+    ],
+    [
+     "朱丽娜城堡：酒款",
+     "https://www.chateaudejulienas.com/nos-vins"
+    ],
+    [
+     "维基百科（法文）：朱丽娜产区",
+     "https://fr.wikipedia.org/wiki/Juliénas_(AOC)"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Cuvée 1582，2024 年份，单瓶 11.30 欧，6 瓶一箱 67.80 欧，75 cl；页面没写含不含税",
+    "https://www.chateaudejulienas.com/product-page/julienas-cuvee-1582"
+   ],
+   [
+    "红醋栗、牡丹、康乃馨（œillet）、胡椒；脆，薄荷，樱桃，胡椒香草；最多放 7 年",
+    "https://www.chateaudejulienas.com/product-page/julienas-cuvee-1582"
+   ],
+   [
+    "Bessay 2025、Les Brebis 2024 各 83.40 欧（同样按箱，摊 13.90 欧）",
+    "https://www.chateaudejulienas.com/shop"
+   ],
+   [
+    "城堡 1582 年建；1744 年酒窖拱顶；1907 年里昂染色商 Claude Condemine 买下；2010 年 Thierry 接手；2022 年有机认证；共 40 公顷，自种 15",
+    "https://www.chateaudejulienas.com/quisommesnous"
+   ],
+   [
+    "1582 就是原来的 Tradition，用百年大橡木桶",
+    "https://www.chateaudejulienas.com/nos-vins"
+   ],
+   [
+    "1938 年 3 月 11 日成为 AOC；海拔 250–470 米；花岗岩“roche pourrie”；Pruzilly 在索恩-卢瓦尔省；名字可能和凯撒有关",
+    "https://fr.wikipedia.org/wiki/Juliénas_(AOC)"
+   ],
+   [
+    "酒精度是估的，官网没写",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-thillardon-chenas-vibrations",
+  "seq": null,
+  "zh": "蒂亚尔东 谢纳 振动",
+  "short": "蒂亚尔东 谢纳",
+  "aka": [
+   "蒂拉东",
+   "Vibrations",
+   "Chénas"
+  ],
+  "name": "Domaine Thillardon Chénas Vibrations",
+  "maker": "Domaine Thillardon",
+  "mz": "蒂亚尔东酒庄",
+  "reg": "fr-beaujolais-chenas",
+  "cls": "博若莱特级村",
+  "rk": [
+   [
+    "bojo",
+    1
+   ]
+  ],
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "tier": "代表",
+  "gr": [
+   "佳美"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2022 年份",
+  "abv": "12.5–13.5",
+  "lev": [
+   2.5,
+   2,
+   3,
+   2.5
+  ],
+  "kw": [
+   "小黑果",
+   "牡丹",
+   "香料"
+  ],
+  "depth": 3,
+  "vin": 2022,
+  "y0": 2016,
+  "y1": 2022,
+  "type": "beaujolais-cru",
+  "win": [
+   2,
+   8
+  ],
+  "winb": "La Cave du Château",
+  "now": {
+   "p": 29,
+   "c": "EUR",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=chenas"
+  },
+  "ps": [
+   {
+    "p": 27,
+    "c": "EUR",
+    "v": 2021,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=chenas"
+   }
+  ],
+  "geo": [
+   46.212,
+   4.719
+  ],
+  "text": {
+   "one": "博若莱地方最小的特级村，一家四兄妹种的佳美。",
+   "what": [
+    "谢纳夹在朱丽娜和风车磨坊当中，2023 年报上来 230 公顷。隔壁风车磨坊更出名，两边的酒倒有一点相同，都比较能放。",
+    "蒂亚尔东家按有机的路子种地，有的酒一点二氧化硫（防变质用的）都不加。这瓶全用佳美。"
+   ],
+   "money": [
+    "法国的酒行 La Cave du Château 标 29 欧，2022 年份；2021 年份 27 欧。他家拿地块命名的 Les Blémonts 31 欧。"
+   ],
+   "now": [
+    "酒行给 2022 年份的日子是 2024 到 2030 年。照这个算，2026 到 2028 年正好喝，买来就开。"
+   ],
+   "get": "法国的专门酒行有，搜 Thillardon，再认 Vibrations。",
+   "nose": "小黑果子、牡丹，带点香料味。",
+   "mouth": "细，滑，汁水多得像咬了一口果肉。",
+   "end": "果味拖得长，不发涩。",
+   "cmp": "酸和酒劲跟木桐嘉棣一样，身子轻半格，涩少半格。那瓶有酸樱桃和甜香料，它是小黑果配牡丹。",
+   "land": [
+    "三块地的葡萄拼成一瓶：一块多燧石，一块黏土里带锰，还有一块是粉红花岗岩加石英，种的是年轻的藤。"
+   ],
+   "food": [
+    [
+     "梅干菜扣肉",
+     "肉肥菜咸，靠它的果味和酸来松一松。"
+    ],
+    [
+     "口水鸡",
+     "凉菜带辣，酒滑，涩又少，不添乱。"
+    ],
+    [
+     "烤乳鸽",
+     "野味配香料味，肉也细。"
+    ],
+    [
+     "奶酪拼盘",
+     "软奶酪油润，它不涩，入口是顺的。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-chateau-du-moulin-a-vent",
+     "隔壁风车磨坊，涩和酸都多半格"
+    ],
+    [
+     "w-foillard-morgon",
+     "墨贡，厚、涩、酸都多半格，31 欧"
+    ],
+    [
+     "w-marrans-fleurie",
+     "福乐里，厚薄和涩一样，酸高半格"
+    ]
+   ],
+   "label": [
+    [
+     "Chénas",
+     "谢纳，村名，酒标上只写它就够了"
+    ],
+    [
+     "Vibrations",
+     "振动，这款酒的名字"
+    ],
+    [
+     "Domaine Thillardon",
+     "蒂亚尔东酒庄，一家人的姓"
+    ],
+    [
+     "Gamay",
+     "佳美，葡萄名"
+    ]
+   ],
+   "story": [
+    "谢纳早先是片橡树林，村名就是这么来的。1316 年有一道王命，叫人把雷蒙坡上的橡树砍掉，改种葡萄。",
+    "2008 年，保罗-亨利·蒂亚尔东拿两公顷葡萄园起步。弟弟夏尔 2010 年加入，2016 年妹妹奥德和另一个弟弟也来了，地添到 12.5 公顷上下。"
+   ],
+   "src": [
+    [
+     "La Cave du Château：谢纳各款标价",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=chenas"
+    ],
+    [
+     "La Cave du Château：振动 2022",
+     "https://www.lacaveduchateau.com/domaine-thillardon-vibrations-2022-rouge-vthilchvirc22b7ccu1.html"
+    ],
+    [
+     "博若莱产区协会：谢纳",
+     "https://www.beaujolais.com/en/appellation/chenas/"
+    ],
+    [
+     "维基百科（法文）：谢纳产区",
+     "https://fr.wikipedia.org/wiki/Chénas_(AOC)"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Vibrations 2022 年份 75 cl 含税 29 欧，2021 年份 27 欧；Les Blemonts 2022 年份 31 欧",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=chenas"
+   ],
+   [
+    "佳美 100%；2024–2030 适饮；细、滑、有果肉感、尾巴长；三块地：燧石、黏土带锰、粉红花岗岩加石英",
+    "https://www.lacaveduchateau.com/domaine-thillardon-vibrations-2022-rouge-vthilchvirc22b7ccu1.html"
+   ],
+   [
+    "2008 年 Paul-Henri 以 2 公顷起步，现约 12.5 公顷；Charles 2010 年、Aude 和 Jean-Baptiste 2016 年加入；有机、生物动力；部分酒不加硫",
+    "https://www.lacaveduchateau.com/domaine-thillardon-vibrations-2022-rouge-vthilchvirc22b7ccu1.html"
+   ],
+   [
+    "1936 年 9 月 11 日成为 AOC；2023 年 230 公顷，十个特级村里最小；名字来自橡树；与 Moulin-à-Vent、Morgon 同属耐放",
+    "https://fr.wikipedia.org/wiki/Chénas_(AOC)"
+   ],
+   [
+    "1316 年王命砍 Rémont 坡的橡树种葡萄；小黑果、牡丹、香料",
+    "https://www.beaujolais.com/en/appellation/chenas/"
+   ],
+   [
+    "香气照产区协会写的谢纳一般样子，口感照店页，一半味道按同类写的",
+    "https://www.beaujolais.com/en/appellation/chenas/"
+   ],
+   [
+    "酒精度是估的，店页没写",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-javernand-chiroubles-vieilles-vignes",
+  "seq": null,
+  "zh": "雅韦尔南 希露柏勒 老藤",
+  "short": "雅韦尔南 老藤",
+  "aka": [
+   "希露柏勒",
+   "希鲁布勒",
+   "Chiroubles"
+  ],
+  "name": "Château de Javernand Chiroubles Vieilles Vignes",
+  "maker": "Château de Javernand",
+  "mz": "雅韦尔南城堡",
+  "reg": "fr-beaujolais-chiroubles",
+  "cls": "博若莱特级村",
+  "rk": [
+   [
+    "bojo",
+    1
+   ]
+  ],
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "tier": "代表",
+  "gr": [
+   "佳美"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "酒庄说的，全系列都是",
+  "abv": "12.5–13.5",
+  "lev": [
+   2.5,
+   1.5,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "熟红果",
+   "香料",
+   "紫罗兰"
+  ],
+  "depth": 2.5,
+  "vin": 2024,
+  "y0": 2016,
+  "y1": 2024,
+  "type": "beaujolais-cru",
+  "now": {
+   "p": 14.1,
+   "c": "EUR",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "酒庄官网",
+   "u": "https://www.javernand.com/vente-vin-beaujolais-macon-chiroubles",
+   "k": "6 瓶起订"
+  },
+  "text": {
+   "one": "博若莱地势最高的特级村，老藤佳美，果味浓，涩几乎没有。",
+   "what": [
+    "希露柏勒的葡萄平均种在 410 米，顶上到 600 米。隔壁的墨贡、福乐里名气更大，这儿地少，2023 年只有 278 公顷。",
+    "雅韦尔南城堡在村里有 8 公顷，450 米上下。这瓶挑的是最老的几块地，手工摘，全用佳美。"
+   ],
+   "money": [
+    "酒庄网店标 14.1 欧，2024 年份，几款可以混着凑 6 瓶。清爽的 Les Gatilles 11.7 欧，进橡木桶的 Climax 23.3 欧，它在中间。"
+   ],
+   "now": [
+    "2024 年份已经能开，2026 到 2030 年喝着最顺，2032 年前解决掉。那年阴雨多，酒不浓，倒之前冰一刻钟，果子味更精神。"
+   ],
+   "get": "得上酒庄网店订，6 瓶一凑。超市里的希露柏勒多是别家的。",
+   "nose": "熟红果子，后头跟着香料，还有点紫罗兰。",
+   "mouth": "熟果子味足，涩滑得摸不着，酸一提，不闷。",
+   "end": "香料味留在舌根，嘴里是清爽的。",
+   "cmp": "吉佳乐的罗讷河谷红也有香料味，可那瓶又厚又有酒劲。它轻一格，涩少一半，酸还高半格。",
+   "land": [
+    "这里全是粉红色的花岗岩，烂成粗沙，偏酸，养分少。地势高，比山下凉，葡萄熟得慢，酸也就留得住。"
+   ],
+   "food": [
+    [
+     "葱油鸡",
+     "葱油香，鸡肉嫩，它轻，涩也少，不抢。"
+    ],
+    [
+     "清炒虾仁",
+     "虾怕涩，这瓶几乎不涩，冰一下配正好。"
+    ],
+    [
+     "腊味煲仔饭",
+     "腊肠油香带甜，酸能解。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-marrans-fleurie",
+     "隔壁福乐里，涩多半格，有黑莓味"
+    ],
+    [
+     "w-lapierre-morgon",
+     "墨贡的名家，涩多半格，29 欧"
+    ],
+    [
+     "w-jadot-combe-aux-jacques",
+     "厚薄和涩一样，酸低半格"
+    ]
+   ],
+   "label": [
+    [
+     "Chiroubles",
+     "希露柏勒，村名，据说从当地话的“石头堆”来"
+    ],
+    [
+     "Vieilles Vignes",
+     "老藤。多老算老，法国没有统一的规定"
+    ],
+    [
+     "Château de Javernand",
+     "雅韦尔南城堡。地名据说跟过路的狍子有关"
+    ],
+    [
+     "Gamay noir",
+     "佳美，葡萄名"
+    ]
+   ],
+   "story": [
+    "1917 年，马孔的酒商奥古斯特·费伊买下这个庄子，葡萄园、农地、树林加起来 55 公顷。2012 年第五代接班，2018 年起改做有机，2020 年又在半公顷葡萄园里种下一百多棵树。"
+   ],
+   "src": [
+    [
+     "雅韦尔南城堡：网店",
+     "https://www.javernand.com/vente-vin-beaujolais-macon-chiroubles"
+    ],
+    [
+     "雅韦尔南城堡：酒款",
+     "https://www.javernand.com/vin-chiroubles-macon"
+    ],
+    [
+     "雅韦尔南城堡：酒庄",
+     "https://www.javernand.com/vigneron-chiroubles-domaine-bio-familial-beaujolais"
+    ],
+    [
+     "博若莱产区协会：希露柏勒",
+     "https://www.beaujolais.com/en/appellation/chiroubles/"
+    ],
+    [
+     "维基百科（法文）：希露柏勒产区",
+     "https://fr.wikipedia.org/wiki/Chiroubles_(AOC)"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Vieilles Vignes 2024 年份 14.10 欧，Les Gatilles 11.70，Climax 23.30；按 6 瓶的倍数下单，可混；没写含不含税",
+    "https://www.javernand.com/vente-vin-beaujolais-macon-chiroubles"
+   ],
+   [
+    "100% 佳美；最老的地块；浓，熟果和香料，涩丝滑；手工采；Climax 进橡木桶",
+    "https://www.javernand.com/vin-chiroubles-macon"
+   ],
+   [
+    "1917 年马孔酒商 Auguste Faye 买下；2012 年第五代；2018–2019 年转有机；全庄 55 公顷，希露柏勒 8 公顷，平均约 450 米",
+    "https://www.javernand.com/vigneron-chiroubles-domaine-bio-familial-beaujolais"
+   ],
+   [
+    "2020 年 1 月半公顷葡萄园种一百多棵树；地名跟 chevreuil 有关",
+    "https://www.javernand.com/"
+   ],
+   [
+    "1936 年 9 月 11 日成为 AOC；2023 年 278 公顷；270–600 米，平均 410 米，博若莱最高；名字跟石头堆有关",
+    "https://fr.wikipedia.org/wiki/Chiroubles_(AOC)"
+   ],
+   [
+    "100% 粉红花岗岩；紫罗兰、牡丹等花香",
+    "https://www.beaujolais.com/en/appellation/chiroubles/"
+   ],
+   [
+    "酒精度是估的，官网没写；坐标没查到，没写",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-hospices-de-beaujeu-regnie",
+  "seq": null,
+  "zh": "博热济贫院 雷妮",
+  "short": "博热济贫院",
+  "aka": [
+   "博若济贫院",
+   "雷妮",
+   "Régnié"
+  ],
+  "name": "Hospices de Beaujeu Régnié",
+  "maker": "Hospices de Beaujeu",
+  "mz": "博热济贫院",
+  "reg": "fr-beaujolais-regnie",
+  "cls": "博若莱特级村",
+  "rk": [
+   [
+    "bojo",
+    1
+   ]
+  ],
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "tier": "平价",
+  "gr": [
+   "佳美"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2025 年份",
+  "abv": "13",
+  "lev": [
+   2.5,
+   1.5,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "黑樱桃",
+   "熟果子",
+   "红果子"
+  ],
+  "depth": 3,
+  "vin": 2025,
+  "y0": 2019,
+  "y1": 2025,
+  "type": "beaujolais",
+  "now": {
+   "p": 7.7,
+   "c": "EUR",
+   "v": 2025,
+   "d": "2026-12-25",
+   "s": "E.Leclerc（法国超市）",
+   "u": "https://www.e.leclerc/fp/hospices-de-beaujeu-2025-regnie-aop-rouge-75-cl-3357400227207"
+  },
+  "geo": [
+   46.138,
+   4.641
+  ],
+  "text": {
+   "one": "葡萄园归一家医院，两百多年前就拿酒来拍卖做善事，一瓶才 7 欧多。",
+   "what": [
+    "雷妮夹在布鲁伊和墨贡之间，1988 年才评上特级村，十个里头它最晚。",
+    "博热济贫院有 83 公顷上下的葡萄园，中心就在雷妮，墨贡、布鲁伊、朱丽娜也有地。这瓶用佳美。"
+   ],
+   "money": [
+    "法国超市 E.Leclerc 标 7.7 欧，2025 年份。同一家店里别家的雷妮，6.54 欧、7.29 欧，都在 8 欧以内。"
+   ],
+   "now": [
+    "2025 年份正是喝的时候，2028 年以前都鲜。超市说 4 年内喝掉，也就是 2029 年前。买来放阴凉处就行，不用找酒柜。"
+   ],
+   "get": "法国超市 E.Leclerc 就卖。找 Beaujeu，别看成伯恩（Beaune）。",
+   "nose": "熟果子味，黑樱桃最明显。",
+   "mouth": "入口清爽，味道倒挺浓，涩是圆的，不挂牙。",
+   "end": "黑樱桃味收得干脆。",
+   "cmp": "黄尾西拉也有樱桃味，还加了香草和摩卡。它没有那些，身子轻半格，涩少半格，酸高一格。",
+   "land": [
+    "葡萄园在 250 到 500 米，六成多是花岗岩，三成多是山脚下冲来的土。陡坡上沙多土薄，老河滩那片石子多，泥也重。"
+   ],
+   "food": [
+    [
+     "水煮鱼",
+     "超市说能配鱼，酸和果味都压得住油。"
+    ],
+    [
+     "可乐鸡翅",
+     "甜口，对得上熟樱桃味。"
+    ],
+    [
+     "白灼猪肝",
+     "猪肝嫩，配不涩的红正好。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-pierreux-brouilly",
+     "隔壁布鲁伊，涩多半格，酒劲大一格"
+    ],
+    [
+     "w-mommessin-saint-amour",
+     "轻半格，桃子和花香，9.95 欧"
+    ],
+    [
+     "w-lapierre-morgon",
+     "隔壁墨贡，涩多半格，29 欧"
+    ]
+   ],
+   "label": [
+    [
+     "Régnié",
+     "雷妮，村名，也是特级村的名字"
+    ],
+    [
+     "Hospices",
+     "济贫院，旧时收治穷人和病人的地方"
+    ],
+    [
+     "Beaujeu",
+     "博热，济贫院所在的小镇"
+    ],
+    [
+     "Cru du Beaujolais",
+     "博若莱特级村"
+    ]
+   ],
+   "story": [
+    "博热 1240 年以前就有了济贫院。1797 年它开始拍卖自家的酒做善事，比名气更大的伯恩济贫院还早六十来年，2025 年拍到第 213 届。葡萄园现在交给 10 户农家和一个合作社种。",
+    "村里那座双塔教堂是 1867 年盖的，建筑师皮埃尔·博桑后来又主持了里昂山顶的富维耶大教堂。"
+   ],
+   "src": [
+    [
+     "E.Leclerc：单品页",
+     "https://www.e.leclerc/fp/hospices-de-beaujeu-2025-regnie-aop-rouge-75-cl-3357400227207"
+    ],
+    [
+     "E.Leclerc：雷妮各款标价",
+     "https://www.e.leclerc/recherche?q=regnie"
+    ],
+    [
+     "维基百科（法文）：博热镇",
+     "https://fr.wikipedia.org/wiki/Beaujeu_(Rhône)"
+    ],
+    [
+     "维基百科（法文）：雷妮产区",
+     "https://fr.wikipedia.org/wiki/Régnié_(AOC)"
+    ],
+    [
+     "博若莱产区协会：雷妮",
+     "https://www.beaujolais.com/en/appellation/regnie/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "7.70 欧，2025 年份，75 cl；13 度；佳美；熟果、黑樱桃，清爽又浓，涩圆；4 年内喝；配鱼、白肉",
+    "https://www.e.leclerc/fp/hospices-de-beaujeu-2025-regnie-aop-rouge-75-cl-3357400227207"
+   ],
+   [
+    "Etienne Foillard 2025 年份 6.54 欧，Sélection de la Hante 2023 年份 7.29 欧",
+    "https://www.e.leclerc/recherche?q=regnie"
+   ],
+   [
+    "1240 年以前建；约 83 公顷，中心在 Régnié-Durette；1797 年起慈善拍卖，维基说比伯恩早 64 年（只此一处说，正文写约数）；2025 年第 213 届；归博热医院，10 户佃农加 Cave de Bel-Air 合作社",
+    "https://fr.wikipedia.org/wiki/Beaujeu_(Rhône)"
+   ],
+   [
+    "1988 年 12 月 20 日成为 AOC；2023 年 413 公顷；250–500 米；粉红花岗岩、老阶地",
+    "https://fr.wikipedia.org/wiki/Régnié_(AOC)"
+   ],
+   [
+    "花岗岩约 64%，山麓冲积土约 34%；双塔教堂 1867 年，Pierre Bossan 设计，他后来主持富维耶",
+    "https://www.beaujolais.com/en/appellation/regnie/"
+   ],
+   [
+    "适饮类型挂 beaujolais：超市说 4 年内喝，按特级村算会长一倍",
+    "https://www.e.leclerc/fp/hospices-de-beaujeu-2025-regnie-aop-rouge-75-cl-3357400227207"
+   ]
+  ]
+ },
+ {
+  "id": "w-thivin-cote-de-brouilly",
+  "seq": null,
+  "zh": "蒂文堡 布鲁伊丘",
+  "short": "蒂文堡布鲁伊丘",
+  "aka": [
+   "蒂文酒庄",
+   "七块园",
+   "Les Sept Vignes",
+   "Les 7 Vignes"
+  ],
+  "name": "Château Thivin Côte de Brouilly Les Sept Vignes",
+  "maker": "Château Thivin",
+  "mz": "蒂文堡",
+  "reg": "fr-beaujolais-cote-de-brouilly",
+  "cls": "博若莱特级村",
+  "rk": [
+   [
+    "bojo",
+    1
+   ]
+  ],
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "tier": "代表",
+  "gr": [
+   "佳美"
+  ],
+  "abv": "12.5–13.5",
+  "lev": [
+   2.5,
+   2,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "紫罗兰",
+   "牡丹",
+   "樱桃",
+   "胡椒"
+  ],
+  "depth": 3.5,
+  "vin": 2024,
+  "y0": 2014,
+  "y1": 2024,
+  "type": "beaujolais-cru",
+  "now": {
+   "p": 23,
+   "c": "EUR",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=thivin"
+  },
+  "geo": [
+   46.102,
+   4.649
+  ],
+  "text": {
+   "one": "布鲁伊山坡上的老酒庄，七块蓝石头地里的佳美，拼成一瓶。",
+   "what": [
+    "布鲁伊山 485 米高，低处的葡萄算布鲁伊，高处的才能写布鲁伊丘，2023 年只有 301 公顷。",
+    "蒂文堡是山上最老的酒庄。这款用七块地的葡萄，东、南、西三面坡都有，全靠手摘。佳美中间还混种了 2% 的霞多丽，那是白葡萄。"
+   ],
+   "money": [
+    "法国的酒行 La Cave du Château 标 23 欧，2024 年份。店里还有他家两款布鲁伊丘：Les Griottes de Brulhié 28 欧，Zaccharie 49 欧。"
+   ],
+   "now": [
+    "酒庄说第二年起就能喝，能放 5 到 10 年。2024 年雨水多，酒不算浓，2025 年起能开，2026 到 2030 年正好，到 2032 年就该喝光了。"
+   ],
+   "get": "店里写 Les 7 Vignes，酒庄写 Les Sept Vignes，一回事。",
+   "nose": "先是紫罗兰、牡丹，再是樱桃和黑果子，晃一晃有胡椒味。",
+   "mouth": "汁多，滑，酸得清爽，涩很细。",
+   "end": "留得久，有香料味，还有淡淡一丝咸。",
+   "cmp": "酸跟瑞格尔侯爵珍藏一样高，厚和涩都少一格，酒劲小一大截。樱桃味是鲜的，没有桂皮和香草。",
+   "land": [
+    "这座山的石头多是岩浆变来的，颜色发蓝，当地就叫“蓝石头”，碎开是满地粗石子。坡上石头多，水漏得快，越往山脚，土越深、越黏。"
+   ],
+   "food": [
+    [
+     "煎鸭胸",
+     "酒庄自己推荐的，肉香，酸刚好解油。"
+    ],
+    [
+     "烤五花肉",
+     "油滋滋的，来一口酸的、带花香的。"
+    ],
+    [
+     "微辣的川菜小炒",
+     "酒庄说能配带点辣的菜，它也不怎么涩。"
+    ],
+    [
+     "熟肉冷切盘",
+     "酒庄说里昂菜、熟肉都配，咸香对酸。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-pierreux-brouilly",
+     "山脚的布鲁伊，酒劲大一格，便宜 6 欧"
+    ],
+    [
+     "w-foillard-morgon",
+     "墨贡，厚半格，涩多半格，31 欧"
+    ],
+    [
+     "w-marrans-fleurie",
+     "福乐里，轻重酸涩一样，黑莓味多"
+    ]
+   ],
+   "label": [
+    [
+     "Côte de Brouilly",
+     "布鲁伊丘。少了 Côte de 就是山脚的布鲁伊"
+    ],
+    [
+     "Les Sept Vignes",
+     "七块园子，这款酒的名字"
+    ],
+    [
+     "Château Thivin",
+     "蒂文堡，从 1813 年一位律师的姓来的"
+    ],
+    [
+     "Cru du Beaujolais",
+     "博若莱特级村"
+    ]
+   ],
+   "story": [
+    "1877 年 6 月 8 日，葡萄农扎卡里·若弗雷和妻子玛格丽特在拍卖会上买下蒂文堡，葡萄园还不到两公顷。如今传到第六代，店里那款 Zaccharie 就是他的名字。",
+    "1921 年接手的克洛德-托马，替这片坡争来“布鲁伊丘”的名字，1938 年写进了法令。"
+   ],
+   "src": [
+    [
+     "蒂文堡官网：七块园",
+     "https://www.chateau-thivin.com/vin/cote-brouilly-sept-vignes-8.php"
+    ],
+    [
+     "蒂文堡官网：来历",
+     "https://www.chateau-thivin.com/histoire.php"
+    ],
+    [
+     "La Cave du Château：蒂文堡标价",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=thivin"
+    ],
+    [
+     "维基百科（法文）：布鲁伊丘",
+     "https://fr.wikipedia.org/wiki/Côte-de-brouilly"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Les 7 Vignes 2024 年份 75 cl 含税 23 欧；Les Griottes de Brulhié 28 欧；Zaccharie 49 欧",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=thivin"
+   ],
+   [
+    "七块地，东、南、西坡；手采；佳美，另有 2% 霞多丽混种；大橡木桶 7–9 个月；蓝石头（变质闪长岩）",
+    "https://www.chateau-thivin.com/vin/cote-brouilly-sept-vignes-8.php"
+   ],
+   [
+    "紫罗兰、牡丹、樱桃、红黑果、辛香矿物；多汁、滑、酸爽、涩细；尾巴长，带香料和淡咸；第二年起喝，能放 5–10 年；配鸭胸、微辣菜、里昂菜、熟肉",
+    "https://www.chateau-thivin.com/vin/cote-brouilly-sept-vignes-8.php"
+   ],
+   [
+    "1877 年 6 月 8 日 Zaccharie Geoffray 夫妇拍卖买下，不到 2 公顷；1813 年律师 Thivind；1921 年 Claude-Thomas",
+    "https://www.chateau-thivin.com/histoire.php"
+   ],
+   [
+    "山上最老的酒庄，传了 6 代",
+    "https://www.chateau-thivin.com/"
+   ],
+   [
+    "1938 年 10 月 19 日成为 AOC；2023 年约 301 公顷；山高 485 米，低处归 Brouilly，高处归 Côte-de-Brouilly",
+    "https://fr.wikipedia.org/wiki/Côte-de-brouilly"
+   ],
+   [
+    "酒精度是估的，官网、店页没写",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-guigal-saint-joseph",
+  "seq": null,
+  "zh": "吉佳乐 圣约瑟夫 红",
+  "short": "吉佳乐圣约瑟夫",
+  "aka": [
+   "吉佳乐世家 圣约瑟夫",
+   "圣约瑟"
+  ],
+  "name": "E. Guigal Saint-Joseph Rouge",
+  "maker": "E. Guigal",
+  "mz": "吉佳乐世家",
+  "reg": "fr-rhone-saint-joseph",
+  "cls": "圣约瑟夫 AOC",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "西拉"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "酒庄说的",
+  "abv": "13.5",
+  "lev": [
+   3.5,
+   3,
+   3,
+   3
+  ],
+  "kw": [
+   "红莓子",
+   "木头",
+   "黑胡椒"
+  ],
+  "depth": 4,
+  "shape": "rhone",
+  "look": "rho",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2012,
+  "y1": 2022,
+  "type": "rhone-n",
+  "now": {
+   "p": 21.95,
+   "c": "EUR",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "E.Leclerc（法国超市）",
+   "u": "https://www.e.leclerc/fp/e-guigal-2022-saint-joseph-aop-rouge-75-cl-3536650901000"
+  },
+  "text": {
+   "one": "罗讷河右岸近六十公里长的一条坡，纯西拉酿的，二十来欧。",
+   "what": [
+    "圣约瑟夫沿着罗讷河右岸排开，26 个村镇共用一个名字，有 1400 公顷，对岸就是名气大得多的埃米塔日。地方拉得长，坡有陡有缓，挑酒庄比认产区名要紧。",
+    "吉佳乐这瓶全用西拉，藤平均 20 到 50 岁。酿好了放进用过一次的橡木桶，养 28 个月上下。"
+   ],
+   "money": [
+    "法国超市 E.Leclerc 标 21.95 欧，2022 年份。他家还有两款只用单块地的圣约瑟夫，42.9 欧和 71.95 欧，这瓶是入门的。"
+   ],
+   "now": [
+    "酒庄说能放 10 年左右。这瓶 2022 年的，眼下就能开，先倒出来晾一阵。等到 2028 到 2031 年会更顺，留到 2034 年为止。"
+   ],
+   "get": "法国超市里牌子不少，12.8 欧起，吉佳乐算好认的。",
+   "nose": "红莓子打头，夹着细细的木头香。",
+   "mouth": "入口有劲，涩却是圆的、软的，不扎嘴。",
+   "end": "果子味先走，木头香和一点胡椒留在后头。",
+   "cmp": "跟同一家的罗讷河谷红一样厚、一样涩，酒劲小一格。那瓶是黑莓、黑加仑，它是红莓子加木头香。",
+   "land": [
+    "坡朝南、朝东南，上面是松松的片岩，底下是花岗岩。吉佳乐说自己用的地里还有石灰、沙和卵石。"
+   ],
+   "food": [
+    [
+     "红烧牛肉",
+     "超市推荐红肉，它够厚，涩也接得住。"
+    ],
+    [
+     "孜然羊肉",
+     "孜然和胡椒味是一路的。"
+    ],
+    [
+     "酱爆猪肝",
+     "酱味重，轻一点的酒会被盖过去。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-cave-de-tain-crozes",
+     "河对岸的克罗兹，涩少半格，便宜 4 欧"
+    ],
+    [
+     "w-chapoutier-les-meysonniers",
+     "也是克罗兹，酸高半格，酒劲小半格"
+    ],
+    [
+     "w-guigal-cotes-du-rhone",
+     "同一家的平价款，酒劲大一格"
+    ],
+    [
+     "w-guigal-brune-et-blonde",
+     "同一家的罗第丘，涩多半格，54 欧"
+    ]
+   ],
+   "label": [
+    [
+     "Saint-Joseph",
+     "圣约瑟夫，产区名，原先是一片山坡的名字"
+    ],
+    [
+     "E. Guigal",
+     "吉佳乐，酒庄名"
+    ],
+    [
+     "Syrah",
+     "西拉，葡萄名"
+    ],
+    [
+     "Vignes de l’Hospice",
+     "多了这几个字，就是 72 欧那款"
+    ],
+    [
+     "Vallée du Rhône",
+     "罗讷河谷"
+    ]
+   ],
+   "story": [
+    "17 世纪，图尔农的耶稣会修士在镇子南边有一片十来公顷的山坡，叫“圣约瑟夫”，酒的名字是他们叫响的。更早的时候，这一带的酒叫“莫夫”。1956 年定产区，起先只有 6 个村镇，后来才添到 26 个，用的都是修士那片坡的名字。"
+   ],
+   "src": [
+    [
+     "吉佳乐官网：圣约瑟夫红",
+     "https://www.guigal.com/en/vin/saint-joseph-rouge/"
+    ],
+    [
+     "E.Leclerc：单品页",
+     "https://www.e.leclerc/fp/e-guigal-2022-saint-joseph-aop-rouge-75-cl-3536650901000"
+    ],
+    [
+     "E.Leclerc：圣约瑟夫各款标价",
+     "https://www.e.leclerc/recherche?q=saint+joseph+rouge+vin"
+    ],
+    [
+     "维基百科（法文）：圣约瑟夫产区",
+     "https://fr.wikipedia.org/wiki/Saint-joseph_(AOC)"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "21.95 欧，2022 年份，75 cl；13.5 度；西拉；红果、细木香，涩圆；配红肉；页面写 5 年内喝",
+    "https://www.e.leclerc/fp/e-guigal-2022-saint-joseph-aop-rouge-75-cl-3536650901000"
+   ],
+   [
+    "西拉 100%；石灰岩、沙、卵石；藤平均 20–50 年；用过一次的橡木桶约 28 个月；红莓、细木香，有力，涩圆柔；能放约 10 年",
+    "https://www.guigal.com/en/vin/saint-joseph-rouge/"
+   ],
+   [
+    "Lieu-Dit 2023 年份 42.90 欧；Vignes de l’Hospice 2022 年份 71.95 欧；别家从 12.80 欧（Famille Marc Romain 2025）起",
+    "https://www.e.leclerc/recherche?q=saint+joseph+rouge+vin"
+   ],
+   [
+    "1956 年 6 月 15 日成为 AOC，起初只含右岸 6 个村镇；2024 年约 1408 公顷；右岸近 60 公里、26 个村镇；片岩、片麻岩、花岗岩；名字来自图尔农南边约 10 公顷的坡，归耶稣会；以前叫 Mauves",
+    "https://fr.wikipedia.org/wiki/Saint-joseph_(AOC)"
+   ],
+   [
+    "黑胡椒味道按同类写的（北罗讷西拉常见），酒庄和店页只写了红果和木香",
+    ""
+   ]
+  ]
+ }
+]

@@ -1,0 +1,247 @@
+[
+ {
+  "id": "w-batailley",
+  "seq": null,
+  "zh": "巴特利",
+  "aka": [
+   "巴塔叶"
+  ],
+  "name": "Château Batailley",
+  "maker": "Château Batailley",
+  "reg": "fr-bordeaux-pauillac",
+  "where": "法国 > 波尔多 > 梅多克 > 波亚克",
+  "grapes": [
+   "赤霞珠",
+   "梅洛"
+  ],
+  "tier": "名庄",
+  "cls": "1855 五级庄",
+  "why": "波亚克里价钱一直老实的",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-haut-batailley",
+  "seq": null,
+  "zh": "奥巴特利",
+  "aka": [
+   "上巴塔叶"
+  ],
+  "name": "Château Haut-Batailley",
+  "maker": "Château Haut-Batailley",
+  "reg": "fr-bordeaux-pauillac",
+  "where": "法国 > 波尔多 > 梅多克 > 波亚克",
+  "grapes": [
+   "赤霞珠",
+   "梅洛"
+  ],
+  "tier": "名庄",
+  "cls": "1855 五级庄",
+  "why": "2017 年归了靓茨伯那一家，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-grand-puy-ducasse",
+  "seq": null,
+  "zh": "杜卡斯",
+  "aka": [
+   "都卡斯"
+  ],
+  "name": "Château Grand-Puy Ducasse",
+  "maker": "Château Grand-Puy Ducasse",
+  "reg": "fr-bordeaux-pauillac",
+  "where": "法国 > 波尔多 > 梅多克 > 波亚克",
+  "grapes": [
+   "赤霞珠",
+   "梅洛"
+  ],
+  "tier": "名庄",
+  "cls": "1855 五级庄",
+  "why": "房子就在波亚克镇的河边上",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-lynch-moussas",
+  "seq": null,
+  "zh": "浪琴慕沙",
+  "aka": [
+   "林奇慕萨"
+  ],
+  "name": "Château Lynch-Moussas",
+  "maker": "Château Lynch-Moussas",
+  "reg": "fr-bordeaux-pauillac",
+  "where": "法国 > 波尔多 > 梅多克 > 波亚克",
+  "grapes": [
+   "赤霞珠",
+   "梅洛"
+  ],
+  "tier": "名庄",
+  "cls": "1855 五级庄",
+  "why": "跟靓茨伯名字里那个林奇是同一位，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-haut-bages-liberal",
+  "seq": null,
+  "zh": "奥巴里奇",
+  "aka": [
+   "上贝日",
+   "欧巴日"
+  ],
+  "name": "Château Haut-Bages Libéral",
+  "maker": "Château Haut-Bages Libéral",
+  "reg": "fr-bordeaux-pauillac",
+  "where": "法国 > 波尔多 > 梅多克 > 波亚克",
+  "grapes": [
+   "赤霞珠",
+   "梅洛"
+  ],
+  "tier": "名庄",
+  "cls": "1855 五级庄",
+  "why": "有一块地挨着拉图，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-pedesclaux",
+  "seq": null,
+  "zh": "百德诗歌",
+  "aka": [
+   "佩德斯克洛"
+  ],
+  "name": "Château Pédesclaux",
+  "maker": "Château Pédesclaux",
+  "reg": "fr-bordeaux-pauillac",
+  "where": "法国 > 波尔多 > 梅多克 > 波亚克",
+  "grapes": [
+   "赤霞珠",
+   "梅洛"
+  ],
+  "tier": "名庄",
+  "cls": "1855 五级庄",
+  "why": "近年盖了一栋玻璃房子，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-clerc-milon",
+  "seq": null,
+  "zh": "克拉米伦",
+  "aka": [
+   "双公仔",
+   "克拉米隆"
+  ],
+  "name": "Château Clerc Milon",
+  "maker": "Château Clerc Milon",
+  "reg": "fr-bordeaux-pauillac",
+  "where": "法国 > 波尔多 > 梅多克 > 波亚克",
+  "grapes": [
+   "赤霞珠",
+   "梅洛",
+   "品丽珠"
+  ],
+  "tier": "名庄",
+  "cls": "1855 五级庄",
+  "why": "木桐家的；酒标上一对跳舞的小人，国内叫双公仔",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-croizet-bages",
+  "seq": null,
+  "zh": "歌碧",
+  "aka": [
+   "克罗采巴日"
+  ],
+  "name": "Château Croizet-Bages",
+  "maker": "Château Croizet-Bages",
+  "reg": "fr-bordeaux-pauillac",
+  "where": "法国 > 波尔多 > 梅多克 > 波亚克",
+  "grapes": [
+   "赤霞珠",
+   "梅洛"
+  ],
+  "tier": "名庄",
+  "cls": "1855 五级庄",
+  "why": "跟露仙歌同一家人",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-malartic-lagraviere",
+  "seq": null,
+  "zh": "马拉狄",
+  "aka": [
+   "马拉帝"
+  ],
+  "name": "Château Malartic-Lagravière",
+  "maker": "Château Malartic-Lagravière",
+  "reg": "fr-bordeaux-pessac",
+  "where": "法国 > 波尔多 > 格拉夫 > 佩萨克-雷奥良",
+  "grapes": [
+   "赤霞珠",
+   "梅洛"
+  ],
+  "tier": "名庄",
+  "cls": "格拉夫列级庄",
+  "why": "酒标上一条船",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-fieuzal",
+  "seq": null,
+  "zh": "佛泽尔",
+  "aka": [
+   "菲泽尔"
+  ],
+  "name": "Château de Fieuzal",
+  "maker": "Château de Fieuzal",
+  "reg": "fr-bordeaux-pessac",
+  "where": "法国 > 波尔多 > 格拉夫 > 佩萨克-雷奥良",
+  "grapes": [
+   "赤霞珠",
+   "梅洛"
+  ],
+  "tier": "名庄",
+  "cls": "格拉夫列级庄",
+  "why": "只有红酒评了级，白的没评，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-latour-martillac",
+  "seq": null,
+  "zh": "拉图玛蒂雅克",
+  "aka": [
+   "拉图马蒂亚克"
+  ],
+  "name": "Château Latour-Martillac",
+  "maker": "Château Latour-Martillac",
+  "reg": "fr-bordeaux-pessac",
+  "where": "法国 > 波尔多 > 格拉夫 > 佩萨克-雷奥良",
+  "grapes": [
+   "赤霞珠",
+   "梅洛"
+  ],
+  "tier": "名庄",
+  "cls": "格拉夫列级庄",
+  "why": "跟波亚克的拉图没关系",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ }
+]

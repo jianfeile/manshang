@@ -1,0 +1,142 @@
+[
+{
+"id": "w-vega-sicilia-unico",
+"seq": 22,
+"zh": "贝加西西里亚 “唯一”",
+"name": "Vega Sicilia Único",
+"country": "西班牙",
+"region": "杜埃罗河岸",
+"sub": null,
+"wave": 0
+},
+{
+"id": "w-castillo-ygay",
+"seq": 23,
+"zh": "伊格城堡 特级珍藏",
+"name": "Marqués de Murrieta Castillo Ygay Gran Reserva Especial",
+"country": "西班牙",
+"region": "里奥哈",
+"sub": null,
+"wave": 0
+},
+{
+"id": "w-sangre-de-toro",
+"seq": 37,
+"zh": "桃乐丝 公牛血",
+"name": "Torres Sangre de Toro Original",
+"country": "西班牙",
+"region": "加泰罗尼亚",
+"sub": null,
+"wave": 0
+},
+{
+"id": "w-riscal-reserva",
+"seq": 38,
+"zh": "瑞格尔侯爵 珍藏",
+"name": "Marqués de Riscal Reserva",
+"country": "西班牙",
+"region": "里奥哈",
+"sub": "阿拉瓦",
+"wave": 0
+},
+{
+"id": "w-faustino-i",
+"seq": 39,
+"zh": "菲斯特一世 特级珍藏",
+"name": "Faustino I Gran Reserva",
+"country": "西班牙",
+"region": "里奥哈",
+"sub": null,
+"wave": 0
+},
+{
+"id": "w-opus-one",
+"seq": 24,
+"zh": "作品一号",
+"name": "Opus One",
+"country": "美国",
+"region": "加州",
+"sub": "纳帕谷·奥克维尔",
+"wave": 0
+},
+{
+"id": "w-stags-leap-slv",
+"seq": 25,
+"zh": "鹿跃酒窖 S.L.V.",
+"name": "Stag's Leap Wine Cellars S.L.V. Cabernet Sauvignon",
+"country": "美国",
+"region": "加州",
+"sub": "纳帕谷·鹿跃区",
+"wave": 0
+},
+{
+"id": "w-carlo-rossi",
+"seq": 48,
+"zh": "加州乐事 红",
+"name": "Carlo Rossi California Red",
+"country": "美国",
+"region": "加州",
+"sub": null,
+"wave": 0
+},
+{
+"id": "w-mondavi-napa-cabernet",
+"seq": 49,
+"zh": "蒙大菲 纳帕谷赤霞珠",
+"name": "Robert Mondavi Winery Napa Valley Cabernet Sauvignon",
+"country": "美国",
+"region": "加州",
+"sub": "纳帕谷",
+"wave": 0
+},
+{
+"id": "w-penfolds-grange",
+"seq": 26,
+"zh": "奔富 葛兰许",
+"name": "Penfolds Grange",
+"country": "澳大利亚",
+"region": "南澳",
+"sub": null,
+"wave": 0
+},
+{
+"id": "w-penfolds-389",
+"seq": 41,
+"zh": "奔富 Bin 389",
+"name": "Penfolds Bin 389 Cabernet Shiraz",
+"country": "澳大利亚",
+"region": "南澳",
+"sub": null,
+"wave": 0
+},
+{
+"id": "w-rawsons-retreat",
+"seq": 42,
+"zh": "奔富 洛神山庄 西拉赤霞珠",
+"name": "Rawson's Retreat Shiraz Cabernet",
+"country": "澳大利亚",
+"region": null,
+"sub": null,
+"wave": 0
+},
+{
+"id": "w-yellow-tail-shiraz",
+"seq": 43,
+"zh": "黄尾袋鼠 西拉",
+"name": "[yellow tail] Shiraz",
+"country": "澳大利亚",
+"region": "东南澳",
+"sub": null,
+"wave": 0
+},
+{
+"id": "w-jacobs-creek",
+"seq": 44,
+"zh": "杰卡斯 经典 西拉赤霞珠",
+"name": "Jacob's Creek Classic Shiraz Cabernet",
+"country": "澳大利亚",
+"region": "东南澳",
+"sub": null,
+"wave": 0
+}
+]

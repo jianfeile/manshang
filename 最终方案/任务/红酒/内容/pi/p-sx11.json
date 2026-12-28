@@ -1,0 +1,211 @@
+[
+ {
+  "id": "w-casal-santa-maria-ramisco",
+  "seq": null,
+  "zh": "圣玛丽亚庄园 拉米斯科",
+  "aka": [],
+  "name": "Casal Sta. Maria DOC Colares Ramisco",
+  "maker": "Casal Sta. Maria",
+  "reg": "pt-lisboa-colares",
+  "where": "葡萄牙 > 里斯本 > 科拉雷斯",
+  "grapes": [
+   "拉米斯科"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "海边沙地上没嫁接过的老藤",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-salwey-oberrotweil-spaetburgunder",
+  "seq": null,
+  "zh": "萨尔威 上罗特韦尔 黑皮诺",
+  "aka": [],
+  "name": "Salwey Oberrotweil Spätburgunder VDP.Ortswein trocken",
+  "maker": "Weingut Salwey",
+  "reg": "de-baden-kaiserstuhl",
+  "where": "德国 > 巴登 > 凯撒施图尔",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "火山丘上",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-kesseler-hoellenberg",
+  "seq": null,
+  "zh": "凯瑟勒 赫伦贝格 黑皮诺",
+  "aka": [],
+  "name": "August Kesseler Assmannshausen Höllenberg Pinot Noir GG",
+  "maker": "Weingut August Kesseler",
+  "reg": "de-rheingau-assmannshausen",
+  "where": "德国 > 莱茵高 > 阿斯曼豪森",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "莱茵高唯一以红酒出名的村",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-kistler-russian-river-pinot",
+  "seq": null,
+  "zh": "奇斯乐 俄罗斯河谷 黑皮诺",
+  "aka": [],
+  "name": "Kistler Russian River Valley Pinot Noir",
+  "maker": "Kistler Vineyards",
+  "reg": "us-sonoma-russian",
+  "where": "美国 > 加利福尼亚 > 索诺玛县 > 俄罗斯河谷",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-la-crema-sonoma-coast",
+  "seq": null,
+  "zh": "拉克莱玛 索诺玛海岸 黑皮诺",
+  "aka": [],
+  "name": "La Crema Sonoma Coast Pinot Noir",
+  "maker": "La Crema",
+  "reg": "us-sonoma-coast",
+  "where": "美国 > 加利福尼亚 > 索诺玛县 > 索诺玛海岸",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "常见",
+  "cls": "",
+  "why": "美国铺子里到处有",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-etude-carneros-pinot",
+  "seq": null,
+  "zh": "练习曲 卡内罗斯 黑皮诺",
+  "aka": [],
+  "name": "Etude Carneros Pinot Noir",
+  "maker": "Etude Wines",
+  "reg": "us-napa-carneros",
+  "where": "美国 > 加利福尼亚 > 纳帕谷 > 卡内罗斯",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-spottswoode-estate-cabernet",
+  "seq": null,
+  "zh": "斯波茨伍德 庄园 赤霞珠",
+  "aka": [],
+  "name": "Spottswoode Estate Cabernet Sauvignon",
+  "maker": "Spottswoode Estate Vineyard & Winery",
+  "reg": "us-napa-sthelena",
+  "where": "美国 > 加利福尼亚 > 纳帕谷 > 圣海伦娜",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "女酿酒师凯茜·科里森",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-dunn-howell-mountain",
+  "seq": null,
+  "zh": "邓恩 豪厄尔山 赤霞珠",
+  "aka": [],
+  "name": "Dunn Vineyards Howell Mountain Cabernet Sauvignon",
+  "maker": "Dunn Vineyards",
+  "reg": "us-napa-howell",
+  "where": "美国 > 加利福尼亚 > 纳帕谷 > 豪厄尔山",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "雾线上面的山头",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-cain-five",
+  "seq": null,
+  "zh": "凯恩 五号",
+  "aka": [],
+  "name": "Cain Five",
+  "maker": "Cain Vineyard & Winery",
+  "reg": "us-napa-springmtn",
+  "where": "美国 > 加利福尼亚 > 纳帕谷 > 春山",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-mayacamas-mount-veeder-cabernet",
+  "seq": null,
+  "zh": "玛雅卡玛斯 维德山 赤霞珠",
+  "aka": [],
+  "name": "Mayacamas Vineyards Mount Veeder Cabernet Sauvignon",
+  "maker": "Mayacamas Vineyards",
+  "reg": "us-napa-veeder",
+  "where": "美国 > 加利福尼亚 > 纳帕谷 > 维德山",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-bonterra-estate-cabernet",
+  "seq": null,
+  "zh": "邦特拉 庄园系列 赤霞珠",
+  "aka": [],
+  "name": "Bonterra Estate Collection Cabernet Sauvignon",
+  "maker": "Bonterra Organic Estates",
+  "reg": "us-mendocino",
+  "where": "美国 > 加利福尼亚 > 门多西诺",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "tier": "常见",
+  "cls": "",
+  "why": "有机的大牌子；酒标写哪儿就挂哪儿",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ }
+]

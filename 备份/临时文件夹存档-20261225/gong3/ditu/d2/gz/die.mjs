@@ -1,0 +1,1 @@
+import { suan } from './suan.mjs'; import { pic } from './pic.mjs'; const [, , name, cc, ...ex] = process.argv; const C = ['#c0504d', '#4f81bd', '#9bbb59']; pic(name, ex.map((e, i) => ({ rings: suan(e, cc).R, fill: C[i], stroke: '#222', a: .5 })), [], undefined, { w: 900, h: 900 });

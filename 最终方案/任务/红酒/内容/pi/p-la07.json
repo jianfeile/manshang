@@ -1,0 +1,210 @@
+[
+ {
+  "id": "w-zuccardi-serie-a-malbec",
+  "seq": null,
+  "zh": "朱卡迪 A 系列 马尔贝克",
+  "aka": [],
+  "name": "Zuccardi Serie A Malbec",
+  "maker": "Zuccardi",
+  "reg": "ar-uco",
+  "where": "阿根廷 > 门多萨 > 优克谷",
+  "grapes": [
+   "马尔贝克"
+  ],
+  "grapesFrom": "网页",
+  "tier": "代表",
+  "cls": "",
+  "why": "优克谷的代表酒庄，加拿大有卖；京东有这家别的几款",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内只看到同厂别的酒",
+  "zhFrom": "网页",
+  "seen": []
+ },
+ {
+  "id": "w-clos-de-los-siete",
+  "seq": null,
+  "zh": "七园",
+  "aka": [],
+  "name": "Clos de los Siete",
+  "maker": "Clos de los Siete",
+  "reg": "ar-uco",
+  "where": "阿根廷 > 门多萨 > 优克谷",
+  "grapes": [
+   "马尔贝克",
+   "梅洛",
+   "赤霞珠",
+   "西拉",
+   "小维多",
+   "品丽珠"
+  ],
+  "grapesFrom": "网页",
+  "tier": "代表",
+  "cls": "",
+  "why": "波尔多人在优克谷做的混酿，官网把每一年的配比都写出来，加拿大有卖；国内没查到在卖",
+  "band": "",
+  "note": "2020 年份是马尔贝克 55%、梅洛 16%、赤霞珠 15%、西拉 9%、小维多 3%、品丽珠 2%；官网把每一年的都列着。",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "自译或凭记忆",
+  "seen": [
+   "https://www.closdelossiete.com/"
+  ]
+ },
+ {
+  "id": "w-gran-enemigo-gualtallary",
+  "seq": null,
+  "zh": "大敌 瓜塔雅里 品丽珠",
+  "aka": [],
+  "name": "Gran Enemigo Gualtallary Single Vineyard Cabernet Franc",
+  "maker": "El Enemigo",
+  "reg": "ar-uco-gualtallary",
+  "where": "阿根廷 > 门多萨 > 优克谷 > 瓜塔雅里",
+  "grapes": [
+   "品丽珠",
+   "马尔贝克"
+  ],
+  "grapesFrom": "网页",
+  "tier": "名庄",
+  "cls": "",
+  "why": "阿根廷不光有马尔贝克，这瓶拿品丽珠当主角，官网在列；国内没查到在卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "自译或凭记忆",
+  "seen": [
+   "https://enemigowines.com/"
+  ]
+ },
+ {
+  "id": "w-chacra-barda",
+  "seq": null,
+  "zh": "施语花 巴尔达 黑皮诺",
+  "aka": [],
+  "name": "Chacra Barda Pinot Noir",
+  "maker": "Bodega Chacra",
+  "reg": "ar-rionegro",
+  "where": "阿根廷 > 巴塔哥尼亚 > 里奥内格罗",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "grapesFrom": "网页",
+  "tier": "代表",
+  "cls": "",
+  "why": "巴塔哥尼亚的黑皮诺，官网说用的是 1990 年种的藤；京东有同一家的 55 号园",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内只看到同厂别的酒",
+  "zhFrom": "自译或凭记忆",
+  "seen": [
+   "https://www.bodegachacra.com/wines.php"
+  ]
+ },
+ {
+  "id": "w-garzon-tannat-reserva",
+  "seq": null,
+  "zh": "加尔松 珍藏 丹娜",
+  "aka": [],
+  "name": "Bodega Garzón Tannat Reserva",
+  "maker": "Bodega Garzón",
+  "reg": "uy-maldonado",
+  "where": "乌拉圭 > 马尔多纳多",
+  "grapes": [
+   "丹娜"
+  ],
+  "grapesFrom": "网页",
+  "tier": "代表",
+  "cls": "",
+  "why": "乌拉圭丹娜的样板，官网有 2024 年份，加拿大有卖；国内没查到在卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "自译或凭记忆",
+  "seen": [
+   "https://bodegagarzon.com/en/wines/"
+  ]
+ },
+ {
+  "id": "w-garzon-balasto",
+  "seq": null,
+  "zh": "加尔松 巴拉斯托",
+  "aka": [],
+  "name": "Garzón Balasto",
+  "maker": "Bodega Garzón",
+  "reg": "uy-maldonado",
+  "where": "乌拉圭 > 马尔多纳多",
+  "grapes": [
+   "丹娜",
+   "品丽珠",
+   "小维多"
+  ],
+  "grapesFrom": "凭记忆",
+  "tier": "名庄",
+  "cls": "",
+  "why": "乌拉圭的高档混酿，官网在列，加拿大有卖；国内没查到在卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "自译或凭记忆",
+  "seen": [
+   "https://bodegagarzon.com/en/wines/"
+  ]
+ },
+ {
+  "id": "w-bouza-tannat-pan-de-azucar",
+  "seq": null,
+  "zh": "布萨 糖面包山 丹娜",
+  "aka": [],
+  "name": "Bouza Tannat Pan de Azúcar",
+  "maker": "Bodega Bouza",
+  "reg": "uy-maldonado",
+  "where": "乌拉圭 > 马尔多纳多",
+  "grapes": [
+   "丹娜"
+  ],
+  "grapesFrom": "网页",
+  "tier": "代表",
+  "cls": "",
+  "why": "百分之百的丹娜，官网在卖 2023、2024 年份；国内没查到在卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "自译或凭记忆",
+  "seen": [
+   "https://bodegabouza.com/p/tannat-pan-de-azucar/359/732"
+  ]
+ },
+ {
+  "id": "w-miolo-lote-43",
+  "seq": null,
+  "zh": "米奥罗 43 号地块",
+  "aka": [],
+  "name": "Miolo Lote 43",
+  "maker": "Miolo",
+  "reg": "br-vinhedos",
+  "where": "巴西 > 南里奥格兰德 > 高乔山谷 > 葡萄园谷",
+  "grapes": [
+   "梅洛",
+   "赤霞珠"
+  ],
+  "grapesFrom": "网页",
+  "tier": "代表",
+  "cls": "",
+  "why": "给巴西留一个位置，酒庄自己的网店有 2023 年份；国内没查到在卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "自译或凭记忆",
+  "seen": [
+   "https://www.miolo.com.br/vinho-miolo-lote-43-2023/p",
+   "https://www.miolo.com.br/lote-43-2022-15l"
+  ]
+ }
+]

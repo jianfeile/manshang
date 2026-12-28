@@ -1,0 +1,120 @@
+1|Grilled lamb chops
+2|Soy-braised beef brisket
+3|Spice-braised beef
+4|Slow-simmered chicken broth
+5|Cold soy-spiced beef
+6|Chargrilled steak
+7|Roast duck
+8|Pig’s trotters stewed with soybeans
+9|Teochew beef hotpot
+10|Lamb simmered in clear broth
+11|Pan-fried duck breast
+12|Soy-braised pork belly
+13|Cumin lamb skewers
+14|Black pepper beef
+15|Slow-braised pork belly
+16|Aged hard cheese
+17|Char siu pork
+18|Soy-braised pork ribs
+19|Chicken and mushroom stew
+20|Pan-fried veal chop
+21|Tea-smoked duck
+22|Lamb stir-fried with spring onions
+23|Soy-braised oxtail
+24|Aged Comté
+25|Pork steamed in spiced rice flour
+26|Chicken and shiitake stew
+27|Roast pigeon
+28|Sea cucumber braised with spring onions
+29|Soy-braised giant pork meatballs
+30|Brine-poached duck
+31|Stir-fried beef ho fun noodles
+32|Roast leg of lamb
+33|Slow-braised lamb
+34|Chinese cured pork and winter bamboo
+35|Grilled pork belly
+36|Black pepper steak
+37|Steamed lamb
+38|Chicken braised with chestnuts
+39|Clay-pot rice with Chinese cured meats
+40|Pan-fried lamb cutlets
+41|Ox cheek and carrot stew
+42|Roast goose
+43|Chicken and wild mushroom stew
+44|Black truffle fried rice
+45|Boiled lamb on the bone
+46|Soy-braised pigeon
+47|Beef braised with potatoes
+48|Soy-braised young pigeon
+49|Grilled lamb chops with rosemary
+50|Mushroom risotto
+51|Cold shredded chicken salad
+52|Sliced spice-braised beef
+53|Meat pie and salad
+54|Cold ham and sausage
+55|Cola-braised chicken wings
+56|Ham and cheese board
+57|Pasta with meat and tomato sauce
+58|Sweet and sour pork ribs
+59|Shredded pork with green peppers
+60|Grilled lamb skewers
+61|Kung pao chicken
+62|Soy-spiced duck legs
+63|Pizza
+64|Steamed chicken with shiitake
+65|Baked salmon
+66|Duck legs braised with spring onions
+67|Beef stewed in red wine
+68|Chicken and matsutake mushroom stew
+69|Cold poached chicken
+70|Soy-braised lamb
+71|Oxtail stew
+72|Florentine T-bone steak
+73|Beef stir-fried with spring onions
+74|Pork belly braised with dried bamboo
+75|Beef brisket and tomato stew
+76|Pappardelle with wild boar ragù
+77|Chicken braised with mushrooms
+78|Chargrilled lamb chops
+79|Hard sheep’s cheese
+80|Pork belly with preserved greens
+81|Soy-spiced pork knuckle
+82|Amarone risotto
+83|Parmesan
+84|Chinese cured pork and winter bamboo stir-fry
+85|Chicken and mushroom stew
+86|One-pot mushroom rice
+87|Spicy chicken and potato stew
+88|Shredded pork in sweet bean sauce
+89|Ham and cheese board
+90|Beef brisket and tomato stew
+91|Spanish cured ham
+92|Soy-braised ribbonfish
+93|Clay-pot rice with Chinese sausage
+94|Spice-braised duck legs
+95|Semi-hard cheese
+96|Cumin lamb chops
+97|Pan-fried steak
+98|Roast beef ribs
+99|Beef stir-fried in bean sauce
+100|Sichuan spicy dry pot
+101|Beef and potato stew
+102|Burger
+103|Sizzling black pepper beef
+104|Soy-braised beef shin
+105|Well-aged hard cheese
+106|Black pepper beef short ribs
+107|Roast chicken legs
+108|Cumin-fried potato slices
+109|Lamb skewers
+110|Honey-glazed char siu pork
+111|Steak
+112|Twice-cooked pork
+113|Tomato and beef noodle soup
+114|Grilled steak
+115|Beef brisket and potato stew
+116|Black pepper steak
+117|Dry-fried mushrooms
+118|Soy-spiced meaty pork bones
+119|Chargrilled leg of lamb
+120|Spaghetti bolognese

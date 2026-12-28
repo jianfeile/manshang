@@ -1,0 +1,78 @@
+[
+ {
+  "id": "w-quartz-reef-pinot",
+  "seq": null,
+  "zh": "石英礁 本迪戈 黑皮诺",
+  "aka": [],
+  "name": "Quartz Reef Pinot Noir",
+  "maker": "Quartz Reef",
+  "reg": "nz-co-bendigo",
+  "where": "新西兰 > 中奥塔哥 > 本迪戈",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "中奥塔哥偏暖的一块",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-two-paddocks-first-paddock",
+  "seq": null,
+  "zh": "双围场 第一围场 黑皮诺",
+  "aka": [],
+  "name": "Two Paddocks Proprietor's Reserve The First Paddock Gibbston Pinot Noir",
+  "maker": "Two Paddocks",
+  "reg": "nz-co-gibbston",
+  "where": "新西兰 > 中奥塔哥 > 吉布斯顿",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "1993 年种下的单块地",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-guanyi-marselan",
+  "seq": null,
+  "zh": "冠颐 马瑟兰",
+  "aka": [],
+  "name": "Guanyi Marselan",
+  "maker": "Guanyi Winery",
+  "reg": "cn-heshuo",
+  "where": "中国 > 新疆 > 和硕",
+  "grapes": [
+   "马瑟兰"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "新疆博斯腾湖边上",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-dongfang-yuxing-marselan",
+  "seq": null,
+  "zh": "东方裕兴 戈蕊红 马瑟兰",
+  "aka": [],
+  "name": "Dongfang Yuxing Geruihong Marselan",
+  "maker": "Dongfang Yuxing Winery",
+  "reg": "cn-helan-hongsipu",
+  "where": "中国 > 贺兰山东麓 > 红寺堡",
+  "grapes": [
+   "马瑟兰"
+  ],
+  "tier": "新锐",
+  "cls": "",
+  "why": "宁夏移民新城",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ }
+]

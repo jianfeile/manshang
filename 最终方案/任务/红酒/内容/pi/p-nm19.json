@@ -1,0 +1,271 @@
+[
+ {
+  "id": "w-stonecroft-syrah",
+  "seq": null,
+  "zh": "斯通克罗夫特 西拉",
+  "aka": [
+   "Stonecroft"
+  ],
+  "name": "Stonecroft Syrah",
+  "maker": "Stonecroft",
+  "reg": "nz-hb-gimblett",
+  "where": "新西兰 > 霍克斯湾 > 吉布利特砾石区",
+  "grapes": [
+   "西拉"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "这一片还没有酒",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-nga-waka-lease-block",
+  "seq": null,
+  "zh": "纳瓦卡 租地园 黑皮诺",
+  "aka": [
+   "恩加瓦卡",
+   "Nga Waka"
+  ],
+  "name": "Nga Waka Lease Block Pinot Noir",
+  "maker": "Nga Waka",
+  "reg": "nz-martinborough",
+  "where": "新西兰 > 怀拉拉帕 > 马丁堡",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "马丁堡头一批，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-martinborough-te-tera",
+  "seq": null,
+  "zh": "马丁堡庄园 特特拉 黑皮诺",
+  "aka": [
+   "马丁堡",
+   "Te Tera"
+  ],
+  "name": "Martinborough Vineyard Te Tera Pinot Noir",
+  "maker": "Martinborough Vineyard",
+  "reg": "nz-martinborough",
+  "where": "新西兰 > 怀拉拉帕 > 马丁堡",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "当地头一批种黑皮诺的，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-greywacke-pinot",
+  "seq": null,
+  "zh": "灰瓦岩 黑皮诺",
+  "aka": [
+   "格雷瓦克"
+  ],
+  "name": "Greywacke Pinot Noir",
+  "maker": "Greywacke",
+  "reg": "nz-marlborough",
+  "where": "新西兰 > 马尔堡",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "云雾之湾的头一任酿酒师自己开的，要核；这一片还没有酒",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-rippon",
+  "seq": null,
+  "zh": "里彭 老藤 黑皮诺",
+  "aka": [
+   "瑞本",
+   "Rippon"
+  ],
+  "name": "Rippon ‘Rippon’ Mature Vine Pinot Noir",
+  "maker": "Rippon",
+  "reg": "nz-co-wanaka",
+  "where": "新西兰 > 中奥塔哥 > 瓦纳卡",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "瓦纳卡湖边常上照片的那片葡萄园，要核；这一片还没有酒",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-black-estate-home-pinot",
+  "seq": null,
+  "zh": "布莱克庄园 家园 黑皮诺",
+  "aka": [
+   "Black Estate"
+  ],
+  "name": "Black Estate Home Pinot Noir",
+  "maker": "Black Estate",
+  "reg": "nz-waipara",
+  "where": "新西兰 > 北坎特伯雷 > 怀帕拉谷",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "这一片还没有酒",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-rust-en-vrede",
+  "seq": null,
+  "zh": "安宁和平 庄园混酿",
+  "aka": [
+   "锈与和平",
+   "鲁斯特",
+   "Rust en Vrede"
+  ],
+  "name": "Rust en Vrede Estate",
+  "maker": "Rust en Vrede",
+  "reg": "za-stellenbosch",
+  "where": "南非 > 沿海区 > 斯泰伦博斯",
+  "grapes": [
+   "赤霞珠",
+   "西拉",
+   "梅洛"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "1994 年曼德拉诺贝尔和平奖晚宴上的酒，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-thelema-merlot",
+  "seq": null,
+  "zh": "泰勒玛 梅洛",
+  "aka": [
+   "特勒玛",
+   "Thelema"
+  ],
+  "name": "Thelema Merlot",
+  "maker": "Thelema Mountain Vineyards",
+  "reg": "za-stellenbosch",
+  "where": "南非 > 沿海区 > 斯泰伦博斯",
+  "grapes": [
+   "梅洛"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "1700 年开普总督的庄园，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-bouchard-finlayson",
+  "seq": null,
+  "zh": "布沙尔芬莱森 加尔平峰 黑皮诺",
+  "aka": [
+   "布沙尔芬莱森",
+   "Galpin Peak"
+  ],
+  "name": "Bouchard Finlayson Galpin Peak Pinot Noir",
+  "maker": "Bouchard Finlayson",
+  "reg": "za-wb-heavalley",
+  "where": "南非 > 开普南海岸 > 沃克湾 > 天地谷",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "天地谷头几家",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-columella",
+  "seq": null,
+  "zh": "萨迪家族 科卢梅拉",
+  "aka": [
+   "柱",
+   "萨迪家族",
+   "Columella"
+  ],
+  "name": "Sadie Family Columella",
+  "maker": "The Sadie Family Wines",
+  "reg": "za-swartland",
+  "where": "南非 > 沿海区 > 黑地",
+  "grapes": [
+   "西拉",
+   "慕合怀特"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "把黑地带出名的那瓶，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-mullineux",
+  "seq": null,
+  "zh": "穆利诺 克鲁夫街 红",
+  "aka": [
+   "马林诺",
+   "Kloof Street",
+   "穆利诺"
+  ],
+  "name": "Mullineux Kloof Street Rouge",
+  "maker": "Mullineux & Leeu Family Wines",
+  "reg": "za-swartland",
+  "where": "南非 > 沿海区 > 黑地",
+  "grapes": [
+   "西拉"
+  ],
+  "tier": "常见",
+  "cls": "",
+  "why": "黑地；产区看挑的那款挂",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-warwick-trilogy",
+  "seq": null,
+  "zh": "沃里克 三部曲",
+  "aka": [
+   "华威",
+   "Warwick"
+  ],
+  "name": "Warwick Trilogy",
+  "maker": "Warwick Estate",
+  "reg": "za-st-simonsberg",
+  "where": "南非 > 沿海区 > 斯泰伦博斯 > 西蒙斯贝格-斯泰伦博斯",
+  "grapes": [
+   "品丽珠",
+   "赤霞珠",
+   "梅洛"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ }
+]

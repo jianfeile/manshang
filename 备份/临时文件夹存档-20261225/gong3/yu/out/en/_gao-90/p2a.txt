@@ -1,0 +1,95 @@
+it-sardegna-cannonau.one	Black fruit, spice and herbs. Warming and full-bodied, with soft tannin.
+it-sardegna-sulcis.one	Cherry, plum, warmth and soft tannin. Leather and cocoa turn up with age.
+it-sardegna-sulcis.known	Old vines in the sand by the sea, still on their own roots.
+it-sardegna-mandrolisai.one	Fruit, spice, medium body. The vines are up in the hills inland, so it’s fresher than the coastal reds.
+es-rioja.known	Promoted to DOCa, Spain’s top rank, in 1991, before any other region. Tempranillo’s home ground.
+es-rioja-alta.one	Higher up, so a little lighter, with bright fruit and fresh acidity. It keeps well too.
+es-rioja-alta.known	A crowd of hundred-year-old bodegas stands round the railway station in Haro.
+es-rioja-oriental.one	The hottest of the three: dark, strong, full of ripe red fruit. Much of it is blended with the others.
+es-navarra.known	Once known for rosé, it now makes more red (over 40%) than pink. The running of the bulls is here too.
+es-navarra-otazu.one	Graceful and fresh: black fruit, a stony touch, a very long finish.
+es-navarra-bolandin.one	Balanced but strong, with silky, rounded tannin and a long, firm finish.
+es-aragon-borja.known	It calls itself the “Empire of Garnacha”. The town also gave the Borgias, the papal family, their name.
+es-aragon-carinena.known	Most likely where the Carignan grape started out.
+es-aragon-calatayud.one	Old Garnacha high in the hills: strawberry, plum, herbs. It’s strong, yet never heavy.
+es-aragon-somontano.one	The Cabernet is dark and tannic, and can wait. The Merlot is all flowers and fruit, and drinks well young.
+es-aragon-ayles.known	A rarity in Aragon: a Vino de Pago, a single estate with an appellation to itself.
+es-catalunya-priorat.one	Nearly black and strongly scented: dark fruit and slate. Full, high in alcohol, very long-lived.
+es-catalunya-priorat.known	Only Priorat and Rioja hold Spain’s top rank, DOCa.
+es-catalunya-montsant.one	Like Priorat’s little brother: concentrated and strong, with black fruit and herbs, at a much lower price.
+es-catalunya-penedes.one	Much of it is Cabernet and Merlot, with blackcurrant, vanilla and good structure.
+es-catalunya-do.one	Blended from all over Catalonia. Simple fruit, soft tannin, right for any occasion.
+es-catalunya-terra-alta.one	Ripe red fruit and herbs. Warm and full-bodied, with soft tannin.
+es-catalunya-tarragona.one	House red: medium-bodied, red-fruited, not very tannic. Just right with food.
+es-catalunya-segre.one	A powerful scent, a balanced taste. Full-bodied and well structured, with tannin you notice.
+es-catalunya-emporda.one	Grown in gales off the sea: black fruit and wild herbs, warm yet fresh.
+es-catalunya-emporda.known	Where the painter Dalí came from, right up against France.
+es-catalunya-bages.one	Aromatic and medium-bodied, with both red and black fruit. Easy to understand.
+es-cyl.known	The Duero runs through it, and several of Spain’s priciest reds are made on its banks.
+es-cyl-ribera.one	Darker and fuller than Rioja: blackberry, plum, coffee, firm tannin. It keeps.
+es-cyl-abadia.one	Mostly Tempranillo, with black fruit, spice and oak. Full-bodied without being coarse.
+es-cyl-leon.one	Almost opaque, crisp and tannic, with a scent a bit like Tempranillo’s. A real character.
+es-cyl-leon.known	The grape grows only here. Its bunches are as small as pine cones.
+es-cyl-arribes.one	Cherry red and dry, with medium acidity, a fair bit of body, some bitterness and a long finish.
+es-cyl-zamora.known	“Tierra del Vino” is simply Spanish for “wine country”.
+es-cyl-valtiendas.one	Deep red, balanced, well structured, full of flavour. Same family as Ribera del Duero.
+es-cyl-benavente.one	Dark, with red fruit, brisk acidity and just a light grip of tannin.
+es-cyl-rueda.one	Not much red here. What there is comes mainly from Tempranillo: simple fruit, medium body, drink young.
+es-cyl-rueda.known	Spain’s leading name for white wine. A mere 1% is red.
+es-galicia-rias.one	Red is a rarity: sharp, light and delicately scented. Better with a slight chill on it.
+es-galicia-rias.known	Albariño country, which is to say white.
+es-clm.one	A dry, sun-baked plateau. Its reds are ripe and warm, with soft tannin, made to taste good and cost little.
+es-clm.known	A third of Spain’s wine is made on this plateau, the one where Don Quixote fought the windmills.
+es-clm-mancha.one	Mostly Tempranillo, light to medium, crisp, with sour cherry and plum. The everyday dinner red.
+es-clm-valdepenas.one	Fleshy and fresh when young. The aged Reservas are velvety and cost very little.
+es-clm-valdepenas.known	In the 19th century it had its own “wine train” to Madrid.
+es-clm-manchuela.one	Clean fruit, well-judged acidity. The Bobal tastes of blackberry and pomegranate.
+es-clm-mentrida.one	Red and black fruit, a little vanilla, good balance, a long finish. Old hillside vines give finer wine.
+es-clm-valdepusa.one	Concentrated blackcurrant, blackberry and spice, with firm tannin. Built to last.
+es-clm-valdepusa.known	Among Spain’s first Vinos de Pago, in 2003: single estates with their own appellation.
+es-clm-elez.known	One of the first two estates in Spain to become a Vino de Pago, an appellation all its own, in 2003.
+es-clm-florentino.one	Silky, with ripe fruit both red and black, coffee and toast.
+es-clm-calzadilla.one	A crisp Tempranillo blend from steep slopes, with black fruit and spice. It ages.
+es-clm-jaraba.one	Tempranillo with Cabernet: ripe black fruit, vanilla, soft tannin. Easy to like.
+es-madrid.one	Old mountain Garnacha comes off best: roast plum, raspberry, liquorice, and tannin you notice.
+es-extremadura.one	Hot, dry country. Fleshy reds, mostly Tempranillo, with plum, cherry and spice, at low prices.
+es-extremadura.known	One of the homes of Spain’s black-hoofed ham.
+es-murcia-jumilla.one	Purple verging on black: very ripe black fruit, strong tannin. One sip and you know how sunny it is here.
+es-murcia-yecla.one	Black fruit and earth, thick enough to coat the mouth. Highish alcohol, so it warms you.
+es-valencia-utiel.one	Dark and crisp, with moderate tannin: blackberry, pomegranate, liquorice.
+es-valencia-chozas.one	A blend of several grapes from high ground. Black fruit, herbs, crisp acidity.
+es-valencia-vera.one	Good at Bobal and Merlot: black fruit, full body, a sound structure.
+es-andalucia-granada.one	Cherry red, with a strong, open scent, red berries first. Easy to recognise.
+es-baleares.one	Local grapes give pale, soft, red-fruited wine; the imported ones make it fuller.
+es-baleares.known	Mallorca, the holiday island. Most of the wine never leaves it.
+es-baleares-binissalem.one	Medium colour, fruit as ripe as jam, good structure, soft tannin.
+es-baleares-llevant.one	Black fruit and herbs, warm, with soft tannin. The sea wind keeps it from getting heavy.
+es-canarias.one	Grown in volcanic ash. Rugged, with red fruit, smoke, pepper and stone.
+es-canarias-ycoden.one	Light to medium, with red fruit, pepper and a faint note of volcanic rock.
+es-canarias-guimar.one	Medium-bodied, with plenty of fruit and a whiff of volcanic rock. Not heavy.
+es-canarias-lanzarote.one	Light and refreshing, with red fruit and a stony touch from the volcanic ash.
+pt.one	A blend of old local grapes. Black fruit, violets and spice on a solid body, with strong tannin.
+pt-douro.one	Ripe blackberry, violets, a note of slate. Full-bodied, firmly tannic, and good for keeping.
+pt-douro-cima.one	The heart of it: black fruit and violets, full and well structured. The longest-lived of the three.
+pt-porto.one	Sweet red with spirit added. Ruby is packed with berries; tawny tastes of nuts and caramel.
+pt-dao.one	From granite uplands: flowers, red and black fruit. The old style is very tannic, the new far smoother.
+pt-lisboa-obidos.one	A cool coast makes crisp, red-fruited wine of no great weight. It leaves the mouth clean.
+pt-lisboa.known	A big spread west and north of the capital, its vineyards open to the Atlantic wind.
+pt-alentejo.known	The model for reds from Portugal’s plains. A great many corks come from here too.
+pt-alentejo-portalegre.one	Old vines in the hills: red fruit and flowers, fresher and finer than down on the plain.
+pt-alentejo-granja.one	The hottest, driest part. Old Moreto vines give soft, warm reds with ripe red fruit.
+pt-alentejo-moura.one	Heat, sun, grapes ripe right through. The wine is warm, soft and black-fruited.
+pt-beira.one	Hot days, cold nights in the mountains. Lean and fresh, with red fruit and a chalky, stony note.
+de.one	Pinot Noir is what it does best: fresh, with red cherry, raspberry and very light tannin.
+de-ahr.one	Pinot Noir from a slate valley, delicate but not thin, with red cherry and a stony touch.
+de-baden-ortenau.one	Pinot Noir on steep granite: dark berries, a little smoke, velvety tannin.
+de-pfalz.one	Dark, soft Dornfelder with plum and blackberry; Pinot Noir full of fruit.
+de-rheingau-assmannshausen.one	Concentrated, velvety Pinot Noir off steep schist, with mouth-watering acidity and a hint of almond.
+de-franken.one	Fresh, graceful Pinot Noir with cherry, violets and lively acidity. Not as ripe as Baden’s.
+at.one	Zweigelt is all red cherry and drinks early. Blaufränkisch has blackberry, pepper and real bite.
+at-burgenland-eisenberg.one	Iron in the soil makes very spicy Blaufränkisch, long and lean, with a rusty, stony edge.
+at-burgenland-leitha.one	Blaufränkisch off limestone and schist: fine and taut, with black cherry and bright acidity.
+at-burgenland-rosalia.one	A small area at the foot of the hills. Round, with blackberry, cherry and a little spice.
+at-thermen.one	Dark, soft St Laurent with sour cherry. The Pinot Noir is delicate too.
+at-weinviertel.known	Austria’s largest region. Its name rests on a white, Grüner Veltliner.
+pt-douro-baixo.one	The coolest and wettest of the three parts. Lighter wine with fresh fruit, for drinking early.

@@ -1,0 +1,3276 @@
+[
+ {
+  "id": "w-duboeuf-beaujolais-villages",
+  "seq": 35,
+  "zh": "杜宝夫 博若莱村庄",
+  "short": "杜宝夫村庄",
+  "aka": [
+   "宝祖利村庄",
+   "薄若莱村庄",
+   "乔治杜宝夫"
+  ],
+  "name": "Georges Duboeuf Beaujolais-Villages",
+  "maker": "Georges Duboeuf",
+  "mz": "杜宝夫",
+  "reg": "fr-beaujolais-villages",
+  "cls": "博若莱村庄级",
+  "rk": [
+   [
+    "bojo",
+    2
+   ]
+  ],
+  "tier": "平价",
+  "gr": [
+   "佳美"
+  ],
+  "abv": "12.5",
+  "lev": [
+   2,
+   1.5,
+   3.5,
+   2
+  ],
+  "kw": [
+   "覆盆子",
+   "红醋栗",
+   "黑加仑"
+  ],
+  "depth": 2,
+  "shape": "burgundy",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2025,
+  "y0": 2019,
+  "y1": 2025,
+  "type": "beaujolais",
+  "now": {
+   "p": 10.35,
+   "c": "EUR",
+   "v": 2025,
+   "d": "2026-12-25",
+   "s": "酒庄官网商城",
+   "u": "https://www.duboeuf.com/fr/e-boutique/produit/beaujolais-villages-2025-selection-georges-duboeuf/"
+  },
+  "ps": [
+   {
+    "p": 10.35,
+    "c": "EUR",
+    "v": 2024,
+    "d": "2026-12-25",
+    "s": "酒庄官网商城",
+    "u": "https://www.duboeuf.com/fr/e-boutique/produit/beaujolais-villages-2024-selection-georges-duboeuf/"
+   }
+  ],
+  "text": {
+   "one": "可以冰一冰再喝的法国红酒，佳美葡萄，轻，几乎不涩，十欧一瓶。",
+   "what": [
+    "博若莱挨在勃艮第南边，红酒都用佳美这种葡萄。村庄级比普通博若莱高一档，只有 38 个村能用这个名。杜宝夫是这一带的大酒商，靠 300 多家果农供货。",
+    "博若莱的做法图新鲜：葡萄整串进罐，闷在里头发酵，出来果味冲，涩少。新酒只闷四天左右；他家另一瓶村庄酒 Signature 闷八到十天，再进不锈钢罐，不碰木桶。"
+   ],
+   "money": [
+    "官网商城 2025 年份 10.35 欧，2024 年份也是这个价。价钱一样，就拿年份新的。",
+    "法国超市 E.Leclerc 里 7.45 欧的杜宝夫，是 2026 年的新酒：秋天刚摘，十一月就上架，跟这瓶是两回事。"
+   ],
+   "now": [
+    "2025 年份到手就喝，果子味正旺，涩又少，没什么可等的。放到三四年，莓子味淡下去，喝着就没意思了。喝前进冰箱搁半小时，凉到 13、14 度再倒。"
+   ],
+   "get": "酒庄官网直接卖。在国内碰上先看年份，三四年以上的就别要了。",
+   "nose": "覆盆子、红醋栗、黑加仑，像刚洗好的一碗莓子。",
+   "mouth": "水灵灵的，酸爽口，涩细得几乎觉不出来。",
+   "end": "收得快，干干净净，嘴里剩点莓子的酸甜。",
+   "cmp": "拿张裕解百纳来比，它涩少一大截，也没有青椒味，像带点酒劲的莓子汁。喝惯波尔多的会嫌轻，怕涩的人头一回就能接受。",
+   "land": [
+    "有资格叫“村庄”的村子都在博若莱北半边，坡陡，底下多是花岗岩，酒比南边平地上的普通博若莱扎实些。杜宝夫这瓶的葡萄长在 250 到 450 米高的坡上，有几处带沙。"
+   ],
+   "food": [
+    [
+     "凉拌鸡丝",
+     "凉菜配凉一点的红酒，酸味还能提鲜。"
+    ],
+    [
+     "卤牛肉切片",
+     "它不涩，不会跟卤汁打架。"
+    ],
+    [
+     "酥皮肉派、沙拉",
+     "官网就这么配，凉着吃，凉着喝。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-jadot-bourgogne",
+     "往北挪一步，黑皮诺，更香，也贵不少"
+    ],
+    [
+     "w-duboeuf-nouveau",
+     "同一家的新酒，十一月上架，更鲜更轻"
+    ],
+    [
+     "w-sangre-de-toro",
+     "西班牙的，果子熟一点，身子厚一点"
+    ],
+    [
+     "w-jp-chenet",
+     "更便宜，果味更甜，没这么酸"
+    ]
+   ],
+   "label": [
+    [
+     "Beaujolais-Villages",
+     "博若莱村庄，比只写 Beaujolais 的高一档"
+    ],
+    [
+     "Gamay",
+     "佳美，葡萄名"
+    ],
+    [
+     "Nouveau / Primeur",
+     "新酒。有这两个词，就是十一月抢鲜的那种"
+    ],
+    [
+     "Appellation … Contrôlée",
+     "法定产区，地界和葡萄都有规定"
+    ]
+   ],
+   "story": [
+    "乔治·杜宝夫生在 1933 年，18 岁就骑着自行车给餐馆送酒。1950 年代，他把一辆雪铁龙货车改成装瓶车，开到果农家门口替人装瓶。1964 年他开了自己的酒行，妻子罗兰德帮着他。",
+    "2020 年他去世，86 岁。公司如今一年出 1,200 万瓶，四分之三出口。他家酒标爱印彩色的花，货架上一眼就认得出。"
+   ],
+   "myth": [
+    [
+     "博若莱就是十一月那种新酒",
+     "新酒只是其中一种，图快。这瓶不赶十一月那一趟，放两三年没问题。"
+    ]
+   ],
+   "src": [
+    [
+     "杜宝夫官网，2025 年份",
+     "https://www.duboeuf.com/fr/e-boutique/produit/beaujolais-villages-2025-selection-georges-duboeuf/"
+    ],
+    [
+     "杜宝夫官网，酒庄来历",
+     "https://www.duboeuf.com/fr/maison-georges-duboeuf/"
+    ],
+    [
+     "博若莱酒业协会",
+     "https://www.beaujolais.com/en/appellation/beaujolais-villages"
+    ],
+    [
+     "维基百科，乔治·杜宝夫",
+     "https://en.wikipedia.org/wiki/Georges_Duboeuf"
+    ],
+    [
+     "维基百科，博若莱",
+     "https://en.wikipedia.org/wiki/Beaujolais"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2025 年份官网商城 10.35 欧，75cl",
+    "https://www.duboeuf.com/fr/e-boutique/produit/beaujolais-villages-2025-selection-georges-duboeuf/"
+   ],
+   [
+    "2024 年份官网商城也是 10.35 欧",
+    "https://www.duboeuf.com/fr/e-boutique/produit/beaujolais-villages-2024-selection-georges-duboeuf/"
+   ],
+   [
+    "酒精度 12.5，佳美，花岗岩、有的地方沙，海拔 250–450 米，14–16°C，闻着是覆盆子、红醋栗、黑加仑；配什锦沙拉、酥皮肉派、白肉和烤肉、鲜意面；页面没写含不含税、没写怎么酿",
+    "https://www.duboeuf.com/fr/e-boutique/produit/beaujolais-villages-2025-selection-georges-duboeuf/"
+   ],
+   [
+    "整串半二氧化碳浸渍 8–10 天，不锈钢罐（官网另一款博若莱村庄 Signature 的技术页，正文写明了是另一瓶）",
+    "https://www.duboeuf.com/fr/e-boutique/fiche-technique/beaujolais-villages-signature/"
+   ],
+   [
+    "博若莱村庄 38 个村、3,390 公顷",
+    "https://www.beaujolais.com/en/appellation/beaujolais-villages"
+   ],
+   [
+    "博若莱北半边是花岗岩、页岩的坡，酒扎实些；南半边地平，砂岩、黏土，酒轻；村庄级都在北边，一般能放两三年；整串进罐发酵，果味冲、涩少，新酒约四天，别的可以更长（维基写 39 个村，正文照协会的 38）",
+    "https://en.wikipedia.org/wiki/Beaujolais"
+   ],
+   [
+    "300 多家果农；1964 年他创立公司，妻子 Rolande 帮着他；年约 1,200 万瓶、75% 出口；1950 年代改装雪铁龙货车上门装瓶",
+    "https://www.duboeuf.com/fr/maison-georges-duboeuf/"
+   ],
+   [
+    "1933-04-14 生，18 岁骑车给餐馆送酒，2020-01-04 去世，花标出名",
+    "https://en.wikipedia.org/wiki/Georges_Duboeuf"
+   ],
+   [
+    "E.Leclerc 只有 2026 年份博若莱新酒，7.45 欧",
+    "https://www.e.leclerc/recherche?q=duboeuf"
+   ],
+   [
+    "放到三四年果味变淡，是按同类写的（适饮类型表 beaujolais）",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-guigal-cotes-du-rhone",
+  "seq": 36,
+  "zh": "吉佳乐世家 罗讷河谷红",
+  "short": "吉佳乐罗讷红",
+  "aka": [
+   "吉佳乐",
+   "积架"
+  ],
+  "name": "E. Guigal Côtes du Rhône Rouge",
+  "maker": "E. Guigal",
+  "mz": "吉佳乐世家",
+  "reg": "fr-rhone-cdr",
+  "cls": "罗讷河谷丘 AOC",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "西拉",
+   "歌海娜",
+   "慕合怀特"
+  ],
+  "pct": [
+   50,
+   40,
+   10
+  ],
+  "pctv": "酒庄写的常年配比，2023 年份也是",
+  "abv": "14–15",
+  "lev": [
+   3.5,
+   3,
+   3,
+   4
+  ],
+  "kw": [
+   "黑莓",
+   "黑加仑",
+   "黑胡椒",
+   "甘草"
+  ],
+  "depth": 4,
+  "shape": "rhone",
+  "look": "rho",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2015,
+  "y1": 2023,
+  "type": "cdr",
+  "win": [
+   1,
+   2,
+   4,
+   5
+  ],
+  "winb": "英国葡萄酒协会",
+  "now": {
+   "p": 8.11,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "E.Leclerc（法国超市）",
+   "u": "https://www.e.leclerc/fp/e-guigal-2023-cotes-du-rhone-aop-rouge-75-cl-3536650501002",
+   "k": "圣诞档"
+  },
+  "ps": [
+   {
+    "p": 10.29,
+    "c": "EUR",
+    "d": "2026-12-06",
+    "s": "Monoprix（法国超市，网友上传）",
+    "u": "https://prices.openfoodfacts.org/api/v1/prices?product_code=3536650501002&size=20&order_by=-date"
+   },
+   {
+    "p": 13.68,
+    "c": "EUR",
+    "v": 2023,
+    "d": "2026-12-25",
+    "s": "Vinello（德国网店）",
+    "u": "https://www.vinello.eu/cotes-du-rhone-rouge-domaine-e-guigal"
+   },
+   {
+    "p": 13.5,
+    "c": "GBP",
+    "v": 2023,
+    "d": "2026-12-25",
+    "s": "英国葡萄酒协会",
+    "u": "https://www.thewinesociety.com/product/cotes-du-rhone-rouge-guigal-2023-en.aspx"
+   },
+   {
+    "p": 26.99,
+    "c": "CAD",
+    "v": 2022,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "罗讷河谷的老牌子，一半西拉，黑莓和黑胡椒味，法国超市八到十欧。",
+   "what": [
+    "吉佳乐的老本行是北罗讷罗第丘的贵酒，这瓶是他家的日常款。南边的罗讷河谷丘一般歌海娜打头，他家让西拉占一半，歌海娜四成，慕合怀特一成，颜色就深，胡椒味也重。",
+    "这么便宜的酒，酒庄说也在大木桶里放够 18 个月才装瓶。桶大，木头味进得少，主要是把涩磨圆。"
+   ],
+   "money": [
+    "圣诞酒水专场里，法国超市 E.Leclerc 卖 8.11 欧。不赶专场大概要十欧：十二月初，巴黎边上的 Monoprix 超市是 10.29 欧。",
+    "出了法国就贵些：德国网店 Vinello 13.68 欧；加拿大 26.99 加元还没算税，折下来是法国超市的两倍多。"
+   ],
+   "now": [
+    "2023 年份现在就能喝，倒进杯里晃一晃就行。酒庄说放得住 8 年，英国葡萄酒协会写的是 2028 年前喝完。听后一个的：这酒图的就是黑果子和胡椒味，放淡了可惜。"
+   ],
+   "get": "在法国，进一家大超市多半就有，不用抢。",
+   "nose": "黑莓、黑加仑、黑胡椒，细闻有甘草味，还有点樟脑似的凉气。",
+   "mouth": "身子够厚，圆，涩有一点但不扎嘴，酒劲在后头慢慢热起来。",
+   "end": "黑果子先走，胡椒和草药味留着，嗓子眼暖暖的。",
+   "cmp": "黄尾袋鼠软得像樱桃果酱；它同样有西拉，却是黑莓配黑胡椒，不甜，涩多一截。比起木桐嘉棣，它身子厚些，酒劲大得多。",
+   "land": [
+    "罗讷河谷丘在法国东南，沿着罗讷河铺开，南边太阳足，葡萄熟得透，酒劲就上来了。官网说他家这瓶什么土都有：石灰岩、花岗岩、卵石、河泥，藤平均 25 岁。"
+   ],
+   "food": [
+    [
+     "红焖羊肉",
+     "羊肉的膻碰上胡椒和草药味，反倒香。"
+    ],
+    [
+     "黑椒牛柳",
+     "胡椒对胡椒，酱汁浓也盖不住它。"
+    ],
+    [
+     "冷切火腿、香肠",
+     "官网写着冷肉也能配，咸香压得住酒劲。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-perrin-reserve",
+     "教皇新堡名家佩兰的日常红，十来欧，涩更少"
+    ],
+    [
+     "w-beaucastel",
+     "同在罗讷，教皇新堡的名家，更厚更野，一百多欧"
+    ],
+    [
+     "w-sangre-de-toro",
+     "西班牙的，歌海娜打头，软一些"
+    ],
+    [
+     "w-penfolds-389",
+     "澳洲赤霞珠兑西拉，更浓，橡木味重"
+    ]
+   ],
+   "label": [
+    [
+     "Côtes du Rhône",
+     "罗讷河谷丘，整条河谷里打底的那一级"
+    ],
+    [
+     "E. Guigal",
+     "创始人艾蒂安·吉佳乐，E 是 Étienne"
+    ],
+    [
+     "Ampuis",
+     "安皮，酒庄在的村子，北罗讷"
+    ],
+    [
+     "Appellation d'Origine Protégée",
+     "法定产区，欧盟的写法，跟 AOC 一回事"
+    ]
+   ],
+   "story": [
+    "1924 年，14 岁的艾蒂安·吉佳乐到安皮村讨生活，早年在老酒行 Vidal-Fleury 干活，1946 年自己开了张。1961 年他突然看不见了，儿子马塞尔还很年轻，硬着头皮接过来。",
+    "眼睛后来好了，生意也做大了。1980 年代初，吉佳乐家把艾蒂安当年干活的那家酒行买了下来，1995 年又买下村里的安皮城堡。"
+   ],
+   "src": [
+    [
+     "吉佳乐官网，这款酒",
+     "https://www.guigal.com/en/wine/cotes-du-rhone-red/"
+    ],
+    [
+     "吉佳乐官网，来历",
+     "https://www.guigal.com/en/maison-guigal/our-history/"
+    ],
+    [
+     "E.Leclerc",
+     "https://www.e.leclerc/fp/e-guigal-2023-cotes-du-rhone-aop-rouge-75-cl-3536650501002"
+    ],
+    [
+     "挪威酒类专卖店，看的口味",
+     "https://www.vinmonopolet.no/p/730401"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2023 年份 E.Leclerc 8.11 欧，圣诞酒窖专场（2026-11-02 到 2027-01-03），酒精度 14，两年内喝",
+    "https://www.e.leclerc/fp/e-guigal-2023-cotes-du-rhone-aop-rouge-75-cl-3536650501002"
+   ],
+   [
+    "Monoprix（Saint-Mandé）2026-12-06 10.29 欧，没打折，没标年份",
+    "https://prices.openfoodfacts.org/api/v1/prices?product_code=3536650501002&size=20&order_by=-date"
+   ],
+   [
+    "Vinello 2023 年份 13.68 欧含税，酒精度 14.5",
+    "https://www.vinello.eu/cotes-du-rhone-rouge-domaine-e-guigal"
+   ],
+   [
+    "BC 省 2022 年份 26.99 加元，酒精度 15",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "西拉 50%、歌海娜 40%、慕合怀特 10%；藤龄 25 年；大木桶 18 个月；能放 8 年；沉积土、石灰岩、花岗岩、卵石、冲积土；配冷肉、红肉、野禽、奶酪",
+    "https://www.guigal.com/en/wine/cotes-du-rhone-red/"
+   ],
+   [
+    "2023 年份酒精度 15，熟黑莓果、一点果干、甘草、樟脑、草本",
+    "https://www.vinmonopolet.no/p/730401"
+   ],
+   [
+    "桶陈两处说法不一样：酒庄官网写大木桶 18 个月，挪威专卖店写 2023 年份放 12 个月，六成不锈钢罐、四成大木桶；所以正文写“酒庄说”。比例两处都是 50/40/10",
+    "https://www.vinmonopolet.no/p/730401"
+   ],
+   [
+    "1924 年 14 岁到 Ampuis，早年在 Vidal-Fleury 做事；1946 创立；1961 父亲暂时全盲、Marcel 接手；1980 年代初买下 Vidal-Fleury；1995 买下 Château d'Ampuis",
+    "https://www.guigal.com/en/maison-guigal/our-history/"
+   ],
+   [
+    "26.99 加元按汇率约 17.6 欧，是 8.11 欧的两倍多（自己折的，估）",
+    ""
+   ],
+   [
+    "南罗讷一年日照约 2,800 小时（教皇新堡那页写的），正文“南边太阳足”照这个",
+    "https://www.vins-rhone.com/en/cotes-du-rhone-cru-aoc-chateauneuf-du-pape"
+   ],
+   [
+    "酒精度各家写 14、14.5、15 三个数，所以写成 14–15",
+    "https://www.vinello.eu/cotes-du-rhone-rouge-domaine-e-guigal"
+   ],
+   [
+    "英国葡萄酒协会 2023 年份 75cl 13.50 英镑，有货，酒精度 14.5，写着现在到 2028 年喝，西拉当家；win 的头尾照它，中间两个数照类型表",
+    "https://www.thewinesociety.com/product/cotes-du-rhone-rouge-guigal-2023-en.aspx"
+   ]
+  ]
+ },
+ {
+  "id": "w-mouton-cadet",
+  "seq": 32,
+  "zh": "木桐嘉棣 红",
+  "short": "木桐嘉棣",
+  "aka": [
+   "嘉棣",
+   "武当嘉棣",
+   "木桐卡地"
+  ],
+  "name": "Mouton Cadet Rouge",
+  "maker": "Baron Philippe de Rothschild",
+  "mz": "菲利普罗斯柴尔德男爵集团",
+  "reg": "fr-bordeaux-aoc",
+  "cls": "波尔多 AOC",
+  "rk": [],
+  "tier": "常见",
+  "gr": [
+   "梅洛",
+   "赤霞珠",
+   "品丽珠"
+  ],
+  "abv": "13–13.5",
+  "lev": [
+   3,
+   2.5,
+   3,
+   2.5
+  ],
+  "kw": [
+   "酸樱桃",
+   "覆盆子",
+   "蓝莓",
+   "甜香料"
+  ],
+  "depth": 3,
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2016,
+  "y1": 2024,
+  "type": "bdx-basic",
+  "now": {
+   "p": 9.2,
+   "c": "EUR",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "E.Leclerc（法国超市）",
+   "u": "https://www.e.leclerc/fp/mouton-cadet-2024-bordeaux-aop-rouge-75-cl-3262151637758",
+   "k": "圣诞档"
+  },
+  "ps": [
+   {
+    "p": 8.95,
+    "c": "EUR",
+    "v": 2023,
+    "d": "2026-12-25",
+    "s": "E.Leclerc（法国超市）",
+    "u": "https://www.e.leclerc/fp/mouton-cadet-2023-bordeaux-aop-rouge-75-cl-3701439609556"
+   },
+   {
+    "p": 16.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   },
+   {
+    "p": 115,
+    "c": "CNY",
+    "d": "2026-12-25",
+    "s": "京东自营旗舰店（买购网上看到的）",
+    "u": "https://www.maigoo.com/brand/product_4125521.html",
+    "k": "参考价"
+   }
+  ],
+  "text": {
+   "one": "木桐家走量的波尔多，1930 年就有了，法国超市九欧一瓶，买来就喝。",
+   "what": [
+    "做它的是木桐古堡那一家，菲利普罗斯柴尔德男爵集团。梅洛、赤霞珠、品丽珠三样兑，葡萄多半收自两海之间，波尔多两条河夹着的那一片。官网说 2022 年份在大罐子里养了十个月，图的是果味。"
+   ],
+   "money": [
+    "法国超市 E.Leclerc 里，2024 年份 9.20 欧，2023 年份 8.95 欧。新的那瓶还挂着圣诞专场的牌子，也没便宜到哪儿去。",
+    "国内京东自营店单支标 115 元，法国那瓶折下来才六十多。看见“木桐”两个字，也别按名庄的价掏钱。"
+   ],
+   "now": [
+    "买新年份，趁新鲜喝。E.Leclerc 给 2024 年份写的是两年内喝完。放久了不会变好：红果子味先跑，剩下酸和一点涩。不用提前开，酒温 15 度左右就行。"
+   ],
+   "get": "法国大超市里好找，国内京东有自营旗舰店，不用抢。",
+   "nose": "酸樱桃、覆盆子、蓝莓，细闻有迷迭香。",
+   "mouth": "顺口，中等厚，涩薄薄一层，酸刚好提神。",
+   "end": "收尾短，红果子和甜香料闪一下就没了。",
+   "cmp": "厚薄、涩跟张裕解百纳差不多，青椒味换成了红果子。拉菲传奇走黑加仑那一路，涩也比它重一点。",
+   "land": [
+    "标上只写 Bordeaux，意思是葡萄可以从整个波尔多收，不限哪个村。好处是能年年挑、年年兑，味道稳；短处是喝不出哪块地的脾气。"
+   ],
+   "food": [
+    [
+     "土豆烧牛肉",
+     "肉软汁多，它的酸正好提一提。"
+    ],
+    [
+     "可乐鸡翅",
+     "甜咸口，红果子味接得上。"
+    ],
+    [
+     "奶酪火腿拼盘",
+     "咸的一托，果味更出来。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-legende-bordeaux",
+     "拉菲集团的同类，京东上就有"
+    ],
+    [
+     "w-mouton",
+     "同一家的名庄酒，1855 一级庄"
+    ],
+    [
+     "w-los-vascos-cabernet",
+     "智利赤霞珠，没进木桶，酸和涩都更足"
+    ]
+   ],
+   "label": [
+    [
+     "Mouton",
+     "木桐。这个字也是绵羊，所以标上有只公羊"
+    ],
+    [
+     "Cadet",
+     "家里的小儿子"
+    ],
+    [
+     "Baron Philippe de Rothschild",
+     "菲利普罗斯柴尔德男爵，东家的名字"
+    ],
+    [
+     "Bordeaux",
+     "波尔多大区，不限村子"
+    ],
+    [
+     "HVE",
+     "法国给环保种植发的认证"
+    ]
+   ],
+   "story": [
+    "1928、1929 两年收成好，接下来连着几年都差。28 岁的菲利普男爵觉得 1930 年这批不配叫木桐，给它另起了个名：Cadet，家里的小儿子。说的就是他自己。",
+    "起先标的还是波亚克，后来卖开了，葡萄不够，就往外收，一直收到整个波尔多。1975 年一年卖了三百多万瓶。"
+   ],
+   "myth": [
+    [
+     "木桐嘉棣是木桐古堡的副牌",
+     "葡萄从波尔多各处收，跟木桐那片园子早没关系了，1947 年起就归波尔多大区级。"
+    ]
+   ],
+   "src": [
+    [
+     "木桐嘉棣官网，红酒",
+     "https://www.moutoncadet.com/fr/vins/mouton-cadet-rouge/"
+    ],
+    [
+     "木桐嘉棣官网，来历",
+     "https://www.moutoncadet.com/fr/notre-histoire/"
+    ],
+    [
+     "维基百科",
+     "https://en.wikipedia.org/wiki/Mouton_Cadet"
+    ],
+    [
+     "E.Leclerc",
+     "https://www.e.leclerc/fp/mouton-cadet-2024-bordeaux-aop-rouge-75-cl-3262151637758"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2024 年份 E.Leclerc 9.20 欧，圣诞酒窖专场（2026-11-02 到 2027-01-03），酒精度 13，两年内喝，15°C；品丽珠、赤霞珠、梅洛",
+    "https://www.e.leclerc/fp/mouton-cadet-2024-bordeaux-aop-rouge-75-cl-3262151637758"
+   ],
+   [
+    "2023 年份 E.Leclerc 8.95 欧，有货，没写促销，酒精度 13.5",
+    "https://www.e.leclerc/fp/mouton-cadet-2023-bordeaux-aop-rouge-75-cl-3701439609556"
+   ],
+   [
+    "BC 省 16.99 加元，没标年份，酒精度 13.5",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "官网 2022 年份：梅洛、赤霞珠、品丽珠（没给比例），罐里带酒泥 10 个月，迷迭香、覆盆子、蓝莓、甜香料，涩软，15–17°C 喝，HVE",
+    "https://www.moutoncadet.com/fr/vins/mouton-cadet-rouge/"
+   ],
+   [
+    "1930 年菲利普男爵 28 岁创立；公羊标 2004 年",
+    "https://www.moutoncadet.com/fr/notre-histoire/"
+   ],
+   [
+    "1928、1929 之后连年收成差，酒不够格叫木桐所以另起名；Cadet 是小儿子；先标波亚克，后来扩大；1947 归波尔多 AOC；现在多用两海之间的葡萄；1975 年销量过 300 万瓶",
+    "https://en.wikipedia.org/wiki/Mouton_Cadet"
+   ],
+   [
+    "比例没查到，葡萄顺序照官网写的先后",
+    "https://www.moutoncadet.com/fr/vins/mouton-cadet-rouge/"
+   ],
+   [
+    "两海之间在加龙河、多尔多涅河中间",
+    "https://en.wikipedia.org/wiki/Entre-Deux-Mers"
+   ],
+   [
+    "京东自营旗舰店“波尔多 红葡萄酒 750ml 单支”115 元，买购网列的“参考价格”，没写哪天的",
+    "https://www.maigoo.com/brand/product_4125521.html"
+   ],
+   [
+    "京东 11 月 11 日整箱用券 609 元，没写一箱几瓶，所以没放进价格栏",
+    "https://www.smzdm.com/p/185934100/"
+   ]
+  ]
+ },
+ {
+  "id": "w-ruffino-ducale",
+  "seq": 40,
+  "zh": "鲁芬诺 公爵珍藏",
+  "short": "鲁芬诺公爵",
+  "aka": [
+   "卢菲诺",
+   "鲁菲诺",
+   "公爵珍藏"
+  ],
+  "name": "Ruffino Riserva Ducale Chianti Classico Riserva",
+  "maker": "Ruffino",
+  "mz": "鲁芬诺",
+  "reg": "it-toscana-cc",
+  "cls": "DOCG 珍藏",
+  "rk": [
+   [
+    "docg",
+    1
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "桑娇维塞",
+   "赤霞珠",
+   "梅洛"
+  ],
+  "pct": [
+   80,
+   10,
+   10
+  ],
+  "pctv": "2022 年份",
+  "abv": "14",
+  "lev": [
+   3.5,
+   3.5,
+   4,
+   3.5
+  ],
+  "kw": [
+   "樱桃",
+   "李子",
+   "紫罗兰",
+   "皮革",
+   "黑巧克力"
+  ],
+  "depth": 3,
+  "shape": "bordeaux",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2014,
+  "y1": 2022,
+  "type": "chianti-ris",
+  "now": {
+   "p": 20,
+   "c": "EUR",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "酒庄官网商城",
+   "u": "https://wineclub.ruffino.it/en/shop/red-wines/riserva-ducale-2020-075/"
+  },
+  "ps": [
+   {
+    "p": 18.7,
+    "c": "EUR",
+    "v": 2022,
+    "d": "2026-12-25",
+    "s": "Bernabei（意大利网店）",
+    "u": "https://www.bernabei.it/chianti-classico-riserva-ducale-ruffino-2021"
+   },
+   {
+    "p": 27.99,
+    "c": "CAD",
+    "v": 2022,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "经典基安蒂的珍藏款，桑娇维塞打底，一口樱桃的酸，二十欧一瓶。",
+   "what": [
+    "鲁芬诺是佛罗伦萨边上的老牌子，这瓶是他家的看家酒。桑娇维塞八成，赤霞珠、梅洛各一成。“珍藏”两个字在经典基安蒂有规矩：收完放够 24 个月才准卖。"
+   ],
+   "money": [
+    "官网商城 2022 年份 20 欧，会员 16 欧；意大利网店 Bernabei 18.70 欧。安东尼家同一档的珍藏，在 Bernabei 是 22.50 欧，差不太多。",
+    "标上多一个 Oro（金）的是另一款，特选级，比珍藏还高一档，官网 35 欧。比价的时候看仔细。"
+   ],
+   "now": [
+    "2022 年份现在喝也行，提前一个小时倒出来味道更开。这一级一般能喝到十几年，樱桃味慢慢让位给皮革和烟叶。不急就放到 2031 年以后，涩会圆一些。"
+   ],
+   "get": "官网和意大利网店都在卖，加拿大也有，不难找。",
+   "nose": "樱桃、李子、紫罗兰，后头有香料、一点香草和黑巧克力。",
+   "mouth": "酸先到，人一下醒了，涩跟着来，不粗。中间夹着点苦杏仁味。",
+   "end": "香料和皮革味拖一会儿才收住。",
+   "cmp": "比自家的普通基安蒂厚些，多了巧克力和皮革味。喝惯红魔鬼的，头一口会觉得它酸，也找不到那股青椒味。",
+   "land": [
+    "经典基安蒂在佛罗伦萨和锡耶纳中间的山里，260 平方公里，1716 年托斯卡纳大公科西莫三世就给它划过界。园子在 250 到 610 米高，夜里凉，桑娇维塞的酸留得住。"
+   ],
+   "food": [
+    [
+     "番茄肉酱面",
+     "番茄酸，它也酸，谁也不抢谁。"
+    ],
+    [
+     "糖醋排骨",
+     "酸甜口，它的酸接得住，油也解了。"
+    ],
+    [
+     "葱爆羊肉",
+     "羊肉油厚，来一口樱桃酸就不腻了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-ruffino-chianti",
+     "同一家的普通基安蒂，更轻，价也低"
+    ],
+    [
+     "w-tignanello",
+     "同一带的名酒，更厚更细，一百多欧"
+    ],
+    [
+     "w-biondi-santi",
+     "纯桑娇维塞，酸涩更足，得等十来年"
+    ],
+    [
+     "w-riscal-reserva",
+     "西班牙的珍藏，木桶和香草味更重"
+    ]
+   ],
+   "label": [
+    [
+     "Riserva Ducale",
+     "公爵珍藏，酒名，说的是奥斯塔公爵"
+    ],
+    [
+     "Chianti Classico",
+     "经典基安蒂，基安蒂里的老产区"
+    ],
+    [
+     "Riserva",
+     "珍藏，至少放 24 个月"
+    ],
+    [
+     "Gallo Nero",
+     "黑公鸡，瓶脖子上的圆标，经典基安蒂酒农协会的"
+    ],
+    [
+     "Oro",
+     "金。有这个词，就是贵一档的那款"
+    ]
+   ],
+   "story": [
+    "1877 年，表兄弟伊拉里奥和莱奥波尔多·鲁芬诺在蓬塔谢韦开了酒行，小镇四面都是基安蒂的葡萄园。1890 年，奥斯塔公爵来酒窖看过一趟，从此王室喝的酒归他家供。又过了 37 年，才拿到许可，把“公爵珍藏”卖给外头的人。"
+   ],
+   "src": [
+    [
+     "鲁芬诺官网商城",
+     "https://wineclub.ruffino.it/en/shop/red-wines/riserva-ducale-2020-075/"
+    ],
+    [
+     "鲁芬诺官网，来历",
+     "https://www.ruffino.it/pages/about-us"
+    ],
+    [
+     "维基百科，经典基安蒂",
+     "https://en.wikipedia.org/wiki/Chianti_Classico"
+    ],
+    [
+     "Bernabei，2022 年份",
+     "https://www.bernabei.it/chianti-classico-riserva-ducale-ruffino-2021"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "官网商城 2022 年份 20 欧含税，会员 16 欧（网址里写着 2020，页面标题是 2022）；桑娇维塞 80%、赤霞珠 10%、梅洛 10%；共 24 个月，里头瓶中 3 个月；苦杏仁酒、墨水、樱桃、香料、黑巧克力、皮革",
+    "https://wineclub.ruffino.it/en/shop/red-wines/riserva-ducale-2020-075/"
+   ],
+   [
+    "Bernabei 2022 年份 18.70 欧，有货，酒精度 14；樱桃、李子、紫罗兰、香料、一点香草（网址里写着 2021，标题是 2022）",
+    "https://www.bernabei.it/chianti-classico-riserva-ducale-ruffino-2021"
+   ],
+   [
+    "BC 省 2022 年份 27.99 加元，酒精度 14",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "1877 表兄弟 Ilario、Leopoldo 在 Pontassieve 创立；1890 奥斯塔公爵来访、成为王室供应商；37 年后（1927）拿到许可卖 Riserva Ducale；1947 出 Oro",
+    "https://www.ruffino.it/pages/about-us"
+   ],
+   [
+    "经典基安蒂 260 平方公里，1716 科西莫三世划界，珍藏至少 24 个月，上头还有特选级（Gran Selezione），海拔 250–610 米，瓶脖子黑公鸡封标",
+    "https://en.wikipedia.org/wiki/Chianti_Classico"
+   ],
+   [
+    "金标 Oro（Gran Selezione）2021 年份，官网商城 35 欧，会员 28 欧",
+    "https://wineclub.ruffino.it/en/shop/red-wines/"
+   ],
+   [
+    "安东尼家的经典基安蒂珍藏（Villa Antinori）2023 年份 22.50 欧，拿来比同一档的价",
+    "https://www.bernabei.it/chianti-classico-riserva-villa-antinori-2022"
+   ]
+  ]
+ },
+ {
+  "id": "w-legende-bordeaux",
+  "seq": 31,
+  "zh": "拉菲传奇 波尔多红",
+  "short": "拉菲传奇",
+  "aka": [
+   "传奇波尔多",
+   "传奇源自拉菲罗斯柴尔德"
+  ],
+  "name": "Légende R Bordeaux Rouge",
+  "maker": "Domaines Barons de Rothschild (Lafite)",
+  "mz": "拉菲集团",
+  "reg": "fr-bordeaux-aoc",
+  "cls": "波尔多 AOC",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "赤霞珠",
+   "梅洛"
+  ],
+  "pct": [
+   50,
+   50
+  ],
+  "pctv": "2020 年份",
+  "abv": "12.5–13.5",
+  "lev": [
+   3,
+   3,
+   3,
+   2.5
+  ],
+  "kw": [
+   "黑加仑",
+   "黑莓",
+   "酸樱桃",
+   "甘草"
+  ],
+  "depth": 3.5,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2020,
+  "y0": 2017,
+  "y1": 2024,
+  "type": "bdx-basic",
+  "now": {
+   "p": 88,
+   "c": "CNY",
+   "v": 2020,
+   "d": "2026-12-25",
+   "s": "京东（什么值得买上看到的）",
+   "u": "https://wiki.smzdm.com/p/vp4joqp/",
+   "k": "参考价"
+  },
+  "ps": [
+   {
+    "p": 84.4,
+    "c": "CNY",
+    "d": "2026-12-02",
+    "s": "京东自营（什么值得买上看到的）",
+    "u": "https://www.smzdm.com/p/187140557/",
+    "k": "首购加补贴"
+   },
+   {
+    "p": 12.38,
+    "c": "EUR",
+    "d": "2026-12-25",
+    "s": "Vinello（德国网店）",
+    "u": "https://www.vinello.eu/domaines-barons-de-rothschild-lafite",
+    "k": "暂缺货"
+   }
+  ],
+  "text": {
+   "one": "拉菲集团的平价波尔多，八十多块，跟几千块的大拉菲是两码事。",
+   "what": [
+    "东家是拉菲罗斯柴尔德集团，也就是拉菲古堡那家。葡萄不从古堡的园子来，收自两海之间，赤霞珠、梅洛各一半。2020 年份只有四分之一进过木桶，图个果味。",
+    "“传奇”是一整个系列，法文名 Les Légendes R，一共五款：波尔多红、波尔多白、梅多克、圣埃美隆、波亚克。这瓶是波尔多红；只有波亚克那款，用了一部分拉菲古堡的葡萄。"
+   ],
+   "money": [
+    "京东上 2020 年份 88 元，十二月初有补贴，单瓶卖到过 84.4 元。德国网店 Vinello 标 12.38 欧，折下来也是八十多块：这瓶在国内没怎么加价。",
+    "标上有“拉菲”，摆上酒桌容易被当成大拉菲。谁按几百块卖你，别接。"
+   ],
+   "now": [
+    "新年份买来就能喝，放三五年也行，别往十年上放。京东那瓶是 2020 年份，2026 年底前就该喝完，趁果子味还在，抓紧开。再放，黑加仑味越来越淡，剩下木头味和涩。"
+   ],
+   "get": "国内好买，京东就有。认准背标上的拉菲罗斯柴尔德集团，别只看“拉菲”两个字。",
+   "nose": "黑莓、黑加仑、酸樱桃，带一丝甘草。新一点的年份还有烤面包和胡椒味。",
+   "mouth": "中等身子，涩像喝了口浓一点的红茶，酸正常，不甜。",
+   "end": "收得干脆，胡椒和木头味跟在果味后面。",
+   "cmp": "红魔鬼跟它分量差不多，果子更熟，还带香草、咖啡味。它素一些，是黑加仑和甘草。单喝不讨巧，上了饭桌才顺。",
+   "land": [
+    "两海之间夹在加龙河和多尔多涅河中间。这个“海”字，是从法文的“潮”变来的：两条河都跟着海潮涨落。这一带的红葡萄酒，多半就标成普通波尔多卖。"
+   ],
+   "food": [
+    [
+     "红烧肉",
+     "有肥有瘦，它那点涩正好刮油。"
+    ],
+    [
+     "青椒肉丝",
+     "家常味，青椒跟赤霞珠还对味。"
+    ],
+    [
+     "烤羊肉串",
+     "炭火味跟木桶味搭得上。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-mouton-cadet",
+     "木桐家的同类，法国超市九欧"
+    ],
+    [
+     "w-changyu-noble-dragon",
+     "国产老牌，青椒、草本味重些"
+    ],
+    [
+     "w-casillero-cabernet",
+     "智利的，果味更甜更直"
+    ],
+    [
+     "w-lafite",
+     "这才是大拉菲，几千块一瓶"
+    ]
+   ],
+   "label": [
+    [
+     "Légende R",
+     "传奇，系列的名字"
+    ],
+    [
+     "Domaines Barons de Rothschild (Lafite)",
+     "拉菲罗斯柴尔德集团，东家的全名"
+    ],
+    [
+     "Bordeaux",
+     "波尔多大区，不限村子"
+    ],
+    [
+     "Appellation Bordeaux Contrôlée",
+     "法定产区，范围大的那一级"
+    ]
+   ],
+   "story": [
+    "1999 年，拉菲家想另做一路酒，让爱喝酒的人挨个尝尝波尔多各个产区的味，就有了“传奇”。管酿酒的是黛安娜·弗拉芒。中文官网上它的全名长得很：传奇源自拉菲罗斯柴尔德波尔多红葡萄酒。"
+   ],
+   "myth": [
+    [
+     "拉菲传奇是拉菲的副牌",
+     "拉菲古堡的副牌叫拉菲珍宝（Carruades de Lafite）。传奇是同一个集团另做的系列，跟古堡是两回事。"
+    ]
+   ],
+   "src": [
+    [
+     "拉菲集团官网，传奇系列",
+     "https://www.lafite.com/fr/les-legendes-r/"
+    ],
+    [
+     "拉菲集团酒款目录，2020 年份",
+     "https://winedirectory.lafite.com/le-repertoire-des-vins/produit-R61L7F-bordeaux"
+    ],
+    [
+     "什么值得买，京东价",
+     "https://wiki.smzdm.com/p/vp4joqp/"
+    ],
+    [
+     "维基百科，两海之间",
+     "https://en.wikipedia.org/wiki/Entre-Deux-Mers"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2020 年份 750ml 京东 88 元，PLUS 会员 85 元（页面没写是哪天的价）",
+    "https://wiki.smzdm.com/p/vp4joqp/"
+   ],
+   [
+    "Vinello 列表页标 12.38 欧；点进单品页是 2022 年份、眼下没货，价钱那格摆着 9,999 欧的占位数，所以只认列表页的价",
+    "https://www.vinello.eu/domaines-barons-de-rothschild-lafite"
+   ],
+   [
+    "2020 年份赤霞珠 50%、梅洛 50%，25% 进木桶，黑莓、黑加仑、酸樱桃、甘草",
+    "https://winedirectory.lafite.com/le-repertoire-des-vins/produit-R61L7F-bordeaux"
+   ],
+   [
+    "2022 年份 50/50，25% 进木桶，咖啡、烤面包、黑胡椒",
+    "https://winedirectory.lafite.com/fr/le-repertoire-des-vins/produit-82ZL9F-bordeaux"
+   ],
+   [
+    "酒精度酒庄没写，范围是估的；Vinello 一页里 2022 年份写了 12.3 和 13.5 两个数",
+    "https://www.vinello.eu/legende-r-bordeaux-rouge-barons-de-rothschild-lafite"
+   ],
+   [
+    "1999 年创立，五款，酿酒师 Diane Flamand，红的葡萄来自两海之间；波亚克那款部分用拉菲古堡、杜哈米隆的葡萄",
+    "https://www.lafite.com/fr/les-legendes-r/"
+   ],
+   [
+    "中文全名“传奇源自拉菲罗斯柴尔德波尔多红葡萄酒”",
+    "https://dbrlafite.cn/%e4%bc%a0%e5%a5%87%e6%ba%90%e8%87%aa%e6%8b%89%e8%8f%b2%e7%bd%97%e6%96%af%e6%9f%b4%e5%b0%94%e5%be%b7/"
+   ],
+   [
+    "两海之间在加龙河、多尔多涅河之间，名字来自 marée（潮），红酒多半标成 Bordeaux 或 Bordeaux Supérieur",
+    "https://en.wikipedia.org/wiki/Entre-Deux-Mers"
+   ],
+   [
+    "12.38 欧按 1 欧 7.1433 元折约 88 元（自己折的，估）",
+    ""
+   ],
+   [
+    "12 月 2 日京东自营单瓶 84.4 元，算进了首购礼金和补贴，活动价是 92 元，没标年份",
+    "https://www.smzdm.com/p/187140557/"
+   ]
+  ]
+ },
+ {
+  "id": "w-jp-chenet",
+  "seq": 33,
+  "zh": "香奈 赤霞珠西拉",
+  "short": "香奈",
+  "aka": [
+   "歪脖子红酒",
+   "歪脖子",
+   "JP Chenet"
+  ],
+  "name": "J.P. Chenet Cabernet-Syrah",
+  "maker": "J.P. Chenet",
+  "mz": "香奈",
+  "reg": "fr-languedoc-paysdoc",
+  "cls": "IGP 地区餐酒",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "赤霞珠",
+   "西拉"
+  ],
+  "pct": [
+   60,
+   40
+  ],
+  "pctv": "海涅曼网店写的，没标年份",
+  "abv": "12–13",
+  "lev": [
+   3,
+   2,
+   2.5,
+   2.5
+  ],
+  "kw": [
+   "樱桃",
+   "黑加仑",
+   "甜香料"
+  ],
+  "depth": 3.5,
+  "shape": "burgundy",
+  "look": "mod",
+  "screw": 1,
+  "vin": 2024,
+  "y0": 2018,
+  "y1": 2024,
+  "type": "plain",
+  "sweet": 1,
+  "now": {
+   "p": 4.49,
+   "c": "EUR",
+   "d": "2026-10-23",
+   "s": "EDEKA（德国超市，比价网上报的）",
+   "u": "https://www.supermarktcheck.de/product/33016-jp-chenet-cabernet-syrah"
+  },
+  "ps": [
+   {
+    "p": 5.49,
+    "c": "EUR",
+    "d": "2026-12-25",
+    "s": "海涅曼（德国机场店的网店）",
+    "u": "https://www.heinemann-shop.com/en/global/j-p-chenet/j-p-chenet-cabernet-syrah-languedoc-igp-dry-red-screw-cap-0-75l/p/000000000000031221/",
+    "k": "机场自取"
+   },
+   {
+    "p": 7,
+    "c": "GBP",
+    "d": "2026-12-25",
+    "s": "Morrisons（英国超市）",
+    "u": "https://groceries.morrisons.com/products/j-p-chenet-cabernet-syrah/101577440"
+   },
+   {
+    "p": 60.5,
+    "c": "CNY",
+    "d": "2025-03-20",
+    "s": "拼多多（什么值得买上看到的）",
+    "u": "https://www.smzdm.com/p/143876796/",
+    "k": "两瓶 121"
+   }
+  ],
+  "text": {
+   "one": "歪脖子瓶的法国平价红，德国超市四五欧一瓶，果味重，涩不多。",
+   "what": [
+    "法国大酒商 Les Grands Chais de France 的牌子，葡萄来自南法朗格多克，赤霞珠六成、西拉四成。档次是 IGP，也就是地区餐酒：比波尔多那种法定产区松，葡萄怎么配随酒厂。"
+   ],
+   "money": [
+    "德国超市 EDEKA、Rewe、Globus 都标 4.49 欧，别的超市打折卖过 1.99 欧。机场里的海涅曼免税店反倒要 5.49 欧，英国 Morrisons 超市 7 英镑。",
+    "国内贵不少：2025 年 3 月拼多多两瓶 121 元，一瓶六十块，快赶上德国超市的两倍。"
+   ],
+   "now": [
+    "买回来就喝，别存。它靠的就是新鲜果味，放两三年，樱桃味淡了，只剩酒味。喜欢那个瓶子，喝完留空瓶就行。"
+   ],
+   "get": "国内电商就有，拼多多、天猫都卖过。好认，脖子是歪的。",
+   "nose": "樱桃、黑加仑，带一点点香料，开瓶就闻得到。",
+   "mouth": "软，顺，涩轻，果味甜丝丝的。国内有的链接写着“半干”，就是留了点糖。",
+   "end": "不拖，樱桃味说没就没。",
+   "cmp": "张裕解百纳再软一点、甜一点，差不多就是它。木桐嘉棣酸高一点，香奈果味更冲，喝着更省心。",
+   "land": [
+    "奥克地区在法国南边，靠着地中海，夏天又热又干，风还大，葡萄熟得透。这一大片出的酒占全法国三分之一还多，四五欧的法国红酒，常能在标上看见 Pays d'Oc。"
+   ],
+   "food": [
+    [
+     "宫保鸡丁",
+     "一点辣一点甜，它的果味兜得住。"
+    ],
+    [
+     "酱鸭腿",
+     "鸭肉酱香带甜，跟它的果味凑得到一块儿。"
+    ],
+    [
+     "披萨",
+     "番茄、奶酪、香肠，它都不挑。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-yellow-tail-shiraz",
+     "澳洲西拉，一样甜软好入口"
+    ],
+    [
+     "w-mouton-cadet",
+     "多花几十块，换成波尔多的味道"
+    ],
+    [
+     "w-casillero-cabernet",
+     "智利赤霞珠，涩和果味都更足"
+    ]
+   ],
+   "label": [
+    [
+     "J.P. Chenet",
+     "牌子名"
+    ],
+    [
+     "Cabernet-Syrah",
+     "两种葡萄：赤霞珠和西拉"
+    ],
+    [
+     "Pays d'Oc",
+     "奥克地区，南法靠地中海那片"
+    ],
+    [
+     "IGP",
+     "地区餐酒，比法定产区松一档"
+    ]
+   ],
+   "story": [
+    "1984 年，约瑟夫·赫尔弗里克想让人一眼认出自家的酒，画了个脖子歪、身子宽的瓶，起名“约瑟芬”。现成的灌装设备装不了，得改造过才行。",
+    "1992 年卖了 40 万箱，一箱 12 瓶；2004 年到了 740 万箱。2025 年底，他家宣布换新瓶，玻璃轻了三成左右。"
+   ],
+   "myth": [
+    [
+     "香奈跟香奈儿有关系",
+     "没关系，中文译名像罢了。"
+    ],
+    [
+     "瓶子歪是次品",
+     "故意做歪的，从 1984 年起就这样。"
+    ]
+   ],
+   "src": [
+    [
+     "海涅曼网店",
+     "https://www.heinemann-shop.com/en/global/j-p-chenet/j-p-chenet-cabernet-syrah-languedoc-igp-dry-red-screw-cap-0-75l/p/000000000000031221/"
+    ],
+    [
+     "法文维基百科",
+     "https://fr.wikipedia.org/wiki/J.P._Chenet"
+    ],
+    [
+     "Drinks Intel，换瓶报道",
+     "https://drinks-intel.com/wine/les-grands-chais-de-france-updates-jp-chenet-look/"
+    ],
+    [
+     "Supermarktcheck，德国超市价",
+     "https://www.supermarktcheck.de/product/33016-jp-chenet-cabernet-syrah"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "海涅曼网店 0.75L 标“from 5.49 欧”，含各种税费，只卖给坐飞机的人、到机场取，所以没当现价；螺旋盖，赤霞珠 60%、西拉 40%，樱桃、黑加仑、一点香料，配鸭、鹅、红肉；没标年份",
+    "https://www.heinemann-shop.com/en/global/j-p-chenet/j-p-chenet-cabernet-syrah-languedoc-igp-dry-red-screw-cap-0-75l/p/000000000000031221/"
+   ],
+   [
+    "EDEKA 0.75L 4.49 欧（网友 2026-10-23 报的），Rewe、Globus 也是 4.49 欧；Kaufland、Marktkauf 特价到过 1.99 欧，特价已过期；酒精度写 12",
+    "https://www.supermarktcheck.de/product/33016-jp-chenet-cabernet-syrah"
+   ],
+   [
+    "Morrisons 75cl 7 英镑；那页写着 2016 年份、11 度，像是老资料，年份和度数没采用",
+    "https://groceries.morrisons.com/products/j-p-chenet-cabernet-syrah/101577440"
+   ],
+   [
+    "酒精度 13（法国 Auchan 75cl 那款），口味里写了青椒；跟德国比价网的 12 对不上，所以写成 12–13",
+    "https://www.auchan.fr/j-p-chenet-igp-pays-d-oc-cabernet-syrah-rouge/pr-C1292748"
+   ],
+   [
+    "拼多多 750ml 两瓶 121 元，2025-03-20，商品名写“半干红”",
+    "https://www.smzdm.com/p/143876796/"
+   ],
+   [
+    "天猫超市 2024-11-27 三瓶 83.61 元，没写容量，所以没放进价格栏",
+    "https://www.smzdm.com/p/134487118/"
+   ],
+   [
+    "1984 年 Joseph Helfrich（当时管着 Les Grands Chais de France）想出这个瓶，脖子歪、身子宽，叫 Joséphine，得改造现成的工业设备才装得了",
+    "https://fr.wikipedia.org/wiki/J.P._Chenet"
+   ],
+   [
+    "1992 年过 40 万箱，2004 年 740 万箱（9 升一箱），东家 Les Grands Chais de France",
+    "https://en.wikipedia.org/wiki/J._P._Chenet"
+   ],
+   [
+    "2025-12-17 报道 41 年来头一回换瓶，75cl 瓶轻约 30%",
+    "https://drinks-intel.com/wine/les-grands-chais-de-france-updates-jp-chenet-look/"
+   ],
+   [
+    "在卖的年份没有页面写清楚，2024 是按同类平价酒估的",
+    ""
+   ],
+   [
+    "朗格多克-鲁西永一带出的酒占全法国三分之一以上",
+    "https://en.wikipedia.org/wiki/Languedoc-Roussillon_wine"
+   ]
+  ]
+ },
+ {
+  "id": "w-jadot-bourgogne",
+  "seq": 34,
+  "zh": "路易亚都 勃艮第黑皮诺",
+  "short": "亚都黑皮诺",
+  "aka": [
+   "路易佳铎",
+   "路易雅铎",
+   "雅各宾修道院"
+  ],
+  "name": "Louis Jadot Bourgogne Pinot Noir “Couvent des Jacobins”",
+  "maker": "Maison Louis Jadot",
+  "mz": "路易亚都",
+  "reg": "fr-bourgogne-aoc",
+  "cls": "勃艮第大区级",
+  "rk": [
+   [
+    "burg",
+    4
+   ]
+  ],
+  "tier": "常见",
+  "gr": [
+   "黑皮诺"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2023 年份",
+  "abv": "12.5–13",
+  "lev": [
+   2,
+   2,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "覆盆子",
+   "草莓",
+   "李子",
+   "甘草"
+  ],
+  "depth": 2,
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2016,
+  "y1": 2023,
+  "type": "burg-basic",
+  "now": {
+   "p": 229,
+   "c": "DKK",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "Rasch Vin（丹麦酒铺）",
+   "u": "https://www.raschvin.com/en/product/louis-jadot-couvent-des-jacobins-bourgogne-rouge-pinot-noir-2022-75-cl/"
+  },
+  "ps": [
+   {
+    "p": 36.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   },
+   {
+    "p": 18,
+    "c": "EUR",
+    "v": 2019,
+    "d": "2026-12-25",
+    "s": "Cave Ruthène（法国的酒铺）",
+    "u": "https://cave-ruthene.com/bourgogne/1121-louis-jadot-couvent-des-jacobins-rouge.html",
+    "k": "已卖完"
+   }
+  ],
+  "text": {
+   "one": "勃艮第老酒商的入门黑皮诺，颜色浅，一口红果子，酸爽口，三十欧上下。",
+   "what": [
+    "路易亚都是伯恩城里的老酒商，自家有地，也收别人的葡萄。这瓶是大区级，葡萄从勃艮第好几个地方收来兑，全是黑皮诺。",
+    "勃艮第分四级，大区级是打底的：标上不写村名，只写 Bourgogne。想认认黑皮诺是什么味，从这一级开头不心疼。"
+   ],
+   "money": [
+    "丹麦酒铺 Rasch 的 2023 年份 229 克朗，折三十欧出头。隔壁博若莱的村庄酒，十欧就能买一瓶。",
+    "别的国家也有黑皮诺，便宜些的不少。这个价里，有一块是替“勃艮第”三个字付的。"
+   ],
+   "now": [
+    "这一级图的是新鲜红果子味，六七年里喝完，放过十年就酸多果少了。2023 年份现在能喝，放到 2027 年以后，酸会柔一点。倒的时候凉一些，酒温 16 度左右，更精神。"
+   ],
+   "get": "大酒商的常年款，丹麦、加拿大都有货，不用抢。",
+   "nose": "熟覆盆子、草莓，夹一点李子和甘草。",
+   "mouth": "轻，汁水多，酸提神，涩细，几乎不碍事。",
+   "end": "干净，红果子先走，剩点木头味。",
+   "cmp": "跟黄尾袋鼠那类澳洲红正好反着来：颜色浅得透光，不甜，不厚，酸高。头一回喝可能嫌淡，就着饭喝就懂了。",
+   "land": [
+    "大区级的葡萄，北起欧塞尔、南到马孔，整个勃艮第都能收。这里天凉，黑皮诺熟得慢，酸高，酒也就清清爽爽的，厚不起来。"
+   ],
+   "food": [
+    [
+     "盐水鸭",
+     "油少肉鲜，它的酸一提，鸭味更清楚。"
+    ],
+    [
+     "香菇滑鸡",
+     "黑皮诺跟菌子一向合得来。"
+    ],
+    [
+     "烤三文鱼",
+     "能配鱼的红酒不多，它涩少，不起腥。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-drouhin-bourgogne",
+     "同一档，杜鲁安家的，涩更少"
+    ],
+    [
+     "w-duboeuf-beaujolais-villages",
+     "隔壁博若莱，佳美葡萄，更软，十欧"
+    ],
+    [
+     "w-cloudy-bay-pinot-noir",
+     "新西兰黑皮诺，果味更熟更足"
+    ],
+    [
+     "w-drouhin-clos-des-mouches",
+     "往上两级，一级园，能放二十年"
+    ]
+   ],
+   "label": [
+    [
+     "Bourgogne",
+     "勃艮第。只写这个，就是大区级"
+    ],
+    [
+     "Pinot Noir",
+     "黑皮诺，葡萄名"
+    ],
+    [
+     "Couvent des Jacobins",
+     "雅各宾修道院，他家放老酒的地窖"
+    ],
+    [
+     "Maison Louis Jadot",
+     "路易亚都酒行"
+    ],
+    [
+     "Appellation Bourgogne Contrôlée",
+     "勃艮第法定产区"
+    ]
+   ],
+   "story": [
+    "标上那行 Couvent des Jacobins，是伯恩城里一座真修道院，多明我会的人住过，美国进口商 Kobrand 写的是 1477 年盖的。如今底下的地窖归亚都家，老年份的酒存在里头，也在那儿请客。",
+    "1859 年，路易·亨利·德尼·亚都买下一家酒行，换上自己的名字。1985 年，酒庄卖给了 Kobrand 的东家。"
+   ],
+   "myth": [
+    [
+     "颜色浅的红酒是兑了水",
+     "黑皮诺皮薄，做出来就是浅红透光。十几万一瓶的罗曼尼康帝，用的也是它。"
+    ]
+   ],
+   "src": [
+    [
+     "Rasch Vin，2023 年份",
+     "https://www.raschvin.com/en/product/louis-jadot-couvent-des-jacobins-bourgogne-rouge-pinot-noir-2022-75-cl/"
+    ],
+    [
+     "美国进口商 Kobrand，酒庄来历",
+     "https://www.kobrandwineandspirits.com/brand-page/louis-jadot-cote-dor-burgundies/about/"
+    ],
+    [
+     "挪威酒类专卖店，看的口味",
+     "https://www.vinmonopolet.no/p/3171201"
+    ],
+    [
+     "维基百科，勃艮第大区级",
+     "https://en.wikipedia.org/wiki/Bourgogne_AOC"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Rasch Vin 2023 年份 75cl 229 丹麦克朗（没写含不含税，丹麦零售价一般含税；网址里写着 2022，标题是 2023），酒精度 13，16–17°C，几个产区兑的，覆盆子、草莓",
+    "https://www.raschvin.com/en/product/louis-jadot-couvent-des-jacobins-bourgogne-rouge-pinot-noir-2022-75-cl/"
+   ],
+   [
+    "BC 省 36.99 加元，没标年份，酒精度 13",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "Cave Ruthène 2019 年份 18 欧含税，已卖完",
+    "https://cave-ruthene.com/bourgogne/1121-louis-jadot-couvent-des-jacobins-rouge.html"
+   ],
+   [
+    "2023 年份黑皮诺 100%，酒精度 12.5，熟覆盆子、草莓、甘草，约 40% 进橡木桶 6 个月",
+    "https://www.vinmonopolet.no/p/3171201"
+   ],
+   [
+    "李子、草莓、细涩、一点香料，酒精度 13，2023 年份",
+    "https://www.internationalwinechallenge.com/canopy/beverage_details?wid=203393"
+   ],
+   [
+    "1859 年 Louis Henry Denis Jadot 买下 Lemaire-Fouleux 酒行改名；Couvent des Jacobins 1477 年建，多明我会修道院，地窖存老年份；1985 年被 Kobrand 的东家买下",
+    "https://www.kobrandwineandspirits.com/brand-page/louis-jadot-cote-dor-burgundies/about/"
+   ],
+   [
+    "自家约 70 公顷，连收来的共约 150 公顷",
+    "https://www.burgundy-report.com/burgundy-report-extra/03-2003/profile-louis-jadot-beaune/"
+   ],
+   [
+    "勃艮第大区级可用全区葡萄，从欧塞尔到马孔",
+    "https://en.wikipedia.org/wiki/Bourgogne_AOC"
+   ],
+   [
+    "229 克朗折约 30.6 欧，按汇率表里 1 欧 7.4748 克朗算的（估）",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-drouhin-clos-des-mouches",
+  "seq": 15,
+  "zh": "杜鲁安 伯恩一级园 Clos des Mouches 红",
+  "short": "杜鲁安伯恩红",
+  "aka": [
+   "约瑟夫杜鲁安",
+   "博纳一级园",
+   "蜜蜂园"
+  ],
+  "name": "Joseph Drouhin Beaune Premier Cru Clos des Mouches Rouge",
+  "maker": "Maison Joseph Drouhin",
+  "mz": "杜鲁安",
+  "reg": "fr-bourgogne-beaune",
+  "cls": "一级园",
+  "rk": [
+   [
+    "burg",
+    2
+   ]
+  ],
+  "tier": "名庄",
+  "gr": [
+   "黑皮诺"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2023 年份",
+  "abv": "14",
+  "lev": [
+   3,
+   2.5,
+   3.5,
+   3.5
+  ],
+  "kw": [
+   "酸樱桃",
+   "覆盆子",
+   "黑莓",
+   "烟熏",
+   "甘草"
+  ],
+  "depth": 2.5,
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 1989,
+  "y1": 2024,
+  "type": "burg-1er",
+  "win": [
+   4,
+   10,
+   20,
+   25
+  ],
+  "winb": "酒庄",
+  "now": {
+   "p": 193.98,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "Vinello（德国网店）",
+   "u": "https://www.vinello.eu/clos-des-mouches-rouge-1er-cru-beaune-aoc-joseph-drouhin"
+  },
+  "ps": [
+   {
+    "p": 275.99,
+    "c": "CAD",
+    "v": 2023,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "伯恩城南的一级园黑皮诺，樱桃味里带烟熏，两百欧上下，得放着等。",
+   "what": [
+    "杜鲁安是 1880 年开在伯恩的老酒商，这块园子是他家的招牌，占着 14 公顷。一半种霞多丽，一半种黑皮诺，白的红的都叫 Clos des Mouches，买的时候看清 Rouge 还是 Blanc。",
+    "勃艮第按地分四级，一级园是第二级，上头只有特级园。他家拿两到五成的葡萄带着梗整串发酵，再进木桶放 14 到 18 个月。"
+   ],
+   "money": [
+    "德国网店 Vinello 的 2023 年份 193.98 欧。加拿大同一年份没算税就要 275.99 加元，折一百八十欧，哪边都不便宜。",
+    "想便宜些，看亚都家的 Clos des Ursules，也是伯恩的一级园，同一家网店 104.98 欧。"
+   ],
+   "now": [
+    "酒庄说得明白：放十到二十年正合适，二十五年以内喝完。2023 年份现在开，光有酸樱桃的冲劲，有点亏。等它老一些，烟草、落叶、湿泥土的味道才上来。"
+   ],
+   "get": "加拿大专卖有，欧洲网店时有时无。酒庄说 2024 年收得比 2023 年少，未必更好买。",
+   "nose": "酸樱桃、覆盆子、黑莓，底下有点烟熏和甘草。",
+   "mouth": "滑，酸活泼，涩像薄薄一层绒。14 度，在勃艮第算有劲的。",
+   "end": "红果子先到，胡椒跟在后头，半天才散。",
+   "cmp": "亚都那瓶三十欧的黑皮诺也是红果子味，它厚一圈，多了烟熏和香料，还放得久。喝惯赤霞珠的，会觉得它涩少、酸高、颜色浅。",
+   "land": [
+    "园子在伯恩的南边尽头，挨着波玛村，半山腰，朝东和东南，早晨就晒得着。上半截石头多，中间是石灰岩和泥灰岩，后一种是石灰混着黏土。"
+   ],
+   "food": [
+    [
+     "葱烧鸭腿",
+     "酸能解鸭油，烟熏味跟鸭皮合得来。"
+    ],
+    [
+     "小鸡炖蘑菇",
+     "酒放老了有股林子味，碰上蘑菇正对路。"
+    ],
+    [
+     "红酒炖牛肉",
+     "勃艮第当地的家常菜，锅里杯里都是黑皮诺。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-drouhin-bourgogne",
+     "同一家的大区级，轻得多，买来就喝"
+    ],
+    [
+     "w-jadot-clos-des-ursules",
+     "亚都家的，也是伯恩一级园，便宜六成"
+    ],
+    [
+     "w-jadot-bourgogne",
+     "同是勃艮第黑皮诺，三十欧，先试路子"
+    ],
+    [
+     "w-cloudy-bay-pinot-noir",
+     "新西兰黑皮诺，果味更直，不用等"
+    ]
+   ],
+   "label": [
+    [
+     "Clos des Mouches",
+     "园名。Clos 是围起来的园子"
+    ],
+    [
+     "Premier Cru",
+     "一级园，勃艮第四级里的第二级"
+    ],
+    [
+     "Beaune",
+     "伯恩，城名，也是产区名"
+    ],
+    [
+     "Rouge",
+     "红的。写 Blanc 的是白葡萄酒"
+    ]
+   ],
+   "story": [
+    "1920 年代，创始人的儿子莫里斯·杜鲁安看中这片坡，从 8 个主人手里一块一块买，攒了 41 小块才拼成现在的样子。1980 年代末，他家开始改用有机的法子种地。2021 年，这块园子在他家手里满了一百年。"
+   ],
+   "myth": [
+    [
+     "Mouches 是苍蝇，这是“苍蝇园”",
+     "说的是蜜蜂。当地土话管蜜蜂叫 mouches à miel，“蜜蝇”，从前这坡上放着蜂箱。"
+    ]
+   ],
+   "src": [
+    [
+     "杜鲁安官网，2023 年份",
+     "https://www.drouhin.com/en_US/wine/beaune-clos-des-mouches-premier-cru-rouge/2023"
+    ],
+    [
+     "杜鲁安官网，2024 年份",
+     "https://www.drouhin.com/en_US/wine/beaune-clos-des-mouches-premier-cru-rouge/2024"
+    ],
+    [
+     "Vinello",
+     "https://www.vinello.eu/clos-des-mouches-rouge-1er-cru-beaune-aoc-joseph-drouhin"
+    ],
+    [
+     "维基百科，杜鲁安",
+     "https://en.wikipedia.org/wiki/Joseph_Drouhin"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Vinello 2023 年份 0.75L 193.98 欧含税（运费另算），酒精度 14，黑皮诺，丝绒般、酸活泼、胡椒、烟熏",
+    "https://www.vinello.eu/clos-des-mouches-rouge-1er-cru-beaune-aoc-joseph-drouhin"
+   ],
+   [
+    "BC 省 2023 年份 275.99 加元，酒精度 14",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "14 公顷是他家在园里占的那一块（官网说是园里大的一块），一半黑皮诺一半霞多丽；整串发酵 20–50%；法国橡木桶 14–18 个月，25% 新桶；10–20 年最适合喝，能放 25 年；放老了有胡椒、烟草、腐叶土、林子味；1980 年代末起有机；2023 年又多又熟",
+    "https://www.drouhin.com/en_US/wine/beaune-clos-des-mouches-premier-cru-rouge/2023"
+   ],
+   [
+    "mouches à miel（蜜蜂）得名、从前放蜂箱；伯恩南端挨着波玛，半山腰朝东、东南；上半多石，中间石灰岩和泥灰岩；1920 年代 Maurice Drouhin 从 8 个主人手里买 41 块；2024 年量比 2023 年少",
+    "https://www.drouhin.com/en_US/wine/beaune-clos-des-mouches-premier-cru-rouge/2024"
+   ],
+   [
+    "适饮期 10–20 年、25 年是酒庄说的；头一个数 4 是按类型表同类补的",
+    "https://www.drouhin.com/en_US/wine/beaune-clos-des-mouches-premier-cru-rouge/2024"
+   ],
+   [
+    "1880 年创立",
+    "https://en.wikipedia.org/wiki/Joseph_Drouhin"
+   ],
+   [
+    "1920 年代莫里斯买下的头几块园子之一；2021 年庆祝这块园子在他家满一百年",
+    "https://www.drouhin.com/en_US/wine/beaune-clos-des-mouches-premier-cru-rouge/2023"
+   ],
+   [
+    "275.99 加元按 1 欧 1.536 加元折约 180 欧（自己折的，估）",
+    ""
+   ],
+   [
+    "亚都的伯恩一级园 Clos des Ursules，Vinello 104.98 欧含税，没写年份（money 和 alt 里那句的依据）",
+    "https://www.vinello.eu/louis-jadot?p=2"
+   ]
+  ]
+ },
+ {
+  "id": "w-romanee-conti",
+  "seq": 14,
+  "zh": "罗曼尼康帝",
+  "short": "罗曼尼康帝",
+  "aka": [
+   "康帝",
+   "DRC",
+   "罗曼尼-康帝"
+  ],
+  "name": "Domaine de la Romanée-Conti · Romanée-Conti Grand Cru",
+  "maker": "Domaine de la Romanée-Conti",
+  "mz": "罗曼尼康帝酒庄",
+  "reg": "fr-bourgogne-romanee-conti",
+  "cls": "特级园",
+  "rk": [
+   [
+    "burg",
+    1
+   ]
+  ],
+  "tier": "名庄",
+  "gr": [
+   "黑皮诺"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2022 年份",
+  "abv": "13",
+  "lev": [
+   3,
+   2.5,
+   4,
+   2.5
+  ],
+  "kw": [
+   "玫瑰花瓣",
+   "紫罗兰",
+   "红莓果",
+   "甜香料"
+  ],
+  "depth": 2,
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "vin": 2020,
+  "y0": 1978,
+  "y1": 2022,
+  "type": "burg-gc",
+  "now": {
+   "p": 16000,
+   "c": "GBP",
+   "v": 2020,
+   "d": "2026-12-25",
+   "s": "Farr Vintners（伦敦酒商）",
+   "u": "https://www.farrvintners.com/wine.php?wine=89081",
+   "tx": 0,
+   "k": "英国保税价"
+  },
+  "geo": [
+   47.162,
+   4.95
+  ],
+  "text": {
+   "one": "勃艮第的红酒，整块地才 1.8 公顷，一年五千来瓶，一瓶十几万人民币。",
+   "what": [
+    "它既是地名也是酒名。地在沃恩-罗曼尼村，也就两个半足球场大，整块归罗曼尼康帝酒庄，只种黑皮诺。勃艮第按地分级，特级园是上头那一档，它是里头的一块。",
+    "酒庄也叫这个名，手里还有好几块特级园。行里把酒庄喊作 DRC，把这一块的酒喊作康帝。"
+   ],
+   "money": [
+    "伦敦酒商 Farr 的 2020 年份，一瓶 1.6 万英镑，税另算，折人民币 13 万多。贵在少：官网记着，2019 年份只收了 4,906 瓶，全世界分。",
+    "老年份更离谱。1945 年那批才六百来瓶，2018 年纽约苏富比拍掉一瓶，55.8 万美元。"
+   ],
+   "now": [
+    "2020 年份还嫩，花香没放开，这个价现在开可惜。这一档的勃艮第，一般等到十五岁上下，喝到二十五六岁都在好时候。再老就看存得好不好：果味退了，蘑菇、湿泥土那类味道上来。"
+   ],
+   "get": "一般店里没有，得找做名酒的酒商，或者等拍卖。先把来路问清楚，再谈价。",
+   "nose": "红莓果、紫罗兰、牡丹，带点甜香料。放老了，像快谢的玫瑰。",
+   "mouth": "颜色浅，味道可不淡，滑得像绸子。酸很足，涩也有，细得不扎人。",
+   "end": "咽下去以后，花香还一阵一阵往上返，好一会儿不散。",
+   "cmp": "跟亚都那瓶三十欧的黑皮诺是一路的：红果子，酸高。它多了花香，味道足，滑得多，能放几十年。比起靓茨伯那样的波尔多，涩轻一大截。",
+   "land": [
+    "四面都是名园：北边里奇堡，东边罗曼尼-圣维旺，西边罗曼尼园，南边大街园。1794 年的目录写它西高东低，一年四季先晒着早上的太阳。",
+    "藤种得密，每公顷至少九千棵，结得又少，算下来三棵藤才够做一瓶。1985 年起按有机的法子种，地还用马耕。"
+   ],
+   "food": [
+    [
+     "松茸炖鸡",
+     "菌子的鲜，跟老酒里的蘑菇味接得上。"
+    ],
+    [
+     "白切鸡",
+     "味道清，花香不会被盖住，姜葱少蘸点。"
+    ],
+    [
+     "烤乳鸽",
+     "肉细带点野味，酸一冲就不腻。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-drc-la-tache",
+     "同一个东家的拉塔希，涩更硬，便宜一大截"
+    ],
+    [
+     "w-drouhin-clos-des-mouches",
+     "同在勃艮第，一级园，不到两百欧"
+    ],
+    [
+     "w-jadot-bourgogne",
+     "同是黑皮诺，三十欧，先认认味道"
+    ],
+    [
+     "w-cloudy-bay-pinot-noir",
+     "新西兰的黑皮诺，果味更直更熟"
+    ]
+   ],
+   "label": [
+    [
+     "Romanée-Conti",
+     "正中间的大字，写的是地名。只写这个，才是康帝"
+    ],
+    [
+     "Appellation Romanée-Conti Contrôlée",
+     "法定产区。这一块地自己就是一个产区"
+    ],
+    [
+     "Bouteilles Récoltées",
+     "前头那个数，是这一年总共收了多少瓶"
+    ],
+    [
+     "Bouteille N°",
+     "这一瓶的编号"
+    ],
+    [
+     "Mise en bouteille au domaine",
+     "酒庄自己装的瓶"
+    ]
+   ],
+   "story": [
+    "1760 年，孔蒂亲王花大价钱买下这块地，价是贝兹园那种名园的十倍上下，酒只上他自己的餐桌。大革命一来，地从他儿子手里没收了。这家人前后拿着它不到三十年，名字倒留了下来。",
+    "1945 年那批葡萄，来自没嫁接过的老藤，收完就挖了，1947 年重新种，到 1952 年才又有酒。所以标着 1946 到 1951 年的，见着就是假的。"
+   ],
+   "myth": [
+    [
+     "标上印着 Romanée-Conti 的都是康帝",
+     "酒庄也叫这名字，他家拉塔希、里奇堡的标上也有这几个字。看正中间那行大字写的是哪块地。"
+    ]
+   ],
+   "src": [
+    [
+     "酒庄官网，这块地",
+     "https://www.romanee-conti.fr/fr/9-grand-crus/7/romanee-conti"
+    ],
+    [
+     "酒庄官网，孔蒂亲王",
+     "https://www.romanee-conti.fr/fr/un-prince-de-sang"
+    ],
+    [
+     "维基百科，罗曼尼康帝",
+     "https://en.wikipedia.org/wiki/Roman%C3%A9e-Conti"
+    ],
+    [
+     "Farr Vintners",
+     "https://www.farrvintners.com/wine.php?wine=89081"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2020 年份 75cl 一瓶 16,000 英镑，保税价；页面引的描述有红莓黑莓、甜香料、紫罗兰、牡丹，丝滑",
+    "https://www.farrvintners.com/wine.php?wine=89081"
+   ],
+   [
+    "地 1.8140 公顷；2019 年份 4,906 瓶；老年份像快谢的玫瑰花瓣",
+    "https://www.romanee-conti.fr/fr/9-grand-crus/7/romanee-conti"
+   ],
+   [
+    "2022 年份酒精度 13，黑皮诺 100%，红莓果、花和草本，酸足",
+    "https://www.vinmonopolet.no/Land/Frankrike/Burgund/Roman%C3%A9e-Conti/Dom-de-La-Roman%C3%A9e-Conti-Roman%C3%A9e-Conti-Grand-Cru-2022/p/20198201"
+   ],
+   [
+    "2021 年份酒精度也是 13",
+    "https://www.vinmonopolet.no/Land/Frankrike/Burgund/Roman%C3%A9e-Conti/Dom-de-La-Roman%C3%A9e-Conti-Roman%C3%A9e-Conti-Grand-Cru-2021/p/18961501"
+   ],
+   [
+    "独家园；2003–2007 年均约 5,600 瓶、每公顷 26 百升、至少 9,000 棵藤；四邻是 Richebourg、Romanée-Saint-Vivant、La Romanée、La Grande Rue；1794 年目录；坐标",
+    "https://en.wikipedia.org/wiki/Roman%C3%A9e-Conti"
+   ],
+   [
+    "1945 约 600 瓶，没嫁接的藤，之后挖掉，1947 重种，1952 才再有酒；2018-10-13 苏富比纽约一瓶 1945 拍 55.8 万美元；1985 年起有机",
+    "https://en.wikipedia.org/wiki/Roman%C3%A9e-Conti"
+   ],
+   [
+    "用马耕地；三棵藤的葡萄做一瓶；酒庄手里还有 Richebourg、La Tâche 等特级园",
+    "https://en.wikipedia.org/wiki/Domaine_de_la_Roman%C3%A9e-Conti"
+   ],
+   [
+    "1760 年孔蒂亲王买下，价约为 Clos de Bèze 的十倍，留给自己的餐桌；儿子那代被没收；前后不到三十年",
+    "https://www.romanee-conti.fr/fr/un-prince-de-sang"
+   ],
+   [
+    "官网年份表列到 2022",
+    "https://www.romanee-conti.fr/fr/millesimes"
+   ],
+   [
+    "16,000 英镑按 2026-12-24 汇率折约 13.65 万元（自己折的，估）；上市价：搜索摘要里两家媒体都写 2020 年份单瓶 3,870 英镑（英国保税），原网页没打开成，等于没查到，所以没写 rel",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-beaucastel",
+  "seq": 16,
+  "zh": "博卡斯特尔 教皇新堡",
+  "short": "博卡斯特尔",
+  "aka": [
+   "博卡斯特",
+   "柏卡斯特"
+  ],
+  "name": "Château de Beaucastel Châteauneuf-du-Pape Rouge",
+  "maker": "Château de Beaucastel",
+  "mz": "博卡斯特尔酒庄",
+  "reg": "fr-rhone-chateauneuf",
+  "cls": "教皇新堡 AOC",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "慕合怀特",
+   "歌海娜",
+   "西拉",
+   "古诺瓦兹",
+   "神索"
+  ],
+  "abv": "14–15",
+  "lev": [
+   4.5,
+   3.5,
+   3,
+   4
+  ],
+  "kw": [
+   "熟樱桃",
+   "月桂叶",
+   "黑胡椒",
+   "皮革",
+   "马厩味"
+  ],
+  "depth": 4,
+  "shape": "rhone",
+  "look": "rho",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 1989,
+  "y1": 2024,
+  "type": "cdp-top",
+  "now": {
+   "p": 108.98,
+   "c": "EUR",
+   "d": "2026-12-25",
+   "s": "Vinello（德国网店）",
+   "u": "https://www.vinello.eu/chateau-de-beaucastel-chateauneuf-du-pape-perrin-fils"
+  },
+  "ps": [
+   {
+    "p": 105.99,
+    "c": "CAD",
+    "v": 2020,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "geo": [
+   44.105,
+   4.852
+  ],
+  "text": {
+   "one": "教皇新堡的老字号，又厚又暖，有草药、皮革味，还带点马厩味，一百来欧。",
+   "what": [
+    "教皇新堡在南罗讷，博卡斯特尔是佩兰家的庄子，传到第五代了。老规矩准用的 13 种葡萄，他家一样不落全种着，分开收、分开酿，最后兑到一起。",
+    "别家多半歌海娜当主角，他家 2016 年份里慕合怀特占三成，跟歌海娜一样多。这种葡萄皮厚、熟得晚，酒就深一些、野一些，也更放得住。"
+   ],
+   "money": [
+    "德国网店 Vinello 卖 108.98 欧。加拿大的 2020 年份反倒便宜，105.99 加元，没算税，折不到七十欧。",
+    "名字后头多一串 Hommage à Jacques Perrin 的是另一款，1989 年起才有，是另一个价。下单前把酒名看全。"
+   ],
+   "now": [
+    "它老得慢：伦敦酒商 Berry Bros 给 2016 年份写的是喝到 2049 年，三十多年。2023 年份现在满嘴果子和酒劲，放到十四五岁，皮革味更重，还添上烟草味。等不及，先倒出来透一两个小时。"
+   ],
+   "get": "欧洲网店时不时断货，加拿大也有。国内京东上挂过 2021 年份。",
+   "nose": "熟樱桃、覆盆子、月桂叶、胡椒，混着一点马厩味。有人爱，有人皱眉。",
+   "mouth": "厚，香料重，涩够劲但磨圆了。十四五度的酒，喉咙里热乎乎的。",
+   "end": "收尾还是樱桃，混着草药味，留得久。",
+   "cmp": "像把吉佳乐那瓶八欧的罗讷河谷红放大一圈：更厚，涩重些，多出皮革和野味。跟靓茨伯那样的波尔多一样厚，涩和酸都低一截。",
+   "land": [
+    "地上铺满拳头大的圆石头，是阿尔卑斯的冰川留下的。白天晒烫，夜里慢慢放热，葡萄熟得透，酒劲就大。",
+    "这里一年晒 2,800 来个小时太阳，雨不到 650 毫米，还有干冷的西北风吹着，葡萄不容易发霉。"
+   ],
+   "food": [
+    [
+     "红烧羊肉",
+     "羊膻味碰上草药和胡椒，刚好对上。"
+    ],
+    [
+     "炖牛尾",
+     "肉烂胶多，正好裹住它的涩。"
+    ],
+    [
+     "黑胡椒牛排",
+     "酒里自己就带着胡椒味，跟肉上那层黑胡椒是一路。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-perrin-reserve",
+     "同一家人的日常红，十来欧"
+    ],
+    [
+     "w-guigal-cotes-du-rhone",
+     "同在罗讷，八欧，先认认这一路的味"
+    ],
+    [
+     "w-penfolds-389",
+     "澳洲的，果味更甜更浓，涩也不小"
+    ]
+   ],
+   "label": [
+    [
+     "Châteauneuf-du-Pape",
+     "教皇新堡，“教皇的新城堡”。1309 年教廷搬到隔壁阿维尼翁"
+    ],
+    [
+     "Château de Beaucastel",
+     "酒庄名"
+    ],
+    [
+     "Famille Perrin",
+     "佩兰家，庄主"
+    ],
+    [
+     "Rouge",
+     "红的，他家也有白的"
+    ],
+    [
+     "Appellation … Contrôlée",
+     "法定产区。这套规矩 1923 年就是从这个村开的头"
+    ]
+   ],
+   "story": [
+    "1549 年，皮埃尔·德·博卡斯特尔在这儿买了间谷仓。1687 年，路易十四签了任命书，让这家人当上库尔泰宗镇的长官。1909 年，皮埃尔·特拉米耶买下庄子，后来交给女婿皮埃尔·佩兰，一直传到今天。"
+   ],
+   "myth": [
+    [
+     "教皇新堡都是 13 种葡萄兑的",
+     "那是准用的名单，不是非得全用。2004 年统计，这个产区七成多的地种的是歌海娜。"
+    ]
+   ],
+   "src": [
+    [
+     "酒庄官网，地和葡萄",
+     "https://www.beaucastel.com/en/pages/notre-terroir"
+    ],
+    [
+     "酒庄官网，来历",
+     "https://www.beaucastel.com/en/pages/notre-histoire"
+    ],
+    [
+     "维基百科，教皇新堡",
+     "https://en.wikipedia.org/wiki/Ch%C3%A2teauneuf-du-Pape_AOC"
+    ],
+    [
+     "Berry Bros，2016 年份",
+     "https://www.bbr.com/products-20168007371-2016-chateauneuf-du-pape-rouge-chateau-de-beaucastel-rhone"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Vinello 0.75L 108.98 欧含税（运费另算），页面上 2023、2024 两个年份可选，没写这个价是哪一年的；酒精度一处写 14 一处写 15；大木桶 12 个月；能放 15 年",
+    "https://www.vinello.eu/chateau-de-beaucastel-chateauneuf-du-pape-perrin-fils"
+   ],
+   [
+    "BC 省 2020 年份 105.99 加元，酒精度 14.5；按 1 欧 1.536 加元折约 69 欧",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "共 130 公顷，100 公顷在教皇新堡；卵石；13 种葡萄",
+    "https://www.beaucastel.com/en/pages/notre-terroir"
+   ],
+   [
+    "1549 Pierre de Beaucastel 买谷仓；1687 路易十四任命；1909 Pierre Tramier 买下，传女婿 Pierre Perrin；第五代",
+    "https://www.beaucastel.com/en/pages/notre-histoire"
+   ],
+   [
+    "慕合怀特比例高，常有马厩味；Hommage à Jacques Perrin 首年 1989；坐标",
+    "https://en.wikipedia.org/wiki/Ch%C3%A2teau_de_Beaucastel"
+   ],
+   [
+    "1309 年教廷到阿维尼翁；1923 年规矩是法国法定产区的雏形；歌海娜约占 72%（2004）；卵石存热",
+    "https://en.wikipedia.org/wiki/Ch%C3%A2teauneuf-du-Pape_AOC"
+   ],
+   [
+    "年雨不到 650 毫米、日照约 2,800 小时、西北风",
+    "https://www.vins-rhone.com/en/cotes-du-rhone-cru-aoc-chateauneuf-du-pape"
+   ],
+   [
+    "2016 年份慕合怀特 30%、歌海娜 30%、西拉 15%、古诺瓦兹 10%、神索 5%、别的 10%；酒精度 14.5；写着 2024 到 2049 年喝",
+    "https://www.bbr.com/products-20168007371-2016-chateauneuf-du-pape-rouge-chateau-de-beaucastel-rhone"
+   ],
+   [
+    "京东有博卡斯特尔教皇新堡 2021 年份 750ml，页面不显示价；别的年份的葡萄比例没查到，酒庄单品页一直打不开（429）",
+    "https://www.jd.com/chanpin/3298924.html"
+   ]
+  ],
+  "pct": [
+   30,
+   30,
+   15,
+   10,
+   5
+  ],
+  "pctv": "2016 年份，余下一成是另外几种"
+ },
+ {
+  "id": "w-sassicaia",
+  "seq": 17,
+  "zh": "西施佳雅",
+  "short": "西施佳雅",
+  "aka": [
+   "萨西卡亚",
+   "西施佳亚"
+  ],
+  "name": "Sassicaia",
+  "maker": "Tenuta San Guido",
+  "mz": "圣圭多酒庄",
+  "reg": "it-toscana-sassicaia",
+  "cls": "自成一个 DOC",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "赤霞珠",
+   "品丽珠"
+  ],
+  "pct": [
+   85,
+   15
+  ],
+  "pctv": "2023 年份",
+  "abv": "13.5–14",
+  "lev": [
+   4,
+   3.5,
+   3.5,
+   3.5
+  ],
+  "kw": [
+   "黑加仑",
+   "松针",
+   "雪松",
+   "苦橙"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 1985,
+  "y1": 2023,
+  "type": "supertuscan-top",
+  "now": {
+   "p": 290,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "Bernabei（意大利网店）",
+   "u": "https://www.bernabei.it/sassicaia-doc-2021-tenuta-san-guido"
+  },
+  "ps": [
+   {
+    "p": 320,
+    "c": "EUR",
+    "v": 2023,
+    "d": "2026-12-25",
+    "s": "Callmewine（意大利网店）",
+    "u": "https://www.callmewine.com/en/sassicaia-tenuta-san-guido-2023-P65629.htm",
+    "k": "暂缺货"
+   },
+   {
+    "p": 183.33,
+    "c": "GBP",
+    "v": 2023,
+    "d": "2026-12-25",
+    "s": "Farr Vintners（伦敦酒商）",
+    "u": "https://www.farrvintners.com/wine.php?wine=117782",
+    "tx": 0,
+    "k": "英国保税价"
+   },
+   {
+    "p": 369.99,
+    "c": "CAD",
+    "v": 2023,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "geo": [
+   43.206,
+   10.554
+  ],
+  "text": {
+   "one": "托斯卡纳海边的赤霞珠，黑加仑带着松针气，涩细，三百欧上下。",
+   "what": [
+    "圣圭多酒庄在保格利，托斯卡纳靠海那一头。赤霞珠八成五，品丽珠一成五：葡萄是波尔多的，地是意大利的。",
+    "早先它不合当地规矩，只能标成日常餐酒。1994 年才在保格利名下给它单立一块，2013 年起自成一个法定产区，全意大利就它一家酒庄这样。"
+   ],
+   "money": [
+    "意大利网店 Bernabei 的 2023 年份 290 欧，Callmewine 标 320 欧，没货。伦敦酒商 Farr 六瓶一箱 1,100 英镑，一瓶折 183，是没交税的仓库价。",
+    "想喝放够年头的，得翻倍：Bernabei 上 2012 年份 590 欧，2016 年份 640 欧。"
+   ],
+   "now": [
+    "伦敦酒商 Berry Bros 给 2020 年份写的是 2027 到 2053 年喝，2023 年份还得再往后推几年。现在开，涩绷着，非开不可就早两个小时倒出来。放到十三四岁，雪松味更明显，烟叶味也上来了。"
+   ],
+   "get": "意大利网店 Bernabei 有现货。国内要是碰上便宜得离谱的，别买。",
+   "nose": "黑加仑打头，后面是松针和海边灌木丛的草木气，还有一点苦橙。",
+   "mouth": "有分量，可是不闷，酸一直提着。涩磨得很细，贴着舌头走，几乎不硌人。",
+   "end": "黑果子退了，雪松味接着走，好一阵才没。",
+   "cmp": "靓茨伯那样的波尔多也是赤霞珠当家，涩比它硬；它多一股松针似的草木气。喝惯蒙特斯欧法的，会觉得它没那么甜，酸和涩都紧些。",
+   "land": [
+    "名字从 sasso 来，石头的意思，说的就是满地石头。园子在 100 到 360 米的坡上，土里石灰多。离海近，有风，夏天不闷，赤霞珠熟得透，酸还在。"
+   ],
+   "food": [
+    [
+     "佛罗伦萨大牛排",
+     "当地吃法，厚切带血，肉汁把涩裹住了。"
+    ],
+    [
+     "葱爆牛肉",
+     "锅气和葱香顶得住黑加仑味。"
+    ],
+    [
+     "笋干烧肉",
+     "肉香里有点草木气，它也有。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-guidalberto",
+     "同一家的二号酒，掺了梅洛，更软，五十欧"
+    ],
+    [
+     "w-tignanello",
+     "托斯卡纳另一瓶，桑娇维塞打底，便宜一半"
+    ],
+    [
+     "w-lynch-bages",
+     "波尔多的，赤霞珠为主，涩更硬"
+    ],
+    [
+     "w-don-melchor",
+     "智利赤霞珠，更厚，果味更熟"
+    ]
+   ],
+   "label": [
+    [
+     "Sassicaia",
+     "园子的名字，也是酒名"
+    ],
+    [
+     "Bolgheri Sassicaia",
+     "保格利西施佳雅，它自己的法定产区"
+    ],
+    [
+     "Denominazione di Origine Controllata",
+     "法定产区，缩写就是 DOC"
+    ],
+    [
+     "Tenuta San Guido",
+     "圣圭多酒庄"
+    ],
+    [
+     "Imbottigliato all'origine",
+     "在产地自家装的瓶"
+    ]
+   ],
+   "story": [
+    "马里奥·因奇萨侯爵爱喝波尔多，1948 年起拿自家的赤霞珠酿着玩，只给亲友喝。儿子和侄子把他说动了，1968 年份才拿出来卖，1971 年上市。1978 年，英国酒杂志《Decanter》拿 33 款赤霞珠蒙着瓶子比，它的 1972 年份赢了。"
+   ],
+   "myth": [
+    [
+     "它的葡萄藤是从拉菲剪来的",
+     "这话传了很多年。侯爵的儿子尼科洛说，藤来自比萨附近一个朋友的庄园，剪的时候那片藤五十岁了。"
+    ]
+   ],
+   "src": [
+    [
+     "圣圭多酒庄官网",
+     "https://www.tenutasanguido.com/eng/sassicaia.html"
+    ],
+    [
+     "维基百科，西施佳雅",
+     "https://en.wikipedia.org/wiki/Sassicaia"
+    ],
+    [
+     "保格利酒业协会",
+     "https://www.bolgheridoc.com/en/wines/"
+    ],
+    [
+     "Berry Bros（伦敦酒商），2020 年份",
+     "https://www.bbr.com/products-20208008596-2020-sassicaia-tenuta-san-guido-bolgheri-sassicaia-tuscany-italy"
+    ],
+    [
+     "Callmewine，2023 年份",
+     "https://www.callmewine.com/en/sassicaia-tenuta-san-guido-2023-P65629.htm"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Bernabei 2023 年份 290 欧，有货，赤霞珠 85%、品丽珠 15%，标 13.5 度，木桶 24 个月（网址里写着 2021，标题是 2023）",
+    "https://www.bernabei.it/sassicaia-doc-2021-tenuta-san-guido"
+   ],
+   [
+    "Bernabei 2016 年份 640 欧、2012 年份 590 欧，75cl",
+    "https://www.bernabei.it/catalogsearch/result/?q=sassicaia"
+   ],
+   [
+    "德国网店 Superiore 2023 年份 299 欧含税，有货，14 度，标着能存到 2054 年以后；比例写 87/13，跟 Bernabei 的 85/15 略有出入",
+    "https://www.superiore.de/en/wine/tuscany-bolgheri/tenuta-san-guido/sassicaia-bolgheri-sassicaia-doc-2023.html"
+   ],
+   [
+    "同一家的 Guidalberto 2024 年份 50.60 欧",
+    "https://www.bernabei.it/guidalberto-tenuta-san-guido"
+   ],
+   [
+    "Callmewine 2023 年份 75cl 320 欧，暂缺货，14 度；酸樱桃、蓝莓、黑加仑、苦橙、巧克力、石墨、地中海灌木丛",
+    "https://www.callmewine.com/en/sassicaia-tenuta-san-guido-2023-P65629.htm"
+   ],
+   [
+    "Farr 2023 年份 6 瓶一箱 1,100 英镑保税，一瓶折 183.33",
+    "https://www.farrvintners.com/wine.php?wine=117782"
+   ],
+   [
+    "BC 省 2023 年份 369.99 加元，酒精度 14",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "维基说 1994 年得到自己的 DOC、意大利单个酒庄独有；早先是 vino da tavola；儿子和侄子劝他卖，1968 年份头一回上市、1971 年推出；1978 年 Decanter 盲品 33 款里 1972 年份胜出；藤来自比萨附近朋友庄园；坐标",
+    "https://en.wikipedia.org/wiki/Sassicaia"
+   ],
+   [
+    "1967 年以前只给家人朋友，1971 年上市；海拔 100–360 米；石头、石灰质",
+    "https://www.tenutasanguido.com/eng/sassicaia.html"
+   ],
+   [
+    "1994 年列为保格利子产区，2013 年独立成 DOC，赤霞珠至少 80%",
+    "https://www.bolgheridoc.com/en/wines/"
+   ],
+   [
+    "雪松、黑加仑（Vinello 上 2001 年份的描述）",
+    "https://www.vinello.eu/bolgheri-sassicaia-doc-tenuta-san-guido"
+   ],
+   [
+    "2020 年份赤霞珠 85%、品丽珠 15%，酒精度 14，写着 2027 到 2053 年喝；黑加仑、雪松、松针、灌木丛，涩很细",
+    "https://www.bbr.com/products-20208008596-2020-sassicaia-tenuta-san-guido-bolgheri-sassicaia-tuscany-italy"
+   ]
+  ]
+ },
+ {
+  "id": "w-tignanello",
+  "seq": 18,
+  "zh": "天娜",
+  "short": "天娜",
+  "aka": [
+   "提格纳内罗",
+   "蒂娜尼洛",
+   "安东尼天娜"
+  ],
+  "name": "Tignanello",
+  "maker": "Marchesi Antinori",
+  "mz": "安东尼世家",
+  "reg": "it-toscana-igt",
+  "cls": "托斯卡纳 IGT",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "桑娇维塞",
+   "赤霞珠",
+   "品丽珠"
+  ],
+  "pct": [
+   80,
+   15,
+   5
+  ],
+  "pctv": "2023 年份",
+  "abv": "14–14.5",
+  "lev": [
+   4,
+   3.5,
+   4,
+   3.5
+  ],
+  "kw": [
+   "熟樱桃",
+   "石榴",
+   "紫罗兰",
+   "可可",
+   "白胡椒"
+  ],
+  "depth": 3.5,
+  "shape": "bordeaux",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 1985,
+  "y1": 2023,
+  "type": "supertuscan-top",
+  "now": {
+   "p": 130,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "Bernabei（意大利网店）",
+   "u": "https://www.bernabei.it/tignanello-antinori-2022",
+   "k": "暂缺货"
+  },
+  "ps": [
+   {
+    "p": 139,
+    "c": "EUR",
+    "v": 2023,
+    "d": "2026-12-25",
+    "s": "Callmewine（意大利网店）",
+    "u": "https://www.callmewine.com/en/tignanello-antinori-2023-P67253.htm",
+    "k": "暂缺货"
+   },
+   {
+    "p": 189.99,
+    "c": "CAD",
+    "v": 2022,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "geo": [
+   43.595,
+   11.233
+  ],
+  "text": {
+   "one": "托斯卡纳的桑娇维塞兑一点赤霞珠，樱桃味里带可可，一百三十欧。",
+   "what": [
+    "安东尼家的酒，园子在佛罗伦萨南边，经典基安蒂的地界里。桑娇维塞八成，赤霞珠一成五，品丽珠半成。天娜是园子的名字，77 公顷。",
+    "标上写的档次是托斯卡纳 IGT，按说只是地区餐酒。1971 年起它不照基安蒂的老规矩酿，丢了那个名分，标了二十多年日常餐酒，1994 年才归进 IGT。"
+   ],
+   "money": [
+    "2023 年份在意大利网店 Bernabei 标 130 欧，另一家 Callmewine 标 139 欧，眼下两边都卖空了。",
+    "同在这片地界的鲁芬诺公爵珍藏才二十欧。差出来的钱，花在单独一块园子、一年多的新木桶，还有名气上。"
+   ],
+   "now": [
+    "2023 年份的涩还抓得紧，真要开就配带油的肉，别空口喝。存上十来年，鲜樱桃变成樱桃干，皮革、烟叶味跟着出来，二十多年没问题。"
+   ],
+   "get": "加拿大 BC 省专卖有 2022 年份。1984、1992、2002 年没做，见到就是假的。",
+   "nose": "熟樱桃、石榴、一点橙子皮，后头有紫罗兰、可可和白胡椒。",
+   "mouth": "酸得爽利，汁水足。涩细，但抓得住舌头，像石榴籽外头那层膜。",
+   "end": "收尾是血橙和烤榛子，带一丝咸鲜，拖得挺长。",
+   "cmp": "樱桃味和酸都像鲁芬诺公爵珍藏；它厚一点，涩更细，多了可可和血橙味。比起靓茨伯那样的波尔多，果子偏红，酸更明显。",
+   "land": [
+    "园子朝西南，350 到 400 米高，白天晒透，晚上凉下来，桑娇维塞慢慢熟，熟透了酸也没丢。土里是石灰岩和一片片的泥灰岩，当地叫 alberese 和 galestro。"
+   ],
+   "food": [
+    [
+     "番茄炖牛腩",
+     "番茄的酸跟它的酸是一伙的。"
+    ],
+    [
+     "野猪肉宽面",
+     "托斯卡纳当地的配法，酸和涩压得住野味。"
+    ],
+    [
+     "烤五花肉",
+     "油多肉香，酸和涩一起上去解。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-villa-antinori-rosso",
+     "同一家的日常款，不到二十欧，早喝"
+    ],
+    [
+     "w-ruffino-ducale",
+     "同是桑娇维塞打底，经典基安蒂，二十欧"
+    ],
+    [
+     "w-sassicaia",
+     "海边那瓶，赤霞珠当家，贵一倍"
+    ],
+    [
+     "w-biondi-santi",
+     "纯桑娇维塞，更酸更硬，要等"
+    ]
+   ],
+   "label": [
+    [
+     "Tignanello",
+     "园子的名字，也是酒名"
+    ],
+    [
+     "Marchesi Antinori",
+     "安东尼侯爵家，1385 年就在做酒"
+    ],
+    [
+     "Toscana",
+     "托斯卡纳，标的是大产区"
+    ],
+    [
+     "Indicazione Geografica Tipica",
+     "IGT，地区餐酒，葡萄怎么兑管得松"
+    ]
+   ],
+   "story": [
+    "1970 年头一回拿单块园子装瓶，那时它还叫“经典基安蒂珍藏”，照老规矩掺着白葡萄。第二年改名单干，1975 年不再加白葡萄，1982 年起，用哪几种葡萄才定下来。",
+    "哈里王子的太太梅根早年写过一个博客，叫 The Tig，名字就取自 Tignanello。"
+   ],
+   "src": [
+    [
+     "安东尼官网，天娜",
+     "https://www.antinori.it/en/vino/tignanello/"
+    ],
+    [
+     "安东尼官网，庄园",
+     "https://www.antinori.it/en/tenuta/tenute-antinori/tenuta-tignanello/"
+    ],
+    [
+     "维基百科",
+     "https://en.wikipedia.org/wiki/Tignanello"
+    ],
+    [
+     "Bernabei，2023 年份",
+     "https://www.bernabei.it/tignanello-antinori-2022"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Bernabei 2023 年份 130 欧，缺货；14 度；桑娇维塞 80%、赤霞珠 15%、品丽珠 5%（网址里写着 2022，标题是 2023）",
+    "https://www.bernabei.it/tignanello-antinori-2022"
+   ],
+   [
+    "美国 Zachys 首页上 2023 年份 750ml 标 175.99 美元，同一处又写有货又写卖完，单品页打不开（429），所以没放进价格栏",
+    "https://www.zachys.com/"
+   ],
+   [
+    "BC 省 2022 年份 189.99 加元，酒精度 14",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "1970 头一回单园出，叫 Chianti Classico Riserva vigneto Tignanello，含白葡萄；1971 改名成日常餐酒；1975 去掉白葡萄；1982 起配方不变；1972、73、74、76、84、92、2002 没做；77 公顷，朝西南，350–400 米，alberese、galestro；约 13 个月木桶，多半是新桶；收尾是血橙、烤榛子，带点咸鲜",
+    "https://www.antinori.it/en/vino/tignanello/"
+   ],
+   [
+    "庄园坐标 43.595, 11.233，在 Greve 和 Pesa 两条河谷中间",
+    "https://www.antinori.it/en/tenuta/tenute-antinori/tenuta-tignanello/"
+   ],
+   [
+    "同一家的 Villa Antinori Rosso 2024 年份 14 欧（alt 里那句的依据）",
+    "https://www.callmewine.com/en/red-wines-tuscany-C5R73.htm"
+   ],
+   [
+    "80/15/5（2001–2006 年是 85/10，所以没写“配方没动过”）；不照经典基安蒂的规矩酿，丢了名分，只能标日常餐酒，1994 归 IGT；梅根的博客 The Tig 取名自它；Antinori 1385 年起做酒",
+    "https://en.wikipedia.org/wiki/Tignanello"
+   ],
+   [
+    "Callmewine 2023 年份 75cl 139 欧，暂缺货，14.5 度",
+    "https://www.callmewine.com/en/tignanello-antinori-2023-P67253.htm"
+   ],
+   [
+    "熟樱桃、石榴、橙、木槿花、紫罗兰、可可、石墨、白胡椒",
+    "https://www.antinori.it/en/vino/tignanello/"
+   ]
+  ]
+ },
+ {
+  "id": "w-gaja-barbaresco",
+  "seq": 19,
+  "zh": "嘉雅 巴巴莱斯科",
+  "short": "嘉雅",
+  "aka": [
+   "歌雅",
+   "佳雅"
+  ],
+  "name": "Gaja Barbaresco",
+  "maker": "Gaja",
+  "mz": "嘉雅",
+  "reg": "it-piemonte-barbaresco",
+  "cls": "DOCG",
+  "rk": [
+   [
+    "docg",
+    1
+   ]
+  ],
+  "tier": "名庄",
+  "gr": [
+   "内比奥罗"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2023 年份",
+  "abv": "13.5–14",
+  "lev": [
+   3.5,
+   4,
+   4.5,
+   3
+  ],
+  "kw": [
+   "红浆果",
+   "紫罗兰",
+   "甘草",
+   "干玫瑰"
+  ],
+  "depth": 2,
+  "shape": "burgundy",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 1985,
+  "y1": 2023,
+  "type": "barbaresco-top",
+  "now": {
+   "p": 248,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "Bernabei（意大利网店）",
+   "u": "https://www.bernabei.it/barbaresco-gaja-2023"
+  },
+  "ps": [
+   {
+    "p": 260,
+    "c": "EUR",
+    "v": 2023,
+    "d": "2026-12-25",
+    "s": "Callmewine（意大利网店）",
+    "u": "https://www.callmewine.com/en/barbaresco-gaja-2023-P71170.htm"
+   }
+  ],
+  "geo": [
+   44.717,
+   8.083
+  ],
+  "text": {
+   "one": "皮埃蒙特的内比奥罗，看着淡，喝着涩，嘉雅家的招牌，两百五十欧。",
+   "what": [
+    "嘉雅家 1859 年起在巴巴莱斯科做酒，传到第四代安杰洛手里出了大名。这瓶用了自家 14 块园子的内比奥罗，兑到一起，算全家的脸面。",
+    "内比奥罗这种葡萄会骗人：颜色浅得像兑过水，涩和酸却都往高里走。光看颜色猜它轻的人，都会吓一跳。"
+   ],
+   "money": [
+    "2023 年份在意大利网店 Bernabei 卖 248 欧。另一家 Callmewine 同年份 260 欧，差得不多。",
+    "他家单块园子的 Sorì Tildìn，德国网店 Vinello 上要 753.58 欧。反过来，同村酒农合作社的 2023 年份，在 Bernabei 只要 25.50 欧。"
+   ],
+   "now": [
+    "内比奥罗年轻的时候，涩像嚼了一把茶叶，2023 年份正赶上。得等到十四五岁，涩才松口，再往后七八年都好喝。现在就想开，早两个小时倒出来。"
+   ],
+   "get": "意大利两家网店都有货，国内京东自营也挂着，见过 2017、2021 年份。",
+   "nose": "红浆果、紫罗兰、红玫瑰，后头跟着一点甘草和丁香。放老了像干玫瑰。",
+   "mouth": "头一秒还温和，马上涩就上来，牙龈发紧，酸也高。好在涩得细，不糙。",
+   "end": "涩退了，红果子和花香才慢慢冒出来，留得久。",
+   "cmp": "颜色跟亚都的勃艮第黑皮诺一样浅，香气也有点像，涩却翻了倍，酸也更高。邻居巴罗洛更硬，它软得早几年。",
+   "land": [
+    "巴巴莱斯科 733 公顷，产量只有邻居巴罗洛的三分之一多一点。靠着塔纳罗河，气候温和些，葡萄熟得早，涩也退得快。规矩是收完至少放两年才准卖，巴罗洛要三年。"
+   ],
+   "food": [
+    [
+     "酱牛肉",
+     "瘦肉越嚼越香，涩跟着就软了。"
+    ],
+    [
+     "菌菇焖鸡",
+     "它放老以后带点菌子的土香，跟锅里的正搭。"
+    ],
+    [
+     "红酒炖牛肉",
+     "当地就拿巴巴莱斯科来炖，叫 brasato。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-produttori-del-barbaresco",
+     "同村酒农合作社的，也是内比奥罗，二十多欧"
+    ],
+    [
+     "w-biondi-santi",
+     "同样酸高涩重，换成桑娇维塞"
+    ],
+    [
+     "w-drouhin-clos-des-mouches",
+     "颜色一样浅，涩轻得多"
+    ],
+    [
+     "w-ruffino-ducale",
+     "二十欧，先试试意大利红酒的酸"
+    ]
+   ],
+   "label": [
+    [
+     "GAJA",
+     "嘉雅，酒庄名，也是这家人的姓"
+    ],
+    [
+     "Barbaresco",
+     "村名，也是产区名"
+    ],
+    [
+     "Sorì",
+     "朝南的坡。有这个词就是单块园子的，另一个价"
+    ],
+    [
+     "Denominazione di Origine Controllata e Garantita",
+     "DOCG 的全称，意大利管得严的那一级"
+    ]
+   ],
+   "story": [
+    "1937 年，创始人的孙子乔瓦尼把 GAJA 用大红字印上酒标。儿子安杰洛 1961 年进公司，21 岁，后来在种内比奥罗的好地里插了赤霞珠。老爷子看见就叹：Darmagi，当地话的“真可惜”。这瓶赤霞珠后来就叫这个名。"
+   ],
+   "src": [
+    [
+     "维基百科，嘉雅",
+     "https://en.wikipedia.org/wiki/Gaja_(wine)"
+    ],
+    [
+     "维基百科，巴巴莱斯科",
+     "https://en.wikipedia.org/wiki/Barbaresco"
+    ],
+    [
+     "Bernabei，2023 年份",
+     "https://www.bernabei.it/barbaresco-gaja-2023"
+    ],
+    [
+     "Callmewine，2023 年份",
+     "https://www.callmewine.com/en/barbaresco-gaja-2023-P71170.htm"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Bernabei 2023 年份 248 欧，有货，内比奥罗 100%，标 13.5 度，24 个月",
+    "https://www.bernabei.it/barbaresco-gaja-2023"
+   ],
+   [
+    "Callmewine 2023 年份 75cl 260 欧，能加购物车，14 度；小桶加大桶共 24 个月；浆果、紫罗兰、红玫瑰、甘草、可可、丁香、桂皮；能放 15 年以上",
+    "https://www.callmewine.com/en/barbaresco-gaja-2023-P71170.htm"
+   ],
+   [
+    "1859 年 Giovanni Gaja 创立；1937 年创始人的孙子 Giovanni 用大红字印 Gaja；Angelo 1961 年 21 岁进公司；父亲说 Darmagi（真可惜）；14 块园子合起来",
+    "https://en.wikipedia.org/wiki/Gaja_(wine)"
+   ],
+   [
+    "产区 733 公顷（2019），产量约巴罗洛的 35%，受一点海洋气候影响、熟得早，涩软得快，至少放两年、比巴罗洛少一年",
+    "https://en.wikipedia.org/wiki/Barbaresco"
+   ],
+   [
+    "Sorì Tildìn 753.58 欧，页面没写瓶子大小",
+    "https://www.vinello.eu/gaja"
+   ],
+   [
+    "巴巴莱斯科酒农合作社（Produttori del Barbaresco）2023 年份 75cl 25.50 欧，有货",
+    "https://www.bernabei.it/catalogsearch/result/?q=produttori%20del%20barbaresco"
+   ],
+   [
+    "村子坐标 44.717, 8.083",
+    "https://en.wikipedia.org/wiki/Barbaresco,_Piedmont"
+   ],
+   [
+    "干玫瑰、放老后的菌子土香，是按内比奥罗同类写的；国内标价没查到",
+    ""
+   ],
+   [
+    "京东自营挂着嘉雅巴巴莱斯科 2017、2021 年份 750ml，页面不显示价",
+    "https://www.jd.com/hprm/12259b6783ae41f59afa1.html"
+   ]
+  ]
+ },
+ {
+  "id": "w-biondi-santi",
+  "seq": 20,
+  "zh": "碧安帝山迪 布鲁奈罗",
+  "short": "碧安帝山迪",
+  "aka": [
+   "布鲁内洛",
+   "比昂迪桑蒂",
+   "碧昂地山迪",
+   "碧安仙蒂"
+  ],
+  "name": "Biondi-Santi Brunello di Montalcino",
+  "maker": "Biondi-Santi",
+  "mz": "碧安帝山迪",
+  "reg": "it-toscana-brunello",
+  "cls": "DOCG",
+  "rk": [
+   [
+    "docg",
+    1
+   ]
+  ],
+  "tier": "名庄",
+  "gr": [
+   "桑娇维塞"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "布鲁奈罗的法规只许用这一种",
+  "abv": "13.5",
+  "lev": [
+   3,
+   4,
+   4.5,
+   3
+  ],
+  "kw": [
+   "鲜樱桃",
+   "石榴",
+   "玫瑰花瓣",
+   "橙皮",
+   "野草"
+  ],
+  "depth": 2.5,
+  "shape": "bordeaux",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2020,
+  "y0": 1980,
+  "y1": 2020,
+  "type": "brunello-ris",
+  "now": {
+   "p": 220,
+   "c": "EUR",
+   "v": 2020,
+   "d": "2026-12-25",
+   "s": "Bernabei（意大利网店）",
+   "u": "https://www.bernabei.it/brunello-di-montalcino-riserva-biondi-santi"
+  },
+  "text": {
+   "one": "布鲁奈罗就是从他家开始的：纯桑娇维塞，酸高涩紧，两百多欧一瓶。",
+   "what": [
+    "蒙塔奇诺是托斯卡纳的一座山城。碧安帝山迪家在这儿单用桑娇维塞做酒，酒庄说，1888 年那批是布鲁奈罗的头一个年份。如今整个产区照这个路子立了规矩：别的葡萄一颗都不许掺。",
+    "他家还是老做法：靠葡萄皮上自带的酵母发酵，再进斯拉沃尼亚来的大木桶放两年。桶大，染不上香草味，喝着素净。"
+   ],
+   "money": [
+    "2020 年份 220 欧，是意大利网店 Bernabei 的价。珍藏（Riserva）是另一款，2019 年份 640 欧，2015 年份 480 欧。两款网页名字像，看清再下单。",
+    "想先认认路子，他家的 Rosso di Montalcino 也是纯桑娇维塞，大木桶里只放一年，2023 年份 75 欧，不用等。"
+   ],
+   "now": [
+    "它是出了名的慢性子。2020 年份的酸和涩还立着，像咬一口没熟透的李子皮；现在开也行，先倒出来等上两个小时。十三四岁往后才舒服，二十岁上下正当年。"
+   ],
+   "get": "卖的店少。官网年份表没有 1989、1992、2002、2014，碰见先打个问号。",
+   "nose": "鲜樱桃、红醋栗、石榴，夹着玫瑰花瓣和橙皮。",
+   "mouth": "身子不厚，酸得两腮一紧，涩也拉着舌头，咽下去才松开。",
+   "end": "酸领着走，收得长，带点野草和香料味。",
+   "cmp": "鲁芬诺公爵珍藏也靠桑娇维塞，圆一些，带巧克力味。它瘦，更酸、更涩、更直，没有木桶的甜味，也更放得住。",
+   "land": [
+    "蒙塔奇诺比经典基安蒂更靠南，一年下雨 700 毫米上下，比基安蒂少两百，葡萄容易熟过头。他家的园子在高处，夜里凉，酒就瘦一点，酸也高。"
+   ],
+   "food": [
+    [
+     "红烧排骨",
+     "油厚肉香，把它的酸和涩磨圆了。"
+    ],
+    [
+     "炭烤羊排",
+     "焦香顶得住它的硬劲。"
+    ],
+    [
+     "羊奶硬奶酪",
+     "咸的压得住涩，托斯卡纳人常这么吃。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-banfi-brunello",
+     "同是布鲁奈罗，班菲家的，更厚，三十多欧"
+    ],
+    [
+     "w-ruffino-ducale",
+     "同一种葡萄打底，二十欧，早喝"
+    ],
+    [
+     "w-tignanello",
+     "桑娇维塞兑赤霞珠，更厚更圆"
+    ],
+    [
+     "w-gaja-barbaresco",
+     "也是酸高涩重，换成内比奥罗"
+    ]
+   ],
+   "label": [
+    [
+     "Brunello di Montalcino",
+     "蒙塔奇诺的布鲁奈罗，产区名"
+    ],
+    [
+     "Brunello",
+     "意思是“小棕”，当地人从前管桑娇维塞叫这个"
+    ],
+    [
+     "Riserva",
+     "珍藏。有这个词就是贵两三倍的那款"
+    ],
+    [
+     "DOCG",
+     "意大利管得严的那一级。1980 年布鲁奈罗头一批拿到"
+    ]
+   ],
+   "story": [
+    "十九世纪中叶，克莱门特·桑蒂先琢磨单用桑娇维塞。外孙费鲁乔·碧安帝山迪接着做，1888 年那批在大木桶里放了十多年才装瓶。往后到二战打完，五十多年，他家只认过四个年份：1888、1891、1925、1945。"
+   ],
+   "src": [
+    [
+     "酒庄官网，2020 年份",
+     "https://www.biondisanti.it/en/prodotti/vini/7/vini/77/index.php?p=prodotti&lg=en&id_cat=7&id_prod=77&a=2020"
+    ],
+    [
+     "酒庄官网，布鲁奈罗",
+     "https://www.biondisanti.it/en/prodotti/vini/7/vini/77/brunello-di-montalcino"
+    ],
+    [
+     "维基百科，布鲁奈罗",
+     "https://en.wikipedia.org/wiki/Brunello_di_Montalcino"
+    ],
+    [
+     "Bernabei",
+     "https://www.bernabei.it/brunello-di-montalcino-riserva-biondi-santi"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Bernabei 2020 年份 220 欧，有货，13.5 度（网址里有 riserva，页面标题是普通款）；珍藏 2019 年份 640 欧、2015 年份 480 欧",
+    "https://www.bernabei.it/brunello-di-montalcino-riserva-biondi-santi"
+   ],
+   [
+    "2020 年份 13.5 度，9 月 9 日开采，斯拉沃尼亚大桶 24 个月；鲜樱桃、红醋栗、石榴、玫瑰花瓣、紫罗兰、野草、橙皮、香料，酸脆、单宁紧",
+    "https://www.biondisanti.it/en/prodotti/vini/7/vini/77/index.php?p=prodotti&lg=en&id_cat=7&id_prod=77&a=2020"
+   ],
+   [
+    "官网说 1888 是史上头一个布鲁奈罗年份；水泥罐发酵（2020 年份那页写的是木桶、水泥、不锈钢都用）、野生酵母、高处的园子；年份表 1980–2020，没有 1989、1992、2002、2014",
+    "https://www.biondisanti.it/en/prodotti/vini/7/vini/77/brunello-di-montalcino"
+   ],
+   [
+    "只许用桑娇维塞；年雨约 700 毫米，基安蒂约 900；Clemente Santi、外孙 Ferruccio 1888，大桶十多年；到二战末只出过 1888、1891、1925、1945；Brunello 是 bruno（棕）的小称",
+    "https://en.wikipedia.org/wiki/Brunello_di_Montalcino"
+   ],
+   [
+    "BC 省只有珍藏 2015 年份 999 加元，不是同一款，没放进价格栏",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "桶陈两处说法不一样：酒庄官网 2020 年份写大桶 24 个月，Bernabei 写至少 36 个月，正文照官网",
+    "https://www.bernabei.it/brunello-di-montalcino-riserva-biondi-santi"
+   ],
+   [
+    "班菲的布鲁奈罗 2021 年份 75cl 35.90 欧，有货（alt 里那句的依据）",
+    "https://www.bernabei.it/catalogsearch/result/?q=banfi%20brunello"
+   ],
+   [
+    "十三四年往后舒服、二十年上下正当年，是按同类写的（适饮类型表 brunello-ris）；别家现价和国内标价没查到",
+    ""
+   ],
+   [
+    "Rosso di Montalcino 2023 年份 75 欧，有货，桑娇维塞 100%，斯拉沃尼亚大桶 12 个月",
+    "https://www.bernabei.it/rosso-di-montalcino-biondi-santi-2023"
+   ]
+  ]
+ },
+ {
+  "id": "w-masi-costasera",
+  "seq": 21,
+  "zh": "马西 科斯塔塞拉 阿玛罗尼",
+  "short": "马西阿玛罗尼",
+  "aka": [
+   "玛西",
+   "科斯达赛拉",
+   "阿玛罗尼"
+  ],
+  "name": "Masi Costasera Amarone della Valpolicella Classico",
+  "maker": "Masi Agricola",
+  "mz": "马西酒庄",
+  "reg": "it-veneto-amarone",
+  "cls": "DOCG",
+  "rk": [
+   [
+    "docg",
+    1
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "科维纳",
+   "罗蒂内拉",
+   "莫利纳拉"
+  ],
+  "pct": [
+   70,
+   25,
+   5
+  ],
+  "pctv": "2021 年份",
+  "abv": "15–15.5",
+  "lev": [
+   4.5,
+   3,
+   3,
+   5
+  ],
+  "kw": [
+   "酒渍樱桃",
+   "熟红果",
+   "甜香料",
+   "烤面包"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2021,
+  "y0": 2005,
+  "y1": 2021,
+  "type": "amarone",
+  "now": {
+   "p": 33.9,
+   "c": "EUR",
+   "v": 2021,
+   "d": "2026-12-25",
+   "s": "Bernabei（意大利网店）",
+   "u": "https://www.bernabei.it/amarone-classico-costasera-masi-2019"
+  },
+  "ps": [
+   {
+    "p": 46.78,
+    "c": "EUR",
+    "d": "2026-12-25",
+    "s": "Vinello（德国网店）",
+    "u": "https://www.vinello.eu/costasera-amarone-della-valpolicella-classico-masi-agricola"
+   },
+   {
+    "p": 69.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "葡萄先晾成半干再酿的红酒，浓，15 度，有酒渍樱桃和甜香料味。",
+   "what": [
+    "马西酒庄在威尼托的瓦坡里切拉，靠阿玛罗尼这种酒出名：葡萄摘下来不急着榨，铺在竹架上晾四个月左右，水分跑掉，糖和味道挤在一起，再拿去发酵。",
+    "科维纳七成，罗蒂内拉两成五，莫利纳拉半成，全是当地才多见的葡萄。酿好还要在木桶里放两年，大部分是大桶。"
+   ],
+   "money": [
+    "意大利网店 Bernabei 的 2021 年份 33.90 欧。出了意大利贵些，德国 Vinello 标 46.78 欧，也没写是哪一年的。",
+    "贵在晾那一道：葡萄要丢掉三四成的分量。他家不晾的普通瓦坡里切拉，同一家店才 10.50 欧。"
+   ],
+   "now": [
+    "2021 年份果子浓，酒劲冲，现在能喝。放到 2031 年往后，樱桃的鲜味退了，果干味更浓，反倒更顺口，放到二十岁也不用慌。15 度的酒，一顿喝不完很正常。"
+   ],
+   "get": "欧洲网店到处有，不用抢，多比两家。",
+   "nose": "酒渍樱桃、熟红果，混着甜香料和一点烤面包味。",
+   "mouth": "又厚又暖，像含了口化开的黑巧克力。闻着甜，喝着倒不甜。",
+   "end": "收得慢，舌根留一点苦，喉咙热上好一会儿。",
+   "cmp": "奔富 Bin 389 也这么厚，也是满口熟果子。它没有椰子似的木头味，多了酒渍樱桃味和一点苦，酒劲还更冲。",
+   "land": [
+    "瓦坡里切拉在维罗纳北边的山脚下，西边不远是加尔达湖。湖水让天气温和，山上下来的风又干又凉，晾葡萄怕潮，正好用得上。标上有 Classico，说的是老产区那片山坡。"
+   ],
+   "food": [
+    [
+     "梅菜扣肉",
+     "肥肉加咸甜口，压得住它的浓。"
+    ],
+    [
+     "酱肘子",
+     "酱香重，胶质厚，它不怕。"
+    ],
+    [
+     "阿玛罗尼烩饭",
+     "当地拿这酒煮米饭，煮出来是紫红的。"
+    ],
+    [
+     "帕尔马奶酪",
+     "咸、干、一咬就碎，跟它的浓对得上。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-masi-campofiorin",
+     "同一家的日常款，酸樱桃味，不沉，十四欧"
+    ],
+    [
+     "w-ruffino-ducale",
+     "也是意大利的，清爽得多，二十欧"
+    ],
+    [
+     "w-penfolds-389",
+     "一样浓，澳洲的，橡木味重"
+    ],
+    [
+     "w-montes-purple-angel",
+     "智利的，也走浓厚这一路"
+    ]
+   ],
+   "label": [
+    [
+     "Amarone",
+     "“大苦”，晾干葡萄酿的干红"
+    ],
+    [
+     "della Valpolicella",
+     "瓦坡里切拉的，产区名"
+    ],
+    [
+     "Classico",
+     "葡萄出自老产区那一片"
+    ],
+    [
+     "Costasera",
+     "酒名。Costa 是坡，sera 是傍晚"
+    ],
+    [
+     "Riserva",
+     "有这个词是另一款，更贵"
+    ]
+   ],
+   "story": [
+    "阿玛罗尼起先是做坏了的甜酒：晾葡萄本来是为了酿甜的 Recioto，发酵过了头，糖没了，剩下苦。据说 1936 年，阿德利诺·卢凯塞给它起了名，Amarone，大苦。",
+    "马西这个名字，来自一条叫 Vaio dei Masi 的小山谷，18 世纪末博斯凯尼家买下的，到现在还是他家的。"
+   ],
+   "myth": [
+    [
+     "阿玛罗尼是甜酒",
+     "闻着像甜的，可糖大多变成了酒精，所以有 15 度。喝着不甜，尾巴上还有点苦。"
+    ]
+   ],
+   "src": [
+    [
+     "Bernabei，2021 年份",
+     "https://www.bernabei.it/amarone-classico-costasera-masi-2019"
+    ],
+    [
+     "维基百科，阿玛罗尼",
+     "https://en.wikipedia.org/wiki/Amarone"
+    ],
+    [
+     "维基百科，瓦坡里切拉",
+     "https://en.wikipedia.org/wiki/Valpolicella"
+    ],
+    [
+     "Vinello，马西的来历",
+     "https://www.vinello.eu/masi-agricola"
+    ],
+    [
+     "英国《Decanter》，这款酒",
+     "https://www.decanter.com/wine/veneto/a-benchmark-for-the-category-masis-costasera-amarone-della-valpolicella-classico/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Bernabei 2021 年份 33.90 欧，有货，15 度；科维纳 70%、罗蒂内拉 25%、莫利纳拉 5%；风干 120 天；24 个月，80% 斯拉沃尼亚大桶、20% 小桶；酒渍樱桃、甜香料（网址里写着 2019，标题是 2021）",
+    "https://www.bernabei.it/amarone-classico-costasera-masi-2019"
+   ],
+   [
+    "葡萄铺在竹架上晾至少三个月；多半在斯拉沃尼亚大桶里放 30 个月，能放几十年",
+    "https://www.decanter.com/wine/veneto/a-benchmark-for-the-category-masis-costasera-amarone-della-valpolicella-classico/"
+   ],
+   [
+    "Vinello 46.78 欧含税（运费另算），15 度，页面有 2006、2021 两个年份可选，没写这个价是哪一年的",
+    "https://www.vinello.eu/costasera-amarone-della-valpolicella-classico-masi-agricola"
+   ],
+   [
+    "BC 省 69.99 加元，没标年份，15.5 度；2005 年份 63.99 加元，15 度",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "Amarone 是“大苦”；维基说“据信”是 1936 年 Adelino Lucchese 起的名；干型，残糖仍有每升几克；由发酵过头的 Recioto 来；晾完科维纳减重 35–45%、罗蒂内拉 27–40%；至少 14 度；2009-12-04 成 DOCG",
+    "https://en.wikipedia.org/wiki/Amarone"
+   ],
+   [
+    "维罗纳北边、加尔达湖以东，湖水调节气候，阿尔卑斯山风；Classico 是老产区",
+    "https://en.wikipedia.org/wiki/Valpolicella"
+   ],
+   [
+    "Vaio dei Masi 小山谷，18 世纪末 Boscaini 家买下，至今还在他家手里",
+    "https://www.vinello.eu/masi-agricola"
+   ],
+   [
+    "英国《Decanter》写祖上 1772 年在这条谷里收了头一季葡萄，跟“18 世纪末”合得上；Costasera 是“傍晚的坡”",
+    "https://www.decanter.com/wine/veneto/a-benchmark-for-the-category-masis-costasera-amarone-della-valpolicella-classico/"
+   ],
+   [
+    "他家普通瓦坡里切拉 Bonacosta 2025 年份 10.50 欧",
+    "https://www.bernabei.it/valpolicella-classico-doc-bonacosta-masi"
+   ],
+   [
+    "放老以后的果干味、末尾那点苦是按阿玛罗尼同类写的",
+    ""
+   ]
+  ]
+ }
+]

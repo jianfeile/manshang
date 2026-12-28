@@ -1,0 +1,1478 @@
+[
+ {
+  "id": "w-mondavi-private-selection-cabernet",
+  "seq": null,
+  "zh": "蒙大菲 私家精选 赤霞珠",
+  "short": "蒙大菲私家精选",
+  "aka": [
+   "蒙大维 私家精选"
+  ],
+  "name": "Robert Mondavi Private Selection Cabernet Sauvignon",
+  "maker": "Robert Mondavi Private Selection",
+  "mz": "蒙大菲私家精选",
+  "reg": "us-ca",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "赤霞珠"
+  ],
+  "abv": "13",
+  "lev": [
+   3.5,
+   2.5,
+   2.5,
+   2.5
+  ],
+  "kw": [
+   "熟樱桃",
+   "黑莓",
+   "黑加仑",
+   "香草",
+   "深焙咖啡"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "nap",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2018,
+  "y1": 2024,
+  "type": "plain",
+  "now": {
+   "p": 7.99,
+   "c": "USD",
+   "d": "2026-12-25",
+   "s": "ABC Fine Wine & Spirits（美国佛州连锁）",
+   "tx": 0,
+   "k": "建议零售价",
+   "u": "https://abcfws.com/robert-mondavi-private-selection-cabernet-sauvignon/635205"
+  },
+  "ps": [
+   {
+    "p": 15.99,
+    "c": "USD",
+    "d": "2026-12-25",
+    "s": "ABC Fine Wine & Spirits（美国佛州连锁）",
+    "tx": 0,
+    "ml": 1500,
+    "u": "https://abcfws.com/robert-mondavi-private-selection-cabernet-sauvignon/635203"
+   }
+  ],
+  "text": {
+   "one": "蒙大菲便宜的那条线，美国卖 8 美元上下，咖啡、香草味很足。",
+   "what": [
+    "招牌是蒙大菲的，级别比纳帕谷那款低得多。葡萄从加州中央海岸和洛代收来，蒙特雷、帕索罗布尔斯都有份，在法国桶和美国桶里放过。"
+   ],
+   "money": [
+    "美国连锁酒铺 ABC 标 7.99 美元，没算税。1.5 升的大瓶 15.99，等于两小瓶的钱，图省事才买它。",
+    "同名还有一款在波本威士忌桶里放过的，11.99 美元。付钱前看清标上有没有 Bourbon Barrel。"
+   ],
+   "now": [
+    "拿到手就开。2024 年份到 2027 年都好喝，2028 年还没开就晚了。喝的就是新鲜果味和桶香，久放只会变淡。"
+   ],
+   "get": "美国连锁酒铺里就有，京东上也有这个牌子。",
+   "nose": "熟樱桃、黑莓、黑加仑，后头是烤过的木头。",
+   "mouth": "果味厚实，涩味软，中间有黑胡椒和香草。",
+   "end": "像喝完一口深焙咖啡，顺着就下去了。",
+   "cmp": "跟红魔鬼一样有咖啡、香草味，少了那股青椒。身子厚半档，涩和酸各低半档，更好入口。",
+   "land": [
+    "蒙特雷靠海，凉；洛代、帕索罗布尔斯在内陆，热。凉处的葡萄酸一些，热处的甜熟一些，兑在一起，酸甜就拉匀了。"
+   ],
+   "food": [
+    [
+     "汉堡",
+     "酒庄自己推荐的，牛肉饼煎焦一点更好。"
+    ],
+    [
+     "黑椒牛柳",
+     "酒里有黑胡椒味，锅里也有，凑到一起了。"
+    ],
+    [
+     "烤肋眼牛排",
+     "油花多，正好裹住它那点涩。"
+    ],
+    [
+     "清蒸鱼（别配）",
+     "桶香太重，鱼的鲜味全给盖了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-mondavi-napa-cabernet",
+     "自家纳帕谷那款，更黑更厚，贵几倍"
+    ],
+    [
+     "w-woodbridge-cabernet",
+     "同一个姓的更便宜一条线，淡一些"
+    ],
+    [
+     "w-casillero-cabernet",
+     "智利的，有青椒味，国内好买"
+    ]
+   ],
+   "label": [
+    [
+     "Private Selection",
+     "私家精选，系列名，不代表官方等级"
+    ],
+    [
+     "Bourbon Barrel-Aged",
+     "在波本桶里放过，另一款酒"
+    ],
+    [
+     "California",
+     "加州，葡萄来自州里好几处"
+    ],
+    [
+     "Cabernet Sauvignon",
+     "赤霞珠"
+    ]
+   ],
+   "story": [
+    "Robert Mondavi 1965 年跟弟弟 Peter 吵翻，离开了家里的 Krug 酒庄，第二年在奥克维尔另开一家。这条线上印的就是他的名字。",
+    "2004 年底，整个公司连债一起卖给 Constellation，近 13.6 亿美元。他 2008 年去世，94 岁。"
+   ],
+   "src": [
+    [
+     "蒙大菲私家精选官网（赤霞珠）",
+     "https://robertmondaviprivateselection.com/wines/cabernet-sauvignon/"
+    ],
+    [
+     "ABC（美国连锁酒铺）",
+     "https://abcfws.com/robert-mondavi-private-selection-cabernet-sauvignon/635205"
+    ],
+    [
+     "维基百科：罗伯特·蒙大菲",
+     "https://en.wikipedia.org/wiki/Robert_Mondavi"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "750 毫升建议零售价 7.99 美元（标着在促销，没显示促销价），1.5 升 15.99 美元，波本桶款 11.99 美元",
+    "https://abcfws.com/search.php?search_query=robert+mondavi+private+selection+cabernet"
+   ],
+   [
+    "葡萄来自中央海岸、洛代，含蒙特雷和帕索罗布尔斯；法国桶、美国桶；熟樱桃、黑莓、黑加仑、黑胡椒、香草、深焙咖啡；配肋眼牛排、汉堡",
+    "https://robertmondaviprivateselection.com/wines/cabernet-sauvignon/"
+   ],
+   [
+    "波本桶赤霞珠是另一款",
+    "http://robertmondaviprivateselection.com/"
+   ],
+   [
+    "1965 年离开 Krug，1966 年开酒庄，2004 年 12 月近 13.6 亿美元卖出，2008 年去世，94 岁",
+    "https://en.wikipedia.org/wiki/Robert_Mondavi"
+   ],
+   [
+    "京东页面里只看到这个牌子的筛选项，没看到这一款的商品和价",
+    "https://www.jd.com/tupian/12259440cf5276d4e5467.html?sort_type=sort_good_desc&extAttrValue=expand_name,@211030::19133&electedExtAttrSet=19133,"
+   ],
+   [
+    "酒精度 13（ABC 单品页写的，官网没写）",
+    "https://abcfws.com/robert-mondavi-private-selection-cabernet-sauvignon/635205"
+   ],
+   [
+    "默认年份 2024 是估的，店里没写年份",
+    "估的"
+   ]
+  ]
+ },
+ {
+  "id": "w-beringer-founders-estate-merlot",
+  "seq": null,
+  "zh": "贝灵哲 创始者庄园 梅洛",
+  "short": "贝灵哲梅洛",
+  "aka": [
+   "贝灵哲 创始者 美乐"
+  ],
+  "name": "Beringer Founders' Estate Merlot",
+  "maker": "Beringer",
+  "mz": "贝灵哲酒庄",
+  "reg": "us-ca",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "梅洛"
+  ],
+  "abv": "13–14",
+  "lev": [
+   3,
+   2,
+   2.5,
+   3
+  ],
+  "kw": [
+   "李子",
+   "黑樱桃",
+   "香草"
+  ],
+  "depth": 3.5,
+  "shape": "bordeaux",
+  "look": "nap",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2018,
+  "y1": 2024,
+  "type": "plain",
+  "geo": [
+   38.51,
+   -122.48
+  ],
+  "text": {
+   "one": "纳帕老酒庄贝灵哲出的平价加州梅洛，熟李子味，喝着软，不怎么涩。",
+   "what": [
+    "酒庄在纳帕谷的圣海伦娜，1876 年就有了。可这一款产地写的是加州，跟它家骑士谷、私家珍藏那些贵的分得很开。"
+   ],
+   "money": [
+    "纽约州一家酒铺卖 7.99 美元，2023 年份，没含税，整箱 12 瓶再打九折。京东上是 6 瓶一箱，看价先除以 6，再跟别的酒比。",
+    "同系列的赤霞珠可以当个参考：加拿大 BC 省一瓶 19.49 加元，美国 ABC 的 1.5 升大瓶建议价 19.99 美元。"
+   ],
+   "now": [
+    "平价梅洛放着也不会变好喝。2023 年份这会儿正好，2027 年底前喝完，放久了果子味会跑掉。买到 2024 年份的，能多留一年。"
+   ],
+   "get": "京东有整箱的。想先买一瓶尝尝，得多找几家。",
+   "nose": "熟李子、黑樱桃，带一点香草甜香。",
+   "mouth": "软，圆，涩味很少，平时嫌红酒涩的人也喝得惯。",
+   "end": "果子味停一小会儿就走，不发苦。",
+   "cmp": "木桐嘉棣也是平价红，那瓶酸樱桃、覆盆子，更清爽。这瓶果子偏李子，酸和涩都低半档，更软。",
+   "land": [
+    "加州太阳足，梅洛皮薄、熟得快，晒透了就是软软的李子味。标上只写到州，葡萄可以从好几处凑，别按纳帕谷的价去买。"
+   ],
+   "food": [
+    [
+     "鱼香肉丝",
+     "甜酸微辣，酒软，不跟它顶。"
+    ],
+    [
+     "红烧狮子头",
+     "肉松、汁浓，李子味接在后头很顺。"
+    ],
+    [
+     "番茄炒蛋",
+     "酒的涩少，碰上番茄的酸也不发苦。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-beringer-knights-valley",
+     "自家骑士谷赤霞珠，高好几档，要等"
+    ],
+    [
+     "w-duckhorn-napa-merlot",
+     "纳帕谷的梅洛，更浓，贵得多"
+    ],
+    [
+     "w-mouton-cadet",
+     "波尔多平价红，更清爽，酸一点"
+    ]
+   ],
+   "label": [
+    [
+     "Founders’ Estate",
+     "创始者庄园，系列名，不是哪块园子"
+    ],
+    [
+     "Merlot",
+     "梅洛，也有人译成美乐"
+    ],
+    [
+     "California",
+     "加州，不等于纳帕谷"
+    ],
+    [
+     "Beringer",
+     "贝灵哲，酒庄的姓"
+    ]
+   ],
+   "story": [
+    "1934 年美国禁酒令刚废，贝灵哲就开门让人参观、品酒，在加州是头一家。1939 年还把来看金门博览会的游客往酒庄里请，好莱坞明星也请了。",
+    "贝灵哲家 1971 年把它卖给雀巢，对，做咖啡的那个雀巢。后来又转过几手，2011 年起归了富邑集团。"
+   ],
+   "src": [
+    [
+     "维基百科：贝灵哲酒庄",
+     "https://en.wikipedia.org/wiki/Beringer_Vineyards"
+    ],
+    [
+     "贝灵哲官网",
+     "https://www.beringer.com/"
+    ],
+    [
+     "京东（六瓶装）",
+     "https://www.jd.com/tupian/12259440cf5276d4e5467.html?sort_type=sort_good_desc&extAttrValue=expand_name,@211030::19133&electedExtAttrSet=19133,"
+    ],
+    [
+     "Marketview Liquor（美国酒铺的标价）",
+     "https://www.marketviewliquor.com/product/beringer-founders-estate-merlot-750-ml"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "京东标题：贝灵哲创始者庄园梅洛 干红葡萄酒 750ml*6 瓶，没显示价",
+    "https://www.jd.com/tupian/12259440cf5276d4e5467.html?sort_type=sort_good_desc&extAttrValue=expand_name,@211030::19133&electedExtAttrSet=19133,"
+   ],
+   [
+    "1876 年成立；1934 年加州头一家开放参观品酒；1971 年卖给雀巢；1996 年卖给 Texas Pacific Group 领头的一伙；2000–2011 年归 Foster’s；2011 年起归 Treasury（富邑）；坐标 38.510, -122.480",
+    "https://en.wikipedia.org/wiki/Beringer_Vineyards"
+   ],
+   [
+    "BC 省同系列赤霞珠 750 毫升 19.49 加元，没有梅洛",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "ABC 同系列赤霞珠 1.5 升建议零售价 19.99 美元，没有梅洛",
+    "https://abcfws.com/search.php?search_query=beringer+founders+estate"
+   ],
+   [
+    "官网在卖的有骑士谷、私家珍藏、单一园，首页没有这一款",
+    "https://www.beringer.com/"
+   ],
+   [
+    "现价：Beringer Founder’s Estate Merlot 750 ml，2023 年份，7.99 美元一瓶，整箱打九折；页面有到货通知的登记框，没写眼下有没有货",
+    "https://www.marketviewliquor.com/product/beringer-founders-estate-merlot-750-ml"
+   ],
+   [
+    "BC 省、ABC、Trolley、京东都没查到这一款的价",
+    ""
+   ],
+   [
+    "味道按同类写的：平价加州梅洛",
+    "同类"
+   ],
+   [
+    "酒精度 13–14 是估的；默认年份 2023 跟着现价走",
+    "估的"
+   ]
+  ],
+  "now": {
+   "p": 7.99,
+   "c": "USD",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "Marketview Liquor（美国纽约州的酒铺）",
+   "u": "https://www.marketviewliquor.com/product/beringer-founders-estate-merlot-750-ml",
+   "tx": 0
+  }
+ },
+ {
+  "id": "w-meiomi-pinot-noir",
+  "seq": null,
+  "zh": "美欧米 黑皮诺",
+  "short": "美欧米黑皮诺",
+  "aka": [
+   "Meiomi"
+  ],
+  "name": "Meiomi Pinot Noir",
+  "maker": "Meiomi",
+  "mz": "美欧米",
+  "reg": "us-ca",
+  "cls": "",
+  "rk": [],
+  "tier": "常见",
+  "gr": [
+   "黑皮诺"
+  ],
+  "abv": "13.8",
+  "lev": [
+   3,
+   2.5,
+   2.5,
+   3.5
+  ],
+  "kw": [
+   "黑樱桃",
+   "野莓",
+   "香草"
+  ],
+  "depth": 3,
+  "shape": "burgundy",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2018,
+  "y1": 2024,
+  "type": "us-mid",
+  "now": {
+   "p": 16.99,
+   "c": "USD",
+   "d": "2026-12-25",
+   "s": "ABC Fine Wine & Spirits（美国佛州连锁）",
+   "tx": 0,
+   "k": "建议零售价",
+   "u": "https://abcfws.com/meiomi-pinot-noir/636105"
+  },
+  "ps": [
+   {
+    "p": 30.49,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "tx": 0,
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   },
+   {
+    "p": 31.99,
+    "c": "USD",
+    "d": "2026-12-25",
+    "s": "ABC Fine Wine & Spirits（美国佛州连锁）",
+    "tx": 0,
+    "ml": 1500,
+    "u": "https://abcfws.com/meiomi-magnum-limited-release-pinot-noir/634103"
+   }
+  ],
+  "text": {
+   "one": "加州海边葡萄做的黑皮诺，比一般黑皮诺浓，黑樱桃味，13.8 度。",
+   "what": [
+    "黑皮诺多半又浅又轻，这瓶往浓里做，果子熟，酒劲也不小。葡萄来自加州凉快的海岸葡萄园，标上写的产地就是整个加州。"
+   ],
+   "money": [
+    "美国连锁酒铺 ABC 的建议价 16.99 美元，加拿大 BC 省 30.49 加元，都没算税。加元折成美元，还是美国便宜一截。",
+    "1.5 升的大瓶标着限量（Limited Release），31.99 美元，比买两瓶省 2 美元。"
+   ],
+   "now": [
+    "2024 年份已经能喝，2026 到 2029 年果子味正旺，2031 年前收尾。它喝的是果子味，别学勃艮第名庄那样存着。"
+   ],
+   "get": "美国、加拿大的酒铺里常见。国内想喝黑皮诺，路易亚都好找些。",
+   "nose": "黑樱桃、野莓，凑近了有一丝香草甜。",
+   "mouth": "果子熟，中等厚。涩味干爽，比一般黑皮诺明显。",
+   "end": "末了收得干，嘴里剩点樱桃皮的味。",
+   "cmp": "路易亚都的勃艮第黑皮诺像覆盆子水，轻，酸。这瓶厚一档，酸低一档，酒劲大一档，倒跟黄尾袋鼠差不多厚。",
+   "land": [
+    "黑皮诺怕热，加州内陆太晒，种在海边才留得住香。就算在海边，太阳也比勃艮第足，所以喝到嘴里是熟果子。"
+   ],
+   "food": [
+    [
+     "北京烤鸭",
+     "甜面酱配熟樱桃味，鸭皮的油也有涩味来收。"
+    ],
+    [
+     "蘑菇炒肉片",
+     "蘑菇的土香正好添上这瓶没有的那点味。"
+    ],
+    [
+     "照烧三文鱼",
+     "鱼肥、汁甜，它够浓，不会让鱼油盖住。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-jadot-bourgogne",
+     "勃艮第的样子，更轻更酸，国内好买"
+    ],
+    [
+     "w-erath-pinot-noir",
+     "俄勒冈的，淡一些，有李子和紫罗兰"
+    ],
+    [
+     "w-a-to-z-pinot-noir",
+     "俄勒冈的，酸更足，更清爽"
+    ]
+   ],
+   "label": [
+    [
+     "Meiomi",
+     "牌子名，不是产区，也不是葡萄"
+    ],
+    [
+     "Pinot Noir",
+     "黑皮诺"
+    ],
+    [
+     "Sonoma Coast",
+     "索诺玛海岸，写着它的是自家另一款"
+    ],
+    [
+     "Bright",
+     "写着这个词的是另一款，酒精度低些"
+    ]
+   ],
+   "story": [
+    "Meiomi 这个词不好念，酒庄干脆在网站上标好了读音：May-OH-mee。官网说，名字是照着海岸起的。",
+    "现在这牌子不只做黑皮诺，赤霞珠、霞多丽、长相思都有，还出了一款兑好的桑格利亚，就是加了水果味的葡萄酒。"
+   ],
+   "src": [
+    [
+     "美欧米官网（名字）",
+     "https://www.meiomi.com/about"
+    ],
+    [
+     "美欧米官网（酒单）",
+     "https://www.meiomi.com/our-wines"
+    ],
+    [
+     "ABC（美国连锁酒铺）",
+     "https://abcfws.com/meiomi-pinot-noir/636105"
+    ]
+   ],
+   "serve": {
+    "c": "14–16",
+    "glass": "大肚圆杯（勃艮第杯）"
+   }
+  },
+  "fact": [
+   [
+    "750 毫升建议零售价 16.99 美元；13.8 度；黑樱桃、野生浆果，涩味干而紧；产区加州",
+    "https://abcfws.com/meiomi-pinot-noir/636105"
+   ],
+   [
+    "1.5 升 31.99 美元；Meiomi Bright 黑皮诺建议价也是 16.99 美元",
+    "https://abcfws.com/search.php?search_query=meiomi+pinot+noir"
+   ],
+   [
+    "BC 省黑皮诺 30.49 加元，Bright 黑皮诺 30.49，赤霞珠 30.99，都是 750 毫升",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "名字“Named for the coast”，读 May-OH-mee；葡萄来自凉爽的海岸葡萄园",
+    "https://www.meiomi.com/about"
+   ],
+   [
+    "另有一款 Sonoma Coast Pinot Noir",
+    "https://www.meiomi.com/our-wines"
+   ],
+   [
+    "Bright 黑皮诺归在“低酒精”一类；另有赤霞珠、霞多丽、长相思、红混酿",
+    "https://www.meiomi.com/our-wines"
+   ],
+   [
+    "1.5 升那款全名是 Magnum Limited Release；另有 Sangria Wine Cocktail",
+    "https://abcfws.com/search.php?search_query=meiomi+pinot+noir"
+   ],
+   [
+    "香草味按同类写的，店页只说黑樱桃和浆果",
+    "同类"
+   ],
+   [
+    "默认年份 2024 是估的",
+    "估的"
+   ]
+  ]
+ },
+ {
+  "id": "w-a-to-z-pinot-noir",
+  "seq": null,
+  "zh": "A to Z 黑皮诺",
+  "short": "A to Z 黑皮诺",
+  "aka": [],
+  "name": "A to Z Wineworks Oregon Pinot Noir",
+  "maker": "A to Z Wineworks",
+  "mz": "A to Z 酒坊",
+  "reg": "us-or",
+  "cls": "",
+  "rk": [],
+  "tier": "常见",
+  "gr": [
+   "黑皮诺"
+  ],
+  "abv": "13.5",
+  "lev": [
+   2.5,
+   2,
+   3.5,
+   3
+  ],
+  "kw": [
+   "覆盆子",
+   "浓缩咖啡",
+   "酸樱桃"
+  ],
+  "depth": 2,
+  "shape": "burgundy",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2016,
+  "y1": 2024,
+  "type": "us-pinot",
+  "now": {
+   "p": 16.99,
+   "c": "USD",
+   "d": "2026-12-25",
+   "s": "ABC Fine Wine & Spirits（美国佛州连锁）",
+   "tx": 0,
+   "k": "建议零售价",
+   "u": "https://abcfws.com/a-to-z-pinot-noir/100905"
+  },
+  "ps": [
+   {
+    "p": 38.99,
+    "v": 2012,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "tx": 0,
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   }
+  ],
+  "text": {
+   "one": "俄勒冈的平价黑皮诺，清瘦、偏酸，覆盆子味很鲜，带点咖啡香。",
+   "what": [
+    "俄勒冈在加州北边，是美国出黑皮诺的地方。A to Z 自己不守着一块地，葡萄从全州各处收，兑成一款，价钱压得住。"
+   ],
+   "money": [
+    "美国 ABC 的建议价 16.99 美元，没算税，跟同州伊拉斯的入门款标的一样。",
+    "加拿大 BC 省的价目里还挂着 2012 年份，38.99 加元。它是趁年轻喝的酒，这么老的别碰。"
+   ],
+   "now": [
+    "2024 年份 2026 年就能喝，酸还有点尖。放到 2028 年以后就圆了，一直好到 2032 年，过了 2034 年果味就掉光了。"
+   ],
+   "get": "美国酒铺里好找，在国内碰上它得看运气。",
+   "nose": "覆盆子很冲，底下藏着一点咖啡味。",
+   "mouth": "身子轻，酸得利索，像咬开一颗没熟透的覆盆子。",
+   "end": "收尾细，酸味留得比果味久。",
+   "cmp": "跟路易亚都的勃艮第黑皮诺一样酸，一样有覆盆子味。这瓶厚半档，酒劲也大半档，多了点咖啡味，少了草莓。",
+   "land": [
+    "俄勒冈的葡萄园里，黑皮诺占了大头：2022 年有两万四千多英亩，全州的一半还多。主产地威拉米特谷夏天干，冬天湿冷，整年不太热，葡萄留得住酸。"
+   ],
+   "food": [
+    [
+     "白切鸡蘸姜葱",
+     "鸡肉淡，酒也轻，那点酸正好提味。"
+    ],
+    [
+     "香煎三文鱼",
+     "鱼油厚，它的酸一下就切开。"
+    ],
+    [
+     "番茄牛腩锅",
+     "番茄酸，酒更酸，两头扯平。"
+    ],
+    [
+     "重油火锅（别配）",
+     "身子太轻，一口牛油下去就没味了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-erath-pinot-noir",
+     "同州同价，酸低一点，更顺口"
+    ],
+    [
+     "w-domaine-serene-evenstad",
+     "俄勒冈往上走，更细，贵好几倍"
+    ],
+    [
+     "w-jadot-bourgogne",
+     "勃艮第的，更轻，国内好买"
+    ]
+   ],
+   "label": [
+    [
+     "Oregon",
+     "俄勒冈。州里规定，写黑皮诺就得有九成是它"
+    ],
+    [
+     "Pinot Noir",
+     "黑皮诺"
+    ],
+    [
+     "Wineworks",
+     "酒坊，说的是做酒的地方，不是葡萄园"
+    ],
+    [
+     "The Essence of Oregon",
+     "自家另一款黑皮诺，名字长，别拿混"
+    ]
+   ],
+   "story": [
+    "2002 年，四个在俄勒冈酒圈里干活的朋友开了它，酒庄的说法是从自家厨房起头的。名字的意思是，从 A 到 Z，什么口味、什么场合都有一瓶。",
+    "2014 年 5 月它拿到 B Corp 认证。这是给公司发的，查的是怎么待员工、待环境，跟酒好不好喝没关系。"
+   ],
+   "src": [
+    [
+     "A to Z 官网（来历）",
+     "https://atozwineworks.com/our-story/"
+    ],
+    [
+     "ABC（美国连锁酒铺）",
+     "https://abcfws.com/a-to-z-pinot-noir/100905"
+    ],
+    [
+     "维基百科：俄勒冈葡萄酒",
+     "https://en.wikipedia.org/wiki/Oregon_wine"
+    ],
+    [
+     "A to Z 官网首页",
+     "https://www.atozwineworks.com/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "750 毫升建议零售价 16.99 美元；13.5 度；身子轻、酸利，覆盆子、浓缩咖啡，收尾细",
+    "https://abcfws.com/a-to-z-pinot-noir/100905"
+   ],
+   [
+    "2002 年四位俄勒冈酒圈的朋友创立；葡萄从全州各地收；名字意思；2014 年 5 月成为 B Corp",
+    "https://atozwineworks.com/our-story/"
+   ],
+   [
+    "首页说酒庄始于创始人的厨房",
+    "https://www.atozwineworks.com/"
+   ],
+   [
+    "BC 省 2012 年份 38.99 加元，750 毫升",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "2022 年俄勒冈黑皮诺 24,729 英亩，全州 44,487 英亩；黑皮诺酒标上写品种要占九成",
+    "https://en.wikipedia.org/wiki/Oregon_wine"
+   ],
+   [
+    "酸樱桃味按同类写的",
+    "同类"
+   ],
+   [
+    "默认年份 2024 是估的",
+    "估的"
+   ]
+  ]
+ },
+ {
+  "id": "w-erath-pinot-noir",
+  "seq": null,
+  "zh": "伊拉斯 黑皮诺",
+  "short": "伊拉斯黑皮诺",
+  "aka": [],
+  "name": "Erath Oregon Pinot Noir",
+  "maker": "Erath",
+  "mz": "伊拉斯酒庄",
+  "reg": "us-or",
+  "cls": "",
+  "rk": [],
+  "tier": "常见",
+  "gr": [
+   "黑皮诺"
+  ],
+  "abv": "13",
+  "lev": [
+   2.5,
+   2,
+   3,
+   2.5
+  ],
+  "kw": [
+   "红莓",
+   "李子",
+   "紫罗兰",
+   "焦糖"
+  ],
+  "depth": 2.5,
+  "shape": "burgundy",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2015,
+  "y1": 2023,
+  "type": "us-pinot",
+  "now": {
+   "p": 16.99,
+   "c": "USD",
+   "d": "2026-12-25",
+   "s": "ABC Fine Wine & Spirits（美国佛州连锁）",
+   "tx": 0,
+   "k": "建议零售价",
+   "u": "https://abcfws.com/erath-pinot-noir/474205"
+  },
+  "text": {
+   "one": "俄勒冈老酒庄的入门黑皮诺，13 度，莓子和紫罗兰味，顺口。",
+   "what": [
+    "酒庄从 1968 年做到现在。这款是它的门槛，标上只写 Oregon。往上有珍藏款，再往上是一块园子一瓶的。"
+   ],
+   "money": [
+    "ABC 的建议价 16.99 美元，没算税。标上多了 Reserve 或者园子名的，是自家另外几款，别照这个价去买。"
+   ],
+   "now": [
+    "官网在卖 2023 年份，那年俄勒冈收成好。现在就能喝，2028 到 2031 年更圆，最晚放到 2034 年。喝前进冰箱凉一会儿，莓子味更鲜。"
+   ],
+   "get": "酒庄官网在卖，美国连锁酒铺 ABC 也有。",
+   "nose": "一把莓子，夹着李子和紫罗兰，还有点焦糖甜香。",
+   "mouth": "滑，不厚，涩味淡得几乎不用管。",
+   "end": "莓子味轻轻收住，带一丝焦糖。",
+   "cmp": "喝惯张裕解百纳的，会觉得这瓶更轻、更不涩，酸倒一样。两瓶都有紫罗兰味，解百纳的青椒它没有。",
+   "land": [
+    "酒庄有几款酒出在邓迪山，那儿八成是一种红土，叫 Jory，不肥也不瘦，水走得快。山坡上夜里比谷底暖，少挨霜。这款入门的不限产地，全州的葡萄都能往里兑。"
+   ],
+   "food": [
+    [
+     "盐水鸭",
+     "鸭肉咸鲜，莓子味一搭，解腻。"
+    ],
+    [
+     "小鸡炖蘑菇",
+     "蘑菇香跟黑皮诺是老搭档，汤别太咸。"
+    ],
+    [
+     "叉烧",
+     "外头那层蜜，跟焦糖味接上了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-a-to-z-pinot-noir",
+     "同州同价，更酸更利，看你怕不怕酸"
+    ],
+    [
+     "w-drouhin-oregon-pinot-noir",
+     "勃艮第人在邓迪种的，细，贵一档"
+    ],
+    [
+     "w-meiomi-pinot-noir",
+     "加州的，更浓更甜熟，酒劲更大"
+    ]
+   ],
+   "label": [
+    [
+     "Erath",
+     "伊拉斯，是个姓，来自 Dick Erath"
+    ],
+    [
+     "Oregon",
+     "俄勒冈，葡萄可以来自全州"
+    ],
+    [
+     "Reserve",
+     "珍藏，自家高一档的，不是这款"
+    ],
+    [
+     "Willakia",
+     "园子名，写着它的是另一款黑皮诺"
+    ]
+   ],
+   "story": [
+    "酒标上的 Erath 是个人：Dick Erath。1997 年有本书写俄勒冈早年那批酿酒的人，直接把他的名字放进了书名。",
+    "酒庄把 1968 年当起点。邓迪山种葡萄，是从 1966 年 David Lett 开 Eyrie 酒庄算起的，只比它早两年。"
+   ],
+   "src": [
+    [
+     "伊拉斯官网（在售）",
+     "https://www.erath.com/product/2022-erath-oregon-pinot-noir/"
+    ],
+    [
+     "伊拉斯官网（来历）",
+     "https://www.erath.com/about/"
+    ],
+    [
+     "ABC（美国连锁酒铺）",
+     "https://abcfws.com/erath-pinot-noir/474205"
+    ],
+    [
+     "维基百科：邓迪山",
+     "https://en.wikipedia.org/wiki/Dundee_Hills_AVA"
+    ],
+    [
+     "维基百科：俄勒冈葡萄酒",
+     "https://en.wikipedia.org/wiki/Oregon_wine"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "750 毫升建议零售价 16.99 美元；13 度；浆果、李子、紫罗兰、淡淡焦糖，顺滑",
+    "https://abcfws.com/erath-pinot-noir/474205"
+   ],
+   [
+    "官网在售列表：2023 Oregon Pinot Noir、2024 Reserve、2023 Willakia；价格只有筛选档，没显示每款的价；产区筛选有 Dundee Hills（2022 那页已转到列表）",
+    "https://www.erath.com/product/2022-erath-oregon-pinot-noir/"
+   ],
+   [
+    "Since 1968",
+    "https://www.erath.com/about/"
+   ],
+   [
+    "Eyrie 1966 年由 David Lett 创立；Jory 土约占八成，中等肥力、排水好；夜里比谷底暖，霜少",
+    "https://en.wikipedia.org/wiki/Dundee_Hills_AVA"
+   ],
+   [
+    "1997 年的书《Boys Up North: Dick Erath and the Early Oregon Wine Makers》",
+    "https://en.wikipedia.org/wiki/Oregon_wine"
+   ],
+   [
+    "2023 年俄勒冈收成好，照队里的年份表",
+    "估的（年份.json）"
+   ],
+   [
+    "颜色、酸涩按俄勒冈黑皮诺同类写的",
+    "同类"
+   ]
+  ]
+ },
+ {
+  "id": "w-k-vintners-powerline-syrah",
+  "seq": null,
+  "zh": "K 酒庄 动力线 西拉",
+  "short": "K 动力线西拉",
+  "aka": [],
+  "name": "K Vintners Powerline Estate Syrah",
+  "maker": "K Vintners",
+  "mz": "K 酒庄",
+  "reg": "us-wa-wallawalla",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "西拉"
+  ],
+  "abv": "14–14.5",
+  "lev": [
+   4,
+   3.5,
+   3,
+   4
+  ],
+  "kw": [
+   "黑莓",
+   "李子",
+   "黑胡椒",
+   "甘草",
+   "烟熏肉"
+  ],
+  "depth": 4.5,
+  "shape": "burgundy",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2021,
+  "y0": 2014,
+  "y1": 2024,
+  "type": "washington",
+  "rel": {
+   "p": 45,
+   "c": "USD",
+   "v": 2014,
+   "d": "2017",
+   "u": "https://top100.winespectator.com/2017/wine/2-k/"
+  },
+  "text": {
+   "one": "华盛顿州瓦拉瓦拉的单一园西拉，带烟熏肉和黑胡椒味，产量很小。",
+   "what": [
+    "Powerline 是块园子的名字，就在瓦拉瓦拉城南边，海拔 1200 英尺，折合三百六十多米。2014 年份只做了 1319 箱，酿酒的是 Charles Smith。"
+   ],
+   "money": [
+    "2014 年份在 2017 年上市，定价 45 美元。",
+    "同是华盛顿州的圣密夕印第安井赤霞珠，酒庄官网才 20 美元。碰上报价，先看清是哪一年的，再看标上有没有 Powerline 这个词。"
+   ],
+   "now": [
+    "2021 年份已经能开，涩味还硬，先倒出来晾一会儿。2030 到 2035 年更顺，能放到 2041 年。要是碰上 2014 年份，酒刊当年只给到 2024 年，照这类酒的脾气，2028 年以前都还好喝。"
+   ],
+   "get": "2014 年份才一千来箱，国内不容易碰到。",
+   "nose": "像刚烤好的熏肉，边上摆了一碟黑莓，还有花香。",
+   "mouth": "李子、黑胡椒、甘草，涩味有劲，可是不扎。",
+   "end": "甘草和胡椒味留在舌根上，热乎乎的。",
+   "cmp": "吉佳乐的罗讷河谷红也有黑莓、黑胡椒、甘草。这瓶厚半档，涩半档，多出来的是那股烟熏肉味，单这一样就好认。",
+   "land": [
+    "园子以前是河床，满地鹅卵石，混着沙子和砾石，水一下就漏走。瓦拉瓦拉白天晒，夜里凉，一年下雨才 250 到 500 毫米，得靠浇水。"
+   ],
+   "food": [
+    [
+     "湖南腊肉炒蒜薹",
+     "腊肉的烟熏味，酒里自带一份。"
+    ],
+    [
+     "黑胡椒羊排",
+     "胡椒对胡椒，羊油有涩味来收。"
+    ],
+    [
+     "烧椒皮蛋",
+     "烟火气重，跟它的烤肉味搭得上。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-guigal-cotes-du-rhone",
+     "法国罗讷的，胡椒味一路，好买得多"
+    ],
+    [
+     "w-ste-michelle-indian-wells-cabernet",
+     "同是华盛顿州，赤霞珠，好找些"
+    ],
+    [
+     "w-yellow-tail-shiraz",
+     "也是西拉，软甜，几十块先试试口味"
+    ]
+   ],
+   "label": [
+    [
+     "Powerline",
+     "葡萄园名，字面是输电线"
+    ],
+    [
+     "Estate",
+     "用自家园子里的葡萄"
+    ],
+    [
+     "Syrah",
+     "西拉，跟澳洲写的 Shiraz 是同一种葡萄"
+    ],
+    [
+     "Walla Walla Valley",
+     "瓦拉瓦拉谷，跨着华盛顿、俄勒冈两个州"
+    ]
+   ],
+   "story": [
+    "Charles Smith 2012 年种下这 30 英亩。藤才两岁，2014 年结的果子就做出了这瓶，三年后排进了一本美国酒刊的年度名单。",
+    "瓦拉瓦拉 1984 年才划成法定产区，横跨华盛顿和俄勒冈两个州。2007 年数过一回，西拉占 16%。"
+   ],
+   "src": [
+    [
+     "《葡萄酒观察家》年度名单（2014 年份）",
+     "https://top100.winespectator.com/2017/wine/2-k/"
+    ],
+    [
+     "维基百科：瓦拉瓦拉谷",
+     "https://en.wikipedia.org/wiki/Walla_Walla_Valley_AVA"
+    ],
+    [
+     "圣密夕官网（印第安井的标价）",
+     "https://www.ste-michelle.com/chateau-ste-michelle/shop/all-wines/2022-indian-wells-cabernet-sauvignon/5637773834.p"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2014 年份 45 美元，1319 箱，酿酒师 Charles Smith；园子在瓦拉瓦拉城南，1200 英尺，30 英亩，2012 年种；老河床，鹅卵石、沙、砾石；烟熏烤肉、花香、黑莓、李子、胡椒、甘草；喝到 2024 年；2017 年名单第 2",
+    "https://top100.winespectator.com/2017/wine/2-k/"
+   ],
+   [
+    "白天热、夜里凉；年降水 10–20 英寸，要灌溉；1984 年 2 月成立；跨两州；2007 年西拉占 16%",
+    "https://en.wikipedia.org/wiki/Walla_Walla_Valley_AVA"
+   ],
+   [
+    "圣密夕印第安井赤霞珠 2022 年份 20 美元（队里已查好的）",
+    "https://www.ste-michelle.com/chateau-ste-michelle/shop/all-wines/2022-indian-wells-cabernet-sauvignon/5637773834.p"
+   ],
+   [
+    "BC 省没查到，酒庄官网打不开",
+    "没查到"
+   ],
+   [
+    "酒精度 14–14.5 是估的",
+    "估的"
+   ],
+   [
+    "1200 英尺约 366 米；10–20 英寸约 254–508 毫米",
+    "https://top100.winespectator.com/2017/wine/2-k/"
+   ]
+  ]
+ },
+ {
+  "id": "w-caymus-napa-cabernet",
+  "seq": null,
+  "zh": "佳慕 纳帕谷 赤霞珠",
+  "short": "佳慕纳帕",
+  "aka": [
+   "Caymus",
+   "佳慕 50 周年"
+  ],
+  "name": "Caymus Vineyards Napa Valley Cabernet Sauvignon",
+  "maker": "Caymus Vineyards",
+  "mz": "佳慕酒庄",
+  "reg": "us-napa",
+  "cls": "",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "赤霞珠"
+  ],
+  "abv": "14.6",
+  "lev": [
+   5,
+   3,
+   2.5,
+   4
+  ],
+  "kw": [
+   "可可",
+   "黑加仑",
+   "黑莓"
+  ],
+  "depth": 5,
+  "shape": "bordeaux",
+  "look": "nap",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 1990,
+  "y1": 2022,
+  "type": "napa",
+  "geo": [
+   38.469,
+   -122.399
+  ],
+  "now": {
+   "p": 111.99,
+   "v": 2022,
+   "c": "CAD",
+   "d": "2026-09",
+   "s": "加拿大 BC 省专卖",
+   "tx": 0,
+   "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+  },
+  "ps": [
+   {
+    "p": 84.99,
+    "c": "USD",
+    "d": "2026-12-25",
+    "s": "ABC Fine Wine & Spirits（美国佛州连锁）",
+    "tx": 0,
+    "ml": 1000,
+    "u": "https://abcfws.com/caymus-napa-valley-cabernet-sauvignon/259812"
+   },
+   {
+    "p": 138.99,
+    "v": 2022,
+    "ml": 1000,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "tx": 0,
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   },
+   {
+    "p": 37.99,
+    "c": "USD",
+    "d": "2026-12-25",
+    "s": "ABC Fine Wine & Spirits（美国佛州连锁）",
+    "tx": 0,
+    "ml": 375,
+    "u": "https://abcfws.com/caymus-napa-cabernet-sauvignon/259410"
+   }
+  ],
+  "text": {
+   "one": "又黑又熟的纳帕赤霞珠，可可味重，进口就软，不用等好多年。",
+   "what": [
+    "酒庄在纳帕谷中间的卢瑟福。纳帕赤霞珠多半要先放几年，它不走这条路：葡萄收得熟，涩味磨得软，颜色照样深得发黑。"
+   ],
+   "money": [
+    "加拿大 BC 省 2022 年份 750 毫升 111.99 加元。美国 ABC 标 84.99 美元，那是 1 升装，折成普通瓶约 64 美元。都没算税。",
+    "瓶上写 California 的是另一款，葡萄来自全加州，BC 省 79.99 加元。拿它当纳帕款卖的，要当心。"
+   ],
+   "now": [
+    "酒庄说一上市就能喝。照纳帕的一般脾气，2022 年份 2026 年才算到点，2030 到 2035 年涩味化开了更舒服，留到 2040 年也就到头了。"
+   ],
+   "get": "京东上有 2022 年份，写着 50 周年版，六瓶一箱。",
+   "nose": "可可粉、黑加仑，再来一把熟透的黑莓。",
+   "mouth": "浓，黏嘴，像化开的黑巧克力，涩味是软的。",
+   "end": "可可味拖得长，酒劲暖到嗓子眼。",
+   "cmp": "爱喝奔富 389 的多半也喜欢它：再厚半档，涩和酸都低半档。389 有椰子味和黑橄榄味，这瓶是可可。",
+   "land": [
+    "卢瑟福比南边的奥克维尔暖，雾也少，葡萄一年有 277 天能长，赤霞珠不愁熟不透。地里是砾石、壤土和沙，还混着火山来的土，水走得快。"
+   ],
+   "food": [
+    [
+     "红烧肉",
+     "肥肉、甜酱、浓酒，三样都不怕对方重。"
+    ],
+    [
+     "炭烤牛排",
+     "外头那层焦，跟可可味是一家的。"
+    ],
+    [
+     "黑巧克力蛋糕",
+     "别太甜的那种，可可碰可可。"
+    ],
+    [
+     "清炒时蔬（别配）",
+     "酒太重，菜一点味都剩不下。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-penfolds-389",
+     "澳洲的，也浓，涩一点，带椰子味"
+    ],
+    [
+     "w-silver-oak-napa",
+     "同在纳帕，瘦一点，桶香更重"
+    ],
+    [
+     "w-montes-alpha-cabernet",
+     "智利的，也又熟又滑，一百多块"
+    ]
+   ],
+   "label": [
+    [
+     "Napa Valley",
+     "纳帕谷。换成 California 就是便宜的那款"
+    ],
+    [
+     "Special Selection",
+     "特选，自家顶上那款，贵一倍多"
+    ],
+    [
+     "Cabernet Sauvignon",
+     "赤霞珠，自家也做仙粉黛，看清这一行"
+    ],
+    [
+     "1 Liter",
+     "1 升装，比价时先折成 750 毫升"
+    ]
+   ],
+   "story": [
+    "瓦格纳家从 1940 年代起就在这儿种葡萄，1972 年 Charles Wagner 才开了酒庄，现在管酿酒的是儿子 Chuck。",
+    "名字来自早年的一块封地 Rancho Caymus，再往上是当地瓦波人的村子 Kaimus。"
+   ],
+   "myth": [
+    [
+     "拿过两回年度酒的就是这瓶。",
+     "拿名次的是自家的 Special Selection，1984 和 1990 年份。这瓶是普通款，价钱差一倍多。"
+    ]
+   ],
+   "src": [
+    [
+     "佳慕官网",
+     "https://www.caymus.com/"
+    ],
+    [
+     "维基百科：佳慕酒庄",
+     "https://en.wikipedia.org/wiki/Caymus_Vineyards"
+    ],
+    [
+     "ABC（美国连锁酒铺，1 升装）",
+     "https://abcfws.com/caymus-napa-valley-cabernet-sauvignon/259812"
+    ],
+    [
+     "维基百科：卢瑟福",
+     "https://en.wikipedia.org/wiki/Rutherford_AVA"
+    ],
+    [
+     "京东（2022 年份）",
+     "https://www.jd.com/tupian/12259440cf5276d4e5467.html?sort_type=sort_good_desc&extAttrValue=expand_name,@211030::19133&electedExtAttrSet=19133,"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "BC 省 Napa 2022 年份 750 毫升 111.99 加元，1 升 138.99；California 2022 是 79.99；Special Selection 是 249.99",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "1 升 84.99 美元；14.6 度；可可、黑加仑、熟黑莓；没写年份",
+    "https://abcfws.com/caymus-napa-valley-cabernet-sauvignon/259812"
+   ],
+   [
+    "375 毫升 37.99 美元",
+    "https://abcfws.com/search.php?search_query=caymus+cabernet"
+   ],
+   [
+    "颜色深、浓，果子熟，上市就能喝，也能放；另有加州款",
+    "https://www.caymus.com/"
+   ],
+   [
+    "1972 年 Charles Wagner 创立；1940 年代起种葡萄；Chuck 2015 年起管酿酒；名字来自 Rancho Caymus 和 Kaimus；拿年度酒的是 1984、1990 年份 Special Selection；坐标",
+    "https://en.wikipedia.org/wiki/Caymus_Vineyards"
+   ],
+   [
+    "卢瑟福比奥克维尔暖、雾少，生长季约 277 天；砾石、壤土、沙，含火山沉积",
+    "https://en.wikipedia.org/wiki/Rutherford_AVA"
+   ],
+   [
+    "京东标题：50 周年版 2022 年份 750 毫升 6 瓶，没显示价",
+    "https://www.jd.com/tupian/12259440cf5276d4e5467.html?sort_type=sort_good_desc&extAttrValue=expand_name,@211030::19133&electedExtAttrSet=19133,"
+   ],
+   [
+    "能喝的年份按程序的纳帕类型写，酒庄只说上市就能喝",
+    "同类"
+   ]
+  ]
+ },
+ {
+  "id": "w-silver-oak-napa",
+  "seq": null,
+  "zh": "银色橡树 纳帕谷 赤霞珠",
+  "short": "银色橡树纳帕",
+  "aka": [
+   "银橡树"
+  ],
+  "name": "Silver Oak Napa Valley Cabernet Sauvignon",
+  "maker": "Silver Oak",
+  "mz": "银色橡树酒庄",
+  "reg": "us-napa",
+  "cls": "",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "赤霞珠"
+  ],
+  "abv": "14.5",
+  "lev": [
+   4,
+   3.5,
+   3,
+   4
+  ],
+  "kw": [
+   "樱桃",
+   "黑莓",
+   "草莓",
+   "黑胡椒",
+   "香草"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "nap",
+  "screw": 0,
+  "vin": 2019,
+  "y0": 1990,
+  "y1": 2019,
+  "type": "napa",
+  "geo": [
+   38.441,
+   -122.381
+  ],
+  "now": {
+   "p": 165,
+   "c": "USD",
+   "v": 2019,
+   "d": "2026-12-25",
+   "s": "酒庄官网",
+   "tx": 0,
+   "u": "https://www.silveroak.com/"
+  },
+  "ps": [
+   {
+    "p": 149.99,
+    "c": "USD",
+    "d": "2026-12-25",
+    "s": "ABC Fine Wine & Spirits（美国佛州连锁）",
+    "tx": 0,
+    "v": 2018,
+    "u": "https://abcfws.com/silver-oak-napa-valley-cabernet-sauvignon-2018/825655"
+   },
+   {
+    "p": 369.98,
+    "c": "USD",
+    "d": "2026-12-25",
+    "s": "ABC Fine Wine & Spirits（美国佛州连锁）",
+    "tx": 0,
+    "v": 2019,
+    "ml": 1500,
+    "u": "https://abcfws.com/silver-oak-napa-cabernet-sauvignon-2019/825003"
+   }
+  ],
+  "text": {
+   "one": "坚持用美国橡木桶的纳帕赤霞珠，一闻就是香草味。",
+   "what": [
+    "银色橡树靠赤霞珠立身，主要是两款：纳帕谷和亚历山大谷。这是纳帕谷那款，贵的那个。桶全用新的，待两年上下，装瓶后再放 20 个月左右才卖。"
+   ],
+   "money": [
+    "官网 2019 年份 165 美元，ABC 的 2018 年份 149.99，都没算税。同牌子的亚历山大谷便宜得多，官网 90，ABC 促销 67.99。",
+    "1.5 升大瓶 369.98 美元，比买两瓶普通装还贵，光为喝不用买它。"
+   ],
+   "now": [
+    "2019 年份在桶里、瓶里都待够了，现在开没问题。2029 到 2035 年味道更齐，2041 年前喝掉。开瓶后晾半个多钟头，木头味会让开一点。"
+   ],
+   "get": "京东上卖的是亚历山大谷那款。要这一款，标上认准 Napa Valley。",
+   "nose": "樱桃、草莓、香草，像刚打开一盒水果糖。",
+   "mouth": "黑莓、黑胡椒味，不甜，涩味稳，身子够厚。",
+   "end": "樱桃和香草一起留下，过一阵才散。",
+   "cmp": "靓茨伯的木头味像烤过的，带烟草；它的木头味是甜的，像香草冰淇淋。身子轻半档，涩少一档，不用等那么多年。",
+   "land": [
+    "酒庄在奥克维尔，早上和傍晚，海湾那边的风和雾会吹过来，天不会一直热着。地是平的，砾石多，水漏得快。"
+   ],
+   "food": [
+    [
+     "葱烧海参",
+     "葱油焦香，酱汁咸鲜，压得住它的桶香。"
+    ],
+    [
+     "煎羊排撒黑胡椒",
+     "酒里有黑胡椒，羊排上也撒一把。"
+    ],
+    [
+     "广式烧鹅",
+     "皮脆油多，涩味正好刮一刮。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-silver-oak-alexander-valley",
+     "自家亚历山大谷，官网 90 美元，便宜不少"
+    ],
+    [
+     "w-caymus-napa-cabernet",
+     "更黑更软，可可味，好懂"
+    ],
+    [
+     "w-jordan-cabernet",
+     "亚历山大谷的，清瘦些，配菜舒服"
+    ]
+   ],
+   "label": [
+    [
+     "Napa Valley",
+     "纳帕谷。写 Alexander Valley 的是便宜那款"
+    ],
+    [
+     "Cabernet Sauvignon",
+     "赤霞珠，这家的看家葡萄"
+    ],
+    [
+     "Silver Oak",
+     "银色橡树，牌子名"
+    ],
+    [
+     "Timeless",
+     "自家的红混酿，不是纯赤霞珠，更贵"
+    ]
+   ],
+   "story": [
+    "1972 年，Ray Duncan 和 Justin Meyer 合伙开张，只押赤霞珠一种。2015 年，酒庄索性把做桶的厂子也买了下来。",
+    "2006 年 2 月，奥克维尔的老谷仓着火烧掉了，两年多以后，2008 年 10 月才重新盖好。"
+   ],
+   "src": [
+    [
+     "银色橡树官网",
+     "https://www.silveroak.com/"
+    ],
+    [
+     "维基百科：银色橡树酒庄",
+     "https://en.wikipedia.org/wiki/Silver_Oak_Cellars"
+    ],
+    [
+     "ABC（美国连锁酒铺，2018 年份）",
+     "https://abcfws.com/silver-oak-napa-valley-cabernet-sauvignon-2018/825655"
+    ],
+    [
+     "维基百科：奥克维尔",
+     "https://en.wikipedia.org/wiki/Oakville_AVA"
+    ]
+   ],
+   "serve": {
+    "air": "开瓶后晾半个多小时"
+   }
+  },
+  "fact": [
+   [
+    "官网 2019 年份 750 毫升 165 美元；亚历山大谷 2022 年份 90 美元",
+    "https://www.silveroak.com/"
+   ],
+   [
+    "ABC 2018 年份 750 毫升 149.99 美元；14.5 度；草莓、黑胡椒、香草、樱桃、黑莓，很干",
+    "https://abcfws.com/silver-oak-napa-valley-cabernet-sauvignon-2018/825655"
+   ],
+   [
+    "ABC：2019 年份 1.5 升 369.98；亚历山大谷 750 毫升 67.99；Timeless 红混酿 209.99",
+    "https://abcfws.com/search.php?search_query=silver+oak"
+   ],
+   [
+    "1972 年 Ray Duncan 和 Justin Meyer 创立；美国橡木桶约 25 个月，纳帕谷款全用新桶、装瓶后再放约 20 个月；2015 年收购 A&K 制桶厂；2006 年 2 月火灾，2008 年 10 月重建完；坐标",
+    "https://en.wikipedia.org/wiki/Silver_Oak_Cellars"
+   ],
+   [
+    "早晚有从圣巴勃罗湾来的风和雾；地平，砾石土，排水好",
+    "https://en.wikipedia.org/wiki/Oakville_AVA"
+   ],
+   [
+    "京东只看到亚历山大谷款，没显示价",
+    "https://www.jd.com/tupian/12259440cf5276d4e5467.html?sort_type=sort_good_desc&extAttrValue=expand_name,@211030::19133&electedExtAttrSet=19133,"
+   ],
+   [
+    "14.5 是 2018 年份的；2019 年份单品页一直限流，没打开",
+    "没查到"
+   ]
+  ]
+ }
+]

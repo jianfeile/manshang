@@ -1,0 +1,2 @@
+import { readFileSync, writeFileSync } from 'fs'; import { build } from './qu.mjs';
+const H = new URL('.', import.meta.url).pathname, R = JSON.parse(readFileSync(H + 'regions.shi.json')), L = JSON.parse(readFileSync(H + 'land.json')); const t = performance.now(); const o = build(R, L, [], console.log); console.log(Object.keys(o.shapes).length, '块', JSON.stringify(o.shapes).length >> 10, 'KB', 'sil', JSON.stringify(o.sil).length >> 10, 'KB', Math.round(performance.now() - t), 'ms'); writeFileSync(H + 'out.shi.json', JSON.stringify(o));

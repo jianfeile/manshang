@@ -1,0 +1,212 @@
+[
+{
+"id": "w-jadot-clos-des-ursules",
+"seq": null,
+"zh": "路易亚都 乌苏勒园",
+"aka": [],
+"name": "Louis Jadot Beaune 1er Cru Clos des Ursules Monopole",
+"maker": "Maison Louis Jadot",
+"reg": "fr-bourgogne-beaune",
+"where": "法国 > 勃艮第 > 伯恩丘 > 伯恩",
+"grapes": [
+"黑皮诺"
+],
+"grapesFrom": "产区规定",
+"tier": "名庄",
+"cls": "一级园",
+"why": "路易亚都家传的独占一级园，价比名村一级园低不少。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": []
+},
+{
+"id": "w-bouchard-greves-enfant-jesus",
+"seq": null,
+"zh": "宝尚 圣婴园",
+"aka": [
+"耶稣圣婴"
+],
+"name": "Bouchard Père & Fils Beaune 1er Cru Grèves Vigne de l’Enfant Jésus",
+"maker": "Bouchard Père & Fils",
+"reg": "fr-bourgogne-beaune",
+"where": "法国 > 勃艮第 > 伯恩丘 > 伯恩",
+"grapes": [
+"黑皮诺"
+],
+"grapesFrom": "产区规定",
+"tier": "名庄",
+"cls": "一级园",
+"why": "伯恩最有名的一块一级园，名字也好记，国内叫“圣婴”。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": []
+},
+{
+"id": "w-courcel-pommard-rugiens",
+"seq": null,
+"zh": "库塞尔 波玛 鲁吉安",
+"aka": [],
+"name": "Domaine de Courcel Pommard 1er Cru Les Rugiens",
+"maker": "Domaine de Courcel",
+"reg": "fr-bourgogne-pommard",
+"where": "法国 > 勃艮第 > 伯恩丘 > 波玛",
+"grapes": [
+"黑皮诺"
+],
+"grapesFrom": "产区规定",
+"tier": "代表",
+"cls": "一级园",
+"why": "波玛在勃艮第里出名的结实，鲁吉安是村里最好的坡。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": []
+},
+{
+"id": "w-bouchard-volnay-caillerets",
+"seq": null,
+"zh": "宝尚 沃尔奈 卡耶雷",
+"aka": [
+"宝尚父子"
+],
+"name": "Bouchard Père & Fils Volnay 1er Cru Caillerets Ancienne Cuvée Carnot",
+"maker": "Bouchard Père & Fils",
+"reg": "fr-bourgogne-volnay",
+"where": "法国 > 勃艮第 > 伯恩丘 > 沃尔奈",
+"grapes": [
+"黑皮诺"
+],
+"grapesFrom": "网页",
+"tier": "代表",
+"cls": "一级园",
+"why": "沃尔奈细软一路的样板，1775 年就归这家了。",
+"band": "",
+"note": "“1775 年”是凭记忆写的，上网页前要查。",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": []
+},
+{
+"id": "w-drouhin-cote-de-beaune-villages",
+"seq": null,
+"zh": "杜鲁安 伯恩丘村庄",
+"aka": [],
+"name": "Joseph Drouhin Côte de Beaune-Villages",
+"maker": "Maison Joseph Drouhin",
+"reg": "fr-bourgogne-beaune-villages",
+"where": "法国 > 勃艮第 > 伯恩丘 > 伯恩丘村庄",
+"grapes": [
+"黑皮诺"
+],
+"grapesFrom": "产区规定",
+"tier": "常见",
+"cls": "村级",
+"why": "几个小村的葡萄合着酿，法国连锁酒铺常年有。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": []
+},
+{
+"id": "w-faiveley-mercurey-framboisiere",
+"seq": null,
+"zh": "法维莱 梅尔居雷 覆盆子园",
+"aka": [],
+"name": "Domaine Faiveley Mercurey La Framboisière Monopole",
+"maker": "Domaine Faiveley",
+"reg": "fr-bourgogne-mercurey",
+"where": "法国 > 勃艮第 > 夏隆内丘 > 梅尔居雷",
+"grapes": [
+"黑皮诺"
+],
+"grapesFrom": "产区规定",
+"tier": "代表",
+"cls": "村级",
+"why": "夏隆内丘的独占园，想喝有名有姓的勃艮第又不想掏名村价，看这种。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": []
+},
+{
+"id": "w-duboeuf-nouveau",
+"seq": null,
+"zh": "杜宝夫 博若莱新酒",
+"aka": [
+"薄若莱新酒"
+],
+"name": "Georges Duboeuf Beaujolais Nouveau",
+"maker": "Les Vins Georges Duboeuf",
+"reg": "fr-beaujolais-aoc",
+"where": "法国 > 博若莱 > 博若莱 AOC",
+"grapes": [
+"佳美"
+],
+"grapesFrom": "产区规定",
+"tier": "平价",
+"cls": "大区级",
+"why": "每年 11 月第三个星期四开卖的新酒，把它卖到全世界的就是这家。",
+"band": "eu5-15、cn100?",
+"note": "价：E.Leclerc 2026-12-25 标 7.45 欧（2026 年份）。",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": [
+"https://www.e.leclerc/cat/vins-du-beaujolais",
+"https://www.e.leclerc/cat/vins-rouges?page=3",
+"https://en.wikipedia.org/wiki/Georges_Duboeuf"
+]
+},
+{
+"id": "w-brun-lancien",
+"seq": null,
+"zh": "布伦 金土地 老藤博若莱",
+"aka": [],
+"name": "Jean-Paul Brun Terres Dorées L’Ancien Beaujolais",
+"maker": "Domaine des Terres Dorées",
+"reg": "fr-beaujolais-aoc",
+"where": "法国 > 博若莱 > 博若莱 AOC",
+"grapes": [
+"佳美"
+],
+"grapesFrom": "产区规定",
+"tier": "代表",
+"cls": "大区级",
+"why": "级别最低却是懂行人常推的一瓶，老藤、不加香味酵母。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": []
+},
+{
+"id": "w-jadot-combe-aux-jacques",
+"seq": null,
+"zh": "路易亚都 博若莱村庄",
+"aka": [
+"雅克谷"
+],
+"name": "Louis Jadot Beaujolais-Villages Combe aux Jacques",
+"maker": "Maison Louis Jadot",
+"reg": "fr-beaujolais-villages",
+"where": "法国 > 博若莱 > 博若莱村庄",
+"grapes": [
+"佳美"
+],
+"grapesFrom": "产区规定",
+"tier": "常见",
+"cls": "村庄级",
+"why": "路易亚都家卖得最广的一款便宜红，海外货架常客。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": []
+}
+]

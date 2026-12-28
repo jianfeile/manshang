@@ -1,0 +1,243 @@
+[
+ {
+  "id": "w-angerville-volnay",
+  "seq": null,
+  "zh": "安吉维尔侯爵 沃尔奈 公爵园",
+  "aka": [
+   "当杰维尔",
+   "昂热维尔"
+  ],
+  "name": "Domaine Marquis d’Angerville Volnay 1er Cru Clos des Ducs",
+  "maker": "Domaine Marquis d’Angerville",
+  "reg": "fr-bourgogne-volnay",
+  "where": "法国 > 勃艮第 > 伯恩丘 > 沃尔奈",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "名庄",
+  "cls": "一级园",
+  "why": "公爵园是它家独有，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-lafarge-volnay",
+  "seq": null,
+  "zh": "拉法吉 沃尔奈",
+  "aka": [
+   "拉法热"
+  ],
+  "name": "Domaine Michel Lafarge Volnay",
+  "maker": "Domaine Michel Lafarge",
+  "reg": "fr-bourgogne-volnay",
+  "where": "法国 > 勃艮第 > 伯恩丘 > 沃尔奈",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "名庄",
+  "cls": "村级",
+  "why": "老派沃尔奈",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-montille",
+  "seq": null,
+  "zh": "蒙蒂耶 沃尔奈 米当园",
+  "aka": [
+   "德蒙蒂"
+  ],
+  "name": "Domaine de Montille Volnay 1er Cru Les Mitans",
+  "maker": "Domaine de Montille",
+  "reg": "fr-bourgogne-volnay",
+  "where": "法国 > 勃艮第 > 伯恩丘 > 沃尔奈",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "纪录片《葡萄酒世界》里那位律师庄主，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-pousse-dor",
+  "seq": null,
+  "zh": "金芽庄 沃尔奈 布斯多园",
+  "aka": [
+   "普斯多"
+  ],
+  "name": "Domaine de la Pousse d’Or Volnay 1er Cru Clos de la Bousse d’Or Monopole",
+  "maker": "Domaine de la Pousse d’Or",
+  "reg": "fr-bourgogne-volnay",
+  "where": "法国 > 勃艮第 > 伯恩丘 > 沃尔奈",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "布斯多园是它家独有，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-comte-armand-epeneaux",
+  "seq": null,
+  "zh": "阿曼伯爵 埃佩诺园",
+  "aka": [
+   "阿尔芒伯爵"
+  ],
+  "name": "Domaine du Comte Armand Pommard 1er Cru Clos des Epeneaux Monopole",
+  "maker": "Domaine du Comte Armand",
+  "reg": "fr-bourgogne-pommard",
+  "where": "法国 > 勃艮第 > 伯恩丘 > 波玛",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "名庄",
+  "cls": "一级园",
+  "why": "五公顷多一整块全归它，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-chandon-briailles-pernand",
+  "seq": null,
+  "zh": "尚东-布里艾 佩尔南 韦热莱斯岛",
+  "aka": [
+   "香东布里亚"
+  ],
+  "name": "Domaine Chandon de Briailles Pernand-Vergelesses 1er Cru Île des Vergelesses Rouge",
+  "maker": "Domaine Chandon de Briailles",
+  "reg": "fr-bourgogne-pernand",
+  "where": "法国 > 勃艮第 > 伯恩丘 > 佩尔南-韦热莱斯",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "代表",
+  "cls": "一级园",
+  "why": "地图上这个村还没有酒",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-claire-naudin-ladoix",
+  "seq": null,
+  "zh": "克莱尔诺丹 拉都瓦 科尔维园",
+  "aka": [],
+  "name": "Claire Naudin Ladoix 1er Cru La Corvée Rouge",
+  "maker": "Domaine Naudin-Ferrand (Claire Naudin)",
+  "reg": "fr-bourgogne-ladoix",
+  "where": "法国 > 勃艮第 > 伯恩丘 > 拉都瓦",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "地图上这个村还没有酒",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-hubert-lignier-monthelie",
+  "seq": null,
+  "zh": "于贝尔 利涅 蒙蝶利 上村园",
+  "aka": [],
+  "name": "Domaine Hubert Lignier Monthelie 1er Cru Sur la Velle",
+  "maker": "Domaine Hubert Lignier",
+  "reg": "fr-bourgogne-monthelie",
+  "where": "法国 > 勃艮第 > 伯恩丘 > 蒙蝶利",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "地图上这个村还没有酒",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-comte-armand-auxey",
+  "seq": null,
+  "zh": "阿曼伯爵 欧克塞-迪雷斯",
+  "aka": [],
+  "name": "Domaine du Comte Armand Auxey-Duresses Rouge",
+  "maker": "Domaine du Comte Armand",
+  "reg": "fr-bourgogne-auxey",
+  "where": "法国 > 勃艮第 > 伯恩丘 > 欧克塞-迪雷斯",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "地图上这个村还没有酒",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-buisson-saint-romain",
+  "seq": null,
+  "zh": "布伊松 圣罗曼 岩下园",
+  "aka": [],
+  "name": "Domaine Henri & Gilles Buisson Saint-Romain Sous Roche Rouge",
+  "maker": "Domaine Henri & Gilles Buisson",
+  "reg": "fr-bourgogne-saint-romain",
+  "where": "法国 > 勃艮第 > 伯恩丘 > 圣罗曼",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "地图上这个村还没有酒",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-bachelet-monnot-maranges",
+  "seq": null,
+  "zh": "巴舍莱-莫诺 马朗日 弗西耶园",
+  "aka": [],
+  "name": "Domaine Bachelet-Monnot Maranges 1er Cru La Fussière Rouge",
+  "maker": "Domaine Bachelet-Monnot",
+  "reg": "fr-bourgogne-maranges",
+  "where": "法国 > 勃艮第 > 伯恩丘 > 马朗日",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "地图上这个村还没有酒",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-nicolas-potel-hautes-beaune",
+  "seq": null,
+  "zh": "尼古拉波特 上伯恩丘",
+  "aka": [],
+  "name": "Nicolas Potel Bourgogne Hautes-Côtes de Beaune Rouge",
+  "maker": "Maison Nicolas Potel",
+  "reg": "fr-bourgogne-hautes-beaune",
+  "where": "法国 > 勃艮第 > 上伯恩丘",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "地图上这一片还没有酒",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ }
+]

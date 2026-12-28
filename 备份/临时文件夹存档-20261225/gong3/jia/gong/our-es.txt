@@ -1,0 +1,101 @@
+O artadi-gain | Artadi Viñas de Gain <Bodegas y Viñedos Artadi>
+O mucho-mas-tinto | Mucho Más Tinto <Félix Solís>
+O melonera-payoya-negra | Payoya Negra <Finca La Melonera>
+O alto-moncayo-veraton | Alto Moncayo Veraton <Bodegas Alto Moncayo>
+O borsao-garnacha | Borsao Selección Joven <Bodegas Borsao>
+O atteca-garnacha | Atteca <Bodegas Ateca>
+O care-carinena | Care Cariñena Nativa <Bodegas Añadas>
+O enate-tempranillo | Enate Tempranillo
+O anima-negra-an2 | Ànima Negra ÀN/2
+O sta-manto-negro | Sta Manto Negro <Bodega Santa Catarina>
+O suertes-7-fuentes | Suertes del Marqués 7 Fuentes
+B sangre-de-toro | Torres Sangre de Toro Original <Familia Torres>
+O torres-gran-sangre-de-toro | Torres Sangre de Toro Reserva <Familia Torres>
+O perelada-5-finques | Perelada 5 Finques Reserva
+O capcanes-mas-donis | Mas Donís Negre <Celler de Capçanes>
+B torres-mas-la-plana | Torres Mas La Plana <Familia Torres>
+O palacios-lermita | Álvaro Palacios L’Ermita
+O palacios-camins-del-priorat | Álvaro Palacios Camins del Priorat
+O finca-dofi | Álvaro Palacios Finca Dofí
+B scala-dei-cartoixa | Scala Dei Cartoixa <Cellers de Scala Dei>
+O clos-erasmus-laurel | Clos i Terrasses Laurel <Clos i Terrasses（Clos Erasmus）>
+O clos-mogador | Clos Mogador
+N clos-obac | Clos de l’Obac <Costers del Siurana>
+O torres-salmos | Torres Salmos <Familia Torres>
+B torres-purgatori | Torres Purgatori <Familia Torres>
+O raimat-abadia | Raimat Abadia
+B laya-almansa | Laya <Bodegas Atalaya>
+N castillo-de-almansa-reserva | Castillo de Almansa Reserva <Bodegas Piqueras>
+O el-vinculo-crianza | El Vínculo Crianza
+O ponce-clos-lojen | Ponce Clos Lojen <Bodegas y Viñedos Ponce>
+O casa-albali | Casa Albali Tempranillo Shiraz <Félix Solís>
+O mano-a-mano-tempranillo | Mano a Mano <Bodegas Mano a Mano>
+O abadia-retuerta | Abadía Retuerta Selección Especial
+B petalos-del-bierzo | Pétalos del Bierzo <Descendientes de J. Palacios>
+O ultreia-saint-jacques | Ultreia Saint Jacques <Raúl Pérez Bodegas y Viñedos>
+O pegaso-zeta | Pegaso Zeta <Telmo Rodríguez>
+O cesar-principe | César Príncipe <Bodega César Príncipe>
+O aalto | Aalto <Aalto Bodegas y Viñedos>
+O tinto-pesquera | Tinto Pesquera Crianza <Alejandro Fernández Tinto Pesquera>
+O matarromera-crianza | Matarromera Crianza <Bodega Matarromera>
+O arzuaga-crianza | Arzuaga Crianza <Bodegas Arzuaga Navarro>
+O cepa-21 | Cepa 21 <Bodegas Cepa 21>
+O emilio-moro | Emilio Moro <Bodegas Emilio Moro>
+O perez-pascuas-pedrosa | Viña Pedrosa Crianza <Bodegas Hnos. Pérez Pascuas>
+O protos-roble | Protos Roble <Bodegas Protos>
+O carmelo-rodero | Carmelo Rodero Crianza <Bodegas Rodero>
+B vega-sicilia-unico | Vega Sicilia Único <Bodegas Vega Sicilia>
+B alion | Alión <Bodegas y Viñedos Alión (Vega Sicilia)>
+O cune-ribera | Cune Ribera del Duero Reserva <CVNE>
+O pingus | Pingus <Dominio de Pingus>
+O hacienda-monasterio | Hacienda Monasterio
+O pago-capellanes | Pago de los Capellanes Crianza
+O torres-celeste-crianza | Celeste Crianza <Pago del Cielo (Familia Torres)>
+O numanthia | Numanthia <Bodega Numanthia>
+B pintia | Pintia <Bodegas y Viñedos Pintia (Vega Sicilia)>
+O san-roman-toro | San Román <San Román Bodegas y Viñedos>
+O mauro | Mauro <Bodegas Mauro>
+O habla-del-silencio | Habla del Silencio <Bodegas Habla>
+O lar-de-barros-crianza | Lar de Barros Crianza <Bodegas Valdeorite>
+O guimaro-tinto | Guímaro Tinto
+O gaba-do-xil-mencia | Gaba do Xil Mencía <Telmo Rodríguez>
+O comando-g-bruja | Comando G La Bruja de Rozas
+O la-del-terreno-bullas | La del Terreno
+O el-nido-clio | Bodegas El Nido Clio
+O juan-gil-plata | Juan Gil Etiqueta Plata <Bodegas Juan Gil>
+B castillo-de-madax-jumilla | Castillo de Madax Jumilla Red Blend
+O casa-castillo | Casa Castillo Monastrell <Propiedad Vitícola Casa Castillo>
+O castano-monastrell | Castaño Monastrell Ecológico <Bodegas Castaño>
+O santa-cruz-de-artazu | Santa Cruz de Artazu <Artazu (Artadi)>
+O chivite-gran-feudo | Gran Feudo Reserva <Bodegas Gran Feudo>
+O lan-crianza | LAN Crianza <Bodegas LAN>
+B campo-viejo-tempranillo | Campo Viejo Rioja Tempranillo
+O el-coto-crianza | El Coto Crianza <El Coto de Rioja>
+O baigorri | Baigorri Crianza <Bodegas Baigorri>
+B faustino-i | Faustino I Gran Reserva <Bodegas Faustino>
+O faustino-vii | Faustino VII <Bodegas Faustino>
+O remirez-ganuza | Remírez de Ganuza Reserva <Bodegas Fernando Remírez de Ganuza>
+O luis-canas | Luis Cañas Crianza <Bodegas Luis Cañas>
+O ysios | Ysios Grano a Grano <Bodegas Ysios>
+O remelluri-reserva | La Granja Nuestra Señora de Remelluri Reserva
+B riscal-reserva | Marqués de Riscal Reserva
+O contino-reserva | Contino Reserva <Viñedos del Contino>
+O predicador | Predicador <Bodega Contador>
+B beronia-reserva | Beronia Reserva <Bodegas Beronia>
+O marques-vargas | Marqués de Vargas Reserva <Bodegas Marqués de Vargas>
+B muga-reserva | Muga Reserva <Bodegas Muga>
+O ramon-bilbao-crianza | Ramón Bilbao Crianza <Bodegas Ramón Bilbao>
+O roda-reserva | Roda Reserva <Bodegas Roda>
+B cvne-imperial | CVNE Imperial Gran Reserva
+O cvne-cune-reserva | Cune Reserva <CVNE>
+O allende | Finca Allende Tinto
+O la-rioja-alta-904 | La Rioja Alta Gran Reserva 904
+B marques-de-caceres-crianza | Marqués de Cáceres Crianza
+B castillo-ygay | Marqués de Murrieta Castillo Ygay Gran Reserva Especial
+O lopez-de-heredia-tondonia | R. López de Heredia Viña Tondonia Reserva
+O san-vicente | San Vicente <Señorío de San Vicente>
+O montesa | Palacios Remondo La Montesa <Bodegas Palacios Remondo>
+O aolan-xiaohongmao | Torre Oria
+O el-seque-alicante | El Sequé <Bodegas y Viñedos El Sequé>
+O finca-terrerazo | Mustiguillo Finca Terrerazo <Bodega Mustiguillo>
+O sericis-bobal | Sericis Cepas Viejas Bobal <Bodegas Murviedro>

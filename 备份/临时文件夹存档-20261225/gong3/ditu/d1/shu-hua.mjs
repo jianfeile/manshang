@@ -1,0 +1,6 @@
+/* 一帧里每次描线、填色各有多少个点：node shu-hua.mjs <副本> <地方,…> */
+import { ui } from '../../../../../最终方案/工具/逐瓶复查/公用.mjs';
+const [, , d, ids = 'us'] = process.argv;
+const code = id => `const z=1;const w8=t=>new Promise(r=>setTimeout(r,t));scrollTo(0,0);APP.go('${id === 'w' ? '' : id}',{now:true,force:true});await w8(1300);MAP.spin(0);const P=CanvasRenderingContext2D.prototype,K={};let m=0,l=0;const L=[];
+for(const k of ['moveTo','lineTo','beginPath','stroke','fill','clip'])K[k]=P[k];P.moveTo=function(...a){m++;return K.moveTo.apply(this,a)};P.lineTo=function(...a){l++;return K.lineTo.apply(this,a)};P.beginPath=function(){m=l=0;return K.beginPath.call(this)};P.stroke=function(...a){if(m+l>60)L.push('描'+this.lineWidth.toFixed(1)+':'+m+'/'+l);return K.stroke.apply(this,a)};P.fill=function(...a){if(m+l>60)L.push('填:'+m+'/'+l);return K.fill.apply(this,a)};P.clip=function(...a){if(m+l>60)L.push('裁:'+m+'/'+l);return K.clip.apply(this,a)};MAP.draw();for(const k in K)P[k]=K[k];return ['${id}',+MAP.V.k.toFixed(1),L.join(' ')]`;
+const r = await ui({ w: 386, h: 492, dpr: 2, mobile: true, url: `/dev/out/${d}/index.html`, timeout: 250000, steps: [{ wait: 2600 }, ...ids.split(',').map(i => ({ ev: code(i) }))] }); for (const x of r.out.slice(1)) console.log(d, JSON.stringify(x.ev ?? x).slice(0, 700));

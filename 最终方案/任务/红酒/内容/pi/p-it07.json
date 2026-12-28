@@ -1,0 +1,198 @@
+[
+{
+"id": "w-ornellaia",
+"seq": null,
+"zh": "奥纳亚",
+"aka": [
+"奥内拉雅"
+],
+"name": "Ornellaia",
+"maker": "Ornellaia (Frescobaldi)",
+"reg": "it-toscana-bolgheri",
+"where": "意大利 > 托斯卡纳 > 保格利",
+"grapes": [
+"赤霞珠",
+"梅洛",
+"品丽珠",
+"小维多"
+],
+"grapesFrom": "记忆",
+"tier": "名庄",
+"cls": "DOC",
+"why": "保格利的门面之一；2026 年“全球最受敬佩”第 16 名。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": [
+"https://en.wikipedia.org/wiki/Super_Tuscan",
+"https://winenews.it/?p=586228"
+]
+},
+{
+"id": "w-le-pupille-morellino",
+"seq": null,
+"zh": "乐普比勒 莫雷利诺",
+"aka": [],
+"name": "Fattoria Le Pupille Morellino di Scansano",
+"maker": "Fattoria Le Pupille",
+"reg": "it-toscana-morellino",
+"where": "意大利 > 托斯卡纳 > 斯坎萨诺-莫雷利诺",
+"grapes": [
+"桑娇维塞"
+],
+"grapesFrom": "产区规定",
+"tier": "代表",
+"cls": "DOCG",
+"why": "托斯卡纳靠海的桑娇维塞，更熟更软，好早喝。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": []
+},
+{
+"id": "w-lungarotti-rubesco-monticchio",
+"seq": null,
+"zh": "露加罗迪 蒙蒂奇奥园",
+"aka": [],
+"name": "Lungarotti Rubesco Vigna Monticchio Torgiano Rosso Riserva",
+"maker": "Lungarotti",
+"reg": "it-umbria-torgiano",
+"where": "意大利 > 翁布里亚 > 托尔吉亚诺珍藏红",
+"grapes": [
+"桑娇维塞"
+],
+"grapesFrom": "记忆",
+"tier": "代表",
+"cls": "DOCG",
+"why": "翁布里亚的老字号，这个小产区几乎就是它一家撑起来的。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.vinello.eu/lungarotti"
+]
+},
+{
+"id": "w-emidio-pepe-montepulciano",
+"seq": null,
+"zh": "埃米迪奥佩佩 阿布鲁佐蒙特布查诺",
+"aka": [],
+"name": "Emidio Pepe Montepulciano d’Abruzzo",
+"maker": "Emidio Pepe",
+"reg": "it-abruzzo-montepulciano",
+"where": "意大利 > 阿布鲁佐 > 阿布鲁佐-蒙特布查诺",
+"grapes": [
+"蒙特布查诺"
+],
+"grapesFrom": "网页",
+"tier": "名庄",
+"cls": "DOC",
+"why": "把便宜货做成能放几十年的酒，阿布鲁佐绕不开的一家。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": [
+"https://en.wikipedia.org/wiki/Montepulciano_d%27Abruzzo"
+]
+},
+{
+"id": "w-zonin-montepulciano-dabruzzo",
+"seq": null,
+"zh": "卓林 阿布鲁佐蒙特布查诺",
+"aka": [],
+"name": "Zonin Montepulciano d’Abruzzo",
+"maker": "Zonin 1821",
+"reg": "it-abruzzo-montepulciano",
+"where": "意大利 > 阿布鲁佐 > 阿布鲁佐-蒙特布查诺",
+"grapes": [
+"蒙特布查诺"
+],
+"grapesFrom": "网页",
+"tier": "平价",
+"cls": "DOC",
+"why": "德国网店 6.78 欧，意大利便宜红里最不会出错的一类。",
+"band": "eu5-15、cn100?",
+"note": "",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": [
+"https://www.vinello.eu/zonin"
+]
+},
+{
+"id": "w-mastroberardino-radici-taurasi",
+"seq": null,
+"zh": "马斯特罗贝拉迪诺 根源 图拉西",
+"aka": [],
+"name": "Mastroberardino Radici Taurasi",
+"maker": "Mastroberardino",
+"reg": "it-campania-taurasi",
+"where": "意大利 > 坎帕尼亚 > 图拉西",
+"grapes": [
+"艾格尼科"
+],
+"grapesFrom": "网页",
+"tier": "名庄",
+"cls": "DOCG",
+"why": "南方的“巴罗洛”，艾格尼科这种葡萄靠它保下来的。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://en.wikipedia.org/wiki/Mastroberardino"
+]
+},
+{
+"id": "w-feudi-san-gregorio-rubrato",
+"seq": null,
+"zh": "圣格雷戈里奥 鲁布拉托 艾格尼科",
+"aka": [],
+"name": "Feudi di San Gregorio Rubrato Aglianico",
+"maker": "Feudi di San Gregorio",
+"reg": "it-campania-irpinia",
+"where": "意大利 > 坎帕尼亚 > 伊尔皮尼亚",
+"grapes": [
+"艾格尼科"
+],
+"grapesFrom": "网页",
+"tier": "平价",
+"cls": "DOC",
+"why": "十欧出头尝到艾格尼科，德国网店 10.98 欧。",
+"band": "eu5-15",
+"note": "网页没写产区级别，伊尔皮尼亚和 DOC 是凭记忆。",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.vinello.eu/feudi-di-san-gregorio"
+]
+},
+{
+"id": "w-doppio-passo-primitivo",
+"seq": null,
+"zh": "双步 普里米蒂沃",
+"aka": [],
+"name": "Doppio Passo Primitivo Puglia",
+"maker": "Casa Vinicola Botter",
+"reg": "it-puglia",
+"where": "意大利 > 普利亚",
+"grapes": [
+"普里米蒂沃"
+],
+"grapesFrom": "网页",
+"tier": "平价",
+"cls": "IGT",
+"why": "德国人最熟的便宜南意红，甜熟、不涩，德国网店 8.68 欧。",
+"band": "eu5-15、cn100?",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.vinello.eu/doppio-passo"
+]
+}
+]

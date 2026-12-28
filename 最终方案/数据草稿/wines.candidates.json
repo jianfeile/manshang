@@ -1,0 +1,5006 @@
+[
+  {
+    "seq": 1,
+    "group": "名庄和分级代表",
+    "zh": "拉菲古堡",
+    "zhAlias": null,
+    "name": "Château Lafite Rothschild",
+    "nameNote": null,
+    "country": "法国",
+    "region": "波尔多",
+    "subregion": "波亚克",
+    "regionNote": null,
+    "classSystem": "1855 梅多克列级",
+    "classLevel": "一级",
+    "classTags": [],
+    "classNote": null,
+    "otherClass": [],
+    "rankings": [],
+    "grapes": [
+      "赤霞珠",
+      "梅洛",
+      "品丽珠",
+      "小维多"
+    ],
+    "grapesNote": null,
+    "type": "红",
+    "body": "重",
+    "tannin": "高",
+    "acid": "中高",
+    "sweet": null,
+    "abv": 13,
+    "priceTier": "E",
+    "bottleShape": "波尔多瓶",
+    "bottleShapeNote": null,
+    "labelNotes": "波尔多瓶；米白标上一幅细线铜版画（庄园和人物），字小而密",
+    "sources": [
+      {
+        "title": "维基",
+        "url": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Lafite_Rothschild"
+      }
+    ],
+    "status": "未单独标注",
+    "flagged": [],
+    "issues": [
+      "品种比例取自维基百科、多为园内种植比例（红酒候选.md · 先看这几条 2、还没核实），上线前换成酒庄官网数字",
+      "细线铜版画缩到酒柜尺寸会糊，只能抓大形（05 稿 · 瓶型与材质需求）"
+    ],
+    "checkedThisRound": [],
+    "raw": {
+      "line": 22,
+      "zh": "拉菲古堡",
+      "name": "Château Lafite Rothschild",
+      "region": "法国 / 波尔多·波亚克",
+      "classification": "1855 列级 一级",
+      "grapes": "赤霞珠为主配梅洛（园内约 70% / 25%，另有少量品丽珠、小维多）",
+      "abv": "13",
+      "priceTier": "E"
+    },
+    "suggested": {
+      "world": "旧世界",
+      "filterRegion": "波尔多",
+      "bordeauxBank": "左岸",
+      "classGroup": "酒庄分级",
+      "mainGrape": "赤霞珠",
+      "mainGrapeNote": null,
+      "blend": "混酿",
+      "bodyBin": "重",
+      "tanninBin": "高",
+      "acidBin": "中高",
+      "abvBin": "13% 及以下",
+      "priceTierLow": "E",
+      "bottlePreset": "波尔多瓶",
+      "capPreset": "锡箔帽＋软木塞（暂定，颜色待照片）",
+      "batch": 1,
+      "firstSample": true
+    }
+  },
+  {
+    "seq": 2,
+    "group": "名庄和分级代表",
+    "zh": "拉图",
+    "zhAlias": null,
+    "name": "Château Latour",
+    "nameNote": null,
+    "country": "法国",
+    "region": "波尔多",
+    "subregion": "波亚克",
+    "regionNote": null,
+    "classSystem": "1855 梅多克列级",
+    "classLevel": "一级",
+    "classTags": [],
+    "classNote": null,
+    "otherClass": [],
+    "rankings": [],
+    "grapes": [
+      "赤霞珠",
+      "梅洛"
+    ],
+    "grapesNote": null,
+    "type": "红",
+    "body": "重",
+    "tannin": "高",
+    "acid": "中高",
+    "sweet": null,
+    "abv": 13.5,
+    "priceTier": "E",
+    "bottleShape": "波尔多瓶",
+    "bottleShapeNote": null,
+    "labelNotes": "波尔多瓶；白标正中一座圆塔、塔顶蹲一头狮子，红字和金字（凭印象）",
+    "sources": [
+      {
+        "title": "维基",
+        "url": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Latour"
+      }
+    ],
+    "status": "待核",
+    "flagged": [
+      "labelNotes（凭印象）"
+    ],
+    "issues": [
+      "酒标是凭印象写的，建模前对真瓶照片",
+      "品种比例取自维基百科、多为园内种植比例（红酒候选.md · 先看这几条 2、还没核实），上线前换成酒庄官网数字"
+    ],
+    "checkedThisRound": [],
+    "raw": {
+      "line": 23,
+      "zh": "拉图",
+      "name": "Château Latour",
+      "region": "法国 / 波尔多·波亚克",
+      "classification": "1855 列级 一级",
+      "grapes": "赤霞珠约 80%，梅洛约 18%",
+      "abv": "13.5",
+      "priceTier": "E"
+    },
+    "suggested": {
+      "world": "旧世界",
+      "filterRegion": "波尔多",
+      "bordeauxBank": "左岸",
+      "classGroup": "酒庄分级",
+      "mainGrape": "赤霞珠",
+      "mainGrapeNote": null,
+      "blend": "混酿",
+      "bodyBin": "重",
+      "tanninBin": "高",
+      "acidBin": "中高",
+      "abvBin": "13.5–14.4%",
+      "priceTierLow": "E",
+      "bottlePreset": "波尔多瓶",
+      "capPreset": "锡箔帽＋软木塞（暂定，颜色待照片）",
+      "batch": 1,
+      "firstSample": false
+    }
+  },
+  {
+    "seq": 3,
+    "group": "名庄和分级代表",
+    "zh": "玛歌",
+    "zhAlias": null,
+    "name": "Château Margaux",
+    "nameNote": null,
+    "country": "法国",
+    "region": "波尔多",
+    "subregion": "玛歌",
+    "regionNote": null,
+    "classSystem": "1855 梅多克列级",
+    "classLevel": "一级",
+    "classTags": [],
+    "classNote": null,
+    "otherClass": [],
+    "rankings": [],
+    "grapes": [
+      "赤霞珠",
+      "梅洛"
+    ],
+    "grapesNote": null,
+    "type": "红",
+    "body": "中偏重",
+    "tannin": "中高",
+    "acid": "中高",
+    "sweet": null,
+    "abv": 13,
+    "priceTier": "E",
+    "bottleShape": "波尔多瓶",
+    "bottleShapeNote": null,
+    "labelNotes": "波尔多瓶；米白标上一栋带柱廊的城堡正面像，金色细边（凭印象）",
+    "sources": [
+      {
+        "title": "维基",
+        "url": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Margaux"
+      }
+    ],
+    "status": "待核",
+    "flagged": [
+      "labelNotes（凭印象）"
+    ],
+    "issues": [
+      "酒标是凭印象写的，建模前对真瓶照片",
+      "品种比例取自维基百科、多为园内种植比例（红酒候选.md · 先看这几条 2、还没核实），上线前换成酒庄官网数字"
+    ],
+    "checkedThisRound": [],
+    "raw": {
+      "line": 24,
+      "zh": "玛歌",
+      "name": "Château Margaux",
+      "region": "法国 / 波尔多·玛歌",
+      "classification": "1855 列级 一级",
+      "grapes": "赤霞珠约 75%，梅洛约 20%",
+      "abv": "13",
+      "priceTier": "E"
+    },
+    "suggested": {
+      "world": "旧世界",
+      "filterRegion": "波尔多",
+      "bordeauxBank": "左岸",
+      "classGroup": "酒庄分级",
+      "mainGrape": "赤霞珠",
+      "mainGrapeNote": null,
+      "blend": "混酿",
+      "bodyBin": "中偏重",
+      "tanninBin": "中高",
+      "acidBin": "中高",
+      "abvBin": "13% 及以下",
+      "priceTierLow": "E",
+      "bottlePreset": "波尔多瓶",
+      "capPreset": "锡箔帽＋软木塞（暂定，颜色待照片）",
+      "batch": 1,
+      "firstSample": false
+    }
+  },
+  {
+    "seq": 4,
+    "group": "名庄和分级代表",
+    "zh": "木桐",
+    "zhAlias": null,
+    "name": "Château Mouton Rothschild",
+    "nameNote": null,
+    "country": "法国",
+    "region": "波尔多",
+    "subregion": "波亚克",
+    "regionNote": null,
+    "classSystem": "1855 梅多克列级",
+    "classLevel": "一级",
+    "classTags": [],
+    "classNote": "1973 年从二级升上来，名单上唯一一次升级",
+    "otherClass": [],
+    "rankings": [],
+    "grapes": [
+      "赤霞珠",
+      "梅洛",
+      "品丽珠",
+      "小维多"
+    ],
+    "grapesNote": null,
+    "type": "红",
+    "body": "重",
+    "tannin": "高",
+    "acid": "中高",
+    "sweet": null,
+    "abv": 13,
+    "priceTier": "E",
+    "bottleShape": "波尔多瓶",
+    "bottleShapeNote": null,
+    "labelNotes": "波尔多瓶；酒标上半截每年换一位艺术家的画（1945 年份起），下半截是固定的字；自己另画一幅，不照搬任何一年",
+    "sources": [
+      {
+        "title": "维基",
+        "url": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Mouton_Rothschild"
+      }
+    ],
+    "status": "未单独标注",
+    "flagged": [],
+    "issues": [
+      "酒标上半截每年换一位艺术家的画，原稿要求自己另画一幅、不照搬任何一年",
+      "品种比例取自维基百科、多为园内种植比例（红酒候选.md · 先看这几条 2、还没核实），上线前换成酒庄官网数字"
+    ],
+    "checkedThisRound": [],
+    "raw": {
+      "line": 25,
+      "zh": "木桐",
+      "name": "Château Mouton Rothschild",
+      "region": "法国 / 波尔多·波亚克",
+      "classification": "1855 列级 一级（1973 年从二级升上来，名单上唯一一次升级）",
+      "grapes": "赤霞珠 81%，梅洛 15%，品丽珠 3%，小维多 1%",
+      "abv": "13",
+      "priceTier": "E"
+    },
+    "suggested": {
+      "world": "旧世界",
+      "filterRegion": "波尔多",
+      "bordeauxBank": "左岸",
+      "classGroup": "酒庄分级",
+      "mainGrape": "赤霞珠",
+      "mainGrapeNote": null,
+      "blend": "混酿",
+      "bodyBin": "重",
+      "tanninBin": "高",
+      "acidBin": "中高",
+      "abvBin": "13% 及以下",
+      "priceTierLow": "E",
+      "bottlePreset": "波尔多瓶",
+      "capPreset": "锡箔帽＋软木塞（暂定，颜色待照片）",
+      "batch": 1,
+      "firstSample": false
+    }
+  },
+  {
+    "seq": 5,
+    "group": "名庄和分级代表",
+    "zh": "侯伯王",
+    "zhAlias": null,
+    "name": "Château Haut-Brion",
+    "nameNote": null,
+    "country": "法国",
+    "region": "波尔多",
+    "subregion": "佩萨克-雷奥良",
+    "regionNote": null,
+    "classSystem": "1855 梅多克列级",
+    "classLevel": "一级",
+    "classTags": [],
+    "classNote": null,
+    "otherClass": [
+      {
+        "system": "格拉夫列级",
+        "level": "列级（不分档）"
+      }
+    ],
+    "rankings": [],
+    "grapes": [
+      "梅洛",
+      "赤霞珠",
+      "品丽珠"
+    ],
+    "grapesNote": null,
+    "type": "红",
+    "body": "中偏重",
+    "tannin": "中高",
+    "acid": "中高",
+    "sweet": null,
+    "abv": 14,
+    "priceTier": "E",
+    "bottleShape": "其他",
+    "bottleShapeNote": "红酒候选.md 原话：不是标准波尔多瓶，溜肩、仿老式醒酒瓶的瓶形；这里归为“其他”",
+    "labelNotes": "不是标准波尔多瓶：溜肩、仿老式醒酒瓶的瓶形（1958 年份起用）；肩上有没有玻璃凸徽待核",
+    "sources": [
+      {
+        "title": "维基",
+        "url": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Haut-Brion"
+      }
+    ],
+    "status": "待核",
+    "flagged": [
+      "labelNotes（待核）"
+    ],
+    "issues": [
+      "瓶形特殊：仿老式醒酒瓶的溜肩瓶（1958 年份起用）；肩上有没有玻璃凸徽，红酒候选.md 标待核，05 稿 · 瓶型与材质需求却说侯伯王有瓶肩凸徽，两稿不一致，以照片为准",
+      "原稿这一格只写了瓶形，没写酒标长什么样",
+      "同时在 1855 列级和格拉夫列级两个体系里，筛选时两边都要能搜到",
+      "梅洛约 45%、赤霞珠约 44%，几乎各半，按“第一品种”归类会归到梅洛，需人工确认",
+      "品种比例取自维基百科、多为园内种植比例（红酒候选.md · 先看这几条 2、还没核实），上线前换成酒庄官网数字"
+    ],
+    "checkedThisRound": [],
+    "raw": {
+      "line": 26,
+      "zh": "侯伯王",
+      "name": "Château Haut-Brion",
+      "region": "法国 / 波尔多·佩萨克-雷奥良",
+      "classification": "1855 列级 一级；同时在格拉夫列级名单里",
+      "grapes": "梅洛约 45%，赤霞珠约 44%，品丽珠约 10%",
+      "abv": "14",
+      "priceTier": "E"
+    },
+    "suggested": {
+      "world": "旧世界",
+      "filterRegion": "波尔多",
+      "bordeauxBank": "左岸",
+      "classGroup": "酒庄分级",
+      "mainGrape": "梅洛",
+      "mainGrapeNote": "梅洛约 45% 对赤霞珠约 44%，几乎并列",
+      "blend": "混酿",
+      "bodyBin": "中偏重",
+      "tanninBin": "中高",
+      "acidBin": "中高",
+      "abvBin": "13.5–14.4%",
+      "priceTierLow": "E",
+      "bottlePreset": "特殊：仿老式醒酒瓶的溜肩瓶",
+      "capPreset": "锡箔帽＋软木塞（暂定，颜色待照片）",
+      "batch": 3,
+      "firstSample": false
+    }
+  },
+  {
+    "seq": 6,
+    "group": "名庄和分级代表",
+    "zh": "爱士图尔",
+    "zhAlias": null,
+    "name": "Château Cos d'Estournel",
+    "nameNote": null,
+    "country": "法国",
+    "region": "波尔多",
+    "subregion": "圣埃斯泰夫",
+    "regionNote": null,
+    "classSystem": "1855 梅多克列级",
+    "classLevel": "二级",
+    "classTags": [],
+    "classNote": null,
+    "otherClass": [],
+    "rankings": [],
+    "grapes": [
+      "赤霞珠",
+      "梅洛"
+    ],
+    "grapesNote": null,
+    "type": "红",
+    "body": "重",
+    "tannin": "高",
+    "acid": "中高",
+    "sweet": null,
+    "abv": 13.5,
+    "priceTier": "D",
+    "bottleShape": "波尔多瓶",
+    "bottleShapeNote": null,
+    "labelNotes": "波尔多瓶；米白标上是酒库带东方小塔的立面版画（凭印象，待核）",
+    "sources": [
+      {
+        "title": "维基",
+        "url": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Cos_d%27Estournel"
+      }
+    ],
+    "status": "待核",
+    "flagged": [
+      "labelNotes（凭印象、待核）"
+    ],
+    "issues": [
+      "酒标凭印象、待核",
+      "品种比例取自维基百科、多为园内种植比例（红酒候选.md · 先看这几条 2、还没核实），上线前换成酒庄官网数字"
+    ],
+    "checkedThisRound": [],
+    "raw": {
+      "line": 27,
+      "zh": "爱士图尔",
+      "name": "Château Cos d'Estournel",
+      "region": "法国 / 波尔多·圣埃斯泰夫",
+      "classification": "1855 列级 二级",
+      "grapes": "赤霞珠约 60%，梅洛约 40%",
+      "abv": "13.5",
+      "priceTier": "D"
+    },
+    "suggested": {
+      "world": "旧世界",
+      "filterRegion": "波尔多",
+      "bordeauxBank": "左岸",
+      "classGroup": "酒庄分级",
+      "mainGrape": "赤霞珠",
+      "mainGrapeNote": null,
+      "blend": "混酿",
+      "bodyBin": "重",
+      "tanninBin": "高",
+      "acidBin": "中高",
+      "abvBin": "13.5–14.4%",
+      "priceTierLow": "D",
+      "bottlePreset": "波尔多瓶",
+      "capPreset": "锡箔帽＋软木塞（暂定，颜色待照片）",
+      "batch": 1,
+      "firstSample": false
+    }
+  },
+  {
+    "seq": 7,
+    "group": "名庄和分级代表",
+    "zh": "宝马庄",
+    "zhAlias": null,
+    "name": "Château Palmer",
+    "nameNote": null,
+    "country": "法国",
+    "region": "波尔多",
+    "subregion": "玛歌",
+    "regionNote": null,
+    "classSystem": "1855 梅多克列级",
+    "classLevel": "三级",
+    "classTags": [],
+    "classNote": null,
+    "otherClass": [],
+    "rankings": [],
+    "grapes": [
+      "赤霞珠",
+      "梅洛",
+      "小维多"
+    ],
+    "grapesNote": null,
+    "type": "红",
+    "body": "中偏重",
+    "tannin": "中高",
+    "acid": "中高",
+    "sweet": null,
+    "abv": 13.5,
+    "priceTier": "D–E",
+    "bottleShape": "波尔多瓶",
+    "bottleShapeNote": null,
+    "labelNotes": "波尔多瓶；近乎黑的深蓝色标配金色城堡和金字，整瓶很暗很沉",
+    "sources": [
+      {
+        "title": "维基",
+        "url": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Palmer"
+      },
+      {
+        "title": "酒庄谈蓝标",
+        "url": "https://www.chateau-palmer.com/en/article/the-mystery-of-the-blue-label"
+      }
+    ],
+    "status": "待核",
+    "flagged": [
+      "priceTier（待核）"
+    ],
+    "issues": [
+      "价位档原稿写 D–E（待核）",
+      "赤霞珠、梅洛各 47%，并列第一，按“第一品种”归类需人工确认",
+      "品种比例取自维基百科、多为园内种植比例（红酒候选.md · 先看这几条 2、还没核实），上线前换成酒庄官网数字"
+    ],
+    "checkedThisRound": [],
+    "raw": {
+      "line": 28,
+      "zh": "宝马庄",
+      "name": "Château Palmer",
+      "region": "法国 / 波尔多·玛歌",
+      "classification": "1855 列级 三级",
+      "grapes": "赤霞珠 47%，梅洛 47%，小维多 6%",
+      "abv": "13.5",
+      "priceTier": "D–E（待核）"
+    },
+    "suggested": {
+      "world": "旧世界",
+      "filterRegion": "波尔多",
+      "bordeauxBank": "左岸",
+      "classGroup": "酒庄分级",
+      "mainGrape": "赤霞珠",
+      "mainGrapeNote": "赤霞珠、梅洛各 47%，并列",
+      "blend": "混酿",
+      "bodyBin": "中偏重",
+      "tanninBin": "中高",
+      "acidBin": "中高",
+      "abvBin": "13.5–14.4%",
+      "priceTierLow": "D",
+      "bottlePreset": "波尔多瓶",
+      "capPreset": "锡箔帽＋软木塞（暂定，颜色待照片）",
+      "batch": 1,
+      "firstSample": false
+    }
+  },
+  {
+    "seq": 8,
+    "group": "名庄和分级代表",
+    "zh": "龙船",
+    "zhAlias": null,
+    "name": "Château Beychevelle",
+    "nameNote": null,
+    "country": "法国",
+    "region": "波尔多",
+    "subregion": "圣朱利安",
+    "regionNote": null,
+    "classSystem": "1855 梅多克列级",
+    "classLevel": "四级",
+    "classTags": [],
+    "classNote": null,
+    "otherClass": [],
+    "rankings": [],
+    "grapes": [
+      "赤霞珠",
+      "梅洛"
+    ],
+    "grapesNote": null,
+    "type": "红",
+    "body": "中偏重",
+    "tannin": "中高",
+    "acid": "中高",
+    "sweet": null,
+    "abv": 13.5,
+    "priceTier": "D",
+    "bottleShape": "波尔多瓶",
+    "bottleShapeNote": null,
+    "labelNotes": "波尔多瓶；白标正中一条降下船帆的船，船头是狮鹫，国内因此叫“龙船”",
+    "sources": [
+      {
+        "title": "维基",
+        "url": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Beychevelle"
+      },
+      {
+        "title": "Decanter 讲酒标",
+        "url": "https://www.decanter.com/learn/behind-the-wine-label-416641/"
+      },
+      {
+        "title": "UGCB",
+        "url": "https://ugcb.net/en/node/193"
+      }
+    ],
+    "status": "存疑",
+    "flagged": [
+      "grapes（各来源略有出入）"
+    ],
+    "issues": [
+      "品种比例原稿注明各来源略有出入"
+    ],
+    "checkedThisRound": [],
+    "raw": {
+      "line": 29,
+      "zh": "龙船",
+      "name": "Château Beychevelle",
+      "region": "法国 / 波尔多·圣朱利安",
+      "classification": "1855 列级 四级",
+      "grapes": "赤霞珠约 52%，梅洛约 40%（各来源略有出入）",
+      "abv": "13.5",
+      "priceTier": "D"
+    },
+    "suggested": {
+      "world": "旧世界",
+      "filterRegion": "波尔多",
+      "bordeauxBank": "左岸",
+      "classGroup": "酒庄分级",
+      "mainGrape": "赤霞珠",
+      "mainGrapeNote": null,
+      "blend": "混酿",
+      "bodyBin": "中偏重",
+      "tanninBin": "中高",
+      "acidBin": "中高",
+      "abvBin": "13.5–14.4%",
+      "priceTierLow": "D",
+      "bottlePreset": "波尔多瓶",
+      "capPreset": "锡箔帽＋软木塞（暂定，颜色待照片）",
+      "batch": 1,
+      "firstSample": false
+    }
+  },
+  {
+    "seq": 9,
+    "group": "名庄和分级代表",
+    "zh": "靓茨伯",
+    "zhAlias": null,
+    "name": "Château Lynch-Bages",
+    "nameNote": null,
+    "country": "法国",
+    "region": "波尔多",
+    "subregion": "波亚克",
+    "regionNote": null,
+    "classSystem": "1855 梅多克列级",
+    "classLevel": "五级",
+    "classTags": [],
+    "classNote": null,
+    "otherClass": [],
+    "rankings": [],
+    "grapes": [
+      "赤霞珠",
+      "梅洛",
+      "品丽珠",
+      "小维多"
+    ],
+    "grapesNote": null,
+    "type": "红",
+    "body": "重",
+    "tannin": "高",
+    "acid": "中高",
+    "sweet": null,
+    "abv": 13.5,
+    "priceTier": "D",
+    "bottleShape": "波尔多瓶",
+    "bottleShapeNote": null,
+    "labelNotes": "波尔多瓶；白标、细线城堡版画、黑字（凭印象，待核）",
+    "sources": [
+      {
+        "title": "维基",
+        "url": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Lynch-Bages"
+      }
+    ],
+    "status": "待核",
+    "flagged": [
+      "labelNotes（凭印象、待核）"
+    ],
+    "issues": [
+      "酒标凭印象、待核",
+      "品种比例取自维基百科、多为园内种植比例（红酒候选.md · 先看这几条 2、还没核实），上线前换成酒庄官网数字"
+    ],
+    "checkedThisRound": [],
+    "raw": {
+      "line": 30,
+      "zh": "靓茨伯",
+      "name": "Château Lynch-Bages",
+      "region": "法国 / 波尔多·波亚克",
+      "classification": "1855 列级 五级",
+      "grapes": "赤霞珠 73%，梅洛 15%，品丽珠 10%，小维多 2%",
+      "abv": "13.5",
+      "priceTier": "D"
+    },
+    "suggested": {
+      "world": "旧世界",
+      "filterRegion": "波尔多",
+      "bordeauxBank": "左岸",
+      "classGroup": "酒庄分级",
+      "mainGrape": "赤霞珠",
+      "mainGrapeNote": null,
+      "blend": "混酿",
+      "bodyBin": "重",
+      "tanninBin": "高",
+      "acidBin": "中高",
+      "abvBin": "13.5–14.4%",
+      "priceTierLow": "D",
+      "bottlePreset": "波尔多瓶",
+      "capPreset": "锡箔帽＋软木塞（暂定，颜色待照片）",
+      "batch": 1,
+      "firstSample": false
+    }
+  },
+  {
+    "seq": 10,
+    "group": "名庄和分级代表",
+    "zh": "拉菲珍宝",
+    "zhAlias": "小拉菲",
+    "name": "Carruades de Lafite",
+    "nameNote": null,
+    "country": "法国",
+    "region": "波尔多",
+    "subregion": "波亚克",
+    "regionNote": null,
+    "classSystem": null,
+    "classLevel": null,
+    "classTags": [],
+    "classNote": "拉菲的副牌；副牌本身不在 1855 名单里",
+    "otherClass": [],
+    "rankings": [],
+    "grapes": [
+      "赤霞珠",
+      "梅洛"
+    ],
+    "grapesNote": null,
+    "type": "红",
+    "body": "中偏重",
+    "tannin": "中高",
+    "acid": "中高",
+    "sweet": null,
+    "abv": 13,
+    "priceTier": "D",
+    "bottleShape": "波尔多瓶",
+    "bottleShapeNote": null,
+    "labelNotes": "波尔多瓶；和正牌一个路子的米白版画标，画面不同（待核）",
+    "sources": [
+      {
+        "title": "维基（拉菲条目）",
+        "url": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Lafite_Rothschild"
+      }
+    ],
+    "status": "待核",
+    "flagged": [
+      "grapes（待核）",
+      "labelNotes（待核）"
+    ],
+    "issues": [
+      "品种比例待核",
+      "酒标待核",
+      "出处只有拉菲正牌的维基条目，没有这款副牌自己的出处",
+      "是列级庄的副牌、本身不在 1855 名单；筛选时归“无分级”还是另加“列级庄副牌”标签要定"
+    ],
+    "checkedThisRound": [],
+    "raw": {
+      "line": 31,
+      "zh": "拉菲珍宝（小拉菲）",
+      "name": "Carruades de Lafite",
+      "region": "法国 / 波尔多·波亚克",
+      "classification": "拉菲的副牌；副牌本身不在 1855 名单里",
+      "grapes": "赤霞珠、梅洛为主（比例待核）",
+      "abv": "13",
+      "priceTier": "D"
+    },
+    "suggested": {
+      "world": "旧世界",
+      "filterRegion": "波尔多",
+      "bordeauxBank": "左岸",
+      "classGroup": "无分级",
+      "mainGrape": "赤霞珠",
+      "mainGrapeNote": "比例待核",
+      "blend": "混酿",
+      "bodyBin": "中偏重",
+      "tanninBin": "中高",
+      "acidBin": "中高",
+      "abvBin": "13% 及以下",
+      "priceTierLow": "D",
+      "bottlePreset": "波尔多瓶",
+      "capPreset": "锡箔帽＋软木塞（暂定，颜色待照片）",
+      "batch": 1,
+      "firstSample": false
+    }
+  },
+  {
+    "seq": 11,
+    "group": "名庄和分级代表",
+    "zh": "柏图斯",
+    "zhAlias": null,
+    "name": "Petrus",
+    "nameNote": null,
+    "country": "法国",
+    "region": "波尔多",
+    "subregion": "波美侯",
+    "regionNote": null,
+    "classSystem": null,
+    "classLevel": null,
+    "classTags": [],
+    "classNote": "没有分级（波美侯从来没评过级）",
+    "otherClass": [],
+    "rankings": [],
+    "grapes": [
+      "梅洛"
+    ],
+    "grapesNote": null,
+    "type": "红",
+    "body": "重",
+    "tannin": "中高",
+    "acid": "中",
+    "sweet": null,
+    "abv": 14.5,
+    "priceTier": "E",
+    "bottleShape": "波尔多瓶",
+    "bottleShapeNote": null,
+    "labelNotes": "波尔多瓶；米白标、红色大字 PETRUS，上方一幅圣彼得手持钥匙的小像",
+    "sources": [
+      {
+        "title": "维基",
+        "url": "https://en.wikipedia.org/wiki/P%C3%A9trus_(wine)"
+      }
+    ],
+    "status": "未单独标注",
+    "flagged": [],
+    "issues": [
+      "梅洛 100%（2010 年底起）取自维基百科，待换酒庄官网说法"
+    ],
+    "checkedThisRound": [],
+    "raw": {
+      "line": 32,
+      "zh": "柏图斯",
+      "name": "Petrus",
+      "region": "法国 / 波尔多·波美侯",
+      "classification": "没有分级（波美侯从来没评过级）",
+      "grapes": "梅洛 100%（2010 年底起）",
+      "abv": "14.5",
+      "priceTier": "E"
+    },
+    "suggested": {
+      "world": "旧世界",
+      "filterRegion": "波尔多",
+      "bordeauxBank": "右岸",
+      "classGroup": "无分级",
+      "mainGrape": "梅洛",
+      "mainGrapeNote": null,
+      "blend": "单一品种",
+      "bodyBin": "重",
+      "tanninBin": "中高",
+      "acidBin": "中及以下",
+      "abvBin": "14.5% 及以上",
+      "priceTierLow": "E",
+      "bottlePreset": "波尔多瓶",
+      "capPreset": "锡箔帽＋软木塞（暂定，颜色待照片）",
+      "batch": 2,
+      "firstSample": false
+    }
+  },
+  {
+    "seq": 12,
+    "group": "名庄和分级代表",
+    "zh": "白马",
+    "zhAlias": null,
+    "name": "Château Cheval Blanc",
+    "nameNote": null,
+    "country": "法国",
+    "region": "波尔多",
+    "subregion": "圣埃美隆",
+    "regionNote": null,
+    "classSystem": "圣埃美隆列级（2022 版）",
+    "classLevel": "已退出（原一级 A）",
+    "classTags": [],
+    "classNote": "原为一级 A；2021 年退出评级，2022 版名单里没有它",
+    "otherClass": [],
+    "rankings": [],
+    "grapes": [
+      "品丽珠",
+      "梅洛"
+    ],
+    "grapesNote": null,
+    "type": "红",
+    "body": "中偏重",
+    "tannin": "中高",
+    "acid": "中高",
+    "sweet": null,
+    "abv": 14,
+    "priceTier": "E",
+    "bottleShape": "波尔多瓶",
+    "bottleShapeNote": null,
+    "labelNotes": "波尔多瓶；白标、金色细字和金边，很素（凭印象）",
+    "sources": [
+      {
+        "title": "维基",
+        "url": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Cheval_Blanc"
+      },
+      {
+        "title": "分级条目",
+        "url": "https://en.wikipedia.org/wiki/Classification_of_Saint-%C3%89milion_wine"
+      }
+    ],
+    "status": "存疑",
+    "flagged": [
+      "labelNotes（凭印象）",
+      "classLevel（05 稿 · 待核对：退出评级的时间出处不一）"
+    ],
+    "issues": [
+      "退出时间：05 稿 · 分级与榜单 2 和红酒候选.md · 分级和榜单的事实出处 写法互相矛盾（见附录 5.1）；本次只核到 2022 版官方名单里没有它",
+      "05 稿 · 待核对：酒庄自己的维基条目还写着一级 A",
+      "酒标凭印象",
+      "中文名“白马”容易被当成白葡萄酒，它是红葡萄酒",
+      "品种比例取自维基百科、多为园内种植比例（红酒候选.md · 先看这几条 2、还没核实），上线前换成酒庄官网数字"
+    ],
+    "checkedThisRound": [
+      {
+        "what": "2022 版圣埃美隆列级名单里没有 Cheval Blanc",
+        "result": "相符",
+        "source": "https://inao.gouv.fr/sites/default/files/2024-10/CP_Classement%20St%20Emilion_08%2009%202022.pdf",
+        "publisher": "INAO（法国国家原产地和质量管理局）新闻稿，2022-09-08",
+        "checked": "2026-12-23"
+      }
+    ],
+    "raw": {
+      "line": 33,
+      "zh": "白马",
+      "name": "Château Cheval Blanc",
+      "region": "法国 / 波尔多·圣埃美隆",
+      "classification": "原为一级 A；2021 年退出评级，2022 版名单里没有它",
+      "grapes": "品丽珠约 57%，梅洛约 40%",
+      "abv": "14",
+      "priceTier": "E"
+    },
+    "suggested": {
+      "world": "旧世界",
+      "filterRegion": "波尔多",
+      "bordeauxBank": "右岸",
+      "classGroup": "酒庄分级",
+      "mainGrape": "品丽珠",
+      "mainGrapeNote": null,
+      "blend": "混酿",
+      "bodyBin": "中偏重",
+      "tanninBin": "中高",
+      "acidBin": "中高",
+      "abvBin": "13.5–14.4%",
+      "priceTierLow": "E",
+      "bottlePreset": "波尔多瓶",
+      "capPreset": "锡箔帽＋软木塞（暂定，颜色待照片）",
+      "batch": 2,
+      "firstSample": false
+    }
+  },
+  {
+    "seq": 13,
+    "group": "名庄和分级代表",
+    "zh": "飞卓",
+    "zhAlias": null,
+    "name": "Château Figeac",
+    "nameNote": null,
+    "country": "法国",
+    "region": "波尔多",
+    "subregion": "圣埃美隆",
+    "regionNote": null,
+    "classSystem": "圣埃美隆列级（2022 版）",
+    "classLevel": "一级 A",
+    "classTags": [],
+    "classNote": "全区只有两家",
+    "otherClass": [],
+    "rankings": [],
+    "grapes": [
+      "赤霞珠",
+      "品丽珠",
+      "梅洛"
+    ],
+    "grapesNote": null,
+    "type": "红",
+    "body": "中偏重",
+    "tannin": "中高",
+    "acid": "中高",
+    "sweet": null,
+    "abv": 14,
+    "priceTier": "D",
+    "bottleShape": "波尔多瓶",
+    "bottleShapeNote": null,
+    "labelNotes": "波尔多瓶；米白标、红色大字和家徽（凭印象，待核）",
+    "sources": [
+      {
+        "title": "维基",
+        "url": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Figeac"
+      }
+    ],
+    "status": "待核",
+    "flagged": [
+      "labelNotes（凭印象、待核）"
+    ],
+    "issues": [
+      "酒标凭印象、待核",
+      "赤霞珠、品丽珠各 35%，并列第一，按“第一品种”归类需人工确认",
+      "品种比例取自维基百科、多为园内种植比例（红酒候选.md · 先看这几条 2、还没核实），上线前换成酒庄官网数字"
+    ],
+    "checkedThisRound": [
+      {
+        "what": "Château Figeac 在 2022 版里带 distinction A，带 A 的共两家（Figeac、Pavie）",
+        "result": "相符",
+        "source": "https://inao.gouv.fr/sites/default/files/2024-10/CP_Classement%20St%20Emilion_08%2009%202022.pdf",
+        "publisher": "INAO（法国国家原产地和质量管理局）新闻稿，2022-09-08",
+        "checked": "2026-12-23"
+      }
+    ],
+    "raw": {
+      "line": 34,
+      "zh": "飞卓",
+      "name": "Château Figeac",
+      "region": "法国 / 波尔多·圣埃美隆",
+      "classification": "圣埃美隆列级 2022 版 一级 A（全区只有两家）",
+      "grapes": "赤霞珠 35%，品丽珠 35%，梅洛 30%",
+      "abv": "14",
+      "priceTier": "D"
+    },
+    "suggested": {
+      "world": "旧世界",
+      "filterRegion": "波尔多",
+      "bordeauxBank": "右岸",
+      "classGroup": "酒庄分级",
+      "mainGrape": "赤霞珠",
+      "mainGrapeNote": "赤霞珠、品丽珠各 35%，并列",
+      "blend": "混酿",
+      "bodyBin": "中偏重",
+      "tanninBin": "中高",
+      "acidBin": "中高",
+      "abvBin": "13.5–14.4%",
+      "priceTierLow": "D",
+      "bottlePreset": "波尔多瓶",
+      "capPreset": "锡箔帽＋软木塞（暂定，颜色待照片）",
+      "batch": 2,
+      "firstSample": false
+    }
+  },
+  {
+    "seq": 14,
+    "group": "名庄和分级代表",
+    "zh": "罗曼尼康帝",
+    "zhAlias": null,
+    "name": "Domaine de la Romanée-Conti · Romanée-Conti Grand Cru",
+    "nameNote": null,
+    "country": "法国",
+    "region": "勃艮第",
+    "subregion": "沃恩-罗曼尼",
+    "regionNote": null,
+    "classSystem": "勃艮第法定产区等级",
+    "classLevel": "特级园",
+    "classTags": [],
+    "classNote": "独占园，约 1.8 公顷",
+    "otherClass": [],
+    "rankings": [],
+    "grapes": [
+      "黑皮诺"
+    ],
+    "grapesNote": null,
+    "type": "红",
+    "body": "中",
+    "tannin": "中",
+    "acid": "高",
+    "sweet": null,
+    "abv": 13,
+    "priceTier": "E",
+    "bottleShape": "勃艮第瓶",
+    "bottleShapeNote": null,
+    "labelNotes": "勃艮第瓶；素白长标、只有黑字没有图，颈上一张年份小标（凭印象）",
+    "sources": [
+      {
+        "title": "维基",
+        "url": "https://en.wikipedia.org/wiki/Roman%C3%A9e-Conti"
+      }
+    ],
+    "status": "待核",
+    "flagged": [
+      "labelNotes（凭印象）"
+    ],
+    "issues": [
+      "酒标凭印象",
+      "原名一格同时写了酒庄和酒款（Domaine de la Romanée-Conti · Romanée-Conti Grand Cru），展示名要定"
+    ],
+    "checkedThisRound": [],
+    "raw": {
+      "line": 35,
+      "zh": "罗曼尼康帝",
+      "name": "Domaine de la Romanée-Conti · Romanée-Conti Grand Cru",
+      "region": "法国 / 勃艮第·沃恩-罗曼尼",
+      "classification": "勃艮第 特级园（独占园，约 1.8 公顷）",
+      "grapes": "黑皮诺",
+      "abv": "13",
+      "priceTier": "E"
+    },
+    "suggested": {
+      "world": "旧世界",
+      "filterRegion": "勃艮第",
+      "bordeauxBank": null,
+      "classGroup": "产地等级",
+      "mainGrape": "黑皮诺",
+      "mainGrapeNote": null,
+      "blend": "单一品种",
+      "bodyBin": "中",
+      "tanninBin": "中",
+      "acidBin": "高",
+      "abvBin": "13% 及以下",
+      "priceTierLow": "E",
+      "bottlePreset": "勃艮第瓶",
+      "capPreset": "锡箔帽＋软木塞（暂定，颜色待照片）",
+      "batch": 3,
+      "firstSample": true
+    }
+  },
+  {
+    "seq": 15,
+    "group": "名庄和分级代表",
+    "zh": "杜鲁安 博纳一级园 Clos des Mouches 红",
+    "zhAlias": null,
+    "name": "Joseph Drouhin Beaune Premier Cru Clos des Mouches Rouge",
+    "nameNote": null,
+    "country": "法国",
+    "region": "勃艮第",
+    "subregion": "博纳",
+    "regionNote": null,
+    "classSystem": "勃艮第法定产区等级",
+    "classLevel": "一级园",
+    "classTags": [],
+    "classNote": null,
+    "otherClass": [],
+    "rankings": [],
+    "grapes": [
+      "黑皮诺"
+    ],
+    "grapesNote": null,
+    "type": "红",
+    "body": "中",
+    "tannin": "中",
+    "acid": "高",
+    "sweet": null,
+    "abv": 13.5,
+    "priceTier": "D",
+    "bottleShape": "勃艮第瓶",
+    "bottleShapeNote": null,
+    "labelNotes": "勃艮第瓶；米白标、老式字体的酒名（凭印象，待核）",
+    "sources": [
+      {
+        "title": "酒商官网",
+        "url": "https://www.drouhin.com/en_US/wine/beaune-clos-des-mouches-premier-cru-rouge/2024"
+      }
+    ],
+    "status": "待核",
+    "flagged": [
+      "zh（待核）",
+      "labelNotes（凭印象、待核）"
+    ],
+    "issues": [
+      "中文名待核（Clos des Mouches 没有通行译名）",
+      "酒标凭印象、待核",
+      "出处是酒商官网 2024 年份页"
+    ],
+    "checkedThisRound": [],
+    "raw": {
+      "line": 36,
+      "zh": "杜鲁安 博纳一级园 Clos des Mouches 红（中文名待核）",
+      "name": "Joseph Drouhin Beaune Premier Cru Clos des Mouches Rouge",
+      "region": "法国 / 勃艮第·博纳",
+      "classification": "勃艮第 一级园",
+      "grapes": "黑皮诺",
+      "abv": "13.5",
+      "priceTier": "D"
+    },
+    "suggested": {
+      "world": "旧世界",
+      "filterRegion": "勃艮第",
+      "bordeauxBank": null,
+      "classGroup": "产地等级",
+      "mainGrape": "黑皮诺",
+      "mainGrapeNote": null,
+      "blend": "单一品种",
+      "bodyBin": "中",
+      "tanninBin": "中",
+      "acidBin": "高",
+      "abvBin": "13.5–14.4%",
+      "priceTierLow": "D",
+      "bottlePreset": "勃艮第瓶",
+      "capPreset": "锡箔帽＋软木塞（暂定，颜色待照片）",
+      "batch": 3,
+      "firstSample": false
+    }
+  },
+  {
+    "seq": 16,
+    "group": "名庄和分级代表",
+    "zh": "博卡斯特尔 教皇新堡",
+    "zhAlias": null,
+    "name": "Château de Beaucastel Châteauneuf-du-Pape Rouge",
+    "nameNote": null,
+    "country": "法国",
+    "region": "罗讷河谷南部",
+    "subregion": "教皇新堡",
+    "regionNote": null,
+    "classSystem": "法国 AOC / IGP（无酒庄分级）",
+    "classLevel": "AOC",
+    "classTags": [],
+    "classNote": "法定产区 AOC（当地没有庄园分级）",
+    "otherClass": [],
+    "rankings": [],
+    "grapes": [
+      "慕合怀特",
+      "歌海娜"
+    ],
+    "grapesNote": "13 个传统品种都用",
+    "type": "红",
+    "body": "重",
+    "tannin": "中高",
+    "acid": "中",
+    "sweet": null,
+    "abv": 14.5,
+    "priceTier": "D",
+    "bottleShape": "罗纳瓶",
+    "bottleShapeNote": "红酒候选.md 原话是“溜肩瓶”；按 05 稿 · 瓶型与材质需求（罗讷河谷的瓶子和勃艮第瓶类似但稍瘦）归为罗纳瓶",
+    "labelNotes": "溜肩瓶，瓶肩玻璃上压着凸起的徽章（图案待核），米黄标",
+    "sources": [
+      {
+        "title": "维基",
+        "url": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_de_Beaucastel"
+      }
+    ],
+    "status": "待核",
+    "flagged": [
+      "labelNotes（待核）"
+    ],
+    "issues": [
+      "瓶肩玻璃凸徽的图案待核",
+      "原稿写的是“溜肩瓶”，没写是哪种瓶；本表按 05 稿 · 瓶型与材质需求（罗讷河谷的瓶子和勃艮第瓶类似但稍瘦）归为罗纳瓶，待对照片",
+      "品种写的是“13 个传统品种都用，慕合怀特比例特别高，另有歌海娜等”，没有明确的第一品种，按主品种筛选时要人工定"
+    ],
+    "checkedThisRound": [],
+    "raw": {
+      "line": 37,
+      "zh": "博卡斯特尔 教皇新堡",
+      "name": "Château de Beaucastel Châteauneuf-du-Pape Rouge",
+      "region": "法国 / 罗讷河谷南部·教皇新堡",
+      "classification": "法定产区 AOC（当地没有庄园分级）",
+      "grapes": "13 个传统品种都用，慕合怀特比例特别高，另有歌海娜等",
+      "abv": "14.5",
+      "priceTier": "D"
+    },
+    "suggested": {
+      "world": "旧世界",
+      "filterRegion": "罗讷河谷",
+      "bordeauxBank": null,
+      "classGroup": "产地等级",
+      "mainGrape": null,
+      "mainGrapeNote": "原稿没给第一品种",
+      "blend": "混酿",
+      "bodyBin": "重",
+      "tanninBin": "中高",
+      "acidBin": "中及以下",
+      "abvBin": "14.5% 及以上",
+      "priceTierLow": "D",
+      "bottlePreset": "罗纳瓶",
+      "capPreset": "锡箔帽＋软木塞（暂定，颜色待照片）",
+      "batch": 3,
+      "firstSample": false
+    }
+  },
+  {
+    "seq": 17,
+    "group": "名庄和分级代表",
+    "zh": "西施佳雅",
+    "zhAlias": null,
+    "name": "Sassicaia",
+    "nameNote": "Tenuta San Guido",
+    "country": "意大利",
+    "region": "托斯卡纳",
+    "subregion": "保格利",
+    "regionNote": null,
+    "classSystem": "意大利 DOCG / DOC / IGT",
+    "classLevel": "DOC",
+    "classTags": [],
+    "classNote": "Bolgheri Sassicaia DOC（一家酒庄独占的法定产区；1994 年先是保格利 DOC 里的一个子产区，2013 年才独立成自己的 DOC）",
+    "otherClass": [],
+    "rankings": [
+      {
+        "kind": "媒体榜单",
+        "list": "Wine Spectator 年度百大",
+        "listYear": 2018,
+        "rank": 1,
+        "vintage": 2015,
+        "note": null
+      }
+    ],
+    "grapes": [
+      "赤霞珠",
+      "品丽珠"
+    ],
+    "grapesNote": null,
+    "type": "红",
+    "body": "中偏重",
+    "tannin": "中高",
+    "acid": "中高",
+    "sweet": null,
+    "abv": 13.5,
+    "priceTier": "D",
+    "bottleShape": "波尔多瓶",
+    "bottleShapeNote": null,
+    "labelNotes": "波尔多瓶；白标正中一枚蓝底金色八角星圆徽，蓝色瓶帽（凭印象）",
+    "sources": [
+      {
+        "title": "维基",
+        "url": "https://en.wikipedia.org/wiki/Sassicaia"
+      },
+      {
+        "title": "保格利产区协会",
+        "url": "https://www.bolgheridoc.com/en/wines/"
+      },
+      {
+        "title": "2018 年榜单报道",
+        "url": "https://wineindustryadvisor.com/?p=31770"
+      }
+    ],
+    "status": "待核",
+    "flagged": [
+      "labelNotes（凭印象）"
+    ],
+    "issues": [
+      "酒标和蓝色瓶帽凭印象",
+      "Wine Spectator 2018 年第 1 名的出处是行业新闻站的报道，不是杂志榜单页",
+      "DOC 沿革（1994 子产区、2013 独立）原稿给了出处，本次没复核"
+    ],
+    "checkedThisRound": [],
+    "raw": {
+      "line": 38,
+      "zh": "西施佳雅",
+      "name": "Sassicaia（Tenuta San Guido）",
+      "region": "意大利 / 托斯卡纳·保格利",
+      "classification": "Bolgheri Sassicaia DOC（一家酒庄独占的法定产区；1994 年先是保格利 DOC 里的一个子产区，2013 年才独立成自己的 DOC）；2015 年份是 Wine Spectator 2018 年度第 1 名",
+      "grapes": "赤霞珠 85%，品丽珠 15%",
+      "abv": "13.5",
+      "priceTier": "D"
+    },
+    "suggested": {
+      "world": "旧世界",
+      "filterRegion": "托斯卡纳",
+      "bordeauxBank": null,
+      "classGroup": "产地等级",
+      "mainGrape": "赤霞珠",
+      "mainGrapeNote": null,
+      "blend": "混酿",
+      "bodyBin": "中偏重",
+      "tanninBin": "中高",
+      "acidBin": "中高",
+      "abvBin": "13.5–14.4%",
+      "priceTierLow": "D",
+      "bottlePreset": "波尔多瓶",
+      "capPreset": "锡箔帽（蓝，凭印象）",
+      "batch": 2,
+      "firstSample": false
+    }
+  },
+  {
+    "seq": 18,
+    "group": "名庄和分级代表",
+    "zh": "天娜",
+    "zhAlias": null,
+    "name": "Tignanello",
+    "nameNote": "Antinori",
+    "country": "意大利",
+    "region": "托斯卡纳",
+    "subregion": null,
+    "regionNote": null,
+    "classSystem": "意大利 DOCG / DOC / IGT",
+    "classLevel": "IGT",
+    "classTags": [],
+    "classNote": "地区餐酒级，俗称“超级托斯卡纳”",
+    "otherClass": [],
+    "rankings": [],
+    "grapes": [
+      "桑娇维塞",
+      "赤霞珠",
+      "品丽珠"
+    ],
+    "grapesNote": null,
+    "type": "红",
+    "body": "中偏重",
+    "tannin": "中高",
+    "acid": "高",
+    "sweet": null,
+    "abv": 14,
+    "priceTier": "D",
+    "bottleShape": "波尔多瓶",
+    "bottleShapeNote": null,
+    "labelNotes": "波尔多瓶；白标上一个黑色太阳圆章，下面大字 TIGNANELLO（凭印象）",
+    "sources": [
+      {
+        "title": "维基",
+        "url": "https://en.wikipedia.org/wiki/Tignanello"
+      }
+    ],
+    "status": "待核",
+    "flagged": [
+      "labelNotes（凭印象）"
+    ],
+    "issues": [
+      "酒标凭印象",
+      "产区只写到托斯卡纳，没有子产区",
+      "品种比例取自维基百科、多为园内种植比例（红酒候选.md · 先看这几条 2、还没核实），上线前换成酒庄官网数字"
+    ],
+    "checkedThisRound": [],
+    "raw": {
+      "line": 39,
+      "zh": "天娜",
+      "name": "Tignanello（Antinori）",
+      "region": "意大利 / 托斯卡纳",
+      "classification": "IGT（地区餐酒级，俗称“超级托斯卡纳”）",
+      "grapes": "桑娇维塞 80%，赤霞珠 15%，品丽珠 5%",
+      "abv": "14",
+      "priceTier": "D"
+    },
+    "suggested": {
+      "world": "旧世界",
+      "filterRegion": "托斯卡纳",
+      "bordeauxBank": null,
+      "classGroup": "产地等级",
+      "mainGrape": "桑娇维塞",
+      "mainGrapeNote": null,
+      "blend": "混酿",
+      "bodyBin": "中偏重",
+      "tanninBin": "中高",
+      "acidBin": "高",
+      "abvBin": "13.5–14.4%",
+      "priceTierLow": "D",
+      "bottlePreset": "波尔多瓶",
+      "capPreset": "锡箔帽＋软木塞（暂定，颜色待照片）",
+      "batch": 2,
+      "firstSample": false
+    }
+  },
+  {
+    "seq": 19,
+    "group": "名庄和分级代表",
+    "zh": "嘉雅 巴巴莱斯科",
+    "zhAlias": null,
+    "name": "Gaja Barbaresco",
+    "nameNote": null,
+    "country": "意大利",
+    "region": "皮埃蒙特",
+    "subregion": "巴巴莱斯科",
+    "regionNote": null,
+    "classSystem": "意大利 DOCG / DOC / IGT",
+    "classLevel": "DOCG",
+    "classTags": [],
+    "classNote": null,
+    "otherClass": [],
+    "rankings": [],
+    "grapes": [
+      "内比奥罗"
+    ],
+    "grapesNote": null,
+    "type": "红",
+    "body": "中偏重",
+    "tannin": "高",
+    "acid": "高",
+    "sweet": null,
+    "abv": 14,
+    "priceTier": "D–E",
+    "bottleShape": null,
+    "bottleShapeNote": null,
+    "labelNotes": "黑白两色极简标：黑底上白色大字 GAJA（凭印象）",
+    "sources": [
+      {
+        "title": "维基",
+        "url": "https://en.wikipedia.org/wiki/Gaja_(wine)"
+      }
+    ],
+    "status": "待核",
+    "flagged": [
+      "priceTier（待核）",
+      "labelNotes（凭印象）"
+    ],
+    "issues": [
+      "价位档原稿写 D–E（待核）",
+      "酒标凭印象",
+      "原稿这一格没写瓶形，建模前先对照片定瓶形"
+    ],
+    "checkedThisRound": [],
+    "raw": {
+      "line": 40,
+      "zh": "嘉雅 巴巴莱斯科",
+      "name": "Gaja Barbaresco",
+      "region": "意大利 / 皮埃蒙特·巴巴莱斯科",
+      "classification": "DOCG",
+      "grapes": "内比奥罗 100%",
+      "abv": "14",
+      "priceTier": "D–E（待核）"
+    },
+    "suggested": {
+      "world": "旧世界",
+      "filterRegion": "皮埃蒙特",
+      "bordeauxBank": null,
+      "classGroup": "产地等级",
+      "mainGrape": "内比奥罗",
+      "mainGrapeNote": null,
+      "blend": "单一品种",
+      "bodyBin": "中偏重",
+      "tanninBin": "高",
+      "acidBin": "高",
+      "abvBin": "13.5–14.4%",
+      "priceTierLow": "D",
+      "bottlePreset": "波尔多瓶（暂定，待照片）",
+      "capPreset": "锡箔帽＋软木塞（暂定，颜色待照片）",
+      "batch": 2,
+      "firstSample": false
+    }
+  },
+  {
+    "seq": 20,
+    "group": "名庄和分级代表",
+    "zh": "碧安帝山迪 布鲁奈罗",
+    "zhAlias": null,
+    "name": "Biondi-Santi Brunello di Montalcino",
+    "nameNote": null,
+    "country": "意大利",
+    "region": "托斯卡纳",
+    "subregion": "蒙塔奇诺",
+    "regionNote": null,
+    "classSystem": "意大利 DOCG / DOC / IGT",
+    "classLevel": "DOCG",
+    "classTags": [],
+    "classNote": "1980 年首批四个之一",
+    "otherClass": [],
+    "rankings": [],
+    "grapes": [
+      "桑娇维塞"
+    ],
+    "grapesNote": null,
+    "type": "红",
+    "body": "中偏重",
+    "tannin": "高",
+    "acid": "高",
+    "sweet": null,
+    "abv": 13.5,
+    "priceTier": "D",
+    "bottleShape": null,
+    "bottleShapeNote": null,
+    "labelNotes": "米白标、家族盾徽、黑色细字（凭印象，待核）",
+    "sources": [
+      {
+        "title": "维基（布鲁奈罗条目）",
+        "url": "https://en.wikipedia.org/wiki/Brunello_di_Montalcino"
+      }
+    ],
+    "status": "待核",
+    "flagged": [
+      "labelNotes（凭印象、待核）"
+    ],
+    "issues": [
+      "酒标凭印象、待核",
+      "原稿这一格没写瓶形，建模前先对照片定瓶形",
+      "出处是布鲁奈罗产区的维基条目，不是这家酒庄的资料"
+    ],
+    "checkedThisRound": [],
+    "raw": {
+      "line": 41,
+      "zh": "碧安帝山迪 布鲁奈罗",
+      "name": "Biondi-Santi Brunello di Montalcino",
+      "region": "意大利 / 托斯卡纳·蒙塔奇诺",
+      "classification": "DOCG（1980 年首批四个之一）",
+      "grapes": "桑娇维塞 100%",
+      "abv": "13.5",
+      "priceTier": "D"
+    },
+    "suggested": {
+      "world": "旧世界",
+      "filterRegion": "托斯卡纳",
+      "bordeauxBank": null,
+      "classGroup": "产地等级",
+      "mainGrape": "桑娇维塞",
+      "mainGrapeNote": null,
+      "blend": "单一品种",
+      "bodyBin": "中偏重",
+      "tanninBin": "高",
+      "acidBin": "高",
+      "abvBin": "13.5–14.4%",
+      "priceTierLow": "D",
+      "bottlePreset": "波尔多瓶（暂定，待照片）",
+      "capPreset": "锡箔帽＋软木塞（暂定，颜色待照片）",
+      "batch": 2,
+      "firstSample": false
+    }
+  },
+  {
+    "seq": 21,
+    "group": "名庄和分级代表",
+    "zh": "马西 科斯塔塞拉 阿玛罗尼",
+    "zhAlias": null,
+    "name": "Masi Costasera Amarone della Valpolicella Classico",
+    "nameNote": null,
+    "country": "意大利",
+    "region": "威尼托",
+    "subregion": "瓦波利切拉",
+    "regionNote": null,
+    "classSystem": "意大利 DOCG / DOC / IGT",
+    "classLevel": "DOCG",
+    "classTags": [],
+    "classNote": null,
+    "otherClass": [],
+    "rankings": [],
+    "grapes": [
+      "科维纳",
+      "罗蒂内拉",
+      "莫利纳拉"
+    ],
+    "grapesNote": "葡萄先风干再酿",
+    "type": "红",
+    "body": "重",
+    "tannin": "中高",
+    "acid": "中",
+    "sweet": null,
+    "abv": 15,
+    "priceTier": "C",
+    "bottleShape": null,
+    "bottleShapeNote": "红酒候选.md 只写“深色高肩瓶”，没写瓶形名",
+    "labelNotes": "深色高肩瓶，米黄标（凭印象，待核）",
+    "sources": [
+      {
+        "title": "酒庄官网",
+        "url": "https://masi.it/en/wines/costasera-amarone-valpolicella-classico-docg"
+      }
+    ],
+    "status": "待核",
+    "flagged": [
+      "labelNotes（凭印象、待核）"
+    ],
+    "issues": [
+      "瓶形酒标凭印象、待核；原稿写“深色高肩瓶”，没写是不是波尔多瓶",
+      "品种比例来自零售资料（70 / 25 / 5）",
+      "【提醒】05 稿称 63 款全是干型；阿玛罗尼用风干葡萄酿，残糖情况建议按背标核一下"
+    ],
+    "checkedThisRound": [],
+    "raw": {
+      "line": 42,
+      "zh": "马西 科斯塔塞拉 阿玛罗尼",
+      "name": "Masi Costasera Amarone della Valpolicella Classico",
+      "region": "意大利 / 威尼托·瓦波利切拉",
+      "classification": "DOCG",
+      "grapes": "科维纳、罗蒂内拉、莫利纳拉（零售资料写 70 / 25 / 5），葡萄先风干再酿",
+      "abv": "15",
+      "priceTier": "C"
+    },
+    "suggested": {
+      "world": "旧世界",
+      "filterRegion": "威尼托",
+      "bordeauxBank": null,
+      "classGroup": "产地等级",
+      "mainGrape": "科维纳",
+      "mainGrapeNote": null,
+      "blend": "混酿",
+      "bodyBin": "重",
+      "tanninBin": "中高",
+      "acidBin": "中及以下",
+      "abvBin": "14.5% 及以上",
+      "priceTierLow": "C",
+      "bottlePreset": "波尔多瓶（暂定，待照片）",
+      "capPreset": "锡箔帽＋软木塞（暂定，颜色待照片）",
+      "batch": 2,
+      "firstSample": false
+    }
+  },
+  {
+    "seq": 22,
+    "group": "名庄和分级代表",
+    "zh": "贝加西西里亚 “唯一”",
+    "zhAlias": null,
+    "name": "Vega Sicilia Único",
+    "nameNote": null,
+    "country": "西班牙",
+    "region": "杜埃罗河岸",
+    "subregion": null,
+    "regionNote": null,
+    "classSystem": "西班牙 DOCa / DO",
+    "classLevel": "DO",
+    "classTags": [],
+    "classNote": null,
+    "otherClass": [],
+    "rankings": [],
+    "grapes": [
+      "丹魄",
+      "赤霞珠"
+    ],
+    "grapesNote": "一般陈 10 年左右才上市",
+    "type": "红",
+    "body": "重",
+    "tannin": "高",
+    "acid": "中高",
+    "sweet": null,
+    "abv": 14,
+    "priceTier": "E",
+    "bottleShape": null,
+    "bottleShapeNote": null,
+    "labelNotes": "白标、金边、红色小徽，ÚNICO 大字（凭印象，待核）",
+    "sources": [
+      {
+        "title": "维基",
+        "url": "https://en.wikipedia.org/wiki/Vega_Sicilia"
+      }
+    ],
+    "status": "待核",
+    "flagged": [
+      "labelNotes（凭印象、待核）"
+    ],
+    "issues": [
+      "酒标凭印象、待核",
+      "原稿这一格没写瓶形，建模前先对照片定瓶形",
+      "品种比例取自维基百科、多为园内种植比例（红酒候选.md · 先看这几条 2、还没核实），上线前换成酒庄官网数字"
+    ],
+    "checkedThisRound": [],
+    "raw": {
+      "line": 43,
+      "zh": "贝加西西里亚 “唯一”",
+      "name": "Vega Sicilia Único",
+      "region": "西班牙 / 杜埃罗河岸",
+      "classification": "DO",
+      "grapes": "丹魄约 80%，赤霞珠约 20%；一般陈 10 年左右才上市",
+      "abv": "14",
+      "priceTier": "E"
+    },
+    "suggested": {
+      "world": "旧世界",
+      "filterRegion": "杜埃罗河岸",
+      "bordeauxBank": null,
+      "classGroup": "产地等级",
+      "mainGrape": "丹魄",
+      "mainGrapeNote": null,
+      "blend": "混酿",
+      "bodyBin": "重",
+      "tanninBin": "高",
+      "acidBin": "中高",
+      "abvBin": "13.5–14.4%",
+      "priceTierLow": "E",
+      "bottlePreset": "波尔多瓶（暂定，待照片）",
+      "capPreset": "锡箔帽＋软木塞（暂定，颜色待照片）",
+      "batch": 2,
+      "firstSample": false
+    }
+  },
+  {
+    "seq": 23,
+    "group": "名庄和分级代表",
+    "zh": "伊格城堡 特级珍藏",
+    "zhAlias": null,
+    "name": "Marqués de Murrieta Castillo Ygay Gran Reserva Especial",
+    "nameNote": null,
+    "country": "西班牙",
+    "region": "里奥哈",
+    "subregion": null,
+    "regionNote": null,
+    "classSystem": "西班牙 DOCa / DO",
+    "classLevel": "DOCa",
+    "classTags": [
+      "Gran Reserva"
+    ],
+    "classNote": null,
+    "otherClass": [],
+    "rankings": [
+      {
+        "kind": "媒体榜单",
+        "list": "Wine Spectator 年度百大",
+        "listYear": 2020,
+        "rank": 1,
+        "vintage": 2010,
+        "note": null
+      }
+    ],
+    "grapes": [
+      "丹魄",
+      "马士罗"
+    ],
+    "grapesNote": null,
+    "type": "红",
+    "body": "中偏重",
+    "tannin": "中高",
+    "acid": "高",
+    "sweet": null,
+    "abv": 14,
+    "priceTier": "D",
+    "bottleShape": null,
+    "bottleShapeNote": null,
+    "labelNotes": "老派大白标，花体字和纹章，像一张旧证书（凭印象，待核）",
+    "sources": [
+      {
+        "title": "WS 2020 榜单页",
+        "url": "https://top100.winespectator.com/2020/wine/1-marques-de-murrieta/"
+      },
+      {
+        "title": "酒庄",
+        "url": "https://marquesdemurrieta.com/blogs/news/castillo-ygay-2010-the-best-wine-in-the-world-according-to-wine-spectator"
+      }
+    ],
+    "status": "待核",
+    "flagged": [
+      "labelNotes（凭印象、待核）"
+    ],
+    "issues": [
+      "酒标凭印象、待核",
+      "原稿这一格没写瓶形，建模前先对照片定瓶形",
+      "品种比例是 2010 年份的"
+    ],
+    "checkedThisRound": [],
+    "raw": {
+      "line": 44,
+      "zh": "伊格城堡 特级珍藏",
+      "name": "Marqués de Murrieta Castillo Ygay Gran Reserva Especial",
+      "region": "西班牙 / 里奥哈",
+      "classification": "DOCa + Gran Reserva；2010 年份是 Wine Spectator 2020 年度第 1 名",
+      "grapes": "丹魄 85%，马士罗 15%（2010 年份）",
+      "abv": "14",
+      "priceTier": "D"
+    },
+    "suggested": {
+      "world": "旧世界",
+      "filterRegion": "里奥哈",
+      "bordeauxBank": null,
+      "classGroup": "产地等级",
+      "mainGrape": "丹魄",
+      "mainGrapeNote": null,
+      "blend": "混酿",
+      "bodyBin": "中偏重",
+      "tanninBin": "中高",
+      "acidBin": "高",
+      "abvBin": "13.5–14.4%",
+      "priceTierLow": "D",
+      "bottlePreset": "波尔多瓶（暂定，待照片）",
+      "capPreset": "锡箔帽＋软木塞（暂定，颜色待照片）",
+      "batch": 2,
+      "firstSample": false
+    }
+  },
+  {
+    "seq": 24,
+    "group": "名庄和分级代表",
+    "zh": "作品一号",
+    "zhAlias": null,
+    "name": "Opus One",
+    "nameNote": null,
+    "country": "美国",
+    "region": "加州",
+    "subregion": "纳帕谷·奥克维尔",
+    "regionNote": null,
+    "classSystem": null,
+    "classLevel": null,
+    "classTags": [],
+    "classNote": "没有官方分级",
+    "otherClass": [],
+    "rankings": [],
+    "grapes": [
+      "赤霞珠",
+      "品丽珠",
+      "梅洛",
+      "马尔贝克",
+      "小维多"
+    ],
+    "grapesNote": null,
+    "type": "红",
+    "body": "重",
+    "tannin": "高",
+    "acid": "中",
+    "sweet": null,
+    "abv": 14.5,
+    "priceTier": "E",
+    "bottleShape": "波尔多瓶",
+    "bottleShapeNote": null,
+    "labelNotes": "波尔多瓶；米白标上两位创始人的蓝色侧脸剪影背靠背，下面两个签名（凭印象）",
+    "sources": [
+      {
+        "title": "维基",
+        "url": "https://en.wikipedia.org/wiki/Opus_One_Winery"
+      }
+    ],
+    "status": "待核",
+    "flagged": [
+      "labelNotes（凭印象）"
+    ],
+    "issues": [
+      "酒标凭印象",
+      "品种只有名单没有比例"
+    ],
+    "checkedThisRound": [],
+    "raw": {
+      "line": 45,
+      "zh": "作品一号",
+      "name": "Opus One",
+      "region": "美国 / 加州·纳帕谷·奥克维尔",
+      "classification": "没有官方分级",
+      "grapes": "赤霞珠为主，配品丽珠、梅洛、马尔贝克、小维多",
+      "abv": "14.5",
+      "priceTier": "E"
+    },
+    "suggested": {
+      "world": "新世界",
+      "filterRegion": "纳帕谷",
+      "bordeauxBank": null,
+      "classGroup": "无分级",
+      "mainGrape": "赤霞珠",
+      "mainGrapeNote": null,
+      "blend": "混酿",
+      "bodyBin": "重",
+      "tanninBin": "高",
+      "acidBin": "中及以下",
+      "abvBin": "14.5% 及以上",
+      "priceTierLow": "E",
+      "bottlePreset": "波尔多瓶",
+      "capPreset": "锡箔帽＋软木塞（暂定，颜色待照片）",
+      "batch": 2,
+      "firstSample": false
+    }
+  },
+  {
+    "seq": 25,
+    "group": "名庄和分级代表",
+    "zh": "鹿跃酒窖 S.L.V.",
+    "zhAlias": null,
+    "name": "Stag's Leap Wine Cellars S.L.V. Cabernet Sauvignon",
+    "nameNote": null,
+    "country": "美国",
+    "region": "加州",
+    "subregion": "纳帕谷·鹿跃区",
+    "regionNote": null,
+    "classSystem": null,
+    "classLevel": null,
+    "classTags": [],
+    "classNote": "没有官方分级",
+    "otherClass": [],
+    "rankings": [
+      {
+        "kind": "历史事件",
+        "list": "1976 年“巴黎评判”盲品",
+        "listYear": 1976,
+        "rank": 1,
+        "vintage": 1973,
+        "note": "红酒第一"
+      }
+    ],
+    "grapes": [
+      "赤霞珠"
+    ],
+    "grapesNote": null,
+    "type": "红",
+    "body": "重",
+    "tannin": "高",
+    "acid": "中",
+    "sweet": null,
+    "abv": 14.5,
+    "priceTier": "D",
+    "bottleShape": "波尔多瓶",
+    "bottleShapeNote": null,
+    "labelNotes": "波尔多瓶；米白标、一头跃起的鹿（凭印象，待核）",
+    "sources": [
+      {
+        "title": "酒庄官网",
+        "url": "https://www.stagsleapwinecellars.com/estate/judgment-of-paris/"
+      },
+      {
+        "title": "维基",
+        "url": "https://en.wikipedia.org/wiki/Judgment_of_Paris_(wine)"
+      }
+    ],
+    "status": "待核",
+    "flagged": [
+      "labelNotes（凭印象、待核）"
+    ],
+    "issues": [
+      "酒标凭印象、待核",
+      "“巴黎评判”是 1976 年一场盲品的结果，05 稿 · 分级与榜单 11 提醒不要写成“排名第一的酒”",
+      "【提醒】纳帕有两家名字很像的酒庄（Stag's Leap Wine Cellars 和 Stags' Leap Winery），找照片和资料时别混（凭我的了解，待核）"
+    ],
+    "checkedThisRound": [],
+    "raw": {
+      "line": 46,
+      "zh": "鹿跃酒窖 S.L.V.",
+      "name": "Stag's Leap Wine Cellars S.L.V. Cabernet Sauvignon",
+      "region": "美国 / 加州·纳帕谷·鹿跃区",
+      "classification": "没有官方分级；1973 年份在 1976 年“巴黎评判”盲品里红酒第一",
+      "grapes": "赤霞珠",
+      "abv": "14.5",
+      "priceTier": "D"
+    },
+    "suggested": {
+      "world": "新世界",
+      "filterRegion": "纳帕谷",
+      "bordeauxBank": null,
+      "classGroup": "无分级",
+      "mainGrape": "赤霞珠",
+      "mainGrapeNote": null,
+      "blend": "单一品种",
+      "bodyBin": "重",
+      "tanninBin": "高",
+      "acidBin": "中及以下",
+      "abvBin": "14.5% 及以上",
+      "priceTierLow": "D",
+      "bottlePreset": "波尔多瓶",
+      "capPreset": "锡箔帽＋软木塞（暂定，颜色待照片）",
+      "batch": 2,
+      "firstSample": false
+    }
+  },
+  {
+    "seq": 26,
+    "group": "名庄和分级代表",
+    "zh": "奔富 葛兰许",
+    "zhAlias": null,
+    "name": "Penfolds Grange",
+    "nameNote": null,
+    "country": "澳大利亚",
+    "region": "南澳",
+    "subregion": null,
+    "regionNote": "多产区调配",
+    "classSystem": "Langton's 澳洲分级（第八版，2023）",
+    "classLevel": "1st Classified",
+    "classTags": [],
+    "classNote": "Langton's 分级最高一档（2023 年第八版叫 1st Classified，共 21 款）",
+    "otherClass": [],
+    "rankings": [],
+    "grapes": [
+      "西拉",
+      "赤霞珠"
+    ],
+    "grapesNote": null,
+    "type": "红",
+    "body": "重",
+    "tannin": "高",
+    "acid": "中",
+    "sweet": null,
+    "abv": 14.5,
+    "priceTier": "E",
+    "bottleShape": "波尔多瓶",
+    "bottleShapeNote": null,
+    "labelNotes": "波尔多瓶；白标、红色手写体 Penfolds、红瓶帽，黑色大字 Grange（凭印象）",
+    "sources": [
+      {
+        "title": "维基",
+        "url": "https://en.wikipedia.org/wiki/Penfolds_Grange"
+      },
+      {
+        "title": "第八版报道",
+        "url": "https://worldoffinewine.com/news-features/langtons-classification-australian-wine-eighth-edition"
+      }
+    ],
+    "status": "待核",
+    "flagged": [
+      "labelNotes（凭印象）"
+    ],
+    "issues": [
+      "酒标凭印象",
+      "“共 21 款”这一格引的是 World of Fine Wine 报道，而同一文件末尾说这篇正文写的是 19 款、数字不要引它",
+      "Langton's 是拍卖行的市场分级，不是官方分级（05 稿 · 分级与榜单 8）；官网本次仍打不开（403）"
+    ],
+    "checkedThisRound": [],
+    "raw": {
+      "line": 47,
+      "zh": "奔富 葛兰许",
+      "name": "Penfolds Grange",
+      "region": "澳大利亚 / 南澳（多产区调配）",
+      "classification": "Langton's 分级最高一档（2023 年第八版叫 1st Classified，共 21 款）",
+      "grapes": "西拉为主，少量赤霞珠",
+      "abv": "14.5",
+      "priceTier": "E"
+    },
+    "suggested": {
+      "world": "新世界",
+      "filterRegion": "南澳",
+      "bordeauxBank": null,
+      "classGroup": "市场分级（非官方）",
+      "mainGrape": "西拉",
+      "mainGrapeNote": null,
+      "blend": "混酿",
+      "bodyBin": "重",
+      "tanninBin": "高",
+      "acidBin": "中及以下",
+      "abvBin": "14.5% 及以上",
+      "priceTierLow": "E",
+      "bottlePreset": "波尔多瓶",
+      "capPreset": "锡箔帽（红，凭印象）",
+      "batch": 4,
+      "firstSample": false
+    }
+  },
+  {
+    "seq": 27,
+    "group": "名庄和分级代表",
+    "zh": "活灵魂",
+    "zhAlias": null,
+    "name": "Almaviva",
+    "nameNote": null,
+    "country": "智利",
+    "region": "迈坡谷",
+    "subregion": "上普恩特",
+    "regionNote": null,
+    "classSystem": null,
+    "classLevel": null,
+    "classTags": [],
+    "classNote": "没有官方分级",
+    "otherClass": [],
+    "rankings": [],
+    "grapes": [
+      "赤霞珠",
+      "佳美娜",
+      "品丽珠",
+      "小维多"
+    ],
+    "grapesNote": null,
+    "type": "红",
+    "body": "重",
+    "tannin": "高",
+    "acid": "中",
+    "sweet": null,
+    "abv": 14.5,
+    "priceTier": "D",
+    "bottleShape": null,
+    "bottleShapeNote": null,
+    "labelNotes": "米白标正中一个红褐色圆形图腾，手写体 Almaviva（凭印象，待核）",
+    "sources": [
+      {
+        "title": "Decanter 酒庄介绍",
+        "url": "https://www.decanter.com/premium/producer-profile-almaviva-376065/"
+      }
+    ],
+    "status": "待核",
+    "flagged": [
+      "labelNotes（凭印象、待核）"
+    ],
+    "issues": [
+      "酒标凭印象、待核",
+      "原稿这一格没写瓶形，建模前先对照片定瓶形"
+    ],
+    "checkedThisRound": [],
+    "raw": {
+      "line": 48,
+      "zh": "活灵魂",
+      "name": "Almaviva",
+      "region": "智利 / 迈坡谷·上普恩特",
+      "classification": "没有官方分级",
+      "grapes": "赤霞珠为主，配佳美娜、品丽珠、小维多等",
+      "abv": "14.5",
+      "priceTier": "D"
+    },
+    "suggested": {
+      "world": "新世界",
+      "filterRegion": "迈坡谷",
+      "bordeauxBank": null,
+      "classGroup": "无分级",
+      "mainGrape": "赤霞珠",
+      "mainGrapeNote": null,
+      "blend": "混酿",
+      "bodyBin": "重",
+      "tanninBin": "高",
+      "acidBin": "中及以下",
+      "abvBin": "14.5% 及以上",
+      "priceTierLow": "D",
+      "bottlePreset": "波尔多瓶（暂定，待照片）",
+      "capPreset": "锡箔帽＋软木塞（暂定，颜色待照片）",
+      "batch": 4,
+      "firstSample": false
+    }
+  },
+  {
+    "seq": 28,
+    "group": "名庄和分级代表",
+    "zh": "魔爵",
+    "zhAlias": null,
+    "name": "Don Melchor Cabernet Sauvignon",
+    "nameNote": null,
+    "country": "智利",
+    "region": "迈坡谷",
+    "subregion": "上普恩特",
+    "regionNote": null,
+    "classSystem": null,
+    "classLevel": null,
+    "classTags": [],
+    "classNote": "没有官方分级",
+    "otherClass": [],
+    "rankings": [
+      {
+        "kind": "媒体榜单",
+        "list": "Wine Spectator 年度百大",
+        "listYear": 2024,
+        "rank": 1,
+        "vintage": 2021,
+        "note": null
+      }
+    ],
+    "grapes": [
+      "赤霞珠",
+      "品丽珠",
+      "梅洛"
+    ],
+    "grapesNote": null,
+    "type": "红",
+    "body": "重",
+    "tannin": "高",
+    "acid": "中",
+    "sweet": null,
+    "abv": 14.5,
+    "priceTier": "D",
+    "bottleShape": null,
+    "bottleShapeNote": null,
+    "labelNotes": "米白标、宅邸版画、黑色细字（凭印象，待核）",
+    "sources": [
+      {
+        "title": "WS 2024 榜单页",
+        "url": "https://top100.winespectator.com/2024/wine/wine-no-1-2/"
+      }
+    ],
+    "status": "待核",
+    "flagged": [
+      "labelNotes（凭印象、待核）"
+    ],
+    "issues": [
+      "酒标凭印象、待核",
+      "原稿这一格没写瓶形，建模前先对照片定瓶形",
+      "品种比例是 2021 年份的"
+    ],
+    "checkedThisRound": [],
+    "raw": {
+      "line": 49,
+      "zh": "魔爵",
+      "name": "Don Melchor Cabernet Sauvignon",
+      "region": "智利 / 迈坡谷·上普恩特",
+      "classification": "没有官方分级；2021 年份是 Wine Spectator 2024 年度第 1 名",
+      "grapes": "赤霞珠，配少量品丽珠、梅洛（2021 年份 4% / 3%）",
+      "abv": "14.5",
+      "priceTier": "D"
+    },
+    "suggested": {
+      "world": "新世界",
+      "filterRegion": "迈坡谷",
+      "bordeauxBank": null,
+      "classGroup": "无分级",
+      "mainGrape": "赤霞珠",
+      "mainGrapeNote": null,
+      "blend": "混酿",
+      "bodyBin": "重",
+      "tanninBin": "高",
+      "acidBin": "中及以下",
+      "abvBin": "14.5% 及以上",
+      "priceTierLow": "D",
+      "bottlePreset": "波尔多瓶（暂定，待照片）",
+      "capPreset": "锡箔帽＋软木塞（暂定，颜色待照片）",
+      "batch": 4,
+      "firstSample": false
+    }
+  },
+  {
+    "seq": 29,
+    "group": "名庄和分级代表",
+    "zh": "卡帝娜 阿根廷马尔贝克",
+    "zhAlias": null,
+    "name": "Catena Zapata Malbec Argentino",
+    "nameNote": null,
+    "country": "阿根廷",
+    "region": "门多萨",
+    "subregion": null,
+    "regionNote": null,
+    "classSystem": null,
+    "classLevel": null,
+    "classTags": [],
+    "classNote": "没有官方分级",
+    "otherClass": [],
+    "rankings": [],
+    "grapes": [
+      "马尔贝克"
+    ],
+    "grapesNote": null,
+    "type": "红",
+    "body": "重",
+    "tannin": "中高",
+    "acid": "中",
+    "sweet": null,
+    "abv": 14,
+    "priceTier": "D",
+    "bottleShape": null,
+    "bottleShapeNote": null,
+    "labelNotes": "整张彩色插画标：四位女性人物讲马尔贝克的身世（2015 年份起用），要自己重画",
+    "sources": [
+      {
+        "title": "维基",
+        "url": "https://en.wikipedia.org/wiki/Bodega_Catena_Zapata"
+      },
+      {
+        "title": "换标报道",
+        "url": "https://www.thedrinksbusiness.com/2017/11/catena-unveils-new-label-design-inspired-by-the-history-of-malbec/"
+      }
+    ],
+    "status": "未单独标注",
+    "flagged": [],
+    "issues": [
+      "原稿这一格没写瓶形，建模前先对照片定瓶形",
+      "整张彩色插画标（四位女性人物）要自己重画，不能照搬"
+    ],
+    "checkedThisRound": [],
+    "raw": {
+      "line": 50,
+      "zh": "卡帝娜 阿根廷马尔贝克",
+      "name": "Catena Zapata Malbec Argentino",
+      "region": "阿根廷 / 门多萨",
+      "classification": "没有官方分级",
+      "grapes": "马尔贝克",
+      "abv": "14",
+      "priceTier": "D"
+    },
+    "suggested": {
+      "world": "新世界",
+      "filterRegion": "门多萨",
+      "bordeauxBank": null,
+      "classGroup": "无分级",
+      "mainGrape": "马尔贝克",
+      "mainGrapeNote": null,
+      "blend": "单一品种",
+      "bodyBin": "重",
+      "tanninBin": "中高",
+      "acidBin": "中及以下",
+      "abvBin": "13.5–14.4%",
+      "priceTierLow": "D",
+      "bottlePreset": "波尔多瓶（暂定，待照片）",
+      "capPreset": "锡箔帽＋软木塞（暂定，颜色待照片）",
+      "batch": 4,
+      "firstSample": false
+    }
+  },
+  {
+    "seq": 30,
+    "group": "名庄和分级代表",
+    "zh": "蒙特斯 紫天使",
+    "zhAlias": null,
+    "name": "Montes Purple Angel",
+    "nameNote": null,
+    "country": "智利",
+    "region": "科尔查瓜谷",
+    "subregion": null,
+    "regionNote": null,
+    "classSystem": null,
+    "classLevel": null,
+    "classTags": [],
+    "classNote": "没有官方分级",
+    "otherClass": [],
+    "rankings": [],
+    "grapes": [
+      "佳美娜",
+      "小维多"
+    ],
+    "grapesNote": null,
+    "type": "红",
+    "body": "重",
+    "tannin": "中高",
+    "acid": "中",
+    "sweet": null,
+    "abv": 14.5,
+    "priceTier": "C",
+    "bottleShape": null,
+    "bottleShapeNote": "红酒候选.md 只写“深色重瓶”，没写瓶形名",
+    "labelNotes": "深色重瓶，白标上一位紫色天使（凭印象，待核）",
+    "sources": [
+      {
+        "title": "Decanter 酒款页",
+        "url": "https://decanter.com/wine-reviews/chile/colchagua-valley/montes-purple-angel-colchagua-valley-chile-2016-28397"
+      }
+    ],
+    "status": "待核",
+    "flagged": [
+      "labelNotes（凭印象、待核）"
+    ],
+    "issues": [
+      "酒标凭印象、待核",
+      "原稿只写“深色重瓶”，没写瓶形"
+    ],
+    "checkedThisRound": [],
+    "raw": {
+      "line": 51,
+      "zh": "蒙特斯 紫天使",
+      "name": "Montes Purple Angel",
+      "region": "智利 / 科尔查瓜谷",
+      "classification": "没有官方分级",
+      "grapes": "佳美娜 92%，小维多 8%",
+      "abv": "14.5",
+      "priceTier": "C"
+    },
+    "suggested": {
+      "world": "新世界",
+      "filterRegion": "科尔查瓜谷",
+      "bordeauxBank": null,
+      "classGroup": "无分级",
+      "mainGrape": "佳美娜",
+      "mainGrapeNote": null,
+      "blend": "混酿",
+      "bodyBin": "重",
+      "tanninBin": "中高",
+      "acidBin": "中及以下",
+      "abvBin": "14.5% 及以上",
+      "priceTierLow": "C",
+      "bottlePreset": "波尔多瓶（暂定，待照片）",
+      "capPreset": "锡箔帽＋软木塞（暂定，颜色待照片）",
+      "batch": 4,
+      "firstSample": false
+    }
+  },
+  {
+    "seq": 31,
+    "group": "国内常见的大牌平价款",
+    "zh": "拉菲传奇 波尔多红",
+    "zhAlias": null,
+    "name": "Légende R Bordeaux Rouge",
+    "nameNote": "拉菲罗斯柴尔德集团",
+    "country": "法国",
+    "region": "波尔多",
+    "subregion": null,
+    "regionNote": null,
+    "classSystem": "法国 AOC / IGP（无酒庄分级）",
+    "classLevel": "AOC（Bordeaux，大区级）",
+    "classTags": [],
+    "classNote": "Bordeaux AOC（大区级，不是列级庄）",
+    "otherClass": [],
+    "rankings": [],
+    "grapes": [
+      "赤霞珠",
+      "梅洛"
+    ],
+    "grapesNote": "各年份比例不同",
+    "type": "红",
+    "body": "中",
+    "tannin": "中",
+    "acid": "中",
+    "sweet": null,
+    "abv": 12.5,
+    "priceTier": "B",
+    "bottleShape": "波尔多瓶",
+    "bottleShapeNote": null,
+    "labelNotes": "波尔多瓶；米白标、五支箭小徽（凭印象，待核）",
+    "sources": [
+      {
+        "title": "集团官网",
+        "url": "https://lafite.com/?p=2729"
+      }
+    ],
+    "status": "待核",
+    "flagged": [
+      "labelNotes（凭印象、待核）"
+    ],
+    "issues": [
+      "酒标凭印象、待核",
+      "【提醒】原名写的是 Légende R，品牌现行写法待核（凭我的了解，可能已改称 Légende）"
+    ],
+    "checkedThisRound": [],
+    "raw": {
+      "line": 57,
+      "zh": "拉菲传奇 波尔多红",
+      "name": "Légende R Bordeaux Rouge（拉菲罗斯柴尔德集团）",
+      "region": "法国 / 波尔多",
+      "classification": "Bordeaux AOC（大区级，不是列级庄）",
+      "grapes": "赤霞珠、梅洛（各年份比例不同）",
+      "abv": "12.5",
+      "priceTier": "B"
+    },
+    "suggested": {
+      "world": "旧世界",
+      "filterRegion": "波尔多",
+      "bordeauxBank": "大区",
+      "classGroup": "产地等级",
+      "mainGrape": "赤霞珠",
+      "mainGrapeNote": "各年份比例不同",
+      "blend": "混酿",
+      "bodyBin": "中",
+      "tanninBin": "中",
+      "acidBin": "中及以下",
+      "abvBin": "13% 及以下",
+      "priceTierLow": "B",
+      "bottlePreset": "波尔多瓶",
+      "capPreset": "锡箔帽＋软木塞（暂定，颜色待照片）",
+      "batch": 1,
+      "firstSample": false
+    }
+  },
+  {
+    "seq": 32,
+    "group": "国内常见的大牌平价款",
+    "zh": "木桐嘉棣 红",
+    "zhAlias": null,
+    "name": "Mouton Cadet Rouge",
+    "nameNote": null,
+    "country": "法国",
+    "region": "波尔多",
+    "subregion": null,
+    "regionNote": null,
+    "classSystem": "法国 AOC / IGP（无酒庄分级）",
+    "classLevel": "AOC（Bordeaux，大区级）",
+    "classTags": [],
+    "classNote": "Bordeaux AOC（大区级）",
+    "otherClass": [],
+    "rankings": [],
+    "grapes": [],
+    "grapesNote": "待核（一般说梅洛为主）",
+    "type": "红",
+    "body": "中",
+    "tannin": "中",
+    "acid": "中",
+    "sweet": null,
+    "abv": 13.5,
+    "priceTier": "B",
+    "bottleShape": "波尔多瓶",
+    "bottleShapeNote": null,
+    "labelNotes": "波尔多瓶；米白标、公羊徽、花体 Mouton Cadet（凭印象，待核）",
+    "sources": [
+      {
+        "title": "维基",
+        "url": "https://en.wikipedia.org/wiki/Mouton_Cadet"
+      }
+    ],
+    "status": "待核",
+    "flagged": [
+      "grapes（待核）",
+      "labelNotes（凭印象、待核）"
+    ],
+    "issues": [
+      "品种待核（原稿：一般说梅洛为主）",
+      "酒标凭印象、待核"
+    ],
+    "checkedThisRound": [],
+    "raw": {
+      "line": 58,
+      "zh": "木桐嘉棣 红",
+      "name": "Mouton Cadet Rouge",
+      "region": "法国 / 波尔多",
+      "classification": "Bordeaux AOC（大区级）",
+      "grapes": "待核（一般说梅洛为主）",
+      "abv": "13.5",
+      "priceTier": "B"
+    },
+    "suggested": {
+      "world": "旧世界",
+      "filterRegion": "波尔多",
+      "bordeauxBank": "大区",
+      "classGroup": "产地等级",
+      "mainGrape": "梅洛",
+      "mainGrapeNote": "原稿待核（一般说梅洛为主）",
+      "blend": "待核",
+      "bodyBin": "中",
+      "tanninBin": "中",
+      "acidBin": "中及以下",
+      "abvBin": "13.5–14.4%",
+      "priceTierLow": "B",
+      "bottlePreset": "波尔多瓶",
+      "capPreset": "锡箔帽＋软木塞（暂定，颜色待照片）",
+      "batch": 1,
+      "firstSample": false
+    }
+  },
+  {
+    "seq": 33,
+    "group": "国内常见的大牌平价款",
+    "zh": "香奈 赤霞珠西拉",
+    "zhAlias": null,
+    "name": "J.P. Chenet Cabernet-Syrah",
+    "nameNote": null,
+    "country": "法国",
+    "region": "朗格多克",
+    "subregion": null,
+    "regionNote": null,
+    "classSystem": "法国 AOC / IGP（无酒庄分级）",
+    "classLevel": "IGP（Pays d'Oc，待核）",
+    "classTags": [],
+    "classNote": "地区餐酒（Pays d'Oc IGP，待核）",
+    "otherClass": [],
+    "rankings": [],
+    "grapes": [
+      "赤霞珠",
+      "西拉"
+    ],
+    "grapesNote": null,
+    "type": "红",
+    "body": "中",
+    "tannin": "中",
+    "acid": "中",
+    "sweet": null,
+    "abv": 13,
+    "priceTier": "A",
+    "bottleShape": "其他",
+    "bottleShapeNote": "红酒候选.md 原话：歪脖子瓶，瓶颈故意歪向一边、瓶身圆胖；这里归为“其他”",
+    "labelNotes": "歪脖子瓶：瓶颈故意歪向一边、瓶身圆胖，全栏最好认；品牌 2025 年底起换更轻的新瓶，做经典款",
+    "sources": [
+      {
+        "title": "维基",
+        "url": "https://en.wikipedia.org/wiki/J._P._Chenet"
+      },
+      {
+        "title": "换瓶报道",
+        "url": "https://drinks-intel.com/wine/les-grands-chais-de-france-updates-jp-chenet-look/"
+      }
+    ],
+    "status": "待核",
+    "flagged": [
+      "classLevel（待核）",
+      "bottleShape（05 稿 · 待核对：现有建瓶工具能不能做歪脖子瓶）",
+      "版本（2025 年底起换新瓶）"
+    ],
+    "issues": [
+      "歪脖子瓶：本次读代码，现有瓶身写法是绕中轴放样、没有中心线偏移，直接做不了（见附录 4.3）",
+      "分级写的是 Pays d'Oc IGP（待核）",
+      "品牌 2025 年底起换更轻的新瓶，原稿建议做经典款，需用户定"
+    ],
+    "checkedThisRound": [],
+    "raw": {
+      "line": 59,
+      "zh": "香奈 赤霞珠西拉",
+      "name": "J.P. Chenet Cabernet-Syrah",
+      "region": "法国 / 朗格多克",
+      "classification": "地区餐酒（Pays d'Oc IGP，待核）",
+      "grapes": "赤霞珠、西拉",
+      "abv": "13",
+      "priceTier": "A"
+    },
+    "suggested": {
+      "world": "旧世界",
+      "filterRegion": "朗格多克",
+      "bordeauxBank": null,
+      "classGroup": "产地等级",
+      "mainGrape": "赤霞珠",
+      "mainGrapeNote": null,
+      "blend": "混酿",
+      "bodyBin": "中",
+      "tanninBin": "中",
+      "acidBin": "中及以下",
+      "abvBin": "13% 及以下",
+      "priceTierLow": "A",
+      "bottlePreset": "特殊：歪脖子瓶（引擎待扩展）",
+      "capPreset": "锡箔帽＋软木塞（暂定，颜色待照片）",
+      "batch": 3,
+      "firstSample": false
+    }
+  },
+  {
+    "seq": 34,
+    "group": "国内常见的大牌平价款",
+    "zh": "路易亚都 勃艮第黑皮诺",
+    "zhAlias": null,
+    "name": "Louis Jadot Bourgogne Pinot Noir “Couvent des Jacobins”",
+    "nameNote": null,
+    "country": "法国",
+    "region": "勃艮第",
+    "subregion": null,
+    "regionNote": null,
+    "classSystem": "勃艮第法定产区等级",
+    "classLevel": "大区级",
+    "classTags": [],
+    "classNote": "Bourgogne AOC（大区级）",
+    "otherClass": [],
+    "rankings": [],
+    "grapes": [
+      "黑皮诺"
+    ],
+    "grapesNote": null,
+    "type": "红",
+    "body": "轻到中",
+    "tannin": "低到中",
+    "acid": "高",
+    "sweet": null,
+    "abv": 13,
+    "priceTier": "B",
+    "bottleShape": "勃艮第瓶",
+    "bottleShapeNote": null,
+    "labelNotes": "勃艮第瓶；淡黄色标上一个酒神头像（凭印象，待核）",
+    "sources": [
+      {
+        "title": "酒商技术单",
+        "url": "https://www.louisjadot.com/bo/wp-content/pdf/vins/vin-1313-bourgogne-couvent-des-jacobins-rouge.pdf"
+      }
+    ],
+    "status": "待核",
+    "flagged": [
+      "labelNotes（凭印象、待核）"
+    ],
+    "issues": [
+      "酒标凭印象、待核"
+    ],
+    "checkedThisRound": [],
+    "raw": {
+      "line": 60,
+      "zh": "路易亚都 勃艮第黑皮诺",
+      "name": "Louis Jadot Bourgogne Pinot Noir “Couvent des Jacobins”",
+      "region": "法国 / 勃艮第",
+      "classification": "Bourgogne AOC（大区级）",
+      "grapes": "黑皮诺 100%",
+      "abv": "13",
+      "priceTier": "B"
+    },
+    "suggested": {
+      "world": "旧世界",
+      "filterRegion": "勃艮第",
+      "bordeauxBank": null,
+      "classGroup": "产地等级",
+      "mainGrape": "黑皮诺",
+      "mainGrapeNote": null,
+      "blend": "单一品种",
+      "bodyBin": "轻",
+      "tanninBin": "低",
+      "acidBin": "高",
+      "abvBin": "13% 及以下",
+      "priceTierLow": "B",
+      "bottlePreset": "勃艮第瓶",
+      "capPreset": "锡箔帽＋软木塞（暂定，颜色待照片）",
+      "batch": 3,
+      "firstSample": false
+    }
+  },
+  {
+    "seq": 35,
+    "group": "国内常见的大牌平价款",
+    "zh": "杜宝夫 博若莱村庄",
+    "zhAlias": null,
+    "name": "Georges Duboeuf Beaujolais-Villages",
+    "nameNote": null,
+    "country": "法国",
+    "region": "博若莱",
+    "subregion": null,
+    "regionNote": null,
+    "classSystem": "法国 AOC / IGP（无酒庄分级）",
+    "classLevel": "AOC（Beaujolais-Villages）",
+    "classTags": [],
+    "classNote": "Beaujolais-Villages AOC",
+    "otherClass": [],
+    "rankings": [],
+    "grapes": [
+      "佳美"
+    ],
+    "grapesNote": null,
+    "type": "红",
+    "body": "轻",
+    "tannin": "低",
+    "acid": "高",
+    "sweet": null,
+    "abv": 13,
+    "priceTier": "B",
+    "bottleShape": "勃艮第瓶",
+    "bottleShapeNote": null,
+    "labelNotes": "勃艮第瓶；白标上一大束彩色花（“花标”）",
+    "sources": [
+      {
+        "title": "维基",
+        "url": "https://en.wikipedia.org/wiki/Georges_Duboeuf"
+      },
+      {
+        "title": "酒款页",
+        "url": "https://familywineriesdirect.com/products/2023-georges-duboeuf-flower-label-beaujolais-villages"
+      }
+    ],
+    "status": "未单独标注",
+    "flagged": [],
+    "issues": [
+      "博若莱在筛选里建议单列产区，不并进勃艮第四级"
+    ],
+    "checkedThisRound": [],
+    "raw": {
+      "line": 61,
+      "zh": "杜宝夫 博若莱村庄",
+      "name": "Georges Duboeuf Beaujolais-Villages",
+      "region": "法国 / 博若莱",
+      "classification": "Beaujolais-Villages AOC",
+      "grapes": "佳美",
+      "abv": "13",
+      "priceTier": "B"
+    },
+    "suggested": {
+      "world": "旧世界",
+      "filterRegion": "博若莱",
+      "bordeauxBank": null,
+      "classGroup": "产地等级",
+      "mainGrape": "佳美",
+      "mainGrapeNote": null,
+      "blend": "单一品种",
+      "bodyBin": "轻",
+      "tanninBin": "低",
+      "acidBin": "高",
+      "abvBin": "13% 及以下",
+      "priceTierLow": "B",
+      "bottlePreset": "勃艮第瓶",
+      "capPreset": "锡箔帽＋软木塞（暂定，颜色待照片）",
+      "batch": 3,
+      "firstSample": false
+    }
+  },
+  {
+    "seq": 36,
+    "group": "国内常见的大牌平价款",
+    "zh": "吉佳乐世家 罗讷河谷红",
+    "zhAlias": null,
+    "name": "E. Guigal Côtes du Rhône Rouge",
+    "nameNote": null,
+    "country": "法国",
+    "region": "罗讷河谷",
+    "subregion": null,
+    "regionNote": null,
+    "classSystem": "法国 AOC / IGP（无酒庄分级）",
+    "classLevel": "AOC（Côtes du Rhône，大区级）",
+    "classTags": [],
+    "classNote": "Côtes du Rhône AOC（大区级）",
+    "otherClass": [],
+    "rankings": [],
+    "grapes": [
+      "西拉",
+      "歌海娜",
+      "慕合怀特"
+    ],
+    "grapesNote": null,
+    "type": "红",
+    "body": "中偏重",
+    "tannin": "中",
+    "acid": "中",
+    "sweet": null,
+    "abv": 14,
+    "priceTier": "B",
+    "bottleShape": "罗纳瓶",
+    "bottleShapeNote": "红酒候选.md 原话是“溜肩瓶”；按 05 稿 · 瓶型与材质需求（罗讷河谷的瓶子和勃艮第瓶类似但稍瘦）归为罗纳瓶",
+    "labelNotes": "溜肩瓶；米黄标、红黑字（凭印象，待核）",
+    "sources": [
+      {
+        "title": "Jancis Robinson",
+        "url": "https://www.jancisrobinson.com/articles/guigal-2009-cotes-du-rhone-rouge"
+      }
+    ],
+    "status": "待核",
+    "flagged": [
+      "labelNotes（凭印象、待核）"
+    ],
+    "issues": [
+      "瓶形酒标凭印象、待核；原稿写的是“溜肩瓶”，本表归为罗纳瓶",
+      "品种比例的出处是一篇讲 2009 年份的文章"
+    ],
+    "checkedThisRound": [],
+    "raw": {
+      "line": 62,
+      "zh": "吉佳乐世家 罗讷河谷红",
+      "name": "E. Guigal Côtes du Rhône Rouge",
+      "region": "法国 / 罗讷河谷",
+      "classification": "Côtes du Rhône AOC（大区级）",
+      "grapes": "西拉约 50%，歌海娜约 40–45%，慕合怀特 5–10%",
+      "abv": "14",
+      "priceTier": "B"
+    },
+    "suggested": {
+      "world": "旧世界",
+      "filterRegion": "罗讷河谷",
+      "bordeauxBank": null,
+      "classGroup": "产地等级",
+      "mainGrape": "西拉",
+      "mainGrapeNote": null,
+      "blend": "混酿",
+      "bodyBin": "中偏重",
+      "tanninBin": "中",
+      "acidBin": "中及以下",
+      "abvBin": "13.5–14.4%",
+      "priceTierLow": "B",
+      "bottlePreset": "罗纳瓶",
+      "capPreset": "锡箔帽＋软木塞（暂定，颜色待照片）",
+      "batch": 3,
+      "firstSample": false
+    }
+  },
+  {
+    "seq": 37,
+    "group": "国内常见的大牌平价款",
+    "zh": "桃乐丝 公牛血",
+    "zhAlias": null,
+    "name": "Torres Sangre de Toro Original",
+    "nameNote": null,
+    "country": "西班牙",
+    "region": "加泰罗尼亚",
+    "subregion": null,
+    "regionNote": null,
+    "classSystem": "西班牙 DOCa / DO",
+    "classLevel": "DO",
+    "classTags": [],
+    "classNote": "标 Catalunya 还是 Penedès 有两种说法，待核",
+    "otherClass": [],
+    "rankings": [],
+    "grapes": [
+      "歌海娜",
+      "佳丽酿"
+    ],
+    "grapesNote": null,
+    "type": "红",
+    "body": "中",
+    "tannin": "中",
+    "acid": "中",
+    "sweet": null,
+    "abv": 13.5,
+    "priceTier": "A",
+    "bottleShape": null,
+    "bottleShapeNote": null,
+    "labelNotes": "瓶颈上挂一只黑色小塑料公牛，一眼认出",
+    "sources": [
+      {
+        "title": "酒厂历史",
+        "url": "https://www.torres.es/en/our-story"
+      },
+      {
+        "title": "酒款笔记",
+        "url": "https://wine-pages.com/tasting-notes/torres-sangre-de-toro-original-2019"
+      }
+    ],
+    "status": "存疑",
+    "flagged": [
+      "classLevel（待核）",
+      "region（标 Catalunya 还是 Penedès）"
+    ],
+    "issues": [
+      "产区标 Catalunya 还是 Penedès，原稿说两种说法都有",
+      "原稿这一格没写瓶形，建模前先对照片定瓶形",
+      "瓶颈上的小公牛挂件要用小零件拼"
+    ],
+    "checkedThisRound": [],
+    "raw": {
+      "line": 63,
+      "zh": "桃乐丝 公牛血",
+      "name": "Torres Sangre de Toro Original",
+      "region": "西班牙 / 加泰罗尼亚",
+      "classification": "DO（标 Catalunya 还是 Penedès 有两种说法，待核）",
+      "grapes": "歌海娜、佳丽酿",
+      "abv": "13.5",
+      "priceTier": "A"
+    },
+    "suggested": {
+      "world": "旧世界",
+      "filterRegion": "加泰罗尼亚",
+      "bordeauxBank": null,
+      "classGroup": "产地等级",
+      "mainGrape": "歌海娜",
+      "mainGrapeNote": null,
+      "blend": "混酿",
+      "bodyBin": "中",
+      "tanninBin": "中",
+      "acidBin": "中及以下",
+      "abvBin": "13.5–14.4%",
+      "priceTierLow": "A",
+      "bottlePreset": "波尔多瓶（暂定，待照片）＋颈挂小公牛",
+      "capPreset": "锡箔帽＋软木塞（暂定，颜色待照片）",
+      "batch": 3,
+      "firstSample": false
+    }
+  },
+  {
+    "seq": 38,
+    "group": "国内常见的大牌平价款",
+    "zh": "瑞格尔侯爵 珍藏",
+    "zhAlias": null,
+    "name": "Marqués de Riscal Reserva",
+    "nameNote": null,
+    "country": "西班牙",
+    "region": "里奥哈",
+    "subregion": "阿拉瓦",
+    "regionNote": null,
+    "classSystem": "西班牙 DOCa / DO",
+    "classLevel": "DOCa",
+    "classTags": [
+      "Reserva"
+    ],
+    "classNote": null,
+    "otherClass": [],
+    "rankings": [],
+    "grapes": [
+      "丹魄"
+    ],
+    "grapesNote": "其余品种待核",
+    "type": "红",
+    "body": "中偏重",
+    "tannin": "中高",
+    "acid": "中高",
+    "sweet": null,
+    "abv": 14,
+    "priceTier": "B",
+    "bottleShape": null,
+    "bottleShapeNote": null,
+    "labelNotes": "瓶身套一层金色细铁丝网、白标金边；酒庄已宣布 2020 年份起这款不再套网，做经典带网款",
+    "sources": [
+      {
+        "title": "酒庄公告",
+        "url": "https://marquesderiscal.com/marques-de-riscal-removes-the-iconic-netting-from-its-reserva-as-part-of-its-sustainability-strategy"
+      }
+    ],
+    "status": "待核",
+    "flagged": [
+      "grapes（待核）",
+      "版本（2020 年份起不再套网）"
+    ],
+    "issues": [
+      "酒庄已宣布 2020 年份起这款不再套金丝网，原稿建议做经典带网款，需用户定",
+      "其余品种待核",
+      "原稿这一格没写瓶形，建模前先对照片定瓶形",
+      "金丝网需要镂空做法（见附录 4.3）"
+    ],
+    "checkedThisRound": [],
+    "raw": {
+      "line": 64,
+      "zh": "瑞格尔侯爵 珍藏",
+      "name": "Marqués de Riscal Reserva",
+      "region": "西班牙 / 里奥哈（阿拉瓦）",
+      "classification": "DOCa + Reserva",
+      "grapes": "丹魄为主（其余品种待核）",
+      "abv": "14",
+      "priceTier": "B"
+    },
+    "suggested": {
+      "world": "旧世界",
+      "filterRegion": "里奥哈",
+      "bordeauxBank": null,
+      "classGroup": "产地等级",
+      "mainGrape": "丹魄",
+      "mainGrapeNote": null,
+      "blend": "混酿",
+      "bodyBin": "中偏重",
+      "tanninBin": "中高",
+      "acidBin": "中高",
+      "abvBin": "13.5–14.4%",
+      "priceTierLow": "B",
+      "bottlePreset": "波尔多瓶（暂定，待照片）＋金丝网",
+      "capPreset": "锡箔帽＋软木塞（暂定，颜色待照片）",
+      "batch": 3,
+      "firstSample": true
+    }
+  },
+  {
+    "seq": 39,
+    "group": "国内常见的大牌平价款",
+    "zh": "菲斯特一世 特级珍藏",
+    "zhAlias": null,
+    "name": "Faustino I Gran Reserva",
+    "nameNote": null,
+    "country": "西班牙",
+    "region": "里奥哈",
+    "subregion": null,
+    "regionNote": null,
+    "classSystem": "西班牙 DOCa / DO",
+    "classLevel": "DOCa",
+    "classTags": [
+      "Gran Reserva"
+    ],
+    "classNote": null,
+    "otherClass": [],
+    "rankings": [],
+    "grapes": [
+      "丹魄",
+      "格拉西亚诺",
+      "马士罗"
+    ],
+    "grapesNote": null,
+    "type": "红",
+    "body": "中",
+    "tannin": "中",
+    "acid": "高",
+    "sweet": null,
+    "abv": 13.5,
+    "priceTier": "B",
+    "bottleShape": null,
+    "bottleShapeNote": "红酒候选.md 只写“磨砂深色瓶”，没写瓶形名",
+    "labelNotes": "磨砂深色瓶，标上一幅伦勃朗画的戴帽男子肖像，自己重画成简化像",
+    "sources": [
+      {
+        "title": "Decanter 酒庄介绍",
+        "url": "https://www.decanter.com/premium/producer-profile-bodegas-faustino-420081/"
+      }
+    ],
+    "status": "未单独标注",
+    "flagged": [],
+    "issues": [
+      "原稿只写“磨砂深色瓶”，没写瓶形",
+      "酒标上的伦勃朗肖像要自己重画成简化像"
+    ],
+    "checkedThisRound": [],
+    "raw": {
+      "line": 65,
+      "zh": "菲斯特一世 特级珍藏",
+      "name": "Faustino I Gran Reserva",
+      "region": "西班牙 / 里奥哈",
+      "classification": "DOCa + Gran Reserva",
+      "grapes": "丹魄为主（约 80–90%），配格拉西亚诺、马士罗",
+      "abv": "13.5",
+      "priceTier": "B"
+    },
+    "suggested": {
+      "world": "旧世界",
+      "filterRegion": "里奥哈",
+      "bordeauxBank": null,
+      "classGroup": "产地等级",
+      "mainGrape": "丹魄",
+      "mainGrapeNote": null,
+      "blend": "混酿",
+      "bodyBin": "中",
+      "tanninBin": "中",
+      "acidBin": "高",
+      "abvBin": "13.5–14.4%",
+      "priceTierLow": "B",
+      "bottlePreset": "磨砂深色瓶（瓶形待照片）",
+      "capPreset": "锡箔帽＋软木塞（暂定，颜色待照片）",
+      "batch": 3,
+      "firstSample": false
+    }
+  },
+  {
+    "seq": 40,
+    "group": "国内常见的大牌平价款",
+    "zh": "鲁芬诺 公爵珍藏",
+    "zhAlias": null,
+    "name": "Ruffino Riserva Ducale Chianti Classico Riserva",
+    "nameNote": null,
+    "country": "意大利",
+    "region": "托斯卡纳",
+    "subregion": "经典基安蒂",
+    "regionNote": null,
+    "classSystem": "意大利 DOCG / DOC / IGT",
+    "classLevel": "DOCG",
+    "classTags": [
+      "Riserva"
+    ],
+    "classNote": null,
+    "otherClass": [],
+    "rankings": [],
+    "grapes": [
+      "桑娇维塞",
+      "赤霞珠",
+      "梅洛"
+    ],
+    "grapesNote": null,
+    "type": "红",
+    "body": "中",
+    "tannin": "中高",
+    "acid": "高",
+    "sweet": null,
+    "abv": 13.5,
+    "priceTier": "B",
+    "bottleShape": "波尔多瓶",
+    "bottleShapeNote": null,
+    "labelNotes": "波尔多瓶；米黄色旧式大标（凭印象，待核）",
+    "sources": [
+      {
+        "title": "酒庄官网",
+        "url": "https://www.ruffino.it/products/riserva-ducale"
+      }
+    ],
+    "status": "待核",
+    "flagged": [
+      "labelNotes（凭印象、待核）"
+    ],
+    "issues": [
+      "酒标凭印象、待核"
+    ],
+    "checkedThisRound": [],
+    "raw": {
+      "line": 66,
+      "zh": "鲁芬诺 公爵珍藏",
+      "name": "Ruffino Riserva Ducale Chianti Classico Riserva",
+      "region": "意大利 / 托斯卡纳·经典基安蒂",
+      "classification": "DOCG + Riserva",
+      "grapes": "桑娇维塞约 80%，配赤霞珠、梅洛",
+      "abv": "13.5",
+      "priceTier": "B"
+    },
+    "suggested": {
+      "world": "旧世界",
+      "filterRegion": "托斯卡纳",
+      "bordeauxBank": null,
+      "classGroup": "产地等级",
+      "mainGrape": "桑娇维塞",
+      "mainGrapeNote": null,
+      "blend": "混酿",
+      "bodyBin": "中",
+      "tanninBin": "中高",
+      "acidBin": "高",
+      "abvBin": "13.5–14.4%",
+      "priceTierLow": "B",
+      "bottlePreset": "波尔多瓶",
+      "capPreset": "锡箔帽＋软木塞（暂定，颜色待照片）",
+      "batch": 2,
+      "firstSample": false
+    }
+  },
+  {
+    "seq": 41,
+    "group": "国内常见的大牌平价款",
+    "zh": "奔富 Bin 389",
+    "zhAlias": null,
+    "name": "Penfolds Bin 389 Cabernet Shiraz",
+    "nameNote": null,
+    "country": "澳大利亚",
+    "region": "南澳",
+    "subregion": null,
+    "regionNote": null,
+    "classSystem": "Langton's 澳洲分级（第八版，2023）",
+    "classLevel": "1st Classified",
+    "classTags": [],
+    "classNote": "Langton's 分级 2023 年第八版最高一档 1st Classified（和葛兰许同档，是从上一版的第二档升上来的）",
+    "otherClass": [],
+    "rankings": [
+      {
+        "kind": "媒体榜单",
+        "list": "Wine Spectator 年度百大",
+        "listYear": 2026,
+        "rank": 3,
+        "vintage": 2024,
+        "note": "05 稿 · 待核对：一处转载排第 2，杂志自己的视频页写第 3，原稿采用第 3"
+      }
+    ],
+    "grapes": [
+      "赤霞珠",
+      "西拉"
+    ],
+    "grapesNote": null,
+    "type": "红",
+    "body": "重",
+    "tannin": "高",
+    "acid": "中",
+    "sweet": null,
+    "abv": 14.5,
+    "priceTier": "C",
+    "bottleShape": "波尔多瓶",
+    "bottleShapeNote": null,
+    "labelNotes": "波尔多瓶；白标、红色手写体 Penfolds、红瓶帽，黑色大字 BIN 389（凭印象）",
+    "sources": [
+      {
+        "title": "酒厂官网",
+        "url": "https://www.penfolds.com/en/wines/featured/bin-389-collection"
+      },
+      {
+        "title": "WS 视频页",
+        "url": "https://www.winespectator.com/video/play/id/fGVAQY2d/title/wine-spectator-s-no-3-wine-of-2026"
+      },
+      {
+        "title": "Langton's 第八版一档名单",
+        "url": "https://www.jcfinewines.au/blogs/news/introducing-the-8th-edition-of-langtons-classification"
+      }
+    ],
+    "status": "存疑",
+    "flagged": [
+      "labelNotes（凭印象）",
+      "classLevel（红酒候选.md · 还没核实 与 05 稿三处都说档位没查到）",
+      "rankings（名次第 2 / 第 3 两种说法）"
+    ],
+    "issues": [
+      "Langton's 档位：候选表这一行写得很肯定，但同一文件的“还没核实”清单和 05 稿三处都说没查到；本次只看到零售商博客和官网页面的搜索摘要把它列在一档，官网正文打不开（403）",
+      "Wine Spectator 2026 年名次有第 2、第 3 两种说法（05 稿 · 待核对）",
+      "酒标凭印象",
+      "【提醒】这款可能同时有软木塞和螺旋盖两种封口（本次搜索结果里有带“(Cork)”字样的商品名），做哪种待定"
+    ],
+    "checkedThisRound": [],
+    "raw": {
+      "line": 67,
+      "zh": "奔富 Bin 389",
+      "name": "Penfolds Bin 389 Cabernet Shiraz",
+      "region": "澳大利亚 / 南澳",
+      "classification": "Langton's 分级 2023 年第八版最高一档 1st Classified（和葛兰许同档，是从上一版的第二档升上来的）；2024 年份是 Wine Spectator 2026 年度第 3 名",
+      "grapes": "赤霞珠、西拉",
+      "abv": "14.5",
+      "priceTier": "C"
+    },
+    "suggested": {
+      "world": "新世界",
+      "filterRegion": "南澳",
+      "bordeauxBank": null,
+      "classGroup": "市场分级（非官方）",
+      "mainGrape": "赤霞珠",
+      "mainGrapeNote": null,
+      "blend": "混酿",
+      "bodyBin": "重",
+      "tanninBin": "高",
+      "acidBin": "中及以下",
+      "abvBin": "14.5% 及以上",
+      "priceTierLow": "C",
+      "bottlePreset": "波尔多瓶",
+      "capPreset": "锡箔帽（红，凭印象）",
+      "batch": 4,
+      "firstSample": false
+    }
+  },
+  {
+    "seq": 42,
+    "group": "国内常见的大牌平价款",
+    "zh": "奔富 洛神山庄 西拉赤霞珠",
+    "zhAlias": null,
+    "name": "Rawson's Retreat Shiraz Cabernet",
+    "nameNote": null,
+    "country": "澳大利亚",
+    "region": null,
+    "subregion": null,
+    "regionNote": "多产区；标南澳还是东南澳，各处写法不同",
+    "classSystem": null,
+    "classLevel": null,
+    "classTags": [],
+    "classNote": "无",
+    "otherClass": [],
+    "rankings": [],
+    "grapes": [
+      "西拉",
+      "赤霞珠"
+    ],
+    "grapesNote": null,
+    "type": "红",
+    "body": "中",
+    "tannin": "中",
+    "acid": "中",
+    "sweet": null,
+    "abv": 13.5,
+    "priceTier": "A",
+    "bottleShape": null,
+    "bottleShapeNote": null,
+    "labelNotes": "白底红字的奔富家族脸、螺旋盖（凭印象，待核）",
+    "sources": [
+      {
+        "title": "零售页",
+        "url": "https://www.danmurphys.com.au/product/DM_66766/penfolds-rawson-s-retreat-shiraz-cabernet-sauvignon"
+      }
+    ],
+    "status": "存疑",
+    "flagged": [
+      "labelNotes（凭印象、待核）",
+      "region（标南澳还是东南澳）"
+    ],
+    "issues": [
+      "产区标南澳还是东南澳，原稿说各处写法不同",
+      "酒标和螺旋盖凭印象、待核",
+      "原稿这一格没写瓶形，建模前先对照片定瓶形"
+    ],
+    "checkedThisRound": [],
+    "raw": {
+      "line": 68,
+      "zh": "奔富 洛神山庄 西拉赤霞珠",
+      "name": "Rawson's Retreat Shiraz Cabernet",
+      "region": "澳大利亚（多产区；标南澳还是东南澳，各处写法不同）",
+      "classification": "无",
+      "grapes": "西拉约 70%，赤霞珠约 30%",
+      "abv": "13.5",
+      "priceTier": "A"
+    },
+    "suggested": {
+      "world": "新世界",
+      "filterRegion": "南澳或东南澳（待核）",
+      "bordeauxBank": null,
+      "classGroup": "无分级",
+      "mainGrape": "西拉",
+      "mainGrapeNote": null,
+      "blend": "混酿",
+      "bodyBin": "中",
+      "tanninBin": "中",
+      "acidBin": "中及以下",
+      "abvBin": "13.5–14.4%",
+      "priceTierLow": "A",
+      "bottlePreset": "波尔多瓶（暂定，待照片）",
+      "capPreset": "长裙螺旋盖（凭印象，待核）",
+      "batch": 4,
+      "firstSample": false
+    }
+  },
+  {
+    "seq": 43,
+    "group": "国内常见的大牌平价款",
+    "zh": "黄尾袋鼠 西拉",
+    "zhAlias": null,
+    "name": "[yellow tail] Shiraz",
+    "nameNote": null,
+    "country": "澳大利亚",
+    "region": "东南澳",
+    "subregion": null,
+    "regionNote": null,
+    "classSystem": null,
+    "classLevel": null,
+    "classTags": [],
+    "classNote": "无",
+    "otherClass": [],
+    "rankings": [],
+    "grapes": [
+      "西拉"
+    ],
+    "grapesNote": null,
+    "type": "红",
+    "body": "中偏重",
+    "tannin": "低到中",
+    "acid": "低到中",
+    "sweet": null,
+    "abv": 13.5,
+    "priceTier": "A",
+    "bottleShape": null,
+    "bottleShapeNote": null,
+    "labelNotes": "黑标上一只黄色点画袋鼠（原型是黄足岩袋鼠），螺旋盖",
+    "sources": [
+      {
+        "title": "维基",
+        "url": "https://en.wikipedia.org/wiki/Yellow_Tail_(wine)"
+      }
+    ],
+    "status": "未单独标注",
+    "flagged": [],
+    "issues": [
+      "原稿这一格没写瓶形，建模前先对照片定瓶形",
+      "【提醒】05 稿称 63 款全是干型；这类大众款的残糖建议按背标核一下"
+    ],
+    "checkedThisRound": [],
+    "raw": {
+      "line": 69,
+      "zh": "黄尾袋鼠 西拉",
+      "name": "[yellow tail] Shiraz",
+      "region": "澳大利亚 / 东南澳",
+      "classification": "无",
+      "grapes": "西拉",
+      "abv": "13.5",
+      "priceTier": "A"
+    },
+    "suggested": {
+      "world": "新世界",
+      "filterRegion": "东南澳",
+      "bordeauxBank": null,
+      "classGroup": "无分级",
+      "mainGrape": "西拉",
+      "mainGrapeNote": null,
+      "blend": "单一品种",
+      "bodyBin": "中偏重",
+      "tanninBin": "低",
+      "acidBin": "中及以下",
+      "abvBin": "13.5–14.4%",
+      "priceTierLow": "A",
+      "bottlePreset": "波尔多瓶（暂定，待照片）",
+      "capPreset": "长裙螺旋盖",
+      "batch": 4,
+      "firstSample": true
+    }
+  },
+  {
+    "seq": 44,
+    "group": "国内常见的大牌平价款",
+    "zh": "杰卡斯 经典 西拉赤霞珠",
+    "zhAlias": null,
+    "name": "Jacob's Creek Classic Shiraz Cabernet",
+    "nameNote": null,
+    "country": "澳大利亚",
+    "region": "东南澳",
+    "subregion": null,
+    "regionNote": "多产区",
+    "classSystem": null,
+    "classLevel": null,
+    "classTags": [],
+    "classNote": "无",
+    "otherClass": [],
+    "rankings": [],
+    "grapes": [
+      "西拉",
+      "赤霞珠"
+    ],
+    "grapesNote": null,
+    "type": "红",
+    "body": "中",
+    "tannin": "中",
+    "acid": "中",
+    "sweet": null,
+    "abv": 13.5,
+    "priceTier": "A",
+    "bottleShape": null,
+    "bottleShapeNote": null,
+    "labelNotes": "简洁白标、螺旋盖（待核）",
+    "sources": [
+      {
+        "title": "品牌官网",
+        "url": "https://jacobscreek.com/product/classic-shiraz-cabernet"
+      }
+    ],
+    "status": "待核",
+    "flagged": [
+      "labelNotes（待核）"
+    ],
+    "issues": [
+      "酒标待核",
+      "原稿这一格没写瓶形，建模前先对照片定瓶形"
+    ],
+    "checkedThisRound": [],
+    "raw": {
+      "line": 70,
+      "zh": "杰卡斯 经典 西拉赤霞珠",
+      "name": "Jacob's Creek Classic Shiraz Cabernet",
+      "region": "澳大利亚 / 东南澳（多产区）",
+      "classification": "无",
+      "grapes": "西拉、赤霞珠",
+      "abv": "13.5",
+      "priceTier": "A"
+    },
+    "suggested": {
+      "world": "新世界",
+      "filterRegion": "东南澳",
+      "bordeauxBank": null,
+      "classGroup": "无分级",
+      "mainGrape": "西拉",
+      "mainGrapeNote": null,
+      "blend": "混酿",
+      "bodyBin": "中",
+      "tanninBin": "中",
+      "acidBin": "中及以下",
+      "abvBin": "13.5–14.4%",
+      "priceTierLow": "A",
+      "bottlePreset": "波尔多瓶（暂定，待照片）",
+      "capPreset": "长裙螺旋盖（待核）",
+      "batch": 4,
+      "firstSample": false
+    }
+  },
+  {
+    "seq": 45,
+    "group": "国内常见的大牌平价款",
+    "zh": "红魔鬼 赤霞珠",
+    "zhAlias": null,
+    "name": "Casillero del Diablo Cabernet Sauvignon",
+    "nameNote": "干露酒厂",
+    "country": "智利",
+    "region": "中央山谷",
+    "subregion": null,
+    "regionNote": null,
+    "classSystem": null,
+    "classLevel": null,
+    "classTags": [],
+    "classNote": "无",
+    "otherClass": [],
+    "rankings": [],
+    "grapes": [
+      "赤霞珠"
+    ],
+    "grapesNote": null,
+    "type": "红",
+    "body": "中偏重",
+    "tannin": "中",
+    "acid": "中",
+    "sweet": null,
+    "abv": 13.5,
+    "priceTier": "A",
+    "bottleShape": null,
+    "bottleShapeNote": null,
+    "labelNotes": "瓶肩玻璃上一个凸起的小恶魔头，黑标（凭印象）",
+    "sources": [
+      {
+        "title": "品牌官网",
+        "url": "https://www.casillerodeldiablo.com/the-legend/"
+      }
+    ],
+    "status": "待核",
+    "flagged": [
+      "labelNotes（凭印象）"
+    ],
+    "issues": [
+      "酒标凭印象",
+      "原稿这一格没写瓶形，建模前先对照片定瓶形",
+      "瓶肩凸起的小恶魔头用玻璃凸纹做，图案要对照片"
+    ],
+    "checkedThisRound": [],
+    "raw": {
+      "line": 71,
+      "zh": "红魔鬼 赤霞珠",
+      "name": "Casillero del Diablo Cabernet Sauvignon（干露酒厂）",
+      "region": "智利 / 中央山谷",
+      "classification": "无",
+      "grapes": "赤霞珠",
+      "abv": "13.5",
+      "priceTier": "A"
+    },
+    "suggested": {
+      "world": "新世界",
+      "filterRegion": "中央山谷",
+      "bordeauxBank": null,
+      "classGroup": "无分级",
+      "mainGrape": "赤霞珠",
+      "mainGrapeNote": null,
+      "blend": "单一品种",
+      "bodyBin": "中偏重",
+      "tanninBin": "中",
+      "acidBin": "中及以下",
+      "abvBin": "13.5–14.4%",
+      "priceTierLow": "A",
+      "bottlePreset": "波尔多瓶（暂定，待照片）",
+      "capPreset": "锡箔帽＋软木塞（暂定，颜色待照片）",
+      "batch": 4,
+      "firstSample": false
+    }
+  },
+  {
+    "seq": 46,
+    "group": "国内常见的大牌平价款",
+    "zh": "蒙特斯 欧法 赤霞珠",
+    "zhAlias": null,
+    "name": "Montes Alpha Cabernet Sauvignon",
+    "nameNote": null,
+    "country": "智利",
+    "region": "科尔查瓜谷",
+    "subregion": null,
+    "regionNote": null,
+    "classSystem": null,
+    "classLevel": null,
+    "classTags": [],
+    "classNote": "无",
+    "otherClass": [],
+    "rankings": [],
+    "grapes": [
+      "赤霞珠",
+      "梅洛"
+    ],
+    "grapesNote": null,
+    "type": "红",
+    "body": "重",
+    "tannin": "中高",
+    "acid": "中",
+    "sweet": null,
+    "abv": 14.5,
+    "priceTier": "B",
+    "bottleShape": null,
+    "bottleShapeNote": "红酒候选.md 只写“重瓶”，没写瓶形名",
+    "labelNotes": "重瓶；白标上一位天使的版画（凭印象，待核）",
+    "sources": [
+      {
+        "title": "进口商技术单",
+        "url": "https://www.kobrandwineandspirits.com/release/alpha-cabernet-sauvignon-2022/"
+      }
+    ],
+    "status": "待核",
+    "flagged": [
+      "labelNotes（凭印象、待核）"
+    ],
+    "issues": [
+      "酒标凭印象、待核",
+      "原稿只写“重瓶”，没写瓶形",
+      "品种比例来自进口商 2022 年份技术单"
+    ],
+    "checkedThisRound": [],
+    "raw": {
+      "line": 72,
+      "zh": "蒙特斯 欧法 赤霞珠",
+      "name": "Montes Alpha Cabernet Sauvignon",
+      "region": "智利 / 科尔查瓜谷",
+      "classification": "无",
+      "grapes": "赤霞珠 90%，梅洛 10%",
+      "abv": "14.5",
+      "priceTier": "B"
+    },
+    "suggested": {
+      "world": "新世界",
+      "filterRegion": "科尔查瓜谷",
+      "bordeauxBank": null,
+      "classGroup": "无分级",
+      "mainGrape": "赤霞珠",
+      "mainGrapeNote": null,
+      "blend": "混酿",
+      "bodyBin": "重",
+      "tanninBin": "中高",
+      "acidBin": "中及以下",
+      "abvBin": "14.5% 及以上",
+      "priceTierLow": "B",
+      "bottlePreset": "波尔多瓶（暂定，待照片）",
+      "capPreset": "锡箔帽＋软木塞（暂定，颜色待照片）",
+      "batch": 4,
+      "firstSample": false
+    }
+  },
+  {
+    "seq": 47,
+    "group": "国内常见的大牌平价款",
+    "zh": "巴斯克 赤霞珠",
+    "zhAlias": "拉菲巴斯克",
+    "name": "Los Vascos Cabernet Sauvignon",
+    "nameNote": null,
+    "country": "智利",
+    "region": "科尔查瓜谷",
+    "subregion": null,
+    "regionNote": null,
+    "classSystem": null,
+    "classLevel": null,
+    "classTags": [],
+    "classNote": "无",
+    "otherClass": [],
+    "rankings": [],
+    "grapes": [
+      "赤霞珠"
+    ],
+    "grapesNote": null,
+    "type": "红",
+    "body": "中",
+    "tannin": "中",
+    "acid": "中",
+    "sweet": null,
+    "abv": 13.5,
+    "priceTier": "A–B",
+    "bottleShape": "波尔多瓶",
+    "bottleShapeNote": null,
+    "labelNotes": "波尔多瓶；米白标、五支箭小徽，和拉菲一家的版式（凭印象，待核）",
+    "sources": [
+      {
+        "title": "集团官网",
+        "url": "https://www.lafite.com/?p=2023"
+      }
+    ],
+    "status": "待核",
+    "flagged": [
+      "labelNotes（凭印象、待核）"
+    ],
+    "issues": [
+      "酒标凭印象、待核",
+      "价位档原稿写 A–B"
+    ],
+    "checkedThisRound": [],
+    "raw": {
+      "line": 73,
+      "zh": "巴斯克 赤霞珠（“拉菲巴斯克”）",
+      "name": "Los Vascos Cabernet Sauvignon",
+      "region": "智利 / 科尔查瓜谷",
+      "classification": "无",
+      "grapes": "赤霞珠",
+      "abv": "13.5",
+      "priceTier": "A–B"
+    },
+    "suggested": {
+      "world": "新世界",
+      "filterRegion": "科尔查瓜谷",
+      "bordeauxBank": null,
+      "classGroup": "无分级",
+      "mainGrape": "赤霞珠",
+      "mainGrapeNote": null,
+      "blend": "单一品种",
+      "bodyBin": "中",
+      "tanninBin": "中",
+      "acidBin": "中及以下",
+      "abvBin": "13.5–14.4%",
+      "priceTierLow": "A",
+      "bottlePreset": "波尔多瓶",
+      "capPreset": "锡箔帽＋软木塞（暂定，颜色待照片）",
+      "batch": 1,
+      "firstSample": false
+    }
+  },
+  {
+    "seq": 48,
+    "group": "国内常见的大牌平价款",
+    "zh": "加州乐事 红",
+    "zhAlias": null,
+    "name": "Carlo Rossi California Red",
+    "nameNote": null,
+    "country": "美国",
+    "region": "加州",
+    "subregion": null,
+    "regionNote": null,
+    "classSystem": null,
+    "classLevel": null,
+    "classTags": [],
+    "classNote": "无",
+    "otherClass": [],
+    "rankings": [],
+    "grapes": [],
+    "grapesNote": "多品种混酿，酒标不写品种（待核）",
+    "type": "红",
+    "body": "轻到中",
+    "tannin": "低",
+    "acid": "中",
+    "sweet": null,
+    "abv": 12,
+    "priceTier": "A",
+    "bottleShape": null,
+    "bottleShapeNote": "红酒候选.md 原话：美国原版是带指环的大肚壶；国内 750 毫升版的瓶形待核",
+    "labelNotes": "美国原版是带指环的大肚壶；国内 750 毫升版的瓶形待核",
+    "sources": [
+      {
+        "title": "维基",
+        "url": "https://en.wikipedia.org/wiki/Carlo_Rossi_(wine)"
+      }
+    ],
+    "status": "待核",
+    "flagged": [
+      "grapes（待核）",
+      "labelNotes（待核）"
+    ],
+    "issues": [
+      "品种待核（多品种混酿，酒标不写品种）",
+      "瓶形：美国原版是带指环的大肚壶，国内 750 毫升版的瓶形待核",
+      "【提醒】05 稿称 63 款全是干型；这款的甜度建议按背标核一下"
+    ],
+    "checkedThisRound": [],
+    "raw": {
+      "line": 74,
+      "zh": "加州乐事 红",
+      "name": "Carlo Rossi California Red",
+      "region": "美国 / 加州",
+      "classification": "无",
+      "grapes": "多品种混酿，酒标不写品种（待核）",
+      "abv": "12",
+      "priceTier": "A"
+    },
+    "suggested": {
+      "world": "新世界",
+      "filterRegion": "加州（大区）",
+      "bordeauxBank": null,
+      "classGroup": "无分级",
+      "mainGrape": null,
+      "mainGrapeNote": "原稿待核、酒标不写品种",
+      "blend": "待核",
+      "bodyBin": "轻",
+      "tanninBin": "低",
+      "acidBin": "中及以下",
+      "abvBin": "13% 及以下",
+      "priceTierLow": "A",
+      "bottlePreset": "大肚壶或 750 毫升瓶（待核）",
+      "capPreset": "锡箔帽＋软木塞（暂定，颜色待照片）",
+      "batch": 3,
+      "firstSample": false
+    }
+  },
+  {
+    "seq": 49,
+    "group": "国内常见的大牌平价款",
+    "zh": "蒙大菲 纳帕谷赤霞珠",
+    "zhAlias": null,
+    "name": "Robert Mondavi Winery Napa Valley Cabernet Sauvignon",
+    "nameNote": null,
+    "country": "美国",
+    "region": "加州",
+    "subregion": "纳帕谷",
+    "regionNote": null,
+    "classSystem": null,
+    "classLevel": null,
+    "classTags": [],
+    "classNote": "无",
+    "otherClass": [],
+    "rankings": [],
+    "grapes": [
+      "赤霞珠"
+    ],
+    "grapesNote": "赤霞珠为主的波尔多品种混酿（比例待核）",
+    "type": "红",
+    "body": "重",
+    "tannin": "中高",
+    "acid": "中",
+    "sweet": null,
+    "abv": 14.5,
+    "priceTier": "C",
+    "bottleShape": "波尔多瓶",
+    "bottleShapeNote": null,
+    "labelNotes": "波尔多瓶；米白标上酒庄拱门和塔楼的线描（凭印象，待核）",
+    "sources": [
+      {
+        "title": "酒庄官网",
+        "url": "https://robertmondaviwinery.com/products/2018-robert-mondavi-winery-cabernet-sauvignon-oakville-napa-valley"
+      }
+    ],
+    "status": "待核",
+    "flagged": [
+      "grapes（待核）",
+      "labelNotes（凭印象、待核）"
+    ],
+    "issues": [
+      "品种比例待核",
+      "酒标凭印象、待核",
+      "出处链接指向的是 Oakville 款（网址里写着 2018 …oakville-napa-valley），不是这一行的纳帕谷款，要换出处或确认到底是哪一款"
+    ],
+    "checkedThisRound": [],
+    "raw": {
+      "line": 75,
+      "zh": "蒙大菲 纳帕谷赤霞珠",
+      "name": "Robert Mondavi Winery Napa Valley Cabernet Sauvignon",
+      "region": "美国 / 加州·纳帕谷",
+      "classification": "无",
+      "grapes": "赤霞珠为主的波尔多品种混酿（比例待核）",
+      "abv": "14.5",
+      "priceTier": "C"
+    },
+    "suggested": {
+      "world": "新世界",
+      "filterRegion": "纳帕谷",
+      "bordeauxBank": null,
+      "classGroup": "无分级",
+      "mainGrape": "赤霞珠",
+      "mainGrapeNote": null,
+      "blend": "混酿",
+      "bodyBin": "重",
+      "tanninBin": "中高",
+      "acidBin": "中及以下",
+      "abvBin": "14.5% 及以上",
+      "priceTierLow": "C",
+      "bottlePreset": "波尔多瓶",
+      "capPreset": "锡箔帽＋软木塞（暂定，颜色待照片）",
+      "batch": 2,
+      "firstSample": false
+    }
+  },
+  {
+    "seq": 50,
+    "group": "国内常见的大牌平价款",
+    "zh": "翠帝 马尔贝克",
+    "zhAlias": null,
+    "name": "Trapiche Malbec",
+    "nameNote": null,
+    "country": "阿根廷",
+    "region": "门多萨",
+    "subregion": null,
+    "regionNote": null,
+    "classSystem": null,
+    "classLevel": null,
+    "classTags": [],
+    "classNote": "无",
+    "otherClass": [],
+    "rankings": [],
+    "grapes": [
+      "马尔贝克"
+    ],
+    "grapesNote": null,
+    "type": "红",
+    "body": "中偏重",
+    "tannin": "中",
+    "acid": "中",
+    "sweet": null,
+    "abv": 13.5,
+    "priceTier": "A",
+    "bottleShape": null,
+    "bottleShapeNote": null,
+    "labelNotes": "待核",
+    "sources": [
+      {
+        "title": "维基",
+        "url": "https://en.wikipedia.org/wiki/Trapiche_(winery)"
+      }
+    ],
+    "status": "待核",
+    "flagged": [
+      "zh（待核）",
+      "labelNotes（待核）"
+    ],
+    "issues": [
+      "中文名待核",
+      "酒标待核，原稿没写瓶形",
+      "没有指明是 Trapiche 的哪个系列"
+    ],
+    "checkedThisRound": [],
+    "raw": {
+      "line": 76,
+      "zh": "翠帝 马尔贝克（中文名待核）",
+      "name": "Trapiche Malbec",
+      "region": "阿根廷 / 门多萨",
+      "classification": "无",
+      "grapes": "马尔贝克",
+      "abv": "13.5",
+      "priceTier": "A"
+    },
+    "suggested": {
+      "world": "新世界",
+      "filterRegion": "门多萨",
+      "bordeauxBank": null,
+      "classGroup": "无分级",
+      "mainGrape": "马尔贝克",
+      "mainGrapeNote": null,
+      "blend": "单一品种",
+      "bodyBin": "中偏重",
+      "tanninBin": "中",
+      "acidBin": "中及以下",
+      "abvBin": "13.5–14.4%",
+      "priceTierLow": "A",
+      "bottlePreset": "波尔多瓶（暂定，待照片）",
+      "capPreset": "锡箔帽＋软木塞（暂定，颜色待照片）",
+      "batch": 4,
+      "firstSample": false
+    }
+  },
+  {
+    "seq": 51,
+    "group": "国内常见的大牌平价款",
+    "zh": "云雾之湾 黑皮诺",
+    "zhAlias": null,
+    "name": "Cloudy Bay Pinot Noir",
+    "nameNote": null,
+    "country": "新西兰",
+    "region": "马尔堡",
+    "subregion": null,
+    "regionNote": null,
+    "classSystem": null,
+    "classLevel": null,
+    "classTags": [],
+    "classNote": "无",
+    "otherClass": [],
+    "rankings": [],
+    "grapes": [
+      "黑皮诺"
+    ],
+    "grapesNote": null,
+    "type": "红",
+    "body": "中",
+    "tannin": "低到中",
+    "acid": "中高",
+    "sweet": null,
+    "abv": 13.5,
+    "priceTier": "C",
+    "bottleShape": "勃艮第瓶",
+    "bottleShapeNote": null,
+    "labelNotes": "勃艮第瓶；灰白标上一排层层叠叠的淡色山影（凭印象）",
+    "sources": [
+      {
+        "title": "集团介绍",
+        "url": "https://www.lvmh.com/en/our-maisons/wines-spirits/cloudy-bay"
+      },
+      {
+        "title": "酒庄资料",
+        "url": "https://www.vivino.com/en/wineries/cloudy-bay"
+      }
+    ],
+    "status": "待核",
+    "flagged": [
+      "labelNotes（凭印象）"
+    ],
+    "issues": [
+      "酒标凭印象",
+      "两个出处一个是集团介绍、一个是 Vivino 页面，都不是这款酒的官方资料",
+      "【提醒】05 稿 · 瓶型与材质需求说澳洲、新西兰平价款用长裙螺旋盖，这款的封口待照片确认"
+    ],
+    "checkedThisRound": [],
+    "raw": {
+      "line": 77,
+      "zh": "云雾之湾 黑皮诺",
+      "name": "Cloudy Bay Pinot Noir",
+      "region": "新西兰 / 马尔堡",
+      "classification": "无",
+      "grapes": "黑皮诺",
+      "abv": "13.5",
+      "priceTier": "C"
+    },
+    "suggested": {
+      "world": "新世界",
+      "filterRegion": "马尔堡",
+      "bordeauxBank": null,
+      "classGroup": "无分级",
+      "mainGrape": "黑皮诺",
+      "mainGrapeNote": null,
+      "blend": "单一品种",
+      "bodyBin": "中",
+      "tanninBin": "低",
+      "acidBin": "中高",
+      "abvBin": "13.5–14.4%",
+      "priceTierLow": "C",
+      "bottlePreset": "勃艮第瓶",
+      "capPreset": "锡箔帽＋软木塞（暂定，颜色待照片）",
+      "batch": 3,
+      "firstSample": false
+    }
+  },
+  {
+    "seq": 52,
+    "group": "中国酒庄",
+    "zh": "张裕 解百纳（特选级）",
+    "zhAlias": null,
+    "name": "Changyu Cabernet",
+    "nameNote": null,
+    "country": "中国",
+    "region": "山东",
+    "subregion": "烟台",
+    "regionNote": null,
+    "classSystem": null,
+    "classLevel": null,
+    "classTags": [],
+    "classNote": "无官方分级（特选级、优选级等是企业自己的档位）",
+    "otherClass": [],
+    "rankings": [],
+    "grapes": [
+      "蛇龙珠"
+    ],
+    "grapesNote": "蛇龙珠经 DNA 比对就是佳美娜",
+    "type": "红",
+    "body": "中",
+    "tannin": "中",
+    "acid": "中",
+    "sweet": null,
+    "abv": 12.5,
+    "priceTier": "A–B",
+    "bottleShape": "波尔多瓶",
+    "bottleShapeNote": null,
+    "labelNotes": "波尔多瓶；酒标和瓶肩细节待核",
+    "sources": [
+      {
+        "title": "维基（蛇龙珠）",
+        "url": "https://en.wikipedia.org/wiki/Cabernet_Gernischt"
+      },
+      {
+        "title": "品牌百科",
+        "url": "https://www.maigoo.com/brand/18483.html"
+      }
+    ],
+    "status": "待核",
+    "flagged": [
+      "labelNotes（待核）"
+    ],
+    "issues": [
+      "酒标和瓶肩细节待核",
+      "价位档原稿写 A–B",
+      "出处之一是品牌百科站，权威性弱",
+      "品种筛选里“蛇龙珠”和“佳美娜”要不要并成一项待定"
+    ],
+    "checkedThisRound": [],
+    "raw": {
+      "line": 83,
+      "zh": "张裕 解百纳（特选级）",
+      "name": "Changyu Cabernet",
+      "region": "中国 / 山东·烟台",
+      "classification": "无官方分级（特选级、优选级等是企业自己的档位）",
+      "grapes": "蛇龙珠为主（蛇龙珠经 DNA 比对就是佳美娜）",
+      "abv": "12.5",
+      "priceTier": "A–B"
+    },
+    "suggested": {
+      "world": "中国",
+      "filterRegion": "山东",
+      "bordeauxBank": null,
+      "classGroup": "无分级",
+      "mainGrape": "蛇龙珠",
+      "mainGrapeNote": "原稿称蛇龙珠就是佳美娜；筛选里建议和佳美娜并成一项",
+      "blend": "混酿",
+      "bodyBin": "中",
+      "tanninBin": "中",
+      "acidBin": "中及以下",
+      "abvBin": "13% 及以下",
+      "priceTierLow": "A",
+      "bottlePreset": "波尔多瓶",
+      "capPreset": "锡箔帽＋软木塞（暂定，颜色待照片）",
+      "batch": 5,
+      "firstSample": false
+    }
+  },
+  {
+    "seq": 53,
+    "group": "中国酒庄",
+    "zh": "长城 五星 赤霞珠",
+    "zhAlias": null,
+    "name": "Great Wall Five Star Cabernet Sauvignon",
+    "nameNote": null,
+    "country": "中国",
+    "region": "河北",
+    "subregion": "怀来沙城",
+    "regionNote": "企业总部在沙城；这款葡萄具体来自哪里待核",
+    "classSystem": null,
+    "classLevel": null,
+    "classTags": [],
+    "classNote": "无官方分级（星级是企业自己的档位）",
+    "otherClass": [],
+    "rankings": [],
+    "grapes": [
+      "赤霞珠"
+    ],
+    "grapesNote": null,
+    "type": "红",
+    "body": "中偏重",
+    "tannin": "中",
+    "acid": "中",
+    "sweet": null,
+    "abv": null,
+    "priceTier": "B",
+    "bottleShape": null,
+    "bottleShapeNote": null,
+    "labelNotes": "待核",
+    "sources": [
+      {
+        "title": "维基",
+        "url": "https://en.wikipedia.org/wiki/Great_Wall_Wine"
+      }
+    ],
+    "status": "待核",
+    "flagged": [
+      "region（待核）",
+      "abv（待核）",
+      "labelNotes（待核）"
+    ],
+    "issues": [
+      "葡萄具体来自哪里待核",
+      "酒精度待核",
+      "外观待核",
+      "出处只有维基百科"
+    ],
+    "checkedThisRound": [],
+    "raw": {
+      "line": 84,
+      "zh": "长城 五星 赤霞珠",
+      "name": "Great Wall Five Star Cabernet Sauvignon",
+      "region": "中国 / 河北·怀来沙城（企业总部在沙城；这款葡萄具体来自哪里待核）",
+      "classification": "无官方分级（星级是企业自己的档位）",
+      "grapes": "赤霞珠",
+      "abv": "待核",
+      "priceTier": "B"
+    },
+    "suggested": {
+      "world": "中国",
+      "filterRegion": "河北",
+      "bordeauxBank": null,
+      "classGroup": "无分级",
+      "mainGrape": "赤霞珠",
+      "mainGrapeNote": null,
+      "blend": "单一品种",
+      "bodyBin": "中偏重",
+      "tanninBin": "中",
+      "acidBin": "中及以下",
+      "abvBin": "待核",
+      "priceTierLow": "B",
+      "bottlePreset": "波尔多瓶（暂定，待照片）",
+      "capPreset": "锡箔帽＋软木塞（暂定，颜色待照片）",
+      "batch": 5,
+      "firstSample": false
+    }
+  },
+  {
+    "seq": 54,
+    "group": "中国酒庄",
+    "zh": "王朝 干红",
+    "zhAlias": null,
+    "name": "Dynasty Dry Red",
+    "nameNote": null,
+    "country": "中国",
+    "region": "天津",
+    "subregion": null,
+    "regionNote": null,
+    "classSystem": null,
+    "classLevel": null,
+    "classTags": [],
+    "classNote": "无",
+    "otherClass": [],
+    "rankings": [],
+    "grapes": [],
+    "grapesNote": "待核",
+    "type": "红",
+    "body": "轻到中",
+    "tannin": "低到中",
+    "acid": "中",
+    "sweet": null,
+    "abv": null,
+    "priceTier": "A",
+    "bottleShape": null,
+    "bottleShapeNote": null,
+    "labelNotes": "待核",
+    "sources": [
+      {
+        "title": "wein.plus 词条",
+        "url": "https://glossary.wein.plus/dynasty"
+      }
+    ],
+    "status": "待核",
+    "flagged": [
+      "grapes（待核）",
+      "abv（待核）",
+      "labelNotes（待核）"
+    ],
+    "issues": [
+      "品种待核",
+      "酒精度待核",
+      "外观待核",
+      "“王朝干红”不是一个具体酒款，要定具体做哪一款",
+      "出处只有一条外文词条，权威性弱"
+    ],
+    "checkedThisRound": [],
+    "raw": {
+      "line": 85,
+      "zh": "王朝 干红",
+      "name": "Dynasty Dry Red",
+      "region": "中国 / 天津",
+      "classification": "无",
+      "grapes": "待核",
+      "abv": "待核",
+      "priceTier": "A"
+    },
+    "suggested": {
+      "world": "中国",
+      "filterRegion": "天津",
+      "bordeauxBank": null,
+      "classGroup": "无分级",
+      "mainGrape": null,
+      "mainGrapeNote": "原稿待核",
+      "blend": "待核",
+      "bodyBin": "轻",
+      "tanninBin": "低",
+      "acidBin": "中及以下",
+      "abvBin": "待核",
+      "priceTierLow": "A",
+      "bottlePreset": "波尔多瓶（暂定，待照片）",
+      "capPreset": "锡箔帽＋软木塞（暂定，颜色待照片）",
+      "batch": 5,
+      "firstSample": false
+    }
+  },
+  {
+    "seq": 55,
+    "group": "中国酒庄",
+    "zh": "张裕摩塞尔十五世酒庄",
+    "zhAlias": null,
+    "name": "Château Changyu Moser XV",
+    "nameNote": null,
+    "country": "中国",
+    "region": "宁夏",
+    "subregion": "贺兰山东麓",
+    "regionNote": "银川",
+    "classSystem": "宁夏贺兰山东麓列级酒庄（2021 年）",
+    "classLevel": "四级",
+    "classTags": [],
+    "classNote": null,
+    "otherClass": [],
+    "rankings": [],
+    "grapes": [
+      "赤霞珠"
+    ],
+    "grapesNote": "各款比例不同",
+    "type": "红",
+    "body": "重",
+    "tannin": "高",
+    "acid": "中",
+    "sweet": null,
+    "abv": 14,
+    "priceTier": "C–D",
+    "bottleShape": null,
+    "bottleShapeNote": null,
+    "labelNotes": "待核",
+    "sources": [
+      {
+        "title": "Decanter",
+        "url": "https://www.decanter.com/wine-reviews-tastings/changyu-purple-air-wine-ningxia-style-444698/"
+      },
+      {
+        "title": "2021 列级名单",
+        "url": "https://m.thepaper.cn/newsDetail_forward_14672105"
+      }
+    ],
+    "status": "待核",
+    "flagged": [
+      "priceTier（待核）",
+      "labelNotes（待核）",
+      "classLevel（2021 年之后有没有重评没查到）"
+    ],
+    "issues": [
+      "这一行是酒庄名，不是酒款名（品种一格写“各款比例不同”），要定具体做哪一款",
+      "价位档原稿写 C–D（待核）",
+      "外观待核",
+      "宁夏列级用的是 2021 年结果，之后有没有重评本次没查到",
+      "【提醒】一篇 2023 年的非官方文章里出现“张裕龙谕酒庄”的叫法，这家酒庄现在的中文名待核"
+    ],
+    "checkedThisRound": [],
+    "raw": {
+      "line": 86,
+      "zh": "张裕摩塞尔十五世酒庄",
+      "name": "Château Changyu Moser XV",
+      "region": "中国 / 宁夏·贺兰山东麓（银川）",
+      "classification": "宁夏列级酒庄 2021 年：四级",
+      "grapes": "赤霞珠为主（各款比例不同）",
+      "abv": "14",
+      "priceTier": "C–D（待核）"
+    },
+    "suggested": {
+      "world": "中国",
+      "filterRegion": "宁夏",
+      "bordeauxBank": null,
+      "classGroup": "酒庄分级",
+      "mainGrape": "赤霞珠",
+      "mainGrapeNote": null,
+      "blend": "混酿",
+      "bodyBin": "重",
+      "tanninBin": "高",
+      "acidBin": "中及以下",
+      "abvBin": "13.5–14.4%",
+      "priceTierLow": "C",
+      "bottlePreset": "波尔多瓶（暂定，待照片）",
+      "capPreset": "锡箔帽＋软木塞（暂定，颜色待照片）",
+      "batch": 5,
+      "firstSample": false
+    }
+  },
+  {
+    "seq": 56,
+    "group": "中国酒庄",
+    "zh": "贺兰晴雪 加贝兰 珍藏",
+    "zhAlias": null,
+    "name": "Helan Qingxue Jiabeilan Reserve",
+    "nameNote": null,
+    "country": "中国",
+    "region": "宁夏",
+    "subregion": "贺兰山东麓",
+    "regionNote": null,
+    "classSystem": "宁夏贺兰山东麓列级酒庄（2021 年）",
+    "classLevel": "二级",
+    "classTags": [],
+    "classNote": "当时的最高档",
+    "otherClass": [],
+    "rankings": [
+      {
+        "kind": "赛事奖项",
+        "list": "Decanter 世界葡萄酒大赛",
+        "listYear": 2011,
+        "rank": null,
+        "vintage": 2009,
+        "note": "国际大奖，中国酒第一次"
+      }
+    ],
+    "grapes": [
+      "赤霞珠",
+      "梅洛",
+      "蛇龙珠"
+    ],
+    "grapesNote": "梅洛、蛇龙珠的比例待核",
+    "type": "红",
+    "body": "重",
+    "tannin": "中高",
+    "acid": "中",
+    "sweet": null,
+    "abv": 14,
+    "priceTier": "C",
+    "bottleShape": "波尔多瓶",
+    "bottleShapeNote": "红酒候选.md 这一格只写“待核”；“波尔多瓶”取自 05 稿 · 代表样本 12，两稿不一致，以照片为准",
+    "labelNotes": "待核（听说标上有小脚丫印，没核实）",
+    "sources": [
+      {
+        "title": "Decanter 报道",
+        "url": "https://www.decanter.com/wine-news/chinese-wine-wins-top-honour-at-decanter-world-wine-awards-36689/"
+      },
+      {
+        "title": "2021 列级名单",
+        "url": "https://m.thepaper.cn/newsDetail_forward_14672105"
+      }
+    ],
+    "status": "待核",
+    "flagged": [
+      "grapes（待核）",
+      "labelNotes（待核、没核实）",
+      "classLevel（2021 年之后有没有重评没查到）"
+    ],
+    "issues": [
+      "外观待核（小脚丫印是听说的，没核实）；候选表没写瓶形，“波尔多瓶”取自 05 稿 · 代表样本 12",
+      "混酿比例待核",
+      "宁夏列级用的是 2021 年结果，之后有没有重评本次没查到",
+      "【提醒】2011 年获奖的是加贝兰 2009 年份，是不是这一行的“珍藏”款待核，别把奖项直接挂到这一款上"
+    ],
+    "checkedThisRound": [],
+    "raw": {
+      "line": 87,
+      "zh": "贺兰晴雪 加贝兰 珍藏",
+      "name": "Helan Qingxue Jiabeilan Reserve",
+      "region": "中国 / 宁夏·贺兰山东麓",
+      "classification": "宁夏列级酒庄 2021 年：二级（当时的最高档）；加贝兰 2009 年份在 2011 年拿到 Decanter 世界葡萄酒大赛国际大奖，中国酒第一次",
+      "grapes": "赤霞珠为主的混酿（梅洛、蛇龙珠的比例待核）",
+      "abv": "14",
+      "priceTier": "C"
+    },
+    "suggested": {
+      "world": "中国",
+      "filterRegion": "宁夏",
+      "bordeauxBank": null,
+      "classGroup": "酒庄分级",
+      "mainGrape": "赤霞珠",
+      "mainGrapeNote": null,
+      "blend": "混酿",
+      "bodyBin": "重",
+      "tanninBin": "中高",
+      "acidBin": "中及以下",
+      "abvBin": "13.5–14.4%",
+      "priceTierLow": "C",
+      "bottlePreset": "波尔多瓶",
+      "capPreset": "锡箔帽＋软木塞（暂定，颜色待照片）",
+      "batch": 5,
+      "firstSample": false
+    }
+  },
+  {
+    "seq": 57,
+    "group": "中国酒庄",
+    "zh": "银色高地 阙歌",
+    "zhAlias": null,
+    "name": "Silver Heights The Summit",
+    "nameNote": null,
+    "country": "中国",
+    "region": "宁夏",
+    "subregion": "贺兰山东麓",
+    "regionNote": null,
+    "classSystem": null,
+    "classLevel": null,
+    "classTags": [],
+    "classNote": "2021 年列级名单里没查到（待核）",
+    "otherClass": [],
+    "rankings": [],
+    "grapes": [
+      "赤霞珠",
+      "小维多"
+    ],
+    "grapesNote": null,
+    "type": "红",
+    "body": "重",
+    "tannin": "中高",
+    "acid": "中",
+    "sweet": null,
+    "abv": 14,
+    "priceTier": "C",
+    "bottleShape": null,
+    "bottleShapeNote": null,
+    "labelNotes": "待核",
+    "sources": [
+      {
+        "title": "Decanter 酒款页",
+        "url": "https://www.decanter.com/wine-reviews/china/ningxia/silver-heights-the-summit-helan-mountain-east-2017-47280"
+      }
+    ],
+    "status": "存疑",
+    "flagged": [
+      "classLevel（待核、没查到）",
+      "labelNotes（待核）"
+    ],
+    "issues": [
+      "2021 年列级名单里没查到（原稿待核）；本次看到的一篇 2023 年非官方文章也没提到它",
+      "品种比例写的是 2018 年份，出处链接却是 2017 年份的酒款页",
+      "外观待核"
+    ],
+    "checkedThisRound": [],
+    "raw": {
+      "line": 88,
+      "zh": "银色高地 阙歌",
+      "name": "Silver Heights The Summit",
+      "region": "中国 / 宁夏·贺兰山东麓",
+      "classification": "2021 年列级名单里没查到（待核）",
+      "grapes": "赤霞珠为主（2018 年份 92%，小维多 8%）",
+      "abv": "14",
+      "priceTier": "C"
+    },
+    "suggested": {
+      "world": "中国",
+      "filterRegion": "宁夏",
+      "bordeauxBank": null,
+      "classGroup": "无分级",
+      "mainGrape": "赤霞珠",
+      "mainGrapeNote": null,
+      "blend": "混酿",
+      "bodyBin": "重",
+      "tanninBin": "中高",
+      "acidBin": "中及以下",
+      "abvBin": "13.5–14.4%",
+      "priceTierLow": "C",
+      "bottlePreset": "波尔多瓶（暂定，待照片）",
+      "capPreset": "锡箔帽＋软木塞（暂定，颜色待照片）",
+      "batch": 5,
+      "firstSample": false
+    }
+  },
+  {
+    "seq": 58,
+    "group": "中国酒庄",
+    "zh": "西鸽 N28",
+    "zhAlias": null,
+    "name": "Xige Estate N.28",
+    "nameNote": null,
+    "country": "中国",
+    "region": "宁夏",
+    "subregion": "贺兰山东麓",
+    "regionNote": "具体子产区待核",
+    "classSystem": "宁夏贺兰山东麓列级酒庄（2021 年）",
+    "classLevel": "四级",
+    "classTags": [],
+    "classNote": null,
+    "otherClass": [],
+    "rankings": [],
+    "grapes": [
+      "赤霞珠"
+    ],
+    "grapesNote": "是否混别的品种待核",
+    "type": "红",
+    "body": "中偏重",
+    "tannin": "中",
+    "acid": "中",
+    "sweet": null,
+    "abv": 14,
+    "priceTier": "B",
+    "bottleShape": null,
+    "bottleShapeNote": null,
+    "labelNotes": "待核",
+    "sources": [
+      {
+        "title": "James Suckling 酒款页",
+        "url": "https://www.jamessuckling.com/tasting-notes/239437/xige-estate-cabernet-sauvignon-ningxia-n-28-%e8%a5%bf%e9%b8%bdn-28-%e8%b5%a4%e9%9c%9e%e7%8f%a0-2020"
+      },
+      {
+        "title": "2021 列级名单",
+        "url": "https://m.thepaper.cn/newsDetail_forward_14672105"
+      }
+    ],
+    "status": "待核",
+    "flagged": [
+      "region（待核）",
+      "grapes（待核）",
+      "labelNotes（待核）",
+      "classLevel（2021 年之后有没有重评没查到）"
+    ],
+    "issues": [
+      "子产区待核",
+      "是否混别的品种待核",
+      "外观待核",
+      "宁夏列级用的是 2021 年结果，之后有没有重评本次没查到"
+    ],
+    "checkedThisRound": [],
+    "raw": {
+      "line": 89,
+      "zh": "西鸽 N28",
+      "name": "Xige Estate N.28",
+      "region": "中国 / 宁夏·贺兰山东麓（具体子产区待核）",
+      "classification": "宁夏列级酒庄 2021 年：四级",
+      "grapes": "赤霞珠（是否混别的品种待核）",
+      "abv": "14",
+      "priceTier": "B"
+    },
+    "suggested": {
+      "world": "中国",
+      "filterRegion": "宁夏",
+      "bordeauxBank": null,
+      "classGroup": "酒庄分级",
+      "mainGrape": "赤霞珠",
+      "mainGrapeNote": null,
+      "blend": "待核（是否混别的品种）",
+      "bodyBin": "中偏重",
+      "tanninBin": "中",
+      "acidBin": "中及以下",
+      "abvBin": "13.5–14.4%",
+      "priceTierLow": "B",
+      "bottlePreset": "波尔多瓶（暂定，待照片）",
+      "capPreset": "锡箔帽＋软木塞（暂定，颜色待照片）",
+      "batch": 5,
+      "firstSample": false
+    }
+  },
+  {
+    "seq": 59,
+    "group": "中国酒庄",
+    "zh": "敖云",
+    "zhAlias": null,
+    "name": "Ao Yun",
+    "nameNote": null,
+    "country": "中国",
+    "region": "云南",
+    "subregion": "德钦",
+    "regionNote": "梅里雪山脚下，葡萄园海拔约 2100–2600 米",
+    "classSystem": null,
+    "classLevel": null,
+    "classTags": [],
+    "classNote": "无",
+    "otherClass": [],
+    "rankings": [],
+    "grapes": [
+      "赤霞珠",
+      "品丽珠"
+    ],
+    "grapesNote": "比例待核",
+    "type": "红",
+    "body": "重",
+    "tannin": "高",
+    "acid": "中高",
+    "sweet": null,
+    "abv": 14.5,
+    "priceTier": "D",
+    "bottleShape": null,
+    "bottleShapeNote": null,
+    "labelNotes": "待核",
+    "sources": [
+      {
+        "title": "维基",
+        "url": "https://en.wikipedia.org/wiki/Ao_Yun"
+      }
+    ],
+    "status": "待核",
+    "flagged": [
+      "grapes（待核）",
+      "labelNotes（待核）"
+    ],
+    "issues": [
+      "品种比例待核",
+      "外观待核"
+    ],
+    "checkedThisRound": [],
+    "raw": {
+      "line": 90,
+      "zh": "敖云",
+      "name": "Ao Yun",
+      "region": "中国 / 云南·德钦（梅里雪山脚下，葡萄园海拔约 2100–2600 米）",
+      "classification": "无",
+      "grapes": "赤霞珠为主，配品丽珠等（比例待核）",
+      "abv": "14.5",
+      "priceTier": "D"
+    },
+    "suggested": {
+      "world": "中国",
+      "filterRegion": "云南",
+      "bordeauxBank": null,
+      "classGroup": "无分级",
+      "mainGrape": "赤霞珠",
+      "mainGrapeNote": null,
+      "blend": "混酿",
+      "bodyBin": "重",
+      "tanninBin": "高",
+      "acidBin": "中高",
+      "abvBin": "14.5% 及以上",
+      "priceTierLow": "D",
+      "bottlePreset": "波尔多瓶（暂定，待照片）",
+      "capPreset": "锡箔帽＋软木塞（暂定，颜色待照片）",
+      "batch": 5,
+      "firstSample": false
+    }
+  },
+  {
+    "seq": 60,
+    "group": "中国酒庄",
+    "zh": "瓏岱",
+    "zhAlias": null,
+    "name": "Long Dai",
+    "nameNote": null,
+    "country": "中国",
+    "region": "山东",
+    "subregion": "蓬莱丘山谷",
+    "regionNote": null,
+    "classSystem": null,
+    "classLevel": null,
+    "classTags": [],
+    "classNote": "无",
+    "otherClass": [],
+    "rankings": [],
+    "grapes": [
+      "赤霞珠",
+      "马瑟兰",
+      "品丽珠"
+    ],
+    "grapesNote": null,
+    "type": "红",
+    "body": "中偏重",
+    "tannin": "中高",
+    "acid": "中",
+    "sweet": null,
+    "abv": 14,
+    "priceTier": "D",
+    "bottleShape": null,
+    "bottleShapeNote": null,
+    "labelNotes": "待核",
+    "sources": [
+      {
+        "title": "集团官网",
+        "url": "https://www.lafite.com/?p=1007"
+      }
+    ],
+    "status": "待核",
+    "flagged": [
+      "labelNotes（待核）"
+    ],
+    "issues": [
+      "外观待核",
+      "品种只有名单没有比例"
+    ],
+    "checkedThisRound": [],
+    "raw": {
+      "line": 91,
+      "zh": "瓏岱",
+      "name": "Long Dai",
+      "region": "中国 / 山东·蓬莱丘山谷",
+      "classification": "无",
+      "grapes": "赤霞珠、马瑟兰、品丽珠",
+      "abv": "14",
+      "priceTier": "D"
+    },
+    "suggested": {
+      "world": "中国",
+      "filterRegion": "山东",
+      "bordeauxBank": null,
+      "classGroup": "无分级",
+      "mainGrape": "赤霞珠",
+      "mainGrapeNote": null,
+      "blend": "混酿",
+      "bodyBin": "中偏重",
+      "tanninBin": "中高",
+      "acidBin": "中及以下",
+      "abvBin": "13.5–14.4%",
+      "priceTierLow": "D",
+      "bottlePreset": "波尔多瓶（暂定，待照片）",
+      "capPreset": "锡箔帽＋软木塞（暂定，颜色待照片）",
+      "batch": 5,
+      "firstSample": false
+    }
+  },
+  {
+    "seq": 61,
+    "group": "中国酒庄",
+    "zh": "怡园 深蓝",
+    "zhAlias": null,
+    "name": "Grace Vineyard Deep Blue",
+    "nameNote": null,
+    "country": "中国",
+    "region": "山西",
+    "subregion": "太谷",
+    "regionNote": null,
+    "classSystem": null,
+    "classLevel": null,
+    "classTags": [],
+    "classNote": "无",
+    "otherClass": [],
+    "rankings": [],
+    "grapes": [
+      "梅洛",
+      "赤霞珠"
+    ],
+    "grapesNote": "波尔多式混酿，各年份不同",
+    "type": "红",
+    "body": "中偏重",
+    "tannin": "中高",
+    "acid": "中",
+    "sweet": null,
+    "abv": 14,
+    "priceTier": "C",
+    "bottleShape": null,
+    "bottleShapeNote": null,
+    "labelNotes": "待核",
+    "sources": [
+      {
+        "title": "Gilbert & Gaillard 酒款页",
+        "url": "https://www.gilbertgaillard.com/en/resultats/grace-vineyard-deep-blue-252498"
+      }
+    ],
+    "status": "待核",
+    "flagged": [
+      "labelNotes（待核）"
+    ],
+    "issues": [
+      "外观待核",
+      "品种各年份不同"
+    ],
+    "checkedThisRound": [],
+    "raw": {
+      "line": 92,
+      "zh": "怡园 深蓝",
+      "name": "Grace Vineyard Deep Blue",
+      "region": "中国 / 山西·太谷",
+      "classification": "无",
+      "grapes": "波尔多式混酿，梅洛、赤霞珠为主（各年份不同）",
+      "abv": "14",
+      "priceTier": "C"
+    },
+    "suggested": {
+      "world": "中国",
+      "filterRegion": "山西",
+      "bordeauxBank": null,
+      "classGroup": "无分级",
+      "mainGrape": "梅洛",
+      "mainGrapeNote": "各年份不同",
+      "blend": "混酿",
+      "bodyBin": "中偏重",
+      "tanninBin": "中高",
+      "acidBin": "中及以下",
+      "abvBin": "13.5–14.4%",
+      "priceTierLow": "C",
+      "bottlePreset": "波尔多瓶（暂定，待照片）",
+      "capPreset": "锡箔帽＋软木塞（暂定，颜色待照片）",
+      "batch": 5,
+      "firstSample": false
+    }
+  },
+  {
+    "seq": 62,
+    "group": "中国酒庄",
+    "zh": "中法庄园 珍藏马瑟兰",
+    "zhAlias": null,
+    "name": "Domaine Franco-Chinois Réserve Marselan",
+    "nameNote": null,
+    "country": "中国",
+    "region": "河北",
+    "subregion": "怀来",
+    "regionNote": null,
+    "classSystem": null,
+    "classLevel": null,
+    "classTags": [],
+    "classNote": "无",
+    "otherClass": [],
+    "rankings": [],
+    "grapes": [
+      "马瑟兰",
+      "小维多"
+    ],
+    "grapesNote": null,
+    "type": "红",
+    "body": "重",
+    "tannin": "中高",
+    "acid": "中",
+    "sweet": null,
+    "abv": 14.5,
+    "priceTier": "C–D",
+    "bottleShape": null,
+    "bottleShapeNote": null,
+    "labelNotes": "待核",
+    "sources": [
+      {
+        "title": "Decanter China 酒款页",
+        "url": "https://www.decanterchina.com/en/wine-reviews/2019-dwwa-award-winning-chinese-wines-bronze-i/domaine-franco-chinois-reserve-marselan-huailai-hebei-china-2014"
+      }
+    ],
+    "status": "待核",
+    "flagged": [
+      "priceTier（待核）",
+      "labelNotes（待核）"
+    ],
+    "issues": [
+      "价位档原稿写 C–D（待核）",
+      "外观待核",
+      "品种比例是 2014 年份的"
+    ],
+    "checkedThisRound": [],
+    "raw": {
+      "line": 93,
+      "zh": "中法庄园 珍藏马瑟兰",
+      "name": "Domaine Franco-Chinois Réserve Marselan",
+      "region": "中国 / 河北·怀来",
+      "classification": "无",
+      "grapes": "马瑟兰（2014 年份 98%，小维多 2%）",
+      "abv": "14.5",
+      "priceTier": "C–D（待核）"
+    },
+    "suggested": {
+      "world": "中国",
+      "filterRegion": "河北",
+      "bordeauxBank": null,
+      "classGroup": "无分级",
+      "mainGrape": "马瑟兰",
+      "mainGrapeNote": null,
+      "blend": "混酿",
+      "bodyBin": "重",
+      "tanninBin": "中高",
+      "acidBin": "中及以下",
+      "abvBin": "14.5% 及以上",
+      "priceTierLow": "C",
+      "bottlePreset": "波尔多瓶（暂定，待照片）",
+      "capPreset": "锡箔帽＋软木塞（暂定，颜色待照片）",
+      "batch": 5,
+      "firstSample": false
+    }
+  },
+  {
+    "seq": 63,
+    "group": "中国酒庄",
+    "zh": "天塞 戈壁天际线 特别珍藏马瑟兰",
+    "zhAlias": null,
+    "name": "Tiansai Skyline of Gobi Grand Reserve Marselan",
+    "nameNote": null,
+    "country": "中国",
+    "region": "新疆",
+    "subregion": "焉耆盆地",
+    "regionNote": null,
+    "classSystem": null,
+    "classLevel": null,
+    "classTags": [],
+    "classNote": "无",
+    "otherClass": [],
+    "rankings": [],
+    "grapes": [
+      "马瑟兰"
+    ],
+    "grapesNote": null,
+    "type": "红",
+    "body": "重",
+    "tannin": "中高",
+    "acid": "中",
+    "sweet": null,
+    "abv": 14.4,
+    "priceTier": "C",
+    "bottleShape": null,
+    "bottleShapeNote": null,
+    "labelNotes": "待核",
+    "sources": [
+      {
+        "title": "Decanter China 酒款页",
+        "url": "https://decanterchina.com/en/wine-reviews/2022-dwwa-award-winning-chinese-wines-silver/tiansai-vineyards-skyline-of-gobi-grand-reserve-marselan-yanqi-xinjiang-china-2017"
+      }
+    ],
+    "status": "待核",
+    "flagged": [
+      "labelNotes（待核）"
+    ],
+    "issues": [
+      "外观待核",
+      "酒精度 14.4 和品种比例是 2017 年份的数字"
+    ],
+    "checkedThisRound": [],
+    "raw": {
+      "line": 94,
+      "zh": "天塞 戈壁天际线 特别珍藏马瑟兰",
+      "name": "Tiansai Skyline of Gobi Grand Reserve Marselan",
+      "region": "中国 / 新疆·焉耆盆地",
+      "classification": "无",
+      "grapes": "马瑟兰 100%（2017 年份）",
+      "abv": "14.4",
+      "priceTier": "C"
+    },
+    "suggested": {
+      "world": "中国",
+      "filterRegion": "新疆",
+      "bordeauxBank": null,
+      "classGroup": "无分级",
+      "mainGrape": "马瑟兰",
+      "mainGrapeNote": null,
+      "blend": "单一品种",
+      "bodyBin": "重",
+      "tanninBin": "中高",
+      "acidBin": "中及以下",
+      "abvBin": "13.5–14.4%",
+      "priceTierLow": "C",
+      "bottlePreset": "波尔多瓶（暂定，待照片）",
+      "capPreset": "锡箔帽＋软木塞（暂定，颜色待照片）",
+      "batch": 5,
+      "firstSample": false
+    }
+  }
+]

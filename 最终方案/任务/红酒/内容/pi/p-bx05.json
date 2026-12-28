@@ -1,0 +1,245 @@
+[
+ {
+  "id": "w-tertre-roteboeuf",
+  "seq": null,
+  "zh": "罗特伯夫",
+  "aka": [
+   "特尔特罗特伯夫"
+  ],
+  "name": "Tertre Rôteboeuf",
+  "maker": "François Mitjavile",
+  "reg": "fr-bordeaux-saint-emilion-gc",
+  "where": "法国 > 波尔多 > 利布尔讷（右岸） > 圣埃美隆特级园",
+  "grapes": [
+   "梅洛",
+   "品丽珠"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "没参加评级，价钱比多数列级还高",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-fleur-cardinale",
+  "seq": null,
+  "zh": "芙蕾卡迪娜",
+  "aka": [
+   "红衣主教花"
+  ],
+  "name": "Château Fleur Cardinale",
+  "maker": "Château Fleur Cardinale",
+  "reg": "fr-bordeaux-saint-emilion-gc",
+  "where": "法国 > 波尔多 > 利布尔讷（右岸） > 圣埃美隆特级园",
+  "grapes": [
+   "梅洛",
+   "品丽珠"
+  ],
+  "tier": "代表",
+  "cls": "圣埃美隆列级",
+  "why": "列级里好买、价钱适中的",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-soutard",
+  "seq": null,
+  "zh": "苏塔",
+  "aka": [
+   "苏塔尔"
+  ],
+  "name": "Château Soutard",
+  "maker": "Château Soutard",
+  "reg": "fr-bordeaux-saint-emilion-gc",
+  "where": "法国 > 波尔多 > 利布尔讷（右岸） > 圣埃美隆特级园",
+  "grapes": [
+   "梅洛",
+   "品丽珠"
+  ],
+  "tier": "代表",
+  "cls": "圣埃美隆列级",
+  "why": "圣埃美隆高台上一座大庄园",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-trotanoy",
+  "seq": null,
+  "zh": "卓龙",
+  "aka": [
+   "特罗塔诺瓦"
+  ],
+  "name": "Château Trotanoy",
+  "maker": "Château Trotanoy",
+  "reg": "fr-bordeaux-pomerol",
+  "where": "法国 > 波尔多 > 利布尔讷（右岸） > 波美侯",
+  "grapes": [
+   "梅洛",
+   "品丽珠"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "柏图斯那家人的",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-eglise-clinet",
+  "seq": null,
+  "zh": "克里奈教堂",
+  "aka": [
+   "教堂克里奈"
+  ],
+  "name": "Château L’Église-Clinet",
+  "maker": "Château L’Église-Clinet",
+  "reg": "fr-bordeaux-pomerol",
+  "where": "法国 > 波尔多 > 利布尔讷（右岸） > 波美侯",
+  "grapes": [
+   "梅洛",
+   "品丽珠"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "在波美侯教堂的墓地边上",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-clinet",
+  "seq": null,
+  "zh": "克里奈",
+  "aka": [
+   "克利内"
+  ],
+  "name": "Château Clinet",
+  "maker": "Château Clinet",
+  "reg": "fr-bordeaux-pomerol",
+  "where": "法国 > 波尔多 > 利布尔讷（右岸） > 波美侯",
+  "grapes": [
+   "梅洛",
+   "赤霞珠"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "波美侯里好买的一家",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-nenin",
+  "seq": null,
+  "zh": "列兰",
+  "aka": [
+   "内南"
+  ],
+  "name": "Château Nénin",
+  "maker": "Château Nénin",
+  "reg": "fr-bordeaux-pomerol",
+  "where": "法国 > 波尔多 > 利布尔讷（右岸） > 波美侯",
+  "grapes": [
+   "梅洛",
+   "品丽珠"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "雄狮拉斯卡斯那家人的",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-petit-village",
+  "seq": null,
+  "zh": "小村庄",
+  "aka": [
+   "小村"
+  ],
+  "name": "Château Petit-Village",
+  "maker": "Château Petit-Village",
+  "reg": "fr-bordeaux-pomerol",
+  "where": "法国 > 波尔多 > 利布尔讷（右岸） > 波美侯",
+  "grapes": [
+   "梅洛",
+   "品丽珠",
+   "赤霞珠"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "波美侯台地高处",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-beauregard-pomerol",
+  "seq": null,
+  "zh": "博雷加德",
+  "aka": [
+   "宝雅加"
+  ],
+  "name": "Château Beauregard",
+  "maker": "Château Beauregard",
+  "reg": "fr-bordeaux-pomerol",
+  "where": "法国 > 波尔多 > 利布尔讷（右岸） > 波美侯",
+  "grapes": [
+   "梅洛",
+   "品丽珠"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "长岛有栋仿它盖的房子，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-hosanna",
+  "seq": null,
+  "zh": "欧莎娜",
+  "aka": [
+   "荷桑娜"
+  ],
+  "name": "Hosanna",
+  "maker": "Château Hosanna",
+  "reg": "fr-bordeaux-pomerol",
+  "where": "法国 > 波尔多 > 利布尔讷（右岸） > 波美侯",
+  "grapes": [
+   "梅洛",
+   "品丽珠"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "柏图斯那家人 1999 年才起的名字，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-latour-a-pomerol",
+  "seq": null,
+  "zh": "拉图波美侯",
+  "aka": [
+   "拉图帕美洛"
+  ],
+  "name": "Château Latour à Pomerol",
+  "maker": "Château Latour à Pomerol",
+  "reg": "fr-bordeaux-pomerol",
+  "where": "法国 > 波尔多 > 利布尔讷（右岸） > 波美侯",
+  "grapes": [
+   "梅洛",
+   "品丽珠"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "跟波亚克的拉图没关系，又一个容易买错的",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ }
+]

@@ -1,0 +1,215 @@
+[
+{
+"id": "w-egri-bikaver",
+"seq": null,
+"zh": "圣安德烈 埃格尔公牛血",
+"aka": [],
+"name": "St. Andrea Egri Bikavér",
+"maker": "St. Andrea",
+"reg": "hu-eger",
+"where": "匈牙利 > 埃格尔",
+"grapes": [
+"蓝佛朗克"
+],
+"grapesFrom": "网页",
+"tier": "代表",
+"cls": "",
+"why": "匈牙利名气最大的红，规矩是至少三种葡萄混着酿，跟西班牙的公牛血不是一回事。",
+"band": "",
+"note": "网页只讲这种酒，没点酒庄；挑 St. Andrea 这一家是凭记忆，正式收之前要再查哪家好买。",
+"sure": "凭记忆",
+"zhFrom": "自译",
+"seen": [
+"https://en.wikipedia.org/wiki/Egri_Bikav%C3%A9r",
+"https://en.wikipedia.org/wiki/Hungarian_wine"
+]
+},
+{
+"id": "w-tuzko-kekfrankos",
+"seq": null,
+"zh": "安东尼世家 图兹科 蓝佛朗克",
+"aka": [],
+"name": "Tűzkő Kékfrankos",
+"maker": "Tűzkő (Antinori)",
+"reg": "hu-tolna",
+"where": "匈牙利 > 托尔瑙",
+"grapes": [
+"蓝佛朗克"
+],
+"grapesFrom": "网页",
+"tier": "平价",
+"cls": "",
+"why": "意大利安东尼世家在匈牙利的庄，德国网店 8.98 欧。",
+"band": "eu5-15、cn100?",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.vinello.eu/tuezkoe-antinori"
+]
+},
+{
+"id": "w-stirbey-negru-de-dragasani",
+"seq": null,
+"zh": "斯蒂尔贝亲王 德勒格沙尼黑",
+"aka": [],
+"name": "Prince Știrbey Negru de Drăgășani",
+"maker": "Prince Știrbey",
+"reg": "ro-oltenia-dragasani",
+"where": "罗马尼亚 > 奥尔特尼亚 > 德勒格沙尼",
+"grapes": [
+"Negru de Drăgășani"
+],
+"grapesFrom": "网页",
+"tier": "新锐",
+"cls": "",
+"why": "老贵族家重新开张，专做快没了的本地葡萄，德国网店 26.38 欧。",
+"band": "",
+"note": "这种葡萄还没有通行中文名，先写原文。",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.vinello.eu/prince-stirbey"
+]
+},
+{
+"id": "w-recas-feteasca-neagra",
+"seq": null,
+"zh": "雷卡什 黑姑娘",
+"aka": [],
+"name": "Cramele Recaș Solevari Fetească Neagră",
+"maker": "Cramele Recaș",
+"reg": "ro-banat-recas",
+"where": "罗马尼亚 > 巴纳特 > 雷卡什",
+"grapes": [
+"黑姑娘"
+],
+"grapesFrom": "网页",
+"tier": "平价",
+"cls": "",
+"why": "罗马尼亚出口大户，德国网店 7.98 欧就能尝到本地葡萄。",
+"band": "eu5-15、cn100?",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.vinello.eu/cramele-recas"
+]
+},
+{
+"id": "w-radacini-feteasca-neagra",
+"seq": null,
+"zh": "拉达奇尼 花 黑姑娘",
+"aka": [],
+"name": "Radacini Fiori Fetească Neagră",
+"maker": "Radacini",
+"reg": "md",
+"where": "摩尔多瓦",
+"grapes": [
+"黑姑娘"
+],
+"grapesFrom": "网页",
+"tier": "平价",
+"cls": "",
+"why": "摩尔多瓦的便宜本地红，德国网店 6.91 欧。",
+"band": "eu5-15、cn100?",
+"note": "网页只写摩尔多瓦，没写哪个小产区。",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.vinello.eu/radacini"
+]
+},
+{
+"id": "w-purcari-negru",
+"seq": null,
+"zh": "普卡里 黑普卡里",
+"aka": [],
+"name": "Negru de Purcari",
+"maker": "Château Purcari",
+"reg": "md-stefan-purcari",
+"where": "摩尔多瓦 > 斯特凡大公 > 普卡里",
+"grapes": [
+"赤霞珠",
+"萨别拉维",
+"Rară Neagră"
+],
+"grapesFrom": "网页",
+"tier": "名庄",
+"cls": "",
+"why": "摩尔多瓦的国酒级红，七成赤霞珠配本地葡萄，中国也有卖。",
+"band": "",
+"note": "Rară Neagră 还没有通行中文名，先写原文。",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://en.wikipedia.org/wiki/Purcari_(winery)"
+]
+},
+{
+"id": "w-boutari-naoussa",
+"seq": null,
+"zh": "布塔利 纳乌萨",
+"aka": [],
+"name": "Boutari Naoussa",
+"maker": "Boutari",
+"reg": "gr-macedonia-naoussa",
+"where": "希腊 > 希腊马其顿 > 纳乌萨",
+"grapes": [
+"黑喜诺"
+],
+"grapesFrom": "产区规定",
+"tier": "代表",
+"cls": "",
+"why": "希腊最出名的红产区加最出名的老牌子，常被比作“希腊的巴罗洛”。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": []
+},
+{
+"id": "w-kir-yianni-kali-riza",
+"seq": null,
+"zh": "基尔雅尼 老藤 黑喜诺",
+"aka": [],
+"name": "Kir-Yianni Kali Riza Amyndeon Xinomavro",
+"maker": "Ktima Kir-Yianni",
+"reg": "gr-macedonia-amyndeon",
+"where": "希腊 > 希腊马其顿 > 阿敏德奥",
+"grapes": [
+"黑喜诺"
+],
+"grapesFrom": "网页",
+"tier": "代表",
+"cls": "",
+"why": "布塔利家分出来的庄，高原上的黑喜诺，番茄、草莓干味。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": []
+},
+{
+"id": "w-alpha-estate-xinomavro",
+"seq": null,
+"zh": "阿尔法酒庄 老藤 黑喜诺",
+"aka": [],
+"name": "Alpha Estate Xinomavro Reserve Vieilles Vignes “Barba Yannis”",
+"maker": "Alpha Estate",
+"reg": "gr-macedonia-amyndeon",
+"where": "希腊 > 希腊马其顿 > 阿敏德奥",
+"grapes": [
+"黑喜诺"
+],
+"grapesFrom": "网页",
+"tier": "新锐",
+"cls": "",
+"why": "希腊新派里最能打的一家，老藤单一地块，二十来欧。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": []
+}
+]

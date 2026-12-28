@@ -1,0 +1,211 @@
+[
+ {
+  "id": "w-tahbilk-shiraz",
+  "seq": null,
+  "zh": "塔比克 西拉",
+  "aka": [],
+  "name": "Tahbilk Nagambie Lakes Shiraz",
+  "maker": "Tahbilk",
+  "reg": "au-goulburn",
+  "where": "澳大利亚 > 维多利亚 > 高宝谷",
+  "grapes": [
+   "西拉"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "1860 年的老藤还在；表里要是有更细的纳甘比湖就挂那条",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-castagna-genesis-syrah",
+  "seq": null,
+  "zh": "卡斯塔尼亚 创世 西拉",
+  "aka": [],
+  "name": "Castagna Genesis Syrah",
+  "maker": "Castagna",
+  "reg": "au-beechworth",
+  "where": "澳大利亚 > 维多利亚 > 比曲尔斯",
+  "grapes": [
+   "西拉"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-bloodwood-syrah",
+  "seq": null,
+  "zh": "血木 西拉",
+  "aka": [],
+  "name": "Bloodwood Syrah",
+  "maker": "Bloodwood",
+  "reg": "au-orange",
+  "where": "澳大利亚 > 新南威尔士 > 奥兰治",
+  "grapes": [
+   "西拉"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "新南威尔士最高的产区",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-clonakilla-hilltops",
+  "seq": null,
+  "zh": "五克拉 希托扑斯 西拉",
+  "aka": [],
+  "name": "Clonakilla Hilltops Shiraz",
+  "maker": "Clonakilla",
+  "reg": "au-hilltops",
+  "where": "澳大利亚 > 新南威尔士 > 希托扑斯",
+  "grapes": [
+   "西拉"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-frankland-isolation-ridge-syrah",
+  "seq": null,
+  "zh": "法兰克兰庄园 孤岭 西拉",
+  "aka": [],
+  "name": "Frankland Estate Isolation Ridge Vineyard Syrah",
+  "maker": "Frankland Estate",
+  "reg": "au-greatsouthern",
+  "where": "澳大利亚 > 西澳大利亚 > 大南区",
+  "grapes": [
+   "西拉"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "西澳",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-calabria-three-bridges-durif",
+  "seq": null,
+  "zh": "卡拉布里亚 三桥 杜瑞夫",
+  "aka": [],
+  "name": "Calabria Three Bridges Durif",
+  "maker": "Calabria Family Wines",
+  "reg": "au-riverina",
+  "where": "澳大利亚 > 新南威尔士 > 滨海沿岸",
+  "grapes": [
+   "杜瑞夫"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "黄尾袋鼠的老家",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-curly-flat-pinot",
+  "seq": null,
+  "zh": "卷毛平地 黑皮诺",
+  "aka": [],
+  "name": "Curly Flat Estate Pinot Noir",
+  "maker": "Curly Flat",
+  "reg": "au-macedon",
+  "where": "澳大利亚 > 维多利亚 > 马斯顿山区",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "澳洲大陆最冷的产区之一",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-bass-phillip-estate",
+  "seq": null,
+  "zh": "巴斯菲利普 庄园 黑皮诺",
+  "aka": [],
+  "name": "Bass Phillip Estate Pinot Noir",
+  "maker": "Bass Phillip",
+  "reg": "au-gippsland",
+  "where": "澳大利亚 > 维多利亚 > 吉普史地",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-tabali-talinay-pai",
+  "seq": null,
+  "zh": "塔巴利 塔利奈 Pai 黑皮诺",
+  "aka": [],
+  "name": "Tabalí Talinay Pai Pinot Noir",
+  "maker": "Tabalí",
+  "reg": "cl-limari",
+  "where": "智利 > 科金博 > 利马里谷",
+  "grapes": [
+   "西拉"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "沙漠边上",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-casas-del-bosque-botanic-pinot",
+  "seq": null,
+  "zh": "卡萨博斯克 植物系列 黑皮诺",
+  "aka": [],
+  "name": "Casas del Bosque Botanic Series Pinot Noir",
+  "maker": "Casas del Bosque",
+  "reg": "cl-casablanca",
+  "where": "智利 > 阿空加瓜大区 > 卡萨布兰卡谷",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "靠海的凉地方",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-terrunyo-carmenere",
+  "seq": null,
+  "zh": "干露 园中园 佳美娜",
+  "aka": [],
+  "name": "Terrunyo Carmenere",
+  "maker": "Concha y Toro",
+  "reg": "cl-peumo",
+  "where": "智利 > 中央山谷 > 卡恰波阿尔谷 > 佩乌莫",
+  "grapes": [
+   "佳美娜"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "佳美娜的好地方；酒单里要是有了就换同产区另一款",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ }
+]

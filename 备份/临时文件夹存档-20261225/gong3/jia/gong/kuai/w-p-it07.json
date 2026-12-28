@@ -1,0 +1,1495 @@
+[
+ {
+  "id": "w-ornellaia",
+  "seq": null,
+  "zh": "奥纳亚",
+  "short": "奥纳亚",
+  "aka": [
+   "奥内拉雅"
+  ],
+  "name": "Ornellaia",
+  "maker": "Ornellaia (Frescobaldi)",
+  "mz": "奥纳亚酒庄（花思蝶家族）",
+  "reg": "it-toscana-bolgheri",
+  "cls": "DOC Superiore",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "赤霞珠",
+   "梅洛",
+   "品丽珠",
+   "小维多"
+  ],
+  "abv": "15",
+  "lev": [
+   4.5,
+   4,
+   3,
+   5
+  ],
+  "kw": [
+   "黑莓",
+   "烟草",
+   "黑巧克力",
+   "桂皮"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 1985,
+  "y1": 2023,
+  "type": "supertuscan-top",
+  "now": {
+   "p": 198,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "Bernabei（意大利网店）",
+   "u": "https://www.bernabei.it/bolgheri-rosso-doc-superiore-ornellaia-2022-ornellaia",
+   "k": "暂缺货"
+  },
+  "ps": [
+   {
+    "p": 238,
+    "c": "EUR",
+    "v": 2023,
+    "d": "2026-12-25",
+    "s": "Bernabei（意大利网店）",
+    "u": "https://www.bernabei.it/catalogsearch/result/?q=ornellaia",
+    "k": "La Vitalità 款"
+   },
+   {
+    "p": 307.99,
+    "c": "CAD",
+    "v": 2022,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   },
+   {
+    "p": 299.99,
+    "c": "CAD",
+    "v": 2021,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   },
+   {
+    "p": 329.99,
+    "c": "CAD",
+    "v": 2019,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "西施佳雅隔壁那家，用波尔多那几种葡萄，酿得又熟又浓，酒劲不小。",
+   "what": [
+    "在托斯卡纳的保格利，归花思蝶家族。赤霞珠、梅洛、品丽珠、小维多四样混着酿，小橡木桶里放 18 个月。2023 年份有 15 度。",
+    "副牌叫 Le Serre Nuove，1997 年起做，在加拿大卖 80 加元上下，是正牌的四分之一。"
+   ],
+   "money": [
+    "2023 年份在意大利网店标 198 欧。同一年还有一款名字里多了 La Vitalità 的，要 238 欧，下单前把全名看完。两款眼下都卖空了，标的是断货前的价。",
+    "加拿大 2021 年份 299.99 加元，2022 年份 307.99 加元，都还没加税。"
+   ],
+   "now": [
+    "2023 年份买回来先收着，涩和木桶味都没化开。2029 年起能开，2036 到 2045 年喝正合适。等不了，就找 2018、2019 年份的，加拿大都有卖，现在已经能开了。"
+   ],
+   "get": "意大利网店的标准瓶断货了，剩 2022 年份 1.5 升的，510 欧。加拿大年份多。",
+   "nose": "熟透的黑莓打头，后面是桂皮这类香料、烟草，还有一股黑巧克力。",
+   "mouth": "一大口，又浓又有力气。涩不少，但磨得很细，滑过去才发觉牙床发干。",
+   "end": "可可和黑果味留得久，15 度的酒劲跟着往上走。",
+   "cmp": "靓茨伯跟它一样厚，葡萄也差不多，但那瓶更涩、更酸。奥纳亚晒的太阳多，果子熟得透，涩松半格，酒劲再高一档。",
+   "land": [
+    "园子在朝海的缓坡上，高 50 到 120 米，站在地里看得见第勒尼安海。这片海边暖和，葡萄容易熟透，糖分高，酿出来酒劲大，果子味也浓。"
+   ],
+   "food": [
+    [
+     "炭烤牛排",
+     "肉要厚，边上带点油，正好磨掉它的涩。"
+    ],
+    [
+     "红烧牛腩",
+     "炖出来的胶质裹住舌头，涩就不显了。"
+    ],
+    [
+     "孜然羊排",
+     "香料味够重，不会被它的浓盖过去。"
+    ],
+    [
+     "清蒸鱼（别配）",
+     "涩碰上鱼鲜容易发腥，鱼也没味了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-guidalberto",
+     "西施佳雅家的二号酒，软，不用等很多年"
+    ],
+    [
+     "w-sassicaia",
+     "一样是赤霞珠打头，涩轻一点，酒劲小得多"
+    ],
+    [
+     "w-lynch-bages",
+     "波尔多的老派样子，更涩，黑加仑味重"
+    ]
+   ],
+   "label": [
+    [
+     "Bolgheri DOC Superiore",
+     "保格利产区，高一档的那种"
+    ],
+    [
+     "Ornellaia",
+     "酒庄名，也是正牌酒的名字"
+    ],
+    [
+     "Le Serre Nuove dell’Ornellaia",
+     "副牌，名字里也有 Ornellaia，价钱只有正牌的四分之一"
+    ],
+    [
+     "Masseto",
+     "早年同一家出的纯梅洛，是另一款酒"
+    ]
+   ],
+   "story": [
+    "1981 年，洛多维科·安东尼侯爵在这儿种下葡萄，第一个年份是 1985。西施佳雅是他表亲家的，外人都说他是来打擂台的。",
+    "后来东家换了几回：1999 年美国的蒙大菲酒庄入股，2002 年全买下，2005 年又到了花思蝶家族手里。纪录片 Mondovino 拍过这段，几方各说各的。"
+   ],
+   "src": [
+    [
+     "Bernabei：2023 年份",
+     "https://www.bernabei.it/bolgheri-rosso-doc-superiore-ornellaia-2022-ornellaia"
+    ],
+    [
+     "维基百科（英文）：奥纳亚",
+     "https://en.wikipedia.org/wiki/Ornellaia"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2023 年份 0.75 升 198 欧；赤霞珠、梅洛、品丽珠、小维多，没给比例；酒精度 15；小橡木桶 18 个月；黑色熟果、香料、烟草、巧克力。页面没写含不含税，意大利零售价按含税算。2026-12-25 再开，只剩到货提醒按钮，缺货",
+    "https://www.bernabei.it/bolgheri-rosso-doc-superiore-ornellaia-2022-ornellaia"
+   ],
+   [
+    "La Vitalità 2023 年份 0.75 升 238 欧，缺货；2022 年份 1.5 升 510 欧，有货",
+    "https://www.bernabei.it/catalogsearch/result/?q=ornellaia"
+   ],
+   [
+    "BC 省 0.75 升：2022 年份 307.99、2021 年份 299.99、2020、2019、2018 年份都是 329.99 加元；Le Serre Nuove 2022 年份 79.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "葡萄园 1981 年种下，第一个年份 1985，创始人 Lodovico Antinori；跟西施佳雅相邻，被看成是冲着表亲 Nicolò Incisa 的西施佳雅来的",
+    "https://en.wikipedia.org/wiki/Ornellaia"
+   ],
+   [
+    "蒙大维 1999 年入股、2002 年全买下；花思蝶 2005 年 4 月从星座集团手里拿到全部；Mondovino 拍过",
+    "https://en.wikipedia.org/wiki/Ornellaia"
+   ],
+   [
+    "副牌 Le Serre Nuove 1997 年起；园子海拔 50 到 120 米，坡度 5 到 20 度，望得见第勒尼安海",
+    "https://en.wikipedia.org/wiki/Ornellaia"
+   ],
+   [
+    "y0 写 1985 是第一个年份，市面上最老的到哪年是估的",
+    ""
+   ],
+   [
+    "桂皮是按“香料”两个字写的，味道按同类写的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-le-pupille-morellino",
+  "seq": null,
+  "zh": "乐普比勒 莫雷利诺",
+  "short": "乐普比勒",
+  "aka": [
+   "斯坎萨诺莫雷利诺",
+   "莫瑞里诺"
+  ],
+  "name": "Fattoria Le Pupille Morellino di Scansano",
+  "maker": "Fattoria Le Pupille",
+  "mz": "乐普比勒酒庄",
+  "reg": "it-toscana-morellino",
+  "cls": "DOCG",
+  "rk": [
+   [
+    "docg",
+    1
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "桑娇维塞"
+  ],
+  "abv": "13–14",
+  "lev": [
+   3,
+   2.5,
+   3.5,
+   3
+  ],
+  "kw": [
+   "樱桃",
+   "李子",
+   "紫罗兰",
+   "野草香"
+  ],
+  "depth": 3,
+  "shape": "bordeaux",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2018,
+  "y1": 2025,
+  "type": "chianti",
+  "now": {
+   "p": 27.99,
+   "c": "CAD",
+   "v": 2023,
+   "d": "2026-09",
+   "s": "加拿大 BC 省专卖",
+   "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+   "tx": 0
+  },
+  "text": {
+   "one": "托斯卡纳南边靠海的桑娇维塞，不进木桶，熟樱桃味，买来就能喝。",
+   "what": [
+    "马雷玛的一家家族酒庄，1985 年起就做这款，论产量是他家的主力。DOCG 级别，按规定桑娇维塞至少占 85%。葡萄九月头十天摘，钢罐里发酵，也在钢罐里存。"
+   ],
+   "money": [
+    "加拿大 BC 省的 2023 年份标 27.99 加元，还没加税。",
+    "同一家还有两款贵的：Poggio Valente 在意大利标 34 欧，Saffredi 标 98 欧。酒庄名一样，认准 Morellino di Scansano 这几个字。"
+   ],
+   "now": [
+    "2023 年份现在正好，2027 年底以前喝掉最合适，过了 2028 年就别留了。它靠的就是那口鲜樱桃味，放老了果子味先没，只剩酸和涩。"
+   ],
+   "get": "加拿大买得到。意大利网店 Xtrawine 上只见他家别的酒，眼下还都卖空了。",
+   "nose": "樱桃、酸樱桃、李子，夹着紫罗兰，还有海边晒热的野草味。",
+   "mouth": "果子熟，汁水足。涩只有薄薄一点，酸提神，喝着想夹菜。",
+   "end": "红果子味留一小会儿，嘴里收得干干净净。",
+   "cmp": "鲁芬诺公爵珍藏也是桑娇维塞，带烟草和黑巧克力味。这瓶没有那些，樱桃味更直，身子轻半格，涩少一格，酸也缓一点。",
+   "land": [
+    "产区在格罗塞托省，夹在两条河中间，只准用向阳的丘陵坡地，谷底的葡萄不算数。海就在边上，天热有海风，果子熟得透又不闷，所以比内陆的基安蒂好入口。"
+   ],
+   "food": [
+    [
+     "番茄牛腩",
+     "番茄酸，它也酸，两边谁也不压谁。"
+    ],
+    [
+     "肉酱面",
+     "肉末油润，它的酸正好解一解油。"
+    ],
+    [
+     "葱爆羊肉",
+     "葱香肉嫩，涩不重，抢不了味。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-ruffino-chianti",
+     "同一种葡萄，好买，涩一样轻"
+    ],
+    [
+     "w-ricasoli-brolio",
+     "经典基安蒂，酸更高，樱桃味更尖"
+    ],
+    [
+     "w-ruffino-ducale",
+     "想要厚一点、带巧克力味的"
+    ]
+   ],
+   "label": [
+    [
+     "Morellino",
+     "当地人叫桑娇维塞的小名，有人说是从一种深色的马来的"
+    ],
+    [
+     "di Scansano",
+     "斯坎萨诺，托斯卡纳南边的镇子"
+    ],
+    [
+     "Fattoria",
+     "农庄"
+    ],
+    [
+     "DOCG",
+     "意大利管得最严的产区级别，2007 年份起这里才能写"
+    ],
+    [
+     "Riserva",
+     "至少养 2 年、其中 1 年在木桶里，是另一款"
+    ]
+   ],
+   "story": [
+    "伊丽莎白·杰佩蒂小时候跟着祖父、后来跟着公公阿尔弗雷多迷上了葡萄园。那会儿马雷玛没什么名气，她认定这儿能出好酒。",
+    "莫雷利诺的产区协会成立，头一任主席就是她，大家叫她“莫雷利诺女士”。现在两个孩子克拉拉和埃托雷跟她一起管酒庄。"
+   ],
+   "src": [
+    [
+     "酒庄官网：莫雷利诺",
+     "https://www.fattorialepupille.it/en/wines/morellino-di-scansano"
+    ],
+    [
+     "酒庄官网：这一家人",
+     "https://www.fattorialepupille.it/en/the-family"
+    ],
+    [
+     "Quattrocalici（意大利葡萄酒百科）：产区规定",
+     "https://www.quattrocalici.it/denominazioni/morellino-di-scansano-docg/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "BC 省 2023 年份 0.75 升 27.99 加元，没含税",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "1985 年起做；九月头十天采收；控温钢罐发酵、陈放；产量上最能代表这家",
+    "https://www.fattorialepupille.it/en/wines/morellino-di-scansano"
+   ],
+   [
+    "Elisabetta Geppetti，祖父、公公 Alfredo，子女 Clara 和 Ettore；产区协会首任主席，人称莫雷利诺女士",
+    "https://www.fattorialepupille.it/en/the-family"
+   ],
+   [
+    "桑娇维塞至少 85%；珍藏养 2 年、其中 1 年木桶；1978 年 DOC，2007 年份起 DOCG；坡地、海风、樱桃李子紫罗兰；莫雷利诺名字的两种说法",
+    "https://www.quattrocalici.it/denominazioni/morellino-di-scansano-docg/"
+   ],
+   [
+    "Poggio Valente 2022 年份 34 欧、Saffredi 2022 年份 98 欧，2026-12-25 都显示售罄",
+    "https://www.xtrawine.com/search?q=le+pupille+morellino"
+   ],
+   [
+    "酒精度没查到，13–14 是估的（产区规定不低于 12.5）",
+    ""
+   ],
+   [
+    "酒庄没写口味，味道按同类写的（产区一般的样子）",
+    ""
+   ],
+   [
+    "酒庄页面放的是 2025 年份的技术单，y1 按它写；y0 是估的",
+    "https://www.fattorialepupille.it/en/wines/morellino-di-scansano"
+   ]
+  ]
+ },
+ {
+  "id": "w-lungarotti-rubesco-monticchio",
+  "seq": null,
+  "zh": "露加罗迪 蒙蒂奇奥园",
+  "short": "蒙蒂奇奥园",
+  "aka": [
+   "鲁贝斯科珍藏",
+   "隆加罗蒂"
+  ],
+  "name": "Lungarotti Rubesco Vigna Monticchio Torgiano Rosso Riserva",
+  "maker": "Lungarotti",
+  "mz": "露加罗迪酒庄",
+  "reg": "it-umbria-torgiano",
+  "cls": "DOCG 珍藏",
+  "rk": [
+   [
+    "docg",
+    1
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "桑娇维塞"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "德国网店写的，没分年份",
+  "abv": "14",
+  "lev": [
+   4,
+   3.5,
+   4,
+   3.5
+  ],
+  "kw": [
+   "黑莓",
+   "酸樱桃",
+   "可可",
+   "丁香"
+  ],
+  "depth": 3.5,
+  "shape": "bordeaux",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2020,
+  "y0": 1997,
+  "y1": 2020,
+  "type": "brunello-ris",
+  "now": {
+   "p": 54.68,
+   "c": "EUR",
+   "d": "2026-12-25",
+   "s": "Vinello（德国网店）",
+   "u": "https://www.vinello.eu/rubesco-vigna-monticchio-torgiano-riserva-lungarotti"
+  },
+  "text": {
+   "one": "翁布里亚的纯桑娇维塞，装了瓶还要在酒窖里压五年左右才拿出来卖。",
+   "what": [
+    "托尔吉亚诺镇上的酒庄，Vigna Monticchio 是一块园子的名字，这瓶只用这块园子的桑娇维塞，14 度。装瓶前先在橡木桶里待一年上下。"
+   ],
+   "money": [
+    "德国网店卖 54.68 欧，含税，运费另算。从收葡萄到上架差不多六年，酒窖占着，本钱压着，都算在价里了。",
+    "他家普通的托尔吉亚诺红也叫 Rubesco，瓶上得有 Vigna Monticchio 才是这一款。"
+   ],
+   "now": [
+    "2020 年份从 2026 年起能喝，2032 到 2040 年更合适，2046 年前喝完。卖它的店胆子更大，说能放 30 到 35 年。现在就想喝，先倒进大壶里晾一两个小时。"
+   ],
+   "get": "德国网店在卖，1997、2004、2005 这些老年份也列在同一页上。",
+   "nose": "黑莓、酸樱桃打头，夹着紫罗兰，后头有咖啡、可可和丁香。",
+   "mouth": "厚，滑得像绸子。涩在瓶里磨了几年，不扎了，酸还很精神。",
+   "end": "留得久，最后有点辛香，像嚼到一粒胡椒。",
+   "cmp": "瑞格尔侯爵珍藏也是养好了才卖的，木头味占一半。这瓶木头味退到后头，厚一点，酸和涩都多半格，酒劲小半格。",
+   "land": [
+    "镇子在小山上，台伯河和基亚西奥河在城墙外碰头，差不多把它围了一圈。能酿这种珍藏红的只有附近山坡上的 160 公顷地，规定至少养三年才准卖。"
+   ],
+   "food": [
+    [
+     "红烧羊肉",
+     "肉香重，它的酸正好解腻。"
+    ],
+    [
+     "菌菇炖鸡",
+     "年头够了的桑娇维塞，跟蘑菇味很近。"
+    ],
+    [
+     "糖醋小排",
+     "酱汁有酸，压不垮它，少放点糖。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-ruffino-ducale",
+     "也是桑娇维塞的珍藏，好买，薄一点"
+    ],
+    [
+     "w-boscarelli-vino-nobile",
+     "托斯卡纳的桑娇维塞，轻一点，不用等"
+    ],
+    [
+     "w-banfi-brunello",
+     "一样厚，酒劲冲得多，烟草味重"
+    ]
+   ],
+   "label": [
+    [
+     "Rubesco",
+     "酒庄给自家红酒起的名字"
+    ],
+    [
+     "Vigna Monticchio",
+     "蒙蒂奇奥园，vigna 是葡萄园"
+    ],
+    [
+     "Torgiano Rosso Riserva",
+     "产区名：托尔吉亚诺珍藏红"
+    ],
+    [
+     "DOCG",
+     "1990 年评上的，意大利管得最严的一级"
+    ]
+   ],
+   "story": [
+    "1962 年，乔治·露加罗迪把家里几处地并到一块儿，办起了酒庄。六年后，托尔吉亚诺成了翁布里亚头一批有 DOC 的产区。",
+    "他和妻子玛丽亚·格拉齐亚还在这个小镇上开了座葡萄酒博物馆，1970 年代就开门了，后来又添了一座专讲橄榄油的。"
+   ],
+   "src": [
+    [
+     "Vinello：这款酒",
+     "https://www.vinello.eu/rubesco-vigna-monticchio-torgiano-riserva-lungarotti"
+    ],
+    [
+     "Vinello：露加罗迪酒庄",
+     "https://www.vinello.eu/lungarotti"
+    ],
+    [
+     "维基百科（英文）：托尔吉亚诺",
+     "https://en.wikipedia.org/wiki/Torgiano_DOC"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "750 毫升 54.68 欧，含税不含运费；页面年份选项有 1997、2004、2005、2019、2020，没写价对应哪一年",
+    "https://www.vinello.eu/rubesco-vigna-monticchio-torgiano-riserva-lungarotti"
+   ],
+   [
+    "桑娇维塞 100%；酒精度 14；橡木桶约一年，瓶里约五年，共 72 个月；黑莓、酸樱桃、紫罗兰、咖啡、可可、丁香、胡椒，收尾辛香；提前一两个小时醒酒",
+    "https://www.vinello.eu/rubesco-vigna-monticchio-torgiano-riserva-lungarotti"
+   ],
+   [
+    "店家说能放 30 到 35 年，没说是哪一年份，所以没写 win",
+    "https://www.vinello.eu/rubesco-vigna-monticchio-torgiano-riserva-lungarotti"
+   ],
+   [
+    "年份 2020 是估的，取页面上最新的一个",
+    "https://www.vinello.eu/rubesco-vigna-monticchio-torgiano-riserva-lungarotti"
+   ],
+   [
+    "1962 年 Giorgio Lungarotti 合并家里的地；1968 年 DOC；1990 年 DOCG；博物馆写 1970 年",
+    "https://www.vinello.eu/lungarotti"
+   ],
+   [
+    "博物馆 1974 年开放、橄榄油博物馆；160 公顷；至少养 3 年；两条河围着镇子",
+    "https://en.wikipedia.org/wiki/Torgiano_DOC"
+   ],
+   [
+    "他家普通款叫 Rubesco Rosso di Torgiano DOC",
+    "https://www.vinello.eu/lungarotti"
+   ],
+   [
+    "同一家店的酒庄页还有一条同名的 147.98 欧，没写年份，没用",
+    "https://www.vinello.eu/lungarotti"
+   ]
+  ]
+ },
+ {
+  "id": "w-emidio-pepe-montepulciano",
+  "seq": null,
+  "zh": "埃米迪奥佩佩 阿布鲁佐蒙特布查诺",
+  "short": "埃米迪奥佩佩",
+  "aka": [
+   "佩佩酒庄"
+  ],
+  "name": "Emidio Pepe Montepulciano d’Abruzzo",
+  "maker": "Emidio Pepe",
+  "mz": "埃米迪奥·佩佩酒庄",
+  "reg": "it-abruzzo-montepulciano",
+  "cls": "DOC",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "蒙特布查诺"
+  ],
+  "abv": "12.5–13.5",
+  "lev": [
+   3.5,
+   3.5,
+   3,
+   2.5
+  ],
+  "kw": [
+   "黑莓",
+   "李子",
+   "黑胡椒",
+   "湿泥土"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2000,
+  "y1": 2024,
+  "type": "it-south-top",
+  "now": {
+   "p": 64,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "Bernabei（意大利网店）",
+   "u": "https://www.bernabei.it/catalogsearch/result/?q=emidio+pepe",
+   "k": "暂缺货"
+  },
+  "text": {
+   "one": "两个人隔着一张网，用手把葡萄粒搓下来酿的酒，不过滤就装瓶。",
+   "what": [
+    "阿布鲁佐的一家人，17 公顷地切成许多小块，围着酒窖。发酵用小水泥罐，不另加酵母。红的用蒙特布查诺，超市里几欧一瓶的阿布鲁佐红也是这种葡萄。"
+   ],
+   "money": [
+    "意大利网店 2023 年份标 64 欧，眼下缺货。美国网上酒商在预售 2021 年份，6 瓶一箱 1393 美元，合 232 美元一瓶，是意大利标价的三倍多。",
+    "贵在费人工：手摘，手工去梗，存过二十年的老酒还要一瓶瓶重新开塞，倒掉渣，拿同一年的酒补满，再封上。"
+   ],
+   "now": [
+    "2023 年份得等到 2027 年，2032 到 2038 年喝最顺，能留到 2043 年。它不过滤，年头越长瓶底的渣越多，喝前先让瓶子站一天，慢慢倒。"
+   ],
+   "get": "不好买，意大利网店眼下断货，得找专做意大利酒的酒商问。",
+   "nose": "黑莓、李子，带黑胡椒，还有一股下过雨的泥土味。",
+   "mouth": "颜色深，味道浓，涩得有点糙，带着乡下土酒的粗劲。",
+   "end": "黑果子和胡椒味慢慢退，牙缝里留点涩。",
+   "cmp": "吉佳乐世家的罗讷河谷红也有黑胡椒味，厚薄一样。这瓶涩多半格，多一股泥土气，酒劲小一截，不烧喉咙。",
+   "land": [
+    "藤大多搭在老式棚架上，当地叫 pergola abruzzese，枝叶在头顶铺开，像个凉棚。根扎得深，天旱也找得着水。地几乎不翻，蚯蚓、萤火虫都留着。"
+   ],
+   "food": [
+    [
+     "烤羊肉串",
+     "羊膻味和孜然，跟它的粗劲对路。"
+    ],
+    [
+     "红烧肉",
+     "肥肉厚，涩刚好刮一刮油。"
+    ],
+    [
+     "腊肉炒蒜苗",
+     "烟熏咸香，黑胡椒味接得上。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-zonin-montepulciano-dabruzzo",
+     "同一种葡萄，几欧一瓶，软，不用等"
+    ],
+    [
+     "w-guigal-cotes-du-rhone",
+     "也有黑胡椒味，好买，马上能喝"
+    ],
+    [
+     "w-terre-nere-etna-rosso",
+     "意大利南边另一路，颜色浅，酸亮"
+    ]
+   ],
+   "label": [
+    [
+     "Montepulciano",
+     "葡萄名，蒙特布查诺"
+    ],
+    [
+     "d’Abruzzo",
+     "阿布鲁佐的，意大利中部靠亚得里亚海的大区"
+    ],
+    [
+     "DOC",
+     "产区级别，这里 1968 年评上"
+    ],
+    [
+     "塞子上另印一个年份",
+     "老酒换过瓶，印的是换瓶那一年"
+    ]
+   ],
+   "story": [
+    "1889 年，佩佩家就在这座房子里酿酒了。埃米迪奥 1932 年生，1964 年自己立了酒庄，打定主意酒不过滤，在瓶子里慢慢放。",
+    "给老酒去渣这门手艺归罗莎，她跟埃米迪奥干了一辈子，酒出门前每一瓶都要她看过。孙女基娅拉去勃艮第学了酿酒，2020 年份起由她来酿。"
+   ],
+   "myth": [
+    [
+     "瓶底有渣，是酒坏了",
+     "它装瓶前不过滤，渣是自己沉下去的，喝了没事，就是口感沙。倒慢点，留在瓶底就行。"
+    ]
+   ],
+   "serve": {
+    "dep": "不过滤，有渣，先站一天，慢慢倒"
+   },
+   "src": [
+    [
+     "酒庄官网：怎么酿",
+     "https://www.emidiopepe.com/en/method/"
+    ],
+    [
+     "酒庄官网：这一家人",
+     "https://www.emidiopepe.com/en/family/"
+    ],
+    [
+     "酒庄官网：葡萄园",
+     "https://www.emidiopepe.com/en/products/"
+    ],
+    [
+     "维基百科（英文）：阿布鲁佐蒙特布查诺",
+     "https://en.wikipedia.org/wiki/Montepulciano_d%27Abruzzo"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "手摘；蒙特布查诺在网上手工去梗；水泥罐 1964 年用到现在；不加选育酵母；不过滤；20 年以上的老酒逐瓶开塞去渣，同年份酒补满，塞上印换瓶年份",
+    "https://www.emidiopepe.com/en/method/"
+   ],
+   [
+    "1889 年父亲和祖父已在酿酒；埃米迪奥 1932 年生，1964 年建庄、出头一个年份；罗莎管换瓶；孙女 Chiara 2020 年份起酿酒，在勃艮第学过",
+    "https://www.emidiopepe.com/en/family/"
+   ],
+   [
+    "约 17 公顷；多数是阿布鲁佐棚架；几乎不翻土",
+    "https://www.emidiopepe.com/en/products/"
+   ],
+   [
+    "Cerasuolo d’Abruzzo 2025 年份 62 欧，已售罄；没有红的那款",
+    "https://www.xtrawine.com/search?q=emidio+pepe+montepulciano"
+   ],
+   [
+    "别处没查到：Callmewine、Hedonism、ABC Fine Wine、Xtrawine 都搜过，没有这款红酒",
+    ""
+   ],
+   [
+    "颜色深、胡椒味、质朴、黑莓和泥土味是这种葡萄一般的样子，味道按同类写的",
+    "https://en.wikipedia.org/wiki/Montepulciano_d%27Abruzzo"
+   ],
+   [
+    "DOC 1968 年；至少 85% 蒙特布查诺",
+    "https://en.wikipedia.org/wiki/Montepulciano_d%27Abruzzo"
+   ],
+   [
+    "年份照 Bernabei 标的 2023 写；最老年份 2000、y1 的 2024、酒精度 12.5–13.5 都是估的",
+    ""
+   ],
+   [
+    "Bernabei：Montepulciano d’Abruzzo 2023 年份 64.00 欧，75 厘升，缺货；同庄 Cerasuolo 59 欧、Trebbiano 62 欧、Pecorino 89 欧",
+    "https://www.bernabei.it/catalogsearch/result/?q=emidio+pepe"
+   ]
+  ]
+ },
+ {
+  "id": "w-zonin-montepulciano-dabruzzo",
+  "seq": null,
+  "zh": "卓林 阿布鲁佐蒙特布查诺",
+  "short": "卓林蒙特布查诺",
+  "aka": [
+   "卓林阿布鲁佐红"
+  ],
+  "name": "Zonin Montepulciano d’Abruzzo",
+  "maker": "Zonin 1821",
+  "mz": "卓林酒庄",
+  "reg": "it-abruzzo-montepulciano",
+  "cls": "DOC",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "蒙特布查诺"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "德国网店写的，没分年份",
+  "abv": "13–13.5",
+  "lev": [
+   3,
+   2.5,
+   2.5,
+   3
+  ],
+  "kw": [
+   "黑莓",
+   "酸樱桃",
+   "烟草",
+   "香草"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2020,
+  "y1": 2025,
+  "type": "plain",
+  "now": {
+   "p": 7.98,
+   "c": "EUR",
+   "d": "2026-12-25",
+   "s": "Vinello（德国网店）",
+   "u": "https://www.vinello.eu/zonin-classici-montepulciano-d-abruzo-zonin",
+   "k": "原价"
+  },
+  "ps": [
+   {
+    "p": 6.78,
+    "c": "EUR",
+    "d": "2026-12-25",
+    "s": "Vinello（德国网店）",
+    "u": "https://www.vinello.eu/zonin-classici-montepulciano-d-abruzo-zonin",
+    "k": "促销价"
+   }
+  ],
+  "text": {
+   "one": "不到八欧的阿布鲁佐红，只进钢罐不进木桶，黑莓味，软，开瓶就倒。",
+   "what": [
+    "卓林是意大利北边威尼托的大酒商，这款去中部的阿布鲁佐做，百分之百蒙特布查诺葡萄，13 度出头。发酵、存放都在不锈钢罐里，要的就是果子味。"
+   ],
+   "money": [
+    "德国网店原价 7.98 欧，打折时 6.78 欧，运费另算。这种酒按规定养 5 个月就能卖，又省了木桶钱，所以卖得便宜。"
+   ],
+   "now": [
+    "2024 年份正当时，2027 年前喝完，2028 年就到头了。买两三瓶够喝就行，囤着没用，黑莓味只会越放越淡。"
+   ],
+   "get": "德国网店 Vinello 有 2024、2025 年份，还有 4.68 欧的 250 毫升小瓶。",
+   "nose": "黑莓、酸樱桃，隐约有点烟草和香草。",
+   "mouth": "滑，软。涩像泡淡的红茶，酸也低，一口下去没什么要适应的。",
+   "end": "果子味退得干脆，舌头上剩一点点涩。",
+   "cmp": "红魔鬼赤霞珠的青椒味和咖啡味，这瓶都没有。两瓶一样不轻不重，这瓶涩少半格，酸也少半格，更软。",
+   "land": [
+    "阿布鲁佐是蒙特布查诺的大本营，2014 年种了约 8700 公顷，一年出的酒够装一亿多瓶，三分之二以上来自基耶蒂省。"
+   ],
+   "food": [
+    [
+     "回锅肉",
+     "油和豆瓣酱都重，软一点的酒才不打架。"
+    ],
+    [
+     "肉末茄子",
+     "茄子吸饱了汁，黑莓味跟酱香合得来。"
+    ],
+    [
+     "烤羊排",
+     "卖酒的店就推荐配羊肉，撒点孜然也行。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-zonin-ripasso",
+     "同一个牌子，厚一点，樱桃味更甜熟"
+    ],
+    [
+     "w-doppio-passo-primitivo",
+     "价钱差不多，更甜，更稠"
+    ],
+    [
+     "w-emidio-pepe-montepulciano",
+     "同一种葡萄的另一头：纯手工，得等"
+    ]
+   ],
+   "label": [
+    [
+     "Montepulciano",
+     "葡萄名，蒙特布查诺"
+    ],
+    [
+     "d’Abruzzo",
+     "产地：阿布鲁佐"
+    ],
+    [
+     "DOC",
+     "产区级别，规定这种葡萄至少占 85%"
+    ],
+    [
+     "1821",
+     "卓林家说自己从这一年开始酿酒"
+    ]
+   ],
+   "story": [
+    "卓林家 1821 年就在威尼托的甘贝拉拉酿酒，过了整整一百年，1921 年才用上自己的牌子，如今是第七代。弗留利、托斯卡纳、普利亚、西西里都有他家的庄园。"
+   ],
+   "myth": [
+    [
+     "Montepulciano 就是托斯卡纳那个“贵族酒”",
+     "名字撞了。这里说的是葡萄；托斯卡纳那个是镇子，镇上的贵族酒主要用桑娇维塞。"
+    ]
+   ],
+   "src": [
+    [
+     "Vinello：这款酒",
+     "https://www.vinello.eu/zonin-classici-montepulciano-d-abruzo-zonin"
+    ],
+    [
+     "Vinello：卓林酒庄",
+     "https://www.vinello.eu/zonin"
+    ],
+    [
+     "维基百科（英文）：阿布鲁佐蒙特布查诺",
+     "https://en.wikipedia.org/wiki/Montepulciano_d%27Abruzzo"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "0.75 升原价 7.98 欧、促销 6.78 欧，含税不含运费；页面年份选项 2024 和 2025，没写价对应哪一年",
+    "https://www.vinello.eu/zonin-classici-montepulciano-d-abruzo-zonin"
+   ],
+   [
+    "蒙特布查诺 100%；不锈钢罐；软木塞；黑莓、酸樱桃、烟草、香草；配羊肉",
+    "https://www.vinello.eu/zonin-classici-montepulciano-d-abruzo-zonin"
+   ],
+   [
+    "酒精度同一页上写了 13.0 和 13.5 两个数，所以写成范围",
+    "https://www.vinello.eu/zonin-classici-montepulciano-d-abruzo-zonin"
+   ],
+   [
+    "250 毫升小瓶 4.68 欧；1821 年在甘贝拉拉开始酿酒，1921 年立牌子，第七代，各地庄园",
+    "https://www.vinello.eu/zonin"
+   ],
+   [
+    "至少 85% 蒙特布查诺；至少养 5 个月；2014 年约 8718 公顷、857500 百升（折 1.14 亿瓶）；三分之二以上出自基耶蒂省；跟托斯卡纳的贵族酒不是一回事",
+    "https://en.wikipedia.org/wiki/Montepulciano_d%27Abruzzo"
+   ],
+   [
+    "年份 2024 是估的，取页面上两个年份里早的那个；最老年份 2020 也是估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-mastroberardino-radici-taurasi",
+  "seq": null,
+  "zh": "马斯特罗贝拉迪诺 根源 图拉西",
+  "short": "根源图拉西",
+  "aka": [
+   "马斯特罗贝拉迪诺图拉西"
+  ],
+  "name": "Mastroberardino Radici Taurasi",
+  "maker": "Mastroberardino",
+  "mz": "马斯特罗贝拉迪诺酒庄",
+  "reg": "it-campania-taurasi",
+  "cls": "DOCG",
+  "rk": [
+   [
+    "docg",
+    1
+   ]
+  ],
+  "tier": "名庄",
+  "gr": [
+   "艾格尼科"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "维基百科写的，没分年份",
+  "abv": "13–14",
+  "lev": [
+   4.5,
+   4.5,
+   4.5,
+   3.5
+  ],
+  "kw": [
+   "黑樱桃",
+   "湿泥土",
+   "皮革",
+   "茶叶"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2020,
+  "y0": 2004,
+  "y1": 2020,
+  "type": "it-south-top",
+  "now": {
+   "p": 30,
+   "c": "EUR",
+   "v": 2020,
+   "d": "2026-12-25",
+   "s": "Xtrawine（意大利网店）",
+   "u": "https://www.xtrawine.com/search?q=mastroberardino+radici",
+   "k": "暂缺货"
+  },
+  "ps": [
+   {
+    "p": 45,
+    "c": "EUR",
+    "v": 2017,
+    "d": "2026-12-25",
+    "s": "Xtrawine（意大利网店）",
+    "u": "https://www.xtrawine.com/search?q=mastroberardino+radici",
+    "k": "珍藏款"
+   }
+  ],
+  "text": {
+   "one": "意大利南部的艾格尼科，又涩又酸又厚，有人管图拉西叫“南方的巴罗洛”。",
+   "what": [
+    "坎帕尼亚的老酒庄，1878 年在阿韦利诺立的号。按图拉西的规定，酒至少养三年，其中一年在木桶里。也准掺一点别的葡萄，他家只用艾格尼科。"
+   ],
+   "money": [
+    "意大利网店 2020 年份 30 欧，珍藏款 2017 年份 45 欧。珍藏的按规定多养一年，名字里带 Riserva，别拿普通款付了珍藏的钱。"
+   ],
+   "now": [
+    "2020 年份已经能喝了，再等等更好，2031 到 2038 年喝最合适，再往后撑到 2044 年。现在就开，涩得扎牙床，得提前倒出来，边吃肉边喝。"
+   ],
+   "get": "意大利网店 Xtrawine 挂着普通款和珍藏款，眼下都卖空了，得等补货。",
+   "nose": "年轻时是黑樱桃、泥土，还有点刚铺好的柏油路味。放老了变成雪茄盒、皮革、茶叶。",
+   "mouth": "涩来得猛，像嚼了口浓茶。酸也高，两样一起把嘴撑满。",
+   "end": "拖得长，先是黑果子，再是茶叶那种干和苦。",
+   "cmp": "厚和涩都跟靓茨伯一个级别，酸比它高一格。靓茨伯是黑加仑配烤木头，这瓶是泥土配茶叶，少了甜熟的果子味。",
+   "land": [
+    "葡萄园在海拔 400 到 500 米的山上，脚下是火山土。虽说在南边，山上凉，葡萄熟得慢，酸就留得住。"
+   ],
+   "food": [
+    [
+     "酱大骨",
+     "骨头边的筋和肥肉油大，正好化开它的涩。"
+    ],
+    [
+     "红焖羊肉",
+     "味重肉烂，压得住它的涩。"
+    ],
+    [
+     "炖牛腱子",
+     "慢炖出胶，茶叶味跟卤香接得上。"
+    ],
+    [
+     "清炒虾仁（别配）",
+     "虾太鲜嫩，一口涩酒下去什么都尝不到了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-feudi-san-gregorio-rubrato",
+     "同一种葡萄，没进木桶，轻，现在就能喝"
+    ],
+    [
+     "w-batasiolo-barolo",
+     "北边的巴罗洛，一样又酸又涩，薄一点"
+    ],
+    [
+     "w-guigal-cotes-du-rhone",
+     "轻一格，涩和酸都松得多，不用等"
+    ]
+   ],
+   "label": [
+    [
+     "Radici",
+     "意大利语的“根”，这款酒的名字"
+    ],
+    [
+     "Taurasi",
+     "图拉西，镇名，也是产区名"
+    ],
+    [
+     "DOCG",
+     "1993 年评上的，意大利管得最严的一级"
+    ],
+    [
+     "Riserva",
+     "珍藏款，至少养四年"
+    ]
+   ],
+   "story": [
+    "两次大战、移民潮，再加上啃葡萄根的根瘤蚜，当地的老葡萄差点绝了种。安东尼奥·马斯特罗贝拉迪诺跟专家一起，把艾格尼科这些老品种认出来、保了下来，人称“葡萄考古学家”。",
+    "1996 年他家又到庞贝遗址里种葡萄，靠火山灰里的种子和根印查出古罗马人种什么。头一批是 2001 年份的，1721 瓶，多数拿去拍卖。"
+   ],
+   "src": [
+    [
+     "Xtrawine：两款的价",
+     "https://www.xtrawine.com/search?q=mastroberardino+radici"
+    ],
+    [
+     "维基百科（英文）：马斯特罗贝拉迪诺",
+     "https://en.wikipedia.org/wiki/Mastroberardino"
+    ],
+    [
+     "维基百科（英文）：图拉西",
+     "https://en.wikipedia.org/wiki/Taurasi_DOCG"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2020 年份 30 欧，珍藏款 2017 年份 45 欧；页面没标瓶子大小，按标准瓶算；2026-12-25 两款都显示售罄；意大利零售价按含税算",
+    "https://www.xtrawine.com/search?q=mastroberardino+radici"
+   ],
+   [
+    "1878 年 Angelo Mastroberardino 在阿韦利诺创立；图拉西用 100% 艾格尼科",
+    "https://en.wikipedia.org/wiki/Mastroberardino"
+   ],
+   [
+    "图拉西涩重、泥土和焦油味，老了有雪茄盒、皮革、茶叶味，被叫作南方的巴罗洛",
+    "https://en.wikipedia.org/wiki/Mastroberardino"
+   ],
+   [
+    "Antonio 保下艾格尼科等老品种；庞贝项目 1996 年启动，2001 年份头一批 1721 瓶，多数拍卖",
+    "https://en.wikipedia.org/wiki/Mastroberardino"
+   ],
+   [
+    "DOCG 1993 年；至少养 3 年、其中 1 年木桶，珍藏至少 4 年；可掺最多 15% 别的葡萄；海拔 400 到 500 米，火山土",
+    "https://en.wikipedia.org/wiki/Taurasi_DOCG"
+   ],
+   [
+    "酒精度没查到，13–14 是估的（单品页一直 429，打不开）",
+    ""
+   ],
+   [
+    "黑樱桃味按同类写的；最老年份 2004 是估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-feudi-san-gregorio-rubrato",
+  "seq": null,
+  "zh": "圣格雷戈里奥 鲁布拉托 艾格尼科",
+  "short": "鲁布拉托",
+  "aka": [
+   "圣格雷戈里奥艾格尼科"
+  ],
+  "name": "Feudi di San Gregorio Rubrato Aglianico",
+  "maker": "Feudi di San Gregorio",
+  "mz": "圣格雷戈里奥酒庄",
+  "reg": "it-campania-irpinia",
+  "cls": "DOC",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "艾格尼科"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "德国网店写的，没分年份",
+  "abv": "13–13.5",
+  "lev": [
+   3,
+   3.5,
+   3.5,
+   3
+  ],
+  "kw": [
+   "黑莓",
+   "蓝莓",
+   "黑加仑",
+   "甘草"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2019,
+  "y1": 2023,
+  "type": "it-south",
+  "now": {
+   "p": 10.98,
+   "c": "EUR",
+   "d": "2026-12-25",
+   "s": "Vinello（德国网店）",
+   "u": "https://www.vinello.eu/rubrato-aglianico-feudi-di-san-gregorio"
+  },
+  "text": {
+   "one": "十一欧尝到艾格尼科：黑莓带甘草味，有涩有酸，喝着还清爽。",
+   "what": [
+    "坎帕尼亚山区伊尔皮尼亚的酒，全用艾格尼科，意大利南部数得着的涩葡萄。手工摘，钢罐里发酵，再跟沉底的酵母一起放几个月，不碰木桶。"
+   ],
+   "money": [
+    "德国网店 10.98 欧，含税，运费另算。同一种葡萄酿的图拉西得压三年才准卖，马斯特罗贝拉迪诺家那瓶要 30 欧。想先认认这种葡萄，从这瓶开始花钱少。"
+   ],
+   "now": [
+    "2023 年份这会儿正好，过了 2026 年就慢慢走下坡，顶多放到 2028 年。想存着慢慢等，买图拉西，这瓶要趁新鲜。"
+   ],
+   "get": "德国网店 Vinello 挂着 2022、2023 两个年份，挑新的那个。",
+   "nose": "黑莓、黑加仑，有点蓝莓的果香，底下一丝甘草。",
+   "mouth": "不厚，利索。涩还是有，像咬到葡萄皮，酸把它带得很快。",
+   "end": "甘草味收尾，微微发干，不拖沓。",
+   "cmp": "跟木桐嘉棣一样不厚。木桐嘉棣涩薄薄一层，这瓶要多一格，酸也尖一点，甜香料味换成了甘草。",
+   "land": [
+    "伊尔皮尼亚不靠海，周围的山高的有 750 米上下，冬天短，可是冷，雪不少。土是火山岩混着沉积岩。晒得没有海边狠，酸就留得多。"
+   ],
+   "food": [
+    [
+     "烤五花肉",
+     "油一碰上涩和酸，就不腻了。"
+    ],
+    [
+     "红烧排骨",
+     "酱香带点甜，甘草味接得住。"
+    ],
+    [
+     "香菇肉酱拌面",
+     "店里也推荐配意面，换成咱们的拌面一样行。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-mastroberardino-radici-taurasi",
+     "同一种葡萄，厚得多，也更涩，能放"
+    ],
+    [
+     "w-zonin-montepulciano-dabruzzo",
+     "更便宜，更软，涩和酸都低"
+    ],
+    [
+     "w-mouton-cadet",
+     "一样轻重，涩更少，到处买得到"
+    ]
+   ],
+   "label": [
+    [
+     "Aglianico",
+     "葡萄名，艾格尼科"
+    ],
+    [
+     "Rubrato",
+     "这款酒的名字"
+    ],
+    [
+     "Irpinia DOC",
+     "产区：伊尔皮尼亚，图拉西也在这一带"
+    ],
+    [
+     "Feudi di San Gregorio",
+     "酒庄名，feudi 是“封地”"
+    ]
+   ],
+   "story": [
+    "1986 年才建的酒庄，在索尔博塞尔皮科，阿韦利诺省的一个小地方。2004 年新酒庄开门，建筑师 Hikaru Mori 设计，大半埋在地下，四周种成了花园，能进去参观。"
+   ],
+   "src": [
+    [
+     "Vinello：这款酒",
+     "https://www.vinello.eu/rubrato-aglianico-feudi-di-san-gregorio"
+    ],
+    [
+     "Vinello：圣格雷戈里奥酒庄",
+     "https://www.vinello.eu/feudi-di-san-gregorio"
+    ],
+    [
+     "维基百科（英文）：图拉西",
+     "https://en.wikipedia.org/wiki/Taurasi_DOCG"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "0.75 升 10.98 欧，含税不含运费；页面年份选项 2022 和 2023，没写价对应哪一年",
+    "https://www.vinello.eu/rubrato-aglianico-feudi-di-san-gregorio"
+   ],
+   [
+    "艾格尼科 100%；Irpinia DOC；手工采收，不锈钢罐发酵，细酒泥上放几个月，不用橡木桶；残糖 0.6 克、酸 5 到 5.7 克每升",
+    "https://www.vinello.eu/rubrato-aglianico-feudi-di-san-gregorio"
+   ],
+   [
+    "酒精度同一页上写了 13 和 13.5 两个数，所以写成范围",
+    "https://www.vinello.eu/rubrato-aglianico-feudi-di-san-gregorio"
+   ],
+   [
+    "黑莓、蓝莓（英文页写 bilberry 和 blueberry）、黑加仑、甘草，清爽、轻；配烤肉和意面",
+    "https://www.vinello.eu/rubrato-aglianico-feudi-di-san-gregorio"
+   ],
+   [
+    "1986 年建；2004 年新酒庄开放，Hikaru Mori 设计，大半在地下；山高约 750 米，冬天短、冷、多雪；火山岩和沉积岩",
+    "https://www.vinello.eu/feudi-di-san-gregorio"
+   ],
+   [
+    "图拉西至少养 3 年",
+    "https://en.wikipedia.org/wiki/Taurasi_DOCG"
+   ],
+   [
+    "马斯特罗贝拉迪诺图拉西 2020 年份 30 欧",
+    "https://www.xtrawine.com/search?q=mastroberardino+radici"
+   ],
+   [
+    "年份 2023 是估的，取页面上新的那个；最老年份也是估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-doppio-passo-primitivo",
+  "seq": null,
+  "zh": "双步 普里米蒂沃",
+  "short": "双步",
+  "aka": [
+   "双步普利亚红"
+  ],
+  "name": "Doppio Passo Primitivo Puglia",
+  "maker": "Casa Vinicola Botter",
+  "mz": "波特酒业",
+  "reg": "it-puglia",
+  "cls": "IGT",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "普里米蒂沃"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2025 年份",
+  "abv": "13",
+  "lev": [
+   3.5,
+   2,
+   2.5,
+   2.5
+  ],
+  "kw": [
+   "李子",
+   "桑葚",
+   "黑莓",
+   "香草"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2025,
+  "y0": 2021,
+  "y1": 2025,
+  "type": "plain",
+  "win": [
+   0,
+   3
+  ],
+  "winb": "Vinello（德国网店）",
+  "now": {
+   "p": 8.68,
+   "c": "EUR",
+   "v": 2025,
+   "d": "2026-12-25",
+   "s": "Vinello（德国网店）",
+   "u": "https://www.vinello.eu/doppio-passo-primitivo-puglia-casa-vinicola-carlo-botter-bordeauxflasche"
+  },
+  "ps": [
+   {
+    "p": 9.18,
+    "c": "EUR",
+    "d": "2026-12-25",
+    "s": "Vinello（德国网店）",
+    "u": "https://www.vinello.eu/doppio-passo",
+    "k": "萨伦托版"
+   },
+   {
+    "p": 9.88,
+    "c": "EUR",
+    "d": "2026-12-25",
+    "s": "Vinello（德国网店）",
+    "u": "https://www.vinello.eu/doppio-passo",
+    "k": "有机版"
+   },
+   {
+    "p": 9.98,
+    "c": "EUR",
+    "d": "2026-12-25",
+    "s": "Vinello（德国网店）",
+    "u": "https://www.vinello.eu/doppio-passo",
+    "k": "曼杜里亚珍藏"
+   }
+  ],
+  "sweet": 1,
+  "text": {
+   "one": "九欧不到的普利亚红，留了不少糖，喝着像李子桑葚熬的酱，不涩。",
+   "what": [
+    "意大利波特酒业的牌子，用普利亚的普里米蒂沃，IGT 级别，13 度。每升留着 16.9 克糖，算半干型，一整瓶加起来差不多三块方糖。"
+   ],
+   "money": [
+    "普利亚这款 8.68 欧。名字带 Doppio Passo 的还有萨伦托版 9.18 欧、有机版 9.88 欧、曼杜里亚珍藏 9.98 欧，只差几毛到一欧多，别拿错。"
+   ],
+   "now": [
+    "卖它的店说 2025 年份能放三年。现在就能喝，2026、2027 年正合适，到 2028 年就该清空了。糖多不等于能久放，它图的是新鲜果子味。"
+   ],
+   "get": "德国网店 Vinello 上单瓶、三瓶装都有，请客人多的，还有 3 升的盒装，21.88 欧。",
+   "nose": "黑莓、酸樱桃打头，夹着香草、丁香，还有一点烤木头味。",
+   "mouth": "滑，稠，先觉得甜。涩几乎没有，酸在后头托一下，才没腻住。",
+   "end": "甜味留在舌头上，李子和桑葚味跟着，不苦也不干。",
+   "cmp": "喜欢黄尾袋鼠西拉的，多半也喜欢它：涩一样少，都有果酱味。它更稠，甜得更明白，酒劲反倒小半格。",
+   "land": [
+    "普利亚是意大利那只靴子的后跟，太阳足。普里米蒂沃又是个急性子，八月底就熟了，糖攒得快，酿出来天生就是熟果子味。"
+   ],
+   "food": [
+    [
+     "糖醋排骨",
+     "菜甜酒也甜，谁也不显酸。"
+    ],
+    [
+     "辣子鸡",
+     "带点甜的酒，比干的红酒更接得住辣。"
+    ],
+    [
+     "叉烧",
+     "蜜汁和果酱味是一路的。"
+    ],
+    [
+     "白切鸡（别配）",
+     "鸡味清淡，会被它的甜盖住。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-san-marzano-sessantanni",
+     "同一种葡萄，六十年老藤，更浓"
+    ],
+    [
+     "w-yellow-tail-shiraz",
+     "一样不涩，国内好买"
+    ],
+    [
+     "w-zonin-montepulciano-dabruzzo",
+     "价钱差不多，不甜，配菜更宽"
+    ]
+   ],
+   "label": [
+    [
+     "Doppio Passo",
+     "双步，注册的牌子名"
+    ],
+    [
+     "Primitivo",
+     "葡萄名，意思是“熟得早”"
+    ],
+    [
+     "Puglia IGT",
+     "产地普利亚，管得比 DOC 松一档"
+    ]
+   ],
+   "story": [
+    "1790 年代，焦亚德尔科莱的神父因德利卡蒂挑出一种熟得特别早的葡萄，普里米蒂沃的名字就从“早熟”来。1967 年，美国专家戈欣在意大利喝到它，觉得像加州的仙粉黛。1993 年查 DNA，真是同一种。",
+    "“双步”说的是发酵两回：先收的葡萄酿成酒，剩下的在藤上多挂三四周，水分跑掉不少，也拿来酿；头一批酒再倒进它的皮渣里发酵一次。"
+   ],
+   "myth": [
+    [
+     "“双步”是一种酒的等级",
+     "它是注册商标，既不是等级，也不是哪种法定做法。讲级别的是瓶上的 IGT。"
+    ]
+   ],
+   "src": [
+    [
+     "Vinello：这款酒",
+     "https://www.vinello.eu/doppio-passo-primitivo-puglia-casa-vinicola-carlo-botter-bordeauxflasche"
+    ],
+    [
+     "Vinello：双步这个牌子",
+     "https://www.vinello.eu/doppio-passo"
+    ],
+    [
+     "维基百科（英文）：仙粉黛",
+     "https://en.wikipedia.org/wiki/Zinfandel"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2025 年份 750 毫升 8.68 欧，含税不含运费",
+    "https://www.vinello.eu/doppio-passo-primitivo-puglia-casa-vinicola-carlo-botter-bordeauxflasche"
+   ],
+   [
+    "普里米蒂沃 100%；酒精度 13；残糖 16.9 克、酸 5.6 克每升；半干型；从年份起能放 3 年；软木塞",
+    "https://www.vinello.eu/doppio-passo-primitivo-puglia-casa-vinicola-carlo-botter-bordeauxflasche"
+   ],
+   [
+    "萨伦托版 9.18、有机版 9.88、曼杜里亚珍藏 9.98 欧；3 升盒装 21.88 欧；三瓶装也有",
+    "https://www.vinello.eu/doppio-passo"
+   ],
+   [
+    "一瓶糖：16.9 × 0.75 = 12.7 克，方糖按一块 4 到 4.5 克算，约三块",
+    "https://www.vinello.eu/doppio-passo-primitivo-puglia-casa-vinicola-carlo-botter-bordeauxflasche"
+   ],
+   [
+    "双步＝两次发酵的做法；是受保护的商标，不是工艺或等级；1967 年戈欣认出跟仙粉黛是一种",
+    "https://www.vinello.eu/doppio-passo"
+   ],
+   [
+    "单品页写的是普通钢罐发酵，没提倒回皮渣那一步；牌子页才讲，所以只放在来历里",
+    "https://www.vinello.eu/doppio-passo-primitivo-puglia-casa-vinicola-carlo-botter-bordeauxflasche"
+   ],
+   [
+    "1790 年代神父 Indellicati 选出早熟植株；名字是早熟的意思；1967 年 Goheen；1993 年 DNA 确认；八月底成熟",
+    "https://en.wikipedia.org/wiki/Zinfandel"
+   ],
+   [
+    "黑莓、酸樱桃、烤木头、丁香、香草，收尾有李子和桑葚，口感稠滑：都是店里写的；“像果酱”是照糖分打的比方",
+    "https://www.vinello.eu/doppio-passo-primitivo-puglia-casa-vinicola-carlo-botter-bordeauxflasche"
+   ],
+   [
+    "最老年份 2021 是估的",
+    ""
+   ]
+  ]
+ }
+]

@@ -1,0 +1,48 @@
+# campari ['金巴利', '金巴利苦味利口酒'] | Campari | it-IT Campari 坎-帕-里（重音在“帕”，只当参考）
+数 ["25 度：对，但只是其中一版。瑞典专卖店和法兰克福机场免税店卖的是 25 度，美国官网标 24 度，各国从 20.5 到 28.5 度都有。依据 https://www.systembolaget.se/produkt/vin/70104 、 https://www.campari.com/en-us/our-products/campari/ 、 https://www.diffordsguide.com/producer/1120/campari/crafting", "每 100 毫升 24 克糖：对。瑞典专卖店正好写 24.0 克；Difford's 22.9 克，网友转录的酒标 25 克，法兰克福机场免税店 25.9 克，最多差约 2 克。依据 https://www.systembolaget.se/produkt/vin/70104 、 https://www.diffordsguide.com/beer-wine-spirits/190/campari-bitter 、 https://world.openfoodfacts.org/product/8000040000802 、 https://shop.frankfurt-airport.com/en-US/product/campari-bitter-25-1l_dc0929812094a947", "一毫升 1.066 克：对。调酒比重表写 1.0664，按度数和糖粗算也对得上（粗算是我自己算的）。依据 http://www.goodcocktails.com/bartending/specific_gravity.php", "苦 5/5：没有公开的尺子能核。Punch、VinePair 都说它明显很苦，放最高档说得过去；不过同类里有更苦的，比如 Gran Classico、Martini Riserva Speciale Bitter。依据 https://punchdrink.com/articles/guide-to-red-bitters-italian-aperitivo-liqueurs/ 、 https://www.gearpatrol.com/drinks/campari-alternatives/ 、 https://vinepair.com/articles/7-best-campari-alternatives-negroni", "替代写“阿佩罗，会更甜、没那么苦”：大方向对，但不全。确实没那么苦，喝着也显得更甜，可糖其实差不多（每升 234 克对 229 克），而且只有 11 度，酒劲不到一半。建议把度数低也写上，再补一个更像的：Luxardo Bitter 这类 25 度红苦酒。依据 https://www.diffordsguide.com/beer-wine-spirits/70/aperol-aperitivo 、 https://www.diffordsguide.com/beer-wine-spirits/190/campari-bitter 、 https://www.aperol.com/en-gb/faq/ 、 https://www.diffordsguide.com/beer-wine-spirits/5840/luxardo-bitter-rosso"]
+没查到 ["官网没公布配料表、营养表和糖量，也没写怎么保存。糖量用的是瑞典专卖店、Difford's、酒标转录和免税店的数。", '中国进口版标多少度、用哪几种色素，没查到；中文官网也没写度数。', '哪些国家现在还用胭脂虫色素（E120）没有官方说法，手里只有 2017 年的一篇博客和一个机场免税店页面。', '配方保密，用料几种、每步泡几天都没有官方数。去过工厂的意大利美食杂志文章一直打不开。', '没找到除了金巴利以外的官方中文叫法。', '苦味高低没有公开的统一尺子，5/5 只能按评酒人的话判断。', '搜索额度中途用完，“倒完擦瓶口”和“静置三十天”只有一处来源，已标明。']
+0 【叫什么】(官方说的) 官方中文名叫金巴利，也写成金巴利苦味利口酒。 ｜ 国际调酒师协会的配方写作 Bitter Campari。Difford's 说最早起名叫“荷兰式苦酒”。 ｜ campari.com/zh-cn/ campari.com/zh-cn/our-products/campari/
+1 【是什么】(官方说的) 意大利的红色苦味利口酒，用苦味草药、带香味的植物和水果泡出来。 ｜ 欧盟规定苦味酒和利口酒都至少 15 度，利口酒一般每升至少 100 克糖。 ｜ campari.com/it-it/our-products/campari/ campari.com/zh-cn/our-products/campari/
+2 【是什么】(两处独立来源) 意大利人拿它当开胃酒，吃饭前喝。 ｜  ｜ en.wikipedia.org/wiki/Campari tastingtable.com/1018286/campari-the-ultimate-bottle-guide
+3 【从哪来】(官方说的) 1860 年，意大利人加斯帕雷·金巴利调出了它。 ｜  ｜ campari.com/our-history/ campari.com/it-it/our-products/campari/
+4 【从哪来】(说法不一) 在哪调出来的有两种说法：官方说诺瓦拉，也有说米兰。 ｜ 瑞典专卖店、VinePair 也写诺瓦拉；Difford's 产品页和意大利人物辞典写的是米兰。1867 年他把店搬进了米兰长廊（官网）。 ｜ campari.com/it-it/i-nostri-prodotti/campari-magnum/ systembolaget.se/produkt/vin/70104
+5 【从哪来】(两处独立来源) 现在的主厂在意大利诺维利古雷，2004 年启用。 ｜ 1904 年起在塞斯托-圣乔瓦尼做，维基写做到 2005 年。Difford's 说浓缩料在米兰配好，再运到巴西、法国、瑞士等地的厂。 ｜ diffordsguide.com/producers/1322/davide-campari-novi-ligure esmmagazine.com/supply-chain/campari-expands-aperol-production-facilit
+6 【怎么做的】(官方说的) 第一步：草药、植物和水果先在 100 摄氏度下泡成不含酒精的汤。 ｜ Difford's 和 Tasting Table 说干料要在水里泡两天左右，没提水温。 ｜ campari.com/it-it/our-products/campari/ campari.com/it-it/i-nostri-prodotti/campari-magnum/
+7 【怎么做的】(两处独立来源) 第二步：加进纯酒精接着泡，要泡两周左右。 ｜ 官方只说加纯酒精，没说几天；两周是 Difford's 和 Tasting Table 的说法，德文维基说几天。 ｜ campari.com/it-it/our-products/campari/ diffordsguide.com/producer/1120/campari/crafting
+8 【怎么做的】(两处独立来源) 第三步：沥渣滤清，加糖、染红，再按卖到哪国调度数。 ｜ 德文维基说还要静置约三十天、再滤一遍才装瓶，只此一处。 ｜ diffordsguide.com/producer/1120/campari/crafting tastingtable.com/1018286/campari-the-ultimate-bottle-guide
+9 【怎么做的】(官方说的) 配方保密，官方只说有苦味草药、带香味的植物和水果。 ｜ Difford's 说公司只承认有苦橙皮，知道全方的就几个人。用料几种各说各的：瑞典专卖店说 20 到 60 种，Difford's 说 68 种，VinePair 说最多 80 种。 ｜ campari.com/our-products/ campari.com/it-it/our-products/campari/
+10 【度数和糖】(两处独立来源) 美国版官方标 24 度，瑞典和德国机场店里卖的是 25 度。 ｜ 2017 年的资料写瑞典版是 21 度，现在瑞典专卖店写 25 度。度数会变，看瓶子最准。 ｜ campari.com/en-us/our-products/campari/ systembolaget.se/produkt/vin/70104
+11 【度数和糖】(两处独立来源) 各国度数不同，从 20.5 到 28.5 度都有。 ｜ 20.5 度卖到尼日利亚、利比亚等地，28.5 度见于牙买加、东欧。Difford's 说 28.5 度那版味道更浓。 ｜ diffordsguide.com/producer/1120/campari/crafting en.wikipedia.org/wiki/Campari
+12 【度数和糖】(两处独立来源) 每 100 毫升大约 24 克糖，各家写的在 23 到 26 克之间。 ｜ 瑞典专卖店 24.0，Difford's 22.9，网友转录的酒标 25，法兰克福机场免税店 25.9。热量约 235 到 250 大卡。官网没公布。 ｜ systembolaget.se/produkt/vin/70104 diffordsguide.com/beer-wine-spirits/190/campari-bitter
+13 【度数和糖】(说法不一) 红色是加的色素：多数写 E122、E102、E133，有的写 E120。 ｜ E120 就是胭脂虫红。2017 年的资料说瑞典、墨西哥酒标写着它，法兰克福机场免税店页面也写；美国版只写人工上色。 ｜ world.openfoodfacts.org/product/8000040000802 alcademics.com/campari-is-made-differently-around-the-world-cochineal-
+14 【什么味道】(官方说的) 官方说闻着有橙子、草药和花香。 ｜  ｜ campari.com/our-products/campari/ campari.com/zh-cn/our-products/campari/
+15 【什么味道】(两处独立来源) 评酒人闻到橙子皮，还有红西柚皮、樱桃和带苦味的菜叶。 ｜ 橙子皮两家都提到；西柚皮、樱桃是 Difford's 闻到的，苦菜叶是 Mix That Drink 说的，它喝的时候也喝出樱桃。 ｜ mixthatdrink.com/what-does-campari-taste-like/ diffordsguide.com/beer-wine-spirits/190/campari-bitter
+16 【什么味道】(两处独立来源) 入口又甜又苦：甜像糖浆，苦像汤力水里的奎宁。 ｜ 先甜还是先苦，说法不一：Honest Cooking 说先微甜后苦，Mix That Drink 和 Tasting Table 说苦先到。 ｜ diffordsguide.com/beer-wine-spirits/190/campari-bitter systembolaget.se/produkt/vin/70104
+17 【什么味道】(两处独立来源) 咽下去苦味留很久，像咬到橙子皮的白瓤。 ｜ 官方说的是回味柔滑。Mix That Drink 和 Tasting Table 都说它要多喝几回才会喜欢，Punch 说有人爱有人怕。 ｜ diffordsguide.com/beer-wine-spirits/190/campari-bitter honestcooking.com/campari-explained/
+18 【怎么喝】(官方说的) 最省事：30 毫升加苏打水 90 毫升，满冰，放片橙子。 ｜ 德国官网写一份兑两份；意大利官网写 60 毫升冰过的金巴利，苏打水倒满郁金香杯。 ｜ campari.com/our-cocktails/campari-soda/ campari.com/de-de/our-products/campari/
+19 【怎么喝】(官方说的) 美国佬：金巴利和红味美思各 30 毫升，满冰，补点苏打水。 ｜ 放半片橙子，再拧一条柠檬皮。 ｜ iba-world.com/americano/ campari.com/our-cocktails/americano/
+20 【怎么喝】(官方说的) 尼格罗尼：金酒、金巴利、红味美思各 30 毫升，加冰搅，放橙片。 ｜ 把金酒换成 45 毫升波本威士忌，搅凉滤出，就是花花公子。 ｜ iba-world.com/negroni/ campari.com/our-cocktails/negroni/
+21 【怎么喝】(官方说的) 头一回喝可以试加里波第：45 毫升兑橙汁 120 毫升，加冰。 ｜ 比例是官方的；建议新手先从调好的喝起、用鲜榨橙汁，是 Tasting Table 说的。 ｜ campari.com/our-cocktails/garibaldi/ tastingtable.com/1018286/campari-the-ultimate-bottle-guide
+22 【调酒里干什么】(两处独立来源) 它给一杯酒撑起苦味，也给了红颜色。 ｜  ｜ campari.com/our-cocktails/negroni/ diffordsguide.com/encyclopedia/2343/cocktails/20-best-campari-cocktail
+23 【调酒里干什么】(两处独立来源) 跟红味美思最稳，金酒、威士忌、橙汁、西柚汁也合。 ｜  ｜ diffordsguide.com/encyclopedia/2343/cocktails/20-best-campari-cocktail vinepair.com/articles/wa-bartenders-non-negroni-campari-cocktails
+24 【调酒里干什么】(两处独立来源) 尼格罗尼用大块冰，搅不要摇，冰小化得快味就淡。 ｜ 搅着做两家都说；大冰化得慢是官方说的。 ｜ campari.com/our-cocktails/negroni/ diffordsguide.com/cocktails/recipe/1392/negroni
+25 【怎么挑】(两处独立来源) 看清是不是原酒：Campari Soda 是兑好的小瓶，10 度。 ｜  ｜ campari.com/our-products/campari-soda/ en.wikipedia.org/wiki/Campari
+26 【怎么挑】(官方说的) 标着 Cask Tales 的，是在波本、朗姆等旧桶里又放了约半年的。 ｜ 有波本、朗姆、龙舌兰三种桶，多出香草、焦糖、胡椒一类的味道。 ｜ campari.com/our-products/cask-tales/ campari.com/en-us/our-products/cask-tales/
+27 【怎么放】(两处独立来源) 没开的放架子上就行，避光、阴凉。 ｜  ｜ tastingtable.com/1485464/why-store-aperitifs-in-fridge/ vinepair.com/articles/how-to-tell-spirits-are-expired-explainer/
+28 【怎么放】(两处独立来源) 开了以后，半年到一年内喝完味道最好。 ｜ Tasting Table 另一篇说盖紧冷藏能放几年。官方没给说法。 ｜ vinepair.com/articles/how-to-tell-spirits-are-expired-explainer/ tastingtable.com/1749975/how-long-campari-good-after-opening
+29 【怎么放】(说法不一) 开了要不要进冰箱，专业媒体说法不一。 ｜ VinePair 说烈酒做底的苦酒不用冷藏；Tasting Table 一篇主张冷藏，另一篇说常温、冷藏都行。 ｜ tastingtable.com/1485464/why-store-aperitifs-in-fridge/ tastingtable.com/1018286/campari-the-ultimate-bottle-guide
+30 【怎么放】(只有一处) 每次倒完擦干净瓶口，不然糖会结晶，还可能长霉。 ｜  ｜ vinepair.com/articles/how-to-tell-spirits-are-expired-explainer/
+31 【怎么放】(两处独立来源) 浑了、有沉渣，或颜色变淡还发稠，就别喝了。 ｜ 浑了两家都提到；沉渣、变淡发稠是 Tasting Table 说的。 ｜ tastingtable.com/1749975/how-long-campari-good-after-opening vinepair.com/articles/how-to-tell-spirits-are-expired-explainer/
+32 【别搞混】(两处独立来源) 阿佩罗是橙色的，只有 11 度，苦味轻得多。 ｜  ｜ aperol.com/en-gb/faq/ punchdrink.com/articles/guide-to-red-bitters-italian-aperitivo-liqueur
+33 【别搞混】(两处独立来源) 调酒的苦精是按滴放的，它是按几十毫升倒的，别弄混。 ｜ 英文里两样都归在 bitters 名下，所以容易搞混。 ｜ en.wikipedia.org/wiki/Bitters iba-world.com/negroni/
+34 【没有它怎么办】(两处独立来源) 换阿佩罗能喝，但酒劲不到一半，苦味也轻。 ｜ 两样的糖其实差不多（Difford's：阿佩罗每升 234 克，金巴利 229 克），阿佩罗显得更甜，是因为没那么苦。 ｜ punchdrink.com/articles/guide-to-red-bitters-italian-aperitivo-liqueur vinepair.com/articles/difference-between-aperol-campari/
+35 【没有它怎么办】(两处独立来源) 更像的是 Luxardo Bitter 这类红苦酒，也是 25 度。 ｜ Difford's 说苦和甜跟金巴利差不多，Gear Patrol 说苦味稍弱。Punch 说不少调酒师觉得没有真能替它的。 ｜ diffordsguide.com/beer-wine-spirits/5840/luxardo-bitter-rosso gearpatrol.com/drinks/campari-alternatives/
+36 【喝之前】(官方说的) 对胭脂虫色素过敏的，先看酒标有没有 E120。 ｜ 美国药监局要求食品标签点名写它，因为有人会严重过敏。 ｜ fda.gov/food/color-additives-information-consumers/color-additives-que govinfo.gov/content/pkg/FR-2009-01-05/html/E8-31253.htm
+37 【喝之前】(两处独立来源) 吃头孢期间和停药后至少七天，别碰酒。 ｜ 原文点名的是头孢哌酮、头孢曲松这类。甲硝唑停药后至少等 48 小时，替硝唑 72 小时（英国国民保健署）。安眠药、降压药、降糖药也别配酒。 ｜ chinanews.com/life/2026/03-10/10584692.shtml chinanews.com/life/2025/01-24/10359065.shtml
+38 【喝之前】(官方说的) 怀孕和备孕时一口都别喝，没有安全的量。 ｜  ｜ cdc.gov/alcohol-pregnancy/about/index.html who.int/zh/news-room/fact-sheets/detail/alcohol
+39 【喝之前】(官方说的) 中国法律不许把酒卖给未成年人。 ｜ 《未成年人保护法》第五十九条；第十七条还说家长不能放任孩子喝酒。 ｜ zh.wikisource.org/wiki/中华人民共和国未成年人保护法_(2020年)
+40 【有意思的事】(两处独立来源) 以前的红色是用胭脂虫染的，2006 年前后大多换成人工色素。 ｜ Punch 写的是 2007 年。公司当时说是这种色素的供货不稳。 ｜ wral.com/archive/18023801/ tastingtable.com/1018286/campari-the-ultimate-bottle-guide
+41 【有意思的事】(两处独立来源) 1932 年设计的苏打小瓶像倒放的高脚杯，至今还在卖。 ｜ 设计的是未来派画家德佩罗，官方说它是世上头一款兑好就能喝的酒。 ｜ campari.com/our-products/campari-soda/ en.wikipedia.org/wiki/Fortunato_Depero
+42 【有意思的事】(两处独立来源) 007 在小说里点的头一杯酒，就是它调的美国佬。 ｜ 出自《皇家赌场》。 ｜ campari.com/our-cocktails/americano/ en.wikipedia.org/wiki/Americano_(cocktail)
+43 【有意思的事】(官方说的) 它跟五粮液合作过“五谷罗尼”，用白酒换掉了金酒。 ｜ 金巴利 2.5 份、五谷颂白酒 2 份、红味美思 4 份，倒进满冰的矮杯，放条橙皮。 ｜ campari.com/zh-cn/our-cocktails/wugroni/
+44 【搭什么吃】(官方说的) 官方说配橄榄、咸坚果、烤面包片、咸点心和老奶酪。 ｜  ｜ campari.com/our-cocktails/campari-soda/

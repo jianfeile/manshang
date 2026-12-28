@@ -1,0 +1,237 @@
+[
+ {
+  "id": "w-viu-manent",
+  "seq": null,
+  "zh": "威玛 意外 佳美娜",
+  "aka": [
+   "维乌曼纳"
+  ],
+  "name": "Viu Manent El Incidente Gran Carménère",
+  "maker": "Viu Manent",
+  "reg": "cl-colchagua",
+  "where": "智利 > 中央山谷 > 科尔查瓜谷",
+  "grapes": [
+   "马尔贝克"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "智利种马尔贝克的老庄，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-caballo-loco-apalta",
+  "seq": null,
+  "zh": "瓦尔迪维索 疯马 阿帕塔",
+  "aka": [
+   "席尔瓦"
+  ],
+  "name": "Valdivieso Caballo Loco Grand Cru Apalta",
+  "maker": "Viña Valdivieso",
+  "reg": "cl-colchagua",
+  "where": "智利 > 中央山谷 > 科尔查瓜谷",
+  "grapes": [
+   "佳美娜"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-koyle",
+  "seq": null,
+  "zh": "科伊尔 皇家 佳美娜",
+  "aka": [
+   "柯乐"
+  ],
+  "name": "Koyle Royale Carménère",
+  "maker": "Viña Koyle",
+  "reg": "cl-colchagua",
+  "where": "智利 > 中央山谷 > 科尔查瓜谷",
+  "grapes": [
+   "佳美娜"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "安杜拉加家卖掉老庄后重新开的，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-maquis-lien",
+  "seq": null,
+  "zh": "玛基斯 连恩",
+  "aka": [
+   "玛基斯"
+  ],
+  "name": "Maquis Lien",
+  "maker": "Viña Maquis",
+  "reg": "cl-colchagua",
+  "where": "智利 > 中央山谷 > 科尔查瓜谷",
+  "grapes": [
+   "佳美娜",
+   "品丽珠"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "夹在两条河中间，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-perez-cruz",
+  "seq": null,
+  "zh": "佩雷斯克鲁斯 特级珍藏 赤霞珠",
+  "aka": [
+   "佩雷兹"
+  ],
+  "name": "Pérez Cruz Gran Reserva Cabernet Sauvignon",
+  "maker": "Viña Pérez Cruz",
+  "reg": "cl-maipo",
+  "where": "智利 > 中央山谷 > 迈坡谷",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "木头拱起来的大酒窖，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-cousino-macul-antiguas",
+  "seq": null,
+  "zh": "库奇诺马库 古老珍藏 赤霞珠",
+  "aka": [
+   "科西诺"
+  ],
+  "name": "Cousiño-Macul Antiguas Reservas Cabernet Sauvignon",
+  "maker": "Cousiño-Macul",
+  "reg": "cl-maipo",
+  "where": "智利 > 中央山谷 > 迈坡谷",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "1856 年起一直在一家人手里，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-domus-aurea",
+  "seq": null,
+  "zh": "金宫 赤霞珠",
+  "aka": [
+   "多姆斯"
+  ],
+  "name": "Domus Aurea",
+  "maker": "Clos Quebrada de Macul",
+  "reg": "cl-maipo",
+  "where": "智利 > 中央山谷 > 迈坡谷",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "安第斯山脚的坡地，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-altair-sideral",
+  "seq": null,
+  "zh": "圣醅罗 星辰",
+  "aka": [
+   "希德拉尔"
+  ],
+  "name": "Sideral",
+  "maker": "Viña San Pedro",
+  "reg": "cl-cachapoal",
+  "where": "智利 > 中央山谷 > 卡恰波阿尔谷",
+  "grapes": [
+   "赤霞珠",
+   "佳美娜",
+   "西拉"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "要核现在怎么卖",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-matetic-eq",
+  "seq": null,
+  "zh": "马泰蒂克 EQ 西拉",
+  "aka": [
+   "玛德琪"
+  ],
+  "name": "Matetic EQ Cool Climate Syrah",
+  "maker": "Matetic Vineyards",
+  "reg": "cl-sanantonio",
+  "where": "智利 > 阿空加瓜大区 > 圣安东尼奥谷",
+  "grapes": [
+   "西拉"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "智利凉地方西拉的样板，要核；这一片还没有酒",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-neyen",
+  "seq": null,
+  "zh": "尼扬 阿帕塔之魂",
+  "aka": [
+   "内因"
+  ],
+  "name": "Neyen Espíritu de Apalta",
+  "maker": "Neyen de Apalta",
+  "reg": "cl-apalta",
+  "where": "智利 > 中央山谷 > 科尔查瓜谷 > 阿帕塔",
+  "grapes": [
+   "佳美娜",
+   "赤霞珠"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "阿帕塔最里头的老藤，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-herencia-carmenere",
+  "seq": null,
+  "zh": "胜卡罗 遗产 佳美娜",
+  "aka": [
+   "赫伦西亚"
+  ],
+  "name": "Santa Carolina Herencia Carmenère",
+  "maker": "Viña Santa Carolina",
+  "reg": "cl-peumo",
+  "where": "智利 > 中央山谷 > 卡恰波阿尔谷 > 佩乌莫",
+  "grapes": [
+   "佳美娜"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "佩乌莫的佳美娜；产区看酒标挂",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ }
+]

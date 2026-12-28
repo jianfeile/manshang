@@ -1,0 +1,1537 @@
+[
+ {
+  "id": "w-mommessin-saint-amour",
+  "seq": null,
+  "zh": "莫梅森 圣阿穆尔",
+  "short": "莫梅森圣阿穆尔",
+  "aka": [
+   "圣爱",
+   "圣爱村"
+  ],
+  "name": "Mommessin Grand Caractère Saint-Amour",
+  "maker": "Mommessin",
+  "mz": "莫梅森",
+  "reg": "fr-beaujolais-saint-amour",
+  "cls": "博若莱特级村",
+  "rk": [
+   [
+    "bojo",
+    1
+   ]
+  ],
+  "gr": [
+   "佳美"
+  ],
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "tier": "平价",
+  "abv": "12.5–13.5",
+  "lev": [
+   2,
+   1.5,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "红果子",
+   "牡丹花",
+   "桃子"
+  ],
+  "depth": 2.5,
+  "vin": 2025,
+  "y0": 2020,
+  "y1": 2025,
+  "type": "beaujolais",
+  "now": {
+   "p": 9.95,
+   "c": "EUR",
+   "v": 2025,
+   "d": "2026-12-25",
+   "s": "E.Leclerc（法国超市）",
+   "u": "https://www.e.leclerc/cat/vins-du-beaujolais"
+  },
+  "text": {
+   "one": "村名拆开是“神圣的爱”，酒倒不腻人，一口红果子，法国超市不到十欧。",
+   "what": [
+    "莫梅森是 1865 年开张的博若莱酒商。这瓶出自圣阿穆尔村，博若莱有十个村能把自己的村名单独写上酒标，叫特级村，它算一个。葡萄是佳美，皮薄、涩味少。"
+   ],
+   "money": [
+    "法国超市 E.Leclerc 标 9.95 欧，2025 年份。同一家店里，别家的圣阿穆尔有卖 8.30 欧的，莫梅森自己的朱丽娜（另一个特级村）是 10.25 欧，差不了多少。"
+   ],
+   "now": [
+    "2025 年份买来就能开，2026 到 2028 年喝正好，图的是那股鲜果味。最晚别拖过 2029 年，再放果味就淡了。"
+   ],
+   "get": "去法国的大超市，博若莱那一排货架上找。",
+   "nose": "红果子打头，后面有点牡丹花香，偶尔冒出桃子、杏子味。",
+   "mouth": "轻，滑，汁水多。涩味几乎碰不到，酸会让你咽口水。",
+   "end": "果味停一小会儿就走，嘴里清清爽爽。",
+   "cmp": "爱喝黄尾袋鼠西拉那种不涩的，可以试它：一样顺口，但没有果酱的甜和香草味，身子轻一大截，酸明显得多。",
+   "land": [
+    "圣阿穆尔的地是沙土掺黏土，往下挖是花岗岩。2023 年全村种了 288 公顷，在特级村里算小的。村里也有人让葡萄皮在酒里多泡些日子，那种颜色深、涩味重，要等四五年才顺口。"
+   ],
+   "food": [
+    [
+     "白切鸡",
+     "肉嫩味淡，酒也轻，谁也不压谁。"
+    ],
+    [
+     "糖醋小排",
+     "它的酸跟醋汁碰得上，果味接住那点甜。"
+    ],
+    [
+     "火腿拼盘",
+     "咸的配多汁的，一口肉一口酒正好解渴。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-pierreux-brouilly",
+     "布鲁伊村的，果味更熟，酒劲大些"
+    ],
+    [
+     "w-duboeuf-beaujolais-villages",
+     "低一档的博若莱村庄，更随便喝"
+    ],
+    [
+     "w-marrans-fleurie",
+     "福乐里小农做的，大木桶里养过"
+    ]
+   ],
+   "label": [
+    [
+     "Saint-Amour",
+     "圣阿穆尔，村名，字面是“神圣的爱”"
+    ],
+    [
+     "Grand Caractère",
+     "莫梅森给这个系列起的名，意思是“很有个性”"
+    ],
+    [
+     "Depuis 1865",
+     "从 1865 年开始，说的是酒商的年纪"
+    ],
+    [
+     "Clé（钥匙图案）",
+     "圣彼得的钥匙，创始的老房子叫圣彼得谷仓"
+    ]
+   ],
+   "story": [
+    "1865 年，让马利·莫梅森在圣彼得谷仓开了这家酒商，那房子原先归克吕尼修道院。过了一百多年，公司才从马孔一带搬到博若莱。",
+    "圣阿穆尔评上得晚。1936 年各村定级时没有它，村里的路易·戴利战前在巴黎当调酒师，回乡种葡萄后一直替村子争，1946 年 2 月 8 日才办成。"
+   ],
+   "myth": [
+    [
+     "圣阿穆尔这个名字，是从爱情故事来的。",
+     "当地传说讲的是一个罗马士兵，叫阿马特尔，死里逃生后信了基督教，在这儿传教。跟谈恋爱没关系，也只是传说。"
+    ]
+   ],
+   "src": [
+    [
+     "E.Leclerc（法国超市）：博若莱",
+     "https://www.e.leclerc/cat/vins-du-beaujolais"
+    ],
+    [
+     "维基百科（法文）：圣阿穆尔",
+     "https://fr.wikipedia.org/wiki/Saint-amour_(AOC)"
+    ],
+    [
+     "维基百科（英文）：博若莱",
+     "https://en.wikipedia.org/wiki/Beaujolais"
+    ],
+    [
+     "Gall & Gall（荷兰酒铺）：莫梅森的来历",
+     "https://www.gall.nl/ch%C3%A2teau-de-pierreux-brouilly-rood-75cl-171379.html"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2025 年份 750 毫升 9.95 欧，没有促销；同页 Domaine De La Porte Du Paradis 圣阿穆尔 2025 年份 8.30 欧，莫梅森 Juliénas 2023 年份 10.25 欧",
+    "https://www.e.leclerc/cat/vins-du-beaujolais"
+   ],
+   [
+    "2023 年 288 公顷；黏土、硅质土，底下花岗岩；红果、牡丹，有时桃、杏；一般放 12–15 个月到 5 年，泡皮久的要等 4–5 年",
+    "https://fr.wikipedia.org/wiki/Saint-amour_(AOC)"
+   ],
+   [
+    "1936 年还算博若莱村庄，Louis Dailly 在巴黎当过调酒师，推动升级；1946 年 2 月 8 日的法令",
+    "https://fr.wikipedia.org/wiki/Saint-amour_(AOC)"
+   ],
+   [
+    "罗马士兵 St. Amateur 的传说",
+    "https://en.wikipedia.org/wiki/Beaujolais"
+   ],
+   [
+    "Mommessin 1865 年由 Jean-Marie Mommessin 在 Grange Saint-Pierre 创立，那是克吕尼修道院的附属房子；一百多年后搬到博若莱；标志里有圣彼得的钥匙",
+    "https://www.gall.nl/ch%C3%A2teau-de-pierreux-brouilly-rood-75cl-171379.html"
+   ],
+   [
+    "1865 年创立，酒商官网首页也这么写",
+    "https://www.mommessin.com/"
+   ],
+   [
+    "特级村共十个",
+    "https://fr.wikipedia.org/wiki/Brouilly_(AOC)"
+   ],
+   [
+    "酒精度 12.5–13.5 是按博若莱特级村一般的样子估的",
+    ""
+   ],
+   [
+    "味道按同类写的：没有这一款自己的描述，用的是圣阿穆尔的一般样子",
+    "https://fr.wikipedia.org/wiki/Saint-amour_(AOC)"
+   ],
+   [
+    "适饮类型选了“博若莱”那一档，没选特级村那一档：法文维基说一般放到 5 年，这款又是十欧的超市酒，自己定的，估",
+    ""
+   ],
+   [
+    "“情人节爱开这个村的酒”没查到出处，没写",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-chateau-du-moulin-a-vent",
+  "seq": null,
+  "zh": "风车磨坊城堡",
+  "short": "风车磨坊城堡",
+  "aka": [
+   "风磨酒庄",
+   "风车磨坊 托兰修道院"
+  ],
+  "name": "Château du Moulin-à-Vent Couvent des Thorins",
+  "maker": "Château du Moulin-à-Vent",
+  "mz": "风车磨坊城堡",
+  "reg": "fr-beaujolais-moulin-a-vent",
+  "cls": "博若莱特级村",
+  "rk": [
+   [
+    "bojo",
+    1
+   ]
+  ],
+  "gr": [
+   "佳美"
+  ],
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "tier": "代表",
+  "abv": "12.5–13.5",
+  "lev": [
+   2.5,
+   2.5,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "樱桃",
+   "紫罗兰",
+   "干玫瑰"
+  ],
+  "depth": 3,
+  "vin": 2024,
+  "y0": 2017,
+  "y1": 2024,
+  "type": "beaujolais-cru",
+  "now": {
+   "p": 38.99,
+   "c": "CAD",
+   "d": "2026-09",
+   "s": "加拿大 BC 省专卖",
+   "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+   "tx": 0
+  },
+  "text": {
+   "one": "风车磨坊的酒在博若莱里算有劲的，这瓶是同名城堡做的好入口那款。",
+   "what": [
+    "风车磨坊是博若莱十个特级村之一，酒多半比别的村厚，也放得住。城堡的地分成 23 小块，全是老佳美，平均 50 岁上下。",
+    "这瓶叫“托兰修道院”，几块地的葡萄合着做，酒庄说它新鲜、果味多、容易喝。他家还有三款只用一块地的葡萄做，是另外的酒。"
+   ],
+   "money": [
+    "加拿大 BC 省的专卖店标 38.99 加元，没含税。法国超市里，别家的风车磨坊 8 到 12 欧就有。酒庄说自家一公顷只出不到 3500 升酒，产区许可的上限是 5600 升。"
+   ],
+   "now": [
+    "2024 年份眼下开正合适。那年雨多，酒偏轻，放到 2030 年也行，再晚别过 2032 年。村里结实的酒放老了，会冒出干玫瑰和香料味，有点像黑皮诺。"
+   ],
+   "get": "加拿大 BC 省的专卖店有货，酒庄自己也开店卖。",
+   "nose": "年轻时是紫罗兰和樱桃，放几年转成干花、香料。",
+   "mouth": "在佳美里算厚的，涩能觉出来，不过果子鲜，咽着不费劲。",
+   "end": "樱桃味收得干净，舌头两边留一点涩。",
+   "cmp": "路易亚都的勃艮第黑皮诺多半是覆盆子、草莓味；它颜色深一点，樱桃里带花香，涩也多一点，酸差不多。",
+   "land": [
+    "这儿的花岗岩是粉红色的，土薄，里头锰特别多。锰多了，葡萄藤长不旺，果子结得少，味道就集中。葡萄园在 250 到 400 米高的坡上，朝东南，晒得足。"
+   ],
+   "food": [
+    [
+     "啤酒鸭",
+     "鸭肉有油，酱味重，它这点涩刚好够用。"
+    ],
+    [
+     "香菇炖鸡",
+     "等酒放出泥土和香料味，跟香菇是一路。"
+    ],
+    [
+     "酱牛肉",
+     "冷切着吃，瘦肉有嚼头，配轻一点的红酒不累。"
+    ],
+    [
+     "烤香肠",
+     "果味解腻，酸也把油带走。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-foillard-morgon",
+     "隔壁墨贡村的，也结实，自然酒做法"
+    ],
+    [
+     "w-mommessin-saint-amour",
+     "圣阿穆尔村的，更轻，超市价"
+    ],
+    [
+     "w-jadot-bourgogne",
+     "换成黑皮诺，看看两种葡萄差在哪"
+    ]
+   ],
+   "label": [
+    [
+     "Moulin-à-Vent",
+     "风车磨坊，产区名，照着产区当中那座老风车叫的"
+    ],
+    [
+     "Couvent des Thorins",
+     "托兰修道院，这款酒的名字，托兰是当地地名"
+    ],
+    [
+     "Château du Moulin-à-Vent",
+     "酒庄名，别家的风车磨坊没有前面这个 Château"
+    ],
+    [
+     "Appellation … Contrôlée",
+     "法定产区，中间写的是哪儿，葡萄就是哪儿的"
+    ]
+   ],
+   "story": [
+    "酒庄把自家的年头算到 1732 年。不过那会儿这一带的酒不叫风车磨坊，卖的时候写“罗曼内什-托兰”，1936 年才定下现在的名字。",
+    "城堡院子里有座 19 世纪的小教堂，如今改成了店，能进去买老年份。现在撑着酒庄的是爱德华·帕里内和布里斯·拉丰，一个个地块分开琢磨。"
+   ],
+   "myth": [
+    [
+     "博若莱都得趁新鲜喝，放不住。",
+     "那说的是每年 11 月上市的新酒。风车磨坊村的酒，一般放得了 5 到 10 年，看年份。"
+    ]
+   ],
+   "src": [
+    [
+     "酒庄官网：酒款",
+     "https://www.chateaudumoulinavent.com/en/our-wines/"
+    ],
+    [
+     "酒庄官网：首页",
+     "https://www.chateaudumoulinavent.com/en/"
+    ],
+    [
+     "维基百科（法文）：风车磨坊产区",
+     "https://fr.wikipedia.org/wiki/Moulin-%C3%A0-vent_(AOC)"
+    ],
+    [
+     "维基百科（英文）：博若莱",
+     "https://en.wikipedia.org/wiki/Beaujolais"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "BC 省 MOULIN A VENT - CHATEAU DU MOULIN A VENT COUVENT DES THORINS 0.75 升 38.99 加元，没标年份",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "Couvent des Thorins 新鲜、果味多、容易喝；老佳美平均约 50 年；全庄每公顷不到 35 百升；另有 Les Vérillats、Champ de Cour、La Rochelle 三款单块地",
+    "https://www.chateaudumoulinavent.com/en/our-wines/"
+   ],
+   [
+    "1732 年、23 块风土、19 世纪小教堂改成店、Édouard Parinet 和 Brice Laffond",
+    "https://www.chateaudumoulinavent.com/en/"
+   ],
+   [
+    "2023 年 626 公顷；粉红花岗岩，土层浅，含锰；250–400 米，朝东南；紫罗兰、樱桃，老了有鸢尾、干玫瑰、香料；平均放 5–10 年；产量上限每公顷 56 百升；1936 年以前叫 Romanèche-Thorins",
+    "https://fr.wikipedia.org/wiki/Moulin-%C3%A0-vent_(AOC)"
+   ],
+   [
+    "锰高会抑制葡萄树、降低产量；风车磨坊是博若莱里较饱满有力的",
+    "https://en.wikipedia.org/wiki/Beaujolais"
+   ],
+   [
+    "法国超市别家的风车磨坊 8.35 到 12.48 欧",
+    "https://www.e.leclerc/cat/vins-du-beaujolais"
+   ],
+   [
+    "年份是估的：价目没标年份，按 2024 摆",
+    ""
+   ],
+   [
+    "酒精度 12.5–13.5 是按博若莱特级村一般的样子估的",
+    ""
+   ],
+   [
+    "味道按产区一般的样子加酒庄那句“新鲜、果味多”写的",
+    "https://fr.wikipedia.org/wiki/Moulin-%C3%A0-vent_(AOC)"
+   ]
+  ]
+ },
+ {
+  "id": "w-marrans-fleurie",
+  "seq": null,
+  "zh": "马朗 福乐里",
+  "short": "马朗福乐里",
+  "aka": [
+   "弗勒里"
+  ],
+  "name": "Domaine des Marrans Fleurie Clos du Pavillon",
+  "maker": "Domaine des Marrans",
+  "mz": "马朗酒庄",
+  "reg": "fr-beaujolais-fleurie",
+  "cls": "博若莱特级村",
+  "rk": [
+   [
+    "bojo",
+    1
+   ]
+  ],
+  "gr": [
+   "佳美"
+  ],
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "tier": "代表",
+  "abv": "12.5–13.5",
+  "lev": [
+   2.5,
+   2,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "红果子",
+   "黑莓",
+   "花香"
+  ],
+  "depth": 2.5,
+  "vin": 2021,
+  "y0": 2018,
+  "y1": 2024,
+  "type": "beaujolais-cru",
+  "now": {
+   "p": 42.99,
+   "c": "CAD",
+   "v": 2021,
+   "d": "2026-09",
+   "s": "加拿大 BC 省专卖",
+   "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+   "tx": 0
+  },
+  "text": {
+   "one": "父子两代守着福乐里村的小农，这瓶来自他家起家的那块地。",
+   "what": [
+    "马朗酒庄一共 20 公顷，福乐里占 11.5 公顷，种的是佳美。福乐里是博若莱特级村，外号“特级村的皇后”，说的是它喝着圆、涩味软。"
+   ],
+   "money": [
+    "加拿大 BC 省专卖店的 2021 年份标 42.99 加元，没含税。葡萄全靠手摘，还要在大木桶里养着，比法国超市里七八欧到十几欧的福乐里贵不少。"
+   ],
+   "now": [
+    "2021 年份这会儿开正好，一直到 2030 年都合适，2033 年是底线。那年天气乱，酒偏细、偏清爽，别等它变浓。"
+   ],
+   "get": "小农的酒，见着的时候不多，加拿大 BC 省的专卖店进过 2021 年份。",
+   "nose": "花香在前，红果子、黑莓跟在后面，都是鲜的。",
+   "mouth": "圆，软，像咬开一颗熟透的樱桃，涩味很轻。",
+   "end": "花香在嘴里绕一下，酸把口水勾出来。",
+   "cmp": "跟木桐嘉棣差不多顺口，可它更轻，涩更少，酸更活。那边有甜香料味，它这边是鲜花。",
+   "land": [
+    "福乐里的底子是粉红花岗岩。村子上头坡陡，全是风化的碎沙，又瘦又漏水；村子下头的缓坡土厚些，带黏土。葡萄最高种到 425 米的圣母小教堂脚下。"
+   ],
+   "food": [
+    [
+     "清蒸鲈鱼",
+     "涩这么少，碰上鱼不容易发腥，冰一下再倒。"
+    ],
+    [
+     "小炒黄牛肉",
+     "少放辣椒，牛肉的鲜和果味凑得上。"
+    ],
+    [
+     "法式小肠包",
+     "当地人就这么吃，肥肠那股味要靠酸来压。"
+    ],
+    [
+     "烧鹅",
+     "皮脆油多，拿它的酸解一解。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-lapierre-morgon",
+     "墨贡的自然酒老字号，好找一些"
+    ],
+    [
+     "w-mommessin-saint-amour",
+     "圣阿穆尔村的，不到十欧"
+    ],
+    [
+     "w-brun-lancien",
+     "老藤佳美，普通博若莱那一档"
+    ]
+   ],
+   "label": [
+    [
+     "Fleurie",
+     "福乐里，村名，跟法语“开花的”是同一个字"
+    ],
+    [
+     "Clos du Pavillon",
+     "亭子园，地块名，clos 是围起来的葡萄园"
+    ],
+    [
+     "Domaine",
+     "自己种葡萄自己酿的酒庄"
+    ],
+    [
+     "Mis en bouteille au domaine",
+     "在酒庄自己装的瓶"
+    ]
+   ],
+   "story": [
+    "1970 年，让雅克·梅利南买下亭子园，当时 4 公顷，就在园子边上酿酒。到 1989 年地方不够用了，他在 500 米外的高地盖了新酒窖，那块地方就叫“马朗”。1994 年妻子莉莲来管生意，还开了民宿。",
+    "2009 年儿子马修学完酿酒、出国干过一阵，回来接手，带来 2 公顷墨贡。2019 年弟弟卡米耶也加入。葡萄整串下缸，靠葡萄自己带的酵母发酵。2024 年份起拿有机认证。"
+   ],
+   "src": [
+    [
+     "酒庄官网：从葡萄到酒",
+     "https://www.domainedesmarrans.fr/vigne-au-vin/"
+    ],
+    [
+     "酒庄官网：酒款",
+     "https://www.domainedesmarrans.fr/nos-vins/"
+    ],
+    [
+     "维基百科（法文）：福乐里",
+     "https://fr.wikipedia.org/wiki/Fleurie_(AOC)"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ],
+    [
+     "E.Leclerc（法国超市）：博若莱",
+     "https://www.e.leclerc/cat/vins-du-beaujolais"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "BC 省 FLEURIE - DOMAINE DES MARRANS CLOS DU PAVILLON 2021，0.75 升 42.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "1970 年买下 Clos du Pavillon，4 公顷；1989 年在 500 米外 Les Marrans 高地建新酿造间；1994 年 Liliane；2009 年 Mathieu 接手并带来 2 公顷 Morgon Corcelette；2019 年 Camille 加入",
+    "https://www.domainedesmarrans.fr/vigne-au-vin/"
+   ],
+   [
+    "共 20 公顷，福乐里 11.5 公顷；手摘；整串，不加外来酵母；泡 8–20 天；特级村在 40–60 百升橡木大桶里养，全庄 6–18 个月；认证从 2024 年份起",
+    "https://www.domainedesmarrans.fr/vigne-au-vin/"
+   ],
+   [
+    "粉红花岗岩，坡上沙质、坡下带黏土；最高 425 米；单宁柔、口感圆；被叫作特级村里的“皇后”；配 andouillette",
+    "https://fr.wikipedia.org/wiki/Fleurie_(AOC)"
+   ],
+   [
+    "质地像天鹅绒，有果香、花香",
+    "https://en.wikipedia.org/wiki/Beaujolais"
+   ],
+   [
+    "英法两份维基对酸度说法不一，按佳美一般的样子写 3.5",
+    "https://fr.wikipedia.org/wiki/Fleurie_(AOC)"
+   ],
+   [
+    "E.Leclerc 上有 2022 年份福乐里，没标价，也没写哪块园，名单里别人看到的",
+    "https://www.e.leclerc/cat/vins-du-beaujolais?page=2"
+   ],
+   [
+    "酒精度 12.5–13.5 是按博若莱特级村一般的样子估的",
+    ""
+   ],
+   [
+    "味道按同类写的：酒庄网页没有这一款的描述",
+    "https://fr.wikipedia.org/wiki/Fleurie_(AOC)"
+   ],
+   [
+    "法国超市别家的福乐里 7.13 到 17.50 欧（75cl）",
+    "https://www.e.leclerc/cat/vins-du-beaujolais"
+   ]
+  ]
+ },
+ {
+  "id": "w-foillard-morgon",
+  "seq": null,
+  "zh": "富瓦亚 墨贡 皮丘",
+  "short": "富瓦亚墨贡",
+  "aka": [
+   "让·富瓦亚",
+   "摩恭",
+   "皮坡"
+  ],
+  "name": "Jean Foillard Morgon Côte du Py",
+  "maker": "Domaine Jean Foillard",
+  "mz": "富瓦亚酒庄",
+  "reg": "fr-beaujolais-morgon",
+  "cls": "博若莱特级村",
+  "rk": [
+   [
+    "bojo",
+    1
+   ]
+  ],
+  "gr": [
+   "佳美"
+  ],
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "tier": "代表",
+  "abv": "12.5–13.5",
+  "lev": [
+   3,
+   2.5,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "樱桃",
+   "酸樱桃",
+   "李子"
+  ],
+  "depth": 3,
+  "vin": 2024,
+  "y0": 2015,
+  "y1": 2024,
+  "type": "beaujolais-cru",
+  "win": [
+   2,
+   12
+  ],
+  "winb": "La Cave du Château（法国酒行）",
+  "now": {
+   "p": 31,
+   "c": "EUR",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=foillard"
+  },
+  "ps": [
+   {
+    "p": 42.95,
+    "c": "GBP",
+    "v": 2024,
+    "d": "2026-12-25",
+    "s": "Secret Bottle Shop（英国酒铺）",
+    "u": "https://www.secretbottleshop.co.uk/search?q=foillard"
+   }
+  ],
+  "text": {
+   "one": "墨贡村有座出名的小山叫皮丘，这瓶就从那儿来，走自然酒的路子。",
+   "what": [
+    "让·富瓦亚的酒庄有 16.5 公顷，一年做 6 万瓶上下。酿的时候能不插手就不插手，这一路叫自然酒。墨贡是博若莱特级村，葡萄全用佳美。"
+   ],
+   "money": [
+    "2024 年份法国的酒行卖 31 欧，英国一家酒铺要 42.95 镑，折下来贵了一大截。想先试试他家的酒，同一家法国的酒行还有款普通墨贡，2023 年份 21 欧。"
+   ],
+   "now": [
+    "2024 年份 2026 年起能开，法国那家酒行说能喝到 2036 年。2029 到 2033 年开正好，涩味化开，喝着像勃艮第。现在就想喝，开瓶先放半个钟头。"
+   ],
+   "get": "法国、英国的酒铺有卖，大瓶装也见得到。",
+   "nose": "樱桃和酸樱桃，很冲，像刚拧开一瓶樱桃汁。",
+   "mouth": "比别的佳美厚一层，酸有活力，涩像薄薄一层茶。",
+   "end": "酸樱桃味留得住，过一会儿有点木头香。",
+   "cmp": "瑞格尔侯爵珍藏靠木桶给的香草、桂皮味；它的木头味退在后面，樱桃更鲜，身子轻一点，酸一样足。",
+   "land": [
+    "皮丘顶上海拔 358 米，地里是一块块发蓝的石头，当地就叫“蓝石头”。石头烂成黏土，带着锰，长出来的佳美比别处厚实。墨贡的酒太有自己的味，人们干脆拿村名当动词用，说这酒“墨贡”起来了。"
+   ],
+   "food": [
+    [
+     "孜然羊肉",
+     "羊肉有膻味，它有酸又有劲，两边都不吃亏。"
+    ],
+    [
+     "黑椒牛柳",
+     "肉嫩不肥，正合它这种中等身子。"
+    ],
+    [
+     "烤乳鸽",
+     "法国的酒行也推荐配烤鸽子，肉细、有野味。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-lapierre-morgon",
+     "同村同路子，果味更轻快，便宜两欧"
+    ],
+    [
+     "w-chateau-du-moulin-a-vent",
+     "风车磨坊村的老藤佳美，做法传统些"
+    ],
+    [
+     "w-guigal-cotes-du-rhone",
+     "不爱酸的换它，黑果味更厚"
+    ]
+   ],
+   "label": [
+    [
+     "Morgon",
+     "墨贡，村名，也是法定产区名"
+    ],
+    [
+     "Côte du Py",
+     "皮丘，墨贡村的一座小山"
+    ],
+    [
+     "Jean Foillard",
+     "种葡萄酿酒的人，名字就是牌子"
+    ],
+    [
+     "Mis en bouteille au domaine",
+     "在酒庄自己装的瓶"
+    ]
+   ],
+   "story": [
+    "1981 年，让·富瓦亚接手酒庄。也是这一年，同在墨贡的马塞尔·拉皮埃尔开始酿不加硫的酒。两家走的都是少动手脚的路子，富瓦亚把皮丘的酒放在橡木桶里养。"
+   ],
+   "src": [
+    [
+     "La Cave du Château（法国酒行）：2024 年份",
+     "https://www.lacaveduchateau.com/domaine-jean-foillard-cote-du-py-2024-rouge-vfoilmocprc24b7ccu1.html"
+    ],
+    [
+     "La Cave du Château：富瓦亚的价",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=foillard"
+    ],
+    [
+     "Secret Bottle Shop（英国酒铺）",
+     "https://www.secretbottleshop.co.uk/search?q=foillard"
+    ],
+    [
+     "维基百科（法文）：墨贡",
+     "https://fr.wikipedia.org/wiki/Morgon_(AOC)"
+    ],
+    [
+     "维基百科（法文）：马塞尔·拉皮埃尔",
+     "https://fr.wikipedia.org/wiki/Marcel_Lapierre_(vigneron)"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Côte du Py 2024 年份 75cl 31 欧含税；2023 年份 1.5 升 64 欧；普通款 Classique 墨贡 2023 年份 75cl 21 欧",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=foillard"
+   ],
+   [
+    "2024 年份 75cl 42.95 镑，没打折，只剩 4 瓶",
+    "https://www.secretbottleshop.co.uk/search?q=foillard"
+   ],
+   [
+    "2024 年份适饮 2026 到 2036 年；樱桃、酸樱桃；橡木桶；16 度喝；配牛排、烤鸽子、羊腿；1981 年接手，16.5 公顷，年产约 6 万瓶；少干预、自然的路子",
+    "https://www.lacaveduchateau.com/domaine-jean-foillard-cote-du-py-2024-rouge-vfoilmocprc24b7ccu1.html"
+   ],
+   [
+    "Côte du Py 海拔 358 米，蓝石头，含锰片岩风化成黏土，酒浓、有力；Les Charmes 和 Côte du Py 名气最大；“morgonne”这个词",
+    "https://fr.wikipedia.org/wiki/Morgon_(AOC)"
+   ],
+   [
+    "墨贡放五年后会有勃艮第那种丝滑",
+    "https://en.wikipedia.org/wiki/Beaujolais"
+   ],
+   [
+    "1981 年 Marcel Lapierre 开始酿不加硫的酒",
+    "https://fr.wikipedia.org/wiki/Marcel_Lapierre_(vigneron)"
+   ],
+   [
+    "42.95 镑折欧元约 49 欧，按 1.15 上下的汇率粗算，估",
+    ""
+   ],
+   [
+    "酒精度 12.5–13.5 是按博若莱特级村一般的样子估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-lapierre-morgon",
+  "seq": null,
+  "zh": "拉皮埃尔 墨贡",
+  "short": "拉皮埃尔墨贡",
+  "aka": [
+   "马塞尔·拉皮埃尔",
+   "摩恭"
+  ],
+  "name": "Marcel Lapierre Morgon",
+  "maker": "Domaine Marcel Lapierre",
+  "mz": "拉皮埃尔酒庄",
+  "reg": "fr-beaujolais-morgon",
+  "cls": "博若莱特级村",
+  "rk": [
+   [
+    "bojo",
+    1
+   ]
+  ],
+  "gr": [
+   "佳美"
+  ],
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "pct": [
+   100
+  ],
+  "pctv": "2025 年份",
+  "tier": "代表",
+  "abv": "12.5–13.5",
+  "lev": [
+   2.5,
+   2,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "樱桃",
+   "紫罗兰",
+   "覆盆子",
+   "甘草"
+  ],
+  "depth": 2.5,
+  "vin": 2025,
+  "y0": 2015,
+  "y1": 2025,
+  "type": "beaujolais-cru",
+  "win": [
+   1,
+   15
+  ],
+  "winb": "La Cave du Château（法国酒行）",
+  "now": {
+   "p": 29,
+   "c": "EUR",
+   "v": 2025,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=lapierre+morgon",
+   "k": "店里写作老藤"
+  },
+  "ps": [
+   {
+    "p": 29,
+    "c": "EUR",
+    "v": 2024,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=lapierre+morgon",
+    "k": "店里写作老藤"
+   },
+   {
+    "p": 58.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "法国自然酒早年带头的一家，父亲起的头，现在儿女接着酿。",
+   "what": [
+    "拉皮埃尔家 1909 年起就在墨贡村种葡萄，传到第四代。现在 20 公顷佳美，藤平均 60 来岁，2004 年起有机认证。酒标上的名字换成了马塞尔的一儿一女，马修和卡米耶。"
+   ],
+   "money": [
+    "法国的酒行里 2024、2025 两个年份都是 29 欧，另外两款，“卡米耶”38 欧，“MMXXV”48 欧。超市里 20.50 欧那瓶是他家标“博若莱”的，低一档，别当成墨贡买。"
+   ],
+   "now": [
+    "2025 年份 2026 年起能开，酒行说能喝到 2040 年，2030 到 2036 年开正好。现在喝的是鲜果味，提前一小时开瓶。"
+   ],
+   "get": "酒庄官网眼下缺货，法国、加拿大的酒铺里还找得到。",
+   "nose": "樱桃、覆盆子、紫罗兰，凑近了有一丝甘草。",
+   "mouth": "轻，但味道多。果子水灵灵的，涩味细得快忘了它。",
+   "end": "甘草味慢慢出来，嘴里不干。",
+   "cmp": "路易亚都的勃艮第黑皮诺跟它很像，涩和酸都差不多，它只厚一点点，多了紫罗兰香，果子更水灵。",
+   "land": [
+    "葡萄园多半在酒庄 3 公里以内，分在皮丘、科尔塞莱特、蒙普兰几处。墨贡的花岗岩面上盖着一层风化的碎石，当地人管它叫“烂石头”。"
+   ],
+   "serve": {
+    "air": "提前一小时开瓶"
+   },
+   "food": [
+    [
+     "西班牙火腿",
+     "酒行给的配法，咸香配鲜果，切好就能上桌。"
+    ],
+    [
+     "葱油鸡",
+     "鸡皮的油要一点酸，葱香也不打架。"
+    ],
+    [
+     "菌菇豆腐煲",
+     "没有肉也行，菌子的土味跟老一点的年份合。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-foillard-morgon",
+     "同村皮丘的酒，更厚，贵两欧"
+    ],
+    [
+     "w-brun-lancien",
+     "普通博若莱那一档的老藤佳美"
+    ],
+    [
+     "w-pierreux-brouilly",
+     "布鲁伊村的，酒劲大一点"
+    ]
+   ],
+   "label": [
+    [
+     "Morgon",
+     "墨贡，村名。写 Beaujolais 的是低一档的"
+    ],
+    [
+     "Mathieu & Camille Lapierre",
+     "马修和卡米耶，现在当家的兄妹"
+    ],
+    [
+     "Agriculture Biologique",
+     "有机种植"
+    ],
+    [
+     "Cuvée MMXXV",
+     "他家另一款更贵的酒，MMXXV 是罗马数字 2025"
+    ]
+   ],
+   "story": [
+    "1973 年，马塞尔·拉皮埃尔接过家里 7 公顷葡萄园。80 年代初他认识了酒商朱尔·肖韦，听了他的劝，改用葡萄自己带的酵母发酵。1981 年起，他有几款酒不再加二氧化硫，那是酿酒防坏的常用东西。",
+    "2010 年 10 月，他 60 岁去世。儿子马修 2005 年就在庄里帮忙，2013 年妹妹卡米耶也回来了。"
+   ],
+   "myth": [
+    [
+     "不加东西的自然酒放不住，得赶紧喝。",
+     "看是谁做的。酒庄说自家这款墨贡，平均能放十年左右。"
+    ]
+   ],
+   "src": [
+    [
+     "酒庄官网",
+     "https://www.marcel-lapierre.com/"
+    ],
+    [
+     "酒庄官网：墨贡",
+     "https://www.marcel-lapierre.com/produit/morgon"
+    ],
+    [
+     "La Cave du Château（法国酒行）：2025 年份",
+     "https://www.lacaveduchateau.com/domaine-marcel-lapierre-vieilles-vignes-2025-rouge-vlapibetrrc25b7ccu1.html"
+    ],
+    [
+     "维基百科（法文）：马塞尔·拉皮埃尔",
+     "https://fr.wikipedia.org/wiki/Marcel_Lapierre_(vigneron)"
+    ],
+    [
+     "维基百科（法文）：墨贡",
+     "https://fr.wikipedia.org/wiki/Morgon_(AOC)"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Vieilles Vignes 2025、2024 年份 75cl 都是 29 欧含税；Cuvée Camille 2025 年份 38 欧，Cuvée MMXXV 48 欧",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=lapierre+morgon"
+   ],
+   [
+    "店页产区写的是 Morgon，100% 佳美；适饮 2026 到 2040 年；藤平均 60 年；大木桶；地在 Côte du Py、Corcelette、Montplain；配西班牙火腿、烤鸽子；提前一小时",
+    "https://www.lacaveduchateau.com/domaine-marcel-lapierre-vieilles-vignes-2025-rouge-vlapibetrrc25b7ccu1.html"
+   ],
+   [
+    "BC 省 MORGON - MATHIEU & CAMILLE LAPIERRE 0.75 升 58.99 加元，没标年份",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "樱桃、紫罗兰、覆盆子、一丝甘草；平均能放约十年；3 公里以内；显示缺货",
+    "https://www.marcel-lapierre.com/produit/morgon"
+   ],
+   [
+    "1909 年起在墨贡；四代人；20 公顷；2004 年起 Ecocert 有机",
+    "https://www.marcel-lapierre.com/"
+   ],
+   [
+    "1950 年生，2010 年 10 月 11 日去世，60 岁；1973 年接手 7 公顷；80 年代初认识 Jules Chauvet；1981 年开始不加硫；Mathieu 2005 年、Camille 2013 年",
+    "https://fr.wikipedia.org/wiki/Marcel_Lapierre_(vigneron)"
+   ],
+   [
+    "“roche pourrie”，墨贡花岗岩风化层",
+    "https://fr.wikipedia.org/wiki/Morgon_(AOC)"
+   ],
+   [
+    "同一家标“博若莱”的 2023 年份 20.50 欧，不是墨贡",
+    "https://www.e.leclerc/cat/vins-du-beaujolais"
+   ],
+   [
+    "把店里写的“Vieilles Vignes”当成常规墨贡，是按产区和价位推的，估",
+    ""
+   ],
+   [
+    "酒精度 12.5–13.5 是按博若莱特级村一般的样子估的",
+    ""
+   ],
+   [
+    "自然酒的先驱；Jules Chauvet 是酒商兼品酒师，让他重新看重本地酵母",
+    "https://fr.wikipedia.org/wiki/Marcel_Lapierre_(vigneron)"
+   ]
+  ]
+ },
+ {
+  "id": "w-pierreux-brouilly",
+  "seq": null,
+  "zh": "皮埃勒 布鲁伊",
+  "short": "皮埃勒布鲁伊",
+  "aka": [
+   "布鲁依"
+  ],
+  "name": "Château de Pierreux Brouilly",
+  "maker": "Château de Pierreux",
+  "mz": "皮埃勒城堡",
+  "reg": "fr-beaujolais-brouilly",
+  "cls": "博若莱特级村",
+  "rk": [
+   [
+    "bojo",
+    1
+   ]
+  ],
+  "gr": [
+   "佳美"
+  ],
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "tier": "平价",
+  "abv": "14",
+  "lev": [
+   2.5,
+   2,
+   3.5,
+   3.5
+  ],
+  "kw": [
+   "草莓",
+   "覆盆子",
+   "樱桃"
+  ],
+  "depth": 3,
+  "vin": 2024,
+  "y0": 2018,
+  "y1": 2024,
+  "type": "beaujolais-cru",
+  "now": {
+   "p": 16.99,
+   "c": "EUR",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "Gall & Gall（荷兰连锁酒铺）",
+   "u": "https://www.gall.nl/ch%C3%A2teau-de-pierreux-brouilly-rood-75cl-171379.html"
+  },
+  "ps": [
+   {
+    "p": 12,
+    "c": "EUR",
+    "v": 2024,
+    "d": "2026-12-25",
+    "s": "Gall & Gall（荷兰连锁酒铺）",
+    "u": "https://www.gall.nl/ch%C3%A2teau-de-pierreux-brouilly-rood-75cl-171379.html",
+    "k": "会员价"
+   }
+  ],
+  "text": {
+   "one": "一口草莓、覆盆子的布鲁伊，喝着轻快，酒劲却有 14 度。",
+   "what": [
+    "皮埃勒城堡在布鲁伊，77 公顷地全种佳美，有几块还用马犁地。布鲁伊是十个特级村里最大、最靠南的，说是一个村，其实横跨六个村子。"
+   ],
+   "money": [
+    "荷兰的连锁酒铺 Gall & Gall 平时卖 16.99 欧，会员 12 欧，差出 5 欧。法国超市里别家的布鲁伊，6.60 欧就有。"
+   ],
+   "now": [
+    "2024 年份正是喝的时候，能好到 2030 年，拖到 2032 年就到头了。酒铺说得保守些，只说能放 3 到 6 年，照它的话，2030 年前就该开掉。"
+   ],
+   "get": "荷兰街边的连锁酒铺就有，搜 Pierreux Brouilly。",
+   "nose": "草莓、覆盆子、樱桃，三样红果子都很直白。",
+   "mouth": "汁多，涩味软，头两口像果汁，再喝几口就觉出劲来。",
+   "end": "樱桃味短短一截，喉咙里有点热。",
+   "cmp": "张裕解百纳是黑加仑带青椒，它全是红果子，涩更少，酸多一点。别看它轻，酒劲反倒大不少。",
+   "land": [
+    "布鲁伊围着一座小山，山叫布鲁伊山。山脚下这一圈写布鲁伊，坡上高处的叫布鲁伊丘，是另一个特级村。地里多半是花岗岩烂成的沙，不肥，做出来的酒颜色带紫，果味直接。"
+   ],
+   "food": [
+    [
+     "煎三文鱼",
+     "鱼肉肥，酒又不涩，红酒配鱼它算稳的。"
+    ],
+    [
+     "宫保鸡丁",
+     "酸甜口对上红果子，花生也香。"
+    ],
+    [
+     "夫妻肺片",
+     "辣少一点，凉菜配凉一点的酒。"
+    ],
+    [
+     "酱肘子",
+     "胶质糊嘴，靠它的酸冲一冲。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-mommessin-saint-amour",
+     "更便宜，更轻，桃子和花香多一点"
+    ],
+    [
+     "w-jadot-combe-aux-jacques",
+     "路易亚都的博若莱村庄，牌子更熟"
+    ],
+    [
+     "w-lapierre-morgon",
+     "想喝细一点的，加十来欧换它"
+    ]
+   ],
+   "label": [
+    [
+     "Brouilly",
+     "布鲁伊，产区名。前面多了 Côte de，就是另一个产区"
+    ],
+    [
+     "Château de Pierreux",
+     "皮埃勒城堡，酒庄名"
+    ],
+    [
+     "Cru du Beaujolais",
+     "博若莱特级村，一共十个"
+    ],
+    [
+     "14% vol",
+     "酒精度，佳美里算高的"
+    ]
+   ],
+   "story": [
+    "布鲁伊这个名字，1179 年就写在纸上了：博若的领主把“布鲁伊园”的葡萄捐给了新盖的修道院。再往前是传说，说有个罗马军官叫布鲁利乌斯，在山边安了家。",
+    "1850 年代，白粉病、冰雹、霜冻一个接一个，葡萄农怕了。后来山上修起一座小教堂，供“葡萄圣母”，求个平安。"
+   ],
+   "src": [
+    [
+     "Gall & Gall（荷兰连锁酒铺）：单品页",
+     "https://www.gall.nl/ch%C3%A2teau-de-pierreux-brouilly-rood-75cl-171379.html"
+    ],
+    [
+     "维基百科（法文）：布鲁伊",
+     "https://fr.wikipedia.org/wiki/Brouilly_(AOC)"
+    ],
+    [
+     "E.Leclerc（法国超市）：博若莱",
+     "https://www.e.leclerc/cat/vins-du-beaujolais"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2024 年份 75cl 平常价 16.99 欧，会员价 12 欧（名单里写的 16 欧是列表页没显示零头）",
+    "https://www.gall.nl/ch%C3%A2teau-de-pierreux-brouilly-rood-75cl-171379.html"
+   ],
+   [
+    "酒精度 14；佳美；草莓、覆盆子、樱桃，多汁，单宁软；能放 3 到 6 年；77 公顷，部分用马；配鸡肉、三文鱼",
+    "https://www.gall.nl/ch%C3%A2teau-de-pierreux-brouilly-rood-75cl-171379.html"
+   ],
+   [
+    "十个特级村里最大、最靠南，约占 20%；跨 Cercié 等六个村；2023 年 1196 公顷；沙质贫瘠土，花岗岩风化；低处是布鲁伊，高处是布鲁伊丘",
+    "https://fr.wikipedia.org/wiki/Brouilly_(AOC)"
+   ],
+   [
+    "1179 年 Beaujeu 领主把 clos de Brouilly 捐给 Belleville 修道院；Brulius 传说；1850 年代的灾害与山上小教堂",
+    "https://fr.wikipedia.org/wiki/Brouilly_(AOC)"
+   ],
+   [
+    "Vinescence 布鲁伊 2025 年份 6.60 欧",
+    "https://www.e.leclerc/cat/vins-du-beaujolais"
+   ]
+  ]
+ },
+ {
+  "id": "w-jaboulet-parallele-45",
+  "seq": null,
+  "zh": "嘉伯乐 北纬45度",
+  "short": "北纬45度",
+  "aka": [
+   "45度平行线",
+   "嘉伯乐罗讷河谷红"
+  ],
+  "name": "Paul Jaboulet Aîné Côtes du Rhône Parallèle 45 Rouge",
+  "maker": "Paul Jaboulet Aîné",
+  "mz": "嘉伯乐酒庄",
+  "reg": "fr-rhone-cdr",
+  "cls": "罗讷河谷丘 AOC",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "歌海娜",
+   "西拉"
+  ],
+  "shape": "rhone",
+  "look": "rho",
+  "screw": 0,
+  "type": "cdr",
+  "abv": "14",
+  "lev": [
+   3.5,
+   3,
+   3,
+   3.5
+  ],
+  "kw": [
+   "黑莓",
+   "酸樱桃",
+   "紫罗兰",
+   "黑胡椒",
+   "迷迭香"
+  ],
+  "depth": 4,
+  "vin": 2025,
+  "y0": 2019,
+  "y1": 2025,
+  "now": {
+   "p": 8.9,
+   "c": "EUR",
+   "v": 2025,
+   "d": "2026-12-25",
+   "s": "E.Leclerc（法国超市）",
+   "u": "https://www.e.leclerc/cat/vins-de-la-vallee-du-rhone"
+  },
+  "ps": [
+   {
+    "p": 8.8,
+    "c": "EUR",
+    "v": 2024,
+    "d": "2026-12-25",
+    "s": "E.Leclerc（法国超市）",
+    "u": "https://www.e.leclerc/cat/vins-de-la-vallee-du-rhone"
+   },
+   {
+    "p": 11.58,
+    "c": "EUR",
+    "d": "2026-12-25",
+    "s": "Vinello（德国网店）",
+    "u": "https://www.vinello.eu/paul-jaboulet-aine-parallele-45-rouge"
+   }
+  ],
+  "text": {
+   "one": "嘉伯乐的日常红，黑莓里撒了点胡椒，法国超市九欧上下。",
+   "what": [
+    "嘉伯乐是罗讷河谷的老酒商，做两百多欧一瓶的埃米塔日，也做这瓶平常喝的。歌海娜给它熟果子味，西拉添上胡椒和颜色。",
+    "产区写罗讷河谷丘，范围很大，算这一带的入门档。葡萄是有机种的，瓶身有认证号。"
+   ],
+   "money": [
+    "法国超市 E.Leclerc 上，2025 年份 8.90 欧，2024 年份 8.80 欧。德国网店要 11.58 欧，没说是哪一年的。差这两三欧，在法国就去超市买。"
+   ],
+   "now": [
+    "2025 年份现在就能开，2027 到 2029 年喝正好，往后最多再留一年。德国网店也说放五年左右。喝的就是鲜果味，别存老了。"
+   ],
+   "get": "法国超市、德国网店都有，2024、2025 年份一起在卖。",
+   "nose": "黑莓、酸樱桃打头，带紫罗兰，后面有胡椒和迷迭香。",
+   "mouth": "滑，身子不薄，熟果子味占满，涩有一点，不拉舌头。",
+   "end": "胡椒味留一会儿，酒劲暖暖的。",
+   "cmp": "跟吉佳乐罗讷河谷红几乎是一个路子，厚薄、涩味、酸都差不多。它多一点紫罗兰和香草气，酒劲小半档。",
+   "land": [
+    "罗讷河谷南边太阳大，歌海娜晒得熟，酒精度轻松上 14。这瓶只在不锈钢罐里待着，没碰木桶，喝到的多是葡萄自己的味。"
+   ],
+   "food": [
+    [
+     "土豆烧牛肉",
+     "德国网店配的是炖牛肉，换成咱们这道一样行。"
+    ],
+    [
+     "烤羊肉串",
+     "孜然、辣椒面碰上它的胡椒味，更香。"
+    ],
+    [
+     "腊肠煲仔饭",
+     "腊肠咸甜带油，黑果味盖得住。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-guigal-cotes-du-rhone",
+     "吉佳乐的同类酒，酒劲更大一点"
+    ],
+    [
+     "w-perrin-reserve",
+     "佩兰家族的，涩更软"
+    ],
+    [
+     "w-jaboulet-thalabert",
+     "自家往上一档，纯西拉那一路"
+    ],
+    [
+     "w-la-vieille-ferme",
+     "老农庄，更简单，好买"
+    ]
+   ],
+   "label": [
+    [
+     "Parallèle 45",
+     "45 度纬线，这款酒的名字"
+    ],
+    [
+     "Côtes du Rhône",
+     "罗讷河谷丘，大产区名"
+    ],
+    [
+     "Paul Jaboulet Aîné",
+     "保罗·嘉伯乐，Aîné 是“家里老大”的意思"
+    ],
+    [
+     "FR-BIO-01",
+     "法国有机认证机构的编号"
+    ]
+   ],
+   "story": [
+    "1834 年，安托万·嘉伯乐开了这家酒商，后来传给儿子保罗和亨利。1940 年，路易·嘉伯乐接手，1950 年有了这款酒。酒庄说它是罗讷河谷丘里年头最老的一款。",
+    "2006 年起，酒庄换成卡罗琳·弗雷来管，她把地往有机上转，2016 年拿到认证。"
+   ],
+   "src": [
+    [
+     "嘉伯乐官网：历史",
+     "https://jaboulet.com/our-history/"
+    ],
+    [
+     "Vinello（德国网店）：单品页",
+     "https://www.vinello.eu/paul-jaboulet-aine-parallele-45-rouge"
+    ],
+    [
+     "E.Leclerc（法国超市）：罗讷河谷",
+     "https://www.e.leclerc/cat/vins-de-la-vallee-du-rhone"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2025 年份 75cl 8.90 欧，2024 年份 8.80 欧，都没促销",
+    "https://www.e.leclerc/cat/vins-de-la-vallee-du-rhone"
+   ],
+   [
+    "11.58 欧含税，2024、2025 两个年份可选，没写价是哪一年的；酒精度 14；歌海娜、西拉，没给比例；不锈钢罐；有机 FR-BIO-01；能放约 5 年",
+    "https://www.vinello.eu/paul-jaboulet-aine-parallele-45-rouge"
+   ],
+   [
+    "黑莓、酸樱桃、紫罗兰、香草、胡椒、迷迭香；质地丝滑；配炖牛肉",
+    "https://www.vinello.eu/paul-jaboulet-aine-parallele-45-rouge"
+   ],
+   [
+    "1834 年 Antoine Jaboulet 创立；Paul 和 Henry；1940 年 Louis 接手；1950 年创立 Parallèle 45，自称最老的罗讷河谷丘；2006 年 Caroline Frey；2016 年有机认证",
+    "https://jaboulet.com/our-history/"
+   ],
+   [
+    "Vinello 说这款约 50 年历史，跟酒庄说的 1950 年对不上，用酒庄的",
+    "https://www.vinello.eu/paul-jaboulet-aine-parallele-45-rouge"
+   ],
+   [
+    "Vinello 上嘉伯乐的埃米塔日“小教堂”250.48 欧，同事写 w-jaboulet-la-chapelle 时打开查的",
+    "https://www.vinello.eu/hermitage-la-chapelle-aop-jaboulet"
+   ]
+  ]
+ },
+ {
+  "id": "w-chapoutier-belleruche",
+  "seq": null,
+  "zh": "莎普蒂尔 罗讷河谷红",
+  "short": "莎普蒂尔罗讷红",
+  "aka": [
+   "莎普蒂尔 Belleruche"
+  ],
+  "name": "M. Chapoutier Belleruche Côtes-du-Rhône Rouge",
+  "maker": "M. Chapoutier",
+  "mz": "莎普蒂尔酒庄",
+  "reg": "fr-rhone-cdr",
+  "cls": "罗讷河谷丘 AOC",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "歌海娜",
+   "西拉"
+  ],
+  "shape": "rhone",
+  "look": "rho",
+  "screw": 0,
+  "type": "cdr",
+  "abv": "14",
+  "lev": [
+   3.5,
+   3,
+   3,
+   3.5
+  ],
+  "kw": [
+   "黑莓",
+   "李子",
+   "桑葚",
+   "红茶",
+   "姜饼"
+  ],
+  "depth": 4,
+  "vin": 2025,
+  "y0": 2019,
+  "y1": 2025,
+  "now": {
+   "p": 11.38,
+   "c": "EUR",
+   "v": 2025,
+   "d": "2026-12-25",
+   "s": "Vinello（德国网店）",
+   "u": "https://www.vinello.eu/belleruche-cotes-du-rhone-aoc-m-chapoutier"
+  },
+  "ps": [
+   {
+    "p": 22.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "埃米塔日名家莎普蒂尔的入门红，十来欧，酒标上能摸到盲文。",
+   "what": [
+    "莎普蒂尔的家在坦恩-埃米塔日，罗讷河边的小镇。他家埃米塔日山上的酒，德国网店卖 68 欧多。这瓶叫 Belleruche，用罗讷河谷丘的葡萄做，歌海娜掺西拉，是给平常日子喝的。"
+   ],
+   "money": [
+    "德国网店 2025 年份 11.38 欧。加拿大 BC 省标 22.99 加元，没含税。德国那家的大瓶（一瓶顶两瓶）24.38 欧，比买两瓶小的还贵一欧多，想省钱就别挑大瓶。"
+   ],
+   "now": [
+    "2025 年份买回来就能喝，2027 到 2029 年正好，2030 年收尾。德国那家店写的也是能放五年上下。"
+   ],
+   "get": "德国网店、加拿大专卖店都有，另有白的和桃红，别拿错。",
+   "nose": "黑莓、李子、桑葚，还有点红茶和姜饼的香料气。",
+   "mouth": "密实，滑，满口熟果子味。涩有一点，不扎嘴。",
+   "end": "不长不短，留点李子皮的微涩。",
+   "cmp": "比红魔鬼赤霞珠厚一点、酒劲大一点，涩差不多。没有青椒和咖啡味，换成李子和姜饼。",
+   "land": [
+    "地是黏土混石灰岩。葡萄手摘，挑过再轻轻压破，在控温的钢罐里发酵。发酵完不急着装瓶，跟沉下来的酵母渣一起再放几个月，喝着就更圆。"
+   ],
+   "food": [
+    [
+     "洋葱炒牛肉",
+     "店家推荐洋葱炖小牛肉，家里炒一盘也合适。"
+    ],
+    [
+     "茄子煲",
+     "茄子吸油又软，酒里那点涩正好刮一刮。"
+    ],
+    [
+     "叉烧饭",
+     "蜜汁甜，李子味接得上，酒也不显酸。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-jaboulet-parallele-45",
+     "嘉伯乐的同档酒，胡椒味多些，超市价"
+    ],
+    [
+     "w-guigal-cotes-du-rhone",
+     "吉佳乐的，酒劲再大半档"
+    ],
+    [
+     "w-chapoutier-les-meysonniers",
+     "自家的克罗兹-埃米塔日，只用西拉"
+    ],
+    [
+     "w-louis-bernard-cotes-du-rhone",
+     "更轻、更便宜的罗讷红"
+    ]
+   ],
+   "label": [
+    [
+     "Belleruche",
+     "这个系列的名字，跟酒庄名分开看"
+    ],
+    [
+     "M. Chapoutier",
+     "莎普蒂尔，酒庄名"
+    ],
+    [
+     "凸起的小点",
+     "盲文，给看不见的人摸着认酒"
+    ],
+    [
+     "Côtes-du-Rhône",
+     "罗讷河谷丘，大产区名"
+    ]
+   ],
+   "story": [
+    "酒标上的盲文有来历。庄主米歇尔·莎普蒂尔有个朋友，盲人歌手吉尔贝·蒙塔涅，在电视上说自己去买酒得有人陪着认瓶子。莎普蒂尔听了，1994 年先在一款埃米塔日上印盲文，两年后全家的酒都印上了。"
+   ],
+   "src": [
+    [
+     "Vinello（德国网店）：单品页",
+     "https://www.vinello.eu/belleruche-cotes-du-rhone-aoc-m-chapoutier"
+    ],
+    [
+     "Vinello：莎普蒂尔全部酒款",
+     "https://www.vinello.eu/m.-chapoutier"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ],
+    [
+     "维基百科（英文）：米歇尔·莎普蒂尔",
+     "https://en.wikipedia.org/wiki/Michel_Chapoutier"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2025 年份 0.75 升 11.38 欧含税，没打折；酒精度 14；歌海娜、西拉，没给比例；能放约 5 年；软木塞",
+    "https://www.vinello.eu/belleruche-cotes-du-rhone-aoc-m-chapoutier"
+   ],
+   [
+    "1.5 升大瓶 24.38 欧",
+    "https://www.vinello.eu/m.-chapoutier"
+   ],
+   [
+    "BC 省 COTES DU RHONE - CHAPOUTIER BELLERUCHE 0.75 升 22.99 加元，没标年份",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "黑莓、李子、桑葚、蓝莓、红茶、姜饼、烤木、香草；密实丝滑，收尾中等；手摘，控温钢罐，细酵母泥上放几个月；黏土石灰岩；配小牛肉洋葱炖菜",
+    "https://www.vinello.eu/belleruche-cotes-du-rhone-aoc-m-chapoutier"
+   ],
+   [
+    "盲文酒标 1994 年从 Monier de la Sizeranne 埃米塔日开始，1996 年全部酒都印上；起因是朋友 Gilbert Montagné 在电视节目里的话",
+    "https://en.wikipedia.org/wiki/Michel_Chapoutier"
+   ],
+   [
+    "同一家网店，莎普蒂尔的埃米塔日 Monier de la Sizeranne 68.83 欧",
+    "https://www.vinello.eu/m.-chapoutier"
+   ]
+  ]
+ }
+]

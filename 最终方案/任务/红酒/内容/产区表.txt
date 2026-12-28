@@ -1,0 +1,1286 @@
+fr | 法国 | France
+fr-bordeaux | 法国 > 波尔多 | Bordeaux
+fr-bordeaux-aoc | 法国 > 波尔多 > 波尔多 AOC 和超级波尔多 | Bordeaux / Bordeaux Supérieur
+fr-bordeaux-medoc | 法国 > 波尔多 > 梅多克 | Médoc
+fr-bordeaux-haut-medoc | 法国 > 波尔多 > 梅多克 > 上梅多克 | Haut-Médoc
+fr-bordeaux-saint-estephe | 法国 > 波尔多 > 梅多克 > 圣埃斯泰夫 | Saint-Estèphe
+fr-bordeaux-pauillac | 法国 > 波尔多 > 梅多克 > 波亚克 | Pauillac
+fr-bordeaux-saint-julien | 法国 > 波尔多 > 梅多克 > 圣朱利安 | Saint-Julien
+fr-bordeaux-margaux | 法国 > 波尔多 > 梅多克 > 玛歌 | Margaux
+fr-bordeaux-listrac | 法国 > 波尔多 > 梅多克 > 利斯特拉克-梅多克 | Listrac-Médoc
+fr-bordeaux-moulis | 法国 > 波尔多 > 梅多克 > 慕利斯 | Moulis-en-Médoc
+fr-bordeaux-graves | 法国 > 波尔多 > 格拉夫 | Graves
+fr-bordeaux-pessac | 法国 > 波尔多 > 格拉夫 > 佩萨克-雷奥良 | Pessac-Léognan
+fr-bordeaux-libournais | 法国 > 波尔多 > 利布尔讷（右岸） | Libournais
+fr-bordeaux-saint-emilion | 法国 > 波尔多 > 利布尔讷（右岸） > 圣埃美隆 | Saint-Émilion
+fr-bordeaux-saint-emilion-gc | 法国 > 波尔多 > 利布尔讷（右岸） > 圣埃美隆特级园 | Saint-Émilion Grand Cru
+fr-bordeaux-montagne | 法国 > 波尔多 > 利布尔讷（右岸） > 蒙塔涅-圣埃美隆 | Montagne-Saint-Émilion
+fr-bordeaux-lussac | 法国 > 波尔多 > 利布尔讷（右岸） > 吕萨克-圣埃美隆 | Lussac-Saint-Émilion
+fr-bordeaux-puisseguin | 法国 > 波尔多 > 利布尔讷（右岸） > 普瑟冈-圣埃美隆 | Puisseguin-Saint-Émilion
+fr-bordeaux-saint-georges | 法国 > 波尔多 > 利布尔讷（右岸） > 圣乔治-圣埃美隆 | Saint-Georges-Saint-Émilion
+fr-bordeaux-pomerol | 法国 > 波尔多 > 利布尔讷（右岸） > 波美侯 | Pomerol
+fr-bordeaux-lalande | 法国 > 波尔多 > 利布尔讷（右岸） > 拉朗德-波美侯 | Lalande-de-Pomerol
+fr-bordeaux-fronsac | 法国 > 波尔多 > 利布尔讷（右岸） > 弗龙萨克 | Fronsac
+fr-bordeaux-canon-fronsac | 法国 > 波尔多 > 利布尔讷（右岸） > 卡农-弗龙萨克 | Canon-Fronsac
+fr-bordeaux-cotes | 法国 > 波尔多 > 波尔多丘 | Côtes de Bordeaux
+fr-bordeaux-blaye | 法国 > 波尔多 > 波尔多丘 > 布莱 | Blaye Côtes de Bordeaux
+fr-bordeaux-cadillac | 法国 > 波尔多 > 波尔多丘 > 卡迪亚克 | Cadillac Côtes de Bordeaux
+fr-bordeaux-castillon | 法国 > 波尔多 > 波尔多丘 > 卡斯蒂永 | Castillon Côtes de Bordeaux
+fr-bordeaux-francs | 法国 > 波尔多 > 波尔多丘 > 弗朗 | Francs Côtes de Bordeaux
+fr-bordeaux-sainte-foy | 法国 > 波尔多 > 波尔多丘 > 圣富瓦 | Sainte-Foy Côtes de Bordeaux
+fr-bordeaux-bourg | 法国 > 波尔多 > 布尔丘 | Côtes de Bourg
+fr-bordeaux-e2m | 法国 > 波尔多 > 两海之间 | Entre-Deux-Mers
+fr-bordeaux-vayres | 法国 > 波尔多 > 两海之间 > 韦雷-格拉夫 | Graves de Vayres
+fr-bourgogne | 法国 > 勃艮第 | Bourgogne
+fr-bourgogne-aoc | 法国 > 勃艮第 > 勃艮第 AOC（大区级） | Bourgogne
+fr-bourgogne-yonne | 法国 > 勃艮第 > 约讷（欧塞尔一带） | Grand Auxerrois (Yonne)
+fr-bourgogne-irancy | 法国 > 勃艮第 > 约讷（欧塞尔一带） > 伊朗西 | Irancy
+fr-bourgogne-epineuil | 法国 > 勃艮第 > 约讷（欧塞尔一带） > 埃皮讷伊 | Bourgogne Épineuil
+fr-bourgogne-nuits | 法国 > 勃艮第 > 夜丘 | Côte de Nuits
+fr-bourgogne-marsannay | 法国 > 勃艮第 > 夜丘 > 马沙内 | Marsannay
+fr-bourgogne-fixin | 法国 > 勃艮第 > 夜丘 > 菲克桑 | Fixin
+fr-bourgogne-gevrey | 法国 > 勃艮第 > 夜丘 > 热夫雷-香贝丹 | Gevrey-Chambertin
+fr-bourgogne-morey | 法国 > 勃艮第 > 夜丘 > 莫雷-圣丹尼 | Morey-Saint-Denis
+fr-bourgogne-chambolle | 法国 > 勃艮第 > 夜丘 > 香波-慕西尼 | Chambolle-Musigny
+fr-bourgogne-vougeot | 法国 > 勃艮第 > 夜丘 > 伏旧 | Vougeot
+fr-bourgogne-vosne | 法国 > 勃艮第 > 夜丘 > 沃恩-罗曼尼 | Vosne-Romanée
+fr-bourgogne-nsg | 法国 > 勃艮第 > 夜丘 > 夜-圣乔治 | Nuits-Saint-Georges
+fr-bourgogne-nuits-villages | 法国 > 勃艮第 > 夜丘 > 夜丘村庄 | Côte de Nuits-Villages
+fr-bourgogne-chambertin | 法国 > 勃艮第 > 夜丘 > 香贝丹 | Chambertin
+fr-bourgogne-clos-de-beze | 法国 > 勃艮第 > 夜丘 > 香贝丹-贝日园 | Chambertin-Clos de Bèze
+fr-bourgogne-chapelle-chambertin | 法国 > 勃艮第 > 夜丘 > 教堂-香贝丹 | Chapelle-Chambertin
+fr-bourgogne-charmes-chambertin | 法国 > 勃艮第 > 夜丘 > 香牡-香贝丹 | Charmes-Chambertin
+fr-bourgogne-mazoyeres-chambertin | 法国 > 勃艮第 > 夜丘 > 马索耶-香贝丹 | Mazoyères-Chambertin
+fr-bourgogne-griotte-chambertin | 法国 > 勃艮第 > 夜丘 > 格厘特-香贝丹 | Griotte-Chambertin
+fr-bourgogne-latricieres-chambertin | 法国 > 勃艮第 > 夜丘 > 拉提歇尔-香贝丹 | Latricières-Chambertin
+fr-bourgogne-mazis-chambertin | 法国 > 勃艮第 > 夜丘 > 马兹-香贝丹 | Mazis-Chambertin
+fr-bourgogne-ruchottes-chambertin | 法国 > 勃艮第 > 夜丘 > 卢索-香贝丹 | Ruchottes-Chambertin
+fr-bourgogne-clos-de-la-roche | 法国 > 勃艮第 > 夜丘 > 洛奇园 | Clos de la Roche
+fr-bourgogne-clos-saint-denis | 法国 > 勃艮第 > 夜丘 > 圣丹尼园 | Clos Saint-Denis
+fr-bourgogne-clos-des-lambrays | 法国 > 勃艮第 > 夜丘 > 朗贝雷园 | Clos des Lambrays
+fr-bourgogne-clos-de-tart | 法国 > 勃艮第 > 夜丘 > 大德园 | Clos de Tart
+fr-bourgogne-bonnes-mares | 法国 > 勃艮第 > 夜丘 > 邦马尔 | Bonnes-Mares
+fr-bourgogne-musigny | 法国 > 勃艮第 > 夜丘 > 慕西尼 | Musigny
+fr-bourgogne-clos-de-vougeot | 法国 > 勃艮第 > 夜丘 > 伏旧园 | Clos de Vougeot
+fr-bourgogne-echezeaux | 法国 > 勃艮第 > 夜丘 > 埃雪索 | Échezeaux
+fr-bourgogne-grands-echezeaux | 法国 > 勃艮第 > 夜丘 > 大埃雪索 | Grands Échezeaux
+fr-bourgogne-richebourg | 法国 > 勃艮第 > 夜丘 > 里奇堡 | Richebourg
+fr-bourgogne-romanee-saint-vivant | 法国 > 勃艮第 > 夜丘 > 罗曼尼-圣维旺 | Romanée-Saint-Vivant
+fr-bourgogne-la-romanee | 法国 > 勃艮第 > 夜丘 > 罗曼尼园 | La Romanée
+fr-bourgogne-romanee-conti | 法国 > 勃艮第 > 夜丘 > 罗曼尼康帝 | Romanée-Conti
+fr-bourgogne-la-tache | 法国 > 勃艮第 > 夜丘 > 踏雪园 | La Tâche
+fr-bourgogne-la-grande-rue | 法国 > 勃艮第 > 夜丘 > 大街园 | La Grande Rue
+fr-bourgogne-hautes-nuits | 法国 > 勃艮第 > 上夜丘 | Bourgogne Hautes-Côtes de Nuits
+fr-bourgogne-beaune-cote | 法国 > 勃艮第 > 伯恩丘 | Côte de Beaune
+fr-bourgogne-corton | 法国 > 勃艮第 > 伯恩丘 > 科尔登 | Corton
+fr-bourgogne-ladoix | 法国 > 勃艮第 > 伯恩丘 > 拉都瓦 | Ladoix
+fr-bourgogne-pernand | 法国 > 勃艮第 > 伯恩丘 > 佩尔南-韦热莱斯 | Pernand-Vergelesses
+fr-bourgogne-aloxe | 法国 > 勃艮第 > 伯恩丘 > 阿罗克斯-科尔登 | Aloxe-Corton
+fr-bourgogne-savigny | 法国 > 勃艮第 > 伯恩丘 > 萨维尼-伯恩 | Savigny-lès-Beaune
+fr-bourgogne-chorey | 法国 > 勃艮第 > 伯恩丘 > 绍黑-伯恩 | Chorey-lès-Beaune
+fr-bourgogne-beaune | 法国 > 勃艮第 > 伯恩丘 > 伯恩 | Beaune
+fr-bourgogne-pommard | 法国 > 勃艮第 > 伯恩丘 > 波玛 | Pommard
+fr-bourgogne-volnay | 法国 > 勃艮第 > 伯恩丘 > 沃尔奈 | Volnay
+fr-bourgogne-monthelie | 法国 > 勃艮第 > 伯恩丘 > 蒙蝶利 | Monthelie
+fr-bourgogne-auxey | 法国 > 勃艮第 > 伯恩丘 > 欧克塞-迪雷斯 | Auxey-Duresses
+fr-bourgogne-saint-romain | 法国 > 勃艮第 > 伯恩丘 > 圣罗曼 | Saint-Romain
+fr-bourgogne-blagny | 法国 > 勃艮第 > 伯恩丘 > 布拉尼 | Blagny
+fr-bourgogne-chassagne | 法国 > 勃艮第 > 伯恩丘 > 夏山-蒙哈榭 | Chassagne-Montrachet
+fr-bourgogne-saint-aubin | 法国 > 勃艮第 > 伯恩丘 > 圣欧班 | Saint-Aubin
+fr-bourgogne-santenay | 法国 > 勃艮第 > 伯恩丘 > 桑特奈 | Santenay
+fr-bourgogne-maranges | 法国 > 勃艮第 > 伯恩丘 > 马朗日 | Maranges
+fr-bourgogne-beaune-villages | 法国 > 勃艮第 > 伯恩丘 > 伯恩丘村庄 | Côte de Beaune-Villages
+fr-bourgogne-hautes-beaune | 法国 > 勃艮第 > 上伯恩丘 | Bourgogne Hautes-Côtes de Beaune
+fr-bourgogne-chalonnaise | 法国 > 勃艮第 > 夏隆内丘 | Côte Chalonnaise
+fr-bourgogne-rully | 法国 > 勃艮第 > 夏隆内丘 > 吕利 | Rully
+fr-bourgogne-mercurey | 法国 > 勃艮第 > 夏隆内丘 > 梅尔居雷 | Mercurey
+fr-bourgogne-givry | 法国 > 勃艮第 > 夏隆内丘 > 日夫里 | Givry
+fr-bourgogne-macon | 法国 > 勃艮第 > 马孔 | Mâcon (Mâconnais)
+fr-beaujolais | 法国 > 博若莱 | Beaujolais
+fr-beaujolais-aoc | 法国 > 博若莱 > 博若莱 AOC | Beaujolais
+fr-beaujolais-villages | 法国 > 博若莱 > 博若莱村庄 | Beaujolais-Villages
+fr-beaujolais-crus | 法国 > 博若莱 > 博若莱特级村 | Crus du Beaujolais
+fr-beaujolais-saint-amour | 法国 > 博若莱 > 博若莱特级村 > 圣阿穆尔 | Saint-Amour
+fr-beaujolais-julienas | 法国 > 博若莱 > 博若莱特级村 > 朱丽娜 | Juliénas
+fr-beaujolais-chenas | 法国 > 博若莱 > 博若莱特级村 > 谢纳 | Chénas
+fr-beaujolais-moulin-a-vent | 法国 > 博若莱 > 博若莱特级村 > 风车磨坊 | Moulin-à-Vent
+fr-beaujolais-fleurie | 法国 > 博若莱 > 博若莱特级村 > 福乐里 | Fleurie
+fr-beaujolais-chiroubles | 法国 > 博若莱 > 博若莱特级村 > 希露柏勒 | Chiroubles
+fr-beaujolais-morgon | 法国 > 博若莱 > 博若莱特级村 > 墨贡 | Morgon
+fr-beaujolais-regnie | 法国 > 博若莱 > 博若莱特级村 > 雷妮 | Régnié
+fr-beaujolais-brouilly | 法国 > 博若莱 > 博若莱特级村 > 布鲁伊 | Brouilly
+fr-beaujolais-cote-de-brouilly | 法国 > 博若莱 > 博若莱特级村 > 布鲁伊丘 | Côte de Brouilly
+fr-beaujolais-lyonnais | 法国 > 博若莱 > 里昂丘 | Coteaux du Lyonnais
+fr-rhone | 法国 > 罗讷河谷 | Vallée du Rhône
+fr-rhone-cdr | 法国 > 罗讷河谷 > 罗讷河谷丘 | Côtes du Rhône
+fr-rhone-cdr-villages | 法国 > 罗讷河谷 > 罗讷河谷村庄 | Côtes du Rhône Villages
+fr-rhone-nord | 法国 > 罗讷河谷 > 北罗讷 | Rhône septentrional
+fr-rhone-cote-rotie | 法国 > 罗讷河谷 > 北罗讷 > 罗第丘 | Côte-Rôtie
+fr-rhone-saint-joseph | 法国 > 罗讷河谷 > 北罗讷 > 圣约瑟夫 | Saint-Joseph
+fr-rhone-hermitage | 法国 > 罗讷河谷 > 北罗讷 > 埃米塔日 | Hermitage
+fr-rhone-crozes-hermitage | 法国 > 罗讷河谷 > 北罗讷 > 克罗兹-埃米塔日 | Crozes-Hermitage
+fr-rhone-cornas | 法国 > 罗讷河谷 > 北罗讷 > 科尔纳斯 | Cornas
+fr-rhone-diois | 法国 > 罗讷河谷 > 北罗讷 > 迪瓦-沙蒂永 | Châtillon-en-Diois
+fr-rhone-sud | 法国 > 罗讷河谷 > 南罗讷 | Rhône méridional
+fr-rhone-chateauneuf | 法国 > 罗讷河谷 > 南罗讷 > 教皇新堡 | Châteauneuf-du-Pape
+fr-rhone-gigondas | 法国 > 罗讷河谷 > 南罗讷 > 吉贡达斯 | Gigondas
+fr-rhone-vacqueyras | 法国 > 罗讷河谷 > 南罗讷 > 瓦给拉斯 | Vacqueyras
+fr-rhone-beaumes | 法国 > 罗讷河谷 > 南罗讷 > 博姆-德-威尼斯 | Beaumes de Venise
+fr-rhone-rasteau | 法国 > 罗讷河谷 > 南罗讷 > 拉斯多 | Rasteau
+fr-rhone-cairanne | 法国 > 罗讷河谷 > 南罗讷 > 凯拉讷 | Cairanne
+fr-rhone-vinsobres | 法国 > 罗讷河谷 > 南罗讷 > 万索布尔 | Vinsobres
+fr-rhone-lirac | 法国 > 罗讷河谷 > 南罗讷 > 利哈克 | Lirac
+fr-rhone-laudun | 法国 > 罗讷河谷 > 南罗讷 > 洛丹 | Laudun
+fr-rhone-ventoux | 法国 > 罗讷河谷 > 南罗讷 > 旺度 | Ventoux
+fr-rhone-luberon | 法国 > 罗讷河谷 > 南罗讷 > 吕贝隆 | Luberon
+fr-rhone-nimes | 法国 > 罗讷河谷 > 南罗讷 > 尼姆丘 | Costières de Nîmes
+fr-rhone-grignan | 法国 > 罗讷河谷 > 南罗讷 > 格里尼昂-阿德玛尔 | Grignan-les-Adhémar
+fr-rhone-vivarais | 法国 > 罗讷河谷 > 南罗讷 > 维瓦莱丘 | Côtes du Vivarais
+fr-rhone-uzes | 法国 > 罗讷河谷 > 南罗讷 > 于泽斯公国 | Duché d'Uzès
+fr-languedoc | 法国 > 朗格多克 | Languedoc
+fr-languedoc-paysdoc | 法国 > 朗格多克 > 奥克地区餐酒 | Pays d'Oc
+fr-languedoc-aoc | 法国 > 朗格多克 > 朗格多克 AOC | Languedoc
+fr-languedoc-pezenas | 法国 > 朗格多克 > 朗格多克 AOC > 佩泽纳斯 | Languedoc Pézenas
+fr-languedoc-gres-montpellier | 法国 > 朗格多克 > 朗格多克 AOC > 蒙彼利埃砂岩 | Grès de Montpellier
+fr-languedoc-montpeyroux | 法国 > 朗格多克 > 朗格多克 AOC > 蒙佩鲁 | Montpeyroux
+fr-languedoc-larzac | 法国 > 朗格多克 > 拉尔扎克台地 | Terrasses du Larzac
+fr-languedoc-pic-saint-loup | 法国 > 朗格多克 > 圣卢峰 | Pic Saint-Loup
+fr-languedoc-faugeres | 法国 > 朗格多克 > 福热尔 | Faugères
+fr-languedoc-saint-chinian | 法国 > 朗格多克 > 圣希尼昂 | Saint-Chinian
+fr-languedoc-la-clape | 法国 > 朗格多克 > 拉克拉普 | La Clape
+fr-languedoc-minervois | 法国 > 朗格多克 > 米内瓦 | Minervois
+fr-languedoc-la-liviniere | 法国 > 朗格多克 > 米内瓦 > 拉里维涅 | Minervois-La Livinière
+fr-languedoc-corbieres | 法国 > 朗格多克 > 科比埃 | Corbières
+fr-languedoc-boutenac | 法国 > 朗格多克 > 科比埃 > 科比埃-布特纳克 | Corbières-Boutenac
+fr-languedoc-fitou | 法国 > 朗格多克 > 菲图 | Fitou
+fr-languedoc-cabardes | 法国 > 朗格多克 > 卡巴尔岱 | Cabardès
+fr-languedoc-malepere | 法国 > 朗格多克 > 玛尔佩尔 | Malepère
+fr-languedoc-limoux | 法国 > 朗格多克 > 利慕 | Limoux
+fr-roussillon | 法国 > 鲁西永 | Roussillon
+fr-roussillon-cdr | 法国 > 鲁西永 > 鲁西永丘 | Côtes du Roussillon
+fr-roussillon-villages | 法国 > 鲁西永 > 鲁西永丘村庄 | Côtes du Roussillon Villages
+fr-roussillon-collioure | 法国 > 鲁西永 > 科利乌尔 | Collioure
+fr-roussillon-banyuls | 法国 > 鲁西永 > 班努斯 | Banyuls
+fr-roussillon-maury | 法国 > 鲁西永 > 莫里 | Maury
+fr-provence | 法国 > 普罗旺斯 | Provence
+fr-provence-cdp | 法国 > 普罗旺斯 > 普罗旺斯丘 | Côtes de Provence
+fr-provence-aix | 法国 > 普罗旺斯 > 艾克斯丘 | Coteaux d'Aix-en-Provence
+fr-provence-varois | 法国 > 普罗旺斯 > 瓦尔丘 | Coteaux Varois en Provence
+fr-provence-bandol | 法国 > 普罗旺斯 > 邦多勒 | Bandol
+fr-provence-baux | 法国 > 普罗旺斯 > 莱博 | Les Baux-de-Provence
+fr-provence-cassis | 法国 > 普罗旺斯 > 卡西斯 | Cassis
+fr-provence-palette | 法国 > 普罗旺斯 > 帕莱特 | Palette
+fr-provence-bellet | 法国 > 普罗旺斯 > 贝莱 | Bellet
+fr-provence-pierrevert | 法国 > 普罗旺斯 > 皮埃尔凡 | Pierrevert
+fr-corse | 法国 > 科西嘉 | Corse
+fr-corse-aoc | 法国 > 科西嘉 > 科西嘉 AOC | Corse (Vin de Corse)
+fr-corse-calvi | 法国 > 科西嘉 > 科西嘉 AOC > 卡尔维 | Corse Calvi
+fr-corse-sartene | 法国 > 科西嘉 > 科西嘉 AOC > 萨尔泰讷 | Corse Sartène
+fr-corse-figari | 法国 > 科西嘉 > 科西嘉 AOC > 菲加里 | Corse Figari
+fr-corse-porto-vecchio | 法国 > 科西嘉 > 科西嘉 AOC > 韦基奥港 | Corse Porto-Vecchio
+fr-corse-cap-corse | 法国 > 科西嘉 > 科西嘉 AOC > 科西嘉角丘 | Corse Coteaux du Cap Corse
+fr-corse-patrimonio | 法国 > 科西嘉 > 帕特里莫尼奥 | Patrimonio
+fr-corse-ajaccio | 法国 > 科西嘉 > 阿雅克肖 | Ajaccio
+fr-sudouest | 法国 > 西南产区 | Sud-Ouest
+fr-sudouest-cahors | 法国 > 西南产区 > 卡奥尔 | Cahors
+fr-sudouest-bergerac | 法国 > 西南产区 > 贝尔热拉克 | Bergerac
+fr-sudouest-pecharmant | 法国 > 西南产区 > 贝尔热拉克 > 佩夏蒙 | Pécharmant
+fr-sudouest-montravel | 法国 > 西南产区 > 贝尔热拉克 > 蒙特拉维尔 | Montravel
+fr-sudouest-duras | 法国 > 西南产区 > 杜拉斯丘 | Côtes de Duras
+fr-sudouest-marmandais | 法国 > 西南产区 > 马芒德丘 | Côtes du Marmandais
+fr-sudouest-buzet | 法国 > 西南产区 > 布泽 | Buzet
+fr-sudouest-brulhois | 法国 > 西南产区 > 布吕洛瓦 | Brulhois
+fr-sudouest-saint-sardos | 法国 > 西南产区 > 圣萨尔多 | Saint-Sardos
+fr-sudouest-fronton | 法国 > 西南产区 > 弗龙东 | Fronton
+fr-sudouest-gaillac | 法国 > 西南产区 > 加亚克 | Gaillac
+fr-sudouest-quercy | 法国 > 西南产区 > 凯尔西丘 | Coteaux du Quercy
+fr-sudouest-marcillac | 法国 > 西南产区 > 马西亚克 | Marcillac
+fr-sudouest-entraygues | 法国 > 西南产区 > 昂特赖格-勒费勒 | Entraygues-Le Fel
+fr-sudouest-estaing | 法国 > 西南产区 > 埃斯坦 | Estaing
+fr-sudouest-millau | 法国 > 西南产区 > 米约丘 | Côtes de Millau
+fr-sudouest-madiran | 法国 > 西南产区 > 马迪朗 | Madiran
+fr-sudouest-saint-mont | 法国 > 西南产区 > 圣蒙 | Saint-Mont
+fr-sudouest-tursan | 法国 > 西南产区 > 蒂尔桑 | Tursan
+fr-sudouest-bearn | 法国 > 西南产区 > 贝阿恩 | Béarn
+fr-sudouest-irouleguy | 法国 > 西南产区 > 伊鲁莱吉 | Irouléguy
+fr-sudouest-correze | 法国 > 西南产区 > 科雷兹 | Corrèze
+fr-loire | 法国 > 卢瓦尔河谷 | Vallée de la Loire
+fr-loire-nantais | 法国 > 卢瓦尔河谷 > 南特一带 | Pays Nantais
+fr-loire-fiefs | 法国 > 卢瓦尔河谷 > 南特一带 > 旺代封地 | Fiefs Vendéens
+fr-loire-ancenis | 法国 > 卢瓦尔河谷 > 南特一带 > 昂瑟尼丘 | Coteaux d'Ancenis
+fr-loire-anjou-saumur | 法国 > 卢瓦尔河谷 > 安茹-索米尔 | Anjou-Saumur
+fr-loire-anjou | 法国 > 卢瓦尔河谷 > 安茹-索米尔 > 安茹 | Anjou
+fr-loire-anjou-villages | 法国 > 卢瓦尔河谷 > 安茹-索米尔 > 安茹村庄 | Anjou-Villages (Brissac)
+fr-loire-saumur | 法国 > 卢瓦尔河谷 > 安茹-索米尔 > 索米尔 | Saumur
+fr-loire-saumur-champigny | 法国 > 卢瓦尔河谷 > 安茹-索米尔 > 索米尔-尚皮尼 | Saumur-Champigny
+fr-loire-haut-poitou | 法国 > 卢瓦尔河谷 > 安茹-索米尔 > 上普瓦图 | Haut-Poitou
+fr-loire-touraine-region | 法国 > 卢瓦尔河谷 > 图赖讷 | Touraine
+fr-loire-touraine | 法国 > 卢瓦尔河谷 > 图赖讷 > 图赖讷 AOC | Touraine
+fr-loire-chinon | 法国 > 卢瓦尔河谷 > 图赖讷 > 希农 | Chinon
+fr-loire-bourgueil | 法国 > 卢瓦尔河谷 > 图赖讷 > 布尔格伊 | Bourgueil
+fr-loire-saint-nicolas | 法国 > 卢瓦尔河谷 > 图赖讷 > 圣尼古拉-布尔格伊 | Saint-Nicolas-de-Bourgueil
+fr-loire-cheverny | 法国 > 卢瓦尔河谷 > 图赖讷 > 舍维尼 | Cheverny
+fr-loire-valencay | 法国 > 卢瓦尔河谷 > 图赖讷 > 瓦朗塞 | Valençay
+fr-loire-loir | 法国 > 卢瓦尔河谷 > 图赖讷 > 卢瓦丘 | Coteaux du Loir
+fr-loire-vendomois | 法国 > 卢瓦尔河谷 > 图赖讷 > 旺多姆丘 | Coteaux du Vendômois
+fr-loire-centre | 法国 > 卢瓦尔河谷 > 中央产区 | Centre-Loire
+fr-loire-sancerre | 法国 > 卢瓦尔河谷 > 中央产区 > 桑塞尔 | Sancerre
+fr-loire-menetou | 法国 > 卢瓦尔河谷 > 中央产区 > 默讷图-萨隆 | Menetou-Salon
+fr-loire-reuilly | 法国 > 卢瓦尔河谷 > 中央产区 > 勒伊 | Reuilly
+fr-loire-giennois | 法国 > 卢瓦尔河谷 > 中央产区 > 吉恩丘 | Coteaux du Giennois
+fr-loire-orleans | 法国 > 卢瓦尔河谷 > 中央产区 > 奥尔良 | Orléans / Orléans-Cléry
+fr-loire-chateaumeillant | 法国 > 卢瓦尔河谷 > 中央产区 > 沙托梅朗 | Châteaumeillant
+fr-alsace | 法国 > 阿尔萨斯 | Alsace
+fr-alsace-pinot | 法国 > 阿尔萨斯 > 阿尔萨斯黑皮诺 | Alsace Pinot Noir
+fr-alsace-ottrott | 法国 > 阿尔萨斯 > 阿尔萨斯黑皮诺 > 奥特罗特 | Alsace Ottrott (Rouge d'Ottrott)
+fr-alsace-gc | 法国 > 阿尔萨斯 > 阿尔萨斯特级园（红） | Alsace Grand Cru (Hengst, Kirchberg de Barr, Vorbourg)
+fr-champagne | 法国 > 香槟 | Champagne
+fr-champagne-coteaux | 法国 > 香槟 > 香槟丘静酒 | Coteaux Champenois
+fr-champagne-bouzy | 法国 > 香槟 > 香槟丘静酒 > 布济 | Bouzy Rouge
+fr-jura | 法国 > 汝拉 | Jura
+fr-jura-arbois | 法国 > 汝拉 > 阿尔布瓦 | Arbois
+fr-jura-cotes | 法国 > 汝拉 > 汝拉丘 | Côtes du Jura
+fr-savoie | 法国 > 萨瓦 | Savoie et Bugey
+fr-savoie-vin | 法国 > 萨瓦 > 萨瓦葡萄酒 | Vin de Savoie
+fr-savoie-arbin | 法国 > 萨瓦 > 萨瓦葡萄酒 > 阿尔班 | Vin de Savoie Arbin
+fr-savoie-bugey | 法国 > 萨瓦 > 比热 | Bugey
+fr-auvergne | 法国 > 奥弗涅 | Auvergne
+fr-auvergne-cotes | 法国 > 奥弗涅 > 奥弗涅丘 | Côtes d'Auvergne
+fr-auvergne-saint-pourcain | 法国 > 奥弗涅 > 圣普桑 | Saint-Pourçain
+fr-auvergne-roannaise | 法国 > 奥弗涅 > 罗阿讷丘 | Côte Roannaise
+fr-auvergne-forez | 法国 > 奥弗涅 > 福雷丘 | Côtes du Forez
+fr-lorraine | 法国 > 洛林 | Lorraine
+fr-lorraine-toul | 法国 > 洛林 > 图勒丘 | Côtes de Toul
+fr-lorraine-moselle | 法国 > 洛林 > 摩泽尔（法国） | Moselle
+it | 意大利 | Italia
+it-piemonte | 意大利 > 皮埃蒙特 | Piemonte
+it-piemonte-barolo | 意大利 > 皮埃蒙特 > 巴罗洛 | Barolo
+it-piemonte-barolo-lamorra | 意大利 > 皮埃蒙特 > 巴罗洛 > 拉莫拉 | La Morra
+it-piemonte-barolo-barolo | 意大利 > 皮埃蒙特 > 巴罗洛 > 巴罗洛村 | Barolo (comune)
+it-piemonte-barolo-castiglione | 意大利 > 皮埃蒙特 > 巴罗洛 > 卡斯蒂廖内-法列托 | Castiglione Falletto
+it-piemonte-barolo-serralunga | 意大利 > 皮埃蒙特 > 巴罗洛 > 塞拉伦加-阿尔巴 | Serralunga d'Alba
+it-piemonte-barolo-monforte | 意大利 > 皮埃蒙特 > 巴罗洛 > 蒙福特-阿尔巴 | Monforte d'Alba
+it-piemonte-barolo-novello | 意大利 > 皮埃蒙特 > 巴罗洛 > 诺韦洛 | Novello
+it-piemonte-barolo-verduno | 意大利 > 皮埃蒙特 > 巴罗洛 > 维尔杜诺 | Verduno
+it-piemonte-barbaresco | 意大利 > 皮埃蒙特 > 巴巴莱斯科 | Barbaresco
+it-piemonte-barbaresco-barbaresco | 意大利 > 皮埃蒙特 > 巴巴莱斯科 > 巴巴莱斯科村 | Barbaresco (comune)
+it-piemonte-barbaresco-neive | 意大利 > 皮埃蒙特 > 巴巴莱斯科 > 内韦 | Neive
+it-piemonte-barbaresco-treiso | 意大利 > 皮埃蒙特 > 巴巴莱斯科 > 特雷伊索 | Treiso
+it-piemonte-langhe | 意大利 > 皮埃蒙特 > 朗格 | Langhe
+it-piemonte-nebbiolo-alba | 意大利 > 皮埃蒙特 > 阿尔巴内比奥罗 | Nebbiolo d'Alba
+it-piemonte-barbera-alba | 意大利 > 皮埃蒙特 > 阿尔巴巴贝拉 | Barbera d'Alba
+it-piemonte-dolcetto-alba | 意大利 > 皮埃蒙特 > 阿尔巴多姿桃 | Dolcetto d'Alba
+it-piemonte-diano | 意大利 > 皮埃蒙特 > 迪亚诺-阿尔巴 | Dolcetto di Diano d'Alba
+it-piemonte-dogliani | 意大利 > 皮埃蒙特 > 多利亚尼 | Dogliani
+it-piemonte-ovada | 意大利 > 皮埃蒙特 > 奥瓦达 | Dolcetto di Ovada Superiore
+it-piemonte-roero | 意大利 > 皮埃蒙特 > 罗埃洛 | Roero
+it-piemonte-barbera-asti | 意大利 > 皮埃蒙特 > 阿斯蒂巴贝拉 | Barbera d'Asti
+it-piemonte-nizza | 意大利 > 皮埃蒙特 > 尼扎 | Nizza
+it-piemonte-monferrato | 意大利 > 皮埃蒙特 > 蒙费拉托巴贝拉 | Barbera del Monferrato Superiore
+it-piemonte-grignolino | 意大利 > 皮埃蒙特 > 阿斯蒂格丽尼奥里诺 | Grignolino d'Asti
+it-piemonte-ruche | 意大利 > 皮埃蒙特 > 鲁凯 | Ruchè di Castagnole Monferrato
+it-piemonte-freisa | 意大利 > 皮埃蒙特 > 阿斯蒂弗雷伊萨 | Freisa d'Asti
+it-piemonte-brachetto | 意大利 > 皮埃蒙特 > 阿奎布拉凯多 | Brachetto d'Acqui / Acqui
+it-piemonte-alfieri | 意大利 > 皮埃蒙特 > 阿尔菲耶里地 | Terre Alfieri
+it-piemonte-verduno-pelaverga | 意大利 > 皮埃蒙特 > 维尔杜诺佩拉维加 | Verduno Pelaverga
+it-piemonte-gattinara | 意大利 > 皮埃蒙特 > 加蒂纳拉 | Gattinara
+it-piemonte-ghemme | 意大利 > 皮埃蒙特 > 盖梅 | Ghemme
+it-piemonte-boca | 意大利 > 皮埃蒙特 > 博卡 | Boca
+it-piemonte-lessona | 意大利 > 皮埃蒙特 > 莱索纳 | Lessona
+it-piemonte-bramaterra | 意大利 > 皮埃蒙特 > 布拉玛特拉 | Bramaterra
+it-piemonte-carema | 意大利 > 皮埃蒙特 > 卡雷马 | Carema
+it-aosta | 意大利 > 瓦莱达奥斯塔 | Valle d'Aosta / Vallée d'Aoste
+it-aosta-torrette | 意大利 > 瓦莱达奥斯塔 > 托雷特 | Torrette
+it-aosta-donnas | 意大利 > 瓦莱达奥斯塔 > 唐纳斯 | Donnas
+it-aosta-enfer | 意大利 > 瓦莱达奥斯塔 > 阿维耶地狱 | Enfer d'Arvier
+it-lombardia | 意大利 > 伦巴第 | Lombardia
+it-lombardia-valtellina | 意大利 > 伦巴第 > 瓦尔泰利纳 | Valtellina
+it-lombardia-valtellina-superiore | 意大利 > 伦巴第 > 瓦尔泰利纳 > 超级瓦尔泰利纳 | Valtellina Superiore
+it-lombardia-sforzato | 意大利 > 伦巴第 > 瓦尔泰利纳 > 瓦尔泰利纳风干红 | Sforzato (Sfursat) di Valtellina
+it-lombardia-valtellina-rosso | 意大利 > 伦巴第 > 瓦尔泰利纳 > 瓦尔泰利纳红 | Rosso di Valtellina
+it-lombardia-oltrepo | 意大利 > 伦巴第 > 帕维亚波河南岸 | Oltrepò Pavese
+it-lombardia-bonarda | 意大利 > 伦巴第 > 帕维亚波河南岸 > 波河南岸伯纳达 | Bonarda dell'Oltrepò Pavese
+it-lombardia-scanzo | 意大利 > 伦巴第 > 斯坎佐麝香 | Moscato di Scanzo
+it-trentino-aa | 意大利 > 特伦蒂诺-上阿迪杰 | Trentino-Alto Adige
+it-trentino | 意大利 > 特伦蒂诺-上阿迪杰 > 特伦蒂诺 | Trentino
+it-trentino-teroldego | 意大利 > 特伦蒂诺-上阿迪杰 > 罗塔利亚诺特洛迪歌 | Teroldego Rotaliano
+it-altoadige | 意大利 > 特伦蒂诺-上阿迪杰 > 上阿迪杰 | Alto Adige / Südtirol
+it-altoadige-maddalena | 意大利 > 特伦蒂诺-上阿迪杰 > 上阿迪杰 > 圣玛达莱娜 | Santa Maddalena / St. Magdalener
+it-altoadige-caldaro | 意大利 > 特伦蒂诺-上阿迪杰 > 上阿迪杰 > 卡尔达罗湖 | Lago di Caldaro / Kalterersee
+it-veneto | 意大利 > 威尼托 | Veneto
+it-veneto-valpolicella | 意大利 > 威尼托 > 瓦坡里切拉 | Valpolicella
+it-veneto-amarone | 意大利 > 威尼托 > 瓦坡里切拉 > 阿玛罗尼 | Amarone della Valpolicella
+it-veneto-recioto | 意大利 > 威尼托 > 瓦坡里切拉 > 瓦坡里切拉甜红 | Recioto della Valpolicella
+it-veneto-ripasso | 意大利 > 威尼托 > 瓦坡里切拉 > 瓦坡里切拉里帕索 | Valpolicella Ripasso
+it-veneto-valpolicella-doc | 意大利 > 威尼托 > 瓦坡里切拉 > 瓦坡里切拉 DOC | Valpolicella DOC
+it-veneto-bardolino | 意大利 > 威尼托 > 巴多利诺 | Bardolino
+it-veneto-bardolino-superiore | 意大利 > 威尼托 > 巴多利诺 > 超级巴多利诺 | Bardolino Superiore
+it-veneto-friularo | 意大利 > 威尼托 > 巴尼奥利弗留拉罗 | Bagnoli Friularo / Friularo di Bagnoli
+it-veneto-conegliano | 意大利 > 威尼托 > 科内利亚诺丘 | Colli di Conegliano
+it-veneto-montello | 意大利 > 威尼托 > 蒙特罗红 | Montello Rosso
+it-veneto-piave | 意大利 > 威尼托 > 皮亚韦 | Piave
+it-veneto-malanotte | 意大利 > 威尼托 > 皮亚韦 > 皮亚韦马拉诺特 | Piave Malanotte / Malanotte del Piave
+it-veneto-euganei | 意大利 > 威尼托 > 尤佳宁丘 | Colli Euganei
+it-veneto-berici | 意大利 > 威尼托 > 贝里奇丘 | Colli Berici
+it-friuli | 意大利 > 弗留利-威尼斯朱利亚 | Friuli-Venezia Giulia
+it-friuli-orientali | 意大利 > 弗留利-威尼斯朱利亚 > 弗留利东山 | Friuli Colli Orientali
+it-friuli-collio | 意大利 > 弗留利-威尼斯朱利亚 > 科利奥 | Collio Goriziano / Collio
+it-friuli-carso | 意大利 > 弗留利-威尼斯朱利亚 > 卡尔索 | Carso / Kras
+it-friuli-grave | 意大利 > 弗留利-威尼斯朱利亚 > 弗留利格拉夫 | Friuli Grave
+it-liguria | 意大利 > 利古里亚 | Liguria
+it-liguria-dolceacqua | 意大利 > 利古里亚 > 多尔切阿夸罗塞斯 | Rossese di Dolceacqua
+it-liguria-pornassio | 意大利 > 利古里亚 > 波尔纳西奥 | Pornassio / Ormeasco di Pornassio
+it-emilia-romagna | 意大利 > 艾米利亚-罗马涅 | Emilia-Romagna
+it-emilia-lambrusco | 意大利 > 艾米利亚-罗马涅 > 蓝布鲁斯科 | Lambrusco
+it-emilia-sorbara | 意大利 > 艾米利亚-罗马涅 > 蓝布鲁斯科 > 索尔巴拉蓝布鲁斯科 | Lambrusco di Sorbara
+it-emilia-grasparossa | 意大利 > 艾米利亚-罗马涅 > 蓝布鲁斯科 > 格拉斯帕罗萨蓝布鲁斯科 | Lambrusco Grasparossa di Castelvetro
+it-emilia-salamino | 意大利 > 艾米利亚-罗马涅 > 蓝布鲁斯科 > 萨拉米诺蓝布鲁斯科 | Lambrusco Salamino di Santa Croce
+it-emilia-reggiano | 意大利 > 艾米利亚-罗马涅 > 蓝布鲁斯科 > 雷焦阿诺 | Reggiano
+it-emilia-gutturnio | 意大利 > 艾米利亚-罗马涅 > 古图尼奥 | Gutturnio
+it-romagna-sangiovese | 意大利 > 艾米利亚-罗马涅 > 罗马涅桑娇维塞 | Romagna Sangiovese
+it-emilia-bolognesi | 意大利 > 艾米利亚-罗马涅 > 博洛尼亚丘 | Colli Bolognesi
+it-toscana | 意大利 > 托斯卡纳 | Toscana
+it-toscana-igt | 意大利 > 托斯卡纳 > 托斯卡纳 IGT（超级托斯卡纳） | Toscana IGT
+it-toscana-chianti | 意大利 > 托斯卡纳 > 基安蒂 | Chianti
+it-toscana-chianti-rufina | 意大利 > 托斯卡纳 > 基安蒂 > 基安蒂-鲁菲娜 | Chianti Rufina
+it-toscana-chianti-senesi | 意大利 > 托斯卡纳 > 基安蒂 > 基安蒂-锡耶纳丘 | Chianti Colli Senesi
+it-toscana-chianti-pisane | 意大利 > 托斯卡纳 > 基安蒂 > 基安蒂-比萨丘 | Chianti Colline Pisane
+it-toscana-cc | 意大利 > 托斯卡纳 > 经典基安蒂 | Chianti Classico
+it-toscana-cc-greve | 意大利 > 托斯卡纳 > 经典基安蒂 > 格雷韦 | Greve in Chianti
+it-toscana-cc-panzano | 意大利 > 托斯卡纳 > 经典基安蒂 > 潘扎诺 | Panzano
+it-toscana-cc-radda | 意大利 > 托斯卡纳 > 经典基安蒂 > 拉达 | Radda in Chianti
+it-toscana-cc-gaiole | 意大利 > 托斯卡纳 > 经典基安蒂 > 加约莱 | Gaiole in Chianti
+it-toscana-cc-castellina | 意大利 > 托斯卡纳 > 经典基安蒂 > 卡斯特利纳 | Castellina in Chianti
+it-toscana-cc-berardenga | 意大利 > 托斯卡纳 > 经典基安蒂 > 卡斯特尔诺沃-贝拉登加 | Castelnuovo Berardenga
+it-toscana-montalcino | 意大利 > 托斯卡纳 > 蒙塔奇诺 | Montalcino
+it-toscana-brunello | 意大利 > 托斯卡纳 > 蒙塔奇诺 > 布鲁奈罗-蒙塔奇诺 | Brunello di Montalcino
+it-toscana-rosso-montalcino | 意大利 > 托斯卡纳 > 蒙塔奇诺 > 蒙塔奇诺红 | Rosso di Montalcino
+it-toscana-montepulciano | 意大利 > 托斯卡纳 > 蒙特布查诺 | Vino Nobile di Montepulciano
+it-toscana-rosso-montepulciano | 意大利 > 托斯卡纳 > 蒙特布查诺 > 蒙特布查诺红 | Rosso di Montepulciano
+it-toscana-bolgheri | 意大利 > 托斯卡纳 > 保格利 | Bolgheri
+it-toscana-sassicaia | 意大利 > 托斯卡纳 > 保格利 > 保格利西施佳雅 | Bolgheri Sassicaia
+it-toscana-carmignano | 意大利 > 托斯卡纳 > 卡尔米尼亚诺 | Carmignano
+it-toscana-morellino | 意大利 > 托斯卡纳 > 斯坎萨诺-莫雷利诺 | Morellino di Scansano
+it-toscana-montecucco | 意大利 > 托斯卡纳 > 蒙特库科 | Montecucco Sangiovese
+it-toscana-suvereto | 意大利 > 托斯卡纳 > 苏韦雷托 | Suvereto
+it-toscana-cornia | 意大利 > 托斯卡纳 > 科尔尼亚谷红 | Rosso della Val di Cornia
+it-toscana-elba | 意大利 > 托斯卡纳 > 厄尔巴阿利蒂科甜红 | Elba Aleatico Passito
+it-toscana-maremma | 意大利 > 托斯卡纳 > 马雷玛 | Maremma Toscana
+it-toscana-cortona | 意大利 > 托斯卡纳 > 科尔托纳 | Cortona
+it-toscana-pomino | 意大利 > 托斯卡纳 > 波米诺 | Pomino
+it-umbria | 意大利 > 翁布里亚 | Umbria
+it-umbria-sagrantino | 意大利 > 翁布里亚 > 蒙特法尔科-萨格兰蒂诺 | Montefalco Sagrantino
+it-umbria-montefalco | 意大利 > 翁布里亚 > 蒙特法尔科红 | Montefalco Rosso
+it-umbria-torgiano | 意大利 > 翁布里亚 > 托尔吉亚诺珍藏红 | Torgiano Rosso Riserva
+it-marche | 意大利 > 马尔凯 | Marche
+it-marche-conero | 意大利 > 马尔凯 > 科内罗 | Conero
+it-marche-rosso-conero | 意大利 > 马尔凯 > 科内罗红 | Rosso Conero
+it-marche-offida | 意大利 > 马尔凯 > 奥菲达 | Offida Rosso
+it-marche-piceno | 意大利 > 马尔凯 > 皮切诺红 | Rosso Piceno
+it-marche-lacrima | 意大利 > 马尔凯 > 莫罗达尔巴泪珠 | Lacrima di Morro d'Alba
+it-marche-serrapetrona | 意大利 > 马尔凯 > 塞拉佩特罗纳 | Vernaccia di Serrapetrona
+it-lazio | 意大利 > 拉齐奥 | Lazio
+it-lazio-piglio | 意大利 > 拉齐奥 > 皮利奥-切萨内赛 | Cesanese del Piglio
+it-lazio-olevano | 意大利 > 拉齐奥 > 奥莱瓦诺-切萨内赛 | Cesanese di Olevano Romano
+it-abruzzo | 意大利 > 阿布鲁佐 | Abruzzo
+it-abruzzo-montepulciano | 意大利 > 阿布鲁佐 > 阿布鲁佐-蒙特布查诺 | Montepulciano d'Abruzzo
+it-abruzzo-teramane | 意大利 > 阿布鲁佐 > 泰拉莫丘 | Colline Teramane Montepulciano d'Abruzzo
+it-abruzzo-casauria | 意大利 > 阿布鲁佐 > 卡萨乌里亚 | Casauria (Terre di Casauria)
+it-abruzzo-tullum | 意大利 > 阿布鲁佐 > 图卢姆 | Tullum / Terre Tollesi
+it-molise | 意大利 > 莫利塞 | Molise
+it-molise-tintilia | 意大利 > 莫利塞 > 莫利塞-汀迪利亚 | Tintilia del Molise
+it-molise-biferno | 意大利 > 莫利塞 > 比费尔诺 | Biferno
+it-campania | 意大利 > 坎帕尼亚 | Campania
+it-campania-taurasi | 意大利 > 坎帕尼亚 > 图拉西 | Taurasi
+it-campania-taburno | 意大利 > 坎帕尼亚 > 塔布尔诺-艾格尼科 | Aglianico del Taburno
+it-campania-irpinia | 意大利 > 坎帕尼亚 > 伊尔皮尼亚 | Irpinia
+it-campania-sannio | 意大利 > 坎帕尼亚 > 萨尼奥 | Sannio
+it-campania-falerno | 意大利 > 坎帕尼亚 > 马西科-法莱诺 | Falerno del Massico
+it-campania-vesuvio | 意大利 > 坎帕尼亚 > 维苏威 | Vesuvio / Lacryma Christi
+it-campania-flegrei | 意大利 > 坎帕尼亚 > 坎皮佛莱格瑞 | Campi Flegrei
+it-campania-cilento | 意大利 > 坎帕尼亚 > 奇伦托 | Cilento
+it-puglia | 意大利 > 普利亚 | Puglia
+it-puglia-manduria | 意大利 > 普利亚 > 曼杜里亚-普里米蒂沃 | Primitivo di Manduria
+it-puglia-manduria-dolce | 意大利 > 普利亚 > 曼杜里亚-普里米蒂沃 > 曼杜里亚甜红 | Primitivo di Manduria Dolce Naturale
+it-puglia-salice | 意大利 > 普利亚 > 萨利切-萨伦蒂诺 | Salice Salentino
+it-puglia-gioia | 意大利 > 普利亚 > 焦亚-德尔科莱 | Gioia del Colle
+it-puglia-brindisi | 意大利 > 普利亚 > 布林迪西 | Brindisi
+it-puglia-castel | 意大利 > 普利亚 > 蒙特堡 | Castel del Monte
+it-puglia-castel-riserva | 意大利 > 普利亚 > 蒙特堡 > 蒙特堡珍藏红 | Castel del Monte Rosso Riserva
+it-puglia-castel-troia | 意大利 > 普利亚 > 蒙特堡 > 蒙特堡黑特洛伊珍藏 | Castel del Monte Nero di Troia Riserva
+it-puglia-salento | 意大利 > 普利亚 > 萨伦托 IGT | Salento IGT
+it-basilicata | 意大利 > 巴西利卡塔 | Basilicata
+it-basilicata-vulture | 意大利 > 巴西利卡塔 > 武尔图雷-艾格尼科 | Aglianico del Vulture
+it-basilicata-vulture-sup | 意大利 > 巴西利卡塔 > 武尔图雷-艾格尼科 > 超级武尔图雷-艾格尼科 | Aglianico del Vulture Superiore
+it-basilicata-matera | 意大利 > 巴西利卡塔 > 马泰拉 | Matera
+it-calabria | 意大利 > 卡拉布里亚 | Calabria
+it-calabria-ciro | 意大利 > 卡拉布里亚 > 奇罗 | Cirò
+it-calabria-ciro-classico | 意大利 > 卡拉布里亚 > 奇罗 > 经典奇罗 | Cirò Classico
+it-calabria-savuto | 意大利 > 卡拉布里亚 > 萨武托 | Savuto
+it-sicilia | 意大利 > 西西里 | Sicilia
+it-sicilia-doc | 意大利 > 西西里 > 西西里 DOC | Sicilia DOC
+it-sicilia-etna | 意大利 > 西西里 > 埃特纳 | Etna
+it-sicilia-cerasuolo | 意大利 > 西西里 > 维多利亚-切拉索罗 | Cerasuolo di Vittoria
+it-sicilia-vittoria | 意大利 > 西西里 > 维多利亚 | Vittoria
+it-sicilia-noto | 意大利 > 西西里 > 诺托 | Noto
+it-sicilia-faro | 意大利 > 西西里 > 法罗 | Faro
+it-sardegna | 意大利 > 撒丁岛 | Sardegna
+it-sardegna-cannonau | 意大利 > 撒丁岛 > 撒丁岛卡诺娜 | Cannonau di Sardegna
+it-sardegna-sulcis | 意大利 > 撒丁岛 > 苏尔奇斯-佳丽酿 | Carignano del Sulcis
+it-sardegna-monica | 意大利 > 撒丁岛 > 撒丁岛莫妮卡 | Monica di Sardegna
+it-sardegna-mandrolisai | 意大利 > 撒丁岛 > 曼德罗利赛 | Mandrolisai
+es | 西班牙 | España
+es-rioja | 西班牙 > 里奥哈 | Rioja
+es-rioja-alta | 西班牙 > 里奥哈 > 上里奥哈 | Rioja Alta
+es-rioja-alavesa | 西班牙 > 里奥哈 > 里奥哈阿拉维萨 | Rioja Alavesa
+es-rioja-oriental | 西班牙 > 里奥哈 > 东里奥哈 | Rioja Oriental (Rioja Baja)
+es-navarra | 西班牙 > 纳瓦拉 | Navarra
+es-navarra-irache | 西班牙 > 纳瓦拉 > 伊拉切园 | Prado de Irache
+es-navarra-otazu | 西班牙 > 纳瓦拉 > 奥塔苏园 | Pago de Otazu
+es-navarra-arinzano | 西班牙 > 纳瓦拉 > 阿林萨诺园 | Pago de Arínzano
+es-navarra-bolandin | 西班牙 > 纳瓦拉 > 博兰丁园 | Pago de Bolandín
+es-aragon | 西班牙 > 阿拉贡 | Aragón
+es-aragon-borja | 西班牙 > 阿拉贡 > 博尔哈 | Campo de Borja
+es-aragon-carinena | 西班牙 > 阿拉贡 > 卡利涅纳 | Cariñena
+es-aragon-calatayud | 西班牙 > 阿拉贡 > 卡拉塔尤 | Calatayud
+es-aragon-somontano | 西班牙 > 阿拉贡 > 索蒙塔诺 | Somontano
+es-aragon-ayles | 西班牙 > 阿拉贡 > 艾莱斯园 | Pago Aylés
+es-catalunya | 西班牙 > 加泰罗尼亚 | Catalunya
+es-catalunya-priorat | 西班牙 > 加泰罗尼亚 > 普里奥拉托 | Priorat (Priorato)
+es-catalunya-montsant | 西班牙 > 加泰罗尼亚 > 蒙桑特 | Montsant
+es-catalunya-penedes | 西班牙 > 加泰罗尼亚 > 佩内德斯 | Penedès
+es-catalunya-do | 西班牙 > 加泰罗尼亚 > 加泰罗尼亚 DO | Catalunya DO
+es-catalunya-terra-alta | 西班牙 > 加泰罗尼亚 > 特拉阿尔塔 | Terra Alta
+es-catalunya-tarragona | 西班牙 > 加泰罗尼亚 > 塔拉戈纳 | Tarragona
+es-catalunya-conca | 西班牙 > 加泰罗尼亚 > 巴尔贝拉河谷 | Conca de Barberà
+es-catalunya-segre | 西班牙 > 加泰罗尼亚 > 塞格雷河岸 | Costers del Segre
+es-catalunya-emporda | 西班牙 > 加泰罗尼亚 > 恩波尔达 | Empordà
+es-catalunya-bages | 西班牙 > 加泰罗尼亚 > 巴赫斯平原 | Pla de Bages
+es-catalunya-alella | 西班牙 > 加泰罗尼亚 > 阿莱利亚 | Alella
+es-cyl | 西班牙 > 卡斯蒂利亚-莱昂 | Castilla y León
+es-cyl-ribera | 西班牙 > 卡斯蒂利亚-莱昂 > 杜埃罗河岸 | Ribera del Duero
+es-cyl-abadia | 西班牙 > 卡斯蒂利亚-莱昂 > 雷图埃塔修道院园 | Abadía Retuerta
+es-cyl-toro | 西班牙 > 卡斯蒂利亚-莱昂 > 托罗 | Toro
+es-cyl-cigales | 西班牙 > 卡斯蒂利亚-莱昂 > 希加雷斯 | Cigales
+es-cyl-bierzo | 西班牙 > 卡斯蒂利亚-莱昂 > 别尔索 | Bierzo
+es-cyl-leon | 西班牙 > 卡斯蒂利亚-莱昂 > 莱昂 | León (Tierra de León)
+es-cyl-arlanza | 西班牙 > 卡斯蒂利亚-莱昂 > 阿尔兰萨 | Arlanza
+es-cyl-arribes | 西班牙 > 卡斯蒂利亚-莱昂 > 阿里贝斯 | Arribes
+es-cyl-zamora | 西班牙 > 卡斯蒂利亚-莱昂 > 萨莫拉葡萄酒之乡 | Tierra del Vino de Zamora
+es-cyl-cebreros | 西班牙 > 卡斯蒂利亚-莱昂 > 塞布雷罗斯 | Cebreros
+es-cyl-salamanca | 西班牙 > 卡斯蒂利亚-莱昂 > 萨拉曼卡山 | Sierra de Salamanca
+es-cyl-valtiendas | 西班牙 > 卡斯蒂利亚-莱昂 > 瓦尔蒂恩达斯 | Valtiendas
+es-cyl-benavente | 西班牙 > 卡斯蒂利亚-莱昂 > 贝纳文特谷 | Valles de Benavente
+es-cyl-rueda | 西班牙 > 卡斯蒂利亚-莱昂 > 卢埃达 | Rueda
+es-cyl-vt | 西班牙 > 卡斯蒂利亚-莱昂 > 卡斯蒂利亚-莱昂地区餐酒 | Vino de la Tierra de Castilla y León
+es-galicia | 西班牙 > 加利西亚 | Galicia
+es-galicia-sacra | 西班牙 > 加利西亚 > 萨克拉河岸 | Ribeira Sacra
+es-galicia-valdeorras | 西班牙 > 加利西亚 > 瓦尔德奥拉斯 | Valdeorras
+es-galicia-monterrei | 西班牙 > 加利西亚 > 蒙特雷 | Monterrei
+es-galicia-ribeiro | 西班牙 > 加利西亚 > 里贝罗 | Ribeiro
+es-galicia-rias | 西班牙 > 加利西亚 > 下海湾 | Rías Baixas
+es-asturias-cangas | 西班牙 > 阿斯图里亚斯-坎加斯 | Cangas (Asturias)
+es-vasco-txakoli | 西班牙 > 巴斯克（查科丽红） | Bizkaiko Txakolina (Euskadi)
+es-clm | 西班牙 > 卡斯蒂利亚-拉曼恰 | Castilla-La Mancha
+es-clm-mancha | 西班牙 > 卡斯蒂利亚-拉曼恰 > 拉曼恰 | La Mancha
+es-clm-valdepenas | 西班牙 > 卡斯蒂利亚-拉曼恰 > 瓦尔德佩涅斯 | Valdepeñas
+es-clm-manchuela | 西班牙 > 卡斯蒂利亚-拉曼恰 > 曼丘埃拉 | Manchuela
+es-clm-mentrida | 西班牙 > 卡斯蒂利亚-拉曼恰 > 门特里达 | Méntrida
+es-clm-almansa | 西班牙 > 卡斯蒂利亚-拉曼恰 > 阿尔曼萨 | Almansa
+es-clm-ucles | 西班牙 > 卡斯蒂利亚-拉曼恰 > 乌克莱斯 | Uclés
+es-clm-jucar | 西班牙 > 卡斯蒂利亚-拉曼恰 > 胡卡尔河岸 | Ribera del Júcar
+es-clm-mondejar | 西班牙 > 卡斯蒂利亚-拉曼恰 > 蒙德哈尔 | Mondéjar
+es-clm-valdepusa | 西班牙 > 卡斯蒂利亚-拉曼恰 > 瓦尔德普萨园 | Dominio de Valdepusa
+es-clm-elez | 西班牙 > 卡斯蒂利亚-拉曼恰 > 埃莱斯园 | Finca Élez
+es-clm-guijoso | 西班牙 > 卡斯蒂利亚-拉曼恰 > 吉霍索园 | Pago Guijoso
+es-clm-carrizal | 西班牙 > 卡斯蒂利亚-拉曼恰 > 卡里萨尔园 | Dehesa del Carrizal
+es-clm-guardia | 西班牙 > 卡斯蒂利亚-拉曼恰 > 拉瓜迪亚园 | Campo de la Guardia
+es-clm-florentino | 西班牙 > 卡斯蒂利亚-拉曼恰 > 弗洛伦蒂诺园 | Pago Florentino
+es-clm-blanco | 西班牙 > 卡斯蒂利亚-拉曼恰 > 白房子园 | Casa del Blanco
+es-clm-calzadilla | 西班牙 > 卡斯蒂利亚-拉曼恰 > 卡尔萨迪利亚园 | Pago Calzadilla
+es-clm-vallegarcia | 西班牙 > 卡斯蒂利亚-拉曼恰 > 巴列加西亚园 | Vallegarcía
+es-clm-jaraba | 西班牙 > 卡斯蒂利亚-拉曼恰 > 哈拉瓦园 | Pago de La Jaraba
+es-clm-cerrillos | 西班牙 > 卡斯蒂利亚-拉曼恰 > 塞里约斯园 | Pago Los Cerrillos
+es-clm-vicario | 西班牙 > 卡斯蒂利亚-拉曼恰 > 维卡里奥园 | El Vicario
+es-clm-vt | 西班牙 > 卡斯蒂利亚-拉曼恰 > 卡斯蒂利亚地区餐酒 | Vino de la Tierra de Castilla
+es-madrid | 西班牙 > 马德里 | Vinos de Madrid
+es-madrid-san-martin | 西班牙 > 马德里 > 圣马丁-德瓦尔德伊格莱西亚斯 | San Martín de Valdeiglesias
+es-extremadura | 西班牙 > 埃斯特雷马杜拉 | Extremadura
+es-extremadura-guadiana | 西班牙 > 埃斯特雷马杜拉 > 瓜迪亚纳河岸 | Ribera del Guadiana
+es-murcia | 西班牙 > 穆尔西亚 | Región de Murcia
+es-murcia-jumilla | 西班牙 > 穆尔西亚 > 胡米亚 | Jumilla
+es-murcia-yecla | 西班牙 > 穆尔西亚 > 耶克拉 | Yecla
+es-murcia-bullas | 西班牙 > 穆尔西亚 > 布利亚斯 | Bullas
+es-valencia | 西班牙 > 瓦伦西亚大区 | Comunitat Valenciana
+es-valencia-utiel | 西班牙 > 瓦伦西亚大区 > 乌迭尔-雷格纳 | Utiel-Requena
+es-valencia-do | 西班牙 > 瓦伦西亚大区 > 瓦伦西亚 DO | Valencia
+es-valencia-alicante | 西班牙 > 瓦伦西亚大区 > 阿利坎特 | Alicante
+es-valencia-terrerazo | 西班牙 > 瓦伦西亚大区 > 特雷拉索园 | El Terrerazo
+es-valencia-balagueses | 西班牙 > 瓦伦西亚大区 > 巴拉格塞斯园 | Los Balagueses
+es-valencia-chozas | 西班牙 > 瓦伦西亚大区 > 乔萨斯-卡拉斯卡尔园 | Chozas Carrascal
+es-valencia-vera | 西班牙 > 瓦伦西亚大区 > 贝拉-埃斯特纳斯园 | Vera de Estenas
+es-andalucia | 西班牙 > 安达卢西亚 | Andalucía
+es-andalucia-malaga | 西班牙 > 安达卢西亚 > 马拉加山脉 | Sierras de Málaga
+es-andalucia-granada | 西班牙 > 安达卢西亚 > 格拉纳达 | Granada
+es-baleares | 西班牙 > 巴利阿里群岛 | Illes Balears
+es-baleares-binissalem | 西班牙 > 巴利阿里群岛 > 比尼萨莱姆 | Binissalem
+es-baleares-llevant | 西班牙 > 巴利阿里群岛 > 普拉-耶旺特 | Pla i Llevant
+es-canarias | 西班牙 > 加那利群岛 | Islas Canarias
+es-canarias-tacoronte | 西班牙 > 加那利群岛 > 塔科龙特-阿森特霍 | Tacoronte-Acentejo
+es-canarias-orotava | 西班牙 > 加那利群岛 > 奥罗塔瓦谷 | Valle de la Orotava
+es-canarias-ycoden | 西班牙 > 加那利群岛 > 伊科登-道特-伊索拉 | Ycoden-Daute-Isora
+es-canarias-guimar | 西班牙 > 加那利群岛 > 圭马尔谷 | Valle de Güímar
+es-canarias-abona | 西班牙 > 加那利群岛 > 阿沃纳 | Abona
+es-canarias-lapalma | 西班牙 > 加那利群岛 > 拉帕尔马 | La Palma
+es-canarias-lanzarote | 西班牙 > 加那利群岛 > 兰萨罗特 | Lanzarote
+es-canarias-gran | 西班牙 > 加那利群岛 > 大加那利 | Gran Canaria
+es-canarias-hierro | 西班牙 > 加那利群岛 > 耶罗岛 | El Hierro
+es-canarias-gomera | 西班牙 > 加那利群岛 > 戈梅拉岛 | La Gomera
+pt | 葡萄牙 | Portugal
+pt-douro | 葡萄牙 > 杜罗河谷 | Douro
+pt-douro-baixo | 葡萄牙 > 杜罗河谷 > 下科尔戈 | Baixo Corgo
+pt-douro-cima | 葡萄牙 > 杜罗河谷 > 上科尔戈 | Cima Corgo
+pt-douro-superior | 葡萄牙 > 杜罗河谷 > 上杜罗 | Douro Superior
+pt-porto | 葡萄牙 > 杜罗河谷 > 波特酒 | Porto
+pt-dao | 葡萄牙 > 杜奥 | Dão
+pt-bairrada | 葡萄牙 > 百拉达 | Bairrada
+pt-minho | 葡萄牙 > 绿酒产区 | Vinho Verde
+pt-trasosmontes | 葡萄牙 > 后山 | Trás-os-Montes
+pt-tavora | 葡萄牙 > 塔沃拉-瓦罗萨 | Távora-Varosa
+pt-beira | 葡萄牙 > 内贝拉 | Beira Interior
+pt-lisboa | 葡萄牙 > 里斯本 | Lisboa
+pt-lisboa-alenquer | 葡萄牙 > 里斯本 > 阿伦克尔 | Alenquer
+pt-lisboa-torres | 葡萄牙 > 里斯本 > 托雷斯韦德拉什 | Torres Vedras
+pt-lisboa-obidos | 葡萄牙 > 里斯本 > 奥比杜什 | Óbidos
+pt-lisboa-arruda | 葡萄牙 > 里斯本 > 阿鲁达 | Arruda
+pt-lisboa-colares | 葡萄牙 > 里斯本 > 科拉雷斯 | Colares
+pt-tejo | 葡萄牙 > 特茹 | Tejo
+pt-setubal | 葡萄牙 > 塞图巴尔半岛 | Península de Setúbal
+pt-setubal-palmela | 葡萄牙 > 塞图巴尔半岛 > 帕尔梅拉 | Palmela
+pt-alentejo | 葡萄牙 > 阿连特茹 | Alentejo
+pt-alentejo-portalegre | 葡萄牙 > 阿连特茹 > 波塔莱格雷 | Portalegre
+pt-alentejo-borba | 葡萄牙 > 阿连特茹 > 博尔巴 | Borba
+pt-alentejo-evora | 葡萄牙 > 阿连特茹 > 埃武拉 | Évora
+pt-alentejo-redondo | 葡萄牙 > 阿连特茹 > 雷东多 | Redondo
+pt-alentejo-reguengos | 葡萄牙 > 阿连特茹 > 雷根戈斯 | Reguengos
+pt-alentejo-vidigueira | 葡萄牙 > 阿连特茹 > 维迪盖拉 | Vidigueira
+pt-alentejo-granja | 葡萄牙 > 阿连特茹 > 格兰雅-阿马雷莱雅 | Granja-Amareleja
+pt-alentejo-moura | 葡萄牙 > 阿连特茹 > 莫拉 | Moura
+pt-algarve | 葡萄牙 > 阿尔加维 | Algarve
+pt-madeira | 葡萄牙 > 马德拉 | Madeira
+pt-acores | 葡萄牙 > 亚速尔群岛 | Açores
+de | 德国 | Deutschland
+de-ahr | 德国 > 阿尔 | Ahr
+de-baden | 德国 > 巴登 | Baden
+de-baden-kaiserstuhl | 德国 > 巴登 > 凯撒施图尔 | Kaiserstuhl
+de-baden-ortenau | 德国 > 巴登 > 奥特瑙 | Ortenau
+de-baden-breisgau | 德国 > 巴登 > 布赖斯高 | Breisgau
+de-baden-bodensee | 德国 > 巴登 > 博登湖 | Bodensee
+de-wurttemberg | 德国 > 符腾堡 | Württemberg
+de-pfalz | 德国 > 法尔兹 | Pfalz
+de-rheinhessen | 德国 > 莱茵黑森 | Rheinhessen
+de-rheinhessen-ingelheim | 德国 > 莱茵黑森 > 英格尔海姆 | Ingelheim
+de-rheingau | 德国 > 莱茵高 | Rheingau
+de-rheingau-assmannshausen | 德国 > 莱茵高 > 阿斯曼豪森 | Assmannshausen
+de-nahe | 德国 > 纳厄 | Nahe
+de-franken | 德国 > 弗兰肯 | Franken
+de-franken-klingenberg | 德国 > 弗兰肯 > 克林根贝格 | Klingenberg am Main
+de-mosel | 德国 > 摩泽尔 | Mosel
+de-mittelrhein | 德国 > 中部莱茵 | Mittelrhein
+de-bergstrasse | 德国 > 黑森山道 | Hessische Bergstraße
+de-saale | 德国 > 萨勒-温斯图特 | Saale-Unstrut
+de-sachsen | 德国 > 萨克森 | Sachsen
+at | 奥地利 | Österreich
+at-burgenland | 奥地利 > 布尔根兰 | Burgenland
+at-burgenland-mittel | 奥地利 > 布尔根兰 > 中布尔根兰 | Mittelburgenland
+at-burgenland-eisenberg | 奥地利 > 布尔根兰 > 艾森贝格 | Eisenberg
+at-burgenland-leitha | 奥地利 > 布尔根兰 > 莱塔山 | Leithaberg
+at-burgenland-neusiedl | 奥地利 > 布尔根兰 > 新锡德尔湖 | Neusiedlersee
+at-burgenland-rosalia | 奥地利 > 布尔根兰 > 罗莎莉亚 | Rosalia
+at-carnuntum | 奥地利 > 卡农图姆 | Carnuntum
+at-thermen | 奥地利 > 温泉区 | Thermenregion
+at-weinviertel | 奥地利 > 威非尔特 | Weinviertel
+at-wagram | 奥地利 > 瓦格拉姆 | Wagram
+at-kamptal | 奥地利 > 坎普谷 | Kamptal
+at-kremstal | 奥地利 > 克雷姆斯谷 | Kremstal
+at-wien | 奥地利 > 维也纳 | Wien
+at-steiermark | 奥地利 > 施泰尔马克 | Steiermark
+ch | 瑞士 | Schweiz / Suisse
+ch-valais | 瑞士 > 瓦莱 | Valais / Wallis
+ch-vaud | 瑞士 > 沃州 | Vaud
+ch-geneve | 瑞士 > 日内瓦 | Genève
+ch-trois-lacs | 瑞士 > 三湖区 | Trois-Lacs / Drei-Seen-Land
+ch-ticino | 瑞士 > 提契诺 | Ticino
+ch-deutsch | 瑞士 > 瑞士德语区 | Deutschschweiz
+ch-deutsch-graubunden | 瑞士 > 瑞士德语区 > 格劳宾登 | Graubünden / Bündner Herrschaft
+ch-deutsch-schaffhausen | 瑞士 > 瑞士德语区 > 沙夫豪森 | Schaffhausen
+ch-deutsch-zurich | 瑞士 > 瑞士德语区 > 苏黎世 | Zürich
+ch-deutsch-thurgau | 瑞士 > 瑞士德语区 > 图尔高 | Thurgau
+ch-deutsch-aargau | 瑞士 > 瑞士德语区 > 阿尔高 | Aargau
+lu | 卢森堡 | Luxembourg
+hu | 匈牙利 | Magyarország
+hu-villany | 匈牙利 > 维拉尼 | Villány
+hu-szekszard | 匈牙利 > 塞克萨德 | Szekszárd
+hu-eger | 匈牙利 > 埃格尔 | Eger
+hu-sopron | 匈牙利 > 肖普朗 | Sopron
+hu-balatonboglar | 匈牙利 > 巴拉顿博格拉尔 | Balatonboglár
+hu-tolna | 匈牙利 > 托尔瑙 | Tolna
+hu-pecs | 匈牙利 > 佩奇 | Pécs
+hu-hajos | 匈牙利 > 豪约什-包姚 | Hajós–Baja
+hu-kunsag | 匈牙利 > 昆沙格 | Kunság
+hu-csongrad | 匈牙利 > 琼格拉德 | Csongrád
+hu-matra | 匈牙利 > 马特拉 | Mátra
+hu-bukk | 匈牙利 > 比克 | Bükk
+cz | 捷克 | Česko
+cz-morava | 捷克 > 摩拉维亚 | Morava
+cz-morava-pavlovice | 捷克 > 摩拉维亚 > 大帕夫洛维采 | Velkopavlovická
+cz-morava-slovacko | 捷克 > 摩拉维亚 > 斯洛伐茨科 | Slovácká
+cz-morava-znojmo | 捷克 > 摩拉维亚 > 兹诺伊莫 | Znojemská
+cz-morava-mikulov | 捷克 > 摩拉维亚 > 米库洛夫 | Mikulovská
+cz-cechy | 捷克 > 波希米亚 | Čechy
+sk | 斯洛伐克 | Slovensko
+sk-male-karpaty | 斯洛伐克 > 小喀尔巴阡 | Malokarpatská
+sk-juzne | 斯洛伐克 > 南斯洛伐克 | Južnoslovenská
+sk-nitra | 斯洛伐克 > 尼特拉 | Nitrianska
+sk-stred | 斯洛伐克 > 中斯洛伐克 | Stredoslovenská
+sk-vychod | 斯洛伐克 > 东斯洛伐克 | Východoslovenská
+ro | 罗马尼亚 | România
+ro-muntenia | 罗马尼亚 > 蒙特尼亚 | Muntenia
+ro-muntenia-dealumare | 罗马尼亚 > 蒙特尼亚 > 大丘 | Dealu Mare
+ro-muntenia-stefanesti | 罗马尼亚 > 蒙特尼亚 > 斯特凡内什蒂 | Ștefănești
+ro-oltenia | 罗马尼亚 > 奥尔特尼亚 | Oltenia
+ro-oltenia-dragasani | 罗马尼亚 > 奥尔特尼亚 > 德勒格沙尼 | Drăgășani
+ro-oltenia-samburesti | 罗马尼亚 > 奥尔特尼亚 > 桑布雷什蒂 | Sâmburești
+ro-oltenia-segarcea | 罗马尼亚 > 奥尔特尼亚 > 塞加尔恰 | Segarcea
+ro-oltenia-mehedinti | 罗马尼亚 > 奥尔特尼亚 > 梅赫丁茨 | Mehedinți
+ro-moldova | 罗马尼亚 > 罗马尼亚摩尔达维亚 | Moldova (RO)
+ro-moldova-nicoresti | 罗马尼亚 > 罗马尼亚摩尔达维亚 > 尼科雷什蒂 | Nicorești
+ro-moldova-vrancea | 罗马尼亚 > 罗马尼亚摩尔达维亚 > 弗朗恰 | Vrancea (Cotești, Odobești, Panciu)
+ro-moldova-iasi | 罗马尼亚 > 罗马尼亚摩尔达维亚 > 雅西 | Iași
+ro-dobrogea | 罗马尼亚 > 多布罗加 | Dobrogea
+ro-dobrogea-murfatlar | 罗马尼亚 > 多布罗加 > 穆尔法特拉尔 | Murfatlar
+ro-banat | 罗马尼亚 > 巴纳特 | Banat
+ro-banat-recas | 罗马尼亚 > 巴纳特 > 雷卡什 | Recaș
+ro-crisana | 罗马尼亚 > 克里沙纳 | Crișana și Maramureș
+ro-crisana-minis | 罗马尼亚 > 克里沙纳 > 米尼什 | Miniș
+ro-transilvania | 罗马尼亚 > 特兰西瓦尼亚 | Transilvania
+md | 摩尔多瓦 | Moldova
+md-codru | 摩尔多瓦 > 科德鲁 | Codru
+md-stefan | 摩尔多瓦 > 斯特凡大公 | Ștefan Vodă
+md-stefan-purcari | 摩尔多瓦 > 斯特凡大公 > 普卡里 | Purcari
+md-valul | 摩尔多瓦 > 图拉真墙 | Valul lui Traian
+bg | 保加利亚 | България
+bg-danube | 保加利亚 > 多瑙河平原 | Дунавска равнина
+bg-danube-suhindol | 保加利亚 > 多瑙河平原 > 苏欣多尔 | Сухиндол / Suhindol
+bg-black-sea | 保加利亚 > 黑海沿岸 | Черноморски район
+bg-rose | 保加利亚 > 玫瑰谷 | Розова долина
+bg-thrace | 保加利亚 > 色雷斯低地 | Тракийска низина
+bg-thrace-asenovgrad | 保加利亚 > 色雷斯低地 > 阿塞诺夫格勒 | Асеновград / Asenovgrad
+bg-thrace-sakar | 保加利亚 > 色雷斯低地 > 萨卡尔 | Сакар / Sakar
+bg-thrace-sliven | 保加利亚 > 色雷斯低地 > 斯利文 | Сливен / Sliven
+bg-struma | 保加利亚 > 斯特鲁马河谷 | Долината на Струма
+bg-struma-melnik | 保加利亚 > 斯特鲁马河谷 > 梅尔尼克 | Мелник / Melnik
+gr | 希腊 | Ελλάδα
+gr-macedonia | 希腊 > 希腊马其顿 | Μακεδονία / Macedonia
+gr-macedonia-naoussa | 希腊 > 希腊马其顿 > 纳乌萨 | Νάουσα / Naoussa
+gr-macedonia-amyndeon | 希腊 > 希腊马其顿 > 阿敏德奥 | Αμύνταιο / Amyndeon
+gr-macedonia-goumenissa | 希腊 > 希腊马其顿 > 古迈尼萨 | Γουμένισσα / Goumenissa
+gr-macedonia-meliton | 希腊 > 希腊马其顿 > 梅利顿山坡 | Πλαγιές Μελίτωνα / Slopes of Meliton
+gr-macedonia-drama | 希腊 > 希腊马其顿 > 德拉马 | Δράμα / Drama
+gr-thrace | 希腊 > 希腊色雷斯 | Θράκη / Thrace
+gr-thessaly | 希腊 > 色萨利 | Θεσσαλία / Thessaly
+gr-thessaly-rapsani | 希腊 > 色萨利 > 拉普萨尼 | Ραψάνη / Rapsani
+gr-thessaly-messenikola | 希腊 > 色萨利 > 梅森尼科拉 | Μεσενικόλα / Messenikola
+gr-epirus | 希腊 > 伊庇鲁斯 | Ήπειρος / Epirus
+gr-central | 希腊 > 希腊中部 | Στερεά Ελλάδα / Central Greece
+gr-peloponnese | 希腊 > 伯罗奔尼撒 | Πελοπόννησος / Peloponnese
+gr-peloponnese-nemea | 希腊 > 伯罗奔尼撒 > 内梅亚 | Νεμέα / Nemea
+gr-peloponnese-mavrodaphne | 希腊 > 伯罗奔尼撒 > 帕特雷黑月桂 | Μαυροδάφνη Πατρών / Mavrodaphne of Patras
+gr-ionian | 希腊 > 爱奥尼亚群岛 | Ιόνια Νησιά / Ionian Islands
+gr-crete | 希腊 > 克里特 | Κρήτη / Crete
+gr-crete-peza | 希腊 > 克里特 > 佩扎 | Πεζά / Peza
+gr-crete-archanes | 希腊 > 克里特 > 阿哈尼斯 | Αρχάνες / Archanes
+gr-crete-dafnes | 希腊 > 克里特 > 达夫内斯 | Δαφνές / Dafnes
+gr-crete-sitia | 希腊 > 克里特 > 锡蒂亚 | Σητεία / Sitia
+gr-crete-candia | 希腊 > 克里特 > 坎迪亚 | Χάνδακας / Handakas-Candia
+gr-aegean | 希腊 > 爱琴海诸岛 | Νησιά Αιγαίου / Aegean Islands
+gr-aegean-paros | 希腊 > 爱琴海诸岛 > 帕罗斯 | Πάρος / Paros
+gr-aegean-rhodes | 希腊 > 爱琴海诸岛 > 罗得岛 | Ρόδος / Rhodes
+gr-aegean-lemnos | 希腊 > 爱琴海诸岛 > 利姆诺斯 | Λήμνος / Lemnos
+gr-aegean-santorini | 希腊 > 爱琴海诸岛 > 圣托里尼 | Σαντορίνη / Santorini
+cy | 塞浦路斯 | Κύπρος
+cy-commandaria | 塞浦路斯 > 卡曼达蕾雅 | Κουμανδαρία / Commandaria
+cy-krasochoria | 塞浦路斯 > 利马索尔酒村 | Κρασοχώρια Λεμεσού / Krasochoria Lemesou
+cy-pitsilia | 塞浦路斯 > 皮齐利亚 | Πιτσιλιά / Pitsilia
+cy-vouni | 塞浦路斯 > 沃尼帕纳亚 | Βουνί Παναγιάς–Αμπελίτης / Vouni Panayia–Ampelitis
+cy-laona | 塞浦路斯 > 拉奥纳-阿卡马斯 | Λαόνα Ακάμα / Laona Akamas
+mk | 北马其顿 | Северна Македонија
+mk-povardarie | 北马其顿 > 瓦尔达尔河谷 | Повардарие / Povardarie
+mk-povardarie-tikves | 北马其顿 > 瓦尔达尔河谷 > 蒂克韦什 | Тиквеш / Tikveš
+mk-povardarie-skopje | 北马其顿 > 瓦尔达尔河谷 > 斯科普里 | Скопје / Skopje
+mk-povardarie-gevgelija | 北马其顿 > 瓦尔达尔河谷 > 盖夫盖利亚 | Гевгелија–Валандово
+mk-pelagonija | 北马其顿 > 佩拉戈尼亚-波洛格 | Пелагонија–Полог
+mk-pcinja | 北马其顿 > 普契尼亚-奥索戈沃 | Пчиња–Осогово
+rs | 塞尔维亚 | Србија
+rs-tri-morave | 塞尔维亚 > 三摩拉瓦 | Три Мораве / Tri Morave
+rs-tri-morave-zupa | 塞尔维亚 > 三摩拉瓦 > 茹帕 | Жупа / Župa
+rs-toplica | 塞尔维亚 > 托普利察 | Топлица / Toplica
+rs-sumadija | 塞尔维亚 > 舒马迪亚 | Шумадија / Šumadija
+rs-negotin | 塞尔维亚 > 内戈廷 | Неготинска Крајина / Negotin
+rs-srem | 塞尔维亚 > 弗鲁什卡山 | Фрушка гора / Srem
+me | 黑山 | Crna Gora
+me-skadar | 黑山 > 斯库台湖盆地 | Skadarski basen
+me-skadar-crmnica | 黑山 > 斯库台湖盆地 > 茨尔姆尼察 | Crmnica
+me-skadar-podgorica | 黑山 > 斯库台湖盆地 > 波德戈里察 | Podgorica / Ćemovsko polje
+me-primorje | 黑山 > 黑山沿海 | Crnogorsko primorje
+ba | 波黑 | Bosna i Hercegovina
+ba-mostar | 波黑 > 莫斯塔尔 | Mostar
+ba-trebinje | 波黑 > 特雷比涅 | Trebinje
+al | 阿尔巴尼亚 | Shqipëria
+al-lezhe | 阿尔巴尼亚 > 扎德里马 | Zadrima / Lezhë–Shkodër
+al-tirana | 阿尔巴尼亚 > 地拉那-都拉斯 | Tiranë–Durrës
+al-berat | 阿尔巴尼亚 > 培拉特 | Berat
+hr | 克罗地亚 | Hrvatska
+hr-dalmatia | 克罗地亚 > 达尔马提亚 | Dalmacija
+hr-dalmatia-peljesac | 克罗地亚 > 达尔马提亚 > 佩列沙茨半岛 | Pelješac
+hr-dalmatia-peljesac-dingac | 克罗地亚 > 达尔马提亚 > 佩列沙茨半岛 > 丁加奇 | Dingač
+hr-dalmatia-peljesac-postup | 克罗地亚 > 达尔马提亚 > 佩列沙茨半岛 > 波斯图普 | Postup
+hr-dalmatia-hvar | 克罗地亚 > 达尔马提亚 > 赫瓦尔岛 | Hvar
+hr-dalmatia-brac | 克罗地亚 > 达尔马提亚 > 布拉奇岛 | Brač
+hr-dalmatia-vis | 克罗地亚 > 达尔马提亚 > 维斯岛 | Vis
+hr-dalmatia-primosten | 克罗地亚 > 达尔马提亚 > 普里莫什滕 | Primošten / Šibenik
+hr-istria | 克罗地亚 > 伊斯特拉 | Istra
+hr-plesivica | 克罗地亚 > 普列希维察 | Plešivica
+hr-zagorje | 克罗地亚 > 扎戈列-梅吉穆列 | Zagorje–Međimurje
+hr-slavonia | 克罗地亚 > 斯拉沃尼亚 | Slavonija
+hr-podunavlje | 克罗地亚 > 克罗地亚多瑙河畔 | Hrvatsko Podunavlje
+si | 斯洛文尼亚 | Slovenija
+si-primorska | 斯洛文尼亚 > 滨海地区 | Primorska
+si-primorska-brda | 斯洛文尼亚 > 滨海地区 > 布尔达 | Goriška Brda
+si-primorska-vipava | 斯洛文尼亚 > 滨海地区 > 维帕瓦谷 | Vipavska dolina
+si-primorska-kras | 斯洛文尼亚 > 滨海地区 > 喀斯特 | Kras
+si-primorska-istra | 斯洛文尼亚 > 滨海地区 > 斯洛文尼亚伊斯特拉 | Slovenska Istra
+si-posavje | 斯洛文尼亚 > 萨瓦河下游 | Posavje
+si-posavje-dolenjska | 斯洛文尼亚 > 萨瓦河下游 > 多莱尼斯卡 | Dolenjska
+si-posavje-bela | 斯洛文尼亚 > 萨瓦河下游 > 白卡尼奥拉 | Bela krajina
+si-posavje-bizeljsko | 斯洛文尼亚 > 萨瓦河下游 > 比泽利斯科 | Bizeljsko–Sremič
+si-podravje | 斯洛文尼亚 > 德拉瓦河流域 | Podravje
+ua | 乌克兰 | Україна
+ua-odesa | 乌克兰 > 敖德萨-比萨拉比亚 | Одещина / Бессарабія
+ua-odesa-shabo | 乌克兰 > 敖德萨-比萨拉比亚 > 沙博 | Шабо / Shabo
+ua-mykolaiv | 乌克兰 > 尼古拉耶夫-赫尔松 | Миколаївщина / Херсонщина
+ua-zakarpattia | 乌克兰 > 外喀尔巴阡 | Закарпаття
+ua-crimea | 乌克兰 > 克里米亚 | Крим / Crimea
+ru | 俄罗斯 | Россия
+ru-kuban | 俄罗斯 > 库班 | Кубань / Kuban
+ru-don | 俄罗斯 > 顿河谷 | Долина Дона / Don Valley
+ru-dagestan | 俄罗斯 > 达吉斯坦 | Дагестан
+ge | 格鲁吉亚 | საქართველო
+ge-kakheti | 格鲁吉亚 > 卡赫季 | კახეთი / Kakheti
+ge-kakheti-kindzmarauli | 格鲁吉亚 > 卡赫季 > 金兹玛拉乌里 | ქინძმარაული / Kindzmarauli
+ge-kakheti-kvareli | 格鲁吉亚 > 卡赫季 > 克瓦列利 | ყვარელი / Kvareli
+ge-kakheti-mukuzani | 格鲁吉亚 > 卡赫季 > 穆库扎尼 | მუკუზანი / Mukuzani
+ge-kakheti-akhasheni | 格鲁吉亚 > 卡赫季 > 阿哈申尼 | ახაშენი / Akhasheni
+ge-kakheti-napareuli | 格鲁吉亚 > 卡赫季 > 纳帕列乌里 | ნაფარეული / Napareuli
+ge-kakheti-teliani | 格鲁吉亚 > 卡赫季 > 捷利阿尼 | თელიანი / Teliani
+ge-kakheti-khashmi | 格鲁吉亚 > 卡赫季 > 哈什米 | ხაშმი / Khashmi
+ge-kartli | 格鲁吉亚 > 卡特利 | ქართლი / Kartli
+ge-kartli-bolnisi | 格鲁吉亚 > 卡特利 > 博尔尼西 | ბოლნისი / Bolnisi
+ge-imereti | 格鲁吉亚 > 伊梅列季 | იმერეთი / Imereti
+ge-racha | 格鲁吉亚 > 拉恰-列其呼米 | რაჭა-ლეჩხუმი / Racha-Lechkhumi
+ge-racha-khvanchkara | 格鲁吉亚 > 拉恰-列其呼米 > 赫万奇卡拉 | ხვანჭკარა / Khvanchkara
+ge-racha-usakhelauri | 格鲁吉亚 > 拉恰-列其呼米 > 乌萨赫洛乌里 | უსახელაური / Usakhelauri
+ge-samegrelo | 格鲁吉亚 > 萨梅格列罗 | სამეგრელო / Samegrelo (Salkhino Ojaleshi)
+am | 亚美尼亚 | Հայաստան
+am-vayots | 亚美尼亚 > 瓦约茨佐尔 | Վայոց Ձոր / Vayots Dzor
+am-ararat | 亚美尼亚 > 亚拉腊谷地 | Արարատ–Արմավիր / Ararat–Armavir
+am-aragatsotn | 亚美尼亚 > 阿拉加措特恩 | Արագածոտն / Aragatsotn
+az | 阿塞拜疆 | Azərbaycan
+az-shirvan | 阿塞拜疆 > 希尔万 | Şirvan / Şamaxı
+az-ganja | 阿塞拜疆 > 占贾-加扎赫 | Gəncə–Qazax
+tr | 土耳其 | Türkiye
+tr-marmara | 土耳其 > 马尔马拉-色雷斯 | Marmara–Trakya
+tr-marmara-sarkoy | 土耳其 > 马尔马拉-色雷斯 > 沙尔柯伊 | Şarköy
+tr-marmara-kirklareli | 土耳其 > 马尔马拉-色雷斯 > 克尔克拉雷利 | Kırklareli
+tr-marmara-bozcaada | 土耳其 > 马尔马拉-色雷斯 > 博兹贾岛 | Bozcaada
+tr-aegean | 土耳其 > 爱琴海沿岸 | Ege
+tr-aegean-urla | 土耳其 > 爱琴海沿岸 > 乌尔拉 | Urla
+tr-aegean-cal | 土耳其 > 爱琴海沿岸 > 恰尔-居内 | Çal–Güney (Denizli)
+tr-anatolia | 土耳其 > 中安纳托利亚 | İç Anadolu
+tr-anatolia-kalecik | 土耳其 > 中安纳托利亚 > 卡莱吉克 | Kalecik
+tr-anatolia-kapadokya | 土耳其 > 中安纳托利亚 > 卡帕多西亚 | Kapadokya
+tr-east | 土耳其 > 埃拉泽 | Elazığ
+tr-southeast | 土耳其 > 迪亚巴克尔 | Diyarbakır
+tr-mediterranean | 土耳其 > 埃尔马勒 | Elmalı
+mt | 马耳他 | Malta
+gb | 英国 | United Kingdom
+gb-kent | 英国 > 肯特 | Kent
+gb-sussex | 英国 > 萨塞克斯 | Sussex
+gb-essex | 英国 > 埃塞克斯 | Essex (Crouch Valley)
+us | 美国 | United States
+us-ca | 美国 > 加利福尼亚 | California
+us-or | 美国 > 俄勒冈 | Oregon
+us-wa | 美国 > 华盛顿州 | Washington
+us-ny | 美国 > 纽约州 | New York
+us-va | 美国 > 弗吉尼亚 | Virginia
+us-tx | 美国 > 得克萨斯 | Texas
+us-id | 美国 > 爱达荷 | Idaho
+us-az | 美国 > 亚利桑那 | Arizona
+us-co | 美国 > 科罗拉多 | Colorado
+us-mi | 美国 > 密歇根 | Michigan
+us-mo | 美国 > 密苏里 | Missouri
+us-northcoast | 美国 > 加利福尼亚 > 北海岸 | North Coast
+us-napa | 美国 > 加利福尼亚 > 纳帕谷 | Napa Valley
+us-sonoma | 美国 > 加利福尼亚 > 索诺玛县 | Sonoma County
+us-mendocino | 美国 > 加利福尼亚 > 门多西诺 | Mendocino
+us-lake | 美国 > 加利福尼亚 > 莱克县 | Lake County
+us-centralcoast | 美国 > 加利福尼亚 > 中央海岸 | Central Coast
+us-monterey | 美国 > 加利福尼亚 > 蒙特雷 | Monterey
+us-santacruz | 美国 > 加利福尼亚 > 圣克鲁斯山 | Santa Cruz Mountains
+us-livermore | 美国 > 加利福尼亚 > 利弗莫尔谷 | Livermore Valley
+us-contracosta | 美国 > 加利福尼亚 > 康特拉科斯塔 | Contra Costa
+us-paso | 美国 > 加利福尼亚 > 帕索罗布尔斯 | Paso Robles
+us-slo | 美国 > 加利福尼亚 > 圣路易斯-奥比斯波海岸 | San Luis Obispo Coast
+us-santabarbara | 美国 > 加利福尼亚 > 圣巴巴拉县 | Santa Barbara County
+us-lodi | 美国 > 加利福尼亚 > 洛代 | Lodi
+us-centralvalley | 美国 > 加利福尼亚 > 加州中央谷地 | Central Valley
+us-sierra | 美国 > 加利福尼亚 > 谢拉山麓 | Sierra Foothills
+us-southcoast | 美国 > 加利福尼亚 > 南海岸 | South Coast
+us-napa-carneros | 美国 > 加利福尼亚 > 纳帕谷 > 卡内罗斯 | Los Carneros
+us-napa-coombsville | 美国 > 加利福尼亚 > 纳帕谷 > 库姆斯维尔 | Coombsville
+us-napa-wildhorse | 美国 > 加利福尼亚 > 纳帕谷 > 野马谷 | Wild Horse Valley
+us-napa-oakknoll | 美国 > 加利福尼亚 > 纳帕谷 > 橡树丘 | Oak Knoll District
+us-napa-veeder | 美国 > 加利福尼亚 > 纳帕谷 > 维德山 | Mount Veeder
+us-napa-yountville | 美国 > 加利福尼亚 > 纳帕谷 > 扬特维尔 | Yountville
+us-napa-stagsleap | 美国 > 加利福尼亚 > 纳帕谷 > 鹿跃区 | Stags Leap District
+us-napa-oakville | 美国 > 加利福尼亚 > 纳帕谷 > 奥克维尔 | Oakville
+us-napa-rutherford | 美国 > 加利福尼亚 > 纳帕谷 > 卢瑟福 | Rutherford
+us-napa-atlas | 美国 > 加利福尼亚 > 纳帕谷 > 阿特拉斯峰 | Atlas Peak
+us-napa-sthelena | 美国 > 加利福尼亚 > 纳帕谷 > 圣海伦娜 | St. Helena
+us-napa-springmtn | 美国 > 加利福尼亚 > 纳帕谷 > 春山 | Spring Mountain District
+us-napa-crystal | 美国 > 加利福尼亚 > 纳帕谷 > 水晶泉 | Crystal Springs of Napa Valley
+us-napa-howell | 美国 > 加利福尼亚 > 纳帕谷 > 豪厄尔山 | Howell Mountain
+us-napa-diamond | 美国 > 加利福尼亚 > 纳帕谷 > 钻石山 | Diamond Mountain District
+us-napa-calistoga | 美国 > 加利福尼亚 > 纳帕谷 > 卡利斯托加 | Calistoga
+us-napa-chiles | 美国 > 加利福尼亚 > 纳帕谷 > 奇利斯谷 | Chiles Valley District
+us-sonoma-russian | 美国 > 加利福尼亚 > 索诺玛县 > 俄罗斯河谷 | Russian River Valley
+us-sonoma-green | 美国 > 加利福尼亚 > 索诺玛县 > 绿谷 | Green Valley of Russian River Valley
+us-sonoma-drycreek | 美国 > 加利福尼亚 > 索诺玛县 > 干溪谷 | Dry Creek Valley
+us-sonoma-alexander | 美国 > 加利福尼亚 > 索诺玛县 > 亚历山大谷 | Alexander Valley
+us-sonoma-knights | 美国 > 加利福尼亚 > 索诺玛县 > 骑士谷 | Knights Valley
+us-sonoma-coast | 美国 > 加利福尼亚 > 索诺玛县 > 索诺玛海岸 | Sonoma Coast
+us-sonoma-west | 美国 > 加利福尼亚 > 索诺玛县 > 西索诺玛海岸 | West Sonoma Coast
+us-sonoma-fortross | 美国 > 加利福尼亚 > 索诺玛县 > 罗斯堡-西景 | Fort Ross-Seaview
+us-sonoma-petaluma | 美国 > 加利福尼亚 > 索诺玛县 > 佩塔卢马风口 | Petaluma Gap
+us-sonoma-valley | 美国 > 加利福尼亚 > 索诺玛县 > 索诺玛谷 | Sonoma Valley
+us-sonoma-mountain | 美国 > 加利福尼亚 > 索诺玛县 > 索诺玛山 | Sonoma Mountain
+us-sonoma-moon | 美国 > 加利福尼亚 > 索诺玛县 > 月亮山 | Moon Mountain District
+us-sonoma-rockpile | 美国 > 加利福尼亚 > 索诺玛县 > 罗克派尔 | Rockpile
+us-sonoma-bennett | 美国 > 加利福尼亚 > 索诺玛县 > 贝内特谷 | Bennett Valley
+us-mendocino-anderson | 美国 > 加利福尼亚 > 门多西诺 > 安德森谷 | Anderson Valley
+us-lake-redhills | 美国 > 加利福尼亚 > 莱克县 > 红山湖县 | Red Hills Lake County
+us-monterey-slh | 美国 > 加利福尼亚 > 蒙特雷 > 圣卢西亚高地 | Santa Lucia Highlands
+us-centralcoast-harlan | 美国 > 加利福尼亚 > 中央海岸 > 哈兰山 | Mount Harlan
+us-paso-adelaida | 美国 > 加利福尼亚 > 帕索罗布尔斯 > 阿德莱达 | Adelaida District
+us-paso-willow | 美国 > 加利福尼亚 > 帕索罗布尔斯 > 柳溪 | Paso Robles Willow Creek District
+us-paso-templeton | 美国 > 加利福尼亚 > 帕索罗布尔斯 > 坦普尔顿风口 | Templeton Gap District
+us-slo-edna | 美国 > 加利福尼亚 > 圣路易斯-奥比斯波海岸 > 埃德娜谷 | Edna Valley
+us-sb-santamaria | 美国 > 加利福尼亚 > 圣巴巴拉县 > 圣玛丽亚谷 | Santa Maria Valley
+us-sb-santaynez | 美国 > 加利福尼亚 > 圣巴巴拉县 > 圣伊内斯谷 | Santa Ynez Valley
+us-sb-starita | 美国 > 加利福尼亚 > 圣巴巴拉县 > 圣丽塔山 | Sta. Rita Hills
+us-sb-ballard | 美国 > 加利福尼亚 > 圣巴巴拉县 > 巴拉德峡谷 | Ballard Canyon
+us-sb-happy | 美国 > 加利福尼亚 > 圣巴巴拉县 > 快乐峡谷 | Happy Canyon of Santa Barbara
+us-lodi-mokelumne | 美国 > 加利福尼亚 > 洛代 > 莫凯勒米河 | Mokelumne River
+us-sierra-shenandoah | 美国 > 加利福尼亚 > 谢拉山麓 > 加州谢南多厄谷 | California Shenandoah Valley
+us-sierra-eldorado | 美国 > 加利福尼亚 > 谢拉山麓 > 埃尔多拉多 | El Dorado
+us-southcoast-temecula | 美国 > 加利福尼亚 > 南海岸 > 特曼库拉谷 | Temecula Valley
+us-willamette | 美国 > 俄勒冈 > 威拉米特谷 | Willamette Valley
+us-or-umpqua | 美国 > 俄勒冈 > 安普夸谷 | Umpqua Valley
+us-or-rogue | 美国 > 俄勒冈 > 罗格谷 | Rogue Valley
+us-or-rocks | 美国 > 俄勒冈 > 密尔顿-弗里沃特岩石区 | The Rocks District of Milton-Freewater
+us-or-applegate | 美国 > 俄勒冈 > 罗格谷 > 阿普尔盖特谷 | Applegate Valley
+us-willamette-dundee | 美国 > 俄勒冈 > 威拉米特谷 > 邓迪山 | Dundee Hills
+us-willamette-yamhill | 美国 > 俄勒冈 > 威拉米特谷 > 扬希尔-卡尔顿 | Yamhill-Carlton
+us-willamette-eola | 美国 > 俄勒冈 > 威拉米特谷 > 伊奥拉-阿米蒂山 | Eola-Amity Hills
+us-willamette-chehalem | 美国 > 俄勒冈 > 威拉米特谷 > 切哈勒姆山 | Chehalem Mountains
+us-willamette-ribbon | 美国 > 俄勒冈 > 威拉米特谷 > 丝带岭 | Ribbon Ridge
+us-willamette-laurelwood | 美国 > 俄勒冈 > 威拉米特谷 > 月桂木 | Laurelwood District
+us-willamette-mcminnville | 美国 > 俄勒冈 > 威拉米特谷 > 麦克明维尔 | McMinnville
+us-willamette-vanduzer | 美国 > 俄勒冈 > 威拉米特谷 > 范杜泽走廊 | Van Duzer Corridor
+us-willamette-tualatin | 美国 > 俄勒冈 > 威拉米特谷 > 图拉丁山 | Tualatin Hills
+us-willamette-pisgah | 美国 > 俄勒冈 > 威拉米特谷 > 皮斯加山 | Mount Pisgah, Polk County, Oregon
+us-willamette-longtom | 美国 > 俄勒冈 > 威拉米特谷 > 下朗汤姆 | Lower Long Tom
+us-columbia | 美国 > 华盛顿州 > 哥伦比亚谷 | Columbia Valley
+us-wa-gorge | 美国 > 华盛顿州 > 哥伦比亚峡谷 | Columbia Gorge
+us-wa-wallawalla | 美国 > 华盛顿州 > 哥伦比亚谷 > 瓦拉瓦拉谷 | Walla Walla Valley
+us-wa-redmountain | 美国 > 华盛顿州 > 哥伦比亚谷 > 红山 | Red Mountain
+us-wa-yakima | 美国 > 华盛顿州 > 哥伦比亚谷 > 雅吉玛谷 | Yakima Valley
+us-wa-horseheaven | 美国 > 华盛顿州 > 哥伦比亚谷 > 马天堂山 | Horse Heaven Hills
+us-wa-wahluke | 美国 > 华盛顿州 > 哥伦比亚谷 > 瓦鲁克坡 | Wahluke Slope
+us-wa-rattlesnake | 美国 > 华盛顿州 > 哥伦比亚谷 > 响尾蛇山 | Rattlesnake Hills
+us-ny-fingerlakes | 美国 > 纽约州 > 手指湖 | Finger Lakes
+us-ny-longisland | 美国 > 纽约州 > 长岛 | Long Island
+us-ny-hudson | 美国 > 纽约州 > 哈德孙河谷 | Hudson River Region
+us-va-monticello | 美国 > 弗吉尼亚 > 蒙蒂塞洛 | Monticello
+us-va-middleburg | 美国 > 弗吉尼亚 > 米德尔堡 | Middleburg Virginia
+us-tx-highplains | 美国 > 得克萨斯 > 得州高原 | Texas High Plains
+us-tx-hillcountry | 美国 > 得克萨斯 > 得州丘陵地 | Texas Hill Country
+us-id-snake | 美国 > 爱达荷 > 斯内克河谷 | Snake River Valley
+us-mo-augusta | 美国 > 密苏里 > 奥古斯塔 | Augusta
+ca | 加拿大 | Canada
+ca-bc | 加拿大 > 不列颠哥伦比亚 | British Columbia
+ca-on | 加拿大 > 安大略 | Ontario
+ca-qc | 加拿大 > 魁北克 | Quebec
+ca-bc-okanagan | 加拿大 > 不列颠哥伦比亚 > 奥肯那根谷 | Okanagan Valley
+ca-bc-similkameen | 加拿大 > 不列颠哥伦比亚 > 西密卡米恩谷 | Similkameen Valley
+ca-bc-vancouver | 加拿大 > 不列颠哥伦比亚 > 温哥华岛 | Vancouver Island
+ca-bc-goldenmile | 加拿大 > 不列颠哥伦比亚 > 奥肯那根谷 > 金色一英里坡 | Golden Mile Bench
+ca-bc-naramata | 加拿大 > 不列颠哥伦比亚 > 奥肯那根谷 > 纳拉马塔坡 | Naramata Bench
+ca-on-niagara | 加拿大 > 安大略 > 尼亚加拉半岛 | Niagara Peninsula
+ca-on-pec | 加拿大 > 安大略 > 爱德华王子县 | Prince Edward County
+ca-on-erie | 加拿大 > 安大略 > 伊利湖北岸 | Lake Erie North Shore
+mx | 墨西哥 | Mexico
+mx-bc | 墨西哥 > 下加利福尼亚 | Baja California
+mx-coahuila | 墨西哥 > 科阿韦拉 | Coahuila
+mx-queretaro | 墨西哥 > 克雷塔罗 | Querétaro
+mx-chihuahua | 墨西哥 > 奇瓦瓦 | Chihuahua
+mx-bc-guadalupe | 墨西哥 > 下加利福尼亚 > 瓜达卢佩谷 | Valle de Guadalupe
+mx-bc-santotomas | 墨西哥 > 下加利福尼亚 > 圣托马斯谷 | Valle de Santo Tomás
+mx-coahuila-parras | 墨西哥 > 科阿韦拉 > 帕拉斯谷 | Valle de Parras
+cl | 智利 | Chile
+cl-costa | 智利 > 海岸带 | Costa
+cl-entre | 智利 > 两山之间 | Entre Cordilleras
+cl-andes | 智利 > 安第斯带 | Andes
+cl-atacama | 智利 > 阿塔卡马 | Atacama
+cl-coquimbo | 智利 > 科金博 | Coquimbo
+cl-aconcagua-r | 智利 > 阿空加瓜大区 | Aconcagua
+cl-central | 智利 > 中央山谷 | Valle Central
+cl-sur | 智利 > 南部大区 | Sur
+cl-austral | 智利 > 最南大区 | Austral
+cl-huasco | 智利 > 阿塔卡马 > 瓦斯科谷 | Valle del Huasco
+cl-elqui | 智利 > 科金博 > 艾尔基谷 | Valle del Elqui
+cl-limari | 智利 > 科金博 > 利马里谷 | Valle del Limarí
+cl-choapa | 智利 > 科金博 > 乔阿帕谷 | Valle del Choapa
+cl-aconcagua | 智利 > 阿空加瓜大区 > 阿空加瓜谷 | Valle del Aconcagua
+cl-casablanca | 智利 > 阿空加瓜大区 > 卡萨布兰卡谷 | Valle de Casablanca
+cl-sanantonio | 智利 > 阿空加瓜大区 > 圣安东尼奥谷 | Valle de San Antonio
+cl-leyda | 智利 > 阿空加瓜大区 > 圣安东尼奥谷 > 莱达谷 | Valle de Leyda
+cl-maipo | 智利 > 中央山谷 > 迈坡谷 | Valle del Maipo
+cl-rapel | 智利 > 中央山谷 > 拉佩尔谷 | Valle del Rapel
+cl-cachapoal | 智利 > 中央山谷 > 卡恰波阿尔谷 | Valle del Cachapoal
+cl-colchagua | 智利 > 中央山谷 > 科尔查瓜谷 | Valle de Colchagua
+cl-curico | 智利 > 中央山谷 > 库里科谷 | Valle de Curicó
+cl-maule | 智利 > 中央山谷 > 莫莱谷 | Valle del Maule
+cl-maipo-puentealto | 智利 > 中央山谷 > 迈坡谷 > 上普恩特 | Puente Alto
+cl-peumo | 智利 > 中央山谷 > 卡恰波阿尔谷 > 佩乌莫 | Peumo
+cl-apalta | 智利 > 中央山谷 > 科尔查瓜谷 > 阿帕塔 | Apalta
+cl-cauquenes | 智利 > 中央山谷 > 莫莱谷 > 考克内斯 | Cauquenes
+cl-itata | 智利 > 南部大区 > 伊塔塔谷 | Valle del Itata
+cl-biobio | 智利 > 南部大区 > 比奥比奥谷 | Valle del Biobío
+cl-malleco | 智利 > 南部大区 > 马耶科谷 | Valle del Malleco
+cl-osorno | 智利 > 最南大区 > 奥索尔诺谷 | Valle de Osorno
+ar | 阿根廷 | Argentina
+ar-mendoza | 阿根廷 > 门多萨 | Mendoza
+ar-sanjuan | 阿根廷 > 圣胡安 | San Juan
+ar-larioja | 阿根廷 > 拉里奥哈 | La Rioja
+ar-catamarca | 阿根廷 > 卡塔马卡 | Catamarca
+ar-tucuman | 阿根廷 > 图库曼 | Tucumán
+ar-salta | 阿根廷 > 萨尔塔 | Salta
+ar-jujuy | 阿根廷 > 胡胡伊 | Jujuy
+ar-patagonia | 阿根廷 > 巴塔哥尼亚 | Patagonia
+ar-buenosaires | 阿根廷 > 布宜诺斯艾利斯省 | Buenos Aires
+ar-lujan | 阿根廷 > 门多萨 > 卢汉德库约 | Luján de Cuyo
+ar-maipu | 阿根廷 > 门多萨 > 迈普 | Maipú
+ar-uco | 阿根廷 > 门多萨 > 优克谷 | Valle de Uco
+ar-este | 阿根廷 > 门多萨 > 门多萨东部 | Este Mendocino
+ar-sanrafael | 阿根廷 > 门多萨 > 圣拉斐尔 | San Rafael
+ar-lujan-agrelo | 阿根廷 > 门多萨 > 卢汉德库约 > 阿格雷洛 | Agrelo
+ar-lujan-perdriel | 阿根廷 > 门多萨 > 卢汉德库约 > 佩德里埃尔 | Perdriel
+ar-lujan-vistalba | 阿根廷 > 门多萨 > 卢汉德库约 > 维斯塔巴 | Vistalba
+ar-lujan-compuertas | 阿根廷 > 门多萨 > 卢汉德库约 > 拉斯孔普埃尔塔斯 | Las Compuertas
+ar-maipu-lunlunta | 阿根廷 > 门多萨 > 迈普 > 伦伦塔 | Lunlunta
+ar-maipu-barrancas | 阿根廷 > 门多萨 > 迈普 > 巴兰卡斯 | Las Barrancas
+ar-uco-tupungato | 阿根廷 > 门多萨 > 优克谷 > 图蓬加托 | Tupungato
+ar-uco-gualtallary | 阿根廷 > 门多萨 > 优克谷 > 瓜塔雅里 | Gualtallary
+ar-uco-sanpablo | 阿根廷 > 门多萨 > 优克谷 > 圣巴勃罗 | San Pablo
+ar-uco-chacayes | 阿根廷 > 门多萨 > 优克谷 > 洛斯查卡耶斯 | Los Chacayes
+ar-uco-vistaflores | 阿根廷 > 门多萨 > 优克谷 > 维斯塔弗洛雷斯 | Vista Flores
+ar-uco-laconsulta | 阿根廷 > 门多萨 > 优克谷 > 拉孔苏尔塔 | La Consulta
+ar-uco-altamira | 阿根廷 > 门多萨 > 优克谷 > 阿尔塔米拉 | Paraje Altamira
+ar-uco-cepillo | 阿根廷 > 门多萨 > 优克谷 > 埃尔塞皮约 | Pampa El Cepillo
+ar-sanjuan-tulum | 阿根廷 > 圣胡安 > 图卢姆谷 | Valle del Tulum
+ar-sanjuan-pedernal | 阿根廷 > 圣胡安 > 佩德纳尔谷 | Valle del Pedernal
+ar-sanjuan-calingasta | 阿根廷 > 圣胡安 > 卡林加斯塔 | Valle de Calingasta
+ar-salta-cafayate | 阿根廷 > 萨尔塔 > 卡法亚特 | Cafayate
+ar-salta-cachi | 阿根廷 > 萨尔塔 > 卡奇-莫利诺斯 | Cachi–Molinos
+ar-larioja-famatina | 阿根廷 > 拉里奥哈 > 法玛蒂纳谷 | Valle de Famatina
+ar-neuquen | 阿根廷 > 巴塔哥尼亚 > 内乌肯 | Neuquén
+ar-rionegro | 阿根廷 > 巴塔哥尼亚 > 里奥内格罗 | Río Negro
+ar-lapampa | 阿根廷 > 巴塔哥尼亚 > 拉潘帕 | La Pampa
+ar-chubut | 阿根廷 > 巴塔哥尼亚 > 丘布特 | Chubut
+ar-neuquen-chanar | 阿根廷 > 巴塔哥尼亚 > 内乌肯 > 圣帕特里西奥德尔查尼亚尔 | San Patricio del Chañar
+ar-rionegro-altovalle | 阿根廷 > 巴塔哥尼亚 > 里奥内格罗 > 里奥内格罗上谷 | Alto Valle del Río Negro
+ar-ba-medanos | 阿根廷 > 布宜诺斯艾利斯省 > 梅达诺斯 | Médanos
+uy | 乌拉圭 | Uruguay
+uy-canelones | 乌拉圭 > 卡内洛内斯 | Canelones
+uy-montevideo | 乌拉圭 > 蒙得维的亚 | Montevideo
+uy-maldonado | 乌拉圭 > 马尔多纳多 | Maldonado
+uy-colonia | 乌拉圭 > 科洛尼亚 | Colonia
+uy-sanjose | 乌拉圭 > 圣何塞 | San José
+uy-rivera | 乌拉圭 > 里韦拉 | Rivera
+br | 巴西 | Brazil
+br-rs | 巴西 > 南里奥格兰德 | Rio Grande do Sul
+br-sc | 巴西 > 圣卡塔琳娜高地 | Vinhos de Altitude de Santa Catarina
+br-saofrancisco | 巴西 > 圣弗朗西斯科河谷 | Vale do São Francisco
+br-suldeminas | 巴西 > 南米纳斯 | Vinhos de Inverno Sul de Minas
+br-serragaucha | 巴西 > 南里奥格兰德 > 高乔山谷 | Serra Gaúcha
+br-campanha | 巴西 > 南里奥格兰德 > 坎帕尼亚高乔 | Campanha Gaúcha
+br-vinhedos | 巴西 > 南里奥格兰德 > 高乔山谷 > 葡萄园谷 | Vale dos Vinhedos
+br-altosmontes | 巴西 > 南里奥格兰德 > 高乔山谷 > 高山谷 | Altos Montes
+pe | 秘鲁 | Peru
+pe-ica | 秘鲁 > 伊卡 | Ica
+bo | 玻利维亚 | Bolivia
+bo-tarija | 玻利维亚 > 塔里哈 | Tarija
+bo-cinti | 玻利维亚 > 辛蒂谷 | Valle de los Cintis
+bo-santacruz | 玻利维亚 > 圣克鲁斯谷地 | Valles de Santa Cruz
+au | 澳大利亚 | Australia
+au-southeastern | 澳大利亚 > 东南澳大利亚 | South Eastern Australia
+au-sa | 澳大利亚 > 南澳大利亚 | South Australia
+au-vic | 澳大利亚 > 维多利亚 | Victoria
+au-nsw | 澳大利亚 > 新南威尔士 | New South Wales
+au-wa | 澳大利亚 > 西澳大利亚 | Western Australia
+au-tas | 澳大利亚 > 塔斯马尼亚 | Tasmania
+au-qld | 澳大利亚 > 昆士兰 | Queensland
+au-barossa | 澳大利亚 > 南澳大利亚 > 巴罗萨谷 | Barossa Valley
+au-eden | 澳大利亚 > 南澳大利亚 > 伊顿谷 | Eden Valley
+au-mclaren | 澳大利亚 > 南澳大利亚 > 麦克拉伦谷 | McLaren Vale
+au-limestone | 澳大利亚 > 南澳大利亚 > 石灰岩海岸 | Limestone Coast
+au-coonawarra | 澳大利亚 > 南澳大利亚 > 库纳瓦拉 | Coonawarra
+au-clare | 澳大利亚 > 南澳大利亚 > 克莱尔谷 | Clare Valley
+au-adelaidehills | 澳大利亚 > 南澳大利亚 > 阿德莱德山 | Adelaide Hills
+au-adelaideplains | 澳大利亚 > 南澳大利亚 > 阿德莱德平原 | Adelaide Plains
+au-currency | 澳大利亚 > 南澳大利亚 > 金钱溪 | Currency Creek
+au-kangaroo | 澳大利亚 > 南澳大利亚 > 袋鼠岛 | Kangaroo Island
+au-langhorne | 澳大利亚 > 南澳大利亚 > 兰好乐溪 | Langhorne Creek
+au-benson | 澳大利亚 > 南澳大利亚 > 本逊山 | Mount Benson
+au-gambier | 澳大利亚 > 南澳大利亚 > 甘比尔山 | Mount Gambier
+au-padthaway | 澳大利亚 > 南澳大利亚 > 帕史维 | Padthaway
+au-riverland | 澳大利亚 > 南澳大利亚 > 河地 | Riverland
+au-robe | 澳大利亚 > 南澳大利亚 > 罗布 | Robe
+au-sfleurieu | 澳大利亚 > 南澳大利亚 > 南福雷里卢 | Southern Fleurieu
+au-sflinders | 澳大利亚 > 南澳大利亚 > 南福林德尔士山区 | Southern Flinders Ranges
+au-wrattonbully | 澳大利亚 > 南澳大利亚 > 拉顿布里 | Wrattonbully
+au-yarra | 澳大利亚 > 维多利亚 > 雅拉谷 | Yarra Valley
+au-mornington | 澳大利亚 > 维多利亚 > 莫宁顿半岛 | Mornington Peninsula
+au-geelong | 澳大利亚 > 维多利亚 > 吉朗 | Geelong
+au-macedon | 澳大利亚 > 维多利亚 > 马斯顿山区 | Macedon Ranges
+au-sunbury | 澳大利亚 > 维多利亚 > 山伯利 | Sunbury
+au-heathcote | 澳大利亚 > 维多利亚 > 西斯寇特 | Heathcote
+au-bendigo | 澳大利亚 > 维多利亚 > 班迪戈 | Bendigo
+au-goulburn | 澳大利亚 > 维多利亚 > 高宝谷 | Goulburn Valley
+au-grampians | 澳大利亚 > 维多利亚 > 格兰屏 | Grampians
+au-pyrenees | 澳大利亚 > 维多利亚 > 宝丽丝 | Pyrenees
+au-henty | 澳大利亚 > 维多利亚 > 亨地 | Henty
+au-rutherglen | 澳大利亚 > 维多利亚 > 路斯格兰 | Rutherglen
+au-king | 澳大利亚 > 维多利亚 > 国王谷 | King Valley
+au-beechworth | 澳大利亚 > 维多利亚 > 比曲尔斯 | Beechworth
+au-alpine | 澳大利亚 > 维多利亚 > 阿尔派谷 | Alpine Valleys
+au-glenrowan | 澳大利亚 > 维多利亚 > 格林罗旺 | Glenrowan
+au-gippsland | 澳大利亚 > 维多利亚 > 吉普史地 | Gippsland
+au-strathbogie | 澳大利亚 > 维多利亚 > 史庄伯吉山区 | Strathbogie Ranges
+au-uppergoulburn | 澳大利亚 > 维多利亚 > 上高宝 | Upper Goulburn
+au-murraydarling | 澳大利亚 > 维多利亚 > 墨累-达令 | Murray Darling
+au-swanhill | 澳大利亚 > 维多利亚 > 天鹅山 | Swan Hill
+au-nagambie | 澳大利亚 > 维多利亚 > 高宝谷 > 纳甘比湖 | Nagambie Lakes
+au-hunter | 澳大利亚 > 新南威尔士 > 猎人谷 | Hunter Valley
+au-mudgee | 澳大利亚 > 新南威尔士 > 满吉 | Mudgee
+au-orange | 澳大利亚 > 新南威尔士 > 奥兰治 | Orange
+au-cowra | 澳大利亚 > 新南威尔士 > 考兰 | Cowra
+au-canberra | 澳大利亚 > 新南威尔士 > 堪培拉区 | Canberra District
+au-hilltops | 澳大利亚 > 新南威尔士 > 希托扑斯 | Hilltops
+au-gundagai | 澳大利亚 > 新南威尔士 > 刚达盖 | Gundagai
+au-tumbarumba | 澳大利亚 > 新南威尔士 > 唐巴兰姆巴 | Tumbarumba
+au-riverina | 澳大利亚 > 新南威尔士 > 滨海沿岸 | Riverina
+au-hastings | 澳大利亚 > 新南威尔士 > 黑斯廷斯河 | Hastings River
+au-newengland | 澳大利亚 > 新南威尔士 > 澳洲新英格兰 | New England Australia
+au-perricoota | 澳大利亚 > 新南威尔士 > 佩里库特 | Perricoota
+au-shoalhaven | 澳大利亚 > 新南威尔士 > 肖海尔海岸 | Shoalhaven Coast
+au-shighlands | 澳大利亚 > 新南威尔士 > 南部高地 | Southern Highlands
+au-granitebelt | 澳大利亚 > 昆士兰 > 格兰纳特贝尔 | Granite Belt
+au-southburnett | 澳大利亚 > 昆士兰 > 南伯奈特 | South Burnett
+au-margaret | 澳大利亚 > 西澳大利亚 > 玛格丽特河 | Margaret River
+au-greatsouthern | 澳大利亚 > 西澳大利亚 > 大南区 | Great Southern
+au-swan | 澳大利亚 > 西澳大利亚 > 天鹅谷 | Swan District
+au-perthhills | 澳大利亚 > 西澳大利亚 > 珀斯山区 | Perth Hills
+au-peel | 澳大利亚 > 西澳大利亚 > 皮尔 | Peel
+au-geographe | 澳大利亚 > 西澳大利亚 > 吉奥格拉非 | Geographe
+au-blackwood | 澳大利亚 > 西澳大利亚 > 黑林谷 | Blackwood Valley
+au-manjimup | 澳大利亚 > 西澳大利亚 > 满吉姆 | Manjimup
+au-pemberton | 澳大利亚 > 西澳大利亚 > 潘伯顿 | Pemberton
+au-frankland | 澳大利亚 > 西澳大利亚 > 大南区 > 法兰克兰河 | Frankland River
+au-mountbarker | 澳大利亚 > 西澳大利亚 > 大南区 > 贝克山 | Mount Barker
+nz | 新西兰 | New Zealand
+nz-northland | 新西兰 > 北地 | Northland
+nz-auckland | 新西兰 > 奥克兰 | Auckland
+nz-waikato | 新西兰 > 怀卡托-丰盛湾 | Waikato / Bay of Plenty
+nz-gisborne | 新西兰 > 吉斯本 | Gisborne
+nz-hawkesbay | 新西兰 > 霍克斯湾 | Hawke's Bay
+nz-wairarapa | 新西兰 > 怀拉拉帕 | Wairarapa
+nz-nelson | 新西兰 > 尼尔森 | Nelson
+nz-marlborough | 新西兰 > 马尔堡 | Marlborough
+nz-northcanterbury | 新西兰 > 北坎特伯雷 | North Canterbury
+nz-waitaki | 新西兰 > 怀塔基谷 | Waitaki Valley
+nz-centralotago | 新西兰 > 中奥塔哥 | Central Otago
+nz-waiheke | 新西兰 > 奥克兰 > 激流岛 | Waiheke Island
+nz-hb-gimblett | 新西兰 > 霍克斯湾 > 吉布利特砾石区 | Gimblett Gravels
+nz-hb-bridgepa | 新西兰 > 霍克斯湾 > 布里奇帕三角区 | Bridge Pa Triangle
+nz-hb-temata | 新西兰 > 霍克斯湾 > 特玛塔 | Te Mata Special Character Zone
+nz-hb-central | 新西兰 > 霍克斯湾 > 中霍克斯湾 | Central Hawke's Bay
+nz-martinborough | 新西兰 > 怀拉拉帕 > 马丁堡 | Martinborough
+nz-wairau | 新西兰 > 马尔堡 > 怀劳谷 | Wairau Valley
+nz-southernvalleys | 新西兰 > 马尔堡 > 南部谷地 | Southern Valleys
+nz-awatere | 新西兰 > 马尔堡 > 阿沃特雷谷 | Awatere Valley
+nz-waipara | 新西兰 > 北坎特伯雷 > 怀帕拉谷 | Waipara Valley
+nz-co-gibbston | 新西兰 > 中奥塔哥 > 吉布斯顿 | Gibbston
+nz-co-bannockburn | 新西兰 > 中奥塔哥 > 班诺克本 | Bannockburn
+nz-co-cromwell | 新西兰 > 中奥塔哥 > 克伦威尔-皮萨 | Cromwell, Lowburn and Pisa
+nz-co-bendigo | 新西兰 > 中奥塔哥 > 本迪戈 | Bendigo
+nz-co-wanaka | 新西兰 > 中奥塔哥 > 瓦纳卡 | Wānaka
+nz-co-alexandra | 新西兰 > 中奥塔哥 > 亚历山德拉 | Alexandra
+za | 南非 | South Africa
+za-coastal | 南非 > 沿海区 | Coastal Region
+za-southcoast | 南非 > 开普南海岸 | Cape South Coast
+za-breede | 南非 > 布里厄河谷 | Breede River Valley
+za-olifants | 南非 > 奥勒芬兹河 | Olifants River
+za-cederberg | 南非 > 塞德堡 | Cederberg
+za-kleinkaroo | 南非 > 小卡鲁 | Klein Karoo
+za-northerncape | 南非 > 北开普 | Northern Cape
+za-westerncape | 南非 > 西开普 | Western Cape
+za-stellenbosch | 南非 > 沿海区 > 斯泰伦博斯 | Stellenbosch
+za-paarl | 南非 > 沿海区 > 帕尔 | Paarl
+za-franschhoek | 南非 > 沿海区 > 弗兰谷 | Franschhoek
+za-wellington | 南非 > 沿海区 > 威灵顿 | Wellington
+za-swartland | 南非 > 沿海区 > 黑地 | Swartland
+za-tulbagh | 南非 > 沿海区 > 图尔巴 | Tulbagh
+za-darling | 南非 > 沿海区 > 达令 | Darling
+za-capetown | 南非 > 沿海区 > 开普敦 | Cape Town
+za-st-simonsberg | 南非 > 沿海区 > 斯泰伦博斯 > 西蒙斯贝格-斯泰伦博斯 | Simonsberg-Stellenbosch
+za-st-banghoek | 南非 > 沿海区 > 斯泰伦博斯 > 班胡克 | Banghoek
+za-st-jonkershoek | 南非 > 沿海区 > 斯泰伦博斯 > 琼克斯胡克谷 | Jonkershoek Valley
+za-st-bottelary | 南非 > 沿海区 > 斯泰伦博斯 > 波特拉里 | Bottelary
+za-st-polkadraai | 南非 > 沿海区 > 斯泰伦博斯 > 波卡德拉山 | Polkadraai Hills
+za-pa-simonsberg | 南非 > 沿海区 > 帕尔 > 西蒙斯贝格-帕尔 | Simonsberg-Paarl
+za-ct-constantia | 南非 > 沿海区 > 开普敦 > 康斯坦提亚 | Constantia
+za-ct-durbanville | 南非 > 沿海区 > 开普敦 > 德班维尔 | Durbanville
+za-elgin | 南非 > 开普南海岸 > 埃尔金 | Elgin
+za-walkerbay | 南非 > 开普南海岸 > 沃克湾 | Walker Bay
+za-agulhas | 南非 > 开普南海岸 > 厄加勒斯角 | Cape Agulhas
+za-wb-heavalley | 南非 > 开普南海岸 > 沃克湾 > 天地谷 | Hemel-en-Aarde Valley
+za-wb-upper | 南非 > 开普南海岸 > 沃克湾 > 上天地谷 | Upper Hemel-en-Aarde Valley
+za-wb-ridge | 南非 > 开普南海岸 > 沃克湾 > 天地岭 | Hemel-en-Aarde Ridge
+za-wb-botriver | 南非 > 开普南海岸 > 沃克湾 > 波特河 | Bot River
+za-robertson | 南非 > 布里厄河谷 > 罗伯逊 | Robertson
+za-worcester | 南非 > 布里厄河谷 > 伍斯特 | Worcester
+za-calitzdorp | 南非 > 小卡鲁 > 卡利茨多普 | Calitzdorp
+cn | 中国 | China
+cn-helan | 中国 > 贺兰山东麓 | Helan Mountain East, Ningxia
+cn-xinjiang | 中国 > 新疆 | Xinjiang
+cn-gansu | 中国 > 河西走廊 | Hexi Corridor, Gansu
+cn-shanxi | 中国 > 山西 | Shanxi
+cn-shaanxi | 中国 > 陕西 | Shaanxi
+cn-wuhai | 中国 > 乌海 | Wuhai, Inner Mongolia
+cn-kubuqi | 中国 > 库布齐沙漠 | Kubuqi Desert, Ordos
+cn-hebei | 中国 > 河北 | Hebei
+cn-beijing | 中国 > 北京 | Beijing
+cn-tianjin | 中国 > 天津 | Tianjin
+cn-shandong | 中国 > 山东 | Shandong
+cn-dongbei | 中国 > 东北 | Northeast China
+cn-yunnan | 中国 > 云南 | Yunnan
+cn-sichuan | 中国 > 四川 | Sichuan
+cn-xizang | 中国 > 西藏 | Xizang
+cn-guangxi | 中国 > 罗城 | Luocheng, Guangxi
+cn-hunan | 中国 > 怀化 | Huaihua, Hunan
+cn-huanghe | 中国 > 黄河故道 | Old Yellow River Course
+cn-taiwan | 中国 > 中国台湾 | Taiwan, China
+cn-helan-shizuishan | 中国 > 贺兰山东麓 > 石嘴山 | Shizuishan
+cn-helan-jinshan | 中国 > 贺兰山东麓 > 贺兰金山 | Helan County (Jinshan)
+cn-helan-yinchuan | 中国 > 贺兰山东麓 > 银川西夏区 | Yinchuan (Xixia)
+cn-helan-yongning | 中国 > 贺兰山东麓 > 永宁 | Yongning (Yuquanying)
+cn-helan-qingtongxia | 中国 > 贺兰山东麓 > 青铜峡 | Qingtongxia
+cn-helan-hongsipu | 中国 > 贺兰山东麓 > 红寺堡 | Hongsipu
+cn-tianshan | 中国 > 新疆 > 天山北麓 | Northern Foothills of Tianshan
+cn-yanqi | 中国 > 新疆 > 焉耆盆地 | Yanqi Basin
+cn-heshuo | 中国 > 新疆 > 和硕 | Hoxud
+cn-tuha | 中国 > 新疆 > 吐哈盆地 | Turpan–Hami Basin
+cn-yili | 中国 > 新疆 > 伊犁河谷 | Ili Valley
+cn-wuwei | 中国 > 河西走廊 > 武威 | Wuwei
+cn-zhangye | 中国 > 河西走廊 > 张掖 | Zhangye
+cn-jiayuguan | 中国 > 河西走廊 > 嘉峪关 | Jiayuguan
+cn-taigu | 中国 > 山西 > 太谷 | Taigu
+cn-xiangning | 中国 > 山西 > 乡宁 | Xiangning
+cn-huailai | 中国 > 河北 > 怀来 | Huailai (Shacheng)
+cn-changli | 中国 > 河北 > 昌黎 | Changli
+cn-fangshan | 中国 > 北京 > 房山 | Fangshan
+cn-yanqing | 中国 > 北京 > 延庆 | Yanqing
+cn-yantai | 中国 > 山东 > 烟台 | Yantai
+cn-qingdao | 中国 > 山东 > 青岛 | Qingdao
+cn-penglai | 中国 > 山东 > 烟台 > 蓬莱 | Penglai
+cn-tonghua | 中国 > 东北 > 通化 | Tonghua, Jilin
+cn-jian | 中国 > 东北 > 集安 | Ji'an, Jilin
+cn-huanren | 中国 > 东北 > 桓仁 | Huanren, Liaoning
+cn-shangrila | 中国 > 云南 > 香格里拉 | Shangri-La (Deqin)
+cn-mile | 中国 > 云南 > 弥勒 | Mile
+cn-xiaojin | 中国 > 四川 > 小金 | Xiaojin
+cn-panxi | 中国 > 四川 > 攀西 | Panxi (Panzhihua)
+cn-yanjing | 中国 > 西藏 > 盐井 | Yanjing, Markam
+jp | 日本 | Japan
+jp-yamanashi | 日本 > 山梨 | Yamanashi
+jp-nagano | 日本 > 长野 | Nagano
+jp-hokkaido | 日本 > 北海道 | Hokkaido
+jp-yamagata | 日本 > 山形 | Yamagata
+jp-niigata | 日本 > 新潟 | Niigata
+jp-osaka | 日本 > 大阪 | Osaka
+jp-kikyogahara | 日本 > 长野 > 桔梗原 | Kikyogahara
+jp-chikuma | 日本 > 长野 > 千曲川谷 | Chikuma River Valley
+jp-yoichi | 日本 > 北海道 > 余市 | Yoichi
+jp-tokachi | 日本 > 北海道 > 十胜 | Tokachi
+in | 印度 | India
+in-nashik | 印度 > 纳西克 | Nashik
+in-karnataka | 印度 > 卡纳塔克 | Karnataka (Nandi Hills)
+th | 泰国 | Thailand
+th-khaoyai | 泰国 > 考艾 | Khao Yai
+th-huahin | 泰国 > 华欣 | Hua Hin
+vn | 越南 | Vietnam
+vn-ninhthuan | 越南 > 宁顺-大叻 | Ninh Thuan – Da Lat
+id | 印度尼西亚 | Indonesia
+id-bali | 印度尼西亚 > 巴厘岛 | Bali
+lb | 黎巴嫩 | Lebanon
+lb-bekaa | 黎巴嫩 > 贝卡谷地 | Bekaa Valley
+lb-batroun | 黎巴嫩 > 巴特伦 | Batroun
+lb-mountlebanon | 黎巴嫩 > 黎巴嫩山 | Mount Lebanon (Bhamdoun)
+lb-jezzine | 黎巴嫩 > 杰津 | Jezzine
+il | 以色列 | Israel
+il-galilee | 以色列 > 加利利 | Galilee
+il-golan | 以色列 > 戈兰高地 | Golan Heights
+il-judean | 以色列 > 犹地亚丘陵 | Judean Hills
+il-samson | 以色列 > 参孙 | Samson
+il-sharon | 以色列 > 沙龙平原-迦密山 | Sharon Plain – Mount Carmel
+il-negev | 以色列 > 内盖夫 | Negev
+jo | 约旦 | Jordan
+jo-mafraq | 约旦 > 马弗拉克 | Mafraq
+ma | 摩洛哥 | Morocco
+ma-meknes | 摩洛哥 > 梅克内斯-非斯 | Meknès–Fès
+ma-rabat | 摩洛哥 > 拉巴特-卡萨布兰卡 | Rabat–Casablanca
+ma-doukkala | 摩洛哥 > 杜卡拉 | Doukkala (El Jadida)
+ma-oriental | 摩洛哥 > 东部贝尔坎 | L'Oriental (Berkane)
+dz | 阿尔及利亚 | Algeria
+dz-mascara | 阿尔及利亚 > 马斯卡拉 | Coteaux de Mascara
+dz-tlemcen | 阿尔及利亚 > 特莱姆森 | Coteaux de Tlemcen
+dz-medea | 阿尔及利亚 > 梅代亚 | Médéa
+tn | 突尼斯 | Tunisia
+tn-mornag | 突尼斯 > 莫尔纳格 | Mornag
+tn-utique | 突尼斯 > 乌提卡坡 | Côteaux d'Utique
+eg | 埃及 | Egypt
+eg-delta | 埃及 > 尼罗河三角洲西 | Western Nile Delta (Gianaclis)
+et | 埃塞俄比亚 | Ethiopia
+et-ziway | 埃塞俄比亚 > 兹怀 | Ziway (Rift Valley)

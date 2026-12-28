@@ -1,0 +1,1926 @@
+[
+ {
+  "id": "w-penfolds-8",
+  "zh": "奔富 Bin 8",
+  "short": "奔富 Bin 8",
+  "aka": [
+   "奔富 8",
+   "奔富 Bin 8 设拉子赤霞珠",
+   "奔富 Bin 8 赤霞珠西拉"
+  ],
+  "name": "Penfolds Bin 8 Shiraz Cabernet",
+  "maker": "Penfolds",
+  "mz": "奔富",
+  "reg": "au-sa",
+  "cls": "",
+  "rk": [],
+  "tier": "常见",
+  "gr": [
+   "西拉",
+   "赤霞珠"
+  ],
+  "abv": "14.5",
+  "lev": [
+   3.5,
+   3,
+   3.5,
+   4
+  ],
+  "kw": [
+   "薄荷",
+   "桂皮",
+   "八角",
+   "蓝莓",
+   "黑可可"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "aus",
+  "screw": 1,
+  "vin": 2024,
+  "y0": 2017,
+  "y1": 2024,
+  "type": "shiraz",
+  "win": [
+   3,
+   13
+  ],
+  "winb": "酒庄",
+  "now": {
+   "p": 45,
+   "c": "AUD",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "奔富官网（澳大利亚）",
+   "u": "https://www.penfolds.com/en-au/bin-8-shiraz-cabernet-2024-8119221.html"
+  },
+  "text": {
+   "one": "西拉兑赤霞珠的奔富，喝着不重，带一股薄荷和五香粉的味道。",
+   "what": [
+    "Bin 系列里花钱不多的一款，2024 年份官网比 Bin 28 还少 5 澳元。西拉写在前头，赤霞珠跟着，各占多少酒庄没说。",
+    "苏宁上还写成“赤霞珠西拉”，顺序是反的。澳大利亚的酒标一般是谁多谁写前头，以瓶上那行英文为准。"
+   ],
+   "money": [
+    "官网单瓶 45 澳元，合 196 元人民币上下；6 瓶一箱 270 澳元，整箱不打折。",
+    "这是澳大利亚当地的价。国内买要加运费和税，贵一些正常，贵出一倍就再比比别家。"
+   ],
+   "now": [
+    "2024 年份酒庄写的是 2027 到 2037 年，现在开早了一点，香料味跑在果子前头。2030 到 2034 年那几年最顺。眼下就想喝，挑早两年的年份。"
+   ],
+   "get": "京东、苏宁都在卖，单瓶、双支、整箱随你挑。",
+   "nose": "薄荷、桂皮、八角混在一起，像揭开一罐五香粉，后头跟着蓝莓和黑可可。",
+   "mouth": "不轻不重，汁水多，酸很清爽。先有一点糖霜似的甜，再是黑李子。",
+   "end": "香料味留得久，夹一丝雪松木头味。",
+   "cmp": "比奔富 389 轻一截。389 是满满一口熟果子，它没那么浓，酸清爽些，涩也轻一点。",
+   "land": [
+    "葡萄收自南澳，酒庄没点名是哪几处。在橡木桶里养 10 个月，新桶只占 11%，剩下的都是用过的旧桶，所以薄荷和香料味在前，木头味很淡。"
+   ],
+   "food": [
+    [
+     "五香酱牛肉",
+     "八角桂皮碰上它的香料味，一个路子。"
+    ],
+    [
+     "可乐鸡翅",
+     "糖色带甜，跟酒里那点糖霜味接得上。"
+    ],
+    [
+     "煎小羊排",
+     "撒点干薄荷，正好呼应它的凉味。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-penfolds-28",
+     "只用西拉，更厚，官网贵 5 澳元"
+    ],
+    [
+     "w-penfolds-koonunga-hill",
+     "同样两种葡萄，19 澳元，现在就能开"
+    ],
+    [
+     "w-penfolds-389",
+     "赤霞珠领头，厚得多，120 澳元"
+    ],
+    [
+     "w-jacobs-creek",
+     "也是西拉加赤霞珠，更便宜"
+    ]
+   ],
+   "label": [
+    [
+     "Bin 8",
+     "编号，不代表第八名"
+    ],
+    [
+     "Shiraz Cabernet",
+     "西拉加赤霞珠，西拉写前头"
+    ],
+    [
+     "South Australia",
+     "南澳，只写到这一级，没写小产区"
+    ],
+    [
+     "Penfolds",
+     "奔富，1844 年在阿德莱德落脚的那家人的姓"
+    ]
+   ],
+   "story": [
+    "为什么叫 8，酒庄的说法挺实在：养它的旧橡木桶，先前装过 Bin 128、Bin 28 和 Bin 389。三个号码里都有个 8，就拿来当了名字。"
+   ],
+   "src": [
+    [
+     "奔富官网（2024 年份）",
+     "https://www.penfolds.com/en-au/bin-8-shiraz-cabernet-2024-8119221.html"
+    ],
+    [
+     "苏宁（在售的几种规格）",
+     "https://search.suning.com/澳大利亚红葡萄酒/"
+    ],
+    [
+     "维基百科：奔富",
+     "https://en.wikipedia.org/wiki/Penfolds"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "现价 45 澳元，6 瓶 270 澳元，2024 年份，14.5 度，螺旋盖；页面没写含税，按澳大利亚零售习惯当含税",
+    "https://www.penfolds.com/en-au/bin-8-shiraz-cabernet-2024-8119221.html"
+   ],
+   [
+    "大橡木桶 10 个月，11% 新法国桶，其余旧桶；适饮 2027 到 2037",
+    "https://www.penfolds.com/en-au/bin-8-shiraz-cabernet-2024-8119221.html"
+   ],
+   [
+    "薄荷、枸杞、肉桂、八角、五香粉、蓝色水果、黑可可；中等身子，微微糖霜似的甜，黑李、雪松",
+    "https://www.penfolds.com/en-au/bin-8-shiraz-cabernet-2024-8119221.html"
+   ],
+   [
+    "名字来自旧桶装过的 Bin 128、28、389 共有的数字 8",
+    "https://www.penfolds.com/en-au/bin-8-shiraz-cabernet-2024-8119221.html"
+   ],
+   [
+    "官网现在叫 Shiraz Cabernet，名单里写的 Cabernet Shiraz 是反的；比例没查到",
+    "https://www.penfolds.com/en-au/bin-8-shiraz-cabernet-2024-8119221.html"
+   ],
+   [
+    "苏宁自营标题写“赤霞珠西拉子”，有单瓶、双支、整箱，没显示价格",
+    "https://search.suning.com/澳大利亚红葡萄酒/"
+   ],
+   [
+    "京东有单支、双支、整箱，没显示价格",
+    "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=奔富（Penfolds）"
+   ],
+   [
+    "1844 年创立",
+    "https://en.wikipedia.org/wiki/Penfolds"
+   ],
+   [
+    "人民币按 1,000 澳元合 4,352 元折的，汇率是估的，跟葛兰许那页同一个数",
+    "https://www.penfolds.com/en-au/bin-8-shiraz-cabernet-2024-8119221.html"
+   ]
+  ]
+ },
+ {
+  "id": "w-penfolds-28",
+  "zh": "奔富 Bin 28",
+  "short": "奔富 Bin 28",
+  "aka": [
+   "奔富 28",
+   "卡琳娜",
+   "Kalimna"
+  ],
+  "name": "Penfolds Bin 28 Shiraz",
+  "maker": "Penfolds",
+  "mz": "奔富",
+  "reg": "au-sa",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "西拉"
+  ],
+  "abv": "14.5",
+  "lev": [
+   4.5,
+   3.5,
+   3.5,
+   4
+  ],
+  "kw": [
+   "桑葚",
+   "黑森林蛋糕",
+   "牛奶巧克力",
+   "红茶",
+   "黑胡椒"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "aus",
+  "screw": 1,
+  "vin": 2024,
+  "y0": 2000,
+  "y1": 2024,
+  "type": "shiraz",
+  "win": [
+   2,
+   21
+  ],
+  "winb": "酒庄",
+  "now": {
+   "p": 50,
+   "c": "AUD",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "奔富官网（澳大利亚）",
+   "u": "https://www.penfolds.com/en-au/bin-28-shiraz-2024-8118166.html"
+  },
+  "ps": [
+   {
+    "p": 288,
+    "c": "CNY",
+    "d": "2026-12-25",
+    "s": "奔富官方旗舰店（买购网上看到的）",
+    "k": "双支礼盒折单瓶",
+    "u": "https://www.maigoo.com/news/529767.html"
+   },
+   {
+    "p": 35,
+    "c": "EUR",
+    "v": 2024,
+    "d": "2026-09",
+    "s": "奔富官方建议价（欧元区）",
+    "k": "建议价",
+    "u": "https://worldoffinewine.com/news-features/2026-penfolds-collection"
+   },
+   {
+    "p": 24.99,
+    "c": "USD",
+    "d": "2026-12-25",
+    "s": "ABC Fine Wine & Spirits（美国佛州连锁）",
+    "tx": 0,
+    "k": "促销价",
+    "u": "https://abcfws.com/search.php?search_query=penfolds"
+   },
+   {
+    "p": 48.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0,
+    "v": 2022
+   }
+  ],
+  "rel": {
+   "p": 50,
+   "c": "AUD",
+   "v": 2024,
+   "d": "2026-09",
+   "u": "https://worldoffinewine.com/news-features/2026-penfolds-collection"
+  },
+  "text": {
+   "one": "奔富头一个用 Bin 编号的酒，全是西拉，桑葚和巧克力味很足。",
+   "what": [
+    "奔富 Bin 系列里花钱不算多的一瓶，2024 年份比 Bin 8 贵 5 澳元，葡萄来自南澳五个产区。",
+    "国内有人叫它“卡琳娜”，那是 Kalimna 的音译，巴罗萨谷一块葡萄园的名字。头一版的葡萄全从那儿来，现在早不止那一处了。"
+   ],
+   "money": [
+    "官网 50 澳元，合 218 元人民币上下；欧元区建议价 35 欧。奔富官方旗舰店的双支礼盒标 576 元，摊下来 288 元一瓶。",
+    "美国连锁店 ABC 原价 27.99 美元，促销 24.99，都没含税。"
+   ],
+   "now": [
+    "2024 年份现在就能开，酒庄说能放到 2045 年。头几年果酱味重，涩也紧，2031 到 2039 年喝会顺得多。眼下就想喝，提前一个小时倒出来醒着。"
+   ],
+   "get": "国内有官方旗舰店，加拿大、美国的店里也见得到。",
+   "nose": "黑森林蛋糕、牛奶巧克力，再闻有烟草、红茶，还有一点黑胡椒。",
+   "mouth": "桑葚和覆盆子果酱铺开，酸挺亮，涩紧紧的，像沾了层可可粉。",
+   "end": "果酱味淡下去，可可粉似的干涩还在，留得久。",
+   "cmp": "同样是西拉，黄尾袋鼠软得像果酱，涩很轻。它厚得多，涩得明显，酸也高一点，得就着肉喝。",
+   "land": [
+    "麦克拉伦谷、巴罗萨、帕史维、克莱尔谷、福雷里卢，五处的西拉兑到一起。2023 年冬天雨少，转过年来葡萄成熟时又干又热，果味就浓。",
+    "美国橡木桶养 12 个月，新桶只占 9%，所以木头味淡，闻着主要是果子。"
+   ],
+   "food": [
+    [
+     "红烧排骨",
+     "酱汁浓、带点甜，压得住也接得上。"
+    ],
+    [
+     "孜然羊排",
+     "羊油一裹，那层可可粉似的涩就化了。"
+    ],
+    [
+     "黑椒牛柳",
+     "它自己带黑胡椒味，凑一块儿正合适。"
+    ],
+    [
+     "梅干菜扣肉",
+     "肥肉和咸香都重，轻的酒顶不住。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-penfolds-128",
+     "也是奔富西拉，只用库纳瓦拉一处的"
+    ],
+    [
+     "w-penfolds-389",
+     "掺了赤霞珠，酸低一点，120 澳元"
+    ],
+    [
+     "w-torbreck-woodcutters",
+     "巴罗萨的西拉，换一家试试"
+    ],
+    [
+     "w-yellow-tail-shiraz",
+     "怕涩的选它，软得多"
+    ]
+   ],
+   "label": [
+    [
+     "Bin 28",
+     "酒窖编号，跟年份、度数都没关系"
+    ],
+    [
+     "Kalimna",
+     "老年份瓶上有，是起头那块葡萄园；官网 2024 年份的名字里没了"
+    ],
+    [
+     "Shiraz",
+     "西拉在澳大利亚的叫法，国内也译设拉子"
+    ],
+    [
+     "South Australia",
+     "南澳，五个产区兑的，写不了小地名"
+    ]
+   ],
+   "story": [
+    "酿酒师马克斯·舒伯特试做葛兰许那些年，早期用的就是卡琳娜园的西拉。1959 年，这块园子的酒单独装瓶，成了 Bin 28。20 世纪后半叶买的人越来越多，才把南澳别的暖和产区兑进来。"
+   ],
+   "src": [
+    [
+     "奔富官网（2024 年份）",
+     "https://www.penfolds.com/en-au/bin-28-shiraz-2024-8118166.html"
+    ],
+    [
+     "奔富官网（Bin 28 来历）",
+     "https://www.penfolds.com/en-au/wines/collections/bin-28"
+    ],
+    [
+     "The World of Fine Wine（2026 年新酒）",
+     "https://worldoffinewine.com/news-features/2026-penfolds-collection"
+    ],
+    [
+     "买购网（官方旗舰店标价）",
+     "https://www.maigoo.com/news/529767.html"
+    ],
+    [
+     "ABC（美国连锁店）",
+     "https://abcfws.com/search.php?search_query=penfolds"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "现价 50 澳元，2024 年份，14.5 度，螺旋盖；页面没写含税，按澳大利亚零售习惯当含税",
+    "https://www.penfolds.com/en-au/bin-28-shiraz-2024-8118166.html"
+   ],
+   [
+    "五个产区：麦克拉伦谷、巴罗萨、帕史维、克莱尔谷、福雷里卢；美国橡木桶 12 个月，新桶 9%；适饮现在到 2045",
+    "https://www.penfolds.com/en-au/bin-28-shiraz-2024-8118166.html"
+   ],
+   [
+    "烟草、皮革、红茶、牛奶巧克力、黑森林蛋糕、黑胡椒；桑葚、覆盆子果酱，涩带可可粉感",
+    "https://www.penfolds.com/en-au/bin-28-shiraz-2024-8118166.html"
+   ],
+   [
+    "2024 年份：采收前那个冬天（南半球，2023 年年中）雨少，巴罗萨成熟期干热，收获期干燥",
+    "https://www.penfolds.com/en-au/bin-28-shiraz-2024-8118166.html"
+   ],
+   [
+    "1959 年头一次做，头一款 Bin 酒，原先全用巴罗萨谷卡琳娜园的西拉；早期试验葛兰许用过那里的西拉；后来加进别的暖产区",
+    "https://www.penfolds.com/en-au/wines/collections/bin-28"
+   ],
+   [
+    "建议价 50 澳元、30 镑、35 欧",
+    "https://worldoffinewine.com/news-features/2026-penfolds-collection"
+   ],
+   [
+    "奔富官方旗舰店双支礼盒 576 元，折 288 元一瓶，没标年份；另有一条标 360 元，没写几瓶，没用",
+    "https://www.maigoo.com/news/529767.html"
+   ],
+   [
+    "BC 省 2026-09：BIN 28 KALIMNA 2022，48.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "ABC 促销 24.99 美元，原价 27.99，没标年份",
+    "https://abcfws.com/search.php?search_query=penfolds"
+   ]
+  ]
+ },
+ {
+  "id": "w-penfolds-407",
+  "zh": "奔富 Bin 407",
+  "short": "奔富 407",
+  "aka": [
+   "奔富 407",
+   "Bin 407 赤霞珠"
+  ],
+  "name": "Penfolds Bin 407 Cabernet Sauvignon",
+  "maker": "Penfolds",
+  "mz": "奔富",
+  "reg": "au-sa",
+  "cls": "兰顿第二档",
+  "rk": [
+   [
+    "langton",
+    2
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "赤霞珠"
+  ],
+  "abv": "14.5",
+  "lev": [
+   4.5,
+   4,
+   3.5,
+   4
+  ],
+  "kw": [
+   "黑加仑",
+   "野覆盆子",
+   "橄榄酱",
+   "雪松",
+   "八角"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "aus",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2000,
+  "y1": 2024,
+  "type": "penfolds-bin",
+  "win": [
+   4,
+   24
+  ],
+  "winb": "酒庄",
+  "now": {
+   "p": 130,
+   "c": "AUD",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "奔富官网（澳大利亚）",
+   "u": "https://www.penfolds.com/en-au/bin-407-cabernet-sauvignon-2024-8125106.html"
+  },
+  "ps": [
+   {
+    "p": 557,
+    "c": "CNY",
+    "d": "2026-12-25",
+    "s": "京东（什么值得买上看到的）",
+    "u": "https://wiki.smzdm.com/p/zjjyd3r/"
+   },
+   {
+    "p": 860,
+    "c": "CNY",
+    "d": "2026-12-25",
+    "s": "奔富官方旗舰店（买购网上看到的）",
+    "k": "双支折单瓶",
+    "u": "https://www.maigoo.com/news/529767.html"
+   },
+   {
+    "p": 85,
+    "c": "EUR",
+    "v": 2024,
+    "d": "2026-09",
+    "s": "奔富官方建议价（欧元区）",
+    "k": "建议价",
+    "u": "https://worldoffinewine.com/news-features/2026-penfolds-collection"
+   },
+   {
+    "p": 109.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0,
+    "v": 2023
+   }
+  ],
+  "rel": {
+   "p": 130,
+   "c": "AUD",
+   "v": 2024,
+   "d": "2026-09",
+   "u": "https://worldoffinewine.com/news-features/2026-penfolds-collection"
+  },
+  "text": {
+   "one": "奔富的纯赤霞珠，价钱是 Bin 707 的六分之一，买来得先放几年。",
+   "what": [
+    "2024 年份的葡萄收自南澳五个产区，一点西拉也没掺。兰顿公司看拍卖成交给澳大利亚酒排档次，2023 年那版它在第二档，一共就两档。"
+   ],
+   "money": [
+    "官网 130 澳元，合 566 元人民币上下。京东从 557 元到 860 元都有，天猫精选 599 元，奔富官方旗舰店两瓶 1,720 元。",
+    "什么值得买上提醒，只贴英文背标的水货真假难辨。便宜太多的，先看有没有中文背标，再问清年份。"
+   ],
+   "now": [
+    "2024 年份别急，酒庄写的是 2028 到 2048 年，中间 2033 到 2042 年最合适。英国一本葡萄酒杂志没这么乐观，只说能好 12 年。想今晚就开，找五六年以上的。"
+   ],
+   "get": "京东、天猫、苏宁都有，2023 年份的礼盒和整箱也在卖。",
+   "nose": "野覆盆子、黑加仑，带着橄榄酱的咸香，再往后是雪松、八角和月桂叶。",
+   "mouth": "滑，铺得开，桑葚汁似的。涩里带粉笔末的颗粒感，酸是清新的。",
+   "end": "咽下去，留一股烤辣椒、烤孜然的咸香。",
+   "cmp": "蒙特斯欧法赤霞珠也厚，涩却轻一截，咖啡和烟熏味直接。它咸香、香料多，涩得抓嘴，要多等几年。",
+   "land": [
+    "库纳瓦拉、帕史维、拉顿布里都在南澳东南角，靠海，比北边的巴罗萨凉。2023 年 11 月下旬那边来了场风暴，下雨带冰雹，收成少了；转年 1 月起又暖又干，果粒小，味道浓。"
+   ],
+   "food": [
+    [
+     "烤鸭",
+     "酒庄说闻得出烤鸭味，那就真配一只。"
+    ],
+    [
+     "孜然羊肉",
+     "收尾就有烤孜然味，接得严丝合缝。"
+    ],
+    [
+     "酱大骨",
+     "骨头边的筋肉油润，给涩味找个去处。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-penfolds-707",
+     "上头那一档，全用新桶，800 澳元"
+    ],
+    [
+     "w-wynns-black-label",
+     "单用库纳瓦拉赤霞珠，路子更专"
+    ],
+    [
+     "w-penfolds-389",
+     "掺了西拉，圆润些，120 澳元"
+    ],
+    [
+     "w-montes-alpha-cabernet",
+     "智利赤霞珠，便宜，不用等"
+    ]
+   ],
+   "label": [
+    [
+     "Bin 407",
+     "编号，不是年份，也不是度数"
+    ],
+    [
+     "Cabernet Sauvignon",
+     "赤霞珠的全名，瓶上只写它一样"
+    ],
+    [
+     "Vintage 2024",
+     "2024 年采收的"
+    ],
+    [
+     "South Australia",
+     "南澳，五个产区兑的"
+    ]
+   ],
+   "story": [
+    "头一批是 1990 年份，1993 年才拿出来卖。那时候市面上好的赤霞珠多了起来，奔富就照着 Bin 707 的路子另做了一款。一部分酒到现在还养在装过 707 的旧桶里，法国桶、美国桶都有，一共养 12 个月。"
+   ],
+   "myth": [
+    [
+     "407 比 389 数字大，所以高一档",
+     "数字不分高低。两款官网只差 10 澳元，兰顿 2023 年那版里，389 反而在第一档，407 在第二档。"
+    ]
+   ],
+   "src": [
+    [
+     "奔富官网（2024 年份）",
+     "https://www.penfolds.com/en-au/bin-407-cabernet-sauvignon-2024-8125106.html"
+    ],
+    [
+     "奔富官网（Bin 407 来历）",
+     "https://www.penfolds.com/en-au/wines/collections/bin-407"
+    ],
+    [
+     "什么值得买（京东、天猫标价）",
+     "https://wiki.smzdm.com/p/zjjyd3r/"
+    ],
+    [
+     "兰顿第八版名单",
+     "https://www.jcfinewines.au/blogs/news/introducing-the-8th-edition-of-langtons-classification"
+    ],
+    [
+     "The World of Fine Wine（2026 年新酒）",
+     "https://worldoffinewine.com/news-features/2026-penfolds-collection"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "现价 130 澳元，2024 年份，14.5 度，软木塞；页面没写含税，按澳大利亚零售习惯当含税",
+    "https://www.penfolds.com/en-au/bin-407-cabernet-sauvignon-2024-8125106.html"
+   ],
+   [
+    "五个产区：库纳瓦拉、帕史维、麦克拉伦谷、拉顿布里、巴罗萨；12 个月，法国新桶 16%、旧桶 36%，美国新桶 5%、旧桶 43%；适饮 2028 到 2048",
+    "https://www.penfolds.com/en-au/bin-407-cabernet-sauvignon-2024-8125106.html"
+   ],
+   [
+    "覆盆子、黑加仑、橄榄酱、烤鸭、雪松、五香粉、八角、月桂叶；桑葚，涩像粉笔；收尾烤辣椒、烤孜然",
+    "https://www.penfolds.com/en-au/bin-407-cabernet-sauvignon-2024-8125106.html"
+   ],
+   [
+    "2023 年 11 月下旬风暴带冰雹（南半球，2024 年份是 2024 年初采收，11 月在头一年），库纳瓦拉、拉顿布里减产；2024 年 1 月起暖干，果粒小",
+    "https://www.penfolds.com/en-au/bin-407-cabernet-sauvignon-2024-8125106.html"
+   ],
+   [
+    "头一批 1990 年份，1993 年推出，灵感来自 707，部分橡木桶装过 707",
+    "https://www.penfolds.com/en-au/wines/collections/bin-407"
+   ],
+   [
+    "京东 557 到 860 元，天猫精选 599 元，没标年份；页面提醒只有英文背标的水货真伪难辨",
+    "https://wiki.smzdm.com/p/zjjyd3r/"
+   ],
+   [
+    "奔富官方旗舰店双支 1,720 元，折 860 元一瓶",
+    "https://www.maigoo.com/news/529767.html"
+   ],
+   [
+    "兰顿第八版（2023 年）在 Classified，两档里的第二档；389 在第一档",
+    "https://www.jcfinewines.au/blogs/news/introducing-the-8th-edition-of-langtons-classification"
+   ],
+   [
+    "建议价 130 澳元、75 镑、85 欧；评酒人说能好 12 年",
+    "https://worldoffinewine.com/news-features/2026-penfolds-collection"
+   ],
+   [
+    "苏宁有 2023 年份单瓶礼盒、双支、整箱，另有一条写“木塞版本”",
+    "https://search.suning.com/澳大利亚红葡萄酒/"
+   ],
+   [
+    "BC 省 2026-09：2023 年份 109.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "三个产区在南澳东南角的石灰岩海岸，气候偏凉",
+    "https://en.wikipedia.org/wiki/Limestone_Coast"
+   ]
+  ]
+ },
+ {
+  "id": "w-penfolds-707",
+  "zh": "奔富 Bin 707",
+  "short": "奔富 707",
+  "aka": [
+   "奔富 707",
+   "Bin 707 赤霞珠"
+  ],
+  "name": "Penfolds Bin 707 Cabernet Sauvignon",
+  "maker": "Penfolds",
+  "mz": "奔富",
+  "reg": "au-sa",
+  "cls": "兰顿第一档",
+  "rk": [
+   [
+    "langton",
+    1
+   ]
+  ],
+  "tier": "名庄",
+  "gr": [
+   "赤霞珠"
+  ],
+  "abv": "14.5",
+  "lev": [
+   5,
+   4.5,
+   3.5,
+   4
+  ],
+  "kw": [
+   "蓝莓",
+   "黑加仑",
+   "黑橄榄",
+   "石墨",
+   "檀木"
+  ],
+  "depth": 5,
+  "shape": "bordeaux",
+  "look": "aus",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 1990,
+  "y1": 2024,
+  "type": "shiraz-top",
+  "win": [
+   4,
+   36
+  ],
+  "winb": "酒庄",
+  "now": {
+   "p": 800,
+   "c": "AUD",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "奔富官网（澳大利亚）",
+   "u": "https://www.penfolds.com/en-au/bin-707-cabernet-sauvignon-2024-8135341.html"
+  },
+  "ps": [
+   {
+    "p": 525,
+    "c": "EUR",
+    "v": 2024,
+    "d": "2026-09",
+    "s": "奔富官方建议价（欧元区）",
+    "k": "建议价",
+    "u": "https://worldoffinewine.com/news-features/2026-penfolds-collection"
+   },
+   {
+    "p": 450,
+    "c": "GBP",
+    "v": 2024,
+    "d": "2026-09",
+    "s": "奔富官方建议价（英国）",
+    "k": "建议价",
+    "u": "https://worldoffinewine.com/news-features/2026-penfolds-collection"
+   }
+  ],
+  "rel": {
+   "p": 800,
+   "c": "AUD",
+   "v": 2024,
+   "d": "2026-09",
+   "u": "https://worldoffinewine.com/news-features/2026-penfolds-collection"
+  },
+  "text": {
+   "one": "奔富赤霞珠里领头的一瓶，全用新桶养，买回家先得等。",
+   "what": [
+    "纯赤霞珠，2024 年份以库纳瓦拉的为主，加上巴罗萨和帕史维。兰顿公司 2023 年那版分级把它放在第一档，同厂的葛兰许、Bin 389 也在那一档。"
+   ],
+   "money": [
+    "官网 800 澳元，合 3,480 元人民币上下；英国建议价 450 镑，欧元区 525 欧。2023 年份在官网也卖 800。",
+    "钱有一块花在桶上：全是新的美国橡木桶，养 16 个月。Bin 407 的新桶只有两成多，卖 130 澳元。"
+   ],
+   "now": [
+    "2024 年份酒庄写的是 2028 到 2060 年，其中 2036 到 2050 年最舒服。年轻时一团黑果子，放老了才出烟草、雪松和泥土味。想现在喝，找十几年的老瓶。"
+   ],
+   "get": "京东有单瓶在卖。这个价位，先问清来路和怎么存的。",
+   "nose": "蓝莓、李子、黑加仑，夹着黑橄榄、核桃，还有铅笔芯似的石墨味。",
+   "mouth": "密实，像收得很浓的羊肉汁。涩很多，可是磨得细，摸着像天鹅绒。",
+   "end": "檀木和雪松慢慢浮上来，飘着一点紫罗兰。",
+   "cmp": "靓茨伯也是涩而有劲、带烤木头味的酒。它比靓茨伯还厚还黑，果子更熟，木头香更冲。",
+   "land": [
+    "巴罗萨 2024 年 2 月到 3 月初热了好几阵，果粒又小又浓；到 4 月，夜里凉下来，不用抢着收。",
+    "头一批用的是巴罗萨谷卡琳娜园第 42 号地，现在换成东南角的库纳瓦拉唱主角。"
+   ],
+   "food": [
+    [
+     "红烧牛尾",
+     "胶质厚、味道浓，跟这么密的酒才对等。"
+    ],
+    [
+     "炭烤带骨牛排",
+     "焦边和油花能把涩味磨圆。"
+    ],
+    [
+     "扒羊肉条",
+     "它自己就带羊肉汁的味道。"
+    ],
+    [
+     "陈年硬奶酪",
+     "放到最后，就着剩下的半杯慢慢吃。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-penfolds-407",
+     "照着它做的弟弟，130 澳元"
+    ],
+    [
+     "w-wynns-john-riddoch",
+     "库纳瓦拉赤霞珠里的名家"
+    ],
+    [
+     "w-lynch-bages",
+     "波尔多的赤霞珠，瘦一点，也耐放"
+    ],
+    [
+     "w-don-melchor",
+     "智利赤霞珠的名家，换个产地比比"
+    ]
+   ],
+   "label": [
+    [
+     "Bin 707",
+     "编号，跟 Bin 407 差一个数字，价差六倍，看准"
+    ],
+    [
+     "Cabernet Sauvignon",
+     "赤霞珠"
+    ],
+    [
+     "Vintage 2024",
+     "采收年份，老瓶子越老越要看清存放"
+    ],
+    [
+     "South Australia",
+     "南澳，三个产区兑的"
+    ]
+   ],
+   "story": [
+    "马克斯·舒伯特一直想做一瓶至少能放 20 年的澳洲红酒。1964 年他用赤霞珠做出 Bin 707，奔富说这是自家头一款正式上市、以赤霞珠为主的酒。1970 到 1975 年一瓶没做，后来也有几年因为葡萄不合适停过。"
+   ],
+   "src": [
+    [
+     "奔富官网（2024 年份）",
+     "https://www.penfolds.com/en-au/bin-707-cabernet-sauvignon-2024-8135341.html"
+    ],
+    [
+     "奔富官网（Bin 707）",
+     "https://www.penfolds.com/en-au/wines/collections/bin-707"
+    ],
+    [
+     "The World of Fine Wine（2026 年新酒）",
+     "https://worldoffinewine.com/news-features/2026-penfolds-collection"
+    ],
+    [
+     "维基百科：马克斯·舒伯特",
+     "https://en.wikipedia.org/wiki/Max_Schubert"
+    ],
+    [
+     "兰顿第八版名单",
+     "https://www.jcfinewines.au/blogs/news/introducing-the-8th-edition-of-langtons-classification"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "现价 800 澳元，2024 年份，14.5 度，软木塞；页面没写含税，按澳大利亚零售习惯当含税",
+    "https://www.penfolds.com/en-au/bin-707-cabernet-sauvignon-2024-8135341.html"
+   ],
+   [
+    "产区库纳瓦拉、巴罗萨、帕史维；全新美国橡木桶 16 个月；适饮 2028 到 2060",
+    "https://www.penfolds.com/en-au/bin-707-cabernet-sauvignon-2024-8135341.html"
+   ],
+   [
+    "蓝莓、李子、黑加仑、八角、黑橄榄、石墨、核桃、檀木、雪松；羊肉汁味、紫罗兰",
+    "https://www.penfolds.com/en-au/bin-707-cabernet-sauvignon-2024-8135341.html"
+   ],
+   [
+    "2 月到 3 月初巴罗萨几次高温，果粒小；4 月夜里凉",
+    "https://www.penfolds.com/en-au/bin-707-cabernet-sauvignon-2024-8135341.html"
+   ],
+   [
+    "1964 年头一次做；舒伯特想做能放至少 20 年的澳洲红酒；奔富头一款正式上市、以赤霞珠为主的酒；2023 年份也是 800 澳元；涩像天鹅绒；老了出烟草、雪松、泥土",
+    "https://www.penfolds.com/en-au/wines/collections/bin-707"
+   ],
+   [
+    "1964 年舒伯特用卡琳娜第 42 号地做头一批",
+    "https://en.wikipedia.org/wiki/Max_Schubert"
+   ],
+   [
+    "以库纳瓦拉为主；建议价 800 澳元、450 镑、525 欧",
+    "https://worldoffinewine.com/news-features/2026-penfolds-collection"
+   ],
+   [
+    "兰顿第八版（2023 年）1st Classified",
+    "https://www.jcfinewines.au/blogs/news/introducing-the-8th-edition-of-langtons-classification"
+   ],
+   [
+    "1970 到 1975 年没做，另有几年因为没有合适的葡萄也没做",
+    "https://www.penfolds.com/en-au/bin-707-cabernet-sauvignon-2024-8135341.html"
+   ],
+   [
+    "京东有单瓶，没显示价格；国内现价没查到",
+    "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=奔富（Penfolds）"
+   ],
+   [
+    "Bin 407 新桶：法国 16% 加美国 5%",
+    "https://www.penfolds.com/en-au/bin-407-cabernet-sauvignon-2024-8125106.html"
+   ]
+  ]
+ },
+ {
+  "id": "w-penfolds-st-henri",
+  "zh": "奔富 圣亨利 西拉",
+  "short": "奔富圣亨利",
+  "aka": [
+   "圣亨利",
+   "奔富圣亨利西拉",
+   "奔富 圣亨利 设拉子"
+  ],
+  "name": "Penfolds St Henri Shiraz",
+  "maker": "Penfolds",
+  "mz": "奔富",
+  "reg": "au-sa",
+  "cls": "兰顿第二档",
+  "rk": [
+   [
+    "langton",
+    2
+   ]
+  ],
+  "tier": "名庄",
+  "gr": [
+   "西拉"
+  ],
+  "abv": "14.5",
+  "lev": [
+   4.5,
+   3.5,
+   3.5,
+   4
+  ],
+  "kw": [
+   "黑胡椒",
+   "乌龙茶",
+   "枸杞",
+   "咖啡豆",
+   "甘草"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "aus",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 1990,
+  "y1": 2023,
+  "type": "shiraz-top",
+  "win": [
+   3,
+   27
+  ],
+  "winb": "酒庄",
+  "now": {
+   "p": 135,
+   "c": "AUD",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "奔富官网（澳大利亚）",
+   "u": "https://www.penfolds.com/en-au/st-henri-shiraz-2023-8123697.html"
+  },
+  "ps": [
+   {
+    "p": 110,
+    "c": "EUR",
+    "v": 2023,
+    "d": "2026-09",
+    "s": "奔富官方建议价（欧元区）",
+    "k": "建议价",
+    "u": "https://worldoffinewine.com/news-features/2026-penfolds-collection"
+   },
+   {
+    "p": 164.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0,
+    "v": 2020
+   }
+  ],
+  "rel": {
+   "p": 135,
+   "c": "AUD",
+   "v": 2023,
+   "d": "2026-09",
+   "u": "https://worldoffinewine.com/news-features/2026-penfolds-collection"
+  },
+  "text": {
+   "one": "奔富的老派西拉，只用大旧桶养，喝不到椰子香草那股木头味。",
+   "what": [
+    "跟同厂的 Bin 707 反着来。707 全用新橡木桶，它只在又大又旧的桶里待 12 个月，那种桶几乎不给味道，剩下的全是葡萄自己的。",
+    "主料是西拉，酒庄说可能掺一点赤霞珠，没给数。兰顿 2023 年那版分级在第二档。"
+   ],
+   "money": [
+    "官网 135 澳元，合 588 元人民币上下；欧元区建议价 110 欧。官网上 2017、2019、2020、2022 年份也都标 135，老几年不加钱。",
+    "加拿大 BC 省的 2020 年份 164.99 加元，还没含税。"
+   ],
+   "now": [
+    "2023 年份想开就开，酒庄说放到 2050 年，2032 到 2043 年那一段最好喝。年轻时丰满多汁，老了软下来，出泥土和摩卡味。想早点尝老味，挑官网还在卖的 2017 年份。"
+   ],
+   "get": "京东有单支和礼盒，官网一口气挂着五个年份。",
+   "nose": "黑果子、黑胡椒、炒咖啡豆，酒庄还闻出了乌龙茶和枸杞。",
+   "mouth": "汁水足，可是收得紧。深色果子里有烤牛排似的咸鲜，涩一层一层，很细。",
+   "end": "茶味、茴香、甘草，慢慢把嘴收干。",
+   "cmp": "奔富 389 有椰子、巧克力味，那是桶给的。它把这一层拿掉了，胡椒和茶味露在外头，厚薄倒差不多。",
+   "land": [
+    "2023 年份除了南澳的巴罗萨、麦克拉伦谷这几处，还用了西澳法兰克兰河的西拉，一个在南，一个在西，离得很远。",
+    "那年赶上拉尼娜，雨多、天阴、不够热，西拉慢慢熟，收得比往年晚。酒里那点荨麻和草药味，多半跟这个有关。"
+   ],
+   "food": [
+    [
+     "手抓羊肉",
+     "只蘸椒盐，它的胡椒味正好补上。"
+    ],
+    [
+     "茶香排骨",
+     "茶叶的香跟酒里的茶味是一路。"
+    ],
+    [
+     "卤牛腱",
+     "冷切薄片，咸鲜跟它的肉味合得来。"
+    ],
+    [
+     "干锅菌菇",
+     "山野味重，木头味浓的酒反倒盖住它。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-penfolds-grange",
+     "奔富的头牌西拉，1,000 澳元"
+    ],
+    [
+     "w-penfolds-28",
+     "同厂西拉，50 澳元，先探探口味"
+    ],
+    [
+     "w-penfolds-rwt-798",
+     "只用巴罗萨谷的西拉"
+    ],
+    [
+     "w-henschke-mount-edelstone",
+     "伊顿谷的西拉名家"
+    ]
+   ],
+   "label": [
+    [
+     "St Henri",
+     "酒名，译成圣亨利，没有 Bin 编号"
+    ],
+    [
+     "Shiraz",
+     "西拉，也译设拉子"
+    ],
+    [
+     "Vintage 2023",
+     "2023 年采收，那年又凉又湿"
+    ],
+    [
+     "Penfolds",
+     "奔富"
+    ]
+   ],
+   "story": [
+    "20 世纪 50 年代初就有了，1957 年份是头一回正经拿出来卖，岁数跟葛兰许差不了几年。到 1990 年代，喝酒的人又回过头来看它，图的就是这份老派。"
+   ],
+   "src": [
+    [
+     "奔富官网（2023 年份）",
+     "https://www.penfolds.com/en-au/st-henri-shiraz-2023-8123697.html"
+    ],
+    [
+     "奔富官网（圣亨利各年份）",
+     "https://www.penfolds.com/en-au/wines/collections/st-henri"
+    ],
+    [
+     "The World of Fine Wine（2026 年新酒）",
+     "https://worldoffinewine.com/news-features/2026-penfolds-collection"
+    ],
+    [
+     "兰顿第八版名单",
+     "https://www.jcfinewines.au/blogs/news/introducing-the-8th-edition-of-langtons-classification"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "现价 135 澳元，2023 年份，14.5 度，软木塞；页面没写含税，按澳大利亚零售习惯当含税",
+    "https://www.penfolds.com/en-au/st-henri-shiraz-2023-8123697.html"
+   ],
+   [
+    "产区麦克拉伦谷、巴罗萨、弗兰克兰河（西澳）、林肯港、帕史维；大旧橡木桶 12 个月，不用新桶；适饮现在到 2050",
+    "https://www.penfolds.com/en-au/st-henri-shiraz-2023-8123697.html"
+   ],
+   [
+    "黑胡椒、咖啡豆、乌龙茶、枸杞、荨麻；烤牛排、橄榄盐水；收尾中国茶、茴香、甘草",
+    "https://www.penfolds.com/en-au/st-henri-shiraz-2023-8123697.html"
+   ],
+   [
+    "2023 年拉尼娜，凉、多雨，收得晚",
+    "https://www.penfolds.com/en-au/st-henri-shiraz-2023-8123697.html"
+   ],
+   [
+    "50 年代初推出，头一个商业年份 1957，1990 年代重新被看重",
+    "https://www.penfolds.com/en-au/st-henri-shiraz-2023-8123697.html"
+   ],
+   [
+    "2022、2020、2019、2017 年份也标 135 澳元；老了出泥土、摩卡味",
+    "https://www.penfolds.com/en-au/wines/collections/st-henri"
+   ],
+   [
+    "建议价 135 澳元、95 镑、110 欧；可能含少量赤霞珠",
+    "https://worldoffinewine.com/news-features/2026-penfolds-collection"
+   ],
+   [
+    "兰顿第八版（2023 年）Classified，第二档",
+    "https://www.jcfinewines.au/blogs/news/introducing-the-8th-edition-of-langtons-classification"
+   ],
+   [
+    "BC 省 2026-09：2020 年份 164.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "京东有单支、礼盒，没显示价格；国内现价没查到",
+    "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=奔富（Penfolds）"
+   ],
+   [
+    "2023 年份掺了西澳的葡萄，产区仍照名单放南澳",
+    "https://www.penfolds.com/en-au/st-henri-shiraz-2023-8123697.html"
+   ]
+  ]
+ },
+ {
+  "id": "w-penfolds-koonunga-hill",
+  "zh": "奔富 蔻兰山 西拉赤霞珠",
+  "short": "奔富蔻兰山",
+  "aka": [
+   "蔻兰山",
+   "寇兰山",
+   "Koonunga Hill",
+   "奔富 蔻兰山 设拉子赤霞珠"
+  ],
+  "name": "Penfolds Koonunga Hill Shiraz Cabernet",
+  "maker": "Penfolds",
+  "mz": "奔富",
+  "reg": "au-sa",
+  "cls": "",
+  "rk": [],
+  "tier": "常见",
+  "gr": [
+   "西拉",
+   "赤霞珠"
+  ],
+  "abv": "14.5",
+  "lev": [
+   3.5,
+   3,
+   3,
+   4
+  ],
+  "kw": [
+   "樱桃",
+   "草莓",
+   "石榴",
+   "摩卡",
+   "香草"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "aus",
+  "screw": 1,
+  "vin": 2025,
+  "y0": 2017,
+  "y1": 2025,
+  "type": "shiraz",
+  "win": [
+   1,
+   11
+  ],
+  "winb": "酒庄",
+  "now": {
+   "p": 19,
+   "c": "AUD",
+   "v": 2025,
+   "d": "2026-12-25",
+   "s": "奔富官网（澳大利亚）",
+   "u": "https://www.penfolds.com/en-au/wines/ranges/koonunga-hill"
+  },
+  "ps": [
+   {
+    "p": 158,
+    "c": "CNY",
+    "d": "2026-12-25",
+    "s": "奔富官方旗舰店（买购网上看到的）",
+    "k": "整箱折单瓶",
+    "u": "https://www.maigoo.com/brand/product_63941.html"
+   },
+   {
+    "p": 19.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "印着奔富两个字的日常酒，澳洲官网 19 澳元，买来就能开。",
+   "what": [
+    "西拉加赤霞珠，谁占几成酒庄没写。名字借自巴罗萨谷一座 93 公顷的葡萄园，园子里种的也是这两样。酒标叫这个名，葡萄却是南澳好几处收来的。"
+   ],
+   "money": [
+    "官网 19 澳元，合 83 元人民币上下。国内奔富官方旗舰店 6 瓶一箱，一处见到 948 元，一处 1,185 元，摊下来 158 到 198 元一瓶。",
+    "国内大约是澳洲的两倍价。两处整箱差 237 元，下单前多看一家。"
+   ],
+   "now": [
+    "2025 年份现在就能喝，酒庄说能放到 2036 年，2029 到 2033 年那几年更圆。这个价位里算耐放的，忘在柜子里两三年不碍事。"
+   ],
+   "get": "京东最不缺它，单支、双支、六支都有，还有“76 版”。",
+   "nose": "樱桃、草莓、李子，后面跟着焦糖布丁和摩卡的甜香。",
+   "mouth": "黑果子里掺着石榴的酸甜，有一丝薄荷凉。涩是圆的，不扎。",
+   "end": "摩卡和香草豆的味道收个尾，干干净净。",
+   "cmp": "喝过黄尾袋鼠西拉的，会觉得它厚一点、涩一点，甜味退了半步，更像吃饭时配的酒。",
+   "land": [
+    "酒庄只说葡萄挑自南澳各处的好园子，没点名。好几处的酒兑到一起，这处酸了，那处甜的补上，所以年年喝着差不多。"
+   ],
+   "food": [
+    [
+     "番茄炖牛腩",
+     "酸甜的汤汁碰上熟果子，谁也不抢谁。"
+    ],
+    [
+     "回锅肉",
+     "豆瓣和蒜苗味重，它的果味扛得住。"
+    ],
+    [
+     "烤肉串",
+     "路边摊的味道，配十几澳元的酒刚好。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-rawsons-retreat",
+     "同一家更便宜的，四五十块"
+    ],
+    [
+     "w-penfolds-8",
+     "也是这两种葡萄，香料味多，45 澳元"
+    ],
+    [
+     "w-jacobs-creek",
+     "换一家的西拉加赤霞珠"
+    ],
+    [
+     "w-yellow-tail-shiraz",
+     "更甜更软，涩少"
+    ]
+   ],
+   "label": [
+    [
+     "Koonunga Hill",
+     "蔻兰山，巴罗萨谷的一座葡萄园"
+    ],
+    [
+     "Shiraz Cabernet",
+     "西拉加赤霞珠"
+    ],
+    [
+     "Seventy Six",
+     "另一款，纪念 1976 年头一版的，官网 26 澳元"
+    ],
+    [
+     "South Australia",
+     "南澳"
+    ]
+   ],
+   "story": [
+    "头一版是 1976 年份。那阵子奔富正好换首席酿酒师：做出葛兰许的马克斯·舒伯特退下来，唐·迪特接班。后来另出了一款叫“七十六”的，念的就是这头一版。"
+   ],
+   "src": [
+    [
+     "奔富官网（2025 年份）",
+     "https://www.penfolds.com/en-au/koonunga-hill-shiraz-cabernet-2025-8123664.html"
+    ],
+    [
+     "奔富官网（蔻兰山系列）",
+     "https://www.penfolds.com/en-au/wines/ranges/koonunga-hill"
+    ],
+    [
+     "维基百科：奔富",
+     "https://en.wikipedia.org/wiki/Penfolds"
+    ],
+    [
+     "买购网（官方旗舰店标价）",
+     "https://www.maigoo.com/brand/product_63941.html"
+    ],
+    [
+     "买购网（另一处标价）",
+     "https://www.maigoo.com/news/529767.html"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "现价 19 澳元，2025 年份，14.5 度，螺旋盖；页面没写含税，按澳大利亚零售习惯当含税",
+    "https://www.penfolds.com/en-au/koonunga-hill-shiraz-cabernet-2025-8123664.html"
+   ],
+   [
+    "樱桃、草莓、李子、焦糖布丁、摩卡、香草豆；石榴、薄荷，涩细而圆；适饮现在到 2036",
+    "https://www.penfolds.com/en-au/koonunga-hill-shiraz-cabernet-2025-8123664.html"
+   ],
+   [
+    "比例没查到",
+    "https://www.penfolds.com/en-au/koonunga-hill-shiraz-cabernet-2025-8123664.html"
+   ],
+   [
+    "提到 1976 年的原版；Seventy Six 26 澳元；名字来自巴罗萨谷的葡萄园",
+    "https://www.penfolds.com/en-au/wines/ranges/koonunga-hill"
+   ],
+   [
+    "蔻兰山葡萄园 93 公顷，种西拉和赤霞珠；1976 年舒伯特卸任，唐·迪特接手",
+    "https://en.wikipedia.org/wiki/Penfolds"
+   ],
+   [
+    "奔富官方旗舰店 6 支 948 元，折 158 元一瓶，没标年份",
+    "https://www.maigoo.com/brand/product_63941.html"
+   ],
+   [
+    "另一页 6 瓶 1,185 元，折 197.5 元，没标年份",
+    "https://www.maigoo.com/news/529767.html"
+   ],
+   [
+    "BC 省 2026-09：19.99 加元，没标年份",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "京东有单支、双支、六支、76 版，没显示价格",
+    "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=奔富（Penfolds）"
+   ]
+  ]
+ },
+ {
+  "id": "w-penfolds-maxs",
+  "zh": "奔富 麦克斯 西拉赤霞珠",
+  "short": "奔富麦克斯",
+  "aka": [
+   "麦克斯",
+   "Max's",
+   "麦克斯西拉赤霞珠",
+   "奔富 麦克斯 设拉子赤霞珠"
+  ],
+  "name": "Penfolds Max’s Shiraz Cabernet",
+  "maker": "Penfolds",
+  "mz": "奔富",
+  "reg": "au-sa",
+  "cls": "",
+  "rk": [],
+  "tier": "常见",
+  "gr": [
+   "西拉",
+   "赤霞珠"
+  ],
+  "pct": [
+   69,
+   31
+  ],
+  "pctv": "奔富中文官网，没标年份",
+  "abv": "14.5",
+  "lev": [
+   4,
+   3,
+   3,
+   4
+  ],
+  "kw": [
+   "草莓",
+   "石墨",
+   "香草",
+   "薄荷",
+   "薰衣草"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "aus",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2015,
+  "y1": 2024,
+  "type": "shiraz",
+  "text": {
+   "one": "拿老酿酒师的名字命名的奔富，档次夹在蔻兰山和 Bin 系列中间。",
+   "what": [
+    "西拉 69%，赤霞珠 31%，葡萄来自南澳四个产区，这是奔富中文官网给的数。",
+    "同系列还有单做西拉的、单做赤霞珠的、黑皮诺的，名字都带“麦克斯”，买之前看清后半截。"
+   ],
+   "money": [
+    "英国酒铺 Secret Bottle Shop 的 2023 年份卖 22.95 镑。国内什么值得买上标着 93.1 元起，没写哪天的；同一页里天猫低的也要 308 元，差得远，下单前多比几家。",
+    "澳洲官网不卖这一款。同系列只用西拉的、只用赤霞珠的，都是 30 澳元，合 131 元人民币上下，可以拿来比着看。"
+   ],
+   "now": [
+    "酒庄说买来就能喝，也能存。2023 年份从 2026 年起能喝，2029 到 2034 年最顺，拖过 2037 年就晚了。国内网上多半不写年份，收到先看瓶子，七八年以上的别再等。"
+   ],
+   "get": "国内京东有六支装和礼盒，澳洲官网反倒没有。",
+   "nose": "铅笔芯、淋过雨的石板，夹着香草蛋糕和杜松子的气味。",
+   "mouth": "有点厚，涩很细，带点咸，还有薄荷茶和薰衣草似的凉香。",
+   "end": "薄荷的凉意留一小会儿，木头味不重。",
+   "cmp": "吉佳乐世家罗讷河谷红靠黑莓和黑胡椒，它多一层香草和薄荷的凉味。论轻重，它厚一点，涩差不多。",
+   "land": [
+    "四个产区里，拉顿布里、帕史维、库纳瓦拉都挤在南澳东南角，挨着海，凉快。酒里薄荷茶、薰衣草那股清凉气，多半是从这几处来的。"
+   ],
+   "food": [
+    [
+     "迷迭香烤鸡",
+     "草药味接草药味，鸡肉也不会给压住。"
+    ],
+    [
+     "红焖羊肉",
+     "羊肉的膻，拿它的薄荷味去冲。"
+    ],
+    [
+     "腊味煲仔饭",
+     "油亮咸香，正缺一口凉的。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-penfolds-koonunga-hill",
+     "低一档，19 澳元，更直白"
+    ],
+    [
+     "w-penfolds-8",
+     "高一档，45 澳元，五香粉味足"
+    ],
+    [
+     "w-guigal-cotes-du-rhone",
+     "法国人的西拉混酿，胡椒味多"
+    ]
+   ],
+   "label": [
+    [
+     "Max’s",
+     "麦克斯，说的是老酿酒师马克斯·舒伯特"
+    ],
+    [
+     "Shiraz Cabernet",
+     "西拉加赤霞珠，别拿成单写 Shiraz 的那款"
+    ],
+    [
+     "South Australia",
+     "南澳，四个产区兑的"
+    ],
+    [
+     "Penfolds",
+     "奔富"
+    ]
+   ],
+   "story": [
+    "马克斯·舒伯特 1915 年生在南澳，16 岁进奔富，干的是跑腿送信。33 岁当上首席酿酒师，一做到 1975 年，葛兰许是他手里出来的。1994 年他去世；2013 年，奔富用他的名字出了这个系列。"
+   ],
+   "src": [
+    [
+     "奔富中文官网（麦克斯设拉子赤霞珠）",
+     "https://www.penfolds.com/zh-cn/maxs-shiraz-cabernet-8049030NV.html"
+    ],
+    [
+     "奔富官网（麦克斯系列）",
+     "https://www.penfolds.com/en-au/wines/ranges/maxs"
+    ],
+    [
+     "维基百科：马克斯·舒伯特",
+     "https://en.wikipedia.org/wiki/Max_Schubert"
+    ],
+    [
+     "Secret Bottle Shop（英国酒铺的标价）",
+     "https://www.secretbottleshop.co.uk/search?q=penfolds+max"
+    ],
+    [
+     "维基百科：石灰岩海岸",
+     "https://en.wikipedia.org/wiki/Limestone_Coast"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "西拉 69%、赤霞珠 31%，14.5 度，软木塞；没标年份",
+    "https://www.penfolds.com/zh-cn/maxs-shiraz-cabernet-8049030NV.html"
+   ],
+   [
+    "产区麦克拉伦谷、拉顿布里、帕史维、库纳瓦拉；美国橡木桶，一年旧桶 60%，新桶 7%；买来就能喝，也能存",
+    "https://www.penfolds.com/zh-cn/maxs-shiraz-cabernet-8049030NV.html"
+   ],
+   [
+    "石墨、香草海绵蛋糕、沥青、湿石板、杜松子；咸味、薄荷茶、薰衣草，涩细",
+    "https://www.penfolds.com/zh-cn/maxs-shiraz-cabernet-8049030NV.html"
+   ],
+   [
+    "现价：Penfolds Max Shiraz Cabernet 2023 75cl，22.95 镑，有货",
+    "https://www.secretbottleshop.co.uk/search?q=penfolds+max"
+   ],
+   [
+    "什么值得买：“奔富 麦克斯Max’s 西拉赤霞珠干红葡萄酒 白标 750ml”，14.5 度，单瓶，93.1 元起，没写是哪家店、哪天的；同一页天猫精选比价写最低 308 元",
+    "https://wiki.smzdm.com/p/8mdzy8w/"
+   ],
+   [
+    "澳洲官网没有这一款，同系列单西拉 2024、单赤霞珠 2022 都是 30 澳元",
+    "https://www.penfolds.com/en-au/wines/ranges/maxs"
+   ],
+   [
+    "ABC 卖 Max's Shiraz 750 毫升，促销 17.99 美元，原价 19.99，没标年份，不是同一款",
+    "https://abcfws.com/search.php?search_query=penfolds"
+   ],
+   [
+    "BC 省 2026-09 只有 Max's 赤霞珠，30.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "京东有六支装、礼盒，没显示价格",
+    "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=奔富（Penfolds）"
+   ],
+   [
+    "2013 年推出，纪念舒伯特；系列有黑皮诺、西拉、赤霞珠、西拉赤霞珠、霞多丽",
+    "https://www.penfolds.com/zh-cn/wines/maxs"
+   ],
+   [
+    "1915 年 2 月生，1931 年进奔富送信，1948 年任首席，1994 年去世",
+    "https://en.wikipedia.org/wiki/Max_Schubert"
+   ],
+   [
+    "库纳瓦拉、帕史维、拉顿布里都在南澳东南的石灰岩海岸，偏凉",
+    "https://en.wikipedia.org/wiki/Limestone_Coast"
+   ],
+   [
+    "默认年份 2023 跟着现价走；适饮期按类型算，收尾按同类写",
+    "https://www.secretbottleshop.co.uk/search?q=penfolds+max"
+   ]
+  ],
+  "now": {
+   "p": 22.95,
+   "c": "GBP",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "Secret Bottle Shop（英国酒铺）",
+   "u": "https://www.secretbottleshop.co.uk/search?q=penfolds+max"
+  },
+  "ps": [
+   {
+    "p": 93.1,
+    "c": "CNY",
+    "d": "2026-12-25",
+    "s": "什么值得买（没写哪家店）",
+    "u": "https://wiki.smzdm.com/p/8mdzy8w/",
+    "k": "起价，没写哪天的"
+   }
+  ]
+ },
+ {
+  "id": "w-wolf-blass-yellow-cabernet",
+  "zh": "纷赋 黄牌 赤霞珠",
+  "short": "纷赋黄牌",
+  "aka": [
+   "禾富 黄牌 赤霞珠",
+   "禾富"
+  ],
+  "name": "Wolf Blass Yellow Label Cabernet Sauvignon",
+  "maker": "Wolf Blass",
+  "mz": "纷赋",
+  "reg": "au-sa",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "赤霞珠"
+  ],
+  "abv": "14.5",
+  "lev": [
+   3.5,
+   3,
+   3,
+   4
+  ],
+  "kw": [
+   "李子",
+   "黑莓",
+   "黑加仑",
+   "青叶"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "aus",
+  "screw": 1,
+  "vin": 2025,
+  "y0": 2019,
+  "y1": 2025,
+  "type": "au-basic",
+  "now": {
+   "p": 14,
+   "c": "AUD",
+   "v": 2025,
+   "d": "2026-12-25",
+   "s": "纷赋官网（澳大利亚）",
+   "u": "https://www.wolfblass.com/en-au/wolf-blass-yellow-label-cabernet-sauvignon-2025-8123505.html"
+  },
+  "ps": [
+   {
+    "p": 10,
+    "c": "GBP",
+    "d": "2026-12-25",
+    "s": "英国莫里森 Morrisons（比价网 Trolley 上看到的）",
+    "u": "https://www.trolley.co.uk/product/wolf-blass-yellow-label-cabernet-sauvignon/FFC635"
+   },
+   {
+    "p": 18.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "14 澳元一瓶的澳洲赤霞珠，螺旋盖，拧开就喝。",
+   "what": [
+    "纷赋按酒标的颜色分款，有黑牌、灰牌、金牌，这瓶是黄牌。2025 年份只写赤霞珠一种葡萄，南澳好几处兑的，14.5 度，酒劲不小。酒庄说它家的酒卖到 50 多个国家。"
+   ],
+   "money": [
+    "官网 14 澳元，合 61 元人民币上下。英国 Morrisons 超市 10 镑，加拿大 BC 省 18.99 加元（没含税）。",
+    "国内要是碰见卖一两百的，想想它在老家卖多少。"
+   ],
+   "now": [
+    "2025 年份现在正好，酒庄自己写的就是“现在喝”。2028 年以前开掉，拖到 2029 年，那股新鲜果子味就没剩多少了。"
+   ],
+   "get": "英国超市、加拿大专卖店好找，国内少见。",
+   "nose": "李子、黑莓、黑加仑，带一点揉碎叶子的青味。",
+   "mouth": "深色李子打头，果味直来直去。青叶味夹在中间，喝着不腻，橡木味收着。",
+   "end": "一点咸鲜的木头味，不长不短。",
+   "cmp": "红魔鬼赤霞珠跟它涩、酸都接近，青椒和咖啡味多些。它果子更熟，酒劲高一截，喝快了上头。",
+   "land": [
+    "酒庄在巴罗萨谷的努里乌特帕，黄牌却没写巴罗萨，只写“多产区混酿”，好几处的赤霞珠兑在一起，所以喝不出哪一块地的脾气，图个稳当。"
+   ],
+   "food": [
+    [
+     "肉酱意面",
+     "酒庄自己点名配意面，番茄肉酱最省事。"
+    ],
+    [
+     "辣子鸡",
+     "酒庄说能配辣的，挑微辣的来。"
+    ],
+    [
+     "葱爆羊肉",
+     "葱香冲，它的青叶味正好搭把手。"
+    ],
+    [
+     "煎牛排",
+     "平常日子的牛排，用不着开贵的。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-yellow-tail-cabernet",
+     "黄尾袋鼠的赤霞珠，国内更好找"
+    ],
+    [
+     "w-lindemans-bin-45",
+     "利达民的，也是澳洲平价赤霞珠"
+    ],
+    [
+     "w-casillero-cabernet",
+     "智利的，酒劲小一点，青椒味多"
+    ]
+   ],
+   "label": [
+    [
+     "Wolf Blass",
+     "创始人沃夫冈·布拉斯的名字，简写成了牌子"
+    ],
+    [
+     "Yellow Label",
+     "黄牌，标是黄的"
+    ],
+    [
+     "Cabernet Sauvignon",
+     "赤霞珠"
+    ],
+    [
+     "Multi-Region Blend",
+     "官网上的写法，几个产区兑的"
+    ]
+   ],
+   "story": [
+    "沃夫冈·布拉斯是德国人，1961 年到澳大利亚，钱没多少，揣着一张酿酒文凭，先给别家打工。1966 年有了自己的酒庄。",
+    "1974 到 1976 年，他的黑牌连拿三届吉米·沃森奖，那是墨尔本酒展专发给年轻红酒的奖。1991 年酒庄被 Mildara 买走，如今归富邑集团。"
+   ],
+   "src": [
+    [
+     "纷赋官网（2025 年份）",
+     "https://www.wolfblass.com/en-au/wolf-blass-yellow-label-cabernet-sauvignon-2025-8123505.html"
+    ],
+    [
+     "维基百科：纷赋",
+     "https://en.wikipedia.org/wiki/Wolf_Blass"
+    ],
+    [
+     "维基百科：吉米·沃森奖",
+     "https://en.wikipedia.org/wiki/Jimmy_Watson_Memorial_Trophy"
+    ],
+    [
+     "Trolley（英国超市比价）",
+     "https://www.trolley.co.uk/product/wolf-blass-yellow-label-cabernet-sauvignon/FFC635"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "现价 14 澳元，6 瓶 84 澳元，2025 年份，14.5 度，螺旋盖，写着现在就喝；页面没写含税，按澳大利亚零售习惯当含税",
+    "https://www.wolfblass.com/en-au/wolf-blass-yellow-label-cabernet-sauvignon-2025-8123505.html"
+   ],
+   [
+    "李子、黑莓、黑加仑、叶子味；橡木融得好，收尾咸鲜；配牛羊鸡鸭、意面、辣味；卖到 50 多个国家",
+    "https://www.wolfblass.com/en-au/wolf-blass-yellow-label-cabernet-sauvignon-2025-8123505.html"
+   ],
+   [
+    "Morrisons 10 镑、Amazon 9.5 镑；没标年份",
+    "https://www.trolley.co.uk/product/wolf-blass-yellow-label-cabernet-sauvignon/FFC635"
+   ],
+   [
+    "瓶子 75 厘升；搜索页上写 8.65 镑，没写哪家，没用",
+    "https://www.trolley.co.uk/search/?q=wolf+blass+yellow+label+cabernet"
+   ],
+   [
+    "BC 省 2026-09：18.99 加元，没标年份",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "1934 年生，德国移民，1961 年到澳大利亚，1966 年成立，1991 年被 Mildara 收购，现在归富邑（Treasury Wine Estates），在努里乌特帕",
+    "https://en.wikipedia.org/wiki/Wolf_Blass"
+   ],
+   [
+    "1974、1975、1976 年黑牌得吉米·沃森奖",
+    "https://en.wikipedia.org/wiki/Jimmy_Watson_Memorial_Trophy"
+   ],
+   [
+    "中文名“纷赋”；没列黄牌和价格，国内现价没查到",
+    "https://www.maigoo.com/brand/128564.html"
+   ]
+  ]
+ },
+ {
+  "id": "w-auswan-consul-30",
+  "zh": "天鹅庄 领事30 赤霞珠",
+  "short": "天鹅庄领事30",
+  "aka": [
+   "天鹅庄",
+   "领事 30",
+   "Auswan Creek"
+  ],
+  "name": "Auswan Creek Consul 30 Cabernet Sauvignon",
+  "maker": "Auswan Creek",
+  "mz": "天鹅庄",
+  "reg": "au-sa",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "赤霞珠"
+  ],
+  "abv": "13.5–14.5",
+  "lev": [
+   3.5,
+   3,
+   3,
+   3.5
+  ],
+  "kw": [
+   "黑加仑",
+   "李子",
+   "香草"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "aus",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2019,
+  "y1": 2024,
+  "type": "au-basic",
+  "text": {
+   "one": "天鹅庄的澳洲赤霞珠，国内网店有卖，酒庄给的资料很少。",
+   "what": [
+    "看名字该归在外交官系列，这一路按官衔取名，领事、公使、外交家都有，后面再跟个数字。酒庄说这个系列的酒藤龄不同、产地也不同，数字代表什么没讲。",
+    "官方旗舰店还有一款“外交家 30”，也是赤霞珠，名字只差前半截，下单前看清瓶身。"
+   ],
+   "money": [
+    "单瓶的价没查到。同一家的外交家 30，官方旗舰店标过 363 元一箱，那是另一款，别拿来比。问价先问清一箱几瓶、多大瓶，折成单瓶再看。"
+   ],
+   "now": [
+    "收到先看瓶上的年份，网店标题里没写。澳洲平价赤霞珠喝的是新鲜，2024 年份这会儿开正合适，放到 2028 年就到头了。要是五六年前的，就别再放了。"
+   ],
+   "get": "京东自营有双支礼盒，别处不多见，澳洲官网没有它的单页。",
+   "nose": "澳洲平价赤霞珠常见的样子：黑加仑、李子，带点香草。",
+   "mouth": "这类酒果味甜熟，厚薄居中，涩是软的，酸不扎嘴。",
+   "end": "多半收得快，剩一点甜香料味。",
+   "cmp": "张裕解百纳特选级有股青椒味，涩像淡红茶。澳洲这路赤霞珠果子更甜熟，涩稍重，酒劲也大一截。",
+   "land": [
+    "天鹅庄在巴罗萨谷有 10 公顷老园子，1908 年种下的，那是做另一款酒用的。集团的大基地在南澳的韦克里，葡萄园约 2,000 公顷。这瓶用的是哪儿的葡萄，酒庄没说。"
+   ],
+   "food": [
+    [
+     "红烧肉",
+     "甜咸口，配熟果味的酒不会出错。"
+    ],
+    [
+     "烤羊肉串",
+     "有油有孜然，平价赤霞珠就爱这个。"
+    ],
+    [
+     "盐水鸭",
+     "咸鲜，不油，涩轻的酒配着才不抢味。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-jacobs-creek",
+     "澳洲平价老牌子，西拉加赤霞珠"
+    ],
+    [
+     "w-yellow-tail-cabernet",
+     "黄尾袋鼠的赤霞珠，好买"
+    ],
+    [
+     "w-changyu-noble-dragon",
+     "国产的，涩轻、酒劲小"
+    ],
+    [
+     "w-casillero-cabernet",
+     "智利赤霞珠，青椒味明显"
+    ]
+   ],
+   "label": [
+    [
+     "Auswan Creek",
+     "天鹅庄的英文名"
+    ],
+    [
+     "Cabernet Sauvignon",
+     "赤霞珠"
+    ],
+    [
+     "Diplomat Series",
+     "外交官系列，官网用的总名字"
+    ],
+    [
+     "原瓶进口",
+     "在国外装好瓶运来的，跟散装运来再灌瓶的不一样"
+    ]
+   ],
+   "story": [
+    "酒是澳大利亚天鹅酿酒集团的，总部在悉尼的 Chatswood，酒窖在巴罗萨谷的塔南达。酿酒师本·里格斯 2011 年进来，干这行 30 多年了。国内网上卖它的公司叫天鹅醇雅，2014 年 12 月在上海注册。"
+   ],
+   "src": [
+    [
+     "天鹅庄官网",
+     "https://www.auswancreek.com.au/"
+    ],
+    [
+     "天鹅庄官网（关于我们）",
+     "https://auswancreek.com.au/about-us/"
+    ],
+    [
+     "买购网（外交家 30 标价）",
+     "https://www.maigoo.com/brand/product_4138884.html"
+    ],
+    [
+     "买购网（天鹅庄品牌页）",
+     "https://www.maigoo.com/brand/4138884.html"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "领事 30 现价没查到；外交家 30 礼盒装整箱 363 元，页面没写几瓶，所以没写进价钱栏",
+    "https://www.maigoo.com/brand/product_4138884.html"
+   ],
+   [
+    "京东自营：领事 30 赤霞珠 750 毫升双支礼盒，还有公使 45、外交家 45 和 60；没显示价格。核对时重开这页没见到外交家 30，六支一盒的说法已从正文删掉",
+    "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=天鹅庄"
+   ],
+   [
+    "外交官系列写着三种藤龄、三个地点，没说一共几款，数字没解释；官网没提领事 30",
+    "https://www.auswancreek.com.au/"
+   ],
+   [
+    "1908 年的老园 10 公顷；韦克里的 Growers Wine Group 约 2,000 公顷；本·里格斯 2011 年加入；总部 Chatswood，酒窖 Tanunda",
+    "https://auswancreek.com.au/about-us/"
+   ],
+   [
+    "天鹅酿酒集团旗下，在巴罗萨谷；天鹅醇雅 2014-12-26 成立",
+    "https://www.maigoo.com/brand/4138884.html"
+   ],
+   [
+    "酒精度是估的，照澳洲平价赤霞珠一般的 13.5 到 14.5 写",
+    "估的"
+   ],
+   [
+    "年份是估的，网店没标，网页默认摆 2024",
+    "估的"
+   ],
+   [
+    "味道、轻重涩酸按同类写的",
+    "味道按同类写的"
+   ],
+   [
+    "英文名 Consul 30 照名单写，官网没查到；这款葡萄出自南澳哪儿也没查到，产区照酒庄所在地放南澳",
+    "没查到"
+   ]
+  ]
+ }
+]

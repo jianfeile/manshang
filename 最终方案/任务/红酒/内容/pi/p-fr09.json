@@ -1,0 +1,221 @@
+[
+{
+"id": "w-jadot-marsannay",
+"seq": null,
+"zh": "路易亚都 马沙内",
+"aka": [],
+"name": "Louis Jadot Marsannay Clos du Roy",
+"maker": "Maison Louis Jadot",
+"reg": "fr-bourgogne-marsannay",
+"where": "法国 > 勃艮第 > 夜丘 > 马沙内",
+"grapes": [
+"黑皮诺"
+],
+"grapesFrom": "产区规定",
+"tier": "代表",
+"cls": "村级",
+"why": "夜丘最北头的村，名村里价钱最松快的入口。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": []
+},
+{
+"id": "w-rousseau-clos-saint-jacques",
+"seq": null,
+"zh": "卢梭 圣雅克园",
+"aka": [],
+"name": "Domaine Armand Rousseau Gevrey-Chambertin 1er Cru Clos Saint-Jacques",
+"maker": "Domaine Armand Rousseau",
+"reg": "fr-bourgogne-gevrey",
+"where": "法国 > 勃艮第 > 夜丘 > 热夫雷-香贝丹",
+"grapes": [
+"黑皮诺"
+],
+"grapesFrom": "网页",
+"tier": "名庄",
+"cls": "一级园",
+"why": "级别只是一级园，行里常拿它跟特级园比，看懂勃艮第分级的好例子。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": [
+"https://en.wikipedia.org/wiki/Domaine_Armand_Rousseau"
+]
+},
+{
+"id": "w-drouhin-gevrey",
+"seq": null,
+"zh": "杜鲁安 热夫雷-香贝丹",
+"aka": [],
+"name": "Joseph Drouhin Gevrey-Chambertin",
+"maker": "Maison Joseph Drouhin",
+"reg": "fr-bourgogne-gevrey",
+"where": "法国 > 勃艮第 > 夜丘 > 热夫雷-香贝丹",
+"grapes": [
+"黑皮诺"
+],
+"grapesFrom": "产区规定",
+"tier": "代表",
+"cls": "村级",
+"why": "名村的村级酒，拿来认“村级”是什么味正好。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": []
+},
+{
+"id": "w-michel-gros-clos-des-reas",
+"seq": null,
+"zh": "米歇尔格罗 雷阿园",
+"aka": [],
+"name": "Domaine Michel Gros Vosne-Romanée 1er Cru Clos des Réas",
+"maker": "Domaine Michel Gros",
+"reg": "fr-bourgogne-vosne",
+"where": "法国 > 勃艮第 > 夜丘 > 沃恩-罗曼尼",
+"grapes": [
+"黑皮诺"
+],
+"grapesFrom": "产区规定",
+"tier": "名庄",
+"cls": "一级园",
+"why": "跟罗曼尼康帝同一个村，独占的一级园，想认沃恩-罗曼尼的味又买不起特级园就看它。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": []
+},
+{
+"id": "w-faiveley-nuits-porets",
+"seq": null,
+"zh": "法维莱 夜圣乔治 波雷",
+"aka": [],
+"name": "Domaine Faiveley Nuits-Saint-Georges 1er Cru Les Porêts Saint-Georges",
+"maker": "Domaine Faiveley",
+"reg": "fr-bourgogne-nsg",
+"where": "法国 > 勃艮第 > 夜丘 > 夜-圣乔治",
+"grapes": [
+"黑皮诺"
+],
+"grapesFrom": "产区规定",
+"tier": "代表",
+"cls": "一级园",
+"why": "夜圣乔治的一级园，买得到、价够得着，拿来认这个村的硬朗劲。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": []
+},
+{
+"id": "w-rousseau-chambertin",
+"seq": null,
+"zh": "卢梭 香贝丹",
+"aka": [
+"阿曼卢梭"
+],
+"name": "Domaine Armand Rousseau Chambertin Grand Cru",
+"maker": "Domaine Armand Rousseau",
+"reg": "fr-bourgogne-chambertin",
+"where": "法国 > 勃艮第 > 夜丘 > 香贝丹",
+"grapes": [
+"黑皮诺"
+],
+"grapesFrom": "网页",
+"tier": "名庄",
+"cls": "特级园",
+"why": "香贝丹这块地占得最多、价也最高的一家；拿破仑爱喝的就是这块园子。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": [
+"https://en.wikipedia.org/wiki/Domaine_Armand_Rousseau",
+"https://en.wikipedia.org/wiki/Chambertin"
+]
+},
+{
+"id": "w-clos-des-lambrays",
+"seq": null,
+"zh": "朗贝雷园",
+"aka": [
+"兰布莱"
+],
+"name": "Domaine des Lambrays Clos des Lambrays Grand Cru",
+"maker": "Domaine des Lambrays",
+"reg": "fr-bourgogne-clos-des-lambrays",
+"where": "法国 > 勃艮第 > 夜丘 > 朗贝雷园",
+"grapes": [
+"黑皮诺"
+],
+"grapesFrom": "网页",
+"tier": "名庄",
+"cls": "特级园",
+"why": "8.8 公顷里 8.66 公顷归这一家，东家是 LVMH；1981 年才升特级园。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": [
+"https://en.wikipedia.org/wiki/Clos_des_Lambrays"
+]
+},
+{
+"id": "w-clos-de-tart",
+"seq": null,
+"zh": "大德园",
+"aka": [
+"塔尔园",
+"达特园"
+],
+"name": "Clos de Tart Grand Cru Monopole",
+"maker": "Clos de Tart",
+"reg": "fr-bourgogne-clos-de-tart",
+"where": "法国 > 勃艮第 > 夜丘 > 大德园",
+"grapes": [
+"黑皮诺"
+],
+"grapesFrom": "网页",
+"tier": "名庄",
+"cls": "特级园",
+"why": "整块特级园只归一家，2017 年被拉图的东家买下。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": [
+"https://en.wikipedia.org/wiki/Clos_de_Tart"
+]
+},
+{
+"id": "w-leroy-musigny",
+"seq": null,
+"zh": "勒桦 慕西尼",
+"aka": [
+"乐桦",
+"勒鲁瓦"
+],
+"name": "Domaine Leroy Musigny Grand Cru",
+"maker": "Domaine Leroy",
+"reg": "fr-bourgogne-musigny",
+"where": "法国 > 勃艮第 > 夜丘 > 慕西尼",
+"grapes": [
+"黑皮诺"
+],
+"grapesFrom": "网页",
+"tier": "名庄",
+"cls": "特级园",
+"why": "勃艮第最难买、最贵的几瓶之一，维基上写一瓶要上万美元。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": [
+"https://en.wikipedia.org/wiki/Domaine_Leroy"
+]
+}
+]

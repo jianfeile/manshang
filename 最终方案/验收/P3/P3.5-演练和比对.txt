@@ -1,0 +1,66 @@
+== 试打包 基础组
+打包工具说：{"组":"基础","起始页":0,"瓶":145,"图":444,"拼图":4,"拼图KB":2292,"清晰图KB":7195,"缺图":[],"没用到":["nonino-back"]}
+重画了 149 张：一字不差 149 张，内容有差 0 张，大小变了 0 张，现在没有的 0 张。
+位置表 js/labels.js：一字不差
+== 搭副本
+搭好 bot/dev/out/p3v（1.1M）　/dev/out/p3v/index.html
+== 测试组
+打包工具说：{"组":"zt","起始页":900,"瓶":2,"图":2,"拼图":1,"拼图KB":2,"清晰图KB":3,"缺图":[],"没用到":[]}
+页面报错：["LOG Failed to load resource: the server responded with a status of 404 (Not Found) http://127.0.0.1:18790/labels/sheet-900.webp","LOG Failed to load resource: the server responded with a status of 404 (Not Found) http://127.0.0.1:18790/labels/zt_a.webp","LOG Failed to load resource: the server responded with a status of 404 (Not Found) http://127.0.0.1:18790/labels/zt_b.webp","LOG Failed to load
+重画了 3 张：一字不差 0 张，内容有差 0 张，大小变了 0 张，现在没有的 3 张。
+位置表 js/labels-zt.js：不一样　/* 打包程序生成（栏目 zt）：并进已有的位置表，不改 n */
+Object.assign(BOT.maps.lo, {"zt_a-main":[900,0.00195,0.02083,0.08594,0.91667],"zt_b-main":[900,0.0918,0.02083,0.08594,0.91667]});
+Object.assign(BOT.maps.hi, {"zt_a":{"zt_a-main":[0.00781,0.00877,0.875,0.98246]},"zt_b":{"zt_b-main":[0.00781,0.00877,0.875,0.98246]}});
+
+写进 bot/dev/out/p3v：labels/sheet-900.webp、labels/zt_a.webp、labels/zt_b.webp、js/labels-zt.js
+== 演练
+— 口子
+  过　　卡片五行都用栏目自己给的
+  过　　主按钮是“主按钮”、标着已有；副按钮藏着
+  过　　有介绍页的那一版：more 放进往下翻的那一块；没有介绍页的不管
+  过　　点主按钮走栏目自己的动作，没进吧台，没记成家里有
+  过　　查不到的栏目名不认，留在原来那一栏
+— 显存
+  过　　电脑酒柜同屏上限是 70
+  　　　第一遍扫：{"n":240,"p50":16.7,"max":16.8,"over33":0,"made":40,"redo":0,"live":50,"cap":70}
+  　　　第二遍扫：{"n":240,"p50":16.7,"max":16.8,"over33":0,"made":0,"redo":0,"live":50,"cap":70}
+  过　　推近时用上清晰图
+  过　　放回去就退掉清晰图
+  过　　清晰图只取过一次
+  过　　再推近一次，清晰图又回来
+  过　　清晰图最多留 8 张
+— 手机上限
+  过　　手机酒柜上限还是 56
+— 预热
+  过　　进吧台时三样酒都换上清晰图
+— 十样料
+  过　　十样料的酒：先用到的八样都有清晰图，没有取了又退的
+— 加栏目
+  过　　点开之前，这一栏的东西一样都没取
+  过　　点开以后画出两瓶
+  过　　位置表并进来了，页号 900，原来的表没被换掉，原料还是 145 样
+  过　　三份脚本和那张拼图各取了一次
+  过　　字体只补了没发过的三个字，没去取整套
+  过　　推近：卡片是这一栏自己给的
+  过　　点主按钮：走自己的动作，没把它记成家里有
+  过　　放回去以后退掉清晰图
+  过　　切到酒柜：没有一格混进测试瓶
+  过　　来回切，什么都没有重取
+  过　　取不到时放一个“点一下再试”，柜子藏起来
+  过　　再点一下就好了，焦点在那个页签上
+— 分享码
+  　　　分享码：{"A":true,"B":{"zh":"回归样本二","line":"表尾原料","glass":"flute","how":"stir","ice":0,"crushed":false,"big":false,"garn":["peelP"],"items":["gin 20","soy 2.5 dash","aquavit 15 float","champagne 60 top"]},"D":{"zh":"回归样本四","line":"碎冰","glass":"collins","how":"shake","ice":18,"crushed":true,"big":false,"garn":["mint"],"items":["rum 45","lime 20 pre"]},"rt":98,"bad":[null,null,null,null]}
+  过　　98 杯的分享码都能原样解回来
+查了 27 条，全过
+== 比图
+跑了 21 单，0 单有问题，共 338 秒。存在 最终方案/验收/P3/p35
+d1440 显存 扫1（只列出来，不判）：{"n":240,"p50":16.7,"max":16.8,"over33":0,"made":40,"redo":0,"live":50} → {"n":240,"p50":16.7,"max":16.8,"over33":0,"made":40,"redo":0,"live":50,"cap":70}
+d1440 显存 扫2（只列出来，不判）：{"n":240,"p50":16.7,"max":16.8,"over33":0,"made":0,"redo":0,"live":50} → {"n":240,"p50":16.7,"max":16.8,"over33":0,"made":0,"redo":0,"live":50,"cap":70}
+d1440 显存 放回（只列出来，不判）：{"hi":1,"one":true,"cap":56,"在场":50,"清晰图请求":1} → {"hi":0,"one":false,"cap":70,"在场":50,"清晰图请求":1}
+d1440 S5 柜：差 2341 个点（占 0.27%，最多许 0.22%）
+d1440 S15b 格：差 54 个点（占 0.18%，最多许 0.05%）
+m390 S15b 格：差 82 个点（占 0.12%，最多许 0.05%）
+状态 62 个数据一样，图比了 62 块，提醒 0 条，不过 3 处。
+07:24
+
+[exited with code 0]

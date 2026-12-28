@@ -1,0 +1,19 @@
+原料和模型 145 款，酒谱 98 杯，调酒师 10 位。
+酒标图案 444 个，贴图 149 份，复查清单覆盖 145 款。静态检查通过。
+五张顺序表没变。栏目分组 0 个，栏目贴图 0 份。
+
+过　　原样　→　五张顺序表没变。栏目分组 0 个，栏目贴图 0 份。
+过　　登记一个新栏目，四个产物都在　→　五张顺序表没变。栏目分组 1 个，栏目贴图 3 份。
+过　　贴图目录里多放一张　→　AssertionError [ERR_ASSERTION]: labels/ 里的文件和清单对不上（多了或少了）
+过　　栏目资料往原料表里写东西　→　AssertionError [ERR_ASSERTION]: 点开才加载的脚本往原料表或装饰表里写了东西：zt
+过　　栏目的页号撞进基础段　→　AssertionError [ERR_ASSERTION]: 页号不在这一组的段里：zt_a-main 3
+过　　栏目位置表把整张表换掉　→　AssertionError [ERR_ASSERTION]: 栏目位置表不能换掉 BOT.maps，也不能改 n：zt
+过　　栏目瓶型和现有的撞名　→　AssertionError [ERR_ASSERTION]: 栏目脚本盖掉了已有的瓶型：gin
+过　　瓶子 id 以数字开头　→　AssertionError [ERR_ASSERTION]: 瓶子 id 要以小写字母开头：9a
+过　　栏目文件写进了 index.html　→　AssertionError [ERR_ASSERTION]: 栏目文件不能写进 index.html：js/labels-zt.js
+过　　同步脚本删了一样装饰　→　AssertionError [ERR_ASSERTION]: 装饰表前 23 个变了
+过　　同步脚本加了一样纯数字的原料　→　AssertionError [ERR_ASSERTION]: 原料表前 145 个变了（删了、改名了或换了顺序）
+过　　标回测试组，加载清单忘了清　→　AssertionError [ERR_ASSERTION]: app.js 的 PACKS 里有没登记的组或测试组：zt
+过　　加载清单清了，测试产物忘了删　→　AssertionError [ERR_ASSERTION]: labels/ 里的文件和清单对不上（多了或少了）
+过　　全部还原　→　五张顺序表没变。栏目分组 1 个，栏目贴图 3 份。
+试了 14 样，全过

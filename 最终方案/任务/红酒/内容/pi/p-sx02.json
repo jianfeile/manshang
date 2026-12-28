@@ -1,0 +1,211 @@
+[
+ {
+  "id": "w-ponsot-clos-de-la-roche",
+  "seq": null,
+  "zh": "彭寿 洛奇园",
+  "aka": [],
+  "name": "Domaine Ponsot Clos de la Roche Vieilles Vignes",
+  "maker": "Domaine Ponsot",
+  "reg": "fr-bourgogne-clos-de-la-roche",
+  "where": "法国 > 勃艮第 > 夜丘 > 洛奇园",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "罗朗·彭寿揭穿假酒的那家",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-vogue-bonnes-mares",
+  "seq": null,
+  "zh": "武戈 邦马尔",
+  "aka": [],
+  "name": "Domaine Comte Georges de Vogüé Bonnes-Mares",
+  "maker": "Domaine Comte Georges de Vogüé",
+  "reg": "fr-bourgogne-bonnes-mares",
+  "where": "法国 > 勃艮第 > 夜丘 > 邦马尔",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "特级园",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-drc-grands-echezeaux",
+  "seq": null,
+  "zh": "大埃雪索（罗曼尼康帝酒庄）",
+  "aka": [],
+  "name": "Domaine de la Romanée-Conti · Grands-Échezeaux Grand Cru",
+  "maker": "Domaine de la Romanée-Conti",
+  "reg": "fr-bourgogne-grands-echezeaux",
+  "where": "法国 > 勃艮第 > 夜丘 > 大埃雪索",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "罗曼尼康帝那家的特级园之一",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-mongeard-echezeaux",
+  "seq": null,
+  "zh": "蒙雅穆涅雷 埃雪索",
+  "aka": [],
+  "name": "Domaine Mongeard-Mugneret Échezeaux Grand Cru",
+  "maker": "Domaine Mongeard-Mugneret",
+  "reg": "fr-bourgogne-echezeaux",
+  "where": "法国 > 勃艮第 > 夜丘 > 埃雪索",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "特级园里分得最碎的几块之一",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-liger-belair-la-romanee",
+  "seq": null,
+  "zh": "里贝伯爵 罗曼尼园",
+  "aka": [],
+  "name": "Domaine du Comte Liger-Belair La Romanée",
+  "maker": "Domaine du Comte Liger-Belair",
+  "reg": "fr-bourgogne-la-romanee",
+  "where": "法国 > 勃艮第 > 夜丘 > 罗曼尼园",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "法国最小的法定产区，0.85 公顷，别跟罗曼尼康帝弄混",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-faiveley-clos-de-beze",
+  "seq": null,
+  "zh": "法维莱 香贝丹-贝日园",
+  "aka": [],
+  "name": "Domaine Faiveley Chambertin-Clos de Bèze Grand Cru",
+  "maker": "Domaine Faiveley",
+  "reg": "fr-bourgogne-clos-de-beze",
+  "where": "法国 > 勃艮第 > 夜丘 > 香贝丹-贝日园",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "跟香贝丹挨着的特级园",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-arlaud-charmes-chambertin",
+  "seq": null,
+  "zh": "阿尔洛 香牡-香贝丹",
+  "aka": [],
+  "name": "Domaine Arlaud Charmes-Chambertin Grand Cru",
+  "maker": "Domaine Arlaud",
+  "reg": "fr-bourgogne-charmes-chambertin",
+  "where": "法国 > 勃艮第 > 夜丘 > 香牡-香贝丹",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "热夫雷最大的特级园",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-drouhin-cote-de-nuits-villages",
+  "seq": null,
+  "zh": "杜鲁安 夜丘村庄",
+  "aka": [],
+  "name": "Joseph Drouhin Côte de Nuits-Villages",
+  "maker": "Joseph Drouhin",
+  "reg": "fr-bourgogne-nuits-villages",
+  "where": "法国 > 勃艮第 > 夜丘 > 夜丘村庄",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "想喝夜丘又不想花大钱",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-bize-savigny",
+  "seq": null,
+  "zh": "西蒙毕兹 萨维尼-伯恩",
+  "aka": [],
+  "name": "Domaine Simon Bize et Fils Savigny-lès-Beaune",
+  "maker": "Domaine Simon Bize et Fils",
+  "reg": "fr-bourgogne-savigny",
+  "where": "法国 > 勃艮第 > 伯恩丘 > 萨维尼-伯恩",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "伯恩丘好价的村",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-latour-aloxe-corton",
+  "seq": null,
+  "zh": "路易拉图 阿罗克斯-科尔登",
+  "aka": [],
+  "name": "Louis Latour Aloxe-Corton Domaine Latour",
+  "maker": "Louis Latour",
+  "reg": "fr-bourgogne-aloxe",
+  "where": "法国 > 勃艮第 > 伯恩丘 > 阿罗克斯-科尔登",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "路易拉图的老家",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-tollot-beaut-chorey",
+  "seq": null,
+  "zh": "托洛博 绍黑-伯恩",
+  "aka": [],
+  "name": "Domaine Tollot-Beaut Chorey-lès-Beaune",
+  "maker": "Domaine Tollot-Beaut",
+  "reg": "fr-bourgogne-chorey",
+  "where": "法国 > 勃艮第 > 伯恩丘 > 绍黑-伯恩",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "便宜好懂的伯恩丘",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ }
+]

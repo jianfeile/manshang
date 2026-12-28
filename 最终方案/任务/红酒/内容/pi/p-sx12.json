@@ -1,0 +1,156 @@
+[
+ {
+  "id": "w-au-bon-climat-santa-maria",
+  "seq": null,
+  "zh": "欧邦克里玛 圣玛丽亚 黑皮诺",
+  "aka": [],
+  "name": "Au Bon Climat Santa Maria Pinot Noir",
+  "maker": "Au Bon Climat",
+  "reg": "us-santabarbara",
+  "where": "美国 > 加利福尼亚 > 圣巴巴拉县",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-hedges-red-mountain",
+  "seq": null,
+  "zh": "赫奇斯 红山",
+  "aka": [],
+  "name": "Hedges Family Estate Red Mountain",
+  "maker": "Hedges Family Estate",
+  "reg": "us-wa-redmountain",
+  "where": "美国 > 华盛顿州 > 哥伦比亚谷 > 红山",
+  "grapes": [
+   "赤霞珠",
+   "梅洛",
+   "西拉"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "华盛顿州",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-cayuse-cailloux-syrah",
+  "seq": null,
+  "zh": "卡尤斯 石子园 西拉",
+  "aka": [],
+  "name": "Cayuse Vineyards Cailloux Vineyard Syrah",
+  "maker": "Cayuse Vineyards",
+  "reg": "us-or-rocks",
+  "where": "美国 > 俄勒冈 > 密尔顿-弗里沃特岩石区",
+  "grapes": [
+   "西拉"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "满地鹅卵石",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-paumanok-merlot",
+  "seq": null,
+  "zh": "帕马诺克 梅洛",
+  "aka": [],
+  "name": "Paumanok Vineyards Merlot",
+  "maker": "Paumanok Vineyards",
+  "reg": "us-ny-longisland",
+  "where": "美国 > 纽约州 > 长岛",
+  "grapes": [
+   "梅洛"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "纽约城边上",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-telaya-block-46-syrah",
+  "seq": null,
+  "zh": "特拉亚 46 号地 西拉",
+  "aka": [],
+  "name": "Telaya Wine Co. Syrah Block 46",
+  "maker": "Telaya Wine Co.",
+  "reg": "us-id",
+  "where": "美国 > 爱达荷",
+  "grapes": [
+   "西拉"
+  ],
+  "tier": "新锐",
+  "cls": "",
+  "why": "官网有 2022 西拉，价钱上回没看到",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-bleasdale-mainsail-malbec",
+  "seq": null,
+  "zh": "布里斯代尔 主帆 马尔贝克",
+  "aka": [],
+  "name": "Bleasdale Mainsail Malbec",
+  "maker": "Bleasdale Vineyards",
+  "reg": "au-langhorne",
+  "where": "澳大利亚 > 南澳大利亚 > 兰好乐溪",
+  "grapes": [
+   "西拉"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "老酒庄",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-morambro-creek-shiraz",
+  "seq": null,
+  "zh": "莫兰布罗溪 西拉",
+  "aka": [],
+  "name": "Morambro Creek Shiraz",
+  "maker": "Morambro Creek",
+  "reg": "au-padthaway",
+  "where": "澳大利亚 > 南澳大利亚 > 帕史维",
+  "grapes": [
+   "西拉"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-all-saints-durif",
+  "seq": null,
+  "zh": "诸圣酒庄 杜瑞夫",
+  "aka": [],
+  "name": "All Saints Estate Durif",
+  "maker": "All Saints Estate",
+  "reg": "au-rutherglen",
+  "where": "澳大利亚 > 维多利亚 > 路斯格兰",
+  "grapes": [
+   "杜瑞夫"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "又黑又壮的一种葡萄",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ }
+]

@@ -1,0 +1,47 @@
+tai：98 样，2622 屏，99610 条字，25 秒
+{
+ "页": "yu-zhu/fr",
+ "屏幕": "360x740t",
+ "几屏": 2622,
+ "几条字": 99610,
+ "没走完的": [],
+ "出错": [],
+ "漏网的汉字": [],
+ "漏网几处": 0,
+ "画布上的汉字": [],
+ "没译的": [
+  "〔名词表〕miel"
+ ],
+ "格子柜里截掉的名字": [],
+ "撑破的": {
+  "#auto 按钮两行": {
+   "n": 2229,
+   "li": [
+    "调 negroni 第 1 步｜Tout mettre",
+    "调 negroni 第 1 步 过 3｜Faire à ma place"
+   ]
+  },
+  "#skip 按钮两行": {
+   "n": 239,
+   "li": [
+    "调 mojito 第 1 步 松手｜Laisser comme ça"
+   ]
+  },
+  "#hold 按钮两行": {
+   "n": 206,
+   "li": [
+    "调 espresso-martini 第 6 步｜Maintenir pour secouer"
+   ]
+  },
+  "#rNext 按钮两行": {
+   "n": 13,
+   "li": [
+    "调完 dark-n-stormy｜Ensuite : Attaboy’s Dark ’n’ Stormy",
+    "调完 yuzu-negroni｜Ensuite : The Connaught Martini",
+    "调完 montana-daiquiri｜Ensuite : Strawberry Compressed",
+    "调 tiki-pirus 第 8 步｜Ensuite : Sherbet & Lemon Drop",
+    "调完 kemuri｜Ensuite : Smoke and Mirrors No.1"
+   ]
+  }
+ }
+}

@@ -1,0 +1,206 @@
+[
+{
+"id": "w-roches-neuves-saumur-champigny",
+"seq": null,
+"zh": "新岩酒庄 索米尔-尚皮尼",
+"aka": [],
+"name": "Domaine des Roches Neuves Saumur-Champigny",
+"maker": "Thierry Germain",
+"reg": "fr-loire-saumur-champigny",
+"where": "法国 > 卢瓦尔河谷 > 安茹-索米尔 > 索米尔-尚皮尼",
+"grapes": [
+"品丽珠"
+],
+"grapesFrom": "网页",
+"tier": "代表",
+"cls": "",
+"why": "卢瓦尔品丽珠做得又熟又细的一家，几块地分着装瓶。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": []
+},
+{
+"id": "w-clos-rougeard",
+"seq": null,
+"zh": "鲁杰园 索米尔-尚皮尼",
+"aka": [],
+"name": "Clos Rougeard Saumur-Champigny Le Bourg",
+"maker": "Clos Rougeard",
+"reg": "fr-loire-saumur-champigny",
+"where": "法国 > 卢瓦尔河谷 > 安茹-索米尔 > 索米尔-尚皮尼",
+"grapes": [
+"品丽珠"
+],
+"grapesFrom": "产区规定",
+"tier": "名庄",
+"cls": "",
+"why": "卢瓦尔最贵、最难买的红，行里拿它当品丽珠的标杆。",
+"band": "",
+"note": "",
+"sure": "凭记忆",
+"zhFrom": "自译",
+"seen": []
+},
+{
+"id": "w-bougrier-chinon",
+"seq": null,
+"zh": "布格里耶 希农",
+"aka": [],
+"name": "Famille Bougrier Chinon Confidences",
+"maker": "Famille Bougrier",
+"reg": "fr-loire-chinon",
+"where": "法国 > 卢瓦尔河谷 > 图赖讷 > 希农",
+"grapes": [
+"品丽珠"
+],
+"grapesFrom": "产区规定",
+"tier": "平价",
+"cls": "",
+"why": "希农是卢瓦尔红的门面，这瓶法国连锁酒铺不到十欧。",
+"band": "eu5-15、cn100?",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": []
+},
+{
+"id": "w-butte-bourgueil",
+"seq": null,
+"zh": "山丘酒庄 布尔格伊",
+"aka": [],
+"name": "Domaine de la Butte Bourgueil Le Pied de la Butte",
+"maker": "Domaine de la Butte",
+"reg": "fr-loire-bourgueil",
+"where": "法国 > 卢瓦尔河谷 > 图赖讷 > 布尔格伊",
+"grapes": [
+"品丽珠"
+],
+"grapesFrom": "产区规定",
+"tier": "代表",
+"cls": "",
+"why": "同一座坡从坡脚到坡顶分几款卖，这是坡脚那款，好入手。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": []
+},
+{
+"id": "w-taluau-saint-nicolas",
+"seq": null,
+"zh": "塔吕奥 圣尼古拉-布尔格伊",
+"aka": [],
+"name": "Joël Taluau Saint-Nicolas-de-Bourgueil",
+"maker": "Joël Taluau",
+"reg": "fr-loire-saint-nicolas",
+"where": "法国 > 卢瓦尔河谷 > 图赖讷 > 圣尼古拉-布尔格伊",
+"grapes": [
+"品丽珠"
+],
+"grapesFrom": "产区规定",
+"tier": "平价",
+"cls": "",
+"why": "巴黎小馆子里常见的那种清爽红，带点青草气，能冰一冰喝；法国超市七欧上下。",
+"band": "eu5-15、cn100?",
+"note": "价：E.Leclerc 2026-12-25 标 6.95 欧（2025 年份）。",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.e.leclerc/cat/vins-de-loire"
+]
+},
+{
+"id": "w-crochet-sancerre-rouge",
+"seq": null,
+"zh": "克罗谢 桑塞尔红",
+"aka": [],
+"name": "Lucien Crochet Sancerre Rouge La Croix du Roy",
+"maker": "Lucien Crochet",
+"reg": "fr-loire-sancerre",
+"where": "法国 > 卢瓦尔河谷 > 中央产区 > 桑塞尔",
+"grapes": [
+"黑皮诺"
+],
+"grapesFrom": "产区规定",
+"tier": "代表",
+"cls": "",
+"why": "桑塞尔出名在白，红的用黑皮诺，清瘦秀气。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": []
+},
+{
+"id": "w-trimbach-pinot-noir",
+"seq": null,
+"zh": "婷芭克 黑皮诺 珍藏",
+"aka": [
+"廷巴克"
+],
+"name": "Maison Trimbach Alsace Pinot Noir Réserve",
+"maker": "Maison Trimbach",
+"reg": "fr-alsace-pinot",
+"where": "法国 > 阿尔萨斯 > 阿尔萨斯黑皮诺",
+"grapes": [
+"黑皮诺"
+],
+"grapesFrom": "网页",
+"tier": "代表",
+"cls": "",
+"why": "阿尔萨斯唯一的红葡萄就是黑皮诺，这家白酒最有名，红的也稳。",
+"band": "",
+"note": "价：E.Leclerc 2026-12-25 标 18.50 欧（2023 年份，页面只写 Trimbach 黑皮诺）。",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": [
+"https://www.e.leclerc/cat/vins-d-alsace"
+]
+},
+{
+"id": "w-rolet-arbois-trousseau",
+"seq": null,
+"zh": "罗莱 阿尔布瓦 特鲁索",
+"aka": [],
+"name": "Domaine Rolet Arbois Trousseau",
+"maker": "Domaine Rolet",
+"reg": "fr-jura-arbois",
+"where": "法国 > 汝拉 > 阿尔布瓦",
+"grapes": [
+"特鲁索"
+],
+"grapesFrom": "网页",
+"tier": "代表",
+"cls": "",
+"why": "汝拉自己的葡萄，颜色浅、带辛香，换口味的人爱。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": []
+},
+{
+"id": "w-cruet-mondeuse",
+"seq": null,
+"zh": "克吕埃合作社 蒙德斯",
+"aka": [],
+"name": "Cave de Cruet Mondeuse Cœur de Combe",
+"maker": "Cave de Cruet",
+"reg": "fr-savoie-vin",
+"where": "法国 > 萨瓦 > 萨瓦葡萄酒",
+"grapes": [
+"蒙德斯"
+],
+"grapesFrom": "网页",
+"tier": "平价",
+"cls": "",
+"why": "阿尔卑斯山脚的本地葡萄，带胡椒味，配奶酪火锅，法国连锁酒铺十来欧。",
+"band": "eu5-15",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": []
+}
+]

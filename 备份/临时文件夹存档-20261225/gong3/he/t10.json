@@ -1,0 +1,11 @@
+{"w":386,"h":630,"mobile":true,"dpr":2,"url":"/dev/out/hong/index.html","timeout":240000,"steps":[
+{"wait":3000},
+{"ev":"const z=1;window.q1=(s)=>{const i=document.getElementById('q');i.value=s;i.dispatchEvent(new Event('input'));return new Promise(r=>setTimeout(()=>r([s,document.getElementById('cnt').textContent,[...document.querySelectorAll('#grid .card h3')].slice(0,5).map(x=>x.textContent)]),320));};return 1"},
+{"ev":"return await q1('82年拉菲')"},{"ev":"return await q1('奔富398')"},{"ev":"return await q1('laffite')"},{"ev":"return await q1('Chateau Margaux 2015')"},{"ev":"return await q1('梅洛 智利')"},{"ev":"return await q1('蒙特斯')"},{"ev":"return await q1('没有这种酒')"},{"ev":"return await q1('')"},
+{"ev":"const z=1;const o=[];const T=k=>document.querySelector('#tabs [data-k='+k+']');for(const k of ['k','g','p','t','s','c','sort']){T(k).click();await new Promise(r=>setTimeout(r,60));o.push(k+': '+[...document.querySelectorAll('#opts button')].map(b=>b.textContent+(b.disabled?'×':'')).join(' | '));}return o"},
+{"ev":"const z=1;document.querySelector('#tabs [data-k=k]').click();await new Promise(r=>setTimeout(r,60));document.querySelector('#opts [data-v=rou]').click();await new Promise(r=>setTimeout(r,200));document.querySelector('#sift').scrollIntoView();return [document.getElementById('cnt').textContent,[...document.querySelectorAll('#tabs button')].map(b=>b.textContent).join('/')]"},{"wait":1500},{"shot":"ht-p1.jpg"},
+{"ev":"const z=1;document.querySelector('#tabs [data-k=clear]').click();await new Promise(r=>setTimeout(r,200));scrollTo(0,0);return document.getElementById('cnt').textContent"},{"wait":1200},{"shot":"ht-p2.jpg"},
+{"ev":"const z=1;document.querySelector('#rKids [data-r=fr]').click();await new Promise(r=>setTimeout(r,2600));return [location.hash,document.getElementById('rName').textContent,history.length]"},{"shot":"ht-p3.jpg"},
+{"ev":"const z=1;history.back();await new Promise(r=>setTimeout(r,1500));return [location.hash,document.getElementById('rName').textContent]"},
+{"ev":"const z=1;history.forward();await new Promise(r=>setTimeout(r,1800));return [location.hash,document.getElementById('rName').textContent]"}
+]}

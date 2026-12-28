@@ -1,0 +1,2168 @@
+[
+ {
+  "seq": null,
+  "rk": [],
+  "screw": 0,
+  "look": "esp",
+  "shape": "burgundy",
+  "cls": "",
+  "id": "w-finca-dofi",
+  "zh": "帕拉西奥 多菲园",
+  "short": "多菲园",
+  "aka": [
+   "芬卡多菲",
+   "帕拉西奥斯 多菲园",
+   "Clos Dofí"
+  ],
+  "name": "Álvaro Palacios Finca Dofí",
+  "maker": "Álvaro Palacios",
+  "mz": "阿尔瓦罗·帕拉西奥酒庄",
+  "reg": "es-catalunya-priorat",
+  "tier": "名庄",
+  "gr": [
+   "歌海娜",
+   "佳丽酿"
+  ],
+  "pct": [
+   85,
+   10
+  ],
+  "pctv": "酒商给的大概，剩下是两样白葡萄",
+  "abv": "14.5",
+  "lev": [
+   4,
+   3,
+   3.5,
+   4
+  ],
+  "kw": [
+   "红樱桃",
+   "黑莓",
+   "草药",
+   "热石头"
+  ],
+  "depth": 3.5,
+  "vin": 2022,
+  "y0": 2015,
+  "y1": 2024,
+  "type": "priorat-top",
+  "now": {
+   "p": 109.8,
+   "c": "EUR",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "Vinissimus（西班牙网店）",
+   "u": "https://www.vinissimus.fr/fr/vin/finca-dofi/"
+  },
+  "ps": [
+   {
+    "p": 119.7,
+    "c": "EUR",
+    "v": 2023,
+    "d": "2026-12-25",
+    "s": "Vinissimus（西班牙网店）",
+    "u": "https://www.vinissimus.fr/fr/vin/finca-dofi/"
+   },
+   {
+    "p": 79.95,
+    "c": "GBP",
+    "v": 2021,
+    "d": "2026-12-25",
+    "s": "NY Wines（英国酒铺）",
+    "u": "https://www.nywines.co.uk/search?q=priorat"
+   }
+  ],
+  "geo": [
+   41.193,
+   0.777
+  ],
+  "text": {
+   "one": "帕拉西奥家的酒，排在更贵的莱尔米塔后头，14 公顷朝北的石板坡，一百来欧。",
+   "what": [
+    "阿尔瓦罗·帕拉西奥 1989 年到格拉塔略普斯村落脚，多菲园是他最早做的酒之一。葡萄八成半是歌海娜，一成佳丽酿，还掺一点白歌海娜和维尤拉，两样都是白葡萄。"
+   ],
+   "money": [
+    "2022 年份 109.80 欧，2023 年份 119.70 欧，2024 年份 129.60 欧，越新越贵。三个年份里 2022 的便宜，等的时间也短。"
+   ],
+   "now": [
+    "2022 年份 2025 年起就能喝，再放放更好：2029 到 2036 年最顺，2039 年是头。这会儿开，先在醒酒器里晾两个小时，木桶味才散得开。"
+   ],
+   "get": "西班牙、英国的网店都有零卖。认准 Finca Dofí，同一家的酒名字挺多。",
+   "nose": "香气干净，红樱桃、黑莓，加一点晒热的石头和野草味。",
+   "mouth": "滑，圆，味道浓，可是不觉得沉。",
+   "end": "果味慢慢退，后面透出石板坡上的草药味。",
+   "cmp": "瑞格尔侯爵珍藏木头味占一半，它让果子和草药走在前头。涩、酸、酒劲两瓶一样，它再厚半格。",
+   "land": [
+    "园子在海拔 300 米，坡朝北，太阳没有朝南的毒，歌海娜熟得慢一些。土是当地叫 llicorella 的黑板岩，藤二十到三十五岁，在普里奥拉托算年轻的。"
+   ],
+   "food": [
+    [
+     "葱烧羊肉",
+     "羊肉膻香重，草药味正好接上。"
+    ],
+    [
+     "炖牛腱子",
+     "炖到软烂，配它滑溜溜的口感。"
+    ],
+    [
+     "烤彩椒和茄子",
+     "烤过的蔬菜带甜，歌海娜的红果味跟得上。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-palacios-camins-del-priorat",
+     "同一家的入门款，现在就能开"
+    ],
+    [
+     "w-clos-mogador",
+     "同村邻居，82 欧，更厚更涩"
+    ],
+    [
+     "w-palacios-lermita",
+     "同一家往上的那瓶，要一千七百多欧"
+    ]
+   ],
+   "label": [
+    [
+     "Finca",
+     "庄园、地块，说明葡萄出自这一片园子"
+    ],
+    [
+     "Dofí",
+     "园子的名字，早年瓶上写的是 Clos Dofí"
+    ],
+    [
+     "Gratallops",
+     "格拉塔略普斯，村名"
+    ],
+    [
+     "Priorat",
+     "普里奥拉托，西班牙东北角的山区产区"
+    ]
+   ],
+   "story": [
+    "头几个年份，它瓶上写的是 Clos Dofí。1989 到 1991 年，帕拉西奥跟四户朋友把葡萄并在一处，共用一间酒厂，酿好了分头贴标，多菲是五个标里的一个。1992 年起各酿各的，后来 Clos 才改成了 Finca。"
+   ],
+   "src": [
+    [
+     "Vinissimus：多菲园",
+     "https://www.vinissimus.fr/fr/vin/finca-dofi/"
+    ],
+    [
+     "NY Wines：普里奥拉托",
+     "https://www.nywines.co.uk/search?q=priorat"
+    ],
+    [
+     "维基百科（英文）：普里奥拉托",
+     "https://en.wikipedia.org/wiki/Priorat_(DOQ)"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2022 年份 109.80 欧（有货）、2023 年份 119.70 欧、2024 年份 129.60 欧，都是 0.75 升；页面没写含不含税",
+    "https://www.vinissimus.fr/fr/vin/finca-dofi/"
+   ],
+   [
+    "14.5 度；歌海娜 85%、佳丽酿 10%，其余白歌海娜和 Macabeo；法国橡木桶 14–20 个月",
+    "https://www.vinissimus.fr/fr/vin/finca-dofi/"
+   ],
+   [
+    "14 公顷、llicorella、藤龄 20–35 年、海拔 300 米、朝北、年产 2–3 万瓶；1989 年到 Gratallops；L’Ermita 之前的最后一款",
+    "https://www.vinissimus.fr/fr/vin/finca-dofi/"
+   ],
+   [
+    "NY Wines 2021 年份 79.95 镑",
+    "https://www.nywines.co.uk/search?q=priorat"
+   ],
+   [
+    "1989–1991 五家合酿、贴五种标，1992 年起分开；Clos Dofí 后来改名 Finca Dofí",
+    "https://en.wikipedia.org/wiki/Priorat_(DOQ)"
+   ],
+   [
+    "口味里“干净、滑、圆、浓”是店里写的；红樱桃、黑莓、草药这些味道按同类写的",
+    "https://www.vinissimus.fr/fr/vin/finca-dofi/"
+   ],
+   [
+    "坐标是格拉塔略普斯村的（照莱尔米塔那条）",
+    "https://nominatim.openstreetmap.org/search?q=Gratallops&format=json&limit=2"
+   ],
+   [
+    "最老年份 2015 是估的"
+   ]
+  ]
+ },
+ {
+  "seq": null,
+  "rk": [],
+  "screw": 0,
+  "look": "esp",
+  "shape": "bordeaux",
+  "cls": "",
+  "id": "w-clos-erasmus-laurel",
+  "zh": "伊拉斯姆斯 劳蕾尔",
+  "short": "劳蕾尔",
+  "aka": [
+   "伊拉斯谟 劳蕾尔",
+   "Clos Erasmus 副牌"
+  ],
+  "name": "Clos i Terrasses Laurel",
+  "maker": "Clos i Terrasses（Clos Erasmus）",
+  "mz": "伊拉斯姆斯园",
+  "reg": "es-catalunya-priorat",
+  "tier": "代表",
+  "gr": [
+   "歌海娜",
+   "西拉",
+   "赤霞珠"
+  ],
+  "pct": [
+   75,
+   20,
+   5
+  ],
+  "pctv": "酒商页面上写的，没标哪一年",
+  "abv": "15",
+  "lev": [
+   4.5,
+   3.5,
+   3,
+   5
+  ],
+  "kw": [
+   "熟樱桃",
+   "黑莓",
+   "黑胡椒",
+   "甘草"
+  ],
+  "depth": 4,
+  "vin": 2023,
+  "y0": 2018,
+  "y1": 2024,
+  "type": "priorat",
+  "now": {
+   "p": 67,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "Vinissimus（西班牙网店）",
+   "u": "https://www.vinissimus.fr/fr/vin/laurel/"
+  },
+  "ps": [
+   {
+    "p": 68.45,
+    "c": "EUR",
+    "v": 2024,
+    "d": "2026-12-25",
+    "s": "Vinissimus（西班牙网店）",
+    "u": "https://www.vinissimus.fr/fr/vin/laurel/"
+   },
+   {
+    "p": 55.95,
+    "c": "GBP",
+    "d": "2026-12-25",
+    "s": "NY Wines（英国酒铺）",
+    "u": "https://www.nywines.co.uk/search?q=priorat"
+   }
+  ],
+  "text": {
+   "one": "三百多欧的伊拉斯姆斯园，没选进正牌的酒做成了这瓶副牌，六十来欧。",
+   "what": [
+    "女庄主达芙妮·格洛里安是瑞士人。每年酿好了一桶桶尝，挑剩的桶，加上年轻藤的酒，合起来就是劳蕾尔。歌海娜占七成半，西拉两成，赤霞珠只有半成。"
+   ],
+   "money": [
+    "同一家网店里，正牌 330.95 欧，它 67 欧，五分之一的价。便宜在藤年轻、桶是挑剩的，酒庄还是那一家。"
+   ],
+   "now": [
+    "2023 年份先别开，2028 年起才算到时候，2031 年往后那四五年喝正合适，放到 2038 年就该收尾了。有买家喝了年轻的，也说还得在瓶里再待几年。"
+   ],
+   "get": "她家的酒多半运去美国，西班牙网店也零卖，存货不多。",
+   "nose": "熟透的红黑果子，带一点胡椒和甘草。",
+   "mouth": "果味浓，15 度的酒劲明显，涩味不轻，年轻时有点冲。",
+   "end": "热乎乎地下去，胡椒味留在后头。",
+   "cmp": "比靓茨伯果子更熟、更甜，樱桃味重。厚薄一样，涩少一格，酸低半格，酒劲再多一格。",
+   "land": [
+    "1988 年，格洛里安在普里奥拉托买下 17 块梯田，酒庄名里的 Terrasses 说的就是梯田。葡萄园照生物动力法种，比有机的规矩还多几条，什么活哪天干，看着农历那样的历书来。"
+   ],
+   "food": [
+    [
+     "烤羊排",
+     "油多肉厚，15 度的酒喝着也不冲。"
+    ],
+    [
+     "孜然牛肉",
+     "西拉带胡椒味，跟孜然是一伙的。"
+    ],
+    [
+     "卤牛肉",
+     "酱香重，淡的酒会被盖过去。"
+    ],
+    [
+     "清蒸鱼（别配）",
+     "鱼太清淡，一口酒就没味了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-torres-salmos",
+     "同产区，二十多欧，酒劲小两格"
+    ],
+    [
+     "w-palacios-camins-del-priorat",
+     "帕拉西奥家的入门款，轻一格，不用等"
+    ],
+    [
+     "w-clos-mogador",
+     "82 欧，正牌酒，厚薄一样，涩多半格"
+    ]
+   ],
+   "label": [
+    [
+     "Laurel",
+     "月桂，这款酒的名字"
+    ],
+    [
+     "Clos i Terrasses",
+     "酒庄名，加泰罗尼亚语，园子和梯田"
+    ],
+    [
+     "Priorat",
+     "普里奥拉托，产区名"
+    ]
+   ],
+   "story": [
+    "她落脚普里奥拉托，是两个朋友劝的：勒内·巴比尔和阿尔瓦罗·帕拉西奥。丈夫埃里克·所罗门是美国的大进口商，酒顺着他的路子进了美国。2004、2005 年份的正牌一下子出了名，在那边名气比在西班牙还大。"
+   ],
+   "src": [
+    [
+     "Vinissimus：劳蕾尔",
+     "https://www.vinissimus.fr/fr/vin/laurel/"
+    ],
+    [
+     "维基百科（英文）：伊拉斯姆斯园",
+     "https://en.wikipedia.org/wiki/Clos_Erasmus"
+    ],
+    [
+     "NY Wines：普里奥拉托",
+     "https://www.nywines.co.uk/search?q=priorat"
+    ],
+    [
+     "Vinissimus：普里奥拉托列表（正牌的价）",
+     "https://www.vinissimus.fr/fr/vin/clos-de-l-obac/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2023 年份 67 欧（有货）、2024 和 2022 年份都是 68.45 欧，0.75 升",
+    "https://www.vinissimus.fr/fr/vin/laurel/"
+   ],
+   [
+    "15 度；歌海娜 75%、西拉 20%、赤霞珠 5%",
+    "https://www.vinissimus.fr/fr/vin/laurel/"
+   ],
+   [
+    "Clos Erasmus 的二军，没选进正牌的桶加较年轻的藤；大部分销往美国，丈夫 Eric Solomon 是进口商",
+    "https://www.vinissimus.fr/fr/vin/laurel/"
+   ],
+   [
+    "Clos Erasmus 330.95 欧，同一家网店的普里奥拉托列表页",
+    "https://www.vinissimus.fr/fr/vin/clos-de-l-obac/"
+   ],
+   [
+    "Daphne Glorian 生在瑞士；1988 年买 17 块梯田，Palacios 和 Barbier 劝的；生物动力法",
+    "https://en.wikipedia.org/wiki/Clos_Erasmus"
+   ],
+   [
+    "NY Wines 55.95 镑：标题写 2022，链接写 2021，年份对不上，所以没标年份",
+    "https://www.nywines.co.uk/search?q=priorat"
+   ],
+   [
+    "店里只写“成熟、果味足”，樱桃、胡椒、甘草这些味道按同类写的",
+    "https://www.vinissimus.fr/fr/vin/laurel/"
+   ]
+  ]
+ },
+ {
+  "seq": null,
+  "rk": [],
+  "screw": 0,
+  "look": "esp",
+  "shape": "bordeaux",
+  "cls": "",
+  "id": "w-clos-obac",
+  "zh": "欧巴克园",
+  "short": "欧巴克园",
+  "aka": [
+   "科斯特德西乌拉纳",
+   "奥巴克园"
+  ],
+  "name": "Clos de l’Obac",
+  "maker": "Costers del Siurana",
+  "mz": "科斯特德西乌拉纳酒庄",
+  "reg": "es-catalunya-priorat",
+  "tier": "名庄",
+  "gr": [
+   "歌海娜",
+   "赤霞珠",
+   "西拉",
+   "梅洛",
+   "佳丽酿"
+  ],
+  "abv": "14–15",
+  "lev": [
+   4.5,
+   4,
+   3,
+   4
+  ],
+  "kw": [
+   "黑莓",
+   "黑樱桃",
+   "甘草",
+   "热石头"
+  ],
+  "depth": 4,
+  "vin": 2021,
+  "y0": 2010,
+  "y1": 2021,
+  "type": "priorat-top",
+  "geo": [
+   41.193,
+   0.777
+  ],
+  "text": {
+   "one": "一个记者和一个酿酒师，两口子做的普里奥拉托，配方年年不变。",
+   "what": [
+    "卡莱斯·帕斯特拉纳从前是记者，妻子玛丽奥娜·哈尔克管酿酒。五样葡萄：歌海娜、赤霞珠、西拉、梅洛、佳丽酿，比例定下来就不动，所以哪年天气好坏，酒里喝得出来。"
+   ],
+   "money": [
+    "同村两家老邻居的价可以参考：莫加多尔园 82 欧，多菲园 110 欧。要是贵出一大截，先看瓶上是哪一年，老年份本来就贵。"
+   ],
+   "now": [
+    "照 2021 年份算，2026 年才刚能喝，还带着年轻的硬劲。2031 到 2038 年喝正合适，最晚 2042 年。非要现在开，晾上一两个小时，再配块肥肉。"
+   ],
+   "get": "产量不大，大网店里少见，可以写信问酒庄，官网留了订酒的邮箱。",
+   "nose": "黑莓、黑樱桃，带甘草和晒热石头的味道。",
+   "mouth": "浓，紧，果味底下压着一层涩，年轻时要慢慢喝。",
+   "end": "涩味先退，甘草味后走。",
+   "cmp": "跟奔富 389 一样厚，酸和酒劲也一样，涩多半格。那瓶是巧克力加椰子，这瓶更像黑果子配甘草。",
+   "land": [
+    "格拉塔略普斯村周围有八块园子，这瓶用了七块。高低不一样，朝向也不一样，熟得有早有晚，合起来才稳当。佳丽酿和歌海娜用的是五十年往上的老藤。"
+   ],
+   "food": [
+    [
+     "红烧羊蝎子",
+     "骨头边的肉肥，涩味正好刮油。"
+    ],
+    [
+     "酱牛腱",
+     "凉切了配，酱香和甘草味接得上。"
+    ],
+    [
+     "烤蘑菇",
+     "没有肉也行，蘑菇的土味跟它合。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-clos-mogador",
+     "帕斯特拉纳发小的酒庄，厚和涩都一样"
+    ],
+    [
+     "w-scala-dei-cartoixa",
+     "山谷里修道院旁边那家，轻半格"
+    ],
+    [
+     "w-torres-salmos",
+     "同产区，二十多欧，轻一些"
+    ]
+   ],
+   "label": [
+    [
+     "Clos",
+     "围起来的园子，法国人爱用的词"
+    ],
+    [
+     "Costers del Siurana",
+     "酒庄名，西乌拉纳河边的山坡"
+    ],
+    [
+     "Gratallops",
+     "格拉塔略普斯，村名"
+    ],
+    [
+     "Miserere",
+     "同一家的另一款红，别拿混"
+    ]
+   ],
+   "story": [
+    "1978 年，帕斯特拉纳和发小勒内·巴比尔在塔拉戈纳琢磨起回普里奥拉托种葡萄的事。第二年起，他跟哈尔克在西乌拉纳河边重新栽葡萄，1989 年才收头一季。现在儿子吉列姆和女儿约娜也在酒庄里干活。"
+   ],
+   "src": [
+    [
+     "酒庄官网：来历",
+     "https://obac.es/en_US/winery"
+    ],
+    [
+     "酒庄官网：欧巴克园",
+     "https://www.obac.es/en_US/wine/clos-de-l-obac"
+    ],
+    [
+     "酒庄官网：首页",
+     "https://obac.es/"
+    ],
+    [
+     "Vinissimus：邻居们的价",
+     "https://www.vinissimus.fr/fr/vin/clos-de-l-obac/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "葡萄是歌海娜、赤霞珠、西拉、梅洛、佳丽酿，没写比例；八块园子里的七块；老佳丽酿和歌海娜五十年以上",
+    "https://www.obac.es/en_US/wine/clos-de-l-obac"
+   ],
+   [
+    "1978 年 Pastrana 和发小 René Barbier 起意，1979 年和 Mariona Jarque 开始，1989 年头一次收获；Pastrana 是记者，Jarque 是酿酒师；子女 Guillem 和 Iona 参与",
+    "https://obac.es/en_US/winery"
+   ],
+   [
+    "三款酒都用固定不变的混酿配方",
+    "https://obac.es/"
+   ],
+   [
+    "莫加多尔园 2022 年份 82 欧、多菲园 109.80 欧",
+    "https://www.vinissimus.fr/fr/vin/clos-de-l-obac/"
+   ],
+   [
+    "年份是估的：没查到现在卖的是哪一年，2021、2010 都是估的"
+   ],
+   [
+    "酒精度是估的，官网没写"
+   ],
+   [
+    "官网只说有力、复杂，味道按同类写的"
+   ],
+   [
+    "没查到现价：Vinissimus、NY Wines、Hedonism、ABC、Slurp 都没有"
+   ]
+  ]
+ },
+ {
+  "seq": null,
+  "rk": [],
+  "screw": 0,
+  "look": "esp",
+  "shape": "bordeaux",
+  "cls": "",
+  "id": "w-alto-moncayo-veraton",
+  "zh": "上蒙卡约 维拉顿",
+  "short": "维拉顿",
+  "aka": [
+   "阿尔托蒙卡约",
+   "上蒙卡约酒庄"
+  ],
+  "name": "Alto Moncayo Veraton",
+  "maker": "Bodegas Alto Moncayo",
+  "mz": "上蒙卡约酒庄",
+  "reg": "es-aragon-borja",
+  "tier": "代表",
+  "gr": [
+   "歌海娜"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "酒庄说的",
+  "abv": "15–16",
+  "lev": [
+   5,
+   3,
+   2.5,
+   5
+  ],
+  "kw": [
+   "黑莓",
+   "巧克力",
+   "香草",
+   "草药"
+  ],
+  "depth": 4.5,
+  "vin": 2023,
+  "y0": 2018,
+  "y1": 2023,
+  "type": "rioja-crianza",
+  "now": {
+   "p": 26,
+   "c": "EUR",
+   "d": "2026-12-25",
+   "s": "酒庄官网",
+   "u": "https://bodegasaltomoncayo.com/producto/veraton/",
+   "k": "没标年份"
+  },
+  "text": {
+   "one": "阿拉贡山坡上的老藤歌海娜，八成进新木桶，黑果子裹着巧克力味。",
+   "what": [
+    "酒庄 2002 年才开张，在博尔哈镇外的高处，主攻歌海娜。维拉顿是家里三款老藤歌海娜当中的一款，藤三十到五十岁，在法国和美国橡木桶里待 16 个月。"
+   ],
+   "money": [
+    "酒庄官网标 26 欧。六瓶装木盒的 164 欧，摊下来反而贵一点，贵在盒子，送人才用得着。新橡木桶用得这么多，成本就压不下去。"
+   ],
+   "now": [
+    "照 2023 年份算，这会儿开正好，到 2029 年都是好时候，果味最足，酒庄说提前 20 分钟开瓶就行。过了 2031 年就别留了，这种又浓又暖的酒，放久了果味先没。"
+   ],
+   "get": "酒庄官网能买单瓶，也有六瓶装的木盒。",
+   "nose": "黑色果子、巧克力，还有松脂那种香。",
+   "mouth": "又浓又暖，稠，木桶带来的甜香很明显。",
+   "end": "暖意留得久，最后是一口黑巧克力。",
+   "cmp": "喜欢黄尾那种樱桃果酱味的，可以拿它换大一号的：厚两格，酒劲多两格，涩多一格，酸差不多。",
+   "land": [
+    "名字里的蒙卡约是座山，2315 米，从酒庄往西南看就是。园子在 500 到 800 米的山脚，土是红黏土混板岩，石头多。常年刮一股叫 Cierzo 的西北风，又干又冷。"
+   ],
+   "food": [
+    [
+     "红烧排骨",
+     "甜咸口的浓汁，跟果味和巧克力味合得来。"
+    ],
+    [
+     "烤五花肉",
+     "肥油化在嘴里，淡酒一喝就没味。"
+    ],
+    [
+     "酱爆鸭子",
+     "甜面酱的甜，碰上木桶的香草味。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-borsao-garnacha",
+     "同在博尔哈，不到九欧，轻得多"
+    ],
+    [
+     "w-atteca-garnacha",
+     "隔壁产区的歌海娜，一半价，轻一格"
+    ],
+    [
+     "w-penfolds-389",
+     "也是木桶味重的浓酒，酸高半格"
+    ]
+   ],
+   "label": [
+    [
+     "Alto Moncayo",
+     "上蒙卡约，酒庄名，来自那座山"
+    ],
+    [
+     "Garnacha",
+     "歌海娜，这里只用这一种"
+    ],
+    [
+     "Campo de Borja",
+     "博尔哈原野，法定产区名"
+    ]
+   ],
+   "story": [
+    "酒庄的酿酒师名单里有个澳大利亚人，叫克里斯·林兰（Chris Ringland）。胡米亚的艾尼多酒庄起步时，请的也是他。跟他一起管酒窖的，是何塞·路易斯·丘埃卡和米格尔·圣马丁。"
+   ],
+   "src": [
+    [
+     "酒庄官网：维拉顿",
+     "https://bodegasaltomoncayo.com/producto/veraton/"
+    ],
+    [
+     "酒庄官网：酒庄介绍",
+     "https://bodegasaltomoncayo.com/bodega/"
+    ],
+    [
+     "酒庄官网：首页",
+     "https://bodegasaltomoncayo.com/"
+    ],
+    [
+     "酒庄网店",
+     "https://bodegasaltomoncayo.com/tiendaonline/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "官网标 26 欧，没写年份、瓶子大小、含不含税；六瓶木盒 164 欧",
+    "https://bodegasaltomoncayo.com/tiendaonline/"
+   ],
+   [
+    "100% 歌海娜，藤龄 30–50 年；法国和美国橡木桶 16 个月，80% 新桶、20% 第二年的桶；松脂类香、巧克力、黑果，暖",
+    "https://bodegasaltomoncayo.com/producto/veraton/"
+   ],
+   [
+    "2002 年成立；海拔 500–800 米；蒙卡约山 2315 米，在西南方向；Cierzo 风",
+    "https://bodegasaltomoncayo.com/"
+   ],
+   [
+    "红黏土混板岩；酿酒师 José Luis Chueca、Miguel Sanmartín、Chris Ringland（照片说明写成 Rengland）",
+    "https://bodegasaltomoncayo.com/bodega/"
+   ],
+   [
+    "Chris Ringland 也帮过 El Nido，2002 年推出 Nido 和 Clío",
+    "https://www.vinissimus.com/es/vino/clio/"
+   ],
+   [
+    "年份是估的，官网没标"
+   ],
+   [
+    "酒精度是估的，官网没写"
+   ],
+   [
+    "官网建议 14–16 度喝、提前 20 分钟开瓶",
+    "https://bodegasaltomoncayo.com/producto/veraton/"
+   ]
+  ]
+ },
+ {
+  "seq": null,
+  "rk": [],
+  "screw": 0,
+  "look": "esp",
+  "shape": "bordeaux",
+  "cls": "",
+  "id": "w-juan-gil-plata",
+  "zh": "胡安吉尔 银标",
+  "short": "胡安吉尔银标",
+  "aka": [
+   "璜吉尔",
+   "胡安希尔 银标"
+  ],
+  "name": "Juan Gil Etiqueta Plata",
+  "maker": "Bodegas Juan Gil",
+  "mz": "胡安吉尔酒庄",
+  "reg": "es-murcia-jumilla",
+  "tier": "常见",
+  "gr": [
+   "莫纳斯特雷尔"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2024 年份",
+  "abv": "15",
+  "lev": [
+   4,
+   3.5,
+   3,
+   5
+  ],
+  "kw": [
+   "黑莓酱",
+   "紫罗兰",
+   "甘草",
+   "烟草",
+   "咖啡"
+  ],
+  "depth": 4.5,
+  "vin": 2024,
+  "y0": 2018,
+  "y1": 2024,
+  "type": "bierzo",
+  "now": {
+   "p": 13.4,
+   "c": "EUR",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "Vinissimus（西班牙网店）",
+   "u": "https://www.vinissimus.fr/fr/vin/juan-gil-etiqueta-plata/"
+  },
+  "geo": [
+   38.474,
+   -1.329
+  ],
+  "text": {
+   "one": "胡米亚的希尔家从 1916 年做到现在，十三欧一瓶，15 度的黑果子酒。",
+   "what": [
+    "胡米亚在西班牙东南角，当家的葡萄叫莫纳斯特雷尔，法国人叫它慕合怀特。这瓶只用它一种，藤五十岁上下，按有机的法子种，在法国橡木桶里放 12 个月。"
+   ],
+   "money": [
+    "西班牙网店卖 13.40 欧，2024 年份。老藤加一年橡木桶，还是十来欧。想再浓一点，同一家人做的克里奥要 49.90 欧。"
+   ],
+   "now": [
+    "2024 年份买回来就能喝，2026 到 2028 年果味最旺，过了 2030 年就淡。刚开瓶涩得嘴里发紧，倒进大杯子转几圈就好些。"
+   ],
+   "get": "网上搜酒庄名 Juan Gil 就能找着，认银色那张标。",
+   "nose": "紫罗兰、甘草、熬稠的黑莓酱，带点烤面包味。",
+   "mouth": "果子又熟又浓，涩味抓嘴，酸刚刚好。",
+   "end": "留得挺久，有一丝烟草和咖啡的苦香。",
+   "cmp": "蒙特斯欧法喝着嫌温和的，可以试它：厚薄和酸没差别，涩多半格，酒劲足足多出一格半，果子熬得更浓，像黑莓酱。",
+   "land": [
+    "酒庄在 800 米上下的高处，石灰地里混着砾石，瘦得很，冷热又差得大。藤结的果子少，熟得透，味道就浓，酒劲也一路上到 15 度。"
+   ],
+   "food": [
+    [
+     "土豆烧牛肉",
+     "酱汁厚，正好填满它的涩。"
+    ],
+    [
+     "烟熏腊肉",
+     "腊肉的烟味碰上酒里的烟草味，挺对路。"
+    ],
+    [
+     "硬奶酪",
+     "咸香压得住酒劲。"
+    ],
+    [
+     "麻辣香锅（别配）",
+     "酒劲大，碰上辣椒，嘴里像着了火。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-castano-monastrell",
+     "同一种葡萄的轻快版，八欧，不涩嘴"
+    ],
+    [
+     "w-castillo-de-madax-jumilla",
+     "同产区更便宜，轻半格，混了别的葡萄"
+    ],
+    [
+     "w-el-seque-alicante",
+     "隔壁阿利坎特的，贵一倍，更耐放"
+    ]
+   ],
+   "label": [
+    [
+     "Etiqueta Plata",
+     "银标，这一款的名字"
+    ],
+    [
+     "Monastrell",
+     "莫纳斯特雷尔，葡萄名"
+    ],
+    [
+     "Jumilla",
+     "胡米亚，产区名"
+    ]
+   ],
+   "story": [
+    "1916 年，胡安·希尔（酒标上的 Juan Gil 就是他）盖起头一间酒窖，如今是第四代人在管。2002 年换了新酒窖，家业也越铺越大：同在胡米亚的艾尼多、往北几百公里卡拉塔尤的阿特卡，都算在希尔家族门下。"
+   ],
+   "src": [
+    [
+     "Vinissimus：银标",
+     "https://www.vinissimus.fr/fr/vin/juan-gil-etiqueta-plata/"
+    ],
+    [
+     "希尔家族官网：银标",
+     "https://gilfamily.es/bodegas_juan_gil/juan_gil_etiqueta_plata"
+    ],
+    [
+     "希尔家族官网：艾尼多",
+     "https://gilfamily.es/bodegas_el_nido"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2024 年份 13.40 欧，0.75 升，有货；页面没写含不含税",
+    "https://www.vinissimus.fr/fr/vin/juan-gil-etiqueta-plata/"
+   ],
+   [
+    "15 度；100% 莫纳斯特雷尔；法国橡木桶 12 个月；藤约 50 年；有机",
+    "https://www.vinissimus.fr/fr/vin/juan-gil-etiqueta-plata/"
+   ],
+   [
+    "1916 年始，第四代，现在的酒窖 2002 年启用，海拔约 800 米",
+    "https://www.vinissimus.fr/fr/vin/juan-gil-etiqueta-plata/"
+   ],
+   [
+    "紫罗兰、甘草、烤香、黑莓酱、烟草、咖啡；单宁紧、有收敛感，酸适中，余味较长",
+    "https://www.vinissimus.fr/fr/vin/juan-gil-etiqueta-plata/"
+   ],
+   [
+    "官网写：老藤、有机、低产、法国橡木桶",
+    "https://gilfamily.es/bodegas_juan_gil/juan_gil_etiqueta_plata"
+   ],
+   [
+    "艾尼多属于 Gil Family Estates",
+    "https://gilfamily.es/bodegas_el_nido"
+   ],
+   [
+    "阿特卡列在希尔家族名下：照队里写好的阿特卡那条",
+    "https://www.vinissimus.fr/fr/vin/atteca/"
+   ],
+   [
+    "坐标是胡米亚镇的",
+    "https://nominatim.openstreetmap.org/search?q=Jumilla%2C+Murcia&format=json&limit=2"
+   ],
+   [
+    "酒庄所在处约 800 米（页面没说是葡萄园的海拔），土很贫瘠，石灰质带砾石，冷热差大，产量低；1916 年 Juan Gil Jiménez 建酒窖",
+    "https://www.vinissimus.fr/fr/vin/juan-gil-etiqueta-plata/"
+   ]
+  ]
+ },
+ {
+  "seq": null,
+  "rk": [],
+  "screw": 0,
+  "look": "esp",
+  "shape": "bordeaux",
+  "cls": "",
+  "id": "w-el-nido-clio",
+  "zh": "艾尼多 克里奥",
+  "short": "克里奥",
+  "aka": [
+   "巢 克里奥",
+   "艾尼多酒庄",
+   "Clío"
+  ],
+  "name": "Bodegas El Nido Clio",
+  "maker": "Bodegas El Nido",
+  "mz": "艾尼多酒庄",
+  "reg": "es-murcia-jumilla",
+  "tier": "代表",
+  "gr": [
+   "莫纳斯特雷尔",
+   "赤霞珠"
+  ],
+  "pct": [
+   70,
+   30
+  ],
+  "pctv": "2024 年份",
+  "abv": "16",
+  "lev": [
+   5,
+   3.5,
+   2.5,
+   5
+  ],
+  "kw": [
+   "黑果酱",
+   "可可",
+   "咖啡",
+   "甘草",
+   "桂皮"
+  ],
+  "depth": 5,
+  "vin": 2024,
+  "y0": 2018,
+  "y1": 2024,
+  "type": "cdp",
+  "now": {
+   "p": 49.9,
+   "c": "EUR",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "Vinissimus（西班牙网店）",
+   "u": "https://www.vinissimus.fr/fr/vin/clio/"
+  },
+  "geo": [
+   38.474,
+   -1.329
+  ],
+  "text": {
+   "one": "希尔家请澳大利亚人来酿的胡米亚，16 度，百年老藤，五十来欧。",
+   "what": [
+    "七成莫纳斯特雷尔，三成赤霞珠。莫纳斯特雷尔来自上百岁的老藤，结的果子少，颜色黑，味道浓。掺进去的赤霞珠添了涩味，酒才不会光剩下甜熟。"
+   ],
+   "money": [
+    "2024 年份标 49.90 欧，是同一家人那瓶胡安吉尔银标的三倍多。老藤产得少，橡木桶也舍得用：2022 年份在全新的法国桶、美国桶里养了 23 个月。"
+   ],
+   "now": [
+    "2024 年份刚上架，眼下喝太早，甜熟味和木桶味还没合到一块。最早也等到 2027 年，2031 到 2036 年才顺，2039 年以前开掉。"
+   ],
+   "get": "西班牙网店零卖，一次就二十来瓶的存货。",
+   "nose": "黑果酱、可可、咖啡，还有甘草和甜香料。",
+   "mouth": "满满一大口，稠，涩味软，酒劲往上顶。",
+   "end": "咖啡、可可味占着嘴，半天不散。",
+   "cmp": "奔富 389 已经够浓，它再厚半格，酒劲再高一格，酸反而低半格。涩一样，果子熟得像果酱。",
+   "land": [
+    "酒庄在胡米亚镇外一条叫阿拉戈纳的山谷里，800 米高，满地碎石。底下有一层石灰硬壳，藤根钻透了，才扎得进下面的沙土。"
+   ],
+   "food": [
+    [
+     "东坡肉",
+     "肥、甜、烂，这么浓的酒正对得上。"
+    ],
+    [
+     "烤鹿肉",
+     "野味腥气重，得靠浓酒压。"
+    ],
+    [
+     "黑巧克力",
+     "一小块就行，可可味接可可味。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-penfolds-389",
+     "同样浓，酸多一点，国内好买"
+    ],
+    [
+     "w-el-seque-alicante",
+     "莫纳斯特雷尔，便宜近一半，轻一格"
+    ],
+    [
+     "w-castillo-de-madax-jumilla",
+     "同产区的便宜酒，轻一格半"
+    ]
+   ],
+   "label": [
+    [
+     "El Nido",
+     "鸟巢，酒庄名，跟克里奥一起上市的另一款也叫这个"
+    ],
+    [
+     "Clio",
+     "克里奥，这款酒的名字"
+    ],
+    [
+     "Jumilla",
+     "胡米亚，产区名"
+    ],
+    [
+     "16% vol",
+     "16 度，干红里算很高的，倒少一点"
+    ]
+   ],
+   "story": [
+    "2001 年前后，胡安吉尔酒庄的希尔家另起一摊，找来澳大利亚酿酒师克里斯·林兰一起干。2002 年，克里奥和艾尼多两款酒同时上市。"
+   ],
+   "src": [
+    [
+     "Vinissimus：克里奥（法国站）",
+     "https://www.vinissimus.fr/fr/vin/clio/"
+    ],
+    [
+     "Vinissimus：克里奥（西班牙站）",
+     "https://www.vinissimus.com/es/vino/clio/"
+    ],
+    [
+     "希尔家族官网：艾尼多",
+     "https://gilfamily.es/bodegas_el_nido"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2024 年份 49.90 欧（法国站）、49.60 欧（西班牙站），0.75 升，23 瓶现货；没写含不含税",
+    "https://www.vinissimus.fr/fr/vin/clio/"
+   ],
+   [
+    "16 度；莫纳斯特雷尔 70%、赤霞珠 30%",
+    "https://www.vinissimus.fr/fr/vin/clio/"
+   ],
+   [
+    "2022 年份在新的法国、美国橡木桶里 23 个月；2024 年份没写；百年老藤",
+    "https://www.vinissimus.com/es/vino/clio/"
+   ],
+   [
+    "酒庄约 2001 年开始，2002 年推出 Nido 和 Clío，Chris Ringland 参与，希尔家族的",
+    "https://www.vinissimus.com/es/vino/clio/"
+   ],
+   [
+    "Aragona 山谷，约 800 米，石灰质带碎石",
+    "https://www.vinissimus.fr/fr/vin/clio/"
+   ],
+   [
+    "根穿过石灰硬层，到沙质层",
+    "https://gilfamily.es/bodegas_el_nido"
+   ],
+   [
+    "黑果酱、烤香、咖啡、可可、甘草、香料；饱满，单宁柔顺，余味长；建议先醒酒",
+    "https://www.vinissimus.fr/fr/vin/clio/"
+   ],
+   [
+    "坐标是胡米亚镇的",
+    "https://nominatim.openstreetmap.org/search?q=Jumilla%2C+Murcia&format=json&limit=2"
+   ]
+  ]
+ },
+ {
+  "seq": null,
+  "rk": [],
+  "screw": 0,
+  "look": "esp",
+  "shape": "bordeaux",
+  "cls": "",
+  "id": "w-casa-castillo",
+  "zh": "卡萨卡斯蒂略",
+  "short": "卡萨卡斯蒂略",
+  "aka": [
+   "城堡之家",
+   "卡萨卡斯蒂略 莫纳斯特雷尔"
+  ],
+  "name": "Casa Castillo Monastrell",
+  "maker": "Propiedad Vitícola Casa Castillo",
+  "mz": "卡萨卡斯蒂略酒庄",
+  "reg": "es-murcia-jumilla",
+  "tier": "代表",
+  "gr": [
+   "莫纳斯特雷尔"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2024 年份",
+  "abv": "14.5",
+  "lev": [
+   3.5,
+   2.5,
+   3,
+   4
+  ],
+  "kw": [
+   "草莓",
+   "黑李子",
+   "黑胡椒",
+   "丁香",
+   "野草"
+  ],
+  "depth": 3.5,
+  "vin": 2024,
+  "y0": 2018,
+  "y1": 2024,
+  "type": "bierzo",
+  "now": {
+   "p": 9.2,
+   "c": "EUR",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "Vinissimus（西班牙网店）",
+   "u": "https://www.vinissimus.com/es/vino/casa-castillo/"
+  },
+  "geo": [
+   38.462,
+   -1.427
+  ],
+  "text": {
+   "one": "九欧出头的胡米亚，走的是清爽路子，草莓和黑胡椒味，木头味很淡。",
+   "what": [
+    "庄里的入门款，只用莫纳斯特雷尔，种在一块叫山谷园的沙地上。发酵用不锈钢，皮泡得短，之后进 500 升和 5000 升的大桶待 9 个月。桶大，木头味就淡。"
+   ],
+   "money": [
+    "2024 年份 9.20 欧。往上还有拉滕迪达 16.50 欧、莫拉尔园 19.95 欧、砾石园 43.50 欧，都是同一家的酒。"
+   ],
+   "now": [
+    "2024 年份现在开刚刚好，2026 到 2028 年喝最新鲜。店家说还能放 4 到 6 年，那就到 2030 年为止。"
+   ],
+   "get": "西班牙网店有，单瓶也卖，搜 Casa Castillo Monastrell。",
+   "nose": "草莓、黑李子，撒了黑胡椒和丁香，再来一把野草。",
+   "mouth": "汁水多，软，涩味一点点，14.5 度却不烧。",
+   "end": "不短，留点橄榄似的咸鲜。",
+   "cmp": "跟吉佳乐世家的罗讷河谷红很像：厚薄、酸、酒劲都一样，涩少半格，草莓味多一些。",
+   "land": [
+    "整个庄园 420 公顷，葡萄占 170，剩下的长着杏树、橄榄。700 米的高原，一年只下 350 毫米雨，不浇水。白天晒，夜里凉，葡萄熟得慢，酒才不腻。"
+   ],
+   "food": [
+    [
+     "大盘鸡",
+     "土豆、鸡肉、香料，跟胡椒味是一家人。"
+    ],
+    [
+     "西红柿炖牛腩",
+     "酸度合得上，涩又轻，不打架。"
+    ],
+    [
+     "葱油拌面加个荷包蛋",
+     "酒清爽，配简单的一顿也行。"
+    ],
+    [
+     "腌橄榄",
+     "先吃一颗，再喝一口，咸鲜味就出来了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-castano-monastrell",
+     "隔壁耶克拉的，八欧，轻半格"
+    ],
+    [
+     "w-la-del-terreno-bullas",
+     "同样往轻里做，酸高半格，贵不少"
+    ],
+    [
+     "w-guigal-cotes-du-rhone",
+     "罗讷的老牌，涩多半格，国内有"
+    ]
+   ],
+   "label": [
+    [
+     "Monastrell",
+     "莫纳斯特雷尔，葡萄名"
+    ],
+    [
+     "Jumilla",
+     "胡米亚，产区名"
+    ],
+    [
+     "Propiedad Vitícola",
+     "葡萄庄园，意思是自家种自家酿"
+    ],
+    [
+     "Ecológico",
+     "有机"
+    ]
+   ],
+   "story": [
+    "1941 年，何塞·桑切斯-塞雷索买下庄园，本来是存木头、加工细茎针草的，这种草能编绳编席。60 年代塑料来了，草和木头卖不动，地才多种了葡萄，果子卖给别家。",
+    "1991 年，女婿内梅西奥·比森特提议把闲着的老酒窖修好，自己酿。"
+   ],
+   "src": [
+    [
+     "酒庄官网",
+     "https://www.casacastillo.es/"
+    ],
+    [
+     "Vinissimus：卡萨卡斯蒂略",
+     "https://www.vinissimus.com/es/vino/casa-castillo/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2024 年份 9.20 欧，0.75 升，有货；La Tendida 2024 年份 16.50 欧、El Molar 2023 年份 19.95 欧、Las Gravas 2023 年份 43.50 欧",
+    "https://www.vinissimus.com/es/vino/casa-castillo/"
+   ],
+   [
+    "14.5 度；100% 莫纳斯特雷尔；不锈钢发酵，浸皮短，500 升和 5000 升橡木桶 9 个月；可再放 4–6 年；沙地，Finca El Valle",
+    "https://www.vinissimus.com/es/vino/casa-castillo/"
+   ],
+   [
+    "草莓、黑李子、黑胡椒、丁香、地中海草本、橄榄；多汁柔和（店页引的品鉴是 2020 年份的）",
+    "https://www.vinissimus.com/es/vino/casa-castillo/"
+   ],
+   [
+    "庄园 420 公顷，葡萄 170 公顷；约 700 米；年降水约 350 毫米；旱作；套种杏树和橄榄",
+    "https://www.casacastillo.es/"
+   ],
+   [
+    "1941 年 José Sánchez-Cerezo 买下，做木材、esparto、香草；60 年代塑料普及后转农业；1991 年女婿 Nemesio Vicente 提议重建旧酒窖",
+    "https://www.casacastillo.es/"
+   ],
+   [
+    "坐标是酒庄的",
+    "https://nominatim.openstreetmap.org/search?q=Casa+Castillo%2C+Jumilla&format=json&limit=2"
+   ],
+   [
+    "Las Gravas 译成砾石园、El Valle 译成山谷园，是自己译的，没查到通行叫法"
+   ]
+  ]
+ },
+ {
+  "seq": null,
+  "rk": [
+   [
+    "vp",
+    1
+   ]
+  ],
+  "screw": 0,
+  "look": "esp",
+  "shape": "bordeaux",
+  "cls": "单一庄园 VP",
+  "id": "w-finca-terrerazo",
+  "zh": "特雷拉索园",
+  "short": "特雷拉索园",
+  "aka": [
+   "穆斯蒂吉洛",
+   "特雷拉佐庄园",
+   "穆斯蒂吉洛 特雷拉索园"
+  ],
+  "name": "Mustiguillo Finca Terrerazo",
+  "maker": "Bodega Mustiguillo",
+  "mz": "穆斯蒂吉洛酒庄",
+  "reg": "es-valencia-terrerazo",
+  "tier": "代表",
+  "gr": [
+   "博巴尔"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "酒庄说的",
+  "abv": "14–14.5",
+  "lev": [
+   4,
+   3,
+   4,
+   3.5
+  ],
+  "kw": [
+   "黑莓",
+   "薄荷",
+   "野草",
+   "酸奶"
+  ],
+  "depth": 4.5,
+  "vin": 2024,
+  "y0": 2015,
+  "y1": 2024,
+  "type": "cdp",
+  "now": {
+   "p": 37.7,
+   "c": "EUR",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "Vinissimus（西班牙网店）",
+   "u": "https://www.vinissimus.fr/fr/vin/finca-terrerazo/"
+  },
+  "geo": [
+   39.622,
+   -1.247
+  ],
+  "text": {
+   "one": "一块地自己就是一个法定产区，瓶里全是老藤博巴尔。",
+   "what": [
+    "酒庄叫穆斯蒂吉洛，管事的是托尼·萨里翁。博巴尔是瓦伦西亚内陆的本地葡萄，颜色深，酸高，多半拿去酿便宜酒。这瓶用的藤，一批 1945 年种，一批 1970 年种。"
+   ],
+   "money": [
+    "2024 年份 37.70 欧，在博巴尔里算贵的，同一片高原上的塞里西斯才 11 欧。贵在老藤，还有一年多的橡木桶。"
+   ],
+   "now": [
+    "酒庄说买来就喝、再放 10 到 15 年都行。2024 年份还嫩，等到 2027 年更稳。2031 到 2036 年最合适，酸能把它撑住，放到 2039 年也还行。"
+   ],
+   "get": "网上搜的时候加上酒庄名 Mustiguillo，光搜地名容易跑偏。",
+   "nose": "黑莓，薄荷，野草，刚开瓶有一点酸奶味。",
+   "mouth": "圆，滑，黑果子熟透了，有酸顶着，不腻。",
+   "end": "凉丝丝的薄荷味，收得干净。",
+   "cmp": "跟鲁芬诺公爵珍藏一样酸，酒劲也一样，涩少半格，身子厚半格，喝着是黑莓和薄荷味。",
+   "land": [
+    "地在 800 米的高处，石灰质的沙壤土。瓦伦西亚的海边热，往里走上了高原，夜里就凉，博巴尔的酸本来就高，这下更留得住。"
+   ],
+   "food": [
+    [
+     "糖醋里脊",
+     "酸对酸，肉炸得香，喝着不腻。"
+    ],
+    [
+     "烤乳鸽",
+     "皮脆肉嫩，配黑果味香。"
+    ],
+    [
+     "红烧茄子",
+     "油吃得多，靠它的酸刮一刮。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-sericis-bobal",
+     "也是老藤博巴尔，11 欧，酸低半格"
+    ],
+    [
+     "w-ruffino-ducale",
+     "一样酸，轻半格，二十欧"
+    ],
+    [
+     "w-el-seque-alicante",
+     "同一个大区，靠南，酸低一格"
+    ]
+   ],
+   "label": [
+    [
+     "Vino de Pago",
+     "西班牙给单块园子的法定名号，葡萄和酒都得出自这块地"
+    ],
+    [
+     "Bobal",
+     "博巴尔，葡萄名"
+    ],
+    [
+     "El Terrerazo",
+     "特雷拉索，地名，也是产区名"
+    ],
+    [
+     "Finca",
+     "庄园、地块"
+    ]
+   ],
+   "story": [
+    "1919 年，农学家拉斐尔·哈尼尼写过一款叫“特雷拉索 1919”的酒，酿它的老酒窖，今天就在穆斯蒂吉洛手里。2019 年，酒庄给这块地的酒过了一百岁生日。"
+   ],
+   "src": [
+    [
+     "酒庄官网：特雷拉索园",
+     "https://bodegamustiguillo.com/productos/finca-terrerazo/"
+    ],
+    [
+     "酒庄官网：来历",
+     "https://bodegamustiguillo.com/historia-y-presentacion/"
+    ],
+    [
+     "Vinissimus：特雷拉索园",
+     "https://www.vinissimus.fr/fr/vin/finca-terrerazo/"
+    ],
+    [
+     "维基百科（西文）：Vino de Pago",
+     "https://es.wikipedia.org/wiki/Vino_de_pago"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2024 年份 37.70 欧，0.75 升，有货；14 度；100% 博巴尔",
+    "https://www.vinissimus.fr/fr/vin/finca-terrerazo/"
+   ],
+   [
+    "D.O.P. El Terrerazo，Vino de Pago；藤 1945 和 1970 年种；800 米；石灰质沙壤土；225、500 升法国橡木桶加大桶共 14 个月以上；14–14.5 度；总酸 6–6.5 克",
+    "https://bodegamustiguillo.com/productos/finca-terrerazo/"
+   ],
+   [
+    "1919 年 Rafael Janini 记过 Terrerazo 1919；2019 年庆百年；Toni Sarrión 领头",
+    "https://bodegamustiguillo.com/historia-y-presentacion/"
+   ],
+   [
+    "深色；乳酸味、草本、香脂、薄荷；圆润细腻，黑莓",
+    "https://www.vinissimus.fr/fr/vin/finca-terrerazo/"
+   ],
+   [
+    "Vino de Pago 的意思",
+    "https://es.wikipedia.org/wiki/Vino_de_pago"
+   ],
+   [
+    "特雷拉佐庄园是酒庄中文页的写法",
+    "https://bodegamustiguillo.com/zh-hant/"
+   ],
+   [
+    "塞里西斯 11.10 欧，照队里写好的那条",
+    "https://www.vinissimus.fr/fr/vin/sericis-bobal/"
+   ],
+   [
+    "坐标是 El Terrerazo 村的",
+    "https://nominatim.openstreetmap.org/search?q=El+Terrerazo%2C+Utiel&format=json&limit=2"
+   ],
+   [
+    "店里说萨里翁家 60 年代买地、1999 年建酒厂，酒庄说家里种了 45 年多（2019 年写的），两边对不上，正文没写",
+    "https://www.vinissimus.fr/fr/vin/finca-terrerazo/"
+   ],
+   [
+    "酒庄说现在喝，或再放 10–15 年，没说哪个年份",
+    "https://bodegamustiguillo.com/productos/finca-terrerazo/"
+   ]
+  ]
+ },
+ {
+  "seq": null,
+  "rk": [],
+  "screw": 0,
+  "look": "esp",
+  "shape": "bordeaux",
+  "cls": "珍藏",
+  "id": "w-crasto-douro",
+  "zh": "克拉斯托庄园 老藤珍藏",
+  "short": "克拉斯托老藤",
+  "aka": [
+   "卡斯特罗 杜罗",
+   "卡斯特罗酒庄",
+   "克拉斯托"
+  ],
+  "name": "Quinta do Crasto Reserva Vinhas Velhas",
+  "maker": "Quinta do Crasto",
+  "mz": "克拉斯托庄园",
+  "reg": "pt-douro-cima",
+  "tier": "代表",
+  "gr": [
+   "国家杜丽佳",
+   "法国杜丽佳",
+   "罗丽红"
+  ],
+  "abv": "14–14.5",
+  "lev": [
+   4.5,
+   4,
+   3.5,
+   4
+  ],
+  "kw": [
+   "黑莓",
+   "黑李子",
+   "香料",
+   "烤木头"
+  ],
+  "depth": 4.5,
+  "vin": 2023,
+  "y0": 2015,
+  "y1": 2023,
+  "type": "douro",
+  "now": {
+   "p": 44.95,
+   "c": "GBP",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "NY Wines（英国酒铺）",
+   "u": "https://www.nywines.co.uk/search?q=crasto"
+  },
+  "ps": [
+   {
+    "p": 36.25,
+    "c": "EUR",
+    "d": "2026-12-25",
+    "s": "Garrafeira Moderna（葡萄牙网店）",
+    "u": "https://garrafeiramoderna.pt/en/products/quinta-do-crasto-vinhas-velhas-tinto",
+    "k": "没标年份"
+   }
+  ],
+  "geo": [
+   41.164,
+   -7.628
+  ],
+  "text": {
+   "one": "杜罗河边七十岁的老藤，几十种葡萄长在一块地里，一起摘一起酿。",
+   "what": [
+    "老辈人种地不分品种，一块坡上混着栽了几十种。葡萄那一栏列的三样，是庄里另外单独装瓶的，只当个参考。酿好在法国和美国橡木桶里放 18 个月，不过滤就装瓶。"
+   ],
+   "money": [
+    "英国酒铺 2023 年份 44.95 镑，葡萄牙网店 36.25 欧，没写年份，回产地买便宜不少。嫌贵，同一家的普通款红在那家英国酒铺只要 18.10 镑。"
+   ],
+   "now": [
+    "2023 年份这会儿开有点急，果子和木桶还没合到一起。2029 到 2034 年最合适，2037 年是头。瓶底会有渣，酒庄自己也提了醒，倒慢一点。"
+   ],
+   "get": "英国、葡萄牙的网店都有，瓶上找 Vinhas Velhas 两个词。",
+   "nose": "熟透的黑果子，裹着香料和烤木头味。",
+   "mouth": "浓，密，涩味扎实，嚼得出来。",
+   "end": "果味和木头味一起留着，挺久。",
+   "cmp": "跟靓茨伯很像：厚薄、酸、酒劲都一样，涩只少半格，烟草味换成了黑李子和香料。",
+   "land": [
+    "庄园 135 公顷，葡萄占 74 公顷，老藤就有 40 公顷上下。坡陡得只能修梯田，有的石阶上百年了。底下是片岩，一层层的薄石板，白天吸热，夜里再放出来。"
+   ],
+   "food": [
+    [
+     "炭烤牛排",
+     "外焦里嫩，涩味一碰肉汁就软。"
+    ],
+    [
+     "红焖羊肉",
+     "汤汁浓，香料味也对得上。"
+    ],
+    [
+     "梅干菜扣肉",
+     "肥肉吸了酱香，得有点涩的酒来解。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-roquette-cazes",
+     "同一家人跟靓茨伯合伙的，便宜些，涩少一格"
+    ],
+    [
+     "w-niepoort-fabelhaft",
+     "十欧不到的杜罗，轻快得多"
+    ],
+    [
+     "w-vale-meao",
+     "上游的名庄，厚和涩一样，贵一倍多"
+    ]
+   ],
+   "label": [
+    [
+     "Vinhas Velhas",
+     "老藤，这里平均七十岁左右"
+    ],
+    [
+     "Reserva",
+     "珍藏，比普通款多放一阵"
+    ],
+    [
+     "Quinta",
+     "庄园，葡萄牙酒标上常见"
+    ],
+    [
+     "Douro",
+     "杜罗，产区名"
+    ]
+   ],
+   "story": [
+    "最早写到这庄园的文书是 1615 年的。1758 年朝廷给杜罗划界，立了一批花岗岩界碑，有一块至今还在老宅旁边。20 世纪初，做波特酒的康斯坦蒂诺·德阿尔梅达买下它，1981 年传到孙女莱昂诺尔·罗凯特夫妇手上。",
+    "河边高处有个泳池，水面像接着河谷，是建筑师爱德华多·苏托·德莫拉设计的，他拿过普利兹克奖。"
+   ],
+   "src": [
+    [
+     "酒庄官网：老藤珍藏",
+     "https://www.quintadocrasto.wine/produtos/crasto-reserva-vinhas-velhas/"
+    ],
+    [
+     "酒庄官网：来历",
+     "https://www.quintadocrasto.wine/historia/"
+    ],
+    [
+     "酒庄官网：地",
+     "https://www.quintadocrasto.wine/terroir-quinta-crasto/"
+    ],
+    [
+     "酒庄官网：泳池",
+     "https://www.quintadocrasto.wine/piscina/"
+    ],
+    [
+     "NY Wines：标价",
+     "https://www.nywines.co.uk/search?q=crasto"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2023 年份 44.95 镑，有货；普通款 Douro Tinto 2023 年份 18.10 镑；页面没写瓶子大小",
+    "https://www.nywines.co.uk/search?q=crasto"
+   ],
+   [
+    "葡萄牙网店 36.25 欧，没标年份、瓶子大小",
+    "https://garrafeiramoderna.pt/en/products/quinta-do-crasto-vinhas-velhas-tinto"
+   ],
+   [
+    "几十种葡萄混种，平均约 70 年；法国、美国橡木桶 18 个月；没过滤，会有沉淀；最新技术单 2023 年份；果香、香料、木桶味，单宁结实，余味长",
+    "https://www.quintadocrasto.wine/produtos/crasto-reserva-vinhas-velhas/"
+   ],
+   [
+    "在 Cima Corgo，右岸，雷古阿和皮尼昂之间；135 公顷，葡萄 74 公顷，老藤约 40 公顷；片岩",
+    "https://www.quintadocrasto.wine/terroir-quinta-crasto/"
+   ],
+   [
+    "1615 年最早记录；1758 年界碑；Constantino de Almeida 20 世纪初买下，1923 年传儿子，1981 年 Leonor 和 Jorge Roquette 接手",
+    "https://www.quintadocrasto.wine/historia/"
+   ],
+   [
+    "泳池由 Eduardo Souto de Moura 设计，2011 年普利兹克奖",
+    "https://www.quintadocrasto.wine/piscina/"
+   ],
+   [
+    "葡萄只写了三样：官网没列老藤里有哪些，这三样是庄里另外单独装瓶的",
+    "https://www.quintadocrasto.wine/"
+   ],
+   [
+    "酒精度是估的，官网没写"
+   ],
+   [
+    "黑莓、黑李子这两个词按同类写的"
+   ],
+   [
+    "坐标是庄园的",
+    "https://nominatim.openstreetmap.org/search?q=Quinta+do+Crasto%2C+Gouvinhas&format=json&limit=2"
+   ]
+  ]
+ },
+ {
+  "seq": null,
+  "rk": [],
+  "screw": 0,
+  "look": "esp",
+  "shape": "bordeaux",
+  "cls": "",
+  "id": "w-vallado-douro",
+  "zh": "瓦拉多 杜罗红",
+  "short": "瓦拉多杜罗红",
+  "aka": [
+   "瓦亚多",
+   "瓦拉多庄园"
+  ],
+  "name": "Quinta do Vallado Tinto",
+  "maker": "Quinta do Vallado",
+  "mz": "瓦拉多庄园",
+  "reg": "pt-douro-baixo",
+  "tier": "代表",
+  "gr": [
+   "法国杜丽佳",
+   "国家杜丽佳",
+   "罗丽红",
+   "索松"
+  ],
+  "abv": "13.5–14",
+  "lev": [
+   3,
+   2.5,
+   3,
+   3
+  ],
+  "kw": [
+   "红樱桃",
+   "草莓",
+   "紫罗兰",
+   "野草"
+  ],
+  "depth": 3.5,
+  "vin": 2024,
+  "y0": 2020,
+  "y1": 2024,
+  "type": "pt-basic",
+  "now": {
+   "p": 9.25,
+   "c": "EUR",
+   "d": "2026-12-25",
+   "s": "酒庄官网",
+   "u": "https://www.quintadovallado.com/pt/loja/comprar/",
+   "k": "没标年份"
+  },
+  "geo": [
+   41.162,
+   -7.767
+  ],
+  "text": {
+   "one": "1716 年的杜罗老庄，九欧出头的日常红，九成没进过木桶。",
+   "what": [
+    "八成葡萄来自 90 年代种的园子，两成来自六十到一百岁的老藤。法国杜丽佳、国家杜丽佳给花香，罗丽红给红果味，还有一样叫索松，颜色特别深。"
+   ],
+   "money": [
+    "酒庄网店标 9.25 欧。同一家的老藤珍藏要 32 欧，差在老藤和木桶上。"
+   ],
+   "now": [
+    "按 2024 年份算，买来就能开，2025 到 2028 年果味最足，拖到 2030 年就到头了。它没靠木桶撑着，放久了只会变淡。"
+   ],
+   "get": "酒庄自己的网店就卖，到雷瓜镇玩也能顺路去，庄里开着酒店。",
+   "nose": "熟红果、紫罗兰，还有岩蔷薇那种黏黏的草香。",
+   "mouth": "饱满，圆，涩味软，不用醒。",
+   "end": "红果味留一小会儿，干净。",
+   "cmp": "木桐嘉棣喝腻了可以换它，厚薄、涩、酸都一个样，酒劲多半格，甜香料味没了，多出一股紫罗兰。",
+   "land": [
+    "庄园在科尔戈河汇进杜罗河的那一头，靠近雷瓜镇。这一段离海近，比上游凉，雨也多，酒做出来轻一些，不用放就能喝。"
+   ],
+   "food": [
+    [
+     "回锅肉",
+     "涩味软，不怕豆瓣酱那点辣。"
+    ],
+    [
+     "烤沙丁鱼",
+     "油多的鱼，酒又不重，喝得来。"
+    ],
+    [
+     "番茄肉丸",
+     "红果味跟番茄正好一路。"
+    ],
+    [
+     "卤鸭翅",
+     "边啃边喝，不用讲究。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-altano-douro",
+     "也是杜罗日常红，辛明顿家的"
+    ],
+    [
+     "w-noval-passa",
+     "十欧出头，涩多一格，酒劲更大"
+    ],
+    [
+     "w-niepoort-fabelhaft",
+     "不到十欧，进过木桶，酸高半格"
+    ]
+   ],
+   "label": [
+    [
+     "Quinta do Vallado",
+     "瓦拉多庄园"
+    ],
+    [
+     "Tinto",
+     "红葡萄酒"
+    ],
+    [
+     "Douro",
+     "杜罗，产区名"
+    ],
+    [
+     "Sousão",
+     "索松，一种颜色很深的葡萄"
+    ]
+   ],
+   "story": [
+    "1818 年，安东尼奥·贝尔纳多·费雷拉买下庄园。他是 19 世纪波特酒女东家安东尼娅·费雷拉的叔叔，后来又成了她公公。",
+    "一百多年里，这儿的葡萄都供给家里的波特酒公司。1987 年公司卖了，庄园留着，1993 年起才用自己的名字装瓶。现在管事的三个人，都是安东尼娅的后代。"
+   ],
+   "src": [
+    [
+     "酒庄官网：杜罗红",
+     "https://www.quintadovallado.com/pt/vinhos/vinhos/Tinto/70/"
+    ],
+    [
+     "酒庄官网：来历",
+     "https://www.quintadovallado.com/pt/vallado/historia/"
+    ],
+    [
+     "酒庄网店",
+     "https://www.quintadovallado.com/pt/loja/comprar/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "酒庄网店 9.25 欧，没标年份、瓶子大小、含不含税；Reserva Vinhas Velhas 32 欧",
+    "https://www.quintadovallado.com/pt/loja/comprar/"
+   ],
+   [
+    "法国杜丽佳、国家杜丽佳、罗丽红、索松加老藤混种，没写比例；约 80% 来自 90 年代的园子，20% 来自 60–100 年老藤；约 90% 不锈钢罐 8 个月，其余旧法国橡木桶",
+    "https://www.quintadovallado.com/pt/vinhos/vinhos/Tinto/70/"
+   ],
+   [
+    "熟红果、岩蔷薇、紫罗兰；饱满，单宁圆，余味长；技术单最新是 2024 年份",
+    "https://www.quintadovallado.com/pt/vinhos/vinhos/Tinto/70/"
+   ],
+   [
+    "1716 年建；1818 年 António Bernardo Ferreira 买下，他是 Dona Antónia 的叔叔兼公公；1987 年 Casa Ferreira 卖掉；1993 年起自己装瓶；科尔戈河边，靠近 Peso da Régua",
+    "https://www.quintadovallado.com/pt/vallado/historia/"
+   ],
+   [
+    "下科尔戈三段里最凉最湿：照队里的产区表",
+    "https://en.wikipedia.org/wiki/Douro_DOC"
+   ],
+   [
+    "酒精度是估的，官网没写"
+   ],
+   [
+    "年份是估的，照最新技术单写 2024"
+   ],
+   [
+    "坐标是庄园的",
+    "https://nominatim.openstreetmap.org/search?q=Quinta+do+Vallado&format=json&limit=2"
+   ]
+  ]
+ },
+ {
+  "seq": null,
+  "rk": [],
+  "screw": 0,
+  "look": "esp",
+  "shape": "bordeaux",
+  "cls": "",
+  "id": "w-chryseia-post-scriptum",
+  "zh": "克里塞亚 附言",
+  "short": "克里塞亚附言",
+  "aka": [
+   "附言",
+   "克里塞亚 副牌"
+  ],
+  "name": "Post Scriptum de Chryseia",
+  "maker": "Prats & Symington",
+  "mz": "普拉茨与辛明顿",
+  "reg": "pt-douro",
+  "tier": "代表",
+  "gr": [
+   "国家杜丽佳",
+   "法国杜丽佳",
+   "罗丽红",
+   "巴罗卡红"
+  ],
+  "pct": [
+   52,
+   38,
+   7,
+   3
+  ],
+  "pctv": "2024 年份",
+  "abv": "13.5–14.5",
+  "lev": [
+   4,
+   3,
+   3.5,
+   3.5
+  ],
+  "kw": [
+   "蓝莓",
+   "黑樱桃",
+   "紫罗兰",
+   "香料"
+  ],
+  "depth": 4,
+  "vin": 2024,
+  "y0": 2017,
+  "y1": 2024,
+  "type": "douro",
+  "text": {
+   "one": "波尔多爱士图尔从前的东家到葡萄牙合伙酿酒，第二轮挑出来的就叫“附言”。",
+   "what": [
+    "合伙的一边是波尔多的普拉茨家，一边是做波特酒的辛明顿家。每年先挑出正牌克里塞亚，再挑一轮，就是它。在 400 升的旧法国橡木桶里放 12 个月，木头味不抢。"
+   ],
+   "money": [
+    "葡萄出自正牌那批园子，酿酒的也是同一班人。跟正牌差在两处：挑选时排在后头，用的是旧桶。"
+   ],
+   "now": [
+    "2024 年份现在喝，果味很冲。放到 2030 年，花香和果子才合到一块，一直到 2036 年都好喝，最晚 2040 年。"
+   ],
+   "get": "找主营葡萄牙酒的店问，报 Chryseia 比报“附言”管用。",
+   "nose": "蓝莓、黑樱桃，紫罗兰味挺明显。",
+   "mouth": "果味冲在前头，新鲜，涩味软。",
+   "end": "收得利落，留点香料味。",
+   "cmp": "拿蒙特斯欧法比，厚薄、涩、酒劲一个样，酸多半格，喝着更精神。花香也比它重。",
+   "land": [
+    "葡萄主要来自罗里斯庄园，在杜罗河南岸，坡朝北，围成半圆，像个露天剧场，夜里凉。山顶从前开过矿，片岩土里至今混着锡矿和金矿的碎渣。",
+    "另一块佩尔迪斯庄园在托尔托河谷，谷深，热一些，那儿还留着两公顷混种的老藤。"
+   ],
+   "food": [
+    [
+     "香煎鸭胸",
+     "皮脆肉嫩，配它的蓝莓味正好。"
+    ],
+    [
+     "京酱肉丝",
+     "酱甜，酒里果味足，不会发苦。"
+    ],
+    [
+     "烤排骨配红薯",
+     "红薯的甜，衬得出花香。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-roquette-cazes",
+     "也是波尔多人和杜罗人合伙的，厚和涩一样"
+    ],
+    [
+     "w-altano-douro",
+     "辛明顿家的日常款，十来镑"
+    ],
+    [
+     "w-montes-alpha-cabernet",
+     "一样厚，国内好买"
+    ]
+   ],
+   "label": [
+    [
+     "Post Scriptum",
+     "拉丁文，附言，写信时末尾补的那句"
+    ],
+    [
+     "Chryseia",
+     "古希腊语，金色的；杜罗河的名字也有黄金的意思"
+    ],
+    [
+     "Prats & Symington",
+     "普拉茨和辛明顿，合伙的两家"
+    ],
+    [
+     "Douro",
+     "杜罗，产区名"
+    ]
+   ],
+   "story": [
+    "布鲁诺·普拉茨在爱士图尔当了三十年家。他跟辛明顿家是在一个酿酒世家的协会里认识的，1999 年说好合伙，2000 年收了头一季克里塞亚，附言到 2002 年才有。",
+    "2009 年，两家又买下罗里斯庄园，这庄园 18 世纪初就用自己的名字卖酒。"
+   ],
+   "src": [
+    [
+     "克里塞亚官网：附言",
+     "https://www.chryseia.com/wine/post-scriptum-de-chryseia/2"
+    ],
+    [
+     "克里塞亚官网：来历",
+     "https://www.chryseia.com/story"
+    ],
+    [
+     "克里塞亚官网：葡萄园",
+     "https://www.chryseia.com/vineyards"
+    ],
+    [
+     "克里塞亚官网：首页",
+     "https://www.chryseia.com/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2024 年份：国家杜丽佳 52%、法国杜丽佳 38%、罗丽红 7%、巴罗卡红 3%；400 升法国橡木桶 12 个月，第二、三年的桶；第二轮挑选；果味突出，新鲜，单宁软",
+    "https://www.chryseia.com/wine/post-scriptum-de-chryseia/2"
+   ],
+   [
+    "1999 年两家联手",
+    "https://www.chryseia.com/"
+   ],
+   [
+    "2000 年头一个年份；2002 年推出 Post Scriptum；Bruno Prats 在 Cos d’Estournel 三十年；通过 PFV 认识；Chryseia 是希腊语金色",
+    "https://www.chryseia.com/story"
+   ],
+   [
+    "Roriz 在南岸，2009 年买下，葡萄约 65.9 公顷，朝北的圆形剧场，片岩混锡矿、金矿尾渣；Perdiz 在 Rio Torto 河谷，更热；Perdiz 有 2.1 公顷混种老藤",
+    "https://www.chryseia.com/vineyards"
+   ],
+   [
+    "没查到现价：Vinissimus、Vinello、NY Wines、Slurp、ABC、The Bottle Club、Callmewine、Garrafeira Moderna 都没有"
+   ],
+   [
+    "酒精度是估的，官网没写"
+   ],
+   [
+    "蓝莓、黑樱桃、紫罗兰、香料按同类写的"
+   ],
+   [
+    "官网只写 Douro，没写在哪个小产区，所以产区挂在杜罗河谷这一级",
+    "https://www.chryseia.com/vineyards"
+   ]
+  ]
+ },
+ {
+  "seq": null,
+  "rk": [],
+  "screw": 0,
+  "look": "esp",
+  "shape": "bordeaux",
+  "cls": "",
+  "id": "w-mouchao",
+  "zh": "穆尚",
+  "short": "穆尚",
+  "aka": [
+   "莫查",
+   "穆尚庄园"
+  ],
+  "name": "Mouchão Tinto",
+  "maker": "Herdade do Mouchão",
+  "mz": "穆尚庄园",
+  "reg": "pt-alentejo",
+  "tier": "名庄",
+  "gr": [
+   "紫北塞",
+   "特林加岱拉"
+  ],
+  "abv": "13.5–14.5",
+  "lev": [
+   4.5,
+   4,
+   3.5,
+   4
+  ],
+  "kw": [
+   "野莓",
+   "黑橄榄",
+   "薄荷",
+   "烟草"
+  ],
+  "depth": 5,
+  "vin": 2018,
+  "y0": 2008,
+  "y1": 2018,
+  "type": "douro-top",
+  "now": {
+   "p": 52.99,
+   "c": "EUR",
+   "v": 2018,
+   "d": "2026-12-25",
+   "s": "酒庄官网",
+   "u": "https://mouchao.pt/loja/"
+  },
+  "text": {
+   "one": "整串葡萄连梗用脚踩，大木桶里睡三四年，压到七八年才拿出来卖。",
+   "what": [
+    "主力是紫北塞，少见的红肉葡萄，连汁水都是红的，酒黑得不透光。另一样叫特林加岱拉。两样来自三十来岁的老园子，再添一批更熟的紫北塞。"
+   ],
+   "money": [
+    "酒庄网店 2018 年份 52.99 欧，含税。另有一款写着三、四号大桶的，2015 年份要 295 欧。"
+   ],
+   "now": [
+    "2018 年份能喝了，再放更顺，2027 到 2034 年最合适。酒庄说好状态能到 2037 年，再晚也别过 2039 年。想现在喝，提前一天开瓶，酒庄教的是 12 到 24 小时。"
+   ],
+   "get": "先看酒庄自己的网店。别处碰见了，看清是正牌还是三四号桶。",
+   "nose": "野莓、香料，还有打成酱的黑橄榄。",
+   "mouth": "浓，涩得结实，薄荷和烟草味跟着来，酸也提神。",
+   "end": "很长，嘴里一股薄荷凉。",
+   "cmp": "跟鲁芬诺公爵珍藏比，它更黑更厚：厚一格，涩多半格，酒劲也高半格，酸低半格。",
+   "land": [
+    "庄园 900 公顷，葡萄只种 45 公顷。紫北塞占着河谷里最肥的平地，水渗得快；特林加岱拉给赶到碎石多的瘦地上；白葡萄种在水库边的坡上。这地方又热又干，葡萄不愁熟。"
+   ],
+   "food": [
+    [
+     "手把羊肉",
+     "清水煮，蘸盐吃，酒的味道全显出来。"
+    ],
+    [
+     "炭烤羊腿",
+     "酒庄推荐配烤肉，焦香跟烟草味合。"
+    ],
+    [
+     "黑橄榄烧鸡",
+     "菜里有橄榄，杯里也有。"
+    ],
+    [
+     "酱肘子",
+     "胶多肉烂，涩味正好收一收。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-esporao-reserva",
+     "同在阿连特茹，也用紫北塞，涩少一格"
+    ],
+    [
+     "w-pera-manca",
+     "埃武拉的名酒，贵好几倍，涩少半格"
+    ],
+    [
+     "w-portalegre-doc-reserva",
+     "阿连特茹北边山地，不到三十欧"
+    ]
+   ],
+   "label": [
+    [
+     "Herdade",
+     "阿连特茹一带管大庄园叫这个"
+    ],
+    [
+     "Alicante Bouschet",
+     "紫北塞，连果肉都是红的"
+    ],
+    [
+     "Tonel",
+     "大木桶；写着 3-4 的是另一款，贵得多"
+    ],
+    [
+     "Tinto",
+     "红葡萄酒"
+    ]
+   ],
+   "story": [
+    "1824 年，商人托马斯·雷诺兹到波尔图做买卖，后来被软木生意引到阿连特茹。1901 年盖的酒窖，今天还在用。酒一直论桶卖，到 1949 年才在庄里灌了头一瓶。",
+    "1974 年革命，庄园被没收，1986 年还回来，地都荒了，一家人重新收拾。"
+   ],
+   "src": [
+    [
+     "酒庄官网：2018 年份",
+     "https://mouchao.pt/produto/mouchao-tinto-2018/"
+    ],
+    [
+     "酒庄网店",
+     "https://mouchao.pt/loja/"
+    ],
+    [
+     "酒庄官网：来历",
+     "https://mouchao.pt/historia/"
+    ],
+    [
+     "酒庄官网：葡萄园",
+     "https://mouchao.pt/vinha/"
+    ],
+    [
+     "维基百科（英文）：紫北塞",
+     "https://en.wikipedia.org/wiki/Alicante_Bouschet"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2018 年份 52.99 欧，含税；Tonel Nº 3-4 2015 年份 295 欧；没写瓶子大小",
+    "https://mouchao.pt/loja/"
+   ],
+   [
+    "紫北塞和特林加岱拉为主，来自约 30 年的 Carrapetos 园，加约 20 年的 Dourada 园紫北塞；整串带梗，石槽里脚踩，发酵 4–6 天；5000 升大桶 3–4 年，瓶里约 4 年",
+    "https://mouchao.pt/produto/mouchao-tinto-2018/"
+   ],
+   [
+    "野果、香料、黑橄榄酱、薄荷、烟草；单宁结实细腻，酸清爽；好状态到 2037 年；提前 12–24 小时开瓶",
+    "https://mouchao.pt/produto/mouchao-tinto-2018/"
+   ],
+   [
+    "1824 年 Thomas Reynolds 到波尔图；约 1832 年去阿连特茹；1901 年酒窖；1949 年头一次装瓶；1954 年头一个贴牌年份；1974 年后被征收；1986 年归还",
+    "https://mouchao.pt/historia/"
+   ],
+   [
+    "约 900 公顷，葡萄 45 公顷；紫北塞种在河谷冲积土，特林加岱拉种在贫瘠砾石地",
+    "https://mouchao.pt/vinha/"
+   ],
+   [
+    "紫北塞果肉是红的；19 世纪末最早种在 Mouchão",
+    "https://en.wikipedia.org/wiki/Alicante_Bouschet"
+   ],
+   [
+    "酒精度是估的，官网没写"
+   ],
+   [
+    "酒庄页没写属于哪个小产区，产区挂在阿连特茹这一级",
+    "https://mouchao.pt/vinha/"
+   ],
+   [
+    "最老年份 2008 是估的"
+   ]
+  ]
+ }
+]

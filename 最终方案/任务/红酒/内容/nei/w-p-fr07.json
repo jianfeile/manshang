@@ -1,0 +1,1768 @@
+[
+ {
+  "id": "w-canon",
+  "seq": null,
+  "zh": "卡侬",
+  "short": "卡侬",
+  "aka": [
+   "卡农"
+  ],
+  "name": "Château Canon",
+  "maker": "Château Canon",
+  "mz": "卡侬酒庄",
+  "reg": "fr-bordeaux-saint-emilion-gc",
+  "cls": "圣埃美隆一级 B",
+  "rk": [
+   [
+    "stem",
+    2
+   ]
+  ],
+  "tier": "名庄",
+  "gr": [
+   "梅洛",
+   "品丽珠"
+  ],
+  "pct": [
+   71,
+   29
+  ],
+  "pctv": "2021 年份",
+  "abv": "13.5",
+  "lev": [
+   3.5,
+   3.5,
+   3.5,
+   3
+  ],
+  "kw": [
+   "草莓",
+   "覆盆子",
+   "樱桃",
+   "橙花",
+   "烟熏"
+  ],
+  "depth": 3.5,
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0,
+  "vin": 2021,
+  "y0": 2004,
+  "y1": 2023,
+  "type": "right-top",
+  "win": [
+   7,
+   24
+  ],
+  "winb": "La Cave du Château（法国酒行）",
+  "now": {
+   "p": 165,
+   "c": "EUR",
+   "v": 2021,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=chateau+canon"
+  },
+  "ps": [
+   {
+    "p": 172,
+    "c": "EUR",
+    "v": 2019,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=chateau+canon"
+   },
+   {
+    "p": 126,
+    "c": "EUR",
+    "v": 2017,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=chateau+canon"
+   },
+   {
+    "p": 221,
+    "c": "EUR",
+    "v": 2020,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=chateau+canon"
+   },
+   {
+    "p": 375,
+    "c": "CAD",
+    "v": 2022,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "rel": {
+   "p": 128,
+   "c": "EUR",
+   "v": 2021,
+   "d": "2022",
+   "u": "https://www.bordoverview.com/?wine=Canon"
+  },
+  "text": {
+   "one": "香奈儿老板家在圣埃美隆的庄。红果子里夹一点橙花香，不走浓黑那条路。",
+   "what": [
+    "圣埃美隆高地上的庄，34 公顷，2022 年分级定的是一级 B，上面还有一级 A。梅洛种了四分之三，剩下是品丽珠，就是闻着清凉、带点草叶味的那种葡萄。",
+    "2021 年份品丽珠用到 29%，比园子里种的比例还高一点。"
+   ],
+   "money": [
+    "2021 年份上市均价 128 欧，法国的酒行现在卖 165 欧。同一家店 2017 年份只要 126 欧，想省钱先看它。",
+    "2022 年份在加拿大专卖店标 375 加元，2021 年份是 275 加元，年份好坏就差出这么多。"
+   ],
+   "now": [
+    "2021 年份得等。法国的酒行写的是 2028 到 2045 年喝，想等它顺口，放到 2032 年往后。急着开就换 2017 年份，提前倒出来晾一个多小时。"
+   ],
+   "get": "京东上有中粮名庄荟卖的，搜“卡农”，见过 2011、2016、2021 年份。",
+   "nose": "先是草莓、覆盆子、樱桃，接着有点橙花，底下一丝烟熏和青叶子味。",
+   "mouth": "比同村那些浓酒轻一点。酸挺明显，涩味细，像泡得刚好的红茶。",
+   "end": "红果子的酸甜先走，留一点烟熏，嘴里干干净净。",
+   "cmp": "瑞格尔侯爵珍藏的木头味占一半，它的木头味轻，果子更鲜。两瓶轻重差不多，它涩一点，酒劲小一点。",
+   "land": [
+    "一块高地，黏土混着石灰，藤的根扎在这种土里，酒里的酸留得住。园子的围墙、几栋房子和从前的采石坑，2015 年一起列进了历史古迹。"
+   ],
+   "food": [
+    [
+     "白切鸡",
+     "肉嫩味淡，压不住它的红果香。"
+    ],
+    [
+     "香菇焖鸡",
+     "香菇的鲜，正好接上那点烟熏味。"
+    ],
+    [
+     "烤乳鸽",
+     "皮脆油少，它的酸够用来解腻。"
+    ],
+    [
+     "麻辣火锅（别配）",
+     "花椒一麻，橙花和草莓味全没了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-rauzan-segla",
+     "同一个东家，在左岸玛歌，赤霞珠为主"
+    ],
+    [
+     "w-fombrauge",
+     "同产区的列级庄，三十多欧"
+    ],
+    [
+     "w-clos-fourtet",
+     "一样在石灰岩高地上，涩味更紧"
+    ]
+   ],
+   "label": [
+    [
+     "Château Canon",
+     "后面多了 la Gaffelière 的，是另一家庄"
+    ],
+    [
+     "Saint-Émilion Grand Cru",
+     "产区名，圣埃美隆特级园，不等于评上了级"
+    ],
+    [
+     "Premier Grand Cru Classé",
+     "一级庄，这几个字才是评出来的"
+    ],
+    [
+     "Mis en bouteille au château",
+     "在酒庄里装的瓶"
+    ]
+   ],
+   "story": [
+    "这块地早先叫圣马丁围园。1760 年，雅克·卡农买下来，又把周围七小块葡萄园并进去，十年后转手给利布尔讷的商人，赚了一大笔。1853 年才改叫卡侬。",
+    "1919 年富尼耶家接手，管了七十多年。上世纪 90 年代初葡萄藤闹病，1996 年卖给了韦特海默家族，也就是香奈儿的东家。"
+   ],
+   "myth": [
+    [
+     "卡侬就是卡农-弗龙萨克那边的酒。",
+     "两回事。卡农-弗龙萨克是隔壁的一个产区。1853 年这家改名时，那边一位同名庄主就很不高兴。"
+    ]
+   ],
+   "src": [
+    [
+     "法国酒行：2021 年份",
+     "https://www.lacaveduchateau.com/chateau-canon-2021-rouge-vcanosaemrc21b7ccu1.html"
+    ],
+    [
+     "维基百科（英文）：卡侬",
+     "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Canon_(Saint-%C3%89milion)"
+    ],
+    [
+     "维基百科（法文）：卡侬",
+     "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_Canon"
+    ],
+    [
+     "维基百科：圣埃美隆分级",
+     "https://en.wikipedia.org/wiki/Classification_of_Saint-%C3%89milion_wine"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2021 年份 750 毫升含税 165 欧；2020 年份 221、2019 年份 172、2018 年份 168、2017 年份 126 欧",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=chateau+canon"
+   ],
+   [
+    "2021 年份上市均价 128 欧（发售年按次年推）",
+    "https://www.bordoverview.com/?wine=Canon"
+   ],
+   [
+    "2021 年份酒精度 13.5，梅洛 71%、品丽珠 29%；适饮 2028 到 2045；草莓、覆盆子、樱桃、橙花、植物味、烟熏；34 公顷，种的是梅洛约 75%、品丽珠约 25%",
+    "https://www.lacaveduchateau.com/chateau-canon-2021-rouge-vcanosaemrc21b7ccu1.html"
+   ],
+   [
+    "2022 年分级一级 B",
+    "https://en.wikipedia.org/wiki/Classification_of_Saint-%C3%89milion_wine"
+   ],
+   [
+    "34 公顷、黏土石灰质高地；2006、2012、2022 年都是一级 B；采石坑、围墙和部分建筑 2015 年 12 月列为历史古迹；主人香奈儿（韦特海默家族）",
+    "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_Canon"
+   ],
+   [
+    "原名 Clos St-Martin；1760 年 Jacques Kanon 买下并并入七小块；1770 年转手给 Raymond Fontémoing；1853 年改名，弗龙萨克同名庄主不满；1919 年 Fournier；1996 年卖给韦特海默家族（英文维基写 21.5 公顷，是旧数，没用）",
+    "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Canon_(Saint-%C3%89milion)"
+   ],
+   [
+    "BC 省价目：2022 年份 375 加元，2021 年份 275 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "京东有 2011、2016、2021 年份，页面没显示价",
+    "https://www.jd.com/hprm/12259967ae4343d2e3139.html"
+   ],
+   [
+    "喝到嘴里那句按石灰岩高地的右岸酒一般样子写",
+    "味道有一部分按同类写的"
+   ]
+  ]
+ },
+ {
+  "id": "w-troplong-mondot",
+  "seq": null,
+  "zh": "卓龙梦特",
+  "short": "卓龙梦特",
+  "aka": [
+   "特朗梦特"
+  ],
+  "name": "Château Troplong Mondot",
+  "maker": "Château Troplong Mondot",
+  "mz": "卓龙梦特酒庄",
+  "reg": "fr-bordeaux-saint-emilion-gc",
+  "cls": "圣埃美隆一级 B",
+  "rk": [
+   [
+    "stem",
+    2
+   ]
+  ],
+  "tier": "名庄",
+  "gr": [
+   "梅洛",
+   "赤霞珠",
+   "品丽珠"
+  ],
+  "pct": [
+   85,
+   13,
+   2
+  ],
+  "pctv": "2022 年份",
+  "abv": "13.5–14.5",
+  "lev": [
+   4.5,
+   4,
+   3,
+   3.5
+  ],
+  "kw": [
+   "黑樱桃",
+   "黑莓",
+   "香料"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 1999,
+  "y1": 2023,
+  "type": "bdx-gcc",
+  "now": {
+   "p": 173,
+   "c": "EUR",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=troplong+mondot"
+  },
+  "ps": [
+   {
+    "p": 126,
+    "c": "EUR",
+    "v": 2020,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=troplong+mondot"
+   },
+   {
+    "p": 150,
+    "c": "EUR",
+    "v": 2019,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=troplong+mondot"
+   },
+   {
+    "p": 126,
+    "c": "EUR",
+    "v": 2007,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=troplong+mondot"
+   },
+   {
+    "p": 325,
+    "c": "CAD",
+    "v": 2022,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "rel": {
+   "p": 144,
+   "c": "EUR",
+   "v": 2022,
+   "d": "2023",
+   "u": "https://www.bordoverview.com/?wine=Troplong-Mondot"
+  },
+  "text": {
+   "one": "占着圣埃美隆海拔最高的那座坡，全园用马犁地，酒是黑果子味的，厚。",
+   "what": [
+    "37 公顷葡萄园连成一片，从海拔 60 米一路爬到 110 米。2022 年分级，它在一级 B 里。",
+    "2022 年份梅洛 85%，另外掺了 13% 的赤霞珠。圣埃美隆的庄多半配品丽珠，它反过来，品丽珠只放 2%。"
+   ],
+   "money": [
+    "2020 年份 126 欧，跟 2007 年的老酒一个价。2022 年份贵得多，上市均价 144 欧，现在 173 欧。",
+    "买的时候看清楚：只写 Mondot 的是副牌，就是没选进正牌的酒，法国的酒行 2021 年份卖 38 欧。"
+   ],
+   "now": [
+    "2022 年份 2028 年起能喝，2034 到 2042 年正当时。眼下想开，2007 年份那种快二十年的合适，瓶子先竖一夜，把渣沉下去。"
+   ],
+   "get": "京东上有中粮名庄荟的，见过 2006、2010、2021 年份；法国的酒行年份多。",
+   "nose": "黑果子、黑樱桃扑上来，后面跟着一股香料味，浓，倒不闷。",
+   "mouth": "分量足，涩味有颗粒感，像嚼带皮的黑葡萄，得配着肉才舒服。",
+   "end": "黑果子味留在舌根，涩味过一会儿才散。",
+   "cmp": "厚度跟奔富 Bin 389 一样。389 甜香重，有椰子味；它不甜，涩味也再多半分。",
+   "land": [
+    "山头上盖着一层别处没有的黏土，法国人叫阿让磨拉石，下面才是圣埃美隆常见的石灰岩。黏土凉，存得住水，旱年藤也不渴，酒浓，喝着又不闷。",
+    "酒庄说，2008 到 2021 年，土里微生物的活跃程度涨到了原来的三倍。"
+   ],
+   "food": [
+    [
+     "红烧羊肉",
+     "羊肉膻而肥，酒够浓，两边谁也不输谁。"
+    ],
+    [
+     "黑椒牛柳",
+     "胡椒味跟它的香料味凑到一块儿。"
+    ],
+    [
+     "酱大骨",
+     "啃一口带筋的肉，涩味立刻软一截。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-fombrauge",
+     "想先尝尝这个产区的浓口味，从它开始"
+    ],
+    [
+     "w-penfolds-389",
+     "一样厚，甜一点，年轻时就能开"
+    ],
+    [
+     "w-canon",
+     "同级别，红果子味，轻一些"
+    ]
+   ],
+   "label": [
+    [
+     "Troplong",
+     "姓，19 世纪一位法学家家里的"
+    ],
+    [
+     "Mondot",
+     "这座坡的名字，酒庄的老名字"
+    ],
+    [
+     "Premier Grand Cru Classé",
+     "一级庄，2022 年那次评的"
+    ],
+    [
+     "Château Mondot",
+     "副牌，1985 年起有，别当正牌买"
+    ]
+   ],
+   "story": [
+    "1745 年，雷蒙·德塞兹院长在坡上盖了城堡。1850 年法学家特罗隆买下，扩到 33 公顷；他 1869 年去世，侄子把家里的姓加进了庄名。1934 年起归巴黎酒商瓦莱特家。",
+    "2006 年它升上一级，2008 年法院把整次评级判了无效，它又掉下来，2009 年一条法律才把升级还给它。2017 年，庄子归了法国再保险公司 SCOR。"
+   ],
+   "src": [
+    [
+     "酒庄官网：风土",
+     "https://www.troplong-mondot.com/notre-univers"
+    ],
+    [
+     "维基百科（法文）：卓龙梦特",
+     "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_Troplong-Mondot"
+    ],
+    [
+     "法国酒行：2022 年份",
+     "https://www.lacaveduchateau.com/chateau-troplong-mondot-2022-rouge-vtrmosaemrc22b7ccu1.html"
+    ],
+    [
+     "维基百科：圣埃美隆分级",
+     "https://en.wikipedia.org/wiki/Classification_of_Saint-%C3%89milion_wine"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2022 年份 750 毫升含税 173 欧，2020 年份 126、2019 年份 150、2007 年份 126 欧，最老见到 1999 年份；副牌 Mondot 2021 年份 38 欧",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=troplong+mondot"
+   ],
+   [
+    "2022 年份上市均价 144 欧（发售年按次年推）",
+    "https://www.bordoverview.com/?wine=Troplong-Mondot"
+   ],
+   [
+    "2022 年份梅洛 85%、赤霞珠 13%、品丽珠 2%；黑果、樱桃、香料，浓而有鲜劲；产区最高点",
+    "https://www.lacaveduchateau.com/chateau-troplong-mondot-2022-rouge-vtrmosaemrc22b7ccu1.html"
+   ],
+   [
+    "酒精度 13.5–14.5 是照右岸名庄一般范围估的",
+    "估的"
+   ],
+   [
+    "37 公顷；海拔 60 到 110 米；山顶是阿让磨拉石黏土盖在石灰岩上；全园马耕；微生物活跃度 2008 到 2021 年增到三倍；2017 年归 SCOR",
+    "https://www.troplong-mondot.com/notre-univers"
+   ],
+   [
+    "1745 年 Raymond de Sèze 建城堡；1850 年 Raymond-Théodore Troplong 买下扩到 33 公顷；1869 年后侄子 Édouard 加姓；1934 年 Alexandre Valette；2017 年 7 月 SCOR",
+    "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_Troplong-Mondot"
+   ],
+   [
+    "2006 年升一级，2008 年判无效，2009 年 5 月的法律恢复；2022 年一级 B",
+    "https://en.wikipedia.org/wiki/Classification_of_Saint-%C3%89milion_wine"
+   ],
+   [
+    "副牌 Château Mondot，1985 年起",
+    "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Troplong_Mondot"
+   ],
+   [
+    "BC 省价目 2022 年份 325 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "京东有 2006、2010、2021 年份，页面没显示价",
+    "https://www.jd.com/hprm/12259967ae4343d2e3139.html"
+   ],
+   [
+    "喝到嘴里、咽下去那两句按浓的右岸酒一般样子写",
+    "味道有一部分按同类写的"
+   ]
+  ]
+ },
+ {
+  "id": "w-clos-fourtet",
+  "seq": null,
+  "zh": "福尔泰",
+  "short": "福尔泰",
+  "aka": [],
+  "name": "Clos Fourtet",
+  "maker": "Clos Fourtet",
+  "mz": "福尔泰酒庄",
+  "reg": "fr-bordeaux-saint-emilion-gc",
+  "cls": "圣埃美隆一级 B",
+  "rk": [
+   [
+    "stem",
+    2
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "梅洛",
+   "赤霞珠",
+   "品丽珠"
+  ],
+  "pct": [
+   91,
+   5,
+   4
+  ],
+  "pctv": "2022 年份",
+  "abv": "14",
+  "lev": [
+   4,
+   3.5,
+   3.5,
+   3.5
+  ],
+  "kw": [
+   "红樱桃",
+   "花香",
+   "海盐"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 1986,
+  "y1": 2023,
+  "type": "bdx-gcc",
+  "now": {
+   "p": 164,
+   "c": "EUR",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=clos+fourtet"
+  },
+  "ps": [
+   {
+    "p": 150,
+    "c": "EUR",
+    "v": 2022,
+    "d": "2026-12-25",
+    "s": "Chateaunet（波尔多酒商）",
+    "u": "https://www.chateaunet.com/clos-fourtet-1148124-clos-fourtet-saint-emilion-grand-cru-rouge-2022-075",
+    "k": "按升价折"
+   },
+   {
+    "p": 119,
+    "c": "EUR",
+    "v": 2023,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=clos+fourtet"
+   },
+   {
+    "p": 148,
+    "c": "EUR",
+    "v": 2016,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=clos+fourtet"
+   },
+   {
+    "p": 300,
+    "c": "CAD",
+    "v": 2022,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "出圣埃美隆老镇就是它的围墙，葡萄长在上头，酒窖在地底下的老采石场里。",
+   "what": [
+    "名字里的 Clos 是“围起来的园子”，它也真有一圈墙。20 公顷葡萄园连成一片，2022 年评的是一级 B。",
+    "2022 年份九成多是梅洛，赤霞珠和品丽珠加起来不到一成。"
+   ],
+   "money": [
+    "2022 年份两家法国店，一家 164 欧，一家按每升的标价算下来 150 欧。最近的 2023 年份 119 欧，差出四十多欧。",
+    "2025 年份的期酒才 77 欧。期酒是酒还在桶里就先付钱，要等两三年才拿得到瓶子。"
+   ],
+   "now": [
+    "2022 年份放到 2028 年再开，2034 到 2042 年那几年正合适。手边有 2015、2016 年份的，现在就可以开。"
+   ],
+   "get": "法国的酒行从 2002 到 2023 年份断断续续都有，加拿大专卖店有 2022 年份。",
+   "nose": "红樱桃打头，带一点花香，不冲鼻子。",
+   "mouth": "涩味紧，可是颗粒细，像咬到了柿子皮。果子鲜，还有一丝咸。",
+   "end": "咽下去嘴里很快就干净了，剩一点海水似的咸味。",
+   "cmp": "蒙特斯欧法赤霞珠先甜后涩，稠得像牛奶。它不给甜头，红果子味更鲜，酸和涩都比那瓶多一点。",
+   "land": [
+    "石灰岩的高地，上面盖着黏土，石头里还夹着古时候海星的碎片。早年采石头挖空的坑道就在园子底下，温度、湿度都稳，正好拿来存酒。"
+   ],
+   "food": [
+    [
+     "清炖牛腩",
+     "汤清肉烂，咸鲜味跟它对路。"
+    ],
+    [
+     "盐焗鸡",
+     "它自己就带一丝咸，配咸香的鸡不打架。"
+    ],
+    [
+     "煎小羊排",
+     "带点粉红的肉，能把紧巴巴的涩味松开。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-canon",
+     "同一级，花香更多，涩味更细"
+    ],
+    [
+     "w-fombrauge",
+     "同产区，三十来欧就能喝到"
+    ],
+    [
+     "w-gazin",
+     "邻村波美侯的，百来欧，涩味更重"
+    ]
+   ],
+   "label": [
+    [
+     "Clos",
+     "围墙围起来的葡萄园"
+    ],
+    [
+     "Fourtet",
+     "中世纪护着镇子的一处营地，叫 Camp Fourtet"
+    ],
+    [
+     "Premier Grand Cru Classé",
+     "一级庄，按圣埃美隆自己的分级"
+    ],
+    [
+     "Closerie de Fourtet",
+     "副牌，从前叫 Martialis de Fourtet"
+    ]
+   ],
+   "story": [
+    "中世纪，这里是守圣埃美隆镇的一处小堡垒，酒庄的名字就从那儿来。18 世纪地归飞卓的领主，是他们把这儿的酒做出了名。",
+    "2001 年屈弗利耶家买下来。新酿酒房 2014 年份开始用，一块块地分开酿。酒标上印着三枚奖牌，有的是 19 世纪末在万国博览会上得的。"
+   ],
+   "src": [
+    [
+     "Chateaunet（波尔多酒商）：2022 年份",
+     "https://www.chateaunet.com/clos-fourtet-1148124-clos-fourtet-saint-emilion-grand-cru-rouge-2022-075"
+    ],
+    [
+     "法国酒行：2022 年份",
+     "https://www.lacaveduchateau.com/clos-fourtet-2022-rouge-vclfosaemrc22b7ccu1.html"
+    ],
+    [
+     "维基百科（法文）：福尔泰",
+     "https://fr.wikipedia.org/wiki/Clos_Fourtet"
+    ],
+    [
+     "维基百科：圣埃美隆分级",
+     "https://en.wikipedia.org/wiki/Classification_of_Saint-%C3%89milion_wine"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2022 年份 750 毫升含税 164 欧，2023 年份 119、2016 年份 148、2015 年份 155 欧；2025 年份期酒 77.28 欧；最老 2002 年份",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=clos+fourtet"
+   ],
+   [
+    "2022 年份每升 200 欧，乘 0.75 得 150 欧；酒精度 14；涩味细而绵，果子鲜，有咸味和花香；2001 年起屈弗利耶家；新酿酒房 2014 年份启用；酒标三枚奖牌，其中有 19 世纪末博览会得的；店里还有 1986 年份",
+    "https://www.chateaunet.com/clos-fourtet-1148124-clos-fourtet-saint-emilion-grand-cru-rouge-2022-075"
+   ],
+   [
+    "2022 年份梅洛 91%、赤霞珠 5%、品丽珠 4%；红果、涩味紧；20 公顷连成一片，石灰岩高地、黏土石灰质土",
+    "https://www.lacaveduchateau.com/clos-fourtet-2022-rouge-vclfosaemrc22b7ccu1.html"
+   ],
+   [
+    "名字来自 Camp Fourtet；18 世纪归飞卓领主；在地下采石场上面；副牌 Closerie de Fourtet，从前叫 Martialis de Fourtet",
+    "https://fr.wikipedia.org/wiki/Clos_Fourtet"
+   ],
+   [
+    "2022 年一级 B",
+    "https://en.wikipedia.org/wiki/Classification_of_Saint-%C3%89milion_wine"
+   ],
+   [
+    "BC 省价目 2022 年份 300 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "bordoverview 上没查到这家的上市价，所以没写 rel",
+    "没查到"
+   ],
+   [
+    "红樱桃是从“红果”里挑的一样",
+    "味道有一部分按同类写的"
+   ]
+  ]
+ },
+ {
+  "id": "w-valandraud",
+  "seq": null,
+  "zh": "瓦兰德鲁",
+  "short": "瓦兰德鲁",
+  "aka": [],
+  "name": "Château Valandraud",
+  "maker": "Thunevin",
+  "mz": "图内文酒庄",
+  "reg": "fr-bordeaux-saint-emilion-gc",
+  "cls": "圣埃美隆一级 B",
+  "rk": [
+   [
+    "stem",
+    2
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "梅洛",
+   "品丽珠",
+   "赤霞珠"
+  ],
+  "pct": [
+   90,
+   7,
+   3
+  ],
+  "pctv": "2020 年份",
+  "abv": "15",
+  "lev": [
+   4.5,
+   4,
+   3,
+   5
+  ],
+  "kw": [
+   "红果",
+   "李子",
+   "淡木香"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0,
+  "vin": 2020,
+  "y0": 2004,
+  "y1": 2023,
+  "type": "bdx-gcc",
+  "now": {
+   "p": 198,
+   "c": "EUR",
+   "v": 2020,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=valandraud"
+  },
+  "ps": [
+   {
+    "p": 170,
+    "c": "EUR",
+    "v": 2019,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=valandraud"
+   },
+   {
+    "p": 244,
+    "c": "EUR",
+    "v": 2018,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=valandraud"
+   },
+   {
+    "p": 184,
+    "c": "EUR",
+    "v": 2018,
+    "d": "2026-12-25",
+    "s": "E.Leclerc（法国超市）",
+    "u": "https://www.e.leclerc/cat/grande-cave"
+   }
+  ],
+  "rel": {
+   "p": 152,
+   "c": "EUR",
+   "v": 2020,
+   "d": "2021",
+   "u": "https://www.bordoverview.com/?wine=Valandraud"
+  },
+  "text": {
+   "one": "从 0.6 公顷地和一间旧车库做起的“车库酒”，21 年后评上了一级庄。",
+   "what": [
+    "让-吕克·图内文和妻子的酒。没有祖传城堡，1991 年头一批酒，就是在旧车库改的酒窖里做的，“车库酒”说的正是这类小本起家的酒。",
+    "现在正牌有大约 7 公顷地。2020 年份梅洛占 90%，酒精度 15，在波尔多算高的。"
+   ],
+   "money": [
+    "买前多比几家：同是 2018 年份，一家卖 244 欧，超市 E.Leclerc 标 184 欧，差 60 欧。2020 年份上市均价 152 欧，法国的酒行现在 198 欧。",
+    "产量不大，正牌一年 1.5 万到 2 万瓶，价钱很难便宜下来。"
+   ],
+   "now": [
+    "2020 年份现在开也行，提前倒出来晾一两个小时，不然酒劲顶在前头。2031 到 2039 年最合适，别拖过 2045 年。"
+   ],
+   "get": "法国大超市的酒柜里碰得到，酒行里 2016 到 2020 年份都有。",
+   "nose": "熟透的红果子，像煮开的李子。木桶味收着，没盖住果子。",
+   "mouth": "满嘴都是，酒劲热乎乎顶上来，涩味跟着，但不刮舌头。",
+   "end": "热劲留得久，嗓子眼暖一阵，然后才是果子味。",
+   "cmp": "比吉佳乐世家的罗讷河谷红厚一大截，涩也多，酒劲更冲。那瓶有黑胡椒味，它是熟透的红果子味。",
+   "land": [
+    "地是黏土混石灰，有几块夹着沙子和小石子。黏土存得住水，梅洛就爱这种地，果子长得饱满，做出来的酒厚。石灰石头又给它留了点酸，不然 15 度的酒会发闷。"
+   ],
+   "food": [
+    [
+     "东坡肉",
+     "酒劲足，肥肉也腻不着。"
+    ],
+    [
+     "红焖羊肉",
+     "味重汁浓，跟它的厚度对得上。"
+    ],
+    [
+     "酱爆鸭",
+     "酱香咸甜，接住它的熟李子味。"
+    ],
+    [
+     "清蒸鱼（别配）",
+     "15 度的酒，一口下去鱼就没味了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-bad-boy",
+     "同一家的平价酒，京东促销标过 186 元"
+    ],
+    [
+     "w-fombrauge",
+     "也是浓口味的圣埃美隆，三十多欧"
+    ],
+    [
+     "w-guigal-cotes-du-rhone",
+     "想要厚实有酒劲，它便宜得多"
+    ]
+   ],
+   "label": [
+    [
+     "Valandraud",
+     "后半截 andraud，跟老板娘的姓一样"
+    ],
+    [
+     "Saint-Émilion Grand Cru",
+     "圣埃美隆特级园，产区名"
+    ],
+    [
+     "Premier Grand Cru Classé",
+     "一级庄，2012 年评上，2022 年保住"
+    ],
+    [
+     "Virginie de Valandraud",
+     "副牌，名字更长，别拿错"
+    ]
+   ],
+   "story": [
+    "1989 年，图内文和妻子穆丽埃勒·安德罗在圣埃美隆买了 0.6 公顷地。1991 年头一个年份只有 1500 瓶，一瓶合 13 欧，到 1997 年已经卖到 91 欧。",
+    "2000 年有一批酒，管产区的部门不许标年份，也不许标圣埃美隆，只好当餐酒卖。他们给它起名 L’Interdit，意思是“被禁的”。"
+   ],
+   "src": [
+    [
+     "维基百科（英文）：瓦兰德鲁",
+     "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Valandraud"
+    ],
+    [
+     "图内文官网：我们的历史",
+     "https://thunevin.com/notre-histoire/"
+    ],
+    [
+     "法国酒行：2020 年份",
+     "https://www.lacaveduchateau.com/chateau-de-valandraud-2020-rouge-vvalasaemrc20b7ccu1.html"
+    ],
+    [
+     "维基百科：圣埃美隆分级",
+     "https://en.wikipedia.org/wiki/Classification_of_Saint-%C3%89milion_wine"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2020 年份 750 毫升含税 198 欧，2019 年份 170、2018 年份 244、2017 年份 188、2016 年份 238 欧",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=valandraud"
+   ],
+   [
+    "E.Leclerc 2018 年份 750 毫升 184 欧，2026-12-25 重开核过",
+    "https://www.e.leclerc/cat/grande-cave"
+   ],
+   [
+    "2020 年份上市均价 152 欧（发售年按次年推）；最早列到 2004 年份",
+    "https://www.bordoverview.com/?wine=Valandraud"
+   ],
+   [
+    "2020 年份酒精度 15，梅洛 90%、品丽珠 7%、赤霞珠 3%；红果、木香不重；正牌约 7 公顷；黏土石灰质，有几块带沙和砾石",
+    "https://www.lacaveduchateau.com/chateau-de-valandraud-2020-rouge-vvalasaemrc20b7ccu1.html"
+   ],
+   [
+    "1989 年与妻子 Murielle Andraud 买 0.6 公顷，旧车库改酒窖；1991 年 1500 瓶、13 欧；1997 年 91 欧；一年 1.5 万到 2 万瓶；L’Interdit 被 INAO 禁标 2000 年份和圣埃美隆；副牌 Virginie（维基写 4.5 公顷，没用）",
+    "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Valandraud"
+   ],
+   [
+    "1991 年起步，2012 年一级，2022 年再次确认",
+    "https://thunevin.com/notre-histoire/"
+   ],
+   [
+    "2022 年一级 B",
+    "https://en.wikipedia.org/wiki/Classification_of_Saint-%C3%89milion_wine"
+   ],
+   [
+    "坏男孩 186 元是队里查好的促销价",
+    "https://www.smzdm.com/p/187758802/"
+   ],
+   [
+    "口感按 15 度、梅洛为主的右岸酒一般样子写",
+    "味道有一部分按同类写的"
+   ]
+  ]
+ },
+ {
+  "id": "w-fombrauge",
+  "seq": null,
+  "zh": "芳宝",
+  "short": "芳宝",
+  "aka": [],
+  "name": "Château Fombrauge",
+  "maker": "Bernard Magrez",
+  "mz": "贝尔纳·马格雷",
+  "reg": "fr-bordeaux-saint-emilion-gc",
+  "cls": "圣埃美隆列级",
+  "rk": [
+   [
+    "stem",
+    3
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "梅洛",
+   "品丽珠",
+   "赤霞珠"
+  ],
+  "pct": [
+   80,
+   14,
+   6
+  ],
+  "pctv": "葡萄园里种的比例",
+  "abv": "14.5",
+  "lev": [
+   4,
+   3,
+   3,
+   4
+  ],
+  "kw": [
+   "李子",
+   "橙皮",
+   "烤木头",
+   "甜香料"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2015,
+  "y1": 2023,
+  "type": "saint-emilion",
+  "now": {
+   "p": 34,
+   "c": "EUR",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "Chateaunet（波尔多酒商）",
+   "u": "https://www.chateaunet.com/chateau-fombrauge-1147265-chateau-fombrauge-saint-emilion-grand-cru-rouge-2022-075",
+   "k": "按升价折"
+  },
+  "ps": [
+   {
+    "p": 85,
+    "c": "CAD",
+    "v": 2022,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "rel": {
+   "p": 32,
+   "c": "EUR",
+   "v": 2022,
+   "d": "2023",
+   "u": "https://www.bordoverview.com/?wine=Fombrauge"
+  },
+  "text": {
+   "one": "三十来欧的圣埃美隆列级庄，李子味浓，木桶味也重。",
+   "what": [
+    "贝尔纳·马格雷集团的庄，60 公顷上下，在圣埃美隆算大园子。2022 年分级评在列级，比一级低一档。",
+    "园子里八成种梅洛，剩下是品丽珠和赤霞珠。2020 年份更偏，梅洛用到 96%。"
+   ],
+   "money": [
+    "几年没怎么涨：2022 年份上市均价 32 欧，现在波尔多酒商那儿按每升的标价算是 34 欧。这就犯不着抢期酒（酒还在桶里就先付钱），想喝再买。",
+    "同产区的一级庄动不动一百多欧，它是四五分之一。加拿大专卖店标 85 加元，贵不少，别拿那个价当准。"
+   ],
+   "now": [
+    "2022 年份现在就喝得了，味浓，先晾一小时。2030 到 2036 年更顺。有家法国的酒行建议 2020 年份也放到 2030 年再喝。"
+   ],
+   "get": "京东上有 2018、2021 年份，单瓶、整箱都卖；法国 E.Leclerc 超市也摆着。",
+   "nose": "李子味很冲，像刚开盖的李子酒，后头有橙子蛋糕和烤木头的味。",
+   "mouth": "入口圆，满，甜香料味跟着，涩味给熟果子包住了，不难接受。",
+   "end": "木桶的烤香和一点辣味留在后头，酒劲暖喉咙。",
+   "cmp": "喝过木桐嘉棣的，会觉得它浓得多：颜色深，身子厚，酒劲大一截。涩味只多一点，酸差不多。",
+   "land": [
+    "黏土混石灰，底下一层是带海星化石的石灰岩，水渗得走。上面的黏土存得住水，梅洛长得好，酒就圆。"
+   ],
+   "food": [
+    [
+     "糖醋排骨",
+     "酒里果味熟，接得住糖醋汁，不会显得发酸。"
+    ],
+    [
+     "炭烤五花肉",
+     "焦香碰上木桶的烤味，肥油也有涩味管着。"
+    ],
+    [
+     "可乐鸡翅",
+     "咸甜口，跟它的李子味是一路。"
+    ],
+    [
+     "披萨",
+     "香肠、奶酪的都行，平常晚饭也开得起。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-reignac",
+     "十几欧的波尔多，也浓，拿来天天喝"
+    ],
+    [
+     "w-gazin",
+     "邻村波美侯，贵到百来欧，涩味更足"
+    ],
+    [
+     "w-bad-boy",
+     "也是圣埃美隆的人做的，更便宜"
+    ],
+    [
+     "w-montes-alpha-cabernet",
+     "智利的，一样厚，国内好买"
+    ]
+   ],
+   "label": [
+    [
+     "Fombrauge",
+     "酒庄名，国内叫芳宝"
+    ],
+    [
+     "Grand Cru Classé",
+     "列级庄，评出来的，三个词要齐"
+    ],
+    [
+     "Saint-Émilion Grand Cru",
+     "只有这几个字是产区名，不代表评上了"
+    ],
+    [
+     "Bernard Magrez",
+     "东家的名字，他还有好些别的酒庄"
+    ]
+   ],
+   "story": [
+    "15 世纪这里归卡诺尔家的领主，17 世纪末传到雅克·杜马手上。大革命时地被没收，1808 年他的后人才要了回来。",
+    "1999 年，酒商贝尔纳·马格雷买下它，翻修了一遍。2012 年重新评级，它升上列级，十年后再评也保住了。"
+   ],
+   "src": [
+    [
+     "Chateaunet（波尔多酒商）：2022 年份",
+     "https://www.chateaunet.com/chateau-fombrauge-1147265-chateau-fombrauge-saint-emilion-grand-cru-rouge-2022-075"
+    ],
+    [
+     "法国酒行：2020 年份",
+     "https://www.lacaveduchateau.com/chateau-fombrauge-2020-rouge-vfombsaemrc20b7ccu1.html"
+    ],
+    [
+     "E.Leclerc：2023 年份",
+     "https://www.e.leclerc/fp/chateau-fombrauge-2023-saint-emilion-grand-cru-classe-aop-rouge-75-cl-3344200005876"
+    ],
+    [
+     "维基百科：圣埃美隆分级",
+     "https://en.wikipedia.org/wiki/Classification_of_Saint-%C3%89milion_wine"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2022 年份每升 45.33 欧，乘 0.75 得 34.00 欧；酒精度 14.5；园子里约 80% 梅洛、14% 品丽珠、6% 赤霞珠；浓、满、好入口",
+    "https://www.chateaunet.com/chateau-fombrauge-1147265-chateau-fombrauge-saint-emilion-grand-cru-rouge-2022-075"
+   ],
+   [
+    "2022 年份上市均价 32 欧（发售年按次年推），2021 年份 30、2023 年份 29 欧",
+    "https://www.bordoverview.com/?wine=Fombrauge"
+   ],
+   [
+    "2020 年份梅洛 96%、品丽珠 4%；建议 2030 年起喝；约 60 公顷；黏土石灰质，底下海星石灰岩；风格外放、木桶味和辛香重；15 世纪 Canolle，17 世纪末 Jacques Dumas，1808 年要回产权，1999 年 Bernard Magrez，2012 年列级",
+    "https://www.lacaveduchateau.com/chateau-fombrauge-2020-rouge-vfombsaemrc20b7ccu1.html"
+   ],
+   [
+    "2023 年份酒精度 14.5；李子、果子烧酒、橙子蛋糕；说十年内喝完",
+    "https://www.e.leclerc/fp/chateau-fombrauge-2023-saint-emilion-grand-cru-classe-aop-rouge-75-cl-3344200005876"
+   ],
+   [
+    "2022 年列级",
+    "https://en.wikipedia.org/wiki/Classification_of_Saint-%C3%89milion_wine"
+   ],
+   [
+    "BC 省价目 2022 年份 85 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "京东有 2018、2021 年份，单瓶和六瓶装，页面没显示价",
+    "https://www.jd.com/hprm/12259967ae4343d2e3139.html"
+   ],
+   [
+    "法国酒行 2020 年份搜索页没读到价，就没写",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=fombrauge"
+   ]
+  ]
+ },
+ {
+  "id": "w-le-pin",
+  "seq": null,
+  "zh": "里鹏",
+  "short": "里鹏",
+  "aka": [],
+  "name": "Le Pin",
+  "maker": "Le Pin",
+  "mz": "里鹏酒庄",
+  "reg": "fr-bordeaux-pomerol",
+  "cls": "",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "梅洛"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2018 年份",
+  "abv": "13.5–14.5",
+  "lev": [
+   4,
+   3,
+   3,
+   3.5
+  ],
+  "kw": [
+   "黑莓",
+   "松露",
+   "黑胡椒",
+   "落叶"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0,
+  "vin": 2020,
+  "y0": 1982,
+  "y1": 2023,
+  "type": "right-top",
+  "now": {
+   "p": 4343,
+   "c": "EUR",
+   "v": 2020,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=le+pin"
+  },
+  "ps": [
+   {
+    "p": 6760,
+    "c": "EUR",
+    "v": 2018,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=le+pin"
+   },
+   {
+    "p": 4590,
+    "c": "EUR",
+    "v": 2016,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=le+pin"
+   }
+  ],
+  "text": {
+   "one": "两公顷多的小园子，一年七八千瓶，法国店里每瓶都要四千欧往上。",
+   "what": [
+    "波美侯的小庄，只种梅洛，藤平均快 40 岁。波美侯没有官方分级，所以酒标上看不到什么几级。",
+    "没有副牌，也就没有“便宜一点的里鹏”。2003 年热得太厉害，那年的酒整个没出。"
+   ],
+   "money": [
+    "2020 年份在法国的酒行卖 4343 欧，2016 年份 4590 欧，2018 年份 6760 欧。贵在少：一年 600 到 700 箱，拉到全世界分。",
+    "花这么多钱，先看进货单，问清一路是怎么存的。说不清从哪儿来的，再便宜也别碰。"
+   ],
+   "now": [
+    "2020 年份照这类名庄的脾气，2029 年起可以开，2041 到 2059 年最稳妥。法国的酒行给 2018 年份的说法早得多，2023 年起就能喝，能放到 2058 年。"
+   ],
+   "get": "别指望在商场碰上。得找专做名庄的酒商，法国的酒行有 2016、2018、2020 年份。",
+   "nose": "黑莓在前，跟着是松露和雨后落叶的味，还有一点野草、黑胡椒。",
+   "mouth": "圆，厚，软。新木桶里走了一道，涩味细，不刮舌头。",
+   "end": "松露味留在后头，像吃完一盘菌子，嘴里还鲜着。",
+   "cmp": "拿黄尾袋鼠西拉比，两瓶都软。黄尾像樱桃酱，它没那股甜，更厚，涩也多一点，还有松露和黑胡椒味。",
+   "land": [
+    "在波美侯的高地上，朝南，沙子和小石子里掺着黏土，底下是石灰岩，还带点铁锈色。梅洛在别处容易松垮，这种地上能长得又熟又紧。"
+   ],
+   "food": [
+    [
+     "黑松露炒蛋",
+     "松露对松露，别的调料少放。"
+    ],
+    [
+     "红烧鸡枞",
+     "菌子的鲜味接得上，油别大。"
+    ],
+    [
+     "清炖狮子头",
+     "肉软，酒也软，一起化在嘴里。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-vieux-chateau-certan",
+     "同一个家族的老庄，三四百欧"
+    ],
+    [
+     "w-gazin",
+     "也在波美侯，梅洛为主，百来欧"
+    ],
+    [
+     "w-la-conseillante",
+     "波美侯的，黑果子配牡丹香"
+    ]
+   ],
+   "label": [
+    [
+     "Le Pin",
+     "法语“松树”，园子里真有一棵"
+    ],
+    [
+     "Pomerol",
+     "波美侯，产区名，没有官方分级"
+    ],
+    [
+     "Mis en bouteille au château",
+     "在酒庄里装的瓶"
+    ]
+   ],
+   "story": [
+    "这块地从 1924 年起归洛比太太家。1979 年，比利时人雅克·蒂安蓬花 100 万法郎买下来，当时只有 1 公顷，边上孤零零一棵松树，酒就叫了“松树”。",
+    "早年酒是在农舍的地下室里做的。2011 年才盖起新酒房，用小号不锈钢罐，酒靠高低差自己往下流。隔壁的老色丹，也是蒂安蓬家的。"
+   ],
+   "src": [
+    [
+     "维基百科（英文）：里鹏",
+     "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Le_Pin"
+    ],
+    [
+     "法国酒行：2020 年份",
+     "https://www.lacaveduchateau.com/chateau-le-pin-2020-rouge-vlpinpomerc20b7ccu1.html"
+    ],
+    [
+     "法国酒行：2018 年份",
+     "https://www.lacaveduchateau.com/chateau-le-pin-2018-rouge-vlpinpomerc18b7ccu1.html"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2020 年份 750 毫升含税 4343 欧，2018 年份 6760 欧，2016 年份 4590 欧",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=le+pin"
+   ],
+   [
+    "2018 年份 100% 梅洛；适饮 2023 到 2058；黑莓、野草、松露、落叶、胡椒；法国桶约 18 个月，75% 新桶",
+    "https://www.lacaveduchateau.com/chateau-le-pin-2018-rouge-vlpinpomerc18b7ccu1.html"
+   ],
+   [
+    "约 2.2 公顷，全种梅洛，藤平均 38 岁；朝南，沙质砾石加黏土，底下石灰岩带铁锈色；一年 600 到 700 箱，合 7200 到 8400 瓶；没有正式副牌；2003 年整年没出（2020 年份参数栏写梅洛和品丽珠，跟介绍里的全梅洛对不上，比例用了 2018 年份的）",
+    "https://www.lacaveduchateau.com/chateau-le-pin-2020-rouge-vlpinpomerc20b7ccu1.html"
+   ],
+   [
+    "1924 年起归 Laubie 家；1979 年 Jacques Thienpont 100 万法郎买 1 公顷；名字来自孤松；2003 年没出酒；2011 年新酒房；同家族有 Vieux Château Certan；现约 2.7 公顷",
+    "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Le_Pin"
+   ],
+   [
+    "波美侯没有分级",
+    "https://en.wikipedia.org/wiki/Pomerol"
+   ],
+   [
+    "酒精度是照波美侯一般范围估的",
+    "估的"
+   ],
+   [
+    "中文名“里鹏”在开过的网页里没碰到，名单注明是通行叫法",
+    "没查到"
+   ],
+   [
+    "口感按新桶陈的纯梅洛一般样子写",
+    "味道有一部分按同类写的"
+   ]
+  ]
+ },
+ {
+  "id": "w-lafleur",
+  "seq": null,
+  "zh": "花堡",
+  "short": "花堡",
+  "aka": [],
+  "name": "Château Lafleur",
+  "maker": "Château Lafleur",
+  "mz": "花堡酒庄",
+  "reg": "fr-bordeaux-pomerol",
+  "cls": "",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "品丽珠",
+   "梅洛"
+  ],
+  "abv": "13.5–14.5",
+  "lev": [
+   4.5,
+   4.5,
+   3.5,
+   3.5
+  ],
+  "kw": [
+   "黑果子",
+   "松露",
+   "牡丹",
+   "紫罗兰",
+   "甘草"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2012,
+  "y1": 2023,
+  "type": "right-top",
+  "now": {
+   "p": 1067,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=lafleur"
+  },
+  "ps": [
+   {
+    "p": 1191,
+    "c": "EUR",
+    "v": 2022,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=lafleur"
+   },
+   {
+    "p": 988,
+    "c": "EUR",
+    "v": 2014,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=lafleur"
+   },
+   {
+    "p": 860,
+    "c": "EUR",
+    "v": 2012,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=lafleur"
+   },
+   {
+    "p": 1600,
+    "c": "CAD",
+    "v": 2018,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "波美侯的名庄，2025 年宣布不要“波美侯”这个名头了，改叫法国葡萄酒。",
+   "what": [
+    "四公顷多的园子，一年只出一千箱上下。邻居们都靠梅洛，它把品丽珠抬到一半左右，多的年份还过半，所以比一般波美侯涩。",
+    "帕图斯之花名字跟它像，是别人家的酒。它自己的副牌叫 Les Pensées de Lafleur。"
+   ],
+   "money": [
+    "法国的酒行 2023 年份 1067 欧，2022 年份 1191 欧。年份老的反倒便宜：2014 年份 988 欧，2012 年份 860 欧，而且现在就能开。",
+    "想便宜些认识这家人，有一款 Les Perrières de Lafleur，2019 年份 119 欧。"
+   ],
+   "now": [
+    "法国的酒行说，它在瓶里放 15 到 50 年这一段正好喝。2023 年份 2032 年起能开，2042 到 2058 年正合适。现在就想开，2012 年份更合适，先倒出来晾两个小时。"
+   ],
+   "get": "量少，靠酒商一瓶一瓶地找。法国的酒行有 2012 到 2023 年份里的七个年份。",
+   "nose": "黑果子和松露垫底，上面飘着牡丹、紫罗兰，还有甘草、黑胡椒。",
+   "mouth": "厚，有劲。涩味多，可是磨得细，年轻时喝着紧绷绷的。",
+   "end": "松露和甘草味留得久，牙床还有点干。",
+   "cmp": "靓茨伯是烟草、烤木头味，它是松露、牡丹味。一样厚，一样涩，酒劲稍微小一点，都不是买来当晚就开的酒。",
+   "land": [
+    "园子不大，土却分好几样：南边是黏土带小石子，北边沙子多。小石子地暖和，品丽珠熟得透；黏土那几块给酒添厚度。"
+   ],
+   "food": [
+    [
+     "松茸炖鸡",
+     "菌子味跟它的松露味是亲戚。"
+    ],
+    [
+     "烤鸽子",
+     "肉嫩，带点野味，配得上它的劲。"
+    ],
+    [
+     "红烧牛尾",
+     "胶多肉烂，涩味再重也裹住了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-vieux-chateau-certan",
+     "也掺品丽珠，三百多欧"
+    ],
+    [
+     "w-la-conseillante",
+     "一样有牡丹香，涩味软些"
+    ],
+    [
+     "w-gazin",
+     "百来欧，先认认波美侯什么味"
+    ]
+   ],
+   "label": [
+    [
+     "Vin de France",
+     "法国葡萄酒，最宽的一档，2025 年宣布改用它"
+    ],
+    [
+     "Pomerol",
+     "波美侯，退出以前的年份写这个"
+    ],
+    [
+     "Les Pensées de Lafleur",
+     "副牌，1984 年起有"
+    ],
+    [
+     "Qualité passe quantité",
+     "从前的庄主罗班的格言：质量胜过数量"
+    ]
+   ],
+   "story": [
+    "1946 年，玛丽和泰蕾兹·罗班姐妹俩继承了园子，一管就是近四十年。1984 年起，吉诺多夫妇租下来打理，他们是 19 世纪老庄主的后人，2002 年才整个买下。现在儿子儿媳也在干。",
+    "2025 年 8 月，这家宣布退出波美侯和波尔多产区，六款酒全改标“法国葡萄酒”。理由是天热了，种法、酿法都得变，产区的规矩卡得太死。"
+   ],
+   "myth": [
+    [
+     "标“法国葡萄酒”的都是便宜货。",
+     "多数是平价酒，可花堡是自己要改的，地还是那块地。买的时候看酒庄名和年份。"
+    ]
+   ],
+   "src": [
+    [
+     "维基百科（英文）：花堡",
+     "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Lafleur"
+    ],
+    [
+     "法国酒行：2022 年份",
+     "https://www.lacaveduchateau.com/chateau-lafleur-2022-rouge-vlaflpomerc22b7ccu1.html"
+    ],
+    [
+     "法国酒行：各年份的价",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=lafleur"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2023 年份 750 毫升含税 1067 欧，2022 年份 1191、2021 年份 1155、2020 年份 1241、2019 年份 1125、2014 年份 988、2012 年份 860 欧；Les Perrières de Lafleur 2019 年份 119 欧",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=lafleur"
+   ],
+   [
+    "品丽珠通常 53% 到 60%，梅洛 40% 到 47%；最合适是瓶里 15 到 50 年；黑果、松露、牡丹、紫罗兰、甘草、胡椒；4.5 公顷；南边黏土砾石、北边沙质；Robin 姐妹管到 1984 年，吉诺多夫妇（1872 年买地的 Henri Greloud 的后人）1984 年起租下打理，2002 年买下全部；儿子 Baptiste 和妻子 Julie 也在",
+    "https://www.lacaveduchateau.com/chateau-lafleur-2022-rouge-vlaflpomerc22b7ccu1.html"
+   ],
+   [
+    "4 公顷，梅洛 60%、品丽珠 40%（跟酒行说的相反，正文只写“一半左右”，没写 pct）；正牌约 1000 箱；副牌 1984 年起；1946 年 Robin 姐妹；维基说 2001 年 Marie 去世后吉诺多夫妇接手，没用，按酒行写的来；家训 Qualité passe quantité；2025 年退出波美侯、波尔多，六款酒全改 Vin de France，理由是气候变化和法规太严",
+    "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Lafleur"
+   ],
+   [
+    "退出的消息是 2025-08-26 的报道，维基引的，没打开原文；从哪个年份的酒标开始改没查到",
+    "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Lafleur"
+   ],
+   [
+    "BC 省价目 2018 年份 1600 加元，2014 年份 800 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "酒精度是照右岸名庄一般范围估的",
+    "估的"
+   ],
+   [
+    "中文名“花堡”在开过的网页里没碰到，名单注明是通行叫法",
+    "没查到"
+   ],
+   [
+    "咽下去那句的“牙床有点干”按年轻、涩重的酒一般样子写",
+    "味道有一部分按同类写的"
+   ]
+  ]
+ },
+ {
+  "id": "w-levangile",
+  "seq": null,
+  "zh": "乐王吉",
+  "short": "乐王吉",
+  "aka": [
+   "乐王吉尔",
+   "乐王吉古堡"
+  ],
+  "name": "Château L’Évangile",
+  "maker": "Château L’Évangile",
+  "mz": "乐王吉酒庄（拉菲集团）",
+  "reg": "fr-bordeaux-pomerol",
+  "cls": "",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "梅洛",
+   "品丽珠",
+   "赤霞珠"
+  ],
+  "pct": [
+   78,
+   21,
+   1
+  ],
+  "pctv": "2023 年份",
+  "abv": "13.5",
+  "lev": [
+   4,
+   3.5,
+   3.5,
+   3
+  ],
+  "kw": [
+   "李子",
+   "干花",
+   "皮革",
+   "黑胡椒"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2003,
+  "y1": 2023,
+  "type": "bdx-gcc",
+  "now": {
+   "p": 255,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=evangile"
+  },
+  "ps": [
+   {
+    "p": 240,
+    "c": "EUR",
+    "v": 2023,
+    "d": "2026-12-25",
+    "s": "Chateaunet（波尔多酒商）",
+    "u": "https://www.chateaunet.com/chateau-l-039-evangile-1152493-chateau-l-039-evangile-pomerol-rouge-2023-075",
+    "k": "按升价折"
+   },
+   {
+    "p": 333,
+    "c": "EUR",
+    "v": 2019,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=evangile"
+   },
+   {
+    "p": 650,
+    "c": "CAD",
+    "v": 2022,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "rel": {
+   "p": 218,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2024",
+   "u": "https://www.bordoverview.com/?wine=Evangile"
+  },
+  "text": {
+   "one": "拉菲集团在波美侯的庄，名字是“福音”的意思。李子味配香料，喝着滑。",
+   "what": [
+    "22 公顷，切成 43 小块地。跟左岸的拉菲古堡是一个东家，酒却是两路：拉菲靠赤霞珠，它靠梅洛。",
+    "2023 年份梅洛 78%，品丽珠 21%，赤霞珠只有 1%。桶里待 18 到 20 个月，七成是新桶。"
+   ],
+   "money": [
+    "2023 年份上市均价 218 欧，现在两家法国店卖 240 到 255 欧。它的上市价这几年降过，2022 年份是 315 欧，2025 年份只要 136 欧。",
+    "它也算拉菲家的酒，碰上打着“拉菲”名头叫高价的，先拿这个价比一比。"
+   ],
+   "now": [
+    "2023 年份酒行写的是 2027 年起能喝，放到 2028 年再开也不亏，2033 到 2040 年正合适。等不及就找 2012 年份那样十几岁的，李子味里会多出皮革和干花味。"
+   ],
+   "get": "京东上搜“乐王吉”就有，常跟拉菲的酒摆在一起卖。",
+   "nose": "李子、黑果子，夹着干花，再闻有皮革和咖喱铺子似的香料味。",
+   "mouth": "满口，滑，涩味有一点，滑得像绸子。酸比一般梅洛酒明显。",
+   "end": "黑胡椒的一点辣留在舌尖，果子味跟在后头。",
+   "cmp": "红魔鬼的涩味来得快去得快，还带青椒、咖啡味。它没有青椒味，更厚，涩味慢慢铺开，酸也亮一点。",
+   "land": [
+    "坡顶是黏土，中间是小石子掺黏土、掺沙子，往下全是沙地，三种土一家占齐了。底土里铁多，发红。黏土给厚度，石子和沙地把酒拉得轻快些。"
+   ],
+   "food": [
+    [
+     "梅菜扣肉",
+     "咸香油润，它的酸和涩一起上，刚好解腻。"
+    ],
+    [
+     "孜然羊肉",
+     "香料碰香料，孜然味把它的胡椒味勾出来。"
+    ],
+    [
+     "话梅小排",
+     "话梅跟熟李子本来就是一家。"
+    ],
+    [
+     "烤鸡",
+     "周末最省事的搭法，撒点黑胡椒。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-gazin",
+     "也是波美侯，便宜一半还多"
+    ],
+    [
+     "w-duhart-milon",
+     "同一个集团在波亚克的庄，赤霞珠为主"
+    ],
+    [
+     "w-long-dai",
+     "同一个集团在山东种的酒"
+    ],
+    [
+     "w-la-conseillante",
+     "波美侯的另一家，牡丹香更足"
+    ]
+   ],
+   "label": [
+    [
+     "L’Évangile",
+     "福音，基督教说的“好消息”"
+    ],
+    [
+     "Pomerol",
+     "波美侯，产区名，这里没有分级"
+    ],
+    [
+     "Domaines Barons de Rothschild",
+     "罗斯柴尔德男爵集团，就是拉菲那家"
+    ],
+    [
+     "Blason de L’Évangile",
+     "副牌，桶里待得短一些"
+    ]
+   ],
+   "story": [
+    "1741 年的地册上，这里还叫法齐洛。后来律师伊桑贝尔买下，改名“福音”。1862 年保罗·沙普龙接手，传给后人迪卡斯家。",
+    "1956 年一场霜冻把葡萄园冻坏了，第二年路易·迪卡斯出来收拾摊子。1990 年，埃里克·德·罗斯柴尔德男爵把它买进了拉菲集团。"
+   ],
+   "myth": [
+    [
+     "乐王吉是拉菲的副牌。",
+     "拉菲的副牌叫小拉菲，在左岸。乐王吉是另一家庄，在右岸的波美侯，葡萄、地都不一样，只是东家相同。"
+    ]
+   ],
+   "src": [
+    [
+     "拉菲官网：乐王吉",
+     "https://www.lafite.com/fr/domaines/chateau-levangile-fr/lire/"
+    ],
+    [
+     "法国酒行：2023 年份",
+     "https://www.lacaveduchateau.com/chateau-l-039-evangile-2023-rouge-vevanpomerc23b7cpu1.html"
+    ],
+    [
+     "Chateaunet（波尔多酒商）：2023 年份",
+     "https://www.chateaunet.com/chateau-l-039-evangile-1152493-chateau-l-039-evangile-pomerol-rouge-2023-075"
+    ],
+    [
+     "维基百科（英文）：乐王吉",
+     "https://en.wikipedia.org/wiki/Ch%C3%A2teau_L%27%C3%89vangile"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2023 年份 750 毫升含税 255 欧，2019 年份 333 欧",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=evangile"
+   ],
+   [
+    "2023 年份每升 320 欧，乘 0.75 得 240 欧；酒精度 13.5；比多数波美侯结实，涩味仍然滑",
+    "https://www.chateaunet.com/chateau-l-039-evangile-1152493-chateau-l-039-evangile-pomerol-rouge-2023-075"
+   ],
+   [
+    "2023 年份上市均价 218 欧，2022 年份 315、2024 和 2025 年份各 136 欧（发售年按次年推）",
+    "https://www.bordoverview.com/?wine=Evangile"
+   ],
+   [
+    "2023 年份梅洛 78%、品丽珠 21%、赤霞珠 1%；2027 年起能喝；李子、干花、黑果、印度香料、皮革、黑胡椒；桶里 18 到 20 个月，约 70% 新桶",
+    "https://www.lacaveduchateau.com/chateau-l-039-evangile-2023-rouge-vevanpomerc23b7cpu1.html"
+   ],
+   [
+    "22 公顷 43 块地；坡顶黏土、中间砾石黏土和砾石沙、低处沙地；1741 年地册叫 Fazilleau；Isambert 改名；1862 年 Paul Chaperon；霜冻后 1957 年 Louis Ducasse 接手；1990 年 Eric de Rothschild；副牌桶陈更短",
+    "https://www.lafite.com/fr/domaines/chateau-levangile-fr/lire/"
+   ],
+   [
+    "1990 年前归迪卡斯家，他们是沙普龙的后人",
+    "https://en.wikipedia.org/wiki/Ch%C3%A2teau_L%27%C3%89vangile"
+   ],
+   [
+    "底土铁多；1990 年起归拉菲集团",
+    "https://www.lacaveduchateau.com/chateau-l-039-evangile-2019-rouge-vevanpomerc19b7cpu1.html"
+   ],
+   [
+    "BC 省价目 2022 年份 650 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "京东有卖，名单里别人打开过的页，没写价",
+    "https://www.jd.com/tupian/122596d1e74fb4918a0bb.html"
+   ],
+   [
+    "酸的那句和咽下去那句按这类酒一般样子写",
+    "味道有一部分按同类写的"
+   ]
+  ]
+ }
+]

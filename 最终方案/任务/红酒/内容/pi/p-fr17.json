@@ -1,0 +1,221 @@
+[
+{
+"id": "w-canarelli-figari",
+"seq": null,
+"zh": "卡纳雷利 菲加里",
+"aka": [],
+"name": "Clos Canarelli Corse Figari Rouge",
+"maker": "Clos Canarelli",
+"reg": "fr-corse-figari",
+"where": "法国 > 科西嘉 > 科西嘉 AOC > 菲加里",
+"grapes": [
+"涅露秋",
+"司棋卡雷洛",
+"西拉"
+],
+"grapesFrom": "记忆",
+"tier": "代表",
+"cls": "",
+"why": "科西嘉最南头的名家，用岛上自己的葡萄。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": []
+},
+{
+"id": "w-triguedina-cahors",
+"seq": null,
+"zh": "特里格迪纳园 卡奥尔",
+"aka": [],
+"name": "Clos Triguedina Cahors",
+"maker": "Clos Triguedina",
+"reg": "fr-sudouest-cahors",
+"where": "法国 > 西南产区 > 卡奥尔",
+"grapes": [
+"马尔贝克",
+"梅洛",
+"丹娜"
+],
+"grapesFrom": "记忆",
+"tier": "平价",
+"cls": "",
+"why": "马尔贝克的老家在卡奥尔，这家是当地的老庄，法国超市六欧多就有它的入门款。",
+"band": "eu5-15、cn100?",
+"note": "价：E.Leclerc 2026-12-25 标 6.25 欧（2024 年份）。这家还有贵得多的几款，页面上只写 Clos Triguedina，按价推是入门款。",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.e.leclerc/cat/vins-rouges?page=2",
+"https://www.e.leclerc/cat/vins-du-sud-ouest"
+]
+},
+{
+"id": "w-cedre-cahors",
+"seq": null,
+"zh": "雪松城堡 卡奥尔",
+"aka": [],
+"name": "Château du Cèdre Cahors Extra Libre",
+"maker": "Château du Cèdre",
+"reg": "fr-sudouest-cahors",
+"where": "法国 > 西南产区 > 卡奥尔",
+"grapes": [
+"马尔贝克"
+],
+"grapesFrom": "记忆",
+"tier": "代表",
+"cls": "",
+"why": "卡奥尔的头牌之一，这款不加二氧化硫，果味直。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": []
+},
+{
+"id": "w-mas-del-perie-cahors",
+"seq": null,
+"zh": "佩里耶庄 卡奥尔 B763",
+"aka": [],
+"name": "Mas del Périé Cahors B763",
+"maker": "Fabien Jouves",
+"reg": "fr-sudouest-cahors",
+"where": "法国 > 西南产区 > 卡奥尔",
+"grapes": [
+"马尔贝克"
+],
+"grapesFrom": "记忆",
+"tier": "新锐",
+"cls": "",
+"why": "年轻酒农按地块一瓶一瓶分着酿，把马尔贝克做细了。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": []
+},
+{
+"id": "w-verdots-bergerac",
+"seq": null,
+"zh": "韦尔多 贝尔热拉克",
+"aka": [],
+"name": "Vignoble des Verdots Originel Bergerac Rouge",
+"maker": "Vignoble des Verdots",
+"reg": "fr-sudouest-bergerac",
+"where": "法国 > 西南产区 > 贝尔热拉克",
+"grapes": [
+"梅洛",
+"品丽珠",
+"赤霞珠"
+],
+"grapesFrom": "记忆",
+"tier": "平价",
+"cls": "",
+"why": "跟波尔多隔一条界、葡萄一样，价低一截。",
+"band": "eu5-15",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": []
+},
+{
+"id": "w-bellevue-la-foret-fronton",
+"seq": null,
+"zh": "贝尔维森林城堡 弗龙东",
+"aka": [],
+"name": "Château Bellevue la Forêt Caprice Fronton Rouge",
+"maker": "Château Bellevue la Forêt",
+"reg": "fr-sudouest-fronton",
+"where": "法国 > 西南产区 > 弗龙东",
+"grapes": [
+"内格瑞特",
+"西拉"
+],
+"grapesFrom": "记忆",
+"tier": "平价",
+"cls": "",
+"why": "图卢兹人的日常酒，内格瑞特这种葡萄别处几乎没有；法国超市四块五欧。",
+"band": "eu<5、cn100?",
+"note": "价：E.Leclerc 2026-12-25 标 4.50 欧（2024 年份）。",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.e.leclerc/cat/vins-rouges?page=2",
+"https://www.e.leclerc/cat/vins-rouges?page=3",
+"https://www.e.leclerc/cat/vins-de-bordeaux"
+]
+},
+{
+"id": "w-montus-madiran",
+"seq": null,
+"zh": "蒙图斯 马迪朗",
+"aka": [],
+"name": "Château Montus Madiran Rouge",
+"maker": "Vignobles Brumont",
+"reg": "fr-sudouest-madiran",
+"where": "法国 > 西南产区 > 马迪朗",
+"grapes": [
+"丹娜",
+"赤霞珠"
+],
+"grapesFrom": "记忆",
+"tier": "名庄",
+"cls": "",
+"why": "马迪朗翻身的功臣，丹娜涩得有名，得放、得配肉。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": []
+},
+{
+"id": "w-bouscasse-reserve-madiran",
+"seq": null,
+"zh": "布斯卡塞 马迪朗 珍选",
+"aka": [],
+"name": "Alain Brumont La Réserve de Bouscassé Madiran",
+"maker": "Vignobles Brumont",
+"reg": "fr-sudouest-madiran",
+"where": "法国 > 西南产区 > 马迪朗",
+"grapes": [
+"丹娜",
+"赤霞珠"
+],
+"grapesFrom": "记忆",
+"tier": "平价",
+"cls": "",
+"why": "跟蒙图斯是一个东家，嫌那瓶贵先喝这瓶，便宜尝尝丹娜有多涩；法国超市十二欧上下。",
+"band": "eu5-15",
+"note": "价：E.Leclerc 2026-12-25 标 11.75 欧（2021 年份）。",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.e.leclerc/cat/vins-du-sud-ouest?page=2"
+]
+},
+{
+"id": "w-plaimont-saint-mont",
+"seq": null,
+"zh": "普莱蒙 圣蒙 印记",
+"aka": [],
+"name": "Plaimont L’Empreinte de Saint Mont Rouge",
+"maker": "Producteurs Plaimont",
+"reg": "fr-sudouest-saint-mont",
+"where": "法国 > 西南产区 > 圣蒙",
+"grapes": [
+"丹娜",
+"赤霞珠"
+],
+"grapesFrom": "记忆",
+"tier": "平价",
+"cls": "",
+"why": "合作社的精选款，救活了不少快绝种的本地葡萄，德国网店 12.98 欧。",
+"band": "eu5-15",
+"note": "E.Leclerc 2026-12-25 卖的是同一家的老藤款 Les Vieilles Vignes，6.90 欧，不是这一款。",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.vinello.eu/plaimont"
+]
+}
+]

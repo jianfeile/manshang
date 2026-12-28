@@ -1,0 +1,1 @@
+{"url":"/dev/index.html?ids=cognac,aquavit,mezcal,repo&files=bs1,bs2&blind=1&hv=36","w":480,"h":300,"dpr":2,"steps":[{"until":"document.body.classList.contains('ready')||!!document.getElementById('fail')","ms":20000},{"ev":"(()=>{E.theme={ground:[1,1,1],disc:[1,1,1]};E.render();E.gl.finish();return 1})()"},{"shot":"mk-th-t4.jpg"}]}

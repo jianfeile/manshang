@@ -1,0 +1,1698 @@
+[
+ {
+  "id": "w-tolpuddle-pinot-noir",
+  "seq": null,
+  "zh": "托帕德 黑皮诺",
+  "short": "托帕德黑皮诺",
+  "aka": [],
+  "name": "Tolpuddle Vineyard Pinot Noir",
+  "maker": "Tolpuddle Vineyard",
+  "mz": "托帕德葡萄园",
+  "reg": "au-tas",
+  "cls": "兰顿第二档",
+  "rk": [
+   [
+    "langton",
+    2
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "黑皮诺"
+  ],
+  "abv": "12.5–13.5",
+  "lev": [
+   2.5,
+   2.5,
+   4,
+   2.5
+  ],
+  "kw": [
+   "野草莓",
+   "红樱桃",
+   "紫罗兰",
+   "八角"
+  ],
+  "depth": 2,
+  "shape": "burgundy",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2013,
+  "y1": 2025,
+  "type": "nz-top",
+  "now": {
+   "p": 67.95,
+   "c": "GBP",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "NY Wines（英国酒铺）",
+   "u": "https://www.nywines.co.uk/search?q=tolpuddle"
+  },
+  "geo": [
+   -42.738,
+   147.43
+  ],
+  "text": {
+   "one": "塔斯马尼亚岛上一块园子种出来的黑皮诺，颜色浅，香，不甜。",
+   "what": [
+    "塔斯马尼亚是澳大利亚最南边的岛，比大陆凉。这家在岛南部的里士满附近，一共 31 公顷，种的是霞多丽和黑皮诺。",
+    "葡萄全靠手摘，有的带着梗整串发酵，再进法国橡木桶放 10 个月，新桶占三分之一上下。澳大利亚的名酒榜兰顿分级，2023 年把它排在第二档。"
+   ],
+   "money": [
+    "2024 年份在英国卖 67.95 镑。园子就这么大，卖完就得等下一年：2025 年份在酒庄官网已经标了售罄。"
+   ],
+   "now": [
+    "2024 年份先放着，2027 年起开，2030 到 2035 年香味放得更开。急着喝就倒进大肚杯，慢慢等。酒庄说 2025 年份最多能放 12 年。"
+   ],
+   "get": "国内少见。英国的网店有 2024 年份，想要新年份得赶早。",
+   "nose": "野草莓、红樱桃，带紫罗兰的花香。再闻有点八角和烤香料，像路过卤味店。",
+   "mouth": "身子轻，酸得清爽，像刚摘的酸樱桃。涩是细细一层，中间那口果味挺满。",
+   "end": "果味退了，剩一点八角那样的香料味，咽下去嘴里很干净。",
+   "cmp": "路易亚都的黑皮诺也是这个路数，更便宜。这瓶香料味多一层，含在嘴里更满，涩和酸也稍重一点。",
+   "land": [
+    "园子里是一层浅浅的硅质土，底下垫着砂岩。土不肥，藤长得不疯。岛上凉，葡萄不急着熟，酸味跑得少，颜色也就浅。"
+   ],
+   "food": [
+    [
+     "北京烤鸭",
+     "鸭皮的油，用它的酸一冲就不腻了。"
+    ],
+    [
+     "香菇滑鸡",
+     "菌菇鲜，鸡肉嫩，这么轻的红酒盖不住它们。"
+    ],
+    [
+     "清蒸三文鱼",
+     "鱼油厚，酒的涩又轻，不会出腥。"
+    ],
+    [
+     "麻辣火锅（别配）",
+     "辣和麻一上来，草莓香就没了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-tarrawarra-pinot-noir",
+     "维多利亚州雅拉谷的黑皮诺"
+    ],
+    [
+     "w-felton-road-bannockburn",
+     "新西兰中奥塔哥的，果味更浓"
+    ],
+    [
+     "w-oyster-bay-pinot-noir",
+     "平价的新西兰黑皮诺，先试口味"
+    ],
+    [
+     "w-jadot-bourgogne",
+     "勃艮第的入门款，好买得多"
+    ]
+   ],
+   "label": [
+    [
+     "Tolpuddle Vineyard",
+     "园子名，也是牌子名，酒只用这块地的葡萄"
+    ],
+    [
+     "Pinot Noir",
+     "黑皮诺，皮薄色浅的红葡萄"
+    ],
+    [
+     "Tasmania",
+     "塔斯马尼亚，澳大利亚南边的大岛"
+    ],
+    [
+     "Coal River",
+     "煤河，园子所在的河谷，店里常这么标"
+    ]
+   ],
+   "story": [
+    "1834 年，英国托帕德村六个农工为了抗议减工钱，结社宣誓，被判流放澳大利亚。带头的乔治·洛夫莱斯被送到塔斯马尼亚，服刑时在里士满附近一片地上干过活，那片地有一部分就是现在的园子。",
+    "园子 1988 年建起来。2011 年，马丁·肖和迈克尔·希尔-史密斯两个人把它买了下来。"
+   ],
+   "src": [
+    [
+     "酒庄官网：2025 年份黑皮诺",
+     "https://www.tolpuddlevineyard.com/store/2025-tolpuddle-vineyard-pinot-noir"
+    ],
+    [
+     "酒庄官网：葡萄园",
+     "https://www.tolpuddlevineyard.com/vineyard"
+    ],
+    [
+     "NY Wines：2024 年份",
+     "https://www.nywines.co.uk/search?q=tolpuddle"
+    ],
+    [
+     "维基百科：托帕德六君子",
+     "https://en.wikipedia.org/wiki/Tolpuddle_Martyrs"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2024 年份 67.95 镑，有货；页面没写瓶子大小，按 750 毫升算；这家店零售价含税是队里记的",
+    "https://www.nywines.co.uk/search?q=tolpuddle"
+   ],
+   [
+    "31 公顷，1988 年建园，2011 年 Martin Shaw 和 Michael Hill-Smith 买下；浅层硅质土，底下砂岩",
+    "https://www.tolpuddlevineyard.com/vineyard"
+   ],
+   [
+    "手摘，整粒加整串发酵，法国桶 10 个月，约三分之一新桶；2025 年份最多放 12 年；2025 年份售罄；八角、紫罗兰、烤香料、涩细",
+    "https://www.tolpuddlevineyard.com/store/2025-tolpuddle-vineyard-pinot-noir"
+   ],
+   [
+    "2025 年份：野草莓、红樱桃、紫罗兰，中段丝滑",
+    "https://www.jamessuckling.com/wine-tasting-reports/top-100-wines-of-australia-2026-maximizing-potential"
+   ],
+   [
+    "兰顿分级第八版（2023）Classified，这里算第二档",
+    "https://www.jcfinewines.au/blogs/news/introducing-the-8th-edition-of-langtons-classification"
+   ],
+   [
+    "1834 年六个农工被流放，George Loveless 到塔斯马尼亚，Tolpuddle Vineyard 列在以他们命名的地方里",
+    "https://en.wikipedia.org/wiki/Tolpuddle_Martyrs"
+   ],
+   [
+    "酒精度 12.5–13.5 是估的，照凉地方黑皮诺的一般范围；轻重、酸涩也按同类写",
+    ""
+   ],
+   [
+    "坐标是酒庄自己写的：-42.738, 147.430",
+    "https://www.tolpuddlevineyard.com/vineyard"
+   ]
+  ]
+ },
+ {
+  "id": "w-penfolds-138",
+  "seq": null,
+  "zh": "奔富 Bin 138",
+  "short": "奔富 138",
+  "aka": [
+   "奔富 138",
+   "奔富 138 歌海娜西拉玛塔罗"
+  ],
+  "name": "Penfolds Bin 138 Barossa Valley Grenache Shiraz Mataro",
+  "maker": "Penfolds",
+  "mz": "奔富",
+  "reg": "au-barossa",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "歌海娜",
+   "西拉",
+   "慕合怀特"
+  ],
+  "pct": [
+   48,
+   46,
+   6
+  ],
+  "pctv": "2024 年份",
+  "abv": "14.5",
+  "lev": [
+   4,
+   3,
+   3.5,
+   4
+  ],
+  "kw": [
+   "红醋栗",
+   "李子",
+   "桂皮",
+   "丁香",
+   "咸肉"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "aus",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2012,
+  "y1": 2024,
+  "type": "shiraz",
+  "win": [
+   2,
+   15
+  ],
+  "winb": "酒庄",
+  "now": {
+   "p": 60,
+   "c": "AUD",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "奔富官网（澳大利亚）",
+   "u": "https://www.penfolds.com/en-au/bin-138-barossa-valley-grenache-shiraz-mataro-2024-8106046.html"
+  },
+  "ps": [
+   {
+    "p": 40,
+    "c": "EUR",
+    "v": 2024,
+    "d": "2026-09-23",
+    "s": "奔富官方建议价（酒类杂志报道）",
+    "k": "欧元区建议价",
+    "u": "https://worldoffinewine.com/news-features/2026-penfolds-collection"
+   },
+   {
+    "p": 35,
+    "c": "GBP",
+    "v": 2024,
+    "d": "2026-09-23",
+    "s": "奔富官方建议价（酒类杂志报道）",
+    "k": "英国建议价",
+    "u": "https://worldoffinewine.com/news-features/2026-penfolds-collection"
+   }
+  ],
+  "text": {
+   "one": "奔富里让歌海娜当主角的一瓶，红果子多，香料味重，不走浓黑那一路。",
+   "what": [
+    "一般说起奔富，想到的都是西拉和赤霞珠。这瓶 2024 年份里歌海娜占 48%，西拉 46%，剩下 6% 是玛塔罗，也就是慕合怀特，全长在巴罗萨谷。",
+    "三种葡萄这么搭，是法国南罗讷的老路子。酒在旧橡木桶里放 9 个月，一只新桶都没用，所以木头味不重。"
+   ],
+   "money": [
+    "官网 60 澳元一瓶，是 389 的一半。欧洲的建议价是 40 欧，英国 35 镑。只用旧桶，也省了买新桶的钱。"
+   ],
+   "now": [
+    "2024 年份现在就能喝，果子正鲜。不急的话，2029 到 2035 年更顺，酒庄说能放到 2039 年。放久了，红果味会往果干和皮革那边走。"
+   ],
+   "get": "京东有单支装，用的是木塞。",
+   "nose": "红醋栗、李子酱，跟着是一把香料：桂皮、丁香、孜然，还有点甜椒粉的味道。",
+   "mouth": "进口是酸甜的红果子，跟着有点咸鲜，像咬了口咸牛肉。涩很细，酸够提神。",
+   "end": "收得利索，嘴里剩胡椒和酸樱桃，不发腻。",
+   "cmp": "把吉佳乐世家的罗讷河谷红放旁边，像远房亲戚：都带香料和胡椒，138 更厚一点，红果子更甜熟，酸也高些。",
+   "land": [
+    "南半球的葡萄头年开花、来年采收。这一年份的花开在 2023 年 11 月，正碰上一阵热浪，歌海娜和西拉都减了产。采收前的二三月又热，果粒里的味道就更集中。"
+   ],
+   "food": [
+    [
+     "孜然羊肉",
+     "酒里本来就有孜然味，凑到一块了。"
+    ],
+    [
+     "糖醋排骨",
+     "酸甜口的菜，正好碰上它的红果子。"
+    ],
+    [
+     "咖喱牛腩",
+     "香料对香料，涩又不重，不会打架。"
+    ],
+    [
+     "新疆大盘鸡",
+     "土豆吸饱了汁，它的酸能解一解。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-guigal-cotes-du-rhone",
+     "罗讷本尊，便宜，到处有"
+    ],
+    [
+     "w-penfolds-2",
+     "西拉配玛塔罗，更黑更咸鲜"
+    ],
+    [
+     "w-penfolds-28",
+     "想回到纯西拉，选它"
+    ],
+    [
+     "w-penfolds-389",
+     "更厚，橡木味重，贵一倍"
+    ]
+   ],
+   "label": [
+    [
+     "Grenache",
+     "歌海娜，这瓶里占得多的葡萄"
+    ],
+    [
+     "Mataro",
+     "玛塔罗，澳大利亚对慕合怀特的叫法"
+    ],
+    [
+     "Barossa Valley",
+     "巴罗萨谷，葡萄全从这里来"
+    ],
+    [
+     "Bin 138",
+     "奔富的酒款编号，买的时候认这个数"
+    ],
+    [
+     "Penfolds",
+     "奔富，酒庄名"
+    ]
+   ],
+   "story": [
+    "1992 年头一回上市时，它叫 Old Vine Barossa Valley，直译是巴罗萨老藤，没有编号。到 1998 年份，才归进奔富的 Bin 系列，改叫 138。"
+   ],
+   "src": [
+    [
+     "奔富官网：Bin 138 2024 年份",
+     "https://www.penfolds.com/en-au/bin-138-barossa-valley-grenache-shiraz-mataro-2024-8106046.html"
+    ],
+    [
+     "World of Fine Wine：2026 年奔富新酒",
+     "https://worldoffinewine.com/news-features/2026-penfolds-collection"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2024 年份 750 毫升 60 澳元；酒精度 14.5；歌海娜 48%、西拉 46%、玛塔罗 6%；旧法国桶 63%、旧美国桶 37%，9 个月；现在到 2039 年喝",
+    "https://www.penfolds.com/en-au/bin-138-barossa-valley-grenache-shiraz-mataro-2024-8106046.html"
+   ],
+   [
+    "1992 年首发，名叫 Old Vine Barossa Valley，1998 年份起进 Bin 系列；2024 年份天气",
+    "https://www.penfolds.com/en-au/bin-138-barossa-valley-grenache-shiraz-mataro-2024-8106046.html"
+   ],
+   [
+    "建议价 60 澳元、35 镑、40 欧；无新桶；含税是按零售建议价的惯例推的",
+    "https://worldoffinewine.com/news-features/2026-penfolds-collection"
+   ],
+   [
+    "389 官网 2024 年份 120 澳元（队里已查好的）",
+    "https://www.penfolds.com/en-au/wines/ranges/australian"
+   ],
+   [
+    "京东在卖 138 单支装，标题写木塞，页面不显示价",
+    "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=奔富（Penfolds）"
+   ]
+  ]
+ },
+ {
+  "id": "w-penfolds-150",
+  "seq": null,
+  "zh": "奔富 Bin 150",
+  "short": "奔富 150",
+  "aka": [
+   "奔富 150",
+   "奔富 150 玛拉南戈西拉"
+  ],
+  "name": "Penfolds Bin 150 Marananga Shiraz",
+  "maker": "Penfolds",
+  "mz": "奔富",
+  "reg": "au-barossa",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "西拉"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2024 年份",
+  "abv": "14.5",
+  "lev": [
+   4.5,
+   4,
+   3,
+   4
+  ],
+  "kw": [
+   "黑莓",
+   "黑加仑",
+   "黑巧克力",
+   "八角",
+   "孜然"
+  ],
+  "depth": 5,
+  "shape": "bordeaux",
+  "look": "aus",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2010,
+  "y1": 2024,
+  "type": "penfolds-bin",
+  "win": [
+   2,
+   22
+  ],
+  "winb": "酒庄",
+  "now": {
+   "p": 100,
+   "c": "AUD",
+   "v": 2024,
+   "d": "2026-09-23",
+   "s": "奔富澳洲建议价（酒类杂志报道）",
+   "k": "建议零售价",
+   "u": "https://worldoffinewine.com/news-features/2026-penfolds-collection"
+  },
+  "ps": [
+   {
+    "p": 104.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "geo": [
+   -34.491,
+   138.938
+  ],
+  "text": {
+   "one": "只用巴罗萨一个小地方的西拉，黑，厚，涩得明显，得等。",
+   "what": [
+    "奔富不少红酒是拿南澳各处的葡萄拼起来的，这瓶把范围缩到了玛拉南戈，巴罗萨谷中间一小片地方。葡萄只有西拉一种。",
+    "酒在橡木桶里放了 16 个月，法国桶和美国桶都有。新桶只占 5%，木头味不重，浓的是葡萄本身。"
+   ],
+   "money": [
+    "2024 年份在澳大利亚的建议价是 100 澳元，比 389 低 20 澳元，比 798 少一半还多。加拿大 BC 省的专卖店标 104.99 加元，税另算。"
+   ],
+   "now": [
+    "2024 年份是 2026 年才上市的。酒庄说现在就能喝，但要先倒出来醒一醒；也有酒评建议放到 2028 年再开。想等涩味软下来，放到 2031 至 2040 年，酒庄给的期限是 2046 年。"
+   ],
+   "get": "苏宁上有第三方店在卖。澳大利亚官网的 2024 年份标着暂时没货。",
+   "nose": "黑莓、黑加仑打底，再来是黑森林蛋糕、栗子，还有点打火石的味道。",
+   "mouth": "浓，稠，黑巧克力带着焦糖布丁味。涩像细粉铺满舌头，中间冒一点苦橙皮的苦。",
+   "end": "黑樱桃和八角的味道待很久，嘴里发干，想吃口肉。",
+   "cmp": "一样是奔富，389 掺了赤霞珠，还带椰子味。150 全是西拉，更黑，涩更重，甜香少，更适合配肉吃。",
+   "land": [
+    "玛拉南戈挨着巴罗萨谷的正中，热，雨少，地里是红黏土掺着沙壤土。葡萄在这儿熟得透，皮厚色深，酒就又黑又浓。"
+   ],
+   "food": [
+    [
+     "酱大骨",
+     "骨头边上的肉又香又油，扛得住涩。"
+    ],
+    [
+     "黑椒牛柳",
+     "黑胡椒跟西拉一个味儿。"
+    ],
+    [
+     "红焖羊肉",
+     "膻和浓汁都不怕，它比菜还浓。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-penfolds-28",
+     "也是奔富西拉，早喝，便宜"
+    ],
+    [
+     "w-torbreck-woodcutters",
+     "巴罗萨的西拉，便宜一大截"
+    ],
+    [
+     "w-penfolds-rwt-798",
+     "新桶多，更细更香，贵一倍多"
+    ]
+   ],
+   "label": [
+    [
+     "Marananga",
+     "玛拉南戈，巴罗萨谷里的小地名"
+    ],
+    [
+     "Shiraz",
+     "西拉，澳大利亚这么拼"
+    ],
+    [
+     "Bin 150",
+     "奔富的酒款编号"
+    ],
+    [
+     "Barossa Valley",
+     "巴罗萨谷，南澳的老产区"
+    ],
+    [
+     "Penfolds",
+     "奔富，酒庄名"
+    ]
+   ],
+   "story": [
+    "玛拉南戈早先住着德国移民，叫 Gnadenfrei，有“恩典”和“自由”的意思。村里先有了路德宗教堂，1879 年又办起德语学校。1918 年，带德国味的名字都要改掉，学校换了现在这个名，地方也跟着叫。据说是原住民话里的“我的双手”。"
+   ],
+   "src": [
+    [
+     "奔富官网：Bin 150 2024 年份",
+     "https://www.penfolds.com/en-au/bin-150-marananga-shiraz-2024-bin%2D150%2D2024.html"
+    ],
+    [
+     "World of Fine Wine：2026 年奔富新酒",
+     "https://worldoffinewine.com/news-features/2026-penfolds-collection"
+    ],
+    [
+     "维基百科：玛拉南戈",
+     "https://en.wikipedia.org/wiki/Marananga,_South_Australia"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2024 年份澳大利亚 100 澳元，英国、欧盟没有定价；法国桶（3% 新）加美国桶（2% 新）共 16 个月；建议先放 24 个月",
+    "https://worldoffinewine.com/news-features/2026-penfolds-collection"
+   ],
+   [
+    "酒精度 14.5；西拉 100%；现在到 2046 年喝；官网 2024 年份暂无货；玛拉南戈在巴罗萨谷中心附近，暖而干，红黏土和沙壤土",
+    "https://www.penfolds.com/en-au/bin-150-marananga-shiraz-2024-bin%2D150%2D2024.html"
+   ],
+   [
+    "黑莓、黑森林蛋糕、燧石、黑巧克力、焦糖布丁、苦橙味、八角",
+    "https://www.penfolds.com/en-au/bin-150-marananga-shiraz-2024-bin%2D150%2D2024.html"
+   ],
+   [
+    "BC 省 104.99 加元，0.75 升，没标年份",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "389 官网 120 澳元、798 官网 220 澳元",
+    "https://www.penfolds.com/en-au/wines/ranges/australian"
+   ],
+   [
+    "玛拉南戈 1918 年前叫 Gnadenfrei；1879 年办德语学校（教堂在那之前，网页没写哪年）；坦南达西北约 4 公里",
+    "https://en.wikipedia.org/wiki/Marananga,_South_Australia"
+   ],
+   [
+    "苏宁有第三方店在卖，名单里记的，没标价",
+    "https://search.suning.com/奔富红酒/"
+   ]
+  ]
+ },
+ {
+  "id": "w-penfolds-rwt-798",
+  "seq": null,
+  "zh": "奔富 RWT Bin 798",
+  "short": "奔富 798",
+  "aka": [
+   "奔富 798",
+   "RWT",
+   "奔富 RWT"
+  ],
+  "name": "Penfolds RWT Bin 798 Barossa Valley Shiraz",
+  "maker": "Penfolds",
+  "mz": "奔富",
+  "reg": "au-barossa",
+  "cls": "兰顿第二档",
+  "rk": [
+   [
+    "langton",
+    2
+   ]
+  ],
+  "tier": "名庄",
+  "gr": [
+   "西拉"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2024 年份",
+  "abv": "14.5",
+  "lev": [
+   4.5,
+   3.5,
+   3,
+   4
+  ],
+  "kw": [
+   "桑葚",
+   "黑莓",
+   "紫罗兰",
+   "咖啡",
+   "橄榄"
+  ],
+  "depth": 5,
+  "shape": "bordeaux",
+  "look": "aus",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 1997,
+  "y1": 2024,
+  "type": "shiraz-top",
+  "win": [
+   2,
+   26
+  ],
+  "winb": "酒庄",
+  "now": {
+   "p": 220,
+   "c": "AUD",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "奔富官网（澳大利亚）",
+   "u": "https://www.penfolds.com/en-au/rwt-bin-798-barossa-valley-shiraz-2024-8135747.html"
+  },
+  "ps": [
+   {
+    "p": 145,
+    "c": "EUR",
+    "v": 2024,
+    "d": "2026-09-23",
+    "s": "奔富官方建议价（酒类杂志报道）",
+    "k": "欧元区建议价",
+    "u": "https://worldoffinewine.com/news-features/2026-penfolds-collection"
+   },
+   {
+    "p": 125,
+    "c": "GBP",
+    "v": 2024,
+    "d": "2026-09-23",
+    "s": "奔富官方建议价（酒类杂志报道）",
+    "k": "英国建议价",
+    "u": "https://worldoffinewine.com/news-features/2026-penfolds-collection"
+   }
+  ],
+  "text": {
+   "one": "巴罗萨的西拉，全用法国桶养，浓里头带着花香和咖啡味。",
+   "what": [
+    "RWT 是 Red Winemaking Trial 的缩写，红酒酿造试验的意思。试验做成了，代号就留在了酒标上，后面再加个 798。",
+    "葡萄只用巴罗萨谷的西拉，在法国大桶里放 14 个月，桶有八成多是新的。澳大利亚的兰顿名酒榜，2023 年版列它在第二档。"
+   ],
+   "money": [
+    "2024 年份官网 220 澳元，欧洲建议价 145 欧，英国 125 镑。同一个酒庄的葛兰许要 1000 澳元，它不到四分之一。新橡木桶贵，这笔钱也算在里头。"
+   ],
+   "now": [
+    "2024 年份现在能开，不过新桶味还重，喝前先倒出来放两个小时。2032 到 2043 年桶味退下去，跟果味合得上，酒庄说能喝到 2050 年。"
+   ],
+   "get": "京东有 2018 年份的双支礼盒。买的时候看清是不是行货带码的。",
+   "nose": "黑莓底下是紫罗兰、薰衣草，还有烤咖啡、黑巧克力，凑近了有橄榄味。",
+   "mouth": "桑葚、黑醋栗一起涌上来，滑，稠。涩磨得很细，中间夹着点肉酱似的咸鲜。",
+   "end": "咖啡和黑果子的味道一层层退，半天才散。",
+   "cmp": "蒙特斯欧法的赤霞珠喝着也稠，涩也细，那瓶带烟草味。798 黑果子更多，花香更足，涩和酒劲都再重半档。",
+   "land": [
+    "葛兰许可以从南澳各处挑葡萄，这瓶只在巴罗萨谷里挑。谷里日头足，西拉长得又黑又熟，用法国桶养，出来的是花香和咖啡味，不是美国桶那股椰子甜。"
+   ],
+   "food": [
+    [
+     "烤羊腿",
+     "羊油重，淡一点的酒压不住。"
+    ],
+    [
+     "葱烧海参",
+     "酱汁厚，带点甜，接得住咖啡味。"
+    ],
+    [
+     "梅菜扣肉",
+     "肥肉化在嘴里，涩味就软了。"
+    ],
+    [
+     "硬质老奶酪",
+     "吃一口咸的再喝，果味更明显。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-penfolds-st-henri",
+     "不用新桶的奔富西拉，路子相反"
+    ],
+    [
+     "w-penfolds-150",
+     "也是巴罗萨西拉，不到一半的价"
+    ],
+    [
+     "w-torbreck-runrig",
+     "同产区另一家的头牌，更浓"
+    ],
+    [
+     "w-penfolds-grange",
+     "奔富的头牌，价是它的四倍多"
+    ]
+   ],
+   "label": [
+    [
+     "RWT",
+     "红酒酿造试验的缩写，当年的内部代号"
+    ],
+    [
+     "Bin 798",
+     "奔富的酒款编号"
+    ],
+    [
+     "Barossa Valley Shiraz",
+     "巴罗萨谷的西拉，产地和葡萄都在这一行"
+    ],
+    [
+     "Penfolds",
+     "奔富，酒庄名"
+    ]
+   ],
+   "story": [
+    "试验是 1990 年代初开始的，做了好几年才有能卖的酒。头一个正式的年份是 1997，等到 2000 年 5 月才拿出来卖。"
+   ],
+   "src": [
+    [
+     "奔富官网：RWT Bin 798 2024 年份",
+     "https://www.penfolds.com/en-au/rwt-bin-798-barossa-valley-shiraz-2024-8135747.html"
+    ],
+    [
+     "World of Fine Wine：2026 年奔富新酒",
+     "https://worldoffinewine.com/news-features/2026-penfolds-collection"
+    ],
+    [
+     "JC Fine Wines：兰顿分级第八版",
+     "https://www.jcfinewines.au/blogs/news/introducing-the-8th-edition-of-langtons-classification"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2024 年份 750 毫升 220 澳元；酒精度 14.5；法国大桶 14 个月，82% 新桶；现在到 2050 年喝",
+    "https://www.penfolds.com/en-au/rwt-bin-798-barossa-valley-shiraz-2024-8135747.html"
+   ],
+   [
+    "RWT 是 Red Winemaking Trial；1997 年份起，2000 年 5 月推出；项目在 1990 年代初",
+    "https://www.penfolds.com/en-au/rwt-bin-798-barossa-valley-shiraz-2024-8135747.html"
+   ],
+   [
+    "黑莓、紫罗兰、薰衣草、黑巧克力、烤咖啡、橄榄；桑葚、黑醋栗、肉酱，涩细",
+    "https://www.penfolds.com/en-au/rwt-bin-798-barossa-valley-shiraz-2024-8135747.html"
+   ],
+   [
+    "建议价 220 澳元、125 镑、145 欧",
+    "https://worldoffinewine.com/news-features/2026-penfolds-collection"
+   ],
+   [
+    "兰顿分级第八版（2023）Classified，这里算第二档",
+    "https://www.jcfinewines.au/blogs/news/introducing-the-8th-edition-of-langtons-classification"
+   ],
+   [
+    "葛兰许 2022 年份官网 1000 澳元（队里已查好的）",
+    "https://www.penfolds.com/en-au/wines/collections/grange"
+   ],
+   [
+    "京东有 2018 年份双支礼盒，标题写“正品行货带码”，页面不显示价",
+    "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=奔富（Penfolds）"
+   ]
+  ]
+ },
+ {
+  "id": "w-jacobs-creek-double-barrel-shiraz",
+  "seq": null,
+  "zh": "杰卡斯 金桶 西拉",
+  "short": "杰卡斯金桶西拉",
+  "aka": [
+   "双桶",
+   "杰卡斯双桶西拉",
+   "杰卡斯金桶"
+  ],
+  "name": "Jacob's Creek Double Barrel Shiraz",
+  "maker": "Jacob's Creek",
+  "mz": "杰卡斯",
+  "reg": "au-barossa",
+  "cls": "",
+  "rk": [],
+  "tier": "常见",
+  "gr": [
+   "西拉"
+  ],
+  "abv": "14–14.5",
+  "lev": [
+   4,
+   2.5,
+   2.5,
+   3.5
+  ],
+  "kw": [
+   "黑莓",
+   "李子",
+   "丁香",
+   "香草",
+   "烟熏"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "aus",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2017,
+  "y1": 2024,
+  "type": "au-basic",
+  "now": {
+   "p": 12.25,
+   "c": "GBP",
+   "d": "2026-12-25",
+   "s": "英国亚马逊（比价网 Trolley 上看到的）",
+   "k": "原价，打折时 10 镑",
+   "u": "https://www.trolley.co.uk/product/jacobs-creek-double-barrel-matured-shiraz-red-wine/KXH321"
+  },
+  "ps": [
+   {
+    "p": 308,
+    "c": "CNY",
+    "d": "2026-12-25",
+    "s": "买购网标的参考价",
+    "k": "参考价，没标日期",
+    "u": "https://www.maigoo.com/news/557704.html"
+   },
+   {
+    "p": 19.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "葡萄酒桶和威士忌桶都待过的西拉，一股烤木头和香草味。",
+   "what": [
+    "杰卡斯往上走的一档。英文名 Double Barrel 是两只桶的意思，一种是平常养葡萄酒的橡木桶，另一种是威士忌桶。国内店里叫“金桶系列”，西拉和赤霞珠都有。"
+   ],
+   "money": [
+    "英国卖 12.25 镑，碰上打折 10 镑。加拿大的专卖店标 19.99 加元，还没加税。国内金桶西拉的参考价是 308 元，比英国贵得多，下单前多比两家。"
+   ],
+   "now": [
+    "买 2024 年份的，现在就开，正是时候，2027 年底前口味最足，2028 年是头。桶味重的酒，年轻时果子撑得住它，放久了果味先退，就只剩木头味了。"
+   ],
+   "get": "京东有单支，也有六支箱装和双支礼盒，送礼的多。",
+   "nose": "黑莓、李子，再来是香草、丁香，还有刚出炉的蛋卷香，带点烟熏。",
+   "mouth": "圆，滑，果子熟得发甜。涩早给桶磨软了，酸也低，几口下去才觉出酒劲。",
+   "end": "香草和烤坚果的味道留在嘴里，有点像抿过一口威士忌。",
+   "cmp": "黄尾袋鼠西拉是果酱味，直来直去。这瓶更黑更厚，多了烤木头和烟熏，没那么甜，涩也稍多。",
+   "land": [
+    "加拿大卖的这款标明是巴罗萨的西拉。那边天热，西拉熟得又黑又甜，经得起威士忌桶的味道。换成清瘦的葡萄，早给木头味盖没了。"
+   ],
+   "food": [
+    [
+     "烧烤肉串",
+     "炭火味跟它的烟熏味是一路的。"
+    ],
+    [
+     "蜜汁叉烧",
+     "甜咸焦香，正对香草味。"
+    ],
+    [
+     "照烧鸡腿",
+     "酱汁发甜，酒里的熟果子接得上。"
+    ],
+    [
+     "白灼虾（别配）",
+     "桶味太冲，虾的鲜甜全没了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-jacobs-creek",
+     "同一个牌子的基本款，便宜"
+    ],
+    [
+     "w-peter-lehmann-barossan",
+     "也是巴罗萨西拉，桶味轻"
+    ],
+    [
+     "w-penfolds-28",
+     "想喝奔富的西拉，看这瓶"
+    ],
+    [
+     "w-yellow-tail-shiraz",
+     "只图顺口，几十块就够"
+    ]
+   ],
+   "label": [
+    [
+     "Double Barrel",
+     "两只桶，说的是用了两种桶养酒"
+    ],
+    [
+     "Matured",
+     "陈放过的，这里指在桶里放过"
+    ],
+    [
+     "Shiraz",
+     "西拉"
+    ],
+    [
+     "Jacob's Creek",
+     "杰卡斯，巴罗萨的一条小溪，牌子跟着它叫"
+    ]
+   ],
+   "story": [
+    "1847 年，约翰·格兰普在杰卡斯溪边种下头一批葡萄。1850 年酿出第一批酒，才 12 打，还是白的。1989 年，酒庄归了法国的保乐力加，如今的东家叫 Vinarchy。"
+   ],
+   "src": [
+    [
+     "Trolley 比价网：Double Barrel 西拉",
+     "https://www.trolley.co.uk/product/jacobs-creek-double-barrel-matured-shiraz-red-wine/KXH321"
+    ],
+    [
+     "买购网：杰卡斯各款参考价",
+     "https://www.maigoo.com/news/557704.html"
+    ],
+    [
+     "维基百科：杰卡斯",
+     "https://en.wikipedia.org/wiki/Jacob%27s_Creek_(wine)"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "75cl 原价 12.25 镑，Amazon 打折 10 镑",
+    "https://www.trolley.co.uk/product/jacobs-creek-double-barrel-matured-shiraz-red-wine/KXH321"
+   ],
+   [
+    "葡萄酒桶加威士忌桶；黑莓、华夫筒、坚果、香草、李子、丁香、烟熏",
+    "https://www.trolley.co.uk/product/jacobs-creek-double-barrel-matured-shiraz-red-wine/KXH321"
+   ],
+   [
+    "金桶系列西拉 750ml 单支参考价 308 元；没标店名和年份。“金桶”就是 Double Barrel 是照名单对的，没看到网页明写",
+    "https://www.maigoo.com/news/557704.html"
+   ],
+   [
+    "BC 省 19.99 加元，0.75 升，品名带 BAROSSA",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "京东有金桶系列西拉、赤霞珠，单支、六支、双支礼盒",
+    "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=杰卡斯（Jacob's%20Creek）"
+   ],
+   [
+    "1847 年 Johann Gramp 种藤，1850 年约 12 打 hock 白酒，1989 年归保乐力加；资料栏里现在的母公司写 Vinarchy，没写哪年换的",
+    "https://en.wikipedia.org/wiki/Jacob%27s_Creek_(wine)"
+   ],
+   [
+    "年份 2024、酒精度 14–14.5 是估的，几处都没标",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-torbreck-woodcutters",
+  "seq": null,
+  "zh": "托布雷 伐木工 西拉",
+  "short": "托布雷伐木工",
+  "aka": [
+   "投伯克 伐木工",
+   "萄贝 伐木工"
+  ],
+  "name": "Torbreck Woodcutter's Shiraz",
+  "maker": "Torbreck",
+  "mz": "托布雷",
+  "reg": "au-barossa",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "西拉"
+  ],
+  "abv": "14.5–15",
+  "lev": [
+   4,
+   3,
+   3,
+   4.5
+  ],
+  "kw": [
+   "黑莓",
+   "李子",
+   "黑胡椒",
+   "甘草"
+  ],
+  "depth": 4.5,
+  "shape": "burgundy",
+  "look": "aus",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2016,
+  "y1": 2024,
+  "type": "shiraz",
+  "now": {
+   "p": 25.25,
+   "c": "GBP",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "NY Wines（英国酒铺）",
+   "u": "https://www.nywines.co.uk/search?q=torbreck"
+  },
+  "ps": [
+   {
+    "p": 39.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0,
+    "v": 2023
+   }
+  ],
+  "text": {
+   "one": "托布雷家的入门西拉，浓是真浓，木头味不抢，二十多镑。",
+   "what": [
+    "托布雷在巴罗萨谷，靠老藤西拉出的名，头牌龙恩要三百多澳元。这瓶伐木工是同一家放低门槛的一款，葡萄来自几块产量低、靠人手打理的园子。",
+    "酒在用过的大木桶里放 12 个月。桶是旧的，个头又大，木头味就轻。"
+   ],
+   "money": [
+    "英国网店 2024 年份卖 25.25 镑，加拿大那边 2023 年份是 39.99 加元，不含税。同一家网店里，龙恩的价是它的六七倍。"
+   ],
+   "now": [
+    "2024 年份还嫩，2027 年起开更顺，2031 到 2036 年涩和酒劲都会收一些，别拖过 2039 年。等不及现在开，就提前一个小时倒出来，配着肉喝。"
+   ],
+   "get": "英国、加拿大的店里有。同家还有一款白葡萄酒也叫伐木工，别拿错。",
+   "nose": "黑莓、李子，加一把现磨黑胡椒，后头有点甘草和泥土味。",
+   "mouth": "满满一口熟李子，热乎乎的。涩不粗，酸不高不低，酒劲不小。",
+   "end": "胡椒的辣劲在喉咙口停一会儿，嘴里回甜。",
+   "cmp": "要是常喝吉佳乐世家的罗讷河谷红，会觉得眼熟，胡椒和甘草都在。伐木工更厚一点，果子更甜，酒劲再大半档。",
+   "land": [
+    "巴罗萨有些西拉是 1840 年代种下的，到现在还结果。老藤挂果少，味道就浓。托布雷的葡萄，有不少就是跟当地好几辈的种植户收来的。"
+   ],
+   "food": [
+    [
+     "手抓羊肉",
+     "撒把椒盐，跟酒里的胡椒味合拍。"
+    ],
+    [
+     "红烧狮子头",
+     "肉丸又肥又大，配轻的酒没味道。"
+    ],
+    [
+     "干煸豆角",
+     "焦香带点咸，它的甜果子接得住。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-torbreck-runrig",
+     "自家头牌，老藤，加了一点白葡萄"
+    ],
+    [
+     "w-guigal-cotes-du-rhone",
+     "法国的，更便宜，更偏咸鲜"
+    ],
+    [
+     "w-two-hands-angels-share",
+     "麦克拉伦谷的西拉，也浓"
+    ]
+   ],
+   "label": [
+    [
+     "Woodcutter's",
+     "伐木工的，酒名，同家的白葡萄酒也用"
+    ],
+    [
+     "Shiraz",
+     "西拉"
+    ],
+    [
+     "Barossa Valley",
+     "巴罗萨谷，南澳的产区"
+    ],
+    [
+     "Torbreck",
+     "托布雷，酒庄名"
+    ]
+   ],
+   "story": [
+    "创始人大卫·鲍威尔年轻时在苏格兰因弗内斯附近的林子里砍过树，那片林子就叫托布雷。1994 年他在巴罗萨开了酒庄，拿林子当庄名，又拿自己的老行当给这瓶酒起了名。"
+   ],
+   "src": [
+    [
+     "维基百科：托布雷",
+     "https://en.wikipedia.org/wiki/Torbreck_Vintners"
+    ],
+    [
+     "托布雷官网：来历",
+     "https://www.torbreck.com/pages/our-story"
+    ],
+    [
+     "NY Wines：托布雷各款",
+     "https://www.nywines.co.uk/search?q=torbreck"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2024 年份 25.25 镑，页面没写瓶子大小，按 750 毫升算",
+    "https://www.nywines.co.uk/search?q=torbreck"
+   ],
+   [
+    "BC 省 2023 年份 39.99 加元，0.75 升",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "西拉来自低产、人工照料的园子，开口发酵，在大桶和更大的木桶里放 12 个月",
+    "https://en.wikipedia.org/wiki/Torbreck_Vintners"
+   ],
+   [
+    "1994 年 David Powell 创立；庄名取自苏格兰因弗内斯附近的林子，他在那儿当过伐木工；还有一款伐木工赛美蓉白酒",
+    "https://en.wikipedia.org/wiki/Torbreck_Vintners"
+   ],
+   [
+    "巴罗萨有 1840 年代种的西拉、歌海娜、慕合怀特；跟几代种植户合作",
+    "https://www.torbreck.com/pages/our-story"
+   ],
+   [
+    "名单记着京东有 2023、2024 年份；重开这一页只看到一款没写酒款的托布雷，没对上，正文不写",
+    "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=TORBRECK"
+   ],
+   [
+    "酒精度 14.5–15 是估的；味道按巴罗萨西拉同类写的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-torbreck-runrig",
+  "seq": null,
+  "zh": "托布雷 龙恩 西拉",
+  "short": "托布雷龙恩",
+  "aka": [
+   "投伯克 RunRig",
+   "托布雷 RunRig"
+  ],
+  "name": "Torbreck RunRig Shiraz Viognier",
+  "maker": "Torbreck",
+  "mz": "托布雷",
+  "reg": "au-barossa",
+  "cls": "兰顿第一档",
+  "rk": [
+   [
+    "langton",
+    1
+   ]
+  ],
+  "tier": "名庄",
+  "gr": [
+   "西拉",
+   "维欧尼"
+  ],
+  "abv": "14.5–15.5",
+  "lev": [
+   5,
+   4,
+   3,
+   4.5
+  ],
+  "kw": [
+   "黑莓",
+   "李子",
+   "紫罗兰",
+   "甘草",
+   "咖啡"
+  ],
+  "depth": 5,
+  "shape": "burgundy",
+  "look": "aus",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2005,
+  "y1": 2023,
+  "type": "shiraz-top",
+  "now": {
+   "p": 330,
+   "c": "AUD",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "酒庄官网（澳大利亚）",
+   "u": "https://www.torbreck.com/"
+  },
+  "ps": [
+   {
+    "p": 168,
+    "c": "GBP",
+    "v": 2023,
+    "d": "2026-12-25",
+    "s": "NY Wines（英国酒铺）",
+    "u": "https://www.nywines.co.uk/search?q=torbreck"
+   },
+   {
+    "p": 202,
+    "c": "GBP",
+    "v": 2022,
+    "d": "2026-12-25",
+    "s": "NY Wines（英国酒铺）",
+    "u": "https://www.nywines.co.uk/search?q=torbreck"
+   }
+  ],
+  "text": {
+   "one": "一百多岁的西拉老藤，掺一点白葡萄维欧尼，又黑又香。",
+   "what": [
+    "托布雷的头牌，全是老藤。西拉的岁数在 120 到 170 年之间，另外加了少量维欧尼，那是种香气很冲的白葡萄。红酒里放白葡萄听着怪，法国罗第丘早就这么做。",
+    "澳大利亚有份老牌的名酒榜，叫兰顿分级。2023 年那一版第一档只收了 21 款，它在里头。"
+   ],
+   "money": [
+    "2023 年份官网 330 澳元，英国网店 168 镑，2022 年份要 202 镑。贵在全用老藤，收的葡萄少，酿不了多少。"
+   ],
+   "now": [
+    "手上是 2023 年份的话先别动，2030 年起才能喝，2035 到 2042 年正当年，2048 年到头。现在硬开，满嘴又浓又涩，香味还闷着。"
+   ],
+   "get": "英国的网店里，2022 和 2023 年份眼下都有货。",
+   "nose": "黑莓、李子酱，上头飘着花香，这是维欧尼带来的。底下有咖啡和甘草。",
+   "mouth": "厚得能嚼，熟黑果子塞满一嘴。涩很足，可外头裹着一层甜润，不扎。",
+   "end": "黑果子和甘草味留得久，酒劲慢慢烧上来，喉咙是热的。",
+   "cmp": "奔富 389 已经够浓了，它还要再厚一圈，涩也重些。椰子味换成了花香，涩要更多年才化得开。",
+   "land": [
+    "巴罗萨是少数还留着 19 世纪老西拉的地方。这些藤根扎得深，结的果子少而小，皮多汁少，颜色和涩都浓。托布雷 1994 年开张，奔的就是把这些老园子救回来。"
+   ],
+   "food": [
+    [
+     "烤牛肋排",
+     "带肥带筋，厚酒才压得住。"
+    ],
+    [
+     "东坡肉",
+     "油脂和酱色都浓，跟它一个块头。"
+    ],
+    [
+     "羊蝎子",
+     "慢慢啃，慢慢喝，不用赶。"
+    ],
+    [
+     "清炒时蔬（别配）",
+     "菜太淡，会给酒盖得没了味。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-torbreck-woodcutters",
+     "同一家的西拉，便宜，早几年能喝"
+    ],
+    [
+     "w-clonakilla-shiraz-viognier",
+     "同样掺维欧尼，凉地方的，更轻"
+    ],
+    [
+     "w-penfolds-rwt-798",
+     "也是巴罗萨西拉，法国新桶味"
+    ],
+    [
+     "w-henschke-mount-edelstone",
+     "隔壁伊顿谷的老藤西拉"
+    ]
+   ],
+   "label": [
+    [
+     "RunRig",
+     "苏格兰高地的一种分地办法，见下面来历"
+    ],
+    [
+     "Shiraz Viognier",
+     "西拉加维欧尼，写在后头的放得少"
+    ],
+    [
+     "Barossa Valley",
+     "巴罗萨谷"
+    ],
+    [
+     "Torbreck",
+     "托布雷，酒庄名"
+    ]
+   ],
+   "story": [
+    "Run rig 是苏格兰高地的老规矩：村里的地切成一条条，隔一阵重新分一回，谁也不能老占着好地。托布雷的酒名多半跟凯尔特人的东西有关。",
+    "2002 年底，酒庄周转不灵，进了破产接管，商人杰克·考温花 650 万澳元买下，留创始人鲍威尔接着管。2008 年又转给彼得·凯特，2013 年鲍威尔离开。"
+   ],
+   "src": [
+    [
+     "托布雷官网",
+     "https://www.torbreck.com/"
+    ],
+    [
+     "维基百科：托布雷",
+     "https://en.wikipedia.org/wiki/Torbreck_Vintners"
+    ],
+    [
+     "维基百科：Run rig",
+     "https://en.wikipedia.org/wiki/Run_rig"
+    ],
+    [
+     "JC Fine Wines：兰顿分级第八版",
+     "https://www.jcfinewines.au/blogs/news/introducing-the-8th-edition-of-langtons-classification"
+    ],
+    [
+     "NY Wines：托布雷各款",
+     "https://www.nywines.co.uk/search?q=torbreck"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2023 年份官网标 330 澳元，西拉加维欧尼",
+    "https://www.torbreck.com/"
+   ],
+   [
+    "2023 年份 168 镑，2022 年份 202 镑；同页保税的另标 In Bond（2023 年份 6 瓶 864 镑），单瓶这两条没标（单瓶 168 镑比保税 144 镑高，差额跟税差不多，当含税价）；瓶子大小没写，按 750 毫升算",
+    "https://www.nywines.co.uk/search?q=torbreck"
+   ],
+   [
+    "藤龄 120 到 170 年，加少量维欧尼，是酒庄头牌",
+    "https://en.wikipedia.org/wiki/Torbreck_Vintners"
+   ],
+   [
+    "2002 年底被接管，Jack Cowin 650 万澳元买下，2008 年 Peter Kight 接手，2013 年 Powell 离开",
+    "https://en.wikipedia.org/wiki/Torbreck_Vintners"
+   ],
+   [
+    "兰顿分级第八版（2023）1st Classified，这一档 21 款",
+    "https://www.jcfinewines.au/blogs/news/introducing-the-8th-edition-of-langtons-classification"
+   ],
+   [
+    "1994 年成立；酒名多半跟凯尔特文化有关",
+    "https://www.torbreck.com/"
+   ],
+   [
+    "Run rig 是苏格兰的土地轮分制度",
+    "https://en.wikipedia.org/wiki/Run_rig"
+   ],
+   [
+    "名单记着京东有 2018 年份；重开这一页没看到这款，正文不写",
+    "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=TORBRECK"
+   ],
+   [
+    "同家的 The Descendant 也掺维欧尼，占 4%，带来花香",
+    "https://www.jamessuckling.com/wine-tasting-reports/top-100-wines-of-australia-2026-maximizing-potential"
+   ],
+   [
+    "酒精度 14.5–15.5 是估的；味道按同类写的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-peter-lehmann-barossan",
+  "seq": null,
+  "zh": "彼得利蒙 巴罗萨人 西拉",
+  "short": "彼得利蒙巴罗萨",
+  "aka": [
+   "彼德利蒙",
+   "巴罗萨人"
+  ],
+  "name": "Peter Lehmann The Barossan Shiraz",
+  "maker": "Peter Lehmann",
+  "mz": "彼得利蒙",
+  "reg": "au-barossa",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "西拉"
+  ],
+  "abv": "14–14.5",
+  "lev": [
+   4,
+   3,
+   2.5,
+   4
+  ],
+  "kw": [
+   "李子",
+   "黑莓",
+   "巧克力",
+   "甜香料"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "aus",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2017,
+  "y1": 2024,
+  "type": "au-basic",
+  "now": {
+   "p": 25.49,
+   "c": "CAD",
+   "d": "2026-09",
+   "s": "加拿大 BC 省专卖",
+   "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+   "tx": 0
+  },
+  "geo": [
+   -34.506,
+   138.968
+  ],
+  "text": {
+   "one": "巴罗萨老酒庄的日常西拉，熟李子加巧克力味，开了就能喝。",
+   "what": [
+    "The Barossan 是“巴罗萨人”的意思。彼得利蒙在坦南达镇上，四十多年一直做巴罗萨的酒，这款是给平常日子喝的西拉，还有个歌海娜的兄弟款。"
+   ],
+   "money": [
+    "加拿大 BC 省的专卖店标 25.49 加元，税没算在里头。同一张价目上，奔富的 Bin 28 是 48.99 加元，差不多贵一倍。"
+   ],
+   "now": [
+    "2024 年份眼下开正好，2027 年底前果味都足，过了 2028 年就淡了。日常喝的酒，用不着特意存。"
+   ],
+   "get": "国内不好找，加拿大的专卖店里有。",
+   "nose": "熟李子、黑莓，带点巧克力和甜香料，闻着暖烘烘的。",
+   "mouth": "软，厚，果味占大头。涩有一点，不咬舌头，酸偏低，喝着省心。",
+   "end": "巧克力味收尾，不长不短，喉咙里有点热。",
+   "cmp": "黄尾袋鼠西拉喝惯了，想换个厚实点的，就是它。果子没那么像果酱，涩和酒劲都多出一截。",
+   "land": [
+    "巴罗萨的日子热，西拉收下来糖分高，酿出来酒劲就大，酸也软。这瓶的熟李子味，喉咙里那点热，都是这么来的。"
+   ],
+   "food": [
+    [
+     "红烧排骨",
+     "酱香带甜，跟熟果子一个方向。"
+    ],
+    [
+     "肉夹馍",
+     "腊汁肉肥瘦都有，酒的涩刚好解腻。"
+    ],
+    [
+     "番茄牛肉披萨",
+     "奶酪和肉都厚，不怕它酒劲大。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-peter-lehmann-stonewell",
+     "自家头牌，更浓，得放"
+    ],
+    [
+     "w-yellow-tail-shiraz",
+     "更便宜更甜软，到处有"
+    ],
+    [
+     "w-torbreck-woodcutters",
+     "也在巴罗萨，胡椒味更冲"
+    ]
+   ],
+   "label": [
+    [
+     "The Barossan",
+     "巴罗萨人，酒款名"
+    ],
+    [
+     "Shiraz",
+     "西拉"
+    ],
+    [
+     "Barossa",
+     "巴罗萨，葡萄的产地"
+    ],
+    [
+     "Peter Lehmann",
+     "彼得利蒙，创始人的名字，也是牌子"
+    ]
+   ],
+   "story": [
+    "1977 年，彼得·利蒙还在 Saltram 酒庄管事，东家要他少收农户的葡萄。他早答应了人家，不肯反悔，磨了几个月，另起一家公司照收。公司先叫马斯特森，是音乐剧里一个赌徒的名字，意思是这事本身就是赌。1982 年才改叫彼得利蒙。"
+   ],
+   "src": [
+    [
+     "维基百科：彼得·利蒙",
+     "https://en.wikipedia.org/wiki/Peter_Lehmann_(winemaker)"
+    ],
+    [
+     "彼得利蒙官网",
+     "https://www.peterlehmannwines.com/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "BC 省 25.49 加元，0.75 升，没标年份；同一张价目里 Bin 28 2022 年份 48.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "1977 年 Saltram 要他少收种植户的葡萄，他不肯，另设 Masterson；名字来自《红男绿女》里的赌徒，标志梅花 Q；1982 年改名 Peter Lehmann Wines",
+    "https://en.wikipedia.org/wiki/Peter_Lehmann_(winemaker)"
+   ],
+   [
+    "酒庄在坦南达 Para Road，做巴罗萨酒四十多年",
+    "https://www.peterlehmannwines.com/"
+   ],
+   [
+    "The Barossan 还有歌海娜款（2021 年份）",
+    "https://nywines.co.uk/search?q=peter+lehmann+stonewell"
+   ],
+   [
+    "坐标是酒庄的",
+    "https://nominatim.openstreetmap.org/search?q=Peter+Lehmann+Wines+Tanunda&format=json&limit=3"
+   ],
+   [
+    "年份 2024、酒精度 14–14.5 是估的；味道按巴罗萨西拉同类写的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-peter-lehmann-stonewell",
+  "seq": null,
+  "zh": "彼得利蒙 石井 西拉",
+  "short": "彼得利蒙石井",
+  "aka": [
+   "石井西拉",
+   "Stonewell"
+  ],
+  "name": "Peter Lehmann Stonewell Shiraz",
+  "maker": "Peter Lehmann",
+  "mz": "彼得利蒙",
+  "reg": "au-barossa",
+  "cls": "兰顿第二档",
+  "rk": [
+   [
+    "langton",
+    2
+   ]
+  ],
+  "tier": "名庄",
+  "gr": [
+   "西拉"
+  ],
+  "abv": "14–14.5",
+  "lev": [
+   4.5,
+   4,
+   3,
+   4
+  ],
+  "kw": [
+   "黑加仑",
+   "李子",
+   "黑巧克力",
+   "雪松"
+  ],
+  "depth": 5,
+  "shape": "bordeaux",
+  "look": "aus",
+  "screw": 0,
+  "vin": 2018,
+  "y0": 2005,
+  "y1": 2018,
+  "type": "shiraz-top",
+  "now": {
+   "p": 58.5,
+   "c": "GBP",
+   "v": 2018,
+   "d": "2026-12-25",
+   "s": "NY Wines（英国酒铺）",
+   "u": "https://nywines.co.uk/search?q=peter+lehmann+stonewell"
+  },
+  "geo": [
+   -34.506,
+   138.968
+  ],
+  "text": {
+   "one": "彼得利蒙的头牌西拉，又厚又涩，眼下店里卖的是 2018 年份。",
+   "what": [
+    "酒庄在巴罗萨的坦南达镇，官网把石井叫作自家的招牌西拉。兰顿分级是澳大利亚的名酒榜，2023 年版里它在第二档，奔富的 798、圣亨利也在这一档。"
+   ],
+   "money": [
+    "英国网店 2018 年份卖 58.50 镑。奔富 798 的英国建议价是 125 镑，不过那是刚上市的 2024 年份，这瓶比它早六年。"
+   ],
+   "now": [
+    "2018 年份已经能喝，不急的话等到 2031 至 2039 年更好，最晚放到 2046 年。开瓶前立一会儿，瓶底可能有渣，倒的时候慢点。"
+   ],
+   "get": "英国的酒铺还有 2018 年份，国内很难碰上。",
+   "nose": "黑加仑、李子，加上雪松和黑巧克力。放了几年，会冒出一点皮革味。",
+   "mouth": "厚实，黑果子味很浓。涩有分量，放到这会儿边角已经磨掉一些。",
+   "end": "黑巧克力似的微苦，慢慢退，舌头上还干着。",
+   "cmp": "靓茨伯结实，涩得嚼得出来。这瓶一样厚，换成了西拉，果子更熟，酸低一点，涩也没那么咬人。",
+   "land": [
+    "巴罗萨出大块头的西拉，一般的年轻时就能喝，挑出来的好料子才做得成这种要放的酒。2018 年谷里产量低，葡萄的质量倒不错。"
+   ],
+   "food": [
+    [
+     "羊肉泡馍",
+     "汤浓肉烂，配这种厚酒暖和。"
+    ],
+    [
+     "铁板牛排",
+     "焦边的苦香，跟黑巧克力味搭。"
+    ],
+    [
+     "腊肉炒蒜苗",
+     "又咸又油，烟熏味还重，淡酒压不住。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-peter-lehmann-barossan",
+     "自家日常款，便宜，早喝"
+    ],
+    [
+     "w-penfolds-st-henri",
+     "奔富的老派西拉，也耐放"
+    ],
+    [
+     "w-jim-barry-armagh",
+     "克莱尔谷的头牌西拉，更贵"
+    ]
+   ],
+   "label": [
+    [
+     "Stonewell",
+     "石井，酒款名"
+    ],
+    [
+     "Barossa",
+     "巴罗萨，产地"
+    ],
+    [
+     "Shiraz",
+     "西拉"
+    ],
+    [
+     "2018",
+     "葡萄采收的年份，算能不能喝看它"
+    ]
+   ],
+   "story": [
+    "彼得·利蒙 1930 年生在巴罗萨，父亲是牧师，1945 年去世，他辍学照顾母亲，两年后进了御兰堡酒庄做工，从此干了一辈子酒。2003 年两家外国公司抢着买他的酒庄，瑞士的赫斯集团拿下，后来又归了做黄尾袋鼠的卡塞拉家。"
+   ],
+   "src": [
+    [
+     "NY Wines：彼得利蒙各款",
+     "https://nywines.co.uk/search?q=peter+lehmann+stonewell"
+    ],
+    [
+     "维基百科：彼得·利蒙",
+     "https://en.wikipedia.org/wiki/Peter_Lehmann_(winemaker)"
+    ],
+    [
+     "JC Fine Wines：兰顿分级第八版",
+     "https://www.jcfinewines.au/blogs/news/introducing-the-8th-edition-of-langtons-classification"
+    ],
+    [
+     "彼得利蒙官网",
+     "https://www.peterlehmannwines.com/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2018 年份 58.50 镑，页面没写瓶子大小，按 750 毫升算",
+    "https://nywines.co.uk/search?q=peter+lehmann+stonewell"
+   ],
+   [
+    "兰顿分级第八版（2023）Classified，这里算第二档；798 同档",
+    "https://www.jcfinewines.au/blogs/news/introducing-the-8th-edition-of-langtons-classification"
+   ],
+   [
+    "官网称 iconic Stonewell Shiraz；现属 Casella",
+    "https://www.peterlehmannwines.com/"
+   ],
+   [
+    "1930 年生，父亲 1945 年去世，1947 年进御兰堡；2003 年 Hess 跟 Allied Domecq 竞购后买下；到 2016 年归 Casella",
+    "https://en.wikipedia.org/wiki/Peter_Lehmann_(winemaker)"
+   ],
+   [
+    "798 2024 年份英国建议价 125 镑",
+    "https://worldoffinewine.com/news-features/2026-penfolds-collection"
+   ],
+   [
+    "2018 年份好坏照队里的年份表（巴罗萨 4 分，满分 5）",
+    "估的"
+   ],
+   [
+    "酒精度 14–14.5 是估的；味道按巴罗萨西拉同类写的",
+    ""
+   ]
+  ]
+ }
+]

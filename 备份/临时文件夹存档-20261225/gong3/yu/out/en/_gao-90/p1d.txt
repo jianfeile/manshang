@@ -1,0 +1,18 @@
+it-friuli-grave.one	Medium-bodied, neat and clean-fruited. Superiore means fuller.
+it-liguria.one	Light reds from steep slopes by the sea: floral, savoury, barely tannic.
+it-toscana-pomino.one	Cool hills: red berries and a clean scent, well balanced, not much tannin.
+it-marche-serrapetrona.one	Red with bubbles: cherry and spice, sweet or dry, with a slightly bitter finish.
+it-lazio-olevano.one	Full, dry and balanced, yet soft: purplish, with peppery red fruit.
+it-puglia.one	Sun-baked reds: ripe plum and jam, full and warm, with soft tannin.
+it-puglia-manduria.one	Dark, with ripe plum, cherry and spice. High in alcohol, and it almost tastes sweet.
+it-puglia-castel-troia.one	Nearly all Nero di Troia: dry, substantial, hard in the mouth but lively. It ages well.
+it-calabria-savuto.one	A blend from steep valley slopes: fruity, dry, solid and balanced.
+it-sicilia-faro.one	A fine, lasting scent; dry, medium-bodied, balanced. Wind off the strait keeps it fresh.
+fr-bordeaux-saint-estephe.one	Dark, very tannic, fiercely fresh. Hard as nails when young; it takes ten years or so to round out.
+it-piemonte-barolo.one	Pale but powerful: rose, cherry, tar, plenty of tannin and acidity. It takes ten years to unwind.
+it-toscana-cc-gaiole.one	Big-boned, with hard tannin, rather closed when young. It opens up if you give it time.
+fr-languedoc-paysdoc.known	Some 900 million bottles a year. It’s the most planted IGP in France; the label says Pays d’Oc.
+it-campania-taurasi.one	Big in flavour, tannin and acidity: black cherry, leather, tobacco. Aged three years or more.
+it-veneto-malanotte.one	Raboso, part of it dried first. High acidity, high tannin: black cherry, plum, pepper, and a long life.
+it-veneto-friularo.one	A local grape, fiercely sharp and tannic: black cherry, plum. Late-picked or dried, it turns gentler.
+it-basilicata-vulture.one	Young, it’s red fruit, tannin and a sharp edge. Give it years and out come tar, spice, dark chocolate.

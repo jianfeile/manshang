@@ -1,0 +1,1330 @@
+[
+ {
+  "id": "w-the-wolftrap",
+  "zh": "捕狼器 红混酿",
+  "short": "捕狼器",
+  "aka": [
+   "Wolftrap"
+  ],
+  "name": "The Wolftrap Red",
+  "maker": "Boekenhoutskloof",
+  "mz": "布肯霍斯克鲁夫酒庄",
+  "reg": "za-westerncape",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "西拉",
+   "慕合怀特",
+   "维欧尼"
+  ],
+  "pct": [
+   80,
+   19,
+   1
+  ],
+  "pctv": "2021 年份",
+  "abv": "13.5–14.5",
+  "lev": [
+   3,
+   2.5,
+   3,
+   3
+  ],
+  "kw": [
+   "红樱桃",
+   "黑莓",
+   "黑胡椒",
+   "花香"
+  ],
+  "depth": 4,
+  "shape": "rhone",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2025,
+  "y0": 2019,
+  "y1": 2025,
+  "type": "za-basic",
+  "now": {
+   "p": 13.49,
+   "c": "CAD",
+   "d": "2026-09",
+   "s": "加拿大 BC 省专卖",
+   "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+   "tx": 0
+  },
+  "text": {
+   "one": "南非的平价红酒，几种葡萄混着酿，西拉唱主角，带点花香和胡椒，开了就喝。",
+   "what": [
+    "南非布肯霍斯克鲁夫酒庄做的，这家还有一款名气更大的，叫“巧克力板”。2021 年份西拉占 80%，慕合怀特 19%，还掺了 1% 的维欧尼。",
+    "维欧尼是白葡萄，闻着像杏子和白花。红酒里兑一小勺，专管提香，法国罗讷河谷早就这么干。"
+   ],
+   "money": [
+    "加拿大 BC 省专卖标 13.49 加元，没算税。南非的酒刊写 2021 年份时，当地一瓶 60 兰特。",
+    "同门的巧克力板，英国一家酒铺标 26.95 镑。想先摸摸这家的路子，从捕狼器喝起花不了多少。"
+   ],
+   "now": [
+    "买到 2025 年份，当晚就可以开。2026 到 2029 年果味足，别拖过 2030 年。它图的是新鲜，放久了花香先没，剩一口淡果子。"
+   ],
+   "get": "国内少见。在加拿大 BC 省，去省里的专卖店就能买。",
+   "nose": "花香先飘出来，跟着是红樱桃、黑莓，后头撒了一把黑胡椒。",
+   "mouth": "果子味清楚，酸得清爽，涩味不重。2021 年份每升留了 3.1 克糖，尝不出甜，只觉得顺口。",
+   "end": "胡椒味留一小会儿，嘴里不黏。",
+   "cmp": "跟吉佳乐世家的罗讷红走一条路，都有西拉的胡椒味。捕狼器轻半档，涩少一点，酒劲也小，花香更冒头。",
+   "land": [
+    "2021 年份的葡萄大半来自黑地。那边好些老藤从来不浇水，全靠自己往下扎根，西拉长得壮实，胡椒味足。酒标写西开普，是因为别处的葡萄也往里兑。"
+   ],
+   "food": [
+    [
+     "孜然烤羊肉串",
+     "孜然跟它的胡椒味是一伙的。"
+    ],
+    [
+     "酱爆鸡丁",
+     "酱是咸甜口，果味接得上。"
+    ],
+    [
+     "麻辣香锅",
+     "挑微辣的。这酒涩味不重，不会越喝越辣嘴。"
+    ],
+    [
+     "披萨",
+     "番茄酱是酸的，它自己也有酸，不会显得没味。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-the-chocolate-block",
+     "同一家的上一档，更浓，贵不少"
+    ],
+    [
+     "w-porcupine-ridge-syrah",
+     "同门，只用西拉，咸鲜味多一点"
+    ],
+    [
+     "w-guigal-cotes-du-rhone",
+     "法国原版的路子，厚半档"
+    ],
+    [
+     "w-yellow-tail-shiraz",
+     "怕涩怕酸的，喝它更软"
+    ]
+   ],
+   "label": [
+    [
+     "The Wolftrap",
+     "捕狼器，也就是农场上捡到的那个夹子"
+    ],
+    [
+     "Boekenhoutskloof",
+     "酒庄名。Boekenhout 是开普本地的一种榉木"
+    ],
+    [
+     "Syrah / Mourvèdre / Viognier",
+     "西拉、慕合怀特、维欧尼，三种葡萄"
+    ],
+    [
+     "Western Cape",
+     "西开普，葡萄来自省里不止一个地方"
+    ]
+   ],
+   "story": [
+    "酒庄在弗兰谷的农场上翻出过一只捕狼的夹子。怪就怪在，那一带从来没有找到过有狼的证据。早年来开荒的人到底在防什么，没人说得清，酒庄干脆拿这桩悬案给酒起了名。"
+   ],
+   "src": [
+    [
+     "酒庄官网：捕狼器",
+     "https://www.boekenhoutskloof.co.za/thewolftrap/"
+    ],
+    [
+     "南非酒刊 Winemag：2021 年份",
+     "https://winemag.co.za/wine/review/the-wolftrap-red-2021/"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ],
+    [
+     "酒庄官网：酒庄介绍",
+     "https://www.boekenhoutskloof.co.za/boekenhoutskloof/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "西拉 80%、慕合怀特 19%、维欧尼 1%，2021 年份，葡萄大半来自黑地；残糖 3.1 克每升；60 兰特一瓶；花香、红黑果、胡椒，酸亮涩细",
+    "https://winemag.co.za/wine/review/the-wolftrap-red-2021/"
+   ],
+   [
+    "BC 省价目 750 毫升 13.49 加元，没标年份",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "官网现在列的是 2025 年份；农场上发现过捕狼器，当地没有狼的证据",
+    "https://www.boekenhoutskloof.co.za/thewolftrap/"
+   ],
+   [
+    "巧克力板 2025 年份 26.95 镑",
+    "https://www.nywines.co.uk/search?q=boekenhoutskloof"
+   ],
+   [
+    "Boekenhout 是开普本地的一种榉木",
+    "https://www.boekenhoutskloof.co.za/boekenhoutskloof/"
+   ],
+   [
+    "黑地多不浇水的老藤，西拉壮实",
+    "https://en.wikipedia.org/wiki/Swartland"
+   ],
+   [
+    "酒精度是估的，没查到；价没标年份，默认年份按官网在列的 2025 写",
+    "估的"
+   ]
+  ],
+  "seq": null
+ },
+ {
+  "id": "w-porcupine-ridge-syrah",
+  "zh": "豪猪岭 西拉",
+  "short": "豪猪岭西拉",
+  "aka": [
+   "Porcupine Ridge"
+  ],
+  "name": "Porcupine Ridge Syrah",
+  "maker": "Boekenhoutskloof",
+  "mz": "布肯霍斯克鲁夫酒庄",
+  "reg": "za-westerncape",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "西拉"
+  ],
+  "abv": "13.5–14.5",
+  "lev": [
+   3,
+   2.5,
+   3,
+   3
+  ],
+  "kw": [
+   "黑莓",
+   "红樱桃",
+   "薰衣草",
+   "白胡椒",
+   "橄榄"
+  ],
+  "depth": 4,
+  "shape": "rhone",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2025,
+  "y0": 2019,
+  "y1": 2025,
+  "type": "za-basic",
+  "now": {
+   "p": 10.98,
+   "c": "EUR",
+   "d": "2026-12-25",
+   "s": "Vinello（德国网店）",
+   "u": "https://www.vinello.eu/porcupine-ridge-syrah-coastal-region-boekenhoutskloof",
+   "k": "标 2024/2025"
+  },
+  "text": {
+   "one": "南非的平价西拉，有薰衣草和白胡椒味，收尾带一点橄榄的咸。",
+   "what": [
+    "布肯霍斯克鲁夫酒庄的日常酒，这家更出名的是巧克力板。豪猪岭是一个系列，梅洛、赤霞珠、霞多丽都有，这瓶只写西拉一个名字。",
+    "南非的酒刊尝过 2015 年份，说它更像法国罗讷河谷的西拉，不像澳大利亚、美洲那边的。"
+   ],
+   "money": [
+    "德国网店 10.98 欧一瓶，含税。同一家店里，同门的捕狼器 9.38 欧，巧克力板 20.98 欧，在这家庄的酒里它算便宜的。",
+    "2015 年份在南非大约 45 兰特一瓶，那是 2017 年的价。"
+   ],
+   "now": [
+    "2025 年份装瓶不久，已经好入口了，2026 到 2029 年味道最足，到 2030 年就该收尾。别往柜子深处塞，薰衣草那点香气经不住放。"
+   ],
+   "get": "德国网店有，2024、2025 年份都摆着，下单前看清选的哪年。国内难碰到。",
+   "nose": "红的黑的果子都有，上头飘着薰衣草，再闻有白胡椒。",
+   "mouth": "不轻不重，酸得清爽，涩味薄薄一层。果子不甜腻。",
+   "end": "像刚吃完一颗腌橄榄，嘴里咸咸的，想再夹口菜。",
+   "cmp": "两瓶都是西拉，黄尾袋鼠软，像甜果酱。豪猪岭干爽得多，酸和涩都多半格，花香、胡椒跑在前头。",
+   "land": [
+    "2015 年份用的是黑地的西拉。那里新一派的酿酒人不爱把酒做得太浓，想留住鲜活劲。这瓶喝着清爽，路子也差不多。"
+   ],
+   "food": [
+    [
+     "葱爆羊肉",
+     "葱香冲，羊肉膻，白胡椒味正好搭把手。"
+    ],
+    [
+     "梅菜扣肉",
+     "梅菜咸鲜，跟橄榄似的尾巴接上了。"
+    ],
+    [
+     "茶树菇炒肉",
+     "菇子的土香配西拉，锅气越足越好。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-the-wolftrap",
+     "同门的混酿，花香更多"
+    ],
+    [
+     "w-the-chocolate-block",
+     "同一家往上走，更厚更浓"
+    ],
+    [
+     "w-casillero-shiraz",
+     "智利的平价西拉，国内好买"
+    ],
+    [
+     "w-yellow-tail-shiraz",
+     "喜欢软和甜果味的选它"
+    ]
+   ],
+   "label": [
+    [
+     "Porcupine Ridge",
+     "豪猪岭，说的是农场上住着的冠豪猪"
+    ],
+    [
+     "Syrah",
+     "西拉，酿它的葡萄"
+    ],
+    [
+     "Boekenhoutskloof",
+     "酒庄名，巧克力板也是它家的"
+    ]
+   ],
+   "story": [
+    "豪猪是真有。冠豪猪背上一排长刺，就住在酒庄的农场里，这个系列拿它当招牌。",
+    "酒庄自己的商标是七把椅子，敬的是 18 世纪的开普木匠。当年他们用本地的一种榉木做家具，酒庄的名字里就有这种树。"
+   ],
+   "myth": [
+    [
+     "Syrah 和 Shiraz 是两种葡萄。",
+     "是同一种。写 Syrah 的，多半想说自己走法国罗讷那一路；写 Shiraz 的，常见于澳大利亚。"
+    ]
+   ],
+   "src": [
+    [
+     "酒庄官网：豪猪岭",
+     "https://www.boekenhoutskloof.co.za/porcupine-ridge/"
+    ],
+    [
+     "南非酒刊 Winemag：2015 年份",
+     "https://winemag.co.za/wine/review/porcupine-ridge-syrah-2015/"
+    ],
+    [
+     "酒庄官网：七把椅子",
+     "https://www.boekenhoutskloof.co.za/boekenhoutskloof/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2015 年份：黑地的葡萄，约 45 兰特；红黑果、薰衣草、白胡椒，中等酒身，酸清新，涩细，收尾像橄榄盐水；更接近罗讷风格（2017 年 3 月的文章）",
+    "https://winemag.co.za/wine/review/porcupine-ridge-syrah-2015/"
+   ],
+   [
+    "官网现在列的是 2025 年份；名字来自农场上的冠豪猪",
+    "https://www.boekenhoutskloof.co.za/porcupine-ridge/"
+   ],
+   [
+    "同系列梅洛 75 厘升标 9.00 镑、赤霞珠 6.95 镑，页面没有西拉，也没写是哪家超市",
+    "https://www.trolley.co.uk/search/?q=porcupine+ridge"
+   ],
+   [
+    "七把椅子的商标敬 18 世纪工匠，Boekenhout 是开普本地榉木",
+    "https://www.boekenhoutskloof.co.za/boekenhoutskloof/"
+   ],
+   [
+    "黑地新派西拉更鲜活",
+    "https://en.wikipedia.org/wiki/Swartland"
+   ],
+   [
+    "别处没查到：BC 省价目、英国三家、美国一家都没有这款",
+    "没查到"
+   ],
+   [
+    "酒精度是估的",
+    "估的"
+   ],
+   [
+    "Vinello 标 10.98 欧，含税不含运费，0.75 升；年份选项有 2024、2025，没写眼下选的是哪个，库存也没写；酒精度一处写 14.4、一处写 14.5",
+    "https://www.vinello.eu/porcupine-ridge-syrah-coastal-region-boekenhoutskloof"
+   ],
+   [
+    "同一家店：The Wolftrap Red 9.38 欧，The Chocolate Block 20.98 欧",
+    "https://www.vinello.eu/boekenhoutskloof"
+   ]
+  ],
+  "seq": null
+ },
+ {
+  "id": "w-kwv-cathedral-cellar-cabernet",
+  "zh": "KWV 大教堂酒窖 赤霞珠",
+  "short": "大教堂赤霞珠",
+  "aka": [
+   "KWV 大教堂"
+  ],
+  "name": "KWV Cathedral Cellar Cabernet Sauvignon",
+  "maker": "KWV",
+  "mz": "KWV（凯樽汇）",
+  "reg": "za-westerncape",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "赤霞珠"
+  ],
+  "abv": "13.5–14.5",
+  "lev": [
+   4,
+   3.5,
+   3,
+   3.5
+  ],
+  "kw": [
+   "黑加仑",
+   "李子",
+   "雪松",
+   "香草"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2016,
+  "y1": 2023,
+  "type": "za",
+  "now": {
+   "p": 20.49,
+   "c": "CAD",
+   "d": "2026-09",
+   "s": "加拿大 BC 省专卖",
+   "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+   "tx": 0
+  },
+  "text": {
+   "one": "南非老牌大厂 KWV 的中间档赤霞珠，名字来自帕尔一座像教堂的酒窖。",
+   "what": [
+    "KWV 是 1918 年葡萄农凑起来的合作社，总部在帕尔。1920 年代起，国家让它管蒸馏用酒和烈酒的产、销、出口，1990 年收回了这份权，1997 年它改成公司。",
+    "大教堂酒窖是它家的一个系列，赤霞珠之外还有西拉、皮诺塔吉和一款叫三联画的混酿。"
+   ],
+   "money": [
+    "加拿大 BC 省专卖标 20.49 加元，没算税。",
+    "KWV 自家网店里，同系列的西拉标 169 兰特，皮诺塔吉 159 兰特。往上的导师系列 249 兰特起，往下的经典款平时 89 兰特，它夹在当中。"
+   ],
+   "now": [
+    "按 2023 年份算，已经能开，只是还偏涩。放到 2027 至 2029 年，涩味软下来更好喝，过了 2032 年就晚了。"
+   ],
+   "get": "加拿大 BC 省有。京东上多是 KWV 别的款，认准 Cathedral。",
+   "nose": "黑加仑打头，李子跟在后面，再有点雪松和香草，是橡木桶带来的。",
+   "mouth": "有分量，果子是熟的，涩味抓得住舌头，喝两口就顺了。",
+   "end": "黑果子味先走，木头香留到后面，嘴里微微发干。",
+   "cmp": "蒙特斯欧法跟它一样厚，酒劲也一般大。大教堂更涩一点，雪松味重些，咖啡和烟熏味少。",
+   "land": [
+    "帕尔夏天热，傍晚有凉风吹进来，赤霞珠熟得透，做出来酒身厚、香料味足。",
+    "酒标上写西开普的，葡萄可以从省里几个产区来。大厂挑着兑，图的是年年一个味。"
+   ],
+   "food": [
+    [
+     "土豆烧牛肉",
+     "牛肉炖得烂，汤汁厚，涩味有地方使劲。"
+    ],
+    [
+     "京酱肉丝",
+     "甜面酱裹着肉，黑加仑味刚好垫在下面。"
+    ],
+    [
+     "铁板牛排",
+     "焦边的香气，跟它的木头味是一家人。"
+    ],
+    [
+     "凉拌黄瓜（别配）",
+     "醋和蒜一冲，酒只剩涩。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-kleine-zalze-cabernet",
+     "斯泰伦博斯的平价赤霞珠，国内有"
+    ],
+    [
+     "w-montes-alpha-cabernet",
+     "同样厚，涩轻一点，好买"
+    ],
+    [
+     "w-roodeberg-classic",
+     "同一家的混酿，涩轻一点，便宜些"
+    ],
+    [
+     "w-kanonkop-paul-sauer",
+     "南非赤霞珠混酿的高档路子"
+    ]
+   ],
+   "label": [
+    [
+     "Cathedral Cellar",
+     "大教堂酒窖，系列名，也是真有的一座酒窖"
+    ],
+    [
+     "KWV",
+     "荷兰语缩写，意思是葡萄酒农合作社"
+    ],
+    [
+     "Cabernet Sauvignon",
+     "赤霞珠"
+    ],
+    [
+     "Wine of Origin",
+     "南非的产地认证，葡萄得来自写明的那个地方"
+    ]
+   ],
+   "story": [
+    "酒窖是 1930 年盖的，2005 年翻修过。高高的拱顶，彩色玻璃窗，荷兰诗人安东尼·东克斯洛特走进去，说这真是一座酒的大教堂。",
+    "里头有 32 只大木桶，每只装得下 1.2 万升，现在只摆着看，里头灌的是养桶用的酒。1968 年和 1970 年，一对姓威廉的父子给 12 只桶雕了花，后来又有人接着雕。"
+   ],
+   "src": [
+    [
+     "KWV 官网：大教堂酒窖",
+     "https://kwv.co.za/cathedral-cellar/"
+    ],
+    [
+     "KWV 官网：参观大教堂酒窖",
+     "https://kwv.co.za/experience-kwv/experience-cathedral-cellar/"
+    ],
+    [
+     "KWV 网店：红葡萄酒",
+     "https://kwv.co.za/product-category/wine/wine-red-wine/page/2/"
+    ],
+    [
+     "维基百科（英文）：KWV",
+     "https://en.wikipedia.org/wiki/KWV_South_Africa"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "BC 省价目 750 毫升 20.49 加元，没标年份",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "同系列 2023 年份：西拉 169 兰特、皮诺塔吉 159 兰特、Triptych 159 兰特；经典款原价 89 兰特、促销 79；这一页没有赤霞珠",
+    "https://kwv.co.za/product-category/wine/wine-red-wine/page/2/"
+   ],
+   [
+    "导师系列 249 兰特",
+    "https://kwv.co.za/product-category/wine/wine-red-wine/"
+   ],
+   [
+    "KWV 1918 年 1 月 8 日成立，总部帕尔，1920 年代起管蒸馏用酒和烈酒的产销出口，1990 年取消，1997 年从合作社改成公司",
+    "https://en.wikipedia.org/wiki/KWV_South_Africa"
+   ],
+   [
+    "酒窖 1930 年建，2005 年翻修（Johann Wessels 是翻修的建筑师，不是原设计者），诗人 Antonie Donkersloot 称它是酒的大教堂；32 只 1.2 万升大桶，现在只作摆设，里头装养桶的加强酒",
+    "https://kwv.co.za/experience-kwv/experience-cathedral-cellar/"
+   ],
+   [
+    "Karl 和 Karl-Heinz Wilhelm 父子 1968、1970 年雕了 12 只桶",
+    "https://kwv.co.za/cathedral-cellar/"
+   ],
+   [
+    "帕尔夏天热、傍晚有凉风",
+    "https://visitwinelands.co.za/paarl-wine-route/"
+   ],
+   [
+    "味道按同类（西开普中档赤霞珠）写的；酒精度是估的；年份是估的，照同系列在卖的 2023 写",
+    "估的"
+   ]
+  ],
+  "seq": null
+ },
+ {
+  "id": "w-roodeberg-classic",
+  "zh": "路德堡 经典 红混酿",
+  "short": "路德堡经典",
+  "aka": [
+   "红山",
+   "路德堡",
+   "KWV 路德堡"
+  ],
+  "name": "Roodeberg Classic Red Blend",
+  "maker": "Roodeberg（KWV）",
+  "mz": "KWV（凯樽汇）",
+  "reg": "za-westerncape",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "西拉",
+   "赤霞珠",
+   "丹娜",
+   "小西拉",
+   "梅洛"
+  ],
+  "pct": [
+   35,
+   34,
+   10,
+   8,
+   7
+  ],
+  "pctv": "2021 年份",
+  "abv": "14.4–14.6",
+  "lev": [
+   3.5,
+   3,
+   3,
+   4
+  ],
+  "kw": [
+   "覆盆子",
+   "桑葚",
+   "黑加仑",
+   "黑巧克力",
+   "雪松"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2018,
+  "y1": 2024,
+  "type": "za",
+  "now": {
+   "p": 109,
+   "c": "ZAR",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "KWV 官网网店（南非）",
+   "u": "https://kwv.co.za/product/kwv-roodeberg-2024/"
+  },
+  "text": {
+   "one": "卖了七十多年的南非老牌混酿，名字的意思是“红山”，西拉和赤霞珠挑大梁。",
+   "what": [
+    "KWV 的牌子。2021 年份西拉 35%、赤霞珠 34%，再兑丹娜、小西拉和梅洛。丹娜和小西拉颜色深、涩味重，兑一点就有分量。酒在橡木桶里放了 14 个月。",
+    "配方年年动，2022 年份西拉提到 39%，小维多加到 17%。Classic 是基础款，往上有珍藏和黑标。"
+   ],
+   "money": [
+    "KWV 自家网店，2024 年份标 109 兰特。2022 年份的时候，南非酒刊记的是 99 兰特。",
+    "珍藏和黑标都是 169 兰特，叫尼豪斯博士的那款 299 兰特。几款瓶子上都有 Roodeberg，付钱前看清后面跟的字。"
+   ],
+   "now": [
+    "2024 年份刚到能开的时候，等到 2028 至 2030 年更顺口，别拖过 2033 年。急着喝就找 2021 年份，酒庄说那年的买来就能喝，也可以存 5 年以上。"
+   ],
+   "get": "南非当地好买。国内少见，京东上的 KWV 多半是别的款。",
+   "nose": "覆盆子、桑葚、黑加仑，红的黑的果子都有，底下垫着黑巧克力和香料。",
+   "mouth": "饱满，熟李子味占满嘴，有酸提着，不腻。涩味软，像绒布蹭了一下。",
+   "end": "雪松似的木头味收尾，14 度半的酒劲让喉咙发暖。",
+   "cmp": "吉佳乐世家的罗讷红，轻重、涩、酒劲都跟它差不多。它的果子偏红偏熟，多了黑巧克力和雪松，胡椒味少。",
+   "land": [
+    "它不守着一块地，酒标上写的西开普是个大产区，省里各处的葡萄都能用。喝它，喝的是几种葡萄怎么兑，别指望尝出哪一块地的味道。"
+   ],
+   "food": [
+    [
+     "炭烤鸡腿",
+     "酒庄自己就拿它配烤肉和鸡，焦皮最对味。"
+    ],
+    [
+     "红烧排骨",
+     "酱油加糖收的汁，熟李子味接得住。"
+    ],
+    [
+     "粉蒸肉",
+     "米粉吸了油，软糯，酒里的酸正好解腻。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-kanonkop-kadette",
+     "也是南非混酿，皮诺塔吉占一份"
+    ],
+    [
+     "w-kwv-cathedral-cellar-cabernet",
+     "同一家，只用赤霞珠，涩一点"
+    ],
+    [
+     "w-the-wolftrap",
+     "轻半档，花香多，酒劲小"
+    ],
+    [
+     "w-guigal-cotes-du-rhone",
+     "轻重差不多，胡椒味更足"
+    ]
+   ],
+   "label": [
+    [
+     "Roodeberg",
+     "红山。中间是两个 o，少一个都不对"
+    ],
+    [
+     "Classic Red Blend",
+     "经典红混酿，几种葡萄兑的基础款"
+    ],
+    [
+     "Reserve、Black",
+     "珍藏和黑标，比这瓶贵一档"
+    ],
+    [
+     "KWV",
+     "酿它的厂，1918 年成立"
+    ]
+   ],
+   "story": [
+    "酿它的人叫查尔斯·尼豪斯。他在帕尔山谷看见夕阳照在山上，想起留学时待过的德国红山园，就起了这个名字，头一个年份是 1946 年。1949 年他出国跑了五个月，回来发现标签少印了一个 o，很不痛快。",
+    "那些年它主要出口，南非人自己反倒难买到，得有 KWV 的配额，配额又多半给供货的葡萄农。1971 年尼豪斯退休时，它已经卖到 26 个国家。"
+   ],
+   "src": [
+    [
+     "路德堡官网：经典红混酿",
+     "https://www.roodeberg.com/our-wines/roodeberg-classic-red-blend/"
+    ],
+    [
+     "KWV 网店：2024 年份",
+     "https://kwv.co.za/product/kwv-roodeberg-2024/"
+    ],
+    [
+     "南非酒刊 Winemag：路德堡的来历",
+     "https://winemag.co.za/wine/opinion/sa-wine-history-the-forbidden-fruit-that-was-roodeberg/"
+    ],
+    [
+     "南非酒刊 Winemag：2022 年份",
+     "https://winemag.co.za/wine/review/chateau-libertas-2023-vs-roodeberg-2022/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2021 年份西拉 35%、赤霞珠 34%、丹娜 10%、小西拉 8%、梅洛 7%、别的 6%；酒精度 14.36；桶陈 14 个月；配烤肉和鸡；现在喝或再放 5 年以上",
+    "https://www.roodeberg.com/our-wines/roodeberg-classic-red-blend/"
+   ],
+   [
+    "2022 年份西拉 39%、赤霞珠 28%、小维多 17%、小西拉 9%，酒精度 14.56，99 兰特；李子、黑加仑，饱满，酸亮，涩软",
+    "https://winemag.co.za/wine/review/chateau-libertas-2023-vs-roodeberg-2022/"
+   ],
+   [
+    "2024 年份 750 毫升 109 兰特；覆盆子、桑葚、黑加仑、黑巧克力",
+    "https://kwv.co.za/product/kwv-roodeberg-2024/"
+   ],
+   [
+    "黑标 2024 年份 169 兰特，尼豪斯博士 2023 年份 299 兰特",
+    "https://kwv.co.za/product-category/wine/wine-red-wine/page/2/"
+   ],
+   [
+    "珍藏 2023 年份 169 兰特",
+    "https://kwv.co.za/product-category/wine/wine-red-wine/"
+   ],
+   [
+    "头一个年份 1946；名字来自帕尔山谷夕阳下的山和德国 Rothenberg 园；1949 年标签少印一个 o；本地要有 KWV 配额；1971 年退休时卖到 26 国",
+    "https://winemag.co.za/wine/opinion/sa-wine-history-the-forbidden-fruit-that-was-roodeberg/"
+   ],
+   [
+    "KWV 官网说这牌子 1949 年起就有，跟酒刊说的 1946 年份差几年",
+    "https://kwv.co.za/iconic-roodeberg-wines/"
+   ]
+  ],
+  "seq": null
+ },
+ {
+  "id": "w-kwv-cafe-culture-pinotage",
+  "zh": "KWV 咖啡皮诺塔吉",
+  "short": "咖啡皮诺塔吉",
+  "aka": [
+   "凯樽汇 咖啡皮诺塔吉"
+  ],
+  "name": "KWV Café Culture Pinotage",
+  "maker": "KWV",
+  "mz": "KWV（凯樽汇）",
+  "reg": "za-westerncape",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "皮诺塔吉"
+  ],
+  "abv": "13–14",
+  "lev": [
+   3,
+   2,
+   2.5,
+   3
+  ],
+  "kw": [
+   "摩卡",
+   "黑巧克力",
+   "咖啡",
+   "甜香料"
+  ],
+  "depth": 4,
+  "shape": "burgundy",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2018,
+  "y1": 2024,
+  "type": "za-basic",
+  "now": {
+   "p": 79,
+   "c": "ZAR",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "KWV 官网网店（南非）",
+   "u": "https://kwv.co.za/product/cafe-culture-pinotage-2024/"
+  },
+  "text": {
+   "one": "闻着像一杯摩卡的南非红酒，葡萄叫皮诺塔吉，软，不怎么涩。",
+   "what": [
+    "KWV 做的平价酒，专往咖啡味上使劲。皮诺塔吉是南非自己配出来的葡萄，爹妈是黑皮诺和神索。",
+    "带咖啡味的皮诺塔吉，在南非是近些年才兴起的一派，长得很快。这瓶干脆把“咖啡文化”写进了名字。"
+   ],
+   "money": [
+    "KWV 自家网店，2024 年份 79 兰特一瓶。他家大教堂系列的皮诺塔吉要 159 兰特，正好贵一倍。"
+   ],
+   "now": [
+    "2024 年份正在好时候，能一直喝到 2028 年，2029 年就到头了。这股咖啡味年轻时最冲，存久了会淡，买来别攒着。"
+   ],
+   "get": "京东有单瓶装，商品名写着“KWV 凯樽汇”和“咖啡皮诺塔吉”。",
+   "nose": "摩卡、黑巧克力、咖啡，三样一起来，后面还有点甜香料和雪茄盒的木头味。",
+   "mouth": "头一口是甜甜的熟果子，水灵，软。涩味很轻，藏在果子后头。",
+   "end": "咽下去留着可可粉似的苦香，像喝完摩卡的杯底。",
+   "cmp": "黄尾袋鼠西拉也软，也有摩卡味，轻重差不多。黄尾像樱桃果酱，这瓶是咖啡和黑巧克力压过了果子。",
+   "land": [
+    "皮诺塔吉是西开普土生土长的葡萄，一般是黑莓、烟熏、泥土味，有人喜欢有人嫌。1976 年，几位英国的葡萄酒大师就说它喝着像生锈的钉子。这瓶把咖啡味推到前面，那股土气就不显了。"
+   ],
+   "food": [
+    [
+     "叉烧",
+     "蜜汁烤出焦边，跟咖啡味凑一块儿正香。"
+    ],
+    [
+     "烤五花肉",
+     "油滋滋的，蘸点干料，酒的苦香能压住腻。"
+    ],
+    [
+     "可乐鸡翅",
+     "甜口的焦糖味，和它的甜果子是一个调子。"
+    ],
+    [
+     "奶油蛋糕（别配）",
+     "蛋糕比酒甜得多，酒会变得又酸又薄。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-kanonkop-pinotage",
+     "想喝不带咖啡味的皮诺塔吉，选它"
+    ],
+    [
+     "w-stellenbosch-vineyards-pinotage",
+     "也是平价皮诺塔吉，国内有卖"
+    ],
+    [
+     "w-yellow-tail-shiraz",
+     "一样软，果味更甜，好买"
+    ]
+   ],
+   "label": [
+    [
+     "Café Culture",
+     "咖啡文化，说的是味道，图个好记"
+    ],
+    [
+     "Pinotage",
+     "皮诺塔吉，南非自己的葡萄品种"
+    ],
+    [
+     "KWV",
+     "酿它的厂，在南非帕尔"
+    ],
+    [
+     "South Africa",
+     "南非"
+    ]
+   ],
+   "story": [
+    "皮诺塔吉差点就没了。1924 年前后，斯泰伦博斯大学的佩罗德教授配出种子，种在住处的花园里就忘了。后来查尔斯·尼豪斯把苗救了回来，他就是在 KWV 做出路德堡的那位。1935 年嫁接以后，挑出长得好的那株，才起了名。",
+    "1961 年，酒标上头一回印出“皮诺塔吉”这几个字，用的是兰泽拉克这个牌子。"
+   ],
+   "src": [
+    [
+     "KWV 网店：2024 年份",
+     "https://kwv.co.za/product/cafe-culture-pinotage-2024/"
+    ],
+    [
+     "KWV 网店：红葡萄酒",
+     "https://kwv.co.za/product-category/wine/wine-red-wine/page/2/"
+    ],
+    [
+     "维基百科（英文）：皮诺塔吉",
+     "https://en.wikipedia.org/wiki/Pinotage"
+    ],
+    [
+     "南非酒刊 Winemag：尼豪斯的事",
+     "https://winemag.co.za/wine/opinion/sa-wine-history-the-forbidden-fruit-that-was-roodeberg/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2024 年份 750 毫升单瓶 79 兰特；摩卡、黑巧克力、咖啡、甜香料、雪茄盒，口感软、多汁",
+    "https://kwv.co.za/product/cafe-culture-pinotage-2024/"
+   ],
+   [
+    "大教堂系列皮诺塔吉 2023 年份 159 兰特",
+    "https://kwv.co.za/product-category/wine/wine-red-wine/page/2/"
+   ],
+   [
+    "京东在卖“KWV凯樽汇南非进口咖啡皮诺塔吉红葡萄酒750ml单瓶”，没显示价",
+    "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=KWV"
+   ],
+   [
+    "佩罗德教授 1924 或 1925 年配出（同一页两个年份），种子被忘，Niehaus 救回；1935 年嫁接，之后选出并定名（没写哪年定名）；一般是烟熏、黑莓、泥土味；1976 年英国葡萄酒大师说像生锈的钉子；1961 年酒标首次写 Pinotage（Lanzerac）；咖啡味是较新的风潮",
+    "https://en.wikipedia.org/wiki/Pinotage"
+   ],
+   [
+    "尼豪斯 1937 年进 KWV，做出 Roodeberg",
+    "https://winemag.co.za/wine/opinion/sa-wine-history-the-forbidden-fruit-that-was-roodeberg/"
+   ],
+   [
+    "酒精度是估的",
+    "估的"
+   ]
+  ],
+  "seq": null
+ },
+ {
+  "id": "w-rupert-rothschild-classique",
+  "zh": "罗伯乐富齐 经典 红混酿",
+  "short": "罗伯乐富齐",
+  "aka": [
+   "南非小拉菲"
+  ],
+  "name": "Rupert & Rothschild Classique",
+  "maker": "Rupert & Rothschild Vignerons",
+  "mz": "罗伯乐富齐酒庄",
+  "reg": "za-coastal",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "梅洛",
+   "赤霞珠",
+   "品丽珠",
+   "小维多",
+   "马尔贝克"
+  ],
+  "pct": [
+   39,
+   38,
+   12,
+   10,
+   1
+  ],
+  "pctv": "2023 年份",
+  "abv": "13.5",
+  "lev": [
+   3.5,
+   3,
+   3,
+   3
+  ],
+  "kw": [
+   "李子",
+   "覆盆子",
+   "红樱桃",
+   "雪松",
+   "红胡椒"
+  ],
+  "depth": 3.5,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2015,
+  "y1": 2023,
+  "type": "za",
+  "now": {
+   "p": 24.98,
+   "c": "EUR",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "Vinello（德国网店）",
+   "u": "https://www.vinello.eu/classique-rupert-rothschild"
+  },
+  "text": {
+   "one": "罗斯柴尔德家的一支跟南非鲁伯特家合开的，照波尔多的方子混，口感滑。",
+   "what": [
+    "酒庄在弗兰谷、西蒙山脚下，国内叫罗伯乐富齐。经典是它家的一款红，上头还有一款叫埃德蒙男爵。",
+    "2023 年份用了五种葡萄，梅洛 39%、赤霞珠 38%，差不多对半，再添品丽珠、小维多和一点马尔贝克。桶里至少放 12 个月，新桶只占两成，木头味不抢。"
+   ],
+   "money": [
+    "德国网店 2022 年份 24.98 欧，含税。同一家店里，上头那款埃德蒙男爵 52.98 欧，一瓶顶它两瓶还多。2017 年份在南非当地约 185 兰特，那是 2020 年初的价。",
+    "国内爱叫它“南非小拉菲”。它跟拉菲古堡没有共用一颗葡萄，谁按拉菲的行市跟你要价，掉头就走。"
+   ],
+   "now": [
+    "2022 年份正是时候，到 2029 年都顺，再晚别过 2032 年。涩本来就不重，开了瓶不用等多久。再往后放，鲜果子味会退，雪松和香料走到前头。"
+   ],
+   "get": "京东有，多半挂着“南非小拉菲”的名头。新老年份混着卖，看准瓶上的数字。",
+   "nose": "李子、覆盆子、红樱桃，边上有雪松，凑近了还有点红胡椒。",
+   "mouth": "红果子味从头带到尾，涩得不重，木头味和香料味都融在果子里，不单独冒出来。",
+   "end": "滑溜溜地就下去了，嘴里只剩一点涩。",
+   "cmp": "木桐嘉棣也是照波尔多的方子混的。这瓶厚半档，李子更熟，多出雪松和红胡椒味，涩和酒劲只多一点点。",
+   "land": [
+    "2023 年份的葡萄，88% 来自斯泰伦博斯，剩下的从达令、威灵顿和帕尔那边的西蒙山来。几块地跨了好几个小产区，所以酒标上写的是大名字“沿海区”。"
+   ],
+   "food": [
+    [
+     "煎牛里脊",
+     "酒庄就这么配的。肉嫩，用不着很涩的酒。"
+    ],
+    [
+     "红烧茄子",
+     "茄子吸了酱油和糖，跟熟李子味很搭。"
+    ],
+    [
+     "香菇滑鸡",
+     "鸡肉嫩，香菇鲜，碰上它的雪松味不打架。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-kanonkop-paul-sauer",
+     "也是南非的波尔多式混酿，更有劲，能放"
+    ],
+    [
+     "w-meerlust-rubicon",
+     "斯泰伦博斯的老牌混酿，厚一些"
+    ],
+    [
+     "w-mouton-cadet",
+     "波尔多那边的平价款，到处有"
+    ],
+    [
+     "w-legende-bordeaux",
+     "真要拉菲集团的，平价有这瓶"
+    ]
+   ],
+   "label": [
+    [
+     "Classique",
+     "法语，经典。它家的一款酒名"
+    ],
+    [
+     "Vignerons",
+     "法语，自己种葡萄自己酿酒的人"
+    ],
+    [
+     "Baron Edmond",
+     "埃德蒙男爵，同一家的另一款，别拿混"
+    ],
+    [
+     "Coastal Region",
+     "沿海区，开普敦外头那一圈产区"
+    ]
+   ],
+   "story": [
+    "1997 年 5 月，法国的埃德蒙·德·罗斯柴尔德男爵跟南非的安东·鲁伯特博士签字合伙。一边家里在法国酿了多年酒，一边在弗兰谷有庄园。",
+    "后来接班的是两家的儿子，本杰明男爵和安东尼·鲁伯特。2001 年安东尼去世，家里的约翰和汉内莉接了他的位子。这家一共做三款酒，两款红混酿，一款霞多丽，又添了品酒室和餐厅。"
+   ],
+   "myth": [
+    [
+     "它是拉菲在南非开的酒庄。",
+     "1868 年买下拉菲的确实是罗斯柴尔德家族，可这家是埃德蒙男爵跟鲁伯特家合开的，跟拉菲古堡是两回事。"
+    ]
+   ],
+   "src": [
+    [
+     "酒庄网店：2023 年份",
+     "https://shop.rupert-rothschildvignerons.com/product/classique-2023/"
+    ],
+    [
+     "酒庄官网：来历",
+     "https://www.rupert-rothschildvignerons.com/story"
+    ],
+    [
+     "酒庄官网：首页",
+     "https://www.rupert-rothschildvignerons.com/"
+    ],
+    [
+     "酒庄官网：酒款",
+     "https://www.rupert-rothschildvignerons.com/wines"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2023 年份梅洛 39%、赤霞珠 38%、品丽珠 12%、小维多 10%、马尔贝克 1%；酒精度 13.5；法国桶至少 12 个月，新桶 20%；李子、覆盆子、红樱桃、雪松、红胡椒；配菲力和茄子",
+    "https://shop.rupert-rothschildvignerons.com/product/classique-2023/"
+   ],
+   [
+    "产地标沿海区；88% 来自斯泰伦博斯，12% 来自达令、西蒙斯贝格-帕尔、威灵顿",
+    "https://shop.rupert-rothschildvignerons.com/product/classique-2023/"
+   ],
+   [
+    "1997 年由安东·鲁伯特博士和埃德蒙·德·罗斯柴尔德男爵创立",
+    "https://www.rupert-rothschildvignerons.com/"
+   ],
+   [
+    "1997 年 5 月签约；罗斯柴尔德家族 1868 年买下拉菲；后来由本杰明男爵和安东尼·鲁伯特接手，安东尼 2001 年去世后由 Johann 和 Hanneli Rupert 接任；三款酒",
+    "https://www.rupert-rothschildvignerons.com/story"
+   ],
+   [
+    "酒款里有经典红混和 Baron Edmond 波尔多式混酿",
+    "https://www.rupert-rothschildvignerons.com/wines"
+   ],
+   [
+    "2017 年份约 185 兰特（2020 年 1 月的文章）",
+    "https://winemag.co.za/?s=rupert+rothschild+classique"
+   ],
+   [
+    "京东有卖，叫“南非小拉菲”，是队里别人看到的；我打开时这一页已经没有这款，也不显示价",
+    "https://www.jd.com/tupian/12259440cf5276d4e5467.html?sort_type=sort_good_desc&extAttrValue=expand_name,@210993::19133&electedExtAttrSet=19133,"
+   ],
+   [
+    "瑞士店搜索页只写打折后 21.90 瑞郎起，年份、瓶子大小都没写，单品页打不开，所以没当现价",
+    "https://www.kapweine.ch/search?q=rupert+rothschild+classique"
+   ],
+   [
+    "Vinello 2022 年份 24.98 欧，含税不含运费，0.75 升，酒精度 13.5；库存没写明",
+    "https://www.vinello.eu/classique-rupert-rothschild"
+   ],
+   [
+    "同一家店：Baron Edmond 52.98 欧，Baroness Nadine 31.30 欧",
+    "https://www.vinello.eu/rupert-rothschild-vignerons"
+   ],
+   [
+    "默认年份照 Vinello 在卖的 2022 写；葡萄比例是酒庄给的 2023 年份的，所以正文里都带着年份说",
+    "https://www.vinello.eu/classique-rupert-rothschild"
+   ]
+  ],
+  "seq": null
+ },
+ {
+  "id": "w-kanonkop-paul-sauer",
+  "zh": "炮鸣之地 保罗绍尔",
+  "short": "保罗绍尔",
+  "aka": [
+   "卡侬科普",
+   "炮鸣之地 保罗·绍尔"
+  ],
+  "name": "Kanonkop Paul Sauer",
+  "maker": "Kanonkop",
+  "mz": "炮鸣之地酒庄",
+  "reg": "za-st-simonsberg",
+  "cls": "",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "赤霞珠",
+   "品丽珠",
+   "梅洛"
+  ],
+  "abv": "13–13.5",
+  "lev": [
+   4,
+   4,
+   3.5,
+   3
+  ],
+  "kw": [
+   "黑加仑",
+   "紫罗兰",
+   "黑樱桃",
+   "铅笔芯",
+   "雪松"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2009,
+  "y1": 2023,
+  "type": "za-top",
+  "win": [
+   4,
+   25
+  ],
+  "winb": "英国葡萄酒协会",
+  "now": {
+   "p": 50,
+   "c": "GBP",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "英国葡萄酒协会",
+   "u": "https://www.thewinesociety.com/product/kanonkop-paul-sauer-simonsberg-stellenbosch-2022-en.aspx"
+  },
+  "ps": [
+   {
+    "p": 1050,
+    "c": "ZAR",
+    "v": 2023,
+    "d": "2026-12-25",
+    "s": "酒庄官网网店（南非）",
+    "u": "https://www.kanonkop.co.za/shop/paul-sauer"
+   },
+   {
+    "p": 1160,
+    "c": "ZAR",
+    "v": 2019,
+    "d": "2026-12-25",
+    "s": "酒庄官网网店（南非）",
+    "u": "https://www.kanonkop.co.za/shop.html"
+   },
+   {
+    "p": 1750,
+    "c": "ZAR",
+    "v": 2009,
+    "d": "2026-12-25",
+    "s": "酒庄官网网店（南非）",
+    "u": "https://www.kanonkop.co.za/shop.html"
+   }
+  ],
+  "geo": [
+   -33.855,
+   18.86
+  ],
+  "text": {
+   "one": "斯泰伦博斯的波尔多式混酿，拿酒庄创始人的名字命名，放得住二十来年。",
+   "what": [
+    "炮鸣之地在西蒙山脚下，136 公顷葡萄。这款是赤霞珠配品丽珠和梅洛，2022 年份的品丽珠放得比往年多。",
+    "酒在法国橡木小桶里待 24 个月，2023 年份用的全是新桶。同一家还有卡德特，那是入门的一档；黑标是 1953 年种的皮诺塔吉老藤。"
+   ],
+   "money": [
+    "英国葡萄酒协会卖 2022 年份，50 镑一瓶。酒庄自己的网店，2023 年份 1050 兰特。",
+    "老年份加价不算狠：2019 年份 1160 兰特，2009 年份 1750 兰特。想喝已经放软了的，直接买老的，省得自己等。"
+   ],
+   "now": [
+    "英国葡萄酒协会说，2022 年份从现在到 2047 年都能喝。照这个算，2031 到 2041 年更出味。现在就开的话，早一个小时倒出来醒着，黑果子味才肯露面。放老了涩味会化开，雪松、烟草味跟上来。"
+   ],
+   "get": "国内不好找。英国葡萄酒协会有，酒庄网店单瓶也卖，只是劝你凑 6 瓶，路上不容易碎。",
+   "nose": "紫罗兰、黑加仑、黑樱桃，夹点牛奶巧克力。2023 年份还闻得到铅笔屑和雪松。",
+   "mouth": "果子味新鲜，不甜，中间有股草叶的清凉味。涩味不粗，可从头到尾都在。",
+   "end": "收得利落，舌头两边有点咸鲜，隔一会儿还在。",
+   "cmp": "靓茨伯同样是赤霞珠带头，更厚更涩，酒劲也大。保罗绍尔轻一点，酸一样足，花香多，烟草味少。",
+   "land": [
+    "葡萄园在朝北的坡上，海拔 180 到 365 米。南半球朝北才是向阳。底下是风化透了的花岗岩，存得住水，一整个夏天不用浇。",
+    "每天下午，海风从福尔斯湾顺着山谷吹上来，给晒热的葡萄降温，酸就留住了。"
+   ],
+   "food": [
+    [
+     "迷迭香烤羊腿",
+     "它自己就有草叶味，跟迷迭香对得上。"
+    ],
+    [
+     "黑椒牛柳",
+     "胡椒冲，牛肉嫩，黑加仑味压得住阵。"
+    ],
+    [
+     "冬菇焖鸭",
+     "鸭油润一润涩味，冬菇接上那点咸鲜。"
+    ],
+    [
+     "清蒸鲈鱼（别配）",
+     "鲈鱼又嫩又鲜，这么涩的酒一碰，就带出腥气。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-kanonkop-kadette",
+     "自家入门混酿，买来就能喝"
+    ],
+    [
+     "w-meerlust-rubicon",
+     "同在斯泰伦博斯，也是老牌混酿"
+    ],
+    [
+     "w-rupert-rothschild-classique",
+     "同一条路子，轻半档，更滑"
+    ],
+    [
+     "w-lynch-bages",
+     "波尔多正主，更厚更涩"
+    ]
+   ],
+   "label": [
+    [
+     "Kanonkop",
+     "kanon 是炮，kop 是山头，合起来就是酒庄名"
+    ],
+    [
+     "Paul Sauer",
+     "保罗·绍尔，酒庄创始人"
+    ],
+    [
+     "Simonsberg-Stellenbosch",
+     "西蒙山那一片，斯泰伦博斯里头的小产区"
+    ]
+   ],
+   "story": [
+    "17、18 世纪，山上这个小山头是放炮的。贸易船一进桌湾，炮就响，周围农户听见了赶紧装车，往开普敦送货。",
+    "保罗·绍尔 1929 年得了母亲留给他的约 85 公顷地，同一年选上国会议员，当到 1970 年。酒庄 1973 年份起才自己装瓶。他 1976 年去世，这款酒的头一个年份是 1981 年，1983 年上市。"
+   ],
+   "src": [
+    [
+     "英国葡萄酒协会：2022 年份",
+     "https://www.thewinesociety.com/product/kanonkop-paul-sauer-simonsberg-stellenbosch-2022-en.aspx"
+    ],
+    [
+     "酒庄网店：保罗绍尔 2023",
+     "https://www.kanonkop.co.za/shop/paul-sauer"
+    ],
+    [
+     "酒庄官网：历史",
+     "https://www.kanonkop.co.za/our-story.html"
+    ],
+    [
+     "酒庄官网：葡萄园",
+     "https://www.kanonkop.co.za/vineyards.html"
+    ],
+    [
+     "酒庄网店：各年份",
+     "https://www.kanonkop.co.za/shop.html"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2022 年份单瓶 50 镑，6 瓶 300 镑；酒精度 13.5；品丽珠占比高；紫罗兰、黑加仑、黑樱桃、牛奶巧克力，收尾咸鲜；现在到 2047 年喝。win 的头一个数 4 是按“现在”（2026 年）折的",
+    "https://www.thewinesociety.com/product/kanonkop-paul-sauer-simonsberg-stellenbosch-2022-en.aspx"
+   ],
+   [
+    "2023 年份 1050 兰特，酒精度 13，100% 新的 225 升法国桶 24 个月；铅笔屑、雪松、花香",
+    "https://www.kanonkop.co.za/shop/paul-sauer"
+   ],
+   [
+    "750 毫升：2019 年份 1160 兰特，2009 年份 1750 兰特；建议按 6 瓶的倍数订",
+    "https://www.kanonkop.co.za/shop.html"
+   ],
+   [
+    "总共 186 公顷，136 公顷葡萄；朝北，海拔 180 到 365 米；风化花岗岩，不用浇水；福尔斯湾的海风；黑标用 1953 年的老藤",
+    "https://www.kanonkop.co.za/vineyards.html"
+   ],
+   [
+    "1929 年母亲留下约 85 公顷；国会议员到 1970 年；1973 年头一个自己装瓶的年份；1976 年去世；1983 年推出这款",
+    "https://www.kanonkop.co.za/our-story.html"
+   ],
+   [
+    "头一个年份 1981；17、18 世纪放炮报信",
+    "https://www.kanonkop.co.za/index.html"
+   ],
+   [
+    "赤霞珠、品丽珠、梅洛；24 个月 225 升法国桶",
+    "https://www.kanonkop.co.za/wines/paul-sauer/"
+   ],
+   [
+    "坐标：地图上的 Kanonkop 农场",
+    "https://nominatim.openstreetmap.org/search?q=Kanonkop+Stellenbosch&format=json&limit=3"
+   ]
+  ],
+  "seq": null
+ }
+]

@@ -1,0 +1,6 @@
+{
+"开了 {0} 天，最好在 {1} 以前用完。¦第二个空格子是日子，像三月三号": "Ouverte depuis {0}~{0|jour|jours}, à utiliser de préférence avant le {1}.",
+"今天开的，最好在 {0} 以前用完。¦空格子是日子，像三月三号": "Ouverte aujourd’hui, à utiliser de préférence avant le {0}.",
+"开了 {0} 天，最好在 {1} 以前喝完。¦第二个空格子是日子，像三月三号": "Ouverte depuis {0}~{0|jour|jours}, à finir de préférence avant le {1}.",
+"今天开的，最好在 {0} 以前喝完。¦空格子是日子，像三月三号": "Ouverte aujourd’hui, à finir de préférence avant le {0}."
+}

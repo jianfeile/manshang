@@ -1,0 +1,68 @@
+B errazuriz-max-cabernet | Errázuriz Max Reserva Cabernet Sauvignon <Viña Errázuriz>
+B sena | Seña <Viña Seña>
+B clos-apalta | Clos Apalta
+O lapostolle-cuvee-alexandre-cabernet | Lapostolle Cuvée Alexandre Cabernet Sauvignon
+B montes-alpha-m | Montes Alpha M
+B montes-folly | Montes Folly
+N neyen | Neyen Espíritu de Apalta
+O caballo-loco-apalta | Valdivieso Caballo Loco Grand Cru Apalta <Viña Valdivieso>
+B altair-sideral | Sideral <Viña San Pedro>
+N herencia-carmenere | Santa Carolina Herencia Carmenère <Viña Santa Carolina>
+B vik | VIK <Viña VIK>
+O casas-del-bosque-botanic-pinot | Casas del Bosque Botanic Series Pinot Noir
+O yellow-tail-chile-merlot | [yellow tail] Merlot（Chile） <Casella Family Brands>
+B casillero-cabernet | Casillero del Diablo Cabernet Sauvignon <Concha y Toro>
+B casillero-carmenere | Casillero del Diablo Carmenère <Concha y Toro>
+O casillero-merlot | Casillero del Diablo Merlot <Concha y Toro>
+O casillero-shiraz | Casillero del Diablo Shiraz <Concha y Toro>
+B frontera-cabernet | Frontera Cabernet Sauvignon <Concha y Toro>
+O concha-y-toro-reserva-cabernet | Concha y Toro Reserva Cabernet Sauvignon
+O concha-y-toro-diancang-cabernet | Concha y Toro Gran Reserva Cabernet Sauvignon
+B cono-sur-bicicleta-pinot-noir | Cono Sur Bicicleta Pinot Noir
+O montgras-de-vine-cabernet | MontGras Reserva De Vine Cabernet Sauvignon
+B santa-rita-120-cabernet | Santa Rita 120 Cabernet Sauvignon
+O santa-rita-tres-medallas-cabernet | Santa Rita Tres Medallas Cabernet Sauvignon
+O vina-maipo-classic-cabernet | Viña Maipo Classic Series Cabernet Sauvignon
+B gato-negro-cabernet | Gato Negro Cabernet Sauvignon <Viña San Pedro>
+N santa-carolina-winemakers-cabernet | Santa Carolina Winemaker's Selection Cabernet Sauvignon <Viña Santa Carolina>
+O santa-helena-cabernet | Santa Helena Cabernet Sauvignon <Viña Santa Helena>
+O undurraga-aliwen-cabernet | Undurraga Aliwen Reserva Cabernet Sauvignon <Viña Undurraga>
+N ventisquero-explorador-cabernet | Ventisquero Explorador Reserva Cabernet Sauvignon <Viña Ventisquero>
+B emiliana-coyam | Emiliana Coyam
+O los-vascos-cabernet | Los Vascos Cabernet Sauvignon
+B los-vascos-le-dix | Los Vascos Le Dix
+O lfe-gran-reserva-merlot | Luis Felipe Edwards Gran Reserva Merlot
+B montes-alpha-cabernet | Montes Alpha Cabernet Sauvignon
+B montes-purple-angel | Montes Purple Angel
+O montes-classic-cabernet | Montes Classic Series Cabernet Sauvignon
+O montes-classic-merlot | Montes Classic Series Merlot
+O montes-red-angel-merlot | Montes Red Angel Reserva Merlot
+O montes-red-angel-cabernet | Montes Red Angel Reserva Cabernet Sauvignon
+O montes-family-reserve | Montes Family Reserve Cabernet Sauvignon Carmenère
+O koyle | Koyle Royale Carménère <Viña Koyle>
+O maquis-lien | Maquis Lien <Viña Maquis>
+O viu-manent-gran-reserva-malbec | Viu Manent Gran Reserva Malbec
+N viu-manent | Viu Manent El Incidente Gran Carménère
+N manso-de-velasco | Miguel Torres Manso de Velasco Cabernet Sauvignon <Miguel Torres Chile>
+O aresti-trisquel-cabernet | Aresti Trisquel Gran Reserva Cabernet Sauvignon <Viña Aresti>
+B falernia-carmenere-gran-reserva | Viña Falernia Carmenère Gran Reserva
+O viejas-tinajas-cinsault | De Martino Viejas Tinajas Tinto Cinsault
+B leyda-reserva-pinot-noir | Leyda Reserva Pinot Noir <Viña Leyda>
+O tabali-talinay-pai | Tabalí Talinay Pai Pinot Noir
+B carmen-gran-reserva-cabernet | Carmen Gran Reserva Cabernet Sauvignon
+O domus-aurea | Domus Aurea <Clos Quebrada de Macul>
+B marques-casa-concha-cabernet | Marqués de Casa Concha Cabernet Sauvignon <Concha y Toro>
+B terrunyo-cabernet | Terrunyo Cabernet Sauvignon <Concha y Toro>
+N cousino-macul-antiguas | Cousiño-Macul Antiguas Reservas Cabernet Sauvignon
+O de-martino-legado-carmenere | De Martino Legado Carmenère
+O santa-rita-casa-real | Santa Rita Casa Real Cabernet Sauvignon
+O perez-cruz | Pérez Cruz Gran Reserva Cabernet Sauvignon <Viña Pérez Cruz>
+O tarapaca-gran-reserva-cabernet | Tarapacá Gran Reserva Cabernet Sauvignon <Viña Tarapacá>
+B almaviva | Almaviva
+O almaviva-epu | Epu <Almaviva>
+O don-melchor | Don Melchor Cabernet Sauvignon <Viña Don Melchor>
+B vinedo-chadwick | Viñedo Chadwick
+B san-pedro-1865-carmenere | San Pedro 1865 Single Vineyard Carmenère
+N terrunyo-carmenere | Terrunyo Carmenere <Concha y Toro>
+N castillo-de-molina-cabernet | Castillo de Molina Gran Reserva Cabernet Sauvignon <Viña San Pedro>
+N matetic-eq | Matetic EQ Cool Climate Syrah <Matetic Vineyards>

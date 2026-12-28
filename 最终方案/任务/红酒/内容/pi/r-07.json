@@ -1,0 +1,487 @@
+[
+{
+"id": "cn",
+"zh": "中国",
+"name": "China",
+"up": "",
+"rank": "国家",
+"big": 1,
+"kids": "贺兰山东麓、新疆、河西走廊、山西、陕西、乌海、河北、北京、天津、山东、东北、云南、四川、西藏",
+"reds": [
+"赤霞珠",
+"梅洛",
+"蛇龙珠",
+"马瑟兰"
+],
+"one": "西北的红酒颜色深、果子熟、骨架足；山东、河北靠海的轻一些、清秀些。",
+"known": "2011 年宁夏的加贝兰在英国拿了国际大奖。",
+"src": [
+"https://www.decanterchina.com/zh/%E8%91%A1%E8%90%84%E9%85%92%E4%BA%A7%E5%8C%BA/%E4%B8%AD%E5%9B%BD/",
+"https://www.decanterchina.com/en/columns/demeis-view-wine-communication-from-a-chinese-winemaker/chinese-wine-regions-part-1",
+"https://en.wikipedia.org/wiki/Ningxia_wine",
+"https://en.wikipedia.org/wiki/Wine_in_China"
+]
+},
+{
+"id": "cn-helan",
+"zh": "贺兰山东麓",
+"name": "Helan Mountain East, Ningxia",
+"up": "中国",
+"rank": "地理标志",
+"big": 1,
+"kids": "石嘴山、贺兰金山、银川西夏区、永宁、青铜峡、红寺堡",
+"reds": [
+"赤霞珠",
+"梅洛",
+"蛇龙珠",
+"马瑟兰"
+],
+"one": "白天热、夜里冷，红酒颜色深、果子熟，又留着新鲜的酸，有骨架不粗。",
+"known": "眼下评价最高的中国红酒，多半出在这条山脚下。",
+"src": [
+"https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%9C%B0%E7%90%86%E6%A0%87%E5%BF%97%E4%BA%A7%E5%93%81%E4%BF%9D%E6%8A%A4%E5%88%97%E8%A1%A8",
+"https://zh.wikipedia.org/wiki/%E4%B8%AD%E6%AC%A7%E5%9C%B0%E7%90%86%E6%A0%87%E5%BF%97%E5%8D%8F%E5%AE%9A",
+"https://www.decanterchina.com/zh/%E8%A1%8C%E4%B8%9A%E6%96%B0%E9%97%BB/Decanter%E7%89%B9%E5%86%99/%E5%AE%81%E5%A4%8F%E4%BA%A7%E5%8C%BA2024-%E7%BE%A4%E6%98%9F%E7%9A%84%E6%95%85%E4%B9%A1-%E4%BA%A7%E5%8C%BA%E6%A1%A3%E6%A1%88-decanter%E6%9D%82%E5%BF%978%E6%9C%88%E5%88%8A",
+"https://thechinavine.pages.dev/ch05_ningxia/01_terroir/",
+"https://www.decanterchina.com/zh/%E8%91%A1%E8%90%84%E9%85%92%E4%BA%A7%E5%8C%BA/%E4%B8%AD%E5%9B%BD/",
+"https://winefolly.com/deep-dive/a-primer-to-chinese-wine-regional-guide-with-maps/"
+]
+},
+{
+"id": "cn-helan-yinchuan",
+"zh": "银川西夏区",
+"name": "Yinchuan (Xixia)",
+"up": "贺兰山东麓 < 中国",
+"rank": "子产区",
+"big": 0,
+"kids": "",
+"reds": [
+"赤霞珠",
+"梅洛",
+"黑皮诺"
+],
+"one": "酒庄最密的一段，波尔多式混酿做得细致匀称，不冲不涩。",
+"known": "加贝兰、志辉源石、留世都在这里。",
+"src": [
+"https://www.decanterchina.com/zh/%E8%A1%8C%E4%B8%9A%E6%96%B0%E9%97%BB/Decanter%E7%89%B9%E5%86%99/%E5%AE%81%E5%A4%8F%E4%BA%A7%E5%8C%BA2024-%E7%BE%A4%E6%98%9F%E7%9A%84%E6%95%85%E4%B9%A1-%E4%BA%A7%E5%8C%BA%E6%A1%A3%E6%A1%88-decanter%E6%9D%82%E5%BF%978%E6%9C%88%E5%88%8A",
+"https://www.decanterchina.com/zh/%E8%91%A1%E8%90%84%E9%85%92%E4%BA%A7%E5%8C%BA/%E4%B8%AD%E5%9B%BD/",
+"https://www.decanterchina.com/en/columns/demeis-view-wine-communication-from-a-chinese-winemaker/exclusive-2016-chinese-wine-region-harvest-report-part-i",
+"https://thechinavine.pages.dev/ch05_ningxia/01_terroir/"
+]
+},
+{
+"id": "cn-helan-qingtongxia",
+"zh": "青铜峡",
+"name": "Qingtongxia",
+"up": "贺兰山东麓 < 中国",
+"rank": "子产区",
+"big": 0,
+"kids": "",
+"reds": [
+"赤霞珠",
+"蛇龙珠",
+"梅洛",
+"马瑟兰"
+],
+"one": "砾石多、风大，果味比北边更浓更集中，老藤蛇龙珠是特色。",
+"known": "西鸽酒庄在这里，守着一大片 1997 年种的老藤。",
+"src": [
+"https://www.decanterchina.com/zh/%E8%A1%8C%E4%B8%9A%E6%96%B0%E9%97%BB/Decanter%E7%89%B9%E5%86%99/%E5%AE%81%E5%A4%8F%E4%BA%A7%E5%8C%BA2024-%E7%BE%A4%E6%98%9F%E7%9A%84%E6%95%85%E4%B9%A1-%E4%BA%A7%E5%8C%BA%E6%A1%A3%E6%A1%88-decanter%E6%9D%82%E5%BF%978%E6%9C%88%E5%88%8A",
+"https://thechinavine.pages.dev/ch05_ningxia/01_terroir/",
+"https://www.decanterchina.com/en/columns/demeis-view-wine-communication-from-a-chinese-winemaker/chinese-wine-regions-2017-vintage-report-shandong-hebei-beijing-and-ningxia",
+"https://www.decanterchina.com/en/columns/demeis-view-wine-communication-from-a-chinese-winemaker/exclusive-2016-chinese-wine-region-harvest-report-part-i",
+"https://www.nxputao.org.cn/zxzx/202611/t20261127_5111160.html"
+]
+},
+{
+"id": "cn-xinjiang",
+"zh": "新疆",
+"name": "Xinjiang",
+"up": "中国",
+"rank": "自治区",
+"big": 1,
+"kids": "天山北麓、焉耆盆地、和硕、吐哈盆地、伊犁河谷",
+"reds": [
+"赤霞珠",
+"马瑟兰",
+"西拉",
+"梅洛"
+],
+"one": "太阳足、雨极少，葡萄熟得透，红酒颜色浓黑、果味满、酒身厚。",
+"known": "两千多年前就种葡萄，如今赤霞珠占了六成。",
+"src": [
+"https://thechinavine.pages.dev/ch06_xinjiang/01_terroir/",
+"https://www.decanterchina.com/zh/%E8%91%A1%E8%90%84%E9%85%92%E4%BA%A7%E5%8C%BA/%E4%B8%AD%E5%9B%BD/",
+"https://www.decanterchina.com/en/columns/demeis-view-wine-communication-from-a-chinese-winemaker/exclusive-2016-chinese-wine-region-harvest-report-part-i",
+"https://www.decanterchina.com/en/columns/demeis-view-wine-communication-from-a-chinese-winemaker/chinese-wine-regions-2017-vintage-report-xinjiang-yunnan-shanxi-gansu-and-northeast-china",
+"https://thechinavine.pages.dev/regions/"
+]
+},
+{
+"id": "cn-yanqi",
+"zh": "焉耆盆地",
+"name": "Yanqi Basin",
+"up": "新疆 < 中国",
+"rank": "产区",
+"big": 0,
+"kids": "",
+"reds": [
+"赤霞珠",
+"马瑟兰",
+"西拉",
+"梅洛"
+],
+"one": "一年日照三千多小时，红酒又浓又黑、果味密实；马瑟兰做得匀称。",
+"known": "天塞、中菲、国菲这些酒庄都在湖边戈壁上。",
+"src": [
+"https://thechinavine.pages.dev/ch06_xinjiang/01_terroir/",
+"https://www.decanterchina.com/zh/%E8%91%A1%E8%90%84%E9%85%92%E4%BA%A7%E5%8C%BA/%E4%B8%AD%E5%9B%BD/",
+"https://www.decanterchina.com/en/columns/demeis-view-wine-communication-from-a-chinese-winemaker/chinese-wine-regions-2017-vintage-report-xinjiang-yunnan-shanxi-gansu-and-northeast-china"
+]
+},
+{
+"id": "cn-tianshan",
+"zh": "天山北麓",
+"name": "Northern Foothills of Tianshan",
+"up": "新疆 < 中国",
+"rank": "产区",
+"big": 0,
+"kids": "",
+"reds": [
+"赤霞珠",
+"梅洛",
+"西拉"
+],
+"one": "新疆种得最多的一片，赤霞珠果熟色深、口感直接，西拉也做得不错。",
+"known": "尼雅、张裕巴保男爵都在这里。",
+"src": [
+"https://thechinavine.pages.dev/ch06_xinjiang/01_terroir/",
+"https://www.decanterchina.com/zh/%E8%91%A1%E8%90%84%E9%85%92%E4%BA%A7%E5%8C%BA/%E4%B8%AD%E5%9B%BD/",
+"https://www.decanterchina.com/en/columns/demeis-view-wine-communication-from-a-chinese-winemaker/exclusive-2016-chinese-wine-region-harvest-report-part-i",
+"https://www.decanterchina.com/en/columns/demeis-view-wine-communication-from-a-chinese-winemaker/chinese-wine-regions-2017-vintage-report-xinjiang-yunnan-shanxi-gansu-and-northeast-china",
+"https://en.wikipedia.org/wiki/Cabernet_Sauvignon",
+"https://en.wikipedia.org/wiki/Syrah"
+]
+},
+{
+"id": "cn-shandong",
+"zh": "山东",
+"name": "Shandong",
+"up": "中国",
+"rank": "省",
+"big": 0,
+"kids": "烟台、青岛",
+"reds": [
+"赤霞珠",
+"蛇龙珠",
+"品丽珠",
+"马瑟兰"
+],
+"one": "海边雨水多，红酒偏轻、清秀，不走浓重路子，每年味道差别大。",
+"known": "1892 年张裕在烟台建厂，中国近代葡萄酒从这里开头。",
+"src": [
+"https://thechinavine.pages.dev/ch07_shandong/01_terroir/",
+"https://winefolly.com/deep-dive/a-primer-to-chinese-wine-regional-guide-with-maps/",
+"https://www.decanterchina.com/zh/%E8%91%A1%E8%90%84%E9%85%92%E4%BA%A7%E5%8C%BA/%E4%B8%AD%E5%9B%BD/",
+"https://en.wikipedia.org/wiki/Changyu"
+]
+},
+{
+"id": "cn-yantai",
+"zh": "烟台",
+"name": "Yantai",
+"up": "山东 < 中国",
+"rank": "地理标志",
+"big": 0,
+"kids": "蓬莱",
+"reds": [
+"赤霞珠",
+"蛇龙珠",
+"品丽珠",
+"马瑟兰"
+],
+"one": "海风地，红酒中等偏轻，蛇龙珠带青椒味，赤霞珠不重、好入口。",
+"known": "张裕的老家，2002 年就有了国家地理标志。",
+"src": [
+"https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%9C%B0%E7%90%86%E6%A0%87%E5%BF%97%E4%BA%A7%E5%93%81%E4%BF%9D%E6%8A%A4%E5%88%97%E8%A1%A8",
+"https://zh.wikipedia.org/wiki/%E4%B8%AD%E6%AC%A7%E5%9C%B0%E7%90%86%E6%A0%87%E5%BF%97%E5%8D%8F%E5%AE%9A",
+"https://www.decanterchina.com/en/columns/demeis-view-wine-communication-from-a-chinese-winemaker/exclusive-2016-chinese-wine-region-harvest-report-part-i",
+"https://winefolly.com/deep-dive/a-primer-to-chinese-wine-regional-guide-with-maps/",
+"https://en.wikipedia.org/wiki/Changyu",
+"https://thechinavine.pages.dev/ch07_shandong/01_terroir/"
+]
+},
+{
+"id": "cn-hebei",
+"zh": "河北",
+"name": "Hebei",
+"up": "中国",
+"rank": "省",
+"big": 0,
+"kids": "怀来、昌黎",
+"reds": [
+"赤霞珠",
+"马瑟兰",
+"梅洛",
+"品丽珠"
+],
+"one": "怀来干爽、日照多，红酒果味清楚、骨架足；昌黎靠海，柔和一些。",
+"known": "长城葡萄酒的大本营。",
+"src": [
+"https://thechinavine.pages.dev/ch08_hebei/01_terroir/",
+"https://www.decanterchina.com/zh/%E8%91%A1%E8%90%84%E9%85%92%E4%BA%A7%E5%8C%BA/%E4%B8%AD%E5%9B%BD/",
+"https://www.decanterchina.com/en/columns/demeis-view-wine-communication-from-a-chinese-winemaker/chinese-wine-regions-part-1",
+"https://en.wikipedia.org/wiki/Cabernet_Sauvignon",
+"https://en.wikipedia.org/wiki/Marselan"
+]
+},
+{
+"id": "cn-huailai",
+"zh": "怀来",
+"name": "Huailai (Shacheng)",
+"up": "河北 < 中国",
+"rank": "地理标志",
+"big": 0,
+"kids": "",
+"reds": [
+"赤霞珠",
+"马瑟兰",
+"梅洛",
+"西拉"
+],
+"one": "又晒又干的盆地，赤霞珠、梅洛果味足、骨架正；马瑟兰颜色深、香。",
+"known": "中国最早的马瑟兰种在这里，离北京高铁四十分钟。",
+"src": [
+"https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%9C%B0%E7%90%86%E6%A0%87%E5%BF%97%E4%BA%A7%E5%93%81%E4%BF%9D%E6%8A%A4%E5%88%97%E8%A1%A8",
+"https://zh.wikipedia.org/wiki/%E4%B8%AD%E6%AC%A7%E5%9C%B0%E7%90%86%E6%A0%87%E5%BF%97%E5%8D%8F%E5%AE%9A",
+"https://thechinavine.pages.dev/ch08_hebei/01_terroir/",
+"https://www.decanterchina.com/zh/%E8%91%A1%E8%90%84%E9%85%92%E4%BA%A7%E5%8C%BA/%E4%B8%AD%E5%9B%BD/",
+"https://www.decanterchina.com/en/columns/demeis-view-wine-communication-from-a-chinese-winemaker/marselan-the-future-signature-grape-of-china",
+"https://thechinavine.pages.dev/ch13_wine-routes/01_wine-routes/"
+]
+},
+{
+"id": "cn-changli",
+"zh": "昌黎",
+"name": "Changli",
+"up": "河北 < 中国",
+"rank": "地理标志",
+"big": 0,
+"kids": "",
+"reds": [
+"赤霞珠",
+"马瑟兰",
+"黑皮诺"
+],
+"one": "靠渤海，雨水比怀来多，赤霞珠柔和、不太浓，酸度温和。",
+"known": "1983 年中国第一瓶干红出在这里。",
+"src": [
+"https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%9C%B0%E7%90%86%E6%A0%87%E5%BF%97%E4%BA%A7%E5%93%81%E4%BF%9D%E6%8A%A4%E5%88%97%E8%A1%A8",
+"https://thechinavine.pages.dev/ch08_hebei/01_terroir/",
+"https://www.decanterchina.com/zh/%E8%91%A1%E8%90%84%E9%85%92%E4%BA%A7%E5%8C%BA/%E4%B8%AD%E5%9B%BD/",
+"https://www.decanterchina.com/en/columns/demeis-view-wine-communication-from-a-chinese-winemaker/chinese-wine-regions-part-1",
+"https://www.decanterchina.com/en/columns/demeis-view-wine-communication-from-a-chinese-winemaker/chinese-wine-regions-2017-vintage-report-shandong-hebei-beijing-and-ningxia",
+"https://en.wikipedia.org/wiki/Cabernet_Sauvignon"
+]
+},
+{
+"id": "cn-beijing",
+"zh": "北京",
+"name": "Beijing",
+"up": "中国",
+"rank": "直辖市",
+"big": 0,
+"kids": "房山、延庆",
+"reds": [
+"赤霞珠",
+"梅洛",
+"马瑟兰"
+],
+"one": "城郊山脚的小酒庄，赤霞珠、梅洛、马瑟兰都种，中等酒身，量不大。",
+"known": "周末开车就能逛的酒庄，房山、延庆、密云都有。",
+"src": [
+"https://www.decanterchina.com/zh/%E8%91%A1%E8%90%84%E9%85%92%E4%BA%A7%E5%8C%BA/%E4%B8%AD%E5%9B%BD/",
+"https://www.decanterchina.com/en/columns/demeis-view-wine-communication-from-a-chinese-winemaker/chinese-wine-regions-part-1",
+"https://www.decanterchina.com/en/columns/demeis-view-wine-communication-from-a-chinese-winemaker/exclusive-2016-chinese-wine-region-harvest-report-part-ii",
+"https://www.decanterchina.com/en/columns/demeis-view-wine-communication-from-a-chinese-winemaker/marselan-the-future-signature-grape-of-china",
+"https://en.wikipedia.org/wiki/Cabernet_Sauvignon",
+"https://en.wikipedia.org/wiki/Merlot"
+]
+},
+{
+"id": "cn-shanxi",
+"zh": "山西",
+"name": "Shanxi",
+"up": "中国",
+"rank": "省",
+"big": 0,
+"kids": "太谷、乡宁",
+"reds": [
+"梅洛",
+"赤霞珠",
+"品丽珠",
+"马瑟兰"
+],
+"one": "黄土高原边上，梅洛打头的波尔多式混酿，有骨架又顺口，不太浓。",
+"known": "怡园酒庄 1997 年开头，中国精品酒庄从这里起步。",
+"src": [
+"https://thechinavine.pages.dev/ch11_emerging-regions/02_shanxi/",
+"https://thechinavine.pages.dev/regions/",
+"https://www.decanterchina.com/zh/%E8%91%A1%E8%90%84%E9%85%92%E4%BA%A7%E5%8C%BA/%E4%B8%AD%E5%9B%BD/",
+"https://www.decanterchina.com/en/columns/demeis-view-wine-communication-from-a-chinese-winemaker/exclusive-2016-chinese-wine-region-harvest-report-part-ii",
+"https://www.decanterchina.com/en/columns/demeis-view-wine-communication-from-a-chinese-winemaker/chinese-wine-regions-2017-vintage-report-xinjiang-yunnan-shanxi-gansu-and-northeast-china"
+]
+},
+{
+"id": "cn-gansu",
+"zh": "河西走廊",
+"name": "Hexi Corridor, Gansu",
+"up": "中国",
+"rank": "地理标志",
+"big": 0,
+"kids": "武威、张掖、嘉峪关",
+"reds": [
+"赤霞珠",
+"梅洛",
+"蛇龙珠",
+"黑皮诺"
+],
+"one": "天偏凉，黑皮诺做得最顺，红果子味、清爽；晚熟的赤霞珠有时熟不透。",
+"known": "“葡萄美酒夜光杯”，写的就是这一带。",
+"src": [
+"https://faxiangongchang.com/reports/gansu-jiuyinliaohejingzhichazhizaoye",
+"https://thechinavine.pages.dev/ch10_gansu/01_terroir/",
+"https://www.decanterchina.com/zh/%E8%91%A1%E8%90%84%E9%85%92%E4%BA%A7%E5%8C%BA/%E4%B8%AD%E5%9B%BD/",
+"https://www.decanterchina.com/en/columns/demeis-view-wine-communication-from-a-chinese-winemaker/chinese-wine-regions-2017-vintage-report-xinjiang-yunnan-shanxi-gansu-and-northeast-china",
+"https://www.decanterchina.com/en/columns/demeis-view-wine-communication-from-a-chinese-winemaker/chinese-wine-regions-part-2",
+"https://zh.wikipedia.org/wiki/%E5%A4%9C%E5%85%89%E6%9D%AF"
+]
+},
+{
+"id": "cn-dongbei",
+"zh": "东北",
+"name": "Northeast China",
+"up": "中国",
+"rank": "大区",
+"big": 0,
+"kids": "通化、集安、桓仁",
+"reds": [
+"山葡萄",
+"北冰红"
+],
+"one": "冬天冻得厉害，做冰酒和山葡萄甜红：颜色极深、酸高、多半带甜。",
+"known": "中国冰酒主要出在这里。",
+"src": [
+"https://thechinavine.pages.dev/ch11_emerging-regions/01_northeast-ice-wine/",
+"https://www.decanterchina.com/zh/%E8%91%A1%E8%90%84%E9%85%92%E4%BA%A7%E5%8C%BA/%E4%B8%AD%E5%9B%BD/",
+"https://www.decanterchina.com/en/columns/demeis-view-wine-communication-from-a-chinese-winemaker/exclusive-2016-chinese-wine-region-harvest-report-part-ii"
+]
+},
+{
+"id": "cn-huanren",
+"zh": "桓仁",
+"name": "Huanren, Liaoning",
+"up": "东北 < 中国",
+"rank": "地理标志",
+"big": 0,
+"kids": "",
+"reds": [],
+"one": "做的是白冰酒：威代尔葡萄冻在枝上才采，又甜又浓；红的很少见。",
+"known": "世界上产量最大的冰酒产区。",
+"src": [
+"https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%9C%B0%E7%90%86%E6%A0%87%E5%BF%97%E4%BA%A7%E5%93%81%E4%BF%9D%E6%8A%A4%E5%88%97%E8%A1%A8",
+"https://zh.wikipedia.org/wiki/%E4%B8%AD%E6%AC%A7%E5%9C%B0%E7%90%86%E6%A0%87%E5%BF%97%E5%8D%8F%E5%AE%9A",
+"https://thechinavine.pages.dev/ch11_emerging-regions/01_northeast-ice-wine/",
+"https://www.decanterchina.com/zh/%E8%91%A1%E8%90%84%E9%85%92%E4%BA%A7%E5%8C%BA/%E4%B8%AD%E5%9B%BD/"
+]
+},
+{
+"id": "cn-yunnan",
+"zh": "云南",
+"name": "Yunnan",
+"up": "中国",
+"rank": "省",
+"big": 0,
+"kids": "香格里拉、弥勒",
+"reds": [
+"赤霞珠",
+"梅洛",
+"品丽珠",
+"玫瑰蜜"
+],
+"one": "雪山峡谷的赤霞珠颜色深、涩味紧、酸足；南边弥勒的玫瑰蜜是另一种风味。",
+"known": "敖云就出在这里，路易威登那个集团开的酒庄。",
+"src": [
+"https://thechinavine.pages.dev/ch09_yunnan/01_opening/",
+"https://www.decanterchina.com/en/columns/demeis-view-wine-communication-from-a-chinese-winemaker/chinese-wine-regions-part-2",
+"https://www.decanterchina.com/en/columns/demeis-view-wine-communication-from-a-chinese-winemaker/exclusive-2016-chinese-wine-region-harvest-report-part-ii",
+"https://en.wikipedia.org/wiki/Ao_Yun"
+]
+},
+{
+"id": "cn-shangrila",
+"zh": "香格里拉",
+"name": "Shangri-La (Deqin)",
+"up": "云南 < 中国",
+"rank": "产区",
+"big": 0,
+"kids": "",
+"reds": [
+"赤霞珠",
+"梅洛",
+"品丽珠",
+"西拉"
+],
+"one": "两千二到两千六百米的雪山峡谷，赤霞珠颜色深、涩得细滑、酸足。",
+"known": "敖云就种在这里的四个藏族村子里。",
+"src": [
+"https://thechinavine.pages.dev/ch09_yunnan/01_opening/",
+"https://en.wikipedia.org/wiki/Ao_Yun",
+"https://www.decanterchina.com/en/columns/demeis-view-wine-communication-from-a-chinese-winemaker/exclusive-2016-chinese-wine-region-harvest-report-part-ii",
+"https://www.decanterchina.com/zh/%E8%91%A1%E8%90%84%E9%85%92%E4%BA%A7%E5%8C%BA/%E4%B8%AD%E5%9B%BD/"
+]
+},
+{
+"id": "cn-sichuan",
+"zh": "四川",
+"name": "Sichuan",
+"up": "中国",
+"rank": "省",
+"big": 0,
+"kids": "小金、攀西",
+"reds": [
+"赤霞珠",
+"梅洛",
+"玫瑰蜜"
+],
+"one": "川西高山峡谷里种的，紫外线强，红酒颜色深，酸也留得住。",
+"known": "",
+"src": [
+"https://thechinavine.pages.dev/ch11_emerging-regions/03_frontier-and-extreme/",
+"https://www.decanterchina.com/en/columns/demeis-view-wine-communication-from-a-chinese-winemaker/exclusive-2016-chinese-wine-region-harvest-report-part-ii",
+"https://www.decanterchina.com/zh/%E8%91%A1%E8%90%84%E9%85%92%E4%BA%A7%E5%8C%BA/%E4%B8%AD%E5%9B%BD/"
+]
+},
+{
+"id": "jp",
+"zh": "日本",
+"name": "Japan",
+"up": "",
+"rank": "国家",
+"big": 1,
+"kids": "山梨、长野、北海道、山形、新潟、大阪",
+"reds": [
+"贝利A麝香",
+"梅洛",
+"茨威格",
+"黑皮诺"
+],
+"one": "本土的贝利A麝香颜色鲜亮，草莓香，涩和酸都轻，好配饭；长野的梅洛厚一些。",
+"known": "贝利A麝香是 1927 年新潟人自己配出来的葡萄。",
+"src": [
+"https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%81%AE%E3%83%AF%E3%82%A4%E3%83%B3",
+"https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%B9%E3%82%AB%E3%83%83%E3%83%88%E3%83%BB%E3%83%99%E3%83%BC%E3%83%AA%E3%83%BCA",
+"https://en.wikipedia.org/wiki/Japanese_wine"
+]
+}
+]

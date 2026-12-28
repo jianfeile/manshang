@@ -1,0 +1,74 @@
+[
+ {
+  "line": 11,
+  "why": "比较",
+  "src": "'苦精'",
+  "around": "1]}倍`; };⏎  const sayAbv = (v, g) => v < .5 ? '没有酒精' : g && g.cat === '苦精' && v >= 35 && v < 46 ? '度数赶得上烈酒，比 52 度的白酒低一点' : v"
+ },
+ {
+  "line": 20,
+  "why": "比较",
+  "src": "'苦精'",
+  "around": "[g.id] || {}, hide = x0.hide || '', cup = x0.cup ? x0.cup : g.cat === '苦精' ? 1 : ['气泡', '果汁'].includes(g.cat) ? 100 : g.cat "
+ },
+ {
+  "line": 20,
+  "why": "比较",
+  "src": "'葡萄酒和清酒'",
+  "around": ": g.cat === '苦精' ? 1 : ['气泡', '果汁'].includes(g.cat) ? 100 : g.cat === '葡萄酒和清酒' ? 100 : 30, al = cup * g.abv / 100 * .789, su = c"
+ },
+ {
+  "line": 20,
+  "why": "比较",
+  "src": "'自己加的'",
+  "around": "+ su * 4 + cup * g.acid / 100 * 3 + fat * 9, bit = [], me = g.cat === '自己加的';⏎    const can = al / 13; if (al >= .5) bit.push("
+ },
+ {
+  "line": 23,
+  "why": "比较",
+  "src": "'糖浆'",
+  "around": "只填了度数，甜、酸、苦就不写了。' : '甜和酸的克数，都按 100 毫升算。'}线上的小刻度，是别的原料排在哪儿。${g.cat === '糖浆' && g.id !== 'syrup' && Math.abs(g.sugar / ING.syr"
+ },
+ {
+  "line": 30,
+  "why": "比较",
+  "src": "'苦精'",
+  "around": "return X[g.id].fall; const d = g.density; return d < .985 ? g.cat === '苦精' ? '比水轻，甩进去先浮在上面，搅一搅才匀。' : '比水轻。贴着勺背慢慢倒，能浮在最上面。' :"
+ },
+ {
+  "line": 74,
+  "why": "比较",
+  "src": "'苦精'",
+  "around": "abv : 0) / 100 * .789, 0);⏎  function daily(g, d) {⏎    if (g.cat === '苦精') return ''; const ml = Math.floor(15 / (g.abv / 1"
+ },
+ {
+  "line": 83,
+  "why": "比较",
+  "src": "'苦精'",
+  "around": " N[t](g[t]);⏎    if (me >= .45) { const l = all.filter(x => x.cat !== '苦精' && side(x.id) && !used.has(x.id) && Math.abs(N[t]"
+ },
+ {
+  "line": 100,
+  "why": "比较",
+  "src": "'自己加的'",
+  "around": "map(t => `<p>${t}</p>`).join('') + (!X[g.id] && !g.fresh && g.cat !== '自己加的' ? '<p>里面有没有容易过敏的东西，我们还没查，用之前看一眼瓶子上的配料表。</p>' : ''"
+ },
+ {
+  "line": 116,
+  "why": "比较",
+  "src": "'自己加的'",
+  "around": "rap)}</p>` : ''));⏎    sec('chen', '倒进水里，沉还是浮', !g.fresh && g.cat !== '自己加的' && fall(g) + (flat ? '' : `<button type=\"button\" "
+ },
+ {
+  "line": 128,
+  "why": "比较",
+  "src": "'自己加的'",
+  "around": "}</a>`).join('、')}${d.on ? `，${esc(d.on)}核对` : ''}。` : ''}${g.cat === '自己加的' || g.fresh || (X[g.id] || {}).hide === '酒精甜酸苦' ? "
+ },
+ {
+  "line": 128,
+  "why": "比较",
+  "src": "'酒精甜酸苦'",
+  "around": " ''}。` : ''}${g.cat === '自己加的' || g.fresh || (X[g.id] || {}).hide === '酒精甜酸苦' ? '' : `甜和酸是参考数，你手里那${o.brand ? '瓶' : '份'}会差一点；苦是"
+ }
+]

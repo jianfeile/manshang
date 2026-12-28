@@ -1,0 +1,105 @@
+shou：99 样，99 屏，3748 条字，16 秒
+dan：132 样，204 屏，25146 条字，26 秒
+pei：98 样，627 屏，26780 条字，32 秒
+xie：9 样，127 屏，9316 条字，19 秒
+wu：9 样，46 屏，6304 条字，20 秒
+{
+ "页": "yu-zhu/fr",
+ "屏幕": "390x780t",
+ "几屏": 1103,
+ "几条字": 71294,
+ "没走完的": [],
+ "出错": [],
+ "漏网的汉字": [],
+ "漏网几处": 0,
+ "画布上的汉字": [],
+ "没译的": [],
+ "格子柜里截掉的名字": [],
+ "撑破的": {
+  "#kMore>section>div.out>button.sub 按钮两行": {
+   "n": 1,
+   "li": [
+    "配方 disgruntled-mai-tai 点原料 0｜Une à façon château pièce Overproof Jamaican rum"
+   ]
+  },
+  "#kMore>ul.nums>li>em 横着放不下": {
+   "n": 1,
+   "li": [
+    "没有 3D 看瓶 18｜37,5Forêt"
+   ]
+  }
+ },
+ "搜到几杯": {
+  "gin": 28,
+  "Gin": 28,
+  "citron": 1,
+  "lemon": 28,
+  "menthe": 0,
+  "mint": 0,
+  "sel": 0,
+  "salt": 0,
+  "maitres": 0,
+  "maîtres": 0,
+  "masters": 0,
+  "negroni": 2,
+  "Négroni": 2,
+  "vodka": 13,
+  "whisky": 1,
+  "whiskey": 5,
+  "rhum": 0,
+  "rum": 19,
+  "tequila": 6,
+  "cognac": 4,
+  "brandy": 0,
+  "bitters": 20,
+  "orange": 11,
+  "cafe": 0,
+  "café": 0,
+  "coffee": 3,
+  "blanc d’œuf": 0,
+  "blanc d'oeuf": 0,
+  "egg white": 8,
+  "creme": 4,
+  "crème": 4,
+  "cream": 1,
+  "cola": 4,
+  "gingembre": 0,
+  "ginger": 4,
+  "miel": 0,
+  "honey": 5,
+  "cointreau": 0,
+  "campari": 5,
+  "vermouth": 18,
+  "cerise": 0,
+  "cherry": 3,
+  "olive": 1,
+  "martini": 8,
+  "margarita": 2,
+  "mojito": 1,
+  "shiso": 0,
+  "cacao": 1,
+  "mangue": 0,
+  "pamplemousse": 0,
+  "grapefruit": 4,
+  "ananas": 0,
+  "pineapple": 3,
+  "coco": 3,
+  "the": 7,
+  "thé": 7,
+  "tea": 6,
+  "sake": 2,
+  "saké": 2,
+  "zzzz": 0,
+  "a": 98,
+  "ALEXANDER": 0,
+  "pina colada": 1,
+  "piña": 1,
+  "ryan": 5,
+  "concombre": 0,
+  "cucumber": 0,
+  "basilic": 0,
+  "litchi": 0,
+  "lychee": 1,
+  "rose": 2
+ }
+}

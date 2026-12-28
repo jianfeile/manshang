@@ -1,0 +1,146 @@
+[
+ {
+  "line": 175,
+  "why": "比较",
+  "src": "'喷'",
+  "around": "，松手就停` : '按住画面倒酒，松手就停', '按住倒'],⏎    dash: s => (s.i.say || '')[0] === '喷' ? [`喷${s.g.zh}`, '点一下，在杯壁上喷一层', '喷一下'] : isB(s.g)"
+ },
+ {
+  "line": 183,
+  "why": "比较",
+  "src": "'糖浆'",
+  "around": "去') : g.id === 'egg' ? '摇出一层|细泡沫' : g.fizz ? '倒慢一点，|留住气泡' : g.cat === '糖浆' ? '糖浆重，|会先沉底' : g.acid > 3 ? '现挤的最好' : g.cat === "
+ },
+ {
+  "line": 183,
+  "why": "比较",
+  "src": "'果汁'",
+  "around": "气泡' : g.cat === '糖浆' ? '糖浆重，|会先沉底' : g.acid > 3 ? '现挤的最好' : g.cat === '果汁' ? '冰过的|更好喝' : g.abv >= 30 ? '手稳一点' : '看着|刻度线倒';⏎ "
+ },
+ {
+  "line": 184,
+  "why": ".includes(…)",
+  "src": "'盐'",
+  "around": "es(D.muddle[0]) ? '闻到香味|就停' : '把汁水|压出来', rim: (s.name || '').includes('盐') ? '咸一口，|酸一口' : '杯口也是|配方', garnish: '最后一笔' }[t] |"
+ },
+ {
+  "line": 283,
+  "why": "比较",
+  "src": "'果汁'",
+  "around": "([0, 0, 0], [0, -.35, 0], 1)) }); return; }⏎    const big = g.cat === '果汁' || g.cat === '其他', sc = big ? .66 : narrow() ? .6"
+ },
+ {
+  "line": 283,
+  "why": "比较",
+  "src": "'其他'",
+  "around": "35, 0], 1)) }); return; }⏎    const big = g.cat === '果汁' || g.cat === '其他', sc = big ? .66 : narrow() ? .60 : .52, a = B.a, "
+ },
+ {
+  "line": 303,
+  "why": "比较",
+  "src": "'喷'",
+  "around": ") { txt = `${s.k}<small>/ ${s.n} ${isB(s.g) || (s.i.say || '')[0] === '喷' ? '下' : '滴'}</small>`; p = s.k / s.n; } else if ("
+ },
+ {
+  "line": 322,
+  "why": "比较",
+  "src": "'糖浆'",
+  "around": "e ? '会偏淡' : '会偏浓') : g.acid > 3 ? (more ? '会更酸' : '酸度不够') : g.cat === '糖浆' ? (more ? '会偏甜' : '会不够甜') : g.bitter >= 2.5 ? (mo"
+ },
+ {
+  "line": 363,
+  "why": "比较",
+  "src": "'葡萄酒和清酒'",
+  "around": "ria-selected=\"${c === fCat}\" data-c=\"${esc(c)}\"${lay === 'p' && c === '葡萄酒和清酒' ? ` aria-label=\"${c}\">葡萄酒` : `>${esc(c)}`}</butto"
+ },
+ {
+  "line": 394,
+  "why": "比较",
+  "src": "'葡萄酒和清酒'",
+  "around": "le=\"tab\" aria-selected=\"${c === c0}\" data-c=\"${esc(c)}\"><span>${c === '葡萄酒和清酒' ? '葡萄酒<br>和清酒' : esc(c)}</span></button>`).join('"
+ },
+ {
+  "line": 428,
+  "why": ".startsWith(…)",
+  "src": "'自己做'",
+  "around": "> 99); }⏎  const noSub = ({ sub: s }) => !s ? '自己加的原料' : s.startsWith('自己做') ? s : s.startsWith('家里') ? `用${s}就行` : `家里没有的话：$"
+ },
+ {
+  "line": 428,
+  "why": ".startsWith(…)",
+  "src": "'家里'",
+  "around": "{ sub: s }) => !s ? '自己加的原料' : s.startsWith('自己做') ? s : s.startsWith('家里') ? `用${s}就行` : `家里没有的话：${s}`;⏎  let stT = 0; func"
+ },
+ {
+  "line": 458,
+  "why": "比较",
+  "src": "'果汁'",
+  "around": ") o.push('烈'); if (h(i => i.fizz)) o.push('气泡'); if (h(i => i.cat === '果汁')) o.push('果香'); return o.length ? o : ['清爽']; };⏎"
+ },
+ {
+  "line": 486,
+  "why": ".startsWith(…)",
+  "src": "'自己做'",
+  "around": "(x)}代替` : `${own.has(id) ? '家里那瓶用完了' : '酒柜里没有'}${sub ? sub.startsWith('自己做') ? `，${sub}` : `，可以换：${sub}` : ''}`; }, row = (l,"
+ },
+ {
+  "line": 516,
+  "why": "比较",
+  "src": "'其他'",
+  "around": "'] : [])], of = c => [...allIng().filter(i => i.cat === c), ...(c === '其他' ? Object.entries(FRESH).map(([id, zh]) => ({ id, "
+ },
+ {
+  "line": 628,
+  "why": "比较",
+  "src": "'果汁'",
+  "around": "; }, near(v) { this.tools[0].hi = v; } }; }⏎    const big = g.cat === '果汁' || g.cat === '其他', c = hexLin(g.color), clear = g"
+ },
+ {
+  "line": 628,
+  "why": "比较",
+  "src": "'其他'",
+  "around": "s.tools[0].hi = v; } }; }⏎    const big = g.cat === '果汁' || g.cat === '其他', c = hexLin(g.color), clear = g.look === 'clear',"
+ },
+ {
+  "line": 631,
+  "why": "比较",
+  "src": "'气泡'",
+  "around": "[kx, ky, kx]; tools[0].at = E.trs(I, I, K);⏎    const cap = g.cat === '气泡' ? [.80, .66, .36] : g.cat === '糖浆' ? [.62, .36, ."
+ },
+ {
+  "line": 631,
+  "why": "比较",
+  "src": "'糖浆'",
+  "around": ", I, K);⏎    const cap = g.cat === '气泡' ? [.80, .66, .36] : g.cat === '糖浆' ? [.62, .36, .16] : ['利口酒', '葡萄酒和清酒', '苦精'].inclu"
+ },
+ {
+  "line": 646,
+  "why": ".replace 的头一个",
+  "src": "'放 约'",
+  "around": "lace(/^(\\S+) 甩$/, '甩 $1 下').replace(/^(?=[\\d¼½¾]|满|约)/, '放 ').replace('放 约', '放约').replace('放 满', '放满') : '';⏎  const kUse = "
+ },
+ {
+  "line": 646,
+  "why": ".replace 的头一个",
+  "src": "'放 满'",
+  "around": "$1 下').replace(/^(?=[\\d¼½¾]|满|约)/, '放 ').replace('放 约', '放约').replace('放 满', '放满') : '';⏎  const kUse = (d, id) => { const i "
+ },
+ {
+  "line": 659,
+  "why": "比较",
+  "src": "'自己加的'",
+  "around": "nt;⏎    kMineLine(g.id); $('kLine').textContent = P.one || (g.cat === '自己加的' ? '这是你自己加的。' : `这一样的介绍还没写，先看看${[!g.fresh && '它的数字"
+ },
+ {
+  "line": 770,
+  "why": "比较",
+  "src": "'苦精'",
+  "around": " z.foot || z.r, H: z.H }; }⏎    if (key === 'water') return g.cat === '苦精' ? cup(glassOf('collins', [[ING.water, 165]]), `往一"
+ },
+ {
+  "line": 773,
+  "why": "比较",
+  "src": "'苦精'",
+  "around": "d(g.id); return cup(glassOf(gl, first ? [] : [[g, ml]]), `${g.cat === '苦精' ? '几滴' : `${ml} 毫升`}，什么都没加`, first ? ml : 0);⏎  }"
+ }
+]

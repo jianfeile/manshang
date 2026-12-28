@@ -1,0 +1,26 @@
+/* 外文窄屏：换掉 style.css 里“:root:not(:lang(zh))[data-lay=p]:not([data-low]) :is(#sTop,#fStat){height:126px}@media(min-width:600px){…}”那一整行。中文页一条都碰不到 */
+/* 宽 600 以上本来想要 92 高，原来那条少写了 :not([data-low])，压不过前一条，从没生效：折叠屏展开横着拿，状态那块压住左边按钮 */
+:root:not(:lang(zh))[data-lay=p]:not([data-low]) :is(#sTop,#fStat){height:126px}
+@media(min-width:600px){:root:not(:lang(zh))[data-lay=p]:not([data-low]) :is(#sTop,#fStat){height:92px}}
+/* 屏幕矮一点的直屏，自由调那块再高就压到按钮；最窄的屏幕，步骤要多一行 */
+@media(min-width:360px) and (max-width:599px) and (max-height:580px){:root:not(:lang(zh))[data-lay=p]:not([data-low]) #fStat{height:112px}}
+@media(max-width:359px){:root:not(:lang(zh))[data-lay=p]:not([data-low]) #sTop{height:138px}}
+:root:not(:lang(zh))[data-lay=p][data-low] #sTop{height:110px}
+/* 电脑矮窗口：瓶子那句说明多给一行，清单字小一点 */
+@media(min-height:661px) and (max-height:759px){:root:not(:lang(zh))[data-lay=d] #fStat p{-webkit-line-clamp:3}}
+@media(max-height:660px){:root:not(:lang(zh))[data-lay=d] #sList div{gap:6px;font-size:.89em}}
+/* 手机横着拿：法文六个按钮挤，字小一号 */
+@media(max-height:480px) and (min-width:560px) and (min-aspect-ratio:6/5){:root:lang(fr)[data-lay=""] .tools button{font-size:14px}}
+/* 折叠屏合上横着拿（610×308） */
+@media(max-height:339px) and (min-width:560px) and (min-aspect-ratio:6/5){
+:root:not(:lang(zh))[data-lay=""] #panel h2{font-size:21px;line-height:22px;white-space:normal;text-wrap:balance;margin-left:0}
+:root:not(:lang(zh))[data-lay=""] #sHint{font-size:12px;line-height:14px;margin-top:2px}
+:root:not(:lang(zh))[data-lay=""] #panel output{font-size:34px;line-height:34px;height:34px;min-height:0}
+:root:not(:lang(zh))[data-lay=""] #sRead{margin-top:0}
+:root:not(:lang(zh))[data-lay=""] #fStat b{font-size:15px;line-height:17px;white-space:normal;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2}
+:root:not(:lang(zh))[data-lay=""] #fStat p{font-size:12px;line-height:14px;margin-top:0}
+:root:not(:lang(zh))[data-lay=""] .tools{gap:0 3px;flex-wrap:nowrap;justify-content:space-between;margin:0 -7px}
+:root:not(:lang(zh))[data-lay=""] .tools button{font-size:11px;padding:0;flex:1 1 auto}
+:root:lang(en)[data-lay=""] .tools button{font-size:14px}
+:root:not(:lang(zh))[data-lay=""] #fHold{font-size:13px;padding:0 12px;min-width:0}
+}

@@ -1,0 +1,200 @@
+[
+{
+"id": "w-aalto",
+"seq": null,
+"zh": "阿尔托",
+"aka": [],
+"name": "Aalto",
+"maker": "Aalto Bodegas y Viñedos",
+"reg": "es-cyl-ribera",
+"where": "西班牙 > 卡斯蒂利亚-莱昂 > 杜埃罗河岸",
+"grapes": [
+"丹魄"
+],
+"grapesFrom": "记忆",
+"tier": "名庄",
+"cls": "",
+"why": "从贝加西西里亚出来的酿酒师单干，只做丹魄，浓而不粗。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": []
+},
+{
+"id": "w-torres-celeste-crianza",
+"seq": null,
+"zh": "桃乐丝 精选星空",
+"aka": [
+"星空"
+],
+"name": "Torres Celeste Crianza",
+"maker": "Familia Torres",
+"reg": "es-cyl-ribera",
+"where": "西班牙 > 卡斯蒂利亚-莱昂 > 杜埃罗河岸",
+"grapes": [
+"丹魄"
+],
+"grapesFrom": "网页",
+"tier": "常见",
+"cls": "陈酿",
+"why": "夜空酒标好认，京东、欧洲都有；桃乐丝 2026 年“全球最受敬佩”第 3 名。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://www.vinello.eu/miguel-torres",
+"https://www.jd.com/jiage/122592b63027aac7d973f.html",
+"https://www.maigoo.com/brand/product_24866.html",
+"https://winenews.it/?p=586228"
+]
+},
+{
+"id": "w-cune-ribera",
+"seq": null,
+"zh": "库内 杜埃罗河岸 珍藏",
+"aka": [],
+"name": "Cune Ribera del Duero Reserva",
+"maker": "CVNE",
+"reg": "es-cyl-ribera",
+"where": "西班牙 > 卡斯蒂利亚-莱昂 > 杜埃罗河岸",
+"grapes": [
+"丹魄"
+],
+"grapesFrom": "记忆",
+"tier": "平价",
+"cls": "珍藏",
+"why": "里奥哈老厂过河来做的，荷兰连锁店 12 欧就是珍藏级。",
+"band": "eu5-15、cn100?",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.gall.nl/wijn/rode-wijn/spanje/"
+]
+},
+{
+"id": "w-pintia",
+"seq": null,
+"zh": "品蒂亚",
+"aka": [],
+"name": "Pintia",
+"maker": "Bodegas y Viñedos Pintia (Vega Sicilia)",
+"reg": "es-cyl-toro",
+"where": "西班牙 > 卡斯蒂利亚-莱昂 > 托罗",
+"grapes": [
+"丹魄"
+],
+"grapesFrom": "记忆",
+"tier": "名庄",
+"cls": "",
+"why": "贝加西西里亚 1997 年到托罗去做的，黑、猛、耐放。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": [
+"https://en.wikipedia.org/wiki/Vega_Sicilia"
+]
+},
+{
+"id": "w-petalos-del-bierzo",
+"seq": null,
+"zh": "花瓣 别尔索",
+"aka": [],
+"name": "Pétalos del Bierzo",
+"maker": "Descendientes de J. Palacios",
+"reg": "es-cyl-bierzo",
+"where": "西班牙 > 卡斯蒂利亚-莱昂 > 别尔索",
+"grapes": [
+"门西亚"
+],
+"grapesFrom": "网页",
+"tier": "代表",
+"cls": "",
+"why": "让外国人记住门西亚这种葡萄的一瓶，二十来欧，花香、清亮。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": []
+},
+{
+"id": "w-casa-albali",
+"seq": null,
+"zh": "阿尔巴利之家 丹魄西拉",
+"aka": [],
+"name": "Casa Albali Tempranillo Shiraz",
+"maker": "Félix Solís",
+"reg": "es-clm-valdepenas",
+"where": "西班牙 > 卡斯蒂利亚-拉曼恰 > 瓦尔德佩涅斯",
+"grapes": [
+"丹魄",
+"西拉"
+],
+"grapesFrom": "网页",
+"tier": "平价",
+"cls": "",
+"why": "西班牙中部的大厂货，德国网店 5.78 欧，便宜到不心疼。",
+"band": "eu5-15、cn100?",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.vinello.eu/felix-solis"
+]
+},
+{
+"id": "w-castillo-de-madax-jumilla",
+"seq": null,
+"zh": "马达克斯城堡 胡米亚红",
+"aka": [],
+"name": "Castillo de Madax Jumilla Red Blend",
+"maker": "Castillo de Madax",
+"reg": "es-murcia-jumilla",
+"where": "西班牙 > 穆尔西亚 > 胡米亚",
+"grapes": [
+"莫纳斯特雷尔",
+"西拉"
+],
+"grapesFrom": "记忆",
+"tier": "平价",
+"cls": "",
+"why": "加拿大公卖店里最便宜的一档西班牙红，干热地方的浓果味。",
+"band": "cn100?",
+"note": "酿酒公司和葡萄凭记忆，网页只写“胡米亚 混酿红”。",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": []
+},
+{
+"id": "w-aolan-xiaohongmao",
+"seq": null,
+"zh": "奥兰小红帽",
+"aka": [
+"小红帽"
+],
+"name": "Torre Oria（奥兰小红帽）",
+"maker": "Bodegas Torre Oria",
+"reg": "es-valencia",
+"where": "西班牙 > 瓦伦西亚大区",
+"grapes": [
+"丹魄",
+"西拉"
+],
+"grapesFrom": "记忆",
+"tier": "平价",
+"cls": "",
+"why": "京东上评论二十万的西班牙便宜红，2026 年 12 月单支四五十到六七十块。",
+"band": "cn100",
+"note": "原文名、酒庄、葡萄和产区都只凭记忆，中文页面只写“西班牙进口”。",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://www.jd.com/chanpin/3278674.html",
+"https://www.smzdm.com/sou/43961/",
+"https://www.smzdm.com/p/178289606/"
+]
+}
+]

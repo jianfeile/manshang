@@ -1,0 +1,100 @@
+O shaw-smith-shiraz | Shaw + Smith Shiraz Adelaide Hills
+O charles-melton-nine | Charles Melton Nine Popes <Charles Melton Wines>
+O elderton | Elderton Barossa Shiraz
+O glaetzer | Glaetzer Amon-Ra Shiraz <Glaetzer Wines>
+O grant-burge-barossa-ink | Grant Burge Barossa Ink Shiraz
+B jacobs-creek-double-barrel-shiraz | Jacob's Creek Double Barrel Shiraz
+N kalleske | Kalleske Greenock Shiraz
+B langmeil | Langmeil Valley Floor Shiraz <Langmeil Winery>
+O penfolds-138 | Penfolds Bin 138 Barossa Valley Grenache Shiraz Mataro
+B penfolds-150 | Penfolds Bin 150 Marananga Shiraz
+O penfolds-rwt-798 | Penfolds RWT Bin 798 Barossa Valley Shiraz
+B peter-lehmann-barossan | Peter Lehmann The Barossan Shiraz
+O peter-lehmann-stonewell | Peter Lehmann Stonewell Shiraz
+O rockford-basket | Rockford Basket Press Shiraz
+O st-hallett | St Hallett Faith Shiraz
+B torbreck-woodcutters | Torbreck Woodcutter's Shiraz
+O torbreck-runrig | Torbreck RunRig Shiraz Viognier
+O turkey-flat | Turkey Flat Shiraz <Turkey Flat Vineyards>
+O yalumba-signature | Yalumba The Signature Cabernet Sauvignon Shiraz
+O castagna-genesis-syrah | Castagna Genesis Syrah
+N giaconda | Giaconda Beechworth Shiraz
+O clonakilla-shiraz-viognier | Clonakilla Shiraz Viognier
+O jim-barry-armagh | Jim Barry The Armagh Shiraz
+N kilikanoon | Kilikanoon Killerman’s Run Cabernet Sauvignon
+O taylors-estate-cabernet | Taylors Estate Cabernet Sauvignon <Taylors Wines>
+N katnook-cabernet | Katnook Estate Cabernet Sauvignon
+O majella-cabernet | Majella Coonawarra Cabernet Sauvignon
+O parker-estate | Parker Coonawarra Estate First Growth Cabernet Sauvignon
+B penfolds-128 | Penfolds Bin 128 Coonawarra Shiraz
+N st-hugo-cabernet | St Hugo Coonawarra Cabernet Sauvignon
+B wynns-black-label | Wynns Coonawarra Estate Black Label Cabernet Sauvignon
+O wynns-john-riddoch | Wynns John Riddoch Limited Release Cabernet Sauvignon <Wynns Coonawarra Estate>
+O henschke-hill-of-grace | Henschke Hill of Grace Shiraz
+O henschke-mount-edelstone | Henschke Mount Edelstone Shiraz
+O frankland-isolation-ridge-syrah | Frankland Estate Isolation Ridge Vineyard Syrah
+N bannockburn-pinot | Bannockburn Vineyards Pinot Noir Geelong
+O bass-phillip-estate | Bass Phillip Estate Pinot Noir
+O mount-langi-cliff-edge-shiraz | Mount Langi Ghiran Cliff Edge Shiraz
+O jasper-hill-georgias-paddock | Jasper Hill Georgia's Paddock Shiraz
+O clonakilla-hilltops | Clonakilla Hilltops Shiraz
+O brokenwood-graveyard | Brokenwood Graveyard Vineyard Shiraz
+O tyrrells-hunter-shiraz | Tyrrell’s Shiraz <Tyrrell’s Wines>
+N bleasdale-mainsail-malbec | Bleasdale Mainsail Malbec <Bleasdale Vineyards>
+B nineteen-crimes-cabernet | 19 Crimes Cabernet Sauvignon
+O curly-flat-pinot | Curly Flat Estate Pinot Noir
+O cape-mentelle-cabernet | Cape Mentelle Cabernet Sauvignon
+O cullen-diana-madeline | Cullen Diana Madeline
+O leeuwin-art-series-cabernet | Leeuwin Estate Art Series Cabernet Sauvignon
+O moss-wood-cabernet | Moss Wood Cabernet Sauvignon
+O vasse-felix-cabernet | Vasse Felix Cabernet Sauvignon
+N voyager-cabernet | Voyager Estate Cabernet Sauvignon
+O clarendon-hills | Clarendon Hills Liandra Syrah
+O coriole | Coriole Estate Shiraz
+O darenberg-dead-arm | d'Arenberg The Dead Arm Shiraz
+O two-hands-angels-share | Two Hands Angels' Share Shiraz
+B wirra-wirra-church | Wirra Wirra Church Block Cabernet Sauvignon Shiraz Merlot
+O kooyong-massale-pinot-noir | Kooyong Massale Pinot Noir
+O plantagenet-lancaster-shiraz | Plantagenet Lancaster Shiraz <Plantagenet Wines>
+O tahbilk-shiraz | Tahbilk Nagambie Lakes Shiraz
+O bloodwood-syrah | Bloodwood Syrah
+O morambro-creek-shiraz | Morambro Creek Shiraz
+O taltarni-pyrenees-shiraz | Taltarni Pyrenees Shiraz
+O calabria-three-bridges-durif | Calabria Three Bridges Durif <Calabria Family Wines>
+O mcwilliams-alternis-nero-davola | McWilliam’s Alternis Nero d’Avola <McWilliam’s Wines>
+O all-saints-durif | All Saints Estate Durif
+N auswan-consul-30 | Auswan Creek Consul 30 Cabernet Sauvignon
+B mollydooker-boxer | Mollydooker The Boxer Shiraz
+B penfolds-grange | Penfolds Grange
+B penfolds-389 | Penfolds Bin 389 Cabernet Shiraz
+O penfolds-2 | Penfolds Bin 2 Shiraz Mataro
+O penfolds-8 | Penfolds Bin 8 Shiraz Cabernet
+B penfolds-28 | Penfolds Bin 28 Shiraz
+B penfolds-407 | Penfolds Bin 407 Cabernet Sauvignon
+O penfolds-707 | Penfolds Bin 707 Cabernet Sauvignon
+B penfolds-st-henri | Penfolds St Henri Shiraz
+B penfolds-koonunga-hill | Penfolds Koonunga Hill Shiraz Cabernet
+O penfolds-maxs | Penfolds Max’s Shiraz Cabernet
+B wolf-blass-yellow-cabernet | Wolf Blass Yellow Label Cabernet Sauvignon
+B yellow-tail-shiraz | [yellow tail] Shiraz <Casella Family Brands>
+B yellow-tail-cabernet | [yellow tail] Cabernet Sauvignon <Casella Family Brands>
+B yellow-tail-merlot | [yellow tail] Merlot <Casella Family Brands>
+O yellow-tail-up-shiraz | [yellow tail] UP Shiraz <Casella Family Brands>
+B george-wyndham-bin-555 | George Wyndham Bin 555 Shiraz
+O hardys-stamp-shiraz-cabernet | Hardys Stamp Shiraz Cabernet
+O jacobs-creek | Jacob's Creek Classic Shiraz Cabernet
+O jacobs-creek-winemakers-selection | Jacob's Creek Winemaker's Selection Shiraz Cabernet
+O jacobs-creek-aoyi-merlot | Jacob's Creek Merlot（澳意系列）
+O jacobs-creek-aoyi-shiraz-cabernet | Jacob's Creek Shiraz Cabernet（澳意系列）
+O jacobs-creek-aojin-cabernet | Jacob's Creek Cabernet Sauvignon（澳金系列）
+B lindemans-bin-45 | Lindeman's Bin 45 Cabernet Sauvignon
+O mcguigan-black-label-shiraz | McGuigan Black Label Shiraz <McGuigan Wines>
+O rawsons-retreat | Rawson's Retreat Shiraz Cabernet <Rawson's Retreat (Treasury Wine Estates)>
+B rosemount-diamond-shiraz | Rosemount Diamond Selection Shiraz <Rosemount Estate>
+O tolpuddle-pinot-noir | Tolpuddle Vineyard Pinot Noir
+N brown-brothers-tarrango | Brown Brothers Tarrango
+O coldstream-hills | Coldstream Hills Yarra Valley Pinot Noir
+O mount-mary-quintet | Mount Mary Quintet
+N tarrawarra-pinot-noir | TarraWarra Estate Pinot Noir
+O yarra-yering-no1 | Yarra Yering Dry Red Wine No. 1
+O yering-station | Yering Station Pinot Noir

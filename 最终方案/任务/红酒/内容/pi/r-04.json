@@ -1,0 +1,561 @@
+[
+{
+"id": "es",
+"zh": "西班牙",
+"name": "España",
+"up": "",
+"rank": "国家",
+"big": 1,
+"kids": "里奥哈、纳瓦拉、阿拉贡、加泰罗尼亚、卡斯蒂利亚-莱昂、加利西亚、阿斯图里亚斯-坎加斯、巴斯克（查科丽红）、卡斯蒂利亚-拉曼恰、马德里、埃斯特雷马杜拉、穆尔西亚、瓦伦西亚大区、安达卢西亚",
+"reds": [
+"丹魄",
+"歌海娜",
+"博巴尔",
+"莫纳斯特雷尔"
+],
+"one": "熟果子、香草、甘草味，暖和饱满，多半在木桶里养过，入口顺。",
+"known": "葡萄园面积全世界第一，产量第三。",
+"src": [
+"https://winefolly.com/deep-dive/map-of-spain-wine-regions/",
+"https://www.vinissimus.com/en/content/denominaciones-de-origen-vinos-espana/",
+"https://en.wikipedia.org/wiki/Spanish_wine_regions",
+"https://en.wikipedia.org/wiki/Spanish_wine"
+]
+},
+{
+"id": "es-rioja",
+"zh": "里奥哈",
+"name": "Rioja",
+"up": "西班牙",
+"rank": "DOCa",
+"big": 0,
+"kids": "上里奥哈、里奥哈阿拉维萨、东里奥哈",
+"reds": [
+"丹魄",
+"歌海娜",
+"格拉西亚诺",
+"佳丽酿"
+],
+"one": "颜色不深，香草、红莓、皮革味，涩得软，放老了更顺。",
+"known": "西班牙名气最大的红；标上的 Reserva 说的是养得久。",
+"src": [
+"https://en.wikipedia.org/wiki/Rioja_(wine)",
+"https://winefolly.com/grapes/tempranillo/"
+]
+},
+{
+"id": "es-rioja-alta",
+"zh": "上里奥哈",
+"name": "Rioja Alta",
+"up": "里奥哈 < 西班牙",
+"rank": "DOCa（小产区）",
+"big": 0,
+"kids": "",
+"reds": [
+"丹魄",
+"佳丽酿",
+"格拉西亚诺"
+],
+"one": "地势高，酒身轻一些，果味亮，酸得清爽，最耐放的老派风格。",
+"known": "哈罗镇火车站边上挤着一堆百年老酒庄。",
+"src": [
+"https://en.wikipedia.org/wiki/Rioja_(wine)",
+"https://en.wikipedia.org/wiki/Haro,_La_Rioja"
+]
+},
+{
+"id": "es-rioja-alavesa",
+"zh": "里奥哈阿拉维萨",
+"name": "Rioja Alavesa",
+"up": "里奥哈 < 西班牙",
+"rank": "DOCa（小产区）",
+"big": 0,
+"kids": "",
+"reds": [
+"丹魄"
+],
+"one": "比上里奥哈饱满，酸也高一点，红果味鲜亮。",
+"known": "属于巴斯克，瓦片像波浪的伊休斯酒庄就在这儿。",
+"src": [
+"https://en.wikipedia.org/wiki/Rioja_(wine)",
+"https://es.wikipedia.org/wiki/Rioja_Alavesa",
+"https://es.wikipedia.org/wiki/Bodegas_Ysios"
+]
+},
+{
+"id": "es-cyl-ribera",
+"zh": "杜埃罗河岸",
+"name": "Ribera del Duero",
+"up": "卡斯蒂利亚-莱昂 < 西班牙",
+"rank": "DO",
+"big": 0,
+"kids": "",
+"reds": [
+"丹魄",
+"赤霞珠",
+"梅洛",
+"马尔贝克"
+],
+"one": "比里奥哈深、厚：黑莓、李子、咖啡味，涩得结实，耐放。",
+"known": "西班牙名气最响的“维加西西里亚”就在这儿。",
+"src": [
+"https://es.wikipedia.org/wiki/Ribera_del_Duero_(vino)",
+"https://winefolly.com/grapes/tempranillo/",
+"https://en.wikipedia.org/wiki/Ribera_del_Duero"
+]
+},
+{
+"id": "es-cyl-toro",
+"zh": "托罗",
+"name": "Toro",
+"up": "卡斯蒂利亚-莱昂 < 西班牙",
+"rank": "DO",
+"big": 0,
+"kids": "",
+"reds": [
+"丹魄",
+"歌海娜"
+],
+"one": "又浓又壮，度数高，熟黑果味，涩得抓嘴，要配大块肉。",
+"known": "沙地挡住了根瘤蚜，老藤活了下来；Toro 就是公牛。",
+"src": [
+"https://es.wikipedia.org/wiki/Toro_(vino)",
+"https://en.wikipedia.org/wiki/Toro_DO",
+"https://winefolly.com/grapes/tempranillo/",
+"https://en.wikipedia.org/wiki/Toro_(DO)"
+]
+},
+{
+"id": "es-cyl-bierzo",
+"zh": "别尔索",
+"name": "Bierzo",
+"up": "卡斯蒂利亚-莱昂 < 西班牙",
+"rank": "DO",
+"big": 0,
+"kids": "",
+"reds": [
+"门西亚",
+"紫北塞"
+],
+"one": "酸樱桃、紫罗兰、胡椒味，带草本和矿石气，酸爽，涩得不重。",
+"known": "一位里奥哈来的酿酒名家，把它带出了国门。",
+"src": [
+"https://es.wikipedia.org/wiki/Bierzo_(vino)",
+"https://en.wikipedia.org/wiki/Bierzo_(DO)",
+"https://winefolly.com/grapes/mencia/"
+]
+},
+{
+"id": "es-catalunya",
+"zh": "加泰罗尼亚",
+"name": "Catalunya",
+"up": "西班牙",
+"rank": "大区",
+"big": 1,
+"kids": "普里奥拉托、蒙桑特、佩内德斯、加泰罗尼亚 DO、特拉阿尔塔、塔拉戈纳、巴尔贝拉河谷、塞格雷河岸、恩波尔达、巴赫斯平原、阿莱利亚",
+"reds": [
+"歌海娜",
+"佳丽酿",
+"丹魄",
+"赤霞珠"
+],
+"one": "普里奥拉托一带又浓又有矿石味；别处的轻快些，配海鲜饭。",
+"known": "巴塞罗那所在；起泡酒卡瓦也主要出在这里。",
+"src": [
+"https://www.vinissimus.com/en/content/denominaciones-de-origen-vinos-espana/",
+"https://winefolly.com/deep-dive/map-of-spain-wine-regions/"
+]
+},
+{
+"id": "es-catalunya-priorat",
+"zh": "普里奥拉托",
+"name": "Priorat (Priorato)",
+"up": "加泰罗尼亚 < 西班牙",
+"rank": "DOCa（DOQ）",
+"big": 0,
+"kids": "",
+"reds": [
+"歌海娜",
+"佳丽酿",
+"赤霞珠",
+"西拉"
+],
+"one": "颜色黑，香气冲，黑果加石板的矿石味，厚，度数高，能放很久。",
+"known": "西班牙只有它和里奥哈评到最高一级。",
+"src": [
+"https://es.wikipedia.org/wiki/Priorato_(vino)",
+"https://en.wikipedia.org/wiki/Priorat_(DOQ)",
+"https://winefolly.com/deep-dive/map-of-spain-wine-regions/"
+]
+},
+{
+"id": "es-navarra",
+"zh": "纳瓦拉",
+"name": "Navarra",
+"up": "西班牙",
+"rank": "DO",
+"big": 1,
+"kids": "伊拉切园、奥塔苏园、阿林萨诺园、博兰丁园",
+"reds": [
+"丹魄",
+"歌海娜",
+"赤霞珠",
+"梅洛"
+],
+"one": "甘草、莓果香，汁水足，活泼；也有掺赤霞珠的厚实款。",
+"known": "从前以桃红出名，现在一半多是红的；奔牛节也在这儿。",
+"src": [
+"https://es.wikipedia.org/wiki/Navarra_(vino)",
+"https://en.wikipedia.org/wiki/Navarra_DO"
+]
+},
+{
+"id": "es-murcia-jumilla",
+"zh": "胡米亚",
+"name": "Jumilla",
+"up": "穆尔西亚 < 西班牙",
+"rank": "DO",
+"big": 0,
+"kids": "",
+"reds": [
+"莫纳斯特雷尔",
+"丹魄",
+"西拉",
+"歌海娜"
+],
+"one": "紫得发黑，黑果香浓，涩得活泼有骨架，晒得透。",
+"known": "夏天能热过四十度，一年晒三千个钟头太阳。",
+"src": [
+"https://es.wikipedia.org/wiki/Jumilla_(vino)",
+"https://en.wikipedia.org/wiki/Jumilla_DO"
+]
+},
+{
+"id": "es-clm",
+"zh": "卡斯蒂利亚-拉曼恰",
+"name": "Castilla-La Mancha",
+"up": "西班牙",
+"rank": "大区",
+"big": 1,
+"kids": "拉曼恰、瓦尔德佩涅斯、曼丘埃拉、门特里达、阿尔曼萨、乌克莱斯、胡卡尔河岸、蒙德哈尔、瓦尔德普萨园、埃莱斯园、吉霍索园、卡里萨尔园、拉瓜迪亚园、弗洛伦蒂诺园",
+"reds": [
+"丹魄",
+"歌海娜",
+"西拉",
+"紫北塞"
+],
+"one": "高原上又干又晒，红的熟、暖、涩得软，图的是便宜好喝。",
+"known": "堂吉诃德大战风车的地方，全世界连成片最大的葡萄园。",
+"src": [
+"https://www.vinissimus.com/en/content/denominaciones-de-origen-vinos-espana/",
+"https://es.wikipedia.org/wiki/La_Mancha_(vino)"
+]
+},
+{
+"id": "pt",
+"zh": "葡萄牙",
+"name": "Portugal",
+"up": "",
+"rank": "国家",
+"big": 1,
+"kids": "杜罗河谷、杜奥、百拉达、绿酒产区、后山、塔沃拉-瓦罗萨、内贝拉、里斯本、特茹、塞图巴尔半岛、阿连特茹、阿尔加维、马德拉、亚速尔群岛",
+"reds": [
+"罗丽红（丹魄）",
+"法国杜丽佳",
+"国家杜丽佳",
+"卡斯特劳"
+],
+"one": "本地老葡萄混着酿，黑果、紫罗兰、香料味，结实，价钱实在。",
+"known": "波特酒的老家；自家葡萄品种特别多，别国很少种。",
+"src": [
+"https://en.wikipedia.org/wiki/Portuguese_wine",
+"https://en.wikipedia.org/wiki/List_of_Portuguese_wine_regions"
+]
+},
+{
+"id": "pt-douro",
+"zh": "杜罗河谷",
+"name": "Douro",
+"up": "葡萄牙",
+"rank": "DOC",
+"big": 1,
+"kids": "下科尔戈、上科尔戈、上杜罗、波特酒",
+"reds": [
+"法国杜丽佳",
+"罗丽红（丹魄）",
+"国家杜丽佳",
+"巴罗卡红"
+],
+"one": "熟黑莓、紫罗兰、板岩的矿石味，厚，涩得结实，能放。",
+"known": "1756 年划的界，全世界头一个；陡坡梯田是世界遗产。",
+"src": [
+"https://en.wikipedia.org/wiki/Douro_DOC",
+"https://winefolly.com/grapes/touriga-nacional/"
+]
+},
+{
+"id": "pt-dao",
+"zh": "杜奥",
+"name": "Dão",
+"up": "葡萄牙",
+"rank": "DOC",
+"big": 0,
+"kids": "",
+"reds": [
+"国家杜丽佳",
+"罗丽红（丹魄）",
+"珍拿（门西亚）",
+"阿弗莱格"
+],
+"one": "花岗岩高地，花香、红黑果味，老派的很涩，新派的滑得多。",
+"known": "三面都是花岗岩大山，把海风和热浪挡在外头。",
+"src": [
+"https://en.wikipedia.org/wiki/D%C3%A3o_DOC",
+"https://winefolly.com/grapes/touriga-nacional/"
+]
+},
+{
+"id": "pt-bairrada",
+"zh": "百拉达",
+"name": "Bairrada",
+"up": "葡萄牙",
+"rank": "DOC",
+"big": 0,
+"kids": "",
+"reds": [
+"巴加",
+"国家杜丽佳",
+"阿弗莱格",
+"梅洛"
+],
+"one": "巴加又酸又涩，黑莓、黑加仑、焦油味，放十年才听话。",
+"known": "地名就是从当地话里的“黏土”来的；起泡酒也做得多。",
+"src": [
+"https://en.wikipedia.org/wiki/Bairrada_DOC",
+"https://www.winesofportugal.com/en/discover/wine-regions/bairrada/",
+"https://winefolly.com/grapes/baga/",
+"https://en.wikipedia.org/wiki/Portuguese_wine"
+]
+},
+{
+"id": "pt-alentejo",
+"zh": "阿连特茹",
+"name": "Alentejo",
+"up": "葡萄牙",
+"rank": "DOC",
+"big": 1,
+"kids": "波塔莱格雷、博尔巴、埃武拉、雷东多、雷根戈斯、维迪盖拉、格兰雅-阿马雷莱雅、莫拉",
+"reds": [
+"阿拉贡内斯（丹魄）",
+"特林加岱拉",
+"紫北塞",
+"阿弗莱格"
+],
+"one": "太阳足，熟李子、黑莓味，软、暖，喝着舒服，最好上手。",
+"known": "葡萄牙平原红的代表；软木塞也大量产在这里。",
+"src": [
+"https://www.winesofportugal.com/en/discover/wine-regions/alentejo/",
+"https://winefolly.com/grapes/alicante-bouschet/",
+"https://en.wikipedia.org/wiki/Alentejo_wine"
+]
+},
+{
+"id": "de",
+"zh": "德国",
+"name": "Deutschland",
+"up": "",
+"rank": "国家",
+"big": 1,
+"kids": "阿尔、巴登、符腾堡、法尔兹、莱茵黑森、莱茵高、纳厄、弗兰肯、摩泽尔、中部莱茵、黑森山道、萨勒-温斯图特、萨克森",
+"reds": [
+"黑皮诺",
+"丹菲特",
+"葡萄牙人",
+"托林格"
+],
+"one": "黑皮诺最拿得出手：红樱桃、树莓味，清爽，涩得很轻。",
+"known": "都知道它的白葡萄酒，其实红的占三成上下。",
+"src": [
+"https://de.wikipedia.org/wiki/Weinbau_in_Deutschland",
+"https://www.winesofgermany.com/",
+"https://winefolly.com/grapes/pinot-noir/"
+]
+},
+{
+"id": "de-ahr",
+"zh": "阿尔",
+"name": "Ahr",
+"up": "德国",
+"rank": "Anbaugebiet",
+"big": 0,
+"kids": "",
+"reds": [
+"黑皮诺",
+"早黑皮诺",
+"葡萄牙人"
+],
+"one": "板岩山谷里的黑皮诺，细巧又有骨架，红樱桃味，带石头气。",
+"known": "德国靠北，偏偏八成种红葡萄；2021 年遭过大洪水。",
+"src": [
+"https://www.winesofgermany.com/our-regions/growing-area/64/ahr",
+"https://de.wikipedia.org/wiki/Ahr_(Weinanbaugebiet)",
+"https://winefolly.com/grapes/pinot-noir/",
+"https://en.wikipedia.org/wiki/Ahr_(wine_region)"
+]
+},
+{
+"id": "de-baden",
+"zh": "巴登",
+"name": "Baden",
+"up": "德国",
+"rank": "Anbaugebiet",
+"big": 1,
+"kids": "凯撒施图尔、奥特瑙、布赖斯高、博登湖",
+"reds": [
+"黑皮诺",
+"莫尼耶皮诺",
+"雷根特"
+],
+"one": "德国最暖的一片，黑皮诺熟、饱满，樱桃和香料味。",
+"known": "德国黑皮诺种得最多的地方，隔着莱茵河就是阿尔萨斯。",
+"src": [
+"https://www.winesofgermany.com/our-regions/growing-area/65/baden",
+"https://de.wikipedia.org/wiki/Baden_(Weinanbaugebiet)",
+"https://winefolly.com/grapes/pinot-noir/"
+]
+},
+{
+"id": "at",
+"zh": "奥地利",
+"name": "Österreich",
+"up": "",
+"rank": "国家",
+"big": 1,
+"kids": "布尔根兰、卡农图姆、温泉区、威非尔特、瓦格拉姆、坎普谷、克雷姆斯谷、维也纳、施泰尔马克",
+"reds": [
+"茨威格",
+"蓝佛朗克",
+"圣罗兰",
+"黑皮诺"
+],
+"one": "茨威格红樱桃味，早喝；蓝佛朗克黑莓带胡椒，酸得有劲。",
+"known": "红的占三成，好的都在靠匈牙利的东边。",
+"src": [
+"https://en.wikipedia.org/wiki/Austrian_wine",
+"https://de.wikipedia.org/wiki/Weinbau_in_%C3%96sterreich",
+"https://winefolly.com/grapes/zweigelt/",
+"https://winefolly.com/grapes/blaufrankisch/"
+]
+},
+{
+"id": "at-burgenland",
+"zh": "布尔根兰",
+"name": "Burgenland",
+"up": "奥地利",
+"rank": "联邦州产区",
+"big": 1,
+"kids": "中布尔根兰、艾森贝格、莱塔山、新锡德尔湖、罗莎莉亚",
+"reds": [
+"蓝佛朗克",
+"茨威格",
+"圣罗兰",
+"梅洛"
+],
+"one": "全国最暖，红的饱满：黑莓、黑樱桃、胡椒味，酸活泼。",
+"known": "奥地利的红酒重镇。",
+"src": [
+"https://en.wikipedia.org/wiki/Austrian_wine",
+"https://de.wikipedia.org/wiki/Weinbau_in_%C3%96sterreich",
+"https://winefolly.com/grapes/blaufrankisch/"
+]
+},
+{
+"id": "gr",
+"zh": "希腊",
+"name": "Ελλάδα",
+"up": "",
+"rank": "国家",
+"big": 1,
+"kids": "希腊马其顿、希腊色雷斯、色萨利、伊庇鲁斯、希腊中部、伯罗奔尼撒、爱奥尼亚群岛、克里特、爱琴海诸岛",
+"reds": [
+"圣乔治",
+"黑喜诺",
+"林妮奥",
+"曼迪拉里亚"
+],
+"one": "本地葡萄当家：一路软、果味甜；一路又酸又涩，带番茄干味。",
+"known": "葡萄酒喝了几千年，酒神就是这儿的神。",
+"src": [
+"https://winesofgreece.org/regions-wineries/appellations-and-classifications/",
+"https://en.wikipedia.org/wiki/Greek_wine",
+"https://de.wikipedia.org/wiki/Weinbau_in_Griechenland",
+"https://winefolly.com/grapes/agiorgitiko/",
+"https://winefolly.com/grapes/xinomavro/"
+]
+},
+{
+"id": "hu",
+"zh": "匈牙利",
+"name": "Magyarország",
+"up": "",
+"rank": "国家",
+"big": 1,
+"kids": "维拉尼、塞克萨德、埃格尔、肖普朗、巴拉顿博格拉尔、托尔瑙、佩奇、豪约什-包姚、昆沙格、琼格拉德、马特拉、比克",
+"reds": [
+"蓝佛朗克",
+"赤霞珠",
+"梅洛",
+"茨威格"
+],
+"one": "香料味是招牌：蓝佛朗克黑莓、胡椒，酸有劲；南边的更浓。",
+"known": "都知道托卡伊的甜白，南边的红才是当地人的心头好。",
+"src": [
+"https://en.wikipedia.org/wiki/Hungarian_wine",
+"https://de.wikipedia.org/wiki/Weinbau_in_Ungarn",
+"https://winefolly.com/grapes/blaufrankisch/"
+]
+},
+{
+"id": "ge",
+"zh": "格鲁吉亚",
+"name": "საქართველო",
+"up": "",
+"rank": "国家",
+"big": 1,
+"kids": "卡赫季、卡特利、伊梅列季、拉恰-列其呼米、萨梅格列罗",
+"reds": [
+"萨别拉维",
+"亚历山德鲁利",
+"奥贾莱西",
+"塔夫克维里"
+],
+"one": "萨别拉维连汁都是红的，黑果味浓，涩得正；也有半甜的。",
+"known": "八千年前就在酿酒，把酒埋在大陶罐里的老法子是世界非遗。",
+"src": [
+"https://www.winesgeorgia.com/appellations/",
+"https://en.wikipedia.org/wiki/Georgian_wine",
+"https://en.wikipedia.org/wiki/Saperavi",
+"https://en.wikipedia.org/wiki/Kakheti"
+]
+},
+{
+"id": "ge-kakheti",
+"zh": "卡赫季",
+"name": "კახეთი / Kakheti",
+"up": "格鲁吉亚",
+"rank": "大区",
+"big": 1,
+"kids": "金兹玛拉乌里、克瓦列利、穆库扎尼、阿哈申尼、纳帕列乌里、捷利阿尼、哈什米",
+"reds": [
+"萨别拉维"
+],
+"one": "萨别拉维的老家，深紫，黑莓、甘草味，涩，放得久。",
+"known": "全国七成的葡萄在这里。",
+"src": [
+"https://en.wikipedia.org/wiki/Kakheti",
+"https://en.wikipedia.org/wiki/Saperavi",
+"https://www.winesgeorgia.com/appellations/",
+"https://en.wikipedia.org/wiki/Georgian_wine"
+]
+}
+]

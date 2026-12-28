@@ -1,0 +1,1671 @@
+[
+ {
+  "id": "w-la-fiole-du-pape",
+  "seq": null,
+  "zh": "芙华 歪脖子教皇新堡",
+  "short": "歪脖子教皇",
+  "aka": [
+   "歪脖子",
+   "芙华",
+   "歪脖子教皇新堡"
+  ],
+  "name": "La Fiole du Pape Châteauneuf-du-Pape Rouge",
+  "maker": "Maison Brotte",
+  "mz": "布罗特家族",
+  "reg": "fr-rhone-chateauneuf",
+  "cls": "",
+  "rk": [],
+  "tier": "常见",
+  "gr": [
+   "歌海娜",
+   "西拉",
+   "慕合怀特",
+   "神索",
+   "古诺瓦兹",
+   "瓦卡瑞斯"
+  ],
+  "abv": "14–15.5",
+  "lev": [
+   3.5,
+   2.5,
+   3,
+   4
+  ],
+  "kw": [
+   "黑樱桃",
+   "甘草",
+   "黑胡椒",
+   "蘑菇",
+   "烟熏"
+  ],
+  "depth": 3.5,
+  "shape": "rhone",
+  "look": "rho",
+  "screw": 0,
+  "nv": 1,
+  "type": "cdp",
+  "now": {
+   "p": 27.95,
+   "c": "EUR",
+   "d": "2026-12-25",
+   "s": "酒庄网店",
+   "u": "https://www.brottedirect.com/",
+   "k": "整箱折单瓶"
+  },
+  "ps": [
+   {
+    "p": 62.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "瓶子歪着脖子的教皇新堡，果味熟，涩味轻，买来就能开。",
+   "what": [
+    "布罗特家的招牌酒。教皇新堡是罗讷河南边的产区，酒一向厚，酒劲足。这瓶歌海娜占七成左右，剩下的是西拉、慕合怀特、神索，还有几样零碎品种。",
+    "瓶上找不着年份，因为它是好几年的酒兑的：七成用最近一两年的，再兑进老酒，老的能有十年。这么兑，每年买到的味道都差不多。"
+   ],
+   "money": [
+    "酒庄网店 6 瓶一箱 167.7 欧，合 27.95 欧一瓶，含税；1.5 升的大瓶 64.95 欧。加拿大那边单瓶 62.99 加元，还没含税。",
+    "国内常见双瓶礼盒、整箱、大瓶混着卖，下单前数清楚是几瓶、多大瓶。"
+   ],
+   "now": [
+    "出厂前就兑好了，买来就能开。酒庄建议提前 3 小时拔塞。想放也行，再放五到七年，会多出野味、皮革、烟草的味。买回家自己记个日期。"
+   ],
+   "get": "京东一搜“歪脖子”就有，单瓶、整箱都挂着。",
+   "nose": "甘草、野黑莓，还有樱桃泡过酒的那股甜香，凑近了有点烟熏味。",
+   "mouth": "圆，软，黑樱桃味在前头，百里香那样的干草味跟着，涩不多。",
+   "end": "黑胡椒、白胡椒的辣劲留在舌根，喉咙里暖一阵。",
+   "cmp": "喝过吉佳乐世家的罗讷河谷红，就好懂：厚薄、酒劲一个样，它涩得轻点，多了蘑菇和烟熏味。",
+   "land": [
+    "产区在阿维尼翁北边，日头足，地里不少大卵石，晒一天，夜里还是热的。歌海娜在这儿熟得透，酒精度常过 14 度，喝下去嗓子发热。"
+   ],
+   "serve": {
+    "c": "17",
+    "air": "酒庄建议提前 3 小时拔塞"
+   },
+   "food": [
+    [
+     "孜然羊腿",
+     "酒庄自己就拿羊腿配，孜然碰上它的胡椒味正好。"
+    ],
+    [
+     "小鸡炖蘑菇",
+     "酒里也有蘑菇味，两头能接上。"
+    ],
+    [
+     "红烧排骨",
+     "酱汁带甜，它果味熟，不会显酸。"
+    ],
+    [
+     "清蒸鱼（别配）",
+     "酒太热太重，鱼的鲜味就没了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-guigal-chateauneuf",
+     "同产区，标年份，木桶里养三年"
+    ],
+    [
+     "w-guigal-cotes-du-rhone",
+     "也以暖和胡椒味见长，天天喝得起"
+    ],
+    [
+     "w-saint-cosme-gigondas",
+     "吉贡达斯的，瓶子规矩，涩重一些，得等"
+    ],
+    [
+     "w-beaucastel",
+     "想认真喝一回教皇新堡，上这瓶"
+    ]
+   ],
+   "label": [
+    [
+     "La Fiole du Pape",
+     "教皇的小瓶子。fiole 就是装药水、装酒的小瓶"
+    ],
+    [
+     "Châteauneuf-du-Pape",
+     "教皇新堡，产区名"
+    ],
+    [
+     "Père Anselme",
+     "安塞姆老爹，家里种葡萄的先人，瓶子是纪念他的"
+    ],
+    [
+     "Maison Brotte",
+     "布罗特家，1931 年起父子相传"
+    ]
+   ],
+   "story": [
+    "1952 年，酒商夏尔·布罗特在普罗旺斯的博物馆里看见些歪歪扭扭的老酒瓶，动了心思。他找陶匠勒内·孔捷做出石膏样，再交给玻璃师傅烧。",
+    "那个歪劲儿，学的是被大风刮弯了的老葡萄藤。家里还有一款叫 La Fiole 的罗讷河谷丘，价低一大截，看清标上有没有 du Pape。"
+   ],
+   "src": [
+    [
+     "La Fiole 官网：这款酒",
+     "https://lafiole.com/portfolio/la-fiole-du-pape/"
+    ],
+    [
+     "La Fiole 官网：瓶子的来历",
+     "https://lafiole.com/portfolio/histoire/"
+    ],
+    [
+     "布罗特家网店",
+     "https://www.brottedirect.com/"
+    ],
+    [
+     "京东图片页",
+     "https://www.jd.com/chanpin/3298924.html"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "6 瓶 167.70 欧，合每瓶 27.95 欧，含税，没标年份",
+    "https://www.brottedirect.com/"
+   ],
+   [
+    "1.5 升大瓶 64.95 欧，含税；同价的 6 瓶装还有一款白的，这里取的是红的（带纸盒）",
+    "https://www.brottedirect.com/"
+   ],
+   [
+    "BC 省 62.99 加元（750 毫升），同系列 Côtes du Rhône La Fiole 20.99 加元，都没标年份",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "歌海娜约 70%，另有西拉、慕合怀特、神索，少量克莱雷特（白葡萄）、古诺瓦兹、瓦卡瑞斯",
+    "https://lafiole.com/portfolio/la-fiole-du-pape/"
+   ],
+   [
+    "约 70% 用最近一两个年份，再兑老酒，老的到 10 年；养 12 到 18 个月",
+    "https://lafiole.com/portfolio/la-fiole-du-pape/"
+   ],
+   [
+    "甘草、野黑莓、樱桃、黑樱桃、草药、蘑菇、烟熏、黑白胡椒；17 度喝，提前 3 小时开瓶；至少能放 5 年，5 到 7 年里会出野味、皮革、烟草味；配羊腿",
+    "https://lafiole.com/portfolio/la-fiole-du-pape/"
+   ],
+   [
+    "酒精度是估的：没查到这款的度数，按教皇新堡一般的 14 到 15.5 写",
+    "https://en.wikipedia.org/wiki/Ch%C3%A2teauneuf-du-Pape_AOC"
+   ],
+   [
+    "1952 年夏尔·布罗特想出这个瓶子，陶匠 René Contier 做石膏样；纪念 Père Anselme；样子学西北风吹弯的老藤",
+    "https://lafiole.com/portfolio/histoire/"
+   ],
+   [
+    "1931 年起父子相传",
+    "https://www.brotte.com/en/"
+   ],
+   [
+    "京东有单瓶、2 瓶、6 瓶、1.5 升大瓶、双支纪念版",
+    "https://www.jd.com/chanpin/3298924.html"
+   ]
+  ]
+ },
+ {
+  "id": "w-saint-cosme-gigondas",
+  "seq": null,
+  "zh": "圣科姆 吉贡达斯",
+  "short": "圣科姆吉贡达斯",
+  "aka": [],
+  "name": "Château de Saint Cosme Gigondas",
+  "maker": "Château de Saint Cosme",
+  "mz": "圣科姆酒庄",
+  "reg": "fr-rhone-gigondas",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "歌海娜",
+   "西拉",
+   "慕合怀特"
+  ],
+  "abv": "14–15",
+  "lev": [
+   4,
+   3.5,
+   3,
+   4
+  ],
+  "kw": [
+   "黑莓",
+   "李子",
+   "黑胡椒",
+   "百里香",
+   "甘草"
+  ],
+  "depth": 4,
+  "shape": "rhone",
+  "look": "rho",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2012,
+  "y1": 2023,
+  "type": "rhone-s",
+  "now": {
+   "p": 86.99,
+   "c": "CAD",
+   "d": "2026-09",
+   "s": "加拿大 BC 省专卖",
+   "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+   "tx": 0,
+   "v": 2023
+  },
+  "text": {
+   "one": "吉贡达斯村的老酒庄，酒庄说从 1570 年就有了，酒厚，带胡椒和草药味。",
+   "what": [
+    "吉贡达斯在教皇新堡东北边，背靠一排尖石头山。村里的红酒，歌海娜最少占一半，再掺西拉、慕合怀特，跟教皇新堡是一个味型。",
+    "这家除了村名酒，还拿单块地另外装瓶，标上多写一个地名：Le Poste、Le Claux。只写 Gigondas 的就是这一瓶。"
+   ],
+   "money": [
+    "加拿大 BC 省 2023 年份 86.99 加元，没含税。同一家的单块地 Le Poste、Le Claux，2021 年份都要 205.99 加元。",
+    "想先尝尝这家的路子，法国的酒行有它的罗讷河谷丘，叫 Les Deux Albion，2024 年份 18 欧，含税。"
+   ],
+   "now": [
+    "2023 年份先别动，放到 2027 年再说，2031 到 2034 年喝着合适，再晚别过 2037 年。急着开，酒劲和涩会顶在前头。放够了，会冒出松露、湿树叶的味。"
+   ],
+   "get": "加拿大 BC 省专卖在卖。同名的酒好几款，标上只写 Gigondas 的才是这瓶。",
+   "nose": "黑莓、黑加仑熟透了的味，夹点碾碎的草莓，再撒上黑胡椒和百里香。",
+   "mouth": "肉乎乎的，一口就满，熟果子裹着酒劲，两腮能觉出涩。",
+   "end": "甘草和胡椒味留着，胸口微微发热。",
+   "cmp": "奔富 389 比它还厚一点，带椰子、巧克力味，偏甜香。它换成了草药和胡椒味，涩和酸差不多，酒劲也一样足。",
+   "land": [
+    "村后那排石灰岩尖山叫蒙米拉伊花边山，把产区劈成两半，一边凉，一边热。葡萄种到海拔 600 米，夜里凉得下来，酒里的酸就保住了。",
+    "地分三样：高台上是老河滩的黏土和沙，山脚是砂岩，再有就是泥灰岩、石灰岩。"
+   ],
+   "food": [
+    [
+     "新疆大盘鸡",
+     "青椒、花椒、孜然，味都重，它顶得上去。"
+    ],
+    [
+     "炭火烤羊肉",
+     "年轻的酒就该配带焦边的肉。"
+    ],
+    [
+     "萝卜炖牛腩",
+     "留给放够年头的，软烂对软。"
+    ],
+    [
+     "红焖羊蝎子",
+     "啃骨头的油，正好拿它的涩来刮。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-la-fiole-du-pape",
+     "教皇新堡，更软，买来就喝"
+    ],
+    [
+     "w-guigal-cotes-du-rhone",
+     "罗讷河谷丘，便宜，先试试这个味型"
+    ],
+    [
+     "w-vieux-telegraphe",
+     "教皇新堡名家，15 度，更壮"
+    ],
+    [
+     "w-perrin-reserve",
+     "一家人聚餐，开它不心疼"
+    ]
+   ],
+   "label": [
+    [
+     "Gigondas",
+     "吉贡达斯，村名，也是产区名"
+    ],
+    [
+     "Est. 1570",
+     "“始于 1570 年”，酒庄自己报的年头"
+    ],
+    [
+     "Le Poste、Le Claux",
+     "单块地的名字，写了就是贵的那两款"
+    ],
+    [
+     "Côtes du Rhône",
+     "罗讷河谷丘，它家便宜的那一档"
+    ]
+   ],
+   "story": [
+    "吉贡达斯这名字，来自拉丁文 Jocunditas，意思是“痛快”。这镇子早先就是给古罗马第二军团的兵歇脚取乐用的。",
+    "二战以前，这儿的酒常被拉去给太瘦的勃艮第添劲。1956 年冬天特别冷，橄榄树冻死一片，农民才回头种葡萄。1971 年，吉贡达斯从村庄级里分出来，单立了产区。"
+   ],
+   "src": [
+    [
+     "圣科姆酒庄官网",
+     "https://www.saintcosme.com/"
+    ],
+    [
+     "维基百科（英文）：吉贡达斯",
+     "https://en.wikipedia.org/wiki/Gigondas_AOC"
+    ],
+    [
+     "维基百科（法文）：吉贡达斯",
+     "https://fr.wikipedia.org/wiki/Gigondas_(AOC)"
+    ],
+    [
+     "La Cave du Château（法国酒行）：圣科姆的几款",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=saint+cosme"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "BC 省 2023 年份 750 毫升 86.99 加元；Le Poste 2021、Le Claux 2021 都是 205.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "Les Deux Albion 2024 罗讷河谷丘 18 欧，含税，750 毫升",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=saint+cosme"
+   ],
+   [
+    "官网写 Est. 1570",
+    "https://www.saintcosme.com/"
+   ],
+   [
+    "葡萄没查到这一款的配法，按产区规定写：红酒里歌海娜至少 50%，西拉、慕合怀特、神索合起来至少 15%",
+    "https://fr.wikipedia.org/wiki/Gigondas_(AOC)"
+   ],
+   [
+    "酒精度是估的：没查到，按南罗讷各村一般的写",
+    "没查到"
+   ],
+   [
+    "味道按同类写的，用的是产区的描述：年轻红果黑果，老了有林下味，胡椒、百里香、甘草",
+    "https://fr.wikipedia.org/wiki/Gigondas_(AOC)"
+   ],
+   [
+    "三类土：高台冲积黏土和沙、山脚砂岩、泥灰岩和石灰岩",
+    "https://fr.wikipedia.org/wiki/Gigondas_(AOC)"
+   ],
+   [
+    "葡萄种到 600 米，蒙米拉伊花边山把产区分成凉、热两半；1971 年单立产区；1956 年严冬冻死橄榄树；名字来自 Jocunditas；第二军团；二战前给勃艮第添劲",
+    "https://en.wikipedia.org/wiki/Gigondas_AOC"
+   ],
+   [
+    "年份滑条最老的 2012 是估的",
+    "没查到"
+   ]
+  ]
+ },
+ {
+  "id": "w-gerard-bertrand-cigalus",
+  "seq": null,
+  "zh": "吉哈伯通 西格鲁",
+  "short": "西格鲁",
+  "aka": [
+   "热拉尔贝特朗 西格鲁"
+  ],
+  "name": "Gérard Bertrand Cigalus Rouge",
+  "maker": "Gérard Bertrand",
+  "mz": "吉哈伯通",
+  "reg": "fr-languedoc",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "赤霞珠",
+   "品丽珠",
+   "梅洛",
+   "西拉",
+   "歌海娜",
+   "佳丽酿"
+  ],
+  "abv": "15",
+  "lev": [
+   4.5,
+   3.5,
+   3,
+   5
+  ],
+  "kw": [
+   "黑加仑",
+   "黑莓",
+   "酸樱桃",
+   "薄荷",
+   "烤木头"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2012,
+  "y1": 2022,
+  "type": "midi-top",
+  "now": {
+   "p": 34.78,
+   "c": "EUR",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "Vinello（德国网店）",
+   "u": "https://www.vinello.eu/cigalus-rouge-gerard-bertrand"
+  },
+  "text": {
+   "one": "打过橄榄球的老板做的南法红，六种葡萄混酿，15 度，又浓又冲。",
+   "what": [
+    "吉哈伯通在朗格多克有十几个庄园，西格鲁是其中一个，酒就用庄园的名字。",
+    "赤霞珠、品丽珠、梅洛是波尔多那一路的葡萄，西拉、歌海娜、佳丽酿是南方本地的，它把两边凑进一瓶。瓶上多写着 L’Indomptable 的是另一款，别拿混。"
+   ],
+   "money": [
+    "德国网店卖 34.78 欧，2022 年份，含税。同一个庄园的白葡萄酒也是这个价。",
+    "他家走量的红酒才十一二欧，这瓶差不多是三倍。它在法国橡木桶里养过好几个月，装了瓶还要再压一阵才卖。"
+   ],
+   "now": [
+    "2022 年份从 2026 年起能喝，得提前一个小时倒出来透气。2031 到 2035 年，木桶味化进酒里，更顺口，放到 2040 年就到头了。德国店家说得保守，劝人 2027 年前就喝掉。"
+   ],
+   "get": "德国网店有现货。国内挂吉哈伯通牌子的酒不少，要这一款得认 Cigalus 这个词。",
+   "nose": "黑莓、黑加仑、酸樱桃，飘着薄荷、桉树叶那股凉味，还有烤过的木头味。",
+   "mouth": "又浓又满，刚入口滑，跟着涩就抓住舌头，15 度的酒劲明明白白。",
+   "end": "甘草和巧克力味留在后头，喉咙热乎乎的，半天才散。",
+   "cmp": "拿蒙特斯欧法赤霞珠来比，两瓶都浓，它更猛一截：酒劲大，涩多一点，酸一样。智利那瓶是咖啡、烟草味，它带薄荷的凉。",
+   "land": [
+    "朗格多克靠着地中海，夏天干热，葡萄糖分攒得足，15 度就是这么来的。换到波尔多，赤霞珠常愁熟不透，在这儿不用愁，怕的倒是熟过头。"
+   ],
+   "food": [
+    [
+     "黑椒牛柳",
+     "黑胡椒够冲，这酒也够浓，谁也压不住谁。"
+    ],
+    [
+     "东坡肉",
+     "肥，酱浓，扛得住 15 度的劲。"
+    ],
+    [
+     "法式炖羊腿",
+     "香草、大蒜下得重，跟南法的酒是老搭档。"
+    ],
+    [
+     "麻辣火锅（别配）",
+     "酒劲加辣椒，嘴里火上浇油。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-daumas-gassac",
+     "也是南法拿赤霞珠当主角的，更清爽"
+    ],
+    [
+     "w-aussieres-a",
+     "拉菲在南法的庄，价低，路子近"
+    ],
+    [
+     "w-montes-alpha-cabernet",
+     "智利的，也浓，国内好买"
+    ],
+    [
+     "w-gerard-bertrand-cote-des-roses",
+     "同一家的轻巧款，十来欧"
+    ]
+   ],
+   "label": [
+    [
+     "Cigalus",
+     "庄园的名字，念“西格鲁”"
+    ],
+    [
+     "Gérard Bertrand",
+     "老板的名字，也是牌子"
+    ],
+    [
+     "Rouge",
+     "红。同名还有一款 Blanc，是白的"
+    ],
+    [
+     "2022",
+     "采葡萄那年"
+    ]
+   ],
+   "story": [
+    "热拉尔·贝特朗（“吉哈伯通”是这名字的另一种译法）小时候跟着父亲乔治，在科比埃的维勒马茹庄园收葡萄、学酿酒。1984 年进了纳博讷橄榄球队，打侧翼前锋。",
+    "父亲意外去世，家里的庄园落到他手上。1987 年到 1994 年，他一边打球一边种葡萄。1994 年法兰西体育场队升级，队长就是他，打完就退了役。"
+   ],
+   "src": [
+    [
+     "Vinello（德国网店）：西格鲁",
+     "https://www.vinello.eu/cigalus-rouge-gerard-bertrand"
+    ],
+    [
+     "Vinello：吉哈伯通全部酒款",
+     "https://www.vinello.eu/gerard-bertrand"
+    ],
+    [
+     "维基百科（英文）：热拉尔·贝特朗",
+     "https://en.wikipedia.org/wiki/G%C3%A9rard_Bertrand"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2022 年份 750 毫升 34.78 欧，含税",
+    "https://www.vinello.eu/cigalus-rouge-gerard-bertrand"
+   ],
+   [
+    "酒精度 15，2022 年份",
+    "https://www.vinello.eu/cigalus-rouge-gerard-bertrand"
+   ],
+   [
+    "六种葡萄：品丽珠、赤霞珠、佳丽酿、歌海娜、梅洛、西拉；比例没写，排的先后是估的",
+    "https://www.vinello.eu/cigalus-rouge-gerard-bertrand"
+   ],
+   [
+    "法国橡木桶里养了几个月，再在瓶里放一阵；软木塞",
+    "https://www.vinello.eu/cigalus-rouge-gerard-bertrand"
+   ],
+   [
+    "黑莓、酸樱桃、黑加仑、桉树、烤木头、甘草、薄荷、巧克力；入口有抓力又滑；店家写的存放期是采收后 5 年，跟程序按类型算的 2040 差得远，正文两样都写了",
+    "https://www.vinello.eu/cigalus-rouge-gerard-bertrand"
+   ],
+   [
+    "Cigalus Blanc 也是 34.78 欧；Heritage 806 科比埃 11.68 欧，Côte des Roses 黑皮诺 11.98 欧",
+    "https://www.vinello.eu/gerard-bertrand"
+   ],
+   [
+    "1984 年进纳博讷队，侧翼前锋；1987 到 1994 年一边打球一边种葡萄；1994 年法兰西体育场队升级，他是队长；父亲 Georges 意外去世后退役接手家业；维勒马茹庄园；拥有或管理 13 个庄园，西格鲁是其中一个",
+    "https://en.wikipedia.org/wiki/G%C3%A9rard_Bertrand"
+   ],
+   [
+    "L’Indomptable de Cigalus 是另一款便宜的，来自名单备注，我自己没查到它的页面",
+    "没查到"
+   ],
+   [
+    "年份滑条最老的 2012 是估的",
+    "没查到"
+   ]
+  ]
+ },
+ {
+  "id": "w-daumas-gassac",
+  "seq": null,
+  "zh": "多玛斯嘉萨 红",
+  "short": "多玛斯嘉萨",
+  "aka": [
+   "嘉萨庄园"
+  ],
+  "name": "Mas de Daumas Gassac Rouge",
+  "maker": "Mas de Daumas Gassac",
+  "mz": "多玛斯嘉萨庄园",
+  "reg": "fr-languedoc",
+  "cls": "地区餐酒",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "赤霞珠",
+   "梅洛",
+   "黑皮诺",
+   "小维多",
+   "品丽珠"
+  ],
+  "pct": [
+   74,
+   4,
+   2,
+   2,
+   2
+  ],
+  "pctv": "2024 年份，另有 6% 稀有品种，酒庄没列全",
+  "abv": "12.5",
+  "lev": [
+   3.5,
+   3,
+   3.5,
+   2
+  ],
+  "kw": [
+   "樱桃",
+   "黑加仑",
+   "红果子"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2002,
+  "y1": 2024,
+  "type": "midi-top",
+  "now": {
+   "p": 50,
+   "c": "EUR",
+   "d": "2026-12-25",
+   "s": "酒庄网店",
+   "u": "https://boutique.daumas-gassac.com/en/3-mas-de-daumas-gassac",
+   "v": 2024,
+   "k": "要先问货"
+  },
+  "text": {
+   "one": "标上只写着地区餐酒，卖到 50 欧，一年也就四到六万瓶。",
+   "what": [
+    "庄子在蒙彼利埃西边山里的阿尼亚讷。赤霞珠占了四分之三，当地的产区规矩不认，只好标成地区餐酒，比法定产区矮一档。",
+    "剩下的很花：梅洛、黑皮诺、小维多、品丽珠，连格鲁吉亚的萨别拉维、意大利的蒙特布查诺都掺了一点。"
+   ],
+   "money": [
+    "酒庄网店 2024 年份标 50 欧一瓶，同一家的白葡萄酒也是这个价。",
+    "名字里带 Gassac 的不都是它。Moulin de Gassac 是他家另一个牌子，别按这个价买。"
+   ],
+   "now": [
+    "酒庄说两头都行：头三年趁新鲜喝，图个果味；错过了就等 2029 年以后，2031 到 2038 年正合适，2044 年前喝完。"
+   ],
+   "get": "酒庄网店得先写信问货，不能直接买。瓶上认全 Mas de Daumas Gassac。",
+   "nose": "樱桃、黑加仑，香气冲得很，杯子没端到嘴边就闻见了。",
+   "mouth": "先是红果子味，跟着一层细细的涩，摸着像绒布。只有 12.5 度，不冲。",
+   "end": "咽下去不烧喉咙，一口跟一口的味道还不太一样。",
+   "cmp": "靓茨伯那种波尔多，也是赤霞珠占大头。它瘦一圈，涩轻得多，酒劲也小，没有烟草、烤木头味，酸一样提神。",
+   "land": [
+    "地是冰川留下的砂岩土，底下走着凉水。旁边拉尔扎克的山让这儿自成一小片凉天气，南法的大太阳打了折扣，赤霞珠熟得慢，酸留得住。五十来公顷，切成小块，东一片西一片。",
+    "年份差得明显：2023 年份有 14 度，是黑加仑、摩卡、可可味；到了 2024 年份只有 12.5 度，樱桃味跑到前头。买之前看准年份。"
+   ],
+   "food": [
+    [
+     "葱烧牛肋条",
+     "肉厚带筋，年轻的酒配它，涩味就软了。"
+    ],
+    [
+     "酱鸭",
+     "酱香里带点甜，跟樱桃味合得来。"
+    ],
+    [
+     "野菌焖鸡",
+     "鸡肉不重，12.5 度的酒也不重，正好。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-gerard-bertrand-cigalus",
+     "南法，也用赤霞珠，浓得多"
+    ],
+    [
+     "w-lynch-bages",
+     "想喝波尔多原版的，找它"
+    ],
+    [
+     "w-montes-alpha-cabernet",
+     "智利赤霞珠，好买，早喝"
+    ],
+    [
+     "w-voulte-gasparets-corbieres",
+     "南法本地葡萄做的，另一个味"
+    ]
+   ],
+   "label": [
+    [
+     "Mas",
+     "南方话里的农庄"
+    ],
+    [
+     "Daumas",
+     "早先的地主姓多玛斯，地是从他家买来的"
+    ],
+    [
+     "Saint-Guilhem-le-Désert",
+     "这一片的地区餐酒名字，2024 年份标的就是它"
+    ],
+    [
+     "Rouge",
+     "红。同一家还有白的，标 Blanc"
+    ]
+   ],
+   "story": [
+    "1970 年，做手套的艾梅·吉贝尔和妻子韦罗妮克买下这个农庄。第二年，波尔多的地理学教授昂热尔巴来看地，说这土能出特级园那样的酒。1972 年他们种下赤霞珠。",
+    "1978 年 9 月，波尔多的酿酒名师佩诺上门看了一趟，后面发酵全靠打电话指点，头一个年份就这么做成了。后来有法国美食杂志管它叫“朗格多克的拉菲”。"
+   ],
+   "myth": [
+    [
+     "标着地区餐酒，就是便宜货。",
+     "地区餐酒管的是能种什么、怎么标。他家种的赤霞珠不在当地产区的名单里，只能这么写，跟酒怎么样是两回事。"
+    ]
+   ],
+   "src": [
+    [
+     "酒庄官网：2024 年份红",
+     "https://www.daumas-gassac.com/en/millesime/mas-de-daumas-gassac-red-2024/"
+    ],
+    [
+     "酒庄官网：来历",
+     "https://www.daumas-gassac.com/en/mas-de-daumas-gassac-history/"
+    ],
+    [
+     "酒庄网店",
+     "https://boutique.daumas-gassac.com/en/3-mas-de-daumas-gassac"
+    ],
+    [
+     "酒庄官网：2023 年份红",
+     "https://www.daumas-gassac.com/en/millesime/mas-de-daumas-gassac-red-2023/"
+    ],
+    [
+     "维基百科（英文）",
+     "https://en.wikipedia.org/wiki/Mas_de_Daumas_Gassac"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2024 年份 50 欧一瓶，标 Upon request；没写容量、没写含不含税，按标准瓶算；白的 2025 年份也是 50 欧",
+    "https://boutique.daumas-gassac.com/en/3-mas-de-daumas-gassac"
+   ],
+   [
+    "2024 年份：赤霞珠 74%、梅洛 4%、黑皮诺 2%、小维多 2%、品丽珠 2%、稀有品种 6%（萨别拉维、蒙特普恰诺等），页面上的数加起来只有 90%；酒精度 12.5；橡木桶 12 到 15 个月；标 IGP Saint-Guilhem-le-Désert – Cité d’Aniane",
+    "https://www.daumas-gassac.com/en/millesime/mas-de-daumas-gassac-red-2024/"
+   ],
+   [
+    "2024 年份：樱桃、黑加仑，入口红果，涩味像绒；轻重、涩、酸是照这段描述和度数估的",
+    "https://www.daumas-gassac.com/en/millesime/mas-de-daumas-gassac-red-2024/"
+   ],
+   [
+    "赤霞珠 75%、梅洛 5%、黑皮诺 5%、丹娜 4%、品丽珠 2%、小维多 2%、稀有品种 7%（有萨别拉维等），2023 年份",
+    "https://www.daumas-gassac.com/en/millesime/mas-de-daumas-gassac-red-2023/"
+   ],
+   [
+    "酒精度 14，2023 年份；橡木桶 12 到 15 个月；摩卡、黑加仑、可可；涩味细",
+    "https://www.daumas-gassac.com/en/millesime/mas-de-daumas-gassac-red-2023/"
+   ],
+   [
+    "2024 年份那页说：3 年内趁年轻喝，或第 5 年以后喝，或放 15 到 20 年；7 到 14 年算成熟期。win 照这个写",
+    "https://www.daumas-gassac.com/en/millesime/mas-de-daumas-gassac-red-2024/"
+   ],
+   [
+    "1970 年买地，1971 年昂热尔巴看地，1972 年种赤霞珠，1978 年 9 月 13 日佩诺头次来、电话指点；冰川砂岩、地下冷水、拉尔扎克山的小气候",
+    "https://www.daumas-gassac.com/en/mas-de-daumas-gassac-history/"
+   ],
+   [
+    "红酒一年 4 万到 6 万瓶；地分成小块，50 多公顷；GaultMillau 称“朗格多克的拉菲”；因葡萄不合 AOC 只标地区餐酒；做手套的吉贝尔从多玛斯家买地；在阿尼亚讷",
+    "https://en.wikipedia.org/wiki/Mas_de_Daumas_Gassac"
+   ],
+   [
+    "维基写 1974 年种的葡萄，酒庄写 1972 年，用酒庄的",
+    "https://www.daumas-gassac.com/en/mas-de-daumas-gassac-history/"
+   ],
+   [
+    "Moulin de Gassac 是同一家的另一条线",
+    "https://www.daumas-gassac.com/en/"
+   ]
+  ],
+  "win": [
+   5,
+   7,
+   14,
+   20
+  ],
+  "winb": "酒庄"
+ },
+ {
+  "id": "w-gerard-bertrand-cote-des-roses",
+  "seq": null,
+  "zh": "吉哈伯通 玫瑰海岸 黑皮诺",
+  "short": "玫瑰海岸黑皮诺",
+  "aka": [
+   "玫瑰海岸",
+   "玫瑰瓶"
+  ],
+  "name": "Gérard Bertrand Côte des Roses Pinot Noir",
+  "maker": "Gérard Bertrand",
+  "mz": "吉哈伯通",
+  "reg": "fr-languedoc-paysdoc",
+  "cls": "地区餐酒",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "黑皮诺"
+  ],
+  "abv": "13–13.5",
+  "lev": [
+   2.5,
+   2,
+   3,
+   3
+  ],
+  "kw": [
+   "黑莓",
+   "紫罗兰",
+   "玫瑰",
+   "甘草"
+  ],
+  "depth": 2.5,
+  "shape": "burgundy",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2018,
+  "y1": 2025,
+  "type": "midi",
+  "now": {
+   "p": 11.98,
+   "c": "EUR",
+   "d": "2026-12-25",
+   "s": "Vinello（德国网店）",
+   "u": "https://www.vinello.eu/cote-des-roses-pinot-noir-gerard-bertrand"
+  },
+  "text": {
+   "one": "南法的便宜黑皮诺，瓶子带花样，瓶口塞的是玻璃塞，十来欧。",
+   "what": [
+    "吉哈伯通的走量酒，百分之百黑皮诺，南法地区餐酒。玫瑰海岸是个系列名，桃红、霞多丽也叫这个，价钱还差不多，要这瓶就认 Pinot Noir 两个词。"
+   ],
+   "money": [
+    "德国网店平时卖 11.98 欧，碰上打八折是 9.58 欧。同一家更讲究的黑皮诺，酒庄叫 Domaine de l’Aigle，26.98 欧。"
+   ],
+   "now": [
+    "2024 年份买来就能开，2026 到 2028 年喝着最鲜活，过了 2030 年就没什么果味了。黑皮诺皮薄，涩少，撑不了太久，别当宝贝存着。"
+   ],
+   "get": "德国网店有 2024、2025 两个年份。国内搜“玫瑰海岸”，看清是不是黑皮诺。",
+   "nose": "黑莓、桑葚，带着玫瑰、紫罗兰的花香，还有一点甘草。",
+   "mouth": "果味比颜色看着浓，涩很轻，喝着顺溜。",
+   "end": "咽下去以后，黑莓和玫瑰的味又回来一阵。",
+   "cmp": "路易亚都的勃艮第更瘦、更酸，像鲜草莓。这瓶晒足了太阳，果味往黑莓上走，酸低一点，酒劲高一点，涩都很轻。",
+   "land": [
+    "黑皮诺怕热，老家在凉快的勃艮第。搬到地中海边上，熟得快，果味跟着变甜变深，酸就掉了一些。想喝清瘦的，这儿找不着。"
+   ],
+   "food": [
+    [
+     "红酒炖鸡",
+     "锅里倒的、杯里喝的可以是同一瓶。"
+    ],
+    [
+     "糖醋里脊",
+     "酒里的果味够熟，不会被糖醋比酸了。"
+    ],
+    [
+     "香菇滑鸡",
+     "清淡，跟轻的红酒正相当。"
+    ],
+    [
+     "洋葱炒猪肝",
+     "德国店家拿它配洋葱苹果煎牛肝，换猪肝一样行。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-jadot-bourgogne",
+     "正经勃艮第的黑皮诺，酸一些"
+    ],
+    [
+     "w-gerard-bertrand-cigalus",
+     "同一家的大块头，15 度"
+    ],
+    [
+     "w-paul-mas",
+     "同产区，换成梅洛，更厚，涩多一点"
+    ]
+   ],
+   "label": [
+    [
+     "Côte des Roses",
+     "玫瑰海岸，系列名，不是产区"
+    ],
+    [
+     "Pinot Noir",
+     "黑皮诺，葡萄名"
+    ],
+    [
+     "Pays d’Oc",
+     "奥克地区餐酒，南法一大片都能用"
+    ],
+    [
+     "Gérard Bertrand",
+     "老板的名字，也译作热拉尔·贝特朗"
+    ]
+   ],
+   "serve": {
+    "keep": "玻璃塞按回去就能盖严，放冰箱，两天内喝完",
+    "c": "14–16",
+    "glass": "大肚圆杯（勃艮第杯）"
+   },
+   "story": [
+    "老板热拉尔·贝特朗在纳博讷队打过橄榄球，那城就挨着地中海。父亲乔治种葡萄，他从小在地里帮忙。如今牌子底下红酒一大串，从不到 12 欧的科比埃到 83 欧的拉克拉普都有。"
+   ],
+   "src": [
+    [
+     "Vinello（德国网店）：玫瑰海岸黑皮诺",
+     "https://www.vinello.eu/cote-des-roses-pinot-noir-gerard-bertrand"
+    ],
+    [
+     "Vinello：吉哈伯通全部酒款",
+     "https://www.vinello.eu/gerard-bertrand"
+    ],
+    [
+     "维基百科（英文）：热拉尔·贝特朗",
+     "https://en.wikipedia.org/wiki/G%C3%A9rard_Bertrand"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "750 毫升平时 11.98 欧，折扣价 9.58 欧，含税；页面能选 2024、2025 年份，价没分开写",
+    "https://www.vinello.eu/cote-des-roses-pinot-noir-gerard-bertrand"
+   ],
+   [
+    "酒精度一处写 13.5，一处写 13",
+    "https://www.vinello.eu/cote-des-roses-pinot-noir-gerard-bertrand"
+   ],
+   [
+    "百分之百黑皮诺，干型，玻璃塞",
+    "https://www.vinello.eu/cote-des-roses-pinot-noir-gerard-bertrand"
+   ],
+   [
+    "闻着黑莓、紫罗兰、甘草、玫瑰、桑葚，咽下去黑莓和玫瑰味回来；店家写的存放期是采收后五年；配红酒炖鸡、苹果洋葱煎小牛肝",
+    "https://www.vinello.eu/cote-des-roses-pinot-noir-gerard-bertrand"
+   ],
+   [
+    "瓶底刻成玫瑰没找到依据（单品页只写 Floral Design，酒庄官网打不开），正文改成“瓶子带花样”",
+    "https://www.vinello.eu/cote-des-roses-pinot-noir-gerard-bertrand"
+   ],
+   [
+    "Domaine de l’Aigle 黑皮诺 26.98 欧，Heritage 806 科比埃 11.68 欧，L’Hospitalitas 82.98 欧",
+    "https://www.vinello.eu/gerard-bertrand"
+   ],
+   [
+    "在纳博讷打过橄榄球，父亲 Georges",
+    "https://en.wikipedia.org/wiki/G%C3%A9rard_Bertrand"
+   ],
+   [
+    "年份滑条最老的 2018 是估的",
+    "没查到"
+   ],
+   [
+    "玫瑰海岸桃红 11.48 欧、霞多丽 12.28 欧",
+    "https://www.vinello.eu/gerard-bertrand"
+   ]
+  ]
+ },
+ {
+  "id": "w-roche-mazet",
+  "seq": null,
+  "zh": "玛茜 赤霞珠",
+  "short": "玛茜 赤霞珠",
+  "aka": [
+   "玛茜"
+  ],
+  "name": "Roche Mazet Cabernet Sauvignon",
+  "maker": "Castel",
+  "mz": "卡斯特集团",
+  "reg": "fr-languedoc-paysdoc",
+  "cls": "地区餐酒",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "赤霞珠"
+  ],
+  "abv": "12.5–13.5",
+  "lev": [
+   3,
+   2.5,
+   3,
+   2.5
+  ],
+  "kw": [
+   "黑加仑",
+   "樱桃",
+   "松露",
+   "香草"
+  ],
+  "depth": 3.5,
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2018,
+  "y1": 2024,
+  "type": "plain",
+  "text": {
+   "one": "卡斯特集团放在超市里走量的牌子，一瓶主打一种葡萄，这瓶是赤霞珠。",
+   "what": [
+    "玛茜是卡斯特集团的牌子，葡萄来自南法的奥克地区，全是地区餐酒。它按葡萄分着卖，名字写得大大的。红的有赤霞珠和梅洛两款，其余是白的、桃红的。"
+   ],
+   "money": [
+    "法国超市里，同牌子的白葡萄酒原价 3.80 欧，打折 2.66 欧。同产区的歪脖子瓶 J.P. Chenet，德国超市卖 4.49 欧。",
+    "都是走量的日常酒，国内要是卖出名庄的价，掉头就走。"
+   ],
+   "now": [
+    "买最近的年份，到手就喝。2024 年份 2025 到 2027 年正合适，别留到 2028 年以后。这种酒图的是新鲜果味，搁久了只剩酸和水。"
+   ],
+   "get": "苏宁、京东都挂过玛茜，常是整箱卖。先看瓶上写的是哪种葡萄。",
+   "nose": "黑加仑、樱桃，夹着一点香草，酒庄说还有松露味。",
+   "mouth": "中等身子，涩有一点，很快就过去，酸不冒头。",
+   "end": "短，咽下去就差不多没了，嘴里挺干净。",
+   "cmp": "搁在红魔鬼赤霞珠旁边，两瓶一样厚，酸和酒劲也差不多。它涩少一点，喝不出那股青椒、咖啡味。",
+   "land": [
+    "奥克地区餐酒能用的地方很大，从尼姆一直到西班牙边上，不讲哪个村哪块坡。赤霞珠在这片太阳底下容易熟，生涩味少，适合做便宜又顺口的酒。"
+   ],
+   "food": [
+    [
+     "京酱肉丝",
+     "酱甜，酒的果味跟得上。"
+    ],
+    [
+     "红烧茄子",
+     "油汪汪的菜，它的酸能清一清口。"
+    ],
+    [
+     "煎羊排",
+     "官网给它配的就是羊排，撒点盐和孜然就行。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-casillero-cabernet",
+     "智利赤霞珠，国内随处能买"
+    ],
+    [
+     "w-jp-chenet",
+     "同产区，歪脖子瓶，掺了西拉"
+    ],
+    [
+     "w-changyu-noble-dragon",
+     "国产老牌子，价也不高"
+    ],
+    [
+     "w-arrogant-frog",
+     "同产区，赤霞珠掺梅洛"
+    ]
+   ],
+   "label": [
+    [
+     "Roche Mazet",
+     "牌子名，国内叫玛茜"
+    ],
+    [
+     "Cabernet Sauvignon",
+     "赤霞珠，葡萄名"
+    ],
+    [
+     "Pays d’Oc",
+     "奥克，南法一大片地方的统称"
+    ],
+    [
+     "Indication Géographique Protégée",
+     "地区餐酒，常缩写成 IGP"
+    ]
+   ],
+   "story": [
+    "背后的卡斯特集团，是皮埃尔·卡斯特 1949 年办起来的，到现在还是一家人的买卖。2015 年前后一年出 6.4 亿瓶酒，将近六成卖在法国。2008 年起它使劲往国外卖，亚洲那头主要盯着中国。"
+   ],
+   "src": [
+    [
+     "玛茜官网（法文）",
+     "https://www.rochemazet.com/fr/"
+    ],
+    [
+     "玛茜官网：赤霞珠",
+     "https://www.rochemazet.com/fr/cabernet-sauvignon"
+    ],
+    [
+     "维基百科（英文）：卡斯特集团",
+     "https://en.wikipedia.org/wiki/Castel_Group"
+    ],
+    [
+     "E.Leclerc（法国超市）：玛茜的酒",
+     "https://www.e.leclerc/recherche?q=roche+mazet+rouge"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "法国超市只有白的、桃红、气泡，红的没货；苏宁列了两款没显示价；BC 省没有",
+    "https://www.e.leclerc/recherche?q=roche+mazet+rouge"
+   ],
+   [
+    "官网列着赤霞珠、梅洛两款红的，另有霞多丽、长相思、维欧尼白和三款桃红，都标 IGP",
+    "https://www.rochemazet.com/fr/"
+   ],
+   [
+    "卡斯特集团 1949 年由皮埃尔·卡斯特创立，家族所有，Roche Mazet 是旗下牌子；2015 年约 6.4 亿瓶，59% 在法国；2008 年起重点向海外，中国为主",
+    "https://en.wikipedia.org/wiki/Castel_Group"
+   ],
+   [
+    "闻着黑加仑、樱桃、松露、香草，入口走细巧路子；配羊排、冷切肉；16 度喝；官网写的是 2021 年份。涩、酸、收尾没写，按同类估的",
+    "https://www.rochemazet.com/fr/cabernet-sauvignon"
+   ],
+   [
+    "年份是估的，没有店页可以对",
+    ""
+   ],
+   [
+    "酒精度 12.5–13.5 是估的，照苏宁上两款玛茜干红（12.5 度、13.5 度）写，那边没写是哪种葡萄，这回没重开",
+    ""
+   ],
+   [
+    "同牌子 Clairement 2025 年份白葡萄酒 750 毫升，打七折 2.66 欧，原价 3.80 欧；半干白 2.97 欧，原价 4.50 欧；没有红的",
+    "https://www.e.leclerc/recherche?q=roche+mazet+cabernet+sauvignon"
+   ],
+   [
+    "J.P. Chenet 赤霞珠西拉在德国超市 4.49 欧（本站那一款已核过）",
+    "https://www.supermarktcheck.de/product/33016-jp-chenet-cabernet-syrah"
+   ]
+  ]
+ },
+ {
+  "id": "w-arrogant-frog",
+  "seq": null,
+  "zh": "傲慢青蛙 赤霞珠梅洛",
+  "short": "傲慢青蛙",
+  "aka": [],
+  "name": "Arrogant Frog Cabernet Sauvignon Merlot",
+  "maker": "Domaines Paul Mas",
+  "mz": "保罗马斯",
+  "reg": "fr-languedoc-paysdoc",
+  "cls": "地区餐酒",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "赤霞珠",
+   "梅洛"
+  ],
+  "abv": "13–14",
+  "lev": [
+   3,
+   2.5,
+   2.5,
+   3
+  ],
+  "kw": [
+   "黑加仑",
+   "李子",
+   "樱桃",
+   "香草"
+  ],
+  "depth": 3.5,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2017,
+  "y1": 2023,
+  "type": "midi",
+  "now": {
+   "p": 15.99,
+   "c": "CAD",
+   "d": "2026-09",
+   "s": "加拿大 BC 省专卖",
+   "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+   "tx": 0,
+   "v": 2023
+  },
+  "text": {
+   "one": "名字就叫“傲慢的青蛙”，赤霞珠掺梅洛的平价红，果味甜软。",
+   "what": [
+    "保罗马斯家的牌子。赤霞珠管黑加仑味和那点涩，梅洛管软和。标的是南法奥克地区餐酒，不讲哪个村子，标上写清葡萄，买回家就喝。"
+   ],
+   "money": [
+    "加拿大 BC 省 2023 年份 15.99 加元，还没含税。同一家的保罗马斯歌海娜也是这个价，马尔贝克 16.99 加元，都在一个档上。"
+   ],
+   "now": [
+    "2023 年份现在开正好，到 2027 年果味都足，2029 年是底线。这种酒不图放，喝完再买新的。"
+   ],
+   "get": "荷兰的连锁店、加拿大 BC 省的专卖店都卖。国内搜英文 Arrogant Frog 准一些。",
+   "nose": "黑加仑、李子的甜味直接扑上来，边上有点香草。",
+   "mouth": "软乎乎的，像熟透的李子，涩薄，一口下去没什么阻力。",
+   "end": "果味散得快，剩一点点涩，不挂嘴。",
+   "cmp": "想要酸樱桃、覆盆子那种清爽劲，得找木桐嘉棣。青蛙的果味更甜更熟，酸低一点，厚薄和涩差不多。",
+   "land": [
+    "地中海边上夏天少雨，葡萄不容易烂，种起来省心。赤霞珠和梅洛本来是波尔多的葡萄，挪到这儿熟得更足，便宜酒也少有生青味。"
+   ],
+   "food": [
+    [
+     "可乐鸡翅",
+     "甜对甜，酒不会显得发酸。"
+    ],
+    [
+     "番茄肉酱面",
+     "番茄酸，酒里的果味熟，两样不打架。"
+    ],
+    [
+     "铁板牛肉",
+     "油香重，喝一口带涩的，嘴里清爽。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-paul-mas",
+     "同一家做的，单用梅洛，厚一点"
+    ],
+    [
+     "w-mouton-cadet",
+     "波尔多的，同样的葡萄，酸一点"
+    ],
+    [
+     "w-yellow-tail-shiraz",
+     "澳洲的动物标，更甜更软"
+    ],
+    [
+     "w-roche-mazet",
+     "也是奥克的，只用赤霞珠"
+    ]
+   ],
+   "label": [
+    [
+     "Arrogant Frog",
+     "傲慢的青蛙，牌子名"
+    ],
+    [
+     "Cabernet Sauvignon Merlot",
+     "赤霞珠、梅洛，瓶里就这两种葡萄"
+    ],
+    [
+     "Pays d’Oc",
+     "奥克地区餐酒"
+    ],
+    [
+     "Domaines Paul Mas",
+     "保罗马斯，酿它的公司"
+    ]
+   ],
+   "story": [
+    "“青蛙”是外国人笑话法国人的老外号，笑他们吃田鸡腿。一家法国酒厂拿它当牌子，前头还加上“傲慢”两个字，摆明了是拿自己开玩笑。",
+    "青蛙不止红的，还有一款白的用维欧尼葡萄，英国比价网上标 10 镑。"
+   ],
+   "src": [
+    [
+     "Vinello（德国网店）：保罗马斯全部酒款",
+     "https://www.vinello.eu/domaine-paul-mas"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ],
+    [
+     "Trolley（英国比价网）",
+     "https://www.trolley.co.uk/search/?q=arrogant+frog"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "BC 省 2023 年份 750 毫升 15.99 加元；保罗马斯歌海娜 15.99，马尔贝克 16.99",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "Arrogant Frog 列在保罗马斯名下",
+    "https://www.vinello.eu/domaine-paul-mas"
+   ],
+   [
+    "维欧尼白 750 毫升 10 镑，没写是哪家店",
+    "https://www.trolley.co.uk/search/?q=arrogant+frog"
+   ],
+   [
+    "酒精度是估的，没查到",
+    "没查到"
+   ],
+   [
+    "味道按同类写的（奥克地区赤霞珠、梅洛混酿），没查到这一款的描述",
+    "没查到"
+   ],
+   [
+    "赤霞珠多还是梅洛多，按酒名先后写的，比例没查到",
+    "没查到"
+   ],
+   [
+    "拿“法国佬是青蛙”开自己玩笑，是名单上别人记下的；品牌老网址已经没了，正文只从名字说起，不再说标上画了什么",
+    "没查到"
+   ],
+   [
+    "年份滑条最老的 2017 是估的",
+    "没查到"
+   ],
+   [
+    "荷兰连锁店 Gall & Gall 有卖，来自名单里别人打开过的网页",
+    "https://www.gall.nl/wijn/rode-wijn/frankrijk/"
+   ]
+  ]
+ },
+ {
+  "id": "w-paul-mas",
+  "seq": null,
+  "zh": "保罗马斯 梅洛",
+  "short": "保罗马斯梅洛",
+  "aka": [
+   "保罗马斯"
+  ],
+  "name": "Paul Mas Estate Single Vineyard Collection Merlot",
+  "maker": "Domaines Paul Mas",
+  "mz": "保罗马斯",
+  "reg": "fr-languedoc-paysdoc",
+  "cls": "地区餐酒",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "梅洛"
+  ],
+  "abv": "14",
+  "lev": [
+   3.5,
+   2.5,
+   2.5,
+   3.5
+  ],
+  "kw": [
+   "黑莓",
+   "酸樱桃",
+   "焦糖",
+   "香草"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2016,
+  "y1": 2022,
+  "type": "midi",
+  "now": {
+   "p": 9.18,
+   "c": "EUR",
+   "d": "2026-12-25",
+   "s": "Vinello（德国网店）",
+   "u": "https://www.vinello.eu/paul-mas-estate-merlot-conas-vineyard-paul-mas",
+   "v": 2022
+  },
+  "text": {
+   "one": "纯梅洛，进过橡木桶，九欧多一瓶，焦糖、香草味挺明显。",
+   "what": [
+    "保罗马斯是南法的大牌子，照葡萄分开卖：梅洛一瓶，黑皮诺一瓶，马尔贝克一瓶。这是梅洛那瓶，归在单一园系列里，发酵完在法国、美国两种橡木桶里待了几个月。"
+   ],
+   "money": [
+    "德国网店 2022 年份 9.18 欧，含税。同系列的黑皮诺便宜些，8.26 欧；往上一档叫 Grande Réserve，赤霞珠那款 11.68 欧。"
+   ],
+   "now": [
+    "2022 年份现在就开，果味还鲜，最晚别过 2028 年。木桶味撑得住，梅洛的果味撑不住，拖久了就剩焦糖味。"
+   ],
+   "get": "德国网店常有。加拿大那边卖的是歌海娜、马尔贝克，梅洛少见。",
+   "nose": "黑莓、酸樱桃，桶里带出来的焦糖和香草，像刚出炉的果酱饼。",
+   "mouth": "滑，浓，14 度的酒喝着就厚，涩轻，酸也低。",
+   "end": "香草味慢慢退，舌面上有点甜，其实没多少糖。",
+   "cmp": "黄尾袋鼠西拉也软也带香草，喝惯它再喝这瓶，会觉得厚一点、涩多一点，樱桃味里带酸，不那么像果酱。",
+   "land": [
+    "梅洛在波尔多靠黏土保水，搬到奥克，缺的是雨，多的是太阳。果子熟得早，糖分高，酿出来轻松过 14 度，酸反倒不高，软就软在这儿。"
+   ],
+   "food": [
+    [
+     "勃艮第炖牛肉",
+     "肉慢炖到软烂，配软和的酒。"
+    ],
+    [
+     "梅菜扣肉",
+     "肥肉配 14 度的酒，不腻得慌。"
+    ],
+    [
+     "姜葱炒鸭",
+     "姜味一冲，焦糖味就不显闷。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-arrogant-frog",
+     "同一家的，掺了赤霞珠，瘦一点"
+    ],
+    [
+     "w-gerard-bertrand-cote-des-roses",
+     "同产区的黑皮诺，轻巧"
+    ],
+    [
+     "w-yellow-tail-shiraz",
+     "更甜更软，国内好买"
+    ],
+    [
+     "w-mouton-cadet",
+     "波尔多的梅洛混酿，没这么浓"
+    ]
+   ],
+   "label": [
+    [
+     "Merlot",
+     "梅洛，葡萄名"
+    ],
+    [
+     "Single Vineyard Collection",
+     "单一园系列，说葡萄来自一块地"
+    ],
+    [
+     "Estate",
+     "庄园，这里是系列名的一部分"
+    ],
+    [
+     "Pays d’Oc",
+     "奥克地区餐酒，南法"
+    ]
+   ],
+   "story": [
+    "老板让-克洛德·马斯 1987 年从父亲手里接过 35 公顷葡萄园。如今名下不止一处：拉尔扎克台地有克雷里卡尔城堡，鲁西永有洛里加城堡，各用各的名字装瓶。德国一家网店光他家的酒就摆了四十来款。"
+   ],
+   "src": [
+    [
+     "Vinello（德国网店）：这款梅洛",
+     "https://www.vinello.eu/paul-mas-estate-merlot-conas-vineyard-paul-mas"
+    ],
+    [
+     "Vinello：保罗马斯全部酒款",
+     "https://www.vinello.eu/domaine-paul-mas"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2022 年份 750 毫升 9.18 欧，含税，软木塞",
+    "https://www.vinello.eu/paul-mas-estate-merlot-conas-vineyard-paul-mas"
+   ],
+   [
+    "酒精度 14，糖约 2.6 克每升，酸 3.2 克每升，2022 年份",
+    "https://www.vinello.eu/paul-mas-estate-merlot-conas-vineyard-paul-mas"
+   ],
+   [
+    "梅洛 100%，法国、美国橡木桶几个月；黑莓、酸樱桃、焦糖、香草；配红酒炖鸡、勃艮第炖牛肉",
+    "https://www.vinello.eu/paul-mas-estate-merlot-conas-vineyard-paul-mas"
+   ],
+   [
+    "单一园黑皮诺 8.26 欧，Grande Réserve 赤霞珠 11.68 欧；Château Lauriga、Château des Crès Ricards 列在保罗马斯名下；一共 42 款",
+    "https://www.vinello.eu/domaine-paul-mas"
+   ],
+   [
+    "BC 省有 Paul Mas 马尔贝克 16.99 加元、歌海娜 15.99 加元，没有梅洛",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "年份滑条最老的 2016 是估的",
+    "没查到"
+   ],
+   [
+    "老板 Jean-Claude Mas 1987 年从父亲手里接过 35 公顷",
+    "https://www.vinello.eu/domaine-paul-mas"
+   ]
+  ]
+ },
+ {
+  "id": "w-ostal-cazes-minervois",
+  "seq": null,
+  "zh": "卡兹家 米内瓦",
+  "short": "卡兹家米内瓦",
+  "aka": [],
+  "name": "Domaine L’Ostal Cazes Estibals Minervois",
+  "maker": "Famille Jean-Michel Cazes",
+  "mz": "卡兹家族",
+  "reg": "fr-languedoc-minervois",
+  "cls": "AOC",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "西拉",
+   "歌海娜",
+   "佳丽酿"
+  ],
+  "pct": [
+   60,
+   20,
+   20
+  ],
+  "pctv": "2021 年份",
+  "abv": "15–15.5",
+  "lev": [
+   4,
+   3,
+   3.5,
+   5
+  ],
+  "kw": [
+   "黑加仑",
+   "蓝莓",
+   "百里香",
+   "迷迭香",
+   "甘草"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2015,
+  "y1": 2022,
+  "type": "midi",
+  "now": {
+   "p": 12.18,
+   "c": "EUR",
+   "d": "2026-12-25",
+   "s": "Vinello（德国网店）",
+   "u": "https://www.vinello.eu/domaine-lostal-cazes-estibals-minervois-domaines-cazes",
+   "v": 2022
+  },
+  "text": {
+   "one": "靓茨伯那家人在南法的庄，西拉为主，12 欧多，15 度往上。",
+   "what": [
+    "波亚克的靓茨伯是列级庄，卡兹一家在南边的米内瓦又置下这个庄。2021 年份西拉六成，歌海娜、佳丽酿各两成，有三成的西拉进橡木桶养 12 个月。"
+   ],
+   "money": [
+    "德国网店 2022 年份 12.18 欧，含税。同是 2022 年份，靓茨伯在法国超市要 132.85 欧。差这么多，因为一个是波尔多列级庄，一个在名气小得多的米内瓦。"
+   ],
+   "now": [
+    "2022 年份眼下正当时，别再久存。店家说收了葡萄五年内喝，算下来是 2027 年，酒厚，拖到 2028 年也还行。用不着久醒，倒出来晾一会儿，酒劲散散就好。"
+   ],
+   "get": "德国网店有。瓶上认 Estibals、Cazes 两个词。",
+   "nose": "黑加仑、蓝莓，掺着百里香、迷迭香，像炖羊肉时撒的那把香草。",
+   "mouth": "颜色紫红发黑，入口滑、圆，酸挺精神，15 度的热劲不显得闷。",
+   "end": "留着鲜甘草的甜味，还有一点烤木头、雪茄盒的味。",
+   "cmp": "同一家人的靓茨伯涩得多、要等。这瓶涩轻一大截，酒劲反倒更猛，草药味重，开瓶就能喝。",
+   "land": [
+    "庄子在黑山脚下，夹在卡尔卡松和纳博讷中间。南法夏天晒得足，西拉熟得透，颜色深，酒精度一不留神就上 15 度。"
+   ],
+   "serve": {
+    "air": "不用久醒，倒出来晾一会儿，让酒劲散散"
+   },
+   "food": [
+    [
+     "咖喱羊肉",
+     "德国店家就这么配，辣和香草味它都接得住。"
+    ],
+    [
+     "手抓羊排",
+     "撒点孜然、盐就行，酒里自带迷迭香。"
+    ],
+    [
+     "回锅肉",
+     "肥肉片子配酸，豆瓣酱配果味。"
+    ],
+    [
+     "凉拌海蜇（别配）",
+     "15 度太冲，鲜味一点不剩。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-lynch-bages",
+     "同一家人的波尔多名庄，得等"
+    ],
+    [
+     "w-guigal-cotes-du-rhone",
+     "罗讷河谷的，路子近，国内好找"
+    ],
+    [
+     "w-aussieres-a",
+     "拉菲家在南法的庄，科比埃"
+    ],
+    [
+     "w-voulte-gasparets-corbieres",
+     "隔壁科比埃的，佳丽酿味更足"
+    ]
+   ],
+   "label": [
+    [
+     "L’Ostal",
+     "奥克老话，又是“房子”，又是“一家人”"
+    ],
+    [
+     "Estibals",
+     "园里那块地的名字"
+    ],
+    [
+     "Minervois",
+     "米内瓦，产区名"
+    ],
+    [
+     "Famille Jean-Michel Cazes",
+     "让-米歇尔·卡兹家族，靓茨伯的主人"
+    ]
+   ],
+   "story": [
+    "2002 年，让-米歇尔·卡兹买下的是一片 150 公顷的山脚地。种葡萄的只有 60 公顷，另有 25 公顷是橄榄树。"
+   ],
+   "src": [
+    [
+     "卡兹家官网：Estibals",
+     "https://www.jmcazes.com/en/node/223"
+    ],
+    [
+     "卡兹家官网：这个庄",
+     "https://www.jmcazes.com/en/domaine-lostal-cazes"
+    ],
+    [
+     "Vinello（德国网店）：2022 年份",
+     "https://www.vinello.eu/domaine-lostal-cazes-estibals-minervois-domaines-cazes"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2022 年份 750 毫升 12.18 欧，含税；整箱优惠两次看到的写法不一样，正文不提",
+    "https://www.vinello.eu/domaine-lostal-cazes-estibals-minervois-domaines-cazes"
+   ],
+   [
+    "酒精度一处写 15.5，一处写 15，2022 年份",
+    "https://www.vinello.eu/domaine-lostal-cazes-estibals-minervois-domaines-cazes"
+   ],
+   [
+    "西拉 60%、歌海娜 20%、佳丽酿 20%，2021 年份；三成西拉在法国橡木桶里养 12 个月",
+    "https://www.jmcazes.com/en/node/223"
+   ],
+   [
+    "黑加仑、覆盆子、蓝莓、百里香、迷迭香、鲜甘草；涩味细；Estibals 是一块地的名字；AOC Minervois",
+    "https://www.jmcazes.com/en/node/223"
+   ],
+   [
+    "黑醋栗、蓝莓、烤橡木、雪茄盒；酸明显；建议收后五年内喝；配辣羊肉咖喱",
+    "https://www.vinello.eu/domaine-lostal-cazes-estibals-minervois-domaines-cazes"
+   ],
+   [
+    "2002 年由靓茨伯的让-米歇尔·卡兹收购；150 公顷，葡萄 60 公顷，橄榄 25 公顷；Ostal 是房子和一家人；黑山脚下，卡尔卡松和纳博讷之间",
+    "https://www.jmcazes.com/en/domaine-lostal-cazes"
+   ],
+   [
+    "年份滑条最老的 2015 是官网列出的最早年份",
+    "https://www.jmcazes.com/en/node/223"
+   ],
+   [
+    "靓茨伯 2022 年份 750 毫升 132.85 欧，含税（抄自同队靓茨伯那份资料，我没重开）",
+    "https://www.e.leclerc/fp/chateau-lynch-bages-2022-pauillac-aop-rouge-75-cl-3760020138547"
+   ]
+  ]
+ }
+]

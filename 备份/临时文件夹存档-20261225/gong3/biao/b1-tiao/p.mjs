@@ -1,0 +1,18 @@
+const _lu = p => decodeURIComponent(new URL(p + '/', import.meta.url).pathname).replace(/\/$/, ''), _BAO = _lu('../../../../..'), _CAO = _lu('../../..');
+/* 看标（先不写进交的文件，把 src 里的代码塞进页面里试画）：
+   node p.mjs <图名> <款,款> [src=02,05 只塞哪几段，all=全塞，no=看已经交的] [z=1.7] [vin=不写用原来的；空=没有年份；可用|隔开] [at=x,y 从标的哪儿开始看] [small=缩成多少像素宽 up=放大几倍] [w h dpr] */
+import { ui } from '../../../../../最终方案/工具/逐瓶复查/公用.mjs'; import { readFileSync, readdirSync } from 'node:fs';
+const T = (_CAO + '/gong3/biao/b1-tiao'), a = process.argv.slice(2), o = {}; for (const x of a) { const i = x.indexOf('='); if (i > 0) o[x.slice(0, i)] = x.slice(i + 1); } const [pre, only] = a.filter(x => !x.includes('='));
+const z = +(o.z || 1.7), W = +(o.w || 1500), H = +(o.h || 1000), small = +(o.small || 0), at = (o.at || '').split(',').map(Number), dpr = +(o.dpr || (small ? 1 : 1.33)), want = (o.src || 'all').split(',');
+const files = o.src === 'no' ? [] : readdirSync(T + '/src').filter(f => f.endsWith('.js')).sort().filter(f => want[0] === 'all' || f.startsWith('00') || want.includes(f.slice(0, 2)));
+const code = files.length ? files.map(f => readFileSync(T + '/src/' + f, 'utf8')).join('') + '})();' : '';
+const js = `(async()=>{const g=document.getElementById('g'),ids=${JSON.stringify(only.split(','))},vs=${JSON.stringify('vin' in o ? o.vin.split('|') : [null])};
+${code ? `try{(0,eval)(${JSON.stringify(code)});}catch(e){ERR.push('代码 '+e.message+' '+(e.stack||'').slice(0,300));}
+const ex=[...new Set(ids.flatMap(i=>(TAG.Z[i]||{}).fonts||[]))];await new Promise(r=>{const l=document.createElement('link');l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?'+ex.map(f=>'family='+f.replace(/ /g,'+')).join('&')+'&display=block';l.onload=r;l.onerror=()=>{ERR.push('字体没载到');r();};document.head.append(l);});await Promise.all([...document.fonts].filter(f=>!/Noto Serif SC/.test(f.family)&&f.status!=='loaded').map(f=>f.load().catch(()=>0)));` : ''}
+g.innerHTML='';const ms=[];for(const id of ids)for(const v of vs){const L=TAG.get(id),Z=TAG.Z[id];if(!L||!Z){ERR.push('没有 '+id);continue;}L.w=Z.w||7.9;const y=Z.y||[4.3,13.8];L.hh=y[1]-y[0];if(v!==null)L.vin=v==='空'?'':v;
+ let t=performance.now();const c=TAG.draw(${small ? `id` : `id+'@'`});c.getContext('2d').getImageData(0,0,1,1);ms.push(id.slice(2)+' '+Math.round(performance.now()-t));let e=c;if(${small}){e=document.createElement('canvas');const k=${small}/c.width;let s=c;while(s.width>${small}*2){const t=document.createElement('canvas');t.width=s.width/2|0;t.height=s.height/2|0;const x=t.getContext('2d');x.imageSmoothingQuality='high';x.drawImage(s,0,0,t.width,t.height);s=t;}e.width=${small};e.height=Math.round(c.height*k);const x=e.getContext('2d');x.imageSmoothingQuality='high';x.drawImage(s,0,0,e.width,e.height);e.style.width=${small}*${+(o.up || 3)}+'px';e.style.imageRendering='pixelated';}
+ else e.style.width=L.w*40*${z}+'px';const d=document.createElement('div');d.append(e,id.slice(2)+' '+(v===null?'':v||'无年份'));g.append(d);}
+ ${o.at ? `await new Promise(r=>setTimeout(r,60));const b=g.querySelector('canvas').getBoundingClientRect();document.body.style.width='6000px';document.body.style.height='6000px';scrollTo(b.left+scrollX+${at[0]}*${z},b.top+scrollY+${at[1]}*${z});` : ''}
+return {err:window.ERR,ms:ms.join(' '),h:document.body.scrollHeight}})()`;
+const r = await ui({ w: W, h: H, mobile: false, dpr, url: `/dev/out/biao/index.html?f=b1&only=${only}&z=.2`, timeout: 120000, steps: [{ until: 'window.OK===1', ms: 60000 }, { wait: 200 }, { ev: js }, { wait: 300 }, { shot: `${pre}.jpg` }] });
+console.log(JSON.stringify(r.out.filter(x => x && (x.ev !== undefined || x.error))), (r.logs || []).slice(0, 5));

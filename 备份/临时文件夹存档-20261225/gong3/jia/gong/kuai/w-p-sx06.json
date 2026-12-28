@@ -1,0 +1,1983 @@
+[
+ {
+  "id": "w-arena-grotte-di-sole",
+  "seq": null,
+  "zh": "阿雷纳 太阳洞 帕特里莫尼奥红",
+  "short": "阿雷纳 太阳洞",
+  "aka": [
+   "让-巴蒂斯特·阿雷纳",
+   "Grotte di Sole"
+  ],
+  "name": "Domaine Jean-Baptiste Arena Patrimonio Grotte di Sole Rouge",
+  "maker": "Domaine Jean-Baptiste Arena",
+  "mz": "让-巴蒂斯特·阿雷纳酒庄",
+  "reg": "fr-corse-patrimonio",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "涅露秋"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2021 年份",
+  "abv": "14",
+  "lev": [
+   3.5,
+   3.5,
+   3.5,
+   3.5
+  ],
+  "kw": [
+   "红莓果",
+   "香料",
+   "樱桃"
+  ],
+  "depth": 3,
+  "shape": "burgundy",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2021,
+  "y0": 2015,
+  "y1": 2023,
+  "type": "midi-top",
+  "now": {
+   "p": 35,
+   "c": "EUR",
+   "v": 2021,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=patrimonio"
+  },
+  "ps": [
+   {
+    "p": 32,
+    "c": "EUR",
+    "v": 2019,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=patrimonio"
+   }
+  ],
+  "text": {
+   "one": "科西嘉岛北头的红酒，葡萄跟意大利基安蒂是同一种，不进木桶。",
+   "what": [
+    "帕特里莫尼奥是科西嘉北边的七个村子，围着圣弗洛朗湾。岛上大多数红酒只写“科西嘉”，这儿的能写自己的名字，1968 年就批下来了。",
+    "跟岛西南的阿雅克肖差在葡萄和土。那边是花岗岩，酒轻；这边石灰和黏土多，种涅露秋，也就是意大利人说的桑娇维塞，酒更厚更涩。"
+   ],
+   "money": [
+    "2021 年份在法国卖 35 欧，同一家店里早两年的 2019 年份反倒是 32 欧。弟弟安托万-马里也酿酒，他那款 Memoria 要 55 欧，标上都有 Arena，买的时候把名字看全。"
+   ],
+   "now": [
+    "2021 年份现在能开，就是涩还明显。2029 到 2033 年它才软下来，最晚留到 2037 年。等不及的，提前三个小时拔塞子。"
+   ],
+   "get": "出了法国不多见，法国的酒行按 Arena 这个姓找。",
+   "nose": "红色的小莓果，带一点香料味，闻着清爽，没有香草、烤木头那一路。",
+   "mouth": "口感紧，酸和涩都站在前面，肉一配上就顺了。",
+   "end": "香料味留得久些，舌头上还有点涩。",
+   "cmp": "鲁芬诺公爵珍藏也是这种葡萄，厚薄、涩、酒劲都一样，酸比它多半格。鲁芬诺有黑巧克力味，它只有果子和香料。",
+   "land": [
+    "太阳洞是一块地的名字，黏土混着石灰，坡朝南，藤是 1992 年种的。离海近，又晒得足，14 度的酒喝着还有酸。"
+   ],
+   "food": [
+    [
+     "孜然羊排",
+     "店家就推荐羊肉，羊油能把涩压下去。"
+    ],
+    [
+     "腊肠煲仔饭",
+     "咸香重，正好用它的酸来解。"
+    ],
+    [
+     "炭烤牛肉",
+     "焦香跟它的香料味合得来。"
+    ],
+    [
+     "清蒸鲈鱼（别配）",
+     "涩碰上鱼，容易发腥。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-canarelli-figari",
+     "岛南头的，涩和酒劲都少半格"
+    ],
+    [
+     "w-reserve-du-president-corse",
+     "也是涅露秋，轻一格，不到 6 欧"
+    ],
+    [
+     "w-ruffino-ducale",
+     "同一种葡萄的意大利做法，更酸"
+    ]
+   ],
+   "label": [
+    [
+     "Patrimonio",
+     "帕特里莫尼奥，产区名"
+    ],
+    [
+     "Grotte di Sole",
+     "太阳洞，这块地的名字"
+    ],
+    [
+     "Niellucciu",
+     "涅露秋，科西嘉人的写法"
+    ],
+    [
+     "Jean-Baptiste Arena",
+     "庄主的名字，弟弟叫安托万-马里，别拿混"
+    ]
+   ],
+   "story": [
+    "阿雷纳家 18 世纪初就在这个村。1976 年安托万·阿雷纳接手时只有 3 公顷，他和妻子玛丽一点点添到 14 公顷。2014 年分家，安托万和两个儿子各管一份。让-巴蒂斯特除了种葡萄，还当着帕特里莫尼奥的镇长。"
+   ],
+   "serve": {
+    "c": "15",
+    "air": "提前三个小时开瓶，让它透气"
+   },
+   "src": [
+    [
+     "La Cave du Château：这款酒",
+     "https://www.lacaveduchateau.com/domaine-jean-baptiste-arena-grotte-di-sole-2021-rouge-vjbarvfgsrc21b7ccu1.html"
+    ],
+    [
+     "La Cave du Château：标价",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=patrimonio"
+    ],
+    [
+     "法语维基百科：帕特里莫尼奥",
+     "https://fr.wikipedia.org/wiki/Patrimonio_(AOC)"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2021 年份 75cl 含税 35 欧，2019 年份 32 欧；Antoine-Marie Arena 的 Memoria 2022 是 55 欧",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=patrimonio"
+   ],
+   [
+    "涅露秋 100%，14 度，水泥罐 18 个月，不用橡木桶",
+    "https://www.lacaveduchateau.com/domaine-jean-baptiste-arena-grotte-di-sole-2021-rouge-vjbarvfgsrc21b7ccu1.html"
+   ],
+   [
+    "地块朝南，黏土石灰土，1992 年种；15 °C，提前 3 小时开；配熟肉、羊肉、烧烤",
+    "https://www.lacaveduchateau.com/domaine-jean-baptiste-arena-grotte-di-sole-2021-rouge-vjbarvfgsrc21b7ccu1.html"
+   ],
+   [
+    "家族 18 世纪初定居；1976 年 Antoine 接手，约 3 公顷到 14 公顷；2014 年分给三人；Jean-Baptiste 是镇长",
+    "https://www.lacaveduchateau.com/domaine-jean-baptiste-arena-grotte-di-sole-2021-rouge-vjbarvfgsrc21b7ccu1.html"
+   ],
+   [
+    "1968 年 3 月 13 日成 AOC，七个市镇，圣弗洛朗湾；1976 年降成科西嘉 AOC 里的一个地方名，1984 年又独立",
+    "https://fr.wikipedia.org/wiki/Patrimonio_(AOC)"
+   ],
+   [
+    "名单说“科西嘉头一个法定产区”，维基页没这么写，正文没用",
+    "https://fr.wikipedia.org/wiki/Patrimonio_(AOC)"
+   ],
+   [
+    "适饮期按类型估的，店里只说能放；樱桃味按同类写的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-vaccelli-ajaccio",
+  "seq": null,
+  "zh": "瓦切利 阿雅克肖红",
+  "short": "瓦切利阿雅克肖",
+  "aka": [
+   "Vaccelli"
+  ],
+  "name": "Domaine de Vaccelli Ajaccio Rouge",
+  "maker": "Domaine de Vaccelli",
+  "mz": "瓦切利酒庄",
+  "reg": "fr-corse-ajaccio",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "司棋卡雷洛"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2023 年份",
+  "abv": "13–13.5",
+  "lev": [
+   2.5,
+   2,
+   3.5,
+   3
+  ],
+  "kw": [
+   "新鲜樱桃",
+   "覆盆子",
+   "胡椒",
+   "野草香"
+  ],
+  "depth": 2,
+  "shape": "burgundy",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2017,
+  "y1": 2023,
+  "type": "light",
+  "win": [
+   3,
+   9
+  ],
+  "winb": "La Cave du Château",
+  "now": {
+   "p": 42,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=ajaccio"
+  },
+  "text": {
+   "one": "科西嘉西南海边的浅色红酒，有樱桃和胡椒味，当地独有的葡萄。",
+   "what": [
+    "阿雅克肖是科西嘉的首府，城外的山坡就是产区。葡萄叫司棋卡雷洛，本地种，颜色浅、带胡椒味。瓦切利在城南的塔拉沃河谷，13 公顷连成一片，离海很近。",
+    "岛北边的帕特里莫尼奥更有名，用的是涅露秋，酒又厚又涩。阿雅克肖正好相反，路子靠近勃艮第的黑皮诺，喝的是香气。"
+   ],
+   "money": [
+    "2023 年份 42 欧，不便宜。它家还有 Granit、Chioso Novo 几款红的，这家法国的酒行只在门店里卖，网上能直接下单的红酒就这一瓶。"
+   ],
+   "now": [
+    "店家说 2023 年份从 2026 年喝到 2032 年，现在刚能开，2028 到 2030 年喝着正合适。它不靠涩撑着，放太久，樱桃味就没了。"
+   ],
+   "get": "一家才 13 公顷地，酒不多，要到法国的酒行里碰。",
+   "nose": "新鲜樱桃、覆盆子，带胡椒，还有太阳晒过的野草和灌木的味道。",
+   "mouth": "水润，轻巧，涩只有薄薄一点，酸让人想接着喝。",
+   "end": "胡椒味在后头冒出来，不拖泥带水。",
+   "cmp": "把路易亚都的勃艮第黑皮诺想得再厚半格、酒劲多半格，涩和酸不动，再撒一点胡椒，差不多就是它。",
+   "land": [
+    "这一带的山是花岗岩，风化以后碎成粗砂，葡萄就种在砂坡上，旁边是矮树和野草丛。海风能带着盐雾吹进来。这种土留不住水，酒偏细，不往厚重里走。"
+   ],
+   "food": [
+    [
+     "烤乳鸽",
+     "肉细，配浅色的红酒刚好。"
+    ],
+    [
+     "广式烧鹅",
+     "皮脆油多，樱桃味的酸能解油。"
+    ],
+    [
+     "手撕羊肉",
+     "店家推荐羊肉，胡椒味接得上。"
+    ],
+    [
+     "金华火腿",
+     "咸鲜的薄片，先吃一口再喝。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-canarelli-figari",
+     "也掺了这种葡萄，更厚更涩"
+    ],
+    [
+     "w-jadot-bourgogne",
+     "喜欢轻的红，这瓶好找"
+    ],
+    [
+     "w-reserve-du-president-corse",
+     "不到 6 欧，先认识科西嘉"
+    ]
+   ],
+   "label": [
+    [
+     "Ajaccio",
+     "阿雅克肖，产区名，也是城市名"
+    ],
+    [
+     "Sciaccarellu",
+     "司棋卡雷洛，葡萄名"
+    ],
+    [
+     "Domaine de Vaccelli",
+     "瓦切利，酒庄名"
+    ],
+    [
+     "Granit",
+     "写了这个词的是它家另一款，别拿混"
+    ]
+   ],
+   "story": [
+    "酒庄是库雷热家的，现在管事的是杰拉尔。他留着父亲阿兰的酒窖，把力气都花在地里。他迷勃艮第，学那边的做法，先把每块地摸清再酿酒，只是黑皮诺换成了本地的司棋卡雷洛。"
+   ],
+   "src": [
+    [
+     "La Cave du Château：这款酒",
+     "https://www.lacaveduchateau.com/domaine-de-vaccelli-2023-rouge-vvaccajvarc23b7ccu1.html"
+    ],
+    [
+     "La Cave du Château：标价",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=ajaccio"
+    ],
+    [
+     "法语维基百科：阿雅克肖产区",
+     "https://fr.wikipedia.org/wiki/Ajaccio_(AOC)"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2023 年份 75cl 含税 42 欧；Granit、Chioso Novo 只在门店卖，没标网价",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=ajaccio"
+   ],
+   [
+    "司棋卡雷洛 100%，在罐里养；红莓、鲜樱桃、覆盆子、胡椒、灌木丛；2026 到 2032 年喝；配红肉、熟肉、羊肉",
+    "https://www.lacaveduchateau.com/domaine-de-vaccelli-2023-rouge-vvaccajvarc23b7ccu1.html"
+   ],
+   [
+    "在 Cognocoli-Monticchi，Taravo 河谷，约 13 公顷，花岗岩砂坡，海风盐雾；Gérard Courrèges 接手，父亲 Alain",
+    "https://www.lacaveduchateau.com/domaine-de-vaccelli-2023-rouge-vvaccajvarc23b7ccu1.html"
+   ],
+   [
+    "阿雅克肖 1976 年是科西嘉 AOC 里的地方名，1984 年独立成 AOC；花岗岩坡地，2024 年 251 公顷",
+    "https://fr.wikipedia.org/wiki/Ajaccio_(AOC)"
+   ],
+   [
+    "酒精度是估的，店页没写",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-tiregand-pecharmant",
+  "seq": null,
+  "zh": "提尔冈庄 佩夏蒙",
+  "short": "提尔冈佩夏蒙",
+  "aka": [
+   "提尔冈城堡"
+  ],
+  "name": "Château de Tiregand Pécharmant",
+  "maker": "Château de Tiregand",
+  "mz": "提尔冈城堡",
+  "reg": "fr-sudouest-pecharmant",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "梅洛",
+   "赤霞珠",
+   "品丽珠",
+   "马尔贝克"
+  ],
+  "pct": [
+   54,
+   23,
+   18,
+   5
+  ],
+  "pctv": "2023 年份",
+  "abv": "13–14",
+  "lev": [
+   3.5,
+   3,
+   3,
+   3
+  ],
+  "kw": [
+   "黑樱桃",
+   "酸樱桃",
+   "木头"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2015,
+  "y1": 2023,
+  "type": "bdx-cotes",
+  "now": {
+   "p": 14.3,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "酒庄官网",
+   "u": "https://chateau-de-tiregand.com/vins/chateau-de-tiregand-2023-75cl/",
+   "k": "原价"
+  },
+  "ps": [
+   {
+    "p": 18,
+    "c": "EUR",
+    "v": 2019,
+    "d": "2026-12-25",
+    "s": "酒庄官网",
+    "u": "https://www.chateau-de-tiregand.com/"
+   }
+  ],
+  "text": {
+   "one": "从波尔多往东，贝尔热拉克城边一小片山坡，用波尔多的葡萄做耐放的红酒。",
+   "what": [
+    "贝尔热拉克紧挨着波尔多东边，葡萄也一样。城边四个村镇的坡地，底下的石头带铁，单划出来叫佩夏蒙，只有 441 公顷。",
+    "提尔冈是这儿的大庄子，葡萄园 40 公顷上下。普通贝尔热拉克多半趁早喝，佩夏蒙的酒厚一些，放几年更好。"
+   ],
+   "money": [
+    "2023 年份酒庄自己卖，原价 14.3 欧，网页上还挂着 11.92 欧的促销价。2019 年份他们也留着，18 欧，比原价多花不到 4 欧，省掉四年的等。"
+   ],
+   "now": [
+    "2023 年份现在能喝了。酒庄说它七八年上下最好，算下来是 2030 年前后，2035 年是头。急着开的话，倒进大杯里放半个小时。"
+   ],
+   "get": "酒庄网上直接卖，法国以外要碰运气。",
+   "nose": "黑樱桃和酸樱桃。在橡木桶里待过一年，多少带点木头味。",
+   "mouth": "满口都是果子，涩是软的，不磨舌头。",
+   "end": "樱桃味能留好一阵，嘴里不发干。",
+   "cmp": "蒙特斯欧法赤霞珠比它厚半格、酒劲多半格，涩和酸一个样。蒙特斯是咖啡、烟熏味，它主要是樱桃。",
+   "land": [
+    "地面是沙子和碎石，挖到两米多深是带铁的砾石，底下还有一层不透水的黏土，当地叫 tran，雨水渗到这儿就停住了。"
+   ],
+   "food": [
+    [
+     "红烧排骨",
+     "梅洛多，果味甜润，配酱汁顺口。"
+    ],
+    [
+     "酱爆鸭丁",
+     "鸭肉有油，酱又浓，果味跟得上。"
+    ],
+    [
+     "土豆烧牛肉",
+     "肉要炖烂，它的涩本来就软。"
+    ],
+    [
+     "煎鸭胸",
+     "带皮带油，樱桃味正好解腻。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-verdots-bergerac",
+     "旁边的普通贝尔热拉克，轻一格，9 欧"
+    ],
+    [
+     "w-mouton-cadet",
+     "正经波尔多，涩少半格，国内好找"
+    ],
+    [
+     "w-montus-madiran",
+     "同在西南，要更厚更涩就选它"
+    ]
+   ],
+   "label": [
+    [
+     "Pécharmant",
+     "佩夏蒙，产区名。Pech 是当地话的小山"
+    ],
+    [
+     "Château de Tiregand",
+     "提尔冈城堡，真有一座城堡"
+    ],
+    [
+     "Grand Millésime",
+     "大年份，它家另一款的名字，28 欧"
+    ],
+    [
+     "Clos Montalbanie",
+     "它家便宜些的另一款"
+    ]
+   ],
+   "story": [
+    "17 世纪，城堡属于贝尔热拉克的王家司法官让·德·贝尔里厄。1826 年拉帕努斯伯爵买了下来，后人一直守到 2022 年。",
+    "1956 年一场大冻，葡萄园全毁了，连出名的“露台”那块地也没留下。重新种起来的是弗朗索瓦·德·圣埃克苏佩里伯爵夫人。这个姓跟写《小王子》的那位一样。"
+   ],
+   "src": [
+    [
+     "提尔冈城堡：这款酒",
+     "https://chateau-de-tiregand.com/vins/chateau-de-tiregand-2023-75cl/"
+    ],
+    [
+     "提尔冈城堡：来历",
+     "https://chateau-de-tiregand.com/historique/"
+    ],
+    [
+     "提尔冈城堡：葡萄园",
+     "https://chateau-de-tiregand.com/le-vignoble/"
+    ],
+    [
+     "提尔冈城堡：佩夏蒙",
+     "https://chateau-de-tiregand.com/aoc-pecharmant/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2023 年份 75cl 原价 14.3 欧，页面另标促销价 11.92 欧；11.92 正好是 14.3 除以 1.2，像是不含税的价，所以只取 14.3",
+    "https://chateau-de-tiregand.com/vins/chateau-de-tiregand-2023-75cl/"
+   ],
+   [
+    "2019 年份 18 欧；Clos Montalbanie 10.3 欧；Grand Millésime 28 欧",
+    "https://www.chateau-de-tiregand.com/"
+   ],
+   [
+    "梅洛 54%、赤霞珠 23%、品丽珠 18%、马尔贝克 5%；桶里约 12 个月",
+    "https://chateau-de-tiregand.com/vins/chateau-de-tiregand-2023-75cl/"
+   ],
+   [
+    "黑樱桃、酸樱桃，饱满，涩软，回味长；木头味是按桶里待 12 个月写的，官网没提；一处写 6–7 年最好，一处写 7–8 年",
+    "https://chateau-de-tiregand.com/vins/chateau-de-tiregand-2023-75cl/"
+   ],
+   [
+    "约 40 公顷；沙、砾石，铁质砾石层约 2.2 米深；1956 年冻害后由 Comtesse François de Saint-Exupéry 重种",
+    "https://chateau-de-tiregand.com/le-vignoble/"
+   ],
+   [
+    "Jean de Belrieu；1826 年 César-Alexandre de La Panouse 伯爵买下，后人守到 2022 年",
+    "https://chateau-de-tiregand.com/historique/"
+   ],
+   [
+    "1946 年成 AOC，441 公顷，四个村；铁和锰；黏土层叫 tran；Pech 是小山丘",
+    "https://chateau-de-tiregand.com/aoc-pecharmant/"
+   ],
+   [
+    "酒精度是估的，官网没写",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-baron-ardeuil-buzet",
+  "seq": null,
+  "zh": "阿尔德伊男爵 布泽红",
+  "short": "阿尔德伊男爵",
+  "aka": [
+   "Baron d’Ardeuil",
+   "布泽合作社"
+  ],
+  "name": "Baron d’Ardeuil Buzet Rouge",
+  "maker": "Les Vignerons de Buzet",
+  "mz": "布泽合作社",
+  "reg": "fr-sudouest-buzet",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "梅洛",
+   "赤霞珠",
+   "品丽珠"
+  ],
+  "abv": "13–14",
+  "lev": [
+   3.5,
+   2.5,
+   3,
+   3
+  ],
+  "kw": [
+   "黑加仑",
+   "黑莓",
+   "香草",
+   "烟熏"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2016,
+  "y1": 2022,
+  "type": "bdx-cotes",
+  "now": {
+   "p": 9.75,
+   "c": "EUR",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "布泽合作社官网",
+   "u": "https://www.nouslesvigneronsdebuzet.fr/boutique/32-baron-ardeuil.html",
+   "k": "标着促销"
+  },
+  "text": {
+   "one": "从波尔多沿加龙河往上游走，一家合作社做的红酒，不到十欧。",
+   "what": [
+    "布泽在加龙河左岸，顺着河往下游走就是波尔多。葡萄是一路的：梅洛、赤霞珠、品丽珠。跟波尔多中间只隔着一个马芒德丘，名气小得多。",
+    "整个产区差不多就靠一家合作社，九成以上的酒是它卖的。阿尔德伊男爵是它的一个牌子，用的是几块好地的葡萄。"
+   ],
+   "money": [
+    "合作社自己的网店卖 9.75 欧，2022 年份。同一家往下有 7 欧的小男爵，往上有 14.8 欧的布泽城堡，它在中间。想省点就拿小男爵；要带木头和香草味的，拿这瓶。"
+   ],
+   "now": [
+    "2022 年份现在喝没问题，果味和木头味都在。2027 到 2031 年更顺，放到 2034 年就该收尾了。平时吃饭想开就开，不用特意等。"
+   ],
+   "get": "合作社自己的网店有，满 18 瓶免运费。",
+   "nose": "黑加仑、黑莓打头，后面跟着木头、香草和淡淡的烟熏味。",
+   "mouth": "进口就饱满，涩很细，滑过去不挂舌头。",
+   "end": "黑色莓果的甜味留一会儿，带点烟熏。",
+   "cmp": "跟木桐嘉棣放一起喝：它厚半格，酒劲多半格，涩和酸一样。木桐是酸樱桃，它是黑加仑加烤木头。",
+   "land": [
+    "加龙河和洛特河在这附近汇到一起，山坡是石灰和黏土，靠河的台地是砾石。石灰岩上头土薄，泥灰岩上头土厚，隔几步就不一样。"
+   ],
+   "food": [
+    [
+     "可乐鸡翅",
+     "甜咸口，配果味足的正好。"
+    ],
+    [
+     "红烧狮子头",
+     "肉酥汁多，涩细的酒不添乱。"
+    ],
+    [
+     "咸蛋黄焗排骨",
+     "味重，烟熏味也压得住。"
+    ],
+    [
+     "汉堡",
+     "烤过的牛肉饼，跟烟熏味合得来。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-verdots-bergerac",
+     "也挨着波尔多，轻一格，酸多半格"
+    ],
+    [
+     "w-mouton-cadet",
+     "波尔多本地的，国内好找，轻半格"
+    ],
+    [
+     "w-bellevue-la-foret-fronton",
+     "同在西南，葡萄换成本地的内格瑞特"
+    ]
+   ],
+   "label": [
+    [
+     "Buzet",
+     "布泽，产区名，前身叫布泽丘"
+    ],
+    [
+     "Baron d’Ardeuil",
+     "阿尔德伊男爵，合作社的牌子"
+    ],
+    [
+     "Les Vignerons de Buzet",
+     "布泽的葡萄农们，就是那家合作社"
+    ],
+    [
+     "Millésime",
+     "年份，葡萄是哪一年收的"
+    ]
+   ],
+   "story": [
+    "1950 年代，一帮种葡萄的不想再看酒商脸色，合伙办了这家合作社。1953 年，“布泽丘”先评上次一级的产区，1973 年升成法定产区，1986 年名字改短，就剩“布泽”。"
+   ],
+   "src": [
+    [
+     "布泽合作社：这款酒",
+     "https://www.nouslesvigneronsdebuzet.fr/boutique/32-baron-ardeuil.html"
+    ],
+    [
+     "布泽合作社网店",
+     "https://www.nouslesvigneronsdebuzet.fr/"
+    ],
+    [
+     "法语维基百科：布泽",
+     "https://fr.wikipedia.org/wiki/Buzet_(AOC)"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2022 年份 75cl 标 9.75 欧，挂着 Promo；同页每升价写 11.87 欧，跟瓶价对不上，取瓶价",
+    "https://www.nouslesvigneronsdebuzet.fr/boutique/32-baron-ardeuil.html"
+   ],
+   [
+    "Petit Baron 7 欧、Château de Buzet 14.8 欧",
+    "https://www.nouslesvigneronsdebuzet.fr/"
+   ],
+   [
+    "黑加仑、黑莓、木头、香草、淡烟熏，饱满，涩细；这段品酒词写的是 2019 年份",
+    "https://www.nouslesvigneronsdebuzet.fr/boutique/32-baron-ardeuil.html"
+   ],
+   [
+    "1953 年 Côtes de Buzet 成 VDQS，1973 年成 AOC，1986 年改名 Buzet；合作社 1950 年代由想摆脱酒商的葡萄农办，卖了产区 94% 的酒",
+    "https://fr.wikipedia.org/wiki/Buzet_(AOC)"
+   ],
+   [
+    "在加龙河左岸，靠近与洛特河汇合处，27 个市镇；红葡萄主要是品丽珠、赤霞珠、马尔贝克、梅洛",
+    "https://fr.wikipedia.org/wiki/Buzet_(AOC)"
+   ],
+   [
+    "葡萄是按产区常用的写的，官网没列这款的品种，顺序是估的",
+    ""
+   ],
+   [
+    "酒精度是估的，官网没写",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-rotier-renaissance-gaillac",
+  "seq": null,
+  "zh": "罗捷 加亚克 文艺复兴红",
+  "short": "罗捷 文艺复兴",
+  "aka": [
+   "Rotier",
+   "Renaissance"
+  ],
+  "name": "Domaine Rotier Gaillac Renaissance Rouge",
+  "maker": "Domaine Rotier",
+  "mz": "罗捷酒庄",
+  "reg": "fr-sudouest-gaillac",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "费尔莎伐多",
+   "杜拉斯",
+   "西拉",
+   "普鲁内拉"
+  ],
+  "pct": [
+   35,
+   30,
+   25,
+   10
+  ],
+  "pctv": "2022 年份",
+  "abv": "13–14",
+  "lev": [
+   3.5,
+   3.5,
+   3,
+   3.5
+  ],
+  "kw": [
+   "黑加仑",
+   "樱桃",
+   "甘草",
+   "黑胡椒"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2015,
+  "y1": 2022,
+  "type": "sw",
+  "now": {
+   "p": 15.5,
+   "c": "EUR",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "酒庄官网",
+   "u": "https://domaine-rotier.com/product/renaissance-rouge-2022/"
+  },
+  "text": {
+   "one": "图卢兹东北边的老产区，四样葡萄里三样是别处难见到的本地种。",
+   "what": [
+    "加亚克在图卢兹和阿尔比之间，塔恩河从中间穿过。再往西北是波尔多，那边种的是赤霞珠、梅洛；这儿还留着费尔莎伐多、杜拉斯和普鲁内拉这些老葡萄。",
+    "罗捷是家里传的庄子，35 公顷，2012 年份起是有机认证。文艺复兴在法国橡木桶里待了一年，新桶只用一成半，木头味不重。"
+   ],
+   "money": [
+    "官网 15.5 欧，2022 年份。往下有一款叫“简单的事”，10 欧出头；往上有一款叫“灵魂”，用杜拉斯酿，28.2 欧。想把几样本地葡萄一次尝到，买中间这瓶。"
+   ],
+   "now": [
+    "涩还很重，不急着开。酒庄说至少能放 10 年，2029 到 2033 年正好，2038 年到头。现在就开 2022 年份，先倒进醒酒器等上一个钟头。"
+   ],
+   "get": "酒庄官网上有，红的一共五款，认准 Renaissance。",
+   "nose": "黑加仑、樱桃，甘草和胡椒味跟得很紧。",
+   "mouth": "口感满，涩很清楚，咽之前嘴里有点发紧。",
+   "end": "最后还是果子味，胡椒收个尾。",
+   "cmp": "闻着像吉佳乐世家罗讷河谷红，都有胡椒和甘草。厚薄、酸一样，涩多半格，酒劲少半格。",
+   "land": [
+    "葡萄园在塔恩河边的高台上，地里全是河里冲下来的砂砾石子。石头多，水漏得快，葡萄熟得透，颜色深得发紫。"
+   ],
+   "food": [
+    [
+     "黑胡椒牛排",
+     "牛排上有胡椒，酒里也有，对得上。"
+    ],
+    [
+     "葱爆羊肉",
+     "酒庄推荐炒羊肉，这道最省事。"
+    ],
+    [
+     "酱牛肉",
+     "肉紧，拿它的涩来配。"
+    ],
+    [
+     "烤羊腿",
+     "羊油一裹，涩就软了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-plaimont-saint-mont",
+     "也有费尔莎伐多，厚半格，酸多半格"
+    ],
+    [
+     "w-bouscasse-reserve-madiran",
+     "涩一样，丹娜做的，11.75 欧"
+    ],
+    [
+     "w-bellevue-la-foret-fronton",
+     "也在图卢兹附近，涩少一格半，便宜"
+    ]
+   ],
+   "label": [
+    [
+     "Gaillac",
+     "加亚克，产区名，也是镇名"
+    ],
+    [
+     "Renaissance",
+     "文艺复兴，这款酒的名字"
+    ],
+    [
+     "Braucol",
+     "费尔莎伐多在加亚克的叫法"
+    ],
+    [
+     "Prunelart",
+     "普鲁内拉，本地老葡萄，占一成"
+    ]
+   ],
+   "story": [
+    "1975 年，热拉尔和米谢勒·罗捷夫妇买下这块地，那时种的是做普通餐酒的葡萄。1985 年儿子阿兰加入，退出合作社，自己盖酒窖、自己卖。1997 年弗朗西斯·马尔进来，老两口慢慢歇手。"
+   ],
+   "src": [
+    [
+     "罗捷酒庄：文艺复兴 2022",
+     "https://domaine-rotier.com/product/renaissance-rouge-2022/"
+    ],
+    [
+     "罗捷酒庄：来历",
+     "https://domaine-rotier.com/domaine-rotier/domaine/"
+    ],
+    [
+     "罗捷酒庄：各款红酒标价",
+     "https://domaine-rotier.com/categorie/rouge/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2022 年份 15.5 欧",
+    "https://domaine-rotier.com/product/renaissance-rouge-2022/"
+   ],
+   [
+    "Les choses simples 2026 是 10.3 欧，L’Âme 2019 是 28.2 欧、以杜拉斯为主",
+    "https://domaine-rotier.com/categorie/rouge/"
+   ],
+   [
+    "Braucol 35%、Duras 30%、Syrah 25%、Prunelart 10%；法国桶一年，新桶 15%；2024 年 5 月装瓶",
+    "https://domaine-rotier.com/product/renaissance-rouge-2022/"
+   ],
+   [
+    "深紫；黑加仑、樱桃、甘草、胡椒；饱满，涩明显；至少能放 10 年；配羊腿、炒羊肉、野味",
+    "https://domaine-rotier.com/product/renaissance-rouge-2022/"
+   ],
+   [
+    "塔恩河中段台地，砾石土",
+    "https://domaine-rotier.com/product/renaissance-rouge-2022/"
+   ],
+   [
+    "1975 年 Gérard 和 Michèle Rotier 买下；1985 年 Alain 退出合作社建酒窖；1997 年 Francis Marre 加入；35 公顷；2012 年份起有机",
+    "https://domaine-rotier.com/domaine-rotier/domaine/"
+   ],
+   [
+    "名单说“法国最老的酿酒地方之一”，没查到出处，正文没用",
+    ""
+   ],
+   [
+    "酒精度是估的，官网没写",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-laurens-marcillac-flars",
+  "seq": null,
+  "zh": "洛朗斯 马西亚克 弗拉尔斯红",
+  "short": "洛朗斯马西亚克",
+  "aka": [
+   "Laurens",
+   "Flars"
+  ],
+  "name": "Domaine Laurens Marcillac Flars Rouge",
+  "maker": "Domaine Laurens",
+  "mz": "洛朗斯酒庄",
+  "reg": "fr-sudouest-marcillac",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "费尔莎伐多",
+   "赤霞珠"
+  ],
+  "abv": "12.5–13",
+  "lev": [
+   3.5,
+   3,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "黑胡椒",
+   "红醋栗",
+   "木头"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2018,
+  "y1": 2024,
+  "type": "bdx-cotes",
+  "now": {
+   "p": 13.7,
+   "c": "EUR",
+   "d": "2026-12-25",
+   "s": "酒庄官网",
+   "u": "https://www.domaine-laurens.com/produit/vin-de-marcillac-flars-rouge/"
+  },
+  "ps": [
+   {
+    "p": 10.1,
+    "c": "EUR",
+    "d": "2026-12-25",
+    "s": "酒庄官网",
+    "u": "https://www.domaine-laurens.com/categorie-produit/vins-blancs-roses-rouges/",
+    "k": "同庄 Pierres Rouges"
+   }
+  ],
+  "text": {
+   "one": "法国中央高原南边，血红色山坡上的酒，咽下去一股胡椒味，酒劲不大。",
+   "what": [
+    "马西亚克在罗德兹西北二十来公里，离波尔多、图卢兹都远，夹在山里。全产区才 220 公顷，靠一种葡萄出名：费尔莎伐多，当地叫 Mansois。",
+    "西南边的加亚克也种它，常跟杜拉斯、西拉掺着酿。马西亚克不一样，规定它要占八成以上，喝的就是它自己。这瓶另加了一点赤霞珠，藤都过了 30 年。"
+   ],
+   "money": [
+    "酒庄网店 13.7 欧，比家里 10.1 欧的“红石头”贵一点，多出来的是在法国橡木桶里待的 12 个月。它家还有几款单块地的，要 35 欧。"
+   ],
+   "now": [
+    "想现在开 2024 年份也行，只是胡椒味冲，木头味也重，各是各的。2029 到 2033 年两样才合到一块儿，2036 年以后就别留了。"
+   ],
+   "get": "产区小，酒庄网店最直接，一般的店里碰不到。",
+   "nose": "红醋栗那样的酸果子，带着胡椒味，还有一点木头。",
+   "mouth": "满满一口，涩有一点，酸也明显，味道浓，酒劲倒不冲。",
+   "end": "胡椒味留得最久，舌根有点热辣辣的。",
+   "cmp": "瑞格尔侯爵珍藏也进木桶，厚薄、涩、酸都一样，酒劲比它高一格半。瑞格尔是香草、桂皮，它是胡椒。",
+   "land": [
+    "山坡是红的，黏土里含铁多，颜色像血，当地叫 rougier。上头高原滚下来的石灰碎石也混在里面。坡太陡，只能修梯田，光这一家的田埂连起来就有 29 公里。"
+   ],
+   "food": [
+    [
+     "水煮牛肉",
+     "麻辣里本来就有胡椒味，酒劲小，不会更辣。"
+    ],
+    [
+     "蒜苗炒腊肉",
+     "腊肉油，靠它的酸来清口。"
+    ],
+    [
+     "土豆泥拌奶酪",
+     "奶酪拉丝又厚又糯，要它的酸来解。"
+    ],
+    [
+     "红烧兔肉",
+     "酒庄说配野味，兔肉最好买。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-plaimont-saint-mont",
+     "也有这种葡萄，更厚，涩多半格"
+    ],
+    [
+     "w-bellevue-la-foret-fronton",
+     "也带黑胡椒味，涩少一格，4.5 欧"
+    ],
+    [
+     "w-bougrier-chinon",
+     "酸一样，轻一格，带青椒味"
+    ]
+   ],
+   "label": [
+    [
+     "Marcillac",
+     "马西亚克，产区名"
+    ],
+    [
+     "Mansois",
+     "费尔莎伐多在这儿的名字"
+    ],
+    [
+     "Élevé en fût de chêne",
+     "在橡木桶里养过"
+    ],
+    [
+     "Flars",
+     "这款酒的名字，白的也叫这个，看清颜色"
+    ]
+   ],
+   "story": [
+    "9 世纪孔克修道院的文书里就记着这条山谷有葡萄园，19 世纪种到 5000 公顷。后来虫害毁了大半，1956 年又来一场霜冻。",
+    "1960 年代，洛朗斯家的爷爷亨利出了力，把产区重新做起来。家里从 3 公顷种到现在的 25 公顷，还开着自己的蒸馏坊。"
+   ],
+   "src": [
+    [
+     "洛朗斯酒庄：弗拉尔斯红",
+     "https://www.domaine-laurens.com/produit/vin-de-marcillac-flars-rouge/"
+    ],
+    [
+     "洛朗斯酒庄：来历",
+     "https://www.domaine-laurens.com/le-domaine/"
+    ],
+    [
+     "洛朗斯酒庄：马西亚克葡萄园",
+     "https://www.domaine-laurens.com/vignoble-decouverte/le-vignoble/"
+    ],
+    [
+     "法语维基百科：马西亚克",
+     "https://fr.wikipedia.org/wiki/Marcillac_(AOC)"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "标价 13.7 欧，没标年份和瓶子大小，按标准瓶算",
+    "https://www.domaine-laurens.com/produit/vin-de-marcillac-flars-rouge/"
+   ],
+   [
+    "Pierres Rouges 10.1 欧；单地块 Claus d Ifer、Caïfan、Clamenç 都是 35 欧",
+    "https://www.domaine-laurens.com/categorie-produit/vins-blancs-roses-rouges/"
+   ],
+   [
+    "Mansois 加 Menut（赤霞珠），藤过 30 年；不锈钢罐泡三四周，法国桶 12 个月；深红，口感厚、结实，收尾长，带胡椒；配红肉、野味、奶酪",
+    "https://www.domaine-laurens.com/produit/vin-de-marcillac-flars-rouge/"
+   ],
+   [
+    "祖父 Henri 1960 年代参与重振产区；3 公顷到约 25 公顷；田埂 29 公里；红黏土含氧化铁，掺石灰碎石",
+    "https://www.domaine-laurens.com/le-domaine/"
+   ],
+   [
+    "9 世纪孔克文书记有葡萄园；19 世纪约 5000 公顷；根瘤蚜；1956 年霜冻；1990 年成 AOC",
+    "https://www.domaine-laurens.com/vignoble-decouverte/le-vignoble/"
+   ],
+   [
+    "罗德兹西北约 20 公里，220 公顷；费尔莎伐多至少占混酿的 80%",
+    "https://fr.wikipedia.org/wiki/Marcillac_(AOC)"
+   ],
+   [
+    "年份是估的，官网没标；红醋栗、闻着的胡椒味按同类写的",
+    ""
+   ],
+   [
+    "酒精度是估的，官网没写",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-arretxea-irouleguy",
+  "seq": null,
+  "zh": "阿雷切亚 伊鲁莱吉 传统红",
+  "short": "阿雷切亚 传统",
+  "aka": [
+   "Arretxea",
+   "Tradition"
+  ],
+  "name": "Domaine Arretxea Irouléguy Tradition Rouge",
+  "maker": "Domaine Arretxea",
+  "mz": "阿雷切亚酒庄",
+  "reg": "fr-sudouest-irouleguy",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "丹娜",
+   "品丽珠",
+   "赤霞珠"
+  ],
+  "pct": [
+   70,
+   20,
+   10
+  ],
+  "pctv": "2023 年份",
+  "abv": "13–13.5",
+  "lev": [
+   3.5,
+   3.5,
+   3.5,
+   3
+  ],
+  "kw": [
+   "黑莓",
+   "李子",
+   "香料"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2017,
+  "y1": 2023,
+  "type": "bdx-cotes",
+  "now": {
+   "p": 22,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=irouleguy"
+  },
+  "ps": [
+   {
+    "p": 24,
+    "c": "EUR",
+    "v": 2022,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=irouleguy"
+   }
+  ],
+  "text": {
+   "one": "法国西南角巴斯克山里的红酒，翻过山就是西班牙，丹娜占七成。",
+   "what": [
+    "伊鲁莱吉贴着西班牙边境，在比利牛斯山脚的十五个村子里，是法国那半边巴斯克地区自己的产区，才两百多公顷。",
+    "主角丹娜在马迪朗也种，那边更出名，酒又浓又涩。伊鲁莱吉的规矩是几样葡萄掺着酿，涩就松一些。阿雷切亚这瓶只在罐里养，喝的是果子味。"
+   ],
+   "money": [
+    "2023 年份 22 欧，前一年的 2022 还贵 2 欧。产区小，坡陡，全靠梯田，便宜不下来。同一家酒行里，别家的伊鲁莱吉多在 25 到 34 欧。"
+   ],
+   "now": [
+    "2023 年份已经可以开了，丹娜的涩还很明显。2028 到 2032 年会顺一些，别留过 2035 年。现在喝就配肉，别空口。"
+   ],
+   "get": "两百多公顷的产区，出了法国很少见，去法国的酒行找。",
+   "nose": "黑莓、李子这一类深色果子，带点香料。没进过木桶，没有香草味。",
+   "mouth": "果味足，喝着痛快，涩跟在后头，有一点紧。",
+   "end": "香料味和酸一起慢慢淡下去，嘴里清爽。",
+   "cmp": "靓茨伯的涩比它多一格，厚薄、酒劲也都高一格，酸一样。靓茨伯有烤木头、烟草味，它只有果子和香料。",
+   "land": [
+    "葡萄种在朝南的陡坡上，一层层梯田，土是红砂岩碎出来的，又酸又瘦。这种地长不出多少葡萄，酒里酸留得住。"
+   ],
+   "food": [
+    [
+     "红烧羊肉",
+     "丹娜涩，羊肉油，正好一个解一个。"
+    ],
+    [
+     "辣椒炒肉",
+     "巴斯克菜也爱放辣椒，酒没木头味，不打架。"
+    ],
+    [
+     "卤牛腱",
+     "有嚼头的瘦肉，压得住涩。"
+    ],
+    [
+     "硬羊奶酪",
+     "咸香，配酸一点的红酒正好。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-montus-madiran",
+     "丹娜的名庄，重一格，涩多一格"
+    ],
+    [
+     "w-bouscasse-reserve-madiran",
+     "也是丹娜，涩一样，酸少半格，便宜"
+    ],
+    [
+     "w-plaimont-saint-mont",
+     "丹娜打头，厚半格，12.98 欧"
+    ]
+   ],
+   "label": [
+    [
+     "Irouléguy",
+     "伊鲁莱吉，产区名，也是村名"
+    ],
+    [
+     "Arretxea",
+     "巴斯克话，石头房子"
+    ],
+    [
+     "Tradition",
+     "传统款，几样葡萄混着酿"
+    ],
+    [
+     "Tannat",
+     "丹娜，主角葡萄"
+    ]
+   ],
+   "story": [
+    "据说 11 世纪，隆塞沃修道院的修士就在这儿种葡萄。1659 年法国和西班牙划了界，修士走了，葡萄园留给村里人。",
+    "到 1970 年代，葡萄园差点没了，也是那会儿评上了法定产区。1989 年，米歇尔·里乌斯佩鲁接下家里的农场，做起了阿雷切亚。"
+   ],
+   "src": [
+    [
+     "La Cave du Château：这款酒",
+     "https://www.lacaveduchateau.com/domaine-arretxea-tradition-2023-rouge-varreirtrrc23b7ccu1.html"
+    ],
+    [
+     "La Cave du Château：标价",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=irouleguy"
+    ],
+    [
+     "法语维基百科：伊鲁莱吉",
+     "https://fr.wikipedia.org/wiki/Iroul%C3%A9guy_(AOC)"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2023 年份 75cl 含税 22 欧，2022 年份 24 欧；别家 25 到 34 欧",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=irouleguy"
+   ],
+   [
+    "丹娜 70%、品丽珠 20%、赤霞珠 10%，罐里 10 个月；果香、讨喜、带香料；2025 年起能喝",
+    "https://www.lacaveduchateau.com/domaine-arretxea-tradition-2023-rouge-varreirtrrc23b7ccu1.html"
+   ],
+   [
+    "1989 年 Michel Riouspeyrous 接手；朝正南的陡坡梯田，生物动力法；名字是石头房子；葡萄园 1970 年代几近消失",
+    "https://www.lacaveduchateau.com/domaine-arretxea-tradition-2023-rouge-varreirtrrc23b7ccu1.html"
+   ],
+   [
+    "1970 年 10 月 29 日成 AOC，15 个村，2024 年 261 公顷，贴着边境；红砂岩酸、瘦、排水好；修士 11 世纪种葡萄，1659 年条约后离开",
+    "https://fr.wikipedia.org/wiki/Iroul%C3%A9guy_(AOC)"
+   ],
+   [
+    "红酒须混酿，品丽珠和丹娜合计至少一半，单一品种不过 90%",
+    "https://fr.wikipedia.org/wiki/Iroul%C3%A9guy_(AOC)"
+   ],
+   [
+    "黑莓、李子这两样味道按同类写的，店页只写果香和香料",
+    ""
+   ],
+   [
+    "酒精度是估的，店页没写",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-elian-da-ros-chante-coucou",
+  "seq": null,
+  "zh": "埃利安达罗斯 布谷啼 马芒德丘红",
+  "short": "达罗斯 布谷啼",
+  "aka": [
+   "Chante Coucou",
+   "Elian Da Ros"
+  ],
+  "name": "Domaine Elian Da Ros Côtes du Marmandais Chante Coucou Rouge",
+  "maker": "Domaine Elian Da Ros",
+  "mz": "埃利安·达罗斯酒庄",
+  "reg": "fr-sudouest-marmandais",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "梅洛",
+   "赤霞珠",
+   "马尔贝克",
+   "西拉"
+  ],
+  "pct": [
+   50,
+   20,
+   20,
+   10
+  ],
+  "pctv": "2023 年份",
+  "abv": "13–14",
+  "lev": [
+   3,
+   3,
+   3,
+   3
+  ],
+  "kw": [
+   "红果",
+   "甘草",
+   "橙皮",
+   "番茄干",
+   "可可"
+  ],
+  "depth": 3.5,
+  "shape": "burgundy",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2016,
+  "y1": 2023,
+  "type": "bdx-cotes",
+  "win": [
+   2,
+   12
+  ],
+  "winb": "La Cave du Château",
+  "now": {
+   "p": 29,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=marmandais"
+  },
+  "ps": [
+   {
+    "p": 28,
+    "c": "EUR",
+    "v": 2022,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=marmandais"
+   }
+  ],
+  "text": {
+   "one": "紧贴波尔多东边的小产区，一户意大利移民后代酿的，带甘草和橙皮味。",
+   "what": [
+    "马芒德丘跨在加龙河两岸，西边一出界就是波尔多。葡萄也差不多，只是这儿许掺一些西拉、佳美和本地的阿布修，所以单独有个名字，1990 年评上的。",
+    "产区的酒大半出自合作社。埃利安·达罗斯是自己单干的一家，这瓶拿梅洛做底，添了一成西拉。"
+   ],
+   "money": [
+    "2023 年份 29 欧，比 2022 年份贵 1 欧。他家贵一档的是巴凯园，43 欧。"
+   ],
+   "now": [
+    "法国的酒行给的日子是 2025 到 2035 年，现在开，果子味正鲜。想等它更圆一点，放到 2028 到 2032 年。"
+   ],
+   "get": "法国的酒行有，2022、2023 两个年份都在卖。",
+   "nose": "红果子、甘草，再闻有橙皮、可可，还有点像晒干的番茄。",
+   "mouth": "不厚不薄。酿的时候像泡茶一样慢慢泡，不使劲压，涩就不重，边喝边有香料味。",
+   "end": "甘草的甜味拖在后面，不苦。",
+   "cmp": "厚薄、涩、酸都跟红魔鬼赤霞珠一样，酒劲多半格。红魔鬼有青椒和香草味，它是甘草、橙皮、番茄干。",
+   "land": [
+    "坡上是黏土加石灰，再往下是灰的、蓝的泥灰岩，树根能扎进去。同样的葡萄，波尔多河边多是种在碎石头上，这儿换成了黏土坡。"
+   ],
+   "food": [
+    [
+     "番茄牛腩",
+     "酒里就有番茄干的味道，凑一对。"
+    ],
+    [
+     "地三鲜",
+     "店里推荐配普罗旺斯炖菜，也是茄子青椒那几样。"
+    ],
+    [
+     "意大利生火腿",
+     "店里推荐的，咸香配甘草味。"
+    ],
+    [
+     "新疆大盘鸡",
+     "香料多，酒里那一成西拉接得上。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-verdots-bergerac",
+     "也贴着波尔多，轻半格，9 欧"
+    ],
+    [
+     "w-cedre-cahors",
+     "马尔贝克做的，涩少半格，酸多半格"
+    ],
+    [
+     "w-mouton-cadet",
+     "正经波尔多，涩少半格，国内好找"
+    ]
+   ],
+   "label": [
+    [
+     "Côtes du Marmandais",
+     "马芒德丘，产区名"
+    ],
+    [
+     "Chante Coucou",
+     "这款酒的名字，chante 是唱，coucou 是布谷鸟"
+    ],
+    [
+     "Elian Da Ros",
+     "庄主的名字，姓是意大利的"
+    ],
+    [
+     "Clos Baquey",
+     "看到这个词，是他家贵一档的那款"
+    ]
+   ],
+   "story": [
+    "1922 年，爷爷乔瓦尼离开意大利的多洛米蒂山，来法国种菜种粮，地头留了几行葡萄。父亲后来买下 7 公顷坡地。",
+    "埃利安去勃艮第实习，又到蒙彼利埃学酿酒，跟格朗日德佩尔酒庄的洛朗·瓦耶成了朋友。1997 年他回家自己酿，2002 年改用生物动力法。"
+   ],
+   "src": [
+    [
+     "La Cave du Château：这款酒",
+     "https://www.lacaveduchateau.com/domaine-elian-da-ros-chante-coucou-2023-rouge-veldrchcorc23b7ccu1.html"
+    ],
+    [
+     "La Cave du Château：标价",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=marmandais"
+    ],
+    [
+     "法语维基百科：马芒德丘",
+     "https://fr.wikipedia.org/wiki/C%C3%B4tes-du-marmandais"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2023 年份 75cl 含税 29 欧，2022 年份 28 欧，Clos Baquey 2021 是 43 欧",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=marmandais"
+   ],
+   [
+    "梅洛 50%、赤霞珠 20%、马尔贝克 20%、西拉 10%；没有阿布修",
+    "https://www.lacaveduchateau.com/domaine-elian-da-ros-chante-coucou-2023-rouge-veldrchcorc23b7ccu1.html"
+   ],
+   [
+    "红果、甘草、香料，可可、橙皮、番茄干；2025 到 2035 年喝；配蔬菜杂烩、古斯古斯、帕尔马火腿",
+    "https://www.lacaveduchateau.com/domaine-elian-da-ros-chante-coucou-2023-rouge-veldrchcorc23b7ccu1.html"
+   ],
+   [
+    "黏土石灰土，底下是灰、蓝泥灰岩；做法偏泡，不用力压",
+    "https://www.lacaveduchateau.com/domaine-elian-da-ros-chante-coucou-2023-rouge-veldrchcorc23b7ccu1.html"
+   ],
+   [
+    "祖父 Giovanni 1922 年从多洛米蒂来；父亲买约 7 公顷；Elian 在 Monthélie 实习，1997 年回来，2002 年转生物动力法",
+    "https://www.lacaveduchateau.com/domaine-elian-da-ros-chante-coucou-2023-rouge-veldrchcorc23b7ccu1.html"
+   ],
+   [
+    "1990 年成 AOC，加龙河两岸，西邻波尔多；阿布修、西拉、佳美等辅助品种合计不过一半；合作社承担大部分产量",
+    "https://fr.wikipedia.org/wiki/C%C3%B4tes-du-marmandais"
+   ],
+   [
+    "酒精度是估的，店页没写",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-plaisance-grand-lopin-anjou",
+  "seq": null,
+  "zh": "普莱桑斯城堡 大块地 安茹红",
+  "short": "普莱桑斯 大块地",
+  "aka": [
+   "Grand Lopin",
+   "Château de Plaisance"
+  ],
+  "name": "Château de Plaisance Anjou Rouge Grand Lopin",
+  "maker": "Château de Plaisance",
+  "mz": "普莱桑斯城堡",
+  "reg": "fr-loire-anjou",
+  "cls": "",
+  "rk": [],
+  "tier": "新锐",
+  "gr": [
+   "品丽珠",
+   "赤霞珠"
+  ],
+  "abv": "13–14",
+  "lev": [
+   3,
+   2.5,
+   3.5,
+   3
+  ],
+  "kw": [
+   "覆盆子",
+   "黑加仑",
+   "青椒"
+  ],
+  "depth": 3.5,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2019,
+  "y1": 2022,
+  "type": "loire-top",
+  "now": {
+   "p": 28,
+   "c": "EUR",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=anjou+rouge"
+  },
+  "text": {
+   "one": "白葡萄酒庄子里少见的红酒，卢瓦尔河南岸，在陶罐里养了一年。",
+   "what": [
+    "安茹是昂热城周围的一大片，在卢瓦尔河下游，往东接着索米尔、希农。那边的红酒名声大，多半只用品丽珠；安茹出名的是白酒和甜酒，红的常把品丽珠和赤霞珠混着来。",
+    "普莱桑斯在河南岸的罗什福尔村，25 公顷地八成是白诗南，红葡萄总共 5 公顷，全种在肖姆山丘上。"
+   ],
+   "money": [
+    "法国卖 28 欧，不便宜。钱花在 5 公顷的小产量、手工采收和陶罐上。同一家酒行里，安茹红还有卖到 72 欧的，别看花眼。"
+   ],
+   "now": [
+    "法国的酒行建议 2026 年起再开，眼下刚到时候。2030 到 2035 年会更软，再往后留到 2040 年也就差不多了。早开就先在杯子里晃一会儿。"
+   ],
+   "get": "红的做得少，要在法国的酒行里等，看清是 Rouge。",
+   "nose": "覆盆子、黑加仑，带一点青椒味。陶罐不串味，闻不到木头。",
+   "mouth": "果子皮泡得短，涩不多，酸亮，喝着水灵。",
+   "end": "酸味走在最后，嘴里清清爽爽。",
+   "cmp": "张裕解百纳特选级也带青椒味，厚薄、涩跟它一样，酸少半格，酒劲少一格。想喝酸一点、鲜一点的，换这瓶。",
+   "land": [
+    "这一带叫“黑安茹”，地里是深色的片岩，还夹着砂岩和砾岩。往东到索米尔，土就换成了发白的石灰岩。庄主很少翻地，草压倒了盖在土上，地边还有 1200 米树篱。"
+   ],
+   "food": [
+    [
+     "青椒肉丝",
+     "青椒对青椒，味道是一路的。"
+    ],
+    [
+     "芦笋炒牛肉",
+     "有草香的菜，配卢瓦尔的红酒合适。"
+    ],
+    [
+     "盐水鸭",
+     "淡淡的咸，不会把果味盖住。"
+    ],
+    [
+     "烤鸡",
+     "皮焦肉嫩，微凉着喝正好。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-butte-bourgueil",
+     "也在卢瓦尔，酒劲少半格，15 欧"
+    ],
+    [
+     "w-bougrier-chinon",
+     "也有青椒味，轻半格，酸一样"
+    ],
+    [
+     "w-roches-neuves-saumur-champigny",
+     "隔壁索米尔的，轻半格，更软"
+    ]
+   ],
+   "label": [
+    [
+     "Anjou Rouge",
+     "安茹红，产区加颜色"
+    ],
+    [
+     "Grand Lopin",
+     "大块地，这款酒的名字"
+    ],
+    [
+     "Biodynamie",
+     "生物动力法，按节气照看葡萄园，不打化学药"
+    ],
+    [
+     "Mis en bouteille au château",
+     "在酒庄自己装的瓶"
+    ]
+   ],
+   "story": [
+    "庄子从 1960 年起归罗谢家，1995 年开始做有机。2019 年 9 月，瓦内莎·谢吕奥接了手，正赶上采收，她收完最后一批白诗南就去生了头一个孩子。",
+    "2020 年她算过一笔碳排放的账，七成多出在玻璃瓶上，于是换成了 380 克的轻瓶子。"
+   ],
+   "serve": {
+    "c": "15"
+   },
+   "src": [
+    [
+     "La Cave du Château：这款酒",
+     "https://www.lacaveduchateau.com/chateau-de-plaisance-grand-lopin-2022-rouge-vplaigrlorc22b7ccu1.html"
+    ],
+    [
+     "La Cave du Château：标价",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=anjou+rouge"
+    ],
+    [
+     "普莱桑斯城堡官网",
+     "https://www.chateaudeplaisance.com/chateau-de-plaisance"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2022 年份 75cl 含税 28 欧；同页 Domaine Andrée Rouge 2021 是 72 欧",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=anjou+rouge"
+   ],
+   [
+    "品丽珠加赤霞珠，没写比例；去梗，泡得短，陶罐 12 个月；15 °C，2026 年起喝；手工采收",
+    "https://www.lacaveduchateau.com/chateau-de-plaisance-grand-lopin-2022-rouge-vplaigrlorc22b7ccu1.html"
+   ],
+   [
+    "25 公顷：白诗南 20、赤霞珠 2.5、品丽珠 2.5，红的只在 Chaume 山丘；片岩、细碧岩、砂岩、砾岩",
+    "https://www.chateaudeplaisance.com/chateau-de-plaisance"
+   ],
+   [
+    "1960 年起归 Rochais 家；1995 年有机，2008 年生物动力；2019 年 9 月 12 日 Vanessa Cherruau 接手；树篱 1200 米；72% 碳排放来自瓶子，改 380 克轻瓶",
+    "https://www.chateaudeplaisance.com/chateau-de-plaisance"
+   ],
+   [
+    "2019 年采收后她生了第一个孩子；在 Rochefort-sur-Loire",
+    "https://www.lacaveduchateau.com/chateau-de-plaisance-grand-lopin-2022-rouge-vplaigrlorc22b7ccu1.html"
+   ],
+   [
+    "味道按同类写的，店页没写香气",
+    ""
+   ],
+   [
+    "酒精度是估的，店页没写",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-guiberteau-les-moulins-saumur",
+  "seq": null,
+  "zh": "吉贝托 磨坊 索米尔红",
+  "short": "吉贝托 磨坊",
+  "aka": [
+   "Guiberteau",
+   "Les Moulins"
+  ],
+  "name": "Domaine Guiberteau Saumur Rouge Les Moulins",
+  "maker": "Domaine Guiberteau",
+  "mz": "吉贝托酒庄",
+  "reg": "fr-loire-saumur",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "品丽珠"
+  ],
+  "abv": "12–13",
+  "lev": [
+   2.5,
+   2,
+   3.5,
+   2
+  ],
+  "kw": [
+   "红醋栗",
+   "花香",
+   "湿泥土"
+  ],
+  "depth": 2.5,
+  "shape": "burgundy",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2018,
+  "y1": 2024,
+  "type": "loire",
+  "win": [
+   1,
+   7
+  ],
+  "winb": "La Cave du Château",
+  "now": {
+   "p": 20,
+   "c": "EUR",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=saumur+rouge"
+  },
+  "text": {
+   "one": "卢瓦尔河边的品丽珠，喝着轻，有花香和泥土味，酿它的这家种白葡萄更多。",
+   "what": [
+    "索米尔是卢瓦尔河南岸的一座城，白酒、气泡酒、红酒都做。城东一小片只做红的，叫索米尔-尚皮尼，名气更大；剩下这一大圈就写索米尔，葡萄一样是品丽珠。",
+    "吉贝托在圣朱斯特村，14 公顷，种得更多的是白诗南。红的先在水泥罐里发酵，再进旧木桶，闻不出木头味。"
+   ],
+   "money": [
+    "2024 年份 20 欧。它家另外几款红酒，法国的酒行只摆在门店里，网上不标价，磨坊倒是能直接下单。"
+   ],
+   "now": [
+    "法国的酒行说 2025 到 2031 年喝。现在开 2024 年份，果子脆生生的，酸也冲；2027 到 2029 年酸会圆一点，泥土味也出来了。"
+   ],
+   "get": "法国的酒行网上能买，它家别的红酒得去门店。",
+   "nose": "小红果、花，还有下过雨的泥土味。",
+   "mouth": "身子轻，酸得脆，涩很淡，像咬了一口刚摘的红醋栗。",
+   "end": "收得快，酸味留一下就没了。",
+   "cmp": "木桐嘉棣比它厚半格，涩和酒劲也都多半格，酸少半格。想要清淡一点、带泥土味的，选它。",
+   "land": [
+    "这家的地散在五个村子里，土不一样：布雷泽和比赛是黏土混着石灰岩，往南的蒙特勒伊-贝莱换成很深的黏土。"
+   ],
+   "food": [
+    [
+     "清炒河虾仁",
+     "酒轻，涩少，配虾也不腥。"
+    ],
+    [
+     "口水鸡",
+     "凉菜配凉一点的红酒，酸辣都顶得住。"
+    ],
+    [
+     "香煎猪排",
+     "不油不腻，正合它的分量。"
+    ],
+    [
+     "山羊奶酪",
+     "卢瓦尔的老搭档，酸对酸。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-roches-neuves-saumur-champigny",
+     "隔壁尚皮尼的，酒劲多半格"
+    ],
+    [
+     "w-taluau-saint-nicolas",
+     "也是品丽珠，6.95 欧，厚薄涩酸一样"
+    ],
+    [
+     "w-butte-bourgueil",
+     "河对岸的，厚半格，涩也多半格"
+    ]
+   ],
+   "label": [
+    [
+     "Saumur",
+     "索米尔，产区名，也是城名"
+    ],
+    [
+     "Les Moulins",
+     "磨坊，这款酒的名字"
+    ],
+    [
+     "Cabernet Franc",
+     "品丽珠，葡萄名"
+    ],
+    [
+     "Agriculture Biologique",
+     "有机种植，它家从 2007 年份起认证"
+    ]
+   ],
+   "story": [
+    "罗曼·吉贝托本来念的是法律，1990 年代初退学回家。1996 年接手酒庄，第二年酿出头一批，5000 瓶左右，全是红的。2000 年他开始改有机，2003 年起整片地都这么种。"
+   ],
+   "serve": {
+    "c": "16"
+   },
+   "src": [
+    [
+     "La Cave du Château：这款酒",
+     "https://www.lacaveduchateau.com/domaine-guiberteau-les-moulins-2024-rouge-vguibsamorc24b7ccu1.html"
+    ],
+    [
+     "La Cave du Château：标价",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=saumur+rouge"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2024 年份 75cl 含税 20 欧；Les Chapaudaises、Les Arboises 只在门店卖",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=saumur+rouge"
+   ],
+   [
+    "品丽珠；2025 到 2031 年喝；16 °C",
+    "https://www.lacaveduchateau.com/domaine-guiberteau-les-moulins-2024-rouge-vguibsamorc24b7ccu1.html"
+   ],
+   [
+    "红酒通用描述：干净、花香、脆的小红果、泥土；水泥罐发酵，旧橡木桶里养",
+    "https://www.lacaveduchateau.com/domaine-guiberteau-les-moulins-2024-rouge-vguibsamorc24b7ccu1.html"
+   ],
+   [
+    "在 Saint-Just-sur-Dive，约 14 公顷，以白诗南为主；Brézé、Bizay 是黏土石灰岩，Montreuil-Bellay 是深黏土",
+    "https://www.lacaveduchateau.com/domaine-guiberteau-les-moulins-2024-rouge-vguibsamorc24b7ccu1.html"
+   ],
+   [
+    "Romain 念法律，1990 年代初退学；1996 年接手，1997 年第一个年份约 5000 瓶红酒；2000 年转有机，2003 年全有机，2007 年份起认证",
+    "https://www.lacaveduchateau.com/domaine-guiberteau-les-moulins-2024-rouge-vguibsamorc24b7ccu1.html"
+   ],
+   [
+    "酒精度是估的，店页没写",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-marionnet-touraine-gamay",
+  "seq": null,
+  "zh": "马里奥内 图赖讷佳美",
+  "short": "马里奥内 佳美",
+  "aka": [
+   "夏穆瓦兹庄",
+   "Domaine de la Charmoise"
+  ],
+  "name": "Henry Marionnet Domaine de la Charmoise Touraine Gamay",
+  "maker": "Henry Marionnet",
+  "mz": "夏穆瓦兹庄",
+  "reg": "fr-loire-touraine",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "佳美"
+  ],
+  "abv": "12–13",
+  "lev": [
+   2,
+   1.5,
+   3.5,
+   2
+  ],
+  "kw": [
+   "草莓",
+   "覆盆子",
+   "黑加仑",
+   "水果糖"
+  ],
+  "depth": 2.5,
+  "shape": "burgundy",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2019,
+  "y1": 2024,
+  "type": "loire-basic",
+  "now": {
+   "p": 13,
+   "c": "EUR",
+   "d": "2026-12-25",
+   "s": "酒庄官网",
+   "u": "https://henry-marionnet.com/products/gamay-domaine-de-la-charmoise/"
+  },
+  "ps": [
+   {
+    "p": 15,
+    "c": "EUR",
+    "d": "2026-12-25",
+    "s": "酒庄官网",
+    "u": "https://henry-marionnet.com/products/gamay-domaine-de-la-charmoise/",
+    "k": "同庄 Première Vendange"
+   }
+  ],
+  "text": {
+   "one": "城堡群附近的佳美，草莓水果糖味，冰一会儿就能喝。",
+   "what": [
+    "佳美的老家是博若莱，卢瓦尔河中游的图赖讷也种了不少。这儿是法国城堡最扎堆的地方，酒标上写图赖讷，名气没有博若莱那几个村子大。",
+    "马里奥内家的夏穆瓦兹庄在图赖讷东头的苏安村，58 公顷，三分之二是佳美。这瓶是他家最普通的红酒，有机种植。"
+   ],
+   "money": [
+    "官网一瓶 13 欧，1.5 升的大瓶 28 欧，买两瓶小的反倒便宜 2 欧。不加二氧化硫的“头茬”是 15 欧。还有一款 Provignage 要 85 欧，那是另一路酒，别点错。"
+   ],
+   "now": [
+    "别存。酒庄说头 2 到 4 年果子味最亮，2024 年份到 2027 年都正好，再晚也别过 2029 年。开之前放冰箱冰一会儿。"
+   ],
+   "get": "官网单瓶就卖，满 150 欧免运费，国内要碰运气。",
+   "nose": "草莓、覆盆子、黑加仑，还有水果硬糖味，细闻带点樱桃酒和咖啡。",
+   "mouth": "像冰过的草莓汁兑了点酸，几乎不涩。",
+   "end": "水果糖的甜香留一小会儿，马上想喝下一口。",
+   "cmp": "黄尾袋鼠西拉要厚一格、酒劲大一格，涩多半格，酸少一格。一个像樱桃果酱，一个像鲜草莓。",
+   "land": [
+    "地里是黏土夹着打火石，有的地块沙多，有的地块石子多。博若莱有名的村子多是花岗岩，同一种葡萄，脚底下的土不一样。"
+   ],
+   "food": [
+    [
+     "肉夹馍",
+     "肥瘦相间，冰凉的酒一冲就不腻。"
+    ],
+    [
+     "凉拌猪耳",
+     "脆的配脆的，酸能提味。"
+    ],
+    [
+     "小龙虾",
+     "蒜蓉的更合适，冰着喝。"
+    ],
+    [
+     "三明治",
+     "野餐随手带，不用醒酒。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-duboeuf-beaujolais-villages",
+     "佳美的老家，厚薄涩酸都一样，10.35 欧"
+    ],
+    [
+     "w-pierreux-brouilly",
+     "博若莱的好村子，酒劲大得多"
+    ],
+    [
+     "w-jadot-bourgogne",
+     "也轻，换成黑皮诺，涩多半格"
+    ]
+   ],
+   "label": [
+    [
+     "Touraine",
+     "图赖讷，产区名"
+    ],
+    [
+     "Gamay",
+     "佳美，葡萄名"
+    ],
+    [
+     "Domaine de la Charmoise",
+     "夏穆瓦兹庄，马里奥内家的庄子"
+    ],
+    [
+     "Première Vendange",
+     "头茬，不加二氧化硫的那款，别拿混"
+    ]
+   ],
+   "story": [
+    "1921 年克莱贝尔·马里奥内建了这个庄子。1967 到 1978 年，亨利·马里奥内把葡萄园重种了一遍，又扩大了。1990 年他用佳美酿出一款不加二氧化硫的酒，酒庄说这在法国是头一回，取名“头茬”，一直做到今天。"
+   ],
+   "serve": {
+    "c": "12–14"
+   },
+   "src": [
+    [
+     "马里奥内官网：这款酒",
+     "https://henry-marionnet.com/products/gamay-domaine-de-la-charmoise/"
+    ],
+    [
+     "马里奥内官网：酒庄",
+     "https://henry-marionnet.com/domaine-de-la-charmoise/"
+    ],
+    [
+     "马里奥内官网：各款标价",
+     "https://henry-marionnet.com/acheter-orderbyprice/cuvees-gourmandes/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "标准瓶 13 欧，Magnum 28 欧，没标年份",
+    "https://henry-marionnet.com/products/gamay-domaine-de-la-charmoise/"
+   ],
+   [
+    "Première vendange 15 欧，Provignage 85 欧",
+    "https://henry-marionnet.com/products/gamay-domaine-de-la-charmoise/"
+   ],
+   [
+    "佳美，Touraine AOC，有机；草莓、覆盆子、黑加仑、英式水果糖、樱桃酒、咖啡；12 到 14 °C；2 到 4 年喝，也能放",
+    "https://henry-marionnet.com/products/gamay-domaine-de-la-charmoise/"
+   ],
+   [
+    "1921 年 Kléber Marionnet 建；1967–1978 年 Henry 重种；1990 年无二氧化硫佳美，酒庄自称法国首位",
+    "https://henry-marionnet.com/domaine-de-la-charmoise/"
+   ],
+   [
+    "58 公顷，约三分之二佳美；黏土夹燧石，含沙或砾石",
+    "https://henry-marionnet.com/domaine-de-la-charmoise/"
+   ],
+   [
+    "在 Soings，图赖讷东部；满 150 欧免运费",
+    "https://www.henry-marionnet.com/"
+   ],
+   [
+    "年份是估的，官网没标",
+    ""
+   ],
+   [
+    "酒精度是估的，官网没写",
+    ""
+   ]
+  ]
+ }
+]

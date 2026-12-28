@@ -1,0 +1,3 @@
+{"w":386,"h":630,"mobile":true,"dpr":2,"url":"/dev/out/hong/index.html#w-chateau-lafite-rothschild","timeout":120000,"steps":[
+{"wait":6500},{"shot":"ht-p1.jpg"},{"ev":"({hash:location.hash,open:document.getElementById('pk').open,at:APP.at,n:WALL.items.length})"},{"ev":"document.getElementById('kRoll').scrollTo(0,200)"},{"wait":700},{"shot":"ht-p2.jpg"},{"ev":"document.getElementById('kRoll').scrollTo(0,760)"},{"wait":700},{"shot":"ht-p3.jpg"},
+{"ev":"document.getElementById('kX').click()"},{"wait":1600},{"shot":"ht-p4.jpg"},{"ev":"({hash:location.hash,at:APP.at,y:scrollY,name:document.getElementById('rName').textContent})"}]}

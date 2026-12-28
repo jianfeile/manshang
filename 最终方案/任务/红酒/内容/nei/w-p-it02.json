@@ -1,0 +1,1458 @@
+[
+ {
+  "id": "w-fontanafredda-barolo",
+  "seq": null,
+  "zh": "冷泉酒庄 塞拉伦加巴罗洛",
+  "short": "冷泉巴罗洛",
+  "aka": [
+   "冷泉"
+  ],
+  "name": "Fontanafredda Barolo Serralunga d’Alba",
+  "maker": "Fontanafredda",
+  "mz": "冷泉酒庄",
+  "reg": "it-piemonte-barolo-serralunga",
+  "cls": "DOCG",
+  "rk": [
+   [
+    "docg",
+    1
+   ]
+  ],
+  "tier": "常见",
+  "gr": [
+   "内比奥罗"
+  ],
+  "abv": "14",
+  "lev": [
+   4,
+   4.5,
+   4,
+   3.5
+  ],
+  "kw": [
+   "黑莓",
+   "紫罗兰",
+   "香草",
+   "杜松子"
+  ],
+  "depth": 2,
+  "shape": "burgundy",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2020,
+  "y0": 2016,
+  "y1": 2020,
+  "type": "barolo",
+  "now": {
+   "p": 39.98,
+   "c": "EUR",
+   "v": 2020,
+   "d": "2026-12-25",
+   "s": "Vinello（德国网店）",
+   "u": "https://www.vinello.eu/serralunga-d-alba-barolo-fontanafredda-righe"
+  },
+  "ps": [
+   {
+    "p": 49.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "从前意大利国王买下的庄子，做出来的巴罗洛四十欧上下，涩和酸都重。",
+   "what": [
+    "冷泉酒庄在皮埃蒙特的塞拉伦加村。巴罗洛是一种红酒的名字，只用内比奥罗这一种葡萄，颜色浅，涩和酸都高。这款把村名写进了酒名。",
+    "先进小橡木桶一年，再换法国大木桶一年，装瓶后至少再等一年才卖，前后 36 个月。"
+   ],
+   "money": [
+    "德国网店 2020 年份卖 39.98 欧。同一家店里，他们不写村名的普通巴罗洛 25.78 欧，单一园的 Vigna La Rosa 73.98 欧，它夹在中间。",
+    "买的时候找瓶上的 Serralunga d’Alba 这几个字。没有的是便宜那款，别按这款的价付钱。"
+   ],
+   "now": [
+    "2020 年份 2024 年就算能喝了，2030 到 2037 年最顺，别拖过 2042 年。维基百科说这条谷的巴罗洛要放 12 到 15 年才开，算下来是 2032 年往后。等不及就先倒出来晾两小时。"
+   ],
+   "get": "德国网店单瓶就卖。加拿大 BC 省也有，标 49.99 加元。",
+   "nose": "黑莓和紫罗兰打头，跟着一点香草，细闻有杜松子那种松枝味。",
+   "mouth": "进口是滑的，随后涩味收上来，像喝了浓普洱，酸在两边顶着。",
+   "end": "不甜，拖得长，牙床上那层涩要过一会儿才退。",
+   "cmp": "拿鲁芬诺公爵珍藏来比：酸差不多，它更厚、更涩，颜色反而浅。樱桃味换成了黑莓和花香。",
+   "land": [
+    "塞拉伦加那条谷，土里沙子多，还有石灰和铁。维基百科说这里的酒绷得紧、有劲，熟得慢。瓶上写着这个村名，就要有涩味重的准备。"
+   ],
+   "food": [
+    [
+     "酱大骨",
+     "肉贴着骨头、酱味重，涩味正好刮油。"
+    ],
+    [
+     "黄焖牛肉",
+     "汤汁浓稠，把酸和涩都裹住。"
+    ],
+    [
+     "陈年硬奶酪",
+     "德国那家店也这么配，咸香顶得住涩。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-fontanafredda-barbera",
+     "自家的巴贝拉，十欧出头，几乎不涩"
+    ],
+    [
+     "w-batasiolo-barolo",
+     "也是大庄的巴罗洛，再便宜十来欧"
+    ],
+    [
+     "w-marchesi-di-barolo",
+     "巴罗洛村的，涩味轻一点"
+    ]
+   ],
+   "label": [
+    [
+     "Serralunga d’Alba",
+     "塞拉伦加村，葡萄出在这儿"
+    ],
+    [
+     "Barolo",
+     "巴罗洛，产区名，也是酒名"
+    ],
+    [
+     "DOCG",
+     "意大利官方的产地等级，巴罗洛 1980 年拿到"
+    ],
+    [
+     "Fontanafredda",
+     "意思是凉的泉水，那块地方本来就叫这个名"
+    ]
+   ],
+   "story": [
+    "国王维托里奥·埃马努埃莱二世为情人罗莎·维切拉娜买下了这片庄园。1858 年 4 月 11 日，她得了米拉菲奥里和冷泉女伯爵的头衔。1869 年国王病重，怕自己挺不过去，才跟她办了婚礼，王后的名分还是没给。",
+    "酿酒是他俩的儿子埃马努埃莱伯爵开的头，大约在 1870 年。"
+   ],
+   "src": [
+    [
+     "Vinello：这一款的单品页",
+     "https://www.vinello.eu/serralunga-d-alba-barolo-fontanafredda-righe"
+    ],
+    [
+     "Vinello：冷泉酒庄介绍和各款价钱",
+     "https://www.vinello.eu/fontanafredda"
+    ],
+    [
+     "维基百科（英文）：巴罗洛",
+     "https://en.wikipedia.org/wiki/Barolo"
+    ],
+    [
+     "维基百科（意大利文）：罗莎·维切拉娜",
+     "https://it.wikipedia.org/wiki/Rosa_Vercellana"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2020 年份 0.75 升含税 39.98 欧，酒精度 14",
+    "https://www.vinello.eu/serralunga-d-alba-barolo-fontanafredda-righe"
+   ],
+   [
+    "小橡木桶一年、法国大橡木桶一年、瓶里至少一年，共 36 个月；黑莓、紫罗兰、香草、杜松子；配红肉和陈年奶酪",
+    "https://www.vinello.eu/serralunga-d-alba-barolo-fontanafredda-righe"
+   ],
+   [
+    "同店普通巴罗洛 25.78 欧，Vigna La Rosa 73.98 欧",
+    "https://www.vinello.eu/fontanafredda"
+   ],
+   [
+    "加拿大 BC 省 BAROLO - FONTANAFREDDA SERRALUNGA D'ALBA 0.75 升 49.99 加元，没标年份",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "国王为情人买下庄园，她后来成为他的妻子；儿子埃马努埃莱伯爵约 1870 年创立酒庄",
+    "https://www.vinello.eu/fontanafredda"
+   ],
+   [
+    "1858 年 4 月 11 日封米拉菲奥里和冷泉女伯爵；1869 年 10 月 18 日国王病中跟她办宗教婚礼，不给王后头衔；冷泉是塞拉伦加村里的地名",
+    "https://it.wikipedia.org/wiki/Rosa_Vercellana"
+   ],
+   [
+    "塞拉伦加谷沙质土，含石灰岩和铁，酒严肃有劲，至少陈 12 到 15 年；DOCG 1980 年",
+    "https://en.wikipedia.org/wiki/Barolo"
+   ],
+   [
+    "滑条最早到 2016 年份是估的；涩、酸的轻重按巴罗洛同类写的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-aldo-conterno-bussia",
+  "seq": null,
+  "zh": "阿尔多孔特诺 布西娅",
+  "short": "孔特诺布西娅",
+  "aka": [
+   "阿多孔特诺",
+   "布西娅"
+  ],
+  "name": "Poderi Aldo Conterno Barolo Bussia",
+  "maker": "Poderi Aldo Conterno",
+  "mz": "阿尔多孔特诺酒庄",
+  "reg": "it-piemonte-barolo-monforte",
+  "cls": "DOCG",
+  "rk": [
+   [
+    "docg",
+    1
+   ]
+  ],
+  "tier": "名庄",
+  "gr": [
+   "内比奥罗"
+  ],
+  "abv": "14.5",
+  "lev": [
+   4,
+   4.5,
+   4,
+   4
+  ],
+  "kw": [
+   "干玫瑰",
+   "樱桃",
+   "甘草",
+   "湿泥土"
+  ],
+  "depth": 2,
+  "shape": "burgundy",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 1995,
+  "y1": 2022,
+  "type": "barolo-top",
+  "now": {
+   "p": 93,
+   "c": "EUR",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "Xtrawine（意大利网店）",
+   "u": "https://www.xtrawine.com/search?q=barolo+bussia+aldo+conterno",
+   "k": "标价，已售罄"
+  },
+  "text": {
+   "one": "蒙福特村的巴罗洛，颜色浅，涩和酒劲都足，买回来先别急着开。",
+   "what": [
+    "布西娅是蒙福特村的一片葡萄园。阿尔多·孔特诺家在坡上头有大约 25 公顷，这款用的是三块单一园以外的葡萄，藤龄至少 20 年。",
+    "那三块地叫 Romirasco、Cicala、Colonnello，各出各的酒，再往上还有一款珍藏 Gran Bussia。这款是里头的入门。"
+   ],
+   "money": [
+    "意大利网店 2022 年份标 93 欧，眼下卖光了。同一家店，Colonnello 2020 年份 159 欧，Romirasco 2021 年份 265 欧，珍藏 2015 年份 687 欧。",
+    "这几瓶的名字里都有 Bussia，酒名要念全。只写 Barolo Bussia、前后没多出别的词的，才是这款。"
+   ],
+   "now": [
+    "2022 年份先别动，2027 年起才喝得下，2033 到 2043 年最舒服，再往后能撑到 2050 年。现在硬开，涩味和酒劲会把香味盖住。"
+   ],
+   "get": "意大利那家得等补货。京东挂过 1995、1998、1999 年份，没显示价。",
+   "nose": "干玫瑰和樱桃在前，带点甘草、湿泥土。放老了会多出皮革和蘑菇味。",
+   "mouth": "一点不甜。涩得像嚼了没泡开的红茶叶，酸跟着冒出来，酒劲压在后头。",
+   "end": "嘴里要干上好一阵，末了回来一点甘草味。",
+   "cmp": "习惯了奔富 389 的，会觉得它颜色浅、果味不甜，椰子、巧克力那套全没有。涩和酸都高一截，身子略轻。",
+   "land": [
+    "蒙福特多是压得很实的砂岩土，瘦。维基百科说，这种地出来的酒更浓、更涩，熟得也更慢。",
+    "葡萄皮泡得比老派人家短，木桶上却守旧：很少用小橡木桶，法国新桶碰都不碰。阿尔多说过，香草味、烤面包味不属于巴罗洛。"
+   ],
+   "food": [
+    [
+     "砂锅羊肉",
+     "羊油厚，这么重的涩味也压得下去。"
+    ],
+    [
+     "卤猪蹄",
+     "胶质糊在嘴里，涩味一来就清爽了。"
+    ],
+    [
+     "黄油松露面",
+     "酒里那股泥土味跟松露是一路的。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-fontanafredda-barolo",
+     "四十欧上下，现在就能开"
+    ],
+    [
+     "w-renato-ratti-marcenasco",
+     "拉莫拉村的，涩轻一点，花香多"
+    ],
+    [
+     "w-giacomo-conterno-monfortino",
+     "哥哥那边的酒，更硬，更要等"
+    ]
+   ],
+   "label": [
+    [
+     "Poderi",
+     "田庄的意思，酒庄全名里的头一个词"
+    ],
+    [
+     "Bussia",
+     "布西娅，蒙福特村的葡萄园"
+    ],
+    [
+     "Romirasco / Colonnello",
+     "多了这种词，就是贵一档的单一园"
+    ],
+    [
+     "Riserva",
+     "珍藏，巴罗洛要放满五年才能写"
+    ]
+   ],
+   "story": [
+    "1961 年，阿尔多和哥哥乔瓦尼一起接下家里的酒庄，后来为了怎么酿酒谈不拢，1969 年他另开了一家。哥哥留下的那边，就是做蒙弗蒂诺的孔特诺。",
+    "更早的 1954 年，他去旧金山投奔两位长辈，本来想在纳帕开酒庄，到了没多久就被征了兵，在韩国待了两年。离家快五年，才回到意大利。"
+   ],
+   "src": [
+    [
+     "维基百科（英文）：阿尔多·孔特诺",
+     "https://en.wikipedia.org/wiki/Aldo_Conterno"
+    ],
+    [
+     "Xtrawine：这家的几款巴罗洛",
+     "https://www.xtrawine.com/search?q=barolo+bussia+aldo+conterno"
+    ],
+    [
+     "维基百科（英文）：巴罗洛",
+     "https://en.wikipedia.org/wiki/Barolo"
+    ],
+    [
+     "京东：布西娅的商品标题",
+     "https://www.jd.com/hprm/12259b6783ae41f59afa1.html"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Barolo Bussia 2022 年份 93 欧，售罄，酒精度 14.5；Colonnello 2020 年份 159 欧，Romirasco 2021 年份 265 欧，Gran Bussia Riserva 2015 年份 687 欧（价钱是在搜索结果页上看到的，单品页报 429 没打开）",
+    "https://www.xtrawine.com/search?q=barolo+bussia+aldo+conterno"
+   ],
+   [
+    "上布西娅约 25 公顷；普通款用三块单一园以外的葡萄，藤龄至少 20 年（维基百科把它写作 Barolo Bussia Soprana）",
+    "https://en.wikipedia.org/wiki/Aldo_Conterno"
+   ],
+   [
+    "很少用小橡木桶，不用法国新桶；香草、烤面包味不属于巴罗洛，是他的原话大意",
+    "https://en.wikipedia.org/wiki/Aldo_Conterno"
+   ],
+   [
+    "1954 年去旧金山，被征兵，在韩国两年；1961 年和哥哥接手；1969 年建庄；2012 年 5 月 30 日去世",
+    "https://en.wikipedia.org/wiki/Aldo_Conterno"
+   ],
+   [
+    "蒙福特多为致密砂岩土，酒更浓、结构更强，熟得更慢；布西娅是蒙福特的传统名园；珍藏要陈五年",
+    "https://en.wikipedia.org/wiki/Barolo"
+   ],
+   [
+    "京东商品标题有 1995、1998、1999 年份，页面不显示价，也没标瓶子大小",
+    "https://www.jd.com/hprm/12259b6783ae41f59afa1.html"
+   ],
+   [
+    "味道按同类写的：没找到这一款的口味描述，按蒙福特巴罗洛的一般样子写",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-giacosa-barbaresco-asili",
+  "seq": null,
+  "zh": "嘉科萨 阿斯莉园",
+  "short": "嘉科萨阿斯莉",
+  "aka": [
+   "贾科萨",
+   "布鲁诺嘉科萨"
+  ],
+  "name": "Bruno Giacosa Barbaresco Asili",
+  "maker": "Bruno Giacosa",
+  "mz": "嘉科萨酒庄",
+  "reg": "it-piemonte-barbaresco-barbaresco",
+  "cls": "DOCG",
+  "rk": [
+   [
+    "docg",
+    1
+   ]
+  ],
+  "tier": "名庄",
+  "gr": [
+   "内比奥罗"
+  ],
+  "abv": "14.5–15",
+  "lev": [
+   3.5,
+   4.5,
+   4,
+   3.5
+  ],
+  "kw": [
+   "干玫瑰",
+   "红樱桃",
+   "甘草",
+   "陈皮"
+  ],
+  "depth": 2,
+  "shape": "burgundy",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2011,
+  "y1": 2023,
+  "type": "barbaresco-top",
+  "now": {
+   "p": 215,
+   "c": "EUR",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "Callmewine（意大利网店）",
+   "u": "https://www.callmewine.com/en/barbaresco-asili-bruno-giacosa-2022-P58606.htm"
+  },
+  "text": {
+   "one": "巴巴莱斯科村一块有名的坡，布鲁诺·嘉科萨家装的瓶，年份不行就不出。",
+   "what": [
+    "嘉科萨有 20 公顷葡萄园，阿斯莉（Asili）是其中一块。葡萄是内比奥罗，看着浅，涩和酸却都高。",
+    "碰上特别好的年份，他家会装珍藏，贴红标。京东上挂的 2020 年份阿斯莉就写着“珍藏”，跟不写珍藏的是两款酒，价要分开问。"
+   ],
+   "money": [
+    "2022 年份在意大利网店 Callmewine 卖 215 欧，德国 Vinello 的 2023 年份要 296.98 欧。",
+    "同一家酒庄，只写 Nebbiolo d’Alba 的平时才 39.90 欧，所以光报酒庄名不够，得说清是 Asili。贴红标的珍藏是另一款，2020 年份要 600 欧。"
+   ],
+   "now": [
+    "拿 2022 年份说，2027 年才到能喝的时候，眼下涩味还紧。2033 到 2044 年最好，过了 2052 年就别指望了。非要现在开，头天晚上别忘了立着放，喝前早点倒出来。"
+   ],
+   "get": "意大利网店有货。京东挂过 2020 年份，那是珍藏，跟这瓶是两款。",
+   "nose": "干玫瑰、红樱桃，晃一晃，出来甘草和一点陈皮。",
+   "mouth": "看着淡，入口可不软。涩味细密，像咬到没熟透的柿子，酸把它拎着走。",
+   "end": "樱桃核那种微苦，慢慢才散。",
+   "cmp": "颜色跟路易亚都的勃艮第黑皮诺一样浅，别被骗了：它厚不少，涩味重出一大截，酸也更高。",
+   "land": [
+    "巴巴莱斯科产区大约 45% 的酒出在这个村。维基百科说，村里的酒颜色浅、身子不算重，香气足，涩和酸撑得住。酒商给园子排名，名单里通常有阿斯莉。"
+   ],
+   "food": [
+    [
+     "烤鸭胸",
+     "皮下那层油正好让涩味去对付。"
+    ],
+    [
+     "松茸焖鸡",
+     "菌子的鲜和它的泥土味搭得上，肉也不压酒。"
+    ],
+    [
+     "小牛肉饺子",
+     "肉馅清淡，留得出地方给花香。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-produttori-del-barbaresco",
+     "同一个村，25 欧上下，先拿它认路"
+    ],
+    [
+     "w-gaja-barbaresco",
+     "同产区另一位名家，酸更高"
+    ],
+    [
+     "w-ceretto-bernardot",
+     "邻村的单一园，身子更轻"
+    ]
+   ],
+   "label": [
+    [
+     "Asili",
+     "阿斯莉，葡萄园的名字"
+    ],
+    [
+     "Riserva",
+     "珍藏，法定至少放四年，他家贴红标"
+    ],
+    [
+     "Barbaresco",
+     "巴巴莱斯科，村名，也是产区名"
+    ],
+    [
+     "DOCG",
+     "意大利官方的产地等级"
+    ]
+   ],
+   "story": [
+    "布鲁诺 1929 年生，15 岁就不念书了，进家里的酒生意干活。让他出名的是另一块地圣斯特凡诺，从 1964 年份开始单独装瓶。2018 年 1 月他去世了。",
+    "他对自己下得了手：2013 年拍板，2010 年份的好红酒一瓶不装；2006 年份也没装。看不上的酒，就成桶散卖给别人。"
+   ],
+   "src": [
+    [
+     "维基百科（英文）：布鲁诺·嘉科萨",
+     "https://en.wikipedia.org/wiki/Bruno_Giacosa"
+    ],
+    [
+     "维基百科（英文）：巴巴莱斯科",
+     "https://en.wikipedia.org/wiki/Barbaresco"
+    ],
+    [
+     "京东：阿斯莉园的商品标题",
+     "https://www.jd.com/hprm/12259b6783ae41f59afa1.html"
+    ],
+    [
+     "Callmewine：2022 年份",
+     "https://www.callmewine.com/en/barbaresco-asili-bruno-giacosa-2022-P58606.htm"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "他家普通巴罗洛 2020 年份 2000 港币，巴贝拉 2022 年份 265 港币（不是这一款）",
+    "https://lyndhurstwine.com/search?q=giacosa+asili"
+   ],
+   [
+    "京东商品标题：嘉科萨酒庄 巴巴莱斯科单一园（阿斯莉园）珍藏 2020 年 750ml，不显示价",
+    "https://www.jd.com/hprm/12259b6783ae41f59afa1.html"
+   ],
+   [
+    "1929 年生，15 岁进家族生意，圣斯特凡诺从 1964 年份装瓶，2018 年 1 月 21 日去世；20 公顷；珍藏贴红标",
+    "https://en.wikipedia.org/wiki/Bruno_Giacosa"
+   ],
+   [
+    "2013 年决定不装 2010 年份的好红酒；2006 年份没装（出处是条目注释里 Decanter 报道的标题）；不达标的散卖",
+    "https://en.wikipedia.org/wiki/Bruno_Giacosa"
+   ],
+   [
+    "巴巴莱斯科村约占产量 45%，酒颜色和身子偏轻、结构好、香；酒商排的好园子名单里通常有阿斯莉；DOCG 1980 年，珍藏至少四年",
+    "https://en.wikipedia.org/wiki/Barbaresco"
+   ],
+   [
+    "酒精度：Callmewine 的 2022 年份 14.5，Vinello 的 2023 年份 15；头一个年份是估的",
+    "https://www.vinello.eu/asili-barbaresco-bruno-giacosa"
+   ],
+   [
+    "干玫瑰、红果是 Callmewine 写的；甘草、陈皮、尾上的微苦按同类写的",
+    "https://www.callmewine.com/en/barbaresco-asili-bruno-giacosa-2022-P58606.htm"
+   ],
+   [
+    "Callmewine：Barbaresco Asili 2022 年份 75cl 215 欧，能加购物车；没写珍藏；干花、玫瑰、红果、大黄、薄荷",
+    "https://www.callmewine.com/en/barbaresco-asili-bruno-giacosa-2022-P58606.htm"
+   ],
+   [
+    "同一家店：Barolo Falletto 2021 年份 315 欧，Nebbiolo d’Alba 2024 年份原价 39.90 欧、打折 33.90 欧，Asili 珍藏 2020 年份 600 欧",
+    "https://www.callmewine.com/en/winery/bruno-giacosa-B210.htm"
+   ],
+   [
+    "Vinello：Asili 2023 年份 0.75 升 296.98 欧",
+    "https://www.vinello.eu/asili-barbaresco-bruno-giacosa"
+   ]
+  ],
+  "ps": [
+   {
+    "p": 296.98,
+    "c": "EUR",
+    "v": 2023,
+    "d": "2026-12-25",
+    "s": "Vinello（德国网店）",
+    "u": "https://www.vinello.eu/asili-barbaresco-bruno-giacosa"
+   }
+  ]
+ },
+ {
+  "id": "w-produttori-del-barbaresco",
+  "seq": null,
+  "zh": "巴巴莱斯科酒农合作社",
+  "short": "酒农合作社",
+  "aka": [
+   "巴巴莱斯科合作社"
+  ],
+  "name": "Produttori del Barbaresco Barbaresco",
+  "maker": "Produttori del Barbaresco",
+  "mz": "巴巴莱斯科酒农合作社",
+  "reg": "it-piemonte-barbaresco-barbaresco",
+  "cls": "DOCG",
+  "rk": [
+   [
+    "docg",
+    1
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "内比奥罗"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2023 年份",
+  "abv": "14.5",
+  "lev": [
+   3.5,
+   3.5,
+   4,
+   4
+  ],
+  "kw": [
+   "熟红果",
+   "甜香料",
+   "干花"
+  ],
+  "depth": 2,
+  "shape": "burgundy",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2016,
+  "y1": 2023,
+  "type": "barbaresco",
+  "now": {
+   "p": 25.5,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "Bernabei（意大利网店）",
+   "u": "https://www.bernabei.it/barbaresco-docg-produttori-del-barbaresco"
+  },
+  "ps": [
+   {
+    "p": 55.99,
+    "c": "CAD",
+    "v": 2022,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "种葡萄的人合伙办的酒庄，二十多欧就能喝到像样的巴巴莱斯科。",
+   "what": [
+    "这是家合作社，名字直译就是“巴巴莱斯科的生产者”。普通款拿好几块园子的内比奥罗合着酿，在大木桶里放 20 个月。",
+    "往上一档是珍藏，奥韦洛、拉巴雅、阿斯莉这些园子各装各的瓶，标上会多出园名和 Riserva。两样都没有的，就是这款。"
+   ],
+   "money": [
+    "意大利网店 2023 年份 25.5 欧。加拿大 BC 省 2022 年份标 55.99 加元，单一园珍藏 81.99 加元，贵了将近一半。",
+    "同一家意大利店，嘉雅的巴巴莱斯科 2023 年份要 248 欧，差不多能买它十瓶。"
+   ],
+   "now": [
+    "2023 年份再等一等，2027 年开始开，2031 到 2035 年最好，放到 2039 年差不多到头。手痒想先试一瓶，就在醒酒器里多晾一会儿。"
+   ],
+   "get": "意大利网店有货，加拿大也有。1.5 升的大瓶，意大利卖 74 欧。",
+   "nose": "熟透的红果子先出来，后面跟着甜香料和花。",
+   "mouth": "有分量，涩味却是滑的，没那么刮舌头。颜色浅，酒劲可不小，有 14.5 度。",
+   "end": "果味拖得挺长，最后剩一点香料。",
+   "cmp": "瑞格尔侯爵珍藏跟它一样重，酒劲也一样足。它涩和酸都高一点，颜色浅，没有那股木头香草味。",
+   "land": [
+    "巴巴莱斯科的酒主要出在三个村：巴巴莱斯科、内韦、特雷伊索。规矩是至少放两年才能卖，其中九个月在木桶里，比巴罗洛少等一年。"
+   ],
+   "food": [
+    [
+     "蚝油牛肉",
+     "嫩、有油，涩味轻轻一刮就过去了。"
+    ],
+    [
+     "腊味炒饭",
+     "咸香配它的甜香料，酸还能解腻。"
+    ],
+    [
+     "牛肝菌烩饭",
+     "菌子味厚，跟内比奥罗的泥土味合得来。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-gaja-barbaresco",
+     "同产区的名家，酸更高，价是它的近十倍"
+    ],
+    [
+     "w-arpepe-valtellina",
+     "也是内比奥罗，身子轻，凉爽"
+    ],
+    [
+     "w-fontanafredda-barolo",
+     "换成巴罗洛，更厚更涩"
+    ]
+   ],
+   "label": [
+    [
+     "Produttori",
+     "生产者，这里说的是合伙的酒农"
+    ],
+    [
+     "Barbaresco",
+     "出现两回，一回是酒庄名，一回是酒名"
+    ],
+    [
+     "Riserva",
+     "珍藏，这家的单一园才写"
+    ],
+    [
+     "DOCG",
+     "意大利官方的产地等级，1980 年给的"
+    ]
+   ],
+   "story": [
+    "1894 年，多米齐奥·卡瓦扎拉上九个种葡萄的，在村里办了合作社。后来大家把这一年当作巴巴莱斯科这种酒的生日。",
+    "现在这家是 1950 年代末办起来的，牵头的是村里的神父，叫菲奥里诺·马伦戈。"
+   ],
+   "src": [
+    [
+     "Bernabei：这一款 2023 年份",
+     "https://www.bernabei.it/barbaresco-docg-produttori-del-barbaresco"
+    ],
+    [
+     "Bernabei：各家巴巴莱斯科的价",
+     "https://www.bernabei.it/catalogsearch/result/?q=barbaresco"
+    ],
+    [
+     "维基百科（英文）：巴巴莱斯科",
+     "https://en.wikipedia.org/wiki/Barbaresco"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2023 年份 0.75 升 25.5 欧，没打折；酒精度 14.5，内比奥罗 100%，大橡木桶 20 个月，多块园子混酿；熟红果、甜香料、花香，涩味软滑",
+    "https://www.bernabei.it/barbaresco-docg-produttori-del-barbaresco"
+   ],
+   [
+    "1.5 升 2023 年份 74 欧；同店嘉雅巴巴莱斯科 2023 年份 248 欧",
+    "https://www.bernabei.it/catalogsearch/result/?q=barbaresco"
+   ],
+   [
+    "加拿大 BC 省 2022 年份 0.75 升 55.99 加元；奥韦洛、拉巴雅、阿斯莉等单一园珍藏 2020 年份各 81.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "1894 年卡瓦扎和九位种植者办合作社，被看作巴巴莱斯科诞生年；1950 年代末神父马伦戈创办现在这家（没写到 1958 年，也没写户数，所以正文不提）",
+    "https://en.wikipedia.org/wiki/Barbaresco"
+   ],
+   [
+    "至少陈两年，其中九个月在木桶；三个村占产量大头；DOCG 1980 年",
+    "https://en.wikipedia.org/wiki/Barbaresco"
+   ],
+   [
+    "巴罗洛至少 36 个月，比它多一年",
+    "https://en.wikipedia.org/wiki/Barolo"
+   ],
+   [
+    "滑条最早到 2016 年份是估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-ceretto-bernardot",
+  "seq": null,
+  "zh": "赛拉图 贝纳多特 巴巴莱斯科",
+  "short": "赛拉图贝纳多特",
+  "aka": [
+   "Bernardot",
+   "赛拉图"
+  ],
+  "name": "Ceretto Barbaresco Bernadot",
+  "maker": "Ceretto",
+  "mz": "赛拉图酒庄",
+  "reg": "it-piemonte-barbaresco-treiso",
+  "cls": "DOCG",
+  "rk": [
+   [
+    "docg",
+    1
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "内比奥罗"
+  ],
+  "abv": "13.5–14.5",
+  "lev": [
+   3,
+   4,
+   4,
+   3.5
+  ],
+  "kw": [
+   "红樱桃",
+   "紫罗兰",
+   "甘草",
+   "桂皮"
+  ],
+  "depth": 2,
+  "shape": "burgundy",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2020,
+  "y0": 2012,
+  "y1": 2022,
+  "type": "barbaresco",
+  "text": {
+   "one": "赛拉图家在特雷伊索村的一块园子，单独装瓶，走轻巧那一路。",
+   "what": [
+    "赛拉图在官网上列了三款单一园的巴巴莱斯科：阿斯莉、加利纳，还有这块。三块里数它的地大，约 4.31 公顷，种的是内比奥罗。",
+    "官网拼作 Bernadot，中间没有 r。也有人写成 Bernardot，指的是同一块地，搜的时候两种都试试。"
+   ],
+   "money": [
+    "可以拿同一家的酒来量。意大利网店 Callmewine 上，普通巴巴莱斯科 49.90 欧，加利纳园 120 欧，阿斯莉园 189 欧，写了园子名的都贵一大截。",
+    "当心认错。他家还有一瓶阿尔巴内比奥罗，叫 Bernardina，跟 Bernadot 只差几个字母，二十来欧。看到这个价的，多半是那瓶，别当捡了便宜。"
+   ],
+   "now": [
+    "拿 2020 年份说，能喝是能喝，涩味还没全松。2029 到 2033 年最好，2038 年是尽头。现在就想开，提前一两个钟头倒出来晾着。"
+   ],
+   "get": "网店里不常见。国内得问专做意大利酒的酒商，报名字时两种拼法都说。",
+   "nose": "红樱桃、紫罗兰，后面有甘草，再细闻是一点桂皮。",
+   "mouth": "身子不重，酸先亮出来。涩味薄，可是密，像泡久了的绿茶。",
+   "end": "酸收得利落，舌头两边还留着一丝干。",
+   "cmp": "靓茨伯是塞得满满一口，它是瘦长一条：轻得多，颜色浅，酸更高，涩只比靓茨伯少一点。",
+   "land": [
+    "特雷伊索在巴巴莱斯科村南边，园子多在高处。维基百科说，这个村出的巴巴莱斯科身子轻，约占全产区的两成。",
+    "讲到巴罗洛，维基百科把赛拉图算作现代派的领头人：葡萄皮只泡几天，不像老派一泡几个星期，图的是早点能喝。"
+   ],
+   "food": [
+    [
+     "清炖狮子头",
+     "肉嫩汤清，压不住它的花香。"
+    ],
+    [
+     "香煎鸭腿",
+     "皮脆油多，酸和涩轮着解腻。"
+    ],
+    [
+     "生牛肉薄片",
+     "皮埃蒙特的吃法，肉味淡，跟它一样走轻的。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-produttori-del-barbaresco",
+     "25 欧上下，好买，涩味软"
+    ],
+    [
+     "w-giacosa-barbaresco-asili",
+     "北边那个村的名园，更厚更涩"
+    ],
+    [
+     "w-prunotto-barolo",
+     "三十多欧的巴罗洛，身子厚一点"
+    ]
+   ],
+   "label": [
+    [
+     "Bernadot",
+     "贝纳多特，葡萄园的名字"
+    ],
+    [
+     "Bricco Asili",
+     "赛拉图把三款巴巴莱斯科归在这个名下"
+    ],
+    [
+     "Treiso",
+     "特雷伊索，这块地所在的村"
+    ],
+    [
+     "DOCG",
+     "意大利官方的产地等级"
+    ]
+   ],
+   "story": [
+    "1930 年代，里卡多·赛拉图在阿尔巴办起酒庄。到了 1960 年代，家里决定自己置地，儿子布鲁诺和马尔切洛出面买葡萄园，头一块是巴巴莱斯科村的阿斯莉。",
+    "2005 年他们又在阿尔巴开了餐厅 Piazza Duomo，主厨是恩里科·克里帕，如今是米其林三星。"
+   ],
+   "src": [
+    [
+     "赛拉图官网：酒款和公顷数",
+     "https://www.ceretto.com/en/wines/"
+    ],
+    [
+     "赛拉图官网：家族故事",
+     "https://ceretto.com/en/family-stories/"
+    ],
+    [
+     "维基百科（英文）：巴巴莱斯科",
+     "https://en.wikipedia.org/wiki/Barbaresco"
+    ],
+    [
+     "维基百科（英文）：巴罗洛",
+     "https://en.wikipedia.org/wiki/Barolo"
+    ],
+    [
+     "Callmewine：赛拉图的酒",
+     "https://www.callmewine.com/en/winery/ceretto-B395.htm"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "官网拼作 Barbaresco D.O.C.G. Bernadot，特雷伊索村，约 4.31 公顷；阿斯莉约 1.15 公顷，加利纳约 0.31 公顷；三款都归在 Bricco Asili 名下",
+    "https://www.ceretto.com/en/wines/"
+   ],
+   [
+    "1930 年代里卡多在阿尔巴创立；1960 年代决定置地，布鲁诺和马尔切洛买园，头一块是阿斯莉；2005 年开 Piazza Duomo",
+    "https://ceretto.com/en/family-stories/"
+   ],
+   [
+    "Piazza Duomo 是米其林三星，主厨克里帕",
+    "https://www.ceretto.com/en/"
+   ],
+   [
+    "Bernabei 上他家没有这一款；阿尔巴内比奥罗 Bernardina 2024 年份 21.90 欧",
+    "https://www.bernabei.it/nebbiolo-d-alba-bernardina-ceretto"
+   ],
+   [
+    "他家巴罗洛 64.99 美元，没标年份（不是这一款）",
+    "https://abcfws.com/search.php?search_query=ceretto+barbaresco"
+   ],
+   [
+    "特雷伊索约占两成，园子多在高处，酒体轻；DOCG 1980 年",
+    "https://en.wikipedia.org/wiki/Barbaresco"
+   ],
+   [
+    "赛拉图被写成现代派的领头人，浸皮按天算、不按星期算，做得早些能喝",
+    "https://en.wikipedia.org/wiki/Barolo"
+   ],
+   [
+    "默认年份 2020、y1 的 2022 都是估的，别家的巴巴莱斯科在卖 2022、2023 年份",
+    ""
+   ],
+   [
+    "酒精度是估的；味道按同类写的，按特雷伊索一般的样子",
+    ""
+   ],
+   [
+    "Callmewine：普通巴巴莱斯科 2023 年份 49.90 欧，Gallina 2022 年份 120 欧，Asili 2022 年份 189 欧，都是 75cl",
+    "https://www.callmewine.com/en/winery/ceretto-B395.htm"
+   ]
+  ]
+ },
+ {
+  "id": "w-san-silvestro-barbera",
+  "seq": null,
+  "zh": "圣西尔维斯特罗 阿尔巴巴贝拉",
+  "short": "圣西尔维斯特罗",
+  "aka": [],
+  "name": "San Silvestro Barbera d’Alba Superiore",
+  "maker": "Cantine San Silvestro",
+  "mz": "圣西尔维斯特罗酒庄",
+  "reg": "it-piemonte-barbera-alba",
+  "cls": "DOC",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "巴贝拉"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "酒庄说的",
+  "abv": "14",
+  "lev": [
+   3.5,
+   2,
+   4,
+   3.5
+  ],
+  "kw": [
+   "李子",
+   "黑樱桃",
+   "巧克力",
+   "香草"
+  ],
+  "depth": 4,
+  "shape": "burgundy",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2017,
+  "y1": 2023,
+  "type": "barbera",
+  "now": {
+   "p": 12.29,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "Gall & Gall（荷兰连锁酒铺）",
+   "u": "https://www.gall.nl/san-silvestro-barbera-dalba-superiore-rood-75cl-161586.html"
+  },
+  "text": {
+   "one": "荷兰连锁店里十二欧的巴贝拉，深樱桃配一点巧克力，酸亮，不刮舌头。",
+   "what": [
+    "酒庄在诺韦洛村，周围都是做巴罗洛的。这款没去凑那个热闹，用的全是巴贝拉，一种酸高、涩少的葡萄。",
+    "Superiore 是放得久一点的意思。酒庄说装瓶前一共 12 个月，其中 4 个月在小橡木桶里。"
+   ],
+   "money": [
+    "荷兰的 Gall & Gall 卖 2023 年份，平常价 12.29 欧，会员再少一成。",
+    "他家还有一款叫 Dominae 的阿尔巴巴贝拉，意大利网店打折只要 7.7 欧。名字里没有 Superiore，是另一款。"
+   ],
+   "now": [
+    "2023 年份正是时候，2028 年前最顺，最晚别过 2030 年。酒庄说能放 8 年左右，不过它喝的是新鲜果味，早点开更合算。"
+   ],
+   "get": "荷兰的连锁铺子单瓶、整箱都卖。意大利那家只见到 Dominae。",
+   "nose": "野李子、黑樱桃，夹着焦糖和香草，还有点雪茄盒的木头味。",
+   "mouth": "汁水足，酸一上来口水就出来了，涩是软的。14 度，喝着有点分量。",
+   "end": "留一小会儿巧克力味，酸把嘴收拾干净。",
+   "cmp": "涩味跟黄尾袋鼠西拉一样轻，身子稍厚。差在酸上：它亮得多，没有果酱似的甜。",
+   "land": [
+    "诺韦洛有一部分地，1909 年划进了巴罗洛产区。1990 年代末巴罗洛涨价，这一带不少人抢着种内比奥罗，有些原来种巴贝拉的地也改了。"
+   ],
+   "food": [
+    [
+     "锅包肉",
+     "酸甜口碰上它的酸，谁也不压谁。"
+    ],
+    [
+     "番茄牛腩面",
+     "番茄多酸，涩重的酒会打架，它不会。"
+    ],
+    [
+     "蘑菇烩饭",
+     "酒庄自己的搭法，奶味重，靠酸来解。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-fontanafredda-barbera",
+     "便宜一两欧，木桶味更少"
+    ],
+    [
+     "w-braida-bricco-delluccellone",
+     "巴贝拉的贵价版，更浓，酒劲大"
+    ],
+    [
+     "w-chionetti-dogliani",
+     "换多姿桃，酸低一截，带杏仁苦"
+    ]
+   ],
+   "label": [
+    [
+     "Barbera d’Alba",
+     "阿尔巴的巴贝拉，葡萄名加地名"
+    ],
+    [
+     "Superiore",
+     "放得比普通款久的那一档"
+    ],
+    [
+     "DOC",
+     "意大利的法定产区酒，比 DOCG 低一级"
+    ],
+    [
+     "San Silvestro",
+     "圣西尔维斯特罗，酒庄的名字"
+    ]
+   ],
+   "story": [
+    "1871 年，乔瓦尼·萨尔蒂拉诺开始在朗格一带做葡萄酒生意。传到今天是第四代，管事的是保罗和圭多·萨尔蒂拉诺。"
+   ],
+   "src": [
+    [
+     "Gall & Gall：这一款",
+     "https://www.gall.nl/san-silvestro-barbera-dalba-superiore-rood-75cl-161586.html"
+    ],
+    [
+     "酒庄官网：这一款",
+     "https://www.sansilvestrovini.com/vini-tipici-delle-langhe/rossi-affinati/barbera-dalba-doc-superiore/"
+    ],
+    [
+     "酒庄官网首页",
+     "https://www.sansilvestrovini.com/"
+    ],
+    [
+     "Bernabei：Dominae 那款",
+     "https://www.bernabei.it/catalogsearch/result/?q=san+silvestro+barbera"
+    ],
+    [
+     "维基百科（英文）：巴罗洛",
+     "https://en.wikipedia.org/wiki/Barolo"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2023 年份 0.75 升平常价 12.29 欧，会员九折；酒精度 14；焦糖、香草、雪茄盒、黑樱桃、李子、巧克力；涩软酸亮；能放约 8 年",
+    "https://www.gall.nl/san-silvestro-barbera-dalba-superiore-rood-75cl-161586.html"
+   ],
+   [
+    "巴贝拉 100%；装瓶前共 12 个月，其中 4 个月在小橡木桶；颜色很浓；野李子、巧克力；配蘑菇烩饭、红肉；能放 8 年",
+    "https://www.sansilvestrovini.com/vini-tipici-delle-langhe/rossi-affinati/barbera-dalba-doc-superiore/"
+   ],
+   [
+    "荷兰店写的是橡木桶 12 个月，跟酒庄说法不一样",
+    "https://www.gall.nl/san-silvestro-barbera-dalba-superiore-rood-75cl-161586.html"
+   ],
+   [
+    "1871 年乔瓦尼·萨尔蒂拉诺起家，四代，现由保罗和圭多经营，在诺韦洛",
+    "https://www.sansilvestrovini.com/"
+   ],
+   [
+    "Dominae 阿尔巴巴贝拉 2024 年份打折 7.7 欧",
+    "https://www.bernabei.it/catalogsearch/result/?q=san+silvestro+barbera"
+   ],
+   [
+    "诺韦洛一部分 1909 年划进巴罗洛产区；1990 年代末巴罗洛涨价后抢着扩种，一些原来种巴贝拉、多姿桃的不太理想的地改种了内比奥罗",
+    "https://en.wikipedia.org/wiki/Barolo"
+   ],
+   [
+    "滑条最早到 2017 年份是估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-fontanafredda-barbera",
+  "seq": null,
+  "zh": "冷泉酒庄 阿尔巴巴贝拉",
+  "short": "冷泉巴贝拉",
+  "aka": [
+   "冷泉"
+  ],
+  "name": "Fontanafredda Barbera d’Alba",
+  "maker": "Fontanafredda",
+  "mz": "冷泉酒庄",
+  "reg": "it-piemonte-barbera-alba",
+  "cls": "DOC",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "巴贝拉"
+  ],
+  "abv": "13.5",
+  "lev": [
+   3,
+   2,
+   3.5,
+   3
+  ],
+  "kw": [
+   "李子",
+   "酸樱桃",
+   "紫罗兰",
+   "甘草"
+  ],
+  "depth": 3.5,
+  "shape": "burgundy",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2018,
+  "y1": 2025,
+  "type": "barbera",
+  "now": {
+   "p": 10.58,
+   "c": "EUR",
+   "d": "2026-12-25",
+   "s": "Vinello（德国网店）",
+   "u": "https://www.vinello.eu/barbera-d-alba-doc-fontanafredda"
+  },
+  "text": {
+   "one": "做巴罗洛的冷泉酒庄出的日常红酒，李子和酸樱桃味，十欧出头。",
+   "what": [
+    "冷泉家的入门红酒，只用巴贝拉一种葡萄。跟他家的巴罗洛比，不用等年头，晚饭前开了就行。",
+    "不锈钢罐和小橡木桶一起用，发酵完再跟沉底的酵母泡上几个月，口感会滑一点。每升只剩 0.6 克糖，喝不出甜。"
+   ],
+   "money": [
+    "德国网店 10.58 欧，2024 和 2025 两个年份都能选。一次买 12 瓶另有优惠。",
+    "页面上还有一款 Raimonda，也是他家的阿尔巴巴贝拉，13.3 欧。两个名字像，下单前看一眼。"
+   ],
+   "now": [
+    "2024 年份现在喝正好，2029 年前都在好时候，到 2031 年就该收尾了。德国那家店说，从采收算起放 5 年左右。"
+   ],
+   "get": "德国的 Vinello 单瓶就卖。加拿大 BC 省有的是他家另一款 Briccotondo。",
+   "nose": "李子和酸樱桃在前，紫罗兰淡淡的，底下垫着甘草。",
+   "mouth": "滑，不沉，酸清清楚楚，涩几乎觉不出来，就着饭很好下。",
+   "end": "不长不短，剩一口酸樱桃。",
+   "cmp": "跟木桐嘉棣一样不轻不重，涩还要少一点。酸高一点，碰上油大的菜更管用，酒劲也略大。",
+   "land": [
+    "朗格这片丘陵，抢手的坡先给内比奥罗，巴贝拉常常分到差一点的地。好在这种葡萄自己带酸，果子熟透了也不腻。"
+   ],
+   "food": [
+    [
+     "咖喱羊肉",
+     "德国店推荐的，酸能把咖喱的油劲冲开。"
+    ],
+    [
+     "糖醋里脊",
+     "菜里有酸，酒也得有酸才接得上。"
+    ],
+    [
+     "香肠披萨",
+     "番茄酱、奶酪、油，正缺一口酸的。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-san-silvestro-barbera",
+     "多放了些时候，厚一点，有巧克力味"
+    ],
+    [
+     "w-fontanafredda-barolo",
+     "自家的巴罗洛，涩得多，要等"
+    ],
+    [
+     "w-ruffino-chianti",
+     "托斯卡纳的，也酸亮，没进木桶"
+    ]
+   ],
+   "label": [
+    [
+     "Barbera",
+     "巴贝拉，葡萄名"
+    ],
+    [
+     "d’Alba",
+     "阿尔巴的，朗格一带的小城"
+    ],
+    [
+     "DOC",
+     "意大利的法定产区酒"
+    ],
+    [
+     "Fontanafredda",
+     "冷泉，酒庄和它所在地方的名字"
+    ]
+   ],
+   "story": [
+    "国王家的后人把酒做到 1930 年代，碰上大萧条，庄子卖给了银行。现在的东家是巴菲戈和法里内蒂，就是开意大利食品超市 Eataly 的那两位，葡萄园 85 公顷。"
+   ],
+   "src": [
+    [
+     "Vinello：这一款的单品页",
+     "https://www.vinello.eu/barbera-d-alba-doc-fontanafredda"
+    ],
+    [
+     "Vinello：冷泉酒庄介绍和各款价钱",
+     "https://www.vinello.eu/fontanafredda"
+    ],
+    [
+     "维基百科（英文）：巴罗洛",
+     "https://en.wikipedia.org/wiki/Barolo"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "0.75 升含税 10.58 欧，2024、2025 年份都列着，没说这个价对哪一年；页面写“买 12 瓶省 5%”，又写“送 1 瓶”，两句像是一回事，正文只说有优惠",
+    "https://www.vinello.eu/barbera-d-alba-doc-fontanafredda"
+   ],
+   [
+    "酒精度 13.5，只用巴贝拉；不锈钢罐和小橡木桶发酵，之后带细酒泥几个月；残糖 0.6 克，酸 5.8 克，店里说酸适中；李子、酸樱桃、紫罗兰、甘草；约 5 年；配鸭胸、辣羊肉咖喱",
+    "https://www.vinello.eu/barbera-d-alba-doc-fontanafredda"
+   ],
+   [
+    "Raimonda 阿尔巴巴贝拉 13.3 欧",
+    "https://www.vinello.eu/fontanafredda"
+   ],
+   [
+    "1930 年代大萧条时卖给银行；东家写作 Baffigo（另一处写 Barrigo）和 Farinetti，Eataly 的创办人；85 公顷",
+    "https://www.vinello.eu/fontanafredda"
+   ],
+   [
+    "BC 省有的是 PIEMONTE BARBERA - FONTANAFREDDA BRICCOTONDO，14.99 加元，不是这一款",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "不太理想的地原来多种巴贝拉和多姿桃，后来有些改种内比奥罗",
+    "https://en.wikipedia.org/wiki/Barolo"
+   ],
+   [
+    "滑条最早到 2018 年份是估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-chionetti-dogliani",
+  "seq": null,
+  "zh": "奇奥内蒂 多利亚尼 圣路易园",
+  "short": "奇奥内蒂",
+  "aka": [
+   "圣路易园多姿桃"
+  ],
+  "name": "Chionetti Dogliani San Luigi",
+  "maker": "Quinto Chionetti",
+  "mz": "奇奥内蒂酒庄",
+  "reg": "it-piemonte-dogliani",
+  "cls": "DOCG",
+  "rk": [
+   [
+    "docg",
+    1
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "多姿桃"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2024 年份",
+  "abv": "13.5",
+  "lev": [
+   3,
+   2.5,
+   2.5,
+   3
+  ],
+  "kw": [
+   "樱桃",
+   "覆盆子",
+   "紫罗兰",
+   "杏仁"
+  ],
+  "depth": 4,
+  "shape": "burgundy",
+  "look": "ita",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2018,
+  "y1": 2024,
+  "type": "dolcetto",
+  "now": {
+   "p": 11.9,
+   "c": "EUR",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "Bernabei（意大利网店）",
+   "u": "https://www.bernabei.it/dogliani-docg-san-luigi-chionetti"
+  },
+  "ps": [
+   {
+    "p": 31.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "多姿桃做的家常红酒，一股鲜樱桃味，尾巴上带点杏仁皮的苦。",
+   "what": [
+    "奇奥内蒂家在多利亚尼镇，圣路易是他家的一块园子。这款全用多姿桃，葡萄是有机种的。",
+    "葡萄皮泡 10 天，在不锈钢罐里放 11 个月，装瓶不过滤。罐子不给酒添味，香草、烤面包那些味道都没有，喝到的就是果子。"
+   ],
+   "money": [
+    "意大利网店 2024 年份 11.9 欧。到了加拿大 BC 省标 31.99 加元，还没算税，运过去贵了不少。",
+    "他家有几个名字相近的：San Luigi 后面多了 Vigna La Costa 的 24.8 欧，叫 Briccolero 的 13.8 欧。酒名要看到底。"
+   ],
+   "now": [
+    "2024 年份就趁这两年喝，2027 年前最好，再晚也别过 2029 年。意大利那家店说两三年里开掉。它靠的是新鲜，不用存。"
+   ],
+   "get": "意大利网店有现货，十来欧一瓶。加拿大 BC 省也找得到。",
+   "nose": "樱桃、覆盆子，带一股紫罗兰香。",
+   "mouth": "清爽，软，涩味细细一层，酸不尖。稍微凉一点喝，更利落。",
+   "end": "淡淡的杏仁苦，不讨厌，反倒想再夹口菜。",
+   "cmp": "跟红魔鬼赤霞珠一样不轻不重，涩和酸都收一点。没有咖啡、香草味，多的是鲜樱桃和那点杏仁苦。",
+   "land": [
+    "圣路易在一条小山谷的西边，坡缓，土发红，又黏又肥。酒庄说这种土出来的酒香气直接，一闻就讨喜。",
+    "多利亚尼拿多姿桃当主角，瓶上只写镇名，葡萄名都省了，也评上了 DOCG。"
+   ],
+   "food": [
+    [
+     "萨拉米和火腿拼盘",
+     "意大利人饭前就这么吃，咸肉让果味更甜。"
+    ],
+    [
+     "炸酱面",
+     "酱香重，它不涩，两边不打架。"
+    ],
+    [
+     "香菇滑鸡饭",
+     "菌子和鸡肉都温和，配软一点的酒。"
+    ],
+    [
+     "烤猪颈肉",
+     "有油有焦香，那点苦味正好解腻。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-fontanafredda-barbera",
+     "差不多的价，酸高得多，更开胃"
+    ],
+    [
+     "w-san-silvestro-barbera",
+     "多一点木桶和巧克力味"
+    ],
+    [
+     "w-casillero-cabernet",
+     "好买，果味熟，涩稍多"
+    ]
+   ],
+   "label": [
+    [
+     "Dogliani",
+     "多利亚尼，镇名，写它就是说多姿桃"
+    ],
+    [
+     "San Luigi",
+     "圣路易，葡萄园的名字"
+    ],
+    [
+     "Dolcetto",
+     "多姿桃，葡萄名，有的瓶子上才写"
+    ],
+    [
+     "DOCG",
+     "意大利官方的产地等级"
+    ]
+   ],
+   "story": [
+    "1912 年，朱塞佩·奇奥内蒂买下圣路易的农庄，酒庄从那年算起。1950 年代，镇上头一批自己装瓶卖多姿桃的有三家，他家是其中一家。",
+    "昆托管了五十多年，跟儿子安德烈亚带头把园子的名字印上酒标。2015 年孙子尼古拉接手，又做起了巴罗洛。"
+   ],
+   "src": [
+    [
+     "奇奥内蒂官网",
+     "https://www.chionetti.com/"
+    ],
+    [
+     "奇奥内蒂官网：圣路易园",
+     "https://www.chionetti.com/vino/dogliani-docg-san-luigi/"
+    ],
+    [
+     "Bernabei：圣路易园 2024 年份",
+     "https://www.bernabei.it/dogliani-docg-san-luigi-chionetti"
+    ],
+    [
+     "Bernabei：多利亚尼的几款酒",
+     "https://www.bernabei.it/catalogsearch/result/?q=dogliani"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2024 年份 0.75 升 11.9 欧，没写打折；酒精度 13.5，多姿桃 100%，有机种植；浸皮 10 天，不锈钢罐 11 个月；樱桃、覆盆子、紫罗兰，尾味杏仁；两三年内喝；配腌肉、白肉、蘑菇烩饭",
+    "https://www.bernabei.it/dogliani-docg-san-luigi-chionetti"
+   ],
+   [
+    "官网：圣路易山谷西侧，坡缓，土偏红、黏、紧实肥沃，香气讨喜直接；不过滤；颜色很深带紫；酸度好，单宁软",
+    "https://www.chionetti.com/vino/dogliani-docg-san-luigi/"
+   ],
+   [
+    "San Luigi Vigna La Costa 2020 年份（网址里写 2019）24.8 欧，Briccolero 2024 年份 13.8 欧（显示到货提醒）",
+    "https://www.bernabei.it/catalogsearch/result/?q=dogliani"
+   ],
+   [
+    "BC 省 DOGLIANI DOLCETTO - CHIONETTI SAN LUIGI ORGANIC 0.75 升 31.99 加元，没标年份",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "1912 年朱塞佩创立并买下圣路易农庄；1950 年代最早装瓶多姿桃的三家之一；昆托管了五十多年，跟安德烈亚最早在酒标上写园名；2015 年尼古拉接手并做巴罗洛",
+    "https://www.chionetti.com/"
+   ],
+   [
+    "滑条最早到 2018 年份是估的",
+    ""
+   ]
+  ]
+ }
+]

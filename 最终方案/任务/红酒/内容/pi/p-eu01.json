@@ -1,0 +1,195 @@
+[
+{
+"id": "w-meyer-naekel-spaetburgunder",
+"seq": null,
+"zh": "迈耶奈克 黑皮诺",
+"aka": [],
+"name": "Meyer-Näkel Spätburgunder trocken",
+"maker": "Weingut Meyer-Näkel",
+"reg": "de-ahr",
+"where": "德国 > 阿尔",
+"grapes": [
+"黑皮诺"
+],
+"grapesFrom": "网页",
+"tier": "代表",
+"cls": "",
+"why": "最北边的红酒谷里头一号，把德国黑皮诺做出名堂；德国网店 25.68 欧。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.vinello.eu/weingut-meyer-naekel"
+]
+},
+{
+"id": "w-knipser-gaudenz",
+"seq": null,
+"zh": "克尼普瑟 高登兹 混酿红",
+"aka": [],
+"name": "Knipser Cuvée Gaudenz trocken",
+"maker": "Weingut Knipser",
+"reg": "de-pfalz",
+"where": "德国 > 法尔兹",
+"grapes": [
+"赤霞珠",
+"梅洛",
+"品丽珠"
+],
+"grapesFrom": "记忆",
+"tier": "常见",
+"cls": "",
+"why": "德国南边做波尔多式混酿的老手，德国网店 11.58 欧。",
+"band": "eu5-15",
+"note": "网页没写颜色，是红的这一点凭记忆。",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.vinello.eu/weingut-knipser"
+]
+},
+{
+"id": "w-markus-schneider-ursprung",
+"seq": null,
+"zh": "马库斯施耐德 起源",
+"aka": [],
+"name": "Markus Schneider Ursprung Rotwein trocken",
+"maker": "Weingut Markus Schneider",
+"reg": "de-pfalz",
+"where": "德国 > 法尔兹",
+"grapes": [
+"赤霞珠",
+"梅洛",
+"葡萄牙人"
+],
+"grapesFrom": "记忆",
+"tier": "新锐",
+"cls": "",
+"why": "德国年轻人的派对红，黑酒标，德国网店 10.48 欧，上了店里热卖榜。",
+"band": "eu5-15、cn100?",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.vinello.eu/weingut-markus-schneider"
+]
+},
+{
+"id": "w-balthasar-ress-spaetburgunder",
+"seq": null,
+"zh": "巴塔萨雷斯 莱茵高黑皮诺",
+"aka": [],
+"name": "Balthasar Ress Rheingau Pinot Noir trocken",
+"maker": "Weingut Balthasar Ress",
+"reg": "de-rheingau",
+"where": "德国 > 莱茵高",
+"grapes": [
+"黑皮诺"
+],
+"grapesFrom": "网页",
+"tier": "代表",
+"cls": "",
+"why": "莱茵高不光有白的，这瓶是能在海外货架上碰到的红。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": []
+},
+{
+"id": "w-markus-molitor-haus-klosterberg",
+"seq": null,
+"zh": "马库斯莫利托 修道院山 黑皮诺",
+"aka": [],
+"name": "Markus Molitor Pinot Noir Haus Klosterberg",
+"maker": "Markus Molitor",
+"reg": "de-mosel",
+"where": "德国 > 摩泽尔",
+"grapes": [
+"黑皮诺"
+],
+"grapesFrom": "网页",
+"tier": "代表",
+"cls": "",
+"why": "雷司令名家做的黑皮诺，不到二十欧，轻、干净。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": []
+},
+{
+"id": "w-kollwentz-blaufraenkisch",
+"seq": null,
+"zh": "科尔文茨 石灰岩 蓝佛朗克",
+"aka": [],
+"name": "Kollwentz Blaufränkisch Leithakalk",
+"maker": "Weingut Kollwentz",
+"reg": "at-burgenland",
+"where": "奥地利 > 布尔根兰",
+"grapes": [
+"蓝佛朗克"
+],
+"grapesFrom": "网页",
+"tier": "代表",
+"cls": "",
+"why": "奥地利红酒的门面葡萄，黑樱桃加胡椒；德国网店 32.78 欧。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.vinello.eu/kollwentz"
+]
+},
+{
+"id": "w-markowitsch-carnuntum",
+"seq": null,
+"zh": "马科维奇 卡农图姆 混酿红",
+"aka": [],
+"name": "Markowitsch Carnuntum Cuvée",
+"maker": "Weingut Gerhard Markowitsch",
+"reg": "at-carnuntum",
+"where": "奥地利 > 卡农图姆",
+"grapes": [
+"茨威格",
+"蓝佛朗克"
+],
+"grapesFrom": "记忆",
+"tier": "常见",
+"cls": "",
+"why": "维也纳东边的小产区，德国网店 12.78 欧，软、多汁。",
+"band": "eu5-15",
+"note": "网页没写颜色，是红的这一点凭记忆。",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.vinello.eu/weingut-markowitsch"
+]
+},
+{
+"id": "w-pfaffl-zweigelt",
+"seq": null,
+"zh": "普法夫尔 自家 茨威格",
+"aka": [],
+"name": "Pfaffl Vom Haus Zweigelt",
+"maker": "Weingut R. & A. Pfaffl",
+"reg": "at-weinviertel",
+"where": "奥地利 > 威非尔特",
+"grapes": [
+"茨威格"
+],
+"grapesFrom": "网页",
+"tier": "平价",
+"cls": "",
+"why": "奥地利人天天喝的红葡萄，樱桃味，德国网店 8.28 欧。",
+"band": "eu5-15",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.vinello.eu/weingut-pfaffl"
+]
+}
+]

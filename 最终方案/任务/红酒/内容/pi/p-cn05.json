@@ -1,0 +1,252 @@
+[
+ {
+  "id": "w-dynasty-late-harvest-cabernet",
+  "seq": null,
+  "zh": "王朝 迟采优酿 赤霞珠",
+  "aka": [],
+  "name": "Dynasty Late-Harvest Cabernet Sauvignon",
+  "maker": "Dynasty",
+  "reg": "cn-tianjin",
+  "where": "中国 > 天津",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "grapesFrom": "网页",
+  "tier": "平价",
+  "cls": "",
+  "why": "五十块以内、写明了品种的王朝，买购网标 49 元",
+  "band": "cn100",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内有标价",
+  "zhFrom": "网页",
+  "seen": [
+   "https://www.maigoo.com/news/529761.html"
+  ]
+ },
+ {
+  "id": "w-polinryuu-dalian",
+  "seq": null,
+  "zh": "宝盈龙 干红",
+  "aka": [
+   "大连宝盈龙"
+  ],
+  "name": "Polinryuu Winery Limited Edition",
+  "maker": "Polinryuu Winery",
+  "reg": "cn-dongbei",
+  "where": "中国 > 东北",
+  "grapes": [
+   "梅洛",
+   "品丽珠",
+   "小维多"
+  ],
+  "grapesFrom": "网页",
+  "tier": "新锐",
+  "cls": "",
+  "why": "辽宁能查到的干红不多，这款 2019 年份在 Decanter 大赛得过银奖；没找到公开的在售页",
+  "band": "",
+  "note": "2019 年份是梅洛 80%、品丽珠 15%、小维多 5%。",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "网页",
+  "seen": [
+   "https://www.decanterchina.com/zh/美酒美评/2023年decanter世界葡萄酒大赛获奖中国葡萄酒-银奖-iii/大连宝盈龙酒庄有限公司-宝盈龙干红葡萄酒-大连-辽宁-中国-2019",
+   "https://www.decanterchina.com/zh/美酒美评/2023年decanter世界葡萄酒大赛获奖中国葡萄酒-银奖-iii/"
+  ]
+ },
+ {
+  "id": "w-niya-legend-marselan",
+  "seq": null,
+  "zh": "尼雅 传奇 马瑟兰混酿",
+  "aka": [
+   "尼雅东方传奇"
+  ],
+  "name": "Citic Niya Legend Marselan Blend",
+  "maker": "Citic Niya",
+  "reg": "cn-tianshan",
+  "where": "中国 > 新疆 > 天山北麓",
+  "grapes": [
+   "马瑟兰"
+  ],
+  "grapesFrom": "网页",
+  "tier": "代表",
+  "cls": "",
+  "why": "新疆名气大的牌子，2021 年份在 2024 年的 Decanter 大赛得过金奖，买购网标 228 元，京东有卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内在卖",
+  "zhFrom": "网页",
+  "seen": [
+   "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=尼雅",
+   "https://www.maigoo.com/news/529764.html",
+   "https://www.decanterchina.com/en/wine-reviews/2024-dwwa-award-winning-chinese-wines-gold-and-silver-i-92-points-and-above/"
+  ]
+ },
+ {
+  "id": "w-niya-tianshan-cabernet",
+  "seq": null,
+  "zh": "尼雅 天山系列 赤霞珠",
+  "aka": [
+   "尼雅 天山 N6"
+  ],
+  "name": "Citic Niya Tianshan Cabernet Sauvignon",
+  "maker": "Citic Niya",
+  "reg": "cn-tianshan",
+  "where": "中国 > 新疆 > 天山北麓",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "grapesFrom": "网页",
+  "tier": "常见",
+  "cls": "",
+  "why": "尼雅平常喝的那一档，京东有卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内在卖",
+  "zhFrom": "网页",
+  "seen": [
+   "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=尼雅"
+  ]
+ },
+ {
+  "id": "w-tiansai-t50-syrah",
+  "seq": null,
+  "zh": "天塞 T50 西拉",
+  "aka": [],
+  "name": "Tiansai T50 Syrah",
+  "maker": "Tiansai Vineyards",
+  "reg": "cn-yanqi",
+  "where": "中国 > 新疆 > 焉耆盆地",
+  "grapes": [
+   "西拉"
+  ],
+  "grapesFrom": "网页",
+  "tier": "代表",
+  "cls": "",
+  "why": "新疆西拉的样子，2020 年份在 2023 年的 Decanter 大赛拿了金奖，京东有卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内在卖",
+  "zhFrom": "网页",
+  "seen": [
+   "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=天塞酒庄",
+   "https://www.decanterchina.com/en/wine-reviews/2023-dwwa-award-winning-chinese-wines-gold-and-silver-i/",
+   "https://www.decanterchina.com/zh/美酒美评/2021年decanter世界葡萄酒大赛获奖中国葡萄酒-白金奖-金奖和银奖/"
+  ]
+ },
+ {
+  "id": "w-zhongfei-marselan",
+  "seq": null,
+  "zh": "中菲 橡木桶陈酿 马瑟兰",
+  "aka": [
+   "中菲马瑟兰"
+  ],
+  "name": "Chateau Zhong Fei Barrel-Aged Marselan",
+  "maker": "Chateau Zhong Fei",
+  "reg": "cn-yanqi",
+  "where": "中国 > 新疆 > 焉耆盆地",
+  "grapes": [
+   "马瑟兰"
+  ],
+  "grapesFrom": "网页",
+  "tier": "代表",
+  "cls": "",
+  "why": "焉耆的酒庄，媒体标价 469 元，京东有卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内在卖",
+  "zhFrom": "网页",
+  "seen": [
+   "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=中菲",
+   "https://www.decanterchina.com/zh/葡萄酒学习/葡萄酒常识/马瑟兰大事记-中国-潜力特色品种-从何而来-风味如何-4大产地25款供你尝试-李德美"
+  ]
+ },
+ {
+  "id": "w-xiangdu-anthony-cabernet",
+  "seq": null,
+  "zh": "乡都 安东尼 赤霞珠",
+  "aka": [],
+  "name": "Xiangdu Anthony Cabernet Sauvignon",
+  "maker": "Xiangdu",
+  "reg": "cn-yanqi",
+  "where": "中国 > 新疆 > 焉耆盆地",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "grapesFrom": "网页",
+  "tier": "代表",
+  "cls": "",
+  "why": "焉耆的老牌子，2021 年份在 2025、2026 年的 Decanter 大赛都得过铜奖，京东有卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内在卖",
+  "zhFrom": "网页",
+  "seen": [
+   "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=乡都",
+   "https://www.decanterchina.com/en/wine-reviews/2026-dwwa-award-winning-chinese-wines-bronze-86-87-points",
+   "https://www.decanterchina.com/en/wine-reviews/2025-dwwa-award-winning-chinese-wines-bronze-86-87-points"
+  ]
+ },
+ {
+  "id": "w-puchang-saperavi",
+  "seq": null,
+  "zh": "蒲昌 沙布拉维",
+  "aka": [
+   "蒲昌 晚红蜜"
+  ],
+  "name": "Puchang Vineyard Saperavi",
+  "maker": "Puchang Vineyard",
+  "reg": "cn-tuha",
+  "where": "中国 > 新疆 > 吐哈盆地",
+  "grapes": [
+   "萨别拉维"
+  ],
+  "grapesFrom": "网页",
+  "tier": "代表",
+  "cls": "",
+  "why": "在吐鲁番种格鲁吉亚的葡萄，别处少见，连着几年得奖，京东有卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内在卖",
+  "zhFrom": "网页",
+  "seen": [
+   "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=蒲昌",
+   "https://www.decanterchina.com/en/wine-reviews/2026-dwwa-award-winning-chinese-wines-silver-92-94-points",
+   "https://www.decanterchina.com/en/wine-reviews/2025-dwwa-award-winning-chinese-wines-silver-92-94-points"
+  ]
+ },
+ {
+  "id": "w-loulan-xiaogubao",
+  "seq": null,
+  "zh": "楼兰 小古堡 赤霞珠",
+  "aka": [
+   "楼兰古堡 小古堡"
+  ],
+  "name": "Chateau Loulan Xiaogubao Cabernet Sauvignon",
+  "maker": "Chateau Loulan",
+  "reg": "cn-tuha",
+  "where": "中国 > 新疆 > 吐哈盆地",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "grapesFrom": "网页",
+  "tier": "常见",
+  "cls": "",
+  "why": "吐鲁番的代表，2019 年份在 Decanter 大赛得过铜奖，京东有卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内在卖",
+  "zhFrom": "网页",
+  "seen": [
+   "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=楼兰",
+   "https://www.decanterchina.com/zh/美酒美评/2025年decanter世界葡萄酒大赛获奖中国葡萄酒-铜奖-86-87分/"
+  ]
+ }
+]

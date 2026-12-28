@@ -1,0 +1,8 @@
+a tequila 点「100% DE AGAVE」的正中 → 出来「100% DE AGAVE」；点「SILVER」的正中 → 出来「SILVER」；点「NOM 1492」的正中 → 出来「NOM 1492」 []
+a tonic 点「玻璃上凸出来的树」的正中 → 出来「玻璃上凸出来的树」；点「CENTRAL AFRICA」的正中 → 出来「CENTRAL AFRICA」；点「200 ml」的正中 → 出来「200 ml」 []
+b tequila 点「100% DE AGAVE」的正中 → 出来「100% DE AGAVE」；点「SILVER」的正中 → 出来「SILVER」；点「NOM 1492」的正中 → 出来「NOM 1492」 []
+b tonic 点「玻璃上凸出来的树」的正中 → 出来「玻璃上凸出来的树」；点「CENTRAL AFRICA」的正中 → 出来「CENTRAL AFRICA」；点「200 ml」的正中 → 出来「200 ml」 []
+c tequila 点「100% DE AGAVE」的正中 → 出来「100% DE AGAVE」；点「SILVER」的正中 → 出来「SILVER」；点「NOM 1492」的正中 → 出来「NOM 1492」 []
+c tonic 点「玻璃上凸出来的树」的正中 → 出来「玻璃上凸出来的树」；点「CENTRAL AFRICA」的正中 → 出来「CENTRAL AFRICA」；点「200 ml」的正中 → 出来「200 ml」 []
+d tequila 点「100% DE AGAVE」的正中 → 出来「100% DE AGAVE」；点「SILVER」的正中 → 出来「SILVER」；点「NOM 1492」的正中 → 出来「NOM 1492」 []
+d tonic 点「玻璃上凸出来的树」的正中 → 出来「玻璃上凸出来的树」；点「CENTRAL AFRICA」的正中 → 出来「CENTRAL AFRICA」；点「200 ml」的正中 → 出来「200 ml」 []

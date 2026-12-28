@@ -1,0 +1,1 @@
+{"w":1500,"h":1300,"mobile":false,"dpr":1,"url":"/dev/out/hong-t/tag.html","timeout":60000,"steps":[{"wait":5000},{"ev":"window.scrollTo(0,1240),window.ok"},{"wait":300},{"shot":"ht-tag2.jpg"}]}

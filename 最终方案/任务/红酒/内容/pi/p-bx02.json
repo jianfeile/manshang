@@ -1,0 +1,247 @@
+[
+ {
+  "id": "w-marquis-de-terme",
+  "seq": null,
+  "zh": "德达侯爵",
+  "aka": [
+   "特美侯爵"
+  ],
+  "name": "Château Marquis de Terme",
+  "maker": "Château Marquis de Terme",
+  "reg": "fr-bordeaux-margaux",
+  "where": "法国 > 波尔多 > 梅多克 > 玛歌",
+  "grapes": [
+   "赤霞珠",
+   "梅洛"
+  ],
+  "tier": "名庄",
+  "cls": "1855 四级庄",
+  "why": "四级庄里价钱好说话的",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-dauzac",
+  "seq": null,
+  "zh": "杜扎克",
+  "aka": [
+   "多扎克"
+  ],
+  "name": "Château Dauzac",
+  "maker": "Château Dauzac",
+  "reg": "fr-bordeaux-margaux",
+  "where": "法国 > 波尔多 > 梅多克 > 玛歌",
+  "grapes": [
+   "赤霞珠",
+   "梅洛"
+  ],
+  "tier": "名庄",
+  "cls": "1855 五级庄",
+  "why": "治葡萄霜霉病的波尔多液，说是在这里试出来的，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-du-tertre",
+  "seq": null,
+  "zh": "杜特",
+  "aka": [
+   "特尔特",
+   "小丘"
+  ],
+  "name": "Château du Tertre",
+  "maker": "Château du Tertre",
+  "reg": "fr-bordeaux-margaux",
+  "where": "法国 > 波尔多 > 梅多克 > 玛歌",
+  "grapes": [
+   "赤霞珠",
+   "梅洛",
+   "品丽珠"
+  ],
+  "tier": "名庄",
+  "cls": "1855 五级庄",
+  "why": "玛歌地势最高的那一块，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-langoa-barton",
+  "seq": null,
+  "zh": "丽冠巴顿",
+  "aka": [
+   "朗高巴顿"
+  ],
+  "name": "Château Langoa Barton",
+  "maker": "Château Langoa Barton",
+  "reg": "fr-bordeaux-saint-julien",
+  "where": "法国 > 波尔多 > 梅多克 > 圣朱利安",
+  "grapes": [
+   "赤霞珠",
+   "梅洛"
+  ],
+  "tier": "名庄",
+  "cls": "1855 三级庄",
+  "why": "跟雄狮巴顿同一家人、同一个酒窖",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-saint-pierre",
+  "seq": null,
+  "zh": "圣皮尔",
+  "aka": [
+   "圣皮埃尔"
+  ],
+  "name": "Château Saint-Pierre",
+  "maker": "Château Saint-Pierre",
+  "reg": "fr-bordeaux-saint-julien",
+  "where": "法国 > 波尔多 > 梅多克 > 圣朱利安",
+  "grapes": [
+   "赤霞珠",
+   "梅洛"
+  ],
+  "tier": "名庄",
+  "cls": "1855 四级庄",
+  "why": "圣朱利安最小的列级庄，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-lafon-rochet",
+  "seq": null,
+  "zh": "拉科鲁锡",
+  "aka": [
+   "拉芳罗榭"
+  ],
+  "name": "Château Lafon-Rochet",
+  "maker": "Château Lafon-Rochet",
+  "reg": "fr-bordeaux-saint-estephe",
+  "where": "法国 > 波尔多 > 梅多克 > 圣埃斯泰夫",
+  "grapes": [
+   "赤霞珠",
+   "梅洛"
+  ],
+  "tier": "名庄",
+  "cls": "1855 四级庄",
+  "why": "黄色的房子、黄色的酒标，要核现在还是不是",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-cos-labory",
+  "seq": null,
+  "zh": "科斯拉柏丽",
+  "aka": [
+   "高斯拉伯丽"
+  ],
+  "name": "Château Cos Labory",
+  "maker": "Château Cos Labory",
+  "reg": "fr-bordeaux-saint-estephe",
+  "where": "法国 > 波尔多 > 梅多克 > 圣埃斯泰夫",
+  "grapes": [
+   "赤霞珠",
+   "梅洛"
+  ],
+  "tier": "名庄",
+  "cls": "1855 五级庄",
+  "why": "就在爱士图尔隔壁；2023 年卖给了爱士图尔的老板，要核现在还出不出这个名字的酒",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-belgrave",
+  "seq": null,
+  "zh": "百家富",
+  "aka": [
+   "贝尔格拉芙"
+  ],
+  "name": "Château Belgrave",
+  "maker": "Château Belgrave",
+  "reg": "fr-bordeaux-haut-medoc",
+  "where": "法国 > 波尔多 > 梅多克 > 上梅多克",
+  "grapes": [
+   "赤霞珠",
+   "梅洛"
+  ],
+  "tier": "名庄",
+  "cls": "1855 五级庄",
+  "why": "挨着圣朱利安，酒标上写上梅多克，便宜一截",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-camensac",
+  "seq": null,
+  "zh": "卡门萨克",
+  "aka": [
+   "卡曼萨"
+  ],
+  "name": "Château de Camensac",
+  "maker": "Château de Camensac",
+  "reg": "fr-bordeaux-haut-medoc",
+  "where": "法国 > 波尔多 > 梅多克 > 上梅多克",
+  "grapes": [
+   "赤霞珠",
+   "梅洛"
+  ],
+  "tier": "名庄",
+  "cls": "1855 五级庄",
+  "why": "上梅多克五个列级庄之一",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-siran",
+  "seq": null,
+  "zh": "西航",
+  "aka": [
+   "思兰"
+  ],
+  "name": "Château Siran",
+  "maker": "Château Siran",
+  "reg": "fr-bordeaux-margaux",
+  "where": "法国 > 波尔多 > 梅多克 > 玛歌",
+  "grapes": [
+   "梅洛",
+   "赤霞珠",
+   "小味儿多"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "没进 1855，酒标年年换，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-labegorce",
+  "seq": null,
+  "zh": "拉贝格",
+  "aka": [
+   "拉贝戈斯"
+  ],
+  "name": "Château Labégorce",
+  "maker": "Château Labégorce",
+  "reg": "fr-bordeaux-margaux",
+  "where": "法国 > 波尔多 > 梅多克 > 玛歌",
+  "grapes": [
+   "赤霞珠",
+   "梅洛"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "玛歌村里不是列级、名气不小的",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ }
+]

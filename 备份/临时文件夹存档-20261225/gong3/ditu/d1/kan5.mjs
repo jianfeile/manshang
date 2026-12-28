@@ -1,0 +1,4 @@
+import { readFileSync } from 'fs'; import { wineDist } from './lu.mjs'; const T=new URL('./tmp/',import.meta.url).pathname; const L=JSON.parse(readFileSync(T+'rivers.json'));
+const len=p=>{let s=0;for(let i=1;i<p.length;i++)s+=Math.hypot((p[i][0]-p[i-1][0])*Math.cos(p[i][1]*Math.PI/180),p[i][1]-p[i-1][1])*111;return s;};
+const B=Object.fromEntries(process.argv.slice(2).map(a=>{const [k,b]=a.split('=');return [k,b.split(',').map(Number)];}));
+for(const k in B){ const b=B[k], m=new Map(); for(const f of L) for(const l of f.p){ if(!l.some(([x,y])=>x>b[0]&&x<b[2]&&y>b[1]&&y<b[3])) continue; if(!l.some(([x,y])=>wineDist(x,y)<1.2)) continue; const g=`${f.n||'?'}|${f.s}${f.r}${f.c==='River'?'':f.c[0]==='L'?'湖':'断'}`; const o=m.get(g)||{n:0,k:0}; o.n++; o.k+=len(l); m.set(g,o); } console.log('【'+k+'】'+[...m].sort((a,b)=>b[1].k-a[1].k).map(([g,o])=>`${g} ${Math.round(o.k)}${o.n>1?'×'+o.n:''}`).join('；')); }

@@ -1,0 +1,230 @@
+[
+{
+"id": "w-perrin-reserve",
+"seq": null,
+"zh": "佩兰家族 罗讷河谷珍藏",
+"aka": [
+"佩兰珍藏"
+],
+"name": "Famille Perrin Côtes du Rhône Réserve Rouge",
+"maker": "Famille Perrin",
+"reg": "fr-rhone-cdr",
+"where": "法国 > 罗讷河谷 > 罗讷河谷丘",
+"grapes": [
+"歌海娜",
+"西拉",
+"慕合怀特"
+],
+"grapesFrom": "记忆",
+"tier": "平价",
+"cls": "",
+"why": "博卡斯特尔那家人的便宜款，德国网店 11.58 欧，国内苏宁自营也有。",
+"band": "eu5-15、cn100?",
+"note": "",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://www.vinello.eu/famille-perrin",
+"https://search.suning.com/法国红葡萄酒/"
+]
+},
+{
+"id": "w-louis-bernard-cotes-du-rhone",
+"seq": null,
+"zh": "路易贝尔纳 罗讷河谷红",
+"aka": [],
+"name": "Louis Bernard Côtes du Rhône Rouge",
+"maker": "Louis Bernard",
+"reg": "fr-rhone-cdr",
+"where": "法国 > 罗讷河谷 > 罗讷河谷丘",
+"grapes": [
+"歌海娜",
+"西拉"
+],
+"grapesFrom": "记忆",
+"tier": "平价",
+"cls": "",
+"why": "荷兰连锁店 6 欧，正经法定产区里最便宜的一档。",
+"band": "eu5-15、cn100?",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.gall.nl/wijn/rode-wijn/frankrijk/"
+]
+},
+{
+"id": "w-vidal-fleury-cotes-du-rhone",
+"seq": null,
+"zh": "维达弗勒里 罗讷河谷红",
+"aka": [],
+"name": "Vidal-Fleury Côtes du Rhône Rouge",
+"maker": "Vidal-Fleury",
+"reg": "fr-rhone-cdr",
+"where": "法国 > 罗讷河谷 > 罗讷河谷丘",
+"grapes": [
+"歌海娜",
+"西拉",
+"慕合怀特"
+],
+"grapesFrom": "记忆",
+"tier": "平价",
+"cls": "",
+"why": "北罗讷最老的酒商之一，荷兰连锁店 11 欧，会员 8 欧。",
+"band": "eu5-15、cn100?",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.gall.nl/wijn/rode-wijn/frankrijk/"
+]
+},
+{
+"id": "w-guigal-la-landonne",
+"seq": null,
+"zh": "吉佳乐 朗德露",
+"aka": [
+"兰多纳"
+],
+"name": "E. Guigal Côte-Rôtie La Landonne",
+"maker": "E. Guigal",
+"reg": "fr-rhone-cote-rotie",
+"where": "法国 > 罗讷河谷 > 北罗讷 > 罗第丘",
+"grapes": [
+"西拉"
+],
+"grapesFrom": "记忆",
+"tier": "名庄",
+"cls": "",
+"why": "罗第丘“三个拉拉”之一，北罗讷最贵的一档；牌子 2026 年“全球最受敬佩”第 12 名。",
+"band": "",
+"note": "E.Leclerc 2026-12-25 有它的两个兄弟：La Turque 365 欧、La Mouline 335 欧，都是 2020 年份。",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://www.jd.com/tupian/12259c0448132e99e3e00.html",
+"https://www.vinello.eu/e.-guigal",
+"https://winenews.it/?p=586228"
+]
+},
+{
+"id": "w-guigal-brune-et-blonde",
+"seq": null,
+"zh": "吉佳乐 罗第丘 棕与金",
+"aka": [],
+"name": "E. Guigal Côte-Rôtie Brune et Blonde",
+"maker": "E. Guigal",
+"reg": "fr-rhone-cote-rotie",
+"where": "法国 > 罗讷河谷 > 北罗讷 > 罗第丘",
+"grapes": [
+"西拉",
+"维欧尼"
+],
+"grapesFrom": "记忆",
+"tier": "代表",
+"cls": "",
+"why": "罗第丘最好买到的一瓶，认北罗讷西拉从它入手。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.vinello.eu/e.-guigal"
+]
+},
+{
+"id": "w-jamet-cote-rotie",
+"seq": null,
+"zh": "雅梅 罗第丘",
+"aka": [],
+"name": "Domaine Jamet Côte-Rôtie",
+"maker": "Domaine Jamet",
+"reg": "fr-rhone-cote-rotie",
+"where": "法国 > 罗讷河谷 > 北罗讷 > 罗第丘",
+"grapes": [
+"西拉"
+],
+"grapesFrom": "记忆",
+"tier": "名庄",
+"cls": "",
+"why": "老派罗第丘的样板，多块地合着酿，懂行的人抢。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": []
+},
+{
+"id": "w-jaboulet-la-chapelle",
+"seq": null,
+"zh": "嘉伯乐 小教堂",
+"aka": [
+"教堂园"
+],
+"name": "Paul Jaboulet Aîné Hermitage La Chapelle",
+"maker": "Paul Jaboulet Aîné",
+"reg": "fr-rhone-hermitage",
+"where": "法国 > 罗讷河谷 > 北罗讷 > 埃米塔日",
+"grapes": [
+"西拉"
+],
+"grapesFrom": "记忆",
+"tier": "名庄",
+"cls": "",
+"why": "埃米塔日最出名的一瓶，山顶真有座小教堂；京东上写“教堂园”。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://www.jd.com/tupian/122596d1e74fb4918a0bb.html",
+"https://www.vinello.eu/paul-jaboulet-aine"
+]
+},
+{
+"id": "w-chapoutier-le-pavillon",
+"seq": null,
+"zh": "莎普蒂尔 埃米塔日 亭园",
+"aka": [],
+"name": "M. Chapoutier Ermitage Le Pavillon",
+"maker": "M. Chapoutier",
+"reg": "fr-rhone-hermitage",
+"where": "法国 > 罗讷河谷 > 北罗讷 > 埃米塔日",
+"grapes": [
+"西拉"
+],
+"grapesFrom": "记忆",
+"tier": "名庄",
+"cls": "",
+"why": "埃米塔日花岗岩坡上的老藤，标上带盲文；牌子 2026 年“全球最受敬佩”第 15 名。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://winenews.it/?p=586228"
+]
+},
+{
+"id": "w-chave-hermitage",
+"seq": null,
+"zh": "让路易沙夫 埃米塔日",
+"aka": [],
+"name": "Domaine Jean-Louis Chave Hermitage Rouge",
+"maker": "Domaine Jean-Louis Chave",
+"reg": "fr-rhone-hermitage",
+"where": "法国 > 罗讷河谷 > 北罗讷 > 埃米塔日",
+"grapes": [
+"西拉"
+],
+"grapesFrom": "记忆",
+"tier": "名庄",
+"cls": "",
+"why": "五百多年的酒农世家，七块坡地合成一瓶，北罗讷的顶梁柱。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": []
+}
+]

@@ -1,0 +1,20 @@
+1
+1
+{"pk":false,"dlg":true,"name":"","by":"","stat":"点一样，看它是什么、什么味、怎么喝","on":"","grid":"negroni","own":null}
+1
+{"pk":true,"dlg":true,"name":"金巴利","by":"","stat":"点一样，看它是什么、什么味、怎么喝","on":"","grid":"gin","own":null}
+{"btn":"味道|用法|替换|挑选|存放|来历|尼格罗尼苦、甜、草本|配方|花花公子苦、甜、烈|配方|美国佬苦、甜、气泡|配方|巫毒小子苦、果香、甜|配方|蚊子辛香、酸、苦|配方|阿佩罗|苦精|今天开的，帮我记着|恩德贝格|甜味美思|红石榴糖浆","tips":"甜和酸的克数，都按 100 毫升算。线上的小刻度，是别的原料排在哪儿。倒 30 毫升，里面有酒精 5.9 克（差不多半罐|没有量杯，就用喝白酒的一两杯，倒满大约 50 毫升；一汤勺大约 15 毫升。|没写放多少的，先倒一样多，尝一口再加减。","dots":0,"rec":true}
+2071
+1
+1
+{"pk":true,"dlg":true,"name":"阿佩罗","by":"","stat":"点一样，看它是什么、什么味、怎么喝","on":"","grid":"gin","own":"[\"campari\"]"}
+{"pk":false,"dlg":false,"name":"阿佩罗","by":"","stat":"现在能调 0 杯","on":"campari","grid":"negroni","own":"[\"campari\"]"}
+1
+1
+{"pk":false,"dlg":false,"name":"阿佩罗","by":"","stat":"现在能调 0 杯。再添一样甜味美思，能多调 1 杯","on":"gin,campari","grid":"negroni","own":"[\"campari\",\"gin\"]"}
+{"pk":false,"dlg":false,"name":"阿佩罗","by":"","stat":"现在能调 0 杯。再添一样甜味美思，能多调 1 杯","on":"gin,campari","grid":"negroni","own":"[\"campari\",\"gin\"]"}
+true
+"甜味美思"
+{"pk":true,"dlg":true,"name":"甜味美思","by":"","on":"","grid":"gin","own":"[\"campari\",\"gin\"]"}
+1
+[]

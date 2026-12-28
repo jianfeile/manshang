@@ -1,0 +1,1262 @@
+[
+ {
+  "id": "w-barca-velha",
+  "seq": null,
+  "zh": "老船 巴卡维拉",
+  "short": "老船",
+  "aka": [
+   "巴卡维拉"
+  ],
+  "name": "Casa Ferreirinha Barca Velha",
+  "maker": "Casa Ferreirinha",
+  "mz": "费雷里尼亚酒庄",
+  "reg": "pt-douro",
+  "cls": "",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [],
+  "abv": "13.5–14.5",
+  "lev": [
+   4.5,
+   4,
+   3.5,
+   3.5
+  ],
+  "kw": [
+   "黑莓",
+   "李子",
+   "紫罗兰",
+   "雪松",
+   "甘草"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "esp",
+  "screw": 0,
+  "vin": 2015,
+  "y0": 2000,
+  "y1": 2015,
+  "type": "douro-top",
+  "now": {
+   "p": 550,
+   "c": "CAD",
+   "d": "2026-09",
+   "s": "加拿大 BC 省专卖",
+   "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+   "tx": 0
+  },
+  "text": {
+   "one": "葡萄牙出了名的贵红酒，挑年景，1952 到 2021 年只出过 20 个年份。",
+   "what": [
+    "费雷里尼亚酒庄的招牌，产在葡萄牙北部的杜罗河谷。那里出名的是波特，就是加了烈酒的甜红。老船不加烈酒，也不甜。没有官方等级，名气是靠挑年份挣来的。"
+   ],
+   "money": [
+    "加拿大 BC 省专卖标 550 加元，没含税，价目上也没写是哪一年的。",
+    "贵在少。哪年差一口气，就不许叫老船，改名 Reserva Especial 另外卖。"
+   ],
+   "now": [
+    "店里没标年份，按 2015 年份算：现在开正好，到 2034 年都在好时候，2040 年前喝完。开早了又涩又紧；放老了，果子味退下去，雪松和烟草味出来。"
+   ],
+   "get": "不是年年有，碰上哪年算哪年。买之前先问清年份。",
+   "nose": "黑莓、李子先出来，跟着紫罗兰，后头是雪松和甘草。",
+   "mouth": "身子厚，一口下去很满，涩味结实，酸在里面撑着。",
+   "end": "黑果和木头味留得久，牙床上有点发紧。",
+   "cmp": "奔富 389 是熟果子加椰子香，一开瓶就热闹。它也厚，涩和酸都重一点，果子味没那么甜。",
+   "land": [
+    "头一批葡萄来自上杜罗的瓦勒梅奥庄园。那一段一直伸到西班牙边境，是整条河谷里又热又干的一头，果子熟得透，酒就浓。热也有麻烦：发酵的时候一烫，香味就跑了。"
+   ],
+   "food": [
+    [
+     "红焖羊肉",
+     "羊肉膻，汁又浓，涩味正好把油刮掉。"
+    ],
+    [
+     "酱肘子",
+     "皮厚胶多，薄一点的酒压不住。"
+    ],
+    [
+     "烤牛肋排",
+     "焦边对得上它的木头味。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-vale-meao",
+     "老船早年的葡萄就出在这块地上"
+    ],
+    [
+     "w-roquette-cazes",
+     "也是杜罗的干红，不用等那么久"
+    ],
+    [
+     "w-penfolds-389",
+     "要厚、要浓，国内好找"
+    ]
+   ],
+   "label": [
+    [
+     "Barca Velha",
+     "葡萄牙语，旧船的意思"
+    ],
+    [
+     "Casa Ferreirinha",
+     "费雷里尼亚家，取自女庄主的外号"
+    ],
+    [
+     "Douro",
+     "杜罗，产区名，也是那条河的名字"
+    ],
+    [
+     "Reserva Especial",
+     "特别珍藏。没当成老船的年份用这个名字"
+    ]
+   ],
+   "story": [
+    "1949 年，酿酒师尼科劳·德阿尔梅达把一款红酒送给波尔多的酿酒学家佩诺，佩诺劝他专心做能放的红。第二年他去勃艮第、波尔多、里奥哈看人家怎么发酵，看明白了一件事：得降温。",
+    "可那时候葡萄牙好多庄园还没通电。他就砌了双层的发酵池，夹层里塞冰，冰从波尔图附近的马托西纽什一路拉过来。1952 年酿成，1960 年才拿出来卖。"
+   ],
+   "src": [
+    [
+     "维基百科：尼科劳·德阿尔梅达",
+     "https://en.wikipedia.org/wiki/Fernando_Nicolau_de_Almeida"
+    ],
+    [
+     "维基百科：杜罗产区",
+     "https://en.wikipedia.org/wiki/Douro_DOC"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "750 毫升 550 加元，不含税，价目没写年份",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "1952 年酿造、1960 年上市；1952 到 2021 年只有 20 个年份；其余年份叫 Reserva Especial Ferreirinha",
+    "https://en.wikipedia.org/wiki/Fernando_Nicolau_de_Almeida"
+   ],
+   [
+    "1949 年送酒给佩诺；1950 年考察勃艮第、波尔多、里奥哈；双层壁容器放冰，冰来自马托西纽什",
+    "https://en.wikipedia.org/wiki/Fernando_Nicolau_de_Almeida"
+   ],
+   [
+    "去波尔多的时间两处说法不一：人物条目写 1950 年，产区条目写二战期间；正文照人物条目",
+    "https://en.wikipedia.org/wiki/Douro_DOC"
+   ],
+   [
+    "头一个年份的葡萄来自上杜罗的 Quinta do Vale Meão；上杜罗最热最干，一直到西班牙边境",
+    "https://en.wikipedia.org/wiki/Douro_DOC"
+   ],
+   [
+    "葡萄牙维基把它归在厚重的红酒里（搜索结果摘要）",
+    "https://pt.wikipedia.org/w/index.php?search=%22Barca+Velha%22+vinho&ns0=1&fulltext=1&limit=20"
+   ],
+   [
+    "葡萄品种和比例没查到，gr 空着；名单里的三种是凭记忆，没核上",
+    "没查到"
+   ],
+   [
+    "酒精度 13.5–14.5 是估的，按杜罗名家一般的范围",
+    "估的"
+   ],
+   [
+    "默认年份 2015 和滑条两头 2000、2015 都是估的，没查到市面上正在卖哪一年",
+    "估的"
+   ],
+   [
+    "味道按同类写的，没找到这一款的描述",
+    "味道按同类写的"
+   ]
+  ]
+ },
+ {
+  "id": "w-vale-meao",
+  "seq": null,
+  "zh": "瓦勒梅奥酒庄",
+  "short": "瓦勒梅奥",
+  "aka": [],
+  "name": "Quinta do Vale Meão",
+  "maker": "Quinta do Vale Meão",
+  "mz": "瓦勒梅奥酒庄",
+  "reg": "pt-douro-superior",
+  "cls": "",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [],
+  "abv": "13.5–14.5",
+  "lev": [
+   4.5,
+   4,
+   3,
+   4
+  ],
+  "kw": [
+   "黑樱桃",
+   "桑葚",
+   "紫罗兰",
+   "可可",
+   "烟熏"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "esp",
+  "screw": 0,
+  "vin": 2020,
+  "y0": 2010,
+  "y1": 2020,
+  "type": "douro-top",
+  "now": {
+   "p": 215.99,
+   "c": "CAD",
+   "v": 2020,
+   "d": "2026-09",
+   "s": "加拿大 BC 省专卖",
+   "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+   "tx": 0
+  },
+  "text": {
+   "one": "葡萄牙名酒“老船”早年就从这块地里出来，如今庄园用自己的名字卖酒。",
+   "what": [
+    "庄园在杜罗河上游的福什科阿，是当地数得着的大庄，维基百科说整片有 600 公顷。这一款是正牌，浓，结实。",
+    "还有一款便宜得多的，叫 Meandro，瓶上也写着庄园名，买的时候别拿混。"
+   ],
+   "money": [
+    "2020 年份在加拿大 BC 省专卖标 215.99 加元，没含税。同一张价目上，老船是 550 加元。",
+    "同庄的 Meandro 只要 37.99 加元。想先试试这家的手艺，可以从它开始。"
+   ],
+   "now": [
+    "2020 年份从 2024 年起能喝，可还没到好时候，2030 到 2038 年开更合适，2043 年前喝完。现在就想开，先倒出来晾一两个小时，不然满嘴都是涩。放到后头，涩味软了，可可和烟熏味会多起来。"
+   ],
+   "get": "加拿大 BC 省专卖的价目上有它。国内想买，得找做葡萄牙酒的进口商问。",
+   "nose": "黑樱桃、桑葚，熟得发甜。晃几下，有紫罗兰和一点烟熏。",
+   "mouth": "稠，热，果子压得满满的，涩味一粒一粒嚼得出来。",
+   "end": "先是可可的苦，再是黑果，嗓子眼里微微发热。",
+   "cmp": "喝过蒙特斯欧法赤霞珠的，把那股稠劲再往上加一点就是它：更厚，涩也粗一点，花香多，咖啡味少。",
+   "land": [
+    "上杜罗夏天又热又干，冬天冷。这一段种葡萄比下游晚得多，到现在还在开新地。太阳足，雨少，果子小而浓，所以酒色深，酒劲也大。"
+   ],
+   "food": [
+    [
+     "孜然烤羊腿",
+     "孜然和焦皮够冲，它的浓味顶得住。"
+    ],
+    [
+     "红烧排骨",
+     "酱汁带甜，涩味喝着就软了。"
+    ],
+    [
+     "黑椒牛柳",
+     "胡椒的辣跟它的热劲是一路的。"
+    ],
+    [
+     "硬一点的老奶酪",
+     "咸和油能把涩磨圆。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-barca-velha",
+     "当年用这块地的葡萄，年份少，更贵"
+    ],
+    [
+     "w-roquette-cazes",
+     "波尔多人参与做的杜罗，涩味更细"
+    ],
+    [
+     "w-montes-alpha-cabernet",
+     "一样稠，涩得轻，国内好买"
+    ]
+   ],
+   "label": [
+    [
+     "Quinta",
+     "葡萄牙语的庄园，相当于法国酒的 Château"
+    ],
+    [
+     "Vale Meão",
+     "地名，Vale 是山谷"
+    ],
+    [
+     "Meandro",
+     "同一家便宜些的那款，看到这个词就不是正牌"
+    ],
+    [
+     "Tinto",
+     "红葡萄酒"
+    ]
+   ],
+   "story": [
+    "这庄园当年归安东尼娅·费雷拉管。她是 19 世纪做波特酒的女东家，人家叫她“费雷里尼亚”，就是小费雷拉，这外号后来成了一家酒庄的名字。",
+    "1950 年，她家公司的酿酒师去法国和西班牙看人家怎么酿酒，回来就在这庄园里动手试干红。两年后酿成的那一款，就是老船。"
+   ],
+   "src": [
+    [
+     "维基百科：杜罗产区",
+     "https://en.wikipedia.org/wiki/Douro_DOC"
+    ],
+    [
+     "维基百科：尼科劳·德阿尔梅达",
+     "https://en.wikipedia.org/wiki/Fernando_Nicolau_de_Almeida"
+    ],
+    [
+     "维基百科里提到瓦勒梅奥的条目",
+     "https://en.wikipedia.org/w/index.php?search=%22Vale+Me%C3%A3o%22+OR+%22Barca+Velha%22&ns0=1&fulltext=1&limit=20"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2020 年份 750 毫升 215.99 加元，不含税；Meandro 37.99 加元；老船 550 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "在福什科阿，当地最重要的酒庄，600 公顷，由安东尼娅·费雷拉管理（搜索结果摘要，600 公顷是整个庄园，不是葡萄园）",
+    "https://en.wikipedia.org/w/index.php?search=%22Vale+Me%C3%A3o%22+OR+%22Barca+Velha%22&ns0=1&fulltext=1&limit=20"
+   ],
+   [
+    "安东尼娅·费雷拉人称 Ferreirinha，19 世纪波特酒商；酿酒师在这个庄园里用冰降温发酵",
+    "https://en.wikipedia.org/wiki/Fernando_Nicolau_de_Almeida"
+   ],
+   [
+    "1952 年头一批老船用的是这里的葡萄；上杜罗最热最干、种得最晚、还在扩张",
+    "https://en.wikipedia.org/wiki/Douro_DOC"
+   ],
+   [
+    "葡萄品种和比例没查到，gr 空着；酒庄官网打开是空白页",
+    "https://www.quintadovalemeao.pt/en/"
+   ],
+   [
+    "酒精度 13.5–14.5 是估的，按上杜罗一般的范围",
+    "估的"
+   ],
+   [
+    "滑条两头 2010、2020 是估的，只查实了 2020 年份在卖",
+    "估的"
+   ],
+   [
+    "味道按同类写的",
+    "味道按同类写的"
+   ],
+   [
+    "现在归谁、哪年起自己装瓶没查到，正文没写",
+    "没查到"
+   ]
+  ]
+ },
+ {
+  "id": "w-noval-passa",
+  "seq": null,
+  "zh": "火鸟庄园 帕萨",
+  "short": "帕萨 杜罗红",
+  "aka": [
+   "飞鸟园 帕萨"
+  ],
+  "name": "Passa Tinto Douro",
+  "maker": "Quinta do Passadouro (Quinta do Noval)",
+  "mz": "帕萨多罗酒庄",
+  "reg": "pt-douro",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "罗丽红",
+   "弗朗西斯卡红",
+   "国家杜丽佳"
+  ],
+  "abv": "14.5",
+  "lev": [
+   3.5,
+   3.5,
+   3,
+   4
+  ],
+  "kw": [
+   "黑莓",
+   "李子",
+   "烟熏",
+   "巧克力"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "esp",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2017,
+  "y1": 2023,
+  "type": "pt-basic",
+  "now": {
+   "p": 10.88,
+   "c": "EUR",
+   "d": "2026-12-25",
+   "s": "Vinello（德国网店）",
+   "u": "https://www.vinello.eu/passa-tinto-douro-doc-quinta-do-passadouro"
+  },
+  "ps": [
+   {
+    "p": 9.88,
+    "c": "EUR",
+    "d": "2026-12-25",
+    "s": "Vinello（德国网店），同名的另一条",
+    "u": "https://www.vinello.eu/quinta-do-noval"
+   }
+  ],
+  "text": {
+   "one": "十欧出头的葡萄牙干红，14.5 度，劲头比价钱大。",
+   "what": [
+    "帕萨多罗酒庄的日常款，网店把它归在火鸟庄园名下。火鸟庄园也叫飞鸟园，做波特酒出名。名字里的 Passa，就是酒庄名砍了一半。",
+    "三种葡萄混着酿：罗丽红、弗朗西斯卡红、国家杜丽佳。头一种你可能喝过，西班牙人叫它丹魄。"
+   ],
+   "money": [
+    "德国网店一瓶 10.88 欧，含税。同一家店还挂着一条 9.88 欧的，名字一模一样，没说差在哪儿，下单前看清年份。",
+    "十来欧的酒，在法国橡木桶里放了 10 个月，有大桶也有小桶。"
+   ],
+   "now": [
+    "店里现在有 2022 和 2023 两个年份。2023 年份买来就能开，2024 到 2027 年喝正好，2028 年前喝完。它靠的是果子味，搁久了果子没了，就剩酒劲。"
+   ],
+   "get": "德国网店有卖，京东上也见过有人卖。",
+   "nose": "黑莓和李子，外加一股烟熏火燎的味，底下垫着巧克力。",
+   "mouth": "一点不甜，涩味会抓一下舌头，果子味跟着上来。",
+   "end": "不长不短，留点巧克力的苦，嗓子眼发热。",
+   "cmp": "吉佳乐的罗讷河谷红喝着圆，它硬朗些，抓舌头。酒劲差不多，胡椒味换成了烟熏味。",
+   "land": [
+    "杜罗河谷西边有两座大山，把大西洋的风挡在外头。夏天热，太阳毒，葡萄糖分攒得高，糖变成酒精，就有了这 14.5 度。"
+   ],
+   "food": [
+    [
+     "回锅肉",
+     "肥肉片裹着豆瓣酱，味重，它压得住。"
+    ],
+    [
+     "烤羊肉串",
+     "炭火味碰上烟熏味，正好。"
+    ],
+    [
+     "葱爆羊肉",
+     "葱香冲，羊肉有油，涩味派得上用场。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-niepoort-fabelhaft",
+     "也是十欧的杜罗，轻一点，不抓嘴"
+    ],
+    [
+     "w-guigal-cotes-du-rhone",
+     "酒劲一样足，涩得圆"
+    ],
+    [
+     "w-altano-douro",
+     "英国超市常见的杜罗，更随和"
+    ]
+   ],
+   "label": [
+    [
+     "Passa",
+     "酒庄名 Passadouro 的前半截"
+    ],
+    [
+     "Tinto",
+     "红的。葡萄牙的白葡萄酒写 Branco"
+    ],
+    [
+     "Douro DOC",
+     "杜罗法定产区，DOC 是葡萄牙管产地的那一级"
+    ]
+   ],
+   "story": [
+    "以前杜罗的葡萄多半进了波特酒商的大桶，干红没几个人当回事。1986 年葡萄牙进了欧共体，酒商说了算的老规矩松了，河谷里的庄子才能自己装瓶、自己卖，像这样的干红一下子多起来。"
+   ],
+   "src": [
+    [
+     "Vinello（德国网店）：单品页",
+     "https://www.vinello.eu/passa-tinto-douro-doc-quinta-do-passadouro"
+    ],
+    [
+     "Vinello：飞鸟园的酒",
+     "https://www.vinello.eu/quinta-do-noval"
+    ],
+    [
+     "维基百科：杜罗产区",
+     "https://en.wikipedia.org/wiki/Douro_DOC"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "750 毫升单瓶含税 10.88 欧，页面同时列着 2022、2023 年份，没说价是哪一年的",
+    "https://www.vinello.eu/passa-tinto-douro-doc-quinta-do-passadouro"
+   ],
+   [
+    "同名另一条 9.88 欧，年份没写",
+    "https://www.vinello.eu/quinta-do-noval"
+   ],
+   [
+    "酒精度 14.5；葡萄写的是 Tempranillo、Tinta Francisca、Touriga Nacional，没有比例，顺序照店里的",
+    "https://www.vinello.eu/passa-tinto-douro-doc-quinta-do-passadouro"
+   ],
+   [
+    "名单里记的“法国杜丽佳”跟店里写的对不上，店里写 Tinta Francisca，是另一种葡萄",
+    "https://www.vinello.eu/passa-tinto-douro-doc-quinta-do-passadouro"
+   ],
+   [
+    "法国橡木桶（大桶加小桶）10 个月；黑莓、李子、烟熏、巧克力，有抓劲，收尾中等；店里说从年份起能存 5 年；软木塞",
+    "https://www.vinello.eu/passa-tinto-douro-doc-quinta-do-passadouro"
+   ],
+   [
+    "马拉奥山、蒙特穆罗山挡住大西洋的风；1986 年加入欧共体后庄园能自己装瓶",
+    "https://en.wikipedia.org/wiki/Douro_DOC"
+   ],
+   [
+    "京东有卖（名单里别人打开过的页）",
+    "https://www.jd.com/tupian/122596fb597b06ca4e36b.html"
+   ],
+   [
+    "滑条开头 2017 是估的",
+    "估的"
+   ]
+  ]
+ },
+ {
+  "id": "w-roquette-cazes",
+  "seq": null,
+  "zh": "罗凯特与卡兹",
+  "short": "罗凯特与卡兹",
+  "aka": [],
+  "name": "Roquette & Cazes",
+  "maker": "Roquette & Cazes",
+  "mz": "罗凯特与卡兹",
+  "reg": "pt-douro",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "国家杜丽佳",
+   "法国杜丽佳",
+   "罗丽红"
+  ],
+  "pct": [
+   60,
+   25,
+   15
+  ],
+  "pctv": "酒庄说的大概",
+  "abv": "13.5–14.5",
+  "lev": [
+   4,
+   3,
+   3.5,
+   3.5
+  ],
+  "kw": [
+   "红樱桃",
+   "覆盆子",
+   "香料",
+   "紫罗兰"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "esp",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2006,
+  "y1": 2023,
+  "type": "douro",
+  "now": {
+   "p": 22.9,
+   "c": "EUR",
+   "d": "2026-12-25",
+   "s": "Garrafeira Moderna（葡萄牙网店）",
+   "u": "https://garrafeiramoderna.pt/en/search?q=roquette",
+   "k": "没标年份"
+  },
+  "ps": [
+   {
+    "p": 33,
+    "c": "GBP",
+    "d": "2026-12-25",
+    "s": "BGWM（英国网店）",
+    "u": "https://bgwm.co.uk/search?q=roquette",
+    "k": "6 瓶箱折单瓶"
+   }
+  ],
+  "text": {
+   "one": "波尔多靓茨伯的东家，跑到葡萄牙跟当地酒庄合伙做的红酒。",
+   "what": [
+    "合伙的两家：一家是波尔多的卡兹，手里有靓茨伯；一家是杜罗的罗凯特，手里有克拉斯托庄园。酒在克拉斯托酿，葡萄全是当地品种。",
+    "国家杜丽佳占六成，给颜色和花香；法国杜丽佳两成半，罗丽红一成半。再进法国橡木桶待一年半。"
+   ],
+   "money": [
+    "葡萄牙网店 22.9 欧一瓶。英国有家网店按箱卖，6 瓶 198 镑，合 33 镑一瓶。",
+    "两家还有一款更少见的 Xisto，好年份才装瓶，每回不过 3000 瓶，同一家葡萄牙网店要 82 欧。名字挨得近，问价的时候说清楚是哪个。"
+   ],
+   "now": [
+    "酒庄说它出门就能喝。2023 年份从 2025 年起能开，2029 到 2034 年喝着最顺，2037 年前喝完。急着开就先醒一会儿，酒庄自己也这么劝。放几年，香料味会比果子味重。"
+   ],
+   "get": "葡萄牙、英国的网店有。酒庄官网列了各国经销商的名单，照着找。",
+   "nose": "新鲜的红果子，像刚洗的樱桃，后头有一点点香料。",
+   "mouth": "挺结实，涩味却像绒布似的。酸够，喝着清爽。",
+   "end": "干干净净收住，果子味和香料味还要留一阵。",
+   "cmp": "跟自家亲戚靓茨伯摆一起，它轻一档，涩软得多，红果子多，烤木头和烟草味少，也不用等那么久。",
+   "land": [
+    "葡萄从杜罗河谷好几块地里收来，不靠一块地吃饭。这一带是陡坡，得垒成梯田才种得住；底下多是页岩，就是一层一层的石片。"
+   ],
+   "food": [
+    [
+     "烤鸭",
+     "鸭皮油，它的酸能解，涩又不抢。"
+    ],
+    [
+     "香菇焖鸡",
+     "菇的鲜跟桶里来的香料味合得来。"
+    ],
+    [
+     "羊排",
+     "少放点孜然，别把红果子味盖掉。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-lynch-bages",
+     "卡兹家的本行，更涩更厚，一百多欧"
+    ],
+    [
+     "w-noval-passa",
+     "同一条河谷，十来欧，糙一点"
+    ],
+    [
+     "w-riscal-reserva",
+     "西班牙的，木头香更重，国内好找"
+    ],
+    [
+     "w-vale-meao",
+     "上游的名庄，更浓，要等"
+    ]
+   ],
+   "label": [
+    [
+     "Roquette & Cazes",
+     "两家人的姓，葡萄牙的在前，法国的在后"
+    ],
+    [
+     "Xisto",
+     "葡萄牙语的页岩。瓶上有这个词，就是量很少的那款"
+    ],
+    [
+     "Touriga Nacional",
+     "国家杜丽佳，葡萄牙自家的红葡萄"
+    ],
+    [
+     "Douro",
+     "杜罗，产区名"
+    ]
+   ],
+   "story": [
+    "2002 年，克拉斯托庄园的若热·罗凯特和靓茨伯的让-米歇尔·卡兹合开了公司。头一款酒叫 Xisto，2003 年份，2005 年在波尔多的酒展上亮相。",
+    "到 2006 年份才有了现在这款，跟 Xisto 一个路子，只是在瓶里多待了一阵才拿出来卖。酿酒的活两边一起干：波尔多派来达尼埃尔·洛斯，克拉斯托这边是曼努埃尔·洛博。"
+   ],
+   "src": [
+    [
+     "酒庄官网：我们的故事",
+     "https://roquettecazes.com/en/our-story/"
+    ],
+    [
+     "酒庄官网：这一款",
+     "https://roquettecazes.com/en/rc_vinho/roquette-cazes/"
+    ],
+    [
+     "酒庄官网首页",
+     "https://www.roquettecazes.com/en/"
+    ],
+    [
+     "维基百科：杜罗产区",
+     "https://en.wikipedia.org/wiki/Douro_DOC"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "国家杜丽佳 60%、法国杜丽佳 25%、罗丽红 15%；法国橡木桶约 18 个月；红果、香料，涩味像丝绒；建议先醒、16–18 度喝",
+    "https://roquettecazes.com/en/rc_vinho/roquette-cazes/"
+   ],
+   [
+    "官网有 2006 到 2023 年份的技术资料",
+    "https://roquettecazes.com/en/rc_vinho/roquette-cazes/"
+   ],
+   [
+    "2002 年成立；Xisto 头一个年份 2003，2005 年 Vinexpo 亮相，只在好年份装瓶、每次不超过 3000 瓶；这一款 2006 年份开始，出门就能喝；酿酒师 Daniel Llose、Manuel Lobo",
+    "https://roquettecazes.com/en/our-story/"
+   ],
+   [
+    "葡萄来自杜罗的不同地块，在克拉斯托庄园酿",
+    "https://roquettecazes.com/en/our-story/"
+   ],
+   [
+    "杜罗多梯田，波特酒的葡萄园多在页岩上",
+    "https://en.wikipedia.org/wiki/Douro_DOC"
+   ],
+   [
+    "别处没查到：BC 省价目没有这一款",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "别处没查到：法国 La Cave du Château 搜不到",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=roquette+cazes"
+   ],
+   [
+    "酒精度 13.5–14.5 是估的，官网没写",
+    "估的"
+   ],
+   [
+    "Garrafeira Moderna：Roquette e Cazes Red 22.90 欧，Xisto 82.00 欧；搜索页上没写年份、瓶子大小和库存，单品页打不开",
+    "https://garrafeiramoderna.pt/en/search?q=roquette"
+   ],
+   [
+    "BGWM：Roquette & Cazes Douro 6 瓶装（每瓶 75 厘升）198 镑，页面写着含税；没写年份",
+    "https://bgwm.co.uk/search?q=roquette"
+   ]
+  ]
+ },
+ {
+  "id": "w-niepoort-fabelhaft",
+  "seq": null,
+  "zh": "尼伯特 寓言",
+  "short": "尼伯特 寓言",
+  "aka": [],
+  "name": "Niepoort Fabelhaft Tinto",
+  "maker": "Niepoort",
+  "mz": "尼伯特酒庄",
+  "reg": "pt-douro",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "法国杜丽佳",
+   "国家杜丽佳",
+   "罗丽红",
+   "特林加岱拉"
+  ],
+  "abv": "12.8–13.3",
+  "lev": [
+   3,
+   2.5,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "黑莓",
+   "李子",
+   "酸樱桃",
+   "甘草"
+  ],
+  "depth": 3.5,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2017,
+  "y1": 2023,
+  "type": "pt-basic",
+  "now": {
+   "p": 9.98,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "Vinello（德国网店）",
+   "u": "https://www.vinello.eu/fabelhaft-tinto-douro-niepoort"
+  },
+  "ps": [
+   {
+    "p": 9.48,
+    "c": "EUR",
+    "d": "2026-12-25",
+    "s": "Vinello（德国网店），6 瓶 56.88 欧",
+    "u": "https://www.vinello.eu/niepoort",
+    "k": "整箱折单瓶"
+   }
+  ],
+  "text": {
+   "one": "酒标上画着一只漫画乌鸦，葡萄牙酒，起了个德国名字，不到十欧。",
+   "what": [
+    "尼伯特家做的入门款杜罗干红。Fabelhaft 是德语，本来的意思是“像寓言里的”，平常夸东西好也用它。",
+    "几种当地葡萄混在一起：法国杜丽佳、国家杜丽佳、罗丽红、特林加岱拉，在法国小橡木桶里放 12 个月。"
+   ],
+   "money": [
+    "德国网店 2023 年份一瓶 9.98 欧，含税；买 6 瓶 56.88 欧，折下来 9.48 欧。",
+    "同一家店里，名字后头多个 Reserva 的是珍藏款，14.98 欧；圣诞版 10.98 欧，比平常的贵一欧。"
+   ],
+   "now": [
+    "买 2023 年份，到家就能开，2024 到 2027 年喝正好，2028 年前喝掉。店家说能存到 2030 年，可它好在新鲜，樱桃味一淡就没多大意思了。"
+   ],
+   "get": "德国的网店好买，单瓶、整箱、大瓶都有。",
+   "nose": "黑莓、李子，夹着酸樱桃，还有一丝甘草的甜。",
+   "mouth": "滑，涩味软，酸利落，果子鲜，喝着不费劲。",
+   "end": "店家说收尾长。留下的是酸樱桃味，还有点石头似的凉。",
+   "cmp": "路子近木桐嘉棣，都不厚也不涩。它酸得更亮，黑果子多，少了那股甜香料。",
+   "land": [
+    "杜罗河谷从西往东越走越热、越走越干：西头雨水多，酒轻；东头挨着西班牙，酒浓。这一款才 13 度上下，在这么热的河谷里算收着的。"
+   ],
+   "food": [
+    [
+     "番茄炒蛋",
+     "它够酸，不会给番茄比下去。"
+    ],
+    [
+     "香肠煲仔饭",
+     "腊肠又甜又油，酸味一冲就爽口。"
+    ],
+    [
+     "烤鸡",
+     "涩味软，鸡肉不会发柴。"
+    ],
+    [
+     "火腿奶酪三明治",
+     "随手做的一顿，开它正合适。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-noval-passa",
+     "价差不多，度数高，抓嘴"
+    ],
+    [
+     "w-mouton-cadet",
+     "换成波尔多，味道圆一点"
+    ],
+    [
+     "w-altano-douro",
+     "辛明顿家的，也是日常杜罗"
+    ]
+   ],
+   "label": [
+    [
+     "Fabelhaft",
+     "德语，像寓言一样，也当“真棒”用"
+    ],
+    [
+     "Niepoort",
+     "酒庄名，是这家人的姓"
+    ],
+    [
+     "Tinto",
+     "红葡萄酒"
+    ],
+    [
+     "Douro DOC",
+     "杜罗法定产区"
+    ]
+   ],
+   "story": [
+    "乌鸦叫汉斯·胡克拜因，出自威廉·布施的图画故事。它下场很惨，有一条就是喝多了酒，后来“倒霉乌鸦”还成了一句俗话。把它画到酒标上，酒庄也算会开玩笑。"
+   ],
+   "src": [
+    [
+     "Vinello（德国网店）：单品页",
+     "https://www.vinello.eu/fabelhaft-tinto-douro-niepoort"
+    ],
+    [
+     "Vinello：尼伯特的酒",
+     "https://www.vinello.eu/niepoort"
+    ],
+    [
+     "维基百科：杜罗产区",
+     "https://en.wikipedia.org/wiki/Douro_DOC"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2023 年份 750 毫升单瓶含税 9.98 欧",
+    "https://www.vinello.eu/fabelhaft-tinto-douro-niepoort"
+   ],
+   [
+    "6 瓶装 56.88 欧（折 9.48 欧）、珍藏 14.98 欧、圣诞版 10.98 欧",
+    "https://www.vinello.eu/niepoort"
+   ],
+   [
+    "酒精度页面写了两个数：13.3 和 12.8",
+    "https://www.vinello.eu/fabelhaft-tinto-douro-niepoort"
+   ],
+   [
+    "葡萄 Touriga Franca、Touriga Nacional、Tinta Roriz、Tinta Amarela 等，没有比例；法国橡木桶 12 个月；软木塞",
+    "https://www.vinello.eu/fabelhaft-tinto-douro-niepoort"
+   ],
+   [
+    "黑莓、李子、酸樱桃、甘草、矿物感，口感浓密丝滑，涩味软，酸活泼，收尾长；店里说从年份起能存 7 年，比程序算的长两年",
+    "https://www.vinello.eu/fabelhaft-tinto-douro-niepoort"
+   ],
+   [
+    "酒标是威廉·布施故事里的乌鸦 Hans Huckebein，结局很惨，原因之一是喝酒过量，“倒霉乌鸦”由此成了俗语；酒名取自寓言",
+    "https://www.vinello.eu/fabelhaft-tinto-douro-niepoort"
+   ],
+   [
+    "三个分区由西向东越来越热越干",
+    "https://en.wikipedia.org/wiki/Douro_DOC"
+   ],
+   [
+    "滑条开头 2017 是估的",
+    "估的"
+   ]
+  ]
+ },
+ {
+  "id": "w-altano-douro",
+  "seq": null,
+  "zh": "阿尔塔诺 杜罗红",
+  "short": "阿尔塔诺",
+  "aka": [],
+  "name": "Altano Douro",
+  "maker": "Symington Family Estates",
+  "mz": "辛明顿家族",
+  "reg": "pt-douro",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [],
+  "abv": "13–14",
+  "lev": [
+   3,
+   2.5,
+   3,
+   3
+  ],
+  "kw": [
+   "红樱桃",
+   "李子",
+   "黑胡椒",
+   "黑巧克力"
+  ],
+  "depth": 3.5,
+  "shape": "bordeaux",
+  "look": "esp",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2017,
+  "y1": 2024,
+  "type": "pt-basic",
+  "now": {
+   "p": 11.25,
+   "c": "GBP",
+   "d": "2026-12-25",
+   "s": "英国乐购 Tesco（比价网 Trolley 上看到的）",
+   "u": "https://trolley.co.uk/product/altano-rewilding-edition-douro-red/LCY314",
+   "k": "Rewilding 版"
+  },
+  "ps": [
+   {
+    "p": 9.25,
+    "c": "GBP",
+    "d": "2026-12-25",
+    "s": "英国 Waitrose（比价网 Trolley 上看到的）",
+    "u": "https://trolley.co.uk/product/altano-organic-douro/CCF965",
+    "k": "有机版"
+   }
+  ],
+  "text": {
+   "one": "英国超市货架上的葡萄牙干红，做波特酒的大户辛明顿家出的日常款。",
+   "what": [
+    "辛明顿家的干红牌子，产在杜罗河谷。现在英国超市里见得到两种：一种瓶上写 Rewilding Edition，一种写 Organic，是有机的。",
+    "就是吃饭时开一瓶的酒，没有等级。葡萄都收自辛明顿自家的园子。"
+   ],
+   "money": [
+    "Tesco 网上标 11.25 镑，这是 Rewilding 那一版。比价网站记着它平常只卖 8.50 镑，11.25 是记录里的高点，不急就等它回落。",
+    "有机版在 Waitrose 标 9.25 镑，反倒便宜些。它平常卖 10 镑，最高到过 13.75 镑。"
+   ],
+   "now": [
+    "店里没标年份，按 2024 年份算：现在开正好，2025 到 2028 年都行，2030 年前喝完。别存，这种酒放不出新花样，只会越放越淡。"
+   ],
+   "get": "英国的 Tesco、Waitrose 都有。",
+   "nose": "熟透的红果子，像红樱桃，还有点花香。",
+   "mouth": "不厚不薄，李子味，涩里带点黑胡椒，酸刚够开胃。",
+   "end": "果子味下去以后，剩一点黑巧克力的苦。",
+   "cmp": "黄尾的西拉像果酱，它没那么甜，多一点酸和涩，配菜更方便，空口喝就没黄尾讨喜。",
+   "land": [
+    "杜罗河谷 1756 年就划了界，什么地方产的才能叫波特，那时候写进了王室的文书。满山的梯田 2001 年进了世界遗产名录。夏天热，冬天冷，果子熟得足，超市里的便宜款也不会寡淡。"
+   ],
+   "food": [
+    [
+     "宫保鸡丁",
+     "花椒、辣椒带点麻，它有胡椒味，不打架。"
+    ],
+    [
+     "红烧肉",
+     "酸能去腻，涩又不重。"
+    ],
+    [
+     "意大利肉酱面",
+     "番茄加肉末，要的就是这种中等个头。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-porca-de-murca",
+     "一样是便宜的杜罗，名字更好玩"
+    ],
+    [
+     "w-niepoort-fabelhaft",
+     "酸更亮，写明在橡木桶里放了一年"
+    ],
+    [
+     "w-yellow-tail-shiraz",
+     "更甜更软，国内随处买"
+    ]
+   ],
+   "label": [
+    [
+     "Altano",
+     "牌子名"
+    ],
+    [
+     "Symington",
+     "辛明顿，出酒的那家人的姓"
+    ],
+    [
+     "Rewilding Edition",
+     "英语，“让荒野回来”版"
+    ],
+    [
+     "Douro",
+     "杜罗，产区名"
+    ]
+   ],
+   "story": [
+    "做波特酒的大商号，好长时间看不上不加烈酒的红酒。70 年代起才有几家肯下功夫，到 90 年代，新牌子扎堆往外冒。阿尔塔诺就赶上了这一拨，1999 年开卖。"
+   ],
+   "myth": [
+    [
+     "杜罗的酒都是甜的。",
+     "甜的是波特，发酵到一半兑了烈酒，糖留在里面。瓶上只写 Douro、不写 Porto 的红酒，一般是干的。"
+    ]
+   ],
+   "src": [
+    [
+     "Trolley（英国超市比价）：单品页",
+     "https://trolley.co.uk/product/altano-rewilding-edition-douro-red/LCY314"
+    ],
+    [
+     "Trolley：有机版",
+     "https://trolley.co.uk/product/altano-organic-douro/CCF965"
+    ],
+    [
+     "维基百科：杜罗产区",
+     "https://en.wikipedia.org/wiki/Douro_DOC"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Altano Rewilding Edition Douro Red 750 毫升，Tesco 11.25 镑（网购价），平常 8.50 镑，历史高点 11.25 镑",
+    "https://trolley.co.uk/product/altano-rewilding-edition-douro-red/LCY314"
+   ],
+   [
+    "Altano Organic Douro 在 Waitrose 9.25 镑，平常 10 镑，最高 13.75 镑，页面没写瓶子大小",
+    "https://trolley.co.uk/product/altano-organic-douro/CCF965"
+   ],
+   [
+    "Altano 红酒 1999 年推出；葡萄来自辛明顿自家葡萄园；花香、熟红果、深色李子、带胡椒味的涩、黑巧克力（有机版页面的说法，味道照它写）",
+    "https://trolley.co.uk/product/altano-organic-douro/CCF965"
+   ],
+   [
+    "牌子归 Symington；老本行是波特酒（照名单里的说明）",
+    "https://winenews.it/?p=586228"
+   ],
+   [
+    "1756 年划界；2001 年世界遗产；波特酒商早年对干红兴趣不大，70 年代起才有更多好酒，90 年代大量新酒",
+    "https://en.wikipedia.org/wiki/Douro_DOC"
+   ],
+   [
+    "葡萄品种没查到，gr 空着；名单里的两种是凭记忆，没核上",
+    "没查到"
+   ],
+   [
+    "酒精度 13–14 是估的，按这类酒一般的范围",
+    "估的"
+   ],
+   [
+    "年份 2024 和滑条开头 2017 是估的，店里没写年份",
+    "估的"
+   ]
+  ]
+ },
+ {
+  "id": "w-porca-de-murca",
+  "seq": null,
+  "zh": "穆尔萨母猪 杜罗红",
+  "short": "穆尔萨母猪",
+  "aka": [],
+  "name": "Porca de Murça Tinto",
+  "maker": "Real Companhia Velha",
+  "mz": "皇家老公司",
+  "reg": "pt-douro",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [],
+  "abv": "13–14",
+  "lev": [
+   3,
+   2,
+   3,
+   2.5
+  ],
+  "kw": [
+   "红樱桃",
+   "草莓",
+   "李子",
+   "甘草"
+  ],
+  "depth": 3,
+  "shape": "bordeaux",
+  "look": "esp",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2017,
+  "y1": 2024,
+  "type": "pt-basic",
+  "now": {
+   "p": 13.99,
+   "c": "CAD",
+   "d": "2026-09",
+   "s": "加拿大 BC 省专卖",
+   "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+   "tx": 0
+  },
+  "text": {
+   "one": "名字直译是“穆尔萨的母猪”，猪是石头的，酒是便宜好懂的干红。",
+   "what": [
+    "皇家老公司的平价牌子，产在杜罗河谷。穆尔萨是当地一个镇，镇上立着一头石猪，酒就拿它起了名。红的白的都有，买的时候看清是 Tinto。"
+   ],
+   "money": [
+    "加拿大 BC 省专卖 13.99 加元，没含税。那张价目上，同产区的老船要 550 加元，够买三十九瓶它。"
+   ],
+   "now": [
+    "价目上没标年份，按 2024 年份算，现在喝正好，拖到 2028 年也行，2030 年前得喝完。趁年轻喝的就是那口鲜果子，藏在柜子里等它变好，是白等。"
+   ],
+   "get": "加拿大 BC 省的价目上有，不用特意去找。",
+   "nose": "樱桃、草莓这类红果子，带点李子。",
+   "mouth": "不厚不薄，涩味只有一点点，入口就是果子。",
+   "end": "几秒就过去了，嘴里剩一点甘草的甜味。",
+   "cmp": "跟张裕解百纳差不多轻重，也不扎嘴。区别在香味：没有青椒味，红果子更鲜，涩再少一点。",
+   "land": [
+    "杜罗的石头分两种：页岩的坡多半留给波特酒，花岗岩的地多拿来种做干红、干白的葡萄。日常喝的干酒，图的是清爽，不用那么浓。"
+   ],
+   "food": [
+    [
+     "猪头肉",
+     "名字都叫母猪了。凉拌的，油香，它轻，不抢。"
+    ],
+    [
+     "青椒肉丝",
+     "家常小炒，酒也是家常酒。"
+    ],
+    [
+     "披萨",
+     "饼底、奶酪、番茄，配个果子味重的就行。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-altano-douro",
+     "也是超市里的杜罗，胡椒味多一点"
+    ],
+    [
+     "w-changyu-noble-dragon",
+     "国内楼下就有，轻重差不多"
+    ],
+    [
+     "w-niepoort-fabelhaft",
+     "贵一点，进过橡木桶，酸更亮"
+    ]
+   ],
+   "label": [
+    [
+     "Porca",
+     "葡萄牙语，母猪"
+    ],
+    [
+     "Murça",
+     "穆尔萨，镇名。带小尾巴的 ç 念 s"
+    ],
+    [
+     "Tinto",
+     "红的；写 Branco 的是白的"
+    ],
+    [
+     "Real Companhia Velha",
+     "皇家老公司，出酒的厂家"
+    ]
+   ],
+   "story": [
+    "伊比利亚半岛上有一批古代的石兽，葡萄牙语叫 berrão，凿来干什么用，到现在说不清。穆尔萨这头是出名的一尊，早成了当地的标志。",
+    "镇上有个传说：775 年，领主带人除掉了一头祸害村子的猛兽，大伙儿就立了这尊像。传说里那头“母猪”，其实是只母熊。这故事是老百姓自己想出来的。"
+   ],
+   "src": [
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ],
+    [
+     "皇家老公司官网（白葡萄酒那一页）",
+     "https://www.realcompanhiavelha.pt/en/wines/porca-de-murca"
+    ],
+    [
+     "葡萄牙语维基：穆尔萨",
+     "https://pt.wikipedia.org/wiki/Mur%C3%A7a"
+    ],
+    [
+     "葡萄牙语维基：提到石猪的条目",
+     "https://pt.wikipedia.org/w/index.php?search=%22Porca+de+Mur%C3%A7a%22&ns0=1&fulltext=1&limit=20"
+    ],
+    [
+     "维基百科：杜罗产区",
+     "https://en.wikipedia.org/wiki/Douro_DOC"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "DOURO - PORCA DE MURCA 750 毫升 13.99 加元，不含税，没写年份；老船 550 加元（550÷13.99≈39.3）",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "厂家 Real Companhia Velha；官网这一页是白葡萄酒，用 Viosinho、Gouveio、Moscatel、Arinto、Fernão Pires 五种",
+    "https://www.realcompanhiavelha.pt/en/wines/porca-de-murca"
+   ],
+   [
+    "石猪属于 berrão（石兽），用途不明；是当地市镇的标志；传说出自民间想象（搜索结果摘要）",
+    "https://pt.wikipedia.org/w/index.php?search=%22Porca+de+Mur%C3%A7a%22&ns0=1&fulltext=1&limit=20"
+   ],
+   [
+    "石猪传说：775 年，领主除掉一头叫 porca 的母熊，居民立像纪念；页面注明出自民间想象",
+    "https://pt.wikipedia.org/wiki/Mur%C3%A7a"
+   ],
+   [
+    "波特酒葡萄园多在页岩上，餐酒的地多是花岗岩",
+    "https://en.wikipedia.org/wiki/Douro_DOC"
+   ],
+   [
+    "红酒的葡萄没查到，gr 空着；名单里的三种是凭记忆，没核上",
+    "没查到"
+   ],
+   [
+    "酒精度 13–14 是估的，按这类酒一般的范围",
+    "估的"
+   ],
+   [
+    "年份 2024 和滑条开头 2017 是估的，价目没写年份",
+    "估的"
+   ],
+   [
+    "味道按同类写的",
+    "味道按同类写的"
+   ]
+  ]
+ }
+]

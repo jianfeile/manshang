@@ -1,0 +1,6 @@
+// 换瓶子的时候，读屏会念的地方变了哪些
+import { run, open } from './g.mjs';
+// 换瓶子时，哪些会被读屏念的地方变了
+const watch = { ev: `const S=window.__say=[]; for(const e of document.querySelectorAll('[aria-live],[role=status],[role=alert],output')) new MutationObserver(()=>window.__say.push((e.id||e.className||e.tagName)+'：'+e.textContent.trim().slice(0,30)+(e.hidden?'（藏着）':''))).observe(e,{childList:true,characterData:true,subtree:true,attributes:true,attributeFilter:['hidden']}); return '会念的地方：'+[...document.querySelectorAll('[aria-live],[role=status],[role=alert],output')].filter(e=>e.closest('#pk')).map(e=>e.id||e.parentElement.className).join('，')` };
+const said = l => ({ ev: `const r=window.__say.slice(); window.__say.length=0; const a=document.activeElement; return '${l}：现在是 '+document.getElementById('kName').textContent+'；会念的地方变了 '+(r.length?[...new Set(r)].join(' / '):'没有')+'；光标在 '+(a.id||a.tagName)+' '+(a.getAttribute('aria-label')||'')` });
+await run('a', [...open('campari'), watch, { wait: 200 }, { ev: `const b=document.getElementById('kNext'); b.focus(); b.click(); return 1` }, { wait: 2500 }, said('按右边一格'), { ev: `const b=document.getElementById('kNext'); b.click(); return 1` }, { wait: 2500 }, said('再按右边一格'), { ev: `const b=document.getElementById('kPrev'); b.click(); return 1` }, { wait: 2500 }, said('按左边一格')]);

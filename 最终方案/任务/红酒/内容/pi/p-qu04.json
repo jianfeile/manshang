@@ -1,0 +1,193 @@
+[
+ {
+  "id": "w-heger-merdinger-buhl",
+  "seq": null,
+  "zh": "黑格尔 梅尔丁根山丘 黑皮诺",
+  "aka": [],
+  "name": "Weinhaus Heger Merdinger Bühl Spätburgunder trocken",
+  "maker": "Weinhaus Heger",
+  "reg": "de-baden",
+  "where": "德国 > 巴登",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "巴登黑皮诺的头面人物",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-schnaitmann-simonroth",
+  "seq": null,
+  "zh": "施奈特曼 西蒙罗特 蓝佛朗克",
+  "aka": [],
+  "name": "Schnaitmann Simonroth Lemberger",
+  "maker": "Weingut Schnaitmann",
+  "reg": "de-wurttemberg",
+  "where": "德国 > 符腾堡",
+  "grapes": [
+   "蓝佛朗克"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "德国的蓝佛朗克",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-battenfeld-spanier-pinot",
+  "seq": null,
+  "zh": "巴滕费尔德-施帕尼尔 珍藏 黑皮诺",
+  "aka": [],
+  "name": "Battenfeld-Spanier Spätburgunder Réserve trocken",
+  "maker": "Weingut Battenfeld-Spanier",
+  "reg": "de-rheinhessen",
+  "where": "德国 > 莱茵黑森",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-walter-burgstadter-berg",
+  "seq": null,
+  "zh": "约瑟夫瓦尔特 比格施塔特山 黑皮诺",
+  "aka": [],
+  "name": "Josef Walter Bürgstadter Berg Spätburgunder",
+  "maker": "Weingut Josef Walter",
+  "reg": "de-franken",
+  "where": "德国 > 弗兰肯",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "弗兰肯红砂岩上的黑皮诺",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-reinisch-holzspur",
+  "seq": null,
+  "zh": "雷尼施 霍尔茨普尔园 圣罗兰",
+  "aka": [],
+  "name": "Johanneshof Reinisch Ried Holzspur St. Laurent",
+  "maker": "Johanneshof Reinisch",
+  "reg": "at-thermen",
+  "where": "奥地利 > 温泉区",
+  "grapes": [
+   "圣罗兰"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "维也纳南边的温泉区",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-romane-dole",
+  "seq": null,
+  "zh": "罗曼 瓦莱多乐",
+  "aka": [],
+  "name": "Romane Dôle du Valais AOC",
+  "maker": "Romane",
+  "reg": "ch-valais",
+  "where": "瑞士 > 瓦莱",
+  "grapes": [
+   "黑皮诺",
+   "佳美"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "瑞士超市最常见的红",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-clavien-humagne-rouge",
+  "seq": null,
+  "zh": "克拉维安 胡玛尼红",
+  "aka": [],
+  "name": "Clavien Humagne Rouge",
+  "maker": "Maison Bercoula",
+  "reg": "ch-valais",
+  "where": "瑞士 > 瓦莱",
+  "grapes": [
+   "瑞士科纳兰"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "瓦莱的本地葡萄，也可以换 Humagne Rouge",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-valsangiacomo-rubro",
+  "seq": null,
+  "zh": "瓦尔桑贾科莫 鲁布罗 梅洛 珍藏",
+  "aka": [],
+  "name": "Valsangiacomo Rubro Merlot Ticino DOC Riserva",
+  "maker": "Valsangiacomo",
+  "reg": "ch-ticino",
+  "where": "瑞士 > 提契诺",
+  "grapes": [
+   "梅洛"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "瑞士意大利语区的梅洛",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-von-salis-malanser",
+  "seq": null,
+  "zh": "冯萨利斯 马兰斯 黑皮诺",
+  "aka": [],
+  "name": "von Salis Malanser Pinot Noir",
+  "maker": "von Salis",
+  "reg": "ch-deutsch",
+  "where": "瑞士 > 瑞士德语区",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "瑞士最难买的黑皮诺",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-auvernier-pinot",
+  "seq": null,
+  "zh": "欧韦尼耶城堡 黑皮诺",
+  "aka": [],
+  "name": "Château d'Auvernier Pinot Noir",
+  "maker": "Château d'Auvernier",
+  "reg": "ch-trois-lacs",
+  "where": "瑞士 > 三湖区",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "纳沙泰尔湖边",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ }
+]

@@ -1,0 +1,7 @@
+{"w":1440,"h":900,"dpr":1,"url":"/dev/out/hong/index.html","timeout":200000,"steps":[
+{"wait":3500},{"shot":"ht-g1.jpg"},
+{"ev":"const z=1;APP.go('fr',{now:true});return 1"},{"wait":700},{"shot":"ht-g2.jpg"},
+{"ev":"const z=1;APP.go('it',{now:true});return 1"},{"wait":500},{"shot":"ht-g3.jpg"},
+{"ev":"const z=1;APP.go('fr-bordeaux',{now:true});return 1"},{"wait":500},{"shot":"ht-g4.jpg"},
+{"ev":"const z=1;APP.go('us-california',{now:true});return 1"},{"wait":500},{"shot":"ht-g5.jpg"},
+{"ev":"const z=1;APP.go('cn',{now:true});return 1"},{"wait":500},{"shot":"ht-g6.jpg"}]}

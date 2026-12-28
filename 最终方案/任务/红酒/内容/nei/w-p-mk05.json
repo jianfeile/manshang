@@ -1,0 +1,1996 @@
+[
+ {
+  "id": "w-cupcake-red-velvet",
+  "seq": null,
+  "zh": "纸杯蛋糕 红丝绒",
+  "short": "纸杯蛋糕",
+  "aka": [
+   "杯子蛋糕",
+   "红丝绒 红混酿",
+   "Cupcake"
+  ],
+  "name": "Cupcake Vineyards Red Velvet",
+  "maker": "Cupcake Vineyards",
+  "mz": "纸杯蛋糕酒庄",
+  "reg": "us-ca",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "梅洛",
+   "仙粉黛",
+   "小西拉"
+  ],
+  "abv": "13–14",
+  "lev": [
+   3.5,
+   2.5,
+   2.5,
+   3
+  ],
+  "kw": [
+   "摩卡",
+   "黑莓",
+   "巧克力"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2019,
+  "y1": 2024,
+  "type": "plain",
+  "text": {
+   "one": "拿红丝绒蛋糕起名的加州混酿红，摩卡、巧克力味打头，平价酒。",
+   "what": [
+    "牌子就叫纸杯蛋糕，归美国大酒业公司 The Wine Group，“七宗罪”仙粉黛也是它家的。这瓶用梅洛、仙粉黛、小西拉三样葡萄兑成，靠颜色深、涩味足的小西拉撑住，不让它软成一摊。"
+   ],
+   "money": [
+    "拿亚皮思红混酿当尺子：也是加州几样葡萄兑的，也是黑莓加摩卡，英国 Asda 卖 10 英镑，别的超市十一二镑。碰上这瓶要价高出一大截，就不划算。"
+   ],
+   "now": [
+    "2024 年份正当喝，2027 年以前都新鲜，到 2028 年就该收尾了。它卖的是摩卡和果子味，搁久了先丢的就是这两样。"
+   ],
+   "get": "它家光红的就有好几款，瓶上写着 Red Velvet 的才是这瓶。",
+   "nose": "摩卡咖啡、黑莓，像推门进了蛋糕店。",
+   "mouth": "滑，偏厚，黑莓裹着一层巧克力，涩味不重。",
+   "end": "可可味留一会儿，不苦。",
+   "cmp": "跟黄尾袋鼠西拉都有摩卡味。它厚半格、涩多半格，酸和酒劲一样；黄尾是红樱桃，它是黑莓。",
+   "land": [
+    "标上只写 California，葡萄可以从全加州收，哪块地都没点名。这种写法图的是年年一个味，这瓶喝着和去年那瓶差不多。"
+   ],
+   "food": [
+    [
+     "培根芝士汉堡",
+     "官网点的菜，培根的烟熏味跟摩卡搭得上。"
+    ],
+    [
+     "红烧排骨",
+     "酱色重、带点甜，黑莓味顶得住。"
+    ],
+    [
+     "酱牛肉",
+     "冷切咸香，嚼着肉再喝，巧克力味更明显。"
+    ],
+    [
+     "烤棉花糖夹心饼干",
+     "也是官网的主意，饼干里本来就夹巧克力。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-apothic-red",
+     "也是黑莓加摩卡，涩和酒劲都少半格"
+    ],
+    [
+     "w-7-deadly-zins",
+     "同一家公司的，酒劲大得多，带胡椒味"
+    ],
+    [
+     "w-yellow-tail-shiraz",
+     "澳洲的，薄一点，国内好买"
+    ]
+   ],
+   "label": [
+    [
+     "Red Velvet",
+     "红丝绒，一种红色的可可蛋糕，这里是酒名"
+    ],
+    [
+     "Cupcake Vineyards",
+     "纸杯蛋糕酒庄，牌子名"
+    ],
+    [
+     "California",
+     "葡萄产自加州，没指明哪个县"
+    ],
+    [
+     "Black Forest / Sweet Red",
+     "同一家别的红酒：黑森林、甜红，拿的时候别看串"
+    ]
+   ],
+   "story": [
+    "酒庄在加州中部的小城里彭，酿酒师叫杰西卡·托梅。除了红丝绒，家里还有一款黑森林，也是蛋糕名。东家 The Wine Group 1981 年成立，到 2018 年已经是美国第二大葡萄酒公司，一年大约 5300 万箱。"
+   ],
+   "myth": [
+    [
+     "叫红丝绒蛋糕，肯定是甜酒。",
+     "红丝绒说的是巧克力、摩卡那股味。同门另有一款叫 Sweet Red（甜红），爱喝甜的该找那瓶。"
+    ]
+   ],
+   "src": [
+    [
+     "纸杯蛋糕官网：红丝绒",
+     "https://www.cupcakevineyards.com/wine/red-velvet/"
+    ],
+    [
+     "纸杯蛋糕官网：全部酒款",
+     "https://www.cupcakevineyards.com/wines/"
+    ],
+    [
+     "维基百科：The Wine Group",
+     "https://en.wikipedia.org/wiki/The_Wine_Group"
+    ],
+    [
+     "Trolley（英国比价网）：亚皮思标价",
+     "https://trolley.co.uk/product/apothic-red/DWR949"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "葡萄是梅洛、仙粉黛、小西拉，小西拉撑骨架；产地加州；没写比例、酒精度、年份、价钱",
+    "https://www.cupcakevineyards.com/wine/red-velvet/"
+   ],
+   [
+    "摩卡、黑莓、巧克力，丰厚丝滑；配培根芝士汉堡、烤棉花糖巧克力饼干；每 5 液盎司 6 克碳水，没说是不是半干",
+    "https://www.cupcakevineyards.com/wine/red-velvet/"
+   ],
+   [
+    "同门红酒还有赤霞珠、黑皮诺、梅洛、Black Forest、Sweet Red；地址加州 Ripon",
+    "https://www.cupcakevineyards.com/wines/"
+   ],
+   [
+    "酿酒师 Jessica Tomei，地址 Ripon",
+    "https://www.cupcakevineyards.com/wines/red-velvet/"
+   ],
+   [
+    "The Wine Group 1981 年成立，旗下有 Cupcake Vineyards、7 Deadly Wines；2018 年起美国第二大，年产约 5300 万箱",
+    "https://en.wikipedia.org/wiki/The_Wine_Group"
+   ],
+   [
+    "价钱没查到：ABC、BC 省价目、Trolley、NY Wines、Secret Bottle Shop、京东都没有这款，now 空着",
+    ""
+   ],
+   [
+    "酒精度是估的，年份 2024 是估的",
+    ""
+   ],
+   [
+    "亚皮思红混酿：Asda 10 镑、Tesco 11.25 镑、Morrisons 11.5 镑",
+    "https://trolley.co.uk/product/apothic-red/DWR949"
+   ],
+   [
+    "中文名没查到通行叫法，按字面译",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-blossom-hill-soft-fruity-red",
+  "seq": null,
+  "zh": "百花山 柔顺果味红",
+  "short": "百花山 红",
+  "aka": [
+   "花山",
+   "Blossom Hill Red"
+  ],
+  "name": "Blossom Hill Soft & Fruity Red",
+  "maker": "Blossom Hill",
+  "mz": "百花山",
+  "reg": "us-ca",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [],
+  "abv": "12",
+  "lev": [
+   2.5,
+   2,
+   2.5,
+   1.5
+  ],
+  "kw": [
+   "红樱桃",
+   "覆盆子",
+   "草莓"
+  ],
+  "depth": 3,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 1,
+  "vin": 2024,
+  "y0": 2020,
+  "y1": 2024,
+  "type": "plain",
+  "now": {
+   "p": 5.5,
+   "c": "GBP",
+   "d": "2026-12-25",
+   "s": "英国 Tesco（比价网 Trolley 上看到的）",
+   "u": "https://www.trolley.co.uk/product/blossom-hill-soft-fruity-red-wine/UFE474"
+  },
+  "ps": [
+   {
+    "p": 5.25,
+    "c": "GBP",
+    "d": "2026-12-25",
+    "s": "英国 Asda（比价网 Trolley 上看到的）",
+    "u": "https://www.trolley.co.uk/product/blossom-hill-soft-fruity-red-wine/UFE474"
+   },
+   {
+    "p": 5.29,
+    "c": "GBP",
+    "d": "2026-12-25",
+    "s": "英国 Savers（比价网 Trolley 上看到的）",
+    "u": "https://www.trolley.co.uk/product/blossom-hill-soft-fruity-red-wine/UFE474"
+   },
+   {
+    "p": 5.5,
+    "c": "GBP",
+    "d": "2026-12-25",
+    "s": "英国 Sainsbury’s（比价网 Trolley 上看到的）",
+    "u": "https://www.trolley.co.uk/product/blossom-hill-soft-fruity-red-wine/SPO311"
+   }
+  ],
+  "text": {
+   "one": "英国超市里五镑多一瓶的加州牌子，轻，软，一口莓果味。",
+   "what": [
+    "酒名后头跟着 Soft & Fruity，柔软、果味足，卖的就是这个。12 度，在加州牌子里算低的。它现在归富邑集团，奔富也是这家公司的。"
+   ],
+   "money": [
+    "Tesco 和 Sainsbury’s 都卖 5.5 英镑，Asda 便宜 25 便士，折下来五十来块人民币。几家差不多，顺路买就行，犯不着专门跑一趟。"
+   ],
+   "now": [
+    "买回来就喝，2024 年份喝到 2027 年都还新鲜，2028 年以后果子味就散了。开了盖塞好放冰箱，两三天里喝掉。"
+   ],
+   "get": "英国 Tesco、Asda、Morrisons 都有；同名的还有桃红和白的，看清颜色。",
+   "nose": "一把红莓果，淡淡的，没有木头味。",
+   "mouth": "轻，软，汁水感重，涩味刚碰到舌头就没了。",
+   "end": "滑下去就完事，嘴里干净。",
+   "cmp": "比张裕解百纳还要轻：厚薄、涩、酸、酒劲各少半格。解百纳有点青椒味，它只有莓果。",
+   "land": [
+    "牌子是在加州起家的，照这一路平价酒的做法，葡萄从大片平地收来，太阳足，好熟，做出来软和、不酸。味道靠兑，不靠哪一块地。"
+   ],
+   "food": [
+    [
+     "番茄炒蛋",
+     "酸甜口的家常菜，酒也轻，谁都不盖谁。"
+    ],
+    [
+     "白切鸡",
+     "肉嫩味淡，换瓶重的就只剩酒味了。"
+    ],
+    [
+     "香肠土豆泥",
+     "英国人的家常饭，几镑的酒配着正合适。"
+    ],
+    [
+     "水煮鱼（别配）",
+     "又麻又辣，这么淡的酒喝着像水。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-carlo-rossi",
+     "也是加州平价，一样轻，涩再少半格"
+    ],
+    [
+     "w-barefoot-cabernet",
+     "促销 7.5 英镑，厚半格，酒劲多一格"
+    ],
+    [
+     "w-jp-chenet",
+     "法国的，也便宜，稍厚一点"
+    ]
+   ],
+   "label": [
+    [
+     "Soft & Fruity",
+     "说的是口味，跟等级没关系"
+    ],
+    [
+     "Blossom Hill",
+     "牌子名，字面是开满花的山"
+    ],
+    [
+     "75cl",
+     "750 毫升，英国的写法"
+    ],
+    [
+     "12% vol",
+     "酒精度 12 度"
+    ]
+   ],
+   "story": [
+    "牌子 1992 年在加州开张，头一位酿酒师叫卡罗尔·索拉普。官网说，那时候讲葡萄酒张口就是术语和年份，好不好喝反倒排在后头，她偏要先说好不好喝。"
+   ],
+   "src": [
+    [
+     "Trolley（英国比价网）：Asda、Savers、Tesco",
+     "https://www.trolley.co.uk/product/blossom-hill-soft-fruity-red-wine/UFE474"
+    ],
+    [
+     "Trolley：Morrisons、Sainsbury’s",
+     "https://www.trolley.co.uk/product/blossom-hill-soft-fruity-red-wine/SPO311"
+    ],
+    [
+     "百花山官网：来历",
+     "https://www.blossomhill.com/our-story/"
+    ],
+    [
+     "维基百科：富邑集团",
+     "https://en.wikipedia.org/wiki/Treasury_Wine_Estates"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Asda 5.25 镑、Savers 5.29 镑、Tesco 5.5 镑，750 毫升",
+    "https://www.trolley.co.uk/product/blossom-hill-soft-fruity-red-wine/UFE474"
+   ],
+   [
+    "Morrisons 5.5 镑、Sainsbury’s 5.5 镑，75cl，酒精度 12%；柔和、果味足，浆果味，收尾顺滑",
+    "https://www.trolley.co.uk/product/blossom-hill-soft-fruity-red-wine/SPO311"
+   ],
+   [
+    "1992 年创立于加州，首任酿酒师 Carol Thorup（页面没说她是创始人）；嫌术语和年份盖过了口味",
+    "https://www.blossomhill.com/our-story/"
+   ],
+   [
+    "维基把它列在富邑集团（TWE）旗下，产区写 Central Coast",
+    "https://en.wikipedia.org/wiki/Treasury_Wine_Estates"
+   ],
+   [
+    "这一瓶的产地国没查到，超市比价页和官网都没写，产区按牌子老家挂加州",
+    ""
+   ],
+   [
+    "年份 2024 是估的；葡萄没查到；螺旋盖是估的",
+    ""
+   ],
+   [
+    "红樱桃、草莓、覆盆子是按同类写的，页面只说“丰富的浆果味”；没有木头味也是按同类写的",
+    ""
+   ],
+   [
+    "中文名没查到通行叫法，照名单写",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-decoy-california-cabernet",
+  "seq": null,
+  "zh": "诱饵 加州 赤霞珠",
+  "short": "诱饵 赤霞珠",
+  "aka": [
+   "迪科",
+   "Decoy by Duckhorn"
+  ],
+  "name": "Decoy California Cabernet Sauvignon",
+  "maker": "Decoy (The Duckhorn Portfolio)",
+  "mz": "诱饵",
+  "reg": "us-ca",
+  "cls": "",
+  "rk": [],
+  "tier": "常见",
+  "gr": [
+   "赤霞珠"
+  ],
+  "abv": "14.5",
+  "lev": [
+   3.5,
+   3,
+   3,
+   4
+  ],
+  "kw": [
+   "樱桃",
+   "李子",
+   "黑加仑"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "nap",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2018,
+  "y1": 2023,
+  "type": "us-mid",
+  "now": {
+   "p": 25,
+   "c": "USD",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "酒庄官网",
+   "u": "https://www.decoywines.com/collections/all?filter.p.m.winehub.varietals=cabernet-sauvignon",
+   "tx": 0
+  },
+  "ps": [
+   {
+    "p": 18.99,
+    "c": "USD",
+    "d": "2026-12-25",
+    "s": "ABC Fine Wine & Spirits（美国佛州连锁）",
+    "u": "https://abcfws.com/decoy-by-duckhorn-cabernet-sauvignon/610105",
+    "tx": 0,
+    "k": "建议零售价"
+   },
+   {
+    "p": 39.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0,
+    "v": 2018
+   }
+  ],
+  "text": {
+   "one": "纳帕名庄杜克霍恩的便宜牌子，加州赤霞珠，樱桃李子味，二十来美元。",
+   "what": [
+    "杜克霍恩的标上是鸭子，这条线就叫诱饵，也就是猎人放在水上骗野鸭的假鸭子。葡萄从全加州收，跟东家那瓶纳帕谷梅洛不是一个档次，价钱也只有一半上下。"
+   ],
+   "money": [
+    "官网 25 美元，佛州连锁店 ABC 的建议零售价是 18.99，差出 6 美元，在美国先看酒铺。加拿大 BC 省 39.99 加元，还是 2018 年份的老货，不划算。",
+    "同名的还有 Limited：帕索罗布尔斯 30 美元，纳帕谷 35 美元。下单前对一眼有没有这个词。"
+   ],
+   "now": [
+    "2023 年份正是顺口的时候，喝到 2029 年都合适，最晚别拖过 2030 年。樱桃和李子是它的长处，搁老了就只剩酒劲。"
+   ],
+   "get": "美国酒铺里常见。它家黑皮诺、梅洛也叫诱饵，得连葡萄名一起搜。",
+   "nose": "熟樱桃、熟李子先出来，后头跟着黑加仑。",
+   "mouth": "中等偏厚，酸不高不低，涩有一点，14.5 度的劲摆在那儿。",
+   "end": "李子味拖一小会儿，嗓子有点热。",
+   "cmp": "涩和酸跟红魔鬼赤霞珠一个样，厚半格，酒劲足足多一格半。红魔鬼带青椒味，它全是熟果子。",
+   "land": [
+    "标上大字写 California，跟只收一块地的酒是两种做法：哪儿的葡萄熟得好就用哪儿的。加州日头足，果子熟得透，糖多，度数也跟着上去。"
+   ],
+   "food": [
+    [
+     "黑椒牛排",
+     "肉厚有油，那点涩正好派上用场。"
+    ],
+    [
+     "孜然羊肉",
+     "香料冲，14.5 度的酒不会给压没了。"
+    ],
+    [
+     "回锅肉",
+     "五花肉肥，豆瓣酱又咸，熟李子味能缓一缓。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-duckhorn-napa-merlot",
+     "东家的纳帕梅洛，厚半格，贵一大截，带甘草味"
+    ],
+    [
+     "w-kendall-jackson-vintners-reserve-cabernet",
+     "轻重涩酸都一样，20 美元，多股雪松味"
+    ],
+    [
+     "w-casillero-cabernet",
+     "智利的，薄一点，便宜，国内好买"
+    ]
+   ],
+   "label": [
+    [
+     "Decoy",
+     "诱饵，牌子名，跟东家的鸭子标配成一套"
+    ],
+    [
+     "California",
+     "葡萄来自全加州；写 Napa Valley 的是另一款"
+    ],
+    [
+     "Limited",
+     "贵一档的系列，这瓶上没有"
+    ],
+    [
+     "Featherweight",
+     "同门另一款赤霞珠，也卖 25 美元，别拿混"
+    ]
+   ],
+   "story": [
+    "诱饵 1985 年就有了，总部在纳帕谷的圣海伦娜。四十多年下来，除了赤霞珠，黑皮诺、梅洛、仙粉黛、红混酿都有，还分出贵一档的 Limited 和另一条线 Featherweight。"
+   ],
+   "src": [
+    [
+     "诱饵官网：赤霞珠",
+     "https://www.decoywines.com/collections/all?filter.p.m.winehub.varietals=cabernet-sauvignon"
+    ],
+    [
+     "诱饵官网",
+     "https://www.decoywines.com/"
+    ],
+    [
+     "ABC：单品页",
+     "https://abcfws.com/decoy-by-duckhorn-cabernet-sauvignon/610105"
+    ],
+    [
+     "BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "官网 2023 Decoy California Cabernet Sauvignon 25 美元；Limited Paso Robles 30、Limited Napa Valley 35；Featherweight 加州赤霞珠 25",
+    "https://www.decoywines.com/collections/all?filter.p.m.winehub.varietals=cabernet-sauvignon"
+   ],
+   [
+    "ABC 建议零售价 18.99 美元，没标年份，酒精度 14.5%；干型，中等酒体，樱桃、李子，酸度适中",
+    "https://abcfws.com/decoy-by-duckhorn-cabernet-sauvignon/610105"
+   ],
+   [
+    "BC 省 39.99 加元，2018 年份，标着 California",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "1985 年创立，总部 St. Helena；有赤霞珠、黑皮诺、梅洛、红混酿、仙粉黛",
+    "https://www.decoywines.com/"
+   ],
+   [
+    "杜克霍恩纳帕谷梅洛 44.99 美元，抄自本库那一款",
+    "https://abcfws.com/duckhorn-napa-merlot/289205"
+   ],
+   [
+    "名单上挂索诺玛，现在的酒标写 California，改挂加州；葡萄比例没查到（单品页 429）",
+    ""
+   ],
+   [
+    "黑加仑味按同类写的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-conundrum-red",
+  "seq": null,
+  "zh": "谜题 红混酿",
+  "short": "谜题 红混酿",
+  "aka": [
+   "康纳德鲁姆",
+   "Conundrum Red"
+  ],
+  "name": "Conundrum Red Blend",
+  "maker": "Conundrum (Wagner Family of Wine)",
+  "mz": "谜题",
+  "reg": "us-ca",
+  "cls": "",
+  "rk": [],
+  "tier": "常见",
+  "gr": [
+   "小西拉",
+   "仙粉黛",
+   "赤霞珠"
+  ],
+  "abv": "14.2",
+  "lev": [
+   3.5,
+   2,
+   2.5,
+   3.5
+  ],
+  "kw": [
+   "浆果",
+   "李子干",
+   "巧克力樱桃",
+   "烟熏"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2018,
+  "y1": 2023,
+  "type": "us-mid",
+  "now": {
+   "p": 17.99,
+   "c": "USD",
+   "d": "2026-12-25",
+   "s": "ABC Fine Wine & Spirits（美国佛州连锁）",
+   "u": "https://abcfws.com/conundrum-red-by-caymus-vineyards/215005",
+   "tx": 0
+  },
+  "ps": [
+   {
+    "p": 26.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "佳慕那家人的平价混酿红，三样葡萄兑着来，巧克力樱桃味，涩很轻。",
+   "what": [
+    "佳慕是纳帕谷的名庄，这瓶是同一个瓦格纳家族另起的牌子，葡萄来自加州。小西拉管颜色，仙粉黛管果味，再加一点赤霞珠。名字是“难解的谜”，配方倒没藏着，就这三样。"
+   ],
+   "money": [
+    "佛州连锁店 ABC 标 17.99 美元，加拿大 BC 省 26.99 加元。佳慕的纳帕赤霞珠在 BC 省要 111.99 加元，四瓶它才顶得上那一瓶。"
+   ],
+   "now": [
+    "2023 年份不用等，到 2029 年喝着都舒服，再往后到 2031 年就该喝光了。夏天喝之前放冰箱一刻钟，甜果味不会发腻。"
+   ],
+   "get": "美国、加拿大的专卖店有；ABC 还卖 375 毫升的半瓶，一个人喝刚好。",
+   "nose": "熟透的浆果和李子，底下一点可可。",
+   "mouth": "滑，圆，像裹了巧克力的樱桃，还有果干的甜香。",
+   "end": "带一丝烟味，涩味几乎没有露头。",
+   "cmp": "跟黄尾袋鼠西拉一个路子，涩和酸都一样，只是厚半格、酒劲大半格，李子换成了李子干，多一丝烟味。",
+   "land": [
+    "标上不提哪个谷，葡萄可以从加州各处收。内陆热，果子熟得甜；靠海凉快，酸留得住。这瓶喝着甜熟、酸不高，是偏热那一头的味道。"
+   ],
+   "food": [
+    [
+     "糖醋里脊",
+     "外头的糖醋汁遇上它的果干味，都是甜路子。"
+    ],
+    [
+     "照烧鸡腿饭",
+     "甜酱油色的菜，配涩的酒会发苦，它不涩。"
+    ],
+    [
+     "牛肉火锅（清汤）",
+     "涮肉清淡，果味给它添点滋味。"
+    ],
+    [
+     "黑巧克力",
+     "酒里本来就有巧克力樱桃味，接着吃正好。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-caymus-napa-cabernet",
+     "同一家人的纳帕名酒，厚得多，也贵得多"
+    ],
+    [
+     "w-the-prisoner",
+     "也是加州混酿，厚一格，酒劲大，45 美元"
+    ],
+    [
+     "w-apothic-red",
+     "也又滑又软，酒劲少一格，更便宜"
+    ]
+   ],
+   "label": [
+    [
+     "Conundrum",
+     "谜题，难解的事"
+    ],
+    [
+     "Red Blend",
+     "几样红葡萄兑的"
+    ],
+    [
+     "California",
+     "葡萄来自加州，没写到哪个谷"
+    ],
+    [
+     "Wagner Family",
+     "瓦格纳家族，也就是佳慕那家人"
+    ]
+   ],
+   "story": [
+    "老查理·瓦格纳 1972 年跟太太洛娜、儿子查克办起佳慕。他有个习惯：在饭桌上把几瓶酒倒到一起，试哪种配菜好吃。那年头很少有人这么干。",
+    "1989 年，这个习惯变成了一瓶白葡萄酒，就是头一款谜题。红的晚得多，2011 年才出来。"
+   ],
+   "src": [
+    [
+     "谜题官网：来历",
+     "https://www.conundrumwines.com/story/"
+    ],
+    [
+     "谜题官网：酒款",
+     "https://www.conundrumwines.com/wines/"
+    ],
+    [
+     "ABC：单品页",
+     "https://abcfws.com/conundrum-red-by-caymus-vineyards/215005"
+    ],
+    [
+     "BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "ABC 17.99 美元，750 毫升，没标年份；375 毫升 9.99 美元；产地加州，酒精度 14.2%，甜度标“微干”",
+    "https://abcfws.com/conundrum-red-by-caymus-vineyards/215005"
+   ],
+   [
+    "BC 省 26.99 加元，没标年份；佳慕纳帕赤霞珠 111.99 加元抄自本库那一款",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "2023 年份（页面没标，看的是技术单文件名）；小西拉、仙粉黛、赤霞珠，没写比例；熟浆果、李子、可可，果干、巧克力樱桃，淡烟味，单宁圆润",
+    "https://www.conundrumwines.com/wines/"
+   ],
+   [
+    "1972 年 Charlie Wagner Sr. 与妻 Lorna、子 Chuck 创办佳慕；餐桌上混酒；白的 1989 年，红的 2011 年",
+    "https://www.conundrumwines.com/story/"
+   ],
+   [
+    "归 Wagner Family of Wine",
+    "https://www.wagnerfamilyofwine.com/fine-wines/conundrum/"
+   ],
+   [
+    "几样葡萄各管什么，是按这几种葡萄的常见特点写的，按同类写的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-rodney-strong-sonoma-cabernet",
+  "seq": null,
+  "zh": "罗德尼斯壮 索诺玛县 赤霞珠",
+  "short": "罗德尼斯壮",
+  "aka": [
+   "罗德尼",
+   "罗德尼斯特朗",
+   "罗德尼·斯特朗"
+  ],
+  "name": "Rodney Strong Sonoma County Cabernet Sauvignon",
+  "maker": "Rodney Strong Vineyards",
+  "mz": "罗德尼斯壮酒庄",
+  "reg": "us-sonoma",
+  "cls": "",
+  "rk": [],
+  "tier": "常见",
+  "gr": [
+   "赤霞珠"
+  ],
+  "abv": "13",
+  "lev": [
+   3.5,
+   3,
+   3,
+   2.5
+  ],
+  "kw": [
+   "黑莓",
+   "可可",
+   "黑加仑"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "nap",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2018,
+  "y1": 2024,
+  "type": "us-mid",
+  "now": {
+   "p": 14.99,
+   "c": "USD",
+   "d": "2026-12-25",
+   "s": "ABC Fine Wine & Spirits（美国佛州连锁）",
+   "u": "https://abcfws.com/rodney-strong-cabernet-sauvignon/749605",
+   "tx": 0,
+   "k": "建议零售价，没标产区"
+  },
+  "ps": [
+   {
+    "p": 30.49,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0,
+    "v": 2018
+   }
+  ],
+  "text": {
+   "one": "百老汇舞者改行开的酒庄，索诺玛县赤霞珠，黑莓带可可，十五美元。",
+   "what": [
+    "索诺玛县挨着纳帕谷，也种赤霞珠，名气小些，价钱也松快些。酒庄在县里有 14 片自家的葡萄园，分散在亚历山大谷、俄罗斯河谷、干溪谷这些地方。这瓶是它的基本款。"
+   ],
+   "money": [
+    "佛州连锁店 ABC 的建议零售价 14.99 美元，只标了加州，付钱前看一眼瓶身写没写 Sonoma County。加拿大 BC 省的 2018 年份标着索诺玛县，30.49 加元。",
+    "名字像的有一瓶“亚历山大皇冠”，只用一块园子的葡萄，BC 省卖 105.99 加元，是这瓶的三倍多。"
+   ],
+   "now": [
+    "2024 年份现在刚好入口，涩味要是还有点生，倒出来放半小时。到 2029 年都顺，再往后果味往下掉，2031 年是头。"
+   ],
+   "get": "美国连锁酒铺里好找，加拿大 BC 省也进过。",
+   "nose": "黑莓、黑加仑，再有一点可可粉。",
+   "mouth": "黑莓味一层，可可味一层，涩有一点，13 度，不冲。",
+   "end": "可可的微苦留住，酸把嘴收干净。",
+   "cmp": "蒙特斯欧法的涩和酸也是这个数，不过那瓶 14 度、稠得多；它薄半格，酒劲轻一格，喝着省力。",
+   "land": [
+    "索诺玛一头靠海，一头是晒得热的内陆谷地，同一个县，凉的地方种黑皮诺，热的地方种赤霞珠。赤霞珠出名的亚历山大谷就在偏里头那边。"
+   ],
+   "food": [
+    [
+     "土豆炖牛腩",
+     "炖得烂，汁水厚，那点涩用来解腻刚好。"
+    ],
+    [
+     "京酱肉丝",
+     "甜面酱跟可可味靠得近。"
+    ],
+    [
+     "烤羊排",
+     "羊油重，喝口带酸的酒，嘴里就清爽了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-kendall-jackson-vintners-reserve-cabernet",
+     "也是索诺玛县，酒劲大一格半，20 美元"
+    ],
+    [
+     "w-bonterra-estate-cabernet",
+     "涩和酸一样，酒劲多半格，带皮革味"
+    ],
+    [
+     "w-jordan-cabernet",
+     "亚历山大谷的，更软，带椰子味，贵得多"
+    ]
+   ],
+   "label": [
+    [
+     "Rodney Strong",
+     "人名，酒庄的创始人"
+    ],
+    [
+     "Sonoma County",
+     "索诺玛县，葡萄产在这个县"
+    ],
+    [
+     "Alexander’s Crown",
+     "亚历山大皇冠，同门的单一园赤霞珠，贵得多"
+    ],
+    [
+     "Cabernet Sauvignon",
+     "赤霞珠，葡萄名"
+    ]
+   ],
+   "story": [
+    "罗德·斯特朗 1927 年生，1946 年去纽约，跟巴兰钦、玛莎·格雷厄姆学舞，上过百老汇，又到巴黎丽都排节目，在那儿喝上了好酒。1959 年他跟舞伴夏洛特结婚，告别舞台，改行种葡萄。",
+    "1979 年，咨询公司派人来估这家酒庄的前景，里头有个年轻人叫汤姆·克莱因。十年后，他家把酒庄买了下来。"
+   ],
+   "src": [
+    [
+     "罗德尼斯壮官网：历史",
+     "https://www.rodneystrong.com/our-story/history/"
+    ],
+    [
+     "维基百科：罗德尼斯壮",
+     "https://en.wikipedia.org/wiki/Rodney_Strong_Vineyards"
+    ],
+    [
+     "ABC：单品页",
+     "https://abcfws.com/rodney-strong-cabernet-sauvignon/749605"
+    ],
+    [
+     "BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "geo": [
+   38.573,
+   -122.844
+  ],
+  "fact": [
+   [
+    "ABC 建议零售价 14.99 美元，标着促销但没显示促销价；750 毫升，酒精度 13%；黑莓、可可、黑加仑；页面只写 California，没写 Sonoma County",
+    "https://abcfws.com/rodney-strong-cabernet-sauvignon/749605"
+   ],
+   [
+    "BC 省 30.49 加元，2018 年份，写着 Sonoma County；Alexander’s Crown 2018 年份 105.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "1927 年生；1946 年到纽约学舞，师从巴兰钦、玛莎·格雷厄姆；百老汇、巴黎丽都；1959 年与 Charlotte Ann Winson 结婚、建庄",
+    "https://www.rodneystrong.com/our-story/history/"
+   ],
+   [
+    "1979 年 Tom Klein 在麦肯锡，团队受聘评估酒庄前景；1989 年克莱因家族买下",
+    "https://www.rodneystrong.com/our-story/history/"
+   ],
+   [
+    "14 片自有葡萄园，在亚历山大谷、俄罗斯河谷、Chalk Hill、索诺玛海岸、干溪谷；创始人原是职业舞者",
+    "https://en.wikipedia.org/wiki/Rodney_Strong_Vineyards"
+   ],
+   [
+    "官网有 Sonoma County Cabernet Sauvignon 这一页，没写年份、价、度数",
+    "https://www.rodneystrong.com/our-wines/sonoma-county-cabernet-sauvignon/"
+   ],
+   [
+    "坐标",
+    "https://nominatim.openstreetmap.org/search?q=Rodney+Strong+Vineyards&format=json&limit=3"
+   ],
+   [
+    "年份 2024 是估的",
+    ""
+   ],
+   [
+    "ABC 搜这家只有两款红：梅洛标题带 Sonoma，赤霞珠不带。14.99 美元和 13 度是不是索诺玛县这一瓶，没坐实",
+    "https://abcfws.com/search.php?search_query=rodney+strong"
+   ]
+  ]
+ },
+ {
+  "id": "w-wente-southern-hills-cabernet",
+  "seq": null,
+  "zh": "温蒂 南山 赤霞珠",
+  "short": "温蒂 南山",
+  "aka": [
+   "威迪",
+   "Southern Hills"
+  ],
+  "name": "Wente Vineyards Southern Hills Cabernet Sauvignon",
+  "maker": "Wente Vineyards",
+  "mz": "温蒂酒庄",
+  "reg": "us-centralcoast",
+  "cls": "",
+  "rk": [],
+  "tier": "常见",
+  "gr": [
+   "赤霞珠"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2023 年份",
+  "abv": "13.5",
+  "lev": [
+   3.5,
+   2.5,
+   3,
+   3
+  ],
+  "kw": [
+   "黑莓",
+   "黑加仑",
+   "黑樱桃",
+   "可可",
+   "姜饼"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "nap",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2018,
+  "y1": 2023,
+  "type": "us-mid",
+  "now": {
+   "p": 20,
+   "c": "USD",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "酒庄官网",
+   "u": "https://wentevineyards.com/product/southern-hills-cabernet-sauvignon-2023",
+   "tx": 0
+  },
+  "ps": [
+   {
+    "p": 11.99,
+    "c": "USD",
+    "d": "2026-12-25",
+    "s": "ABC Fine Wine & Spirits（美国佛州连锁）",
+    "u": "https://abcfws.com/wente-southern-hills-cabernet-sauvignon/962705",
+    "tx": 0,
+    "k": "促销价"
+   },
+   {
+    "p": 22.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0,
+    "k": "老标，写利弗莫尔谷"
+   }
+  ],
+  "text": {
+   "one": "加州老酒庄的纯赤霞珠，软和，木头味淡，带一点姜饼味。",
+   "what": [
+    "酒庄在旧金山往东的利弗莫尔谷，一家人种了一百四十多年葡萄。这瓶全用赤霞珠，在法国桶、美国桶和旧木桶里搭着养 12 个月，一部分走不锈钢罐，木头味不会太重。"
+   ],
+   "money": [
+    "酒庄自己卖 20 美元，佛州连锁酒铺 ABC 促销只要 11.99，原价 13.99。这么大的差价，在美国犯不着上官网买。加拿大 BC 省 22.99 加元。"
+   ],
+   "now": [
+    "2023 年份正顺口，酒庄也说现在就适合喝，还能再放三到五年。照平常的存法，2029 年前喝最有味，2031 年收尾。"
+   ],
+   "get": "美国、加拿大的酒铺里有，网上直接搜 Southern Hills 就行。",
+   "nose": "黑莓、黑加仑、黑樱桃，后面是可可和刚出炉的姜饼。",
+   "mouth": "圆，不扎嘴，果子新鲜，木头味淡淡垫在底下。",
+   "end": "姜饼那点甜香料味慢慢散，收得干爽。",
+   "cmp": "木桐嘉棣的涩和酸，它都一样；身子厚半格，酒劲多半格。那边是酸樱桃，这边是黑莓加姜饼。",
+   "land": [
+    "2023 年份标的产区是中央海岸，从旧金山往南一长条，挨着太平洋。海风一吹，葡萄熟得慢，酸留得住。以前的瓶子上写过利弗莫尔谷，那是中央海岸里头的一小块。"
+   ],
+   "food": [
+    [
+     "番茄肉酱千层面",
+     "酒庄自己配的，番茄酸，它的酸也不低。"
+    ],
+    [
+     "萝卜炖牛肉",
+     "冬天的炖菜，黑莓味跟肉汤合得来。"
+    ],
+    [
+     "葱爆羊肉",
+     "快炒的肉火气重，它圆，能顺一顺。"
+    ],
+    [
+     "芝士汉堡",
+     "十几美元的酒，吃汉堡不心疼。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-j-lohr-seven-oaks",
+     "轻重涩酸都一样，也是加州，带榛子味"
+    ],
+    [
+     "w-bonterra-estate-cabernet",
+     "涩多半格，有皮革、烟草味"
+    ],
+    [
+     "w-mondavi-private-selection-cabernet",
+     "更便宜，酸和酒劲都少半格"
+    ]
+   ],
+   "label": [
+    [
+     "Southern Hills",
+     "南边的山坡，这款酒的名字"
+    ],
+    [
+     "Central Coast",
+     "中央海岸，2023 年份的产区"
+    ],
+    [
+     "Livermore Valley",
+     "利弗莫尔谷，酒庄老家，老年份标的是它"
+    ],
+    [
+     "Cabernet Sauvignon",
+     "赤霞珠，这瓶是 100%"
+    ]
+   ],
+   "story": [
+    "1883 年，C.H. 温蒂买下 50 英亩地开始种葡萄。1912 年，他儿子欧内斯特从法国蒙彼利埃的苗圃订了霞多丽枝条，后来传到加州好多酒庄，那一系就叫“温蒂”。",
+    "禁酒那些年，他家靠做教堂用的圣餐酒撑了过来。1933 年解禁，接着出了全美国头一款把霞多丽写在酒标上的酒，1936 年份。"
+   ],
+   "src": [
+    [
+     "温蒂官网：2023 南山赤霞珠",
+     "https://wentevineyards.com/product/southern-hills-cabernet-sauvignon-2023"
+    ],
+    [
+     "维基百科：温蒂酒庄",
+     "https://en.wikipedia.org/wiki/Wente_Vineyards"
+    ],
+    [
+     "ABC：标价",
+     "https://abcfws.com/wente-southern-hills-cabernet-sauvignon/962705"
+    ],
+    [
+     "BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "官网 20 美元，2023 年份；产区 Central Coast；赤霞珠 100%；酒精度 13.5%；法国桶、美国桶、中性桶 12 个月，兼用不锈钢罐",
+    "https://wentevineyards.com/product/southern-hills-cabernet-sauvignon-2023"
+   ],
+   [
+    "黑莓、黑加仑、黑樱桃，可可、姜饼；圆润，现在就适合喝，还能再放 3 到 5 年；配纽约牛排、冬季炖菜、芝士汉堡、千层面",
+    "https://wentevineyards.com/product/southern-hills-cabernet-sauvignon-2023"
+   ],
+   [
+    "ABC 11.99 美元，促销价，建议零售价 13.99",
+    "https://abcfws.com/wente-southern-hills-cabernet-sauvignon/962705"
+   ],
+   [
+    "BC 省 22.99 加元，没标年份，写着 Livermore",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "1883 年 C.H. Wente 用 50 英亩地建庄；1912 年 Ernest 从蒙彼利埃的 F. Richter 苗圃订枝条；禁酒令时做圣餐酒；1933 年解禁后出全美首款标品种的霞多丽，1936 年份",
+    "https://en.wikipedia.org/wiki/Wente_Vineyards"
+   ],
+   [
+    "名单挂利弗莫尔谷，2023 年份改标中央海岸，照新标挂",
+    "https://wentevineyards.com/product/southern-hills-cabernet-sauvignon-2023"
+   ],
+   [
+    "中文名通行叫法没查到，照名单写",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-cline-old-vine-zinfandel",
+  "seq": null,
+  "zh": "克莱恩 洛代 老藤仙粉黛",
+  "short": "克莱恩仙粉黛",
+  "aka": [
+   "克莱因",
+   "克莱恩 老藤 金粉黛",
+   "Cline Zin"
+  ],
+  "name": "Cline Old Vine Zinfandel Lodi",
+  "maker": "Cline Cellars",
+  "mz": "克莱恩酒庄",
+  "reg": "us-lodi",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "仙粉黛"
+  ],
+  "abv": "13.5",
+  "lev": [
+   3,
+   2,
+   3,
+   3
+  ],
+  "kw": [
+   "黑莓",
+   "樱桃",
+   "草莓",
+   "香草",
+   "香料"
+  ],
+  "depth": 3,
+  "shape": "bordeaux",
+  "look": "nap",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2019,
+  "y1": 2024,
+  "type": "us-mid",
+  "now": {
+   "p": 11.99,
+   "c": "USD",
+   "d": "2026-12-25",
+   "s": "ABC Fine Wine & Spirits（美国佛州连锁）",
+   "u": "https://abcfws.com/cline-lodi-old-vine-california-zinfandel/129305",
+   "tx": 0
+  },
+  "ps": [
+   {
+    "p": 18.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "十二美元的加州老藤仙粉黛，草莓樱桃味，度数比同类低，喝着不闷。",
+   "what": [
+    "仙粉黛是加州的看家红葡萄，常常酿到 15 度上下，像喝果酱。这瓶 13.5 度，没那么冲。葡萄来自内陆的洛代，在法国橡木桶里养过，多出一点香草和香料味。"
+   ],
+   "money": [
+    "佛州连锁酒铺 ABC 标 11.99 美元，折人民币不到一百，仙粉黛里算便宜的。加拿大 BC 省 18.99 加元。",
+    "同一家还有 Ancient Vines（古藤）系列，慕合怀特那瓶在 ABC 卖 17.99 美元。名字意思差不多，别按这瓶的价去比。"
+   ],
+   "now": [
+    "2024 年份现在开没毛病，草莓味正鲜。2029 年前喝都好，过了 2031 年草莓味就没剩多少。别囤。"
+   ],
+   "get": "美国、加拿大连锁店的货架上就有，不用抢。",
+   "nose": "深色浆果、樱桃、草莓，一点香草和甜香料。",
+   "mouth": "不厚，果汁感足，涩味轻，酸刚好提神，不甜。",
+   "end": "草莓味收尾，留一点香料的暖。",
+   "cmp": "路易亚都的勃艮第黑皮诺也有草莓味，涩一样轻。它厚一整格，酒劲多半格，酸少半格，多了香草味。",
+   "land": [
+    "洛代在旧金山东边的平地上，白天热，傍晚有风从河口三角洲灌进来，葡萄能凉一凉。老藤结的果子少，味道就浓些，涩倒没有多。"
+   ],
+   "food": [
+    [
+     "宫保鸡丁",
+     "甜酸带点辣，它涩味轻，不会辣上加苦。"
+    ],
+    [
+     "烤鸭",
+     "鸭皮油，草莓和樱桃味正好去油腻。"
+    ],
+    [
+     "意大利香肠披萨",
+     "香肠里的香料，酒里也有一点。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-bogle-old-vine-zinfandel",
+     "也是老藤仙粉黛，厚半格，涩多半格"
+    ],
+    [
+     "w-7-deadly-zins",
+     "同是洛代的，14.9 度，劲大，草莓酱味"
+    ],
+    [
+     "w-ridge-lytton-springs",
+     "仙粉黛里的名家，更厚更涩，56 美元"
+    ]
+   ],
+   "label": [
+    [
+     "Old Vine",
+     "老藤，年纪大的葡萄藤"
+    ],
+    [
+     "Lodi",
+     "洛代，葡萄产地"
+    ],
+    [
+     "Zinfandel",
+     "仙粉黛，葡萄名"
+    ],
+    [
+     "Ancient Vines",
+     "古藤，同门另一个系列，不是这瓶"
+    ]
+   ],
+   "story": [
+    "弗雷德·克莱恩小时候，夏天在康特拉科斯塔的外公家农场干活，学着酿酒。1982 年他和太太南希在那边的奥克利镇开了酒庄，头几款酒用的就是当地老藤，有的是 1880 年代种下的。",
+    "1989 年，一家人搬到索诺玛的卡内罗斯，新家是块 350 英亩的旧马场。"
+   ],
+   "src": [
+    [
+     "克莱恩官网：来历",
+     "https://clinecellars.com/our-story"
+    ],
+    [
+     "克莱恩官网：葡萄园",
+     "https://clinecellars.com/about-us/vineyards"
+    ],
+    [
+     "ABC：单品页",
+     "https://abcfws.com/cline-lodi-old-vine-california-zinfandel/129305"
+    ],
+    [
+     "BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "ABC 11.99 美元，750 毫升，没标年份；洛代；酒精度 13.5%；深色浆果、樱桃、草莓，法国橡木桶带来香料、香草味",
+    "https://abcfws.com/cline-lodi-old-vine-california-zinfandel/129305"
+   ],
+   [
+    "BC 省 18.99 加元，CLINE OLD VINE LODI，没标年份",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "ABC：Ancient Vines Mourvedre 17.99 美元，Eight Spur 干溪谷仙粉黛促销 19.99",
+    "https://abcfws.com/search.php?search_query=cline+zinfandel"
+   ],
+   [
+    "1982 年 Fred 和 Nancy Cline 在 Oakley 建庄，首批用慕合怀特、仙粉黛、佳丽酿老藤，部分可追到 1880 年代；1989 年搬到 Sonoma-Carneros 的 350 英亩旧马场",
+    "https://clinecellars.com/our-story"
+   ],
+   [
+    "Fred 小时候夏天在外祖父 Valeriano Jacuzzi 的康特拉科斯塔农场干活、学酿酒",
+    "https://clinecellars.com/about-us/vineyards"
+   ],
+   [
+    "名单上是 Ancient Vines（康特拉科斯塔），官网和店里都查不到它的仙粉黛的价，换成同门查得到价的 Old Vine Lodi，产区改挂洛代",
+    "https://abcfws.com/cline-lodi-old-vine-california-zinfandel/129305"
+   ],
+   [
+    "年份 2024 是估的；洛代的气候按这一带的常识写，按同类写的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-carnivor-cabernet",
+  "seq": null,
+  "zh": "食肉者 赤霞珠",
+  "short": "食肉者赤霞珠",
+  "aka": [
+   "卡尼沃"
+  ],
+  "name": "Carnivor Cabernet Sauvignon",
+  "maker": "Carnivor (E. & J. Gallo Winery)",
+  "mz": "食肉者",
+  "reg": "us-ca",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "赤霞珠"
+  ],
+  "abv": "13.5–14.5",
+  "lev": [
+   4,
+   2.5,
+   2.5,
+   3.5
+  ],
+  "kw": [
+   "黑莓",
+   "黑樱桃",
+   "烤木头",
+   "摩卡"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2019,
+  "y1": 2024,
+  "type": "plain",
+  "now": {
+   "p": 19.99,
+   "c": "CAD",
+   "d": "2026-09",
+   "s": "加拿大 BC 省专卖",
+   "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+   "tx": 0
+  },
+  "text": {
+   "one": "嘉露公司专门做来配红肉的加州赤霞珠，黑、浓、滑，不怎么涩。",
+   "what": [
+    "Carnivor 就是食肉动物，英文里还少写了一个字母 e。做它的嘉露是加州的大公司，加州乐事、赤足、亚皮思都是它家的。这瓶走浓的路子，标上只写加州，不提哪个谷。"
+   ],
+   "money": [
+    "加拿大 BC 省 19.99 加元，没算税，合一百来块。英国超市里卖的是它家的仙粉黛，11.5 到 12 英镑，跟这瓶不是同一款酒，别对错价。"
+   ],
+   "now": [
+    "2024 年份开瓶就能喝，2027 年以前果味最冲，2028 年喝完。这种酒靠熟果子和烤木头味撑着，放不出别的花样。"
+   ],
+   "get": "加拿大 BC 省的专卖店有，拿的时候看清 Cabernet 这个词。",
+   "nose": "黑莓、黑樱桃，跟着一股烤木头和咖啡味。",
+   "mouth": "一大口，浓，稠，涩味给磨平了，滑过去。",
+   "end": "官网说收尾像丝一样滑，嘴里剩一点焦香。",
+   "cmp": "蒙特斯欧法也这么厚、这么大劲。食肉者涩少半格，酸少半格，更软，少了那股烟草味。",
+   "land": [
+    "酒标写 California，葡萄全州调配，官网底下注的是“加州餐酒”，日常喝的那种。加州内陆热，赤霞珠容易熟过头，酿出来就是这股又黑又软的劲。"
+   ],
+   "food": [
+    [
+     "烤牛排",
+     "牌子就冲着这个来的，肉越厚越对路。"
+    ],
+    [
+     "东北锅包肉",
+     "炸过的猪肉，外酥里嫩，酒浓，不会被它盖过去。"
+    ],
+    [
+     "烤羊肉串",
+     "炭火味撞上烤木头味，一个路数。"
+    ],
+    [
+     "清炒虾仁（别配）",
+     "它是照着红肉做的，虾一进嘴就没味了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-barefoot-cabernet",
+     "同一家公司的，薄一格，更轻松"
+    ],
+    [
+     "w-josh-cabernet",
+     "薄半格，涩和酸一样，带烤榛子味"
+    ],
+    [
+     "w-montes-alpha-cabernet",
+     "智利的，一样厚，涩多半格，国内好买"
+    ]
+   ],
+   "label": [
+    [
+     "Carnivor",
+     "食肉者，牌子名，意思就是拿它配肉"
+    ],
+    [
+     "California",
+     "加州产，没写到更细的地方"
+    ],
+    [
+     "Cabernet Sauvignon",
+     "赤霞珠；写 Zinfandel 的是仙粉黛"
+    ],
+    [
+     "Modesto",
+     "莫德斯托，嘉露总部所在的城市"
+    ]
+   ],
+   "story": [
+    "嘉露是欧内斯特和朱利奥两兄弟 1933 年开的，那年美国刚废掉禁酒令，总部一直在加州莫德斯托。如今公司名下牌子一长串，便宜的有几十块的加州乐事，贵的有纳帕的奥林斯威夫特，食肉者夹在当中。"
+   ],
+   "src": [
+    [
+     "食肉者官网",
+     "https://www.carnivorwine.com/"
+    ],
+    [
+     "嘉露官网：食肉者",
+     "https://www.gallo.com/portfolio/carnivor"
+    ],
+    [
+     "维基百科：嘉露",
+     "https://en.wikipedia.org/wiki/E_%26_J_Gallo_Winery"
+    ],
+    [
+     "Trolley：仙粉黛标价",
+     "https://trolley.co.uk/product/carnivor-zinfandel-red-wine/TDD674"
+    ],
+    [
+     "BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "BC 省 19.99 加元，750 毫升，没标年份",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "标着 California Table Wine，地址莫德斯托；浓郁大胆，收尾丝滑；主打配红肉",
+    "https://www.carnivorwine.com/"
+   ],
+   [
+    "归嘉露",
+    "https://www.gallo.com/portfolio/carnivor"
+   ],
+   [
+    "嘉露 1933 年由 Ernest 和 Julio Gallo 成立，总部莫德斯托；旗下有 Carnivor、Orin Swift",
+    "https://en.wikipedia.org/wiki/E_%26_J_Gallo_Winery"
+   ],
+   [
+    "英国 Morrisons、Tesco 的 Carnivor 仙粉黛 11.5 镑，Sainsbury’s 12 镑",
+    "https://trolley.co.uk/product/carnivor-zinfandel-red-wine/TDD674"
+   ],
+   [
+    "具体的黑莓、烤木头、摩卡味道按同类写的，官网只说浓、滑",
+    ""
+   ],
+   [
+    "酒精度、年份 2024 都是估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-freakshow-cabernet",
+  "seq": null,
+  "zh": "怪人秀 赤霞珠",
+  "short": "怪人秀赤霞珠",
+  "aka": [
+   "怪胎秀",
+   "马戏团"
+  ],
+  "name": "Freakshow Cabernet Sauvignon",
+  "maker": "Michael David Winery",
+  "mz": "迈克尔大卫酒庄",
+  "reg": "us-ca",
+  "cls": "",
+  "rk": [],
+  "tier": "常见",
+  "gr": [
+   "赤霞珠"
+  ],
+  "abv": "14.5",
+  "lev": [
+   3.5,
+   2.5,
+   2.5,
+   4
+  ],
+  "kw": [
+   "覆盆子",
+   "可可",
+   "黑胡椒",
+   "香料"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2018,
+  "y1": 2024,
+  "type": "us-mid",
+  "now": {
+   "p": 15.99,
+   "c": "USD",
+   "d": "2026-12-25",
+   "s": "ABC Fine Wine & Spirits（美国佛州连锁）",
+   "u": "https://abcfws.com/freakshow-cabernet-sauvignon/111355",
+   "tx": 0,
+   "k": "建议零售价"
+  },
+  "text": {
+   "one": "洛代一家五代种地的人做的赤霞珠，覆盆子加胡椒，带一丝甜。",
+   "what": [
+    "酒庄在加州内陆的洛代，两兄弟迈克尔和大卫，酒庄名就是两人的名字拼的。Freakshow 是老式马戏团里的奇人表演。赤霞珠之外，这个系列还有一款仙粉黛，一款红混酿。"
+   ],
+   "money": [
+    "佛州连锁酒铺 ABC 建议卖 15.99 美元，没算税，一百来块。三款怪人秀同一个价，不用算哪瓶划算，挑自己爱喝的葡萄就行。"
+   ],
+   "now": [
+    "现在开 2024 年份正好，果子和胡椒都冲。喜欢软一点的放到 2028 年往后，2031 年以前要喝完。"
+   ],
+   "get": "佛州的 ABC 三款都摆着。别处按酒庄名 Michael David 找。",
+   "nose": "覆盆子、可可豆，磨了几下的胡椒。",
+   "mouth": "不算厚，果子跑在木头味前头。店里标的是半干，有一点点甜。",
+   "end": "香料味收尾，14.5 度的热乎劲跟在后面。",
+   "cmp": "爱胡椒味的多半喝过吉佳乐世家的罗讷河谷红。两瓶厚薄、酒劲都一样，它涩和酸各少半格，黑莓换成了覆盆子。",
+   "land": [
+    "洛代在旧金山东边，沙质的平地多，夏天日头长，赤霞珠到了这儿不愁熟，涩味软，度数高。跟纳帕的山坡比，地便宜，酒价也就低。"
+   ],
+   "food": [
+    [
+     "黑椒牛柳",
+     "酒里就有胡椒味，像又撒了一把。"
+    ],
+    [
+     "辣子鸡",
+     "微微带甜，辣得没那么冲。"
+    ],
+    [
+     "烤肋排",
+     "蜜糖酱刷得厚，半干的酒吃得消。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-7-deadly-zins",
+     "洛代的仙粉黛，也有胡椒味，劲更大"
+    ],
+    [
+     "w-josh-cabernet",
+     "同一档，酒劲少半格，烤榛子味"
+    ],
+    [
+     "w-guigal-cotes-du-rhone",
+     "法国的胡椒味红酒，涩多半格，不甜"
+    ]
+   ],
+   "label": [
+    [
+     "Freakshow",
+     "怪人秀，老马戏团里的奇人表演"
+    ],
+    [
+     "Michael David Winery",
+     "迈克尔大卫酒庄，两兄弟的名字"
+    ],
+    [
+     "Cabernet Sauvignon",
+     "赤霞珠；同系列还有仙粉黛和混酿"
+    ]
+   ],
+   "story": [
+    "菲利普斯家 1860 年代就在洛代种地，20 世纪初种上酿酒葡萄。1984 年，迈克尔在爸妈的蔬果摊旁边隔出一间小品酒室，酒庄就是从那儿长出来的。",
+    "大卫 1989 年才回家，之前卖过酒瓶软木塞，也背着包满世界逛过。"
+   ],
+   "src": [
+    [
+     "迈克尔大卫酒庄官网：来历",
+     "https://michaeldavidwinery.com/about"
+    ],
+    [
+     "迈克尔大卫酒庄官网",
+     "https://www.michaeldavidwinery.com/"
+    ],
+    [
+     "ABC：单品页",
+     "https://abcfws.com/freakshow-cabernet-sauvignon/111355"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "ABC 建议零售价 15.99 美元，750 毫升，标着促销但没显示促销价，没标年份；酒精度 14.5%，标半干；中等酒体，覆盆子、可可豆、胡椒盖过橡木，香料收尾；产地只写加州",
+    "https://abcfws.com/freakshow-cabernet-sauvignon/111355"
+   ],
+   [
+    "Freakshow Red、Zinfandel 也都是 15.99 美元",
+    "https://abcfws.com/search.php?search_query=freakshow"
+   ],
+   [
+    "兄弟俩是第五代葡萄种植者；约 1860 年代起在当地种地，20 世纪初种酿酒葡萄；1984 年 Mike 在父母蔬果摊旁开品酒室；David 1989 年回洛代，之前做软木塞生意、背包环球",
+    "https://michaeldavidwinery.com/about"
+   ],
+   [
+    "官网有 Freakshow 系列页",
+    "https://michaeldavidwinery.com/collection/freakshow"
+   ],
+   [
+    "酒标印的是不是 Lodi 没查到，店页只写 California，产区先挂加州；名单说标上画着马戏团大力士，没查到，正文不写",
+    ""
+   ],
+   [
+    "洛代的土和气候、赤霞珠在当地的样子按同类写的",
+    ""
+   ],
+   [
+    "名单说是七宗罪那家人的：维基百科把 7 Deadly Wines 列在 The Wine Group 旗下，正文不写",
+    "https://en.wikipedia.org/wiki/The_Wine_Group"
+   ],
+   [
+    "年份 2024 是估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-belle-glos-clark-telephone",
+  "seq": null,
+  "zh": "美丽格洛斯 克拉克与电话园 黑皮诺",
+  "short": "美丽格洛斯",
+  "aka": [
+   "贝拉格洛",
+   "贝尔格洛斯",
+   "Clark & Telephone"
+  ],
+  "name": "Belle Glos Clark & Telephone Vineyard Pinot Noir",
+  "maker": "Belle Glos",
+  "mz": "美丽格洛斯酒庄",
+  "reg": "us-sb-santamaria",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "黑皮诺"
+  ],
+  "abv": "14.4",
+  "lev": [
+   3.5,
+   2,
+   2.5,
+   4
+  ],
+  "kw": [
+   "樱桃",
+   "李子",
+   "可可"
+  ],
+  "depth": 3,
+  "shape": "burgundy",
+  "look": "nap",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2015,
+  "y1": 2024,
+  "type": "us-pinot",
+  "now": {
+   "p": 45.99,
+   "c": "USD",
+   "d": "2026-12-25",
+   "s": "ABC Fine Wine & Spirits（美国佛州连锁）",
+   "u": "https://abcfws.com/belle-glos-clark-telephone-pinot-noir/636005",
+   "tx": 0,
+   "k": "建议零售价"
+  },
+  "ps": [
+   {
+    "p": 63.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0,
+    "v": 2018
+   }
+  ],
+  "text": {
+   "one": "加州圣玛丽亚谷单一园黑皮诺，14.4 度，又熟又软，带可可味。",
+   "what": [
+    "黑皮诺多半是又轻又透的酒，这瓶往浓了做，樱桃、李子熟到发甜。园子在两条路的路口边上，一条叫克拉克大道，一条叫电话路，酒名就这么来的，跟打电话没关系。"
+   ],
+   "money": [
+    "佛州 ABC 的建议零售价是 45.99 美元，加拿大 BC 省的 2018 年份 63.99 加元。同门另外两块园子，Dairyman 和 Las Alturas，在 ABC 促销都是 39.99。"
+   ],
+   "now": [
+    "2024 年份现在开也行，等到 2027 年，可可味跟果子融得更好，这股劲能保持到 2031 年。2033 年以前喝完。"
+   ],
+   "get": "美国、加拿大都有货。它家一块园子出一款酒，买的时候报园名。",
+   "nose": "熟樱桃、李子，后面飘着可可粉。",
+   "mouth": "软，圆，像咬开一颗熟李子，涩味很细。",
+   "end": "可可味收底，酒劲热到嗓子。",
+   "cmp": "拿路易亚都的勃艮第黑皮诺对着喝：涩一样轻，它厚一格半，酒劲多一格半，酸少一格，草莓味换成了可可。",
+   "land": [
+    "圣玛丽亚河的河道通着太平洋，雾和冷风顺着往里灌，白天也热不到哪儿去。黑皮诺怕热，在这儿能慢慢熟。",
+    "这块园子 1972 年种下，藤直接长在自己的根上，没嫁接，这在今天不多见。"
+   ],
+   "food": [
+    [
+     "啤酒鸭",
+     "鸭肉带酱香，樱桃味跟得上，涩轻不抢戏。"
+    ],
+    [
+     "三文鱼排（煎）",
+     "鱼油厚，这酒软、涩味轻，不会带出腥味。"
+    ],
+    [
+     "梅菜扣肉",
+     "咸里带甜，李子味正对上梅干菜。"
+    ],
+    [
+     "奶油蘑菇汤",
+     "蘑菇的鲜，配软一点的红最舒服。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-meiomi-pinot-noir",
+     "也是熟甜的加州黑皮诺，薄半格，17 美元"
+    ],
+    [
+     "w-au-bon-climat-santa-maria",
+     "同一个谷，薄一格，酸得多"
+    ],
+    [
+     "w-la-crema-sonoma-coast",
+     "薄一格，更清爽，28 美元"
+    ]
+   ],
+   "label": [
+    [
+     "Belle Glos",
+     "念“贝尔格洛斯”，创始人奶奶的名字"
+    ],
+    [
+     "Clark & Telephone",
+     "葡萄园名，同门别的园子写别的名"
+    ],
+    [
+     "Santa Maria Valley",
+     "圣玛丽亚谷，在圣巴巴拉县"
+    ],
+    [
+     "Pinot Noir",
+     "黑皮诺，葡萄名"
+    ]
+   ],
+   "story": [
+    "2001 年，乔·瓦格纳创办这个牌子，拿奶奶的名字给它当酒名：洛娜·贝尔·格洛斯·瓦格纳。这位奶奶 1972 年跟丈夫老查理、儿子查克一起办了纳帕名庄佳慕。"
+   ],
+   "src": [
+    [
+     "美丽格洛斯官网",
+     "https://www.belleglos.com/"
+    ],
+    [
+     "美丽格洛斯官网：葡萄园",
+     "https://belleglos.com/vineyards/"
+    ],
+    [
+     "ABC：单品页",
+     "https://abcfws.com/belle-glos-clark-telephone-pinot-noir/636005"
+    ],
+    [
+     "BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "ABC 建议零售价 45.99 美元，750 毫升，标着促销但没显示促销价，没标年份；酒精度 14.4%；樱桃、李子、可可，柔顺，干型",
+    "https://abcfws.com/belle-glos-clark-telephone-pinot-noir/636005"
+   ],
+   [
+    "Dairyman、Las Alturas 促销价都是 39.99 美元，建议零售价 44.99、45.99",
+    "https://abcfws.com/search.php?search_query=belle+glos"
+   ],
+   [
+    "BC 省 63.99 加元，2018 年份",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "Joe Wagner 2001 年创立，纪念祖母 Lorna Belle Glos Wagner，读作 BELL GLOSS；祖母 1972 年与 Charlie Sr.、Chuck 创办佳慕",
+    "https://www.belleglos.com/"
+   ],
+   [
+    "Clark & Telephone 园在圣玛丽亚谷，靠近 Clark Avenue 和 Telephone Road 路口；1972 年种，自根，Martini 克隆；雾沿圣玛丽亚河从太平洋进来",
+    "https://belleglos.com/vineyards/"
+   ],
+   [
+    "名单说瓶肩上淌着红蜡：官网没提，没查到文字依据，正文不写",
+    "https://belleglos.com/"
+   ],
+   [
+    "年份 2024 是估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-orin-swift-papillon",
+  "seq": null,
+  "zh": "奥林斯威夫特 蝴蝶",
+  "short": "奥林斯威夫特",
+  "aka": [
+   "蝴蝶",
+   "Papillon",
+   "Papillion"
+  ],
+  "name": "Orin Swift Papillon",
+  "maker": "Orin Swift Cellars",
+  "mz": "奥林斯威夫特酒庄",
+  "reg": "us-napa",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "赤霞珠",
+   "梅洛",
+   "品丽珠",
+   "马尔贝克",
+   "小维多"
+  ],
+  "abv": "14.5–15.5",
+  "lev": [
+   4.5,
+   4,
+   3,
+   4.5
+  ],
+  "kw": [
+   "巧克力",
+   "黑莓",
+   "烤木头"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2012,
+  "y1": 2024,
+  "type": "napa",
+  "now": {
+   "p": 82.99,
+   "c": "USD",
+   "d": "2026-12-25",
+   "s": "ABC Fine Wine & Spirits（美国佛州连锁）",
+   "u": "https://abcfws.com/orin-swift-papillion/494555",
+   "tx": 0
+  },
+  "text": {
+   "one": "纳帕谷的波尔多式混酿，酒标上是手和蝴蝶，八十多美元。",
+   "what": [
+    "五样葡萄全是波尔多的老班底，赤霞珠打头，梅洛、品丽珠、马尔贝克、小维多跟着，产地是纳帕谷。法语里 papillon 就是蝴蝶，酒标上也真有一只。"
+   ],
+   "money": [
+    "佛州 ABC 标 82.99 美元，折下来快 600 块人民币。",
+    "同一家的赤霞珠 Palermo 是 59.99 美元，全加州混酿 Abstract 是 38.99。只想见识这家的酒标，买 Abstract 就够。"
+   ],
+   "now": [
+    "2024 年份现在开太急，涩味紧，2028 年起才松下来，2033 到 2038 年最舒服，2044 年是头。等不了就找瓶老几年的，或者提前两个小时倒出来。"
+   ],
+   "get": "美国大酒铺里有。也有店拼成 Papillion，多个 i，搜的时候两种都试。",
+   "nose": "巧克力、黑莓，木桶烤过的焦香很明显。",
+   "mouth": "厚，满，黑莓味压着巧克力，涩味足，倒不扎嘴。",
+   "end": "留得久，焦香和黑果子一起慢慢退。",
+   "cmp": "奔富 389 也是这么厚，也有巧克力味，酸也一样。蝴蝶更涩半格，酒劲也多半格，没有那股椰子味。",
+   "land": [
+    "纳帕谷夹在两道山中间，白天热，夜里有海湾来的雾，葡萄熟得透，又不会一味发甜。五样葡萄熟的早晚不同，分开收，最后再兑到一起。"
+   ],
+   "food": [
+    [
+     "红酒炖牛尾",
+     "胶质厚，肉香重，涩味正用得着。"
+    ],
+    [
+     "酱大骨",
+     "啃骨头配厚酒，咸香碰上巧克力味，过瘾。"
+    ],
+    [
+     "炭烤战斧牛排",
+     "外焦里嫩的大块肉，跟木桶的焦香一个味。"
+    ],
+    [
+     "清蒸石斑（别配）",
+     "又厚又涩，鱼的鲜一口就没了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-the-prisoner",
+     "这位酿酒师早年的成名作，软得多，45 美元"
+    ],
+    [
+     "w-mondavi-napa-cabernet",
+     "也是纳帕，薄半格，涩少半格，便宜近半"
+    ],
+    [
+     "w-penfolds-389",
+     "澳洲的，一样厚，国内好买"
+    ]
+   ],
+   "label": [
+    [
+     "Papillon",
+     "法语，蝴蝶"
+    ],
+    [
+     "Orin Swift",
+     "父亲的中间名加母亲的娘家姓，没有这么个人"
+    ],
+    [
+     "Napa Valley",
+     "纳帕谷，葡萄产地"
+    ],
+    [
+     "Abstract / Palermo / Machete",
+     "同一家别的酒，每款酒标都不一样"
+    ]
+   ],
+   "story": [
+    "戴夫·菲尼 1996 年去佛罗伦萨留学，迷上了葡萄酒，回来在罗伯特·蒙大菲当收获季的临时工。1998 年他自己开庄，头一款酒很快就砸了。",
+    "2000 年的“囚徒”红混酿一下子红了，2008 年他把这个牌子卖掉。蝴蝶是 2007 年出的，留在自己手里。2016 年起，酒庄跟嘉露合作，如今是嘉露旗下的牌子。"
+   ],
+   "src": [
+    [
+     "奥林斯威夫特官网：蝴蝶",
+     "https://www.orinswift.com/wines/Papillon/"
+    ],
+    [
+     "奥林斯威夫特官网：来历",
+     "https://www.orinswift.com/about/"
+    ],
+    [
+     "ABC：单品页",
+     "https://abcfws.com/orin-swift-papillion/494555"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "ABC 82.99 美元，750 毫升，没标年份；巧克力、黑莓、烤橡木，单宁融合，收尾长；页面上酒精度写 26.5%，明显是错的，不用",
+    "https://abcfws.com/orin-swift-papillion/494555"
+   ],
+   [
+    "Abstract 38.99、Palermo 59.99、Mercury Head 169.99 美元",
+    "https://abcfws.com/search.php?search_query=orin+swift"
+   ],
+   [
+    "纳帕谷；赤霞珠、梅洛、品丽珠、马尔贝克、小维多，没写比例；酒标画面是手和蝴蝶",
+    "https://www.orinswift.com/wines/Papillon/"
+   ],
+   [
+    "Dave Phinney 1996 年去佛罗伦萨，1997 年在蒙大菲打收获季的工，1998 年建庄，首款酒失败；2000 年囚徒，2007 年 Papillon，2008 年卖掉囚徒的牌子，2010 年 Abstract，2016 年跟嘉露合作；名字是父亲中间名加母亲娘家姓",
+    "https://www.orinswift.com/about/"
+   ],
+   [
+    "酒精度是估的，年份 2024 是估的",
+    ""
+   ],
+   [
+    "纳帕的气候按这一带的常识写，按同类写的",
+    ""
+   ]
+  ]
+ }
+]

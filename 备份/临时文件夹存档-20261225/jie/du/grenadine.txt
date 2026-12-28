@@ -1,0 +1,48 @@
+# grenadine ['红石榴糖浆', '石榴糖浆', '红果糖浆'] | Grenadine | fr-FR grenadine 格勒纳丁
+数 ["糖 80 克/100 毫升：能用，正好在各国版本中间。美国版官方是 23 克/30 毫升，折合约 76.7 克，网站高约 4%（https://monin.us/products/grenadine-syrup）；德法版标签 83 克、英国版 83.8 克，网站低约 4% 到 5%（https://world.openfoodfacts.org/api/v2/product/4008077741167.json 、https://www.brake.co.uk/alcohol/spirits-cocktails/cocktail-syrups-purees-garnishes/monin-premium-grenadine-syrup-1l/p/5007077 ）。画的若是欧洲那瓶，改成 83 或 84 更贴。英国那页写的是“每 100 克”，看热量应是每 100 毫升。", "一毫升重 1.3 克：说得通，但官方没公布。80 克糖除以 130 克，含糖约 61.5%；糖水密度表上 60% 是 1.2855、70% 是 1.3472，折中算约 1.295。依据 https://www.engineeringtoolbox.com/density-aqueous-solution-organic-sugar-alcohol-concentration-d_1954.html", "酸 0.4 克/100 毫升：核不了。官网和经销商只写有柠檬酸，没写多少。", "替代写“石榴汁和白糖一比一煮化”：比例靠谱，BBC（100 毫升兑 100 克）和 Morgenthaler（500 毫升兑 500 克）都这么做；但最好改成“小火化开，别煮开”。依据 https://bbcgoodfoodme.com/recipes/diabolo-grenadine 和 https://jeffreymorgenthaler.com/how-to-make-your-own-grenadine/", "替代品没有原品甜（这条是我算的）：石榴汁每 100 克含糖约 12.6 克，一比一做出来约 70 克糖/100 毫升，比网站的 80 低一成多。想一样甜，100 毫升石榴汁约放 130 克糖。Difford's 用两份糖兑一份汁，更甜更稠。依据 https://api.nal.usda.gov/fdc/v1/foods/search?query=pomegranate%20juice%20bottled&dataType=SR%20Legacy&pageSize=5&api_key=DEMO_KEY 和 https://www.diffordsguide.com/beer-wine-spirits/category/803/pomegranate-grenadine-syrup"]
+没查到 ['莫林国际官网和加拿大官网的这款产品页一直打不开。欧洲版的配料和糖，来自英国经销商页面和志愿者录的标签，不是莫林自己的页面，定稿前最好对一下瓶身。', '莫林哪年开始做红石榴这款，没查到。', '中国卖的那版的中文标签、配料、营养表，没查到。', '酸度、比重、用了哪几种香料，官方没公布。', '咽下去是什么感觉，没有专业品评，只有经销商的描述和一位买家留言；搭什么吃也只有经销商的说法。', '谁最先做出来、哪一年，没有定论。', '1870 年前后美国还有一场“石榴糖浆”商标官司，几处说法对不上，判决原文打不开，没写进事实。', '网页搜索次数这一轮大半时间是用完的，搜得不够全。网页内容是抓取工具转述的，没有逐字看原文。', '说明一：有三次打开网页时，抓取工具自动把一张图和两份 PDF 存进了它自己的缓存，我没打开、没使用，也没删。', '说明二：《时代》那页夹着一段写给 AI 看的广告指令，我没有照做。']
+0 【叫什么】(只有一处) 中文叫红石榴糖浆，也叫石榴糖浆、红果糖浆。 ｜ 两页都是中文维基百科。莫林法国官网的品名是 Le Sirop de MONIN Grenadine。 ｜ zh.wikipedia.org/wiki/%E7%B4%85%E7%9F%B3%E6%A6%B4%E7%B3%96%E6%BC%BF zh.wikipedia.org/wiki/%E7%9F%B3%E6%A6%B4%E7%B3%96%E6%B5%86
+1 【叫什么】(两处独立来源) 原文 grenadine 是法语，从法语的石榴 grenade 来的。 ｜ 跟加勒比海的格林纳丁斯群岛没关系。 ｜ dictionnaire-academie.fr/article/A9G1418 en.wikipedia.org/wiki/Grenadine
+2 【是什么】(两处独立来源) 它是不含酒精的红色糖浆，给酒和汽水加甜、上色。 ｜  ｜ en.wikipedia.org/wiki/Grenadine de.wikipedia.org/wiki/Grenadine_(Lebensmittel)
+3 【是什么】(两处独立来源) 老做法是石榴汁加糖；现在拿红莓加香草做的，也叫这个名。 ｜ 法兰西学术院的词典把两种做法都写进了词条。后一种喝不出石榴味（Difford's）。 ｜ dictionnaire-academie.fr/article/A9G1418 diffordsguide.com/beer-wine-spirits/category/803/pomegranate-grenadine
+4 【是什么】(官方说的) 美国药监认可：几种果汁调出那个味道和红色，就能叫这个名。 ｜ 文件说那股招牌味可以用黑加仑汁打底调出来；加了香料、天然香精或人工色素要标明。 ｜ fda.gov/regulatory-information/search-fda-guidance-documents/cpg-sec-5
+5 【是什么】(官方说的) 法国规定，叫糖浆的东西，含糖至少 55%。 ｜ 柑橘类放宽到 50%；要写“水果糖浆”，果汁得有一成。看的是法国糖浆协会对 1992 年法令的介绍，法令原文没打开。 ｜ sirops.fr/les-sirops-reglementations
+6 【从哪来】(说法不一) 源头在法国。哪年开始说不清，有说 18 世纪，有说 19 世纪。 ｜ 法国糖浆协会说是 18 世纪的厨子先做出来的；法语词典把这个词记在 19 世纪；另有文章说 1769 年的药剂书已经夸过石榴糖浆。 ｜ sirops.fr/les-sirops-histoire dictionnaire-academie.fr/article/A9G1418
+7 【从哪来】(两处独立来源) 1869 年，旅居纽约的法国人里耶，给他的石榴糖浆拿到了美国专利。 ｜ 原名 Victor Rillet，“里耶”是音译。 ｜ spokesman.com/stories/2026/feb/18/real-grenadine-tastes-like-a-lot-mor tastingtable.com/2249789/pre-prohibition-grenadine-10x-more-flavorful-
+8 【从哪来】(官方说的) 莫林 1912 年创办于法国布尔日，创办人叫乔治·莫林。 ｜ Difford's 说先做利口酒，二三十年代才加做糖浆。除了法国，美国、马来西亚、中国也有厂。 ｜ monin.us/pages/history diffordsguide.com/producer/1159/monin/history
+9 【怎么做的】(只有一处) 一：糖化进水里，保持 50 度一直搅，免得结出糖粒。 ｜ 说的是莫林的做法。法国厂用甜菜糖，美国和亚洲厂用甘蔗糖。 ｜ diffordsguide.com/producer/1159/monin/production
+10 【怎么做的】(两处独立来源) 二：按配方加进浓缩果汁、香料和柠檬酸，拌匀。 ｜  ｜ sirops.fr/les-sirops-fabrication brake.co.uk/alcohol/spirits-cocktails/cocktail-syrups-purees-garnishes
+11 【怎么做的】(只有一处) 三：快速加热到 60 度以上杀菌，再在过滤过的干净空气里装瓶。 ｜ 法国糖浆协会写的顺序不一样：先给糖水过滤杀菌，再加果汁和香料。 ｜ diffordsguide.com/producer/1159/monin/production sirops.fr/les-sirops-fabrication
+12 【怎么做的】(两处独立来源) 欧洲版里果汁占一成：黑加仑 8%，覆盆子、接骨木莓各 1%，没写石榴。 ｜ 比例来自英国经销商 Brakes；志愿者录的德文标签也是加仑汁打头、没有石榴。香料官方只写“天然香料”，没说是哪几种。 ｜ brake.co.uk/alcohol/spirits-cocktails/cocktail-syrups-purees-garnishes world.openfoodfacts.org/api/v2/product/4008077741167.json
+13 【度数和糖】(官方说的) 酒精度 0。美国版每 30 毫升有 23 克糖、90 大卡。 ｜  ｜ monin.us/products/grenadine-syrup diffordsguide.com/beer-wine-spirits/9387/monin-grenadine-syrup-us
+14 【度数和糖】(两处独立来源) 美国版用蔬菜汁上色，欧洲版有用人工色素 E129 或 E122 的。 ｜ 欧洲版更甜，每 100 毫升约 83 到 84 克糖；美国版折算约 77 克。Brakes 写不含 14 类常见过敏原；莫林说配方会改，要看瓶身。 ｜ monin.us/products/grenadine-syrup brake.co.uk/alcohol/spirits-cocktails/cocktail-syrups-purees-garnishes
+15 【什么味道】(官方说的) 闻着是淡淡的覆盆子香。 ｜  ｜ monin.us/products/grenadine-syrup
+16 【什么味道】(官方说的) 喝着是甜甜的红莓味，像蔓越莓加覆盆子，带一点香草。 ｜ 香草是两家英国经销商写的，说法几乎一样，多半来自厂家。 ｜ monin.us/products/grenadine-syrup houseoftownend.com/product/monin-grenadine-syrup
+17 【什么味道】(只有一处) 有一点点酸，香草把酸垫圆了；有买家说咽下去不留怪味。 ｜ “不留怪味”是一位买家兑饮料后的留言，不是专业品评。 ｜ houseoftownend.com/product/monin-grenadine-syrup albionfinefoods.com/syrup-grenadine-monin/p/5305
+18 【什么味道】(两处独立来源) 真石榴汁做的不一样：更酸、更鲜，还有花香。 ｜ VinePair 那篇还说带一点苦。 ｜ spokesman.com/stories/2026/feb/18/real-grenadine-tastes-like-a-lot-mor tastingtable.com/1353372/main-flavor-grenadine-distinct-taste
+19 【什么味道】(两处独立来源) 颜色也不同：真石榴做的偏紫红，鲜红的多半是染的。 ｜  ｜ vinepair.com/articles/ask-a-bartender-grenadine/ thedailymeal.com/1152106/should-you-buy-or-make-your-own-grenadine
+20 【怎么喝】(官方说的) 龙舌兰日出：高杯满冰，龙舌兰45、橙汁90毫升，最后倒15毫升糖浆，别搅。 ｜ 国际调酒师协会的方子。半片橙子或橙皮装饰。 ｜ iba-world.com/iba-cocktail/tequila-sunrise/
+21 【怎么喝】(两处独立来源) 秀兰邓波儿：高杯半杯冰，倒30毫升糖浆，加240毫升姜汁汽水，没有酒。 ｜ 用量是 Taste of Home 的。放糖渍樱桃装饰；换成更甜的柠檬汽水，糖浆就少放点。 ｜ tasteofhome.com/recipes/shirley-temple/ en.wikipedia.org/wiki/Shirley_Temple_(drink)
+22 【怎么喝】(两处独立来源) 法国人的 diabolo：30毫升糖浆兑150到200毫升柠檬汽水，加冰，插枝薄荷。 ｜ 没有酒。只想兑水的话，法国糖浆协会建议 1 份糖浆兑 10 份水。 ｜ bbcgoodfoodme.com/recipes/diabolo-grenadine thecookscook.com/recipes/diabolo
+23 【怎么喝】(两处独立来源) 摩纳哥：杯底倒点糖浆，加三分之一柠檬汽水，再倒满淡啤酒，冰着喝。 ｜ 法国常见，用郁金香形啤酒杯。也有啤酒、汽水各一半的做法。 ｜ fr.wikipedia.org/wiki/Monaco_(cocktail) en.wikipedia.org/wiki/Monaco_(drink)
+24 【调酒里干什么】(两处独立来源) 它主要管加甜、上红色，一杯酒里一般只放 5 到 15 毫升。 ｜ 粉红佳人约 5 毫升，新加坡司令 10 毫升，龙舌兰日出 15 毫升。 ｜ artofdrink.com/ingredient/grenadine diffordsguide.com/cocktails/recipe/1548/pink-lady
+25 【调酒里干什么】(两处独立来源) 它糖多、比果汁重，会沉到杯底，日出那层渐变就靠这个。 ｜ “因为重所以沉”是拿糖水密度表推的：六成糖的糖水，比同样多的清水重近三成。 ｜ iba-world.com/iba-cocktail/tequila-sunrise/ diffordsguide.com/cocktails/recipe/1935/tequila-sunrise
+26 【调酒里干什么】(两处独立来源) 橙汁配龙舌兰、柠檬汁配苹果白兰地，加它都稳。 ｜ 前一杯是龙舌兰日出，后一杯是杰克玫瑰。 ｜ iba-world.com/iba-cocktail/tequila-sunrise/ vinepair.com/articles/ask-a-bartender-grenadine/
+27 【调酒里干什么】(官方说的) 常见的错：倒完去搅。一搅，日出的层次就没了。 ｜ 另外别直接兑牛奶，里面的酸会让奶结块（经销商问答和 Spokesman 都提到）。 ｜ iba-world.com/iba-cocktail/tequila-sunrise/ webstaurantstore.com/monin-750-ml-premium-grenadine-flavoring-syrup/54
+28 【怎么挑】(两处独立来源) 大致三种：真石榴汁的、红莓加香草的、玉米糖浆加色素的。 ｜ 莫林是第二种。美国最常见的 Rose's 是第三种，没有石榴汁。 ｜ liberandcompany.com/blogs/news/syrup-spotlight-real-grenadine houseoftownend.com/product/monin-grenadine-syrup
+29 【怎么挑】(只有一处) 想要石榴味，看配料表第一位是不是石榴汁。 ｜  ｜ spokesman.com/stories/2026/feb/18/real-grenadine-tastes-like-a-lot-mor
+30 【怎么放】(官方说的) 没开的放在 18 到 27 度、干燥、晒不到的地方。 ｜ 莫林美国说，玻璃瓶装的能放三年，一升塑料瓶一年半。 ｜ monin.us/pages/monin-faq brake.co.uk/alcohol/spirits-cocktails/cocktail-syrups-purees-garnishes
+31 【怎么放】(说法不一) 开了也不用进冰箱，拧紧盖子，三个月左右用完。 ｜ 莫林法国和英国经销商写 3 个月，莫林美国写 90 到 180 天，一家法国店写 6 到 8 周。 ｜ monin.fr/products/sirop-grenadine.json brake.co.uk/alcohol/spirits-cocktails/cocktail-syrups-purees-garnishes
+32 【怎么放】(官方说的) 插着压泵的放不久，30 到 60 天，晚上把泵口盖住防霉。 ｜  ｜ monin.us/pages/monin-faq
+33 【怎么放】(两处独立来源) 瓶口结一圈、有沉淀多半没事，摇一摇；看着闻着不对就扔。 ｜  ｜ monin.us/pages/monin-faq webstaurantstore.com/monin-750-ml-premium-grenadine-flavoring-syrup/54
+34 【别搞混】(两处独立来源) 莫林另有一款 Pomegranate，那款才是石榴味，别拿错。 ｜  ｜ webstaurantstore.com/monin-750-ml-premium-pomegranate-flavoring-fruit- diffordsguide.com/beer-wine-spirits/category/803/pomegranate-grenadine
+35 【别搞混】(只有一处) 石榴糖蜜是石榴汁熬浓的调料，多拿来做鱼和肉，别当它用。 ｜ 自己做红石榴糖浆时，有调酒师会加一点进去。 ｜ en.wikipedia.org/wiki/Pomegranate_molasses jeffreymorgenthaler.com/how-to-make-your-own-grenadine/
+36 【没有它怎么办】(两处独立来源) 石榴汁和白糖一比一，小火化开就关火，别煮开。 ｜ 维基食谱也是一比一，但要煮开熬稠。冷藏能放多久说法不一：Difford's 说一周，BBC 说两周，Morgenthaler 说加点伏特加能放约一个月。 ｜ bbcgoodfoodme.com/recipes/diabolo-grenadine jeffreymorgenthaler.com/how-to-make-your-own-grenadine/
+37 【没有它怎么办】(两处独立来源) 换了以后颜色偏紫、更酸、果香更足。 ｜ Art of Drink 的作者试过，自己做的倒进龙舌兰日出里，颜色会发褐。 ｜ thedailymeal.com/1152106/should-you-buy-or-make-your-own-grenadine vinepair.com/articles/ask-a-bartender-grenadine/
+38 【喝之前】(官方说的) 糖很多：一杯放 30 毫升就有约 23 克，世卫组织建议一天别超过 50 克。 ｜ 50 克是按一天吃 2000 大卡算的，糖浆和果汁里的糖都算在内。 ｜ monin.us/products/grenadine-syrup who.int/zh/news-room/fact-sheets/detail/healthy-diet
+39 【喝之前】(官方说的) 配料写着 E122 或 E129 的，标签会提醒可能影响孩子的活动和注意力。 ｜ 看的是英国政府的说明；英国卖的莫林这款就带着这句提醒。 ｜ gov.uk/government/publications/food-additives/food-additives brake.co.uk/alcohol/spirits-cocktails/cocktail-syrups-purees-garnishes
+40 【喝之前】(只有一处) 用真石榴汁做的，在吃华法林或他汀类药的人先问医生。 ｜ 来自纪念斯隆-凯特琳癌症中心，依据是个别病例。莫林这款配料里没写石榴汁。 ｜ mskcc.org/cancer-care/integrative-medicine/herbs/pomegranate
+41 【有意思的事】(两处独立来源) 1912 年美国法院判过一案：没有石榴也能叫这个名字。 ｜ 被扣的 30 箱是糖、柠檬酸、酒石酸和别的水果做的。法院觉得当时美国人还不熟这东西，不会认定里面该有石榴。 ｜ alcademics.com/?p=3297 thetakeout.com/what-is-grenadine-1842867071
+42 【有意思的事】(两处独立来源) 龙舌兰日出是 1972 年滚石乐队巡演带红的。 ｜ 在加州索萨利托一家酒吧的派对上喝到的。谁先喝的说法不一：有说贾格尔，有说理查兹。 ｜ diffordsguide.com/cocktails/recipe/1935/tequila-sunrise marinlocalnews.com/tequila-sunrise-a-drink-with-big-marin-history/
+43 【有意思的事】(只有一处) 秀兰·邓波儿本人并不爱喝这杯，1986 年受访时嫌它太甜。 ｜ 嫌甜这句是维基百科引美国公共电台的采访。1988 年有人拿她的名字卖瓶装汽水，她告上了法庭，这件事两处都写了。 ｜ en.wikipedia.org/wiki/Shirley_Temple_(drink) time.com/6659/shirley-temple-drink/
+44 【搭什么吃】(只有一处) 也能淋甜点、调腌肉汁。 ｜ 两家经销商写的，说法几乎一样，多半来自厂家。 ｜ houseoftownend.com/product/monin-grenadine-syrup albionfinefoods.com/syrup-grenadine-monin/p/5305

@@ -1,0 +1,233 @@
+[
+{
+"id": "w-la-fiole-du-pape",
+"seq": null,
+"zh": "芙华 歪脖子教皇新堡",
+"aka": [
+"歪脖子"
+],
+"name": "La Fiole du Pape Châteauneuf-du-Pape Rouge",
+"maker": "Maison Brotte",
+"reg": "fr-rhone-chateauneuf",
+"where": "法国 > 罗讷河谷 > 南罗讷 > 教皇新堡",
+"grapes": [
+"歌海娜",
+"西拉"
+],
+"grapesFrom": "记忆",
+"tier": "常见",
+"cls": "",
+"why": "国内叫“歪脖子”，京东评论上万条，好多人的头一瓶教皇新堡。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://www.jd.com/chanpin/3298924.html"
+]
+},
+{
+"id": "w-saint-cosme-gigondas",
+"seq": null,
+"zh": "圣科姆 吉贡达斯",
+"aka": [],
+"name": "Château de Saint Cosme Gigondas",
+"maker": "Château de Saint Cosme",
+"reg": "fr-rhone-gigondas",
+"where": "法国 > 罗讷河谷 > 南罗讷 > 吉贡达斯",
+"grapes": [
+"歌海娜",
+"慕合怀特",
+"西拉"
+],
+"grapesFrom": "记忆",
+"tier": "代表",
+"cls": "",
+"why": "吉贡达斯的头牌，跟教皇新堡一个味型，价低一截。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": []
+},
+{
+"id": "w-gerard-bertrand-cigalus",
+"seq": null,
+"zh": "吉哈伯通 西格鲁",
+"aka": [],
+"name": "Gérard Bertrand Cigalus Rouge",
+"maker": "Gérard Bertrand",
+"reg": "fr-languedoc",
+"where": "法国 > 朗格多克",
+"grapes": [
+"赤霞珠",
+"西拉",
+"梅洛"
+],
+"grapesFrom": "记忆",
+"tier": "代表",
+"cls": "",
+"why": "南法用生物动力法做的贵价红，说明朗格多克不只有便宜货。",
+"band": "",
+"note": "几个年份标的级别不一样：有标奥克地区餐酒的，也有标奥德地区餐酒的。E.Leclerc 卖的 L’Indomptable de Cigalus（15.65 欧）是它的便宜兄弟，别混。",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": []
+},
+{
+"id": "w-daumas-gassac",
+"seq": null,
+"zh": "多玛斯嘉萨 红",
+"aka": [],
+"name": "Mas de Daumas Gassac Rouge",
+"maker": "Mas de Daumas Gassac",
+"reg": "fr-languedoc",
+"where": "法国 > 朗格多克",
+"grapes": [
+"赤霞珠",
+"梅洛",
+"品丽珠"
+],
+"grapesFrom": "网页",
+"tier": "名庄",
+"cls": "",
+"why": "不守产区规矩、只能标地区餐酒，却被当成“朗格多克的特级园”。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://en.wikipedia.org/wiki/Mas_de_Daumas_Gassac"
+]
+},
+{
+"id": "w-gerard-bertrand-cote-des-roses",
+"seq": null,
+"zh": "吉哈伯通 玫瑰海岸 黑皮诺",
+"aka": [
+"玫瑰海岸"
+],
+"name": "Gérard Bertrand Côte des Roses Pinot Noir",
+"maker": "Gérard Bertrand",
+"reg": "fr-languedoc-paysdoc",
+"where": "法国 > 朗格多克 > 奥克地区餐酒",
+"grapes": [
+"黑皮诺"
+],
+"grapesFrom": "网页",
+"tier": "平价",
+"cls": "",
+"why": "瓶底刻成一朵玫瑰，送人好看，德国网店 11.98 欧；牌子 2026 年“全球最受敬佩”第 18 名。",
+"band": "eu5-15、cn100?",
+"note": "",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": [
+"https://www.vinello.eu/gerard-bertrand",
+"https://winenews.it/?p=586228"
+]
+},
+{
+"id": "w-roche-mazet",
+"seq": null,
+"zh": "玛茜 赤霞珠",
+"aka": [
+"玛茜"
+],
+"name": "Roche Mazet Cabernet Sauvignon",
+"maker": "Castel",
+"reg": "fr-languedoc-paysdoc",
+"where": "法国 > 朗格多克 > 奥克地区餐酒",
+"grapes": [
+"赤霞珠"
+],
+"grapesFrom": "记忆",
+"tier": "平价",
+"cls": "",
+"why": "卡斯特集团的超市牌子，国内用“玛茜”这名字在京东、苏宁卖。",
+"band": "cn100?",
+"note": "网页只写“玛茜”这个牌子的干红，哪种葡萄没写清，赤霞珠是凭记忆。",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://en.wikipedia.org/wiki/Castel_Group",
+"https://www.maigoo.com/brand/14850.html",
+"https://search.suning.com/波尔多红葡萄酒/"
+]
+},
+{
+"id": "w-arrogant-frog",
+"seq": null,
+"zh": "傲慢青蛙 赤霞珠梅洛",
+"aka": [],
+"name": "Arrogant Frog Cabernet Sauvignon Merlot",
+"maker": "Domaines Paul Mas",
+"reg": "fr-languedoc-paysdoc",
+"where": "法国 > 朗格多克 > 奥克地区餐酒",
+"grapes": [
+"赤霞珠",
+"梅洛"
+],
+"grapesFrom": "网页",
+"tier": "平价",
+"cls": "",
+"why": "拿“法国佬是青蛙”开自己玩笑的酒标，荷兰连锁店 8 欧。",
+"band": "eu5-15、cn100?",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.gall.nl/wijn/rode-wijn/frankrijk/"
+]
+},
+{
+"id": "w-paul-mas",
+"seq": null,
+"zh": "保罗马斯 梅洛",
+"aka": [],
+"name": "Paul Mas Estate Single Vineyard Collection Merlot",
+"maker": "Domaines Paul Mas",
+"reg": "fr-languedoc-paysdoc",
+"where": "法国 > 朗格多克 > 奥克地区餐酒",
+"grapes": [
+"梅洛"
+],
+"grapesFrom": "网页",
+"tier": "平价",
+"cls": "",
+"why": "南法大牌子，按葡萄品种一款一款分着卖，德国网店 9.18 欧。",
+"band": "eu5-15、cn100?",
+"note": "加拿大那边在卖的是同系列的马尔贝克。",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": [
+"https://www.vinello.eu/domaine-paul-mas"
+]
+},
+{
+"id": "w-ostal-cazes-minervois",
+"seq": null,
+"zh": "卡兹家 米内瓦",
+"aka": [],
+"name": "Domaine L’Ostal Cazes Estibals Minervois",
+"maker": "Famille Jean-Michel Cazes",
+"reg": "fr-languedoc-minervois",
+"where": "法国 > 朗格多克 > 米内瓦",
+"grapes": [
+"西拉",
+"歌海娜",
+"佳丽酿"
+],
+"grapesFrom": "记忆",
+"tier": "平价",
+"cls": "",
+"why": "靓茨伯那家人在南法的庄，德国网店 12.18 欧。",
+"band": "eu5-15",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.vinello.eu/red-wine"
+]
+}
+]

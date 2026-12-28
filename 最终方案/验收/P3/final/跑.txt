@@ -1,0 +1,22 @@
+m390 单　S1 S2 S3　9 秒
+d1440 单　S1 S2 S3　18 秒
+n360 窄　S1　4 秒
+n375 窄　S1　4 秒
+n430 窄　S1　4 秒
+n620 窄　S1　4 秒
+m390 大师　S4 S5 S6 S7 S8　33 秒
+d1440 大师　S4 S5 S6 S7 S8　34 秒
+m390 酒柜　S9 S10 S11 S12　15 秒
+d1440 酒柜　S9 S10 S11 S12　16 秒
+m390 酒柜二　S13 S14　26 秒
+d1440 酒柜二　S13 S14　26 秒
+m390 放回　S15a S15p S15b　17 秒
+d1440 放回　S15a S15p S15b　17 秒
+m390 入口　X-goMas X-iAll X-goCab　18 秒
+d1440 入口　X-goMas X-iAll X-goCab　18 秒
+d1440 键鼠　X-右键 X-Shift回车　16 秒
+m390 地址　R-无 R-mojito R-mix R-nope R-free R-码A R-码坏 R-wine　22 秒
+d1440 地址　R-无 R-mojito R-mix R-nope R-free R-码A R-码坏 R-wine　22 秒
+d1440 显存　扫1 扫2 推近 放回　19 秒
+m390 分享码　分享码　2 秒
+跑了 21 单，0 单有问题，共 346 秒。存在 最终方案/验收/P3/final

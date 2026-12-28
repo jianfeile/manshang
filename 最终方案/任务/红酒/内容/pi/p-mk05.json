@@ -1,0 +1,236 @@
+[
+ {
+  "id": "w-cupcake-red-velvet",
+  "seq": null,
+  "zh": "纸杯蛋糕 红丝绒",
+  "aka": [
+   "杯子蛋糕"
+  ],
+  "name": "Cupcake Vineyards Red Velvet",
+  "maker": "Cupcake Vineyards",
+  "reg": "us-ca",
+  "where": "美国 > 加利福尼亚",
+  "grapes": [
+   "梅洛",
+   "仙粉黛"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "名字就是纸杯蛋糕，带甜头，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-blossom-hill-soft-fruity-red",
+  "seq": null,
+  "zh": "百花山 柔顺果味红",
+  "aka": [
+   "花山"
+  ],
+  "name": "Blossom Hill Soft & Fruity Red",
+  "maker": "Blossom Hill",
+  "reg": "us-ca",
+  "where": "美国 > 加利福尼亚",
+  "grapes": [
+   "仙粉黛"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "英国超市里的加州老面孔",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-decoy-california-cabernet",
+  "seq": null,
+  "zh": "诱饵 加州 赤霞珠",
+  "aka": [
+   "迪科"
+  ],
+  "name": "Decoy California Cabernet Sauvignon",
+  "maker": "Decoy (The Duckhorn Portfolio)",
+  "reg": "us-ca",
+  "where": "美国 > 加利福尼亚 > 索诺玛县",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "tier": "常见",
+  "cls": "",
+  "why": "鸭子牌的平价系列，标上一只木鸭；产区看酒标挂",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-conundrum-red",
+  "seq": null,
+  "zh": "谜题 红混酿",
+  "aka": [
+   "康纳德鲁姆"
+  ],
+  "name": "Conundrum Red Blend",
+  "maker": "Conundrum (Wagner Family of Wine)",
+  "reg": "us-ca",
+  "where": "美国 > 加利福尼亚",
+  "grapes": [
+   "小西拉",
+   "仙粉黛",
+   "赤霞珠"
+  ],
+  "tier": "常见",
+  "cls": "",
+  "why": "佳慕那家人的混酿红",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-rodney-strong-sonoma-cabernet",
+  "seq": null,
+  "zh": "罗德尼斯壮 索诺玛县 赤霞珠",
+  "aka": [
+   "罗德尼"
+  ],
+  "name": "Rodney Strong Sonoma County Cabernet Sauvignon",
+  "maker": "Rodney Strong Vineyards",
+  "reg": "us-sonoma",
+  "where": "美国 > 加利福尼亚 > 索诺玛县",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "tier": "常见",
+  "cls": "",
+  "why": "庄主从前是跳舞的，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-wente-southern-hills-cabernet",
+  "seq": null,
+  "zh": "温蒂 南山 赤霞珠",
+  "aka": [
+   "威迪"
+  ],
+  "name": "Wente Vineyards Southern Hills Cabernet Sauvignon",
+  "maker": "Wente Vineyards",
+  "reg": "us-centralcoast",
+  "where": "美国 > 加利福尼亚 > 利弗莫尔谷",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "tier": "常见",
+  "cls": "",
+  "why": "利弗莫尔谷，1883 年的老家族，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-cline-old-vine-zinfandel",
+  "seq": null,
+  "zh": "克莱恩 洛代 老藤仙粉黛",
+  "aka": [
+   "克莱因"
+  ],
+  "name": "Cline Old Vine Zinfandel Lodi",
+  "maker": "Cline Cellars",
+  "reg": "us-lodi",
+  "where": "美国 > 加利福尼亚 > 康特拉科斯塔",
+  "grapes": [
+   "仙粉黛"
+  ],
+  "tier": "常见",
+  "cls": "",
+  "why": "康特拉科斯塔沙地上的老藤",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-carnivor-cabernet",
+  "seq": null,
+  "zh": "食肉者 赤霞珠",
+  "aka": [
+   "卡尼沃"
+  ],
+  "name": "Carnivor Cabernet Sauvignon",
+  "maker": "Carnivor (E. & J. Gallo Winery)",
+  "reg": "us-ca",
+  "where": "美国 > 加利福尼亚",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "专门配肉的意思，嘉露家的",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-freakshow-cabernet",
+  "seq": null,
+  "zh": "怪人秀 赤霞珠",
+  "aka": [
+   "马戏团"
+  ],
+  "name": "Freakshow Cabernet Sauvignon",
+  "maker": "Michael David Winery",
+  "reg": "us-ca",
+  "where": "美国 > 加利福尼亚 > 洛代",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "tier": "常见",
+  "cls": "",
+  "why": "七宗罪那家人的，酒标画着马戏团大力士",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-belle-glos-clark-telephone",
+  "seq": null,
+  "zh": "美丽格洛斯 克拉克与电话园 黑皮诺",
+  "aka": [
+   "贝拉格洛"
+  ],
+  "name": "Belle Glos Clark & Telephone Vineyard Pinot Noir",
+  "maker": "Belle Glos",
+  "reg": "us-sb-santamaria",
+  "where": "美国 > 加利福尼亚 > 圣巴巴拉县 > 圣玛丽亚谷",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "瓶肩上淌着一大片红蜡",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-orin-swift-papillon",
+  "seq": null,
+  "zh": "奥林斯威夫特 蝴蝶",
+  "aka": [
+   "蝴蝶"
+  ],
+  "name": "Orin Swift Papillon",
+  "maker": "Orin Swift Cellars",
+  "reg": "us-napa",
+  "where": "美国 > 加利福尼亚 > 纳帕谷",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "酒标像杂志封面，国内玩酒的人都认得",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ }
+]

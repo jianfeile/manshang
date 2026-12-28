@@ -1,0 +1,14 @@
+== 鼠标按住 700
+[3] ev campari [["ms.own","[\"campari\"]"],["ms.peek","1"],["ms.left","{\"campari\":0.74}"]]
+[5] ev 开始：介绍没开，家里有：campari
+[8] ev 按住 700 毫秒还没松手：介绍没开，家里有：空
+[11] ev 松手以后：介绍没开，家里有：空
+[12] 错 SyntaxError: Unexpected token ';'
+报错 []  4.9 秒
+== 鼠标按住 1500
+[3] ev campari [["ms.opened","{}"],["ms.left","{}"],["ms.own","[]"],["ms.peek","1"]]
+[5] ev 开始：介绍没开，家里有：空
+[8] ev 按住 1500 毫秒还没松手：介绍没开，家里有：campari
+[11] ev 松手以后：介绍没开，家里有：campari
+[12] 错 SyntaxError: Unexpected token ';'
+报错 []  5.7 秒

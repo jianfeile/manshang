@@ -1,0 +1,498 @@
+[
+ {
+  "id": "it",
+  "say": [
+   ["这是个什么地方", "伸进地中海的那只靴子，从阿尔卑斯山脚踩到西西里。北边凉，酒酸、香气细；中间是地中海气候，红葡萄长得自在；越往南越热，果子熟，酒也暖。本地葡萄的种类，没有哪个国家比它杂。"],
+   ["怎么分", "20 个大区，个个酿酒。西北的皮埃蒙特有巴罗洛，颜色浅，耐放；东北的威尼托有阿玛罗尼，又浓又烈；中间的托斯卡纳靠一种叫桑娇维塞的葡萄，基安蒂就是它酿的。往南的阿布鲁佐、坎帕尼亚、普利亚，颜色深，果子熟。西西里和撒丁两个大岛，各有各的葡萄。"],
+   ["酒喝起来", "跟波尔多比，它的果子偏红：樱桃、山楂多，黑加仑少，常带点草药的微苦。一国之内差得远，北边有种葡萄叫内比奥罗，能涩得人咧嘴；南边的普里米蒂沃，软得像果酱。"],
+   ["酒标怎么认", "产区名底下找几个字母。DOCG 管得紧，每批酒都要化验、试喝，瓶口有条开瓶就断的封条；DOC 松一点；IGT 只圈个大地方。Classico 指老产区那块，Riserva 是多放了些日子。"],
+   ["从哪种喝起", "先开一瓶基安蒂，好找，意大利红的脾气它都有。嫌它瘦，换阿布鲁佐的蒙特布查诺，圆得多。巴罗洛和阿玛罗尼先放放，一个涩，一个冲，头一回喝容易吓着。"],
+   ["有意思的事", "古希腊人管意大利南边叫 Oenotria，因为住在那儿的一群人就叫这个名。这个词多半是从希腊语的“酒”变来的，他们的地盘上到处是葡萄园。"]
+  ],
+  "known": "基安蒂、巴罗洛、阿玛罗尼都是它的；全世界酿的葡萄酒，差不多五分之一出自这里。",
+  "src": [
+   ["Italian Wine Central 各国产量表", "https://italianwinecentral.com/top-fifteen-wine-producing-countries/"],
+   ["维基百科 意大利葡萄酒", "https://en.wikipedia.org/wiki/Italian_wine"],
+   ["Wine Folly 意大利", "https://winefolly.com/wine-regions/italy/"]
+  ],
+  "fact": [
+   ["2025 年意大利产 4,740 万百升，占全世界约 20.4%（初步数）；2024 年约 19.5%，2023 年约 16.1%，2022 年约 19.0%", "https://italianwinecentral.com/top-fifteen-wine-producing-countries/"],
+   ["每个大区都产酒；本地葡萄种类世界上最杂；DOCG 每批都要化验加品尝，瓶上有一条开瓶就破的封条", "https://en.wikipedia.org/wiki/Italian_wine"],
+   ["北边偏凉、中部地中海气候、南边和两个岛最热；Classico 多指老产区的范围，Riserva 指放得比普通款久", "https://winefolly.com/wine-regions/italy/"],
+   ["Oenotria 这个名字多半来自希腊语 oinos（酒），那群人住的地方葡萄园多，后来泛指整个南意大利", "https://en.wikipedia.org/wiki/Oenotrians"]
+  ]
+ },
+ {
+  "id": "it-piemonte",
+  "say": [
+   ["这是个什么地方", "名字就是“山脚下”。阿尔卑斯山三面围着，替它挡了雨；夏天跟波尔多一样热，冬天冷得多。九成的酒出在南边的丘陵，那儿秋天常起雾，内比奥罗这种葡萄的名字，多半从方言的“雾”来。"],
+   ["怎么分", "阿尔巴城西南是巴罗洛，东边是巴巴莱斯科，两处的酒涩、硬，耐放。四周的朗格管得松，酒早喝。隔着塔纳罗河的罗埃洛沙土多，酒细一些。东边的阿斯蒂、蒙费拉托是巴贝拉的地盘，多利亚尼专做多姿桃。北边山脚的加蒂纳拉，在火山土上种内比奥罗。"],
+   ["酒喝起来", "红的看两种葡萄。内比奥罗看着像淡茶，喝着像浓茶，得放几年再开；巴贝拉反过来，颜色深，不涩，油汪汪的菜正好靠它的酸来刮。还有多姿桃，名字是“小甜”，喝着不甜，当地人平日吃饭就是它。"],
+   ["酒标怎么认", "Barbera d'Asti 是“阿斯蒂的巴贝拉”，前头葡萄，后头地方；Barolo 只写地名，用什么葡萄得自己记住。别的大区常见的 IGT，这儿没有，光写 Piemonte 的也是 DOC。"],
+   ["从哪种喝起", "从巴贝拉开始，这儿种得多，好找，开瓶就能喝。喝顺了，再找写 Langhe Nebbiolo 的：跟巴罗洛一样的葡萄，没规定要放多久，软一截，先认认那股涩是怎么回事。"],
+   ["有意思的事", "奥地利占着伦巴第那会儿，把皮埃蒙特酒的关税加了一倍。1846 年，国王卡洛·阿尔贝托在种葡萄的人开的大会上数落奥地利；到 1848 年，两边真打了起来。"]
+  ],
+  "one": "分两路：一路浅红，涩得狠，带玫瑰香；一路深红，酸得亮，几乎不涩。",
+  "src": [
+   ["Italian Wine Central 皮埃蒙特", "https://italianwinecentral.com/region/piemonte/"],
+   ["维基百科 皮埃蒙特葡萄酒", "https://en.wikipedia.org/wiki/Piedmont_wine"],
+   ["Quattrocalici 皮埃蒙特", "https://www.quattrocalici.it/regione/piemonte/"]
+  ],
+  "fact": [
+   ["巴贝拉占葡萄园 31%，内比奥罗 10%，多姿桃 13%；这个大区没有 IGP（就是 IGT）；DOC 里有一个就叫 Piemonte（2022 年数）", "https://italianwinecentral.com/region/piemonte/"],
+   ["夏天像波尔多、冬天更冷；山挡雨；约九成酒出在南部；nebia 是雾；Dolcetto 意思是小甜；关税翻倍、1846 年大会、1848 年开战", "https://en.wikipedia.org/wiki/Piedmont_wine"],
+   ["朗格在塔纳罗河右岸，罗埃洛在左岸；蒙费拉托和阿斯蒂在东南，多利亚尼是多姿桃的地方；加蒂纳拉是火山土", "https://www.quattrocalici.it/regione/piemonte/"],
+   ["罗埃洛的土里沙子多，内比奥罗比朗格的细、没那么硬", "https://www.quattrocalici.it/denominazioni/roero-docg/"],
+   ["写 Langhe Nebbiolo 的，内比奥罗至少 85%，规矩里没写要放多久", "https://italianwinecentral.com/denomination/langhe-doc/"]
+  ]
+ },
+ {
+  "id": "it-piemonte-barolo",
+  "say": [
+   ["这是个什么地方", "阿尔巴城西南 11 公里，200 到 500 米高的一片坡地，11 个村镇分着种。西边的拉莫拉、巴罗洛村石灰和黏土多，酒软、香；东边的塞拉伦加、蒙福特砂岩多，酒硬。葡萄熟得慢，9 月底才开摘。"],
+   ["酒喝起来", "跟勃艮第的黑皮诺摆一起，看着像亲戚，都是透光的浅红。一入口就分开了：黑皮诺软，它把牙床收得发紧，口水像被一把抹干。放老了颜色往砖红走，涩退下去，香气才慢慢出来。"],
+   ["酒标怎么认", "正面一个 Barolo，瓶口有 DOCG 封条，里头必须全是内比奥罗。普通款压满 38 个月才卖，Riserva 压满 62 个月。多出来的村名、地块名也不能乱写，2010 年一共划定了 181 个。"],
+   ["从哪种喝起", "挑拉莫拉或者巴罗洛村的，放过 8 到 10 年就松了；塞拉伦加、蒙福特的要 12 到 15 年，先不急。开瓶后倒进大杯子，晾一两个钟头再喝，涩会收一点。"],
+   ["容易弄混的", "Barolo Chinato 是饭后小口抿的药草酒：拿巴罗洛泡奎宁树皮，再加桂皮、薄荷、香草这些。名字里有巴罗洛，可别当红酒买回去配牛排。"],
+   ["有意思的事", "1983 年夏天，拉莫拉村的埃利奥·阿尔塔雷抡起电锯，把家里的老木桶锯了。他和几个年轻酒农改用小橡木桶，想让酒早点能喝，老一辈看不惯，吵成了“巴罗洛战争”。2014 年还拍了纪录片。"]
+  ],
+  "known": "19 世纪在都灵的王室和贵族桌上喝出了名，皮埃蒙特的招牌就是它。",
+  "src": [
+   ["Quattrocalici 巴罗洛", "https://www.quattrocalici.it/denominazioni/barolo-docg/"],
+   ["维基百科 巴罗洛", "https://en.wikipedia.org/wiki/Barolo"],
+   ["Langhe.net", "https://langhe.net/en/?p=10463"]
+  ],
+  "fact": [
+   ["11 个市镇，200 到 500 米；西边泥灰土、石灰和黏土多，东边砂岩多；至少 38 个月，Riserva 62 个月；9 月底到 10 月下半月采收；19 世纪进了萨伏依宫廷和皮埃蒙特贵族圈", "https://www.quattrocalici.it/denominazioni/barolo-docg/"],
+   ["阿尔巴西南约 11 公里；全用内比奥罗；西边谷地的 8 到 10 年能喝，塞拉伦加谷的 12 到 15 年；2010 年划定 181 个地名；放老了变砖红；Barolo Chinato 的做法；新老两派之争叫“巴罗洛战争”", "https://en.wikipedia.org/wiki/Barolo"],
+   ["1983 年夏天，拉莫拉的埃利奥·阿尔塔雷用电锯毁了家里的老桶，后来这批人改用小橡木桶", "https://langhe.net/en/?p=10463"],
+   ["纪录片 Barolo Boys 2014 年上映", "https://en.wikipedia.org/wiki/Barolo_Boys"]
+  ]
+ },
+ {
+  "id": "it-piemonte-barbaresco",
+  "say": [
+   ["这是个什么地方", "阿尔巴城往东，塔纳罗河南边的坡地，200 到 450 米高，离巴罗洛不到 16 公里。河水调着冷热，葡萄比那边熟得早一点。地方小，酒的产量只有巴罗洛的三成半，主要靠巴巴莱斯科、内韦、特雷伊索三个村。"],
+   ["酒喝起来", "收成后第五到第十年喝正好，同岁的巴罗洛多半还绷着脸。它也涩，只是像茶少泡了两分钟。三个村不一样：特雷伊索的身子轻，内韦的涩重，巴巴莱斯科村的颜色浅，香气足。"],
+   ["酒标怎么认", "正面就一个 Barbaresco，底下 DOCG。等得比巴罗洛短：26 个月就能卖，Riserva 要 50 个月。多出来的地名，比如 Asili、Rabajà，是 2007 年起登记在册的地块。"],
+   ["从哪种喝起", "想试内比奥罗又怕涩，从这儿进门省力。村里的酒农合作社 Produttori del Barbaresco 产量大，好找；先拿不写地块名的普通款，挑放了五年以上的。"],
+   ["有意思的事", "1958 年，村里的神父费奥里诺·马伦戈拢起 19 户小农，合伙酿酒。在那以前，他们只能各卖各的葡萄。头三个年份是在教堂底下的酒窖里酿的。如今入社的有 54 户，种着 120 公顷。"]
+  ],
+  "src": [
+   ["朗格酒农行会 巴巴莱斯科", "https://www.langhevini.it/en/le-denominazioni-tutelate-dal-consorzio/barbaresco-docg/"],
+   ["维基百科 巴巴莱斯科", "https://en.wikipedia.org/wiki/Barbaresco"],
+   ["Falstaff 合作社报道", "https://int.fnl-guide.com/int/en/wine-topics/produttori-del-barbaresco/"]
+  ],
+  "fact": [
+   ["离巴罗洛不到 10 英里，受塔纳罗河一点影响，葡萄早熟；产量约为巴罗洛的 35%；三个村的风格差别；2007 年起登记地块名；Asili、Rabajà 是地块", "https://en.wikipedia.org/wiki/Barbaresco"],
+   ["200 到 450 米；至少 26 个月，Riserva 50 个月", "https://www.quattrocalici.it/denominazioni/barbaresco-docg/"],
+   ["全用内比奥罗；收成后 5 到 10 年喝正好", "https://www.langhevini.it/en/le-denominazioni-tutelate-dal-consorzio/barbaresco-docg/"],
+   ["1958 年神父召集 19 户，头三个年份在教堂底下酿，现在 54 户、120 公顷，是这个产区里产量最大的一家", "https://int.fnl-guide.com/int/en/wine-topics/produttori-del-barbaresco/"]
+  ]
+ },
+ {
+  "id": "it-piemonte-barbera-asti",
+  "say": [
+   ["这是个什么地方", "都灵往东五十多公里，阿斯蒂和亚历山德里亚两个省的丘陵，150 到 400 米高。夏天热，冬天冷，昼夜也差得多，葡萄晒得够熟，酸还留得住。2021 年有 3,560 公顷，将近五千个足球场。"],
+   ["酒喝起来", "倒出来颜色不浅，以为会涩，喝着却不收嘴，酸得口水直冒，像咬了口脆李子。隔壁阿尔巴也种巴贝拉，那边更深、更有劲，这边亮一点、秀气一点。夏天放冰箱里镇一会儿，也好喝。"],
+   ["酒标怎么认", "认 Barbera d'Asti 加 DOCG，巴贝拉至少九成。带 Superiore 的放满 14 个月，半年在木桶，厚一层；不带的 4 个月能卖。Nizza 是挑出来的 18 个镇，2014 年单立门户。"],
+   ["从哪种喝起", "买不写 Superiore 的，年份越近越好，酸和果子味都在劲头上。嫌它单薄，再往上找 Nizza，只用巴贝拉，进过半年木桶，多了香草味，也更有肉。"],
+   ["容易弄混的", "Barbera 和 Barbaresco 长得像，货架上还常挨着。前一个是葡萄，几乎不涩；后一个是村子，用的是内比奥罗，涩得多。看清楚词尾再拿。"],
+   ["有意思的事", "蒙费拉托有座大教堂，留着 1246 到 1277 年的地契，上面写着租出去的地种的是一种叫 barbexinis 的好葡萄。不少人认为，那就是巴贝拉。"]
+  ],
+  "src": [
+   ["Quattrocalici 阿斯蒂巴贝拉", "https://www.quattrocalici.it/denominazioni/barbera-dasti-docg/"],
+   ["Italian Wine Central", "https://italianwinecentral.com/denomination/barbera-dasti-docg/"],
+   ["维基百科 巴贝拉", "https://en.wikipedia.org/wiki/Barbera"]
+  ],
+  "fact": [
+   ["阿斯蒂、亚历山德里亚两省，150 到 400 米，昼夜温差大；巴贝拉至少 90%；Superiore 至少 14 个月含 6 个月木桶", "https://www.quattrocalici.it/denominazioni/barbera-dasti-docg/"],
+   ["2021 年 3,560 公顷；普通款约 4 个月可卖；Nizza 2014 年单独成 DOCG", "https://italianwinecentral.com/denomination/barbera-dasti-docg/"],
+   ["Nizza 是 18 个镇，全用巴贝拉，至少 18 个月含 6 个月木桶", "https://www.quattrocalici.it/denominazioni/nizza-docg/"],
+   ["颜色深、涩轻、酸高；阿斯蒂的亮而秀，阿尔巴的更深更有劲；卡萨莱-蒙费拉托大教堂 1246 到 1277 年的租约提到 barbexinis", "https://en.wikipedia.org/wiki/Barbera"],
+   ["阿斯蒂在都灵以东约 55 公里", "https://en.wikipedia.org/wiki/Asti"]
+  ]
+ },
+ {
+  "id": "it-toscana",
+  "say": [
+   ["这是个什么地方", "意大利中部，东边靠亚平宁山，西边是海。三分之二是丘陵，平地不到一成。葡萄爬在 150 到 500 米的坡上，夏天晒得狠，夜里凉得快，酸就留住了；土瘦，藤结的果子少，味道攒得足。"],
+   ["怎么分", "佛罗伦萨和锡耶纳当中是经典基安蒂，基安蒂在外面围了一大圈。往南的蒙塔奇诺、蒙特布查诺更热，酒更厚。这几处都靠桑娇维塞。海边的保格利种赤霞珠、梅洛，走波尔多的路子。再往南的马雷玛近海偏暖，斯坎萨诺也用桑娇维塞。"],
+   ["酒喝起来", "当家的桑娇维塞占了葡萄园的三分之二，颜色不深，有酸樱桃味，后头跟一点干土、胡椒的味。跟波尔多比，它瘦一点、酸一档；跟勃艮第比，它涩，也硬气。"],
+   ["酒标怎么认", "看见 DOCG，就是规矩严的那 11 个产区，基安蒂、布鲁奈罗都在里头。写 Toscana 加 IGT 的，全大区的葡萄都能用，家常酒和出名的大牌全挤在这一级，光看字母分不出高低。"],
+   ["从哪种喝起", "先喝经典基安蒂，不带 Riserva 的就行，这地方的酸、涩、樱桃味一瓶全有。布鲁奈罗太厚，又得等年头，留到后面。喝惯波尔多的可以抄近路，从海边的保格利下手。"],
+   ["有意思的事", "1559 年，科西莫一世准许人在自己家里卖酒，佛罗伦萨的老房子墙上就多了一种小窗，30 厘米高，酒从里头递出来。闹瘟疫时，买的卖的不用碰面；新冠那年，又有几个重新开了张。"]
+  ],
+  "src": [
+   ["Italian Wine Central 托斯卡纳", "https://italianwinecentral.com/region/toscana/"],
+   ["Quattrocalici 托斯卡纳", "https://www.quattrocalici.it/regione/toscana/"],
+   ["维基百科 托斯卡纳葡萄酒", "https://en.wikipedia.org/wiki/Tuscan_wine"]
+  ],
+  "fact": [
+   ["桑娇维塞占 66%；11 个 DOCG（2022 年数）", "https://italianwinecentral.com/region/toscana/"],
+   ["葡萄园 67% 在丘陵、25% 在山地、8% 在平原；基安蒂、蒙塔奇诺、保格利、马雷玛各区的葡萄和气候", "https://www.quattrocalici.it/regione/toscana/"],
+   ["葡萄园多在 150 到 490 米；夏天热，昼夜温差大，留得住酸；土瘦；蒙塔奇诺比基安蒂又干又热", "https://en.wikipedia.org/wiki/Tuscan_wine"],
+   ["桑娇维塞：樱桃、酸樱桃、紫罗兰、黑胡椒、土味，酸亮，涩密", "https://www.quattrocalici.it/vitigni/sangiovese/"],
+   ["酒窗约 30 厘米高、15 厘米宽；1559 年科西莫一世准许在自家卖酒；瘟疫时用它避免接触；新冠期间有几个重新开了", "https://en.wikipedia.org/wiki/Wine_window"]
+  ]
+ },
+ {
+  "id": "it-toscana-chianti",
+  "say": [
+   ["这是个什么地方", "佛罗伦萨、锡耶纳、比萨、阿雷佐这几座城周围的一大圈丘陵，跨六个省，2021 年有 13,716 公顷。地方一大，冷热就不齐：东北角的鲁菲娜地势高，夜里凉；西边的比萨丘离海近，暖和。"],
+   ["酒喝起来", "比经典基安蒂轻一层，也不用等，趁新鲜喝。桑娇维塞只要占到六成，剩下的各家自己配，所以这家跟那家差得远：有的脆，酸得直；有的掺了梅洛，圆一些。"],
+   ["酒标怎么认", "正面一个 Chianti，底下 DOCG。后头多一截地名的，比如 Rufina，是里头的小块，2026 年起一共 8 块。Riserva 要放满 2 年，这是规定。瓶子外头包不包草，跟好坏没关系。"],
+   ["从哪种喝起", "普通款里挑年份近的。喝着嫌轻，找写 Rufina（鲁菲娜）的，那边的酒硬一点，能放；想更软和，找 Colline Pisane（比萨丘）。"],
+   ["容易弄混的", "名字后面多一个 Classico，就是另一家了。那是中间的老地盘，1996 年分出去单过，规矩更紧，瓶颈上贴着黑公鸡。"],
+   ["有意思的事", "1398 年，有人头一回在纸上提到基安蒂的酒，写的却是白酒。1716 年，大公科西莫三世给它划了界，只圈了几个村子；1932 年重画，一口气扩成 7 块，今天的大地盘就是这么来的。"]
+  ],
+  "src": [
+   ["Italian Wine Central 基安蒂", "https://italianwinecentral.com/denomination/chianti-docg/"],
+   ["Quattrocalici 基安蒂", "https://www.quattrocalici.it/denominazioni/chianti-docg/"],
+   ["维基百科 基安蒂", "https://en.wikipedia.org/wiki/Chianti"]
+  ],
+  "fact": [
+   ["2021 年 13,716 公顷；桑娇维塞至少 60%；2026 年添了 Terre di Vinci，现在 8 个小产区；Riserva 至少 2 年；经典基安蒂 1996 年单独成 DOCG", "https://italianwinecentral.com/denomination/chianti-docg/"],
+   ["跨阿雷佐、佛罗伦萨、比萨、皮斯托亚、普拉托、锡耶纳六个省；鲁菲娜高而凉、耐放，比萨丘受海风影响、软、早喝；规矩 2026 年 6 月改过", "https://www.quattrocalici.it/denominazioni/chianti-docg/"],
+   ["1398 年的记录说基安蒂是白酒；1716 年科西莫三世划界；1932 年重画成 7 块", "https://en.wikipedia.org/wiki/Chianti"]
+  ]
+ },
+ {
+  "id": "it-toscana-cc",
+  "say": [
+   ["这是个什么地方", "佛罗伦萨和锡耶纳之间的一片山，八个镇，有四个只算进来一部分。葡萄种在 200 到 600 多米，地高，夏天夜里凉快，酸掉得少；土里碎石头多，存不住水，藤长得瘦。"],
+   ["酒喝起来", "跟普通基安蒂摆一起，它更紧、更有劲，涩得细，咽下去还留着烟草、干树叶的味。跟布鲁奈罗比，它瘦，没那么暖，夏天也喝得下去。"],
+   ["酒标怎么认", "三档都有规定。什么都不带的放满 1 年；Riserva 2 年；2014 年才有的 Gran Selezione 要两年半，只许用自家的葡萄。村名也只有这一档能写，格雷韦、拉达这些，一共 11 个。"],
+   ["从哪种喝起", "从不带 Riserva 的那瓶开始，果子味鲜，买回来就顺口。Gran Selezione 放得久、涩得足，开早了只觉得硬，留到第二回。"],
+   ["有意思的事", "传说佛罗伦萨和锡耶纳争地，说好鸡一叫，各派一名骑士上路，碰头的地方就是界。佛罗伦萨把一只黑公鸡关在黑屋里饿着，天没亮它就叫了。锡耶纳的骑士只跑了 12 公里，就撞见了对方。"]
+  ],
+  "src": [
+   ["经典基安蒂行会 三个档次", "https://www.chianticlassico.com/en/wine/types/"],
+   ["经典基安蒂行会 黑公鸡传说", "https://www.chianticlassico.com/en/trademark/the-legend-of-the-black-rooster/"],
+   ["Quattrocalici 经典基安蒂", "https://www.quattrocalici.it/denominazioni/chianti-classico-docg/"]
+  ],
+  "fact": [
+   ["普通款 12 个月，Riserva 24 个月，Gran Selezione 30 个月；Gran Selezione 2014 年起，只用自家葡萄", "https://www.chianticlassico.com/en/wine/types/"],
+   ["在佛罗伦萨和锡耶纳之间；四个镇全境、四个镇一部分", "https://www.chianticlassico.com/en/territory/production-zone/"],
+   ["200 到 600 多米，昼夜温差大；11 个村名只许 Gran Selezione 写", "https://www.quattrocalici.it/denominazioni/chianti-classico-docg/"],
+   ["黑公鸡传说：饿着关在小黑屋里，提早打鸣，锡耶纳骑士只骑了 12 公里就在 Fonterutoli 遇上对方", "https://www.chianticlassico.com/en/trademark/the-legend-of-the-black-rooster/"]
+  ]
+ },
+ {
+  "id": "it-toscana-brunello",
+  "say": [
+   ["这是个什么地方", "锡耶纳往南 40 公里的一座山，蒙塔奇诺镇就在山上。离海也是 40 公里，比基安蒂暖，也干，一年只下 700 毫米雨。南边 1,740 米的阿米亚塔山替它挡暴雨、冰雹，葡萄熟得透，酒自然厚。"],
+   ["酒喝起来", "跟经典基安蒂是同一种葡萄，喝着像大了两号：颜色深，劲足，涩铺满整张嘴。北坡凉，酒尖一点、香一点；南坡晒，酒猛。多数瓶子得放上十年，才不那么冲。"],
+   ["酒标怎么认", "Brunello 是当地人给桑娇维塞起的小名，瓶里只许有这一种葡萄，木桶里至少待 2 年。连瓶子也管：只能用波尔多那种直筒瓶。写 Rosso di Montalcino 的是同一片地的另一种酒。"],
+   ["从哪种喝起", "先喝 Rosso di Montalcino：也全是桑娇维塞，第二年 9 月就上市，鲜，不用等。喝着对路，再买布鲁奈罗，挑十岁上下的。"],
+   ["容易弄混的", "蒙塔奇诺（Montalcino）和蒙特布查诺（Montepulciano）是两座山城，隔着奥尔恰谷。后一个的酒叫 Vino Nobile，可以掺别的葡萄，也不用等这么多年。"],
+   ["有意思的事", "今天这种布鲁奈罗，是碧安帝山迪家的费鲁乔 1888 年推出来的。他家挑年份挑得出奇：到二战打完，将近六十年，只出过 1888、1891、1925、1945 四个年份。"]
+  ],
+  "src": [
+   ["布鲁奈罗行会 产地", "https://www.consorziobrunellodimontalcino.it/en/567/territory"],
+   ["布鲁奈罗行会 酒", "https://www.consorziobrunellodimontalcino.it/en/583/wines"],
+   ["维基百科 布鲁奈罗", "https://en.wikipedia.org/wiki/Brunello_di_Montalcino"]
+  ],
+  "fact": [
+   ["锡耶纳以南 40 公里，离海直线 40 公里；年雨 700 毫米；南边 1,740 米的阿米亚塔山挡风雨", "https://www.consorziobrunellodimontalcino.it/en/567/territory"],
+   ["只用桑娇维塞，当地叫 Brunello；木桶至少 2 年；只许用波尔多瓶；Rosso di Montalcino 收成第二年 9 月 1 日可卖", "https://www.consorziobrunellodimontalcino.it/en/583/wines"],
+   ["北坡凉、香，南坡猛；多数要放 10 年以上；1888 年推出，到二战结束只出过 1888、1891、1925、1945 四个年份", "https://en.wikipedia.org/wiki/Brunello_di_Montalcino"],
+   ["收成后第五年的 1 月 1 日才准卖，珍藏第六年（核对页面上原有那句）", "https://www.quattrocalici.it/denominazioni/brunello-di-montalcino-docg/"],
+   ["Rosso di Montalcino 必须 100% 桑娇维塞", "https://italianwinecentral.com/denomination/rosso-di-montalcino-doc/"]
+  ]
+ },
+ {
+  "id": "it-toscana-montepulciano",
+  "say": [
+   ["这是个什么地方", "锡耶纳省东南的一座山城，一边是奥尔恰谷，一边是基亚纳谷。葡萄种在 250 到 600 米的坡上，夏天热而干，冬天凉；晒得够，酒有肉，地势高，酸又没跑光。"],
+   ["酒喝起来", "厚薄卡在基安蒂和布鲁奈罗当中。桑娇维塞有七成就合格，剩下的三成可以拿别的葡萄来圆，所以同样的岁数，它比布鲁奈罗好亲近，涩也松得早。"],
+   ["酒标怎么认", "认 Vino Nobile 两个词，旁边还得印着 Toscana，这是规定。普通款放满 2 年，Riserva 3 年。2025 年添了一档 Pieve（老教区），共 12 块，只许用本地葡萄，也放 3 年。"],
+   ["从哪种喝起", "Rosso di Montepulciano 是同一片山的小弟，收成第二年 3 月就能卖，轻快，从它开始。再喝 Vino Nobile，挑放过几年的，涩刚好松开。"],
+   ["有意思的事", "1925 年，阿达莫·法内蒂酿了三十来吨，管它叫“贵族”，据说这名字就是他起的。1931 年锡耶纳办酒展，碧安帝山迪家的坦克雷迪尝完说：“这酒有前途。”"]
+  ],
+  "src": [
+   ["Quattrocalici 贵族酒", "https://www.quattrocalici.it/denominazioni/vino-nobile-di-montepulciano-docg/"],
+   ["Italian Wine Central 蒙特布查诺红", "https://italianwinecentral.com/denomination/rosso-di-montepulciano-doc/"],
+   ["维基百科 贵族酒", "https://en.wikipedia.org/wiki/Vino_Nobile_di_Montepulciano"]
+  ],
+  "fact": [
+   ["两条河谷之间，250 到 600 米；桑娇维塞至少 70%；24 个月，Riserva 36 个月；2025 年新设 Pieve，12 块，只用本地葡萄，36 个月；酒标必须写 Toscana", "https://www.quattrocalici.it/denominazioni/vino-nobile-di-montepulciano-docg/"],
+   ["Rosso di Montepulciano 收成第二年 3 月 1 日起可卖", "https://italianwinecentral.com/denomination/rosso-di-montepulciano-doc/"],
+   ["据称“贵族”是阿达莫·法内蒂起的，1925 年他做了约 30 吨；1931 年锡耶纳酒展上坦克雷迪·比昂迪-桑蒂那句话", "https://en.wikipedia.org/wiki/Vino_Nobile_di_Montepulciano"]
+  ]
+ },
+ {
+  "id": "it-toscana-bolgheri",
+  "say": [
+   ["这是个什么地方", "里窝那省的海边，地盘就在一个镇里头，南北 13 公里，东西 7 公里。海面把光反到坡上，一年 250 天以上有风，葡萄晒得足又不闷，不容易烂。海风还压着热，比别处海边凉一度。"],
+   ["酒喝起来", "托斯卡纳别处的主角桑娇维塞，在这儿最多占一半。跟波尔多左岸比，它暖得多：黑樱桃、黑莓熟透了，没什么青椒味，还有点海边灌木的草香，末了有一丝咸。涩得细，年轻时就不太硌嘴。"],
+   ["酒标怎么认", "Bolgheri Rosso 第二年 9 月就能卖；带 Superiore 的放满 2 年，有 1 年在橡木桶里，厚得多。Bolgheri Sassicaia 只有圣圭多一家能写，2013 年单独成了产区。"],
+   ["从哪种喝起", "从 Bolgheri Rosso 开始，年轻、软。拿瓶年份差不多的波尔多摆一起喝，差别一口就出来。Superiore 留着，再放几年才舒展。"],
+   ["有意思的事", "1942 年起，马里奥·因奇萨侯爵在这儿种赤霞珠，酒只给家里人和朋友喝，1968 年份才头一回卖，就是西施佳雅。1978 年，《Decanter》杂志蒙着瓶子比了一桌赤霞珠，挑中的是它。"]
+  ],
+  "src": [
+   ["保格利行会 产地", "https://www.bolgheridoc.com/en/terroir/"],
+   ["保格利行会 酒", "https://www.bolgheridoc.com/en/wines/"],
+   ["保格利行会 历史", "https://www.bolgheridoc.com/en/history/"]
+  ],
+  "fact": [
+   ["南北 13 公里、东西 7 公里；每年至少 250 天有风；海面反光；年均 15.5℃，比别的海边产区低约一度", "https://www.bolgheridoc.com/en/terroir/"],
+   ["赤霞珠、梅洛、品丽珠可到 100%，桑娇维塞、西拉各不过 50%；Rosso 收成第二年 9 月 1 日可卖；Superiore 两年、至少一年橡木桶；熟黑果、海边灌木、带咸鲜", "https://www.bolgheridoc.com/en/wines/"],
+   ["1942、1944 年扦插种赤霞珠；1960 年代末以前只给亲友喝；1968 年份是头一个上市的；1978 年 Decanter 盲品胜出", "https://www.bolgheridoc.com/en/history/"],
+   ["Bolgheri Sassicaia 只有圣圭多一家做", "https://it.wikipedia.org/wiki/Bolgheri_Sassicaia"],
+   ["西施佳雅 2013 年单独成 DOC", "https://italianwinecentral.com/denomination/bolgheri-doc/"]
+  ]
+ },
+ {
+  "id": "it-toscana-igt",
+  "say": [
+   ["这是个什么地方", "这几个字圈的是整个托斯卡纳：10 个省，海边的、山里的葡萄都装得进来。冷热、土都没个准，酒好不好，看酒庄自己。规矩 1995 年定的，比基安蒂松得多，红的白的桃红的都能做。"],
+   ["酒喝起来", "两头差得远。家常的那种，桑娇维塞打底，鲜、轻，买来就能喝。出名的那批掺赤霞珠、梅洛，或者干脆不用桑娇维塞，再进小橡木桶，带香草和烤木头味，像在太阳底下多晒了两个月的波尔多。"],
+   ["酒标怎么认", "正面写 Toscana，小字里有 IGT。葡萄名写不写随酒庄，写了就得照规定的比例来。“Super Tuscan”是 1970 年代酒行叫开的，没有规定，酒单、货架上谁都能写。"],
+   ["从哪种喝起", "找葡萄名写了两个的，比如 Sangiovese 加 Cabernet：本地的酸樱桃有了，赤霞珠的厚也有了，一瓶就懂这一级在折腾什么。只写 Rosso Toscana 的更随和，当家常酒。"],
+   ["有意思的事", "天娜（Tignanello）本来长在基安蒂的地里。那时基安蒂规定要掺一成以上的白葡萄，安东尼世家不干，1970 年代退了出来，标上只能写“日常餐酒”，垫底的一级，一直写到 1994 年。"]
+  ],
+  "src": [
+   ["Quattrocalici 托斯卡纳 IGT", "https://www.quattrocalici.it/denominazioni/toscano-o-toscana-igt/"],
+   ["维基百科 超级托斯卡纳", "https://en.wikipedia.org/wiki/Super_Tuscan"],
+   ["维基百科 天娜", "https://en.wikipedia.org/wiki/Tignanello"]
+  ],
+  "fact": [
+   ["托斯卡纳全部十个省；1995 年的部令；红、白、桃红都有；写葡萄名要照规定比例", "https://www.quattrocalici.it/denominazioni/toscano-o-toscana-igt/"],
+   ["“超级托斯卡纳”是 1970 年代行内的叫法，不是官方级别；当时基安蒂要求至少 10% 白葡萄；不守规矩的只能写日常餐酒，那是最低一级", "https://en.wikipedia.org/wiki/Super_Tuscan"],
+   ["天娜是安东尼世家 1970 年代初推出的，因为不合基安蒂的规矩，到 1994 年为止只能写日常餐酒，之后写 IGT", "https://en.wikipedia.org/wiki/Tignanello"],
+   ["天娜 1971 年退出 DOC", "https://en.wikipedia.org/wiki/Italian_wine"]
+  ]
+ },
+ {
+  "id": "it-veneto",
+  "say": [
+   ["这是个什么地方", "意大利东北角，从阿尔卑斯山一路下到亚得里亚海，一多半是平原。山挡着北边的寒气，加尔达湖边和海边都暖，葡萄好种，量也大：2022 年酿了近 16 亿瓶，单算一个国家能排第七，八成是白的。"],
+   ["怎么分", "红的集中在维罗纳。瓦坡里切拉出阿玛罗尼；加尔达湖边的巴多利诺用一样的葡萄，轻得多。往东，尤佳宁丘是火山坡，贝里奇丘在旁边，都种赤霞珠、梅洛。再往东的皮亚韦有种葡萄叫拉波索，又酸又涩，从前威尼斯商人看中它经得住海上颠簸。"],
+   ["酒喝起来", "维罗纳的红多半靠科维纳，这种葡萄酸亮、涩轻，喝着像现榨的酸樱桃汁。东边用梅洛、赤霞珠做的，喝着像年轻的波尔多，轻一些。只有拉波索不好惹，年轻时像啃青柿子，放老了才出皮革、甘草味。"],
+   ["酒标怎么认", "只写 Veneto 或 Trevenezie 的是 IGT，葡萄从一大片地方凑，图个顺口。想喝有来历的红，找具体地名：Bardolino（巴多利诺）、Colli Euganei（尤佳宁丘）。"],
+   ["从哪种喝起", "天热喝巴多利诺，或者普通的瓦坡里切拉，冰镇 20 分钟，清清爽爽。天冷了再碰阿玛罗尼，那是另一个分量，得配大块的肉。"]
+  ],
+  "src": [
+   ["Italian Wine Central 威尼托", "https://italianwinecentral.com/region/veneto/"],
+   ["Quattrocalici 威尼托", "https://www.quattrocalici.it/regione/veneto/"],
+   ["维基百科 威尼托葡萄酒", "https://en.wikipedia.org/wiki/Veneto_wine"]
+  ],
+  "fact": [
+   ["2022 年 1,190 万百升，合 1.32 亿箱（近 16 亿瓶），单列能排世界第七；81% 是白的；IGP 里有 Veneto、Trevenezie", "https://italianwinecentral.com/region/veneto/"],
+   ["葡萄园 56% 在平原；巴多利诺跟瓦坡里切拉用一样的葡萄；贝里奇丘、尤佳宁丘种赤霞珠和梅洛，尤佳宁丘是火山坡；皮亚韦靠拉波索", "https://www.quattrocalici.it/regione/veneto/"],
+   ["阿尔卑斯山挡住北边的寒气；瓦坡里切拉在河谷和加尔达湖一带，用科维纳", "https://en.wikipedia.org/wiki/Veneto_wine"],
+   ["拉波索酸高涩重，年轻时硬，老了出皮革、甘草味；威尼斯商人看中它经得起海运", "https://www.quattrocalici.it/vitigni/raboso-piave/"]
+  ]
+ },
+ {
+  "id": "it-veneto-valpolicella",
+  "say": [
+   ["这是个什么地方", "维罗纳城北的几条山谷，19 个村镇。北边有莱西尼山挡风，西边的加尔达湖像个大水袋，压着冷热，冬天不太冻，夏天不太烤。一年下 900 到 1,100 毫米雨，多半是夏天的雷阵雨，就怕夹着冰雹。"],
+   ["怎么分", "葡萄都一样，差别在怎么酿。直接酿的就叫瓦坡里切拉，轻。先晾成半干再酿，糖发酵干净的是阿玛罗尼，糖留着的是甜红 Recioto。里帕索取巧：把普通酒倒进酿完阿玛罗尼剩下的葡萄皮里，再泡十天半个月，沾点浓味。"],
+   ["酒喝起来", "普通的那种像意大利的博若莱：酸樱桃味，身子轻，几乎不涩，趁新鲜喝。里帕索厚一截，带点葡萄干味，还没到压人的地步。甜红像浓缩的樱桃糖浆，饭后配奶酪，一小杯就够。"],
+   ["酒标怎么认", "Classico 只说明葡萄长在西边那五个老村镇，不管好坏；Superiore 才是多放了至少一年、度数高一度的。写 Ripasso 的，就是泡过葡萄皮的那种，2010 年起单算一个产区。"],
+   ["从哪种喝起", "先试里帕索。普通款的清爽它有，阿玛罗尼的葡萄干味它也沾一点，一瓶能尝到两头。喝完想往哪边走，自己就知道了。"],
+   ["有意思的事", "Recioto 这名字从方言的“耳朵”来：葡萄串顶上往两边支出来的两撮，晒得足，从前专挑它们来酿甜酒。2026 年 3 月，晾葡萄这门手艺正式成了联合国非遗的候选。"]
+  ],
+  "known": "挨着罗密欧与朱丽叶的维罗纳城；又浓又烈的阿玛罗尼，就出在这片山谷。",
+  "src": [
+   ["瓦坡里切拉行会", "https://www.consorziovalpolicella.it/en/"],
+   ["Italian Wine Central 瓦坡里切拉", "https://italianwinecentral.com/denomination/valpolicella-doc/"],
+   ["维基百科 瓦坡里切拉", "https://en.wikipedia.org/wiki/Valpolicella"]
+  ],
+  "fact": [
+   ["19 个市镇；晾葡萄的做法 2026 年 3 月 20 日正式成为联合国非遗候选", "https://www.consorziovalpolicella.it/en/"],
+   ["北面东面有莱西尼山，西边是加尔达湖，湖水压冷压热；年雨 900 到 1,100 毫米，多在夏天的雷阵雨里，会夹冰雹", "https://www.consorziovalpolicella.it/en/climate"],
+   ["Superiore 至少 1 年，12 度对普通款 11 度；Classico 是西边五个镇；里帕索 2010 年单独成 DOC", "https://italianwinecentral.com/denomination/valpolicella-doc/"],
+   ["里帕索在阿玛罗尼的皮渣上再发酵 10 到 15 天", "https://www.quattrocalici.it/denominazioni/valpolicella-ripasso-doc/"],
+   ["普通款轻，像博若莱，酸樱桃味；Recioto 来自方言的“耳朵”，从前单摘这两撮酿甜酒", "https://en.wikipedia.org/wiki/Valpolicella"]
+  ]
+ },
+ {
+  "id": "it-veneto-amarone",
+  "say": [
+   ["这是个什么地方", "跟瓦坡里切拉是同一片山谷，讲究在摘下来以后。葡萄先摊在芦苇席或者木箱里，放进通风的屋子，至少晾 90 天，分量掉三到五成，不到 12 月不许动手酿。能拿来晾的也限死了，最多挑收成的 65%。"],
+   ["酒喝起来", "闻着像打开一盒蜜饯，以为是甜的，喝进去却是干的，收尾有点苦。酒劲冲，常常过 15 度，一口下去胸口发热。里帕索也有这股味，分量轻得多。"],
+   ["酒标怎么认", "认 Amarone della Valpolicella，底下 DOCG，2010 年升上来的。普通款放满 2 年，Riserva 放满 4 年，这是规定。葡萄没晾过的，酿得再浓也不许写这个名字。"],
+   ["从哪种喝起", "两三个人分一瓶正好，开了喝不完，塞上塞子隔天还能接着喝。挑放了五年以上、没写 Riserva 的，酒劲和涩都顺了些。"],
+   ["有意思的事", "当地传下来的说法：1936 年，瓦坡里切拉合作社管酒窖的阿德利诺·卢凯塞翻出一桶忘了的酒，尝了说：“这不是苦，是大苦。”Amarone 就是“大苦”。用这名字正式开卖，要到 1953 年。"]
+  ],
+  "src": [
+   ["瓦坡里切拉行会 晾葡萄", "https://www.consorziovalpolicella.it/en/the-ritual-of-resting-the-valpolicella-grapes"],
+   ["Quattrocalici 阿玛罗尼", "https://www.quattrocalici.it/denominazioni/amarone-della-valpolicella-docg/"],
+   ["意大利语维基百科 阿玛罗尼", "https://it.wikipedia.org/wiki/Amarone_della_Valpolicella"]
+  ],
+  "fact": [
+   ["至少晾 90 天，轻掉 30% 到 50%；用芦苇席、木箱，讲究通风", "https://www.consorziovalpolicella.it/en/the-ritual-of-resting-the-valpolicella-grapes"],
+   ["12 月 1 日前不许酿；最多拿 65% 的葡萄去晾；至少 14 度；2 年，Riserva 4 年；DOCG 2010 年", "https://www.quattrocalici.it/denominazioni/amarone-della-valpolicella-docg/"],
+   ["常常超过 15 度；名字的意思是大苦", "https://en.wikipedia.org/wiki/Amarone"],
+   ["相传 1936 年合作社酒窖主管阿德利诺·卢凯塞说了那句话；1953 年开始用这个名字卖", "https://it.wikipedia.org/wiki/Amarone_della_Valpolicella"]
+  ]
+ },
+ {
+  "id": "it-lombardia-valtellina",
+  "say": [
+   ["这是个什么地方", "米兰往东北进山，贴着瑞士的一条山谷。难得它是东西走向，葡萄种在北岸，坡朝南，整天晒得着；高山挡住北风，科莫湖再送点暖气。这么靠北的大山里，内比奥罗照样能熟透。"],
+   ["怎么分", "瓦尔泰利纳红轻，早喝。超级瓦尔泰利纳放满 2 年，底下还有 5 小块能单写，Sassella、Inferno 都是；Inferno 的意思是“地狱”，坡陡，朝正南，热。瓦尔泰利纳风干红的葡萄晾到 12 月才酿，至少 14 度。"],
+   ["酒喝起来", "跟巴罗洛是一家人，它是好说话的那个：身子瘦，酸亮，玫瑰、覆盆子味，老一点会有甘草和山里草药的味。风干红是另一副样子，浓、暖，像小一号的阿玛罗尼，酸比它直。"],
+   ["酒标怎么认", "Sforzato、Sfursat 都是风干红；Chiavennasca 是内比奥罗的土名；写 Stagafassli 的，是在瑞士装的瓶。Superiore 有规定，得有 1 年在木桶里。"],
+   ["从哪种喝起", "超级瓦尔泰利纳（Valtellina Superiore）正合适，标上有没有那 5 个小地名都行。用大杯子喝，光闻香气就值了。喝过巴罗洛嫌它太硬的，正好来这儿换口气。"],
+   ["有意思的事", "坡上的石墙没用一点灰浆，全靠石头咬着石头，加起来 2,500 公里，比北京到广州的高铁还长。2018 年，这门垒墙的手艺进了联合国非遗名录。"]
+  ],
+  "src": [
+   ["瓦尔泰利纳酒农行会 梯田", "https://www.vinidivaltellina.it/territorio/terrazzamenti/"],
+   ["瓦尔泰利纳酒农行会 五小块", "https://www.vinidivaltellina.it/vini/sottozone-di-produzione/"],
+   ["Quattrocalici 超级瓦尔泰利纳", "https://www.quattrocalici.it/denominazioni/valtellina-superiore-docg/"]
+  ],
+  "fact": [
+   ["山谷东西走向，葡萄在北岸朝南；科莫湖调温；24 个月含 12 个月木桶；5 个小地名；Stagafassli 只给在瑞士装瓶的；玫瑰、覆盆子，老了有甘草、高山草药味", "https://www.quattrocalici.it/denominazioni/valtellina-superiore-docg/"],
+   ["Inferno 朝正南、坡很陡、积温高", "https://www.vinidivaltellina.it/vini/sottozone-di-produzione/"],
+   ["Sforzato（Sfursat）至少 14 度，葡萄一般 12 月 1 日后才能酿", "https://italianwinecentral.com/denomination/sforzato-di-valtellina-sfursat-di-valtellina-docg/"],
+   ["2,500 公里干垒石墙；2018 年干垒石墙手艺列入联合国非遗", "https://www.vinidivaltellina.it/territorio/terrazzamenti/"],
+   ["北京到广州高铁 2,118 公里（拿来比长短用的）", "https://en.wikipedia.org/wiki/Beijing%E2%80%93Guangzhou_high-speed_railway"]
+  ]
+ },
+ {
+  "id": "it-abruzzo",
+  "say": [
+   ["这是个什么地方", "从罗马往东，翻过亚平宁山就到，九成六的葡萄种在丘陵上。海边暖，雨少；越往里走越高，雨多，也凉。种得多的是蒙特布查诺，占了一多半，晒足了，颜色深得能染牙。"],
+   ["怎么分", "八成多的酒出在东南边的基耶蒂省；图卢姆就在那儿，离海 5 公里，2019 年升了 DOCG。北边的泰拉莫丘是老地盘，2003 年就升了，至少放一年。往山里走的卡萨乌里亚，2025 年也升了。别处的，标上多半写阿布鲁佐-蒙特布查诺。"],
+   ["酒喝起来", "跟基安蒂比，黑得多，酸低，涩也不扎嘴，像连皮吃一颗熟透的李子。喝惯智利梅洛的几乎不用适应，只是多一点土味，野一点。"],
+   ["酒标怎么认", "Montepulciano d'Abruzzo，前头葡萄，后头大区，跟托斯卡纳那座同名山城没关系。葡萄至少八成五。Cerasuolo d'Abruzzo 是它做的桃红，颜色像樱桃汁。"],
+   ["从哪种喝起", "不用挑，普通款、年份近的，开了就喝，正是它讨喜的样子。喜欢了，又想要多点骨架，去找写 Colline Teramane（泰拉莫丘）的。"],
+   ["有意思的事", "奥尔托纳有个流红酒的泉，2016 年 10 月开的，路过能免费接。出主意的是两个本地人，走西班牙那条朝圣路时见过一个，回来跟酒庄一说，就在从罗马来的朝圣路边也做了一个。"]
+  ],
+  "one": "颜色深，李子、黑樱桃味，入口软，一点不费劲。",
+  "known": "蒙特布查诺这种葡萄的老家；一头是雪山，一头是亚得里亚海的沙滩。",
+  "src": [
+   ["Italian Wine Central 阿布鲁佐", "https://italianwinecentral.com/region/abruzzo/"],
+   ["Quattrocalici 阿布鲁佐", "https://www.quattrocalici.it/regione/abruzzo/"],
+   ["The Local 酒泉报道", "https://www.thelocal.it/20161012/the-first-wine-fountain-just-opened-in-italy-and-its-free"]
+  ],
+  "fact": [
+   ["在罗马以东、亚平宁山那一边；是蒙特布查诺这种葡萄的老家，占葡萄园 57%（2022 年数）", "https://italianwinecentral.com/region/abruzzo/"],
+   ["96% 的葡萄园在丘陵；海边温和少雨，往里凉而多雨；基耶蒂省占八成多产量；图卢姆 2019 年从 DOC 升成 DOCG，离海约 5 公里；泰拉莫丘至少放 1 年", "https://www.quattrocalici.it/regione/abruzzo/"],
+   ["蒙特布查诺至少 85%；泰拉莫丘 2003 年、卡萨乌里亚 2025 年单独成 DOCG", "https://italianwinecentral.com/denomination/montepulciano-dabruzzo-doc/"],
+   ["2016 年 10 月奥尔托纳的 Caldari 开了一眼免费红酒泉，学的是西班牙朝圣路上那个", "https://www.thelocal.it/20161012/the-first-wine-fountain-just-opened-in-italy-and-its-free"],
+   ["点子来自奥尔托纳两个走朝圣路的人 Dina 和 Luigi；现在跟着酒庄的营业时间开", "https://www.dorasarchese.it/en/fontana-del-vino/"]
+  ]
+ },
+ {
+  "id": "it-campania",
+  "say": [
+   ["这是个什么地方", "那不勒斯海边热，好红酒却多半长在内陆的山里。往东到阿韦利诺，葡萄种在 350 到 600 米的坡上，白天晒、夜里凉，艾格尼科要拖到 10 月中旬以后才摘，酸和涩都留得足。土里还混着火山灰。"],
+   ["怎么分", "内陆的伊尔皮尼亚是重头，图拉西就在里头。北边萨尼奥的塔布尔诺也做艾格尼科。靠海的马西科-法莱诺，古罗马人就认它。那不勒斯一边是维苏威，一边是坎皮佛莱格瑞，都是火山，种皮耶迪罗索，轻。最南的奇伦托，艾格尼科果子味直，早喝。"],
+   ["酒喝起来", "有人管图拉西叫“南方的巴罗洛”，涩、酸、耐放都是一个量级，只是颜色黑得多，李子、酸樱桃味，老了出烟草、甘草味。皮耶迪罗索正好反过来，红果子、紫罗兰，软，配鱼都行。"],
+   ["酒标怎么认", "红的 DOCG 有两个，Aglianico del Taburno 和 Taurasi，后一个放满 3 年才卖。Lacryma Christi 是维苏威的酒，意思是“基督的眼泪”，红白都有。"],
+   ["从哪种喝起", "先别碰图拉西，年轻的能把嘴涩木了。找写 Irpinia Aglianico 或者 Campania Aglianico 的，葡萄一样，软一截。怕涩就直接上 Piedirosso（皮耶迪罗索）。"],
+   ["有意思的事", "庞贝一家酒馆的墙上写着价目：一个铜板喝酒，两个喝好酒，四个喝法莱诺。法莱诺就长在今天马西科山那片坡上，不过那时候是白的，放到发黄发褐才喝。"]
+  ],
+  "src": [
+   ["Quattrocalici 坎帕尼亚", "https://www.quattrocalici.it/regione/campania/"],
+   ["Quattrocalici 图拉西", "https://www.quattrocalici.it/denominazioni/taurasi-docg/"],
+   ["维基百科 法莱诺", "https://en.wikipedia.org/wiki/Falernian_wine"]
+  ],
+  "fact": [
+   ["4 个 DOCG，红的是图拉西和塔布尔诺；图拉西又叫“南方的巴罗洛”；Lacryma Christi 是维苏威的红、白、桃红", "https://www.quattrocalici.it/regione/campania/"],
+   ["艾格尼科常在 10 月中旬以后才熟；图拉西一带种在 350 到 600 米；奇伦托的果味直、早喝", "https://www.quattrocalici.it/vitigni/aglianico/"],
+   ["图拉西至少 3 年，Riserva 4 年；昼夜温差大；土里有火山灰；老了出烟草、甘草味", "https://www.quattrocalici.it/denominazioni/taurasi-docg/"],
+   ["皮耶迪罗索涩软、酸亮，樱桃、覆盆子、紫罗兰味，是坎皮佛莱格瑞的当家葡萄", "https://www.quattrocalici.it/vitigni/piedirosso/"],
+   ["庞贝酒馆墙上的价目（1、2、4 阿斯）；法莱诺产在今天的马西科山坡上，是白酒，放老了变琥珀色到深褐", "https://en.wikipedia.org/wiki/Falernian_wine"]
+  ]
+ },
+ {
+  "id": "it-puglia",
+  "say": [
+   ["这是个什么地方", "又长又平的一条，大半圈是海。夏天能热过 40℃，七成葡萄园在平地上，产得多；海风不停，葡萄才没被烤干。从前多半整车往北拉，给别人的酒加颜色、加酒劲，1990 年代起才认真装自己的瓶。"],
+   ["怎么分", "北边的蒙特堡围着一座八角古堡，种黑特洛伊，常跟艾格尼科掺着酿。中间是普里米蒂沃：内陆的焦亚-德尔科莱、海边的曼杜里亚，曼杜里亚的更甜润。最南的萨伦托半岛种黑曼罗，萨利切-萨伦蒂诺、布林迪西都在那儿，带一点苦。"],
+   ["酒喝起来", "普里米蒂沃闻着像刚出炉的黑莓派，喝着圆，酒劲藏在后头，14 度很平常。黑曼罗颜色深，收尾有一点土腥的苦，像黑巧克力，正好解前面那股甜。两种都不用久等，年轻时就顺口。"],
+   ["酒标怎么认", "Primitivo di Manduria 加 DOC，至少 13.5 度，Riserva 放满 2 年。写 Puglia 或 Salento 加 IGT 的，规矩松。带 Dolce Naturale 的是甜酒。"],
+   ["从哪种喝起", "爱喝澳洲西拉、加州仙粉黛的，拿普里米蒂沃（Primitivo）一口就对路。先买写 Puglia IGT 的，看喜不喜欢这股熟劲；嫌甜腻，换黑曼罗（Negroamaro），那点苦能压一压。"],
+   ["有意思的事", "1790 年代，焦亚-德尔科莱的神父因代利卡蒂挑出一株总比别人先熟的葡萄，剪枝去种，取名“早熟”，就是普里米蒂沃。两百年后的 1993 年，美国人拿 DNA 一比，跟加州的仙粉黛是同一种。"]
+  ],
+  "one": "太阳晒透的红：熟李子、果酱味，暖、厚，涩得软。",
+  "src": [
+   ["Quattrocalici 普利亚", "https://www.quattrocalici.it/regione/puglia/"],
+   ["Italian Wine Central 曼杜里亚", "https://italianwinecentral.com/denomination/primitivo-di-manduria-doc/"],
+   ["维基百科 仙粉黛", "https://en.wikipedia.org/wiki/Zinfandel"]
+  ],
+  "fact": [
+   ["葡萄园 69% 在平原；从前的酒多当散装酒卖到北边和国外，给别的酒加颜色、酒劲，1990 年代才转向；中部普里米蒂沃、萨伦托黑曼罗", "https://www.quattrocalici.it/regione/puglia/"],
+   ["夏天全国数得着的热和干，气温能过 40℃；地势平，海岸线在本土各大区里最长", "https://en.wikipedia.org/wiki/Apulia"],
+   ["曼杜里亚至少 13.5 度，Riserva 至少 24 个月；Dolce Naturale 是另立的甜酒 DOCG", "https://italianwinecentral.com/denomination/primitivo-di-manduria-doc/"],
+   ["1790 年代焦亚-德尔科莱的神父因代利卡蒂挑出早熟的一株；名字来自“早熟”；1993 年 DNA 证明跟仙粉黛同种", "https://en.wikipedia.org/wiki/Zinfandel"],
+   ["黑曼罗的名字多解作“黑加苦”，几乎只长在普利亚、尤其萨伦托；颜色深，带土腥的苦", "https://en.wikipedia.org/wiki/Negroamaro"]
+  ]
+ },
+ {
+  "id": "it-sicilia",
+  "say": [
+   ["这是个什么地方", "夏天又热又干，冬天不冷，葡萄种了将近 12 万公顷，哪个大区都没它多。三分之二在丘陵上，海风吹得到，再往高走就凉，所以热归热，酒不一定笨重。"],
+   ["怎么分", "西边特拉帕尼一带近海，占了葡萄园一半多，红的白的都种。东南角的维多利亚是沙土，黑达沃拉掺弗莱帕托，轻快；旁边的诺托也靠黑达沃拉。东北角的法罗守着墨西拿海峡，地方很小。东边的埃特纳是座活火山，酒像从北方来的。"],
+   ["酒喝起来", "黑达沃拉常被拿来跟澳洲西拉比：李子、胡椒，涩是圆的，带点甜润。弗莱帕托是另一路，颜色浅，覆盆子、玫瑰味，几乎不涩，冰一下更顺。"],
+   ["酒标怎么认", "写 Sicilia DOC 的，全岛的葡萄都能用；标了葡萄名，至少八成五是它。Terre Siciliane 是 IGT，再松一级。DOCG 只有一个：Cerasuolo di Vittoria。"],
+   ["从哪种喝起", "冷天拿瓶 Nero d'Avola（黑达沃拉），软、熟，不用等，烤串、红烧排骨都接得住。热天换 Cerasuolo di Vittoria，轻，带点樱桃的酸；别跟阿布鲁佐那种同名的桃红弄混。"],
+   ["有意思的事", "1607 年，女伯爵维多利亚·科隆纳在岛的东南建了座新城，用自己的名字叫维多利亚，又把地分给来落户的人，鼓励他们种葡萄。快四百年后，岛上那个 DOCG 就落在这座城头上。"]
+  ],
+  "src": [
+   ["Italian Wine Central 西西里", "https://italianwinecentral.com/region/sicilia/"],
+   ["Quattrocalici 西西里", "https://www.quattrocalici.it/regione/sicilia/"],
+   ["Quattrocalici 维多利亚-切拉索罗", "https://www.quattrocalici.it/denominazioni/cerasuolo-di-vittoria-docg/"]
+  ],
+  "fact": [
+   ["119,250 公顷，各大区里最大；1 个 DOCG；IGP 里有 Terre Siciliane", "https://italianwinecentral.com/region/sicilia/"],
+   ["夏天热而干、冬天温和；葡萄园 65% 在丘陵；特拉帕尼占一半多；维多利亚是沙土；法罗产量小、少有人知", "https://www.quattrocalici.it/regione/sicilia/"],
+   ["Sicilia DOC 全岛可用，写葡萄名要至少 85%", "https://www.quattrocalici.it/denominazioni/sicilia-doc/"],
+   ["1607 年女伯爵维多利亚·科隆纳分地给移民、鼓励种葡萄；黑达沃拉加弗莱帕托；2005 年成 DOCG", "https://www.quattrocalici.it/denominazioni/cerasuolo-di-vittoria-docg/"],
+   ["黑达沃拉常拿来跟新世界西拉比，李子、胡椒，涩带甜润", "https://en.wikipedia.org/wiki/Nero_d%27Avola"]
+  ]
+ },
+ {
+  "id": "it-sicilia-etna",
+  "say": [
+   ["这是个什么地方", "西西里东岸，卡塔尼亚城背后。葡萄从北到东到南围着火山半圈，种在熔岩垒的石墙里。夏天几乎不下雨，夜里冷得快，葡萄熟得慢，酸一点没丢。北坡凉，东坡雨多，南坡晒。"],
+   ["酒喝起来", "在西西里喝惯了黑达沃拉的，会以为倒错了瓶：淡红，身子瘦，酸直，后味带点烟熏和石头味。涩比黑皮诺多一截，倒像从巴罗洛那儿借了点脾气。"],
+   ["酒标怎么认", "红的写 Etna Rosso，马斯卡斯奈莱洛至少八成。Riserva 放满 4 年。写着 Contrada 的，后头跟的是火山上的老地块名，一共 133 个，2011 年起才准往标上印。"],
+   ["从哪种喝起", "不写地块名的 Etna Rosso 就行，放过几年的更顺。倒进大肚子杯，稍微凉一点喝，配菌子、烤鸭。别配太辣的，涩会更扎。"],
+   ["容易弄混的", "别处的 Superiore 是红酒高一档，这儿的 Etna Superiore 却是白的，只出在东坡的米洛镇。想买红的，认 Rosso 这个词。"],
+   ["有意思的事", "这火山没睡，2026 年 8 月还喷过，当地人照样在坡上种葡萄，有的老藤过了一百岁。1968 年，它是西西里头一个拿到 DOC 的。"]
+  ],
+  "src": [
+   ["Quattrocalici 埃特纳", "https://www.quattrocalici.it/denominazioni/etna-doc/"],
+   ["维基百科 埃特纳 DOC", "https://en.wikipedia.org/wiki/Etna_DOC"],
+   ["Italian Wine Central 埃特纳", "https://italianwinecentral.com/denomination/etna-doc/"]
+  ],
+  "fact": [
+   ["北、东、南三面坡，东坡雨多；熔岩石墙梯田；昼夜温差大；133 个 contrada，2011 年起认可；有过百年的老藤；1968 年 DOC", "https://www.quattrocalici.it/denominazioni/etna-doc/"],
+   ["马斯卡斯奈莱洛至少 80%；Riserva 至少 4 年；Superiore 只能出在米洛镇", "https://italianwinecentral.com/denomination/etna-doc/"],
+   ["夏天几乎没雨；Superiore 是白的；西西里头一个 DOC", "https://en.wikipedia.org/wiki/Etna_DOC"],
+   ["埃特纳 2026 年 1 月、8 月都有喷发记录", "https://en.wikipedia.org/wiki/Mount_Etna"],
+   ["马斯卡斯奈莱洛颜色透亮，酸高，涩密，带烟熏和石头味", "https://www.quattrocalici.it/vitigni/nerello-mascalese/"]
+  ]
+ },
+ {
+  "id": "it-sardegna",
+  "say": [
+   ["这是个什么地方", "离意大利本土 200 公里。夏天几乎不下雨，西北来的干风又凉又硬，断断续续刮一年，葡萄很少生病。晒得够，水又少，酒自然浓，度数也高。"],
+   ["怎么分", "山里的努奥罗、东岸的奥利亚斯特拉是卡诺娜的老窝，白天热、夜里凉。西南角的苏尔奇斯是沙地，种佳丽酿，酒更辛香。莫妮卡满岛都有，软，平日喝。岛中间的曼德罗利赛，把博瓦莱、卡诺娜、莫妮卡掺着酿。"],
+   ["酒喝起来", "喝过教皇新堡的会觉得眼熟，那边的主角也是歌海娜。岛上的版本也是酒劲足，李子、樱桃味，放几年多出可可、烟草味。佳丽酿像打开了调料柜，桂皮那类的甜香、黑胡椒都有，还带一丝海风味。"],
+   ["酒标怎么认", "认 Cannonau di Sardegna，卡诺娜至少八成五。Riserva 放满 2 年；Classico 只许努奥罗、奥利亚斯特拉写，至少 13.5 度。带 Oliena 的，出自努奥罗的小镇。"],
+   ["从哪种喝起", "普通的 Cannonau di Sardegna 就行，年份近的，羊肉串、烤羊腿往上一摆就对了。嫌它冲，换 Carignano del Sulcis（苏尔奇斯-佳丽酿），厚归厚，不压人。"],
+   ["有意思的事", "诗人邓南遮在奥列纳做客，喝了那儿的卡诺娜，写道：“连名字都没听过？唉，可怜。”那酒叫 Nepente，这个词出自《奥德赛》，是海伦倒进酒里、让人忘了愁的药。"]
+  ],
+  "known": "意大利第二大岛；歌海娜在这儿叫卡诺娜，占了葡萄园三分之一多。",
+  "src": [
+   ["Italian Wine Central 撒丁岛", "https://italianwinecentral.com/region/sardegna/"],
+   ["Italian Wine Central 卡诺娜", "https://italianwinecentral.com/denomination/cannonau-di-sardegna-doc/"],
+   ["意大利语维基百科 奥列纳", "https://it.wikipedia.org/wiki/Oliena"]
+  ],
+  "fact": [
+   ["卡诺娜占葡萄园 35%", "https://italianwinecentral.com/region/sardegna/"],
+   ["离意大利本土 200 公里；西北来的密史脱拉风常年刮，干而凉；夏天几乎不下雨", "https://en.wikipedia.org/wiki/Sardinia"],
+   ["卡诺娜至少 85%；Riserva 2 年；Classico 只许努奥罗、奥利亚斯特拉，至少 13.5 度；Oliena 又叫 Nepente di Oliena", "https://italianwinecentral.com/denomination/cannonau-di-sardegna-doc/"],
+   ["邓南遮在奥列纳做客时夸过那儿的 Nepente，原话见那一页；Nepenthe 出自《奥德赛》第四卷，海伦放进酒里、让人忘忧的药（见 en.wikipedia.org 的 Nepenthe 页）", "https://it.wikipedia.org/wiki/Oliena"],
+   ["佳丽酿有甜香料、黑胡椒、淡淡的海边味，长在苏尔奇斯海边的沙地；卡诺娜是樱桃、李子味，放老了出可可、烟草（见同站的 cannonau 页）", "https://www.quattrocalici.it/vitigni/carignano/"]
+  ]
+ }
+]

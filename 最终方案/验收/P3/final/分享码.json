@@ -1,0 +1,26 @@
+{
+ "out": [
+  {
+   "until": true
+  },
+  "wait",
+  {
+   "ev": "[\"ms.cellar\",\"ms.cur\",\"ms.peek\",\"ms.want\"]"
+  },
+  {
+   "ev": 1
+  },
+  {
+   "ev": "{\"A\":true,\"ids\":[\"negroni\",\"mojito\",\"olive-oil-sour\"],\"B\":{\"zh\":\"回归样本二\",\"line\":\"表尾原料\",\"glass\":\"flute\",\"how\":\"stir\",\"ice\":0,\"crushed\":false,\"big\":false,\"garn\":[\"peelP\"],\"items\":[\"gin 20\",\"soy 2.5 dash\",\"aquavit 15 float\",\"champagne 60 top\"]},\"C\":{\"zh\":\"回归样本三\",\"line\":\"\",\"glass\":\"rocks\",\"how\":\"build\",\"ice\":1,\"crushed\":false,\"big\":true,\"garn\":[],\"items\":[\"umy2o11tz0 60\",\"soda 90 top\"]},\"own\":[\"umy2o11tz0\",\"苏打水,#fbfdfd,0,\"],\"D\":{\"zh\":\"回归样本四\",\"line\":\"碎冰\",\"glass\":\"collins\",\"how\":\"shake\",\"ice\":18,\"crushed\":true,\"big\":false,\"garn\":[\"mint\"],\"items\":[\"rum 45\",\"lime 20 pre\"]},\"rt\":98,\"all\":98,\"bad\":[null,null,null,null],\"writes\":[[\"ms.ing\",\"[{\\\"id\\\":\\\"umy2o11tz0\\\",\\\"zh\\\":\\\"桂花酿\\\",\\\"en\\\":\\\"\\\",\\\"color\\\":\\\"#e08a4a\\\",\\\"abv\\\":12,\\\"look\\\":\\\"cloudy\\\"}]\"]],\"ls\":[\"ms.cellar\",\"ms.cur\",\"ms.peek\",\"ms.want\"]}"
+  },
+  "goto",
+  {
+   "until": true
+  },
+  "wait",
+  {
+   "ev": "[\"ms.cellar\",\"ms.cur\",\"ms.peek\",\"ms.want\"]"
+  }
+ ],
+ "logs": []
+}

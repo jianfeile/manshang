@@ -1,0 +1,210 @@
+dan：132 样，204 屏，26209 条字，17 秒
+pei：98 样，627 屏，26784 条字，23 秒
+tai：98 样，2622 屏，99610 条字，34 秒
+zi：70 样，949 屏，39265 条字，24 秒
+{
+ "页": "yu-zhu/fr",
+ "屏幕": "360x740t",
+ "几屏": 4402,
+ "几条字": 191868,
+ "没走完的": [],
+ "出错": [],
+ "漏网的汉字": [],
+ "漏网几处": 0,
+ "画布上的汉字": [],
+ "没译的": [
+  "〔名词表〕miel"
+ ],
+ "格子柜里截掉的名字": [],
+ "撑破的": {
+  "tbody>tr>td>button.who 按钮两行": {
+   "n": 6,
+   "li": [
+    "家里有 2 配方｜Sirop de sucre",
+    "家里有 2 配方｜Jus de citron vert",
+    "配方 ggg｜Bitters au pamplemousse"
+   ]
+  },
+  "#auto 按钮两行": {
+   "n": 2229,
+   "li": [
+    "调 negroni 第 1 步｜Tout mettre",
+    "调 negroni 第 1 步 过 3｜Faire à ma place"
+   ]
+  },
+  "#mark>b 出屏": {
+   "n": 1005,
+   "li": [
+    "调 negroni 第 1 步 过 3｜30 ml",
+    "调 tequila-sunrise 第 2 步｜45 ml",
+    "调 tequila-sunrise 第 3 步｜90 ml",
+    "调 tequila-sunrise 第 4 步｜15 ml",
+    "调 mojito 第 1 步｜10 ml",
+    "调 mojito 第 1 步 过 2｜20 ml"
+   ]
+  },
+  "#note>span>span 压到 #sRead": {
+   "n": 166,
+   "li": [
+    "调 negroni 第 3 步｜Les yeux",
+    "调 negroni 第 3 步｜sur le repère",
+    "调 old-fashioned 第 1 步｜Lourd, le sirop",
+    "调 old-fashioned 第 1 步｜file au fond",
+    "调 old-fashioned 第 2 步｜Un rien suffit",
+    "调 old-fashioned 第 3 步 过 2｜Sans trembler"
+   ]
+  },
+  "#note>span>span 压到 #sRead>small": {
+   "n": 102,
+   "li": [
+    "调 negroni 第 3 步｜sur le repère",
+    "调 old-fashioned 第 1 步｜file au fond",
+    "调 old-fashioned 第 2 步｜Un rien suffit",
+    "调 old-fashioned 第 3 步 过 2｜Sans trembler",
+    "调 old-fashioned 第 5 步｜contre le verre",
+    "调 mai-tai 第 9 步｜moins d’eau"
+   ]
+  },
+  "#skip 按钮两行": {
+   "n": 239,
+   "li": [
+    "调 mojito 第 1 步 松手｜Laisser comme ça"
+   ]
+  },
+  "#mark>b.l 出屏": {
+   "n": 164,
+   "li": [
+    "调 mojito 第 5 步 过 2｜100 ml",
+    "调 gin-tonic 第 3 步｜120 ml",
+    "调 last-word 第 1 步｜22,5 ml",
+    "调 mai-tai 第 6 步｜7,5 ml",
+    "调 bramble 第 3 步｜12,5 ml",
+    "调 shirley-temple 第 3 步｜165 ml"
+   ]
+  },
+  "#hold 按钮两行": {
+   "n": 206,
+   "li": [
+    "调 espresso-martini 第 6 步｜Maintenir pour secouer"
+   ]
+  },
+  "#rNext 按钮两行": {
+   "n": 13,
+   "li": [
+    "调完 dark-n-stormy｜Ensuite : Attaboy’s Dark ’n’ Stormy",
+    "调完 yuzu-negroni｜Ensuite : The Connaught Martini",
+    "调完 montana-daiquiri｜Ensuite : Strawberry Compressed",
+    "调 tiki-pirus 第 8 步｜Ensuite : Sherbet & Lemon Drop",
+    "调完 kemuri｜Ensuite : Smoke and Mirrors No.1"
+   ]
+  },
+  "#shelf>button 字出了按钮": {
+   "n": 38,
+   "li": [
+    "自由调｜Eau-de-vie de framboise",
+    "自由调 类 利口酒｜Liqueur de bergamote",
+    "自由调 整屏 29｜Eau de fleur d’oranger",
+    "自由调 整屏 40｜Bitters au pamplemousse",
+    "自由调 整屏 53｜Rhum fort de Jamaïque"
+   ]
+  },
+  "#shelf>button>span 压到 #fAll": {
+   "n": 66,
+   "li": [
+    "自由调｜Rhum ambré",
+    "自由调 类 利口酒｜Marasquin",
+    "自由调 类 葡萄酒和清酒｜Marsala sec",
+    "自由调 类 果汁｜Jus de pamplemousse",
+    "自由调 类 糖浆｜Jus de gingembre sucré",
+    "自由调 类 气泡｜Ginger ale"
+   ]
+  },
+  "div.all>div>button>span 比外框宽": {
+   "n": 1,
+   "li": [
+    "全部原料 苦精｜Bitters au pamplemousse"
+   ]
+  },
+  "#dBody>div.all>div>button 字出了按钮": {
+   "n": 6,
+   "li": [
+    "全部原料 苦精｜Bitters au pamplemousse 30 %",
+    "全部原料 果汁｜Jus de pamplemousse",
+    "全部原料 气泡｜Soda au pamplemousse"
+   ]
+  }
+ },
+ "搜到几杯": {
+  "gin": 29,
+  "Gin": 29,
+  "citron": 61,
+  "lemon": 28,
+  "menthe": 4,
+  "mint": 0,
+  "sel": 10,
+  "salt": 0,
+  "maitres": 63,
+  "maîtres": 63,
+  "masters": 0,
+  "negroni": 2,
+  "Négroni": 2,
+  "vodka": 13,
+  "whisky": 20,
+  "whiskey": 11,
+  "rhum": 19,
+  "rum": 19,
+  "tequila": 6,
+  "cognac": 4,
+  "brandy": 10,
+  "bitters": 20,
+  "orange": 23,
+  "cafe": 3,
+  "café": 3,
+  "coffee": 3,
+  "blanc d’œuf": 8,
+  "blanc d'oeuf": 8,
+  "egg white": 8,
+  "creme": 5,
+  "crème": 5,
+  "cream": 1,
+  "cola": 4,
+  "gingembre": 3,
+  "ginger": 4,
+  "miel": 5,
+  "honey": 5,
+  "cointreau": 9,
+  "campari": 5,
+  "vermouth": 18,
+  "cerise": 19,
+  "cherry": 3,
+  "olive": 5,
+  "martini": 8,
+  "margarita": 2,
+  "mojito": 1,
+  "shiso": 1,
+  "cacao": 1,
+  "mangue": 0,
+  "pamplemousse": 4,
+  "grapefruit": 4,
+  "ananas": 4,
+  "pineapple": 3,
+  "coco": 3,
+  "the": 11,
+  "thé": 11,
+  "tea": 2,
+  "sake": 2,
+  "saké": 2,
+  "zzzz": 0,
+  "a": 98,
+  "ALEXANDER": 0,
+  "pina colada": 1,
+  "piña": 1,
+  "ryan": 5,
+  "concombre": 1,
+  "cucumber": 0,
+  "basilic": 1,
+  "litchi": 1,
+  "lychee": 1,
+  "rose": 2
+ }
+}

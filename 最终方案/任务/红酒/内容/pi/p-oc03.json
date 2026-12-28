@@ -1,0 +1,252 @@
+[
+{
+"id": "w-tolpuddle-pinot-noir",
+"seq": null,
+"zh": "托帕德 黑皮诺",
+"aka": [],
+"name": "Tolpuddle Vineyard Pinot Noir",
+"maker": "Tolpuddle Vineyard",
+"reg": "au-tas",
+"where": "澳大利亚 > 塔斯马尼亚",
+"grapes": [
+"黑皮诺"
+],
+"grapesFrom": "网页",
+"tier": "代表",
+"cls": "Langton's Classified（第八版，2023）",
+"why": "塔斯马尼亚凉地方的黑皮诺，2025 年份进了 James Suckling 2026 年澳洲百大前十",
+"band": "",
+"note": "",
+"sure": "查过",
+"sale": "国内没查到在卖",
+"zhFrom": "自译或凭记忆",
+"seen": [
+"https://www.jamessuckling.com/wine-tasting-reports/top-100-wines-of-australia-2026-maximizing-potential",
+"https://www.jcfinewines.au/blogs/news/introducing-the-8th-edition-of-langtons-classification"
+]
+},
+{
+"id": "w-penfolds-138",
+"seq": null,
+"zh": "奔富 Bin 138",
+"aka": [
+"奔富 138"
+],
+"name": "Penfolds Bin 138 Barossa Valley Grenache Shiraz Mataro",
+"maker": "Penfolds",
+"reg": "au-barossa",
+"where": "澳大利亚 > 南澳大利亚 > 巴罗萨谷",
+"grapes": [
+"歌海娜",
+"西拉",
+"慕合怀特"
+],
+"grapesFrom": "网页",
+"tier": "代表",
+"cls": "",
+"why": "奔富里走法国南罗讷混法的一款，三种葡萄混着酿，京东有卖",
+"band": "",
+"note": "",
+"sure": "查过",
+"sale": "国内在卖",
+"zhFrom": "网页",
+"seen": [
+"https://www.jd.com/tupian/12259440cf5276d4e5467.html?sort_type=sort_good_desc&extAttrValue=expand_name,@211042::19133&electedExtAttrSet=19133,",
+"https://www.penfolds.com/zh-cn/wines/penfolds-collection-2026?start=12&sz=24",
+"https://www.penfolds.com/zh-cn/wines/varietals/red-wine"
+]
+},
+{
+"id": "w-penfolds-150",
+"seq": null,
+"zh": "奔富 Bin 150",
+"aka": [
+"奔富 150"
+],
+"name": "Penfolds Bin 150 Marananga Shiraz",
+"maker": "Penfolds",
+"reg": "au-barossa",
+"where": "澳大利亚 > 南澳大利亚 > 巴罗萨谷",
+"grapes": [
+"西拉"
+],
+"grapesFrom": "网页",
+"tier": "代表",
+"cls": "",
+"why": "只用巴罗萨玛拉南戈一小块地方的西拉，苏宁上有第三方店在卖",
+"band": "",
+"note": "",
+"sure": "查过",
+"sale": "国内在卖",
+"zhFrom": "网页",
+"seen": [
+"https://www.penfolds.com/zh-cn/wines/penfolds-collection-2026",
+"https://search.suning.com/奔富红酒/"
+]
+},
+{
+"id": "w-penfolds-rwt-798",
+"seq": null,
+"zh": "奔富 RWT Bin 798",
+"aka": [
+"奔富 798",
+"RWT"
+],
+"name": "Penfolds RWT Bin 798 Barossa Valley Shiraz",
+"maker": "Penfolds",
+"reg": "au-barossa",
+"where": "澳大利亚 > 南澳大利亚 > 巴罗萨谷",
+"grapes": [
+"西拉"
+],
+"grapesFrom": "网页",
+"tier": "名庄",
+"cls": "Langton's Classified（第八版，2023）",
+"why": "单用巴罗萨的西拉，2017 年份是 Wine Spectator 2019 年度第 9，京东有卖",
+"band": "",
+"note": "",
+"sure": "查过",
+"sale": "国内在卖",
+"zhFrom": "网页",
+"seen": [
+"https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=奔富（Penfolds）",
+"https://top100.winespectator.com/2019/wine/9-penfolds/",
+"https://www.jcfinewines.au/blogs/news/introducing-the-8th-edition-of-langtons-classification"
+]
+},
+{
+"id": "w-jacobs-creek-double-barrel-shiraz",
+"seq": null,
+"zh": "杰卡斯 金桶 西拉",
+"aka": [
+"双桶"
+],
+"name": "Jacob's Creek Double Barrel Shiraz",
+"maker": "Jacob's Creek",
+"reg": "au-barossa",
+"where": "澳大利亚 > 南澳大利亚 > 巴罗萨谷",
+"grapes": [
+"西拉"
+],
+"grapesFrom": "网页",
+"tier": "常见",
+"cls": "",
+"why": "杰卡斯里高一档的西拉，买购网标 308 元，京东有卖，加拿大也有",
+"band": "",
+"note": "",
+"sure": "查过",
+"sale": "国内在卖",
+"zhFrom": "网页",
+"seen": [
+"https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=杰卡斯（Jacob's%20Creek）",
+"https://www.maigoo.com/news/557704.html"
+]
+},
+{
+"id": "w-torbreck-woodcutters",
+"seq": null,
+"zh": "托布雷 伐木工 西拉",
+"aka": [
+"投伯克 伐木工",
+"萄贝 伐木工"
+],
+"name": "Torbreck Woodcutter's Shiraz",
+"maker": "Torbreck",
+"reg": "au-barossa",
+"where": "澳大利亚 > 南澳大利亚 > 巴罗萨谷",
+"grapes": [
+"西拉"
+],
+"grapesFrom": "网页",
+"tier": "代表",
+"cls": "",
+"why": "名酒 RunRig 那一家的入门款，京东有 2023、2024 年份",
+"band": "",
+"note": "",
+"sure": "查过",
+"sale": "国内在卖",
+"zhFrom": "网页",
+"seen": [
+"https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=TORBRECK"
+]
+},
+{
+"id": "w-torbreck-runrig",
+"seq": null,
+"zh": "托布雷 龙恩 西拉",
+"aka": [
+"投伯克 RunRig"
+],
+"name": "Torbreck RunRig Shiraz Viognier",
+"maker": "Torbreck",
+"reg": "au-barossa",
+"where": "澳大利亚 > 南澳大利亚 > 巴罗萨谷",
+"grapes": [
+"西拉",
+"维欧尼"
+],
+"grapesFrom": "凭记忆",
+"tier": "名庄",
+"cls": "Langton's 1st Classified（第八版，2023）",
+"why": "巴罗萨名气大的老藤西拉，京东有 2018 年份",
+"band": "",
+"note": "",
+"sure": "查过",
+"sale": "国内在卖",
+"zhFrom": "网页",
+"seen": [
+"https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=TORBRECK",
+"https://www.jcfinewines.au/blogs/news/introducing-the-8th-edition-of-langtons-classification"
+]
+},
+{
+"id": "w-peter-lehmann-barossan",
+"seq": null,
+"zh": "彼得利蒙 巴罗萨人 西拉",
+"aka": [
+"彼德利蒙"
+],
+"name": "Peter Lehmann The Barossan Shiraz",
+"maker": "Peter Lehmann",
+"reg": "au-barossa",
+"where": "澳大利亚 > 南澳大利亚 > 巴罗萨谷",
+"grapes": [
+"西拉"
+],
+"grapesFrom": "网页",
+"tier": "平价",
+"cls": "",
+"why": "巴罗萨老牌子的入门西拉，加拿大有卖；国内没查到在卖",
+"band": "ca",
+"note": "",
+"sure": "查过",
+"sale": "国内没查到在卖",
+"zhFrom": "自译或凭记忆",
+"seen": []
+},
+{
+"id": "w-peter-lehmann-stonewell",
+"seq": null,
+"zh": "彼得利蒙 石井 西拉",
+"aka": [],
+"name": "Peter Lehmann Stonewell Shiraz",
+"maker": "Peter Lehmann",
+"reg": "au-barossa",
+"where": "澳大利亚 > 南澳大利亚 > 巴罗萨谷",
+"grapes": [
+"西拉"
+],
+"grapesFrom": "网页",
+"tier": "名庄",
+"cls": "Langton's Classified（第八版，2023）",
+"why": "这家的头牌，Langton's 名单上有它；国内没查到在卖",
+"band": "",
+"note": "",
+"sure": "查过",
+"sale": "国内没查到在卖",
+"zhFrom": "自译或凭记忆",
+"seen": [
+"https://www.jcfinewines.au/blogs/news/introducing-the-8th-edition-of-langtons-classification"
+]
+}
+]

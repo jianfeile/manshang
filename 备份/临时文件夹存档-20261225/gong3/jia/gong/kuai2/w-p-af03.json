@@ -1,0 +1,1145 @@
+[
+ {
+  "id": "w-ksara-reserve-du-couvent",
+  "seq": null,
+  "zh": "卡萨拉 修道院珍藏",
+  "short": "卡萨拉修道院",
+  "aka": [
+   "Ksara"
+  ],
+  "name": "Château Ksara Réserve du Couvent",
+  "maker": "Château Ksara",
+  "mz": "卡萨拉酒庄",
+  "reg": "lb-bekaa",
+  "cls": "",
+  "rk": [],
+  "tier": "常见",
+  "gr": [
+   "西拉",
+   "品丽珠",
+   "赤霞珠"
+  ],
+  "pct": [
+   40,
+   30,
+   30
+  ],
+  "pctv": "2022 年份",
+  "abv": "13.5",
+  "lev": [
+   3.5,
+   3,
+   3,
+   3
+  ],
+  "kw": [
+   "红浆果",
+   "樱桃",
+   "黑胡椒",
+   "甘草"
+  ],
+  "depth": 3.5,
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2017,
+  "y1": 2022,
+  "type": "plain",
+  "now": {
+   "p": 8.9,
+   "c": "EUR",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "E.Leclerc（法国超市）",
+   "u": "https://www.e.leclerc/fp/chateau-ksara-reserve-du-couvent-2022-liban-rouge-75-cl-5281022542944"
+  },
+  "text": {
+   "one": "黎巴嫩大厂做的红酒，法国超市里不到 9 欧，西拉放得多。",
+   "what": [
+    "卡萨拉在贝卡谷地，一年出 300 万瓶上下。这款是它家往国外卖的主力，2010 年占了出口的 27%。",
+    "2022 年份是三种葡萄拼的：西拉四成，品丽珠和赤霞珠各三成。"
+   ],
+   "money": [
+    "法国超市 E.Leclerc 标 8.9 欧，2022 年份，含税。产量大，走超市的路子，价就压得住。",
+    "名字里有“珍藏”两个字，别按名庄的价去买，它在法国就是一顿家常饭的酒。"
+   ],
+   "now": [
+    "手上有 2022 年份的，现在就开，2024 到 2026 年果子味最足。法国超市标的是五年内喝，从 2022 年算，也就到 2027 年。再往后放，红果子味会先淡下去。"
+   ],
+   "get": "人在法国就去 E.Leclerc 超市，网店也有现货。",
+   "nose": "红色小浆果打头，带点酸溜溜的鲜劲，后面有一丝胡椒。",
+   "mouth": "一入口就是果子味，喝着比闻着要厚。涩有一点，不磨舌头。",
+   "end": "收得干脆，留一点红果子的酸。",
+   "cmp": "喝过吉佳乐世家罗讷河谷红的，不会觉得陌生：轻重、涩、酸都差不多。它酒劲小一点，果子偏红，那款偏黑。",
+   "land": [
+    "贝卡谷地夹在两道山中间，葡萄园平均有 1000 米高。白天晒得透，葡萄熟；夜里凉，酸留得住，所以这酒厚归厚，喝着还有鲜味。"
+   ],
+   "food": [
+    [
+     "烤羊肉串",
+     "法国超市也推荐配羊肉串，孜然接得上那点胡椒味。"
+    ],
+    [
+     "土豆烧牛肉",
+     "汤汁浓，酒里的酸正好解腻。"
+    ],
+    [
+     "辣子鸡",
+     "店里说它能配辣菜，少放点花椒，麻了就尝不出果子。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-chateau-musar",
+     "同一个谷地名气大的一瓶，要放很多年"
+    ],
+    [
+     "w-kefraya-breteches",
+     "邻居家的，更轻，涩更少"
+    ],
+    [
+     "w-guigal-cotes-du-rhone",
+     "法国的，也有黑胡椒味，酒劲更大"
+    ]
+   ],
+   "label": [
+    [
+     "Château Ksara",
+     "酒庄名，Ksara 是当地的镇名"
+    ],
+    [
+     "Réserve du Couvent",
+     "修道院珍藏。couvent 是修道院"
+    ],
+    [
+     "Vallée de la Bekaa",
+     "贝卡谷地，葡萄种在这儿"
+    ],
+    [
+     "Liban",
+     "法语里的黎巴嫩"
+    ]
+   ],
+   "story": [
+    "1857 年，一群耶稣会的神父在这儿办起酒庄。1898 年又碰巧发现一处古人挖的洞，据说是罗马时代的，如今连起来有两公里长，拿来当酒窖。",
+    "1972 年，梵蒂冈劝各地修道院把生意卖掉，酒庄就转给了当地几个商人合伙的公司。神父走了，酒名里的“修道院”留着。"
+   ],
+   "src": [
+    [
+     "维基百科（英文）：卡萨拉酒庄",
+     "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Ksara"
+    ],
+    [
+     "E.Leclerc（法国超市）：2022 年份",
+     "https://www.e.leclerc/fp/chateau-ksara-reserve-du-couvent-2022-liban-rouge-75-cl-5281022542944"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2022 年份 750 毫升 8.90 欧，E.Leclerc 自己卖，有货，每升 11.87 欧",
+    "https://www.e.leclerc/fp/chateau-ksara-reserve-du-couvent-2022-liban-rouge-75-cl-5281022542944"
+   ],
+   [
+    "西拉 40%、品丽珠 30%、赤霞珠 30%，2022 年份；名单里把赤霞珠排头是凭记忆，不对",
+    "https://www.e.leclerc/fp/chateau-ksara-reserve-du-couvent-2022-liban-rouge-75-cl-5281022542944"
+   ],
+   [
+    "酒精度 13.5，2022 年份",
+    "https://www.e.leclerc/fp/chateau-ksara-reserve-du-couvent-2022-liban-rouge-75-cl-5281022542944"
+   ],
+   [
+    "红色小浆果香，带酸，入口直接、饱满；五年内喝；配辣菜、羊肉串",
+    "https://www.e.leclerc/fp/chateau-ksara-reserve-du-couvent-2022-liban-rouge-75-cl-5281022542944"
+   ],
+   [
+    "1857 年耶稣会神父办；1898 年发现人工洞，据称罗马时代，现长两公里；1972 年卖给当地商人财团",
+    "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Ksara"
+   ],
+   [
+    "年产约 300 万瓶；这款 2010 年占国际销售 27%",
+    "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Ksara"
+   ],
+   [
+    "葡萄园平均海拔约 1000 米（维基百科这句标着缺出处）",
+    "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Ksara"
+   ],
+   [
+    "win 取 1 到 5：店页写“五年内喝”，从采收年 2022 算到 2027；开头那一年店页没说，按装瓶上市的常理取第 1 年",
+    "https://www.e.leclerc/fp/chateau-ksara-reserve-du-couvent-2022-liban-rouge-75-cl-5281022542944"
+   ],
+   [
+    "樱桃、黑胡椒、甘草和“昼夜温差”按贝卡、西拉的同类写的",
+    "按同类写的"
+   ],
+   [
+    "年份滑条的老头 2017 是估的，只看到 2022 年份在卖",
+    "估的"
+   ]
+  ],
+  "win": [
+   1,
+   5
+  ],
+  "winb": "E.Leclerc（法国超市）"
+ },
+ {
+  "id": "w-chateau-kefraya",
+  "seq": null,
+  "zh": "凯弗拉亚酒庄 红",
+  "short": "凯弗拉亚",
+  "aka": [
+   "科夫拉雅",
+   "Kefraya"
+  ],
+  "name": "Château Kefraya",
+  "maker": "Château Kefraya",
+  "mz": "凯弗拉亚酒庄",
+  "reg": "lb-bekaa",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "赤霞珠",
+   "西拉",
+   "品丽珠"
+  ],
+  "abv": "13–14.5",
+  "lev": [
+   4,
+   3.5,
+   3,
+   3.5
+  ],
+  "kw": [
+   "樱桃",
+   "桂皮",
+   "黑莓",
+   "雪松"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0,
+  "vin": 2021,
+  "y0": 2015,
+  "y1": 2024,
+  "type": "levant",
+  "now": {
+   "p": 19.99,
+   "c": "USD",
+   "v": 2021,
+   "d": "2026-12-25",
+   "s": "Spinneys（黎巴嫩超市）",
+   "u": "https://www.spinneyslebanon.com/default/chateau-kefraya-2021.html"
+  },
+  "ps": [
+   {
+    "p": 27.49,
+    "c": "USD",
+    "v": 2017,
+    "d": "2026-12-25",
+    "s": "Spinneys（黎巴嫩超市）",
+    "u": "https://www.spinneyslebanon.com/default/alcohol/wine/red-wine.html",
+    "k": "店里写作 Château Rouge"
+   }
+  ],
+  "text": {
+   "one": "贝卡谷地山脚下的庄，打着仗的年月里开始酿酒，这瓶是它的正牌红。",
+   "what": [
+    "葡萄园大约 300 公顷，一层层梯田，在巴鲁克山脚下。这瓶拿赤霞珠、西拉、品丽珠三种葡萄拼，橡木桶里放 12 个月以上才装瓶。"
+   ],
+   "money": [
+    "黎巴嫩的超市里，2021 年份 19.99 美元，2017 年份 27.49 美元，早四年的贵 7.5 美元。同一家店，卡萨拉的赤霞珠 17.99 美元。",
+    "容易买错的是名字。瓶上多出 Les Bretèches 或 Comte de M 的，是它家另外两款，前一款 9.99 美元，后一款 44.99 美元。"
+   ],
+   "now": [
+    "2021 年份已经入得了口，2028 到 2033 年更顺，2037 年前喝掉。现在开，木头味和涩还会盖住果子，先倒出来晾一个钟头。放老了，樱桃味变成果干味，香料更明显。"
+   ],
+   "get": "黎巴嫩的超市就有。酒庄说卖到四十多个国家，国内少见。",
+   "nose": "樱桃先出来，跟着是桂皮这一类香料，木头味垫在底下。",
+   "mouth": "身子厚，涩味细，像绸子滑过去。果子熟，酸不高不低。",
+   "end": "香料味留得比果子久，牙床上有一点干。",
+   "cmp": "厚度跟蒙特斯欧法赤霞珠一个样，酸和酒劲也差不多，涩多半档。那款带咖啡和烟熏，它是樱桃和桂皮味。",
+   "land": [
+    "地在海拔 1000 米上下，土杂：黏土混石灰岩，黏土混白垩，还有沙和碎石。地高，太阳足，葡萄熟得透，颜色和涩味都跟着深。"
+   ],
+   "food": [
+    [
+     "红焖羊肉",
+     "八角桂皮跟酒里的香料是一家，肉烂了涩也软。"
+    ],
+    [
+     "孜然牛肉",
+     "孜然冲，酒身子够厚，压不垮。"
+    ],
+    [
+     "酱肘子",
+     "胶质和肥油裹住舌头，涩就不显。"
+    ],
+    [
+     "清蒸鱼（别配）",
+     "酒又厚又涩，鱼的鲜味压没了，只剩腥。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-kefraya-breteches",
+     "自家清爽的一款，买来就能喝"
+    ],
+    [
+     "w-ksara-reserve-du-couvent",
+     "同谷地，轻半档，法国超市有"
+    ],
+    [
+     "w-chateau-musar",
+     "同谷地，路子更老派"
+    ],
+    [
+     "w-montes-alpha-cabernet",
+     "一样厚，更甜更圆，国内好买"
+    ]
+   ],
+   "label": [
+    [
+     "Château Kefraya",
+     "酒庄名，后面没跟别的字，就是这款"
+    ],
+    [
+     "Comte de M",
+     "酒庄的另一款红，赤霞珠配西拉，别弄混"
+    ],
+    [
+     "Vallée de la Bekaa",
+     "贝卡谷地"
+    ],
+    [
+     "Mis en bouteille au château",
+     "在酒庄里装的瓶"
+    ]
+   ],
+   "story": [
+    "米歇尔·德·布斯特罗斯生在 1929 年。城堡 1946 年动工，1951 年种下头一批葡萄，他等到 1979 年才用自家葡萄酿自家的酒。",
+    "那会儿黎巴嫩已经打了四年内战，这一仗要到 1990 年才停。仗还打着，自家另一款 Les Coteaux de Kefraya 就在 1982、1983 年给酒庄拿回了头一批国际奖牌。他 2016 年去世。"
+   ],
+   "src": [
+    [
+     "凯弗拉亚官网",
+     "https://www.chateaukefraya.com/"
+    ],
+    [
+     "凯弗拉亚官网：酒款和历史",
+     "https://www.chateaukefraya.com/en/kefraya"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "赤霞珠、西拉、品丽珠；橡木桶 12 个月以上；樱桃、香料，涩味丝滑",
+    "https://www.chateaukefraya.com/en/kefraya"
+   ],
+   [
+    "约 300 公顷梯田，巴鲁克山脚，海拔约 1000 米（红酒那段写 1100 米）",
+    "https://www.chateaukefraya.com/en/kefraya"
+   ],
+   [
+    "黏土石灰岩、黏土白垩、沙和砾石",
+    "https://www.chateaukefraya.com/en/kefraya"
+   ],
+   [
+    "创始人 Michel de Bustros（1929–2016）；1946 年动工，1951 年种葡萄，1979 年酿自己的酒；1982、1983 年头次得国际奖的是 Les Coteaux de Kefraya，不是正牌",
+    "https://www.chateaukefraya.com/en/kefraya"
+   ],
+   [
+    "黎巴嫩内战 1975–1990 年",
+    "https://www.chateaukefraya.com/en/kefraya"
+   ],
+   [
+    "卡萨拉修道院珍藏 2022 年份 8.90 欧",
+    "https://www.e.leclerc/fp/chateau-ksara-reserve-du-couvent-2022-liban-rouge-75-cl-5281022542944"
+   ],
+   [
+    "别处没查到：E.Leclerc、Callmewine、Hedonism、BC 省价目都没有这一款",
+    "没查到"
+   ],
+   [
+    "没查到酒精度，13–14.5 是估的，照贝卡谷地赤霞珠、西拉混酿的一般范围",
+    "估的"
+   ],
+   [
+    "年份照黎巴嫩超市在卖的 2021 写；滑条两头是估的",
+    "估的"
+   ],
+   [
+    "黑莓、雪松、放老以后的样子按同类写的",
+    "按同类写的"
+   ],
+   [
+    "卖到五大洲四十多个国家；“国内少见”照名单里“国内没查到在卖”写",
+    "https://www.chateaukefraya.com/en/kefraya"
+   ],
+   [
+    "Spinneys（黎巴嫩）2021 年份 19.99 美元，750 毫升，能加购；页面按美元标价，没写含不含税",
+    "https://www.spinneyslebanon.com/default/chateau-kefraya-2021.html"
+   ],
+   [
+    "同一家超市：Château Rouge 2017 年份 27.49 美元，卡萨拉赤霞珠 17.99 美元（价写在分类页上）",
+    "https://www.spinneyslebanon.com/default/alcohol/wine/red-wine.html"
+   ],
+   [
+    "同一家超市：Le Comte de M 2021 年份 44.99 美元，Les Bretèches 9.99 美元",
+    "https://www.spinneyslebanon.com/default/alcohol/wine/red-wine.html?p=2"
+   ]
+  ]
+ },
+ {
+  "id": "w-kefraya-breteches",
+  "seq": null,
+  "zh": "凯弗拉亚 布雷泰什",
+  "short": "布雷泰什",
+  "aka": [
+   "Les Bretèches"
+  ],
+  "name": "Château Kefraya Les Bretèches",
+  "maker": "Château Kefraya",
+  "mz": "凯弗拉亚酒庄",
+  "reg": "lb-bekaa",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "神索",
+   "西拉",
+   "赤霞珠"
+  ],
+  "abv": "13–14",
+  "lev": [
+   2.5,
+   2,
+   3,
+   3
+  ],
+  "kw": [
+   "草莓",
+   "红樱桃",
+   "桂皮"
+  ],
+  "depth": 2.5,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2019,
+  "y1": 2024,
+  "type": "plain",
+  "now": {
+   "p": 9.99,
+   "c": "USD",
+   "d": "2026-12-25",
+   "s": "Spinneys（黎巴嫩超市）",
+   "u": "https://www.spinneyslebanon.com/default/chateau-kefraya-les-breteches-75cl.html",
+   "k": "没标年份"
+  },
+  "ps": [
+   {
+    "p": 8.99,
+    "c": "USD",
+    "d": "2026-12-25",
+    "s": "Spinneys（黎巴嫩超市）",
+    "u": "https://www.spinneyslebanon.com/default/alcohol/wine/red-wine.html?p=2",
+    "k": "特别版酒标"
+   }
+  ],
+  "text": {
+   "one": "凯弗拉亚家轻快的一款红，主角是老藤神索，果子鲜，涩很少。",
+   "what": [
+    "神索是一种南法老葡萄，皮薄，出来的酒色浅、涩少。这瓶用黎巴嫩本地的老藤神索，再掺西拉和赤霞珠，补一点颜色和劲。"
+   ],
+   "money": [
+    "黎巴嫩的超市卖 9.99 美元，同一家店，正牌 2021 年份 19.99 美元，价钱差一倍。贴特别版酒标的那款更便宜，8.99 美元。",
+    "认准 Les Bretèches 这几个字，别按正牌的价付。想要厚的、能放的，买正牌；只想吃饭时开一瓶，这款够用。"
+   ],
+   "now": [
+    "2024 年份眼下喝正合适，2027 年以前都新鲜，到 2028 年就该收尾了。它靠的是新鲜果子味，放久了果子没了，剩不下什么。"
+   ],
+   "get": "跟正牌一块儿往国外卖，国内难碰到。",
+   "nose": "草莓、红樱桃，凑近了有一点桂皮和干香料的味道。",
+   "mouth": "轻，汁水多，涩薄得几乎不用管，酸把果子提得很亮。",
+   "end": "走得快，嘴里留一点甜香料味。",
+   "cmp": "把木桐嘉棣红减轻一点，就差不多是它：酸一样，涩少半档。那款有蓝莓味，这款草莓味多，还带桂皮。",
+   "land": [
+    "贝卡谷地雨少日头足，神索耐旱，藤越老结得越少，味道也越集中。地有 1000 来米高，熟了也不至于甜腻。"
+   ],
+   "food": [
+    [
+     "番茄牛腩",
+     "番茄的酸跟酒对得上，肉也不会太重。"
+    ],
+    [
+     "葱油鸡",
+     "鸡肉淡，厚酒会压住它，这款不会。"
+    ],
+    [
+     "凉拌茄子",
+     "蒜和醋都不怕，冰一会儿再喝更爽。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-chateau-kefraya",
+     "自家正牌，进桶一年多，厚得多"
+    ],
+    [
+     "w-ksara-reserve-du-couvent",
+     "邻居家的，厚一点，法国超市有"
+    ],
+    [
+     "w-jadot-bourgogne",
+     "也轻，酸更高，带点甘草味"
+    ]
+   ],
+   "label": [
+    [
+     "Les Bretèches",
+     "酒名，指城堡墙上挑出去的小箭楼"
+    ],
+    [
+     "Château Kefraya",
+     "酒庄名，正牌只写这几个字"
+    ],
+    [
+     "Cinsault",
+     "神索，也有人拼成 Cinsaut"
+    ],
+    [
+     "Rouge",
+     "红葡萄酒"
+    ]
+   ],
+   "story": [
+    "布雷泰什是老城堡墙上挑出去的一个小窗台，底下留着洞，守城的人从洞里往下对付敌人。凯弗拉亚自家的城堡上就有一个，酒名从它来。",
+    "酒庄的地里还有更老的东西：一个叫达赫尔莫格尔的地方留着地下墓室，酒庄说那是 3 世纪罗马人待过的痕迹。"
+   ],
+   "serve": {
+    "c": "14–16"
+   },
+   "src": [
+    [
+     "凯弗拉亚官网",
+     "https://www.chateaukefraya.com/"
+    ],
+    [
+     "凯弗拉亚官网：酒款和历史",
+     "https://www.chateaukefraya.com/en/kefraya"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "神索（黎巴嫩老藤）、西拉、赤霞珠；红果子、淡淡的东方香料，清新",
+    "https://www.chateaukefraya.com/en/kefraya"
+   ],
+   [
+    "正牌写明橡木桶 12 个月以上，这款没提进桶",
+    "https://www.chateaukefraya.com/en/kefraya"
+   ],
+   [
+    "海拔约 1000 米",
+    "https://www.chateaukefraya.com/en/kefraya"
+   ],
+   [
+    "Dahr-el-Moghr 的地下墓室让人想起 3 世纪罗马人在这儿待过",
+    "https://www.chateaukefraya.com/en/kefraya"
+   ],
+   [
+    "别处没查到：E.Leclerc、Callmewine、BC 省价目都没有",
+    "没查到"
+   ],
+   [
+    "档次“平价”照名单写，9.99 美元也对得上",
+    "https://www.spinneyslebanon.com/default/chateau-kefraya-les-breteches-75cl.html"
+   ],
+   [
+    "没查到酒精度，13–14 是估的",
+    "估的"
+   ],
+   [
+    "年份是估的，官网没写在卖哪一年",
+    "估的"
+   ],
+   [
+    "草莓、樱桃、桂皮这些具体的味道，神索的脾气，按同类写的",
+    "按同类写的"
+   ],
+   [
+    "Bretèches：酒庄城堡上挑出去、底下开洞、用来防守的窗，酒名由此来",
+    "https://www.chateaukefraya.com/en/kefraya"
+   ],
+   [
+    "Spinneys（黎巴嫩）标 9.99 美元，750 毫升，能加购；没标年份，分类页的图片说明里写着 2018；店里说它轻、鲜、果味足",
+    "https://www.spinneyslebanon.com/default/chateau-kefraya-les-breteches-75cl.html"
+   ],
+   [
+    "同一家超市：Bretèches 22 Balcon Sea Special Edition 8.99 美元，750 毫升，也在红酒分类里",
+    "https://www.spinneyslebanon.com/default/alcohol/wine/red-wine.html?p=2"
+   ]
+  ]
+ },
+ {
+  "id": "w-galil-mountain-cabernet",
+  "seq": null,
+  "zh": "加利利山 赤霞珠",
+  "short": "加利利山",
+  "aka": [
+   "Galil Mountain"
+  ],
+  "name": "Galil Mountain Cabernet Sauvignon",
+  "maker": "Galil Mountain Winery",
+  "mz": "加利利山酒庄",
+  "reg": "il-galilee",
+  "cls": "",
+  "rk": [],
+  "tier": "常见",
+  "gr": [
+   "赤霞珠"
+  ],
+  "abv": "13.5–14",
+  "lev": [
+   3.5,
+   3,
+   3,
+   3
+  ],
+  "kw": [
+   "黑加仑",
+   "黑莓",
+   "樱桃"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2019,
+  "y1": 2024,
+  "type": "plain",
+  "now": {
+   "p": 28.99,
+   "c": "CAD",
+   "d": "2026-09",
+   "s": "加拿大 BC 省专卖",
+   "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+   "tx": 0
+  },
+  "text": {
+   "one": "以色列北边山里的赤霞珠，同名的有两款，一款进橡木桶，一款不进。",
+   "what": [
+    "酒庄在上加利利。它家两款赤霞珠名字一样：Bar 系列只在不锈钢罐里存着，为的是留住果子味；Galil 系列在法国橡木桶里放 12 个月。这一页的味道说的是不进桶那款。",
+    "加拿大卖的那版标着 Kosher，洁食酒，按犹太教的规矩做的。"
+   ],
+   "money": [
+    "加拿大 BC 省的专卖店标 28.99 加元，没含税。同一张价目上，另一瓶加利利红酒 Indigo 标 33.99 加元，它还便宜 5 加元。",
+    "价目上没写是哪个系列，下单前问一句进没进过桶，两款喝着不一样。"
+   ],
+   "now": [
+    "拿 2024 年份来说，2026、2027 年开都对，最晚撑到 2028 年。不进桶的这款靠新鲜果子撑着，放老了果子一散就平淡，别当存酒买。"
+   ],
+   "get": "加拿大 BC 省的专卖店有，别处去卖洁食的店里问。",
+   "nose": "黑加仑和黑莓，直冲冲的，没有香草和烤木头味。",
+   "mouth": "果子味足，酸清爽，涩有一点，舌头两边微微发干。",
+   "end": "不长，嘴里干净，剩一点黑果子的酸甜。",
+   "cmp": "红魔鬼赤霞珠有香草和咖啡味，它没有，只剩果子。涩和酸差不多，身子稍厚一点。",
+   "land": [
+    "上加利利在以色列北头，地势高，有风，比海边平原凉。土存不住水，葡萄藤吃不饱，果子小而浓，赤霞珠的酸也留得下来。"
+   ],
+   "food": [
+    [
+     "酱牛肉",
+     "冷切就行，酒里没木头味，不抢酱香。"
+    ],
+    [
+     "青椒肉丝",
+     "赤霞珠本来就带点青椒味，两样碰上很顺。"
+    ],
+    [
+     "洋葱炒羊肉",
+     "洋葱的甜接住果子，羊油化掉那点涩。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-casillero-cabernet",
+     "智利的，多一层香草咖啡，好买"
+    ],
+    [
+     "w-ksara-reserve-du-couvent",
+     "黎巴嫩的，厚薄跟它一样，便宜些"
+    ],
+    [
+     "w-chateau-kefraya",
+     "也是黎巴嫩的，进过桶，厚一点"
+    ]
+   ],
+   "label": [
+    [
+     "Galil Mountain",
+     "加利利山，酒庄名。Galil 就是加利利"
+    ],
+    [
+     "Upper Galilee",
+     "上加利利，葡萄的产地"
+    ],
+    [
+     "Kosher",
+     "洁食，按犹太教规矩做的"
+    ],
+    [
+     "Cabernet Sauvignon",
+     "赤霞珠"
+    ]
+   ],
+   "story": [
+    "酒庄挨着伊龙基布兹。基布兹是以色列的集体农庄，地和房子大家一起管。它跟做“亚登”的是同一家公司。"
+   ],
+   "src": [
+    [
+     "加利利山酒庄：赤霞珠",
+     "https://www.galilmountain.co.il/en/wines/a/item/?ItemID=23"
+    ],
+    [
+     "加利利山酒庄：Galil 系列赤霞珠",
+     "https://www.galilmountain.co.il/en/wines/a/item/?ItemID=89"
+    ],
+    [
+     "加利利山酒庄官网",
+     "https://www.galilmountain.co.il/en/"
+    ],
+    [
+     "维基百科（英文）：它的母公司",
+     "https://en.wikipedia.org/wiki/Golan_Heights_Winery"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "CABERNET SAUVIGNON - GALIL MOUNTAIN KOSHER，0.75 升，28.99 加元，没标年份",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "Bar 系列：只有赤霞珠；没进桶，发酵后存不锈钢罐留果香；年轻清爽、果香足；产区上加利利",
+    "https://www.galilmountain.co.il/en/wines/a/item/?ItemID=23"
+   ],
+   [
+    "Galil 系列同名赤霞珠：法国橡木桶 12 个月，熟的森林浆果加一点木头味；没核到加拿大卖的是哪一条，味道和适饮按不进桶那条写",
+    "https://www.galilmountain.co.il/en/wines/a/item/?ItemID=89"
+   ],
+   [
+    "酒庄在上加利利，挨着 Kibbutz Yiron",
+    "https://www.galilmountain.co.il/en/"
+   ],
+   [
+    "维基百科说戈兰高地酒庄是它的母公司，没写哪年开始",
+    "https://en.wikipedia.org/wiki/Golan_Heights_Winery"
+   ],
+   [
+    "没查到酒精度，13.5–14 是估的",
+    "估的"
+   ],
+   [
+    "年份是估的：价目和官网都没标，按规格写 2024",
+    "估的"
+   ],
+   [
+    "上加利利地势高、风凉、土不存水，用的是队里产区表的说法",
+    "https://en.wikipedia.org/wiki/Israeli_wine"
+   ],
+   [
+    "黑加仑、黑莓、樱桃、青椒味按赤霞珠同类写的",
+    "按同类写的"
+   ],
+   [
+    "GALILEE RED - MOUNT HERMON INDIGO KOSHER，0.75 升，33.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ]
+  ]
+ },
+ {
+  "id": "w-syrocco",
+  "seq": null,
+  "zh": "西罗科 西拉",
+  "short": "西罗科",
+  "aka": [
+   "Syrocco"
+  ],
+  "name": "Syrocco Syrah",
+  "maker": "Thalvin & Alain Graillot",
+  "mz": "塔尔万与格拉约",
+  "reg": "ma-rabat",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "西拉"
+  ],
+  "abv": "13–14",
+  "lev": [
+   3.5,
+   3,
+   3,
+   3
+  ],
+  "kw": [
+   "红莓",
+   "李子",
+   "黑胡椒"
+  ],
+  "depth": 4,
+  "shape": "burgundy",
+  "look": "rho",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2018,
+  "y1": 2024,
+  "type": "plain",
+  "now": {
+   "p": 34.99,
+   "c": "CAD",
+   "d": "2026-09",
+   "s": "加拿大 BC 省专卖",
+   "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+   "tx": 0
+  },
+  "text": {
+   "one": "摩洛哥海边种的西拉，酒标上有个法国罗讷河谷酿酒人的名字。",
+   "what": [
+    "葡萄种在泽纳塔，摩洛哥的一个法定产区，归在拉巴特、卡萨布兰卡那一片。瓶上并排两个名字：Thalvin 是摩洛哥的酒厂，Graillot 是法国克罗兹-埃米塔日的酒庄，那边的红酒就是用西拉做的。"
+   ],
+   "money": [
+    "加拿大 BC 省的专卖店标 34.99 加元，没含税。摩洛哥酒在国外本来就少见，又挂着法国酒庄的名字，别照超市平价西拉的价去想它。"
+   ],
+   "now": [
+    "2024 年份现在开就行，2027 年以前都在好时候，2028 年收尾。趁果子还鲜的时候开，搁久了胡椒味还在，红莓味先跑了。"
+   ],
+   "get": "加拿大 BC 省有。摩洛哥好一点的酒多半卖去法国。",
+   "nose": "红莓、李子，后头跟着现磨黑胡椒那股冲鼻子的香。",
+   "mouth": "圆，熟果子味，涩有一点，不扎。胡椒味到了嘴里更明显。",
+   "end": "胡椒的辛香留在舌根，果子先退。",
+   "cmp": "黄尾袋鼠西拉像樱桃果酱，还带摩卡味；它没那么甜，厚半档，涩多一档，胡椒味重。",
+   "land": [
+    "摩洛哥纬度低，本来热得厉害，可这一带挨着大西洋，海风把温度往下拉。西拉熟得了，又不会晒成果酱味。"
+   ],
+   "food": [
+    [
+     "黑椒牛柳",
+     "酒里自带黑胡椒，跟菜是一个味道。"
+    ],
+    [
+     "胡萝卜炖羊肉",
+     "照着摩洛哥的塔吉锅来，放点孜然更像。"
+    ],
+    [
+     "烤鸡腿",
+     "皮焦油香，涩味不重，盖不住鸡肉。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-yellow-tail-shiraz",
+     "也是西拉，更甜更软，便宜好买"
+    ],
+    [
+     "w-porcupine-ridge-syrah",
+     "南非的西拉，平价"
+    ],
+    [
+     "w-guigal-cotes-du-rhone",
+     "罗讷河谷的，酒劲更大"
+    ]
+   ],
+   "label": [
+    [
+     "Syrocco",
+     "酒名，跟撒哈拉吹来的热风 Sirocco 只差一个字母"
+    ],
+    [
+     "Zenata",
+     "泽纳塔，产区名"
+    ],
+    [
+     "Syrah",
+     "西拉，澳大利亚人叫 Shiraz"
+    ],
+    [
+     "Thalvin",
+     "摩洛哥这边的酒厂，名字跟 Graillot 连着写"
+    ]
+   ],
+   "story": [
+    "Thalvin 的老庄子叫乌莱德塔勒布，在卡萨布兰卡附近的本斯利曼。1923 年一家比利时公司建的，1927 年头一回收葡萄。",
+    "摩洛哥做酒偏着红的来：2005 年四瓶里有三瓶是红的，白的只占 3% 左右。"
+   ],
+   "src": [
+    [
+     "维基百科（英文）：摩洛哥葡萄酒",
+     "https://en.wikipedia.org/wiki/Moroccan_wine"
+    ],
+    [
+     "维基百科（法文）：摩洛哥的葡萄酒",
+     "https://fr.wikipedia.org/wiki/Viticulture_au_Maroc"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ],
+    [
+     "Graillot 酒庄官网",
+     "https://www.domainegraillot.com/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "ZENATA - THALVIN GRAILLOT SYROCCO，0.75 升，34.99 加元，没标年份",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "西拉：队里笔记里 BC 省店页品名是 Syrocco Syrah Zenata，那家店不许引；没查到比例",
+    "没查到第二处"
+   ],
+   [
+    "Zenata（页面拼 Zenatta）是 AOG，属拉巴特/卡萨布兰卡一带；大西洋给葡萄园降温",
+    "https://en.wikipedia.org/wiki/Moroccan_wine"
+   ],
+   [
+    "2005 年红酒占 75% 以上，白酒约 3%（1955 年葡萄园面积英文、法文维基说法不一，正文没用）",
+    "https://en.wikipedia.org/wiki/Moroccan_wine"
+   ],
+   [
+    "Domaine Alain Graillot 在 Crozes-Hermitage；官网正在改版，没提 Syrocco",
+    "https://www.domainegraillot.com/"
+   ],
+   [
+    "Thalvin 对应 Domaine des Ouled Thaleb（本斯利曼），表里并列 Alain Graillot；1923 年比利时公司 Cockerill 建，1927 年头次采收。两家哪年开始合作没查到，正文没写",
+    "https://fr.wikipedia.org/wiki/Viticulture_au_Maroc"
+   ],
+   [
+    "没查到酒精度，13–14 是估的",
+    "估的"
+   ],
+   [
+    "年份是估的，价目没标，按规格写 2024",
+    "估的"
+   ],
+   [
+    "红莓、李子、黑胡椒按摩洛哥西拉同类写的，没查到这一款的描述",
+    "按同类写的"
+   ],
+   [
+    "摩洛哥好一点的酒多半卖去法国：队里产区笔记的说法，出自维基百科",
+    "https://en.wikipedia.org/wiki/Moroccan_wine"
+   ],
+   [
+    "类型表里没有摩洛哥，按平价日常算，是估的",
+    "估的"
+   ]
+  ]
+ },
+ {
+  "id": "w-hamilton-russell-pinot-noir",
+  "seq": null,
+  "zh": "汉密尔顿罗素 黑皮诺",
+  "short": "汉密尔顿罗素",
+  "aka": [
+   "HRV",
+   "Hamilton Russell"
+  ],
+  "name": "Hamilton Russell Vineyards Pinot Noir",
+  "maker": "Hamilton Russell Vineyards",
+  "mz": "汉密尔顿罗素酒庄",
+  "reg": "za-wb-heavalley",
+  "cls": "天地谷 WO",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "黑皮诺"
+  ],
+  "abv": "13.2",
+  "lev": [
+   2.5,
+   2.5,
+   4,
+   2.5
+  ],
+  "kw": [
+   "红樱桃",
+   "野草莓",
+   "紫罗兰",
+   "胡椒"
+  ],
+  "depth": 2,
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "vin": 2025,
+  "y0": 2021,
+  "y1": 2025,
+  "type": "za",
+  "win": [
+   1,
+   10
+  ],
+  "winb": "酒庄官网转载的酒评",
+  "now": {
+   "p": 48.95,
+   "c": "GBP",
+   "v": 2025,
+   "d": "2026-12-25",
+   "s": "Secret Bottle Shop（英国酒铺）",
+   "u": "https://www.secretbottleshop.co.uk/search?q=hamilton+russell"
+  },
+  "text": {
+   "one": "南非海边冷风里长的黑皮诺，果子鲜，酸亮，带一点胡椒味。",
+   "what": [
+    "酒庄在天地谷，南非凉快的一条谷，种黑皮诺和霞多丽出名。2025 年份酒精度 13.2，橡木桶里放了 10 个月，新桶只用四分之一。"
+   ],
+   "money": [
+    "英国酒铺标 48.95 镑，2025 年份，含税。英国酒评人马修·朱克斯 3 月写它时说的是 45 镑上下，差得不多。",
+    "量也确实少：一公顷只收 2.65 吨葡萄，2025 年份一共 2604 箱，12 瓶一箱，三万一千来瓶。"
+   ],
+   "now": [
+    "2025 年份刚装瓶就好入口，想更顺就等到 2028 到 2032 年，最晚放到 2035 年。酒庄官网转的几篇酒评，有的说放五年左右，有的说能放十年。"
+   ],
+   "get": "英国酒铺有现货，国内不好找。",
+   "nose": "红樱桃、野草莓，一点紫罗兰，晃两下有淡淡的胡椒味。",
+   "mouth": "不厚不薄，酸很亮，像咬开一颗刚熟的樱桃。涩很细，不扎嘴。",
+   "end": "酸和胡椒味一起留着，嘴里清爽。",
+   "cmp": "比路易亚都的勃艮第黑皮诺厚半档，酸也高一点，多一股胡椒味。那款有甘草，这款多紫罗兰。",
+   "land": [
+    "酒庄离海很近，凉风不断，葡萄不急着熟，酸味就保住了。土是页岩风化来的，石头多，黏土也多，藤长不旺，结得少，味道就集中。"
+   ],
+   "food": [
+    [
+     "烤鸭",
+     "鸭皮油，酸能解腻，甜面酱少蘸点。"
+    ],
+    [
+     "香菇炖鸡",
+     "香菇的鲜跟黑皮诺很合，鸡肉也不压酒。"
+    ],
+    [
+     "煎三文鱼",
+     "涩少酸高，配油多的鱼不发腥。"
+    ],
+    [
+     "水煮牛肉（别配）",
+     "又麻又辣，这点细香味全没了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-jadot-bourgogne",
+     "法国的入门黑皮诺，更轻，便宜"
+    ],
+    [
+     "w-kanonkop-pinotage",
+     "南非自己的葡萄，更厚更野"
+    ],
+    [
+     "w-porcupine-ridge-syrah",
+     "南非平价红，胡椒味更重"
+    ]
+   ],
+   "label": [
+    [
+     "Hemel-en-Aarde Valley",
+     "天地谷，南非荷兰语“天和地”"
+    ],
+    [
+     "Wine of Origin",
+     "南非的产地标志，缩写 WO"
+    ],
+    [
+     "Pinot Noir",
+     "黑皮诺"
+    ],
+    [
+     "2025",
+     "采收的年份。南非在南半球，年初就收葡萄"
+    ]
+   ],
+   "story": [
+    "1975 年，蒂姆·汉密尔顿·罗素在渔村赫曼努斯背后买下 170 公顷没开垦过的地。1991 年儿子安东尼接手，1994 年把家业正式买了下来。",
+    "也是 1994 年，酒庄开始查土，挑出 52 公顷合适的，葡萄只种在这些地上。"
+   ],
+   "serve": {
+    "c": "14–16",
+    "glass": "大肚圆杯（勃艮第杯）"
+   },
+   "src": [
+    [
+     "汉密尔顿罗素官网：2025 年份黑皮诺",
+     "https://hamiltonrussellvineyards.com/home/our-wines/pinot-noir/pinot-noir-2025/"
+    ],
+    [
+     "汉密尔顿罗素官网：酒庄历史",
+     "https://hamiltonrussellvineyards.com/estate/"
+    ],
+    [
+     "汉密尔顿罗素官网：酒款",
+     "https://www.hamiltonrussellvineyards.com/our-wines"
+    ],
+    [
+     "Secret Bottle Shop（英国酒铺）",
+     "https://www.secretbottleshop.co.uk/search?q=hamilton+russell"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2025 年份 750 毫升 48.95 英镑",
+    "https://www.secretbottleshop.co.uk/search?q=hamilton+russell"
+   ],
+   [
+    "酒精度 13.20，2025 年份；桶陈 10 个月；新桶 25%",
+    "https://hamiltonrussellvineyards.com/home/our-wines/pinot-noir/pinot-noir-2025/"
+   ],
+   [
+    "每公顷 2.65 吨，2604 箱（每箱 12 瓶），折 31248 瓶",
+    "https://hamiltonrussellvineyards.com/home/our-wines/pinot-noir/pinot-noir-2025/"
+   ],
+   [
+    "低活力、多石、富含黏土的页岩土",
+    "https://hamiltonrussellvineyards.com/home/our-wines/pinot-noir/pinot-noir-2025/"
+   ],
+   [
+    "官网转的几篇酒评里有红黑樱桃、野草莓、紫罗兰、胡椒味；中等厚，涩细，酸亮",
+    "https://hamiltonrussellvineyards.com/home/our-wines/pinot-noir/pinot-noir-2025/"
+   ],
+   [
+    "官网转的酒评：Matthew Jukes 说开瓶就能喝、放五年，David Lawrason 说约十年，Neal Martin 说能放、现在开也行；win 取 1 到 10",
+    "https://hamiltonrussellvineyards.com/home/our-wines/pinot-noir/pinot-noir-2025/"
+   ],
+   [
+    "约 45 英镑是酒评人 Matthew Jukes 2026 年 3 月写的（原来误记成 Berry Bros. & Rudd），没放进 ps",
+    "https://hamiltonrussellvineyards.com/home/our-wines/pinot-noir/pinot-noir-2025/"
+   ],
+   [
+    "官网还列着 2021 年份，滑条从这一年起",
+    "https://www.hamiltonrussellvineyards.com/our-wines"
+   ],
+   [
+    "天地谷是南非凉爽地带黑皮诺、霞多丽的有名产地，海风大：队里产区表",
+    "https://hemelenaardewines.com/"
+   ],
+   [
+    "1975 年 Tim Hamilton Russell 买下 170 公顷未开垦的地；儿子 Anthony 1991 年接手、1994 年买下；1994 年开始查土，52 公顷合适、只种在上面",
+    "https://hamiltonrussellvineyards.com/estate/"
+   ]
+  ]
+ }
+]

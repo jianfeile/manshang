@@ -1,0 +1,21 @@
+# 要改的条目 -> 价目表里对的那一行（SKU；头一个是主行，后面是同酒同年份的别的 SKU）
+HUAN={
+('mouton-cadet','ps',1):[943], ('jadot-bourgogne','ps',0):[341875], ('drouhin-clos-des-mouches','ps',0):[384057], ('beaucastel','ps',0):[277988],
+('riscal-reserva','ps',3):[214817], ('yellow-tail-shiraz','ps',2):[624544], ('casillero-cabernet','ps',2):[278416], ('montes-alpha-cabernet','ps',2):[322586],
+('catena-argentino','ps',0):[660118], ('the-wolftrap','now',0):[138479], ('the-chocolate-block','ps',0):[224774],
+('boyd-cantenac','ps',1):[258622,305001],
+('camensac','ps',0):[434293], ('siran','ps',1):[450067,440379], ('olivier','ps',0):[362638], ('olivier','ps',1):[440324],
+('clinet','ps',3):[272883,348830],
+('gloria','ps',2):[434288,450698], ('pey-la-tour','now',0):[442392], ('cvne-imperial','ps',2):[131222], ('muga-reserva','ps',0):[49254],
+('boutari-naoussa','now',0):[23218], ('louis-bernard-cotes-du-rhone','ps',0):[581645], ('jamet-cote-rotie','ps',2):[81927], ('la-vieille-ferme','ps',1):[263640],
+('cedre-cahors','ps',0):[131147], ('prunotto-barolo','ps',0):[26203], ('allegrini-amarone','ps',0):[456749], ('nipozzano-riserva','ps',0):[107276],
+('castello-di-ama','now',0):[864595], ('rocca-delle-macie-chianti-classico','ps',0):[308510], ('altesino-rosso-di-montalcino','now',0):[769141],
+('boscarelli-vino-nobile','ps',0):[204972], ('casillero-carmenere','ps',1):[153270], ('cono-sur-bicicleta-pinot-noir','ps',2):[341602],
+('leyda-reserva-pinot-noir','now',0):[138982], ('san-pedro-1865-carmenere','now',0):[771394], ('nicolas-catena-zapata','ps',0):[606665],
+('alamos-malbec','now',0):[467951], ('trivento-reserve-malbec','ps',1):[484618], ('luigi-bosca-malbec','ps',0):[418038], ('zuccardi-serie-a-malbec','ps',0):[149292],
+('garzon-balasto','ps',0):[180503], ('gato-negro-cabernet','now',0):[188193], ('bolla-valpolicella','now',0):[16840], ('babich-marlborough-pinot-noir','now',0):[452995],
+('whitehaven-pinot-noir','ps',0):[161703], ('mollydooker-boxer','ps',1):[779272], ('dona-paula','now',0):[631291],
+('altair-sideral','now',0):[198077], ('yellow-tail-merlot','ps',1):[19968], ('lindemans-bin-45','ps',0):[119628], ('penfolds-128','ps',2):[217042],
+('grao-vasco-dao','now',0):[14977], ('periquita','ps',0):[25262], ('pascual-toso-estate-malbec','now',0):[329014], ('elsa-bianchi-malbec','now',0):[350892],
+('mission-hill-oculus','now',0):[443885], ('mission-hill-oculus','ps',0):[474963], ('mission-hill-oculus','ps',1):[57857], ('black-hills-nota-bene','now',0):[708073],
+}

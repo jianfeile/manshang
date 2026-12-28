@@ -1,0 +1,300 @@
+[
+ {
+  "id": "w-pibarnon-bandol",
+  "seq": null,
+  "zh": "皮巴农 邦多勒",
+  "aka": [
+   "碧芭农",
+   "皮巴侬",
+   "Pibarnon"
+  ],
+  "name": "Château de Pibarnon Bandol Rouge",
+  "maker": "Château de Pibarnon",
+  "reg": "fr-provence-bandol",
+  "where": "法国 > 普罗旺斯 > 邦多勒",
+  "grapes": [
+   "慕合怀特",
+   "歌海娜"
+  ],
+  "tier": "名庄",
+  "cls": "邦多勒 AOC",
+  "why": "邦多勒坡顶的一圈梯田，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-trevallon",
+  "seq": null,
+  "zh": "特雷瓦隆",
+  "aka": [
+   "特里瓦龙",
+   "特雷瓦永",
+   "Trevallon"
+  ],
+  "name": "Domaine de Trévallon Rouge",
+  "maker": "Domaine de Trévallon",
+  "reg": "fr-provence",
+  "where": "法国 > 普罗旺斯",
+  "grapes": [
+   "赤霞珠",
+   "西拉"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "赤霞珠种多了，挂不上法定名字，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-grange-des-peres",
+  "seq": null,
+  "zh": "神父谷仓",
+  "aka": [
+   "佩雷斯谷仓",
+   "父辈谷仓",
+   "Grange des Peres"
+  ],
+  "name": "Domaine de la Grange des Pères Rouge",
+  "maker": "Domaine de la Grange des Pères",
+  "reg": "fr-languedoc",
+  "where": "法国 > 朗格多克",
+  "grapes": [
+   "西拉",
+   "慕合怀特",
+   "赤霞珠",
+   "古诺瓦兹"
+  ],
+  "tier": "名庄",
+  "cls": "地区餐酒",
+  "why": "跟道玛嘉萨同一个村，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-mas-jullien",
+  "seq": null,
+  "zh": "朱利安庄 容基耶尔周围",
+  "aka": [
+   "马斯朱丽安",
+   "马斯朱利安",
+   "朱利安农庄",
+   "Mas Jullien"
+  ],
+  "name": "Mas Jullien Autour de Jonquières",
+  "maker": "Mas Jullien",
+  "reg": "fr-languedoc-larzac",
+  "where": "法国 > 朗格多克 > 拉尔扎克台地",
+  "grapes": [
+   "慕合怀特",
+   "佳丽酿",
+   "西拉"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "拉尔扎克台地带头的人，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-gauby-vieilles",
+  "seq": null,
+  "zh": "高比 老藤",
+  "aka": [
+   "戈比",
+   "高比酒庄",
+   "Gauby"
+  ],
+  "name": "Domaine Gauby Vieilles Vignes Rouge",
+  "maker": "Domaine Gauby",
+  "reg": "fr-roussillon-cdr",
+  "where": "法国 > 鲁西永 > 鲁西永丘",
+  "grapes": [
+   "歌海娜",
+   "佳丽酿",
+   "慕合怀特",
+   "西拉"
+  ],
+  "tier": "代表",
+  "cls": "鲁西永丘 AOC",
+  "why": "卡尔塞村把一帮人带起来的庄，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-joguet-dioterie",
+  "seq": null,
+  "zh": "乔杰特 迪奥特利园",
+  "aka": [
+   "若盖",
+   "夏尔若盖",
+   "查理乔杰特",
+   "Joguet"
+  ],
+  "name": "Charles Joguet Chinon Clos de la Dioterie",
+  "maker": "Domaine Charles Joguet",
+  "reg": "fr-loire-chinon",
+  "where": "法国 > 卢瓦尔河谷 > 图赖讷 > 希农",
+  "grapes": [
+   "品丽珠"
+  ],
+  "tier": "代表",
+  "cls": "希农 AOC",
+  "why": "画画出身的庄主，头一个把希农按地块分开装，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-baudry-grezeaux",
+  "seq": null,
+  "zh": "博德里 希农 格雷佐",
+  "aka": [
+   "鲍德里",
+   "贝尔纳博德里",
+   "博德里 希农",
+   "Baudry"
+  ],
+  "name": "Bernard Baudry Chinon Les Grézeaux",
+  "maker": "Domaine Bernard Baudry",
+  "reg": "fr-loire-chinon",
+  "where": "法国 > 卢瓦尔河谷 > 图赖讷 > 希农",
+  "grapes": [
+   "品丽珠"
+  ],
+  "tier": "代表",
+  "cls": "希农 AOC",
+  "why": "希农样板",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-santa-duc-gigondas",
+  "seq": null,
+  "zh": "圣塔杜克 吉贡达斯",
+  "aka": [
+   "圣杜克",
+   "圣塔杜克 各处地块",
+   "Aux Lieux-Dits"
+  ],
+  "name": "Domaine Santa Duc Gigondas Aux Lieux-Dits",
+  "maker": "Domaine Santa Duc",
+  "reg": "fr-rhone-gigondas",
+  "where": "法国 > 罗讷河谷 > 南罗讷 > 吉贡达斯",
+  "grapes": [
+   "歌海娜",
+   "慕合怀特",
+   "西拉",
+   "神索"
+  ],
+  "tier": "代表",
+  "cls": "吉贡达斯 AOC",
+  "why": "替换原名单里查不到官网和价钱的那家",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "查过",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-brunely-cairanne",
+  "seq": null,
+  "zh": "布吕内利 凯拉讷",
+  "aka": [
+   "布鲁内利",
+   "布鲁内力",
+   "Brunely"
+  ],
+  "name": "Domaine Brunely Cairanne Rouge",
+  "maker": "Domaine Brunely",
+  "reg": "fr-rhone-cairanne",
+  "where": "法国 > 罗讷河谷 > 南罗讷 > 凯拉讷",
+  "grapes": [
+   "歌海娜",
+   "西拉",
+   "佳丽酿",
+   "神索"
+  ],
+  "tier": "平价",
+  "cls": "凯拉讷 AOC",
+  "why": "替换原名单里查不到官网和价钱的那家",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "查过",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-grand-cour-fleurie",
+  "seq": null,
+  "zh": "大庭院 福乐里",
+  "aka": [
+   "格朗库尔",
+   "杜特拉夫",
+   "迪特雷夫",
+   "Dutraive"
+  ],
+  "name": "Domaine de la Grand’Cour Fleurie Clos de la Grand’Cour",
+  "maker": "Domaine de la Grand’Cour",
+  "reg": "fr-beaujolais-fleurie",
+  "where": "法国 > 博若莱 > 博若莱特级村 > 福乐里",
+  "grapes": [
+   "佳美"
+  ],
+  "tier": "代表",
+  "cls": "博若莱特级村",
+  "why": "替换原名单里查不到官网和价钱的那家",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "查过",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-tissot-poulsard",
+  "seq": null,
+  "zh": "蒂索 老藤普萨",
+  "aka": [
+   "斯蒂芬蒂索",
+   "斯特凡蒂索",
+   "蒂索 普萨",
+   "Tissot"
+  ],
+  "name": "Domaine Stéphane Tissot Arbois Poulsard Vieilles Vignes",
+  "maker": "Domaine Stéphane Tissot",
+  "reg": "fr-jura-arbois",
+  "where": "法国 > 汝拉 > 阿尔布瓦",
+  "grapes": [
+   "普萨"
+  ],
+  "tier": "代表",
+  "cls": "阿尔布瓦 AOC",
+  "why": "汝拉名家，要核；葡萄看挑的那款",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-ganevat",
+  "seq": null,
+  "zh": "加内瓦 我的红",
+  "aka": [
+   "让弗朗索瓦加内瓦",
+   "加内瓦",
+   "加纳瓦",
+   "Mon Rouge"
+  ],
+  "name": "Anne & Jean-François Ganevat Mon Rouge",
+  "maker": "Domaine Ganevat",
+  "reg": "fr-jura",
+  "where": "法国 > 汝拉",
+  "grapes": [
+   "佳美"
+  ],
+  "tier": "名庄",
+  "cls": "法国餐酒",
+  "why": "2021 年卖给了俄国人，后来又买回来，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ }
+]

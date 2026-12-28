@@ -1,0 +1,48 @@
+# tonic ['汤力水', '通宁水', '奎宁水'] | Tonic water | en-US Tonic water 托尼克·沃特
+数 ["没有酒精：对。官网和英国超市的配料里都没有酒精（https://fever-tree.com/en-gb/products/premium-indian-tonic-water 、https://groceries.morrisons.com/products/fever-tree-premium-indian-tonic-water/107268867 ）。", "每 100 毫升 8 克糖：跟美国版对得上，200 毫升 16 克（https://fever-tree.com/en-us/products/premium-indian-tonic-water ）。英国、德国、法国、西班牙官网都是 7.4 克，网站多 0.6 克（https://fever-tree.com/en-gb/products/premium-indian-tonic-water 、https://fever-tree.com/de-de/products/premium-indian-tonic-water ）。照的是欧洲瓶就改成 7.4，照的是美国瓶不用改。", "酸 0.4 克：官方和超市页都没写柠檬酸放多少，核不了。旁证：一项检测里别的汽水总酸在每 100 毫升 0.18 到 0.54 克之间，0.4 在这个范围里，但那次没测汤力水（https://www.explorationpub.com/Journals/eff/Article/1010194 ）；Schweppes 汤力水 pH 2.54，确实很酸（https://pmc.ncbi.nlm.nih.gov/articles/PMC4808596/ ）。", "苦 2.5/5：网站自己打的分，没有数据可核。Difford's 说它几乎全是奎宁味，官方说是温和的苦，中间档说得过去（https://www.diffordsguide.com/beer-wine-spirits/3292/fever-tree-premium-tonic-water 、https://fever-tree.com/de-de/products/premium-indian-tonic-water ）。", "替代“气泡水加糖浆和柠檬汁，会少一点苦味”：应改成“没有苦味”，因为苦全靠奎宁，这三样里都没有（https://fever-tree.com/de-de/products/premium-indian-tonic-water 、https://vinepair.com/articles/8-best-gin-mixers/ ）。"]
+没查到 ['官方没公布奎宁和柠檬酸的用量，所以“酸 0.4 克”核不了。', '芬味树没公开自己的灌装工序，第四步用的是汽水厂的通用做法。', '“芬味树”这个中文名没核到出处。', '中国大陆对奎宁的规定没打开国标原文，只有中文维基说 GB 2760 允许用、没写限量（https://zh.wikipedia.org/wiki/通寧水 ）。', '官方问答页打开后看不到内容，没查到官方对孕妇、小孩的建议，用的是德国官方机构的说法。', '搜索次数多次用完，搭什么吃和中文资料查得不够。', '过程说明：打开德国联邦风险评估所的一份 PDF 时，工具自动在本机存了一份，我没有打开它，改用了这家机构的新闻稿网页。']
+0 【叫什么】(两处独立来源) 中文叫汤力水、通宁水，也叫奎宁水，原文是英语 tonic water。 ｜ 香港超市 city'super 把这一款标成“印度式湯力水”。通宁水、奎宁水这两个叫法只在中文维基看到。 ｜ zh.wikipedia.org/wiki/通寧水 zh.wikipedia.org/wiki/金湯力
+1 【叫什么】(官方说的) 牌名 Fever-Tree 是“退烧树”，指出产奎宁的金鸡纳树。 ｜ 中文名“芬味树”没核到出处。 ｜ fever-tree.com/en-gb/our-story vinepair.com/articles/ntk-fever-tree-guide/
+2 【是什么】(两处独立来源) 它是又甜又苦的汽水：气泡水里加了糖、酸和奎宁。 ｜ 苦味就是奎宁给的。奎宁取自金鸡纳树皮，早年是防治疟疾的药，现在汤力水里放得很少。 ｜ vinepair.com/articles/difference-club-soda-vs-seltzer-sparkling-tonic/ fever-tree.com/en-gb/products/premium-indian-tonic-water
+3 【是什么】(官方说的) 美国规定奎宁最多百万分之 83，瓶上必须写明含奎宁。 ｜ 约每升 83 毫克。德国上限每升 85 毫克，欧盟约 100 毫克，而且配料表要点名写奎宁。 ｜ law.cornell.edu/cfr/text/21/172.575 bfr.bund.de/presseinformation/chininhaltige-getraenke-sind-nichts-fuer
+4 【从哪来】(两处独立来源) 1858 年，伦敦一位商人拿到专利，做出第一款商品汤力水。 ｜ 商人叫伊拉斯谟·邦德（Erasmus Bond）。有人找到 1835 年的奎宁汽水广告，可能还有更早的（Alcademics）。 ｜ en.wikipedia.org/wiki/Tonic_water slate.com/technology/2013/08/gin-and-tonic-kept-the-british-empire-hea
+5 【从哪来】(说法不一) 1870 年前后，Schweppes 推出汤力水，卖给海外的英国人。 ｜ Slate 和一篇医学史论文写 1870 年，维基写 1871 年。 ｜ slate.com/technology/2013/08/gin-and-tonic-kept-the-british-empire-hea pmc.ncbi.nlm.nih.gov/articles/PMC9714995/
+6 【从哪来】(官方说的) 芬味树是英国牌子，2005 年推出第一款，就是印度汤力水。 ｜ 总部在伦敦，英国超市卖的那款标产地英国。创办年各处写 2003 或 2004，官方自己两个都写过。 ｜ fever-tree.com/en-gb/our-story en.wikipedia.org/wiki/Fever-Tree
+7 【怎么做的】(官方说的) 第一步：从刚果（金）东部山里的金鸡纳树取奎宁。 ｜ 两位老板先在大英图书馆翻资料，才找到那片林子（官方故事页）。 ｜ fever-tree.com/en-gb/products/premium-indian-tonic-water vinepair.com/articles/ntk-fever-tree-guide/
+8 【怎么做的】(说法不一) 第二步：从墨西哥尤卡坦的苦橙里取香油。 ｜ 官方现在写墨西哥；Difford's 和较早的报道写坦桑尼亚，可能后来换过产地，没找到说明。 ｜ fever-tree.com/en-gb/products/premium-indian-tonic-water diffordsguide.com/beer-wine-spirits/3292/fever-tree-premium-tonic-wate
+9 【怎么做的】(官方说的) 第三步：泉水里加糖、柠檬酸、香油和奎宁，配好味道。 ｜ 官方没公布用了哪几种植物、奎宁放多少。Great British Chefs 说有八种，含万寿菊和苦橙。 ｜ fever-tree.com/en-gb/products/premium-indian-tonic-water groceries.morrisons.com/products/fever-tree-premium-indian-tonic-water
+10 【怎么做的】(只有一处) 第四步：汽水厂一般低温加压，把二氧化碳压进去，马上灌瓶封死。 ｜ 这是汽水的通用做法，芬味树没公开自己的灌装工序。 ｜ http://madehow.com/Volume-2/Soft-Drink.html
+11 【度数和糖】(官方说的) 没有酒精；配料只有气泡泉水、糖、柠檬酸、天然香料和奎宁。 ｜  ｜ fever-tree.com/en-gb/products/premium-indian-tonic-water groceries.morrisons.com/products/fever-tree-premium-indian-tonic-water
+12 【度数和糖】(官方说的) 每 100 毫升含糖：欧洲版 7.4 克，美国版 8 克。 ｜ 英德法西官网都是 7.4 克、30 千卡；美国官网是 200 毫升 16 克、70 千卡。一小瓶 200 毫升约 15 到 16 克糖。 ｜ fever-tree.com/en-gb/products/premium-indian-tonic-water fever-tree.com/de-de/products/premium-indian-tonic-water
+13 【什么味道】(两处独立来源) 闻着是淡淡的柑橘香，有点像柠檬汽水。 ｜ 像柠檬青柠汽水是 Tasting Table 的说法；Difford's 说柠檬味很淡，还有雨后石板路那种味道。 ｜ tastingtable.com/1544003/fever-tree-mixers-ranked diffordsguide.com/beer-wine-spirits/3292/fever-tree-premium-tonic-wate
+14 【什么味道】(两处独立来源) 入口清爽，苦味很快就上来，甜和柠檬酸在旁边托着。 ｜ Difford's 说除了奎宁的苦，别的味道很少，很干净。 ｜ tastingtable.com/1544003/fever-tree-mixers-ranked diffordsguide.com/beer-wine-spirits/3292/fever-tree-premium-tonic-wate
+15 【什么味道】(说法不一) 甜不甜说法不一：英国盲测说偏甜，美国评测说几乎不觉得甜。 ｜ 英国的是 Olive 杂志，它在那次盲测里并列金奖；Difford's 说苦和甜差不多打平。 ｜ olivemagazine.com/guides/taste-tests/best-tonic-water-taste-test tastingtable.com/1544003/fever-tree-mixers-ranked
+16 【什么味道】(两处独立来源) 咽下去苦味还会涨一阵再慢慢退，嘴里发干，留一点柠檬酸。 ｜ Olive 杂志也说余味偏长。 ｜ tastingtable.com/1544003/fever-tree-mixers-ranked diffordsguide.com/beer-wine-spirits/3292/fever-tree-premium-tonic-wate
+17 【什么味道】(说法不一) 气泡说法不一：官方和美国评测说很足，Difford's 说偏柔、不算持久。 ｜  ｜ fever-tree.com/de-de/products/premium-indian-tonic-water tastingtable.com/1544003/fever-tree-mixers-ranked
+18 【怎么喝】(官方说的) 金汤力：高杯装满冰，倒金酒 50、汤力水 200 毫升，放柠檬皮。 ｜ 西班牙官网：先用冰把杯子搅凉，倒掉化的水，再倒酒，最后轻轻搅一下。法国官网用大肚杯，50 配 150 毫升，放柠檬片。 ｜ fever-tree.com/es-es/products/premium-indian-tonic-water fever-tree.com/fr-fr/products/premium-indian-tonic-water
+19 【怎么喝】(两处独立来源) 白波特兑汤力水：一份波特配两份汤力水，加冰、柠檬和薄荷。 ｜ 葡萄牙的喝法。写这篇的英国食评人自己爱四比六。 ｜ vinepair.com/articles/6-best-tonic-cocktail-recipes/ matchingfoodandwine.com/news/bottles/taylors-chip-dry-white-port/
+20 【怎么喝】(官方说的) 兑苦精：大肚杯装满冰，甩五下苦精，倒约 200 毫升汤力水，放柠檬角。 ｜ 官方用的是清爽版。苦精是 44.7 度的酒，这杯不算零酒精。 ｜ fever-tree.com/en-us/products/premium-indian-tonic-water
+21 【怎么喝】(只有一处) 兑咖啡：冰汤力水里慢慢倒一份浓缩咖啡，2007 年从北欧传开。 ｜ 最早是奥斯陆的咖啡师调的，同年上了瑞典一家咖啡店的菜单。可以放柠檬片。 ｜ en.wikipedia.org/wiki/Espresso_and_tonic
+22 【调酒里干什么】(两处独立来源) 一杯金汤力约四分之三是它，挑它跟挑金酒一样要紧。 ｜ 四分之三是官方的说法；VinePair 问的调酒师也是一份金酒配三份左右或者更多的汤力水。 ｜ fever-tree.com/en-gb/our-story vinepair.com/articles/top-bartenders-at-home-gin-and-tonic-recipe/
+23 【调酒里干什么】(官方说的) 最稳是配金酒，伏特加、味美思、干雪莉、白波特也行。 ｜ VinePair 还推荐配龙舌兰（三比一或二比一）和干邑（二比一），都是汤力水多。 ｜ fever-tree.com/en-gb/products/premium-indian-tonic-water vinepair.com/articles/6-best-tonic-cocktail-recipes/
+24 【调酒里干什么】(说法不一) 金酒和汤力水没有定死的比例，从一比一到一比四都有。 ｜ 维基写 1:1 到 1:3，VinePair 写 1:2 和 1:3，西班牙官网写 1:4。 ｜ en.wikipedia.org/wiki/Gin_and_tonic vinepair.com/articles/measure-out-gin-tonic/
+25 【调酒里干什么】(两处独立来源) 常见的错：汤力水没冰过，或者开了很久，气跑了就不好喝。 ｜ 有调酒师顺着吧勺杆慢慢倒，再轻轻搅一下，气泡留得住。拿矮杯、金酒倒太多、用快化的冰，也是常见的错。 ｜ vinepair.com/articles/top-bartenders-at-home-gin-and-tonic-recipe/ doesitgobad.com/does-tonic-water-go-bad/
+26 【怎么挑】(两处独立来源) 看配料表里有没有写奎宁（quinine），苦味全靠它。 ｜ 美国和欧盟都要求写明。Olive 杂志说有的牌子才加奎宁，所以要看一眼。 ｜ fever-tree.com/de-de/products/premium-indian-tonic-water vinepair.com/articles/difference-club-soda-vs-seltzer-sparkling-tonic/
+27 【怎么挑】(官方说的) Light 是清爽版，改用果糖，每 100 毫升 3.8 克糖，约少一半。 ｜  ｜ fever-tree.com/en-gb/products/light-premium-indian-tonic-water fever-tree.com/en-gb/products/premium-indian-tonic-water
+28 【怎么挑】(官方说的) Indian 是原味；Mediterranean 带迷迭香、柠檬百里香，Elderflower 带接骨木花。 ｜ 有 150、200、500 毫升几种，一次喝一杯就买小的，不剩就不跑气。 ｜ fever-tree.com/en-gb/products/mediterranean-tonic fever-tree.com/en-gb/products/elderflower-tonic
+29 【怎么放】(官方说的) 没开的放阴凉处，别晒太阳。 ｜ 别晒太阳是超市页上抄的瓶标说明。 ｜ groceries.morrisons.com/products/fever-tree-premium-indian-tonic-water doesitgobad.com/does-tonic-water-go-bad/
+30 【怎么放】(官方说的) 开了盖紧放冰箱，瓶标要求三天内喝完。 ｜ 另一处说冰箱里三到五天，气会一天比一天少。 ｜ groceries.morrisons.com/products/fever-tree-premium-indian-tonic-water doesitgobad.com/does-tonic-water-go-bad/
+31 【怎么放】(两处独立来源) 没开封的过了最佳日期，几个月内一般还能喝。 ｜ 前提是没漏、颜色和味道没变。 ｜ doesitgobad.com/does-tonic-water-go-bad/ canitgobad.net/can-tonic-water-go-bad/
+32 【怎么放】(两处独立来源) 没气了就别拿来调酒；发黄或者瓶子鼓起来，扔掉。 ｜ 发黄两处都写，鼓瓶只有 CanItGoBad 写。光是没气一般还能喝，只是不好喝。 ｜ canitgobad.net/can-tonic-water-go-bad/ doesitgobad.com/does-tonic-water-go-bad/
+33 【别搞混】(两处独立来源) 苏打水只有气泡，不甜也没奎宁；汤力水又甜又苦。 ｜ 还有一种苦柠檬汽水（bitter lemon）也含奎宁，但多了柠檬汁和皮，是另一种。 ｜ vinepair.com/articles/difference-club-soda-vs-seltzer-sparkling-tonic/ en.wikipedia.org/wiki/Tonic_water
+34 【没有它怎么办】(只有一处) 可以改用苏打水或姜汁汽水配金酒，但没有那股奎宁的苦。 ｜  ｜ vinepair.com/articles/8-best-gin-mixers/
+35 【没有它怎么办】(两处独立来源) 网站写的气泡水加糖浆加柠檬汁：甜和酸有了，苦味是没有，不是少。 ｜ 这是我的判断：苦全靠奎宁，这三样里都没有。应急可以，那句“少一点苦味”说轻了。 ｜ fever-tree.com/en-gb/products/premium-indian-tonic-water fever-tree.com/de-de/products/premium-indian-tonic-water
+36 【没有它怎么办】(两处独立来源) 别用金鸡纳树皮自己煮，奎宁量控制不住，有人喝出过中毒。 ｜ 一份流传很广的自制配方，作者 2025 年留言说因为安全问题自己已经不用了，改推荐买现成的。 ｜ alcademics.com/potential-dangers-of-homemade-tonic-water/ cocktailsafe.org/quinine-tonic-water-cinchona-bark.html
+37 【喝之前】(官方说的) 德国联邦风险评估所建议孕妇别喝含奎宁的饮料。 ｜ 2005 年的新闻稿。起因是有孕妇每天喝一升多，新生儿发抖，两个月后消失。 ｜ bfr.bund.de/presseinformation/chininhaltige-getraenke-sind-nichts-fuer beveragedaily.com/Article/2005/06/09/Quinine-containing-drinks-agency-
+38 【喝之前】(官方说的) 因耳鸣、视神经损伤、某些溶血性贫血被医生停了奎宁的，别喝。 ｜ 对奎宁这类东西过敏的也别喝。 ｜ bfr.bund.de/presseinformation/chininhaltige-getraenke-sind-nichts-fuer
+39 【喝之前】(官方说的) 心律不齐、在吃抗凝药的，喝之前先问医生。 ｜  ｜ bfr.bund.de/presseinformation/chininhaltige-getraenke-sind-nichts-fuer
+40 【喝之前】(只有一处) 它很酸：一项研究测到 Schweppes 汤力水 pH 2.54，归在最伤牙一档。 ｜ 测的不是芬味树。同一张表里苏打水是 5.24，伤牙最轻一档。 ｜ pmc.ncbi.nlm.nih.gov/articles/PMC4808596/
+41 【有意思的事】(两处独立来源) 紫外灯一照会发蓝光，是奎宁在发光。 ｜  ｜ scientificamerican.com/article/shining-science-explore-glow-in-the-dar en.wikipedia.org/wiki/Fluorescence
+42 【有意思的事】(两处独立来源) 金汤力最早的文字记录是 1868 年，在赛马场上当饮料喝，不是药。 ｜ 地点在今天巴基斯坦的锡亚尔科特。同一篇论文说，真想靠现在的汤力水防疟疾，得喝大约 70 升。 ｜ pmc.ncbi.nlm.nih.gov/articles/PMC9714995/ en.wikipedia.org/wiki/Tonic_water
+43 【有意思的事】(只有一处) 金汤力用大肚杯，据说是 2000 年代初西班牙巴斯克的厨师带起来的。 ｜ 同一篇说，细长的高杯气跑得慢。 ｜ vinepair.com/articles/gin-and-tonic-best-glassware-regional-debate/
+44 【搭什么吃】(只有一处) 英国食评人说，金汤力配黑胡椒烟熏鲭鱼很合适。 ｜ 她觉得是黑胡椒把两边连起来的，这是她个人的看法。 ｜ matchingfoodandwine.com/news/match_of_the_week/gin-and-tonic-with-pepp

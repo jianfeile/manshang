@@ -1,0 +1,100 @@
+O changyu-afip-a8 | Chateau Changyu Afip A8 Cabernet Sauvignon
+N langes-coast-marselan | Château Langes Coast Estate Marselan
+O greatwall-huaxia-92 | Great Wall Huaxia 92 Reserve Cabernet Sauvignon <COFCO Great Wall Chateau Huaxia>
+O greatwall-huaxia-95 | Great Wall Huaxia Vineyard 95 Cabernet Sauvignon <COFCO Great Wall Chateau Huaxia>
+O moutai-519-red | Moutai 519 Red Label <Moutai Wine>
+O moutai-barrel-5 | Moutai Oak Barrel Series 5 <Moutai Wine>
+N polinryuu-dalian | Polinryuu Winery Limited Edition
+N bolongbao-organic | Château Bolongbao Reserve Organic
+O greatwall-classic-3-jiebaina | Great Wall 3-Year Jiebaina <COFCO Great Wall>
+O greatwall-classic-6-jiebaina | Great Wall 6-Year Jiebaina <COFCO Great Wall>
+O greatwall-red-label-jiebaina | Great Wall Classic Red Label Jiebaina <COFCO Great Wall>
+O greatwall-gold-label-cabernet | Great Wall Classic Gold Label Cabernet Sauvignon <COFCO Great Wall>
+O greatwall-north-37 | Great Wall North 37° Jiebaina <COFCO Great Wall>
+O changyu-long-8 | Changyu Longyu Estate Long 8 Cabernet Sauvignon Merlot
+O bagesi-jiajing-merlot | Chateau Bacchus Jiajing Merlot
+O changyu-moser-xv | Changyu Longyu Estate Long 12 Cabernet Sauvignon <Château Changyu Moser XV (Longyu Estate)>
+N copower-jade-marselan | Chateau Copower Jade Fei Tswei Reserve Marselan
+O mihope-reserve | Chateau Mihope Reserve
+O greatwall-terroir-1266 | Greatwall Chateau Terroir 1266 Cabernet Sauvignon <COFCO Great Wall Chateau Terroir>
+O pushang-marselan | Domaine Pushang Marselan
+O helan-hong-classic | Helan Hong Classic Cabernet Sauvignon
+N leirenshou-r5-gernischt | Leirenshou R5 Cabernet Gernischt
+N lisi-family-reserve | Li's Estate Family Reserve Cabernet Sauvignon
+O lilan-lancui-grand-cru | Lilan Winery Lancui Grand Cru
+O helan-mountain-classic | Helan Mountain Classic Red <Pernod Ricard Helan Mountain>
+O helan-mountain-premium | Helan Mountain Premium Collection Cabernet Sauvignon <Pernod Ricard Helan Mountain>
+N helan-mountain-xiaofeng | Helan Mountain Xiao Feng Cabernet Sauvignon <Pernod Ricard Helan Mountain>
+O xixia-king-1984 | Xixia King Kaiyuan 1984 Cabernet Sauvignon
+O xixia-king-balcony-01 | Xixia King Balcony 01 Cabernet Sauvignon
+N yuma-rongyao-cabernet | Yuma Rongyao Cabernet Sauvignon <Yuma Winery>
+N dongfang-yuxing-marselan | Dongfang Yuxing Geruihong Marselan <Dongfang Yuxing Winery>
+N luoshan-618 | Luoshan Winery 618 Cabernet Sauvignon
+O jiadi-hyacinth | Jade Vineyard Hyacinth
+O kanaan-pretty-pony | Kanaan Winery Pretty Pony
+O kanaan-wild-pony | Kanaan Winery Wild Pony
+O silver-heights-summit | Silver Heights The Summit
+B silver-heights-emmas-reserve | Silver Heights Emma's Reserve
+O xige-n28 | Xige Estate N.28 Cabernet Sauvignon
+O xige-jade-dove-gernischt | Xige Estate Jade Dove Single Vineyard Cabernet Gernischt
+N hedong-root-syrah | Chateau Hedong Root Syrah
+O jiabeilan-reserve | Helan Qingxue Jia Bei Lan Reserve <Helan Qingxue Vineyard>
+O jiabeilan-estate | Helan Qingxue Jia Bei Lan Estate <Helan Qingxue Vineyard>
+O legacy-peak-marselan | Legacy Peak Lan Yu Marselan <Legacy Peak Estate>
+O yuanshi-soul-of-mountain | Yuanshi Vineyard Soul of Mountain
+N guanyi-marselan | Guanyi Marselan <Guanyi Winery>
+N guofei-cabernet | Guofei Cabernet Sauvignon <Rui Tai Qing Lin>
+N amethyst-classic-marselan | Amethyst Manor Amethyard Classic Marselan
+N canaan-mastery-merlot | Canaan Winery Chapter and Verse Mastery Merlot
+O greatwall-five-star | Great Wall Five Star Cabernet Sauvignon <COFCO Great Wall>
+O sungod-syrah | Chateau Sungod Syrah <COFCO Great Wall (Chateau Sungod)>
+O franco-chinois-marselan | Domaine Franco-Chinois Réserve Marselan
+O dragon-seal-estate-cabernet | Dragon Seal Estate Selection Cabernet Sauvignon
+N fengshou-huailai-cabernet | Fengshou Huailai Cabernet Sauvignon
+N wunvshan-jiqing | Wunvshan Jiqing Amur Grape Sweet Red
+N yajianggu-beibinghong-icewine | Yajianggu Icewine Beibinghong <Yajianggu Winery>
+O yunnan-red-rose-honey | Yunnan Red Classic Rose Honey
+N junding-selection | Chateau Junding Junding Selection
+B long-dai | Long Dai <Domaine de Long Dai>
+O longting-cabernet-franc | Longting Vineyard Reserve Cabernet Franc
+O runaway-cow-marselan | Runaway Cow Mulan Soul Marselan
+N nine-peaks-qi | Chateau Nine Peaks Qi
+N huadong-cellar-five-cabernet | Huadong Cabernet Sauvignon（窖藏五年） <Huadong Winery>
+N changyu-rena-r388-syrah | Chateau Changyu Rena R388 Syrah
+B ao-yun | Ao Yun <Ao Yun (Moët Hennessy)>
+N shangri-la-holy-land | Shangri-La Holy Land Cabernet Sauvignon <Shangri-La Wine>
+O shangri-la-snow-area | Shangri-La Snow Area Cabernet Sauvignon <Shangri-La Wine>
+N taiyanghun-meili-cabernet | Taiyanghun Meili Cabernet Sauvignon
+O xiaoling-sentiers | Sentiers de XiaoLing <Xiaoling Estate>
+O grace-deep-blue | Grace Vineyard Deep Blue
+O grace-recalling-the-year | Grace Vineyard Recalling the Year
+N grace-tasya-marselan | Grace Vineyard Tasya's Reserve Marselan
+O dynasty-dry-red | Dynasty Dry Red
+O dynasty-cellar-six-jiebaina | Dynasty Cellar 6 Jiebaina
+O dynasty-late-harvest-cabernet | Dynasty Late-Harvest Cabernet Sauvignon
+O niya-legend-marselan | Citic Niya Legend Marselan Blend
+O niya-tianshan-cabernet | Citic Niya Tianshan Cabernet Sauvignon
+O tonghua-hongmei | Tonghua Hongmei Amur Grape Sweet Red
+O loulan-xiaogubao | Chateau Loulan Xiaogubao Cabernet Sauvignon
+O puchang-saperavi | Puchang Vineyard Saperavi
+N hansen-desert-five-star | Hansen Desert Cellar Five Star
+O mogao-18-year-pinot-noir | Mogao 18-Year-Old Vine Pinot Noir
+O weilong-desert-oasis-marselan | Weilong Desert Oasis Marselan <Weilong（Grand Dragon）>
+O rongzi-young-black | Chateau Rongzi Young Rongzi Black Label
+O changyu-xinjiang-cabernet | Changyu Cabernet Sauvignon
+N fangxiang-merlot | Chateau Aroma Merlot
+N zhongfei-marselan | Chateau Zhong Fei Barrel-Aged Marselan
+O tiansai-marselan | Tiansai Skyline of Gobi Grand Reserve Marselan <Tiansai Vineyards>
+O tiansai-t50-syrah | Tiansai T50 Syrah <Tiansai Vineyards>
+N xiangdu-anthony-cabernet | Xiangdu Anthony Cabernet Sauvignon
+O changyu-noble-dragon | Changyu Noble Dragon N158
+O changyu-noble-dragon-n118 | Changyu Noble Dragon N118
+O changyu-duomingli | Changyu Duomingli Cabernet Sauvignon
+O changyu-youxuan-cabernet | Changyu Selected Cabernet Sauvignon
+O changyu-texuan-cabernet | Changyu Special Selected Cabernet Sauvignon
+O changyu-castel-gernischt | Chateau Changyu Castel Premium Cabernet Gernischt
+O weilong-21-year-gernischt | Weilong 21-Year-Old Vine Cabernet Gernischt <Weilong（Grand Dragon）>
+O weilong-93-gernischt | Weilong 93 Reserve Cabernet Gernischt <Weilong（Grand Dragon）>
+N silk-road-birds-nest-petit-verdot | Silk Road Vineyards Bird's Nest Petit Verdot
+N guofeng-max-cabernet | Guofeng Manor Max Cabernet Sauvignon
+N qilian-legend-pinot-noir | Qilian Legend Estate Pinot Noir <Qilian Winery>

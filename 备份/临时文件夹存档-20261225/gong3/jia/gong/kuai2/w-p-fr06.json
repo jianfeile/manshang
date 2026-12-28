@@ -1,0 +1,2002 @@
+[
+ {
+  "id": "w-pape-clement",
+  "seq": null,
+  "zh": "黑教皇",
+  "short": "黑教皇",
+  "aka": [
+   "克莱蒙教皇",
+   "教皇克莱蒙"
+  ],
+  "name": "Château Pape Clément",
+  "maker": "Bernard Magrez",
+  "mz": "贝尔纳·马格雷",
+  "reg": "fr-bordeaux-pessac",
+  "cls": "格拉夫列级庄",
+  "rk": [
+   [
+    "graves",
+    1
+   ]
+  ],
+  "tier": "名庄",
+  "gr": [
+   "赤霞珠",
+   "梅洛",
+   "小维多",
+   "品丽珠"
+  ],
+  "abv": "13.5–14.5",
+  "lev": [
+   4.5,
+   4,
+   3,
+   3.5
+  ],
+  "kw": [
+   "烟熏",
+   "香草",
+   "黑加仑",
+   "雪松"
+  ],
+  "depth": 4.5,
+  "vin": 2020,
+  "y0": 1985,
+  "y1": 2023,
+  "type": "bdx-gcc",
+  "now": {
+   "p": 117,
+   "c": "EUR",
+   "v": 2020,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=pape+clement"
+  },
+  "ps": [
+   {
+    "p": 114,
+    "c": "EUR",
+    "v": 2018,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=pape+clement"
+   },
+   {
+    "p": 99,
+    "c": "EUR",
+    "v": 2022,
+    "d": "2026-12-25",
+    "s": "Chateaunet（波尔多酒商）",
+    "u": "https://www.chateaunet.com/chateau-pape-clement-1147826-chateau-pape-clement-pessac-leognan-rouge-2022-075",
+    "k": "按升价折"
+   },
+   {
+    "p": 225,
+    "c": "CAD",
+    "v": 2020,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "rel": {
+   "p": 89,
+   "c": "EUR",
+   "v": 2020,
+   "d": "2021",
+   "u": "https://www.bordoverview.com/?wine=Pape+Cl%C3%A9ment"
+  },
+  "text": {
+   "one": "波尔多城边的老园子，老东家后来当了教皇。酒色深，闻着有股烟熏味。",
+   "what": [
+    "在佩萨克-雷奥良，跟一级庄侯伯王同一个产区。格拉夫 1959 年定下的列级名单里有它，只列了红的。",
+    "红的靠赤霞珠和梅洛，再添一点小维多和品丽珠。白的也酿，产量少，比红的贵：同是 2020 年份，红的 117 欧，白的 168 欧。"
+   ],
+   "money": [
+    "2020 年份上市均价 89 欧，法国的酒行现在卖 117 欧。2018 年份 114 欧。",
+    "同一家店，2014 年份要 127 欧，上市时才 71 欧。副牌叫 Clémentin，2019 年份 42 欧，名字长得像，别按正牌的价买。"
+   ],
+   "now": [
+    "2020 年份能开了，就是还紧，早点倒进醒酒器，等上两个钟头。想省心，2031 到 2039 年之间喝，那时候木头味退下去，烟熏味才显出来。留到 2045 年就别再等了。"
+   ],
+   "get": "法国的酒行里 2014、2018、2019、2020 年份都有，还有 6 升的大瓶。",
+   "nose": "先是烟熏味，像刚灭的柴火，后头有香草，再往下是黑加仑。",
+   "mouth": "满口都是，涩味厚，压在舌头两边。酸不抢，藏在后头。",
+   "end": "香草和烟味一起留着，嘴里有点干。",
+   "cmp": "比靓茨伯软一点，涩、酸、酒劲都少半档。两款都有黑加仑，这一款是烟熏味冲在前头。",
+   "land": [
+    "格拉夫，法语就是“石子”。这一带的石子地晒热了凉得慢，雨水又留不住，赤霞珠熟得透。它家的红酒常带烟熏味，卖酒的说就是这块地给的。"
+   ],
+   "food": [
+    [
+     "炭烤羊肉串",
+     "烤肉的焦香跟它的烟味合拍，孜然也盖不住它。"
+    ],
+    [
+     "酱肘子",
+     "皮厚胶多，正好垫一垫涩味。"
+    ],
+    [
+     "腊味煲仔饭",
+     "腊肠的油和锅巴的焦香，都跟它接得上。"
+    ],
+    [
+     "清蒸鲈鱼（别配）",
+     "鱼太嫩，涩味一冲，嘴里发腥。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-smith-haut-lafitte",
+     "同产区，果子更浓，贵几十欧"
+    ],
+    [
+     "w-carbonnieux",
+     "同样列级，法国超市不到 30 欧"
+    ],
+    [
+     "w-la-tour-carnet",
+     "同一个东家，在上梅多克"
+    ]
+   ],
+   "label": [
+    [
+     "Pape Clément",
+     "克雷芒教皇，指的是克雷芒五世"
+    ],
+    [
+     "Grand Cru Classé de Graves",
+     "格拉夫列级庄，官方名单上的"
+    ],
+    [
+     "Pessac-Léognan",
+     "佩萨克-雷奥良，产区名"
+    ],
+    [
+     "Clémentin",
+     "带这个词的是副牌"
+    ]
+   ],
+   "story": [
+    "1300 年，贝拉尔·德·戈特把这块园子送给自家兄弟，波尔多大主教贝特朗。贝特朗后来成了教皇克雷芒五世，1306 年把它交给下一任大主教。法国大革命以后，园子被没收，卖掉了。",
+    "1939 年保罗·蒙塔涅接手，请来酿酒学家佩诺帮忙。后来他儿子莱奥跟酒商贝尔纳·马格雷合着管。"
+   ],
+   "src": [
+    [
+     "维基百科（英文）：黑教皇",
+     "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Pape_Cl%C3%A9ment"
+    ],
+    [
+     "Chateaunet（波尔多酒商）：2022 年份",
+     "https://www.chateaunet.com/chateau-pape-clement-1147826-chateau-pape-clement-pessac-leognan-rouge-2022-075"
+    ],
+    [
+     "La Cave du Château（法国酒行）",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=pape+clement"
+    ],
+    [
+     "BordOverview：历年上市价",
+     "https://www.bordoverview.com/?wine=Pape+Cl%C3%A9ment"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2020 年份 750 毫升含税 117 欧，2018 年份 114 欧，2014 年份 127 欧；副牌 Clémentin 红 2019 年份 42 欧；正牌白 2019、2020 年份 168 欧",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=pape+clement"
+   ],
+   [
+    "期酒含税均价：2020 年份 89 欧，2022 年份 89 欧，2014 年份 71 欧（页面没标颜色，2025 年份 75 欧跟酒行的红酒预售价 73.33 欧对得上；发售年按次年推）",
+    "https://www.bordoverview.com/?wine=Pape+Cl%C3%A9ment"
+   ],
+   [
+    "2022 年份酒精度 14，每升 132 欧，折一瓶 99 欧；红的 50 公顷，赤霞珠、梅洛各一半，添小维多和品丽珠；烟熏、香草",
+    "https://www.chateaunet.com/chateau-pape-clement-1147826-chateau-pape-clement-pessac-leognan-rouge-2022-075"
+   ],
+   [
+    "酒精度范围是估的，只查到 2022 年份 14 度",
+    "https://www.chateaunet.com/chateau-pape-clement-1147826-chateau-pape-clement-pessac-leognan-rouge-2022-075"
+   ],
+   [
+    "1959 年列入格拉夫红酒列级，1953 年那版没有它；贝特朗·德·戈特由兄弟相赠，1306 年转给下任大主教；大革命后被没收出售；1939 年保罗·蒙塔涅接手，请佩诺",
+    "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Pape_Cl%C3%A9ment"
+   ],
+   [
+    "维基写的比例是赤霞珠 60%、梅洛 40%，30 公顷，跟酒商写的对不上，正文不写公顷和比例",
+    "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Pape_Cl%C3%A9ment"
+   ],
+   [
+    "BC 省 2020 年份 225 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "黑加仑、雪松两个味道按同类写的",
+    ""
+   ]
+  ],
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0
+ },
+ {
+  "id": "w-smith-haut-lafitte",
+  "seq": null,
+  "zh": "史密斯拉菲特",
+  "short": "史密斯拉菲特",
+  "aka": [
+   "诗密拉菲特",
+   "史密斯"
+  ],
+  "name": "Château Smith Haut Lafitte",
+  "maker": "Château Smith Haut Lafitte",
+  "mz": "史密斯拉菲特酒庄",
+  "reg": "fr-bordeaux-pessac",
+  "cls": "格拉夫列级庄",
+  "rk": [
+   [
+    "graves",
+    1
+   ]
+  ],
+  "tier": "名庄",
+  "gr": [
+   "赤霞珠",
+   "梅洛",
+   "品丽珠"
+  ],
+  "pct": [
+   53,
+   35,
+   10
+  ],
+  "pctv": "2023 年份，另有一点小维多",
+  "abv": "14.5",
+  "lev": [
+   4.5,
+   4,
+   3,
+   4
+  ],
+  "kw": [
+   "黑加仑",
+   "黑莓",
+   "烤面包",
+   "烟熏"
+  ],
+  "depth": 4.5,
+  "vin": 2023,
+  "y0": 2009,
+  "y1": 2023,
+  "type": "bdx-gcc",
+  "now": {
+   "p": 156,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=smith+haut+lafitte"
+  },
+  "ps": [
+   {
+    "p": 132,
+    "c": "EUR",
+    "v": 2017,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=smith+haut+lafitte"
+   },
+   {
+    "p": 184,
+    "c": "EUR",
+    "v": 2019,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=smith+haut+lafitte"
+   },
+   {
+    "p": 350,
+    "c": "CAD",
+    "v": 2022,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "rel": {
+   "p": 129,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2024",
+   "u": "https://www.bordoverview.com/?wine=Smith+Haut+Lafitte"
+  },
+  "text": {
+   "one": "名字里带“拉菲特”，跟拉菲没关系。格拉夫的列级庄，果子熟，带烤面包香。",
+   "what": [
+    "庄在马蒂亚克村，红的 1953 年头一批就进了格拉夫列级名单。红葡萄 56 公顷，白葡萄 11 公顷，它家的白也不便宜。",
+    "2023 年份赤霞珠 53%，梅洛 35%，品丽珠 10%，剩下一点点小维多。副牌叫 Les Hauts de Smith，名字里没有 Lafitte，别当成正牌。"
+   ],
+   "money": [
+    "2019 年份正好翻了一倍，上市 92 欧，现在 184 欧。2023 年份没那么凶，上市均价 129 欧，法国的酒行卖 156 欧。",
+    "同一家店里，2017 年份 132 欧，2013 年份 95 欧。2009 年份要 419 欧，不急着喝老酒就绕开它。"
+   ],
+   "now": [
+    "2023 年份太年轻，等到 2028 年才好入口，2033 到 2040 年正当时。手痒想现在开，找 2014、2017 年份，价钱也低些。"
+   ],
+   "get": "法国的酒行年份很全，2009 到 2023 几乎不断档，1.5 升的大瓶也多。",
+   "nose": "烤面包、烤坚果味冲在前头，底下是熟透的黑莓和黑加仑。",
+   "mouth": "厚，滑，度数高，喉咙里热。涩味不少，被熟果子裹着，不扎。",
+   "end": "黑果子味慢慢淡下去，最后剩一点烟味。",
+   "cmp": "喜欢奔富 389 的，喝它不会陌生：一样厚，一样 14.5 度。它不甜，没有椰子味，涩味多一点。",
+   "land": [
+    "园子连成一整片，上面铺着厚石子，底下是石灰岩。葡萄根能往下扎 6 米多找水。石子还反光，把葡萄从底下也照熟了，难怪果子味这么足。"
+   ],
+   "food": [
+    [
+     "孜然羊排",
+     "香料重，油也多，它够厚，接得下来。"
+    ],
+    [
+     "黑椒牛柳",
+     "黑椒的辣跟它的烤木头味是一路。"
+    ],
+    [
+     "东坡肉",
+     "肥肉入口就化，涩味正好刮油。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-haut-bailly",
+     "隔壁村，瘦一点，细一点"
+    ],
+    [
+     "w-domaine-de-chevalier",
+     "同样列级，2022 年份 96 欧"
+    ],
+    [
+     "w-penfolds-389",
+     "一样厚，更甜，好买"
+    ]
+   ],
+   "label": [
+    [
+     "Smith",
+     "18 世纪的东家，苏格兰人乔治·史密斯"
+    ],
+    [
+     "Haut Lafitte",
+     "石子坡的老地名，Haut 是“高”的意思"
+    ],
+    [
+     "Grand Cru Classé de Graves",
+     "格拉夫列级庄"
+    ],
+    [
+     "Les Hauts de Smith",
+     "看见这行字，就是副牌"
+    ]
+   ],
+   "story": [
+    "1365 年，韦里耶·杜博斯克家在这块叫 Lafitte 的石子坡上种了葡萄。1720 年苏格兰人乔治·史密斯买下来，盖了房子，把自己的姓搁在地名前头。名字这么长，就是这么来的。",
+    "1990 年，达尼埃尔·卡蒂亚尔买下它，花钱新修了酒窖。2026 年 1 月，卡蒂亚尔去世了。"
+   ],
+   "myth": [
+    [
+     "这是拉菲家的酒。",
+     "没关系。Lafitte 是这块坡地的老名字，多一个 t；拉菲在北边的波亚克，拼成 Lafite。"
+    ]
+   ],
+   "src": [
+    [
+     "史密斯拉菲特官网",
+     "https://www.smith-haut-lafitte.com/en/"
+    ],
+    [
+     "Chateaunet（波尔多酒商）：2023 年份",
+     "https://www.chateaunet.com/chateau-smith-haut-lafitte-1152828-chateau-smith-haut-lafitte-pessac-leognan-rouge-2023-075"
+    ],
+    [
+     "维基百科（英文）：史密斯拉菲特",
+     "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Smith_Haut_Lafitte"
+    ],
+    [
+     "La Cave du Château（法国酒行）",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=smith+haut+lafitte"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "750 毫升含税：2023 年份 156 欧，2019 年份 184 欧，2017 年份 132 欧，2014 年份 126 欧，2013 年份 95 欧，2009 年份 419 欧",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=smith+haut+lafitte"
+   ],
+   [
+    "期酒含税均价：2023 年份 129 欧，2019 年份 92 欧",
+    "https://www.bordoverview.com/?wine=Smith+Haut+Lafitte"
+   ],
+   [
+    "2023 年份酒精度 14.5；赤霞珠 53%、梅洛 35%、品丽珠 10%，另有少量小维多；有烘烤香；红葡萄 56 公顷；石子底下是石灰岩；在马蒂亚克；每升 194.67 欧折 146 欧，跟酒行价对得上",
+    "https://www.chateaunet.com/chateau-smith-haut-lafitte-1152828-chateau-smith-haut-lafitte-pessac-leognan-rouge-2023-075"
+   ],
+   [
+    "80 公顷一整片石子地，根扎 6 米以上，石子反光帮葡萄成熟",
+    "https://www.smith-haut-lafitte.com/en/"
+   ],
+   [
+    "1365 年韦里耶家种葡萄；1720 年乔治·史密斯买下，加上自己的姓；1990 年卡蒂亚尔买下，2026 年 1 月去世；1953、1959 年红酒列级；副牌 Les Hauts de Smith",
+    "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Smith_Haut_Lafitte"
+   ],
+   [
+    "BC 省 2022 年份 350 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "黑莓、黑加仑、烟味按同类写的",
+    ""
+   ]
+  ],
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0
+ },
+ {
+  "id": "w-haut-bailly",
+  "seq": null,
+  "zh": "高柏丽",
+  "short": "高柏丽",
+  "aka": [
+   "奥巴里"
+  ],
+  "name": "Château Haut-Bailly",
+  "maker": "Château Haut-Bailly",
+  "mz": "高柏丽酒庄",
+  "reg": "fr-bordeaux-pessac",
+  "cls": "格拉夫列级庄",
+  "rk": [
+   [
+    "graves",
+    1
+   ]
+  ],
+  "tier": "名庄",
+  "gr": [
+   "赤霞珠",
+   "梅洛",
+   "小维多",
+   "品丽珠"
+  ],
+  "abv": "13–14.5",
+  "lev": [
+   4,
+   3.5,
+   3.5,
+   3
+  ],
+  "kw": [
+   "红樱桃",
+   "黑加仑",
+   "雪松",
+   "紫罗兰"
+  ],
+  "depth": 4,
+  "vin": 2020,
+  "y0": 2002,
+  "y1": 2023,
+  "type": "bdx-gcc",
+  "now": {
+   "p": 177,
+   "c": "EUR",
+   "v": 2020,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=haut-bailly"
+  },
+  "ps": [
+   {
+    "p": 130,
+    "c": "EUR",
+    "v": 2017,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=haut-bailly"
+   },
+   {
+    "p": 153,
+    "c": "EUR",
+    "v": 2021,
+    "d": "2026-12-25",
+    "s": "Chateaunet（波尔多酒商）",
+    "u": "https://www.chateaunet.com/chateau-haut-bailly-1142742-chateau-haut-bailly-pessac-leognan-rouge-2021-075",
+    "k": "按升价折"
+   },
+   {
+    "p": 300,
+    "c": "CAD",
+    "v": 2020,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "rel": {
+   "p": 136,
+   "c": "EUR",
+   "v": 2020,
+   "d": "2021",
+   "u": "https://www.bordoverview.com/?wine=Haut-Bailly"
+  },
+  "text": {
+   "one": "石子丘顶上的格拉夫列级庄，留着一片百年老藤。喝着细，得等几年才香。",
+   "what": [
+    "30 公顷连在一起，1953 年格拉夫头一回评级就有它，列的是红酒。赤霞珠占了园子六成上下。",
+    "4 公顷是百年老藤，赤霞珠、梅洛、品丽珠、小维多、佳美娜混着种，每年正牌里有两成是它们的。"
+   ],
+   "money": [
+    "上市价忽高忽低：2014 年份 62 欧，2022 年份冲到 170 欧，2025 年份又回到 90 欧。2020 年份当初均价 136 欧，法国的酒行现在卖 177 欧。",
+    "想便宜点，同一家店 2013 年份 95 欧，2017 年份 130 欧。2019 年份的 1.5 升大瓶 239 欧，折一瓶不到 120 欧。"
+   ],
+   "now": [
+    "2020 年份勉强能开了，香味还闷着，得倒出来等它一两个小时。2031 年以后才松开，到 2039 年都在好时候。2002、2004、2006 年份市面上还有，开之前先把瓶子竖一夜，让渣沉下去。"
+   ],
+   "get": "法国的酒行里从 2002 到 2020 有十个年份，1.5 升的大瓶也有好几个。",
+   "nose": "香气不大，凑近了才有红樱桃、紫罗兰，再等等出来雪松。",
+   "mouth": "有分量，可不觉得胖。涩味密密一层，摸着像绒布。",
+   "end": "收得干净，果子味里带点酸，慢慢淡掉。",
+   "cmp": "蒙特斯欧法的赤霞珠稠得像全脂牛奶，甜味先到。它一样有分量，可是更紧，酸高一点，涩也多一点，不带甜。",
+   "land": [
+    "庄子占着这一带石子丘的高处，水往下流，根不泡水。表土是沙混石子，瘦得很，百年老藤的根早就扎深了，天旱也不太慌。"
+   ],
+   "food": [
+    [
+     "盐水鸭",
+     "鸭肉咸鲜，不油，盖不住它那点花香。"
+    ],
+    [
+     "葱烧海参",
+     "酱汁浓，海参滑，它的酸把嘴清一遍。"
+    ],
+    [
+     "干煎带骨小羊排",
+     "少放香料，羊肉的鲜能把涩味化开。"
+    ],
+    [
+     "水煮牛肉（别配）",
+     "又麻又辣，酒里只剩涩和苦。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-domaine-de-chevalier",
+     "同一路的细，差不多一半价"
+    ],
+    [
+     "w-pape-clement",
+     "更浓，烟熏味重，117 欧"
+    ],
+    [
+     "w-calon-segur",
+     "梅多克那边的，也细，也有紫罗兰香"
+    ]
+   ],
+   "label": [
+    [
+     "Haut-Bailly",
+     "Bailly 是 17 世纪一位巴黎银行家的姓"
+    ],
+    [
+     "Cru Classé de Graves",
+     "格拉夫列级庄，1953 年起就在名单上"
+    ],
+    [
+     "Haut-Bailly II",
+     "副牌，从前叫 La Parde"
+    ],
+    [
+     "Pessac-Léognan",
+     "佩萨克-雷奥良，产区名"
+    ]
+   ],
+   "story": [
+    "1630 年前后，巴黎银行家菲尔曼·勒巴伊买下它，庄名就是他的姓。1872 年换了东家，后来闹根瘤蚜，治得不对路，园子败了下去。",
+    "1955 年，比利时酒商达尼埃尔·桑德斯买来重新收拾，才又站住。1998 年卖给美国银行家罗伯特·威尔默斯，两位银行家隔了三百多年。"
+   ],
+   "src": [
+    [
+     "维基百科（英文）：高柏丽",
+     "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Haut-Bailly"
+    ],
+    [
+     "Chateaunet（波尔多酒商）：2021 年份",
+     "https://www.chateaunet.com/chateau-haut-bailly-1142742-chateau-haut-bailly-pessac-leognan-rouge-2021-075"
+    ],
+    [
+     "La Cave du Château（法国酒行）",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=haut-bailly"
+    ],
+    [
+     "BordOverview：历年上市价",
+     "https://www.bordoverview.com/?wine=Haut-Bailly"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "750 毫升含税：2020 年份 177 欧，2017 年份 130 欧，2013 年份 95 欧，2002 年份 136 欧；2019 年份大瓶 239 欧",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=haut-bailly"
+   ],
+   [
+    "期酒含税均价：2020 年份 136 欧，2014 年份 62 欧，2022 年份 170 欧，2025 年份 90 欧",
+    "https://www.bordoverview.com/?wine=Haut-Bailly"
+   ],
+   [
+    "2021 年份酒精度 13，每升 204 欧折一瓶 153 欧；赤霞珠约占园子六成；30 公顷连片；4 公顷百年老藤（含佳美娜），占正牌约两成；石子丘高处；细，年轻时严肃",
+    "https://www.chateaunet.com/chateau-haut-bailly-1142742-chateau-haut-bailly-pessac-leognan-rouge-2021-075"
+   ],
+   [
+    "酒精度范围上限是估的，只查到 2021 年份 13 度",
+    "https://www.chateaunet.com/chateau-haut-bailly-1142742-chateau-haut-bailly-pessac-leognan-rouge-2021-075"
+   ],
+   [
+    "1630 年前后勒巴伊；1872 年换东家，根瘤蚜处理不当衰落；1955 年桑德斯；1998 年威尔默斯；1953、1959 年列级；副牌 2018 年前叫 La Parde",
+    "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Haut-Bailly"
+   ],
+   [
+    "BC 省 2020 年份 300 加元；单子上有 Haut Bailly II 2020、2021 年份",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "樱桃、紫罗兰、雪松按同类写的",
+    ""
+   ]
+  ],
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0
+ },
+ {
+  "id": "w-domaine-de-chevalier",
+  "seq": null,
+  "zh": "骑士",
+  "short": "骑士",
+  "aka": [
+   "骑士酒庄",
+   "骑士庄园"
+  ],
+  "name": "Domaine de Chevalier",
+  "maker": "Domaine de Chevalier",
+  "mz": "骑士酒庄",
+  "reg": "fr-bordeaux-pessac",
+  "cls": "格拉夫列级庄",
+  "rk": [
+   [
+    "graves",
+    1
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "赤霞珠",
+   "梅洛",
+   "小维多",
+   "品丽珠"
+  ],
+  "pct": [
+   65,
+   30,
+   3,
+   2
+  ],
+  "pctv": "葡萄园里种的比例",
+  "abv": "13–14.5",
+  "lev": [
+   4,
+   3.5,
+   3.5,
+   3
+  ],
+  "kw": [
+   "黑加仑",
+   "黑莓",
+   "黑胡椒",
+   "薄荷",
+   "铅笔芯"
+  ],
+  "depth": 4,
+  "vin": 2022,
+  "y0": 2000,
+  "y1": 2023,
+  "type": "bdx-gcc",
+  "now": {
+   "p": 96,
+   "c": "EUR",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=domaine+de+chevalier"
+  },
+  "ps": [
+   {
+    "p": 71,
+    "c": "EUR",
+    "v": 2017,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=domaine+de+chevalier"
+   },
+   {
+    "p": 80,
+    "c": "EUR",
+    "v": 2021,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=domaine+de+chevalier"
+   },
+   {
+    "p": 180,
+    "c": "CAD",
+    "v": 2022,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "rel": {
+   "p": 81,
+   "c": "EUR",
+   "v": 2022,
+   "d": "2023",
+   "u": "https://www.bordoverview.com/?wine=Domaine+de+Chevalier"
+  },
+  "text": {
+   "one": "藏在树林里的格拉夫列级庄，红白都上了榜。有黑加仑和薄荷味，不到一百欧。",
+   "what": [
+    "波尔多的庄几乎都叫 Château（城堡），它偏叫 Domaine（庄园）。红的种了 60 公顷，赤霞珠占 65%，梅洛 30%。白的只有 7 公顷，也列了级。",
+    "副牌叫 L’Esprit de Chevalier，国内译成“骑士精神”，法国的酒行卖 29 到 33 欧。"
+   ],
+   "money": [
+    "2022 年份上市均价 81 欧，法国的酒行现在卖 96 欧。2017 年份 71 欧，2021 年份 80 欧，是同产区几家列级庄里容易下手的。",
+    "2018 年份 116 欧，2005 年份 150 欧。同一家店，挑的年份不同，价钱能差一倍。"
+   ],
+   "now": [
+    "刚上市没几年的 2022 年份，最早也得等到 2028 年，2034 到 2042 年才到火候。酒庄说 2016 年份从 2026 年喝到 2046 年，眼下想开就找它；2011 年份，卖酒的说现在就能开。"
+   ],
+   "get": "京东上有 2022 年份正牌，酒标用了徐悲鸿的奔马图；副牌也有。",
+   "nose": "黑加仑、黑莓，撒了点黑胡椒，凉丝丝的有薄荷。放过十年会冒出皮革味。",
+   "mouth": "涩味又细又密，铺满舌头。身子不算胖，酸顶着，不腻。",
+   "end": "铅笔芯似的味道留在后头，凉凉的，挺长。",
+   "cmp": "红魔鬼的赤霞珠也是黑加仑，可涩味一来就走。它涩得久，身子厚一档，多了胡椒和薄荷。",
+   "land": [
+    "园子边上就是树林。林子让白天更热、夜里更冷，葡萄熟得透，酸也留得住；坏处是容易挨冻，1982 年起慢慢装上了防霜的风塔。",
+    "一公顷种 10000 株，这一带平均才 6500 株。挤着长，每株结得少。"
+   ],
+   "food": [
+    [
+     "葱爆羊肉",
+     "大葱的甜和它的胡椒味碰得上。"
+    ],
+    [
+     "啤酒鸭",
+     "鸭肉酱香，油不重，它的酸够用。"
+    ],
+    [
+     "黑胡椒牛排",
+     "胡椒对胡椒，肉汁把涩味冲淡。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-haut-bailly",
+     "更细，贵将近一倍"
+    ],
+    [
+     "w-carbonnieux",
+     "同产区，更软，超市 30 欧"
+    ],
+    [
+     "w-casillero-cabernet",
+     "也是黑加仑味，平时喝的价"
+    ]
+   ],
+   "label": [
+    [
+     "Domaine de Chevalier",
+     "骑士庄园，不叫 Château"
+    ],
+    [
+     "Grand Cru Classé de Graves",
+     "格拉夫列级庄，它红白都是"
+    ],
+    [
+     "L’Esprit de Chevalier",
+     "“骑士精神”，这是副牌"
+    ],
+    [
+     "Pessac-Léognan",
+     "佩萨克-雷奥良，产区名"
+    ]
+   ],
+   "story": [
+    "1945 年一场大霜把园子冻坏了，只好重种一部分，直到 1953 年产量才缓过来。偏偏就在那一年，格拉夫头一回评级，它红的榜上有名。",
+    "管了它几十年的是克洛德·里卡尔，1948 年接的班。1983 年庄子卖给了伯纳德家，这家原先在干邑做生意。"
+   ],
+   "src": [
+    [
+     "骑士官网：地",
+     "https://www.domainedechevalier.com/en/the-terroir"
+    ],
+    [
+     "骑士官网：红酒和白酒",
+     "https://www.domainedechevalier.com/en/the-first-wine"
+    ],
+    [
+     "Chateaunet（波尔多酒商）：2011 年份",
+     "https://www.chateaunet.com/domaine-de-chevalier-1087310-domaine-de-chevalier-pessac-leognan-rouge-2011-075"
+    ],
+    [
+     "维基百科（英文）：骑士",
+     "https://en.wikipedia.org/wiki/Domaine_de_Chevalier"
+    ],
+    [
+     "La Cave du Château（法国酒行）",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=domaine+de+chevalier"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "750 毫升含税：2022 年份 96 欧，2021 年份 80 欧，2017 年份 71 欧，2018 年份 116 欧，2005 年份 150 欧；副牌红 29 到 33 欧",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=domaine+de+chevalier"
+   ],
+   [
+    "期酒含税均价：2022 年份 81 欧",
+    "https://www.bordoverview.com/?wine=Domaine+de+Chevalier"
+   ],
+   [
+    "红葡萄 60 公顷，白 7 公顷；赤霞珠 65%、梅洛 30%、小维多 3%、品丽珠 2%；树林加大温差、添霜冻；1982 年起装防霜塔；每公顷 10000 株，周边平均 6500 株",
+    "https://www.domainedechevalier.com/en/the-terroir"
+   ],
+   [
+    "2016 年份 2026 到 2046 年喝；2021 年份有黑加仑、黑莓、蓝莓；常有香料、石墨味",
+    "https://www.domainedechevalier.com/en/the-first-wine"
+   ],
+   [
+    "2011 年份酒精度 13.5；黑胡椒、皮革、薄荷；现在可以开",
+    "https://www.chateaunet.com/domaine-de-chevalier-1087310-domaine-de-chevalier-pessac-leognan-rouge-2011-075"
+   ],
+   [
+    "酒精度范围是估的，只查到 2011 年份 13.5 度",
+    "https://www.chateaunet.com/domaine-de-chevalier-1087310-domaine-de-chevalier-pessac-leognan-rouge-2011-075"
+   ],
+   [
+    "1945 年霜冻，1953 年产量恢复；克洛德·里卡尔 1948 年起管；1983 年卖给干邑的伯纳德家；红白都列级",
+    "https://en.wikipedia.org/wiki/Domaine_de_Chevalier"
+   ],
+   [
+    "京东有 2022 年份正牌，徐悲鸿奔马图纪念款；也有 2021 年份副牌（页面没显示价）",
+    "https://www.jd.com/tupian/12259df906008efb72bcb.html"
+   ],
+   [
+    "BC 省 2022 年份 180 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ]
+  ],
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0
+ },
+ {
+  "id": "w-carbonnieux",
+  "seq": null,
+  "zh": "卡尔邦女爵",
+  "short": "卡尔邦女爵",
+  "aka": [
+   "卡尔邦尼"
+  ],
+  "name": "Château Carbonnieux",
+  "maker": "Château Carbonnieux",
+  "mz": "卡尔邦女爵酒庄",
+  "reg": "fr-bordeaux-pessac",
+  "cls": "格拉夫列级庄",
+  "rk": [
+   [
+    "graves",
+    1
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "赤霞珠",
+   "梅洛",
+   "品丽珠",
+   "小维多"
+  ],
+  "abv": "13–14",
+  "lev": [
+   3.5,
+   3,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "黑加仑",
+   "樱桃",
+   "黑莓",
+   "烤面包"
+  ],
+  "depth": 3.5,
+  "vin": 2023,
+  "y0": 2013,
+  "y1": 2023,
+  "type": "bdx-gcc",
+  "now": {
+   "p": 29.95,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "E.Leclerc（法国超市）",
+   "u": "https://www.e.leclerc/recherche?q=carbonnieux"
+  },
+  "ps": [
+   {
+    "p": 43,
+    "c": "EUR",
+    "v": 2020,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=carbonnieux"
+   },
+   {
+    "p": 34.5,
+    "c": "EUR",
+    "v": 2021,
+    "d": "2026-12-25",
+    "s": "Chateaunet（波尔多酒商）",
+    "u": "https://www.chateaunet.com/chateau-carbonnieux-1142256-chateau-carbonnieux-pessac-leognan-rouge-2021-075",
+    "k": "按升价折"
+   },
+   {
+    "p": 90,
+    "c": "CAD",
+    "v": 2022,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "rel": {
+   "p": 33,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2024",
+   "u": "https://www.bordoverview.com/?wine=Carbonnieux"
+  },
+  "text": {
+   "one": "修士种过的老园子，红白都列了级，法国超市里 30 欧就能买到。",
+   "what": [
+    "同产区的列级庄，好几家过了百欧，它是其中少见的平价货。红的赤霞珠占五六成，梅洛三四成，剩下是品丽珠和小维多。",
+    "红的一年出 30 万瓶上下，所以超市里见得着。它的白也有名，下单前看清写的是 Rouge（红）还是 Blanc（白）。"
+   ],
+   "money": [
+    "比上市还便宜三欧：2023 年份当初均价 33 欧，法国超市 E.Leclerc 现在卖 29.95 欧。",
+    "年份老一点就贵些：2020 年份上市 32 欧，法国的酒行现在卖 43 欧。加拿大 BC 省的 2022 年份标 90 加元，还没含税。"
+   ],
+   "now": [
+    "2023 年份还得等，2028 年起开，2033 到 2040 年正好。波尔多的酒商给 2021 年份划的是 2026 到 2034 年，已经能喝了，急着开的买那年。"
+   ],
+   "get": "法国超市 E.Leclerc 网上就有，专卖酒的铺子也有。",
+   "nose": "黑加仑、樱桃、黑莓都有，外头裹着一层烤面包香。",
+   "mouth": "进口软，果汁味足，涩味细，不拉舌头。",
+   "end": "收得清爽，留一点烘烤味。",
+   "cmp": "比木桐嘉棣厚半档，涩和酸也都多半档。果子从酸樱桃换成黑加仑，多了烤木头的香。",
+   "land": [
+    "园子把城堡整个围在中间，坐在一座石子丘上。上头是石子和沙，底下是黏土，有的地方夹着石灰。石子排水，黏土存水，旱年涝年都有得缓。"
+   ],
+   "food": [
+    [
+     "京酱肉丝",
+     "酱甜肉嫩，它涩味轻，不打架。"
+    ],
+    [
+     "土豆炖排骨",
+     "家常的油水，它的酸正好解一解。"
+    ],
+    [
+     "卤鸡腿",
+     "卤香淡淡的，配它的烤面包味。"
+    ],
+    [
+     "煎牛舌",
+     "牛舌脂多，涩味派上用场。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-domaine-de-chevalier",
+     "也是红白都列级，更紧，96 欧"
+    ],
+    [
+     "w-ferrande",
+     "格拉夫的平价红，更轻，涩味也小"
+    ],
+    [
+     "w-mouton-cadet",
+     "更轻，平时喝，9 欧多"
+    ]
+   ],
+   "label": [
+    [
+     "Rouge",
+     "红。它家白的瓶子很像，先找这个字"
+    ],
+    [
+     "Grand Cru Classé de Graves",
+     "格拉夫列级庄"
+    ],
+    [
+     "La Croix de Carbonnieux",
+     "副牌"
+    ],
+    [
+     "L’Enclos de Carbonnieux",
+     "名字像，便宜十来欧，别拿错"
+    ]
+   ],
+   "story": [
+    "13 世纪，波尔多圣十字修道院的修士就在这儿酿酒。传说他们把白葡萄酒说成“卡尔邦矿泉水”，卖给不许喝酒的土耳其苏丹，酒太清，竟混了过去。",
+    "1791 年布谢罗家买下它，前后管了 87 年，搜罗来 1242 种葡萄。1956 年起归佩兰家，到现在四代人。"
+   ],
+   "src": [
+    [
+     "维基百科（法文）：卡尔邦女爵",
+     "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_Carbonnieux"
+    ],
+    [
+     "Chateaunet（波尔多酒商）：2021 年份",
+     "https://www.chateaunet.com/chateau-carbonnieux-1142256-chateau-carbonnieux-pessac-leognan-rouge-2021-075"
+    ],
+    [
+     "E.Leclerc（法国超市）",
+     "https://www.e.leclerc/recherche?q=carbonnieux"
+    ],
+    [
+     "卡尔邦女爵官网",
+     "https://www.carbonnieux.com/en/"
+    ],
+    [
+     "La Cave du Château（法国酒行）",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=carbonnieux"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2023 年份红 750 毫升 29.95 欧；L’Enclos 红 2024 年份 16.95 欧",
+    "https://www.e.leclerc/recherche?q=carbonnieux"
+   ],
+   [
+    "2020 年份红 750 毫升含税 43 欧",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=carbonnieux"
+   ],
+   [
+    "期酒含税均价 2023 年份 33 欧，2020 年份 32 欧（页面没标颜色，2025 年份 32 欧跟酒行红酒预售价 30.24 欧对得上）",
+    "https://www.bordoverview.com/?wine=Carbonnieux"
+   ],
+   [
+    "2021 年份酒精度 13，每升 46 欧折一瓶 34.5 欧；红的赤霞珠约 50%、梅洛约 40%；黑加仑、黑莓、樱桃、烘烤味；2026 到 2034 年喝；石子沙土，底下黏土和石灰质黏土；1956 年起归佩兰家",
+    "https://www.chateaunet.com/chateau-carbonnieux-1142256-chateau-carbonnieux-pessac-leognan-rouge-2021-075"
+   ],
+   [
+    "酒精度范围上限是估的，只查到 2021 年份 13 度",
+    "https://www.chateaunet.com/chateau-carbonnieux-1142256-chateau-carbonnieux-pessac-leognan-rouge-2021-075"
+   ],
+   [
+    "赤霞珠 60%、梅洛 30%、品丽珠 7%、小维多 3%；红的一年约 30 万瓶；圣十字修道院；矿泉水的传说；1791 年布谢罗，87 年，1242 种葡萄",
+    "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_Carbonnieux"
+   ],
+   [
+    "园子围着城堡，石子丘；佩兰家四代；红白都列级",
+    "https://www.carbonnieux.com/en/"
+   ],
+   [
+    "BC 省 2022 年份 90 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ]
+  ],
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0
+ },
+ {
+  "id": "w-clarence-de-haut-brion",
+  "seq": null,
+  "zh": "侯伯王副牌",
+  "short": "侯伯王副牌",
+  "aka": [
+   "小侯伯王",
+   "克拉伦斯"
+  ],
+  "name": "Le Clarence de Haut-Brion",
+  "maker": "Château Haut-Brion",
+  "mz": "侯伯王酒庄",
+  "reg": "fr-bordeaux-pessac",
+  "cls": "侯伯王的副牌",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "梅洛",
+   "赤霞珠",
+   "品丽珠"
+  ],
+  "pct": [
+   55.5,
+   40.9,
+   3.6
+  ],
+  "pctv": "2023 年份",
+  "abv": "14",
+  "lev": [
+   4,
+   3.5,
+   3,
+   3.5
+  ],
+  "kw": [
+   "黑莓",
+   "烟熏",
+   "李子"
+  ],
+  "depth": 4,
+  "vin": 2023,
+  "y0": 2007,
+  "y1": 2023,
+  "type": "bdx-2-top",
+  "now": {
+   "p": 160,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=clarence+haut-brion"
+  },
+  "ps": [
+   {
+    "p": 180,
+    "c": "EUR",
+    "v": 2021,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=clarence+haut-brion"
+   },
+   {
+    "p": 220,
+    "c": "EUR",
+    "v": 2022,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=clarence+haut-brion"
+   },
+   {
+    "p": 150,
+    "c": "EUR",
+    "v": 2015,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=clarence+haut-brion"
+   },
+   {
+    "p": 400,
+    "c": "CAD",
+    "v": 2022,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "一级庄侯伯王的副牌，正牌三分之一的价。梅洛过半，黑莓味足。",
+   "what": [
+    "一家庄把当年没用进正牌的酒另装一款，就是副牌。这款跟侯伯王出自同一家庄，酒庄说它喝着跟正牌很近。",
+    "2023 年份梅洛 55.5%，赤霞珠 40.9%，品丽珠 3.6%，梅洛的份量比正牌还多一点，所以更软。新木桶只用了两成多。"
+   ],
+   "money": [
+    "法国的酒行 2023 年份卖 160 欧，2022 年份 220 欧。正牌 2023 年份在法国超市卖 445 欧。",
+    "老年份没怎么加价：2009、2010 都是 170 欧，2015 年份 150 欧，2013 年份 110 欧。花一样的钱，挑个放够年头的更划算。"
+   ],
+   "now": [
+    "一级庄的副牌也耐放，2023 年份还早，眼下开，得提前一两个小时倒出来。要今晚就喝，挑 2015 年份，已经放了十来年，同一家店价钱差不多。"
+   ],
+   "get": "法国的酒行从 2007 到 2023 每年都有。京东上有 2021 年份。",
+   "nose": "刚倒出来有点闷，等一会儿，熟黑莓的味道涌上来。",
+   "mouth": "先是紧的，含一含就化开，像奶油里拌了黑莓果酱。",
+   "end": "最后涩味又冒出来一下，香气还在。",
+   "cmp": "吉佳乐世家的罗讷河谷红也是黑莓味，还撒了黑胡椒。它不辣，酒劲小一点，涩味多半档，更滑。",
+   "land": [
+    "离波尔多市中心才几公里，地上是石子，下过雨干得快。2023 年 9 月 6 日就开始摘红葡萄，一直摘到 10 月 4 日，前后快一个月。"
+   ],
+   "food": [
+    [
+     "红酒炖牛尾",
+     "胶质多，把最后那点涩味抹平。"
+    ],
+    [
+     "梅菜扣肉",
+     "梅菜咸甜，跟熟黑莓味合得来。"
+    ],
+    [
+     "香菇焖鸡",
+     "鸡肉不重，它软，不会盖过去。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-haut-brion",
+     "正牌，劲更大，要等更久"
+    ],
+    [
+     "w-clarendelle",
+     "同一个东家的平价酒，国内 99.5 元"
+    ],
+    [
+     "w-la-mission-haut-brion",
+     "同一个东家的另一家庄，500 欧"
+    ],
+    [
+     "w-carruades",
+     "拉菲的副牌，赤霞珠那一路"
+    ]
+   ],
+   "label": [
+    [
+     "Le Clarence",
+     "取的是老东家的名字，克拉伦斯"
+    ],
+    [
+     "Bahans Haut-Brion",
+     "2007 年份以前副牌叫这个，老瓶子上见得到"
+    ],
+    [
+     "Pessac-Léognan",
+     "佩萨克-雷奥良，产区名"
+    ],
+    [
+     "La Clarté",
+     "名字像，是白的，别拿错"
+    ]
+   ],
+   "story": [
+    "它在 20 世纪初就有了，那时叫 Château Bahans Haut-Brion。从 2007 年份起改成现在的名字，纪念买下酒庄的美国银行家克拉伦斯·狄龙。狄龙是 1935 年买的，东家的公司到今天还带着他的名字。"
+   ],
+   "src": [
+    [
+     "侯伯王官网：副牌",
+     "https://www.haut-brion.com/en/wines/le-clarence-de-haut-brion"
+    ],
+    [
+     "侯伯王官网：副牌 2023 年份",
+     "https://www.haut-brion.com/nos-vins/le-clarence-de-haut-brion/le-clarence-de-haut-brion-2023/"
+    ],
+    [
+     "La Cave du Château（法国酒行）",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=clarence+haut-brion"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "750 毫升含税：2023 年份 160 欧，2022 年份 220 欧，2021 年份 180 欧，2015 年份 150 欧，2013 年份 110 欧，2009、2010 年份 170 欧",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=clarence+haut-brion"
+   ],
+   [
+    "2023 年份梅洛 55.5%、赤霞珠 40.9%、品丽珠 3.6%；酒精度 14；新桶 22.5%；9 月 6 日到 10 月 4 日采红葡萄；先闷后开，黑莓、黑莓果冻，收尾涩味明显",
+    "https://www.haut-brion.com/nos-vins/le-clarence-de-haut-brion/le-clarence-de-haut-brion-2023/"
+   ],
+   [
+    "20 世纪初就有，原名 Château Bahans Haut-Brion，2007 年份起改名，纪念 1935 年买庄的克拉伦斯·狄龙；酒庄说风格跟正牌很近",
+    "https://www.haut-brion.com/en/wines/le-clarence-de-haut-brion"
+   ],
+   [
+    "京东有 2021 年份（页面没显示价）",
+    "https://www.jd.com/tupian/12259df906008efb72bcb.html"
+   ],
+   [
+    "BC 省 2022 年份 400 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "正牌 2023 年份 445 欧，是队里别的批次查好的",
+    "https://www.e.leclerc/fp/chateau-haut-brion-2023-pessac-leognan-aop-rouge-75-cl-3701581902550"
+   ],
+   [
+    "离波尔多市中心几公里、石子地，是队里侯伯王那款查好的",
+    "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Haut-Brion"
+   ],
+   [
+    "李子、烟熏按同类写的",
+    ""
+   ]
+  ],
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0
+ },
+ {
+  "id": "w-pavie",
+  "seq": null,
+  "zh": "柏菲",
+  "short": "柏菲",
+  "aka": [
+   "帕菲",
+   "柏菲庄"
+  ],
+  "name": "Château Pavie",
+  "maker": "Château Pavie",
+  "mz": "柏菲酒庄",
+  "reg": "fr-bordeaux-saint-emilion-gc",
+  "cls": "圣埃美隆一级 A",
+  "rk": [
+   [
+    "stem",
+    1
+   ]
+  ],
+  "tier": "名庄",
+  "gr": [
+   "梅洛",
+   "品丽珠",
+   "赤霞珠"
+  ],
+  "abv": "14.5",
+  "lev": [
+   5,
+   4.5,
+   3,
+   4
+  ],
+  "kw": [
+   "黑莓",
+   "樱桃酒",
+   "甘草",
+   "烤面包"
+  ],
+  "depth": 5,
+  "vin": 2021,
+  "y0": 1986,
+  "y1": 2023,
+  "type": "right-top",
+  "now": {
+   "p": 385,
+   "c": "EUR",
+   "v": 2021,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=chateau+pavie"
+  },
+  "ps": [
+   {
+    "p": 384,
+    "c": "EUR",
+    "v": 2020,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=chateau+pavie"
+   },
+   {
+    "p": 390,
+    "c": "EUR",
+    "v": 2019,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=chateau+pavie"
+   },
+   {
+    "p": 330,
+    "c": "EUR",
+    "v": 2021,
+    "d": "2026-12-25",
+    "s": "Chateaunet（波尔多酒商）",
+    "u": "https://www.chateaunet.com/chateau-pavie-1143263-chateau-pavie-a-saint-emilion-grand-cru-rouge-2021-075",
+    "k": "按升价折"
+   },
+   {
+    "p": 900,
+    "c": "CAD",
+    "v": 2021,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "rel": {
+   "p": 331,
+   "c": "EUR",
+   "v": 2021,
+   "d": "2022",
+   "u": "https://www.bordoverview.com/?wine=Pavie"
+  },
+  "text": {
+   "one": "圣埃美隆现在只有两家一级 A，它是一家。酒浓得发黑，涩味重，酒劲大。",
+   "what": [
+    "2012 年从一级 B 升到一级 A，2022 年重新评，它守住了。上一轮同在 A 档的欧颂、金钟和白马都退了出去，如今跟它并排的是飞卓。",
+    "梅洛占大头，配品丽珠和赤霞珠。副牌叫 Arômes de Pavie，法国的酒行卖 105 欧。"
+   ],
+   "money": [
+    "2021 年份上市均价 331 欧，法国的酒行现在卖 385 欧，2019、2020 年份也都在 390 欧上下。",
+    "上市价起落很大：2008 年份 132 欧，2022 年份 424 欧，2025 年份 218 欧。放够年头的 2000 年份，现在要 1160 欧。"
+   ],
+   "now": [
+    "2021 年份别急，2027 年才算能喝，2035 到 2051 年最像样。早开满嘴都是涩和木头。卖酒的说 1998、2000 年份到今天还很新鲜。"
+   ],
+   "get": "京东上有 2017 年份正牌，也有副牌，看清标题里带不带“副牌”两个字。",
+   "nose": "熟透的黑果子，像泡过酒的樱桃，烤面包和甘草味也重。",
+   "mouth": "一口下去又稠又满，涩味把腮帮子都收紧了。",
+   "end": "甘草味压在舌根上，好一阵才散。",
+   "cmp": "奔富 389 已经够厚了，它再厚半档，涩味多出一整档。389 甜，带椰子味；它是樱桃酒和甘草，不甜。",
+   "land": [
+    "园子在圣埃美隆东南边的斜坡上，三十多公顷，土是黏土夹石灰。坡上水流得走，梅洛能熟到很透，酒就浓。"
+   ],
+   "food": [
+    [
+     "炭烤牛肋排",
+     "肥瘦夹着，油脂把它的涩味磨软了。"
+    ],
+    [
+     "红焖羊肉",
+     "酱重、膻味重，酒够浓才压得住。"
+    ],
+    [
+     "酱牛腱",
+     "筋道，越嚼越香，陪得住它的浓。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-figeac",
+     "另一家一级 A，没这么浓，390 欧"
+    ],
+    [
+     "w-fombrauge",
+     "同产区，便宜一大截"
+    ],
+    [
+     "w-gazin",
+     "波美侯的，也靠梅洛，97 欧"
+    ]
+   ],
+   "label": [
+    [
+     "Pavie",
+     "一种桃子的老名字，这坡上从前是桃园"
+    ],
+    [
+     "Premier Grand Cru Classé A",
+     "一级 A，圣埃美隆分级里的头一档"
+    ],
+    [
+     "Saint-Émilion Grand Cru",
+     "圣埃美隆特级园，产区名，不等于一级"
+    ],
+    [
+     "Arômes de Pavie",
+     "副牌"
+    ]
+   ],
+   "story": [
+    "1998 年，热拉尔·佩尔斯从瓦莱特家手里买下它，据说花了 3100 万美元。他把发酵桶换成了能控温的木桶。2025 年他去世，庄子留给了家里人。",
+    "2003 年份一出来，英美两位出名的酒评家当众吵翻：一个说它熟过了头，一个说对方在撒谎。媒体管这叫“口水战”。"
+   ],
+   "src": [
+    [
+     "维基百科（英文）：柏菲",
+     "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Pavie"
+    ],
+    [
+     "维基百科（英文）：圣埃美隆分级",
+     "https://en.wikipedia.org/wiki/Classification_of_Saint-%C3%89milion_wine"
+    ],
+    [
+     "Chateaunet（波尔多酒商）：2021 年份",
+     "https://www.chateaunet.com/chateau-pavie-1143263-chateau-pavie-a-saint-emilion-grand-cru-rouge-2021-075"
+    ],
+    [
+     "La Cave du Château（法国酒行）",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=chateau+pavie"
+    ],
+    [
+     "BordOverview：历年上市价",
+     "https://www.bordoverview.com/?wine=Pavie"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "750 毫升含税：2021 年份 385 欧，2020 年份 384 欧，2019 年份 390 欧，2000 年份 1160 欧；副牌 105 欧",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=chateau+pavie"
+   ],
+   [
+    "期酒含税均价：2021 年份 331 欧，2008 年份 132 欧，2022 年份 424 欧，2025 年份 218 欧",
+    "https://www.bordoverview.com/?wine=Pavie"
+   ],
+   [
+    "2021 年份酒精度 14.5；每升 440 欧折一瓶 330 欧；很熟的黑果、樱桃酒、烘烤、甘草；黏土石灰岩斜坡，产区东南；37 公顷；1998、2000 年份仍新鲜",
+    "https://www.chateaunet.com/chateau-pavie-1143263-chateau-pavie-a-saint-emilion-grand-cru-rouge-2021-075"
+   ],
+   [
+    "2012 年升一级 A，2022 年仍是一级 A，另一家是飞卓",
+    "https://en.wikipedia.org/wiki/Classification_of_Saint-%C3%89milion_wine"
+   ],
+   [
+    "名字来自桃园（pavies）；1954 年起一级 B；1998 年佩尔斯从瓦莱特手里买下，据称 3100 万美元；2003 年份引起争论；32.44 公顷",
+    "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Pavie"
+   ],
+   [
+    "京东有 2017 年份正牌、2021 年份副牌（页面没显示价）",
+    "https://www.jd.com/tupian/12259df906008efb72bcb.html"
+   ],
+   [
+    "京东有 2020 年份副牌（页面没显示价）",
+    "https://www.jd.com/tupian/122596d1e74fb4918a0bb.html"
+   ],
+   [
+    "BC 省 2021 年份 900 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ]
+  ],
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0
+ },
+ {
+  "id": "w-ausone",
+  "seq": null,
+  "zh": "欧颂",
+  "short": "欧颂",
+  "aka": [
+   "奥松"
+  ],
+  "name": "Château Ausone",
+  "maker": "Château Ausone",
+  "mz": "欧颂酒庄",
+  "reg": "fr-bordeaux-saint-emilion-gc",
+  "cls": "原一级 A，已退出",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "品丽珠",
+   "梅洛"
+  ],
+  "pct": [
+   55,
+   45
+  ],
+  "pctv": "2022 年份",
+  "abv": "14.5",
+  "lev": [
+   4.5,
+   4,
+   3.5,
+   4
+  ],
+  "kw": [
+   "黑加仑",
+   "李子",
+   "雪松",
+   "甜香料"
+  ],
+  "depth": 4.5,
+  "vin": 2022,
+  "y0": 1996,
+  "y1": 2023,
+  "type": "right-top",
+  "now": {
+   "p": 977,
+   "c": "EUR",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=ausone"
+  },
+  "ps": [
+   {
+    "p": 692,
+    "c": "EUR",
+    "v": 2023,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=ausone"
+   },
+   {
+    "p": 990,
+    "c": "EUR",
+    "v": 2022,
+    "d": "2026-12-25",
+    "s": "Chateaunet（波尔多酒商）",
+    "u": "https://www.chateaunet.com/chateau-ausone-1146853-chateau-ausone-saint-emilion-rouge-2022-075",
+    "k": "按升价折"
+   },
+   {
+    "p": 990,
+    "c": "CAD",
+    "v": 2014,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "rel": {
+   "p": 788,
+   "c": "EUR",
+   "v": 2022,
+   "d": "2023",
+   "u": "https://www.bordoverview.com/?wine=Ausone"
+  },
+  "text": {
+   "one": "圣埃美隆崖边的小庄，七公顷地，酒存在山洞里。品丽珠用得比梅洛多。",
+   "what": [
+    "名字来自古罗马诗人奥索尼乌斯，有人说酒庄就盖在他的别墅地基上。",
+    "原先是圣埃美隆一级 A，2022 年重评前退了出来，瓶子上不再有级别。2022 年份品丽珠 55%，梅洛 45%，品丽珠香，也清凉。"
+   ],
+   "money": [
+    "贵在少：正牌加副牌，一年两千箱出头。2022 年份上市均价 788 欧，现在法国的酒行卖 977 欧。",
+    "2023 年份 692 欧，差了快三百。副牌 Chapelle d’Ausone 2022 年份 254 欧，也是这块园子的葡萄。"
+   ],
+   "now": [
+    "2022 年份离好喝还远，照这个档次的酒算，2032 年起再开，2045 年往后才舒展。买来就想喝的，别买它，去找副牌，或者十几年的老年份。"
+   ],
+   "get": "量太小，法国的酒行眼下只有 2022 和 2023 两个年份。",
+   "nose": "黑加仑、李子，加上雪松木和一点桂皮似的甜香料。",
+   "mouth": "满，但绷得紧，涩味一层层压着，得含一会儿才化开。",
+   "end": "黑果子味拖得很长，末了嘴里微微发咸。",
+   "cmp": "跟靓茨伯一样厚，涩味少半档，酸一样足。靓茨伯是烟草和烤木头，它是李子和甜香料，收尾多一点咸。",
+   "land": [
+    "圣埃美隆镇子底下就是石灰岩，庄子贴着崖边，黏土和沙盖在石头上。根扎进石头缝里找水喝。",
+    "酒窖是在崖壁上掏出来的山洞，酒在法国木桶里待了 20 个月。"
+   ],
+   "food": [
+    [
+     "黑松露炒蛋",
+     "蛋软，松露香，都不抢它的味。留给老年份。"
+    ],
+    [
+     "烤乳鸽",
+     "肉细，汁水多，涩味碰上肉汁会软下来。"
+    ],
+    [
+     "清炖羊排",
+     "不放酱，肉味干净，酒的细处喝得出来。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-cheval-blanc",
+     "也退了级，品丽珠也多，894 欧"
+    ],
+    [
+     "w-figeac",
+     "一级 A，不到一半价"
+    ],
+    [
+     "w-pavie",
+     "还在一级 A，浓得多，385 欧"
+    ]
+   ],
+   "label": [
+    [
+     "Ausone",
+     "古罗马诗人奥索尼乌斯的法文写法"
+    ],
+    [
+     "Saint-Émilion Grand Cru",
+     "圣埃美隆特级园，产区名，不是级别"
+    ],
+    [
+     "Premier Grand Cru Classé A",
+     "一级 A，老年份上才有"
+    ],
+    [
+     "Chapelle d’Ausone",
+     "副牌"
+    ]
+   ],
+   "story": [
+    "奥索尼乌斯生在 310 年前后，做过大官，也写诗，名下有四十来公顷葡萄园。今天这座庄的来历，能往回数到 18 世纪的让·康特纳。",
+    "它也落魄过。1976 年帕斯卡·德尔贝克来当酿酒师，才慢慢有起色。"
+   ],
+   "src": [
+    [
+     "维基百科（英文）：欧颂",
+     "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Ausone"
+    ],
+    [
+     "维基百科（英文）：圣埃美隆分级",
+     "https://en.wikipedia.org/wiki/Classification_of_Saint-%C3%89milion_wine"
+    ],
+    [
+     "Chateaunet（波尔多酒商）：2022 年份",
+     "https://www.chateaunet.com/chateau-ausone-1146853-chateau-ausone-saint-emilion-rouge-2022-075"
+    ],
+    [
+     "La Cave du Château（法国酒行）",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=ausone"
+    ],
+    [
+     "BordOverview：历年上市价",
+     "https://www.bordoverview.com/?wine=Ausone"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "750 毫升含税：2022 年份 977 欧，2023 年份 692 欧；副牌 2022 年份 254 欧",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=ausone"
+   ],
+   [
+    "期酒含税均价：2022 年份 788 欧，2023 年份 612 欧",
+    "https://www.bordoverview.com/?wine=Ausone"
+   ],
+   [
+    "2022 年份酒精度 14.5；品丽珠 55%、梅洛 45%；黑加仑、李子、雪松、甜香料、咸鲜；法国木桶 20 个月；7.25 公顷；黏土石灰岩；每升 1320 欧折一瓶 990 欧",
+    "https://www.chateaunet.com/chateau-ausone-1146853-chateau-ausone-saint-emilion-rouge-2022-075"
+   ],
+   [
+    "注意：同一页说 2022 年份“现在到 2035 年”喝，跟这个档次的酒差得远，没写进 win，正文按类型算",
+    "https://www.chateaunet.com/chateau-ausone-1146853-chateau-ausone-saint-emilion-rouge-2022-075"
+   ],
+   [
+    "奥索尼乌斯 310 到 395 年，约 100 英亩葡萄园；正副牌合计约两千箱；酒窖在崖壁山洞里；让·康特纳；1976 年德尔贝克",
+    "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Ausone"
+   ],
+   [
+    "2022 年分级里列为已退出",
+    "https://en.wikipedia.org/wiki/Classification_of_Saint-%C3%89milion_wine"
+   ],
+   [
+    "BC 省 2014 年份 990 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ]
+  ],
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0
+ },
+ {
+  "id": "w-angelus",
+  "seq": null,
+  "zh": "金钟",
+  "short": "金钟",
+  "aka": [
+   "金钟庄",
+   "安哲鲁"
+  ],
+  "name": "Château Angélus",
+  "maker": "Château Angélus",
+  "mz": "金钟酒庄",
+  "reg": "fr-bordeaux-saint-emilion-gc",
+  "cls": "原一级 A，已退出",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "梅洛",
+   "品丽珠",
+   "赤霞珠"
+  ],
+  "pct": [
+   50,
+   47,
+   3
+  ],
+  "pctv": "葡萄园里种的比例",
+  "abv": "14.5",
+  "lev": [
+   4.5,
+   3.5,
+   3,
+   4
+  ],
+  "kw": [
+   "黑莓",
+   "野樱桃",
+   "紫罗兰",
+   "牡丹"
+  ],
+  "depth": 4.5,
+  "vin": 2020,
+  "y0": 2005,
+  "y1": 2023,
+  "type": "right-top",
+  "win": [
+   7,
+   49
+  ],
+  "winb": "Chateaunet（波尔多酒商）",
+  "now": {
+   "p": 450,
+   "c": "EUR",
+   "v": 2020,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=angelus"
+  },
+  "ps": [
+   {
+    "p": 442,
+    "c": "EUR",
+    "v": 2023,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=angelus"
+   },
+   {
+    "p": 594,
+    "c": "EUR",
+    "v": 2018,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=angelus"
+   },
+   {
+    "p": 1000,
+    "c": "CAD",
+    "v": 2020,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "rel": {
+   "p": 357,
+   "c": "EUR",
+   "v": 2020,
+   "d": "2021",
+   "u": "https://www.bordoverview.com/?wine=Ang%C3%A9lus"
+  },
+  "text": {
+   "one": "酒标上一口金钟，007 电影里见过它。圣埃美隆的名庄，黑果子浓，花香也足。",
+   "what": [
+    "1996 年评上圣埃美隆一级 B，2012 年升一级 A，2022 年重评前自己退了出来，现在没有级别。",
+    "2020 年份品丽珠占了 46%，剩下是梅洛。梅洛让酒厚实，品丽珠添香气，这个配法跟白马像。副牌叫 Carillon d’Angélus，意思是一组钟。"
+   ],
+   "money": [
+    "2020 年份比上市时贵了 93 欧，当初均价 357 欧，法国的酒行现在卖 450 欧。2023 年份 442 欧，2018 年份 594 欧。",
+    "上市价跳得厉害，2008 年份才 80 欧，2022 年份 497 欧，2025 年份落到 280 欧。副牌 2020 年份 119 欧，瓶上有 Carillon 的就是。"
+   ],
+   "now": [
+    "2020 年份就差一口气，波尔多的酒商说从 2027 年喝到 2069 年。2038 年往后才放开，现在开，香是香，嘴里还绷着。"
+   ],
+   "get": "京东上有 2021 年份正牌。法国的酒行还有 1.5 升、3 升、6 升的大瓶。",
+   "nose": "黑莓、野樱桃多汁，跟着是紫罗兰和牡丹，像路过花店。",
+   "mouth": "圆，厚，涩味磨得很细，度数高，喝着倒顺。",
+   "end": "收尾忽然清爽起来，花香又回来一点。",
+   "cmp": "蒙特斯欧法也厚，也有黑樱桃，靠咖啡和烟熏添香。它靠花香，再厚半档，涩味多一点，不带甜。",
+   "land": [
+    "园子在坡上，高处是黏土夹石灰，坡中间多了沙。石灰地留得住酸，沙土地暖得快，品丽珠种了快一半，那股花香多半从它来。"
+   ],
+   "food": [
+    [
+     "北京烤鸭",
+     "皮脆油香，甜面酱也不抢它的果子味。"
+    ],
+    [
+     "糖醋小排",
+     "少放点糖，酸甜和野樱桃味接得上。"
+    ],
+    [
+     "香煎鹅肝",
+     "油润，它的细涩正好解腻。"
+    ],
+    [
+     "重庆火锅（别配）",
+     "辣椒一上来，花香全没了，只剩酒劲。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-figeac",
+     "还在一级 A，没这么厚，390 欧"
+    ],
+    [
+     "w-cheval-blanc",
+     "品丽珠一样多，更清凉，贵一倍"
+    ],
+    [
+     "w-pavie",
+     "更浓更涩，还在一级 A"
+    ]
+   ],
+   "label": [
+    [
+     "Angélus",
+     "教堂早中晚敲的祷告钟"
+    ],
+    [
+     "Château L’Angélus",
+     "1990 年以前的写法，多一个 L"
+    ],
+    [
+     "Carillon d’Angélus",
+     "副牌，1987 年起有"
+    ],
+    [
+     "Saint-Émilion Grand Cru",
+     "圣埃美隆特级园，这是产区名"
+    ]
+   ],
+   "story": [
+    "站在园子里，能听见三处教堂的钟声，庄名就这么来的。1910 年起归德布瓦尔家，1976 年于贝尔·德布瓦尔进了自家酒庄，1980 年开始用新木桶。",
+    "邦德的酒桌上有过它，头一回是《皇家赌场》，后来又在两部片子里露脸。"
+   ],
+   "src": [
+    [
+     "维基百科（英文）：金钟",
+     "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Ang%C3%A9lus"
+    ],
+    [
+     "维基百科（英文）：圣埃美隆分级",
+     "https://en.wikipedia.org/wiki/Classification_of_Saint-%C3%89milion_wine"
+    ],
+    [
+     "Chateaunet（波尔多酒商）：2020 年份",
+     "https://www.chateaunet.com/chateau-angelus-1136395-chateau-angelus-a-saint-emilion-grand-cru-rouge-2020-075"
+    ],
+    [
+     "La Cave du Château（法国酒行）",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=angelus"
+    ],
+    [
+     "BordOverview：历年上市价",
+     "https://www.bordoverview.com/?wine=Ang%C3%A9lus"
+    ],
+    [
+     "圣埃美隆酒业公会：金钟",
+     "https://vins-saint-emilion.com/en/castle/chateau-angelus-5/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "750 毫升含税：2020 年份 450 欧，2023 年份 442 欧，2018 年份 594 欧；副牌 2020 年份 119 欧",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=angelus"
+   ],
+   [
+    "期酒含税均价：2020 年份 357 欧，2008 年份 80 欧，2012 年份 252 欧，2022 年份 497 欧，2025 年份 280 欧",
+    "https://www.bordoverview.com/?wine=Ang%C3%A9lus"
+   ],
+   [
+    "2020 年份酒精度 14.5；品丽珠 46%；黑莓、野樱桃、牡丹、紫罗兰；木桶 22 个月；适饮 2027 到 2069 年；每升 593.33 欧折一瓶 445 欧，跟酒行价对得上",
+    "https://www.chateaunet.com/chateau-angelus-1136395-chateau-angelus-a-saint-emilion-grand-cru-rouge-2020-075"
+   ],
+   [
+    "园子里梅洛 51%、品丽珠 47%、赤霞珠 2%；1996 年一级 B，2012 年一级 A；2022 年初退出；1990 年前叫 L’Angélus；三处钟声；1910 年起归德布瓦尔家，1976 年于贝尔加入；副牌 1987 年起；三部 007 电影",
+    "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Ang%C3%A9lus"
+   ],
+   [
+    "分级那一页写它是 2021 年退出，跟酒庄那一页的 2022 年初对不上，正文只说“重评前”",
+    "https://en.wikipedia.org/wiki/Classification_of_Saint-%C3%89milion_wine"
+   ],
+   [
+    "京东有 2021 年份正牌（页面没显示价）",
+    "https://www.jd.com/tupian/12259df906008efb72bcb.html"
+   ],
+   [
+    "BC 省 2020 年份 1000 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "2026-12-25 核过：圣埃美隆公会页写 30 公顷，梅洛 50%、品丽珠 47%、赤霞珠 3%。酒庄官网只写了品丽珠占 47%，跟公会页对得上。正文没提到旧数，只改 pct。原来那组数是旧的，没用",
+    "https://vins-saint-emilion.com/en/castle/chateau-angelus-5/"
+   ]
+  ],
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0,
+  "补": "2026-12-25"
+ }
+]

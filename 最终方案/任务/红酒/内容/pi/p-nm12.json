@@ -1,0 +1,277 @@
+[
+ {
+  "id": "w-clarendon-hills",
+  "seq": null,
+  "zh": "克拉伦登山 莉安德拉 西拉",
+  "aka": [
+   "克拉伦敦山",
+   "克拉伦登山酒庄",
+   "Liandra"
+  ],
+  "name": "Clarendon Hills Liandra Syrah",
+  "maker": "Clarendon Hills",
+  "reg": "au-mclaren",
+  "where": "澳大利亚 > 南澳大利亚 > 麦克拉伦谷",
+  "grapes": [
+   "西拉"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "一块地一瓶酒，要核；挑好买的那款",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-mollydooker-boxer",
+  "seq": null,
+  "zh": "左撇子 拳击手 西拉",
+  "aka": [
+   "莫里杜克",
+   "莫利杜克",
+   "Mollydooker"
+  ],
+  "name": "Mollydooker The Boxer Shiraz",
+  "maker": "Mollydooker",
+  "reg": "au-sa",
+  "where": "澳大利亚 > 南澳大利亚 > 麦克拉伦谷",
+  "grapes": [
+   "西拉"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "名字就是左撇子；开瓶先倒出一点再盖上摇，要核；产区看酒标挂",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-elderton",
+  "seq": null,
+  "zh": "艾尔德顿 巴罗萨西拉",
+  "aka": [
+   "埃尔顿",
+   "艾尔顿",
+   "艾德顿"
+  ],
+  "name": "Elderton Barossa Shiraz",
+  "maker": "Elderton",
+  "reg": "au-barossa",
+  "where": "澳大利亚 > 南澳大利亚 > 巴罗萨谷",
+  "grapes": [
+   "西拉"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "努里乌特帕镇上的老园子，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-rockford-basket",
+  "seq": null,
+  "zh": "洛克福德 筐式压榨 西拉",
+  "aka": [
+   "石滩",
+   "洛克福",
+   "Basket Press"
+  ],
+  "name": "Rockford Basket Press Shiraz",
+  "maker": "Rockford",
+  "reg": "au-barossa",
+  "where": "澳大利亚 > 南澳大利亚 > 巴罗萨谷",
+  "grapes": [
+   "西拉"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "名字说的是老式木筐压榨机",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-kalleske",
+  "seq": null,
+  "zh": "卡拉斯科 格林诺克 西拉",
+  "aka": [
+   "凯利丝珂",
+   "卡莱斯克",
+   "Greenock"
+  ],
+  "name": "Kalleske Greenock Shiraz",
+  "maker": "Kalleske",
+  "reg": "au-barossa",
+  "where": "澳大利亚 > 南澳大利亚 > 巴罗萨谷",
+  "grapes": [
+   "西拉"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "一家人种了一百五十多年，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-charles-melton-nine",
+  "seq": null,
+  "zh": "查尔斯梅尔顿 九教皇",
+  "aka": [
+   "查尔斯梅尔顿",
+   "九位教皇",
+   "Nine Popes"
+  ],
+  "name": "Charles Melton Nine Popes",
+  "maker": "Charles Melton Wines",
+  "reg": "au-barossa",
+  "where": "澳大利亚 > 南澳大利亚 > 巴罗萨谷",
+  "grapes": [
+   "歌海娜",
+   "西拉",
+   "慕合怀特"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "名字是把教皇新堡听岔了，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-turkey-flat",
+  "seq": null,
+  "zh": "火鸡平地 西拉",
+  "aka": [
+   "特奇弗莱特",
+   "火鸡岗"
+  ],
+  "name": "Turkey Flat Shiraz",
+  "maker": "Turkey Flat Vineyards",
+  "reg": "au-barossa",
+  "where": "澳大利亚 > 南澳大利亚 > 巴罗萨谷",
+  "grapes": [
+   "西拉"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "1847 年的老藤，原来是肉铺，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-langmeil",
+  "seq": null,
+  "zh": "朗美 谷底 西拉",
+  "aka": [
+   "兰迈",
+   "朗梅尔",
+   "Valley Floor"
+  ],
+  "name": "Langmeil Valley Floor Shiraz",
+  "maker": "Langmeil Winery",
+  "reg": "au-barossa",
+  "where": "澳大利亚 > 南澳大利亚 > 巴罗萨谷",
+  "grapes": [
+   "西拉"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "有一块说是 1843 年种的西拉，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-st-hallett",
+  "seq": null,
+  "zh": "圣哈雷特 信念 西拉",
+  "aka": [
+   "圣哈利特",
+   "圣海利特",
+   "Faith"
+  ],
+  "name": "St Hallett Faith Shiraz",
+  "maker": "St Hallett",
+  "reg": "au-barossa",
+  "where": "澳大利亚 > 南澳大利亚 > 巴罗萨谷",
+  "grapes": [
+   "西拉"
+  ],
+  "tier": "常见",
+  "cls": "",
+  "why": "国内也常见",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-glaetzer",
+  "seq": null,
+  "zh": "格莱佐 阿蒙拉 西拉",
+  "aka": [
+   "格拉策",
+   "格莱策",
+   "Amon-Ra"
+  ],
+  "name": "Glaetzer Amon-Ra Shiraz",
+  "maker": "Glaetzer Wines",
+  "reg": "au-barossa",
+  "where": "澳大利亚 > 南澳大利亚 > 巴罗萨谷",
+  "grapes": [
+   "西拉"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "酒标上是埃及的荷鲁斯之眼，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-katnook-cabernet",
+  "seq": null,
+  "zh": "嘉诺 酒庄 赤霞珠",
+  "aka": [
+   "卡特诺克",
+   "嘉诺酒庄"
+  ],
+  "name": "Katnook Estate Cabernet Sauvignon",
+  "maker": "Katnook Estate",
+  "reg": "au-coonawarra",
+  "where": "澳大利亚 > 南澳大利亚 > 库纳瓦拉",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "库纳瓦拉红土老庄",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-majella-cabernet",
+  "seq": null,
+  "zh": "玛杰拉 赤霞珠",
+  "aka": [
+   "马杰拉",
+   "玛吉拉"
+  ],
+  "name": "Majella Coonawarra Cabernet Sauvignon",
+  "maker": "Majella",
+  "reg": "au-coonawarra",
+  "where": "澳大利亚 > 南澳大利亚 > 库纳瓦拉",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "养羊的家族改种葡萄，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ }
+]

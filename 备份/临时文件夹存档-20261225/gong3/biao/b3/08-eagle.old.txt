@@ -1,0 +1,49 @@
+
+  /* ---------- 啸鹰：瓶子当中小小一张米色标，一只张着嘴俯冲下来的鹰，脚下一行行葡萄 ---------- */
+  function eagle(c, ink, bg) {
+    /* 一根羽毛：a 朝哪儿，L 多长，W 多宽，d 有多黑，b 弯多少 */
+    const quill = (x, y, a, L, W, d, b = 0, n = 0) => { c.save(); c.translate(x, y); c.rotate(a); const p = P(`M-1 ${-W * .2}C${L * .22} ${-W * .62} ${L * .74} ${-W * .56 + b * .7} ${L} ${b}C${L * .84} ${W * .5 + b * .8} ${L * .28} ${W * .56} -1 ${W * .22}Z`); fs(c, p, bg); clip(c, p, () => { n = n || max(6, round(L / 1.9)); for (const m of [-1, 1]) for (let i = 1; i < n; i++) { const t = i / n, X = t * L, Y = b * t * t, k = K((m > 0 ? .5 : .28) * d + d * .62 * S(.35, 1, t)); c.beginPath(); c.moveTo(X, Y); c.quadraticCurveTo(X + W * .24, Y + m * W * .3, X + W * .62, Y + m * W * .62); c.lineWidth = .3 + L / n * .92 * k; c.strokeStyle = ink; c.stroke(); } }); fs(c, p, 0, .55, ink); brush(c, bz([0, 0], [L * .3, 0], [L * .7, b * .5], [L * .97, b], 8), t => .62 - .42 * t, ink); c.restore(); };
+    /* 一片翅膀：沿着胳膊那条弯线排，里头的朝下、外头的朝上张开 */
+    const wing = (arm, rows) => { const at = t => { const u = K(t) * (arm.length - 1), i = min(arm.length - 2, floor(u)), f = u - i; return [Q(arm[i][0], arm[i + 1][0], f), Q(arm[i][1], arm[i + 1][1], f)]; }; for (const { n, a, L, W, d, t0 = 0, t1 = 1, o = 0, b = 0, back } of rows) for (let j = 0; j < n; j++) { const i = back ? n - 1 - j : j, t = Q(t0, t1, i / (n - 1)), q = at(t), A = a(i / (n - 1)); quill(q[0] + cos(A) * o, q[1] + sin(A) * o, A, L(i / (n - 1)), W(i / (n - 1)), d, typeof b === 'function' ? b(i / (n - 1)) : b); } };
+    /* 尾巴 */
+    for (const [i, a] of [[0, -.62], [6, .62], [1, -.42], [5, .42], [2, -.21], [4, .21], [3, 0]]) quill(17 + a * 5, 26, PI * .36 + a * .95, 44 - abs(a) * 9, 11.5, .42, a * 4);
+    /* 右翅（朝里那只，在身子后头）、左翅 */
+    const RA = crp([[9, -8], [28, -28], [50, -45], [70, -52], [88, -50]], 8), LA = crp([[-11, -8], [-30, -26], [-52, -42], [-72, -49], [-90, -46]], 8);
+    const side = (arm, m) => { const A = q => m > 0 ? q : PI - q; wing(arm, [
+      { n: 11, t0: .04, t1: .62, a: t => A(Q(1.36, .74, t)), L: t => Q(34, 50, sin(t * 1.5)), W: () => 10.5, d: .78, b: m * 3 },
+      { n: 9, t0: .66, t1: 1, a: t => A(Q(.66, -.86, pow(t, .9))), L: t => Q(52, 60, sin(t * PI * .72)) - t * 6, W: t => Q(10.5, 8, t), d: .95, b: m * 5 },
+      { n: 13, t0: .05, t1: .96, a: t => A(Q(1.34, .1, pow(t, 1.5))), L: t => Q(20, 27, sin(t * 2.4)), W: () => 8.6, d: .62, b: m * 1.6 },
+      { n: 17, t0: .02, t1: .98, a: t => A(Q(1.32, .06, pow(t, 1.5))), L: () => 13, W: () => 6.6, d: .46, b: m * .8 },
+      { n: 22, t0: 0, t1: 1, a: t => A(Q(1.3, 0, pow(t, 1.5))), L: () => 6.6, W: () => 5, d: .3 },
+    ]); brush(c, arm, t => 2.1 - .9 * t, bg); line(c, arm.map(q => [q[0], q[1] - 2]), .8, ink); for (let i = 1; i < 30; i++) { const q = arm[floor(i / 30 * (arm.length - 1))]; line(c, [[q[0], q[1] - 1.6], [q[0] + m * 1.4, q[1] + .8]], .45, ink); } };
+    side(RA, 1); side(LA, -1);
+    /* 腿和爪子 */
+    const leg = (x, y, a, f) => { c.save(); c.translate(x, y); c.rotate(a); c.scale(f, 1); const p = P('M-9 -7C-10 5 -6 16 -2.8 21L3 20C8 13 10.4 3 8.6 -7Z'); fs(c, p, bg, .7, ink); clip(c, p, () => { const q = RD(9); for (let i = 0; i < 70; i++) { const X = -9 + q() * 18, Y = -7 + q() * 26, l = 3 + q() * 3; brush(c, [[X, Y], [X * .97, Y + l * .5], [X * .9, Y + l]], t => (.3 + .55 * K((X + 9) / 18)) * sin(PI * (.1 + t * .8)), ink); } }); fs(c, P('M-2.6 20C-2.8 24 -2.4 27 -2 29L2.4 29C2.8 26 3 23 2.8 19.6Z'), bg, .7, ink); for (let i = 0; i < 4; i++) line(c, [[-2.2, 21.4 + i * 2], [2.4, 21 + i * 2]], .5, ink);
+      for (const [t, l, k] of [[-1.02, 12, 1], [-.32, 14, 1], [.36, 13, -1], [1.32, 8.6, -1]]) { c.save(); c.translate(t * 1.6, 28.6); c.rotate(-t); const toe = bz([0, 0], [k * 1.8, l * .35], [k * 2, l * .7], [0, l], 10); brush(c, toe, z => 2.1 - .7 * z, ink); brush(c, toe, z => max(0, 1.5 - .7 * z), bg); for (let i = 1; i < 5; i++) { const q = toe[i * 2 - 1]; line(c, [[q[0] - 1.5, q[1]], [q[0] + 1.5, q[1] + .3]], .4, ink); } brush(c, bz([0, l - .6], [k * -.4, l + 2.4], [k * -2, l + 5], [k * -5, l + 6.2], 10), z => 1.6 * pow(1 - z, .7) + .12, ink); c.restore(); } c.restore(); };
+    leg(9, 24, -.36, -1); leg(-9, 26, .3, 1);
+    /* 身子 */
+    const bd = P('M-13 -19C-21 -8 -20 12 -12 28C-7 36 7 37 13 29C21 16 21 -6 12 -20C5 -28 -7 -28 -13 -19Z'); fs(c, bd, bg, .8, ink); clip(c, bd, () => { const q = RD(4); for (let r = 0; r < 17; r++) for (let i = -7; i <= 7; i++) { const X = i * 2.9 + (r % 2 ? 1.45 : 0) + (q() - .5) * 1.4, Y = -26 + r * 3.7 + (q() - .5) * 1.6, k = K(.34 + X / 34 + (Y + 8) / 130 + (q() - .5) * .3), l = 5.4 + q() * 2, dx = -X * .1; brush(c, bz([X - 1.2, Y], [X - 1.4, Y + l * .4], [X - .8 + dx * .6, Y + l * .8], [X + dx, Y + l], 6), t => (.14 + .5 * k) * sin(PI * (.1 + t * .82)), ink); brush(c, bz([X + 1.3, Y], [X + 1.5, Y + l * .4], [X + .9 + dx * .6, Y + l * .8], [X + dx, Y + l], 6), t => (.18 + .95 * k) * sin(PI * (.1 + t * .82)), ink); if (k > .5) brush(c, [[X, Y + 1], [X + dx * .5, Y + l * .5], [X + dx, Y + l * .9]], t => .6 * k * sin(PI * (.1 + t * .8)), ink); } }); fs(c, bd, 0, .7, ink);
+    /* 脖子和头，朝左，嘴张着 */
+    c.save(); c.translate(-5, -33); c.rotate(-.03); const nk = P('M16 17C19 2 16 -15 6 -23C0 -28 -9 -28.6 -15 -24.4C-18 -22 -19.4 -19 -19 -16C-15 -13 -12.4 -9 -12.6 -3C-13 5 -14 11 -16 17C-12 15.6 -11 17 -9.6 21C-7 17 -4.6 17.4 -2.4 23C0 17.6 3 17.6 5.6 21.6C7 18 11 17 16 17Z'); fs(c, nk, bg, .8, ink); clip(c, nk, () => { const q = RD(3); for (let i = 0; i < 170; i++) { const t = q(), s = q(), p0 = [Q(-14, 14, s) * Q(.8, 1, t), Q(-24, 17, t)], sh = K(.16 + .7 * S(.55, 1, s) + .22 * S(.6, 1, t)); if (hypot(p0[0] + 9, p0[1] + 18) < 6) continue; const l = 4 + 3 * t; brush(c, bz(p0, [p0[0] + 1.6, p0[1] + l * .4], [p0[0] + 1.5, p0[1] + l * .7], [p0[0] + .4 - s, p0[1] + l], 5), z => (.12 + .62 * sh) * sin(PI * (.1 + z * .8)), ink); } });
+    /* 上喙钩下来，下喙张开，中间一条舌头 */
+    fs(c, P('M-15 -15.6L-30.4 -10L-28 -8.6L-14 -9Z'), '#5e2c20'); fs(c, P('M-17.6 -13.6C-21 -10 -24.6 -8.4 -28.6 -8.8C-26 -5.6 -20 -4.6 -14.4 -7.4L-13 -12Z'), '#d2b47a', .7, ink); fs(c, P('M-14.4 -11.4C-18 -10.6 -21.4 -11.6 -24 -13C-21.6 -14.6 -18 -15 -14.6 -14.4Z'), '#b06a52', .4, ink); fs(c, P('M-15.6 -23.8C-21 -25 -27.4 -23 -30.6 -18.4C-32.6 -15.4 -32.8 -12 -31.4 -9.4C-30.2 -12 -28.4 -14 -25.4 -14.6C-21.6 -15.4 -18.6 -15.2 -15 -15.4Z'), '#d2b47a', .8, ink); line(c, bz([-16.4, -17.4], [-20, -17.6], [-24, -17.4], [-27, -15.8]), .4, ink); brush(c, bz([-24.4, -20.8], [-23.4, -21.4], [-22, -21.2], [-21.4, -20.2], 6), t => .7 * sin(PI * t) + .1, ink); line(c, bz([-16.6, -23], [-19, -21], [-19, -18], [-16.6, -16]), .5, ink);
+    fs(c, P('M-14 -20.2C-11.8 -22 -8.8 -21.4 -7.6 -19.2C-9.4 -17.4 -12.4 -17.2 -14 -18.6Z'), '#d2b47a', .6, ink); c.beginPath(); c.arc(-11.4, -19.4, 1.25, 0, T2); c.fillStyle = ink; c.fill(); brush(c, bz([-17, -21.6], [-13.6, -23.2], [-9.6, -22.8], [-5, -19.8]), t => 1.2 * sin(PI * (.15 + t * .75)), ink);
+    c.restore();
+  }
+  TAG.zhen('w-screaming-eagle', {
+    w: 7, y: [6, 13.8], glass: '#161c10', cap: { col: '#5b1417', mat: 'satin' }, back: '#e2d8bf', fonts: [],
+    draw(c, w, h, L, U) {
+      const ink = '#2f2118', bg = '#f3ead3', x = w / 2; U.paper(c, w, h, bg, .8); U.frame(c, 6, 6, w - 12, h - 12, 1.5, ink); U.frame(c, 9.6, 9.6, w - 19.2, h - 19.2, .5, ink);
+      U.t(c, 'SCREAMING', x, 37, 'cin', 23, { w: 600, tr: .2, col: ink, fit: w - 50 });
+      /* 底下的葡萄园 */
+      const y0 = 183, y1 = 220; c.save(); c.beginPath(); c.rect(12, 44, w - 24, y1 - 44); c.clip();
+      { const r = [[10, y0 - 6], [44, y0 - 17], [80, y0 - 12], [120, y0 - 22], [168, y0 - 13], [214, y0 - 24], [270, y0 - 9]], a = P(cr(r) + `L270 ${y0 + 4}L10 ${y0 + 4}Z`); fs(c, a, bg); clip(c, a, () => engr(c, [10, y0 - 28, 270, y0 + 4], 2.2, -.5, (X, Y) => .24 + .3 * (.5 + .5 * sin(X * .08 + Y * .05)), ink, 3, .2)); brush(c, crp(r, 8), () => .4, ink); }
+      for (let i = -9; i <= 9; i++) { const p = [x + i * 9, y0 + 2], q = [x + i * 31, y1 + 2]; c.fillStyle = ink; for (let k = 0; k < 15; k++) { const t = pow(k / 14, 1.5), X = Q(p[0], q[0], t), Y = Q(p[1], q[1], t), s = Q(1.1, 4.4, t); if (X < 4 || X > w - 4) continue; leafy(c, [[X, Y - s * .5, s * 1.1, s * .8]], 60 + i * 20 + k + 200, { ink, bg, n: 12 + t * 10, r: Q(.6, 1.3, t), lw: Q(.4, .7, t) }); } } c.restore();
+      c.save(); c.translate(x + 1, 116); c.scale(.87, .87); eagle(c, ink, bg); c.restore();
+      U.t(c, 'EAGLE', x, 247, 'cin', 23, { w: 600, tr: .34, col: ink });
+      U.t(c, 'CABERNET SAUVIGNON', x, 263, 'gar', 10.4, { w: 600, tr: .2, col: ink }); U.t(c, `${L.vin ? L.vin + '  ·  ' : ''}OAKVILLE  ·  NAPA VALLEY`, x, 276, 'gar', 9.6, { w: 600, tr: .15, col: ink }); U.t(c, 'PRODUCED & BOTTLED BY SCREAMING EAGLE, OAKVILLE, CA', x, 289, 'gar', 5.8, { w: 600, tr: .1, col: ink }); U.t(c, 'ALC. 14.8% BY VOL.', x, 297, 'gar', 5.8, { w: 600, tr: .1, col: ink });
+    },
+    bawo: 4,
+    shuo: '标很小、贴在瓶子当中，SCREAMING 在上、鹰在中间、EAGLE 在下，有文字描述可依。鹰的姿势、底下的葡萄园、米色纸、双线框，是自己画的。瓶帽有一处说是红的，用了暗红。',
+    src: [['International Wine Challenge：啸鹰的小标', 'http://www.internationalwinechallenge.com/iwc-insight/wine-business/how-to-create-a-luxury-wine-brand2.html'], ['iCollectEverything 藏品页（只看到搜索摘要）', 'https://www.icollecteverything.com/db/item/alcohol/77547/']],
+  });

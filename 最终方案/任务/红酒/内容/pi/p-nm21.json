@@ -1,0 +1,264 @@
+[
+ {
+  "id": "w-huber-alte-burg",
+  "seq": null,
+  "zh": "胡贝尔 老城堡 黑皮诺",
+  "aka": [
+   "胡伯",
+   "伯恩哈德胡贝尔",
+   "阿尔特堡",
+   "Alte Burg",
+   "Malterdinger"
+  ],
+  "name": "Bernhard Huber Köndringer Alte Burg Spätburgunder",
+  "maker": "Weingut Bernhard Huber",
+  "reg": "de-baden-breisgau",
+  "where": "德国 > 巴登 > 布赖斯高",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "名庄",
+  "cls": "VDP 村级",
+  "why": "德国黑皮诺名家；这一片还没有酒",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-furst-centgrafenberg",
+  "seq": null,
+  "zh": "福斯特 岑特格拉芬贝格 黑皮诺",
+  "aka": [
+   "菲尔斯特",
+   "鲁道夫福斯特",
+   "Fürst",
+   "比格施塔特"
+  ],
+  "name": "Rudolf Fürst Centgrafenberg Spätburgunder GG",
+  "maker": "Weingut Rudolf Fürst",
+  "reg": "de-franken",
+  "where": "德国 > 弗兰肯",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "名庄",
+  "cls": "VDP 特级园 GG",
+  "why": "德国黑皮诺名家",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-steintal-klingenberg",
+  "seq": null,
+  "zh": "石谷 克林根贝格 老藤黑皮诺",
+  "aka": [
+   "施泰因塔尔",
+   "巴尔特斯",
+   "克林根贝格市酒庄",
+   "Benedikt Baltes",
+   "Stadt Klingenberg"
+  ],
+  "name": "Weingut Steintal Klingenberg Spätburgunder Alte Reben",
+  "maker": "Weingut Steintal",
+  "reg": "de-franken-klingenberg",
+  "where": "德国 > 弗兰肯 > 克林根贝格",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "代表",
+  "cls": "VDP 村级",
+  "why": "红砂岩陡坡梯田；这一片还没有酒",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-becker-spatburgunder",
+  "seq": null,
+  "zh": "贝克 黑皮诺",
+  "aka": [
+   "弗里德里希贝克",
+   "贝克尔",
+   "Friedrich Becker"
+  ],
+  "name": "Friedrich Becker Spätburgunder trocken",
+  "maker": "Weingut Friedrich Becker",
+  "reg": "de-pfalz",
+  "where": "德国 > 法尔兹",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "有些地跨在法国那边，酒标上是狐狸和葡萄，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-diel-pinot-reserve",
+  "seq": null,
+  "zh": "迪尔 珍藏 黑皮诺",
+  "aka": [
+   "迪尔城堡酒庄",
+   "Schlossgut Diel",
+   "Pinot Noir Réserve"
+  ],
+  "name": "Schlossgut Diel Pinot Noir Réserve Spätburgunder trocken",
+  "maker": "Schlossgut Diel",
+  "reg": "de-nahe",
+  "where": "德国 > 纳厄",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "这一片还没有酒",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-wackerbarth-frauenkirche",
+  "seq": null,
+  "zh": "瓦克巴特宫 圣母教堂 混酿红",
+  "aka": [
+   "瓦克巴特",
+   "维克巴特宫",
+   "圣母教堂纪念款",
+   "Edition Frauenkirche"
+  ],
+  "name": "Schloss Wackerbarth Edition Frauenkirche Rotwein trocken",
+  "maker": "Schloss Wackerbarth",
+  "reg": "de-sachsen",
+  "where": "德国 > 萨克森",
+  "grapes": [
+   "蓝佛朗克",
+   "黑皮诺"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "德国最东边；这一片还没有酒",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-gesellmann-creitzer",
+  "seq": null,
+  "zh": "格塞尔曼 克罗伊茨人 珍藏 蓝佛朗克",
+  "aka": [
+   "盖瑟曼",
+   "Creitzer",
+   "克莱策珍藏"
+  ],
+  "name": "Gesellmann Blaufränkisch Creitzer Reserve Mittelburgenland DAC",
+  "maker": "Weingut Gesellmann",
+  "reg": "at-burgenland-mittel",
+  "where": "奥地利 > 布尔根兰 > 中布尔根兰",
+  "grapes": [
+   "蓝佛朗克"
+  ],
+  "tier": "名庄",
+  "cls": "DAC 珍藏",
+  "why": "把蓝佛朗克做成名酒的人，要核；这一片还没有酒；产区看酒标挂",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-heinrich-zweigelt",
+  "seq": null,
+  "zh": "海因里希 茨威格",
+  "aka": [
+   "亨利希",
+   "汉瑞克",
+   "Gernot Heinrich",
+   "Heinrich Zweigelt"
+  ],
+  "name": "Heinrich Zweigelt",
+  "maker": "Weingut Gernot und Heike Heinrich",
+  "reg": "at-burgenland",
+  "where": "奥地利 > 布尔根兰 > 新锡德尔湖",
+  "grapes": [
+   "茨威格"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "新锡德尔湖边；这一片还没有酒；产区看酒标挂",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-umathum",
+  "seq": null,
+  "zh": "乌玛图姆 茨威格",
+  "aka": [
+   "乌马图姆",
+   "乌玛通",
+   "Umathum Zweigelt"
+  ],
+  "name": "Umathum Zweigelt",
+  "maker": "Weingut Umathum",
+  "reg": "at-burgenland",
+  "where": "奥地利 > 布尔根兰 > 新锡德尔湖",
+  "grapes": [
+   "茨威格"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-krutzler-eisenberg",
+  "seq": null,
+  "zh": "克鲁茨勒 艾森贝格 蓝佛朗克",
+  "aka": [
+   "艾森伯格",
+   "铁山",
+   "Krutzler",
+   "Eisenberg"
+  ],
+  "name": "Krutzler Blaufränkisch Eisenberg",
+  "maker": "Weingut Krutzler",
+  "reg": "at-burgenland-eisenberg",
+  "where": "奥地利 > 布尔根兰 > 艾森贝格",
+  "grapes": [
+   "蓝佛朗克"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "铁矿土的山头；这一片还没有酒",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-fischer-rosalia",
+  "seq": null,
+  "zh": "菲舍尔 罗莎莉亚 蓝佛朗克",
+  "aka": [
+   "费舍尔",
+   "阿尔弗雷德菲舍尔",
+   "Alfred Fischer"
+  ],
+  "name": "Fischer Blaufränkisch Rosalia DAC",
+  "maker": "Weingut Alfred Fischer",
+  "reg": "at-burgenland-rosalia",
+  "where": "奥地利 > 布尔根兰 > 罗莎莉亚",
+  "grapes": [
+   "蓝佛朗克"
+  ],
+  "tier": "平价",
+  "cls": "DAC",
+  "why": "这一片还没有酒",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ }
+]

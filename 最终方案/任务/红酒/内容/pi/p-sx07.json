@@ -1,0 +1,216 @@
+[
+ {
+  "id": "w-saint-verny-privilege",
+  "seq": null,
+  "zh": "圣韦尔尼 特选 奥弗涅丘",
+  "aka": [],
+  "name": "Desprat Saint-Verny Privilège Rouge Côtes d’Auvergne",
+  "maker": "Desprat Saint-Verny",
+  "reg": "fr-auvergne",
+  "where": "法国 > 奥弗涅",
+  "grapes": [
+   "佳美",
+   "黑皮诺"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "火山脚下",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-produttori-langhe-nebbiolo",
+  "seq": null,
+  "zh": "巴巴莱斯科酒农合作社 朗格内比奥罗",
+  "aka": [],
+  "name": "Produttori del Barbaresco Langhe Nebbiolo",
+  "maker": "Produttori del Barbaresco",
+  "reg": "it-piemonte-langhe",
+  "where": "意大利 > 皮埃蒙特 > 朗格",
+  "grapes": [
+   "内比奥罗"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "巴罗洛的入门；表里“朗格内比奥罗”要是单独有一条就挂那条",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-pio-cesare-dolcetto",
+  "seq": null,
+  "zh": "皮欧切萨雷 阿尔巴多姿桃",
+  "aka": [],
+  "name": "Pio Cesare Dolcetto d’Alba",
+  "maker": "Pio Cesare",
+  "reg": "it-piemonte-dolcetto-alba",
+  "where": "意大利 > 皮埃蒙特 > 阿尔巴多姿桃",
+  "grapes": [
+   "多姿桃"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "皮埃蒙特人天天喝的",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-montalbera-ruche",
+  "seq": null,
+  "zh": "蒙塔贝拉 鲁凯",
+  "aka": [],
+  "name": "Montalbera Ruchè di Castagnole Monferrato La Tradizione",
+  "maker": "Montalbera",
+  "reg": "it-piemonte-ruche",
+  "where": "意大利 > 皮埃蒙特 > 鲁凯",
+  "grapes": [
+   "鲁凯"
+  ],
+  "tier": "新锐",
+  "cls": "",
+  "why": "有玫瑰香的稀罕葡萄",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-ioppa-ghemme",
+  "seq": null,
+  "zh": "约帕 盖梅",
+  "aka": [],
+  "name": "Ioppa Ghemme",
+  "maker": "Ioppa",
+  "reg": "it-piemonte-ghemme",
+  "where": "意大利 > 皮埃蒙特 > 盖梅",
+  "grapes": [
+   "内比奥罗"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "皮埃蒙特北边",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-produttori-carema",
+  "seq": null,
+  "zh": "卡雷马酒农合作社 卡雷马",
+  "aka": [],
+  "name": "Cantina Produttori Nebbiolo di Carema Carema",
+  "maker": "Cantina Produttori Nebbiolo di Carema",
+  "reg": "it-piemonte-carema",
+  "where": "意大利 > 皮埃蒙特 > 卡雷马",
+  "grapes": [
+   "内比奥罗"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "石头柱子搭的葡萄架",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-nino-negri-sfursat",
+  "seq": null,
+  "zh": "尼诺内格里 卡洛内格里 风干红",
+  "aka": [],
+  "name": "Nino Negri Carlo Negri Sfursat di Valtellina",
+  "maker": "Nino Negri",
+  "reg": "it-lombardia-sforzato",
+  "where": "意大利 > 伦巴第 > 瓦尔泰利纳 > 瓦尔泰利纳风干红",
+  "grapes": [
+   "内比奥罗"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "晾干葡萄做的内比奥罗",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-novacella-lagrein",
+  "seq": null,
+  "zh": "诺瓦切拉修道院 勒格瑞",
+  "aka": [],
+  "name": "Abbazia di Novacella Alto Adige Lagrein",
+  "maker": "Abbazia di Novacella",
+  "reg": "it-altoadige",
+  "where": "意大利 > 特伦蒂诺-上阿迪杰 > 上阿迪杰",
+  "grapes": [
+   "拉格瑞"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "说德语的意大利北边",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-ca-la-bionda-valpolicella",
+  "seq": null,
+  "zh": "卡拉比昂达 经典瓦坡里切拉",
+  "aka": [],
+  "name": "Ca’ La Bionda Valpolicella Classico",
+  "maker": "Ca’ La Bionda",
+  "reg": "it-veneto-valpolicella-doc",
+  "where": "意大利 > 威尼托 > 瓦坡里切拉 > 瓦坡里切拉 DOC",
+  "grapes": [
+   "科维纳",
+   "科维诺尼",
+   "罗蒂内拉"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "阿玛罗尼的清淡版",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-cesari-recioto",
+  "seq": null,
+  "zh": "切萨里 瓦坡里切拉甜红",
+  "aka": [],
+  "name": "Cesari Recioto della Valpolicella Classico",
+  "maker": "Gerardo Cesari",
+  "reg": "it-veneto-recioto",
+  "where": "意大利 > 威尼托 > 瓦坡里切拉 > 瓦坡里切拉甜红",
+  "grapes": [
+   "科维纳",
+   "科维诺尼",
+   "罗蒂内拉"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "阿玛罗尼就是从它来的",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-cavicchioli-sorbara",
+  "seq": null,
+  "zh": "卡维奇奥利 基督园 蓝布鲁斯科",
+  "aka": [],
+  "name": "Cavicchioli Vigna del Cristo Lambrusco di Sorbara",
+  "maker": "Cavicchioli",
+  "reg": "it-emilia-lambrusco",
+  "where": "意大利 > 艾米利亚-罗马涅 > 蓝布鲁斯科",
+  "grapes": [
+   "蓝布鲁斯科"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "带气的红酒，配火腿",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ }
+]

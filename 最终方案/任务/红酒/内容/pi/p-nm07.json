@@ -1,0 +1,260 @@
+[
+ {
+  "id": "w-poggione-brunello",
+  "seq": null,
+  "zh": "伊波奇奥 布鲁奈罗",
+  "aka": [
+   "波乔尼"
+  ],
+  "name": "Il Poggione Brunello di Montalcino",
+  "maker": "Tenuta Il Poggione",
+  "reg": "it-toscana-brunello",
+  "where": "意大利 > 托斯卡纳 > 蒙塔奇诺 > 布鲁奈罗-蒙塔奇诺",
+  "grapes": [
+   "桑娇维塞"
+  ],
+  "tier": "代表",
+  "cls": "DOCG",
+  "why": "南坡老庄，价钱一直老实，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-col-dorcia-brunello",
+  "seq": null,
+  "zh": "奥希亚山 布鲁奈罗",
+  "aka": [
+   "科多西亚"
+  ],
+  "name": "Col d’Orcia Brunello di Montalcino",
+  "maker": "Col d’Orcia",
+  "reg": "it-toscana-brunello",
+  "where": "意大利 > 托斯卡纳 > 蒙塔奇诺 > 布鲁奈罗-蒙塔奇诺",
+  "grapes": [
+   "桑娇维塞"
+  ],
+  "tier": "代表",
+  "cls": "DOCG",
+  "why": "蒙塔奇诺大庄之一，全部有机，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-argiano-brunello",
+  "seq": null,
+  "zh": "阿吉亚诺 布鲁奈罗",
+  "aka": [
+   "阿尔贾诺"
+  ],
+  "name": "Argiano Brunello di Montalcino",
+  "maker": "Argiano",
+  "reg": "it-toscana-brunello",
+  "where": "意大利 > 托斯卡纳 > 蒙塔奇诺 > 布鲁奈罗-蒙塔奇诺",
+  "grapes": [
+   "桑娇维塞"
+  ],
+  "tier": "代表",
+  "cls": "DOCG",
+  "why": "巴西人买下的老别墅庄园，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-ciacci-brunello",
+  "seq": null,
+  "zh": "恰奇皮科洛米尼 布鲁奈罗",
+  "aka": [
+   "恰奇"
+  ],
+  "name": "Ciacci Piccolomini d’Aragona Brunello di Montalcino",
+  "maker": "Ciacci Piccolomini d’Aragona",
+  "reg": "it-toscana-brunello",
+  "where": "意大利 > 托斯卡纳 > 蒙塔奇诺 > 布鲁奈罗-蒙塔奇诺",
+  "grapes": [
+   "桑娇维塞"
+  ],
+  "tier": "代表",
+  "cls": "DOCG",
+  "why": "伯爵夫人把庄子留给了管家，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-mastrojanni-brunello",
+  "seq": null,
+  "zh": "马斯特罗贾尼 布鲁奈罗",
+  "aka": [
+   "马斯特洛雅尼"
+  ],
+  "name": "Mastrojanni Brunello di Montalcino",
+  "maker": "Mastrojanni",
+  "reg": "it-toscana-brunello",
+  "where": "意大利 > 托斯卡纳 > 蒙塔奇诺 > 布鲁奈罗-蒙塔奇诺",
+  "grapes": [
+   "桑娇维塞"
+  ],
+  "tier": "代表",
+  "cls": "DOCG",
+  "why": "后来归了意利咖啡那家人，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-fuligni-brunello",
+  "seq": null,
+  "zh": "富利尼 布鲁奈罗",
+  "aka": [
+   "弗里尼"
+  ],
+  "name": "Fuligni Brunello di Montalcino",
+  "maker": "Eredi Fuligni",
+  "reg": "it-toscana-brunello",
+  "where": "意大利 > 托斯卡纳 > 蒙塔奇诺 > 布鲁奈罗-蒙塔奇诺",
+  "grapes": [
+   "桑娇维塞"
+  ],
+  "tier": "名庄",
+  "cls": "DOCG",
+  "why": "蒙塔奇诺东坡老家族",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-avignonesi-nobile",
+  "seq": null,
+  "zh": "阿维尼奥内西 蒙特布查诺贵族酒",
+  "aka": [
+   "艾文尼"
+  ],
+  "name": "Avignonesi Vino Nobile di Montepulciano",
+  "maker": "Avignonesi",
+  "reg": "it-toscana-montepulciano",
+  "where": "意大利 > 托斯卡纳 > 蒙特布查诺",
+  "grapes": [
+   "桑娇维塞"
+  ],
+  "tier": "代表",
+  "cls": "DOCG",
+  "why": "比利时女庄主接手后改做生物动力，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-tedeschi-amarone",
+  "seq": null,
+  "zh": "泰德斯基 阿玛罗尼",
+  "aka": [
+   "德斯奇"
+  ],
+  "name": "Tedeschi Amarone della Valpolicella Marne 180",
+  "maker": "Tedeschi",
+  "reg": "it-veneto-amarone",
+  "where": "意大利 > 威尼托 > 瓦坡里切拉 > 阿玛罗尼",
+  "grapes": [
+   "科维纳",
+   "科维诺内",
+   "罗蒂内拉"
+  ],
+  "tier": "代表",
+  "cls": "DOCG",
+  "why": "维罗纳老家族",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-speri-amarone",
+  "seq": null,
+  "zh": "斯佩里 圣乌尔巴诺 阿玛罗尼",
+  "aka": [
+   "诗培丽"
+  ],
+  "name": "Speri Amarone della Valpolicella Classico Sant’Urbano",
+  "maker": "Speri",
+  "reg": "it-veneto-amarone",
+  "where": "意大利 > 威尼托 > 瓦坡里切拉 > 阿玛罗尼",
+  "grapes": [
+   "科维纳",
+   "科维诺内",
+   "罗蒂内拉"
+  ],
+  "tier": "代表",
+  "cls": "DOCG",
+  "why": "经典区老家族",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-argiolas-turriga",
+  "seq": null,
+  "zh": "阿吉奥拉斯 图丽佳",
+  "aka": [
+   "图里加"
+  ],
+  "name": "Argiolas Turriga",
+  "maker": "Argiolas",
+  "reg": "it-sardegna",
+  "where": "意大利 > 撒丁岛",
+  "grapes": [
+   "卡诺娜",
+   "佳丽酿",
+   "博瓦莱"
+  ],
+  "tier": "名庄",
+  "cls": "IGT",
+  "why": "撒丁岛出名的那一瓶",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-benanti-etna",
+  "seq": null,
+  "zh": "贝南蒂 埃特纳红",
+  "aka": [
+   "贝纳蒂"
+  ],
+  "name": "Benanti Etna Rosso",
+  "maker": "Benanti",
+  "reg": "it-sicilia-etna",
+  "where": "意大利 > 西西里 > 埃特纳",
+  "grapes": [
+   "马斯卡斯奈莱洛"
+  ],
+  "tier": "代表",
+  "cls": "DOC",
+  "why": "把埃特纳重新做出名的头几家，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-passopisciaro",
+  "seq": null,
+  "zh": "帕索皮夏罗 帕索罗索 埃特纳红",
+  "aka": [
+   "帕索皮沙罗"
+  ],
+  "name": "Passopisciaro Passorosso Etna Rosso",
+  "maker": "Passopisciaro",
+  "reg": "it-sicilia-etna",
+  "where": "意大利 > 西西里 > 埃特纳",
+  "grapes": [
+   "马斯卡斯奈莱洛"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "火山北坡按小块地分着装瓶，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ }
+]

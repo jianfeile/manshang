@@ -1,0 +1,1679 @@
+[
+ {
+  "id": "w-skouras-nemea",
+  "seq": null,
+  "zh": "斯库拉斯 圣乔治 内梅亚",
+  "short": "斯库拉斯 圣乔治",
+  "aka": [
+   "阿吉提可",
+   "圣乔治"
+  ],
+  "name": "Domaine Skouras Saint George Nemea",
+  "maker": "Domaine Skouras",
+  "mz": "斯库拉斯酒庄",
+  "reg": "gr-peloponnese-nemea",
+  "cls": "内梅亚 PDO",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "圣乔治"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2024 年份",
+  "abv": "13.5",
+  "lev": [
+   3,
+   2.5,
+   2.5,
+   3
+  ],
+  "kw": [
+   "黑莓",
+   "樱桃",
+   "李子",
+   "桂皮"
+  ],
+  "depth": 3.5,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2017,
+  "y1": 2024,
+  "type": "plain",
+  "win": [
+   1,
+   6
+  ],
+  "winb": "Vinello（德国网店）",
+  "now": {
+   "p": 12.98,
+   "c": "EUR",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "Vinello（德国网店）",
+   "u": "https://www.vinello.eu/nemea-st-george-agiorgitiko-domaine-skouras",
+   "k": "原价"
+  },
+  "ps": [
+   {
+    "p": 11.68,
+    "c": "EUR",
+    "v": 2024,
+    "d": "2026-12-25",
+    "s": "Vinello（德国网店）",
+    "u": "https://www.vinello.eu/nemea-st-george-agiorgitiko-domaine-skouras",
+    "k": "促销价"
+   }
+  ],
+  "text": {
+   "one": "希腊南边的平价红酒，不怎么涩，酸也低，黑莓里带点桂皮味。",
+   "what": [
+    "酒庄在伯罗奔尼撒半岛，葡萄来自内梅亚，瓶上的 PDO 就是欧盟认的法定产区。只用一种当地葡萄，中文叫圣乔治，在法国小橡木桶里放了 6 个月。"
+   ],
+   "money": [
+    "德国网店标 12.98 欧，赶上冬季打折是 11.68 欧，都含税。同一个酒庄还有款更便宜的 Cuvée Prestige，8 欧出头，别当成同一瓶。"
+   ],
+   "now": [
+    "2024 年份 2025 年起就能喝，2026 到 2029 年都在好时候，德国网店说能存到 2030 年。它吃的是新鲜果子味，搁久了果味先掉，买一瓶开一瓶就行。"
+   ],
+   "get": "德国网店 Vinello 有货，搜 St. George 就能找到。",
+   "nose": "黑莓和熟樱桃，凑近了有一点桂皮，是木桶里带出来的。",
+   "mouth": "滑，不稀，果子味铺得开。涩只有薄薄一层，酸也低，不会让你眯眼睛。",
+   "end": "收得不长不短，嘴里剩点李子皮的味道。",
+   "cmp": "吉佳乐世家的罗讷河谷红比它厚，酒劲也冲。这瓶涩少一点，酸低一点，黑胡椒味换成了桂皮味。",
+   "land": [
+    "内梅亚的地有高有低，高的到 900 米。山顶的葡萄太酸，谷底的又熟得像果酱，半山腰的不太酸也不发腻，拿来做酒刚好。"
+   ],
+   "food": [
+    [
+     "茄子烧肉",
+     "茄子吸油，肉末咸香，店里推荐的茄子肉酱千层就是这路。"
+    ],
+    [
+     "孜然羊肉串",
+     "羊油香配黑莓味，桂皮和孜然也对路。"
+    ],
+    [
+     "番茄牛腩",
+     "店里拿它配番茄酱意面，炖烂的番茄牛腩也是这个味。"
+    ],
+    [
+     "清蒸鱼（别配）",
+     "桂皮和木桶味会盖过鱼的鲜。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-boutari-naoussa",
+     "也是希腊的，酸和涩都重得多"
+    ],
+    [
+     "w-kir-yianni-kali-riza",
+     "希腊北边老藤，番茄干味，涩得多"
+    ],
+    [
+     "w-yellow-tail-shiraz",
+     "更软更甜润，国内好买"
+    ]
+   ],
+   "label": [
+    [
+     "Saint George / St. George",
+     "圣乔治，葡萄名字的英文说法"
+    ],
+    [
+     "Agiorgitiko",
+     "圣乔治的希腊名，跟上面是同一种葡萄"
+    ],
+    [
+     "Nemea",
+     "内梅亚，产区名"
+    ],
+    [
+     "PDO",
+     "法定产区，葡萄得来自这一片"
+    ]
+   ],
+   "story": [
+    "1986 年，乔治·斯库拉斯开了这家酒庄，在离阿尔戈斯城 10 公里左右的村子里。",
+    "内梅亚的红酒有个外号叫“赫拉克勒斯之血”。传说大力士赫拉克勒斯在这儿杀了一头狮子，喝的就是当地的酒。也有人说，他是动手之前喝的。"
+   ],
+   "src": [
+    [
+     "Vinello：这一款",
+     "https://www.vinello.eu/nemea-st-george-agiorgitiko-domaine-skouras"
+    ],
+    [
+     "Vinello：斯库拉斯酒庄",
+     "https://www.vinello.eu/domaine-skouras"
+    ],
+    [
+     "维基百科：圣乔治葡萄",
+     "https://en.wikipedia.org/wiki/Agiorgitiko"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2024 年份 0.75 升，原价 12.98 欧，促销 11.68 欧，含税",
+    "https://www.vinello.eu/nemea-st-george-agiorgitiko-domaine-skouras"
+   ],
+   [
+    "酒精度 13.5，圣乔治 100%，法国 225 升橡木桶 6 个月，2024 年份",
+    "https://www.vinello.eu/nemea-st-george-agiorgitiko-domaine-skouras"
+   ],
+   [
+    "店页标从年份起可存 6 年，到 2030；适饮起点按出桶时间算第 1 年（自己推的）",
+    "https://www.vinello.eu/nemea-st-george-agiorgitiko-domaine-skouras"
+   ],
+   [
+    "香气黑莓、樱桃、桂皮；酸 5.5 克/升，残糖约 2 克/升，质地丝滑",
+    "https://www.vinello.eu/nemea-st-george-agiorgitiko-domaine-skouras"
+   ],
+   [
+    "配茄子肉酱千层、羊肉串",
+    "https://www.vinello.eu/nemea-st-george-agiorgitiko-domaine-skouras"
+   ],
+   [
+    "Nemea PDO",
+    "https://www.vinello.eu/nemea-st-george-agiorgitiko-domaine-skouras"
+   ],
+   [
+    "1986 年创立，创始人乔治·斯库拉斯，在 Malandreni 村，地址写离阿尔戈斯 10 公里（没写方向）；Cuvée Prestige 红 8.08 欧",
+    "https://www.vinello.eu/domaine-skouras"
+   ],
+   [
+    "内梅亚海拔最高约 900 米，山顶太酸、谷底太熟、中坡表现好；葡萄酸偏低，有李子味；赫拉克勒斯之血的传说",
+    "https://en.wikipedia.org/wiki/Agiorgitiko"
+   ]
+  ]
+ },
+ {
+  "id": "w-tikves-vranec",
+  "seq": null,
+  "zh": "蒂克韦什 威尔娜",
+  "short": "蒂克韦什威尔娜",
+  "aka": [
+   "思念南方",
+   "弗拉纳茨"
+  ],
+  "name": "Tikveš T’ga za Jug",
+  "maker": "Tikveš Winery",
+  "mz": "蒂克韦什酒庄",
+  "reg": "mk-povardarie-tikves",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "威尔娜"
+  ],
+  "abv": "13–13.5",
+  "lev": [
+   3.5,
+   2.5,
+   3,
+   3
+  ],
+  "kw": [
+   "黑加仑",
+   "覆盆子",
+   "黑莓",
+   "葡萄干"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2018,
+  "y1": 2024,
+  "type": "plain",
+  "sweet": 1,
+  "now": {
+   "p": 6.05,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "JUG deli（克罗地亚网店）",
+   "u": "https://jugdeli.com/search?q=tga+za+jug",
+   "k": "年份下单前要问"
+  },
+  "ps": [
+   {
+    "p": 12.99,
+    "c": "USD",
+    "d": "2026-12-25",
+    "s": "The Liquor Barn（美国酒铺）",
+    "u": "https://theliquorbarn.com/search?q=tikves",
+    "tx": 0,
+    "k": "没标年份"
+   }
+  ],
+  "text": {
+   "one": "拿一首诗当名字的北马其顿红酒，果味熟，咽下去还有一丝甜。",
+   "what": [
+    "北马其顿的老酒庄蒂克韦什做的，葡萄是当地的威尔娜。瓶上的大字是 T’ga za Jug，意思是“思念南方”，酒庄说它是自家最多人认得的牌子。",
+    "它是半干的，就是留了一点点糖，不到甜酒的份上，喝着比一般干红圆。"
+   ],
+   "money": [
+    "克罗地亚的网店 2023 年份 6.05 欧一瓶，到了美国酒铺是 12.99 美元，还没算税。",
+    "同一家酒庄另有三款直接叫 Vranec 的，跟它不是一瓶。比价的时候认准 T’ga za Jug 这几个字，别拿 Vranec 的价来套。"
+   ],
+   "now": [
+    "这种酒年轻时好喝。2023 年份眼下果子味还正，别再往后压，最晚 2027 年喝掉。放过了头，新鲜果味没了，剩下的多半是葡萄干味。"
+   ],
+   "get": "克罗地亚的网店就有。国内找专做巴尔干酒的进口商，报 T’ga za Jug 这个名字。",
+   "nose": "一股红果子味，像手里捏破了几颗覆盆子。",
+   "mouth": "黑加仑、黑莓，还有葡萄干，挺厚实。带一丁点甜，把涩味盖住不少。",
+   "end": "尾巴上是甜的，像嚼完葡萄干那一下。",
+   "cmp": "喝惯黄尾袋鼠西拉的人接它不难，都是熟果子味。它身子厚一点，涩多半档，黄尾更软，更像果酱。",
+   "land": [
+    "蒂克韦什是一片三面环山的平原，夏天又长又热，一年只下 460 毫米左右的雨。太阳足、水少，葡萄熟得透，酒里才有葡萄干那种味。"
+   ],
+   "food": [
+    [
+     "东北锅包肉",
+     "酸甜口的菜配干红会发苦，它有一点甜，接得上。"
+    ],
+    [
+     "铁板牛肉",
+     "酒庄自己就说配烧烤，焦香碰上黑莓味正好。"
+    ],
+    [
+     "新疆大盘鸡",
+     "土豆和鸡肉都裹着辣汁，那点甜能把辣往下压。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-plantaze-vranac",
+     "同一种葡萄，黑山做的，没有甜味"
+    ],
+    [
+     "w-recas-feteasca-neagra",
+     "罗马尼亚的，不到 8 欧，也是熟果味"
+    ],
+    [
+     "w-yellow-tail-shiraz",
+     "更软，国内随处能买到"
+    ]
+   ],
+   "label": [
+    [
+     "T’ga za Jug",
+     "“思念南方”，一首诗的名字"
+    ],
+    [
+     "Vranec",
+     "威尔娜，黑山那边写成 Vranac"
+    ],
+    [
+     "Tikveš",
+     "产区名，也是酒庄名"
+    ],
+    [
+     "Semi-dry",
+     "半干，留了一点糖"
+    ]
+   ],
+   "story": [
+    "酒庄 1885 年就有了。酒名那首诗要早二十多年：康斯坦丁·米拉迪诺夫在莫斯科念书，冻得想家，写南方的太阳，写奥赫里德和斯特鲁加两座城，1861 年登在贝尔格莱德的一份报纸上。"
+   ],
+   "src": [
+    [
+     "酒庄官网：T’ga za Jug",
+     "https://tikves.com.mk/en/our-wine/tga-za-jug/"
+    ],
+    [
+     "酒庄官网：全部酒款",
+     "https://tikves.com.mk/en/tikves-winery/"
+    ],
+    [
+     "维基百科：诗《T’ga za Jug》",
+     "https://en.wikipedia.org/wiki/T%27ga_za_Jug"
+    ],
+    [
+     "维基百科：蒂克韦什",
+     "https://en.wikipedia.org/wiki/Tikve%C5%A1"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "葡萄威尔娜；半干；红果香，黑加仑、覆盆子、黑莓、葡萄干，酒体饱满，收尾带甜；配烧烤、野味、奶酪",
+    "https://tikves.com.mk/en/our-wine/tga-za-jug/"
+   ],
+   [
+    "最多人认得的牌子；另有三款叫 Vranec 的（传统系列、日常系列、Luda Mara）",
+    "https://tikves.com.mk/en/tikves-winery/"
+   ],
+   [
+    "1885 年创立",
+    "https://tikves.com.mk/en/"
+   ],
+   [
+    "名字来自诗，作者 1856 到 1860 年间在莫斯科求学时写，1861 年 2 月 7 日登在贝尔格莱德的《多瑙河天鹅》",
+    "https://en.wikipedia.org/wiki/T%27ga_za_Jug"
+   ],
+   [
+    "平原三面环山，年均降雨约 460 毫米，夏天漫长炎热",
+    "https://en.wikipedia.org/wiki/Tikve%C5%A1"
+   ],
+   [
+    "酒精度 13–13.5 是按这类威尔娜一般的范围写的；克罗地亚网店写 13",
+    "https://jugdeli.com/search?q=tga+za+jug"
+   ],
+   [
+    "年份照克罗地亚网店标的 2023 写；y1 的 2024 是估的",
+    "https://jugdeli.com/search?q=tga+za+jug"
+   ],
+   [
+    "别处没查到：BC 省价目、英国 Secret Bottle Shop 没有；美国 ABC 店用 Vranac 搜也没有",
+    "没查到"
+   ],
+   [
+    "名单把它叫 Vranec，官网上 T’ga za Jug 和 Vranec 是两样酒，这里按 T’ga za Jug 写",
+    "https://tikves.com.mk/en/tikves-winery/"
+   ],
+   [
+    "JUG deli：T’ga za Jug 0.75 升 6.05 欧，半干，年份写“2023，眼下的年份请询问”，能加购；网站是克罗地亚语、按欧元标价",
+    "https://jugdeli.com/search?q=tga+za+jug"
+   ],
+   [
+    "The Liquor Barn：T’ga za Jug 红 750 毫升 12.99 美元，有现货，没标年份",
+    "https://theliquorbarn.com/search?q=tikves"
+   ]
+  ]
+ },
+ {
+  "id": "w-plantaze-vranac",
+  "seq": null,
+  "zh": "普兰塔热 威尔娜",
+  "short": "普兰塔热威尔娜",
+  "aka": [
+   "黑山威尔娜",
+   "弗拉纳茨"
+  ],
+  "name": "Plantaže Crnogorski Vranac",
+  "maker": "13. jul Plantaže",
+  "mz": "普兰塔热酒厂",
+  "reg": "me-skadar-podgorica",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "威尔娜"
+  ],
+  "abv": "13.5",
+  "lev": [
+   3.5,
+   3,
+   3.5,
+   3
+  ],
+  "kw": [
+   "黑莓",
+   "蓝莓",
+   "干香料"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2017,
+  "y1": 2023,
+  "type": "plain",
+  "now": {
+   "p": 14.99,
+   "c": "CAD",
+   "d": "2026-09",
+   "s": "加拿大 BC 省专卖",
+   "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+   "tx": 0
+  },
+  "text": {
+   "one": "黑山人饭桌上的红酒，不进木桶，黑莓味直来直去。",
+   "what": [
+    "黑山首都波德戈里察城南，有一片 2310 公顷上下的葡萄园，三分之二种的是威尔娜。这瓶就是从那儿出来的，只用这一种葡萄，在不锈钢罐里放着，最长两年，一天木桶都没进。"
+   ],
+   "money": [
+    "加拿大 BC 省标 14.99 加元，没含税。没用橡木桶，少一笔开销。同厂的 Pro Corde、Barrique、Reserve 名字里也带 Vranac，下单前看全。"
+   ],
+   "now": [
+    "2023 年份正当时，2024 到 2026 年最顺，拖到 2027 年就该喝完。没进过桶的酒，卖点全在果子味，柜子里再搁几年只会变淡。"
+   ],
+   "get": "加拿大 BC 省专卖店有。瓶上写 Montenegrin Vranac 的就是它。",
+   "nose": "黑莓很冲，跟着是蓝莓一类的小浆果，还有点干香料。",
+   "mouth": "从头到尾都是果子味。有点涩，也有点酸，两样差不多重，都不扎嘴。",
+   "end": "咽下去味道还很足，黑莓之后是一点辣丝丝的香料味。",
+   "cmp": "涩跟红魔鬼赤霞珠一个档，身子厚一点，酸高一点。红魔鬼有香草和咖啡味，它没进桶，只有果子。",
+   "land": [
+    "葡萄园叫切莫夫斯科平原，平平一大块，晒得足，一共 1100 多万棵藤。当地人除了拿这酒配烤肉，也配熏鲤鱼。"
+   ],
+   "food": [
+    [
+     "四川腊肉",
+     "黑山人拿它配山里的熏火腿，换成腊肉一个道理。"
+    ],
+    [
+     "葱爆羊肉",
+     "羊肉的膻给黑莓味一冲就散了。"
+    ],
+    [
+     "酱焖鲤鱼",
+     "红酒配鱼少见，可当地就这么吃，要酱味重的做法。"
+    ],
+    [
+     "辣子鸡",
+     "酒里那点干香料味，跟干辣椒、花椒合得来。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-tikves-vranec",
+     "同一种葡萄，北马其顿的，带一点甜"
+    ],
+    [
+     "w-stina-plavac-mali",
+     "隔壁克罗地亚的海岛酒，浓得多，也贵"
+    ],
+    [
+     "w-casillero-cabernet",
+     "价钱接近，多了木桶味，国内好找"
+    ]
+   ],
+   "label": [
+    [
+     "Vranac",
+     "威尔娜，黑山种得最多的葡萄"
+    ],
+    [
+     "Crnogorski / Montenegrin",
+     "“黑山的”，本地话和英文两种写法"
+    ],
+    [
+     "13. jul",
+     "七月十三，酒厂全名里的日子"
+    ],
+    [
+     "Podgorica",
+     "波德戈里察，黑山首都"
+    ]
+   ],
+   "story": [
+    "酒厂 1963 年成立，现在一年卖 1700 万瓶上下。厂里有三座酒窖，其中的老酒窖和希普恰尼克酒窖，常有游客专门去看。"
+   ],
+   "src": [
+    [
+     "酒厂官网：Montenegrin Vranac",
+     "https://www.plantaze.com/en/proizvod/montenegrin-vranac/"
+    ],
+    [
+     "维基百科：普兰塔热",
+     "https://en.wikipedia.org/wiki/Planta%C5%BEe"
+    ],
+    [
+     "维基百科：威尔娜葡萄",
+     "https://en.wikipedia.org/wiki/Vranac"
+    ],
+    [
+     "加拿大 BC 省价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "VRANAC - PLANTAZE 0.75 升 14.99 加元，没标年份",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "酒精度 13.5，2023 年份，不锈钢罐最长约 2 年，不进橡木桶；黑莓、蓝莓、干香料；15 到 18 度喝",
+    "https://www.plantaze.com/en/proizvod/montenegrin-vranac/"
+   ],
+   [
+    "配涅古什熏火腿、熏鲤鱼、烧烤",
+    "https://www.plantaze.com/en/proizvod/montenegrin-vranac/"
+   ],
+   [
+    "1963 年成立；约 2310 公顷；1100 多万株；一年约 1700 万瓶；三座酒窖",
+    "https://en.wikipedia.org/wiki/Planta%C5%BEe"
+   ],
+   [
+    "切莫夫斯科平原的园子约三分之二是威尔娜；黑山种得最多的品种；酸中等偏高",
+    "https://en.wikipedia.org/wiki/Vranac"
+   ]
+  ]
+ },
+ {
+  "id": "w-stina-plavac-mali",
+  "seq": null,
+  "zh": "斯蒂纳 小兰珍",
+  "short": "斯蒂纳小兰珍",
+  "aka": [
+   "普拉瓦茨马里"
+  ],
+  "name": "Stina Plavac Mali Majstor",
+  "maker": "Stina (Jako vino)",
+  "mz": "斯蒂纳酒庄",
+  "reg": "hr-dalmatia-brac",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "小兰珍"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2022 年份",
+  "abv": "15",
+  "lev": [
+   4.5,
+   4,
+   3,
+   5
+  ],
+  "kw": [
+   "黑樱桃",
+   "无花果",
+   "黑胡椒",
+   "甘草"
+  ],
+  "depth": 4,
+  "shape": "burgundy",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2017,
+  "y1": 2022,
+  "type": "central",
+  "win": [
+   2,
+   23
+  ],
+  "winb": "酒庄",
+  "now": {
+   "p": 27.5,
+   "c": "EUR",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "酒庄官网",
+   "u": "https://stina-vino.hr/en/product/stina-plavac-mali-majstor-2022-en/"
+  },
+  "ps": [
+   {
+    "p": 69.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0,
+    "v": 2017
+   }
+  ],
+  "text": {
+   "one": "克罗地亚海岛南坡晒出来的红酒，15 度，又浓又涩，酒庄说能放二十来年。",
+   "what": [
+    "酒庄在布拉奇岛的博尔镇，门牌就在海边的 Riva 街上。葡萄全是小兰珍，八成五来自本岛南坡，剩下的从隔壁赫瓦尔岛运来。",
+    "手工摘，摘下来 4 小时内就处理。先在小橡木桶里放 12 个月，装瓶后再压 12 个月才卖。"
+   ],
+   "money": [
+    "酒庄网店 27.5 欧。它家小兰珍分好几档：没写 Majstor 的 16.5 欧，Stipančić 61.5 欧。加拿大 BC 省卖 2017 年份，69.99 加元没含税，贵不少。"
+   ],
+   "now": [
+    "酒庄给 2022 年份的期限是 2024 到 2045 年。现在能喝，就是涩得厉害，先倒出来晾一个多小时。2029 到 2039 年开更合适，那时候涩味软下来，喝着顺。"
+   ],
+   "get": "酒庄网店单瓶就卖，大瓶从 1.5 升一直做到 18 升。",
+   "nose": "黑樱桃、无花果，太阳晒得足的，还带甘草、黑胡椒味。",
+   "mouth": "稠，热，涩得明显，像喝了口隔夜浓茶。15 度的酒劲压不住，别喝太快。",
+   "end": "胡椒味留在舌根，嗓子眼暖烘烘的。",
+   "cmp": "身子跟奔富 389 一样厚，涩多半档，度数还高半度。389 是巧克力、椰子味，它是无花果和胡椒味，没那么甜。",
+   "land": [
+    "南坡从海平面一直爬到 300 米，底下是石灰岩，土里混着碎石。太阳足，葡萄糖分高，酒精度就上去了。",
+    "收得也少，一棵只有 0.4 到 0.6 公斤葡萄，差不多两三棵才够装一瓶。"
+   ],
+   "food": [
+    [
+     "手抓羊排",
+     "羊油厚，正好拿它的涩来解。"
+    ],
+    [
+     "金华火腿",
+     "酒庄推荐配生火腿，咸肉让涩味软下来。"
+    ],
+    [
+     "红烧带鱼",
+     "酒庄拿它配沙丁鱼那类油多的海鱼，带鱼也油。"
+    ],
+    [
+     "水煮鱼（别配）",
+     "15 度碰上辣椒，嘴里会烧得慌。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-plantaze-vranac",
+     "黑山的，十来加元，轻松不少"
+    ],
+    [
+     "w-penfolds-389",
+     "一样厚，果味甜一些"
+    ],
+    [
+     "w-stirbey-negru-de-dragasani",
+     "罗马尼亚的，也是 15 度，软一些"
+    ]
+   ],
+   "label": [
+    [
+     "Majstor",
+     "“师傅”，这一档的名字"
+    ],
+    [
+     "Plavac Mali",
+     "小兰珍，直译是“小蓝”"
+    ],
+    [
+     "Stina",
+     "酒庄名，当地话里是“石头”"
+    ],
+    [
+     "Brač",
+     "布拉奇岛"
+    ]
+   ],
+   "story": [
+    "1980 年代，有人以为小兰珍是美国仙粉黛的祖宗。1998 年，加州大学戴维斯分校的卡萝尔·梅雷迪思验了 DNA，辈分正好反过来：仙粉黛是爹妈里的一个，另一个是邻近岛上的多布里契奇。"
+   ],
+   "src": [
+    [
+     "酒庄网店：Majstor 2022",
+     "https://stina-vino.hr/en/product/stina-plavac-mali-majstor-2022-en/"
+    ],
+    [
+     "酒庄网店：全部酒款",
+     "https://stina-vino.hr/en/wines-shop/"
+    ],
+    [
+     "维基百科：小兰珍",
+     "https://en.wikipedia.org/wiki/Plavac_Mali"
+    ]
+   ],
+   "serve": {
+    "air": "倒出来晾一个多小时"
+   }
+  },
+  "fact": [
+   [
+    "2022 年份 0.75 升 27.50 欧，加购按钮上也是这个价",
+    "https://stina-vino.hr/en/product/stina-plavac-mali-majstor-2022-en/"
+   ],
+   [
+    "酒精度 15，小兰珍 100%；225 升桶 12 个月，法国橡木 80%、斯拉沃尼亚橡木 20%，新旧各半；瓶中再放 12 个月",
+    "https://stina-vino.hr/en/product/stina-plavac-mali-majstor-2022-en/"
+   ],
+   [
+    "布拉奇岛南坡 85%，赫瓦尔岛圣内德利亚 15%；海拔 0 到 300 米；石灰岩；每株 0.4 到 0.6 公斤；4 小时内处理",
+    "https://stina-vino.hr/en/product/stina-plavac-mali-majstor-2022-en/"
+   ],
+   [
+    "酒庄说 2024 到 2045 年喝；配肉、蓝背鱼、奶酪、生火腿",
+    "https://stina-vino.hr/en/product/stina-plavac-mali-majstor-2022-en/"
+   ],
+   [
+    "普通款 2022 年份 16.5 欧，Stipančić 2019 年份 61.5 欧",
+    "https://stina-vino.hr/en/wines-shop/"
+   ],
+   [
+    "PLAVAC MALI MAJSTOR - STINA 2017 0.75 升 69.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "酒庄名 Stina 是“石头”（词典 en.wiktionary.org/wiki/stina）；葡萄名直译小蓝；1998 年 DNA 查出仙粉黛是亲本，另一个是多布里契奇；常见黑樱桃、无花果、黑胡椒、甘草、鼠尾草味，涩重",
+    "https://en.wikipedia.org/wiki/Plavac_Mali"
+   ],
+   [
+    "地址 Riva 16, Bol",
+    "https://stina-vino.hr/en/"
+   ],
+   [
+    "味道按同类写的：官网没给这一款的口味描述",
+    "https://en.wikipedia.org/wiki/Plavac_Mali"
+   ]
+  ]
+ },
+ {
+  "id": "w-teliani-saperavi",
+  "seq": null,
+  "zh": "捷利阿尼谷 萨别拉维 不过滤",
+  "short": "捷利阿尼不过滤",
+  "aka": [
+   "晚红蜜",
+   "捷利阿尼谷 晚红蜜"
+  ],
+  "name": "Teliani Valley Winery 97 Saperavi Unfiltered",
+  "maker": "Teliani Valley",
+  "mz": "捷利阿尼谷酒庄",
+  "reg": "ge-kakheti",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "萨别拉维"
+  ],
+  "abv": "14",
+  "lev": [
+   4,
+   3,
+   3.5,
+   3.5
+  ],
+  "kw": [
+   "黑加仑",
+   "丁香",
+   "皮革",
+   "烟熏"
+  ],
+  "depth": 5,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2018,
+  "y1": 2023,
+  "type": "georgia",
+  "now": {
+   "p": 12.58,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "Vinello（德国网店）",
+   "u": "https://www.vinello.eu/saperavi-unfiltered-teliani-valley-winery"
+  },
+  "text": {
+   "one": "格鲁吉亚的深色红酒，装瓶前没过滤，倒出来像墨水，闻着有丁香味。",
+   "what": [
+    "捷利阿尼谷在格鲁吉亚东边的卡赫季，这瓶属于它的 Winery 97 系列。葡萄是萨别拉维，国内也叫晚红蜜。特别的地方是装瓶前不过滤，酒里的细东西都留着。"
+   ],
+   "money": [
+    "德国网店 12.58 欧，含税，一次买 12 瓶有折扣。同一家庄的 8K 红才 7 欧出头，用陶罐做的萨别拉维要 16.88 欧，它夹在当中。"
+   ],
+   "now": [
+    "2023 年份能喝了，2027 到 2029 年更合适，最晚放到 2032 年。现在开就早点倒出来，让丁香和烟熏味散一散，果子才露头。"
+   ],
+   "get": "德国网店搜 Teliani Valley，认准 Unfiltered。",
+   "serve": {
+    "dep": "没过滤，瓶底可能有渣，最后一口别倒尽"
+   },
+   "nose": "黑加仑味浓，夹着丁香，像进了中药铺，再往后是皮子味。",
+   "mouth": "滑，颜色吓人，涩却不重。酸冒出来得早，把厚重的果子味往上提。",
+   "end": "烟熏味收底，像烤羊肉离火以后的那股气。",
+   "cmp": "轻重、涩、酒劲都跟蒙特斯欧法赤霞珠一路，就是酸高一点。蒙特斯是咖啡、烟草，它是丁香、皮革。",
+   "land": [
+    "葡萄来自伊卡尔托村一块 7 公顷的自家园子，土是黏土里混着砾石，大高加索山就在北边。山脚下的卡赫季，本来就是这种葡萄的老家。"
+   ],
+   "food": [
+    [
+     "炭烤羊腿",
+     "店里也推荐烤羊肉，烟熏味接着炭火味。"
+    ],
+    [
+     "小鸡炖蘑菇",
+     "蘑菇的土香跟皮革味是一家。"
+    ],
+    [
+     "五香酱牛肉",
+     "卤料里本来就有丁香，闻着对上了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-teliani-kindzmarauli",
+     "同一家、同一种葡萄，做成半甜的"
+    ],
+    [
+     "w-mukhrani-saperavi",
+     "王爷的庄子，木桶味多些，能放更久"
+    ],
+    [
+     "w-montes-alpha-cabernet",
+     "差不多厚，酸低一点，国内好买"
+    ]
+   ],
+   "label": [
+    [
+     "Saperavi",
+     "萨别拉维，意思是“染料”"
+    ],
+    [
+     "Unfiltered",
+     "没过滤"
+    ],
+    [
+     "Winery 97",
+     "系列名，酒庄是 1997 年建的"
+    ],
+    [
+     "Kakheti",
+     "卡赫季，格鲁吉亚东边的大产区"
+    ]
+   ],
+   "story": [
+    "酒庄 1997 年才建，是一群年轻的酿酒人办的。地方可老得多，19 世纪那儿就是一座酒窖。"
+   ],
+   "myth": [
+    [
+     "颜色这么黑，一定加了色素。",
+     "红葡萄剥了皮，肉多半是白的。萨别拉维连果肉都是红的，一榨就是深色，名字本来就叫“染料”。"
+    ]
+   ],
+   "src": [
+    [
+     "Vinello：这一款",
+     "https://www.vinello.eu/saperavi-unfiltered-teliani-valley-winery"
+    ],
+    [
+     "Vinello：捷利阿尼谷酒庄",
+     "https://www.vinello.eu/teliani-valley-winery"
+    ],
+    [
+     "维基百科：萨别拉维",
+     "https://en.wikipedia.org/wiki/Saperavi"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2023 年份 0.75 升 12.58 欧，含税；买 12 瓶有折扣，页面一处写省 5%，一处写 12 瓶里 1 瓶免费",
+    "https://www.vinello.eu/saperavi-unfiltered-teliani-valley-winery"
+   ],
+   [
+    "酒精度 14，干型，单一品种，2023 年份；黑加仑、丁香、皮革，收尾烟熏",
+    "https://www.vinello.eu/saperavi-unfiltered-teliani-valley-winery"
+   ],
+   [
+    "桶陈说法不一：正文说法国橡木桶几个月，参数表写不锈钢罐，正文没写",
+    "https://www.vinello.eu/saperavi-unfiltered-teliani-valley-winery"
+   ],
+   [
+    "Winery 97 系列；伊卡尔托村 7 公顷自有园，砾石黏土；1997 年创立，建在 19 世纪旧酒窖原址；在大高加索山脚",
+    "https://www.vinello.eu/teliani-valley-winery"
+   ],
+   [
+    "8K 红 7.18 欧，陶罐 Glekhuri Kisiskhevi 16.88 欧",
+    "https://www.vinello.eu/teliani-valley-winery"
+   ],
+   [
+    "名字意思是染料；果肉也有红色素；起源于卡赫季",
+    "https://en.wikipedia.org/wiki/Saperavi"
+   ]
+  ]
+ },
+ {
+  "id": "w-teliani-kindzmarauli",
+  "seq": null,
+  "zh": "捷利阿尼谷 金兹玛拉乌里",
+  "short": "捷利阿尼半甜红",
+  "aka": [
+   "金兹玛拉乌里",
+   "晚红蜜半甜"
+  ],
+  "name": "Teliani Valley Kindzmarauli",
+  "maker": "Teliani Valley",
+  "mz": "捷利阿尼谷酒庄",
+  "reg": "ge-kakheti-kindzmarauli",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "萨别拉维"
+  ],
+  "abv": "12",
+  "lev": [
+   3.5,
+   2,
+   3.5,
+   1.5
+  ],
+  "kw": [
+   "黑莓",
+   "葡萄干",
+   "香草"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2025,
+  "y0": 2019,
+  "y1": 2025,
+  "type": "sweet-light",
+  "sweet": 1,
+  "now": {
+   "p": 14.38,
+   "c": "EUR",
+   "v": 2025,
+   "d": "2026-12-25",
+   "s": "Vinello（德国网店）",
+   "u": "https://www.vinello.eu/kindzmarauli-teliani-valley-winery"
+  },
+  "text": {
+   "one": "半甜的格鲁吉亚红酒，12 度，黑莓味里带着葡萄干的甜，嫌干红涩的人试试它。",
+   "what": [
+    "金兹玛拉乌里是卡赫季的一个小产区，规矩是只用萨别拉维，做成半甜。甜味是葡萄自带的糖，没往里加东西。",
+    "德国网店标的糖是一升大约 33 克。一瓶 0.75 升，里头就有 25 克左右，够泡两三杯甜咖啡。"
+   ],
+   "money": [
+    "德国网店 14.38 欧，比同一家的干型不过滤萨别拉维贵不到两欧。一次买 12 瓶有折扣，头一回喝，先买一瓶试。"
+   ],
+   "now": [
+    "2025 年份买来就能开，2026 到 2028 年最新鲜，再晚别过 2030 年。这种酒图的是果子味和甜味，别往酒柜里存。"
+   ],
+   "get": "德国网店零卖。别家酒庄也做同名的酒，认产区名，也认 Teliani。",
+   "serve": {
+    "c": "11–13"
+   },
+   "nose": "黑莓酱、葡萄干，还有一点香草，像刚出炉的果料面包。",
+   "mouth": "先甜，后酸，几乎不涩。有酸在后面跟着，甜得不腻。",
+   "end": "甜味先退，留下一点酸，舌头两边会冒口水。",
+   "cmp": "度数比张裕解百纳还低一点，涩也少。解百纳是干的，它一入口就是甜的，黑莓味浓得多。",
+   "land": [
+    "萨别拉维天生酸高、颜色深，做成干的有人嫌冲。卡赫季这一小片地方留住一部分糖，拿甜去对酸，喝起来就圆了。"
+   ],
+   "food": [
+    [
+     "糖醋里脊",
+     "酸甜口碰酸甜口，谁也不会把谁衬苦。"
+    ],
+    [
+     "北京烤鸭",
+     "鸭皮油，甜面酱甜，酒里的糖跟得上。"
+    ],
+    [
+     "麻婆豆腐",
+     "12 度不拱火，甜味还能压一压麻辣。"
+    ],
+    [
+     "清炒时蔬（别配）",
+     "菜太素，酒的甜会显得突兀。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-teliani-saperavi",
+     "同一家做的干型，丁香和烟熏味"
+    ],
+    [
+     "w-mukhrani-saperavi",
+     "干的，酸和涩都更足"
+    ],
+    [
+     "w-tikves-vranec",
+     "只有一丝甜，巴尔干的，肉菜更好配"
+    ]
+   ],
+   "label": [
+    [
+     "Kindzmarauli",
+     "金兹玛拉乌里，产区名，也等于告诉你是半甜"
+    ],
+    [
+     "Semi-sweet",
+     "半甜"
+    ],
+    [
+     "Saperavi",
+     "萨别拉维，瓶里用的葡萄"
+    ],
+    [
+     "Teliani Valley",
+     "捷利阿尼谷，酒庄名"
+    ]
+   ],
+   "story": [
+    "格鲁吉亚人爱把大陶罐埋进土里，葡萄倒进去，封上盖子酿。卖酒的说这手艺传了八千多年，2013 年进了联合国教科文组织的非遗名录。捷利阿尼谷另有几款酒就是用陶罐做的，名字里写着 Qvevri。"
+   ],
+   "myth": [
+    [
+     "甜的红酒都是兑了糖的。",
+     "这一种不是。糖是葡萄里的，酿的时候没让它全变成酒精，度数也就低，只有 12 度。"
+    ]
+   ],
+   "src": [
+    [
+     "Vinello：这一款",
+     "https://www.vinello.eu/kindzmarauli-teliani-valley-winery"
+    ],
+    [
+     "维基百科：金兹玛拉乌里",
+     "https://en.wikipedia.org/wiki/Kindzmarauli"
+    ],
+    [
+     "维基百科：萨别拉维",
+     "https://en.wikipedia.org/wiki/Saperavi"
+    ],
+    [
+     "Vinello：捷利阿尼谷酒庄",
+     "https://www.vinello.eu/teliani-valley-winery"
+    ],
+    [
+     "Vinello：穆赫拉尼城堡（讲陶罐酿酒）",
+     "https://www.vinello.eu/chateau-mukhrani"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2025 年份 0.75 升 14.38 欧，含税；买 12 瓶有折扣，页面一处写省 5%，一处写 12 瓶里 1 瓶免费；11 到 13 度喝",
+    "https://www.vinello.eu/kindzmarauli-teliani-valley-winery"
+   ],
+   [
+    "酒精度 12，半甜，萨别拉维；黑莓、葡萄干、香草；配樱桃汁鸭胸",
+    "https://www.vinello.eu/kindzmarauli-teliani-valley-winery"
+   ],
+   [
+    "残糖：正文写约 33 克/升，参数表写约 6 克/升，按半甜和产区糖 3% 到 5% 判断取 33；一瓶 0.75 升合 25 克左右",
+    "https://www.vinello.eu/kindzmarauli-teliani-valley-winery"
+   ],
+   [
+    "萨别拉维酿，天然半甜，不加东西，糖 3% 到 5%",
+    "https://en.wikipedia.org/wiki/Kindzmarauli"
+   ],
+   [
+    "同庄不过滤萨别拉维 12.58 欧；陶罐传统 8000 多年的说法；有几款 Qvevri 酒",
+    "https://www.vinello.eu/teliani-valley-winery"
+   ],
+   [
+    "陶罐工艺 2013 年列入联合国教科文组织非遗名录",
+    "https://www.vinello.eu/chateau-mukhrani"
+   ],
+   [
+    "萨别拉维颜色很深",
+    "https://en.wikipedia.org/wiki/Saperavi"
+   ]
+  ]
+ },
+ {
+  "id": "w-mukhrani-saperavi",
+  "seq": null,
+  "zh": "穆赫拉尼城堡 萨别拉维",
+  "short": "穆赫拉尼城堡",
+  "aka": [
+   "穆赫拉尼",
+   "晚红蜜"
+  ],
+  "name": "Château Mukhrani Saperavi Supérieur",
+  "maker": "Château Mukhrani",
+  "mz": "穆赫拉尼城堡",
+  "reg": "ge-kartli",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "萨别拉维"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2022 年份",
+  "abv": "12.5–13.5",
+  "lev": [
+   4,
+   3.5,
+   4,
+   2.5
+  ],
+  "kw": [
+   "黑莓",
+   "黑樱桃",
+   "黑加仑",
+   "香草"
+  ],
+  "depth": 5,
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2015,
+  "y1": 2022,
+  "type": "georgia",
+  "win": [
+   1,
+   15
+  ],
+  "winb": "Vinello（德国网店）",
+  "now": {
+   "p": 21.98,
+   "c": "EUR",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "Vinello（德国网店）",
+   "u": "https://www.vinello.eu/saperavi-superieur-georgien-chaeteau-mukhrani",
+   "k": "原价"
+  },
+  "ps": [
+   {
+    "p": 18.68,
+    "c": "EUR",
+    "v": 2022,
+    "d": "2026-12-25",
+    "s": "Vinello（德国网店）",
+    "u": "https://www.vinello.eu/saperavi-superieur-georgien-chaeteau-mukhrani",
+    "k": "促销价"
+   }
+  ],
+  "text": {
+   "one": "格鲁吉亚亲王办的老庄子，拿法国的办法酿本地葡萄，颜色深，酸高。",
+   "what": [
+    "庄子在首都第比利斯西北 25 公里左右，自己有 100 公顷葡萄园。这瓶全用萨别拉维，一部分放不锈钢罐，一部分进小橡木桶，8 个月。桶有法国的、美国的，还有高加索本地木头的。"
+   ],
+   "money": [
+    "德国网店原价 21.98 欧，正打八五折，18.68 欧，都含税。同一个庄用陶罐做的红酒 37.68 欧，Réserve Royale 要 44.88 欧，它在自家红酒里算便宜的。"
+   ],
+   "now": [
+    "2022 年份现在能喝，酸和涩还有点冲，开瓶后晾一会儿。2027 到 2033 年更顺，德国网店说存得好能到 2037 年，前提是放在凉快、不见光的地方。"
+   ],
+   "get": "德国网店有货，眼下打折。它家红酒有好几款，看清 Supérieur。",
+   "nose": "黑莓、黑樱桃、黑加仑挤在一块，木桶给了点香草和甜香料。",
+   "mouth": "果子浓，酸也尖，像咬开一颗没熟透的黑樱桃。涩味明显，但是细，不刮嘴。",
+   "end": "酸樱桃的味道拖着走，最后剩一点木头香。",
+   "cmp": "酸和涩的劲头接近鲁芬诺公爵珍藏，颜色深得多。鲁芬诺偏樱桃、紫罗兰，它是一嘴黑莓、黑加仑。",
+   "land": [
+    "格鲁吉亚红酒多半说的是东边的卡赫季，这家在中部的卡特利。萨别拉维从卡赫季种到这里，酸照样高，配肥肉省事。"
+   ],
+   "food": [
+    [
+     "烤羊肉串",
+     "格鲁吉亚人的烤肉串叫姆茨瓦迪，本来就这么配。"
+    ],
+    [
+     "梅菜扣肉",
+     "肥肉腻，高酸一口就刮干净。"
+    ],
+    [
+     "烤茄子",
+     "焦皮的烟火气，配它的木桶味不违和。"
+    ],
+    [
+     "红烧牛脸肉",
+     "胶质裹着舌头，涩味就不扎了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-teliani-saperavi",
+     "同一种葡萄，12 欧多，烟熏味重"
+    ],
+    [
+     "w-teliani-kindzmarauli",
+     "同一种葡萄的半甜版，不涩"
+    ],
+    [
+     "w-ruffino-ducale",
+     "意大利的，酸涩差不多，颜色浅"
+    ]
+   ],
+   "label": [
+    [
+     "Château",
+     "法语的“城堡”，酒庄爱拿它当名字"
+    ],
+    [
+     "Mukhrani",
+     "穆赫拉尼，地名，亲王的姓里也有它"
+    ],
+    [
+     "Supérieur",
+     "法语“高一档”，这里是酒款名，不是分级"
+    ],
+    [
+     "Saperavi",
+     "萨别拉维，葡萄名"
+    ]
+   ],
+   "story": [
+    "伊万·穆赫兰巴托尼亲王 1876 年在法国学酿酒，回来就想把自家的酒做成那样，1878 年出了头一批酒。1889 年巴黎世博会，它的起泡酒得了头奖。",
+    "一百多年后，庄子得从头修。2002 年有人出钱动工，2007 年新酒厂才建好。"
+   ],
+   "src": [
+    [
+     "Vinello：这一款",
+     "https://www.vinello.eu/saperavi-superieur-georgien-chaeteau-mukhrani"
+    ],
+    [
+     "Vinello：穆赫拉尼城堡",
+     "https://www.vinello.eu/chateau-mukhrani"
+    ],
+    [
+     "维基百科：萨别拉维",
+     "https://en.wikipedia.org/wiki/Saperavi"
+    ],
+    [
+     "东家 Marussia Beverages 的官网：穆赫拉尼城堡",
+     "https://marussiabeverages.com/brands/chateau-mukhrani/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2022 年份 0.75 升，原价 21.98 欧，打 15% 折后 18.68 欧，含税",
+    "https://www.vinello.eu/saperavi-superieur-georgien-chaeteau-mukhrani"
+   ],
+   [
+    "酒精度正文写 12.5，参数表写 13.5，两处不一致，写成范围",
+    "https://www.vinello.eu/saperavi-superieur-georgien-chaeteau-mukhrani"
+   ],
+   [
+    "萨别拉维 100%；不锈钢罐和 225 升法国、美国、高加索橡木桶 8 个月",
+    "https://www.vinello.eu/saperavi-superieur-georgien-chaeteau-mukhrani"
+   ],
+   [
+    "可存到年份后 15 年；适饮起点按出桶时间算第 1 年（自己推的）",
+    "https://www.vinello.eu/saperavi-superieur-georgien-chaeteau-mukhrani"
+   ],
+   [
+    "黑莓、黑樱桃、黑加仑、酸樱桃、香草；酸鲜明；配烤肉串 Mtsvadi、牛脸、烤茄子",
+    "https://www.vinello.eu/saperavi-superieur-georgien-chaeteau-mukhrani"
+   ],
+   [
+    "1876 年伊万·穆赫兰巴托尼亲王创办；100 公顷；第比利斯西北约 25 公里；1889 年巴黎世博会起泡酒得奖；2002 年重修，2007 年新酒厂",
+    "https://www.vinello.eu/chateau-mukhrani"
+   ],
+   [
+    "Qvevri 红 37.68 欧，Réserve Royale 红 44.88 欧，Tavkveri 红 21.78 欧，另有 Shavkapito 22.78 欧",
+    "https://www.vinello.eu/chateau-mukhrani"
+   ],
+   [
+    "萨别拉维起源于卡赫季",
+    "https://en.wikipedia.org/wiki/Saperavi"
+   ],
+   [
+    "2026-12-25 核过：东家网站写酒庄酿酒从 1878 年头一个年份算起。旅行网站 eurasia.travel 写亲王 1876 年在法国学酿酒，1878 年出了头一瓶。原来写 1876 年开庄，是照德国网店抄的",
+    "https://marussiabeverages.com/brands/chateau-mukhrani/"
+   ]
+  ],
+  "补": "2026-12-25"
+ },
+ {
+  "id": "w-buzbag",
+  "seq": null,
+  "zh": "布兹巴",
+  "short": "布兹巴",
+  "aka": [
+   "布兹巴格",
+   "Buzbag"
+  ],
+  "name": "Buzbağ",
+  "maker": "Kayra",
+  "mz": "凯拉酒庄",
+  "reg": "tr-east",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "奥古斯阁主",
+   "宝佳斯科"
+  ],
+  "abv": "12.5–13.5",
+  "lev": [
+   3.5,
+   3.5,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "酸樱桃",
+   "桑葚",
+   "红果子"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2018,
+  "y1": 2024,
+  "type": "plain",
+  "now": {
+   "p": 429,
+   "c": "TRY",
+   "d": "2026-12-25",
+   "s": "Migros（土耳其超市，价目网站上看到的）",
+   "u": "https://www.karekod.org/blog/kirmizi-sarap-fiyatlari-migros-kirmizi-sarap-fiyati/",
+   "k": "没标年份"
+  },
+  "ps": [
+   {
+    "p": 429,
+    "c": "TRY",
+    "v": 2023,
+    "d": "2026-12-25",
+    "s": "零售价（土耳其 Haber Gazetesi 报道）",
+    "u": "https://www.habergazetesi.com.tr/2025-guncel-buzbag-kirmizi-sarap-75-cl-fiyat-listesi",
+    "k": "2026 年 7 月报道价"
+   }
+  ],
+  "text": {
+   "one": "土耳其红酒的老样板，两种东部葡萄兑着做，先酸后涩。",
+   "what": [
+    "凯拉酒庄的牌子，用两种葡萄。一种叫奥古斯阁主，意思是“牛眼”，给果味和酸。另一种叫宝佳斯科，意思是“烧喉咙”，听名字就知道涩。两样兑在一起，早成了土耳其红酒的标准配方。"
+   ],
+   "money": [
+    "土耳其的 Migros 超市，普通款 429 里拉一瓶。Rezerv 是另一款，599 里拉，别弄混。多卢贾的图拉要 1400 里拉，够买三瓶普通款。",
+    "当地酒价里很大一块是税，消费税加增值税。货架上的标价，别直接拿来跟别国的平价酒比。"
+   ],
+   "now": [
+    "日常喝的酒，不用存。2023 年份眼下正顺口，最晚 2027 年喝掉。宝佳斯科的涩刚开瓶会冲一点，倒进杯里等一刻钟。"
+   ],
+   "get": "土耳其的超市里就有。国内少见，去土耳其餐馆吃饭，翻翻酒单碰运气。",
+   "nose": "酸樱桃和桑葚，果子味偏新鲜，不是煮熟的那种。",
+   "mouth": "先酸，后涩。果味在前头，过两秒牙床才发紧，像吃了半生的柿子皮。",
+   "end": "涩味收底，嘴里干干净净，想夹口肉。",
+   "cmp": "轻重和酸都接近瑞格尔侯爵珍藏，涩多一点，度数低。瑞格尔一半是木头味，它主要是酸樱桃味。",
+   "land": [
+    "两种葡萄隔着一段路：“牛眼”长在幼发拉底河谷的埃拉泽，“烧喉咙”长在更往南的迪亚巴克尔。那边气候比西边苦，能种的品种不多，偏偏这两种晚熟的扛得住。"
+   ],
+   "food": [
+    [
+     "孜然烤羊排",
+     "土耳其菜离不开羊肉，涩味见了羊油就服帖。"
+    ],
+    [
+     "酸菜白肉",
+     "肥肉片多，酸对酸，吃着不腻。"
+    ],
+    [
+     "肉夹馍",
+     "肥瘦相间的腊汁肉，拿它解油正好。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-doluca-tugra-okuzgozu",
+     "只用“牛眼”一种，涩少，更好入口"
+    ],
+    [
+     "w-kefraya-breteches",
+     "黎巴嫩的平价红，也是中东路子"
+    ],
+    [
+     "w-riscal-reserva",
+     "轻重差不多，换成西班牙的木桶味"
+    ]
+   ],
+   "label": [
+    [
+     "Buzbağ",
+     "酒名，取自埃拉泽的一处冰洞，ğ 不出声"
+    ],
+    [
+     "Öküzgözü",
+     "奥古斯阁主，“牛眼”"
+    ],
+    [
+     "Boğazkere",
+     "宝佳斯科，“烧喉咙”"
+    ],
+    [
+     "Kayra",
+     "酒厂名"
+    ]
+   ],
+   "story": [
+    "1944 年，土耳其的国营烟酒专卖局在埃拉泽的酒厂做出了第一批。2004 年专卖局的酒类生意卖给私人，牌子后来归了凯拉。",
+    "2020 年和 2023 年两场地震，震坏了埃拉泽老厂的一部分，第二年就定下关厂。2025 年起，酒改在西边的泰基尔达做。"
+   ],
+   "src": [
+    [
+     "维基百科（土耳其文）：Buzbağ",
+     "https://tr.wikipedia.org/wiki/Buzba%C4%9F"
+    ],
+    [
+     "维基百科：土耳其葡萄酒",
+     "https://en.wikipedia.org/wiki/Turkish_wine"
+    ],
+    [
+     "维基百科：奥古斯阁主",
+     "https://en.wikipedia.org/wiki/%C3%96k%C3%BCzg%C3%B6z%C3%BC"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "1944 年起在埃拉泽的国营专卖局酒厂生产；2004 年私有化；2020、2023 年地震厂房部分受损，2024 年决定关厂；2025 年起在泰基尔达生产；名字来自埃拉泽的冰洞；Rezerv 的用料页面写得前后不清，正文不说",
+    "https://tr.wikipedia.org/wiki/Buzba%C4%9F"
+   ],
+   [
+    "由凯拉生产，奥古斯阁主和宝佳斯科混酿，常被看作土耳其红酒的样板",
+    "https://en.wikipedia.org/wiki/Turkish_wine"
+   ],
+   [
+    "奥古斯阁主产在埃拉泽、幼发拉底河谷；宝佳斯科产在迪亚巴克尔，名字是“烧喉”；东部气候严酷；酒税占零售价很大一块",
+    "https://en.wikipedia.org/wiki/Turkish_wine"
+   ],
+   [
+    "奥古斯阁主是“牛眼”，给果香和清爽，宝佳斯科给涩；黑桑葚、酸樱桃、覆盆子味",
+    "https://en.wikipedia.org/wiki/%C3%96k%C3%BCzg%C3%B6z%C3%BC"
+   ],
+   [
+    "酒精度是估的，按这类酒一般的范围写",
+    "估的"
+   ],
+   [
+    "年份照土耳其价目上写的 2023；y1 的 2024 是估的",
+    "https://www.habergazetesi.com.tr/2025-guncel-buzbag-kirmizi-sarap-75-cl-fiyat-listesi"
+   ],
+   [
+    "味道按两种葡萄一般的样子写，是同类的",
+    "https://en.wikipedia.org/wiki/Turkish_wine"
+   ],
+   [
+    "店家自己的页面没查到：BC 省价目、英国 Hedonism 没有，The Bottle Club 列表打不出来；英国 Turton 只剩珍藏和白的；凯拉官网证书过期没开",
+    "没查到"
+   ],
+   [
+    "土耳其价目网站 Karekod 的 Migros 红酒表：Buzbağ Klasik 75 厘升 429 里拉，Reserve 599 里拉；2026 年 12 月 4 日更新。它是汇总来的，不是 Migros 自己的页面，也没写含不含税",
+    "https://www.karekod.org/blog/kirmizi-sarap-fiyatlari-migros-kirmizi-sarap-fiyati/"
+   ],
+   [
+    "土耳其 Haber Gazetesi 2026 年 7 月 16 日的价目：Buzbağ Klasik Kırmızı 2023 年份 75 厘升 429 里拉，Reserve 2021 年份 599 里拉；说各家店会差一点，没点名是哪家",
+    "https://www.habergazetesi.com.tr/2025-guncel-buzbag-kirmizi-sarap-75-cl-fiyat-listesi"
+   ]
+  ]
+ },
+ {
+  "id": "w-doluca-tugra-okuzgozu",
+  "seq": null,
+  "zh": "多卢贾 图拉 奥古斯阁主",
+  "short": "多卢贾图拉",
+  "aka": [
+   "厄库兹古祖",
+   "牛眼葡萄"
+  ],
+  "name": "Doluca Tuğra Öküzgözü",
+  "maker": "Doluca",
+  "mz": "多卢贾酒庄",
+  "reg": "tr-east",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "奥古斯阁主"
+  ],
+  "abv": "12.5–13.5",
+  "lev": [
+   3,
+   2.5,
+   4,
+   2.5
+  ],
+  "kw": [
+   "酸樱桃",
+   "覆盆子",
+   "桑葚",
+   "黑莓"
+  ],
+  "depth": 3,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2018,
+  "y1": 2024,
+  "type": "plain",
+  "now": {
+   "p": 1400,
+   "c": "TRY",
+   "d": "2026-12-25",
+   "s": "零售价（土耳其 Haber Gazetesi 报道）",
+   "u": "https://www.habergazetesi.com.tr/sarap-fiyatlari",
+   "k": "2026 年 10 月报道价"
+  },
+  "ps": [
+   {
+    "p": 1750,
+    "c": "TRY",
+    "d": "2026-12-25",
+    "s": "餐馆价（土耳其 Haber Gazetesi 报道）",
+    "u": "https://www.habergazetesi.com.tr/okuzgozu-sarap-fiyat",
+    "k": "餐馆里的价"
+   }
+  ],
+  "text": {
+   "one": "单用一种叫“牛眼”的土耳其葡萄，酸樱桃味，酸得提神，涩不重。",
+   "what": [
+    "多卢贾是土耳其的老酒庄，1926 年在西边的色雷斯起家，图拉是它的一个系列。葡萄是东边的奥古斯阁主，名字直译“牛眼”，因为果粒又大又圆。"
+   ],
+   "money": [
+    "在土耳其，零售价目上 1400 里拉一瓶，餐馆里要 1750 里拉。同一家的 DLC 系列 750 里拉，萨拉芬 1460 里拉起，它跟后一个差不多价。",
+    "当地酒价里有两道税，消费税和增值税，加起来占了一大块。瓶上印着 Tuğra 的才是这款，别跟另外两个系列弄混。"
+   ],
+   "now": [
+    "奥古斯阁主涩软，不用等。2024 年份 2025 到 2027 年喝正合适，2028 年之前开掉。放久了果子味先没，喝着就只剩酸。"
+   ],
+   "get": "国内难找，去土耳其玩的时候，在当地酒铺问图拉系列。",
+   "nose": "酸樱桃、覆盆子，再往里是黑桑葚，像掀开一罐樱桃酱。",
+   "mouth": "不厚不薄，酸走在前头，口水一下就出来了。涩轻轻的，不刮舌头。",
+   "end": "酸酸地收住，像刚吐掉一颗樱桃核。",
+   "cmp": "酸劲有点像路易亚都的黑皮诺，还要再高一点。它身子厚了一大截，颜色深，果子味从草莓变成酸樱桃。",
+   "land": [
+    "埃拉泽在安纳托利亚东部，园子在 1000 到 1200 米的高地上。白天晒，夜里凉，果子熟了酸还没掉，这酒的爽快劲就从这儿来。"
+   ],
+   "food": [
+    [
+     "番茄炒蛋",
+     "番茄酸，酒也酸，谁都不显得寡淡。"
+    ],
+    [
+     "羊肉泡馍",
+     "汤肥馍厚，酸正好把油解开。"
+    ],
+    [
+     "地三鲜",
+     "油炸过的茄子土豆，要的就是这口酸。"
+    ],
+    [
+     "奶油蘑菇汤（别配）",
+     "奶味一裹，酸会显得更尖。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-buzbag",
+     "加了“烧喉咙”葡萄的混酿，涩多一些"
+    ],
+    [
+     "w-jadot-bourgogne",
+     "更轻更淡，也是靠酸提神"
+    ],
+    [
+     "w-skouras-nemea",
+     "对岸希腊的，酸低，更圆，十来欧"
+    ]
+   ],
+   "label": [
+    [
+     "Tuğra",
+     "图拉，奥斯曼苏丹的花押印章"
+    ],
+    [
+     "Öküzgözü",
+     "奥古斯阁主，“牛眼”葡萄"
+    ],
+    [
+     "Doluca",
+     "多卢贾，酒庄名"
+    ],
+    [
+     "Elazığ",
+     "埃拉泽，这种葡萄的主产地"
+    ]
+   ],
+   "story": [
+    "2023 年的土耳其葡萄酒挑战赛，这款拿了大金奖，还评上了那一届土耳其和巴尔干的年度酒。",
+    "早些年，多卢贾是把外国葡萄引进土耳其的大户。它家的萨拉芬，是土耳其头一个写明单一葡萄园的酒。"
+   ],
+   "src": [
+    [
+     "维基百科：奥古斯阁主",
+     "https://en.wikipedia.org/wiki/%C3%96k%C3%BCzg%C3%B6z%C3%BC"
+    ],
+    [
+     "维基百科：土耳其葡萄酒",
+     "https://en.wikipedia.org/wiki/Turkish_wine"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "名字是“牛眼”，果粒大而圆；园子多在 1000 到 1200 米；酒体中等，酸高，涩中等偏软；黑莓、黑桑葚、樱桃酱、覆盆子、酸樱桃",
+    "https://en.wikipedia.org/wiki/%C3%96k%C3%BCzg%C3%B6z%C3%BC"
+   ],
+   [
+    "2023 年土耳其葡萄酒挑战赛大金奖，并获土耳其和巴尔干地区年度酒款",
+    "https://en.wikipedia.org/wiki/%C3%96k%C3%BCzg%C3%B6z%C3%BC"
+   ],
+   [
+    "1926 年在色雷斯创立；引进国际品种的大户；Sarafin 是头一个单一园标签的土耳其酒",
+    "https://en.wikipedia.org/wiki/Turkish_wine"
+   ],
+   [
+    "葡萄酒要交特别消费税和增值税，合起来占零售价很大一块",
+    "https://en.wikipedia.org/wiki/Turkish_wine"
+   ],
+   [
+    "酒精度是估的，按这类酒一般的范围写",
+    "估的"
+   ],
+   [
+    "年份是估的，写 2024",
+    "估的"
+   ],
+   [
+    "味道按这种葡萄一般的样子写，是同类的",
+    "https://en.wikipedia.org/wiki/%C3%96k%C3%BCzg%C3%B6z%C3%BC"
+   ],
+   [
+    "店家自己的页面没查到：BC 省价目、英国 Slurp、Hedonism、Turton 都没有；酒庄官网要点年龄验证，内容是空的",
+    "没查到"
+   ],
+   [
+    "土耳其 Haber Gazetesi 的 2026 年酒价表：Tuğra Öküzgözü 75 厘升 1400 里拉，DLC 750 里拉，Sarafin 1460 到 1535 里拉；讲的是超市和酒铺的价，没点名是哪家，也没写年份；页面 2026 年 10 月 12 日更新",
+    "https://www.habergazetesi.com.tr/sarap-fiyatlari"
+   ],
+   [
+    "同一家网站另一页：Tuğra Öküzgözü 1750 里拉，注明是餐馆里的价，不是超市价",
+    "https://www.habergazetesi.com.tr/okuzgozu-sarap-fiyat"
+   ],
+   [
+    "另一家价目网站 Karekod 把 1750 里拉列在 Migros 名下，又把 1400 里拉叫旧价，跟上一条对不上，所以没拿它当现价",
+    "https://www.karekod.org/blog/kirmizi-sarap-fiyatlari-migros-kirmizi-sarap-fiyati/"
+   ]
+  ]
+ }
+]

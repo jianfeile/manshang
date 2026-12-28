@@ -1,0 +1,211 @@
+[
+{
+"id": "w-mucho-mas-tinto",
+"seq": null,
+"zh": "更多更多 红",
+"aka": [],
+"name": "Mucho Más Tinto",
+"maker": "Félix Solís",
+"reg": "es",
+"where": "西班牙",
+"grapes": [
+"丹魄",
+"西拉"
+],
+"grapesFrom": "记忆",
+"tier": "平价",
+"cls": "",
+"why": "荷兰连锁店 7 欧，软、甜果味重，不会喝红酒的也能接受。",
+"band": "eu5-15、cn100?",
+"note": "酒标不写产区，也不写年份；酒庄和葡萄凭记忆。",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.gall.nl/wijn/rode-wijn/spanje/"
+]
+},
+{
+"id": "w-campo-viejo-tempranillo",
+"seq": null,
+"zh": "帝国田园 丹魄",
+"aka": [
+"坎波维尧"
+],
+"name": "Campo Viejo Rioja Tempranillo",
+"maker": "Campo Viejo",
+"reg": "es-rioja",
+"where": "西班牙 > 里奥哈",
+"grapes": [
+"丹魄"
+],
+"grapesFrom": "网页",
+"tier": "平价",
+"cls": "",
+"why": "黄酒标，全世界超市里最容易碰到的里奥哈。",
+"band": "cn100?",
+"note": "",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": []
+},
+{
+"id": "w-lopez-de-heredia-tondonia",
+"seq": null,
+"zh": "洛佩兹埃雷蒂亚 通多尼亚园 珍藏",
+"aka": [],
+"name": "R. López de Heredia Viña Tondonia Reserva",
+"maker": "R. López de Heredia",
+"reg": "es-rioja-alta",
+"where": "西班牙 > 里奥哈 > 上里奥哈",
+"grapes": [
+"丹魄",
+"歌海娜",
+"格拉西亚诺",
+"佳丽酿"
+],
+"grapesFrom": "记忆",
+"tier": "名庄",
+"cls": "珍藏",
+"why": "一百多年没改做法，现在还在卖十来年前的年份，懂行的人都服。",
+"band": "",
+"note": "上里奥哈还是阿拉维萨是凭记忆写的，网页只写里奥哈。",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": []
+},
+{
+"id": "w-la-rioja-alta-904",
+"seq": null,
+"zh": "橡树河畔 904 特级珍藏",
+"aka": [],
+"name": "La Rioja Alta Gran Reserva 904",
+"maker": "La Rioja Alta S.A.",
+"reg": "es-rioja-alta",
+"where": "西班牙 > 里奥哈 > 上里奥哈",
+"grapes": [
+"丹魄",
+"格拉西亚诺"
+],
+"grapesFrom": "记忆",
+"tier": "名庄",
+"cls": "特级珍藏",
+"why": "在美国橡木桶里养好几年，香草、皮革味；酒庄 2026 年“全球最受敬佩”第 10 名。",
+"band": "",
+"note": "上里奥哈还是阿拉维萨是凭记忆写的，网页只写里奥哈。",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": [
+"https://winenews.it/?p=586228"
+]
+},
+{
+"id": "w-cvne-imperial",
+"seq": null,
+"zh": "CVNE 帝国 特级珍藏",
+"aka": [],
+"name": "CVNE Imperial Gran Reserva",
+"maker": "CVNE",
+"reg": "es-rioja-alta",
+"where": "西班牙 > 里奥哈 > 上里奥哈",
+"grapes": [
+"丹魄",
+"格拉西亚诺",
+"佳丽酿"
+],
+"grapesFrom": "记忆",
+"tier": "名庄",
+"cls": "特级珍藏",
+"why": "里奥哈特级珍藏的样板；酒庄 2026 年“全球最受敬佩”第 9 名。",
+"band": "",
+"note": "上里奥哈还是阿拉维萨是凭记忆写的，网页只写里奥哈。",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": [
+"https://winenews.it/?p=586228"
+]
+},
+{
+"id": "w-cvne-cune-reserva",
+"seq": null,
+"zh": "库内 珍藏",
+"aka": [
+"CVNE 珍藏"
+],
+"name": "Cune Reserva",
+"maker": "CVNE",
+"reg": "es-rioja-alta",
+"where": "西班牙 > 里奥哈 > 上里奥哈",
+"grapes": [
+"丹魄",
+"格拉西亚诺",
+"佳丽酿"
+],
+"grapesFrom": "记忆",
+"tier": "平价",
+"cls": "珍藏",
+"why": "十来欧就有养够年头的里奥哈，欧洲超市和酒铺都摆。",
+"band": "eu5-15、cn100?",
+"note": "上里奥哈还是阿拉维萨是凭记忆写的，网页只写里奥哈。荷兰连锁店看到的是半瓶装。",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.gall.nl/wijn/rode-wijn/spanje/",
+"https://winenews.it/?p=586228"
+]
+},
+{
+"id": "w-muga-reserva",
+"seq": null,
+"zh": "慕佳 珍藏",
+"aka": [
+"穆加"
+],
+"name": "Muga Reserva",
+"maker": "Bodegas Muga",
+"reg": "es-rioja-alta",
+"where": "西班牙 > 里奥哈 > 上里奥哈",
+"grapes": [
+"丹魄",
+"歌海娜",
+"佳丽酿",
+"格拉西亚诺"
+],
+"grapesFrom": "记忆",
+"tier": "代表",
+"cls": "珍藏",
+"why": "全用木头容器酿，自己有做桶的师傅；德国网店 24.18 欧。",
+"band": "",
+"note": "上里奥哈还是阿拉维萨是凭记忆写的，网页只写里奥哈。",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": [
+"https://www.vinello.eu/bodegas-muga"
+]
+},
+{
+"id": "w-roda-reserva",
+"seq": null,
+"zh": "罗达 珍藏",
+"aka": [],
+"name": "Roda Reserva",
+"maker": "Bodegas Roda",
+"reg": "es-rioja-alta",
+"where": "西班牙 > 里奥哈 > 上里奥哈",
+"grapes": [
+"丹魄",
+"格拉西亚诺",
+"歌海娜"
+],
+"grapesFrom": "记忆",
+"tier": "代表",
+"cls": "珍藏",
+"why": "新派里奥哈里的好学生，果味亮，德国网店 41.58 欧。",
+"band": "",
+"note": "上里奥哈还是阿拉维萨是凭记忆写的，网页只写里奥哈。",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": [
+"https://www.vinello.eu/bodegas-roda"
+]
+}
+]

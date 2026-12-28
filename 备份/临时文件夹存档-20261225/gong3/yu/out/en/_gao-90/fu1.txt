@@ -1,0 +1,55 @@
+fr-bordeaux-aoc.known	Any label that just says “Bordeaux” is this tier, the largest.
+fr-bordeaux-haut-medoc.known	The Haut-Médoc beyond the six famous villages, with five 1855 classed growths.
+fr-bordeaux-margaux.one	A touch less tannic than its neighbours, full of fruit, fine in texture. The scent keeps growing with age.
+fr-bordeaux-moulis.one	Dark, with blackcurrant, plum and a hint of vanilla. Rather tannic when young, smooth a few years on.
+fr-bordeaux-libournais.one	Merlot country: softer and less tannic than the Left Bank, with plum and ripe cherry. Good a few years sooner.
+fr-bordeaux-lussac.one	Deep ruby, with dark fruit. Round, but there’s drive, and tannin you notice.
+fr-bordeaux-blaye.one	Purple-black, soft and round: ripe red fruit, spice, just enough tannin. Fine young.
+fr-bordeaux-castillon.one	Deep red, fruity, with some muscle. Four to nine years old is about right.
+fr-bordeaux-bourg.one	Red fruit, vanilla and spice, silky tannin, and enough weight to age.
+fr-bourgogne-griotte-chambertin.one	Strong and complex: red fruit, liquorice, spice, a refined finish.
+fr-bourgogne-musigny.one	A fine scent, its strength hidden within. Ample and lingering; it lasts fifteen to thirty years.
+fr-bourgogne-echezeaux.one	Concentrated, strong, medium tannin: red and black fruit, spice, and many years ahead of it.
+fr-bourgogne-la-romanee.one	Truffle, dried fruit, liquorice; dense and lingering. Stored well, it lasts for decades.
+fr-bourgogne-la-tache.known	Domaine de la Romanée-Conti has this one all to itself too, about five hectares.
+fr-bourgogne-pernand.one	Full and fleshy, with smooth tannin and scents of strawberry, raspberry or violet.
+fr-bourgogne-chorey.one	Lighter than Beaune or Savigny, with simple red fruit. No need to keep it.
+fr-bourgogne-beaune.known	Hub of the Burgundy trade. The Hospices de Beaune holds its charity wine auction here each year.
+fr-bourgogne-pommard.one	The burliest, most tannic of the Côte de Beaune: dark colour, dark fruit. It needs a few years.
+fr-bourgogne-volnay.one	Pommard’s neighbour and opposite: light, fine, all flowers and red berries.
+fr-bourgogne-auxey.one	Soft from the start, with fine tannin, red and black fruit. Good within a few years.
+fr-bourgogne-saint-romain.one	High and slow to ripen, so a touch rustic and sharp. Give it a few years.
+fr-bourgogne-beaune-villages.one	Deep-coloured and fairly full: red and black fruit, medium tannin. Good for a few years.
+fr-bourgogne-hautes-beaune.one	Chillier up the hill, so light-bodied: red berries, crisp acidity. Drink it young.
+fr-bourgogne-hautes-nuits.one	Cooler on the hilltops, so lighter and brisker still. Red berries; drink it fairly young.
+fr-beaujolais-brouilly.one	Round, smooth and fruity: strawberry, raspberry, very soft tannin.
+fr-beaujolais-cote-de-brouilly.known	Only the ring of slopes on Mont Brouilly itself. Firmer wine than from down below.
+fr-rhone-crozes-hermitage.one	Soft, smooth, balanced: red berries and flowers. No long wait.
+fr-rhone-lirac.one	Dark, with red and black berries, scrubland herbs and spice. Strong tannin, and a long life.
+fr-rhone-laudun.one	Soft and graceful yet full-bodied: flowers, ripe fruit. Good young, good later.
+fr-rhone-grignan.one	Berries, liquorice and wild herbs; easy to drink. Those heavy on Syrah can go ten years.
+fr-languedoc-paysdoc.known	Some 900 million bottles a year, from the most widely planted IGP in France. The label says Pays d’Oc.
+fr-languedoc-cabardes.known	North of walled Carcassonne. The rules demand a blend of Atlantic and Mediterranean grapes.
+fr-corse-figari.known	One of the southernmost vineyards in France, islands included.
+fr-sudouest-cahors.one	Purple-black, all blackberry and spice, very tannic when young. Good with grilled meat or braised duck.
+fr-sudouest-marmandais.one	Full, round and fleshy, with red berries and silky tannin.
+fr-sudouest-brulhois.one	Red fruit, soft and round, not much tannin. An easy weeknight red with meat.
+fr-sudouest-estaing.one	Soft strawberry and raspberry, very light tannin. Drink it while it’s young.
+fr-sudouest-saint-mont.one	Deep-coloured: blackcurrant, red and black berries, candied fruit, liquorice.
+fr-loire-valencay.one	Red fruit and spice, balanced, medium-bodied, with light tannin. Good with cheese.
+fr-loire-vendomois.one	Pepper and spice on red berries; light-bodied, gently tannic, rather its own thing.
+it-lombardia-bonarda.one	Purplish red and round: plum, cherry, a little tannin and often a slight fizz.
+it-veneto-recioto.one	Amarone’s sweet version: cherry jam, soft and warm, with acidity to carry the sugar.
+it-friuli-carso.one	Purple-tinged and herbal, fiercely acidic, well structured. Just what fatty meat needs.
+it-liguria-dolceacqua.one	Soft, warm, fragrant, savoury. Hardly any tannin, and a tiny bitter twist at the end.
+it-toscana-igt.known	“Super Tuscan” is no official rank, just estates that tired of the rules and went their own way.
+it-toscana-chianti-rufina.known	Hills east of Florence. Not to be confused with Ruffino, the producer.
+it-toscana-chianti-senesi.one	Delicately floral, soft, balanced, a bit savoury, with light tannin. One to drink young.
+it-toscana-cc-radda.one	High and cool, so leaner and sharper: delicate, with red cherry and flowers.
+it-toscana-brunello.known	It can’t be sold until the fifth year after harvest; for a Riserva, the sixth.
+it-toscana-rosso-montalcino.one	The little brother, off the same ground: lots of fruit, warmth, easy tannin, no wait.
+it-toscana-cornia.one	Smooth, balanced, medium-bodied: red and black fruit, and the warmth of the coast.
+it-marche.one	Plum and cherry, full and easy to drink. The sea keeps it from feeling heavy.
+it-puglia-manduria-dolce.one	A sweet one: dried fig, plum jam, cocoa. Velvety, with acidity to balance it.
+it-puglia-salento.one	Young ones are simply fruity; the more careful ones have structure, ripe black fruit and warmth.
+it-calabria.one	Not dark. Cherry, pomegranate, hard tannin, a faintly bitter finish.

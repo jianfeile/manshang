@@ -1,0 +1,212 @@
+[
+ {
+  "id": "w-gianfranco-fino-es",
+  "seq": null,
+  "zh": "吉安弗兰科菲诺 Es",
+  "aka": [
+   "菲诺",
+   "菲诺 本我",
+   "Fino Es"
+  ],
+  "name": "Gianfranco Fino Es Primitivo Salento",
+  "maker": "Gianfranco Fino",
+  "reg": "it-puglia-salento",
+  "where": "意大利 > 普利亚 > 萨伦托 IGT",
+  "grapes": [
+   "普里米蒂沃"
+  ],
+  "tier": "名庄",
+  "cls": "萨伦托 IGT",
+  "why": "曼杜里亚老藤；产区看酒标挂",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-leone-de-castris",
+  "seq": null,
+  "zh": "卡斯特里斯 第五十季 萨利切珍藏",
+  "aka": [
+   "莱昂内",
+   "莱昂内卡斯特里斯",
+   "50° Vendemmia"
+  ],
+  "name": "Leone de Castris 50° Vendemmia Salice Salentino Riserva",
+  "maker": "Leone de Castris",
+  "reg": "it-puglia-salice",
+  "where": "意大利 > 普利亚 > 萨利切-萨伦蒂诺",
+  "grapes": [
+   "黑曼罗"
+  ],
+  "tier": "代表",
+  "cls": "DOC 珍藏",
+  "why": "意大利头一瓶装瓶卖的桃红是它家的，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-taurino-patriglione",
+  "seq": null,
+  "zh": "陶里诺 帕特里廖内",
+  "aka": [
+   "陶瑞诺",
+   "陶里诺"
+  ],
+  "name": "Cosimo Taurino Patriglione",
+  "maker": "Cosimo Taurino",
+  "reg": "it-puglia-salento",
+  "where": "意大利 > 普利亚 > 萨伦托 IGT",
+  "grapes": [
+   "黑曼罗"
+  ],
+  "tier": "代表",
+  "cls": "萨伦托 IGP",
+  "why": "晚收的黑曼罗，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-montevetrano",
+  "seq": null,
+  "zh": "蒙特维特拉诺",
+  "aka": [
+   "蒙特韦",
+   "蒙特维特拉诺庄园"
+  ],
+  "name": "Montevetrano",
+  "maker": "Montevetrano",
+  "reg": "it-campania",
+  "where": "意大利 > 坎帕尼亚",
+  "grapes": [
+   "赤霞珠",
+   "艾格尼科",
+   "梅洛"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "女摄影师开的庄，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-occhipinti",
+  "seq": null,
+  "zh": "奥基平蒂 弗莱帕托",
+  "aka": [
+   "阿丽安娜奥基平蒂",
+   "奥基平蒂 弗拉帕托",
+   "Il Frappato"
+  ],
+  "name": "Arianna Occhipinti Il Frappato Terre Siciliane",
+  "maker": "Arianna Occhipinti",
+  "reg": "it-sicilia",
+  "where": "意大利 > 西西里",
+  "grapes": [
+   "弗莱帕托"
+  ],
+  "tier": "代表",
+  "cls": "西西里 IGT",
+  "why": "二十来岁自己开的庄；SP68 是门口那条公路的号，要核；这一片还没有酒",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-palari-faro",
+  "seq": null,
+  "zh": "帕拉里 法罗",
+  "aka": [
+   "法罗",
+   "帕拉瑞"
+  ],
+  "name": "Palari Faro",
+  "maker": "Palari",
+  "reg": "it-sicilia-faro",
+  "where": "意大利 > 西西里 > 法罗",
+  "grapes": [
+   "马斯卡斯奈莱洛",
+   "奈莱洛卡普乔",
+   "诺切拉"
+  ],
+  "tier": "代表",
+  "cls": "DOC",
+  "why": "墨西拿海峡边上，差点消失的产区，要核；这一片还没有酒",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-maurizio-zanella",
+  "seq": null,
+  "zh": "毛里齐奥赞内拉",
+  "aka": [
+   "扎内拉",
+   "林中之家 赞内拉",
+   "Ca’ del Bosco 红"
+  ],
+  "name": "Ca’ del Bosco Maurizio Zanella Sebino",
+  "maker": "Ca’ del Bosco",
+  "reg": "it-lombardia",
+  "where": "意大利 > 伦巴第",
+  "grapes": [
+   "赤霞珠",
+   "梅洛",
+   "品丽珠"
+  ],
+  "tier": "代表",
+  "cls": "塞比诺 IGT",
+  "why": "做起泡出名的庄，这款是红的静酒",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-graci-etna",
+  "seq": null,
+  "zh": "格拉奇 埃特纳红",
+  "aka": [
+   "格拉西",
+   "格拉奇酒庄",
+   "Graci"
+  ],
+  "name": "Graci Etna Rosso",
+  "maker": "Graci",
+  "reg": "it-sicilia-etna",
+  "where": "意大利 > 西西里 > 埃特纳",
+  "grapes": [
+   "马斯卡斯奈莱洛"
+  ],
+  "tier": "代表",
+  "cls": "DOC",
+  "why": "跟歌雅合开过酒庄，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-cantine-notaio",
+  "seq": null,
+  "zh": "公证人酒窖 登记簿",
+  "aka": [
+   "诺塔约",
+   "公证人酒庄",
+   "Il Repertorio"
+  ],
+  "name": "Cantine del Notaio Il Repertorio Aglianico del Vulture",
+  "maker": "Cantine del Notaio",
+  "reg": "it-basilicata-vulture",
+  "where": "意大利 > 巴西利卡塔 > 武尔图雷-艾格尼科",
+  "grapes": [
+   "艾格尼科"
+  ],
+  "tier": "代表",
+  "cls": "DOC",
+  "why": "酒名全是公证人那一行的词，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ }
+]

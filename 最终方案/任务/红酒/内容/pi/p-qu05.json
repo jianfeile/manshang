@@ -1,0 +1,200 @@
+[
+ {
+  "id": "w-gere-kopar",
+  "seq": null,
+  "zh": "盖莱 科帕尔",
+  "aka": [],
+  "name": "Gere Attila Villányi Kopar Cuvée",
+  "maker": "Gere Attila",
+  "reg": "hu-villany",
+  "where": "匈牙利 > 维拉尼",
+  "grapes": [
+   "品丽珠",
+   "梅洛",
+   "赤霞珠"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "匈牙利最南边的波尔多路子",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-bock-cuvee",
+  "seq": null,
+  "zh": "博克 混酿",
+  "aka": [],
+  "name": "Bock Cuvée Villány",
+  "maker": "Bock",
+  "reg": "hu-villany",
+  "where": "匈牙利 > 维拉尼",
+  "grapes": [
+   "赤霞珠",
+   "品丽珠"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-szekszard-bikaver",
+  "seq": null,
+  "zh": "塔克勒 塞克萨德公牛血",
+  "aka": [],
+  "name": "Takler Szekszárdi Bikavér",
+  "maker": "Takler",
+  "reg": "hu-szekszard",
+  "where": "匈牙利 > 塞克萨德",
+  "grapes": [
+   "卡法兰克斯",
+   "卡达卡"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "公牛血不止埃格尔有",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-znovin-andre",
+  "seq": null,
+  "zh": "兹诺文 石头山 安德烈",
+  "aka": [],
+  "name": "Znovín André z Kamenného vrchu, pozdní sběr",
+  "maker": "Znovín Znojmo",
+  "reg": "cz-morava",
+  "where": "捷克 > 摩拉维亚",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "捷克",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-slovakia-frankovka",
+  "seq": null,
+  "zh": "喀尔巴阡明珠 蓝佛朗克",
+  "aka": [],
+  "name": "Karpatská perla Frankovka modrá",
+  "maker": "Karpatská perla",
+  "reg": "sk-male-karpaty",
+  "where": "斯洛伐克 > 小喀尔巴阡",
+  "grapes": [
+   "蓝佛朗克"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "斯洛伐克",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-serve-charlotte",
+  "seq": null,
+  "zh": "塞尔韦 夏洛特",
+  "aka": [],
+  "name": "SERVE Cuvée Charlotte",
+  "maker": "S.E.R.V.E.",
+  "reg": "ro-muntenia",
+  "where": "罗马尼亚 > 蒙特尼亚",
+  "grapes": [
+   "黑姑娘"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "罗马尼亚大丘产区；也可以换 SERVE Cuvée Charlotte",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-bessa-enira",
+  "seq": null,
+  "zh": "贝萨谷 埃尼拉",
+  "aka": [],
+  "name": "Bessa Valley Enira",
+  "maker": "Bessa Valley",
+  "reg": "bg-thrace",
+  "where": "保加利亚 > 色雷斯低地",
+  "grapes": [
+   "梅洛",
+   "西拉",
+   "赤霞珠"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "圣埃美隆的伯爵跑到保加利亚做的",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-melnik",
+  "seq": null,
+  "zh": "梅尔尼克庄园 宽叶梅尔尼克",
+  "aka": [],
+  "name": "Villa Melnik Aplauz Shiroka Melnik Reserve",
+  "maker": "Villa Melnik",
+  "reg": "bg-struma",
+  "where": "保加利亚 > 斯特鲁马河谷",
+  "grapes": [
+   "梅尔尼克"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "保加利亚自己的葡萄",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-movia-veliko-rdece",
+  "seq": null,
+  "zh": "莫维亚 大红",
+  "aka": [],
+  "name": "Movia Veliko Rdeče",
+  "maker": "Movia",
+  "reg": "si-primorska",
+  "where": "斯洛文尼亚 > 滨海地区",
+  "grapes": [
+   "梅洛",
+   "赤霞珠",
+   "黑皮诺"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "斯洛文尼亚名气最大的庄",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-istria-teran",
+  "seq": null,
+  "zh": "本韦努蒂 利维奥 特朗",
+  "aka": [],
+  "name": "Benvenuti Livio Benvenuti Teran",
+  "maker": "Benvenuti Vina",
+  "reg": "hr-istria",
+  "where": "克罗地亚 > 伊斯特拉",
+  "grapes": [
+   "特朗"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "酸得出名的本地红",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ }
+]

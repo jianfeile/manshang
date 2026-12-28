@@ -1,0 +1,199 @@
+entries ok 379 not ok 62
+## ('w-mouton-cadet', 'ps', 1, 16.99, None, None, None)
+      BORDEAUX - MOUTON CADET | 0.75Lx1 | 19.99 | 13.5% | 943
+## ('w-jadot-bourgogne', 'ps', 0, 36.99, None, None, None)
+      BOURGOGNE PINOT NOIR - LOUIS JADOT COUVENT DES JACOBINS | 0.75Lx1 | 39.99 | 13% | 341875
+## ('w-drouhin-clos-des-mouches', 'ps', 0, 275.99, 2023, None, None)
+      BEAUNE 1ER CLOS DES MOUCHES ROUGE - JOSEPH DROUHIN 2023 | 0.75Lx1 | 299.99 | 14% | 384057
+## ('w-beaucastel', 'ps', 0, 105.99, 2020, None, None)
+      CHATEAUNEUF DU PAPE - CHATEAU DE BEAUCASTEL 2020 | 0.75Lx1 | 109.99 | 14.5% | 277988
+      CHATEAUNEUF DU PAPE - BEAUCASTEL 2004 | 1.5Lx1 | 269.99 | 14.5% | 378695
+## ('w-riscal-reserva', 'ps', 3, 34.99, 2016, None, None)
+      RIOJA RESERVA - MARQUES DE RISCAL 2021 | 0.75Lx1 | 34.99 | 14% | 214817
+## ('w-yellow-tail-shiraz', 'ps', 2, 11.99, None, None, None)
+      SHIRAZ - YELLOW TAIL | 0.75Lx1 | 13.99 | 13.5% | 624544
+      SHIRAZ - YELLOW TAIL | 1.5Lx1 | 23.99 | 13.5% | 98350
+      SHIRAZ - YELLOW TAIL | 3Lx1 | 40.99 | 13.8% | 494033
+## ('w-casillero-cabernet', 'ps', 2, 14.99, None, None, None)
+      CABERNET SAUVIGNON - CONCHA Y TORO CASILLERO DEL DIABLO | 0.75Lx1 | 16.99 | 13.5% | 278416
+## ('w-montes-alpha-cabernet', 'ps', 2, 27.99, None, None, None)
+      CABERNET SAUVIGNON - MONTES ALPHA COLCHAGUA VALLEY | 0.75Lx1 | 23.99 | 14% | 322586
+## ('w-catena-argentino', 'ps', 0, 149.99, 2022, None, None)
+      MALBEC - CATENA ZAPATA ARGENTINO 2022 | 0.75Lx1 | 139.99 | 14% | 660118
+## ('w-the-wolftrap', 'now', 0, 13.49, None, None, None)
+      THE WOLFTRAP RED - BOEKENHOUTSKLOOF | 0.75Lx1 | 15.49 | 13.5% | 138479
+## ('w-the-chocolate-block', 'ps', 0, 38.99, 2019, None, None)
+      THE CHOCOLATE BLOCK - BOEKENHOUTSKLOOF SWARTLAND 2019 | 0.75Lx1 | 42.99 | 13.8% | 224774
+## ('w-boyd-cantenac', 'ps', 1, 120, 2021, None, None)
+      MARGAUX - CHATEAU BOYD CANTENAC 2018 | 0.75Lx1 | 110 | 13% | 50099
+      MARGAUX - CHATEAU BOYD CANTENAC 2018 | 0.75Lx1 | 110 | 13% | 133788
+      MARGAUX - CHATEAU BOYD CANTENAC 2022 | 0.75Lx1 | 110 | 13% | 272639
+      MARGAUX - CHATEAU BOYD CANTENAC 2022 | 0.75Lx1 | 110 | 13% | 328065
+      MARGAUX - CHATEAU BOYD CANTENAC 2023 | 0.75Lx1 | 110 | 13% | 258622
+      MARGAUX - CHATEAU BOYD CANTENAC 2023 | 0.75Lx1 | 110 | 13% | 305001
+## ('w-camensac', 'ps', 0, 70, 2021, None, None)
+      HAUT MEDOC - CHATEAU DE CAMENSAC 2019 | 0.75Lx1 | 75 | 13% | 392785
+      HAUT MEDOC - CHATEAU CAMENSAC 2020 | 0.75Lx1 | 70 | 12.5% | 357702
+      HAUT MEDOC - CHATEAU CAMENSAC 2021 | 0.75Lx1 | 50 | 13% | 434293
+## ('w-siran', 'ps', 1, 60, 2021, None, None)
+      MARGAUX - CHATEAU SIRAN 2021 | 0.75Lx1 | 75 | 13% | 450067
+      MARGAUX - CHATEAU SIRAN 2021 | 0.75Lx1 | 75 | 13% | 440379
+      MARGAUX - CHATEAU SIRAN 2022 | 0.75Lx1 | 85 | 13% | 302070
+      MARGAUX - CHATEAU SIRAN 2023 | 0.75Lx1 | 80 | 13% | 315773
+      MARGAUX - CHATEAU SIRAN 2023 | 0.75Lx1 | 80 | 14% | 299722
+## ('w-olivier', 'ps', 0, 55, 2020, None, None)
+      CHATEAU OLIVIER ROUGE 2014 | 0.75Lx1 | 50 | 13% | 363580
+      CHATEAU OLIVIER RG 2014 | 0.75Lx1 | 56.99 | 13% | 70730
+      PESSAC LEOGNAN - CHATEAU OLIVIER ROUGE 2018 | 0.75Lx1 | 75 | 13% | 143019
+      PESSAC LEOGNAN - CHATEAU OLIVIER ROUGE 2018 | 0.75Lx1 | 75 | 13% | 97002
+      PESSAC LEOGNAN - CHATEAU OLIVIER ROUGE 2018 | 0.75Lx1 | 75 | 13% | 97943
+      PESSAC LEOGNAN - CHATEAU OLIVIER ROUGE 2019 | 0.75Lx1 | 75 | 14.5% | 392694
+      PESSAC LEOGNAN - CHATEAU OLIVIER ROUGE 2019 | 0.75Lx1 | 75 | 13% | 389120
+      PESSAC LEOGNAN - CHATEAU OLIVIER ROUGE 2020 | 0.75Lx1 | 75 | 13% | 362638
+      PESSAC LEOGNAN - CHATEAU OLIVIER ROUGE 2021 | 0.75Lx1 | 75 | 13% | 440324
+      PESSAC LEOGNAN - CHATEAU OLIVIER ROUGE 2023 | 0.75Lx1 | 75 | 13% | 294700
+## ('w-olivier', 'ps', 1, 55, 2021, None, None)
+      CHATEAU OLIVIER ROUGE 2014 | 0.75Lx1 | 50 | 13% | 363580
+      CHATEAU OLIVIER RG 2014 | 0.75Lx1 | 56.99 | 13% | 70730
+      PESSAC LEOGNAN - CHATEAU OLIVIER ROUGE 2018 | 0.75Lx1 | 75 | 13% | 143019
+      PESSAC LEOGNAN - CHATEAU OLIVIER ROUGE 2018 | 0.75Lx1 | 75 | 13% | 97002
+      PESSAC LEOGNAN - CHATEAU OLIVIER ROUGE 2018 | 0.75Lx1 | 75 | 13% | 97943
+      PESSAC LEOGNAN - CHATEAU OLIVIER ROUGE 2019 | 0.75Lx1 | 75 | 14.5% | 392694
+      PESSAC LEOGNAN - CHATEAU OLIVIER ROUGE 2019 | 0.75Lx1 | 75 | 13% | 389120
+      PESSAC LEOGNAN - CHATEAU OLIVIER ROUGE 2020 | 0.75Lx1 | 75 | 13% | 362638
+      PESSAC LEOGNAN - CHATEAU OLIVIER ROUGE 2021 | 0.75Lx1 | 75 | 13% | 440324
+      PESSAC LEOGNAN - CHATEAU OLIVIER ROUGE 2023 | 0.75Lx1 | 75 | 13% | 294700
+## ('w-clinet', 'ps', 3, 220, 2021, None, None)
+      POMEROL - CHATEAU CLINET 2018 | 0.75Lx1 | 220 | 13% | 51040
+      POMEROL - CHATEAU CLINET 2020 | 0.75Lx1 | 220 | 13% | 465912
+      POMEROL - CHATEAU CLINET 2020 | 0.75Lx1 | 220 | 13% | 347331
+      POMEROL - CHATEAU CLINET 2022 | 0.75Lx1 | 260 | 13% | 272883
+      POMEROL - CHATEAU CLINET 2022 | 0.75Lx1 | 260 | 13% | 348830
+      POMEROL - CHATEAU CLINET 2023 | 0.75Lx1 | 200 | 13% | 258569
+      POMEROL - CHATEAU CLINET 2023 | 0.75Lx1 | 200 | 14% | 259815
+## ('w-gloria', 'ps', 2, 75, 2021, None, None)
+      ST JULIEN - CHATEAU GLORIA 2018 | 0.75Lx1 | 100 | 13% | 97012
+      ST JULIEN - CHATEAU GLORIA 2018 | 0.75Lx1 | 100 | 13% | 142854
+      ST JULIEN - CHATEAU GLORIA 2018 | 0.75Lx1 | 100 | 13% | 97962
+      ST JULIEN - CHATEAU GLORIA 2019 | 0.75Lx1 | 100 | 14.5% | 390787
+      ST JULIEN - CHATEAU GLORIA 2019 | 0.75Lx1 | 100 | 13% | 389443
+      ST JULIEN - CHATEAU GLORIA 2019 | 0.75Lx1 | 100 | 12.5% | 390936
+      ST JULIEN - CHATEAU GLORIA 2020 | 0.75Lx1 | 100 | 13% | 483060
+      ST JULIEN - CHATEAU GLORIA 2020 | 0.75Lx1 | 100 | 13% | 357752
+      ST JULIEN - CHATEAU GLORIA 2020 | 0.75Lx1 | 100 | 13% | 466009
+      ST JULIEN - CHATEAU GLORIA 2021 | 0.75Lx1 | 100 | 13% | 434288
+      ST JULIEN - CHATEAU GLORIA 2021 | 0.75Lx1 | 100 | 13.1% | 450698
+      ST JULIEN - CHATEAU GLORIA 2022 | 0.75Lx1 | 110 | 13% | 363864
+      ST JULIEN - CHATEAU GLORIA 2023 | 0.75Lx1 | 90 | 13% | 239973
+      ST JULIEN - CHATEAU GLORIA 2023 | 0.75Lx1 | 90 | 13% | 316337
+      ST JULIEN - CHATEAU GLORIA 2023 | 0.75Lx1 | 90 | 13% | 288314
+## ('w-pey-la-tour', 'now', 0, 26.99, None, None, '没标年份')
+      BORDEAUX SUPERIEUR - CHATEAU PEY LA TOUR RES DU CHATEAU | 0.75Lx1 | 29.99 | 15% | 442392
+## ('w-cvne-imperial', 'ps', 2, 115.99, 2017, None, None)
+      RIOJA GRAN RESERVA - CVNE IMPERIAL 2017 | 0.75Lx1 | 108.99 | 14% | 131222
+## ('w-muga-reserva', 'ps', 0, 38.99, 2021, None, None)
+      RIOJA RESERVA - MUGA  2022 | 0.75Lx1 | 38.99 | 14% | 49254
+## ('w-boutari-naoussa', 'now', 0, 23.99, None, None, None)
+      NAOUSSA - BOUTARI | 0.75Lx1 | 21.99 | 12% | 23218
+## ('w-louis-bernard-cotes-du-rhone', 'ps', 0, 19.99, None, None, None)
+      COTES DU RHONE - LOUIS BERNARD | 0.75Lx1 | 17.99 | 13.5% | 581645
+## ('w-jamet-cote-rotie', 'ps', 2, 209.99, 2021, None, None)
+      COTE-ROTIE - JP ET C DOMAINE JAMET AC | 0.75Lx1 | 185.99 | 13% | 461429
+      COTE-ROTIE - DOMAINE JAMET 2018 | 0.75Lx1 | 199.99 | 14% | 621730
+      COTE ROTIE - DOMAINE JAMET 2021 | 0.75Lx1 | 219.99 | 13% | 81927
+## ('w-la-vieille-ferme', 'ps', 1, 12.99, None, None, '标旺度的旧版')
+      VENTOUX - LA VIEILLE FERME | 0.75Lx1 | 14.99 | 12.5% | 263640
+      VENTOUX - LA VIEILLE FERME | 3Lx1 | 41.99 | 13% | 237233
+## ('w-cedre-cahors', 'ps', 0, 37.99, None, None, None)
+      CAHORS - CHATEAU DU CEDRE EXTRA LIBRE VIN NATURAL | 0.75Lx1 | 35.49 | 13.5% | 131147
+## ('w-prunotto-barolo', 'ps', 0, 85.99, 2019, None, None)
+      BAROLO - PRUNOTTO 2021 | 0.75Lx1 | 85.99 | 13.5% | 26203
+## ('w-allegrini-amarone', 'ps', 0, 94.99, 2020, None, None)
+      AMARONE CLASSICO - ALLEGRINI 2020 | 0.75Lx1 | 99.99 | 16% | 456749
+## ('w-nipozzano-riserva', 'ps', 0, 24.99, None, None, None)
+      CHIANTI RUFINA RISERVA - FRESCOBALDI NIPOZZANO | 0.75Lx1 | 27.99 | 13.5% | 107276
+## ('w-castello-di-ama', 'now', 0, 44.99, None, None, None)
+      CHIANTI CLASSICO - CASTELLO DI AMA AMA | 0.75Lx1 | 43.99 | 13% | 864595
+## ('w-rocca-delle-macie-chianti-classico', 'ps', 0, 21.99, 2022, None, None)
+      CHIANTI CLASSICO - ROCCA DELLE MACIE 2022 | 0.75Lx1 | 20.49 | 13% | 308510
+## ('w-altesino-rosso-di-montalcino', 'now', 0, 31.99, None, None, None)
+      ROSSO DI MONTALCINO - ALTESINO | 0.75Lx1 | 29.99 | 13.5% | 769141
+## ('w-boscarelli-vino-nobile', 'ps', 0, 47.99, None, None, None)
+      VINO NOBILE DI MONTEPULCIANO - PODERI BOSCARELLI | 0.75Lx1 | 53.99 | 13.5% | 204972
+## ('w-casillero-carmenere', 'ps', 1, 16.99, None, None, None)
+      CARMENERE - CONCHA Y TORO CASILLERO DEL DIABLO | 0.75Lx1 | 12.99 | 13.5% | 153270
+## ('w-cono-sur-bicicleta-pinot-noir', 'ps', 2, 12.99, None, None, None)
+      PINOT NOIR - CONO SUR BICICLETA | 0.75Lx1 | 10.99 | 13.5% | 341602
+## ('w-leyda-reserva-pinot-noir', 'now', 0, 17.99, None, None, None)
+      PINOT NOIR - VINA LEYDA RESERVA | 0.75Lx1 | 18.99 | 13% | 138982
+## ('w-san-pedro-1865-carmenere', 'now', 0, 21.99, 2020, None, None)
+      CARMENERE - SAN PEDRO 1865 SINGLE VINEYARD MAULE 2020 | 0.75Lx1 | 26.99 | 14.5% | 771394
+## ('w-nicolas-catena-zapata', 'ps', 0, 154.99, 2020, None, None)
+      CABERNET SAUVIGNON MALBEC - CATENA ZAPATA NICOLAS 2020 | 0.75Lx1 | 169.99 | 13.5% | 606665
+## ('w-alamos-malbec', 'now', 0, 15.99, None, None, None)
+      MALBEC - ALAMOS MENDOZA | 0.75Lx1 | 17.99 | 13% | 467951
+## ('w-trivento-reserve-malbec', 'ps', 1, 17.99, None, None, None)
+      MALBEC - TRIVENTO RESERVE | 0.75Lx1 | 13.99 | 13.5% | 484618
+## ('w-luigi-bosca-malbec', 'ps', 0, 26.99, 2024, None, None)
+      MALBEC - LUIGI BOSCA MENDOZA 2024 | 0.75Lx1 | 23.99 | 13.5% | 418038
+## ('w-zuccardi-serie-a-malbec', 'ps', 0, 24.99, None, None, None)
+      ZUCCARDI SERIE A MALBEC | 0.75Lx1 | 19.99 | 14% | 149292
+## ('w-garzon-balasto', 'ps', 0, 129.99, None, None, None)
+      BALASTO - BODEGA GARZON 2020 | 0.75Lx1 | 129.99 | 14.5% | 180503
+## ('w-gato-negro-cabernet', 'now', 0, 10.99, None, None, None)
+      CABERNET SAUVIGNON - SAN PEDRO GATO NEGRO | 0.75Lx1 | 9.49 | 13.5% | 188193
+      CABERNET SAUVIGNON - SAN PEDRO GATO NEGRO | 1.5Lx1 | 17.99 | 13.5% | 280719
+## ('w-bolla-valpolicella', 'now', 0, 15.99, None, None, None)
+      VALPOLICELLA CLASSICO - BOLLA | 0.75Lx1 | 18.99 | 12.5% | 16840
+## ('w-babich-marlborough-pinot-noir', 'now', 0, 27.99, None, None, '没标年份')
+      PINOT NOIR - BABICH MARLBOROUGH | 0.75Lx1 | 23.99 | 13% | 452995
+## ('w-whitehaven-pinot-noir', 'ps', 0, 24.99, None, None, '价目上写着 2018')
+      PINOT NOIR - WHITEHAVEN MARLBOROUGH 2018 | 0.75Lx1 | 26.99 | 14% | 161703
+## ('w-stoneleigh-pinot-noir', 'now', 0, 21.99, None, None, '价目上写着 2018')
+      PINOT NOIR - STONELEIGH MARLBOROUGH 2018 | 0.75Lx1 | 21.99 | 13.5% | 610857
+## ('w-mollydooker-boxer', 'ps', 1, 35.99, 2019, None, None)
+      SHIRAZ - MOLLYDOOKER THE BOXER 2019 | 0.75Lx1 | 37.99 | 15% | 779272
+## ('w-dona-paula', 'now', 0, 14.99, None, None, None)
+      MALBEC - DONA PAULA ESTATE MENDOZA UCO VALLEY | 0.75Lx1 | 19.99 | 14.5% | 631291
+## ('w-altair-sideral', 'now', 0, 39.99, 2020, None, None)
+      SIDERAL - ALTAIR RAPEL VALLEY 2020 | 0.75Lx1 | 35.99 | 14.5% | 198077
+## ('w-yellow-tail-merlot', 'ps', 1, 13.99, None, None, None)
+      MERLOT - YELLOW TAIL | 0.75Lx1 | 12.49 | 13.5% | 19968
+## ('w-lindemans-bin-45', 'ps', 0, 11.99, None, None, None)
+      CABERNET SAUVIGNON - LINDEMANS BIN 45 | 0.75Lx1 | 13.99 | 13.5% | 119628
+## ('w-penfolds-128', 'ps', 2, 49.99, 2019, None, None)
+      SHIRAZ- PENFOLDS BIN 128 COONAWARRA 2019 | 0.75Lx1 | 54.99 | 14.5% | 217042
+## ('w-grao-vasco-dao', 'now', 0, 11.99, None, None, None)
+      DAO - GRAO VASCO | 0.75Lx1 | 8.99 | 12% | 14977
+## ('w-periquita', 'ps', 0, 11.47, None, None, None)
+      SETUBAL - JOSE MARIA DA FONSECA PERIQUITA | 0.75Lx1 | 10.47 | 12% | 25262
+## ('w-pascual-toso-estate-malbec', 'now', 0, 13.99, None, None, None)
+      MALBEC - PASCUAL TOSO ESTATE BOTTLED | 0.75Lx1 | 16.99 | 13.5% | 329014
+## ('w-elsa-bianchi-malbec', 'now', 0, 15.99, None, None, None)
+      MALBEC - ELSA BIANCHI | 0.75Lx1 | 12.99 | 13.5% | 350892
+## ('w-mission-hill-oculus', 'now', 0, 225.99, 2020, None, None)
+      MISSION HILL FAMILY ESTATE - OCULUS 2018 | 0.75Lx1 | 295.99 | 14.5% | 57857
+      MISSION HILL - FAMILY ESTATE OCULUS 2019 | 0.75Lx1 | 295.99 | 14.5% | 474963
+      MISSION HILL - FAMILY ESTATE OCULUS 2020 | 0.75Lx1 | 295.99 | 14% | 443885
+      MISSION HILL - OCULUS 2012 | 1.5Lx1 | 600 | 14.3% | 411421
+      MISSION HILL FAMILY ESTATE OCULUS 2014 1.5L | 1.5Lx1 | 600 | 14.5% | 138660
+      MISSION HILL FAMILY ESTATE OCULUS 2014 3L | 3Lx1 | 975 | 14.5% | 138663
+## ('w-mission-hill-oculus', 'ps', 0, 225.99, 2019, None, None)
+      MISSION HILL FAMILY ESTATE - OCULUS 2018 | 0.75Lx1 | 295.99 | 14.5% | 57857
+      MISSION HILL - FAMILY ESTATE OCULUS 2019 | 0.75Lx1 | 295.99 | 14.5% | 474963
+      MISSION HILL - FAMILY ESTATE OCULUS 2020 | 0.75Lx1 | 295.99 | 14% | 443885
+      MISSION HILL - OCULUS 2012 | 1.5Lx1 | 600 | 14.3% | 411421
+      MISSION HILL FAMILY ESTATE OCULUS 2014 1.5L | 1.5Lx1 | 600 | 14.5% | 138660
+      MISSION HILL FAMILY ESTATE OCULUS 2014 3L | 3Lx1 | 975 | 14.5% | 138663
+## ('w-mission-hill-oculus', 'ps', 1, 185.99, 2018, None, None)
+      MISSION HILL FAMILY ESTATE - OCULUS 2018 | 0.75Lx1 | 295.99 | 14.5% | 57857
+      MISSION HILL - FAMILY ESTATE OCULUS 2019 | 0.75Lx1 | 295.99 | 14.5% | 474963
+      MISSION HILL - FAMILY ESTATE OCULUS 2020 | 0.75Lx1 | 295.99 | 14% | 443885
+      MISSION HILL - OCULUS 2012 | 1.5Lx1 | 600 | 14.3% | 411421
+      MISSION HILL FAMILY ESTATE OCULUS 2014 1.5L | 1.5Lx1 | 600 | 14.5% | 138660
+      MISSION HILL FAMILY ESTATE OCULUS 2014 3L | 3Lx1 | 975 | 14.5% | 138663
+## ('w-black-hills-nota-bene', 'now', 0, 69.99, 2022, None, None)
+      BLACK HILLS - NOTA BENE 2023 | 0.75Lx1 | 69.99 | 13% | 708073
+      BLACK HILLS ESTATE WINERY - NOTA BENE | 1.5Lx1 | 249.99 | 14.9% | 33157
+--- ok but same vintage & size has other prices too
+('w-col-dorcia-brunello', 'ps', 0, 75.99, None, None, '没标年份') [(75.99, '626325', 14.5), (119.99, '151934', 13.5)]

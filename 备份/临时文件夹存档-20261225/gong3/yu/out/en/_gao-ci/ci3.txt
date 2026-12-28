@@ -1,0 +1,153 @@
+2|violet
+3|cherry
+4|leather
+5|cedar
+10|blackberry
+11|blackcurrant
+12|coffee
+13|cinnamon
+15|fresh flowers
+16|red fruit
+17|woody notes
+18|cocoa
+19|pencil lead
+20|smoke
+21|plum
+22|liquorice
+26|tea leaf
+27|black pepper
+30|floral
+32|tobacco
+33|toasted wood
+35|raspberry
+36|mint
+38|sweet spice
+42|blueberry
+44|rose
+46|redcurrant
+54|sour cherry
+59|dark chocolate
+65|strawberry
+71|rose petal
+72|red berries
+76|ripe cherry
+77|bay leaf
+78|farmyard
+81|pine needle
+82|bitter orange
+85|pomegranate
+86|white pepper
+88|red berries
+89|dried rose
+90|fresh cherry
+91|orange peel
+92|wild grass
+94|brandied cherry
+95|ripe red fruit
+96|toast
+98|black cherry
+99|black tea
+104|dried flowers
+111|vanilla
+114|pipe tobacco
+115|red plum
+116|dried violet
+117|sweet wood
+120|rust
+124|black plum
+125|herbs
+129|tangerine peel
+130|walnut
+133|mulberry
+134|black olive
+135|coconut
+138|coffee bean
+141|red cherry
+142|mocha
+146|pepper
+150|red berries
+152|green pepper
+160|smoked meat
+163|chocolate
+164|blackberry jam
+167|pencil shavings
+168|star anise
+170|black raspberry
+171|dried herbs
+174|raspberry
+175|cumin
+180|peony
+181|lychee
+182|lavender
+183|candied fruit
+185|smoked plum
+190|olive
+193|red peppercorn
+197|dried tobacco leaf
+201|dried fruit
+205|wild strawberry
+210|pink peppercorn
+213|damp earth
+214|seaweed
+215|grey pepper
+217|spice
+220|iris
+223|prune
+225|cigar box
+226|lingonberry
+229|clove
+231|chalk
+232|cherry liqueur
+233|citrus peel
+234|truffle
+236|grass
+237|flint
+238|ripe plum
+241|light wood
+242|red fruit
+245|black fruit
+250|cigar
+252|stony
+258|eucalyptus leaf
+261|warm spice
+267|prune
+271|meaty
+273|fig
+275|tar
+276|green leaves
+277|eucalyptus
+278|balsam
+282|red fruit jam
+283|jujube
+286|paprika
+287|hawthorn
+288|wood
+291|game
+294|fresh grass
+298|apple pie
+300|dried fruit
+304|oak
+305|mushroom
+306|earth
+307|cranberry
+308|hay
+309|espresso
+310|tomato leaf
+314|barrel oak
+315|roast chestnut
+325|green leaves
+327|wild berries
+328|salted plum
+329|jam
+330|ripe grape
+339|cinnamon
+341|sweet cherry
+342|fresh herbs
+345|tangerine peel
+347|slate
+352|wild berries
+357|juniper
+360|red apple
+364|raisin
+366|ripe black fruit
+371|dried tomato

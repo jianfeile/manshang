@@ -1,0 +1,262 @@
+[
+ {
+  "id": "w-contino-reserva",
+  "seq": null,
+  "zh": "康蒂诺 珍藏",
+  "aka": [
+   "孔蒂诺"
+  ],
+  "name": "Contino Reserva",
+  "maker": "Viñedos del Contino",
+  "reg": "es-rioja-alavesa",
+  "where": "西班牙 > 里奥哈 > 里奥哈阿拉维萨",
+  "grapes": [
+   "丹魄",
+   "格拉西亚诺"
+  ],
+  "tier": "代表",
+  "cls": "珍藏",
+  "why": "里奥哈头一个单一庄园，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-remelluri-reserva",
+  "seq": null,
+  "zh": "雷美露丽 珍藏",
+  "aka": [
+   "雷梅尤里"
+  ],
+  "name": "La Granja Nuestra Señora de Remelluri Reserva",
+  "maker": "La Granja Nuestra Señora de Remelluri",
+  "reg": "es-rioja-alavesa",
+  "where": "西班牙 > 里奥哈 > 里奥哈阿拉维萨",
+  "grapes": [
+   "丹魄",
+   "歌海娜",
+   "格拉西亚诺"
+  ],
+  "tier": "代表",
+  "cls": "珍藏",
+  "why": "泰尔莫·罗德里格斯家的老庄，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-remirez-ganuza",
+  "seq": null,
+  "zh": "雷米雷兹加努萨 珍藏",
+  "aka": [
+   "雷米雷兹加努萨"
+  ],
+  "name": "Remírez de Ganuza Reserva",
+  "maker": "Bodegas Fernando Remírez de Ganuza",
+  "reg": "es-rioja-alavesa",
+  "where": "西班牙 > 里奥哈 > 里奥哈阿拉维萨",
+  "grapes": [
+   "丹魄",
+   "格拉西亚诺"
+  ],
+  "tier": "名庄",
+  "cls": "珍藏",
+  "why": "把葡萄串的肩和尖分开酿，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-predicador",
+  "seq": null,
+  "zh": "布道者",
+  "aka": [
+   "普雷迪卡多"
+  ],
+  "name": "Predicador",
+  "maker": "Bodega Contador",
+  "reg": "es-rioja",
+  "where": "西班牙 > 里奥哈",
+  "grapes": [
+   "丹魄",
+   "歌海娜"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "名字是宽檐帽那种传教士，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-san-vicente",
+  "seq": null,
+  "zh": "圣维森特",
+  "aka": [
+   "圣文森特"
+  ],
+  "name": "San Vicente",
+  "maker": "Señorío de San Vicente",
+  "reg": "es-rioja-alta",
+  "where": "西班牙 > 里奥哈 > 上里奥哈",
+  "grapes": [
+   "毛丹魄"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "只用一种叶背带毛的丹魄，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-allende",
+  "seq": null,
+  "zh": "阿连德",
+  "aka": [
+   "芬卡阿连德"
+  ],
+  "name": "Finca Allende Tinto",
+  "maker": "Finca Allende",
+  "reg": "es-rioja-alta",
+  "where": "西班牙 > 里奥哈 > 上里奥哈",
+  "grapes": [
+   "丹魄"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "布里奥内斯村，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-marques-vargas",
+  "seq": null,
+  "zh": "巴尔加斯侯爵 珍藏",
+  "aka": [
+   "瓦尔加斯"
+  ],
+  "name": "Marqués de Vargas Reserva",
+  "maker": "Bodegas Marqués de Vargas",
+  "reg": "es-rioja",
+  "where": "西班牙 > 里奥哈",
+  "grapes": [
+   "丹魄",
+   "马苏埃罗",
+   "歌海娜"
+  ],
+  "tier": "代表",
+  "cls": "珍藏",
+  "why": "洛格罗尼奥城边上",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-luis-canas",
+  "seq": null,
+  "zh": "路易斯卡尼亚斯 陈酿",
+  "aka": [
+   "卡纳斯"
+  ],
+  "name": "Luis Cañas Crianza",
+  "maker": "Bodegas Luis Cañas",
+  "reg": "es-rioja-alavesa",
+  "where": "西班牙 > 里奥哈 > 里奥哈阿拉维萨",
+  "grapes": [
+   "丹魄",
+   "歌海娜"
+  ],
+  "tier": "常见",
+  "cls": "陈酿",
+  "why": "阿拉维萨好买的一家",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-baigorri",
+  "seq": null,
+  "zh": "百歌丽 陈酿",
+  "aka": [
+   "拜戈里"
+  ],
+  "name": "Baigorri Crianza",
+  "maker": "Bodegas Baigorri",
+  "reg": "es-rioja-alavesa",
+  "where": "西班牙 > 里奥哈 > 里奥哈阿拉维萨",
+  "grapes": [
+   "丹魄"
+  ],
+  "tier": "代表",
+  "cls": "陈酿",
+  "why": "玻璃房子底下七层全靠往下流，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-ysios",
+  "seq": null,
+  "zh": "伊修斯 逐粒丹魄",
+  "aka": [
+   "怡思妙"
+  ],
+  "name": "Ysios Grano a Grano",
+  "maker": "Bodegas Ysios",
+  "reg": "es-rioja-alavesa",
+  "where": "西班牙 > 里奥哈 > 里奥哈阿拉维萨",
+  "grapes": [
+   "丹魄"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "卡拉特拉瓦设计的波浪屋顶酒庄",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-montesa",
+  "seq": null,
+  "zh": "拉蒙特莎",
+  "aka": [
+   "帕拉西奥雷蒙多"
+  ],
+  "name": "Palacios Remondo La Montesa",
+  "maker": "Bodegas Palacios Remondo",
+  "reg": "es-rioja-oriental",
+  "where": "西班牙 > 里奥哈 > 东里奥哈",
+  "grapes": [
+   "歌海娜"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "帕拉西奥斯家的老庄，东里奥哈还没有酒",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-artadi-gain",
+  "seq": null,
+  "zh": "阿塔迪 加因",
+  "aka": [
+   "阿塔第"
+  ],
+  "name": "Artadi Viñas de Gain",
+  "maker": "Bodegas y Viñedos Artadi",
+  "reg": "es-rioja-alavesa",
+  "where": "西班牙 > 里奥哈 > 里奥哈阿拉维萨",
+  "grapes": [
+   "丹魄"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "2015 年退出里奥哈法定名字，酒标上不写里奥哈了，要核；产区怎么挂看酒标",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ }
+]

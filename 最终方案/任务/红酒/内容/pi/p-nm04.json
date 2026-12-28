@@ -1,0 +1,292 @@
+[
+ {
+  "id": "w-rostaing-ampodium",
+  "seq": null,
+  "zh": "罗斯坦 安波迪姆",
+  "aka": [
+   "罗斯汀",
+   "勒内罗斯坦",
+   "罗斯坦 罗第丘",
+   "Ampodium"
+  ],
+  "name": "Domaine Rostaing Côte-Rôtie Ampodium",
+  "maker": "Domaine Rostaing",
+  "reg": "fr-rhone-cote-rotie",
+  "where": "法国 > 罗讷河谷 > 北罗讷 > 罗第丘",
+  "grapes": [
+   "西拉"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "罗第丘名家",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-ogier-cote-rotie",
+  "seq": null,
+  "zh": "奥吉耶 我的村庄 罗第丘",
+  "aka": [
+   "斯蒂芬奥吉耶",
+   "奥吉耶 罗第丘",
+   "Mon Village"
+  ],
+  "name": "Stéphane Ogier Côte-Rôtie Mon Village",
+  "maker": "Domaine Stéphane Ogier",
+  "reg": "fr-rhone-cote-rotie",
+  "where": "法国 > 罗讷河谷 > 北罗讷 > 罗第丘",
+  "grapes": [
+   "西拉"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "跟酒商奥吉尔是两家",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-gerin-champin",
+  "seq": null,
+  "zh": "热兰 尚潘",
+  "aka": [
+   "让米歇尔吉兰",
+   "让-米歇尔热兰",
+   "尚潘领主",
+   "Champin le Seigneur"
+  ],
+  "name": "Domaine Jean-Michel Gerin Côte-Rôtie Champin le Seigneur",
+  "maker": "Domaine Jean-Michel Gerin",
+  "reg": "fr-rhone-cote-rotie",
+  "where": "法国 > 罗讷河谷 > 北罗讷 > 罗第丘",
+  "grapes": [
+   "西拉",
+   "维欧尼"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "罗第丘名家",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-allemand-cornas",
+  "seq": null,
+  "zh": "阿勒芒 科尔纳斯 夏约",
+  "aka": [
+   "蒂埃里阿勒芒",
+   "阿勒芒 科尔纳斯",
+   "Chaillot"
+  ],
+  "name": "Thierry Allemand Cornas Chaillot",
+  "maker": "Thierry Allemand",
+  "reg": "fr-rhone-cornas",
+  "where": "法国 > 罗讷河谷 > 北罗讷 > 科尔纳斯",
+  "grapes": [
+   "西拉"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "少放硫的先行者，产量小，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-voge-cornas",
+  "seq": null,
+  "zh": "沃日 科尔纳斯",
+  "aka": [
+   "阿兰沃格",
+   "阿兰沃日",
+   "Les Chailles"
+  ],
+  "name": "Domaine Alain Voge Cornas Les Chailles",
+  "maker": "Domaine Alain Voge",
+  "reg": "fr-rhone-cornas",
+  "where": "法国 > 罗讷河谷 > 北罗讷 > 科尔纳斯",
+  "grapes": [
+   "西拉"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "科尔纳斯老家族",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-colombo-cornas",
+  "seq": null,
+  "zh": "高隆博 科尔纳斯",
+  "aka": [
+   "科伦坡",
+   "让吕克高隆博",
+   "让吕克科伦坡"
+  ],
+  "name": "Jean-Luc Colombo Cornas",
+  "maker": "Jean-Luc Colombo",
+  "reg": "fr-rhone-cornas",
+  "where": "法国 > 罗讷河谷 > 北罗讷 > 科尔纳斯",
+  "grapes": [
+   "西拉"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "酿酒顾问出身，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-gonon-saint-joseph",
+  "seq": null,
+  "zh": "戈农 圣约瑟夫",
+  "aka": [
+   "皮埃尔戈农",
+   "贡农"
+  ],
+  "name": "Pierre Gonon Saint-Joseph Rouge",
+  "maker": "Domaine Pierre Gonon",
+  "reg": "fr-rhone-saint-joseph",
+  "where": "法国 > 罗讷河谷 > 北罗讷 > 圣约瑟夫",
+  "grapes": [
+   "西拉"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "圣约瑟夫里大家抢的那家，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-cuilleron-saint-joseph",
+  "seq": null,
+  "zh": "屈勒龙 圣约瑟夫",
+  "aka": [
+   "古耶隆",
+   "伊夫屈勒龙",
+   "伊夫古耶隆",
+   "Les Serines"
+  ],
+  "name": "Yves Cuilleron Saint-Joseph Les Serines",
+  "maker": "Yves Cuilleron",
+  "reg": "fr-rhone-saint-joseph",
+  "where": "法国 > 罗讷河谷 > 北罗讷 > 圣约瑟夫",
+  "grapes": [
+   "西拉"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "孔得里约一带的能手",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-pegau-reservee",
+  "seq": null,
+  "zh": "佩高 珍藏",
+  "aka": [
+   "贝高",
+   "佩古",
+   "佩高酒庄 教皇新堡"
+  ],
+  "name": "Domaine du Pégau Châteauneuf-du-Pape Cuvée Réservée Rouge",
+  "maker": "Domaine du Pégau",
+  "reg": "fr-rhone-chateauneuf",
+  "where": "法国 > 罗讷河谷 > 南罗讷 > 教皇新堡",
+  "grapes": [
+   "歌海娜",
+   "西拉",
+   "慕合怀特"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "老派教皇新堡",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-janasse-cdp",
+  "seq": null,
+  "zh": "贾纳斯 教皇新堡",
+  "aka": [
+   "贾纳斯",
+   "佳娜丝",
+   "嘉娜斯"
+  ],
+  "name": "Domaine de la Janasse Châteauneuf-du-Pape Rouge",
+  "maker": "Domaine de la Janasse",
+  "reg": "fr-rhone-chateauneuf",
+  "where": "法国 > 罗讷河谷 > 南罗讷 > 教皇新堡",
+  "grapes": [
+   "歌海娜",
+   "西拉",
+   "慕合怀特",
+   "神索"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "教皇新堡名家",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-nerthe-cdp",
+  "seq": null,
+  "zh": "奈尔特 教皇新堡",
+  "aka": [
+   "拉内特",
+   "娜特",
+   "拉奈特城堡",
+   "奈尔特酒庄"
+  ],
+  "name": "Château La Nerthe Châteauneuf-du-Pape Rouge",
+  "maker": "Château La Nerthe",
+  "reg": "fr-rhone-chateauneuf",
+  "where": "法国 > 罗讷河谷 > 南罗讷 > 教皇新堡",
+  "grapes": [
+   "歌海娜",
+   "西拉",
+   "慕合怀特",
+   "神索"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "教皇新堡最老的几个庄之一，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-mont-redon-cdp",
+  "seq": null,
+  "zh": "蒙特雷东 教皇新堡",
+  "aka": [
+   "红山庄",
+   "蒙勒东",
+   "蒙雷东"
+  ],
+  "name": "Château Mont-Redon Châteauneuf-du-Pape Rouge",
+  "maker": "Château Mont-Redon",
+  "reg": "fr-rhone-chateauneuf",
+  "where": "法国 > 罗讷河谷 > 南罗讷 > 教皇新堡",
+  "grapes": [
+   "歌海娜",
+   "西拉",
+   "慕合怀特"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "一百公顷连成一片，十三种葡萄都种，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ }
+]

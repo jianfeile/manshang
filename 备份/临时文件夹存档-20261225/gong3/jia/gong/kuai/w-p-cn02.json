@@ -1,0 +1,1833 @@
+[
+ {
+  "id": "w-changyu-long-8",
+  "seq": null,
+  "reg": "cn-helan",
+  "shape": "bordeaux",
+  "look": "cn",
+  "screw": 0,
+  "zh": "张裕龙谕 龙8 赤霞珠美乐",
+  "short": "龙谕 龙8",
+  "aka": [
+   "龙谕龙8",
+   "龙諭龍8",
+   "龙八"
+  ],
+  "name": "Changyu Longyu Estate Long 8 Cabernet Sauvignon Merlot",
+  "maker": "Changyu Longyu Estate",
+  "mz": "张裕龙谕酒庄",
+  "cls": "宁夏四级庄",
+  "rk": [
+   [
+    "nx",
+    4
+   ]
+  ],
+  "tier": "常见",
+  "gr": [
+   "赤霞珠",
+   "梅洛"
+  ],
+  "abv": "14",
+  "lev": [
+   4,
+   3,
+   3,
+   3.5
+  ],
+  "kw": [
+   "黑加仑",
+   "李子",
+   "甘草",
+   "香草"
+  ],
+  "depth": 4,
+  "vin": 2020,
+  "y0": 2018,
+  "y1": 2022,
+  "type": "cn-mid",
+  "now": {
+   "p": 590,
+   "c": "HKD",
+   "v": 2020,
+   "d": "2026-12-25",
+   "s": "Lyndhurst（香港酒商）",
+   "u": "https://lyndhurstwine.com/search?q=changyu",
+   "k": "促销价"
+  },
+  "text": {
+   "one": "龙谕酒庄里带数字的一款，赤霞珠掺了梅洛，比龙 12 多一点李子味。",
+   "what": [
+    "张裕在宁夏的酒庄，国内叫龙谕，国外叫摩塞尔十五世。它家的酒爱用数字起名，龙 8、龙 9、龙 12 都有。龙 12 只用赤霞珠，龙 8 里多了梅洛，梅洛的用处是让酒圆一点、少涩一点。",
+    "2021 年宁夏给酒庄分级，这家评在四级。级别是给酒庄的，不分龙几。"
+   ],
+   "money": [
+    "香港的酒商卖 2020 年份，一瓶 590 港币，是减了 5% 之后的价。",
+    "在国内买，拿同门的龙 12 当尺子：它的礼盒京东标 709 元。龙 8 要是开价比这还高，先别急着付。"
+   ],
+   "now": [
+    "2020 年份现在喝正好，2027 年前都在好时候，再往后就走下坡了。混了梅洛的不用硬等，倒出来放半个小时就行。"
+   ],
+   "get": "京东有单瓶、礼盒，也有四瓶一箱的。下单前看清是红的还是白的。",
+   "nose": "黑加仑和熟李子打头，后面有一点甘草、香草味。",
+   "mouth": "有点厚，但喝着圆，这是梅洛的功劳。涩有一点，像泡了两遍的红茶。",
+   "end": "果子味先走，木头的甜香多留一会儿。",
+   "cmp": "厚薄、涩、酸都跟蒙特斯欧法赤霞珠在一条线上，那瓶咖啡和烟熏味更重，这瓶梅洛的李子味多一点。",
+   "land": [
+    "龙谕在宁夏有 373 公顷葡萄园，不挤在一处，是花了 17 年从好几个小产区里一块块挑出来的。这些地主要供它做赤霞珠打底的酒。"
+   ],
+   "food": [
+    [
+     "红烧排骨",
+     "酱汁带点甜，跟梅洛的李子味是一路。"
+    ],
+    [
+     "京酱肉丝",
+     "酱浓肉嫩，中等的涩正好够用。"
+    ],
+    [
+     "羊肉泡馍",
+     "汤宽肉烂，14 度的酒劲压得住膻。"
+    ],
+    [
+     "切达奶酪",
+     "咸香、有油，喝着更圆。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-changyu-moser-xv",
+     "同门的龙 12，纯赤霞珠，更厚更涩"
+    ],
+    [
+     "w-xige-n28",
+     "宁夏赤霞珠，京东 139 元，酸更脆"
+    ],
+    [
+     "w-changyu-noble-dragon",
+     "张裕的平价款，轻，也好买"
+    ]
+   ],
+   "label": [
+    [
+     "龙谕 Longyu",
+     "酒庄现在的中文名，跟 Moser XV 是同一家"
+    ],
+    [
+     "龙 8 Long 8",
+     "系列里的编号，不是采收年份"
+    ],
+    [
+     "赤霞珠 美乐",
+     "两种葡萄。美乐就是梅洛，两种译法"
+    ],
+    [
+     "贺兰山东麓",
+     "产区名，在宁夏"
+    ]
+   ],
+   "story": [
+    "酒庄花 6 亿元盖起来，2013 年开门迎客。主楼是座拜占庭样子的城堡，里头有葡萄酒博物馆，门票 80 元，一年来五到八万人，十个里有七个跟酒这行不沾边。",
+    "副总经理樊玺跟《Decanter》说过，开门做旅游主要是让人认识牌子，卖酒倒在其次。游客买走的，只占产量的 1% 上下。"
+   ],
+   "myth": [
+    [
+     "龙 8 就是一款红酒。",
+     "京东上还有龙 8 赤霞珠干白，拿红葡萄做的白酒，名字几乎一样。商品名里写“干红”的才是这一页说的。"
+    ]
+   ],
+   "src": [
+    [
+     "Lyndhurst（香港价）",
+     "https://lyndhurstwine.com/search?q=changyu"
+    ],
+    [
+     "苏宁：龙 8 的度数",
+     "https://search.suning.com/%E5%BC%A0%E8%A3%95%E9%BE%99%E8%B0%95%E9%BE%998/"
+    ],
+    [
+     "京东：龙谕各款",
+     "https://www.jd.com/tupian/122590d88375472ba09e8.html"
+    ],
+    [
+     "Decanter 中国：宁夏 2020",
+     "https://www.decanterchina.com/zh/%E8%A1%8C%E4%B8%9A%E6%96%B0%E9%97%BB/Decanter%E7%89%B9%E5%86%99/%E5%AE%81%E5%A4%8F2020-%E5%9C%B0%E5%B9%B3%E7%BA%BF%E4%B8%8A%E7%9A%84%E4%B8%AD%E5%9B%BD%E7%B2%BE%E5%93%81%E8%91%A1%E8%90%84%E9%85%92%E4%BA%A7%E5%8C%BA"
+    ],
+    [
+     "Decanter 中国：宁夏产区 2024",
+     "https://www.decanterchina.com/zh/%E8%A1%8C%E4%B8%9A%E6%96%B0%E9%97%BB/Decanter%E7%89%B9%E5%86%99/%E5%AE%81%E5%A4%8F%E4%BA%A7%E5%8C%BA2024-%E7%BE%A4%E6%98%9F%E7%9A%84%E6%95%85%E4%B9%A1-%E4%BA%A7%E5%8C%BA%E6%A1%A3%E6%A1%88-decanter%E6%9D%82%E5%BF%978%E6%9C%88%E5%88%8A"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2020 年份 750 毫升 590 港币，标 Save 5%；商品名写 Long 8 Blend Dry Red",
+    "https://lyndhurstwine.com/search?q=changyu"
+   ],
+   [
+    "酒精度 14，赤霞珠美乐混酿，苏宁商品名，没写年份、没显示价",
+    "https://search.suning.com/%E5%BC%A0%E8%A3%95%E9%BE%99%E8%B0%95%E9%BE%998/"
+   ],
+   [
+    "京东有龙 8 单瓶、礼盒、四瓶一箱，也有龙 8 赤霞珠干白；页面没有价",
+    "https://www.jd.com/tupian/122590d88375472ba09e8.html"
+   ],
+   [
+    "2021 年列级四级（名单写张裕摩塞尔十五世）",
+    "https://m.thepaper.cn/newsDetail_forward_14672105"
+   ],
+   [
+    "龙 12 礼盒京东 708.89 元，队里已查好",
+    "https://wiki.smzdm.com/p/3xov3jo/"
+   ],
+   [
+    "葡萄园约 373 公顷，17 年在多个小产区挑的；海外叫摩塞尔十五世",
+    "https://www.decanterchina.com/zh/%E8%A1%8C%E4%B8%9A%E6%96%B0%E9%97%BB/Decanter%E7%89%B9%E5%86%99/%E5%AE%81%E5%A4%8F%E4%BA%A7%E5%8C%BA2024-%E7%BE%A4%E6%98%9F%E7%9A%84%E6%95%85%E4%B9%A1-%E4%BA%A7%E5%8C%BA%E6%A1%A3%E6%A1%88-decanter%E6%9D%82%E5%BF%978%E6%9C%88%E5%88%8A"
+   ],
+   [
+    "6 亿元兴建，2013 年开放，拜占庭式城堡，门票 80 元，年 5 万到 8 万人次，游客购买约占产能 1%，樊玺的话",
+    "https://www.decanterchina.com/zh/%E8%A1%8C%E4%B8%9A%E6%96%B0%E9%97%BB/Decanter%E7%89%B9%E5%86%99/%E5%AE%81%E5%A4%8F2020-%E5%9C%B0%E5%B9%B3%E7%BA%BF%E4%B8%8A%E7%9A%84%E4%B8%AD%E5%9B%BD%E7%B2%BE%E5%93%81%E8%91%A1%E8%90%84%E9%85%92%E4%BA%A7%E5%8C%BA"
+   ],
+   [
+    "葡萄比例没查到；味道没找到这一款的描述，按宁夏赤霞珠、梅洛混酿的一般样子写",
+    "味道按同类写的"
+   ],
+   [
+    "年份滑条 2018 到 2022 是估的，只见到 2020 年份在卖",
+    "估的"
+   ]
+  ]
+ },
+ {
+  "id": "w-helan-mountain-classic",
+  "seq": null,
+  "reg": "cn-helan",
+  "shape": "bordeaux",
+  "look": "cn",
+  "screw": 0,
+  "zh": "贺兰山 经典 赤霞珠",
+  "short": "贺兰山 经典",
+  "aka": [
+   "贺兰山经典干红"
+  ],
+  "name": "Helan Mountain Classic Red",
+  "maker": "Pernod Ricard Helan Mountain",
+  "mz": "保乐力加贺兰山酒庄",
+  "cls": "宁夏三级庄",
+  "rk": [
+   [
+    "nx",
+    3
+   ]
+  ],
+  "tier": "平价",
+  "gr": [
+   "赤霞珠",
+   "梅洛"
+  ],
+  "pct": [
+   60,
+   40
+  ],
+  "pctv": "2021 年份",
+  "abv": "14",
+  "lev": [
+   3.5,
+   2.5,
+   3,
+   3.5
+  ],
+  "kw": [
+   "熟李子",
+   "花香",
+   "烟草",
+   "肉香"
+  ],
+  "depth": 3.5,
+  "vin": 2021,
+  "y0": 2018,
+  "y1": 2022,
+  "type": "cn-mid",
+  "now": {
+   "p": 86.9,
+   "c": "CNY",
+   "d": "2026-12-25",
+   "s": "官方旗舰店（买购网上看到的）",
+   "u": "https://www.maigoo.com/news/593287.html",
+   "k": "参考价"
+  },
+  "ps": [
+   {
+    "p": 71,
+    "c": "CNY",
+    "d": "2026-12-25",
+    "s": "另一家网店（买购网上看到的）",
+    "u": "https://www.maigoo.com/news/593287.html",
+    "k": "参考价"
+   },
+   {
+    "p": 78,
+    "c": "CNY",
+    "d": "2026-12-25",
+    "s": "旗舰店，六瓶 468 元折的（买购网上看到的）",
+    "u": "https://www.maigoo.com/news/593287.html",
+    "k": "整箱折单瓶"
+   }
+  ],
+  "text": {
+   "one": "法国保乐力加在宁夏做的入门红，七八十块，果味甜润，拿来配家常饭。",
+   "what": [
+    "保乐力加是法国的大酒商，在宁夏永宁有自己的酒庄，“贺兰山”是这家的牌子。经典是里头便宜的一档，往上有特选级，再往上是霄峰。",
+    "网店标题爱写“赤霞珠”，其实 2021 年份里梅洛占了 40%，难怪喝着软。2021 年评级，酒庄在宁夏排三级。"
+   ],
+   "money": [
+    "买购网上列的参考价：旗舰店单瓶 86.9 元，另一家 71 元，六瓶一箱 468 元，折下来 78 元一瓶。",
+    "十几年下来价钱没怎么动。2013 年它刚上天猫，入门的红和白就卖 78 元。"
+   ],
+   "now": [
+    "2021 年份正在好时候，放到 2029 年也还行。可这个价位的酒，喝的就是眼前这口果子味，存着不划算，买回来就开。"
+   ],
+   "get": "京东有单支、双支礼盒和六支装。搜的时候带上“经典”两个字。",
+   "nose": "一点花香，混着淡淡的烟草和肉香，不冲。",
+   "mouth": "果子味又熟又甜，像煮软的李子。涩少，酸也温和，咽的时候有点热。",
+   "end": "收得快，嘴里剩一点烟草味。",
+   "cmp": "比张裕解百纳厚一点，酒劲大出一截，涩差不多。解百纳有股青椒味，这瓶更熟更甜。",
+   "land": [
+    "永宁在宁夏产区中段，地比别处平，浇水方便，国际大公司爱在这儿落脚，多半图的就是这个。早年在这家管酿酒的莉莲·卡特说，宁夏的土大多是沙，瘦，对葡萄倒未必是坏事。"
+   ],
+   "food": [
+    [
+     "土豆烧牛肉",
+     "土豆吸饱了肉汁，酒里甜熟的果味接得上。"
+    ],
+    [
+     "地三鲜",
+     "油大味咸，要的就是这种不涩的红。"
+    ],
+    [
+     "肉夹馍",
+     "腊汁肉咸香带油，酒里也有点肉香，合得来。"
+    ],
+    [
+     "清蒸鱼（别配）",
+     "酒里那点烟草味会把鱼的鲜盖掉。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-helan-mountain-premium",
+     "同门高一档，贵二三十块，更厚"
+    ],
+    [
+     "w-casillero-cabernet",
+     "智利的，京东 75 元，果味更直"
+    ],
+    [
+     "w-dynasty-dry-red",
+     "更便宜，更轻，49 元"
+    ]
+   ],
+   "label": [
+    [
+     "经典 Classic",
+     "这个牌子里便宜的一档"
+    ],
+    [
+     "Pernod Ricard",
+     "保乐力加，酒庄背后的法国公司"
+    ],
+    [
+     "干红",
+     "不甜的红酒。这瓶尝着甜，是果子熟，不是加了糖"
+    ],
+    [
+     "Helan Mountain East",
+     "贺兰山东麓，产区名"
+    ]
+   ],
+   "story": [
+    "2013 年 10 月，保乐力加在天猫开了店，上架 10 款贺兰山的酒。写中国酒的网站 Grape Wall 专门发了篇文章，说这些酒让人又高兴又着急：东西实惠，可商店、餐馆里就是碰不着，这下总算能直接买了。"
+   ],
+   "myth": [
+    [
+     "贺兰山、贺兰晴雪、贺兰红是一家的。",
+     "是三家。贺兰山背后是法国的保乐力加，贺兰晴雪是另一座酒庄，贺兰红是宁夏官方牵头做的牌子。"
+    ]
+   ],
+   "src": [
+    [
+     "买购网（价钱）",
+     "https://www.maigoo.com/news/593287.html"
+    ],
+    [
+     "Decanter 中国：2021 年份",
+     "https://www.decanterchina.com/en/wine-reviews/2024-dwwa-award-winning-chinese-wines-bronze-ii-87-points/pernod-ricard-ningxia-helan-mountain-classic-red-helan-mountain-east-ningxia-china-2021"
+    ],
+    [
+     "Grape Wall：上天猫那年",
+     "https://www.grapewallofchina.com/2013/10/30/helan-yeah-pernod-ricards-china-wines-now-available-at-tmall-com/"
+    ],
+    [
+     "Grape Wall：莉莲·卡特访谈",
+     "https://www.grapewallofchina.com/2012/07/26/ningxia-wine-challenge-qa-lilian-carter-on-working-at-helan-mountain-winery/"
+    ],
+    [
+     "澎湃新闻：2021 年列级酒庄名单",
+     "https://m.thepaper.cn/newsDetail_forward_14672105"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "经典干红 750 毫升 86.9 元（官方旗舰店）、71 元（另一家）、六支整箱 468 元；页面没写年份、没写更新日期",
+    "https://www.maigoo.com/news/593287.html"
+   ],
+   [
+    "赤霞珠 60%、梅洛 40%，酒精度 14，2021 年份；肉香、花香、烟草、甜果味",
+    "https://www.decanterchina.com/en/wine-reviews/2024-dwwa-award-winning-chinese-wines-bronze-ii-87-points/pernod-ricard-ningxia-helan-mountain-classic-red-helan-mountain-east-ningxia-china-2021"
+   ],
+   [
+    "2021 年列级三级（保乐力加贺兰山酒庄）",
+    "https://m.thepaper.cn/newsDetail_forward_14672105"
+   ],
+   [
+    "在永宁，大型国际酒庄",
+    "https://www.decanterchina.com/zh/%E8%A1%8C%E4%B8%9A%E6%96%B0%E9%97%BB/Decanter%E7%89%B9%E5%86%99/%E5%AE%81%E5%A4%8F2020-%E5%9C%B0%E5%B9%B3%E7%BA%BF%E4%B8%8A%E7%9A%84%E4%B8%AD%E5%9B%BD%E7%B2%BE%E5%93%81%E8%91%A1%E8%90%84%E9%85%92%E4%BA%A7%E5%8C%BA"
+   ],
+   [
+    "永宁地平、好浇水，国际大公司多",
+    "https://thechinavine.pages.dev/ch05_ningxia/01_terroir/"
+   ],
+   [
+    "2013 年天猫店 10 款，入门红白 78 元；fruitful and frustrating；店里餐馆难找",
+    "https://www.grapewallofchina.com/2013/10/30/helan-yeah-pernod-ricards-china-wines-now-available-at-tmall-com/"
+   ],
+   [
+    "莉莲·卡特 2008 年 8 月到 2009 年 12 月在这里管酿酒，说土偏沙、瘦",
+    "https://www.grapewallofchina.com/2012/07/26/ningxia-wine-challenge-qa-lilian-carter-on-working-at-helan-mountain-winery/"
+   ],
+   [
+    "京东有单支、双支礼盒、六支，没显示价",
+    "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=%E8%B4%BA%E5%85%B0%E5%B1%B1"
+   ],
+   [
+    "默认年份取 2021，是 2024 年参赛的那一年；价钱页没标年份，滑条两头是估的",
+    "估的"
+   ]
+  ]
+ },
+ {
+  "id": "w-helan-mountain-premium",
+  "seq": null,
+  "reg": "cn-helan",
+  "shape": "bordeaux",
+  "look": "cn",
+  "screw": 0,
+  "zh": "贺兰山 特选级 赤霞珠",
+  "short": "贺兰山 特选级",
+  "aka": [
+   "贺兰山特选",
+   "贺兰山特选赤霞珠"
+  ],
+  "name": "Helan Mountain Premium Collection Cabernet Sauvignon",
+  "maker": "Pernod Ricard Helan Mountain",
+  "mz": "保乐力加贺兰山酒庄",
+  "cls": "宁夏三级庄",
+  "rk": [
+   [
+    "nx",
+    3
+   ]
+  ],
+  "tier": "平价",
+  "gr": [
+   "赤霞珠",
+   "梅洛"
+  ],
+  "pct": [
+   80,
+   20
+  ],
+  "pctv": "2020 年份",
+  "abv": "14.5",
+  "lev": [
+   4,
+   3.5,
+   3,
+   4
+  ],
+  "kw": [
+   "蓝莓",
+   "黑樱桃",
+   "无花果",
+   "李子"
+  ],
+  "depth": 4,
+  "vin": 2020,
+  "y0": 2017,
+  "y1": 2022,
+  "type": "cn-mid",
+  "now": {
+   "p": 107,
+   "c": "CNY",
+   "d": "2026-12-25",
+   "s": "网店单支（买购网上看到的）",
+   "u": "https://www.maigoo.com/news/593287.html",
+   "k": "参考价"
+  },
+  "text": {
+   "one": "一百出头的宁夏红，酒劲足、身子厚，适合端上来配大块的肉。",
+   "what": [
+    "保乐力加贺兰山的中间档，下面是经典，上面是霄峰。2020 年份用了 80% 的赤霞珠，剩下两成是梅洛，14.5 度，比经典高半度，涩也多一层。",
+    "背标上要是写着“三级庄”，说的是整个酒庄，2021 年评的，不是单指这一瓶。"
+   ],
+   "money": [
+    "买购网标的单支参考价 107 元，比同门的经典贵二三十块。整箱标 598 元，页面没写清一箱几瓶，下单前数一数。",
+    "多花的这点钱，换来的是更多赤霞珠、更厚的身子。平时吃面吃饺子，经典就够了。"
+   ],
+   "now": [
+    "2020 年份从 2024 年起就进了好时候，到 2027 年都合适，顶多留到 2030 年。现在开已经不扎嘴，用大点的杯子倒三分之一，晾一会儿更香。"
+   ],
+   "get": "京东能买，单支、双支礼盒、六支都有，商品名写“特选级”或“特选”。",
+   "nose": "蓝莓和黑樱桃，熟透了的那种，底下藏着一点无花果干的甜。",
+   "mouth": "满口，稠。涩像嚼葡萄皮，有劲，但不刮舌头。",
+   "end": "喉咙里发热，14.5 度就在这儿露面。",
+   "cmp": "想喝奔富 Bin 389 那种浓，又不想花四五百，可以试它：一样 14.5 度，涩也相当，只是没有椰子味，薄一点。",
+   "land": [
+    "宁夏冬天太冷，每年 11 月上旬得把葡萄藤埋进土里，来年 3 月再挖出来，管园子的开销因此多出三成。这家当年的酿酒师克雷格·格拉夫顿不喜欢这么干，2012 年就说在找耐冻的品种。"
+   ],
+   "food": [
+    [
+     "红烧肘子",
+     "皮肉都是油，它的涩有地方使。"
+    ],
+    [
+     "大盘鸡",
+     "土豆、辣子、宽面，味重，得配个厚的。"
+    ],
+    [
+     "葱爆羊肉",
+     "火大油香，果味托得住羊味。"
+    ],
+    [
+     "烤肋排",
+     "焦边带甜，跟无花果的味道凑得上。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-helan-mountain-classic",
+     "同门低一档，更软，更省钱"
+    ],
+    [
+     "w-xige-n28",
+     "宁夏的，139 元，果味更脆"
+    ],
+    [
+     "w-greatwall-five-star",
+     "河北的赤霞珠，179 元，烟味重"
+    ],
+    [
+     "w-montes-alpha-cabernet",
+     "智利的，京东 158 元，咖啡味多"
+    ]
+   ],
+   "label": [
+    [
+     "特选级 Premium",
+     "中间档，比 Classic 高，比霄峰低"
+    ],
+    [
+     "Cabernet Sauvignon",
+     "赤霞珠。标上只写它，2020 年份里还掺了两成梅洛"
+    ],
+    [
+     "14.5% vol",
+     "酒精度，比常见的 13 度红酒冲"
+    ],
+    [
+     "贺兰山东麓",
+     "产区名，山在西边挡风，葡萄种在东边山脚"
+    ]
+   ],
+   "story": [
+    "2008 年 8 月，莉莲·卡特来这家酒庄管酿酒，待到 2009 年底。到 2012 年，坐这个位子的是克雷格·格拉夫顿，他说这里的霞多丽、赤霞珠、梅洛做得出世界水准的酒，黑皮诺只种了一点。"
+   ],
+   "src": [
+    [
+     "买购网（价钱、度数）",
+     "https://www.maigoo.com/news/593287.html"
+    ],
+    [
+     "Decanter 中国：2020 年份",
+     "https://www.decanterchina.com/en/wine-reviews/2024-dwwa-award-winning-chinese-wines-bronze-iii-86-points/pernod-ricard-ningxia-helan-mountain-premium-collection-cabernet-sauvignon-helan-mountain-east-ningxia-china-2020"
+    ],
+    [
+     "Grape Wall：格拉夫顿访谈",
+     "https://www.grapewallofchina.com/2012/08/12/ningxia-wine-challenge-qa-winemaker-craig-grafton-of-helan-mountain/"
+    ],
+    [
+     "Grape Wall：莉莲·卡特访谈",
+     "https://www.grapewallofchina.com/2012/07/26/ningxia-wine-challenge-qa-lilian-carter-on-working-at-helan-mountain-winery/"
+    ],
+    [
+     "Decanter 中国：宁夏 2020",
+     "https://www.decanterchina.com/zh/%E8%A1%8C%E4%B8%9A%E6%96%B0%E9%97%BB/Decanter%E7%89%B9%E5%86%99/%E5%AE%81%E5%A4%8F2020-%E5%9C%B0%E5%B9%B3%E7%BA%BF%E4%B8%8A%E7%9A%84%E4%B8%AD%E5%9B%BD%E7%B2%BE%E5%93%81%E8%91%A1%E8%90%84%E9%85%92%E4%BA%A7%E5%8C%BA"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "特选级干红 14.5 度 750 毫升单支 107 元；另有整箱 598 元，没写几瓶；页面没写年份和更新日期",
+    "https://www.maigoo.com/news/593287.html"
+   ],
+   [
+    "赤霞珠 80%、梅洛 20%，酒精度 14.5，2020 年份；蓝色果子、黑樱桃、无花果，涩熟，身子厚",
+    "https://www.decanterchina.com/en/wine-reviews/2024-dwwa-award-winning-chinese-wines-bronze-iii-86-points/pernod-ricard-ningxia-helan-mountain-premium-collection-cabernet-sauvignon-helan-mountain-east-ningxia-china-2020"
+   ],
+   [
+    "2021 年列级三级",
+    "https://m.thepaper.cn/newsDetail_forward_14672105"
+   ],
+   [
+    "11 月上旬埋土，次年 3 月挖出，开支多约 30%",
+    "https://www.decanterchina.com/zh/%E8%A1%8C%E4%B8%9A%E6%96%B0%E9%97%BB/Decanter%E7%89%B9%E5%86%99/%E5%AE%81%E5%A4%8F2020-%E5%9C%B0%E5%B9%B3%E7%BA%BF%E4%B8%8A%E7%9A%84%E4%B8%AD%E5%9B%BD%E7%B2%BE%E5%93%81%E8%91%A1%E8%90%84%E9%85%92%E4%BA%A7%E5%8C%BA"
+   ],
+   [
+    "格拉夫顿 2012 年说埋土不理想，在研究耐冻品种；霞多丽、赤霞珠、梅洛表现好",
+    "https://www.grapewallofchina.com/2012/08/12/ningxia-wine-challenge-qa-winemaker-craig-grafton-of-helan-mountain/"
+   ],
+   [
+    "莉莲·卡特 2008 年 8 月到 2009 年 12 月在这里",
+    "https://www.grapewallofchina.com/2012/07/26/ningxia-wine-challenge-qa-lilian-carter-on-working-at-helan-mountain-winery/"
+   ],
+   [
+    "京东有特选级单支、六支、双支礼盒，没显示价",
+    "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=%E8%B4%BA%E5%85%B0%E5%B1%B1"
+   ],
+   [
+    "卖的是哪一年没标，默认取参赛的 2020；滑条两头是估的",
+    "估的"
+   ]
+  ]
+ },
+ {
+  "id": "w-helan-mountain-xiaofeng",
+  "seq": null,
+  "reg": "cn-helan",
+  "shape": "bordeaux",
+  "look": "cn",
+  "screw": 0,
+  "zh": "贺兰山 霄峰 赤霞珠",
+  "short": "贺兰山 霄峰",
+  "aka": [
+   "霄峰",
+   "霄峰赤霞珠"
+  ],
+  "name": "Helan Mountain Xiao Feng Cabernet Sauvignon",
+  "maker": "Pernod Ricard Helan Mountain",
+  "mz": "保乐力加贺兰山酒庄",
+  "cls": "宁夏三级庄",
+  "rk": [
+   [
+    "nx",
+    3
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "赤霞珠",
+   "马瑟兰",
+   "梅洛"
+  ],
+  "pct": [
+   81,
+   11,
+   8
+  ],
+  "pctv": "2021 年份",
+  "abv": "14.8",
+  "lev": [
+   4.5,
+   4,
+   3.5,
+   4.5
+  ],
+  "kw": [
+   "黑加仑",
+   "酸樱桃",
+   "烟草",
+   "雪茄盒",
+   "李子"
+  ],
+  "depth": 4.5,
+  "vin": 2021,
+  "y0": 2017,
+  "y1": 2021,
+  "type": "cn-top",
+  "text": {
+   "one": "保乐力加在宁夏的高档红，涩得明显，年头浅的得等一等。",
+   "what": [
+    "贺兰山这个牌子常见的有经典、特选级、霄峰，从低到高。赤霞珠打底，2021 年份占 81%，另外掺了 11% 的马瑟兰和 8% 的梅洛，14.8 度。",
+    "马瑟兰是赤霞珠跟歌海娜的后代，颜色深、果味足，掺一点，酒就更黑更浓。"
+   ],
+   "money": [
+    "同一个牌子，经典七八十，特选级一百出头，霄峰站在这两档上头。京东有单支也有六支装，六支装记得除一下再比。",
+    "2013 年这家酒庄上天猫，入门的卖 78 元，“特别珍藏”赤霞珠卖 268 元，高档的比入门的贵两倍多。那是老价，也没写着霄峰，看个差距就行。"
+   ],
+   "now": [
+    "2021 年份刚到能喝的时候，涩还硬。2029 年往后更好，能放到 2030 年代中段。急着开，就提前一个多小时倒进醒酒器。"
+   ],
+   "get": "京东搜“贺兰山 霄峰”。霄峰还有霞多丽白葡萄酒，别拿混。",
+   "nose": "黑加仑、李子，慢慢透出烟草和雪茄盒的木头香。",
+   "mouth": "涩得明显，像嚼了一口老茶梗。酸樱桃的酸劲跟在后头，厚却不腻。",
+   "end": "烤木头和香料味，留得久，牙床发干。",
+   "cmp": "厚薄跟靓茨伯一样，涩只差半档，酒劲还更大一点，咽下去更热。果子也更熟。",
+   "land": [
+    "2012 年，当时的酿酒师格拉夫顿说，地里换了种法，要的是果子更小、熟得更早、颜色和味道更浓。红酒的颜色和涩多半从葡萄皮上来，果子小，皮占得多，酒就更黑更涩。"
+   ],
+   "food": [
+    [
+     "炭烤羊排",
+     "肥瘦相间，烤焦的边跟酒里的木头味配。"
+    ],
+    [
+     "红焖牛尾",
+     "胶多肉烂，硬涩一碰就软。"
+    ],
+    [
+     "腊肉炒蒜苗",
+     "烟熏味对上雪茄盒，两边都不输。"
+    ],
+    [
+     "硬奶酪",
+     "咸、有油，专治它年轻时的涩。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-helan-mountain-premium",
+     "同门低一档，一百出头，现在就好喝"
+    ],
+    [
+     "w-jiabeilan-reserve",
+     "宁夏二级庄，京东 598 元，涩更细"
+    ],
+    [
+     "w-changyu-moser-xv",
+     "也是宁夏的浓法，巧克力味更重"
+    ],
+    [
+     "w-lynch-bages",
+     "波尔多的样板，拿来对着喝"
+    ]
+   ],
+   "label": [
+    [
+     "霄峰 Xiao Feng",
+     "高档系列的名字，红的白的都有"
+    ],
+    [
+     "Cabernet Sauvignon",
+     "赤霞珠，2021 年份占八成"
+    ],
+    [
+     "Pernod Ricard Ningxia",
+     "保乐力加（宁夏），酒庄的公司名"
+    ],
+    [
+     "2021",
+     "葡萄采收的年份，不是装瓶的年份"
+    ]
+   ],
+   "story": [
+    "2020 年份的霄峰赤霞珠，在 Decanter 大赛上考过两回。2024 年拿的是铜奖，2025 年再去，换回一块金奖。同一年的酒，隔一年就差了两级，瓶子上的奖标看看就好。",
+    "2024 年的报道里，酿酒师是任彦伶。霄峰还有款霞多丽，九成用新橡木桶，放了 11 个月。"
+   ],
+   "src": [
+    [
+     "Decanter 中国：2021 年份",
+     "https://www.decanterchina.com/en/wine-reviews/2026-dwwa-award-winning-chinese-wines-silver-92-94-points/pernod-ricard-ningxia-helan-mountain-xiao-feng-cabernet-sauvignon-helan-mountain-east-ningxia-china-2021"
+    ],
+    [
+     "Decanter 中国：2025 年金奖",
+     "https://www.decanterchina.com/en/wine-reviews/2025-dwwa-award-winning-chinese-wines-gold"
+    ],
+    [
+     "Decanter 中国：2024 年铜奖",
+     "https://www.decanterchina.com/en/wine-reviews/2024-dwwa-award-winning-chinese-wines-bronze-iii-86-points/"
+    ],
+    [
+     "Grape Wall：格拉夫顿访谈",
+     "https://www.grapewallofchina.com/2012/08/12/ningxia-wine-challenge-qa-winemaker-craig-grafton-of-helan-mountain/"
+    ],
+    [
+     "Decanter 中国：宁夏产区 2024",
+     "https://www.decanterchina.com/zh/%E8%A1%8C%E4%B8%9A%E6%96%B0%E9%97%BB/Decanter%E7%89%B9%E5%86%99/%E5%AE%81%E5%A4%8F%E4%BA%A7%E5%8C%BA2024-%E7%BE%A4%E6%98%9F%E7%9A%84%E6%95%85%E4%B9%A1-%E4%BA%A7%E5%8C%BA%E6%A1%A3%E6%A1%88-decanter%E6%9D%82%E5%BF%978%E6%9C%88%E5%88%8A"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "赤霞珠 81%、马瑟兰 11%、梅洛 8%，酒精度 14.8，2021 年份；烟草、雪茄盒、黑加仑、李子，涩结实；2026 年银奖",
+    "https://www.decanterchina.com/en/wine-reviews/2026-dwwa-award-winning-chinese-wines-silver-92-94-points/pernod-ricard-ningxia-helan-mountain-xiao-feng-cabernet-sauvignon-helan-mountain-east-ningxia-china-2021"
+   ],
+   [
+    "2020 年份 2025 年金奖：酸樱桃、黑加仑、李子，涩紧，烤木头",
+    "https://www.decanterchina.com/en/wine-reviews/2025-dwwa-award-winning-chinese-wines-gold"
+   ],
+   [
+    "2020 年份 2024 年铜奖：黑加仑、树莓、甘草、咖啡",
+    "https://www.decanterchina.com/en/wine-reviews/2024-dwwa-award-winning-chinese-wines-bronze-iii-86-points/"
+   ],
+   [
+    "2021 年列级三级",
+    "https://m.thepaper.cn/newsDetail_forward_14672105"
+   ],
+   [
+    "京东有霄峰单支、六支，没显示价",
+    "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=%E8%B4%BA%E5%85%B0%E5%B1%B1"
+   ],
+   [
+    "2013 年特别珍藏赤霞珠 268 元，是不是霄峰的前身没查到",
+    "https://www.grapewallofchina.com/2013/10/30/helan-yeah-pernod-ricards-china-wines-now-available-at-tmall-com/"
+   ],
+   [
+    "格拉夫顿 2012 年：地里的改动是为了更小、更早熟、颜色味道更浓的果子",
+    "https://www.grapewallofchina.com/2012/08/12/ningxia-wine-challenge-qa-winemaker-craig-grafton-of-helan-mountain/"
+   ],
+   [
+    "酿酒师任彦伶；霄峰霞多丽 2021 年份 90% 新桶 11 个月",
+    "https://www.decanterchina.com/zh/%E8%A1%8C%E4%B8%9A%E6%96%B0%E9%97%BB/Decanter%E7%89%B9%E5%86%99/%E5%AE%81%E5%A4%8F%E4%BA%A7%E5%8C%BA2024-%E7%BE%A4%E6%98%9F%E7%9A%84%E6%95%85%E4%B9%A1-%E4%BA%A7%E5%8C%BA%E6%A1%A3%E6%A1%88-decanter%E6%9D%82%E5%BF%978%E6%9C%88%E5%88%8A"
+   ],
+   [
+    "马瑟兰是赤霞珠和歌海娜的后代",
+    "https://www.decanterchina.com/zh/%E8%91%A1%E8%90%84%E9%85%92%E5%AD%A6%E4%B9%A0/%E8%91%A1%E8%90%84%E9%85%92%E5%B8%B8%E8%AF%86/%E9%A9%AC%E7%91%9F%E5%85%B0%E5%A4%A7%E4%BA%8B%E8%AE%B0-%E4%B8%AD%E5%9B%BD-%E6%BD%9C%E5%8A%9B%E7%89%B9%E8%89%B2%E5%93%81%E7%A7%8D-%E4%BB%8E%E4%BD%95%E8%80%8C%E6%9D%A5-%E9%A3%8E%E5%91%B3%E5%A6%82%E4%BD%95-4%E5%A4%A7%E4%BA%A7%E5%9C%B025%E6%AC%BE%E4%BE%9B%E4%BD%A0%E5%B0%9D%E8%AF%95-%E6%9D%8E%E5%BE%B7%E7%BE%8E"
+   ],
+   [
+    "现价没查到；滑条老的一头是估的",
+    "没查到"
+   ]
+  ]
+ },
+ {
+  "id": "w-pushang-marselan",
+  "seq": null,
+  "reg": "cn-helan",
+  "shape": "bordeaux",
+  "look": "cn",
+  "screw": 0,
+  "zh": "蒲尚 马瑟兰",
+  "short": "蒲尚 马瑟兰",
+  "aka": [
+   "蒲尚酒庄马瑟兰",
+   "蒲尚马瑟兰"
+  ],
+  "name": "Domaine Pushang Marselan",
+  "maker": "Domaine Pushang",
+  "mz": "蒲尚酒庄",
+  "cls": "宁夏三级庄",
+  "rk": [
+   [
+    "nx",
+    3
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "马瑟兰",
+   "赤霞珠"
+  ],
+  "pct": [
+   90,
+   10
+  ],
+  "pctv": "2022 年份",
+  "abv": "14.5–15.5",
+  "lev": [
+   4.5,
+   3.5,
+   3.5,
+   4.5
+  ],
+  "kw": [
+   "紫罗兰",
+   "蓝莓",
+   "李子",
+   "椰子",
+   "巧克力"
+  ],
+  "depth": 4.5,
+  "vin": 2019,
+  "y0": 2016,
+  "y1": 2022,
+  "type": "cn-top",
+  "now": {
+   "p": 448,
+   "c": "CNY",
+   "v": 2019,
+   "d": "2026-12-25",
+   "s": "天猫（什么值得买上看到的）",
+   "u": "https://wiki.smzdm.com/p/70n0yy8/"
+  },
+  "ps": [
+   {
+    "p": 481,
+    "c": "CNY",
+    "v": 2019,
+    "d": "2026-12-25",
+    "s": "京东（什么值得买上看到的）",
+    "u": "https://wiki.smzdm.com/p/70n0yy8/"
+   },
+   {
+    "p": 498,
+    "c": "CNY",
+    "v": 2018,
+    "d": "2021-05",
+    "s": "零售价（Decanter 中文网报道）",
+    "u": "https://www.decanterchina.com/zh/%E8%91%A1%E8%90%84%E9%85%92%E5%AD%A6%E4%B9%A0/%E8%91%A1%E8%90%84%E9%85%92%E5%B8%B8%E8%AF%86/%E9%A9%AC%E7%91%9F%E5%85%B0%E5%A4%A7%E4%BA%8B%E8%AE%B0-%E4%B8%AD%E5%9B%BD-%E6%BD%9C%E5%8A%9B%E7%89%B9%E8%89%B2%E5%93%81%E7%A7%8D-%E4%BB%8E%E4%BD%95%E8%80%8C%E6%9D%A5-%E9%A3%8E%E5%91%B3%E5%A6%82%E4%BD%95-4%E5%A4%A7%E4%BA%A7%E5%9C%B025%E6%AC%BE%E4%BE%9B%E4%BD%A0%E5%B0%9D%E8%AF%95-%E6%9D%8E%E5%BE%B7%E7%BE%8E",
+    "k": "报道价"
+   }
+  ],
+  "text": {
+   "one": "宁夏马瑟兰的样板，紫罗兰香直冲鼻子，颜色黑，劲也大。",
+   "what": [
+    "蒲尚靠一样葡萄出名：马瑟兰。庄主姜婧自己酿酒，瓶子里会掺一点赤霞珠：2017 年份掺 5%，2022 年份掺了 10%。酒庄在宁夏排第三级，2021 年评的。"
+   ],
+   "money": [
+    "2019 年份天猫 448 元起。京东有两家在卖，标价 481 和 508 元，会员能便宜五六十。2021 年媒体登的零售价是 498 元，说的是 2018 年份。",
+    "再往前，2018 年 Grape Wall 的人在银川机场的酒铺里见过蒲尚，298 元一瓶。"
+   ],
+   "now": [
+    "2019 年份能喝了，2027 年走进好时候，一直好到 2033 年。买到 2022 年份就别急，15.5 度，涩和酒劲都还冲，等到 2030 年再开。"
+   ],
+   "get": "京东、天猫都有店。同门还有“秋实”“万里”“马上有钱”几款，名字看全再下单。",
+   "nose": "紫罗兰香很冲，跟着是蓝莓、李子。2019 年份店家还说有薄荷和荔枝味。",
+   "mouth": "浓，椰子和巧克力裹着黑果子。涩得明显，中间夹一股青草似的酸，不腻。",
+   "end": "泥土和香脂的味道，慢慢淡下去。",
+   "cmp": "黄尾袋鼠西拉那种熟果子味它也有，可涩多了一大截，酸更高，花香是黄尾没有的。",
+   "land": [
+    "贺兰山横在西边，把沙漠来的风挡住，蒲尚的葡萄就种在山这一侧。Grape Wall 的人去参观，进门先看的就是山。这里雨少太阳多，马瑟兰熟得透，2022 年份就到了 15.5 度。"
+   ],
+   "food": [
+    [
+     "孜然烤羊腿",
+     "孜然、羊油、焦皮，都要个味重的来接。"
+    ],
+    [
+     "话梅排骨",
+     "酸甜口，跟它的李子味一拍即合。"
+    ],
+    [
+     "川味腊肠",
+     "花椒一麻，紫罗兰香反倒更明显。"
+    ],
+    [
+     "黑巧克力",
+     "酒里本来就带着，饭后掰一块。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-tiansai-marselan",
+     "新疆的马瑟兰，三四百块一瓶"
+    ],
+    [
+     "w-copower-jade-marselan",
+     "也在宁夏，涩更软，国内不好碰"
+    ],
+    [
+     "w-legacy-peak-marselan",
+     "留世的，330 元，涩更软"
+    ],
+    [
+     "w-yellow-tail-shiraz",
+     "不想花这个钱，先试这种熟果子味"
+    ]
+   ],
+   "label": [
+    [
+     "Marselan",
+     "马瑟兰，葡萄名，取自法国小镇 Marseillan"
+    ],
+    [
+     "蒲尚 Pushang",
+     "酒庄名。新疆还有一家蒲昌 Puchang，差一个字"
+    ],
+    [
+     "Domaine",
+     "法文里自己种、自己酿的庄子"
+    ],
+    [
+     "秋实",
+     "同门的赤霞珠，一百六上下，不是马瑟兰"
+    ]
+   ],
+   "story": [
+    "马瑟兰 1961 年在法国地中海边的一个葡萄园里配出来，爹妈是赤霞珠和歌海娜。2001 年才到中国。",
+    "蒲尚 2009 年开园，2013 年投产。2018 年 Grape Wall 的人从桶里尝它的 2017 年份，说比 2016 年份开朗，没那么闷。2022 年份又在 2025 年的 Decanter 大赛上拿了金奖。"
+   ],
+   "src": [
+    [
+     "什么值得买（价钱、口味、来历）",
+     "https://wiki.smzdm.com/p/70n0yy8/"
+    ],
+    [
+     "Decanter 中国：2022 年份",
+     "https://www.decanterchina.com/en/wine-reviews/2025-dwwa-award-winning-chinese-wines-gold/domaine-pushang-marselan-helan-mountain-east-ningxia-china-2022"
+    ],
+    [
+     "Decanter 中国：马瑟兰大事记",
+     "https://www.decanterchina.com/zh/%E8%91%A1%E8%90%84%E9%85%92%E5%AD%A6%E4%B9%A0/%E8%91%A1%E8%90%84%E9%85%92%E5%B8%B8%E8%AF%86/%E9%A9%AC%E7%91%9F%E5%85%B0%E5%A4%A7%E4%BA%8B%E8%AE%B0-%E4%B8%AD%E5%9B%BD-%E6%BD%9C%E5%8A%9B%E7%89%B9%E8%89%B2%E5%93%81%E7%A7%8D-%E4%BB%8E%E4%BD%95%E8%80%8C%E6%9D%A5-%E9%A3%8E%E5%91%B3%E5%A6%82%E4%BD%95-4%E5%A4%A7%E4%BA%A7%E5%9C%B025%E6%AC%BE%E4%BE%9B%E4%BD%A0%E5%B0%9D%E8%AF%95-%E6%9D%8E%E5%BE%B7%E7%BE%8E"
+    ],
+    [
+     "Grape Wall：十家宁夏酒庄",
+     "https://www.grapewallofchina.com/2018/08/31/ten-ningxia-wineries-marselan-music-and-more-in-rural-china/"
+    ],
+    [
+     "Decanter 中国：宁夏产区 2024",
+     "https://www.decanterchina.com/zh/%E8%A1%8C%E4%B8%9A%E6%96%B0%E9%97%BB/Decanter%E7%89%B9%E5%86%99/%E5%AE%81%E5%A4%8F%E4%BA%A7%E5%8C%BA2024-%E7%BE%A4%E6%98%9F%E7%9A%84%E6%95%85%E4%B9%A1-%E4%BA%A7%E5%8C%BA%E6%A1%A3%E6%A1%88-decanter%E6%9D%82%E5%BF%978%E6%9C%88%E5%88%8A"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2019 年份 750 毫升单瓶，天猫精选 448 元起；京东两条：标价 481、会员 428.45，标价 508、会员 448；页面没写更新日期",
+    "https://wiki.smzdm.com/p/70n0yy8/"
+   ],
+   [
+    "2018 年份酒精度 14.5，零售价 498 元，2021 年 5 月 4 日的文章",
+    "https://www.decanterchina.com/zh/%E8%91%A1%E8%90%84%E9%85%92%E5%AD%A6%E4%B9%A0/%E8%91%A1%E8%90%84%E9%85%92%E5%B8%B8%E8%AF%86/%E9%A9%AC%E7%91%9F%E5%85%B0%E5%A4%A7%E4%BA%8B%E8%AE%B0-%E4%B8%AD%E5%9B%BD-%E6%BD%9C%E5%8A%9B%E7%89%B9%E8%89%B2%E5%93%81%E7%A7%8D-%E4%BB%8E%E4%BD%95%E8%80%8C%E6%9D%A5-%E9%A3%8E%E5%91%B3%E5%A6%82%E4%BD%95-4%E5%A4%A7%E4%BA%A7%E5%9C%B025%E6%AC%BE%E4%BE%9B%E4%BD%A0%E5%B0%9D%E8%AF%95-%E6%9D%8E%E5%BE%B7%E7%BE%8E"
+   ],
+   [
+    "马瑟兰 90%、赤霞珠 10%，酒精度 15.5，2022 年份；李子、蓝莓、泥土、香脂、紫罗兰，青草似的酸",
+    "https://www.decanterchina.com/en/wine-reviews/2025-dwwa-award-winning-chinese-wines-gold/domaine-pushang-marselan-helan-mountain-east-ningxia-china-2022"
+   ],
+   [
+    "姜婧把赤霞珠从 10% 减到 5%（2017 年份）；银川机场 298 元；2017 年份桶样比 2016 活泼",
+    "https://www.grapewallofchina.com/2018/08/31/ten-ningxia-wineries-marselan-music-and-more-in-rural-china/"
+   ],
+   [
+    "庄主兼酿酒师姜婧；椰香、巧克力裹着深色水果",
+    "https://www.decanterchina.com/zh/%E8%A1%8C%E4%B8%9A%E6%96%B0%E9%97%BB/Decanter%E7%89%B9%E5%86%99/%E5%AE%81%E5%A4%8F%E4%BA%A7%E5%8C%BA2024-%E7%BE%A4%E6%98%9F%E7%9A%84%E6%95%85%E4%B9%A1-%E4%BA%A7%E5%8C%BA%E6%A1%A3%E6%A1%88-decanter%E6%9D%82%E5%BF%978%E6%9C%88%E5%88%8A"
+   ],
+   [
+    "2009 年建园、2013 年投产；薄荷、荔枝、黑巧克力、青椒，店家介绍",
+    "https://wiki.smzdm.com/p/70n0yy8/"
+   ],
+   [
+    "2021 年列级三级",
+    "https://m.thepaper.cn/newsDetail_forward_14672105"
+   ],
+   [
+    "1961 年在 Vassal 配出，名字来自 Marseillan，2001 年引进中国",
+    "https://www.decanterchina.com/zh/%E8%91%A1%E8%90%84%E9%85%92%E5%AD%A6%E4%B9%A0/%E8%91%A1%E8%90%84%E9%85%92%E5%B8%B8%E8%AF%86/%E9%A9%AC%E7%91%9F%E5%85%B0%E5%A4%A7%E4%BA%8B%E8%AE%B0-%E4%B8%AD%E5%9B%BD-%E6%BD%9C%E5%8A%9B%E7%89%B9%E8%89%B2%E5%93%81%E7%A7%8D-%E4%BB%8E%E4%BD%95%E8%80%8C%E6%9D%A5-%E9%A3%8E%E5%91%B3%E5%A6%82%E4%BD%95-4%E5%A4%A7%E4%BA%A7%E5%9C%B025%E6%AC%BE%E4%BE%9B%E4%BD%A0%E5%B0%9D%E8%AF%95-%E6%9D%8E%E5%BE%B7%E7%BE%8E"
+   ],
+   [
+    "京东另有万里、秋实、马上有钱",
+    "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=%E8%92%B2%E5%B0%9A"
+   ],
+   [
+    "秋实 2017 年份 159.6 元起、买购网 168 元",
+    "https://wiki.smzdm.com/hongputaojiu/b_308245/"
+   ],
+   [
+    "2019 年份自己的比例和度数没查到，写的是 2018、2022 两年的",
+    "没查到"
+   ]
+  ]
+ },
+ {
+  "id": "w-lisi-family-reserve",
+  "seq": null,
+  "reg": "cn-helan",
+  "shape": "bordeaux",
+  "look": "cn",
+  "screw": 0,
+  "zh": "利思 家族典藏 赤霞珠",
+  "short": "利思 家族典藏",
+  "aka": [
+   "利思家族珍藏",
+   "利思酒庄赤霞珠"
+  ],
+  "name": "Li's Estate Family Reserve Cabernet Sauvignon",
+  "maker": "Li's Estate",
+  "mz": "利思酒庄",
+  "cls": "宁夏二级庄",
+  "rk": [
+   [
+    "nx",
+    2
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "赤霞珠",
+   "西拉",
+   "梅洛"
+  ],
+  "pct": [
+   85,
+   10,
+   5
+  ],
+  "pctv": "2022 年份",
+  "abv": "15.5–15.8",
+  "lev": [
+   5,
+   4.5,
+   3,
+   5
+  ],
+  "kw": [
+   "黑莓酱",
+   "西梅",
+   "雪松",
+   "黑胡椒",
+   "焦油"
+  ],
+  "depth": 5,
+  "vin": 2022,
+  "y0": 2020,
+  "y1": 2023,
+  "type": "cn-top",
+  "text": {
+   "one": "宁夏二级庄的重口味赤霞珠，15.5 度，浓得像黑莓酱。",
+   "what": [
+    "利思在贺兰山东麓，2021 年评级时进了二级，那年的名单里，贺兰晴雪、立兰也是二级。家族典藏这一档有赤霞珠，也有西拉，买时看清葡萄名。",
+    "赤霞珠这款每年都掺点别的，配方不固定：2022 年份加了 10% 西拉和 5% 梅洛，2023 年份换成马瑟兰和品丽珠，各占 7.5%。"
+   ],
+   "money": [
+    "香港的酒商 Lyndhurst 卖着利思另外两款，都是 2020 年份：珍藏西拉 410 港币，马瑟兰 310 港币。家族典藏赤霞珠得过大奖，去酒庄问价前，心里先有这两个数。"
+   ],
+   "now": [
+    "2022 年份 2026 年起能开，涩密，酒劲大。2030 年往后才松下来，能一直喝到 2035 年。非要现在喝，提前两个小时倒出来，配着肉。"
+   ],
+   "get": "难找。得问酒庄，或者找专做宁夏酒的铺子。",
+   "nose": "黑莓酱、西梅干，夹着雪松和黑胡椒，凑近还有一点青草气。",
+   "mouth": "又厚又暖，几乎嚼得动。涩密密一层，裹在熟果子里。",
+   "end": "热乎乎的焦油味，像刚铺的柏油路，过一阵才散。",
+   "cmp": "奔富 Bin 389 已经够浓，它还要再重半档：涩更多，酒劲更大，椰子那种甜香换成了胡椒和焦油。",
+   "land": [
+    "酒庄自己的地里种着赤霞珠、梅洛、马瑟兰、西拉和霞多丽。2022 年份掺的西拉和梅洛、2023 年份掺的马瑟兰，都是这几样里头的。"
+   ],
+   "food": [
+    [
+     "烤全羊",
+     "油、盐、孜然都重，15 度多的酒也站得住。"
+    ],
+    [
+     "东坡肉",
+     "肥肉化在嘴里，把密密的涩裹住。"
+    ],
+    [
+     "黑椒牛柳",
+     "胡椒味对胡椒味。"
+    ],
+    [
+     "白切鸡（别配）",
+     "鸡肉太淡，一口酒下去什么都尝不到了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-jiabeilan-reserve",
+     "同是二级庄，京东有卖，涩更细"
+    ],
+    [
+     "w-lilan-lancui-grand-cru",
+     "也是二级庄，酸更足，没这么冲"
+    ],
+    [
+     "w-penfolds-389",
+     "同样浓，更甜，更好买"
+    ],
+    [
+     "w-xige-n28",
+     "宁夏赤霞珠的轻口味，139 元"
+    ]
+   ],
+   "label": [
+    [
+     "家族典藏 Family Reserve",
+     "这家的高档系列名，法规里没这个等级"
+    ],
+    [
+     "Li's Estate",
+     "利思的外文名，直译是“李家庄园”"
+    ],
+    [
+     "二级庄",
+     "宁夏给酒庄评的级，不是给这瓶酒评的"
+    ],
+    [
+     "15.5% vol",
+     "红酒里算很高的，喝慢点"
+    ]
+   ],
+   "story": [
+    "2018 年，写中国酒的 Grape Wall 到宁夏转了十家酒庄，末了临时加了一站，去利思吃晚饭。桌上有拿烤鸭的法子做的羊肉。饭后庄主李先生抱起吉他，用好几种语言唱歌。那晚没正经品酒，写的人说还得专门再来一趟。",
+    "几年后酒自己出了名：2022 年份在 2025 年的 Decanter 大赛拿了“赛事最优白金奖”，比金奖还高。再往前一年的 2021 年份，拿的只是铜奖。"
+   ],
+   "src": [
+    [
+     "Decanter 中国：2022 年份",
+     "https://www.decanterchina.com/en/wine-reviews/2025-dwwa-award-winning-chinese-wines-gold/lis-estate-family-reserve-cabernet-sauvignon-helan-mountain-east-ningxia-china-2022"
+    ],
+    [
+     "Decanter 中国：2023 年份",
+     "https://www.decanterchina.com/en/wine-reviews/2026-dwwa-award-winning-chinese-wines-silver-90-91-points/lis-estate-family-reserve-cabernet-sauvignon-helan-mountain-east-ningxia-china-2023"
+    ],
+    [
+     "Grape Wall：十家宁夏酒庄",
+     "https://www.grapewallofchina.com/2018/08/31/ten-ningxia-wineries-marselan-music-and-more-in-rural-china/"
+    ],
+    [
+     "Lyndhurst（香港，利思别的酒）",
+     "https://lyndhurstwine.com/search?q=lisi+winery"
+    ],
+    [
+     "澎湃新闻：2021 年列级酒庄名单",
+     "https://m.thepaper.cn/newsDetail_forward_14672105"
+    ]
+   ],
+   "serve": {
+    "air": "提前两个小时倒进醒酒器，没有就倒进大杯"
+   }
+  },
+  "fact": [
+   [
+    "赤霞珠 85%、西拉 10%、梅洛 5%，酒精度 15.5，2022 年份；奖牌写 Platinum、Best in Show；黑莓酱、西梅、雪松、黑胡椒、青草、焦油",
+    "https://www.decanterchina.com/en/wine-reviews/2025-dwwa-award-winning-chinese-wines-gold/lis-estate-family-reserve-cabernet-sauvignon-helan-mountain-east-ningxia-china-2022"
+   ],
+   [
+    "中文页写的是“赛事最优白金奖”，名单里说的金奖不准",
+    "https://www.decanterchina.com/zh/%E7%BE%8E%E9%85%92%E7%BE%8E%E8%AF%84/2025%E5%B9%B4decanter%E4%B8%96%E7%95%8C%E8%91%A1%E8%90%84%E9%85%92%E5%A4%A7%E8%B5%9B%E8%8E%B7%E5%A5%96%E4%B8%AD%E5%9B%BD%E8%91%A1%E8%90%84%E9%85%92-%E9%87%91%E5%A5%96/"
+   ],
+   [
+    "赤霞珠 85%、马瑟兰 7.5%、品丽珠 7.5%，酒精度 15.8，2023 年份，银奖",
+    "https://www.decanterchina.com/en/wine-reviews/2026-dwwa-award-winning-chinese-wines-silver-90-91-points/lis-estate-family-reserve-cabernet-sauvignon-helan-mountain-east-ningxia-china-2023"
+   ],
+   [
+    "2021 年份铜奖",
+    "https://www.decanterchina.com/zh/%E7%BE%8E%E9%85%92%E7%BE%8E%E8%AF%84/2024%E5%B9%B4decanter%E4%B8%96%E7%95%8C%E8%91%A1%E8%90%84%E9%85%92%E5%A4%A7%E8%B5%9B%E8%8E%B7%E5%A5%96%E4%B8%AD%E5%9B%BD%E8%91%A1%E8%90%84%E9%85%92-%E9%93%9C%E5%A5%96-i-88-89%E5%88%86/"
+   ],
+   [
+    "2021 年列级二级；贺兰晴雪、立兰同级",
+    "https://m.thepaper.cn/newsDetail_forward_14672105"
+   ],
+   [
+    "晚饭、烤鸭做法的羊肉、吉他；种赤霞珠、梅洛、马瑟兰、西拉、霞多丽",
+    "https://www.grapewallofchina.com/2018/08/31/ten-ningxia-wineries-marselan-music-and-more-in-rural-china/"
+   ],
+   [
+    "珍藏西拉 2020 年份 410 港币，家族荣耀马瑟兰 2020 年份 310 港币",
+    "https://lyndhurstwine.com/search?q=lisi+winery"
+   ],
+   [
+    "家族典藏也有西拉，2022 年份",
+    "https://www.decanterchina.com/en/wine-reviews/2024-dwwa-award-winning-chinese-wines-bronze-ii-87-points/"
+   ],
+   [
+    "这一款的现价没查到",
+    "没查到"
+   ]
+  ]
+ },
+ {
+  "id": "w-helan-hong-classic",
+  "seq": null,
+  "reg": "cn-helan",
+  "shape": "bordeaux",
+  "look": "cn",
+  "screw": 0,
+  "zh": "贺兰红 经典 赤霞珠",
+  "short": "贺兰红 经典",
+  "aka": [
+   "贺兰红",
+   "贺兰红经典干红"
+  ],
+  "name": "Helan Hong Classic Cabernet Sauvignon",
+  "maker": "Helan Hong",
+  "mz": "贺兰红",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "赤霞珠",
+   "梅洛"
+  ],
+  "pct": [
+   85,
+   15
+  ],
+  "pctv": "2020 年份",
+  "abv": "15",
+  "lev": [
+   4,
+   3,
+   3,
+   5
+  ],
+  "kw": [
+   "红果子",
+   "烟草",
+   "铅笔芯",
+   "青叶"
+  ],
+  "depth": 4,
+  "vin": 2020,
+  "y0": 2018,
+  "y1": 2021,
+  "type": "cn-mid",
+  "now": {
+   "p": 168,
+   "c": "CNY",
+   "d": "2026-12-25",
+   "s": "京东（什么值得买上看到的）",
+   "u": "https://wiki.smzdm.com/p/zdoe53e/"
+  },
+  "ps": [
+   {
+    "p": 215,
+    "c": "HKD",
+    "v": 2019,
+    "d": "2026-12-25",
+    "s": "Lyndhurst（香港酒商）",
+    "u": "https://lyndhurstwine.com/search?q=helan+mountain",
+    "k": "促销价"
+   },
+   {
+    "p": 128,
+    "c": "CNY",
+    "d": "2020-02",
+    "s": "京东旗舰店（Decanter 中文网报道）",
+    "u": "https://www.decanterchina.com/zh/%E8%A1%8C%E4%B8%9A%E6%96%B0%E9%97%BB/Decanter%E7%89%B9%E5%86%99/%E5%AE%81%E5%A4%8F2020-%E5%9C%B0%E5%B9%B3%E7%BA%BF%E4%B8%8A%E7%9A%84%E4%B8%AD%E5%9B%BD%E7%B2%BE%E5%93%81%E8%91%A1%E8%90%84%E9%85%92%E4%BA%A7%E5%8C%BA",
+    "k": "报道价"
+   }
+  ],
+  "text": {
+   "one": "宁夏官方牵头做的大众牌子，一百多块，果味熟，酒劲可不小。",
+   "what": [
+    "贺兰红一开始是个公用的牌子：官方牵头，指定六家酒庄来做，贺金樽、西鸽都做过。同样写着贺兰红，瓶子里可能是不同酒庄的酒。",
+    "经典是入门的一款。2020 年份用 85% 赤霞珠、15% 梅洛，酒精度到了 15，参赛时报的酒庄名就叫“贺兰红酒庄”。"
+   ],
+   "money": [
+    "京东标 168 元，会员 158 元，都没写年份。2020 年初，京东旗舰店的入门赤霞珠是 128 元。香港酒商的 2019 年份，促销卖 215 港币。",
+    "这个牌子从几十块到一千三都有，江南版、英雄版贵得多，看清后缀再付钱。"
+   ],
+   "now": [
+    "2020 年份正合适，2027 年前喝味道都在，拖过 2030 年就没必要了。15 度的酒闻着容易冲，先放冰箱冰一刻钟，再倒。"
+   ],
+   "get": "京东好买，单瓶和六瓶装都有。名字相近的多，认准“经典”。",
+   "nose": "熟红果子、烟草，带点铅笔芯和青叶子的味道。",
+   "mouth": "软，涩不扎嘴。果味厚厚一层，酒劲跟着往上走。",
+   "end": "肚子里一热，嘴里留点烟叶味。",
+   "cmp": "拿张裕解百纳垫底来看：两瓶都带点青味，贺兰红厚一档，涩稍多，酒劲足足大出两度半。",
+   "land": [
+    "贺兰山脚下，靠山是沙砾和石头，往平原走变成黏土。牌子的原料也不指着一块地，2019 年开工的“共享酒庄”把德龙、立兰、巴格斯、禹皇几家的基地并到一起，规划了 10 万亩。"
+   ],
+   "food": [
+    [
+     "手抓饭",
+     "羊油、胡萝卜的甜，正对它的熟果味。"
+    ],
+    [
+     "辣子鸡丁",
+     "先别上太辣的，15 度碰上辣椒会烧嘴。"
+    ],
+    [
+     "酱骨架",
+     "抓着啃的肉，不用太讲究的酒。"
+    ],
+    [
+     "炸酱面",
+     "酱香咸，软和的涩不抢戏。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-xige-n28",
+     "也挂过贺兰红的牌子，139 元，更清爽"
+    ],
+    [
+     "w-helan-mountain-classic",
+     "便宜一半，14 度，更软"
+    ],
+    [
+     "w-guigal-cotes-du-rhone",
+     "法国南边的，也暖，胡椒味多"
+    ]
+   ],
+   "label": [
+    [
+     "贺兰红",
+     "公用的牌子名，哪家酒庄做的，翻背标看"
+    ],
+    [
+     "经典 Classic",
+     "入门款"
+    ],
+    [
+     "江南 Jiangnan",
+     "同一牌子更贵的一款，京东标到六百多"
+    ],
+    [
+     "贺兰山东麓",
+     "产区名，在宁夏"
+    ]
+   ],
+   "story": [
+    "2018 年 9 月，宁夏回族自治区成立 60 周年，贺兰红作为大庆的指定用酒头一回亮相。",
+    "2019 年 6 月，头一批 5 万瓶坐着中欧班列去了比利时，另有 25 万瓶发往德国，那边的零售价定在 25 欧上下，比国内贵出一截。"
+   ],
+   "myth": [
+    [
+     "贺兰红和贺兰山是一个牌子。",
+     "贺兰山是法国保乐力加在宁夏的酒庄，贺兰红是官方牵头、几家酒庄合用的牌子，各卖各的。"
+    ]
+   ],
+   "src": [
+    [
+     "什么值得买（价钱）",
+     "https://wiki.smzdm.com/p/zdoe53e/"
+    ],
+    [
+     "Decanter 中国：2020 年份",
+     "https://www.decanterchina.com/en/wine-reviews/2026-dwwa-award-winning-chinese-wines-silver-92-94-points/helanhong-winery-helan-hong-classic-helan-mountain-east-ningxia-china-2020"
+    ],
+    [
+     "Decanter 中国：宁夏 2020",
+     "https://www.decanterchina.com/zh/%E8%A1%8C%E4%B8%9A%E6%96%B0%E9%97%BB/Decanter%E7%89%B9%E5%86%99/%E5%AE%81%E5%A4%8F2020-%E5%9C%B0%E5%B9%B3%E7%BA%BF%E4%B8%8A%E7%9A%84%E4%B8%AD%E5%9B%BD%E7%B2%BE%E5%93%81%E8%91%A1%E8%90%84%E9%85%92%E4%BA%A7%E5%8C%BA"
+    ],
+    [
+     "Lyndhurst（香港价）",
+     "https://lyndhurstwine.com/search?q=helan+mountain"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "贺兰红经典干红 750 毫升，京东非会员 168 元、会员 158 元，没写年份和更新日期",
+    "https://wiki.smzdm.com/p/zdoe53e/"
+   ],
+   [
+    "2019 年份 Helan Hong Classic Red 750 毫升 215 港币，原价 250",
+    "https://lyndhurstwine.com/search?q=helan+mountain"
+   ],
+   [
+    "赤霞珠 85%、梅洛 15%，酒精度 15，2020 年份；烟草、铅笔芯、熟红果、叶子味，涩软；2026 年银奖，酒庄名写 Helanhong Winery",
+    "https://www.decanterchina.com/en/wine-reviews/2026-dwwa-award-winning-chinese-wines-silver-92-94-points/helanhong-winery-helan-hong-classic-helan-mountain-east-ningxia-china-2020"
+   ],
+   [
+    "官方牵头、六家指定酒庄（什么值得买的介绍说是贺金樽酒庄 2017 年打造的，两种说法）；2018 年 9 月 60 周年首发；入门赤霞珠京东 128 元；2019 年 6 月 5 万瓶到比利时、25 万瓶去德国；欧洲约 25 欧；共享酒庄 2019 年 9 月开工，10 万亩",
+    "https://www.decanterchina.com/zh/%E8%A1%8C%E4%B8%9A%E6%96%B0%E9%97%BB/Decanter%E7%89%B9%E5%86%99/%E5%AE%81%E5%A4%8F2020-%E5%9C%B0%E5%B9%B3%E7%BA%BF%E4%B8%8A%E7%9A%84%E4%B8%AD%E5%9B%BD%E7%B2%BE%E5%93%81%E8%91%A1%E8%90%84%E9%85%92%E4%BA%A7%E5%8C%BA"
+   ],
+   [
+    "2018 年份参赛时写的是贺金樽酒庄 Hejinzun",
+    "https://www.decanterchina.com/en/wine-reviews/2024-dwwa-award-winning-chinese-wines-bronze-ii-87-points/"
+   ],
+   [
+    "江南版珍藏 672.6 元起、英雄版 1311 元起、国际版红标 45.6 元起",
+    "https://wiki.smzdm.com/hongputaojiu/b_307518/"
+   ],
+   [
+    "京东卖的是哪一年没标，默认取 2020，香港在卖的是 2019",
+    "估的"
+   ],
+   [
+    "靠山沙砾岩石、平原黏土",
+    "https://www.decanterchina.com/zh/%E8%A1%8C%E4%B8%9A%E6%96%B0%E9%97%BB/Decanter%E7%89%B9%E5%86%99/%E5%AE%81%E5%A4%8F2020-%E5%9C%B0%E5%B9%B3%E7%BA%BF%E4%B8%8A%E7%9A%84%E4%B8%AD%E5%9B%BD%E7%B2%BE%E5%93%81%E8%91%A1%E8%90%84%E9%85%92%E4%BA%A7%E5%8C%BA"
+   ]
+  ]
+ },
+ {
+  "id": "w-copower-jade-marselan",
+  "seq": null,
+  "reg": "cn-helan",
+  "shape": "bordeaux",
+  "look": "cn",
+  "screw": 0,
+  "zh": "长和翡翠 珍藏 马瑟兰",
+  "short": "长和翡翠珍藏",
+  "aka": [
+   "长和翡翠马瑟兰",
+   "長和翡翠"
+  ],
+  "name": "Chateau Copower Jade Fei Tswei Reserve Marselan",
+  "maker": "Chateau Copower Jade",
+  "mz": "长和翡翠酒庄",
+  "cls": "宁夏四级庄",
+  "rk": [
+   [
+    "nx",
+    4
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "马瑟兰",
+   "小维多"
+  ],
+  "pct": [
+   95,
+   5
+  ],
+  "pctv": "2021 年份",
+  "abv": "14–14.5",
+  "lev": [
+   4,
+   2.5,
+   3,
+   4
+  ],
+  "kw": [
+   "黑樱桃",
+   "李子",
+   "薄荷",
+   "甘草",
+   "紫罗兰"
+  ],
+  "depth": 4.5,
+  "vin": 2021,
+  "y0": 2018,
+  "y1": 2021,
+  "type": "cn-mid",
+  "ps": [
+   {
+    "p": 358,
+    "c": "CNY",
+    "v": 2018,
+    "d": "2021-05",
+    "s": "零售价（Decanter 中文网报道）",
+    "u": "https://www.decanterchina.com/zh/%E8%91%A1%E8%90%84%E9%85%92%E5%AD%A6%E4%B9%A0/%E8%91%A1%E8%90%84%E9%85%92%E5%B8%B8%E8%AF%86/%E9%A9%AC%E7%91%9F%E5%85%B0%E5%A4%A7%E4%BA%8B%E8%AE%B0-%E4%B8%AD%E5%9B%BD-%E6%BD%9C%E5%8A%9B%E7%89%B9%E8%89%B2%E5%93%81%E7%A7%8D-%E4%BB%8E%E4%BD%95%E8%80%8C%E6%9D%A5-%E9%A3%8E%E5%91%B3%E5%A6%82%E4%BD%95-4%E5%A4%A7%E4%BA%A7%E5%9C%B025%E6%AC%BE%E4%BE%9B%E4%BD%A0%E5%B0%9D%E8%AF%95-%E6%9D%8E%E5%BE%B7%E7%BE%8E",
+    "k": "报道价，没写是不是珍藏"
+   }
+  ],
+  "text": {
+   "one": "涩味磨得像绒布的一瓶马瑟兰，头一回喝这种葡萄，从它入门不受罪。",
+   "what": [
+    "长和翡翠是宁夏四级庄，2021 年评的。这款“珍藏”几乎只用马瑟兰：2020 年份是百分之百，2021 年份掺了 5% 的小维多，添点颜色和香料味。",
+    "外文标上写 Copower Jade，也写 Fei Tswei，就是“翡翠”的外文拼法，两个名字一家酒庄。"
+   ],
+   "money": [
+    "2021 年 5 月，媒体登过他家 2018 年份马瑟兰的零售价：358 元，没写是不是这款珍藏，买法是打电话找酒庄。隔了好几年，这个数只能当个参考。",
+    "香港有家店卖它的“熔岩”赤霞珠，180 港币，那是另一款，别混。"
+   ],
+   "now": [
+    "2021 年份正当年，2029 年前都合适。2020 年份拿去参加 2025 年的大赛，评委已经喝出皮革和咸鲜味，可见老得不算慢，手上有就别压箱底。"
+   ],
+   "get": "难找。京东上只见到同门别的酒，这款多半要直接问酒庄。",
+   "nose": "薄荷味的黑樱桃，加上甘草、醋栗，底下飘着紫罗兰。",
+   "mouth": "汁水多，肉乎乎的。涩融在里头，舌头摸着像绒布。",
+   "end": "咸鲜，带一点皮革味，走得不急。",
+   "cmp": "比吉佳乐罗讷河谷红厚一点，涩却更少。那瓶是黑胡椒打头，这瓶是薄荷和樱桃，花香也多。",
+   "land": [
+    "宁夏的地偏碱，藤埋过土，开春刨出来，地面能看见一层白花花的盐。没什么养分，葡萄长不疯，果子就紧实。35 公顷的园子埋一遍，要 150 来个工人干上十多天。"
+   ],
+   "food": [
+    [
+     "啤酒鸭",
+     "酱香里带点甜，它的樱桃味接得上。"
+    ],
+    [
+     "薄荷炒牛肉",
+     "云南做法，酒里正好也有股薄荷凉。"
+    ],
+    [
+     "咸蛋黄焗鸡翅",
+     "油润咸香，软涩不添乱。"
+    ],
+    [
+     "蘑菇披萨",
+     "菌子的鲜，对上它的皮革味。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-pushang-marselan",
+     "宁夏马瑟兰，京东买得到，更浓更涩"
+    ],
+    [
+     "w-tiansai-marselan",
+     "新疆的，酒劲差不多，三四百块"
+    ],
+    [
+     "w-changyu-noble-dragon",
+     "也不涩，133 元，轻得多"
+    ]
+   ],
+   "label": [
+    [
+     "Fei Tswei",
+     "“翡翠”两个字的外文拼法"
+    ],
+    [
+     "Reserve 珍藏",
+     "酒庄自己分的档，没有统一标准"
+    ],
+    [
+     "Marselan",
+     "马瑟兰，赤霞珠和歌海娜配出来的"
+    ],
+    [
+     "四级庄",
+     "宁夏给酒庄评的级，数字小的更高"
+    ]
+   ],
+   "story": [
+    "酿酒师叫周叶丽，做的品种杂：马瑟兰之外，有西拉、赤霞珠、黑皮诺、霞多丽，还拿晚收的小芒森做甜酒。《Decanter》的记者有回来宁夏采访，正赶上酒庄在收最后一批小芒森。",
+    "这款马瑟兰连着两个年份得了 Decanter 大赛的奖，2021 年份是铜，2020 年份是银。"
+   ],
+   "src": [
+    [
+     "Decanter 中国：2020 年份",
+     "https://www.decanterchina.com/en/wine-reviews/2025-dwwa-award-winning-chinese-wines-silver-92-94-points/chateau-copower-jade-fei-tswei-reserve-marselan-helan-mountain-east-ningxia-china-2020"
+    ],
+    [
+     "Decanter 中国：2021 年份",
+     "https://www.decanterchina.com/zh/%E7%BE%8E%E9%85%92%E7%BE%8E%E8%AF%84/2024%E5%B9%B4decanter%E4%B8%96%E7%95%8C%E8%91%A1%E8%90%84%E9%85%92%E5%A4%A7%E8%B5%9B%E8%8E%B7%E5%A5%96%E4%B8%AD%E5%9B%BD%E8%91%A1%E8%90%84%E9%85%92-%E9%93%9C%E5%A5%96-i-88-89%E5%88%86/%E5%AE%81%E5%A4%8F%E9%95%BF%E5%92%8C%E7%BF%A1%E7%BF%A0%E9%85%92%E5%BA%84%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8-%E9%95%BF%E5%92%8C%E7%BF%A1%E7%BF%A0%E7%8F%8D%E8%97%8F%E9%A9%AC%E7%91%9F%E5%85%B0%E5%B9%B2%E7%BA%A2%E8%91%A1%E8%90%84%E9%85%92-%E8%B4%BA%E5%85%B0%E5%B1%B1%E4%B8%9C%E9%BA%93-%E5%AE%81%E5%A4%8F-%E4%B8%AD%E5%9B%BD-2021"
+    ],
+    [
+     "Decanter 中国：马瑟兰大事记（老价）",
+     "https://www.decanterchina.com/zh/%E8%91%A1%E8%90%84%E9%85%92%E5%AD%A6%E4%B9%A0/%E8%91%A1%E8%90%84%E9%85%92%E5%B8%B8%E8%AF%86/%E9%A9%AC%E7%91%9F%E5%85%B0%E5%A4%A7%E4%BA%8B%E8%AE%B0-%E4%B8%AD%E5%9B%BD-%E6%BD%9C%E5%8A%9B%E7%89%B9%E8%89%B2%E5%93%81%E7%A7%8D-%E4%BB%8E%E4%BD%95%E8%80%8C%E6%9D%A5-%E9%A3%8E%E5%91%B3%E5%A6%82%E4%BD%95-4%E5%A4%A7%E4%BA%A7%E5%9C%B025%E6%AC%BE%E4%BE%9B%E4%BD%A0%E5%B0%9D%E8%AF%95-%E6%9D%8E%E5%BE%B7%E7%BE%8E"
+    ],
+    [
+     "Decanter 中国：宁夏 2020",
+     "https://www.decanterchina.com/zh/%E8%A1%8C%E4%B8%9A%E6%96%B0%E9%97%BB/Decanter%E7%89%B9%E5%86%99/%E5%AE%81%E5%A4%8F2020-%E5%9C%B0%E5%B9%B3%E7%BA%BF%E4%B8%8A%E7%9A%84%E4%B8%AD%E5%9B%BD%E7%B2%BE%E5%93%81%E8%91%A1%E8%90%84%E9%85%92%E4%BA%A7%E5%8C%BA"
+    ],
+    [
+     "Lyndhurst（香港，同门别的酒）",
+     "https://lyndhurstwine.com/search?q=fei+tswei"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "马瑟兰 95%、小维多 5%，酒精度 14.5，2021 年份；香料、甘草、醋栗、紫罗兰，汁水多；铜奖",
+    "https://www.decanterchina.com/zh/%E7%BE%8E%E9%85%92%E7%BE%8E%E8%AF%84/2024%E5%B9%B4decanter%E4%B8%96%E7%95%8C%E8%91%A1%E8%90%84%E9%85%92%E5%A4%A7%E8%B5%9B%E8%8E%B7%E5%A5%96%E4%B8%AD%E5%9B%BD%E8%91%A1%E8%90%84%E9%85%92-%E9%93%9C%E5%A5%96-i-88-89%E5%88%86/%E5%AE%81%E5%A4%8F%E9%95%BF%E5%92%8C%E7%BF%A1%E7%BF%A0%E9%85%92%E5%BA%84%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8-%E9%95%BF%E5%92%8C%E7%BF%A1%E7%BF%A0%E7%8F%8D%E8%97%8F%E9%A9%AC%E7%91%9F%E5%85%B0%E5%B9%B2%E7%BA%A2%E8%91%A1%E8%90%84%E9%85%92-%E8%B4%BA%E5%85%B0%E5%B1%B1%E4%B8%9C%E9%BA%93-%E5%AE%81%E5%A4%8F-%E4%B8%AD%E5%9B%BD-2021"
+   ],
+   [
+    "马瑟兰 100%，酒精度 14.5，2020 年份；咸鲜、皮革、薄荷黑樱桃、李子，绒布口感；2025 年银奖",
+    "https://www.decanterchina.com/en/wine-reviews/2025-dwwa-award-winning-chinese-wines-silver-92-94-points/chateau-copower-jade-fei-tswei-reserve-marselan-helan-mountain-east-ningxia-china-2020"
+   ],
+   [
+    "2018 年份酒精度 14，零售价 358 元，联系酒庄购买，2021 年 5 月 4 日的文章",
+    "https://www.decanterchina.com/zh/%E8%91%A1%E8%90%84%E9%85%92%E5%AD%A6%E4%B9%A0/%E8%91%A1%E8%90%84%E9%85%92%E5%B8%B8%E8%AF%86/%E9%A9%AC%E7%91%9F%E5%85%B0%E5%A4%A7%E4%BA%8B%E8%AE%B0-%E4%B8%AD%E5%9B%BD-%E6%BD%9C%E5%8A%9B%E7%89%B9%E8%89%B2%E5%93%81%E7%A7%8D-%E4%BB%8E%E4%BD%95%E8%80%8C%E6%9D%A5-%E9%A3%8E%E5%91%B3%E5%A6%82%E4%BD%95-4%E5%A4%A7%E4%BA%A7%E5%9C%B025%E6%AC%BE%E4%BE%9B%E4%BD%A0%E5%B0%9D%E8%AF%95-%E6%9D%8E%E5%BE%B7%E7%BE%8E"
+   ],
+   [
+    "2021 年列级四级",
+    "https://m.thepaper.cn/newsDetail_forward_14672105"
+   ],
+   [
+    "熔岩赤霞珠 2019 年份 180 港币；另有黑皮诺、霞多丽",
+    "https://lyndhurstwine.com/search?q=fei+tswei"
+   ],
+   [
+    "酿酒师周叶丽，西拉",
+    "https://www.decanterchina.com/zh/%E8%A1%8C%E4%B8%9A%E6%96%B0%E9%97%BB/Decanter%E7%89%B9%E5%86%99/%E5%AE%81%E5%A4%8F%E4%BA%A7%E5%8C%BA2024-%E7%BE%A4%E6%98%9F%E7%9A%84%E6%95%85%E4%B9%A1-%E4%BA%A7%E5%8C%BA%E6%A1%A3%E6%A1%88-decanter%E6%9D%82%E5%BF%978%E6%9C%88%E5%88%8A"
+   ],
+   [
+    "采收小芒森做晚收甜酒；土碱、地面有盐花；35 公顷埋土约 150 人、十多天",
+    "https://www.decanterchina.com/zh/%E8%A1%8C%E4%B8%9A%E6%96%B0%E9%97%BB/Decanter%E7%89%B9%E5%86%99/%E5%AE%81%E5%A4%8F2020-%E5%9C%B0%E5%B9%B3%E7%BA%BF%E4%B8%8A%E7%9A%84%E4%B8%AD%E5%9B%BD%E7%B2%BE%E5%93%81%E8%91%A1%E8%90%84%E9%85%92%E4%BA%A7%E5%8C%BA"
+   ],
+   [
+    "这一款的现价没查到",
+    "没查到"
+   ]
+  ]
+ },
+ {
+  "id": "w-lilan-lancui-grand-cru",
+  "seq": null,
+  "reg": "cn-helan",
+  "shape": "bordeaux",
+  "look": "cn",
+  "screw": 0,
+  "zh": "立兰 览翠 特级园",
+  "short": "览翠 特级园",
+  "aka": [
+   "览翠",
+   "立兰览翠",
+   "览翠特级园干红"
+  ],
+  "name": "Lilan Winery Lancui Grand Cru",
+  "maker": "Lilan Winery",
+  "mz": "立兰酒庄",
+  "cls": "宁夏二级庄",
+  "rk": [
+   [
+    "nx",
+    2
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "赤霞珠",
+   "梅洛"
+  ],
+  "pct": [
+   80,
+   20
+  ],
+  "pctv": "2018 年份",
+  "abv": "14–14.6",
+  "lev": [
+   4,
+   3.5,
+   3.5,
+   4
+  ],
+  "kw": [
+   "黑加仑",
+   "李子",
+   "桉树",
+   "皮革",
+   "香脂"
+  ],
+  "depth": 4,
+  "vin": 2018,
+  "y0": 2016,
+  "y1": 2018,
+  "type": "cn-top",
+  "now": {
+   "p": 458,
+   "c": "CNY",
+   "d": "2026-12-25",
+   "s": "京东（什么值得买上看到的）",
+   "u": "https://wiki.smzdm.com/p/4y45vy8/"
+  },
+  "text": {
+   "one": "立兰酒庄的高档混酿，黑加仑里透着桉树叶的凉气，已经放出老味道了。",
+   "what": [
+    "立兰是酒庄，览翠是它的牌子，在宁夏排二级，2021 年评的。特级园用八成赤霞珠、两成梅洛，2018 年份 14.6 度。",
+    "“特级园”听着像勃艮第的官方等级，其实宁夏 2021 年那次评的是酒庄，没评地块。这三个字是立兰自己的叫法，下面还有一档“一级园”。"
+   ],
+   "money": [
+    "京东标 458 元，会员 407 元。商品名写 2016 年份，规格栏又写 2017，收到先看瓶子。",
+    "同门的一级园网上两百多，名字只差一个字。标题里没有“特级”两个字的，按一级园的价去比。"
+   ],
+   "now": [
+    "2018 年份正是时候，2028 年前喝，过了 2031 年就晚了。买到 2016、2017 年份也别担心，都还没过。瓶底可能有渣，慢点倒。"
+   ],
+   "get": "京东有卖。览翠的酒款多，2020 年份那款混酿没标特级园，别认错。",
+   "nose": "黑加仑、李子，一股桉树叶的清凉，像开了盒清凉油又马上盖上。",
+   "mouth": "皮革味先到，后面酸上来，人一下精神了。涩很细，不粗。",
+   "end": "意大利香醋似的，酸甜里带点陈味。",
+   "cmp": "跟瑞格尔侯爵珍藏有点像，酸一样足。这瓶厚半档，涩也多一点，香草和木头味换成了桉树、皮革。",
+   "land": [
+    "店家介绍说，园子有 1600 亩，一亩只留 400 公斤上下的葡萄。水也算着给，7 月前浇足，之后就收紧，让果子把味道攒起来。"
+   ],
+   "food": [
+    [
+     "红烧羊肉",
+     "炖出的胶把细涩裹住，桉树味又解膻。"
+    ],
+    [
+     "香菇焖鸡",
+     "菌子的香跟老酒的皮革味搭。"
+    ],
+    [
+     "糖醋小排",
+     "酒里那点香醋味，跟它是一个方向。"
+    ],
+    [
+     "酱鸭",
+     "咸甜、油润，酸能提一提。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-jiabeilan-reserve",
+     "也是二级庄，纯赤霞珠，598 元"
+    ],
+    [
+     "w-yuanshi-soul-of-mountain",
+     "源石的高档酒，15 度，更厚更涩"
+    ],
+    [
+     "w-riscal-reserva",
+     "西班牙的，也有老酒味，酸也不低"
+    ],
+    [
+     "w-montes-alpha-cabernet",
+     "智利的，158 元，更甜更年轻"
+    ]
+   ],
+   "label": [
+    [
+     "览翠 Lancui",
+     "牌子名，酒庄叫立兰"
+    ],
+    [
+     "特级园 Grand Cru",
+     "酒庄自己分的档，跟勃艮第特级园不是一回事"
+    ],
+    [
+     "一级园",
+     "同一牌子低一档的酒，便宜一半"
+    ],
+    [
+     "二维码",
+     "店家说扫了能查到葡萄来自哪块地"
+    ]
+   ],
+   "story": [
+    "庄主邵青松是做服装起家的，挣了钱转头去酿酒。2018 年 Grape Wall 的人去看过：酒庄一年出 20 多万瓶，葡萄和酒全靠高低差自己往下流，不用泵抽。",
+    "他早年还做过黑皮诺，不赚钱，停了。那天他照样开了一瓶给客人喝。"
+   ],
+   "src": [
+    [
+     "什么值得买（价钱、园子）",
+     "https://wiki.smzdm.com/p/4y45vy8/"
+    ],
+    [
+     "Decanter 中国：2018 年份",
+     "https://www.decanterchina.com/en/wine-reviews/2026-dwwa-award-winning-chinese-wines-silver-90-91-points/lilan-winery-lancui-grand-cru-helan-mountain-east-ningxia-china-2018"
+    ],
+    [
+     "Grape Wall：十家宁夏酒庄",
+     "https://www.grapewallofchina.com/2018/08/31/ten-ningxia-wineries-marselan-music-and-more-in-rural-china/"
+    ],
+    [
+     "什么值得买：览翠各款",
+     "https://wiki.smzdm.com/hongputaojiu/b_306728/"
+    ],
+    [
+     "澎湃新闻：2021 年列级酒庄名单",
+     "https://m.thepaper.cn/newsDetail_forward_14672105"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "览翠特级园 750 毫升，京东非会员 458 元、会员 406.6 元；标题写 2016，规格栏写 2017，酒精度 14；页面没写更新日期",
+    "https://wiki.smzdm.com/p/4y45vy8/"
+   ],
+   [
+    "赤霞珠 80%、梅洛 20%，酒精度 14.6，2018 年份；黑加仑、李子、桉树、皮革、香脂，酸亮、涩细；2026 年银奖",
+    "https://www.decanterchina.com/en/wine-reviews/2026-dwwa-award-winning-chinese-wines-silver-90-91-points/lilan-winery-lancui-grand-cru-helan-mountain-east-ningxia-china-2018"
+   ],
+   [
+    "一级园单瓶 235.6 元起、2019 年份 265 元起；2020 混酿没写是哪一档",
+    "https://wiki.smzdm.com/hongputaojiu/b_306728/"
+   ],
+   [
+    "2021 年列级二级，评的是酒庄",
+    "https://m.thepaper.cn/newsDetail_forward_14672105"
+   ],
+   [
+    "1600 亩、亩产约 400 公斤、7 月前浇足之后减水、二维码追溯，都是店家介绍",
+    "https://wiki.smzdm.com/p/4y45vy8/"
+   ],
+   [
+    "邵青松做服装起家，一年 20 多万瓶，重力流，黑皮诺不赚钱",
+    "https://www.grapewallofchina.com/2018/08/31/ten-ningxia-wineries-marselan-music-and-more-in-rural-china/"
+   ],
+   [
+    "京东价没说准年份，now 里不写；默认年份取参赛的 2018",
+    "估的"
+   ]
+  ]
+ }
+]

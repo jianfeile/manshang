@@ -1,0 +1,1763 @@
+[
+ {
+  "seq": null,
+  "gr": [
+   "黑皮诺"
+  ],
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "id": "w-jadot-marsannay",
+  "zh": "路易亚都 马沙内",
+  "short": "亚都马沙内",
+  "aka": [
+   "路易亚都 马沙内 国王园"
+  ],
+  "name": "Louis Jadot Marsannay Clos du Roy",
+  "maker": "Maison Louis Jadot",
+  "mz": "路易亚都",
+  "reg": "fr-bourgogne-marsannay",
+  "cls": "村级",
+  "rk": [
+   [
+    "burg",
+    3
+   ]
+  ],
+  "tier": "代表",
+  "abv": "12.5–13.5",
+  "lev": [
+   2.5,
+   2.5,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "酸樱桃",
+   "草莓",
+   "黑加仑",
+   "甘草"
+  ],
+  "depth": 2.5,
+  "vin": 2024,
+  "y0": 2017,
+  "y1": 2024,
+  "type": "burg-vil",
+  "text": {
+   "one": "地名叫“国王园”，听着气派，酒倒不摆架子：身子轻，红果子味。",
+   "what": [
+    "路易亚都是伯恩的老酒商，1859 年开张。马沙内是村名，在夜丘北端。这里的酒最高只到村级，一级园、特级园一块都没有。",
+    "红的只许用黑皮诺。Clos du Roy 是地块的名字，意思是国王的园子，在舍诺夫镇那一头。"
+   ],
+   "money": [
+    "地块名是要加钱的。同一块国王园，法国的酒行里勒内·布维耶的 2022 年份 55 欧，帕塔耶的 2024 年份 72 欧。",
+    "不带地块名的马沙内便宜得多，法国超市里有一瓶 2023 年份的，26.25 欧，含税。"
+   ],
+   "now": [
+    "按村级酒的一般规矩，2024 年份等到 2029 年再开，2032 到 2035 年正顺口，别拖过 2038 年。开早了，酸会盖过果子。放久了会冒出落叶和皮革味。"
+   ],
+   "get": "勃艮第专门店里找。标上要有 Clos du Roy 这几个字，别买成普通马沙内。",
+   "nose": "酸樱桃、草莓、黑加仑。放几年，变成树林里的湿落叶，带点甜香料。",
+   "mouth": "身子偏轻，汁水足。酸走在前头，涩只有一点，贴着牙龈过去。",
+   "end": "收得干脆，留一点樱桃核似的微苦。",
+   "cmp": "比路易亚都自家的勃艮第黑皮诺厚一点点，涩也多一点，酸差不多，红果子还是那个路子。",
+   "land": [
+    "坡上盖着一层层滑下来的碎石，底下是石灰岩，越往坡上土越薄。出来的红酒颜色亮，涩中等，不靠浓取胜。"
+   ],
+   "food": [
+    [
+     "盐水鸭",
+     "鸭肉咸鲜，它的酸能把油带走。"
+    ],
+    [
+     "地三鲜",
+     "茄子吸了油，配这种轻身子的红酒不闷。"
+    ],
+    [
+     "烤鸡腿",
+     "皮焦肉嫩，用不着更涩的酒。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-jadot-bourgogne",
+     "同一家的大区级，更轻，也好找"
+    ],
+    [
+     "w-bichot-hautes-cotes-de-nuits",
+     "也在夜丘这一带，地势更高，酒更瘦"
+    ],
+    [
+     "w-drouhin-gevrey",
+     "往南挪到热夫雷，厚一圈"
+    ]
+   ],
+   "label": [
+    [
+     "Marsannay",
+     "马沙内，村名，也是法定产区名"
+    ],
+    [
+     "Clos du Roy",
+     "国王的园子，地块名"
+    ],
+    [
+     "Maison",
+     "酒商。自家有地，也收别人的葡萄"
+    ],
+    [
+     "Louis Jadot",
+     "创始人路易·亚都的名字"
+    ]
+   ],
+   "story": [
+    "这块地原先归勃艮第公爵，公爵在舍诺夫有一大片产业，估计五十公顷，还有一座装着两台压榨机的酒房。大胆查理死后，地到了法王路易十一手里，这才改叫国王园。法国大革命那几年，它连压榨机一起，被当成国家财产卖掉。",
+    "马沙内 1987 年才有自己的法定产区，在夜丘里来得晚。村里的酒农想让一些好地块升一级园，2012 年递了申请，国王园也在名单上，还在审。"
+   ],
+   "myth": [
+    [
+     "马沙内就是产桃红酒的地方。",
+     "红的产量占大头，2008 年红酒够装八十多万瓶，桃红不到二十万瓶。不过拿村名卖桃红，勃艮第确实只有它一家。"
+    ]
+   ],
+   "src": [
+    [
+     "法文维基：马沙内产区",
+     "https://fr.wikipedia.org/wiki/Marsannay_(AOC)"
+    ],
+    [
+     "英文维基：马沙内",
+     "https://en.wikipedia.org/wiki/Marsannay_wine"
+    ],
+    [
+     "英文维基：路易亚都",
+     "https://en.wikipedia.org/wiki/Maison_Louis_Jadot"
+    ],
+    [
+     "E.Leclerc：马沙内红酒标价",
+     "https://www.e.leclerc/recherche?q=marsannay+jadot"
+    ],
+    [
+     "La Cave du Château（法国酒行）：马沙内各家标价",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=marsannay"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "E.Leclerc、abcfws、slurp、nywines、Lyndhurst 都没有这一款；官网页面打开是空的，酒庄的单品介绍没查到",
+    "没查到"
+   ],
+   [
+    "酒精度是估的；产区规定红酒自然酒精度范围 10.5 到 13.5",
+    "https://fr.wikipedia.org/wiki/Marsannay_(AOC)"
+   ],
+   [
+    "味道按同类写的：樱桃、草莓、黑加仑，老了有落叶、皮革、甜香料，涩中等",
+    "https://fr.wikipedia.org/wiki/Marsannay_(AOC)"
+   ],
+   [
+    "Pierre Gruber 2023 年份马沙内红 26.25 欧",
+    "https://www.e.leclerc/recherche?q=marsannay+jadot"
+   ],
+   [
+    "AOC 1987 年设立，没有一级园和特级园；红酒只用黑皮诺；2008 年红 6455 百升、桃红 1481 百升；只有它能用村名标桃红",
+    "https://en.wikipedia.org/wiki/Marsannay_wine"
+   ],
+   [
+    "Clos du Roy 在舍诺夫，原是公爵领地（约 50 公顷是整片产业），路易十一时改名；1791 和 1793 年，教士会园、国王园先后作国有财产出售；2012 年起申请一级园，还在审；碎石坡积土",
+    "https://fr.wikipedia.org/wiki/Marsannay_(AOC)"
+   ],
+   [
+    "路易亚都 1859 年创立",
+    "https://en.wikipedia.org/wiki/Maison_Louis_Jadot"
+   ],
+   [
+    "年份是估的，没有店页可以对",
+    ""
+   ],
+   [
+    "同一块地别家的：René Bouvier 国王园 2022 年份 55 欧，Sylvain Pataille 国王园 2024 年份 72 欧，都是 75 厘升含税",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=marsannay"
+   ]
+  ]
+ },
+ {
+  "seq": null,
+  "gr": [
+   "黑皮诺"
+  ],
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "id": "w-rousseau-clos-saint-jacques",
+  "zh": "卢梭 圣雅克园",
+  "short": "卢梭圣雅克园",
+  "aka": [
+   "阿曼卢梭 圣雅克园",
+   "圣雅克一级园"
+  ],
+  "name": "Domaine Armand Rousseau Gevrey-Chambertin 1er Cru Clos Saint-Jacques",
+  "maker": "Domaine Armand Rousseau",
+  "mz": "卢梭酒庄",
+  "reg": "fr-bourgogne-gevrey",
+  "cls": "一级园",
+  "rk": [
+   [
+    "burg",
+    2
+   ]
+  ],
+  "tier": "名庄",
+  "abv": "13–13.5",
+  "lev": [
+   3,
+   3,
+   3.5,
+   3
+  ],
+  "kw": [
+   "樱桃",
+   "覆盆子",
+   "香料",
+   "湿泥土"
+  ],
+  "depth": 2.5,
+  "vin": 2008,
+  "y0": 1990,
+  "y1": 2023,
+  "type": "burg-gc",
+  "now": {
+   "p": 958.33,
+   "c": "GBP",
+   "v": 2008,
+   "d": "2026-12-25",
+   "s": "Farr Vintners（伦敦酒商）",
+   "u": "https://www.farrvintners.com/wine.php?wine=27670",
+   "tx": 0,
+   "k": "保税价，整箱折单瓶"
+  },
+  "ps": [
+   {
+    "p": 1666.67,
+    "c": "GBP",
+    "v": 2005,
+    "d": "2026-12-25",
+    "s": "Farr Vintners（伦敦酒商）",
+    "u": "https://www.farrvintners.com/wine.php?wine=19045",
+    "tx": 0,
+    "k": "保税价，整箱折单瓶"
+   }
+  ],
+  "text": {
+   "one": "酒标上写一级园，价钱跟着特级园走。差的那一级，当年卡在地界上。",
+   "what": [
+    "热夫雷-香贝丹村的一块坡地，6.7 公顷，现在五家分着种。卢梭家 2.2 公顷，五家里数它占地多。酒只用黑皮诺。"
+   ],
+   "money": [
+    "伦敦酒商 2008 年份一箱 12 瓶 11500 镑，折下来一瓶 958 镑，没含税。2005 年份更贵，一瓶折 1667 镑。",
+    "贵在酒庄这个名字上。同一块地，路易亚都也做一瓶，加拿大 BC 省专卖标 329.99 加元，没写年份，也没含税。"
+   ],
+   "now": [
+    "2008 年份现在开正好，这个劲头能到 2032 年前后，2040 年前喝完。2023 年有酒评人尝过，说它刚到好时候，至少还能稳十年。买到的要是近几年的，先搁着，早开只尝得到木头和酸。"
+   ],
+   "get": "伦敦的酒商有老年份，2005、2008 成箱卖，2005、2009 也有拆开的单瓶。",
+   "nose": "樱桃和覆盆子，带点香料味。放老了，底下有湿泥土味。",
+   "mouth": "看着颜色浅，喝着有骨头。涩细密地铺开，酸一直提着。",
+   "end": "咽下去过好一阵味道还在，带点石头似的矿物味。",
+   "cmp": "拿靓茨伯做个对照：它轻一大截，涩没那么冲，颜色也浅。黑加仑换成了樱桃，酸倒一样精神。",
+   "land": [
+    "园子切成五长条，每条都从坡顶通到坡脚。所以五家谁也没吃亏，坡上坡下的葡萄都有，能掺着酿。"
+   ],
+   "food": [
+    [
+     "葱烧海参",
+     "酱汁浓，海参软糯，不跟它抢味。"
+    ],
+    [
+     "烤乳鸽",
+     "肉细带点野味，跟老黑皮诺的泥土气合得来。"
+    ],
+    [
+     "松茸炖鸡",
+     "菌子香碰上菌子香，适合开老年份。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-drouhin-gevrey",
+     "同一个村的村级，先尝尝这村的味"
+    ],
+    [
+     "w-rousseau-chambertin",
+     "自家的特级园，更厚，价再翻一倍"
+    ],
+    [
+     "w-michel-gros-clos-des-reas",
+     "也是一级园，换到沃恩村，更软"
+    ]
+   ],
+   "label": [
+    [
+     "Clos Saint-Jacques",
+     "圣雅克园，地块名。Clos 是有围墙的园子"
+    ],
+    [
+     "1er Cru",
+     "一级园，在特级园下面一档"
+    ],
+    [
+     "Gevrey-Chambertin",
+     "热夫雷-香贝丹，村名"
+    ],
+    [
+     "Domaine",
+     "用自家葡萄酿酒的酒庄"
+    ]
+   ],
+   "story": [
+    "1855 年拉瓦勒博士给勃艮第的地排座次，圣雅克园排在头一等，1920 年罗迪耶也这么写。到 1930 年代正式定级，规矩变成只有紧挨香贝丹和贝日园的才算特级园，它不挨着，落到一级。",
+    "1954 年，园主穆什隆伯爵把整块地拆开卖给四家，卢梭家就是那年买进来的。"
+   ],
+   "myth": [
+    [
+     "一级园就一定比特级园差一等。",
+     "这块地是没挨着香贝丹才落了一级。伦敦同一家店，卢梭这瓶折 958 镑，特级园朗贝雷 360 镑（年份不同）。"
+    ]
+   ],
+   "src": [
+    [
+     "英文维基：圣雅克园",
+     "https://en.wikipedia.org/wiki/Clos_Saint-Jacques"
+    ],
+    [
+     "英文维基：卢梭酒庄",
+     "https://en.wikipedia.org/wiki/Domaine_Armand_Rousseau"
+    ],
+    [
+     "Farr Vintners：卢梭的酒单",
+     "https://www.farrvintners.com/winelist.php?producer=1606"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2008 年份 12 瓶 11500 镑保税，折 958.33 镑一瓶",
+    "https://www.farrvintners.com/winelist.php?producer=1606"
+   ],
+   [
+    "2005 年份 6 瓶 10000 镑保税，折 1666.67 镑一瓶",
+    "https://www.farrvintners.com/winelist.php?producer=1606"
+   ],
+   [
+    "路易亚都的 Clos Saint Jacques 329.99 加元（没标年份）",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "共 6.7 公顷五家分，卢梭 2.20 公顷；1855 年拉瓦勒、1920 年罗迪耶都列头等；1930 年代 INAO 只认跟香贝丹、贝日园接壤的；1954 年穆什隆伯爵卖给四家",
+    "https://en.wikipedia.org/wiki/Clos_Saint-Jacques"
+   ],
+   [
+    "卢梭家 1954 年买入，2.21 公顷；只用黑皮诺",
+    "https://en.wikipedia.org/wiki/Domaine_Armand_Rousseau"
+   ],
+   [
+    "2008 年份：樱桃、覆盆子、香料、泥土、矿物感，收尾长，靠酸撑着；2023 年的酒评说刚进适饮期，至少再稳十年",
+    "https://www.farrvintners.com/wine.php?wine=27670"
+   ],
+   [
+    "酒精度是估的",
+    "估的"
+   ],
+   [
+    "适饮类型按特级园算：1855 年就列头等，价也在特级园一档，属于判断",
+    "估的"
+   ]
+  ]
+ },
+ {
+  "seq": null,
+  "gr": [
+   "黑皮诺"
+  ],
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "id": "w-drouhin-gevrey",
+  "zh": "杜鲁安 热夫雷-香贝丹",
+  "short": "杜鲁安热夫雷",
+  "aka": [
+   "约瑟夫杜鲁安 热夫雷-香贝丹",
+   "杜鲁安 哲维瑞-香贝丹"
+  ],
+  "name": "Joseph Drouhin Gevrey-Chambertin",
+  "maker": "Maison Joseph Drouhin",
+  "mz": "杜鲁安",
+  "reg": "fr-bourgogne-gevrey",
+  "cls": "村级",
+  "rk": [
+   [
+    "burg",
+    3
+   ]
+  ],
+  "tier": "代表",
+  "abv": "13",
+  "lev": [
+   3,
+   2.5,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "黑樱桃",
+   "黑莓",
+   "甘草",
+   "肉豆蔻",
+   "蘑菇"
+  ],
+  "depth": 3,
+  "vin": 2023,
+  "y0": 2012,
+  "y1": 2023,
+  "type": "burg-vil",
+  "win": [
+   3,
+   8,
+   13,
+   15
+  ],
+  "winb": "酒庄",
+  "now": {
+   "p": 98.99,
+   "c": "USD",
+   "d": "2026-12-25",
+   "s": "ABC Fine Wine & Spirits（美国佛州连锁）",
+   "u": "https://abcfws.com/joseph-drouhin-gevry-chambertin/499055",
+   "tx": 0,
+   "k": "建议零售价"
+  },
+  "text": {
+   "one": "想知道勃艮第“村级”是个什么档次、什么味，从这瓶认起正合适。",
+   "what": [
+    "勃艮第酒商杜鲁安做的村级酒。村级的意思是，葡萄来自热夫雷-香贝丹这个村的地界，没细到哪一块园子。",
+    "这个法定产区管着两个村，热夫雷-香贝丹，还有隔壁的布罗雄。葡萄是黑皮诺。"
+   ],
+   "money": [
+    "美国一家酒行标的建议零售价是 98.99 美元，没写年份，税另算。同村别家的村级酒，法国超市里 30 到 51 欧，那是含了税的。"
+   ],
+   "now": [
+    "酒庄说 2023 年份放满 8 年才到好时候，也就是 2031 到 2036 年，2038 年前喝完。现在开也行，果子味冲在前头，香料和蘑菇那些还没出来。"
+   ],
+   "get": "美国的酒行有现货。法国超市也卖杜鲁安，夜-圣乔治、桑特奈都有，偏没有这瓶。",
+   "nose": "黑樱桃、野黑莓、甘草。晃一晃，肉豆蔻和皮革味跟上来，最后是蘑菇。",
+   "mouth": "涩不咬人，滑溜溜的，中间有股清爽劲把它撑住。",
+   "end": "喝完嘴里剩的，跟刚才闻到的是同一套：黑果子加一点香料。",
+   "cmp": "跟吉佳乐世家的罗讷河谷红放一起，它颜色浅，身子和涩都轻半档，酒劲小得多，酸更高。黑胡椒味没有，多了蘑菇和湿土。",
+   "land": [
+    "土里石灰多，不肥，表面盖着一层红褐色的黏泥灰。热夫雷的酒在夜丘里算壮的，黑樱桃味重。酒庄把葡萄梗全去掉，新桶只用两成多，没往更粗里做。"
+   ],
+   "food": [
+    [
+     "小鸡炖蘑菇",
+     "酒里本来就有蘑菇味，凑一锅。"
+    ],
+    [
+     "酱爆鸭丁",
+     "甜面酱的甜，靠它的酸来解。"
+    ],
+    [
+     "红酒炖牛肉",
+     "勃艮第本地就这么吃。"
+    ],
+    [
+     "香煎猪排",
+     "肉不算肥，这点涩刚够用。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-drouhin-bourgogne",
+     "自家大区级，轻一些，早喝"
+    ],
+    [
+     "w-jadot-marsannay",
+     "更靠北的村，身子更瘦"
+    ],
+    [
+     "w-rousseau-clos-saint-jacques",
+     "同村的一级园，差一级看差在哪"
+    ],
+    [
+     "w-faiveley-mercurey-framboisiere",
+     "夏隆内丘的，红果子更鲜"
+    ]
+   ],
+   "label": [
+    [
+     "Gevrey-Chambertin",
+     "村名。后半截借的是村里那块名园的名"
+    ],
+    [
+     "Joseph Drouhin",
+     "酒商的名字"
+    ],
+    [
+     "Appellation Contrôlée",
+     "法定产区酒，前面夹着产区名"
+    ],
+    [
+     "Grand Vin de Bourgogne",
+     "勃艮第葡萄酒，不代表级别"
+    ]
+   ],
+   "story": [
+    "村名后面的“香贝丹”，原来是贝尔坦家的地。杜鲁安说，公元 630 年前后，这个叫贝尔坦的人看隔壁修士种葡萄，也跟着种，酿出来很不错。也有人说，这是 12 世纪的事。"
+   ],
+   "myth": [
+    [
+     "名字里带香贝丹，就是特级园香贝丹。",
+     "这是村名。特级园的酒标上，产区那行只写 Chambertin，前面没有 Gevrey。"
+    ]
+   ],
+   "src": [
+    [
+     "杜鲁安官网：2023 年份",
+     "https://www.drouhin.com/en_US/wine/gevrey-chambertin/2023"
+    ],
+    [
+     "ABC Fine Wine：标价",
+     "https://abcfws.com/joseph-drouhin-gevry-chambertin/499055"
+    ],
+    [
+     "E.Leclerc：同村酒的价",
+     "https://www.e.leclerc/recherche?q=drouhin+gevrey-chambertin"
+    ],
+    [
+     "英文维基：香贝丹",
+     "https://en.wikipedia.org/wiki/Chambertin"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "建议零售价 98.99 美元，750 毫升，没标年份；酒精度 13；现价一栏是空的",
+    "https://abcfws.com/joseph-drouhin-gevry-chambertin/499055"
+   ],
+   [
+    "2023 年份最宜饮 8 到 13 年，能放约 15 年；win 头一个数 3 是按村级一般情况填的",
+    "https://www.drouhin.com/en_US/wine/gevrey-chambertin/2023"
+   ],
+   [
+    "全去梗，浸渍 2 到 3 周，桶陈 14 到 16 个月，新桶 20% 到 25%",
+    "https://www.drouhin.com/en_US/wine/gevrey-chambertin/2023"
+   ],
+   [
+    "2023 年份：黑樱桃、野黑莓、甘草，后有肉豆蔻、皮革、蘑菇、湿土，涩不硬、丝滑",
+    "https://www.drouhin.com/en_US/wine/gevrey-chambertin/2023"
+   ],
+   [
+    "产区包括热夫雷-香贝丹和布罗雄两个村；石灰质土盖红褐色黏质泥灰；630 年前后贝尔坦种葡萄",
+    "https://www.drouhin.com/en_US/wine/gevrey-chambertin/2023"
+   ],
+   [
+    "维基说贝尔坦的传说在 12 世纪",
+    "https://en.wikipedia.org/wiki/Chambertin"
+   ],
+   [
+    "同村红酒法国超市 29.95 到 50.95 欧",
+    "https://www.e.leclerc/recherche?q=drouhin+gevrey-chambertin"
+   ]
+  ]
+ },
+ {
+  "seq": null,
+  "gr": [
+   "黑皮诺"
+  ],
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "id": "w-michel-gros-clos-des-reas",
+  "zh": "米歇尔格罗 雷阿园",
+  "short": "格罗 雷阿园",
+  "aka": [
+   "米歇尔·格罗 沃恩-罗曼尼 雷阿园",
+   "格罗 沃恩一级园"
+  ],
+  "name": "Domaine Michel Gros Vosne-Romanée 1er Cru Clos des Réas",
+  "maker": "Domaine Michel Gros",
+  "mz": "米歇尔格罗酒庄",
+  "reg": "fr-bourgogne-vosne",
+  "cls": "一级园",
+  "rk": [
+   [
+    "burg",
+    2
+   ]
+  ],
+  "tier": "名庄",
+  "abv": "13–13.5",
+  "lev": [
+   3,
+   2.5,
+   3.5,
+   3
+  ],
+  "kw": [
+   "草莓",
+   "覆盆子",
+   "蓝莓",
+   "皮革"
+  ],
+  "depth": 2.5,
+  "vin": 2022,
+  "y0": 2008,
+  "y1": 2022,
+  "type": "burg-1er",
+  "now": {
+   "p": 1680,
+   "c": "HKD",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "Lyndhurst（香港酒商）",
+   "u": "https://lyndhurstwine.com/products/domaine-michel-gros-clos-des-reas-monopole-vosne-romanee-premier-cru-2022"
+  },
+  "ps": [
+   {
+    "p": 1680,
+    "c": "HKD",
+    "v": 2021,
+    "d": "2026-12-25",
+    "s": "Lyndhurst（香港酒商）",
+    "u": "https://lyndhurstwine.com/products/domaine-michel-gros-clos-des-reas-monopole-vosne-romanee-premier-cru-2021"
+   },
+   {
+    "p": 285.99,
+    "c": "CAD",
+    "v": 2022,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "跟罗曼尼康帝一个村，整块一级园归他一家种，价钱还算是人间的。",
+   "what": [
+    "沃恩-罗曼尼村的一级园，只有两公顷出头，酒标上印着 Monopole，就是整块地只归一家。酒庄叫米歇尔格罗，葡萄是黑皮诺。"
+   ],
+   "money": [
+    "香港酒行 2022 年份和 2021 年份都卖 1680 港元。加拿大 BC 省专卖 2022 年份标 285.99 加元，没含税。",
+    "同一家的沃恩-罗曼尼村级酒，2022 年份 1060 港元。升到雷阿园，要多掏六成。"
+   ],
+   "now": [
+    "2022 年份从 2026 年起能开，果子味冲。2033 到 2039 年才是它的好时候，2045 年前喝完。急着喝的，挑 2021 年份，那年的酒轻，熟得早些。"
+   ],
+   "get": "香港的酒行 2021、2022 两个年份都上架，价还一样。",
+   "nose": "草莓、覆盆子、蓝莓挤在一块。放几年，皮革味慢慢冒头。",
+   "mouth": "滑，像绸子。涩是有的，藏在果子后面，咽的时候才觉出来。",
+   "end": "红果子的甜香收尾，嘴里清清爽爽。",
+   "cmp": "蒙特斯欧法赤霞珠是稠的、甜的，它是细的、酸的。涩两家差不多，它的藏得更深，也没有咖啡和烟熏味。",
+   "land": [
+    "村里的土是石灰岩混着黏土泥灰，薄的地方才十厘米，厚的有一米。法文维基形容这村的红酒：有涩，有劲，入口又像丝绒。"
+   ],
+   "food": [
+    [
+     "樱桃鹅肝",
+     "果子对果子，肥的那一口靠酸来收。"
+    ],
+    [
+     "清炖狮子头",
+     "肉嫩汤清，太涩的酒反倒坏事。"
+    ],
+    [
+     "烤鸭",
+     "鸭皮的油香，配这种细滑的红酒很顺。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-faiveley-nuits-porets",
+     "隔壁夜-圣乔治，更硬，港元价少一大截"
+    ],
+    [
+     "w-jadot-clos-des-ursules",
+     "伯恩的独占园，也是一家种整块"
+    ],
+    [
+     "w-meo-camuzet-clos-de-vougeot",
+     "往北一步的特级园，级别高一档"
+    ],
+    [
+     "w-drc-la-tache",
+     "同村特级园，也是独占，价在天上"
+    ]
+   ],
+   "label": [
+    [
+     "Monopole",
+     "独占园，整块地只归一家"
+    ],
+    [
+     "Clos des Réas",
+     "雷阿园，有围墙的地块"
+    ],
+    [
+     "Vosne-Romanée",
+     "沃恩-罗曼尼，村名"
+    ],
+    [
+     "Premier Cru",
+     "一级园"
+    ]
+   ],
+   "story": [
+    "勃艮第的地，一代代分家分得很碎，一块园子十几个主人是常事。雷阿园却是整块在一家手里。它在老账本上早有名字：1855 年给园子排座次，记着 2 公顷 16 公亩；1861 年再排，2 公顷 15.75 公亩。两回都列第二等。"
+   ],
+   "myth": [
+    [
+     "沃恩-罗曼尼的酒都贵得没边。",
+     "贵的是特级园。这家的村级酒 1060 港元，上夜丘的大区酒 365 港元。"
+    ]
+   ],
+   "src": [
+    [
+     "Lyndhurst（香港酒商）：米歇尔格罗的酒",
+     "https://lyndhurstwine.com/search?q=michel+gros+clos+des+reas"
+    ],
+    [
+     "法文维基：沃恩-罗曼尼产区",
+     "https://fr.wikipedia.org/wiki/Vosne-roman%C3%A9e_(AOC)"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2022、2021 年份都是 1680 港元，750 毫升；村级沃恩 2022 年份 1060 港元；上夜丘 2022 年份 365 港元；标题里写 Monopole",
+    "https://lyndhurstwine.com/search?q=michel+gros+clos+des+reas"
+   ],
+   [
+    "2022 年份 285.99 加元；另有一条没标年份的 235.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "1855 年记 2 公顷 16 公亩，1861 年 2 公顷 15.75 公亩，都列第二等；整体土层 10 厘米到 1 米，石灰岩混黏土泥灰",
+    "https://fr.wikipedia.org/wiki/Vosne-roman%C3%A9e_(AOC)"
+   ],
+   [
+    "味道按同类写的：沃恩-罗曼尼红酒有草莓、覆盆子、蓝莓、黑加仑、皮革，口感丝滑",
+    "https://fr.wikipedia.org/wiki/Vosne-roman%C3%A9e_(AOC)"
+   ],
+   [
+    "沃恩-罗曼尼一般能放 5 到 15 年，侍酒 14 到 16 度",
+    "https://fr.wikipedia.org/wiki/Vosne-roman%C3%A9e_(AOC)"
+   ],
+   [
+    "酒精度是估的；酒庄官网没打开",
+    "估的"
+   ]
+  ]
+ },
+ {
+  "seq": null,
+  "gr": [
+   "黑皮诺"
+  ],
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "id": "w-faiveley-nuits-porets",
+  "zh": "法维莱 夜-圣乔治 波雷",
+  "short": "法维莱波雷",
+  "aka": [
+   "法维莱 波雷圣乔治",
+   "法维莱 夜圣乔治一级园"
+  ],
+  "name": "Domaine Faiveley Nuits-Saint-Georges 1er Cru Les Porêts Saint-Georges",
+  "maker": "Domaine Faiveley",
+  "mz": "法维莱",
+  "reg": "fr-bourgogne-nsg",
+  "cls": "一级园",
+  "rk": [
+   [
+    "burg",
+    2
+   ]
+  ],
+  "tier": "代表",
+  "abv": "13–13.5",
+  "lev": [
+   3,
+   3.5,
+   3.5,
+   3
+  ],
+  "kw": [
+   "黑莓",
+   "黑加仑",
+   "烟熏",
+   "木头",
+   "湿泥土"
+  ],
+  "depth": 3,
+  "vin": 2022,
+  "y0": 2010,
+  "y1": 2022,
+  "type": "burg-1er",
+  "win": [
+   7,
+   12
+  ],
+  "winb": "酒庄",
+  "now": {
+   "p": 960,
+   "c": "HKD",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "Lyndhurst（香港酒商）",
+   "u": "https://lyndhurstwine.com/products/domaine-faiveley-les-porets-saint-georges-nuits-saint-georges-premier-cru-2022"
+  },
+  "text": {
+   "one": "夜丘里偏硬的那一路，黑果子带点烟熏味，买回去得先等几年。",
+   "what": [
+    "夜-圣乔治村南头的一级园，法维莱自家有 1.69 公顷。法维莱是勃艮第的老家族，传了好几代。只用黑皮诺，老的藤是 1945 年种的，小的 2018 年才下地。"
+   ],
+   "money": [
+    "香港酒行 2022 年份卖 960 港元。法维莱在这个村还有别的一级园：达莫德园差不多，2022 年份 980；圣乔治园名气大，2020 年份就要 1380。"
+   ],
+   "now": [
+    "酒庄说能放 7 到 12 年。照这个算，2022 年份 2029 年开始喝，2030 到 2033 年正好，2034 年前喝完。现在就开，涩还没化，拽舌头。"
+   ],
+   "get": "香港的酒行上架了 2022 年份。别处少见，得托进口商问。",
+   "nose": "黑果子为主，黑莓、黑加仑，混着一点木头和烟熏味。",
+   "mouth": "头一下圆，饱满，接着劲儿一层层往上顶，涩变得有棱有角。",
+   "end": "尾巴上是涩和一点土味，要吃口肉才舒服。",
+   "cmp": "涩跟奔富 389 一个水平，身子却瘦两圈，酒劲也小，没有椰子、巧克力那股甜味。果子都是黑的。",
+   "land": [
+    "棕色的石灰土，石子多，土层深。酒庄说这块地的气质像隔壁有名的圣乔治园，只是更野一点。"
+   ],
+   "food": [
+    [
+     "酱牛肉",
+     "越嚼越香的肉，正好磨它的涩。"
+    ],
+    [
+     "孜然羊排",
+     "烟火气碰上酒里的烟熏味。"
+    ],
+    [
+     "东坡肉",
+     "肥肉化在嘴里，涩一上来就把腻收了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-faiveley-mercurey-framboisiere",
+     "自家独占园，红果子多，软和"
+    ],
+    [
+     "w-courcel-pommard-rugiens",
+     "伯恩丘的硬骨头，也得等"
+    ],
+    [
+     "w-lynch-bages",
+     "喜欢涩又想要厚的，看波尔多"
+    ]
+   ],
+   "label": [
+    [
+     "Les Porêts Saint-Georges",
+     "波雷圣乔治，地块名"
+    ],
+    [
+     "Nuits-Saint-Georges",
+     "夜-圣乔治，镇名。夜丘的“夜”从这儿来"
+    ],
+    [
+     "1er Cru",
+     "一级园"
+    ],
+    [
+     "Domaine",
+     "自家葡萄酿的，不是收来的"
+    ]
+   ],
+   "story": [
+    "1855 年，拉瓦勒博士给勃艮第的地打等级，把波雷圣乔治列进夜-圣乔治村靠前的几块。二十来年后，1870 年代，法维莱家在这儿买下头一批藤，到现在一百五十来年。"
+   ],
+   "src": [
+    [
+     "法维莱官网：波雷圣乔治",
+     "https://domaine-faiveley.com/fiche-vin/nuits-saint-georges-1er-cru-les-porets-saint-georges/"
+    ],
+    [
+     "Lyndhurst（香港酒商）：法维莱的酒",
+     "https://lyndhurstwine.com/search?q=faiveley+nuits+saint+georges+porets"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2022 年份 960 港元，750 毫升；达莫德园 2022 年份 980；圣乔治园 2020 年份 1380；Aux Chaignots 2020 年份 950",
+    "https://lyndhurstwine.com/search?q=faiveley+nuits+saint+georges+porets"
+   ],
+   [
+    "面积 1 公顷 68 公亩 97 平方米，约 1.69 公顷；种植年份 1945、1954、2005、2011、2018",
+    "https://domaine-faiveley.com/fiche-vin/nuits-saint-georges-1er-cru-les-porets-saint-georges/"
+   ],
+   [
+    "棕色石灰土，石子多，土层深；气候像圣乔治园，更粗犷；1855 年拉瓦勒列为好地块；1870 年代家族首次购入",
+    "https://domaine-faiveley.com/fiche-vin/nuits-saint-georges-1er-cru-les-porets-saint-georges/"
+   ],
+   [
+    "黑色水果、少许木香和烟熏；先圆润饱满，后结构增强",
+    "https://domaine-faiveley.com/fiche-vin/nuits-saint-georges-1er-cru-les-porets-saint-georges/"
+   ],
+   [
+    "酒庄写能放 7 到 12 年；按起止两年填了 win",
+    "https://domaine-faiveley.com/fiche-vin/nuits-saint-georges-1er-cru-les-porets-saint-georges/"
+   ],
+   [
+    "酒精度是估的，页面没写",
+    "估的"
+   ]
+  ]
+ },
+ {
+  "seq": null,
+  "gr": [
+   "黑皮诺"
+  ],
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "id": "w-rousseau-chambertin",
+  "zh": "卢梭 香贝丹",
+  "short": "卢梭 香贝丹",
+  "aka": [
+   "阿曼卢梭 香贝丹",
+   "阿曼卢梭",
+   "卢梭 尚贝坦"
+  ],
+  "name": "Domaine Armand Rousseau Chambertin Grand Cru",
+  "maker": "Domaine Armand Rousseau",
+  "mz": "卢梭酒庄",
+  "reg": "fr-bourgogne-chambertin",
+  "cls": "特级园",
+  "rk": [
+   [
+    "burg",
+    1
+   ]
+  ],
+  "tier": "名庄",
+  "abv": "13–13.5",
+  "lev": [
+   3.5,
+   3.5,
+   3.5,
+   3
+  ],
+  "kw": [
+   "红醋栗",
+   "檀香",
+   "丁香",
+   "雪松",
+   "湿泥土"
+  ],
+  "depth": 2.5,
+  "vin": 2012,
+  "y0": 1990,
+  "y1": 2023,
+  "type": "burg-gc",
+  "now": {
+   "p": 2000,
+   "c": "GBP",
+   "v": 2012,
+   "d": "2026-12-25",
+   "s": "Farr Vintners（伦敦酒商）",
+   "u": "https://www.farrvintners.com/wine.php?wine=38939",
+   "tx": 0,
+   "k": "保税价，整箱折单瓶"
+  },
+  "ps": [
+   {
+    "p": 2666.67,
+    "c": "GBP",
+    "v": 2009,
+    "d": "2026-12-25",
+    "s": "Farr Vintners（伦敦酒商）",
+    "u": "https://www.farrvintners.com/wine.php?wine=28014",
+    "tx": 0,
+    "k": "保税价，整箱折单瓶"
+   },
+   {
+    "p": 5400,
+    "c": "GBP",
+    "v": 2023,
+    "d": "2026-12-25",
+    "s": "Farr Vintners（伦敦酒商）",
+    "u": "https://www.farrvintners.com/wine.php?wine=113324",
+    "tx": 0,
+    "ml": 1500,
+    "k": "保税价，大瓶"
+   }
+  ],
+  "text": {
+   "one": "香贝丹这块名园里，卢梭家占的地多，名气也跟着大。颜色浅，后劲沉。",
+   "what": [
+    "香贝丹是热夫雷村的特级园，种着葡萄的地 13 公顷上下，二十来个主人。卢梭家有两公顷多，用的全是黑皮诺。"
+   ],
+   "money": [
+    "伦敦酒商 2012 年份 12 瓶一箱 24000 镑，一瓶折 2000 镑，没含税。2009 年份折 2667 镑，2023 年份的大瓶 5400 镑。",
+    "一年总共就六万五千瓶，好几块园子分，还有九成运出法国。香贝丹只是里头的一小份。"
+   ],
+   "now": [
+    "2012 年份现在能喝，2027 到 2038 年都在状态上，2047 年前喝完。2015 年份就得沉住气，酒庄自己人劝过，先把它忘在酒窖里二十年。"
+   ],
+   "get": "伦敦有老年份，多是散瓶，先问清一直放在哪儿、谁手里出来的。",
+   "nose": "红醋栗、檀香、丁香花苞那种香料味，底下是灌木丛和湿土。",
+   "mouth": "颜色骗人，喝着很有分量。涩细，铺满整个嘴，酸把它拎住。",
+   "end": "劲儿到最后才亮出来，石头和香料味停很久。",
+   "cmp": "靓茨伯是大块头，黑加仑加烤木头。它瘦一圈，颜色浅得多，涩少一档，酸一样。黑加仑换成红醋栗，多了檀香和泥土味。",
+   "land": [
+    "村里九块带“香贝丹”名字的特级园连成一片，长两公里，宽五百米。卢梭家在另外四块里也有地。"
+   ],
+   "food": [
+    [
+     "佛跳墙",
+     "料多味厚，这酒压得住，也不抢。"
+    ],
+    [
+     "烧鹅",
+     "皮脆油足，酸能解，香料味也对路。"
+    ],
+    [
+     "黑松露炒蛋",
+     "东西简单，把老酒的泥土香让出来。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-rousseau-clos-saint-jacques",
+     "自家一级园，价减半，风骨像"
+    ],
+    [
+     "w-drouhin-gevrey",
+     "同村村级，两位数美元就能尝"
+    ],
+    [
+     "w-clos-des-lambrays",
+     "也是特级园，价松快不少"
+    ],
+    [
+     "w-lynch-bages",
+     "换到波尔多，厚，涩，好买"
+    ]
+   ],
+   "label": [
+    [
+     "Chambertin",
+     "香贝丹，地块名，单独出现就是特级园"
+    ],
+    [
+     "Grand Cru",
+     "特级园，勃艮第的头一档"
+    ],
+    [
+     "Domaine Armand Rousseau",
+     "阿曼·卢梭酒庄"
+    ],
+    [
+     "Mis en bouteille au domaine",
+     "在酒庄里装的瓶"
+    ]
+   ],
+   "story": [
+    "1909 年，阿曼·卢梭结婚，分到几块地和村里一处酒房。那时候多数酒农把葡萄卖给酒商了事，他 1930 年代就自己装瓶。美国禁酒令一停，他又早早把酒卖了过去。",
+    "1959 年他死于车祸，儿子夏尔接手。夏尔本来学的是法律，手里 6.5 公顷，后来扩到将近 14 公顷。现在酿酒的是孙子埃里克。"
+   ],
+   "myth": [
+    [
+     "拿破仑一辈子只认香贝丹，走哪儿喝哪儿。",
+     "英国人哈兹里特是写过，他当皇帝时只喝这一种，打仗也带着。可他也写了，拿破仑很少喝纯的。"
+    ]
+   ],
+   "src": [
+    [
+     "英文维基：卢梭酒庄",
+     "https://en.wikipedia.org/wiki/Domaine_Armand_Rousseau"
+    ],
+    [
+     "英文维基：香贝丹",
+     "https://en.wikipedia.org/wiki/Chambertin"
+    ],
+    [
+     "Farr Vintners：卢梭的酒单",
+     "https://www.farrvintners.com/winelist.php?producer=1606"
+    ],
+    [
+     "Farr Vintners：2015 年份",
+     "https://www.farrvintners.com/wine.php?wine=46467"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2012 年份 12 瓶 24000 镑保税，折 2000 镑；2009 年份 6 瓶 16000 镑，折 2666.67 镑；2023 年份 1.5 升 5400 镑",
+    "https://www.farrvintners.com/winelist.php?producer=1606"
+   ],
+   [
+    "2015 年份：红醋栗、灌木丛、檀香、丁香、泥土、雪松，涩细，收尾长；适饮 2025 到 2050 年；酒庄负责人建议放二十年",
+    "https://www.farrvintners.com/wine.php?wine=46467"
+   ],
+   [
+    "香贝丹 2008 年在产 13.22 公顷；历史上 23 个业主；卢梭 2.15 公顷，另在四个特级园有地；九块连成约 2 公里乘 500 米",
+    "https://en.wikipedia.org/wiki/Chambertin"
+   ],
+   [
+    "卢梭香贝丹 2.55 公顷；年产约 65000 瓶，约九成出口",
+    "https://en.wikipedia.org/wiki/Domaine_Armand_Rousseau"
+   ],
+   [
+    "1909 年因结婚得地；1930 年代自己装瓶；1959 年车祸去世；夏尔学过法律，6.5 公顷扩到近 14 公顷；埃里克酿酒",
+    "https://en.wikipedia.org/wiki/Domaine_Armand_Rousseau"
+   ],
+   [
+    "拿破仑远征也要带，但很少喝纯的（引 Hazlitt）",
+    "https://en.wikipedia.org/wiki/Chambertin"
+   ],
+   [
+    "酒精度是估的",
+    "估的"
+   ]
+  ]
+ },
+ {
+  "seq": null,
+  "gr": [
+   "黑皮诺"
+  ],
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "id": "w-clos-des-lambrays",
+  "zh": "朗贝雷园",
+  "short": "朗贝雷园",
+  "aka": [
+   "兰布莱",
+   "朗布莱园"
+  ],
+  "name": "Domaine des Lambrays Clos des Lambrays Grand Cru",
+  "maker": "Domaine des Lambrays",
+  "mz": "朗贝雷酒庄",
+  "reg": "fr-bourgogne-clos-des-lambrays",
+  "cls": "特级园",
+  "rk": [
+   [
+    "burg",
+    1
+   ]
+  ],
+  "tier": "名庄",
+  "abv": "13–13.5",
+  "lev": [
+   3,
+   3,
+   3.5,
+   3
+  ],
+  "kw": [
+   "黑樱桃",
+   "黑加仑",
+   "紫罗兰",
+   "松露"
+  ],
+  "depth": 2.5,
+  "vin": 2023,
+  "y0": 1996,
+  "y1": 2024,
+  "type": "burg-gc",
+  "win": [
+   6,
+   26
+  ],
+  "winb": "La Cave du Château（法国酒行）",
+  "now": {
+   "p": 647,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=lambrays"
+  },
+  "ps": [
+   {
+    "p": 749,
+    "c": "EUR",
+    "v": 2022,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=lambrays"
+   },
+   {
+    "p": 709,
+    "c": "EUR",
+    "v": 2021,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=lambrays"
+   },
+   {
+    "p": 360,
+    "c": "GBP",
+    "v": 2024,
+    "d": "2026-12-25",
+    "s": "Farr Vintners（伦敦酒商）",
+    "u": "https://www.farrvintners.com/wine.php?wine=116548",
+    "tx": 0,
+    "k": "保税价，整箱折单瓶"
+   }
+  ],
+  "text": {
+   "one": "坡上三片地凑成的特级园，葡萄多半连着梗发酵，年轻时带点青，得等。",
+   "what": [
+    "莫雷-圣丹尼村的特级园，酒庄占 8.66 公顷，在勃艮第算一大块整地。东家是做路易威登的 LVMH 集团，2014 年春天买下来的。葡萄是黑皮诺。"
+   ],
+   "money": [
+    "法国的酒行 2023 年份 647 欧，2022 年份 749 欧，都含税。伦敦有 2024 年份，一瓶折 360 镑，看着便宜，那是没交税的价，年份也不同。"
+   ],
+   "now": [
+    "卖它的法国的酒行说，2023 年份 2029 到 2049 年喝。中间 2034 到 2043 年最舒服。现在还早，连梗发酵的青涩和新木头味都没化开。"
+   ],
+   "get": "法国的酒行 2020 到 2023 四个年份都摆着，不用抢。",
+   "nose": "黑樱桃、黑加仑、紫罗兰，往后是香料、松露，还有林子里的腐叶味。",
+   "mouth": "中等身材，酸在前面带路。涩带点茶梗的劲，慢慢才松开。",
+   "end": "花香和香料一起收，最后剩一点清凉的梗味。",
+   "cmp": "跟瑞格尔侯爵珍藏比，它酒劲小，香草和桂皮味少，多了紫罗兰和松露。涩一个水平，都不扎。",
+   "land": [
+    "园子分三片：坡中间的拉雷又陡又瘦，坡脚的梅朗捷土深，给酒打底，北边的布绍对着山谷口，历来收得晚。三片朝向各不相同，藤多是三十到六十岁，还有更老的。"
+   ],
+   "food": [
+    [
+     "菌菇炖鸽子",
+     "松露和腐叶味找着伴了。"
+    ],
+    [
+     "香煎鸭胸",
+     "粉红的鸭肉配这种酸，油也不显。"
+    ],
+    [
+     "叉烧",
+     "蜜汁的甜，衬得果子味更亮。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-clos-de-tart",
+     "紧挨着的特级园，更厚，价再上一截"
+    ],
+    [
+     "w-bichot-clos-de-vougeot",
+     "同样是夜丘特级园，换个村"
+    ],
+    [
+     "w-michel-gros-clos-des-reas",
+     "降一级，沃恩村，更滑"
+    ]
+   ],
+   "label": [
+    [
+     "Clos des Lambrays",
+     "朗贝雷园，既是地块名，也是法定产区名"
+    ],
+    [
+     "Grand Cru",
+     "特级园"
+    ],
+    [
+     "Domaine des Lambrays",
+     "酒庄名。没有它，就是另一家做的"
+    ],
+    [
+     "Morey-Saint-Denis",
+     "莫雷-圣丹尼，园子所在的村"
+    ]
+   ],
+   "story": [
+    "1365 年，熙笃会的档案里就有它，地界石上也刻着这个年份。1936 年头一回定级，它只排到一级园。等到 1981 年才升上去，成了勃艮第第 33 块特级园。那回送去给人尝的酒里，有一瓶是 1945 年的。"
+   ],
+   "myth": [
+    [
+     "它是独占园。",
+     "只差一点。全园 8.84 公顷，托普诺-梅尔姆家还有一小块，所以不能印 Monopole。那家的 2022 年份在加拿大标 2000 加元。"
+    ]
+   ],
+   "src": [
+    [
+     "朗贝雷官网：园子和历史",
+     "https://www.lambrays.com/le-clos-des-lambrays/"
+    ],
+    [
+     "朗贝雷官网：酒庄",
+     "https://www.lambrays.com/le-domaine-des-lambrays/"
+    ],
+    [
+     "英文维基：朗贝雷园",
+     "https://en.wikipedia.org/wiki/Clos_des_Lambrays"
+    ],
+    [
+     "La Cave du Château：2023 年份",
+     "https://www.lacaveduchateau.com/domaine-des-lambrays-clos-des-lambrays-2023-rouge-vlambmdclrc23b7ccu1.html"
+    ],
+    [
+     "La Cave du Château：各年份标价",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=lambrays"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "750 毫升含税：2023 年份 647 欧，2022 年份 749 欧，2021 年份 709 欧，2020 年份 707 欧",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=lambrays"
+   ],
+   [
+    "2024 年份 3 瓶 1080 镑保税，折 360 镑",
+    "https://www.farrvintners.com/burgundy_grand_cru.php"
+   ],
+   [
+    "2023 年份：黑樱桃、黑加仑、紫罗兰、香料、松露、林地；80% 整串发酵，20 个月桶陈，新桶 60%；适饮 2029 到 2049",
+    "https://www.lacaveduchateau.com/domaine-des-lambrays-clos-des-lambrays-2023-rouge-vlambmdclrc23b7ccu1.html"
+   ],
+   [
+    "全园 8.84 公顷，酒庄 8.66 公顷；Taupenot-Merme 有一小块，所以不能标 Monopole；1981 年升特级园",
+    "https://en.wikipedia.org/wiki/Clos_des_Lambrays"
+   ],
+   [
+    "1365 年见于熙笃修道院档案；1936 年列一级园；1981 年升为第 33 个特级园，申请时送选的酒里有 1945 年份；三个地块的说明；藤龄 30、50、60 年或更老",
+    "https://www.lambrays.com/le-clos-des-lambrays/"
+   ],
+   [
+    "2014 年春 LVMH 收购；上部泥灰多，下部黏土混石灰岩",
+    "https://www.lambrays.com/le-domaine-des-lambrays/"
+   ],
+   [
+    "Taupenot-Merme 2022 年份 2000 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "酒精度是估的",
+    "估的"
+   ]
+  ]
+ },
+ {
+  "seq": null,
+  "gr": [
+   "黑皮诺"
+  ],
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "id": "w-clos-de-tart",
+  "zh": "大德园",
+  "short": "大德园",
+  "aka": [
+   "塔尔园",
+   "达特园"
+  ],
+  "name": "Clos de Tart Grand Cru Monopole",
+  "maker": "Clos de Tart",
+  "mz": "大德园酒庄",
+  "reg": "fr-bourgogne-clos-de-tart",
+  "cls": "特级园",
+  "rk": [
+   [
+    "burg",
+    1
+   ]
+  ],
+  "tier": "名庄",
+  "abv": "14",
+  "lev": [
+   3.5,
+   3,
+   3.5,
+   3.5
+  ],
+  "kw": [
+   "野草莓",
+   "桑葚",
+   "黑加仑",
+   "李子",
+   "香料"
+  ],
+  "depth": 3,
+  "vin": 2023,
+  "y0": 1996,
+  "y1": 2023,
+  "type": "burg-gc",
+  "win": [
+   3,
+   17
+  ],
+  "winb": "La Cave du Château（法国酒行）",
+  "now": {
+   "p": 960,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=clos+de+tart"
+  },
+  "ps": [
+   {
+    "p": 950,
+    "c": "EUR",
+    "v": 2022,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=clos+de+tart"
+   },
+   {
+    "p": 1025,
+    "c": "EUR",
+    "v": 2021,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=clos+de+tart"
+   },
+   {
+    "p": 490,
+    "c": "GBP",
+    "v": 2022,
+    "d": "2026-12-25",
+    "s": "Farr Vintners（伦敦酒商）",
+    "u": "https://www.farrvintners.com/wine.php?wine=115996",
+    "tx": 0,
+    "k": "保税价，整箱折单瓶"
+   },
+   {
+    "p": 475.99,
+    "c": "CAD",
+    "v": 2007,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "修女种了六百多年的一块地，前后四家主人，一次都没切开过。",
+   "what": [
+    "莫雷-圣丹尼村的特级园，7.53 公顷，整块归一家，这样的特级园在勃艮第只有五块，数它大。现在的东家姓皮诺，波尔多的拉图也是他家的。",
+    "他家出三款酒：正牌大德园，年轻藤做的一级园“拉福日”，还有 2018 年份起的村级酒。"
+   ],
+   "money": [
+    "法国的酒行 2023 年份 960 欧，2022 年份 950 欧，都含税。同一家店还有瓶也叫 Clos de Tart 2023 的，只要 175 欧，那是村级酒，看清产区那一行。"
+   ],
+   "now": [
+    "卖它的法国的酒行说，2023 年份 2026 年就能喝，放到 2040 年。2030 到 2036 年正好。早开新橡木味会盖过果子，提前倒出来透一透。"
+   ],
+   "get": "法国的酒行有好几个年份，还有三升的大瓶。大德园官网上有验真伪的入口。",
+   "nose": "野草莓、桑葚的鲜果味，再到黑加仑和李子，夹着花香和一点青梗味。",
+   "mouth": "比多数黑皮诺厚实，果子浓，可是涩不粗，咽着顺。",
+   "end": "红果子和香料混着收，厚度到最后也没散。",
+   "cmp": "奔富 389 是一口果酱，它是一口鲜果。身子瘦一号，酒劲和涩都小半档，酸高半档，没有巧克力和椰子味。",
+   "land": [
+    "园子在村子南头，往坡上走，一边挨着邦马尔，一边挨着朗贝雷园，都是特级园。酒庄说正牌用的藤，平均六十来岁，产量压得低，一公顷只出三千来升。"
+   ],
+   "food": [
+    [
+     "北京烤鸭",
+     "甜面酱、葱、鸭油，酒里的鲜果味都接得住。"
+    ],
+    [
+     "红烧鹿肉",
+     "野味浓，要这种厚一点的黑皮诺。"
+    ],
+    [
+     "冰糖肘子",
+     "糖色和肥皮，全靠它的酸来提神。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-clos-des-lambrays",
+     "隔壁那块特级园，瘦一点，便宜三成"
+    ],
+    [
+     "w-rousseau-chambertin",
+     "往北到热夫雷，名气更大，价翻倍不止"
+    ],
+    [
+     "w-jadot-clos-des-ursules",
+     "一级独占园，想知道独占是什么，先看它"
+    ]
+   ],
+   "label": [
+    [
+     "Clos de Tart",
+     "塔尔修女的围墙园子"
+    ],
+    [
+     "Monopole",
+     "独占园，整块地一个主人"
+    ],
+    [
+     "Grand Cru",
+     "特级园"
+    ],
+    [
+     "La Forge de Tart",
+     "拉福日，自家的一级园酒，别当成正牌"
+    ]
+   ],
+   "story": [
+    "1141 年，塔尔修道院的修女从一家教会医院手里买下它，一直种到法国大革命，1791 年被没收卖掉。后来归马雷-蒙日家，1932 年莫梅森家接手。2017 年卖给皮诺家的公司，传说是两亿欧，官方没认过；官网从 2018 年 4 月算起。"
+   ],
+   "src": [
+    [
+     "大德园官网",
+     "https://www.clos-de-tart.com/"
+    ],
+    [
+     "大德园官网：三款酒",
+     "https://www.clos-de-tart.com/fr/les-vins"
+    ],
+    [
+     "大德园官网：2019 年份",
+     "https://www.clos-de-tart.com/fr/les-vins/1/clos-de-tart"
+    ],
+    [
+     "英文维基：大德园",
+     "https://en.wikipedia.org/wiki/Clos_de_Tart"
+    ],
+    [
+     "La Cave du Château：各年份标价",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=clos+de+tart"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "750 毫升含税：2023 年份 960 欧，2022 年份 950 欧，2021 年份 1025 欧，2017 年份 1064 欧；村级酒 2023 年份 175 欧，拉福日 2022 年份 333 欧",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=clos+de+tart"
+   ],
+   [
+    "2022 年份 6 瓶 2940 镑保税，折 490 镑",
+    "https://www.farrvintners.com/burgundy_grand_cru.php"
+   ],
+   [
+    "2007 年份 475.99 加元；2021 年份 1520 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "7.53 公顷，五个特级独占园里面积大的；修女 1141 到 1791，马雷-蒙日 1791 到 1932，莫梅桑 1932 到 2018，2018 年 4 月起归皮诺家",
+    "https://www.clos-de-tart.com/"
+   ],
+   [
+    "1141 年向 Brochon 的 Maison Dieu 买入；2017 年 Artemis 买下，传闻约 2 亿欧，官方没确认",
+    "https://en.wikipedia.org/wiki/Clos_de_Tart"
+   ],
+   [
+    "正牌藤龄约 60 年；拉福日用约 20 年的年轻藤；村级 2018 年份起",
+    "https://www.clos-de-tart.com/fr/les-vins"
+   ],
+   [
+    "2019 年份：60% 整串，桶陈 18 个月，新桶 70%，每公顷 30 百升；野草莓、桑葚、黑加仑、李子、花香、植物气息",
+    "https://www.clos-de-tart.com/fr/les-vins/1/clos-de-tart"
+   ],
+   [
+    "2023 年份：浓、红果子、细；适饮 2026 到 2040",
+    "https://www.lacaveduchateau.com/clos-de-tart-2023-rouge-vclostartrc23b7ccu1.html"
+   ],
+   [
+    "酒精度 14，2019 年份（2023 年份没查到）",
+    "https://www.clos-de-tart.com/fr/les-vins/1/clos-de-tart"
+   ]
+  ]
+ },
+ {
+  "seq": null,
+  "gr": [
+   "黑皮诺"
+  ],
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "id": "w-leroy-musigny",
+  "zh": "勒桦 慕西尼",
+  "short": "勒桦 慕西尼",
+  "aka": [
+   "乐桦",
+   "勒鲁瓦",
+   "勒桦酒庄 慕西尼"
+  ],
+  "name": "Domaine Leroy Musigny Grand Cru",
+  "maker": "Domaine Leroy",
+  "mz": "勒桦酒庄",
+  "reg": "fr-bourgogne-musigny",
+  "cls": "特级园",
+  "rk": [
+   [
+    "burg",
+    1
+   ]
+  ],
+  "tier": "名庄",
+  "abv": "13–13.5",
+  "lev": [
+   3.5,
+   2.5,
+   3.5,
+   3
+  ],
+  "kw": [
+   "黑覆盆子",
+   "樱桃",
+   "玫瑰",
+   "香料"
+  ],
+  "depth": 2.5,
+  "vin": 2015,
+  "y0": 1988,
+  "y1": 2022,
+  "type": "burg-gc",
+  "now": {
+   "p": 66000,
+   "c": "GBP",
+   "v": 2015,
+   "d": "2026-12-25",
+   "s": "Farr Vintners（伦敦酒商）",
+   "u": "https://www.farrvintners.com/wine.php?wine=49703",
+   "tx": 0,
+   "k": "保税价，两个标价取低的"
+  },
+  "text": {
+   "one": "一年不到三百瓶，一瓶顶一辆好车。多数人这辈子只在照片上见它。",
+   "what": [
+    "慕西尼是香波-慕西尼村的特级园，勒桦在里头只有很小的一块。酒庄是拉露·比兹-勒桦一手立起来的，各处加起来有二十来公顷地。红的用黑皮诺。"
+   ],
+   "money": [
+    "伦敦酒商有 2015 年份，酒庄 2026 年才放出来的。一瓶标着 73333 和 66000 镑两个数，没说为什么，这里按低的算，没含税。维基也说，近些年份一瓶要几万美元。"
+   ],
+   "now": [
+    "2015 年份能喝了，再放更好。那年天热，酒浓，2032 到 2044 年才到火候，2053 年前喝完。现在开，闻得到果子和花，后头那些还没醒。"
+   ],
+   "get": "店里碰不着，得找大酒商或拍卖行。先验来路，再谈价钱。",
+   "nose": "黑覆盆子、樱桃，接着是玫瑰花瓣和香料，一样一样往外冒。",
+   "mouth": "涩滑得像缎子，果子味干干净净，力气全藏在里面。",
+   "end": "收得又长又细，穿透力很强。",
+   "cmp": "路易亚都的勃艮第黑皮诺，跟它是同一种葡萄。它厚得多，涩也多一点，酸差不多，草莓味换成了玫瑰和香料。",
+   "land": [
+    "慕西尼一共十公顷出头，夜丘的特级园里，只有它红的白的都出，红的占九成多。勒桦的地 1988 年起就用生物动力法种，就是不用化学农药，还照着月相干活。"
+   ],
+   "food": [
+    [
+     "清蒸大黄鱼",
+     "鱼肉细，酒的涩也细，不会发腥发苦。"
+    ],
+    [
+     "白切鸡",
+     "别的味道越少，越能尝清它的花香。"
+    ],
+    [
+     "鸡汤煨花胶",
+     "胶质裹着舌头，把细涩衬得更滑。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-vogue-musigny",
+     "慕西尼的大户，同一块园子，量多得多"
+    ],
+    [
+     "w-jadot-bourgogne",
+     "先认黑皮诺是什么味，从这瓶起"
+    ],
+    [
+     "w-drouhin-gevrey",
+     "村级的，百来美元，喝得起"
+    ]
+   ],
+   "label": [
+    [
+     "Musigny",
+     "慕西尼，特级园名，只写这一个词"
+    ],
+    [
+     "Domaine Leroy",
+     "勒桦酒庄，用自家的地"
+    ],
+    [
+     "Maison Leroy",
+     "勒桦家的酒商，跟酒庄是两摊生意"
+    ],
+    [
+     "Grand Cru",
+     "特级园"
+    ]
+   ],
+   "story": [
+    "勒桦家 1868 年起在欧克塞-迪雷斯做酒商。1942 年，罗曼尼康帝酒庄缺钱，勒桦家买下一半股份。拉露 1971 年到自家公司当总经理。罗曼尼康帝的股份，如今她有四分之一。",
+    "1988 年，她买下夏尔·诺埃拉家的产业，单立门户，才有了勒桦酒庄。各块园子加起来，一年四万瓶上下。"
+   ],
+   "myth": [
+    [
+     "酒标上有 Leroy，就是这么贵。",
+     "先看前面那个词。Domaine 是 1988 年立的酒庄，用自家的地；Maison 是 1868 年就有的酒商，另一回事。"
+    ]
+   ],
+   "src": [
+    [
+     "英文维基：勒桦酒庄",
+     "https://en.wikipedia.org/wiki/Domaine_Leroy"
+    ],
+    [
+     "英文维基：慕西尼产区",
+     "https://en.wikipedia.org/wiki/Musigny_AOC"
+    ],
+    [
+     "Farr Vintners：2015 年份",
+     "https://www.farrvintners.com/wine.php?wine=49703"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2015 年份 750 毫升一瓶，页面并列 73333 镑和 66000 镑，保税，没说明哪个是现价；注明酒庄直出、2026 年放出",
+    "https://www.farrvintners.com/wine.php?wine=49703"
+   ],
+   [
+    "2015 年份：黑覆盆子、樱桃、玫瑰花瓣、香料，涩如缎子，收尾长",
+    "https://www.farrvintners.com/wine.php?wine=49703"
+   ],
+   [
+    "慕西尼近年份单瓶可达数万美元；酒庄 22 到 23 公顷，年产约 4 万瓶",
+    "https://en.wikipedia.org/wiki/Domaine_Leroy"
+   ],
+   [
+    "1868 年酒商；1942 年买下罗曼尼康帝酒庄一半；1971 年拉露加入；1988 年买诺埃拉产业成立酒庄；拉露有罗曼尼康帝四分之一；1988 年起生物动力法",
+    "https://en.wikipedia.org/wiki/Domaine_Leroy"
+   ],
+   [
+    "慕西尼在产 10.32 公顷，其中白 0.66 公顷；勒桦每年不到 300 瓶；武戈产量居首；夜丘特级园里只有它红白都出",
+    "https://en.wikipedia.org/wiki/Musigny_AOC"
+   ],
+   [
+    "酒精度是估的",
+    "估的"
+   ]
+  ]
+ }
+]

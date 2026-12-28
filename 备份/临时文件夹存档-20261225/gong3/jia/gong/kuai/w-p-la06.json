@@ -1,0 +1,1544 @@
+[
+ {
+  "id": "w-cheval-des-andes",
+  "seq": null,
+  "zh": "安第斯白马",
+  "short": "安第斯白马",
+  "aka": [
+   "白马庄 阿根廷"
+  ],
+  "name": "Cheval des Andes",
+  "maker": "Cheval des Andes",
+  "mz": "安第斯白马酒庄",
+  "reg": "ar-mendoza",
+  "cls": "",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "马尔贝克",
+   "赤霞珠",
+   "小维多"
+  ],
+  "pct": [
+   60,
+   35,
+   5
+  ],
+  "pctv": "2022 年份",
+  "abv": "15",
+  "lev": [
+   4.5,
+   3.5,
+   3.5,
+   5
+  ],
+  "kw": [
+   "黑莓",
+   "烟草",
+   "干草",
+   "香料"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2001,
+  "y1": 2022,
+  "type": "ar-top",
+  "now": {
+   "p": 140,
+   "c": "EUR",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "Vinissimus（西班牙网店）",
+   "u": "https://www.vinissimus.fr/fr/vin/cheval-des-andes/",
+   "k": "这家已卖完"
+  },
+  "text": {
+   "one": "波尔多白马庄跑到安第斯山脚下，跟台阶酒庄合伙，拿几种葡萄混着酿的红酒。",
+   "what": [
+    "葡萄园一共 50 公顷，都在门多萨。2022 年份马尔贝克占 60%，赤霞珠 35%，小维多 5%。比例一年一个样，2021 年份的赤霞珠占 49%，还比马尔贝克多一个点。"
+   ],
+   "money": [
+    "2022 年份，西班牙酒商的法国站标 140 欧，眼下已经卖完，想买得换一家问价。同一家店里凯洛 2021 年份 97.55 欧，也是法国名庄来门多萨合办的，差出四十多欧。"
+   ],
+   "now": [
+    "2022 年份现在开得了，可还涩，得提前一个小时倒出来。能等就等到 2032 至 2040 年，2045 年是头。不想等，挑 2010 年代的，涩磨软了，烟草味也出来了。"
+   ],
+   "get": "不好买，欧洲酒商那儿也会断货。看到了先问年份。",
+   "nose": "黑莓一类的黑果，接着是烟草、晒干的草，后面有一撮香料。",
+   "mouth": "满口黑果，厚。涩不少，可是细，不刮嘴，酸在里头顶着，15 度的酒劲有点烫。",
+   "end": "烟草味留得久，喉咙口热乎乎的。",
+   "cmp": "厚和涩都跟奔富 389 一样。酸高半档，酒劲还大一档；389 的椰子味它没有，换成烟草和干草。",
+   "land": [
+    "两块地。拉斯孔普埃尔塔斯海拔 1070 米，马尔贝克是 1929 年种下的，没嫁接过，用的是自己的根。另一块在优克谷南头的拉孔苏尔塔，1100 米。",
+    "地势高，夜里凉，葡萄熟得慢，所以酒到了 15 度，酸还在。"
+   ],
+   "food": [
+    [
+     "炭烤牛肋排",
+     "油厚肉香，正好垫住 15 度的酒劲。"
+    ],
+    [
+     "红烧牛腱",
+     "筋炖出了胶，黏糊糊的，酒喝着就没那么涩。"
+    ],
+    [
+     "烤羊腿",
+     "烤焦的边带点烟熏味，跟酒里的烟草味合得来。"
+    ],
+    [
+     "清炒虾仁（别配）",
+     "虾太嫩太鲜，一口酒下去就没味了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-caro",
+     "拉菲那边合办的，马尔贝克占得更多"
+    ],
+    [
+     "w-terrazas-reserva-malbec",
+     "合伙的台阶酒庄自己的酒，日常价"
+    ],
+    [
+     "w-nicolas-catena-zapata",
+     "赤霞珠领头，酒劲没这么冲"
+    ],
+    [
+     "w-cheval-blanc",
+     "法国那头的本家，想对着喝就找它"
+    ]
+   ],
+   "label": [
+    [
+     "Cheval des Andes",
+     "法语，安第斯的马，马指的就是白马庄"
+    ],
+    [
+     "Mendoza",
+     "门多萨，葡萄都从这儿来"
+    ],
+    [
+     "Terrazas de los Andes",
+     "合伙的另一家，国内叫台阶"
+    ],
+    [
+     "2022",
+     "采收年份，南半球在上半年摘葡萄"
+    ]
+   ],
+   "story": [
+    "马尔贝克本来是波尔多的葡萄，19 世纪中叶才带到阿根廷。白马庄的皮埃尔·吕顿想找回当年波尔多的味道，就追着这种没嫁接过的老藤到了门多萨。1999 年，两家酒庄合伙，这款酒从这时候算起。"
+   ],
+   "src": [
+    [
+     "酒庄官网·来历",
+     "https://www.chevaldesandes.com/the-story/"
+    ],
+    [
+     "酒庄官网·这款酒",
+     "https://www.chevaldesandes.com/vin/cheval-des-andes/"
+    ],
+    [
+     "Vinissimus（法国站）",
+     "https://www.vinissimus.fr/fr/vin/cheval-des-andes/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2022 年份 0.75 升标 140 欧，页面写已售罄，没注明含不含税，按欧洲零售价算含税",
+    "https://www.vinissimus.fr/fr/vin/cheval-des-andes/"
+   ],
+   [
+    "2022 年份马尔贝克 60%、赤霞珠 35%、小维多 5%，酒精度 15",
+    "https://www.vinissimus.fr/fr/vin/cheval-des-andes/"
+   ],
+   [
+    "味道（黑果、烟草、干草、香料，涩多而细）出自同一页引的 2021 年份评语，2022 年份没有单独的描述；2021 年份赤霞珠 49%、马尔贝克 48%、小维多 3%",
+    "https://www.vinissimus.fr/fr/vin/cheval-des-andes/"
+   ],
+   [
+    "1999 年白马庄和 Terrazas de los Andes 合资；两块园子共 50 公顷；Las Compuertas 1070 米、1929 年种、没嫁接；La Consulta 1100 米；创始人 Pierre Lurton；马尔贝克 19 世纪中叶到阿根廷",
+    "https://www.chevaldesandes.com/the-story/"
+   ],
+   [
+    "官网列的年份从 2001 到 2021；以马尔贝克为主，配赤霞珠和小维多",
+    "https://www.chevaldesandes.com/vin/cheval-des-andes/"
+   ],
+   [
+    "法国酒行 La Cave du Château、伦敦 Hedonism 都搜不到这款",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=cheval+des+andes"
+   ],
+   [
+    "凯洛 2021 年份 97.55 欧",
+    "https://www.vinissimus.fr/fr/vin/caro/"
+   ]
+  ]
+ },
+ {
+  "id": "w-luigi-bosca-malbec",
+  "seq": null,
+  "zh": "路易吉博斯卡 马尔贝克",
+  "short": "博斯卡马尔贝克",
+  "aka": [
+   "路易吉·博斯卡"
+  ],
+  "name": "Luigi Bosca Malbec",
+  "maker": "Luigi Bosca",
+  "mz": "路易吉博斯卡酒庄",
+  "reg": "ar-mendoza",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "马尔贝克"
+  ],
+  "abv": "13.5–14.5",
+  "lev": [
+   3.5,
+   3,
+   3,
+   3.5
+  ],
+  "kw": [
+   "黑莓",
+   "李子",
+   "烤面包",
+   "香草"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2025,
+  "y0": 2018,
+  "y1": 2025,
+  "type": "ar-mid",
+  "now": {
+   "p": 22.95,
+   "c": "GBP",
+   "v": 2025,
+   "d": "2026-12-25",
+   "s": "Secret Bottle Shop（英国酒铺）",
+   "u": "https://www.secretbottleshop.co.uk/search?q=malbec"
+  },
+  "ps": [
+   {
+    "p": 26.99,
+    "c": "CAD",
+    "v": 2024,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "名字像意大利人，酒是门多萨的，果汁感足，带一点烤木头味。",
+   "what": [
+    "门多萨的马尔贝克。这家有好几款名字相近的：光写 Malbec 的是一款，英国超市卖的另一款多写了 IG Vistalba，说的是葡萄来自维斯塔巴那一片。"
+   ],
+   "money": [
+    "英国酒铺 2025 年份卖 22.95 镑。加拿大 BC 省 2024 年份标 26.99 加元，没算税。",
+    "同一张价目上，布斯克的有机马尔贝克 18.99 加元，比它便宜 8 加元。只想先尝尝这种葡萄是什么味，买那瓶就够。"
+   ],
+   "now": [
+    "2025 年份刚上架，嫩，涩味还生，2027 年起才顺口，2029 到 2032 年开正好，别拖过 2034 年。今晚就想喝，找 2022、2023 年份的。"
+   ],
+   "get": "英国、加拿大的店里有。国内少见，得找进口商问。",
+   "nose": "黑莓、熟李子，汁水多的那种，旁边有烤面包片的焦香。",
+   "mouth": "满口果子味，偏厚，涩中等，像泡浓了的红茶。",
+   "end": "黑果味先走，烤木头香多待一会儿。",
+   "cmp": "喝过吉佳乐世家罗讷河谷红就好懂：厚、涩、酸都一样，酒劲轻半档。那瓶是黑胡椒味，这瓶是李子加烤面包。",
+   "land": [
+    "名字里那个维斯塔巴，在卢汉德库约。这一带的园子海拔八百到一千一百米，马尔贝克颜色深，李子味重，涩味不扎嘴。"
+   ],
+   "food": [
+    [
+     "葱爆羊肉",
+     "羊肉有点膻，酒里的李子甜味能压一压。"
+    ],
+    [
+     "酱爆茄子",
+     "茄子吸油，吃两口就腻，喝口带涩的正好。"
+    ],
+    [
+     "牛肉馅饼",
+     "饼皮烙得焦香，跟酒里的烤面包味很像。"
+    ],
+    [
+     "清蒸鲈鱼（别配）",
+     "鱼遇上涩味，容易返腥。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-catena-malbec",
+     "也是门多萨的，紫罗兰香更明显"
+    ],
+    [
+     "w-norton-reserva-malbec",
+     "同一片山脚，诺顿家的珍藏"
+    ],
+    [
+     "w-alamos-malbec",
+     "先花小钱，看喜不喜欢马尔贝克"
+    ]
+   ],
+   "label": [
+    [
+     "Luigi Bosca",
+     "酒庄名，路易吉是意大利人常用的名字"
+    ],
+    [
+     "Malbec",
+     "马尔贝克，葡萄名"
+    ],
+    [
+     "Vistalba",
+     "维斯塔巴，写了它就是另一款"
+    ],
+    [
+     "Mendoza",
+     "门多萨，产区名"
+    ]
+   ],
+   "story": [
+    "马尔贝克是法国来的。1868 年，法国农学家米歇尔·普热把它带到了阿根廷。它在法国老家也没断：西南部的卡奥尔至今有规定，酒里至少七成得是马尔贝克。"
+   ],
+   "src": [
+    [
+     "Trolley（英国超市比价）：Vistalba 那款",
+     "https://trolley.co.uk/product/luigi-bosca-malbec-seleccion-de-vistalba/FJB621"
+    ],
+    [
+     "BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ],
+    [
+     "维基百科：马尔贝克",
+     "https://en.wikipedia.org/wiki/Malbec"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2025 年份 75cl 卖 22.95 镑，单品页打开报 429，价从搜索页上看的（商品网址里还带着 2022，年份以标题为准）；另一家英国店 Slurp 的 2024 年份 19.99 镑，已卖完",
+    "https://www.secretbottleshop.co.uk/search?q=malbec"
+   ],
+   [
+    "2024 年份 750 毫升标 26.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "Luigi Bosca Malbec IG Vistalba 是另一款，Waitrose 促销 13 镑、平时 20 镑；多汁的深色果味、烤木头香、法国桶",
+    "https://trolley.co.uk/product/luigi-bosca-malbec-seleccion-de-vistalba/FJB621"
+   ],
+   [
+    "黑莓、李子、香草和涩的轻重按门多萨马尔贝克同类写的，多汁和烤味参考 Vistalba 那款",
+    "https://trolley.co.uk/product/luigi-bosca-malbec-seleccion-de-vistalba/FJB621"
+   ],
+   [
+    "酒精度 13.5–14.5 是估的，按门多萨中等价位马尔贝克",
+    ""
+   ],
+   [
+    "马尔贝克 19 世纪中叶到阿根廷（安第斯白马官网也这么说）",
+    "https://www.chevaldesandes.com/the-story/"
+   ],
+   [
+    "1868 年法国农学家 Michel Pouget 带到阿根廷；卡奥尔规定至少 70% 马尔贝克（核对时打开过）",
+    "https://en.wikipedia.org/wiki/Malbec"
+   ],
+   [
+    "卢汉德库约八百到一千一百米：队里产区表的说法，我没另开",
+    "https://en.wikipedia.org/wiki/Luj%C3%A1n_de_Cuyo"
+   ],
+   [
+    "酒庄官网证书报错打不开，“门多萨的老酒庄”没核到，正文没写",
+    "没查到"
+   ]
+  ]
+ },
+ {
+  "id": "w-caro",
+  "seq": null,
+  "zh": "凯洛",
+  "short": "凯洛",
+  "aka": [
+   "拉菲凯洛",
+   "凯洛正牌",
+   "CARO"
+  ],
+  "name": "Caro",
+  "maker": "Bodegas Caro",
+  "mz": "凯洛酒庄",
+  "reg": "ar-mendoza",
+  "cls": "",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "马尔贝克",
+   "赤霞珠"
+  ],
+  "pct": [
+   79,
+   21
+  ],
+  "pctv": "2021 年份",
+  "abv": "14.5",
+  "lev": [
+   4.5,
+   4,
+   3.5,
+   4
+  ],
+  "kw": [
+   "黑莓",
+   "黑樱桃",
+   "无花果",
+   "可可"
+  ],
+  "depth": 5,
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0,
+  "vin": 2021,
+  "y0": 2000,
+  "y1": 2022,
+  "type": "ar-top",
+  "now": {
+   "p": 97.55,
+   "c": "EUR",
+   "v": 2021,
+   "d": "2026-12-25",
+   "s": "Vinissimus（西班牙网店）",
+   "u": "https://www.vinissimus.fr/fr/vin/caro/"
+  },
+  "text": {
+   "one": "拉菲集团和阿根廷的卡帝娜家合办的酒，马尔贝克占大头。",
+   "what": [
+    "1999 年两家开始合作，2000 年份是头一瓶。葡萄是马尔贝克配赤霞珠，2021 年份 79% 比 21%，2022 年份 83% 比 17%。",
+    "同一个酒庄还有两款：Amancaya 是 2003 年推出的；Aruma 只用马尔贝克，从 2010 年份做起。"
+   ],
+   "money": [
+    "2021 年份，西班牙酒商的法国站卖 97.55 欧，有货。京东自营有两瓶礼盒、六瓶木箱。",
+    "正牌和副牌（便宜一档的那款）标题里都写着“拉菲”，下单前认准“凯洛正牌”四个字，别花正牌的钱买了副牌。"
+   ],
+   "now": [
+    "2021 年份现在喝不算早，只是还有点涩硬，倒出来晾一个小时。放到 2031 至 2039 年更顺，2044 年以后就老了。放久了，黑果味退下去，可可和香料味浮上来。"
+   ],
+   "get": "国内好找，京东自营就有正牌。单瓶的少，多是两瓶、六瓶一起卖。",
+   "nose": "黑莓、黑樱桃，还有熟透的无花果，后面垫着甜香料和一点可可。",
+   "mouth": "稠，滑，满嘴黑果。涩很足，可是不刮嘴，像含着一块没化开的黑巧克力。",
+   "end": "黑巧克力那点苦和甜一起留着，好一会儿才散。",
+   "cmp": "拿波尔多的靓茨伯对着喝：厚薄、酸、酒劲都差不多，靓茨伯的涩多半档。那瓶闻着是黑加仑和烟草，凯洛是黑樱桃和无花果，更甜熟。",
+   "land": [
+    "葡萄来自两头。卢汉德库约的园子在 850 到 950 米，是门多萨最早种马尔贝克的地方；优克谷的在 1000 到 1600 米，更凉。",
+    "2022 年份约一半进法国橡木桶，新桶只占 18%，还有四分之一放在水泥罐里，木头味压得低，果味就露出来了。"
+   ],
+   "food": [
+    [
+     "黑椒牛柳",
+     "胡椒辣，酒里的熟果子味甜，一口菜一口酒，不呛。"
+    ],
+    [
+     "红烧排骨",
+     "酱色重、带点甜，跟无花果味合得来。"
+    ],
+    [
+     "北京烤鸭",
+     "鸭皮油大，它涩足，几口下来不腻。"
+    ],
+    [
+     "七成黑的巧克力",
+     "酒里本来就有可可味，饭后掰一小块配着。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-cheval-des-andes",
+     "白马庄合办的那瓶，酒劲更大"
+    ],
+    [
+     "w-catena-argentino",
+     "卡帝娜自己的，全是马尔贝克"
+    ],
+    [
+     "w-catena-malbec",
+     "同一家人的日常款，十几欧"
+    ],
+    [
+     "w-long-dai",
+     "拉菲集团在山东种的，换个地方比比"
+    ]
+   ],
+   "label": [
+    [
+     "CARO",
+     "正牌酒名，也是酒庄名"
+    ],
+    [
+     "Amancaya",
+     "同庄的另一款酒，不是正牌"
+    ],
+    [
+     "Aruma",
+     "同庄的另一款，只用马尔贝克"
+    ],
+    [
+     "Domaines Barons de Rothschild (Lafite)",
+     "拉菲集团，合伙的一方"
+    ],
+    [
+     "Mendoza",
+     "门多萨，葡萄产地"
+    ]
+   ],
+   "story": [
+    "酒庄在门多萨城里，不在葡萄园边上。那是 1884 年盖的一座砖房，底下有拱顶的老酒窖，一百多岁了。合伙两家 2003 年起在里面酿酒，比头一个年份还晚了三年。"
+   ],
+   "myth": [
+    [
+     "凯洛是赤霞珠酒。",
+     "网店标题常写“凯洛正牌赤霞珠”。查酒庄的配方，2022 年份马尔贝克占 83%，赤霞珠只有 17%。"
+    ]
+   ],
+   "src": [
+    [
+     "拉菲官网·凯洛酒庄来历",
+     "https://www.lafite.com/fr/domaines/bodegas-caro-fr/lire/"
+    ],
+    [
+     "拉菲官方年份目录：凯洛 2022",
+     "https://winedirectory.lafite.com/fr/le-repertoire-des-vins/produit-IQUU1F-caro/"
+    ],
+    [
+     "Vinissimus（法国站）：2021 年份",
+     "https://www.vinissimus.fr/fr/vin/caro/"
+    ],
+    [
+     "京东阿根廷红酒页",
+     "https://www.jd.com/tupian/12259440cf5276d4e5467.html?sort_type=sort_good_desc&extAttrValue=expand_name,@210984::19133&electedExtAttrSet=19133,"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2021 年份 0.75 升 97.55 欧，有货，没注明含不含税，按欧洲零售价算含税",
+    "https://www.vinissimus.fr/fr/vin/caro/"
+   ],
+   [
+    "2021 年份马尔贝克 79%、赤霞珠 21%，酒精度 14.5",
+    "https://www.vinissimus.fr/fr/vin/caro/"
+   ],
+   [
+    "2022 年份马尔贝克 83%、赤霞珠 17%；陈放约 11 个月，约一半进法国橡木桶（18% 新桶），28% 在大木桶，25% 在水泥罐；黑莓、黑樱桃、无花果、甜香料、可可，浓稠柔滑，单宁饱满。味道按 2022 年份写",
+    "https://winedirectory.lafite.com/fr/le-repertoire-des-vins/produit-IQUU1F-caro/"
+   ],
+   [
+    "1999 年拉菲集团和卡帝娜家合作，2000 年首个年份；2003 年 Amancaya；2010 年份起 Aruma；卢汉德库约 850–950 米，优克谷 1000–1600 米；1884 年的老房子，2003 年起酿酒",
+    "https://www.lafite.com/fr/domaines/bodegas-caro-fr/lire/"
+   ],
+   [
+    "京东自营有凯洛正牌两瓶、六瓶，副牌两瓶、六瓶，标题写“凯洛正牌赤霞珠”，页面没有价",
+    "https://www.jd.com/tupian/12259440cf5276d4e5467.html?sort_type=sort_good_desc&extAttrValue=expand_name,@210984::19133&electedExtAttrSet=19133,"
+   ],
+   [
+    "名单里赤霞珠排在前头是错的，马尔贝克才是大头",
+    "https://winedirectory.lafite.com/fr/le-repertoire-des-vins/produit-IQUU1F-caro/"
+   ]
+  ]
+ },
+ {
+  "id": "w-norton-porteno-malbec",
+  "seq": null,
+  "zh": "诺藤庄园 港湾 马尔贝克",
+  "short": "诺藤港湾",
+  "aka": [
+   "诺顿 港湾"
+  ],
+  "name": "Norton Porteño Malbec",
+  "maker": "Bodega Norton",
+  "mz": "诺顿酒庄",
+  "reg": "ar-mendoza",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "马尔贝克"
+  ],
+  "abv": "13–14",
+  "lev": [
+   3,
+   2.5,
+   2.5,
+   3
+  ],
+  "kw": [
+   "李子",
+   "樱桃",
+   "黑莓",
+   "甘草"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2019,
+  "y1": 2025,
+  "type": "ar-basic",
+  "text": {
+   "one": "诺顿家的日常马尔贝克，果味足，不用醒，开瓶就能倒。",
+   "what": [
+    "诺顿是门多萨的大庄，京东上的中文名叫“诺藤庄园”。它家马尔贝克分好几种，港湾、经典、珍藏、D.O.C 都有，名字差一个词就是另一瓶。"
+   ],
+   "money": [
+    "诺顿自家的网上商店里，珍藏马尔贝克 14,150 比索一瓶，D.O.C 那款 19,050 比索。港湾比它们低一档，标价要是快赶上珍藏，就直接买珍藏。"
+   ],
+   "now": [
+    "2024 年份正是时候，趁 2028 年前喝，拖过 2029 年果味就塌了。这类酒图的是新鲜，家里有好几个年份，先开新的。"
+   ],
+   "get": "京东上牌子写的是“诺藤庄园”，下单前看清有没有“港湾”两个字。",
+   "nose": "李子和樱桃，熟的，甜甜的，偶尔冒一点甘草。",
+   "mouth": "不厚，软，涩薄薄一层，酸也不高，像冰过的李子汁兑了酒。",
+   "end": "果味收得快，嘴里干干净净。",
+   "cmp": "张裕解百纳跟它厚薄一样，涩也一样。这瓶酸少半档，酒劲大一档，闻着没有青椒味，李子更熟。",
+   "land": [
+    "诺顿自家的五处葡萄园都在卢汉德库约，安第斯山脚下。能种葡萄的地有 1,200 多公顷，眼下种了 680 公顷。"
+   ],
+   "food": [
+    [
+     "肉夹馍",
+     "肉肥瘦相间，喝口果味足的，不腻。"
+    ],
+    [
+     "鱼香肉丝",
+     "酸甜带点辣，涩重的酒会发苦，它涩轻，没事。"
+    ],
+    [
+     "香肠披萨",
+     "油和芝士多，喝它不用讲究。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-norton-reserva-malbec",
+     "同一家往上走一档，更浓"
+    ],
+    [
+     "w-trapiche-melodias-malbec",
+     "另一家老厂的日常款"
+    ],
+    [
+     "w-alamos-malbec",
+     "带巧克力味的门多萨马尔贝克"
+    ]
+   ],
+   "label": [
+    [
+     "Porteño",
+     "西班牙语里港口的人，多指布宜诺斯艾利斯人"
+    ],
+    [
+     "Norton",
+     "英国姓，创始人的姓，国内译成诺藤或诺顿"
+    ],
+    [
+     "Malbec",
+     "马尔贝克，阿根廷种得多的红葡萄"
+    ],
+    [
+     "Mendoza",
+     "门多萨，酒庄所在的省"
+    ]
+   ],
+   "story": [
+    "诺顿是个英国工程师的姓。1895 年，埃德蒙·詹姆斯·帕尔默·诺顿在门多萨办了这家酒庄，用的就是自己的姓。后来酒庄卖给了奥地利人，名字没换。"
+   ],
+   "src": [
+    [
+     "维基百科：诺顿酒庄",
+     "https://en.wikipedia.org/wiki/Bodega_Norton"
+    ],
+    [
+     "诺顿官网",
+     "https://www.norton.com.ar/en/"
+    ],
+    [
+     "诺顿自家网上商店",
+     "https://shop.norton.com.ar/"
+    ],
+    [
+     "京东诺藤庄园页",
+     "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=NORTON"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "五处葡萄园都在卢汉德库约，安第斯山脚下",
+    "https://www.norton.com.ar/en/"
+   ],
+   [
+    "1895 年英国工程师 Edmund James Palmer Norton 创办；五处庄园，1,200 多公顷可种，680 公顷在种；1989 年卖给奥地利商人 Gernot Langes-Swarovski",
+    "https://en.wikipedia.org/wiki/Bodega_Norton"
+   ],
+   [
+    "自家商店：珍藏马尔贝克单瓶 14,150 比索，D.O.C 马尔贝克单瓶 19,050 比索；没有 Porteño",
+    "https://shop.norton.com.ar/"
+   ],
+   [
+    "京东今天只看到经典红葡萄酒和精选赤霞珠两款，没有港湾，也没有价；队里早先记过“港湾马尔贝克”",
+    "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=NORTON"
+   ],
+   [
+    "现价两处都没查到：诺顿商店没有这款，BC 省价目也没有",
+    "没查到"
+   ],
+   [
+    "年份 2024 是估的",
+    ""
+   ],
+   [
+    "酒精度 13–14 是估的，按门多萨平价马尔贝克",
+    ""
+   ],
+   [
+    "味道按同类写的：门多萨平价马尔贝克",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-trapiche-melodias-malbec",
+  "seq": null,
+  "zh": "翠帝 乐章 马尔贝克",
+  "short": "翠帝乐章",
+  "aka": [
+   "翠碧 乐章"
+  ],
+  "name": "Trapiche Melodías Malbec",
+  "maker": "Trapiche",
+  "mz": "翠帝酒庄",
+  "reg": "ar-mendoza",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "马尔贝克"
+  ],
+  "abv": "13–14",
+  "lev": [
+   3,
+   2,
+   2.5,
+   3
+  ],
+  "kw": [
+   "黑莓",
+   "李子",
+   "蓝莓",
+   "甘草"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2019,
+  "y1": 2025,
+  "type": "ar-basic",
+  "text": {
+   "one": "翠帝家日常喝的马尔贝克，口感软，果味甜熟。",
+   "what": [
+    "翠帝分好些系列，京东上有乐章、橡木桶、徽章、单一园。乐章是平常喝的，西班牙语 Melodías 就是“旋律”，中文译得挺贴。"
+   ],
+   "money": [
+    "同厂的 Reserve 马尔贝克，加拿大 BC 省标 12.99 加元一瓶，没算税，可以拿来参照。乐章在京东有单支、两支、六支装，买多支的，先算算合多少钱一瓶。"
+   ],
+   "now": [
+    "2024 年份这会儿开正合适，到 2028 年都行，拖到 2029 年就晚了。它就图个新鲜，买了六瓶装的，别往柜子里一放好几年。"
+   ],
+   "get": "京东搜“翠帝 乐章”，一瓶也卖。也有店把酒庄写成“翠碧”。",
+   "nose": "黑莓、李子的甜味，凑近了有一点蓝莓。",
+   "mouth": "软，涩很轻，酸也低，一口下去全是果子味。",
+   "end": "甜熟的李子味待一小会儿就没了。",
+   "cmp": "轻重、涩、酸、酒劲，都跟黄尾袋鼠西拉一个样。分别在味道：黄尾有香草和摩卡，乐章是黑莓和李子。",
+   "land": [
+    "翠帝在门多萨的园子加起来过千公顷，分散在好些地方。门多萨太阳大、雨水少，马尔贝克容易熟透，便宜酒也能有一口甜果味。"
+   ],
+   "food": [
+    [
+     "回锅肉",
+     "豆瓣咸香，它的甜果味正好缓一缓。"
+    ],
+    [
+     "烤鸡翅",
+     "鸡肉不肥，配涩重的酒会发柴，它涩轻，合适。"
+    ],
+    [
+     "番茄炖牛腩",
+     "番茄酸，酒里的果味甜，合起来刚好。"
+    ],
+    [
+     "白灼生蚝（别配）",
+     "海味碰上红酒的涩，嘴里会发腥。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-trapiche-oak-cask-malbec",
+     "同一家的，进过桶，多一层香草味"
+    ],
+    [
+     "w-norton-porteno-malbec",
+     "诺顿家的日常款，换着喝"
+    ],
+    [
+     "w-trivento-reserve-malbec",
+     "红果子味多些，香草更甜"
+    ]
+   ],
+   "label": [
+    [
+     "Melodías",
+     "旋律，系列名，中文叫乐章"
+    ],
+    [
+     "Trapiche",
+     "翠帝，西班牙语里是榨汁的磨"
+    ],
+    [
+     "Malbec",
+     "马尔贝克，葡萄名"
+    ],
+    [
+     "Oak Cask",
+     "橡木桶，写了这个就是另一个系列"
+    ]
+   ],
+   "story": [
+    "贝内加斯家 1883 年办起这个酒庄，传了三代，1971 年卖给普伦塔家。2002 年美国一家公司买走普伦塔家的股份，同一年丹尼尔·皮当上首席酿酒师。2010 年，整个集团又归了本贝格家。"
+   ],
+   "src": [
+    [
+     "维基百科：翠帝酒庄",
+     "https://en.wikipedia.org/wiki/Trapiche_(winery)"
+    ],
+    [
+     "京东翠帝页",
+     "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=TRAPICHE"
+    ],
+    [
+     "BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "1883 年 Tiburcio Benegas 建立，儿子 Pedro 接手，1943 年再传给 Pedro 的儿子们，1971 年卖给 Pulenta 家；2002 年 DLJ 买下 Pulenta 家的股份、Daniel Pi 任首席酿酒师；2010 年 Bemberg 家买下 Grupo Peñaflor 全部股份；园子超过 1000 公顷",
+    "https://en.wikipedia.org/wiki/Trapiche_(winery)"
+   ],
+   [
+    "京东有乐章马尔贝克单支、双支、六支，页面没有价；另有橡木桶、徽章、单一园系列，也有店写“翠碧”",
+    "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=TRAPICHE"
+   ],
+   [
+    "同厂 Reserve 马尔贝克 750 毫升 12.99 加元，不是这一款，所以没放进现价",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "现价没查到：京东页面没有价，BC 省价目没有这款",
+    "没查到"
+   ],
+   [
+    "年份 2024 是估的",
+    ""
+   ],
+   [
+    "酒精度 13–14 是估的，按门多萨平价马尔贝克",
+    ""
+   ],
+   [
+    "味道按同类写的：门多萨平价马尔贝克",
+    ""
+   ],
+   [
+    "名单说比橡木桶系列便宜，没查到价，正文没写",
+    "没查到"
+   ]
+  ]
+ },
+ {
+  "id": "w-kaiken-malbec",
+  "seq": null,
+  "zh": "开垦一号 马尔贝克",
+  "short": "开垦马尔贝克",
+  "aka": [
+   "蒙特斯 开垦一号"
+  ],
+  "name": "Kaiken Malbec",
+  "maker": "Kaiken",
+  "mz": "开垦酒庄",
+  "reg": "ar-mendoza",
+  "cls": "",
+  "rk": [],
+  "tier": "常见",
+  "gr": [
+   "马尔贝克"
+  ],
+  "abv": "13.5–14",
+  "lev": [
+   3.5,
+   2.5,
+   3,
+   3
+  ],
+  "kw": [
+   "李子",
+   "黑樱桃",
+   "黑胡椒",
+   "丁香",
+   "太妃糖"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2018,
+  "y1": 2023,
+  "type": "ar-basic",
+  "now": {
+   "p": 13.25,
+   "c": "GBP",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "NY Wines（英国酒铺）",
+   "u": "https://www.nywines.co.uk/search?q=malbec",
+   "k": "Clásico 款"
+  },
+  "text": {
+   "one": "智利的蒙特斯翻过安第斯山，到阿根廷做的马尔贝克。",
+   "what": [
+    "牌子是蒙特斯的奥雷利奥·蒙特斯办的，京东标题就写“蒙特斯开垦一号”。官网上那款 Estate 马尔贝克，葡萄来自卢汉德库约的阿格雷洛，进桶时间不长。"
+   ],
+   "money": [
+    "英国酒铺里，Clásico 马尔贝克 2023 年份卖 13.25 镑，高一档的 Ultra 2022 年份 17.99 镑，贵四镑多。这个牌子分好几档，比价的时候先看清瓶上写的是哪一档。"
+   ],
+   "now": [
+    "2023 年份正在好时候，2027 年以前哪天开都行，最晚 2028 年喝完。再放下去，李子味淡了，剩下一股太妃糖似的甜。"
+   ],
+   "get": "京东自营有单瓶的马尔贝克，也有赤霞珠，下单时看清葡萄名。",
+   "nose": "熟李子、黑樱桃，跟着是黑胡椒和丁香，像刚开盖的卤料包。",
+   "mouth": "汁水多，圆润，涩很轻，酸刚好让人想夹下一筷子菜。",
+   "end": "果味走得慢，尾巴上有点太妃糖和香草。",
+   "cmp": "酸跟红魔鬼赤霞珠一样，厚半档，涩反而少半档，酒劲大一点。红魔鬼有青椒味，它是李子和丁香。",
+   "land": [
+    "阿格雷洛海拔 950 米，在卢汉德库约。酒庄自己落在维斯塔巴，四周是上百年的老葡萄园，远处就是安第斯山。"
+   ],
+   "food": [
+    [
+     "卤牛腱",
+     "卤料里有丁香，跟酒里的对上了。"
+    ],
+    [
+     "台式三杯鸡",
+     "酱油麻油九层塔，味道重，它的果味也不淡，压得住。"
+    ],
+    [
+     "干锅花菜",
+     "菜里有腊肉、有辣椒，喝口果味足的解一解。"
+    ],
+    [
+     "烤羊肉串",
+     "孜然是香料味，酒里也有黑胡椒、丁香，合得来。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-montes-alpha-cabernet",
+     "同一位蒙特斯，在智利做的赤霞珠"
+    ],
+    [
+     "w-terrazas-reserva-malbec",
+     "也常在京东见到，酸更亮，有花香"
+    ],
+    [
+     "w-luigi-bosca-malbec",
+     "厚薄差不多，涩多半档"
+    ]
+   ],
+   "label": [
+    [
+     "Kaiken",
+     "从巴塔哥尼亚一种野雁的名字来的"
+    ],
+    [
+     "Estate",
+     "现在官网上的一个系列，日常喝的"
+    ],
+    [
+     "Ultra",
+     "更高一档的系列"
+    ],
+    [
+     "Malbec",
+     "马尔贝克，同牌子还有赤霞珠"
+    ]
+   ],
+   "story": [
+    "奥雷利奥·蒙特斯 2000 年到阿根廷，第二年选定门多萨落脚。酒庄房子老得多，是伊塔洛·卡利塞 1920 年盖的。酒庄拿巴塔哥尼亚的一种野雁当象征，这种雁会飞过安第斯山，在阿根廷和智利之间来回。"
+   ],
+   "src": [
+    [
+     "酒庄官网·来历",
+     "https://kaikenwines.com/es/nosotros"
+    ],
+    [
+     "酒庄官网·Estate 马尔贝克",
+     "https://kaikenwines.com/es/vino/estate/Malbec"
+    ],
+    [
+     "京东阿根廷红酒页",
+     "https://www.jd.com/tupian/12259440cf5276d4e5467.html?sort_type=sort_good_desc&extAttrValue=expand_name,@210984::19133&electedExtAttrSet=19133,"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Kaiken Clasico Malbec 2023 年份 13.25 镑，Ultra 2022 年份 17.99 镑；搜索页没写容量，按单瓶标准装看，单品页报 429 没打开",
+    "https://www.nywines.co.uk/search?q=malbec"
+   ],
+   [
+    "国内的“开垦一号”对应 Clásico 还是 Estate 没核到，所以价钱注明是 Clásico 款",
+    "https://www.jd.com/tupian/12259440cf5276d4e5467.html?sort_type=sort_good_desc&extAttrValue=expand_name,@210984::19133&electedExtAttrSet=19133,"
+   ],
+   [
+    "Estate 马尔贝克：阿格雷洛，950 米，短时间橡木桶；李子、黑樱桃、黑莓、黑胡椒、丁香、太妃糖、香草，单宁柔顺",
+    "https://kaikenwines.com/es/vino/estate/Malbec"
+   ],
+   [
+    "Aurelio Montes 2000 年到阿根廷，2001 年选定门多萨；房子 1920 年 Italo Calise 盖；象征是巴塔哥尼亚野雁 Caiquén，飞越安第斯山，往来阿根廷和智利；酒庄在 Vistalba，周围是百年葡萄园",
+    "https://kaikenwines.com/es/nosotros"
+   ],
+   [
+    "京东自营有单瓶马尔贝克，标题“蒙特斯开垦一号”，没有价",
+    "https://www.jd.com/tupian/12259440cf5276d4e5467.html?sort_type=sort_good_desc&extAttrValue=expand_name,@210984::19133&electedExtAttrSet=19133,"
+   ],
+   [
+    "酒精度 13.5–14 是估的，按门多萨马尔贝克",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-bousquet-malbec",
+  "seq": null,
+  "zh": "布斯克 有机 马尔贝克",
+  "short": "布斯克有机",
+  "aka": [],
+  "name": "Domaine Bousquet Organic Malbec",
+  "maker": "Domaine Bousquet",
+  "mz": "布斯克酒庄",
+  "reg": "ar-mendoza",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "马尔贝克"
+  ],
+  "abv": "13.5–14.5",
+  "lev": [
+   3,
+   2,
+   3.5,
+   3.5
+  ],
+  "kw": [
+   "蓝莓",
+   "李子",
+   "樱桃",
+   "紫罗兰"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2019,
+  "y1": 2025,
+  "type": "ar-basic",
+  "now": {
+   "p": 18.99,
+   "c": "CAD",
+   "d": "2026-09",
+   "s": "加拿大 BC 省专卖",
+   "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+   "tx": 0
+  },
+  "text": {
+   "one": "有机种的马尔贝克，不进橡木桶，喝着清爽，酸得提神。",
+   "what": [
+    "门多萨的有机酒庄，美国、欧盟、阿根廷三边的有机认证都拿了。官网上的 Premium 马尔贝克，葡萄来自优克谷，不掺别的，在不锈钢罐里发酵，没进过木桶。"
+   ],
+   "money": [
+    "加拿大 BC 省标 18.99 加元，半瓶装 11.99 加元，都没算税。一个人喝，半瓶不浪费，只是折下来贵不少。",
+    "珍藏那款 2024 年份 22.49 加元，多花三加元半，葡萄写明来自图蓬加托。"
+   ],
+   "now": [
+    "2024 年份正好喝，最迟 2029 年前开掉。它没进过桶，靠的就是新鲜果味，2028 年以后就走下坡，别存着。"
+   ],
+   "get": "加拿大 BC 省有整瓶、半瓶，还有三升的大包装。国内得碰进口有机酒的店。",
+   "nose": "蓝莓、樱桃，带一点紫罗兰，有点像刚洗好的果盘，没有木头味。",
+   "mouth": "爽口，酸先跳出来，涩很轻，凉着喝像冰镇杨梅汤。",
+   "end": "味道去得快，嘴里留一点果皮的涩。",
+   "cmp": "木桐嘉棣也是中等身子。换成这瓶，酸高半档，涩少半档，酒劲大一档。两瓶都有蓝莓、樱桃味，嘉棣多点甜香料，这瓶多点紫罗兰。",
+   "land": [
+    "酒庄在瓜塔雅里，优克谷里地势高的一片。白天晒，夜里凉得快，葡萄的酸就留住了，酒喝着才爽口。"
+   ],
+   "food": [
+    [
+     "西红柿炒牛肉",
+     "菜酸，酒也得酸才配得上，不然喝着像水。"
+    ],
+    [
+     "烤蔬菜拼盘",
+     "茄子、彩椒烤出焦边，配没有木头味的酒，清爽。"
+    ],
+    [
+     "凉拌牛肉",
+     "拌了醋和香菜，配它这种酸亮的正好。"
+    ],
+    [
+     "肉末豆腐",
+     "口味清淡些的荤菜，涩轻才不盖味。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-don-david-malbec",
+     "差不多的价，进过桶，烟草味重"
+    ],
+    [
+     "w-catena-malbec",
+     "酸也亮，紫罗兰香更明显，多了桶味"
+    ],
+    [
+     "w-jadot-bourgogne",
+     "还想更轻、酒劲更小，就喝黑皮诺"
+    ]
+   ],
+   "label": [
+    [
+     "Orgánico / Organic",
+     "有机，葡萄园不用化学合成的农药化肥"
+    ],
+    [
+     "USDA Organic",
+     "美国农业部的有机标志"
+    ],
+    [
+     "Vegan",
+     "纯素，澄清时没用动物来的材料"
+    ],
+    [
+     "Domaine",
+     "法语里的庄园，这家用的是法国叫法"
+    ],
+    [
+     "Reserve",
+     "珍藏，是贵一档的另一款"
+    ]
+   ],
+   "story": [
+    "1997 年，布斯克一家来到瓜塔雅里。酒庄说，那时这儿没有葡萄藤，地面上没有水，电也没通，他们还是看中了。2022 年，酒庄拿到共益企业（B Corp）认证，考的是公司对员工、对环境怎么样。"
+   ],
+   "src": [
+    [
+     "酒庄官网",
+     "https://domainebousquet.com/"
+    ],
+    [
+     "酒庄官网·Premium 马尔贝克",
+     "https://domainebousquet.com/vinos/bousquet-premium-malbec-organico/"
+    ],
+    [
+     "BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Domaine Bousquet Mendoza Organic Vegan 马尔贝克 750 毫升 18.99 加元、375 毫升 11.99 加元；Reserve Tupungato 24 年份 22.49 加元；Natural Origins 3 升 39.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "Premium 马尔贝克：100% 马尔贝克，不进桶，不锈钢罐，优克谷，果味突出、清新、易饮",
+    "https://domainebousquet.com/vinos/bousquet-premium-malbec-organico/"
+   ],
+   [
+    "BC 省卖的那款是不是官网的 Premium，名字没完全对上，做法按 Premium 写",
+    "https://domainebousquet.com/vinos/bousquet-premium-malbec-organico/"
+   ],
+   [
+    "1997 年到 Gualtallary，当时没有葡萄藤、地面没有水、没通电（官网首页引的自家帖子）；USDA、欧盟、阿根廷有机认证；2022 年起 B Corp；瓜塔雅里高海拔、夜凉、酸高",
+    "https://domainebousquet.com/"
+   ],
+   [
+    "年份 2024 是估的，价目没标年份",
+    ""
+   ],
+   [
+    "酒精度 13.5–14.5 是估的，按门多萨马尔贝克",
+    ""
+   ],
+   [
+    "蓝莓、樱桃、李子、紫罗兰按同类写的，官网只说果味突出、清新",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-don-david-malbec",
+  "seq": null,
+  "zh": "唐大卫 珍藏 马尔贝克",
+  "short": "唐大卫珍藏",
+  "aka": [
+   "唐大卫",
+   "埃斯特科"
+  ],
+  "name": "Don David Reserve Malbec",
+  "maker": "El Esteco（Michel Torino）",
+  "mz": "艾斯德科酒庄",
+  "reg": "ar-salta-cafayate",
+  "cls": "",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "马尔贝克"
+  ],
+  "abv": "13.5–14.5",
+  "lev": [
+   3.5,
+   2.5,
+   3,
+   3.5
+  ],
+  "kw": [
+   "李子",
+   "葡萄干",
+   "烟草",
+   "香草"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2018,
+  "y1": 2025,
+  "type": "ar-basic",
+  "now": {
+   "p": 19.99,
+   "c": "CAD",
+   "d": "2026-09",
+   "s": "加拿大 BC 省专卖",
+   "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+   "tx": 0
+  },
+  "text": {
+   "one": "长在 1700 米高原上的马尔贝克，涩里带点甜，有烟草味。",
+   "what": [
+    "阿根廷的马尔贝克多半出在门多萨，这瓶来自北边的萨尔塔，卡法亚特镇。酒庄叫艾斯德科，唐大卫是它的一个系列，除了马尔贝克，还做赤霞珠和黑皮诺。"
+   ],
+   "money": [
+    "加拿大 BC 省的专卖店里，它跟同系列的赤霞珠一个价，19.99 加元，没算税。跟布斯克的有机马尔贝克只差一加元，按口味挑就行：这瓶进过桶，有香草和烟草味；那瓶是新鲜果子味。"
+   ],
+   "now": [
+    "酒庄说大概能放五年。照这么算，2024 年份眼下到 2028 年正好，2029 年就到头了。早几年的看见打折也别囤，烟草味会盖过果味。"
+   ],
+   "get": "加拿大专卖店有。国内冷门，想买得多问几家进口商。",
+   "nose": "李子酱和葡萄干，接着是烟丝，还有木桶带来的香草和烤面包味。",
+   "mouth": "中等偏厚，涩是软的，带一丝甜，像嚼葡萄干的皮。",
+   "end": "烟草味收尾，留得比果味久。",
+   "cmp": "瑞格尔侯爵珍藏和它都进过桶，厚薄一样，那瓶涩、酸、酒劲各多半档，有桂皮、松针味；这瓶是葡萄干和烟草。",
+   "land": [
+    "卡法亚特在卡尔查基谷地，葡萄园海拔 1700 米，比门多萨多数园子高出一大截。太阳毒，白天和夜里温差又大，这酒颜色深、果味浓，跟这个有关。"
+   ],
+   "food": [
+    [
+     "红烧肉",
+     "肥肉的甜香，配它那点甜涩正合适。"
+    ],
+    [
+     "大盘鸡",
+     "辣椒、土豆味重，这酒够厚，不会被盖过去。"
+    ],
+    [
+     "腊肠炒饭",
+     "腊肠咸香带甜，跟酒里的烟草、葡萄干味合得来。"
+    ],
+    [
+     "牛肉干",
+     "越嚼越香，配葡萄干味的酒，咸甜都有了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-bousquet-malbec",
+     "不进桶的，果味新鲜，酸更亮"
+    ],
+    [
+     "w-terrazas-reserva-malbec",
+     "门多萨的，有花香，国内好买"
+    ],
+    [
+     "w-riscal-reserva",
+     "喜欢桶味，就试试西班牙的珍藏"
+    ]
+   ],
+   "label": [
+    [
+     "Don David",
+     "唐大卫，“唐”是西班牙语里对先生的敬称"
+    ],
+    [
+     "El Esteco",
+     "艾斯德科，酒庄名"
+    ],
+    [
+     "Michel Torino",
+     "加拿大的价目上用的庄名"
+    ],
+    [
+     "Cafayate",
+     "卡法亚特，萨尔塔省的镇子"
+    ],
+    [
+     "Reserve",
+     "珍藏，这里指进过桶的一档"
+    ]
+   ],
+   "story": [
+    "同一瓶酒，两个庄名：加拿大的价目写 Michel Torino，酒庄自己的官网叫 El Esteco。酿酒师叫亚历杭德罗·佩帕。他做这瓶时，七成的酒在美国桶和法国桶里待 9 个月，剩下三成留在不锈钢罐里保住果味，最后兑到一起。"
+   ],
+   "src": [
+    [
+     "酒庄官网·唐大卫马尔贝克",
+     "https://elesteco.com.ar/don-david/malbec/"
+    ],
+    [
+     "酒庄官网",
+     "https://www.elesteco.com.ar/"
+    ],
+    [
+     "BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Michel Torino Don David Reserve 马尔贝克 750 毫升 19.99 加元，没标年份；同系列赤霞珠也是 19.99",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "约 70% 在美国和法国橡木桶，30% 在不锈钢罐，9 个月；单宁甜润柔和；李子酱、葡萄干、烟丝、香草、烤面包、干果味；能放约五年（没说是哪个年份，所以不写 win）",
+    "https://elesteco.com.ar/don-david/malbec/"
+   ],
+   [
+    "酒庄在萨尔塔省卡法亚特，卡尔查基谷地，海拔 1,700 米；酿酒师 Alejandro Pepa；系列里有黑皮诺",
+    "https://www.elesteco.com.ar/"
+   ],
+   [
+    "年份 2024 是估的，价目没标年份",
+    ""
+   ],
+   [
+    "酒精度 13.5–14.5 是估的，按阿根廷马尔贝克",
+    ""
+   ],
+   [
+    "轻重、涩、酸的档位按官网说的涩软带甜估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "w-norton-reserva-malbec",
+  "seq": null,
+  "zh": "诺顿 珍藏 马尔贝克",
+  "short": "诺顿珍藏",
+  "aka": [
+   "诺藤庄园 珍藏",
+   "诺藤 珍藏"
+  ],
+  "name": "Norton Reserva Malbec",
+  "maker": "Bodega Norton",
+  "mz": "诺顿酒庄",
+  "reg": "ar-lujan",
+  "cls": "",
+  "rk": [],
+  "tier": "常见",
+  "gr": [
+   "马尔贝克"
+  ],
+  "abv": "13.5–14.5",
+  "lev": [
+   4,
+   3,
+   3,
+   3.5
+  ],
+  "kw": [
+   "黑莓",
+   "李子",
+   "紫罗兰",
+   "香草"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2017,
+  "y1": 2022,
+  "type": "ar-mid",
+  "now": {
+   "p": 14150,
+   "c": "ARS",
+   "d": "2026-12-25",
+   "s": "诺顿酒庄自家网上商店",
+   "u": "https://shop.norton.com.ar/"
+  },
+  "text": {
+   "one": "施华洛世奇家的人买下的阿根廷酒庄，这是它的珍藏款。",
+   "what": [
+    "全用马尔贝克。诺顿自家的五处葡萄园都在卢汉德库约，酒庄也用优克谷的葡萄。酒庄的网上商店里，它上头还有一款 D.O.C，产地管得更严，也更贵。"
+   ],
+   "money": [
+    "诺顿自家网上商店一瓶 14,150 比索，含税，六瓶装就是乘六，不打折。旁边那款 D.O.C 19,050 比索，贵三分之一。阿根廷物价跳得快，这个数过几个月就可能变。"
+   ],
+   "now": [
+    "2022 年份已经到了好时候，2030 年前慢慢喝，2032 年是头。再年轻一点的也能开，倒进大杯放半个小时，涩就松了。"
+   ],
+   "get": "国内能见到它家别的酒，牌子写“诺藤庄园”，珍藏少见。去阿根廷玩可以带两瓶。",
+   "nose": "黑莓、李子打头，有紫罗兰的花香，再后面是香草。",
+   "mouth": "厚实，果味熟，涩得像刚泡好的普洱，有劲，但不刮嘴。",
+   "end": "李子味和一点木头香一起慢慢淡掉。",
+   "cmp": "蒙特斯欧法赤霞珠的厚、涩、酸、酒劲，它都一样。那瓶是黑加仑、咖啡、烟熏，这瓶是李子、紫罗兰。",
+   "land": [
+    "卢汉德库约是阿根廷划出来的头一个法定产区，园子在八百到一千一百米。这么高的地方，夜里凉，马尔贝克除了李子味，还带紫罗兰的花香。"
+   ],
+   "food": [
+    [
+     "孜然羊排",
+     "羊油厚，要有点涩才解腻。"
+    ],
+    [
+     "梅菜扣肉",
+     "梅菜咸甜，肉又肥又烂，酒够厚，不会被盖过去。"
+    ],
+    [
+     "铁板牛肉",
+     "洋葱煎得焦甜，酒里的香草味也是甜的，顺。"
+    ],
+    [
+     "泡椒凤爪（别配）",
+     "又酸又辣，酒里的涩会变苦。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-norton-porteno-malbec",
+     "同一家的日常款，轻一档"
+    ],
+    [
+     "w-catena-malbec",
+     "门多萨另一家，酸更亮些"
+    ],
+    [
+     "w-kaiken-malbec",
+     "涩更软，带丁香味，京东有单瓶"
+    ]
+   ],
+   "label": [
+    [
+     "Reserva",
+     "珍藏，比日常款高一档"
+    ],
+    [
+     "D.O.C",
+     "法定产区酒，这家另有一款写这个"
+    ],
+    [
+     "Luján de Cuyo",
+     "卢汉德库约，门多萨城南边的产区"
+    ],
+    [
+     "Malbec",
+     "马尔贝克，葡萄名"
+    ]
+   ],
+   "story": [
+    "1989 年，奥地利商人格尔诺特·朗格斯-施华洛世奇把这家快一百岁的老庄买了下来，就是做水晶的那个姓。1991 年起，酒庄一门心思把酒卖到世界各地，领头的叫迈克尔·哈尔斯特里克，如今是酒庄的总裁。"
+   ],
+   "src": [
+    [
+     "诺顿自家网上商店",
+     "https://shop.norton.com.ar/"
+    ],
+    [
+     "维基百科：诺顿酒庄",
+     "https://en.wikipedia.org/wiki/Bodega_Norton"
+    ],
+    [
+     "诺顿官网",
+     "https://www.norton.com.ar/en/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "珍藏马尔贝克单瓶 14,150 比索，六瓶 84,900 比索；页面另写不含税 70,165.29，正好是六瓶价除以 1.21，所以单瓶价含税；没写容量，按标准瓶看",
+    "https://shop.norton.com.ar/"
+   ],
+   [
+    "D.O.C 马尔贝克单瓶 19,050 比索",
+    "https://shop.norton.com.ar/"
+   ],
+   [
+    "1989 年奥地利商人 Gernot Langes-Swarovski 买下，Michael Halstrick 经营；1895 年创办",
+    "https://en.wikipedia.org/wiki/Bodega_Norton"
+   ],
+   [
+    "Michael Halstrick 现任总裁兼 CEO，带头做 1991 年开始的外销；自家五处葡萄园都在卢汉德库约，酒庄酒的葡萄来自卢汉德库约和优克谷；首页有珍藏 2021 年份的图",
+    "https://www.norton.com.ar/en/"
+   ],
+   [
+    "年份 2022 是估的：商店没写年份，只有图片文件名带 2022",
+    "https://shop.norton.com.ar/"
+   ],
+   [
+    "酒精度 13.5–14.5 是估的，按卢汉德库约马尔贝克",
+    ""
+   ],
+   [
+    "味道按同类写的：卢汉德库约的马尔贝克",
+    ""
+   ],
+   [
+    "卢汉德库约是阿根廷头一个法定产区，八百到一千一百米：队里产区表的说法，我没另开",
+    "https://en.wikipedia.org/wiki/Luj%C3%A1n_de_Cuyo"
+   ]
+  ]
+ }
+]

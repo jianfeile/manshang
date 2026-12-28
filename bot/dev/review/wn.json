@@ -1,0 +1,96 @@
+{
+ "group": "wn",
+ "bottles": [
+  {
+   "id": "svermouth",
+   "product": "Martini Rosso 75cl（圆标加下方小标的那一代，不是最新的拱形标）",
+   "builderDoubt": "圆标顶上的都灵公牛徽章是简化剪影，真标是细密版画；瓶身截面按“略方的圆”估的，没有看到俯视照片；瓶底透出的绿色比多数照片稍明显",
+   "photoChecked": true
+  },
+  {
+   "id": "dvermouth",
+   "product": "Noilly Prat Original Dry 75cl（现行版：深蓝绿横条，米色拱形 Vermouth de France 标）",
+   "builderDoubt": "酒庄和橡木桶版画、金色花纹都是简化的，真标线条细密得多；玻璃的黄绿透光没有照片里那么亮",
+   "photoChecked": true
+  },
+  {
+   "id": "fino",
+   "product": "Tío Pepe Palomino Fino（González Byass）75cl",
+   "builderDoubt": "照片里颈部小人是纯金色剪影，所以正面照做金色；穿红外套的彩色小人是我加在背标上的，真瓶背标没查到照片；下方金色圆章在绿玻璃上对比偏弱",
+   "photoChecked": true
+  },
+  {
+   "id": "oloroso",
+   "product": "Lustau Don Nuño Dry Oloroso 75cl",
+   "builderDoubt": "LUSTAU 用近似字体，偏粗；盾徽和卷草简化；缩小后和 PX 很像（真瓶本来也同瓶形，只差标）；照片里的老版标是 20%，和网站的 18% 不一致，标上没写度数",
+   "photoChecked": true
+  },
+  {
+   "id": "px",
+   "product": "Lustau San Emilio Pedro Ximénez 75cl",
+   "builderDoubt": "和 oloroso 共用瓶形、颈套和背标；标底粉色为了和 oloroso 区分，调得比多数照片略粉",
+   "photoChecked": true
+  },
+  {
+   "id": "marsala",
+   "product": "Florio Marsala Superiore Secco（SS1516，2016 年份版）75cl",
+   "builderDoubt": "FLORIO 的宽体衬线字是拉宽的 Bodoni，比真字细节弱；两侧小字压得很窄，远看成一条；背标是我自己编排的",
+   "photoChecked": true
+  },
+  {
+   "id": "port",
+   "product": "Sandeman Fine Ruby Porto 75cl（现行白标加红条，黄色颈套，黑斗篷人）",
+   "builderDoubt": "黑斗篷人是自己画的简化剪影，没有真标的体积感；瓶底签名凸字是参考同厂 Founder's Reserve 的照片加的，Fine Ruby 上未看清；真酒约 19.5%，和网站的 20% 不一致，标上没写度数",
+   "photoChecked": true
+  },
+  {
+   "id": "bianco",
+   "product": "Martini Bianco 75cl（和 Rosso 同瓶形，银灰标、蓝盖）",
+   "builderDoubt": "酒色比照片略黄绿；透过酒能看到背标的浅色块，照片里不明显；公牛徽章简化",
+   "photoChecked": true
+  },
+  {
+   "id": "cocchi",
+   "product": "Cocchi Americano Bianco 75cl",
+   "builderDoubt": "真瓶底有很深的凹底和一圈放射纹，做不出来；AMERICANO 真标是古铜到黑的渐变烫印，这里是单色烫铜；条纹公鸡的轮廓是大致的",
+   "photoChecked": true
+  },
+  {
+   "id": "quinq",
+   "product": "Dubonnet Rouge 75cl（法国版 14.8%，黑标金线猫加斜红条；不是现在的 D 字新标）",
+   "builderDoubt": "金线猫是自己画的，神态比真标简单；用的是较早一版包装，目前市面上也有 D 字版",
+   "photoChecked": true
+  },
+  {
+   "id": "kijoshu",
+   "product": "华鸠贵酿酒 Hanahato Kijoshu 500ml（金色八角框标的版本）",
+   "builderDoubt": "毛笔字用系统的魏碑繁体，字形是“釀”，真标是日文“醸”，笔势也没有真标的飞白；真标书法更洒脱；图中是老版标，新版是深棕底红方块；两版真酒度数没逐一核实，标上没写度数",
+   "photoChecked": true
+  },
+  {
+   "id": "yuzusake",
+   "product": "柚子想い Yuzu Omoi 500ml（京都山本本家 / 神圣）",
+   "builderDoubt": "真标是细的手写字，这里用 Klee 字体代替；瓶盖侧面的小蓝字照片看不清，写的 SHINSEI 是我猜的；度数 10% 只沿用网站数据，没在照片上看到",
+   "photoChecked": true
+  },
+  {
+   "id": "prosecco",
+   "product": "Mionetto Prosecco DOC Treviso Brut Prestige Collection（橙标）75cl",
+   "builderDoubt": "颈部斜纸圈用前后两张标拼成，正侧面能看到两张纸交叉的接缝；铝箔头上的小孔没做；标签右端盾徽很简化",
+   "photoChecked": true
+  },
+  {
+   "id": "champagne",
+   "product": "Veuve Clicquot 凯歌皇牌（黄牌）Brut 75cl",
+   "builderDoubt": "铁丝扣包在金箔里，只做了一圈箍和一个小环，不明显；锚星标和圆章简化，圆章外圈小字是自拟的；Veuve Clicquot 用 Times 粗体近似",
+   "photoChecked": true
+  },
+  {
+   "id": "lager",
+   "product": "Heineken 330ml 玻璃瓶（长颈单支版）",
+   "builderDoubt": "真标外圈是半透明绿，这里是不透明绿；中间几枚奖章只画成灰圆；黑横条两端的立体翻边没做；玻璃上没有水珠",
+   "photoChecked": true
+  }
+ ],
+ "builderNotes": "15 款全部做完，只写了 bot/js/b/wn.js 和 bot/dev/art/wn.js，两个文件都通过 node --check。\n\n看照片：必应图片搜索看了前几款后开始断开连接，其余在 DuckDuckGo 图片搜索里看，15 款都亲眼看过真瓶照片，没有下载图片文件，标签页已关。没有把照片和渲染图拼在同一张图里，是分开看的；另外从照片截图量了 13 种瓶形（马天尼两款、卢士涛两款各共用一种）的轮廓像素，用脚本和模型逐点比，除 marsala 颈根一处差 6%，其余量过的点误差都在 5% 以内。高度是按常见 75cl/50cl/33cl 瓶估的厘米数，没有查官方尺寸。为了算轮廓，在 原临时目录/wn/cmp.js 多放了一个临时脚本，不影响网站。\n\n检查情况：正面全组最终版已渲染，无报错、无镜像文字、无悬空零件。去盖看了 14 款（oloroso 与 px 同瓶形，看的是 px；bianco 是在倾倒图里看的）。倾倒只看了 bianco、kijoshu、champagne 三款。转角和背面看过大部分，px 没单独看侧面和背面；看完背面之后又改过 fino 的整圈黑带、marsala 新加的背标、马天尼的截面和 prosecco 的颈圈，前三样只重看了转 40 度的侧面，prosecco 重看了两个侧面，背面都没有再单独渲染。\n\n所有背标都是自己编排的示意，没有对过真瓶背面。成图在 bot/dev/out/wn-final1.jpg、bot/dev/out/wn-final2.jpg、bot/dev/out/wn-final3.jpg、bot/dev/out/wn-final4.jpg，全组小图在 bot/dev/out/wn-all.jpg。"
+}

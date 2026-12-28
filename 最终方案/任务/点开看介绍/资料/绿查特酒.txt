@@ -1,0 +1,48 @@
+# chartreuse ['绿查特酒', '查特酒', '荨麻酒', '绿夏翠丝'] | Chartreuse Verte（法语）/ Green Chartreuse（英语） | fr-FR Chartreuse Verte 沙特赫兹 韦赫特（“赫”是喉咙里轻轻擦一下，只当参考）
+数 ["55度：对。酒厂的法国版、英国版标签都写 55% vol。依据 https://www.chartreuse.fr/qr/verte-011-fr/ 和 https://www.chartreuse.fr/qr/verte-011-gb/", "每100毫升25克糖：多了1克。官方标签写24克，用标签上的热量（1669千焦）倒推也约24克，建议改成24。依据 https://www.chartreuse.fr/qr/verte-011-fr/", "一毫升重1.01克：基本对。官方营养页把密度写成1，没给小数，差1%以内。依据 https://www.chartreuse.fr/informations-nutritionnelles/", "苦2/5：没有官方刻度可核。官方写收尾像茶、苦中带甜，2/5说得过去，但属于主观打分。依据 https://www.chartreuse.fr/en/produit/green-chartreuse/", "替代写“加利安奴加一点草本苦精”：不靠谱，建议换掉。加利安奴是金黄色、42.3度，主打茴香、薄荷和香草；查到的三份替代名单都没列它。更稳的写法是 génépy（阿尔卑斯蒿草酒），想更浓就用 Centerbe。依据 https://galliano.com/product/galliano-lautentico/ 、https://www.diffordsguide.com/beer-wine-spirits/category/1184/green-chartreuse-and-alternative-liqueurs 、https://vinepair.com/articles/green-chartreuse-herbal-liqueur-alternatives/ 、https://mybartender.com/articles/chartreuse-substitutes/"]
+没查到 ['130种植物的名单和比例、桶里放几年，酒厂都不公开。', '开瓶后能放多久、坏了是什么样，没查到酒厂的说法，只找到通用说法和一条网站回复，两边差很远。', '过敏：标签没列过敏原，植物名单又不公开，没查到权威部门专门针对它的过敏提醒。', '没查到任何专业来源推荐拿加利安奴顶绿查特。', '品牌官方的中文名没查到，中文叫法只有中文维基一家。', '现行欧盟条例 2019/787 的原文没打开，法定数引的是旧条例 110/2008。', '这轮搜索额度基本用完，主要靠直接打开官网和已知网页核对，中文资料查得少。']
+0 【叫什么】(两处独立来源) 名字来自法国山里的 Grande Chartreuse 修道院，修士在那儿隐居。 ｜ 法语 verte 就是“绿”。中文叫法出自中文维基：查特酒、荨麻酒、夏翠絲、绿夏翠絲。没查到品牌官方的中文名。 ｜ en.wikipedia.org/wiki/Chartreuse_(liqueur) chartreuse.fr/en/story/
+1 【叫什么】(只有一处) 也叫荨麻酒，但这只是中文叫法，没查到里面一定有荨麻。 ｜ 酒厂只写“130种植物”，不给名单，所以有没有荨麻没法下结论。正文别写成“用荨麻做的”。 ｜ zh.wikipedia.org/wiki/查特酒 chartreuse.fr/qr/verte-011-fr/
+2 【是什么】(两处独立来源) 法国修士传下来的绿色草药甜酒，用130种植物调味。 ｜  ｜ chartreuse.fr/qr/verte-011-fr/ diffordsguide.com/beer-wine-spirits/874/chartreuse-verte-green-chartre
+3 【是什么】(官方说的) 欧盟规定利口酒一般至少15度、每升100克糖，它都超过了。 ｜ 原文查的是旧条例 110/2008 第32类；现行条例 2019/787 的原文没打开。英文维基写的欧盟标准也是15度、每升100克糖。绿查特每升约240克糖。 ｜ legislation.gov.uk/eur/2008/110/annex/II en.wikipedia.org/wiki/Liqueur
+4 【从哪来】(官方说的) 官方说，1605年一位法国元帅把长寿药酒的手稿交给了修士。 ｜ 手稿更早从哪来没人知道；英文维基用的是“据传”的口气。 ｜ chartreuse.fr/en/story/ ncregister.com/blog/chartreuse-liqueur
+5 【从哪来】(说法不一) 官方说绿查特1840年才有，也有不少资料写1764年。 ｜ 按官网，1764年定下的是更烈的植物药酒配方，它是绿查特的前身，很多文章把两样算成一样。 ｜ chartreuse.fr/en/produit/green-chartreuse/ chartreuse.fr/qr/
+6 【从哪来】(两处独立来源) 1903年修士被赶出法国，去西班牙塔拉戈纳接着做，那边1989年停。 ｜ 1935年法国的老厂被山体滑坡毁掉，后来搬到沃龙（Voiron），做到2017年。 ｜ chartreuse.fr/histoire-distilleries-chartreuse/ es.wikipedia.org/wiki/Chartreuse_(licor)
+7 【从哪来】(官方说的) 现在在法国伊泽尔省的 Aiguenoire 酒厂做，2018年启用。 ｜  ｜ chartreuse.fr/histoire-distilleries-chartreuse/ chartreuse.fr/en/produit/green-chartreuse/
+8 【怎么做的】(两处独立来源) 第一步：修士在修道院的药草房里，把植物配好、磨碎。 ｜  ｜ chartreuse.fr/en/produit/green-chartreuse/ diffordsguide.com/beer-wine-spirits/874/chartreuse-verte-green-chartre
+9 【怎么做的】(官方说的) 第二步：送去蒸馏，把植物的香气取出来。 ｜ 配料在修道院里配好，再送到山下的酒厂做（Difford's 也这么写）。 ｜ chartreuse.fr/en/produit/green-chartreuse/ chartreuse.fr/produit/chartreuse-verte/
+10 【怎么做的】(两处独立来源) 第三步：再把植物拿去浸泡，绿色就是泡出来的，没加色素。 ｜ 官方说要用好几种泡法；Difford's 说颜色来自叶绿素；标签配料里也没写色素。 ｜ chartreuse.fr/en/produit/green-chartreuse/ ncregister.com/blog/chartreuse-liqueur
+11 【怎么做的】(两处独立来源) 第四步：灌进圆台形的大橡木桶里放老，再装瓶。 ｜ 官方说做起来要忙好几个星期，没写在桶里放多久。 ｜ chartreuse.fr/en/produit/green-chartreuse/ frederickwildman.com/producers/chartreuse/
+12 【怎么做的】(说法不一) 桶里放几年没准数：有说三到五年，有说五到八年。 ｜ 酒厂官网只说放很久，不给年数。 ｜ vinepair.com/articles/special-edition-chartreuse-bottlings/ de.wikipedia.org/wiki/Chartreuse_(Likör)
+13 【怎么做的】(说法不一) 配方保密：官网英文页说只有两人知道，法文页说三人。 ｜ 对外只说有130种植物，名单和比例都不说。美国进口商和 Difford's 写两人，法文和德文维基写三人。 ｜ chartreuse.fr/en/story/ chartreuse.fr/histoire/
+14 【度数和糖】(两处独立来源) 法国、英国、美国卖的都是55度，没查到别的度数。 ｜ 美国写 110 proof，换算就是55度。 ｜ chartreuse.fr/qr/verte-011-fr/ chartreuse.fr/qr/verte-011-gb/
+15 【度数和糖】(官方说的) 每100毫升有24克糖；一小杯20毫升约79大卡。 ｜ 配料只写酒精、糖、水和植物成分，没写色素，也没列过敏原。西语维基说还加蜂蜜，官方配料表上没有，对不上。 ｜ chartreuse.fr/qr/verte-011-fr/ chartreuse.fr/informations-nutritionnelles/
+16 【什么味道】(两处独立来源) 闻着像揉碎的薄荷和松针，还带胡椒、丁香的冲劲。 ｜ 官方写青草、胡椒、丁香；Difford's 写松针、薄荷、青柠、茴香、可可。官方法文页还建议杯子离鼻子远一点闻。 ｜ chartreuse.fr/degustation/digestif/ diffordsguide.com/beer-wine-spirits/874/chartreuse-verte-green-chartre
+17 【什么味道】(两处独立来源) 喝到嘴里清凉，像薄荷加松树味，后面有柠檬皮香。 ｜ 官方写薄荷、松脂、柑橘；Difford's 写薄荷、茴香、柠檬皮、松树、烟叶。 ｜ chartreuse.fr/en/produit/green-chartreuse/ diffordsguide.com/beer-wine-spirits/874/chartreuse-verte-green-chartre
+18 【什么味道】(两处独立来源) 又甜又苦，还有香料的辣，一口里味道很多。 ｜  ｜ vinepair.com/articles/ntk-chartreuse/ diffordsguide.com/beer-wine-spirits/874/chartreuse-verte-green-chartre
+19 【什么味道】(官方说的) 咽下去像喝了浓茶，微苦带甜，味道留很久。 ｜ Difford's 写的余味是薄荷、茴香、姜和黑胡椒的热，没提茶。 ｜ chartreuse.fr/en/produit/green-chartreuse/
+20 【什么味道】(两处独立来源) 酒劲和草药味都冲，咽完嘴里发热，有人会受不了。 ｜  ｜ diffordsguide.com/beer-wine-spirits/874/chartreuse-verte-green-chartre punchdrink.com/articles/what-cant-chartreuse-liqueur-do/
+21 【怎么喝】(官方说的) 官方喝法：饭后来一小杯，凉到11到13度，或者加冰。 ｜ 杯子用一口杯。德文维基也写当餐后酒净饮或加冰。 ｜ chartreuse.fr/en/degustation/digestive/ chartreuse.fr/en/produit/green-chartreuse/
+22 【怎么喝】(官方说的) 想喝凉的，提前几小时把酒瓶放凉，或把小杯子冻出白霜。 ｜ 杯子可以进冷冻室，整瓶酒不行。 ｜ chartreuse.fr/en/degustation/digestive/
+23 【怎么喝】(官方说的) 兑汤力水：1份绿查特配4份汤力，大杯里多放冰。 ｜ 比例出自酒厂，杯子写的是200毫升的大杯；德文维基也提到这种喝法，没给比例。 ｜ chartreuse.fr/en/degustation/cocktails/chartreuse-tonic/ de.wikipedia.org/wiki/Chartreuse_(Likör)
+24 【怎么喝】(官方说的) 配热巧克力：150毫升热巧克力加10毫升，盖奶油撒可可粉。 ｜ 这杯叫 green chaud，英文维基说在法国滑雪场很流行。 ｜ chartreuse.fr/en/degustation/cocktails/green-chaud/ en.wikipedia.org/wiki/Chartreuse_(liqueur)
+25 【怎么喝】(两处独立来源) 临别一语：它、金酒、樱桃利口酒、青柠汁各一份，加冰摇匀滤出。 ｜ IBA 每样22.5毫升，酒厂每样20毫升。倒进冰过的鸡尾酒杯，IBA 写不放装饰。樱桃利口酒指 maraschino。 ｜ iba-world.com/iba-cocktail/last-word/ chartreuse.fr/en/degustation/cocktails/last-word/
+26 【调酒里干什么】(两处独立来源) 它给酒带来浓草药香和甜味，酒劲大到能当主角。 ｜ Punch 说只加一小勺，也能让整杯酒变复杂。 ｜ diffordsguide.com/encyclopedia/3274/cocktails/20-best-chartreuse-verte vinepair.com/articles/how-to-use-chartreuse-cocktails/
+27 【调酒里干什么】(两处独立来源) 跟青柠、菠萝最合，也常配金酒、龙舌兰和威士忌。 ｜ 青柠和菠萝两边都写了；金酒出自 VinePair，龙舌兰和苏格兰威士忌出自 Punch。跟甜味美思也搭：Bijou 就是金酒、绿查特、红味美思各20毫升（酒厂配方）。 ｜ punchdrink.com/articles/what-cant-chartreuse-liqueur-do/ vinepair.com/articles/how-to-use-chartreuse-cocktails/
+28 【调酒里干什么】(两处独立来源) 常见的错：拿黄查特顶绿的，草药味和酒劲都会变弱。 ｜ 做临别一语还有个常见的错：用柠檬代替青柠，或者青柠汁挤出来放太久（VinePair）。 ｜ vinepair.com/cocktail-college/last-word/ punchdrink.com/articles/what-cant-chartreuse-liqueur-do/
+29 【怎么挑】(官方说的) 认瓶上的 Chartreuse 和 55% vol，瓶颈鼓起、有凸出的修道院印。 ｜  ｜ chartreuse.fr/en/produit/green-chartreuse/ chartreuse.fr/qr/verte-011-fr/
+30 【怎么挑】(官方说的) 常见四种：绿的55度，黄的43度，V.E.P.绿54度，植物药酒69度。 ｜ 黄的更甜更柔，每100毫升32克糖。V.E.P. 在桶里放得更久、更圆润，年数有说至少8年，有说11到20年。不少资料写黄的40度，酒厂现在标43度。 ｜ chartreuse.fr/qr/verte-011-fr/ chartreuse.fr/qr/jaune-014-fr/
+31 【怎么放】(两处独立来源) 放在阴凉、晒不到太阳的地方，瓶盖拧紧。 ｜ 阴凉避光是 Healthline 讲利口酒的通则；拧紧是防酒挥发（Difford's）。酒厂没给绿查特写保存方法，只说植物药酒的木盒能挡光、帮着保存。 ｜ healthline.com/nutrition/does-alcohol-expire diffordsguide.com/beer-wine-spirits/874/chartreuse-verte-green-chartre
+32 【怎么放】(说法不一) 开瓶能放多久说法差很远：有说半年，有说几十年还好喝。 ｜ 半年是 Healthline 对所有利口酒的通则；几十年是 Difford's 在评论区回读者的话，前提是盖子一直拧紧。没查到酒厂的说法。 ｜ healthline.com/nutrition/does-alcohol-expire diffordsguide.com/beer-wine-spirits/874/chartreuse-verte-green-chartre
+33 【怎么放】(官方说的) 整瓶别放冷冻室：香气会变弱，植物成分还可能结晶。 ｜  ｜ chartreuse.fr/en/degustation/digestive/
+34 【怎么放】(两处独立来源) 装瓶后还会慢慢变，放了几十年的颜色更浅、口感更柔。 ｜ 官方只说在瓶里会继续变化；颜色和口感出自1956年一次老酒品鉴（1878到1903年装瓶，绿的黄的都有）。英文维基把“瓶里会越放越好”标了存疑。 ｜ vinepair.com/articles/chartreuse-success-story/ chartreuse.fr/en/produit/green-chartreuse/
+35 【别搞混】(两处独立来源) 植物药酒（Élixir Végétal）是69度小瓶，一次只用几滴，不能等量换。 ｜  ｜ chartreuse.fr/en/produit/vegetable-elixir/ vinepair.com/articles/chartreuse-vegetal-explainer-guide/
+36 【没有它怎么办】(两处独立来源) 首选 génépy（阿尔卑斯蒿草酒）：味道近，但没那么甜。 ｜ 常被点名的是 Dolin 那款，法国官网写40度，美国进口商写45度，酒劲都比绿查特小。 ｜ vinepair.com/articles/green-chartreuse-herbal-liqueur-alternatives/ mybartender.com/articles/chartreuse-substitutes/
+37 【没有它怎么办】(两处独立来源) 想更浓，找45度的 Centerbe：深绿色，草药味厚。 ｜ 说的是 Faccia Brutto 这个牌子。Difford's 页面上有读者说有八九成像。另有法国马鞭草酒 Verveine du Velay 绿色款，55度，Difford's 说差得不远，但只有这一处。 ｜ vinepair.com/articles/green-chartreuse-herbal-liqueur-alternatives/ diffordsguide.com/beer-wine-spirits/7978/faccia-brutto-centerbe
+38 【没有它怎么办】(两处独立来源) 加利安奴不合适：它是金黄色，主打茴香、薄荷和香草。 ｜ 官方标42.3度。“不合适”是综合判断：Difford's、VinePair、mybartender 三份替代名单都没有它；它的味道描述里没有松针和青草，颜色也不绿。 ｜ galliano.com/product/galliano-lautentico/ en.wikipedia.org/wiki/Galliano_(liqueur)
+39 【喝之前】(官方说的) 怀孕、备孕的人和没成年的人，都别喝。 ｜ 美国疾控：孕期没有已知的安全酒量；未成年人喝酒会拖慢大脑发育。酒厂的标签页上也有孕妇警示图标。 ｜ cdc.gov/alcohol-pregnancy/about/index.html who.int/zh/news-room/fact-sheets/detail/alcohol
+40 【喝之前】(官方说的) 正在吃安眠药、抗过敏药、止痛药或抗生素，别喝酒。 ｜ 美国国家酒精研究机构列的，还包括降压药、降糖药和抗凝血药。 ｜ niaaa.nih.gov/publications/brochures-and-fact-sheets/harmful-interacti
+41 【有意思的事】(两处独立来源) 英文里有种黄绿色就叫 chartreuse，是照这瓶酒起的名。 ｜  ｜ en.wikipedia.org/wiki/Chartreuse_(color) vinepair.com/articles/ntk-chartreuse/
+42 【有意思的事】(两处独立来源) 小说《了不起的盖茨比》第五章，盖茨比从壁柜里拿出它来喝。 ｜  ｜ gutenberg.org/files/64317/64317-h/64317-h.htm chartreuse.fr/en/story/
+43 【有意思的事】(两处独立来源) 修士故意限产，好多留点时间祷告，所以它常常缺货。 ｜ 每年约160万瓶。年份两边不同：维基写2019年定的，VinePair 写2021年起减、2023年起按配额发货。 ｜ en.wikipedia.org/wiki/Chartreuse_(liqueur) vinepair.com/articles/chartreuse-shortage-explained/
+44 【搭什么吃】(两处独立来源) 配巧克力、可丽饼、冰淇淋，官方说也能拿来做甜咸菜。 ｜  ｜ fr.wikipedia.org/wiki/Chartreuse_(liqueur) alcademics.com/chartreuse/

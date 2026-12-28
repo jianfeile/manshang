@@ -1,0 +1,96 @@
+{
+ "group": "lq1",
+ "bottles": [
+  {
+   "id": "aperol",
+   "product": "Aperol 70cl，约 2020–2024 年那版标（蓝底黄字斜标，下面白绿梯形标写 APERITIVO DAL 1919）",
+   "builderDoubt": "搜图时见到更新的一版（瓶肩带竖棱、下标是横带），没有做那一版；真瓶瓶肩有个小圆形浮雕，没做；字形用 Futura 近似",
+   "photoChecked": true
+  },
+  {
+   "id": "curacao",
+   "product": "Bols Blue Curaçao，白腰带“Bols Amsterdam 1575”那版标，细颈横纹瓶",
+   "builderDoubt": "同一只瓶更常见的是藏青腰带大写 BOLS、灰盖、橙色颈标的旧版；还有皮绳方肩的新瓶（照片上约 28.5 度，和站内 21 度对不上）。想要最眼熟的样子可以改成旧版标。Bols 花体用 Snell Roundhand 近似",
+   "photoChecked": true
+  },
+  {
+   "id": "kahlua",
+   "product": "Kahlúa 16 度，2021 年起的黄色拱形标",
+   "builderDoubt": "搜图里还有一版更简洁的标（颈标写 1936、右下红签 ORIGINAL），可能才是最新现行版，没查到上市时间，没做；顶部小人和 KAHLÚA 字形是近似重画",
+   "photoChecked": true
+  },
+  {
+   "id": "maraschino",
+   "product": "Luxardo Maraschino Originale",
+   "builderDoubt": "草编是规则的横带加竖条，不如真瓶手工编得随意；奖章图案是同一枚重复",
+   "photoChecked": true
+  },
+  {
+   "id": "chartreuse",
+   "product": "Chartreuse Verte 55 度",
+   "builderDoubt": "背标只是示意文字线，不是真背标版式；瓶肩背面的浮雕没做",
+   "photoChecked": true
+  },
+  {
+   "id": "violette",
+   "product": "Rothman & Winter Crème de Violette（没选 Giffard，因为它的 20 度和站内一致）",
+   "builderDoubt": "照片里酒液接近黑紫，这里仍偏亮紫一点；三色堇画得比较简",
+   "photoChecked": true
+  },
+  {
+   "id": "mure",
+   "product": "Giffard Crème de Mûre",
+   "builderDoubt": "照片里瓶身近黑、只有瓶颈和瓶底透红，这里整体偏深棕红，瓶颈偏粉；浮雕比真瓶亮",
+   "photoChecked": true
+  },
+  {
+   "id": "heering",
+   "product": "Heering Cherry Liqueur 24 度",
+   "builderDoubt": "两枚王室纹章和瓶肩浮雕是简化图形；瓶盖上的压纹签名没做",
+   "photoChecked": true
+  },
+  {
+   "id": "italicus",
+   "product": "Italicus Rosolio di Bergamotto",
+   "builderDoubt": "真瓶中间透亮、边缘和厚底偏蓝，这里颜色比较均匀；ITALICUS 用 Futura 近似，真字更窄更有装饰味",
+   "photoChecked": true
+  },
+  {
+   "id": "bitterb",
+   "product": "Luxardo Bitter Bianco（红花新标）",
+   "builderDoubt": "搜图里旧版花体 Bitter 标也很多，做的是新标；酒液比新标照片略黄；花纹是自己排的，不是原图花位",
+   "photoChecked": true
+  },
+  {
+   "id": "suze",
+   "product": "Suze 15 度，1 升瓶那版标（70cl 新瓶照片上是 20 度，没用）",
+   "builderDoubt": "Suze 四个字是自己搭的折线字，比真标略粗，字距略紧；瓶身竖排浮雕比真瓶明显",
+   "photoChecked": true
+  },
+  {
+   "id": "jasminel",
+   "product": "Muyu Jasmine Verte",
+   "builderDoubt": "植物插画是自己画的同风格图，线条不如原画细密；标上没有写度数",
+   "photoChecked": true
+  },
+  {
+   "id": "elder",
+   "product": "St-Germain 20 度",
+   "builderDoubt": "瓶身左右两侧折射发灰发暗，真瓶是亮的；真瓶从正面能透过酒看到背标的绿色竖条，这里关掉了，因为渲染出来像两块色块",
+   "photoChecked": true
+  },
+  {
+   "id": "yvette",
+   "product": "Crème Yvette 27.6 度",
+   "builderDoubt": "瓶颈处的酒色偏粉，真瓶更正红；底部厚玻璃偏雾，不够透亮",
+   "photoChecked": true
+  },
+  {
+   "id": "benedictine",
+   "product": "Bénédictine D.O.M. 40 度",
+   "builderDoubt": "火漆章的纹样是近似的盾、冠、狮；斜绸带上的纹章简化成了 D.O.M 字样",
+   "photoChecked": true
+  }
+ ],
+ "builderNotes": "15 瓶都写完了，只改了两个交付文件：bot/js/b/lq1.js 和 bot/dev/art/lq1.js。两个文件的 node --check 都通过；15 个 id 都能渲染，用到的酒标没有缺的。\n\n检查：最终版正面 15 瓶都出了图（dev/out/lq1-f1.jpg、lq1-f2.jpg、lq1-f3.jpg）。转 35 度、背面和开盖的图，每瓶至少在某一轮出过一次；最后一次改动后，侧面只复查了 6 瓶、背面 6 瓶。倾倒 110 度出了 10 瓶（lq1-v3.jpg、lq1-v4.jpg），其中 aperol 和 kahlua 被画面切掉一半，只看到瓶底；curacao、chartreuse、violette、heering、bitterb 没有单独看过倾倒。看过的图里没有报错、没有悬空零件、没有镜像文字。\n\n照片：每瓶都看过真瓶照片，是搜索结果里的缩略图，小字看不清，所以酒标上的小字和背标多是示意。比例是按照片目测量的，不是官方尺寸。\n\n轮数是按初稿之后的修改次数数的，有几轮只调了颜色或局部。\n\n度数：标上写了度数的都和站内一致，jasminel 标上没写。\n\n版本取舍：aperol、curacao、kahlua、bitterb、suze 市面上不止一版标，选了哪版写在各自的说明里，最该请用户拍板的是 curacao 和 kahlua。\n\n另外在 scratchpad 里留了我自己的辅助脚本（lq1shot.sh、lq1_p*.py）和 dev/out/lq1-*.jpg 预览图，可以删。我开的浏览器标签已关，没有下载图片，没有动别组的文件或进程。"
+}

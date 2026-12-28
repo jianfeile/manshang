@@ -1,0 +1,96 @@
+{
+ "group": "sy1",
+ "bottles": [
+  {
+   "id": "syrup",
+   "product": "Monin 莫林纯蔗糖糖浆 Pure Cane Sugar 70cl",
+   "builderDoubt": "标签下方的甘蔗是自己画的简化版,像深色竹节加叶子,真标更细、更像水彩;肩部拱形浮雕线条比真瓶粗。",
+   "photoChecked": true
+  },
+  {
+   "id": "honey",
+   "product": "自制蜂蜜糖浆:摇摆扣玻璃瓶,美纹纸手写 HONEY SYRUP 1:1",
+   "builderDoubt": "自制类,没有对照照片,草稿之后只改了一轮。铁丝扣是简化的一圈,没有真扣的铰链细节;开盖后瓶颈上只留一道细箍。",
+   "photoChecked": false
+  },
+  {
+   "id": "grenadine",
+   "product": "Monin 莫林红石榴糖浆 Grenadine 70cl",
+   "builderDoubt": "水果和叶子是平面简化画法,没有真标的水彩层次;果枝那根深色斜杠略硬。",
+   "photoChecked": true
+  },
+  {
+   "id": "raspberry",
+   "product": "Giffard 吉法覆盆子糖浆 Framboise 1L",
+   "builderDoubt": "颈下的竖棱在正面看是一簇放射状黑红细纹,有点碎,不如真瓶的棱柔和;灰色植物底纹的叶片比真标大、种类少。",
+   "photoChecked": true
+  },
+  {
+   "id": "orgeat",
+   "product": "Liber & Co. 杏仁糖浆 Almond Orgeat 17 fl oz",
+   "builderDoubt": "背标内容没见过照片,是自己编排的示意(两栏小字加条码);侧边小字用短横线代替。",
+   "photoChecked": true
+  },
+  {
+   "id": "agave",
+   "product": "Wholesome 有机蓝龙舌兰糖浆 23.5 oz",
+   "builderDoubt": "Wholesome 的手写字用现成字体代替,笔画粗细和真标不同;三个认证标志是示意图形;爱心里的小鸟画得很简;背标没见过照片。",
+   "photoChecked": true
+  },
+  {
+   "id": "maple",
+   "product": "Canada True 纯枫糖浆 250 ml 小耳朵玻璃瓶",
+   "builderDoubt": "糖浆已连调四次颜色,瓶颈和瓶底处仍偏粉棕,没有真品那种透亮的深琥珀;小把手是不透明的米灰色,真瓶是透明玻璃;瓶身棱面做得很弱。",
+   "photoChecked": true
+  },
+  {
+   "id": "rawhoney",
+   "product": "Langnese 琅尼斯百花蜜 Goldklar 500 g 六角桶形罐",
+   "builderDoubt": "第二轮只改了背标透出来的颜色,正面自第一轮照片重做后没再动;蜂巢徽章和花是简化图形。",
+   "photoChecked": true
+  },
+  {
+   "id": "elderc",
+   "product": "Belvoir 贝尔沃接骨木花糖浆 Elderflower Cordial 500 ml",
+   "builderDoubt": "手写字用现成字体代替,没有真标的毛笔飞白;肩部液面处有两块深色折射暗角,比真瓶重。",
+   "photoChecked": true
+  },
+  {
+   "id": "marmalade",
+   "product": "Bonne Maman 巧婆婆橙子果酱 370 g",
+   "builderDoubt": "橙皮丝是印在玻璃表面的图案,不是真的悬在果酱里,线条偏粗偏规则;倒出或液面下降时橙皮丝会留在原处。标签手写体用现成字体代替。",
+   "photoChecked": true
+  },
+  {
+   "id": "cordial",
+   "product": "Rose's 青柠甜糖液 Lime Juice Cordial 1L",
+   "builderDoubt": "藤蔓浮雕是自己编的走向,下面那颗青柠和叶子仍有重叠;ROSE'S 的撇号贴 E 太近,字距不匀;狮子纹章是很小的简化图形。",
+   "photoChecked": true
+  },
+  {
+   "id": "oliveoil",
+   "product": "Filippo Berio 特级初榨橄榄油 500 ml",
+   "builderDoubt": "人像是自己画的简化头像,不像真标的铜版画;瓶底外撇处颜色偏黑;背标没见过照片。",
+   "photoChecked": true
+  },
+  {
+   "id": "peatea",
+   "product": "冷泡蝶豆花茶:木塞玻璃瓶加纸标(无品牌,自己设计)",
+   "builderDoubt": "只看过普通蝶豆花茶的照片来定颜色,没有对应的真瓶。花是印在玻璃表面的图案,不是立体花,倾倒或液面下降后会露在液面以上(tilt=70 的图里能看到);花形近看有点像贝壳。",
+   "photoChecked": false
+  },
+  {
+   "id": "bloodymix",
+   "product": "Lea & Perrins 伍斯特酱 290 ml",
+   "builderDoubt": "酱汁仍是深红褐,真品更接近黑褐;四角人像从正面只能看到边,转到侧面才看得到;交叠在后面的米色签名是现成字体。",
+   "photoChecked": true
+  },
+  {
+   "id": "saline",
+   "product": "自制 20% 盐水:棕色滴管瓶(20% 指盐浓度,不是酒精度)",
+   "builderDoubt": "自制类,没有对照照片,草稿之后只改了一轮。瓶里没有玻璃滴管,开盖后看不到管子。",
+   "photoChecked": false
+  }
+ ],
+ "builderNotes": "15 款都已写进 bot/js/b/sy1.js 和 bot/dev/art/sy1.js,ROOT 里只写了这两个文件(渲染图在 dev/out/sy1-1.jpg 到 sy1-5.jpg,另有几个临时改稿脚本 sy1_patch*.py 在 scratchpad 根目录,可以删)。\n\nrounds 的算法:初稿不算,只数之后改了几轮,有的一轮只是小改。\n\n检查情况:两个文件最后都通过 node --check;最终版全组 15 瓶正面都渲染过,没有报错,没看到悬空零件或镜像文字。背面、左右侧面也看过,其中 grenadine 没看过 40 度侧面;这些角度是在最后几处小改之前渲染的,背面改动后只重看了 syrup、grenadine、orgeat、agave。开盖:除 raspberry、agave、oliveoil、peatea、bloodymix 只在倾倒图里看过外,其余都看过直立开盖图。倾倒:grenadine、orgeat、rawhoney、elderc、cordial 没有测;syrup 和 marmalade 的倾倒图被画面边缘裁掉大半,等于没看全。\n\n照片对照:12 款品牌产品都在动手重做前看过真瓶大图。后面几轮是对着当时记下的尺寸和特征改的,没有重新打开照片逐张并排比。蜂蜜糖浆、盐水、蝶豆花茶没有真瓶可对。\n\n有一处没按说明做:必应中途打不开,说明写的是这种情况就凭了解来做并注明,我改用了 DuckDuckGo 图片搜索,只看没下载。\n\n酒标文字和图形都是自己重画的,品牌手写字体用系统字体近似。标签上没有写酒精度。没有运行打包程序 bake.html,打包后的清晰度没验证。我自己的标签页 tab-7 已关,别组的没动。"
+}

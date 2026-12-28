@@ -1,0 +1,440 @@
+w-lafite | Château Lafite Rothschild | BC 省公开价目：2022 年份 750 毫升 1800 加元，不含税
+w-latour | Château Latour | BC 省公开价目：2015 年份 750 毫升 1650 加元，2014 年份 1500 加元，不含税
+w-margaux | Château Margaux | BC 省公开价目：2022 年份 750 毫升 1700 加元，不含税
+w-mouton | Château Mouton Rothschild | BC 省公开价目：2022 年份 750 毫升 1500 加元，不含税
+w-haut-brion | Château Haut-Brion | BC 省公开价目：2022 年份 750 毫升 1600 加元，不含税
+w-cos-destournel | Château Cos d'Estournel | BC 省公开价目：2022 年份 750 毫升 550 加元，不含税
+w-palmer | Château Palmer | BC 省公开价目：2022 年份 750 毫升 850 加元，不含税
+w-beychevelle | Château Beychevelle | BC 省公开价目：2022 年份 750 毫升 250 加元，不含税
+w-lynch-bages | Château Lynch-Bages | BC 省公开价目：2022 年份 750 毫升 350 加元，不含税
+w-carruades | Carruades de Lafite | BC 省公开价目：2022 年份 750 毫升 600 加元，不含税
+w-petrus | Petrus | BC 省公开价目：2020 年份 750 毫升 3900 加元，不含税
+w-cheval-blanc | Château Cheval Blanc | BC 省公开价目：2022 年份 750 毫升 1800 加元，不含税
+w-figeac | Château Figeac | BC 省公开价目：2022 年份 750 毫升 750 加元，不含税
+w-guigal-cotes-du-rhone | E. Guigal Côtes du Rhône Rouge | BC 省 2022 年份 26.99 加元，酒精度 15
+w-mouton-cadet | Mouton Cadet Rouge | BC 省 16.99 加元，没标年份，酒精度 13.5
+w-ruffino-ducale | Ruffino Riserva Ducale Chianti Classico Riserva | BC 省 2022 年份 27.99 加元，酒精度 14
+w-jadot-bourgogne | Louis Jadot Bourgogne Pinot Noir “Couvent des Jacobins” | BC 省 36.99 加元，没标年份，酒精度 13
+w-drouhin-clos-des-mouches | Joseph Drouhin Beaune Premier Cru Clos des Mouches Rouge | BC 省 2023 年份 275.99 加元，酒精度 14
+w-beaucastel | Château de Beaucastel Châteauneuf-du-Pape Rouge | BC 省 2020 年份 105.99 加元，酒精度 14.5；按 1 欧 1.536 加元折约 69 欧
+w-sassicaia | Sassicaia | BC 省 2023 年份 369.99 加元，酒精度 14
+w-tignanello | Tignanello | BC 省 2022 年份 189.99 加元，酒精度 14
+w-biondi-santi | Biondi-Santi Brunello di Montalcino | BC 省只有珍藏 2015 年份 999 加元，不是同一款，没放进价格栏
+w-masi-costasera | Masi Costasera Amarone della Valpolicella Classico | BC 省 69.99 加元，没标年份，15.5 度；2005 年份 63.99 加元，15 度
+w-vega-sicilia-unico | Vega Sicilia Único | BC 省 2026-09：2013 年份 702 加元，14 度；2012 年份 650 加元，14.5 度
+w-castillo-ygay | Marqués de Murrieta Castillo Ygay Gran Reserva Especial | BC 省 2026-09：2009 年份 465.99 加元，14 度
+w-sangre-de-toro | Torres Sangre de Toro Original | BC 省 2026-09：17.99 加元。那张表写 11 度，跟别处对不上，没采用
+w-riscal-reserva | Marqués de Riscal Reserva | BC 省 2026-09：2016 年份 34.99 加元，14 度
+w-faustino-i | Faustino I Gran Reserva | BC 省 2026-09：2009 年份 46.99 加元，14 度
+w-opus-one | Opus One | BC 省 2026-09：2021 年份 699.99 加元，14 度；2019 年份 13.5 度
+w-carlo-rossi | Carlo Rossi California Red | BC 省 2026-09：CALIFORNIA RED 1.5 升 20.49 加元、3 升 33.99，12 度
+w-mondavi-napa-cabernet | Robert Mondavi Winery Napa Valley Cabernet Sauvignon | BC 省 2026-09：2019 年份 59.99 加元，14.5 度；Vint by Robert Mondavi 17.99 到 18.49 加元 // 2021 年份的酒精度没查到，14.5 是 2019 年份的
+w-penfolds-grange | Penfolds Grange | BC 省 2026-09：2021 年份 1,050 加元，14.5 度
+w-penfolds-389 | Penfolds Bin 389 Cabernet Shiraz | BC 省 2026-09：2023 年份 99.99 加元，14.5 度
+w-yellow-tail-shiraz | [yellow tail] Shiraz | BC 省 2026-09：11.99 加元，13.5 度
+w-almaviva | Almaviva | BC 省 2021 年份 289.99 加元，15 度
+w-casillero-cabernet | Casillero del Diablo Cabernet Sauvignon | BC 省 14.99 加元，13.5 度
+w-montes-alpha-cabernet | Montes Alpha Cabernet Sauvignon | BC 省 27.99 加元，14 度，没标年份
+w-montes-purple-angel | Montes Purple Angel | BC 省 2021 年份 109.99 加元，14.5 度（2020 年份 104.99）
+w-catena-argentino | Catena Zapata Malbec Argentino | BC 省 2022 年份 149.99 加元，14 度
+w-ao-yun | Ao Yun | 加拿大 BC 省专卖：2020 年份 525 加元、14.5 度；2018 年份 525 加元、15 度；不含税
+w-long-dai | Long Dai | 加拿大 BC 省专卖：2017 年份 890 加元，13.5 度，不含税。正牌的度数只查到这一处
+w-the-wolftrap | The Wolftrap Red | BC 省价目 750 毫升 13.49 加元，没标年份
+w-kwv-cathedral-cellar-cabernet | KWV Cathedral Cellar Cabernet Sauvignon | BC 省价目 750 毫升 20.49 加元，没标年份
+w-the-chocolate-block | The Chocolate Block | BC 省 2019 年份 0.75 升 38.99 加元，名字里写 SWARTLAND
+w-chateau-musar | Château Musar Red | BC 省 2015 年份 0.75 升 79.99 加元，没含税
+w-galil-mountain-cabernet | Galil Mountain Cabernet Sauvignon | CABERNET SAUVIGNON - GALIL MOUNTAIN KOSHER，0.75 升，28.99 加元，没标年份 // GALILEE RED - MOUNT HERMON INDIGO KOSHER，0.75 升，33.99 加元
+w-syrocco | Syrocco Syrah | ZENATA - THALVIN GRAILLOT SYROCCO，0.75 升，34.99 加元，没标年份
+w-durfort-vivens | Château Durfort-Vivens | BC 省价目里有 1982 年份
+w-kirwan | Château Kirwan | BC 省 2022 年份 130 加元；另有 2018、2020、2021
+w-malescot-st-exupery | Château Malescot St. Exupéry | BC 省 2022 年份 150 加元
+w-boyd-cantenac | Château Boyd-Cantenac | BC 省：2022 年份 110 加元，2021 年份 120 加元，2018 年份 110 加元，750 毫升，未含税
+w-cantenac-brown | Château Cantenac Brown | BC 省 2018 到 2022 年份都是 135 加元，2014 年份 85 加元，未含税
+w-ferriere | Château Ferrière | BC 省：2017 年 95，2018 年 110，2019 年 110，2020 年 100，2021 年 100，2022 年 120 加元，未含税
+w-marquis-dalesme | Château Marquis d’Alesme | BC 省 2021 年份 100 加元、2018 年份 120 加元
+w-pouget | Château Pouget | BC 省 2018、2019、2020 年份都是 90 加元，750 毫升，未含税；Boyd-Cantenac 2018 年份 110 加元
+w-prieure-lichine | Château Prieuré-Lichine | BC 省 2018 年份 100 加元
+w-marquis-de-terme | Château Marquis de Terme | BC 省公开价目：2022 年份 120 加元，2018、2020、2021 年份各 110 加元，750 毫升，没含税
+w-dauzac | Château Dauzac | BC 省公开价目：2022 年份 130 加元，没含税
+w-langoa-barton | Château Langoa Barton | BC 省公开价目：2022 年份 120 加元，没含税
+w-saint-pierre | Château Saint-Pierre | BC 省公开价目：2022 年份 155 加元，没含税
+w-lafon-rochet | Château Lafon-Rochet | BC 省公开价目：2022 年份 120 加元，没含税
+w-cos-labory | Château Cos Labory | BC 省公开价目：2020 年份 80 加元，2018 年份 90 加元，750 毫升，没含税 // 对比用：BC 省公开价目里爱士图尔 2020 年份 450 加元，2018 年份 475 加元，750 毫升，没含税；Cos 是石子坡，照已写好的 w-cos-destournel
+w-belgrave | Château Belgrave | BC 省公开价目：2022、2020 年份 70 加元，2018 年份 75 加元，2014 年份 50 加元，没含税
+w-camensac | Château de Camensac | BC 省公开价目：2020、2021 年份 70 加元，2019 年份 75 加元，没含税
+w-siran | Château Siran | BC 省公开价目：2022 年份 85 加元，2021 年份 60 加元，没含税
+w-labegorce | Château Labégorce | BC 省公开价目：2019 年份 80 加元，没含税
+w-haut-batailley | Château Haut-Batailley | BC 省 2022 年份 145 加元
+w-grand-puy-ducasse | Château Grand-Puy Ducasse | BC 省 2022 年份 100 加元
+w-lynch-moussas | Château Lynch-Moussas | BC 省 2022 年份 95 加元，2021 年份 85 加元
+w-haut-bages-liberal | Château Haut-Bages Libéral | BC 省 2021 年份 95 加元
+w-pedesclaux | Château Pédesclaux | BC 省 2019 年份 100 加元
+w-clerc-milon | Château Clerc Milon | BC 省 2022 年份 220 加元
+w-croizet-bages | Château Croizet-Bages | BC 省 2021 年份 75 加元
+w-malartic-lagraviere | Château Malartic-Lagravière | BC 省 2021 年份 120 加元
+w-fieuzal | Château de Fieuzal | BC 省 2022 年份 110 加元
+w-latour-martillac | Château Latour-Martillac | BC 省 2021 年份 90 加元
+w-olivier | Château Olivier | BC 省价目 2020、2021 年份各 55 加元
+w-carmes-haut-brion | Château Les Carmes Haut-Brion | BC 省价目：2018、2020 年份 250 加元，2021 年份 260，2022 年份 375
+w-beau-sejour-becot | Château Beau-Séjour Bécot | BC 省价目：2018 到 2021 年份 150 加元，2022 年份 180
+w-beausejour-duffau | Château Beauséjour (héritiers Duffau-Lagarrosse) | BC 省价目 2022 年份 375 加元
+w-belair-monange | Château Bélair-Monange | BC 省价目 2022 年份 375 加元
+w-canon-la-gaffeliere | Château Canon La Gaffelière | BC 省价目 2022 年份 220 加元
+w-larcis-ducasse | Château Larcis Ducasse | BC 省价目 2021 年份 175 加元
+w-la-mondotte | La Mondotte | BC 省价目 2018、2020 年份各 500 加元
+w-pavie-macquin | Château Pavie Macquin | BC 省价目 2021 年份 175 加元
+w-trottevieille | Château Trotte Vieille | BC 省价目：2021 年份 180 加元，2022 年份 190
+w-fleur-cardinale | Château Fleur Cardinale | BC 省 2020 年份 95 加元，2022 年份 110 加元
+w-soutard | Château Soutard | BC 省 2016 年份 110 加元
+w-trotanoy | Château Trotanoy | BC 省 2022 年份 550 加元，2018 到 2021 年份各 500 加元
+w-eglise-clinet | Château L’Église-Clinet | BC 省 2014 年份 375 加元，2017 年份 480，2018 年份 700
+w-clinet | Château Clinet | BC 省 2021 年份 220 加元
+w-nenin | Château Nénin | BC 省 2020 年份 150 加元
+w-petit-village | Château Petit-Village | BC 省 2016 年份 170 加元，2018、2019 年份 175，2020、2021 年份 225
+w-beauregard-pomerol | Château Beauregard | BC 省 2022 年份 180 加元，2021 年份 150，2011 年份 150
+w-hosanna | Hosanna | BC 省 2022 年份 325 加元
+w-latour-a-pomerol | Château Latour à Pomerol | BC 省 2021 年份 175 加元，2014 年份 200
+w-rouget | Château Rouget | BC 省 2018–2022 年份都是 120 加元
+w-croix-de-gay | Château La Croix de Gay | BC 省 2018 年份 100 加元，0.75 升；鲁热 2018–2022 年份 120 加元
+w-meyney | Château Meyney | BC 省 2022 年份 80 加元
+w-ormes-de-pez | Château Ormes de Pez | BC 省：2022 年份 75 加元，2021 年份 65 加元，2018 年份 75 加元
+w-potensac | Château Potensac | BC 省 2020 年份 68 加元
+w-gloria | Château Gloria | BC 省 2022 年份 110 加元，2021 年份 75 加元
+w-pey-la-tour | Château Pey La Tour Réserve du Château | Réserve 26.99 加元，普通款 20.99 加元，都是 750 毫升，没标年份
+w-reynon-cadillac | Château Reynon Rouge | BC 省 2022 年份 40 加元，750 毫升，未税
+w-silver-heights-emmas-reserve | Silver Heights Emma's Reserve | BC 省价目：CABERNET SAUVIGNON MERLOT - SILVER HEIGHTS EMMA'S RESERVE，0.75 升，209.99 加元，没写年份
+w-campo-viejo-tempranillo | Campo Viejo Rioja Tempranillo | BC 省 2026-09：丹魄 16.99 加元，珍藏 19.49 加元，没写年份
+w-la-rioja-alta-904 | La Rioja Alta Gran Reserva 904 | 890 在 BC 省标 455.99 加元，比 904 贵一大截
+w-cvne-imperial | CVNE Imperial Gran Reserva | BC 省 2026-09：2017 年份 115.99 加元
+w-muga-reserva | Muga Reserva | BC 省 2026-09：2021 年份 38.99 加元；特选 56.99 加元；Prado Enea 特级珍藏 2015 年份 105.99 加元
+w-roda-reserva | Roda Reserva | 只查到一处现价；BC 省价目里没有这款
+w-marques-de-caceres-crianza | Marqués de Cáceres Crianza | RIOJA CRIANZA - MARQUES DE CACERES VEGAN 2021，19.99 加元，0.75 升
+w-borsao-garnacha | Borsao Selección Joven | BC 省有一款“Campo de Borja Garnacha - Borsao”16.99 加元，认不准是不是这一款，没写进价格
+w-scala-dei-cartoixa | Scala Dei Cartoixa | BC 省 2026-09：2019 年份 0.75 升 69.99 加元，没含税
+w-torres-mas-la-plana | Torres Mas La Plana | BC 省 2026-09：0.75 升 77.99 加元，没标年份
+w-alion | Alión | BC 省 2026-09：2022 年份 0.75 升 179.99 加元，没含税
+w-pintia | Pintia | 2021 年份 0.75 升 129.99 加元，不含税
+w-petalos-del-bierzo | Pétalos del Bierzo | 0.75 升 37.99 加元，不含税，没标年份
+w-castillo-de-madax-jumilla | Castillo de Madax Jumilla Red Blend | JUMILLA - CASTILLO DE MADAX RED BLEND，0.75 升，10.99 加元，不含税，没标年份；同表 JUMILLA MONASTRELL - LAS HERMANAS ORGANIC，0.75 升，14.99 加元
+w-balthasar-ress-spaetburgunder | Balthasar Ress Rheingau Pinot Noir trocken | BC 省价目 RHEINGAU PINOT NOIR TROCKEN - BALTHASAR RESS，0.75 升，48.99 加元，没标年份
+w-boutari-naoussa | Boutari Naoussa | 750 毫升 23.99 加元，没标年份，未税
+w-kir-yianni-kali-riza | Kir-Yianni Kali Riza Amyndeon Xinomavro | 750 毫升 33.99 加元，没标年份，未税；布塔利纳乌萨 23.99 加元
+w-plantaze-vranac | Plantaže Crnogorski Vranac | VRANAC - PLANTAZE 0.75 升 14.99 加元，没标年份
+w-stina-plavac-mali | Stina Plavac Mali Majstor | PLAVAC MALI MAJSTOR - STINA 2017 0.75 升 69.99 加元
+w-clarendelle | Clarendelle Bordeaux Rouge | BC 省 35.99 加元，0.75 升，没标年份
+w-marjosse | Château Marjosse Rouge | BC 省 2018 年份 0.75 升 30 加元
+w-la-lagune | Château La Lagune | BC 省 2021、2019 年份都是 100 加元，0.75 升
+w-cantemerle | Château Cantemerle | 2019 年份 75 加元，2026 年 9 月价目
+w-sociando-mallet | Château Sociando-Mallet | 2022 年份 95 加元，2026 年 9 月价目
+w-montrose | Château Montrose | 2022 年份 450 加元，2026 年 9 月价目
+w-calon-segur | Château Calon-Ségur | 2020 年份 250 加元，2026 年 9 月价目
+w-pagodes-de-cos | Les Pagodes de Cos | 2020 年份 95 加元，2026 年 9 月价目
+w-phelan-segur | Château Phélan Ségur | 2022 年份 125 加元；Frank Phélan 2022 年份 65 加元，2026 年 9 月价目
+w-pichon-baron | Château Pichon Longueville Baron | 2022 年份 400 加元；2021 年份 375 加元，同年份 Les Griffons 100 加元，2026 年 9 月价目
+w-pichon-comtesse | Château Pichon Longueville Comtesse de Lalande | BC 省 2020 年份 390 加元、2022 年份 500 加元
+w-pontet-canet | Château Pontet-Canet | BC 省 2020 年份 290 加元、2022 年份 290 加元
+w-duhart-milon | Château Duhart-Milon | BC 省 2020 年份 180 加元、2022 年份 190 加元
+w-grand-puy-lacoste | Château Grand-Puy-Lacoste | BC 省 2020 年份 180 加元、2022 年份 190 加元
+w-armailhac | Château d’Armailhac | BC 省 2020 年份 120 加元
+w-forts-de-latour | Les Forts de Latour | BC 省 2015 年份 550 加元，2019 年份 500 加元
+w-petit-mouton | Le Petit Mouton de Mouton Rothschild | BC 省 2022 年份 550 加元、2019 年份 580 加元
+w-leoville-las-cases | Château Léoville-Las Cases | BC 省 2019 年份 550 加元、2022 年份 800 加元
+w-leoville-barton | Château Léoville-Barton | BC 省 2022 年份 220 加元，没含税
+w-leoville-poyferre | Château Léoville-Poyferré | BC 省 2022 年份 275 加元，没含税
+w-ducru-beaucaillou | Château Ducru-Beaucaillou | BC 省 2022 年份 550 加元，没含税
+w-gruaud-larose | Château Gruaud-Larose | BC 省 2022 年份 225 加元，没含税
+w-talbot | Château Talbot | BC 省 2020 年份 150 加元，没含税
+w-branaire-ducru | Château Branaire-Ducru | BC 省 2022 年份 140 加元，没含税
+w-lagrange-saint-julien | Château Lagrange | BC 省 2022 年份：圣朱利安的 130 加元，波美侯同名的 80 加元，都没含税
+w-rauzan-segla | Château Rauzan-Ségla | BC 省 2022 年份 260 加元，没含税
+w-brane-cantenac | Château Brane-Cantenac | BC 省 2022 年份 190 加元，没含税
+w-lascombes | Château Lascombes | 2020 年份 180 加元
+w-giscours | Château Giscours | BC 省：1982 年份 500 加元，2020 年份 145 加元，2022 年份 170 加元
+w-issan | Château d’Issan | 2020 年份 150 加元
+w-pavillon-rouge | Pavillon Rouge du Château Margaux | BC 省：1982 年份 850 加元，2020 年份 500 加元
+w-maucaillou | Château Maucaillou | 2018 年份 60 加元
+w-chasse-spleen | Château Chasse-Spleen | 2022 年份 85 加元
+w-poujeaux | Château Poujeaux | 2019 年份 75 加元，2014 年份 55 加元
+w-la-mission-haut-brion | Château La Mission Haut-Brion | 2020 年份 800 加元
+w-pape-clement | Château Pape Clément | BC 省 2020 年份 225 加元
+w-smith-haut-lafitte | Château Smith Haut Lafitte | BC 省 2022 年份 350 加元
+w-haut-bailly | Château Haut-Bailly | BC 省 2020 年份 300 加元；单子上有 Haut Bailly II 2020、2021 年份
+w-domaine-de-chevalier | Domaine de Chevalier | BC 省 2022 年份 180 加元
+w-carbonnieux | Château Carbonnieux | BC 省 2022 年份 90 加元
+w-clarence-de-haut-brion | Le Clarence de Haut-Brion | BC 省 2022 年份 400 加元
+w-pavie | Château Pavie | BC 省 2021 年份 900 加元
+w-ausone | Château Ausone | BC 省 2014 年份 990 加元
+w-angelus | Château Angélus | BC 省 2020 年份 1000 加元
+w-canon | Château Canon | BC 省价目：2022 年份 375 加元，2021 年份 275 加元
+w-troplong-mondot | Château Troplong Mondot | BC 省价目 2022 年份 325 加元
+w-clos-fourtet | Clos Fourtet | BC 省价目 2022 年份 300 加元
+w-fombrauge | Château Fombrauge | BC 省价目 2022 年份 85 加元
+w-lafleur | Château Lafleur | BC 省价目 2018 年份 1600 加元，2014 年份 800 加元
+w-levangile | Château L’Évangile | BC 省价目 2022 年份 650 加元
+w-la-conseillante | Château La Conseillante | BC 省价目 2020 年份 480 加元，2022 年份 650 加元
+w-vieux-chateau-certan | Vieux Château Certan | BC 省价目 2022 年份 800 加元
+w-la-fleur-petrus | Château La Fleur-Pétrus | BC 省价目 2022 年份 500 加元，2020 年份 460 加元
+w-gazin | Château Gazin | BC 省价目 2020 年份 220 加元；副牌 L’Hospitalet de Gazin 2019 年份 85 加元；另有 Château Lafleur Gazin
+w-faiveley-bourgogne | Joseph Faiveley Bourgogne Pinot Noir | 梅尔居雷 La Framboisière 2023 年份 93.99 加元 // 路易拉图 Bourgogne 2023 年份 39.99 加元，未含税
+w-louis-latour-bourgogne | Louis Latour Bourgogne Pinot Noir | BC 省价目 2023 年份 39.99 加元；Bourgogne Gamay 2023 年份 30.99 加元
+w-drouhin-bourgogne | Joseph Drouhin Bourgogne Pinot Noir | BC 省价目 2022 年份 39.99 加元 // 路易拉图同级 2023 年份也是 39.99 加元
+w-bouchard-aine-bourgogne | Bouchard Aîné & Fils Bourgogne Pinot Noir | BC 省价目只有他家的 Beaujolais 和奥克黑皮诺，都是 19.99 加元
+w-rousseau-clos-saint-jacques | Domaine Armand Rousseau Gevrey-Chambertin 1er Cru Clos Saint-Jacques | 路易亚都的 Clos Saint Jacques 329.99 加元（没标年份）
+w-michel-gros-clos-des-reas | Domaine Michel Gros Vosne-Romanée 1er Cru Clos des Réas | 2022 年份 285.99 加元；另有一条没标年份的 235.99 加元
+w-clos-des-lambrays | Domaine des Lambrays Clos des Lambrays Grand Cru | Taupenot-Merme 2022 年份 2000 加元
+w-clos-de-tart | Clos de Tart Grand Cru Monopole | 2007 年份 475.99 加元；2021 年份 1520 加元
+w-vogue-musigny | Domaine Comte Georges de Vogüé Musigny Grand Cru Vieilles Vignes | 2021 年份 1750 加元（2018 年份 1050）；武戈 Chambolle-Musigny 2023 年份 525 加元，未含税 // 香波-慕西尼有村级、一级园，跟慕西尼特级园是两档，BC 价目里两样都有
+w-bichot-clos-de-vougeot | Albert Bichot Clos de Vougeot Grand Cru Domaine du Clos Frantin | Clos Vougeot 亚都 2018 年份 329.99 加元，法维莱 2020 年份 555 加元，杜鲁安 2022 年份 635 加元，未含税
+w-bichot-hautes-cotes-de-nuits | Albert Bichot Bourgogne Hautes-Côtes de Nuits Les Dames Huguettes | 必修 Bourgogne Pinot Noir Secret de Famille 44.97 加元，Fixin 2020 年份 68.99 加元，未含税
+w-faiveley-clos-des-cortons | Domaine Faiveley Corton Clos des Cortons Faiveley Grand Cru Monopole | 宝尚 Corton 2020 年份 287.99 加元，路易拉图 Grancey 2022 年份 269.99 加元，未含税
+w-louis-latour-corton-grancey | Louis Latour Château Corton Grancey Grand Cru | 2022 年份 269.99 加元，2020 年份 269.99 加元，未含税；宝尚 Corton 2020 年份 287.99；亚都 Clos Vougeot 2018 年份 329.99
+w-jadot-clos-des-ursules | Louis Jadot Beaune 1er Cru Clos des Ursules Monopole | 2018 年份 750 毫升 119.99 加元，未含税 // Jadot 波玛 Rugiens 2017 年份 145.99，热夫雷 Estournelles St Jacques 165.99，Clos Saint Jacques 329.99 加元；勃艮第入门款 36.99 // 2023 年份 Drouhin Clos des Mouches 红 275.99 加元，对比用
+w-bouchard-greves-enfant-jesus | Bouchard Père & Fils Beaune 1er Cru Grèves Vigne de l’Enfant Jésus | 2019 年份 205.99 加元，2017 年份 169.99 加元，没标年份的 329.99 加元，都是 750 毫升，未含税
+w-courcel-pommard-rugiens | Domaine de Courcel Pommard 1er Cru Les Rugiens | 鲁吉安 445.99 加元，没标年份，750 毫升，未含税 // Grand Clos des Epenots 2022 年份 309.99，Fremiers 249.99，法维莱鲁吉安 2023 年份 265.99、2020 年份 215.99 加元
+w-bouchard-volnay-caillerets | Bouchard Père & Fils Volnay 1er Cru Caillerets Ancienne Cuvée Carnot | 2019 年份 750 毫升 145.99 加元，未含税 // 法维莱 Volnay Fremiets 2022 年份 185.99，2023 年份 199.99 加元
+w-drouhin-cote-de-beaune-villages | Joseph Drouhin Côte de Beaune-Villages | BC 省的 Côte de Beaune Rouge 99.99 加元是另一款，没当成它的价
+w-faiveley-mercurey-framboisiere | Domaine Faiveley Mercurey La Framboisière Monopole | 2023 年份 750 毫升 93.99 加元，未含税 // 同村一级园 Le Clos du Roy La Favorite 94.99 加元，没标年份
+w-brun-lancien | Jean-Paul Brun Terres Dorées L’Ancien Beaujolais | 2018 年份 750 毫升 29.99 加元，未含税 // 亚都 Combe aux Jacques 也是 29.99 加元
+w-jadot-combe-aux-jacques | Louis Jadot Beaujolais-Villages Combe aux Jacques | BC 省 Combe aux Jacques 750 毫升 29.99 加元，没标年份，未含税
+w-chateau-du-moulin-a-vent | Château du Moulin-à-Vent Couvent des Thorins | BC 省 MOULIN A VENT - CHATEAU DU MOULIN A VENT COUVENT DES THORINS 0.75 升 38.99 加元，没标年份
+w-marrans-fleurie | Domaine des Marrans Fleurie Clos du Pavillon | BC 省 FLEURIE - DOMAINE DES MARRANS CLOS DU PAVILLON 2021，0.75 升 42.99 加元
+w-lapierre-morgon | Marcel Lapierre Morgon | BC 省 MORGON - MATHIEU & CAMILLE LAPIERRE 0.75 升 58.99 加元，没标年份
+w-chapoutier-belleruche | M. Chapoutier Belleruche Côtes-du-Rhône Rouge | BC 省 COTES DU RHONE - CHAPOUTIER BELLERUCHE 0.75 升 22.99 加元，没标年份
+w-perrin-reserve | Famille Perrin Côtes du Rhône Réserve Rouge | BC 省 19.99 加元，没标年份
+w-louis-bernard-cotes-du-rhone | Louis Bernard Côtes du Rhône Rouge | BC 省 19.99 加元，没标年份
+w-guigal-la-landonne | E. Guigal Côte-Rôtie La Landonne | BC 省 2017 年份 710 加元，2014 年份 510 加元
+w-jamet-cote-rotie | Domaine Jamet Côte-Rôtie | BC 省 2021 年份 209.99 加元，2018 年份 199.99 加元
+w-jaboulet-la-chapelle | Paul Jaboulet Aîné Hermitage La Chapelle | BC 省 2020 年份 365.99 加元
+w-chapoutier-le-pavillon | M. Chapoutier Ermitage Le Pavillon | BC 省 2019 年份 479.99 加元，2017 年份 630 加元，2016 年份 500 加元；L’Ermite 是另一款；Meysonniers 2019 年份 29.99 加元
+w-chave-hermitage | Domaine Jean-Louis Chave Hermitage Rouge | BC 省 2022 年份 449.99 加元；JL Chave Selection Mon Coeur 33.99 加元
+w-jaboulet-thalabert | Paul Jaboulet Aîné Crozes-Hermitage Domaine de Thalabert | BC 省 2022 年份 69.99 加元
+w-chapoutier-les-meysonniers | M. Chapoutier Crozes-Hermitage Les Meysonniers | BC 省 2019 年份 29.99 加元，标着 organic
+w-la-vieille-ferme | La Vieille Ferme Rouge | BC 省 12.99 加元，写着 VENTOUX，没标年份
+w-rayas | Château Rayas Châteauneuf-du-Pape Réservé | BC 省 2010 年份 525 加元，2015 年份 500 加元
+w-clos-des-papes | Clos des Papes Châteauneuf-du-Pape Rouge | BC 省 2022 年份 145.99 加元
+w-la-fiole-du-pape | La Fiole du Pape Châteauneuf-du-Pape Rouge | BC 省 62.99 加元（750 毫升），同系列 Côtes du Rhône La Fiole 20.99 加元，都没标年份
+w-saint-cosme-gigondas | Château de Saint Cosme Gigondas | BC 省 2023 年份 750 毫升 86.99 加元；Le Poste 2021、Le Claux 2021 都是 205.99 加元
+w-arrogant-frog | Arrogant Frog Cabernet Sauvignon Merlot | BC 省 2023 年份 750 毫升 15.99 加元；保罗马斯歌海娜 15.99，马尔贝克 16.99
+w-paul-mas | Paul Mas Estate Single Vineyard Collection Merlot | BC 省有 Paul Mas 马尔贝克 16.99 加元、歌海娜 15.99 加元，没有梅洛
+w-cedre-cahors | Château du Cèdre Cahors Extra Libre | BC 省 CHATEAU DU CEDRE EXTRA LIBRE 0.75 升 37.99 加元，没标年份
+w-montus-madiran | Château Montus Madiran Rouge | BC 省 BRUMONT CHATEAU MONTUS 0.75 升 47.99 加元，没标年份
+w-roches-neuves-saumur-champigny | Domaine des Roches Neuves Saumur-Champigny | BC 省价目 750 毫升 38.99 加元，名字到 DOMAINE DES ROCHES NEUVES ROCHE 就截断了，没年份、没写款名
+w-rolet-arbois-trousseau | Domaine Rolet Arbois Trousseau | BC 省价目 2023 年份 750 毫升 47.99 加元，未税；同一张单子上有 1997 年份特鲁索 1.5 升 86.99 加元
+w-sandrone-le-vigne | Luciano Sandrone Barolo Le Vigne | Barolo Sandrone Le Vigne 0.75 升 185.99 加元，没标年份，不含税；同表 Aleste 209.99 加元；Ratti Marcenasco 2020 为 79.99 加元
+w-batasiolo-barolo | Batasiolo Barolo | 2021 年份 0.75 升 37.99 加元，不含税
+w-prunotto-barolo | Prunotto Barolo | 2019 年份 0.75 升 85.99 加元；Riserva Bussia Vigna Colonnello 2012 年份 325.99 加元，都不含税
+w-renato-ratti-marcenasco | Renato Ratti Barolo Marcenasco | Marcenasco 2020 年份 0.75 升 79.99 加元；2017 年份 1.5 升 169.99；2006 年份 1.5 升 389.99；Rocche dell’Annunziata 2020 年份 145.99，Conca 2018 年份 139.99，都不含税 // y0 按价目上的 2006 年份大瓶写
+w-marchesi-di-barolo | Marchesi di Barolo Barolo della Tradizione | Barolo della Tradizione 2020 年份 0.75 升 69.99 加元，不含税；拉蒂 Marcenasco 2020 为 79.99
+w-fontanafredda-barolo | Fontanafredda Barolo Serralunga d’Alba | 加拿大 BC 省 BAROLO - FONTANAFREDDA SERRALUNGA D'ALBA 0.75 升 49.99 加元，没标年份
+w-produttori-del-barbaresco | Produttori del Barbaresco Barbaresco | 加拿大 BC 省 2022 年份 0.75 升 55.99 加元；奥韦洛、拉巴雅、阿斯莉等单一园珍藏 2020 年份各 81.99 加元
+w-fontanafredda-barbera | Fontanafredda Barbera d’Alba | BC 省有的是 PIEMONTE BARBERA - FONTANAFREDDA BRICCOTONDO，14.99 加元，不是这一款
+w-chionetti-dogliani | Chionetti Dogliani San Luigi | BC 省 DOGLIANI DOLCETTO - CHIONETTI SAN LUIGI ORGANIC 0.75 升 31.99 加元，没标年份
+w-travaglini-gattinara | Travaglini Gattinara Riserva | BC 省 84.99 加元，没标年份
+w-arpepe-valtellina | ARPEPE Valtellina Superiore Il Pettirosso | BC 省 64.99 加元，没标年份；名字里写着 Valtellina Superiore Nebbiolo
+w-foradori-teroldego | Foradori Teroldego Vigneti delle Dolomiti | BC 省 2018 年份 41.99 加元
+w-masi-campofiorin | Masi Campofiorin Rosso del Veronese | BC 省 750 毫升 27.99 加元，375 毫升 14.99 加元，登记名前头写 Veneto Appassimento
+w-allegrini-amarone | Allegrini Amarone della Valpolicella Classico | BC 省 2020 年份 94.99 加元
+w-tommasi-amarone | Tommasi Amarone della Valpolicella Classico | BC 省 72.99 加元，没标年份
+w-solaia | Solaia | BC 省 2020 年份 635 加元
+w-masseto | Masseto | BC 省 2022、2021 年份都是 1200 加元，2020 年份 1225 加元
+w-guidalberto | Guidalberto | BC 省 2024 年份 98.99 加元，1.5 升 229.99 加元
+w-luce | Luce | BC 省 0.75 升：Luce 2021 年份 149.99、2016 年份 155.99、Lucente 2021 年份 44.99、Luce Brunello 2018 年份 199.99 加元
+w-villa-antinori-rosso | Villa Antinori Rosso Toscana | BC 省 2023 年份 33.99 加元；同名的经典基安蒂珍藏 2022 年份 43.99 加元 // 天娜 2022 年份 BC 省 189.99 加元，拿来比价
+w-ruffino-chianti | Ruffino Chianti | BC 省普通基安蒂 750 毫升 16.99 加元，没标年份；公爵珍藏 2022 年份 27.99 加元
+w-castiglioni-chianti | Frescobaldi Castiglioni Chianti | BC 省 19.99 加元，没标年份
+w-nipozzano-riserva | Frescobaldi Nipozzano Chianti Rufina Riserva | BC 省 24.99 加元，没标年份
+w-marchese-antinori-riserva | Marchese Antinori Chianti Classico Riserva | 天娜 2022 年份 189.99 加元；同表的“ANTINORI TENUTE 2021”珍藏 69.99 加元，不能确定是不是这一款，没放进价格栏
+w-fontodi-flaccianello | Fontodi Flaccianello della Pieve | BC 省 2019 年份 199.99、2018 年份 189.99、2015 年份 129.99 加元
+w-castello-di-ama | Castello di Ama Chianti Classico Ama | BC 省 44.99 加元，0.75 升，没标年份
+w-ricasoli-brolio | Barone Ricasoli Brolio Chianti Classico | BC 省 29.99 加元，没标年份
+w-rocca-delle-macie-chianti-classico | Rocca delle Macìe Chianti Classico | BC 省 2022 年份 21.99 加元
+w-casanova-di-neri-tenuta-nuova | Casanova di Neri Brunello di Montalcino Tenuta Nuova | BC 省普通款 2013 年份 115.99 加元，Cerretalto 780 加元 // BC 省写着 TENUTA NUOVA 230.97 加元，没年份，正好是 76.99 的三倍，疑是箱价或错标，没放进价格栏
+w-banfi-brunello | Castello Banfi Brunello di Montalcino | BC 省 2020 年份 61.99 加元
+w-altesino-rosso-di-montalcino | Altesino Rosso di Montalcino | BC 省 Altesino Rosso di Montalcino 31.99 加元，0.75 升，没标年份；Altesino 布鲁奈罗 2020 年份 68.99 加元
+w-boscarelli-vino-nobile | Poderi Boscarelli Vino Nobile di Montepulciano | BC 省 47.99 加元，没标年份
+w-ornellaia | Ornellaia | BC 省 0.75 升：2022 年份 307.99、2021 年份 299.99、2020、2019、2018 年份都是 329.99 加元；Le Serre Nuove 2022 年份 79.99 加元
+w-le-pupille-morellino | Fattoria Le Pupille Morellino di Scansano | BC 省 2023 年份 0.75 升 27.99 加元，没含税
+w-cusumano-nero-davola | Cusumano Nero d’Avola Terre Siciliane | 750 毫升 19.99 加元，没标年份，没含税
+w-terre-nere-etna-rosso | Tenuta delle Terre Nere Etna Rosso | BC 省 750 毫升 53.99 加元，没标年份，没含税
+w-casillero-carmenere | Casillero del Diablo Carmenère | BC 省 16.99 加元，13.5 度，条码跟法国那瓶一样；同表赤霞珠 14.99 加元
+w-frontera-cabernet | Frontera Cabernet Sauvignon | BC 省：750 毫升 11.99 加元，1.5 升 14.99 加元，12.5 度，甜度代码 0；度数只有这一处，国内半干版的没查到
+w-santa-rita-120-cabernet | Santa Rita 120 Cabernet Sauvignon | BC 省 12.99 加元，750 毫升，13.5 度，甜度代码 0，没标年份；同表缘峰 11.99、红魔鬼赤霞珠 14.99；度数只有这一处
+w-cono-sur-bicicleta-pinot-noir | Cono Sur Bicicleta Pinot Noir | BC 省 12.99 加元，0.75 升，没标年份
+w-ventisquero-explorador-cabernet | Ventisquero Explorador Reserva Cabernet Sauvignon | BC 省公开价目里没有 Ventisquero 的红酒
+w-santa-carolina-winemakers-cabernet | Santa Carolina Winemaker's Selection Cabernet Sauvignon | BC 省：Gran Reserva 2022 赤霞珠 19.99 加元，Pacto Cachapoal 2022 赤霞珠 14.99 加元
+w-santa-rita-tres-medallas-cabernet | Santa Rita Tres Medallas Cabernet Sauvignon | 圣丽塔 120 赤霞珠 12.99 加元
+w-sena | Seña | BC 省 0.75 升：2021 年份 234.99 加元，2020、2019 年份各 204.99 加元；2018 年份 1.5 升 409.99 加元 // Rocas de Seña 2021 年份 79.99 加元，2020 年份 74.99 加元；伊拉苏 Max 珍藏 23.99 加元 // 价目写 SENA - CHADWICK、SENA - VINEDO CHADWICK；另有 VINEDO CHADWICK - ERRAZURIZ MAIPO
+w-errazuriz-max-cabernet | Errázuriz Max Reserva Cabernet Sauvignon | BC 省：Max Reserva Aconcagua 赤霞珠 0.75 升 23.99 加元，没标年份；Villa 红 59.99 加元；侯爵赤霞珠 27.99 加元
+w-leyda-reserva-pinot-noir | Leyda Reserva Pinot Noir | BC 省：PINOT NOIR - VINA LEYDA RESERVA 0.75 升 17.99 加元，没标年份；柯诺苏自行车 12.99；Undurraga Sibaris 莱达谷 19.99
+w-marques-casa-concha-cabernet | Marqués de Casa Concha Cabernet Sauvignon | BC 省：CONCHA Y TORO MARQUES DE CASA CONCHA 20（年份被截断）0.75 升 27.99 加元；园中园 2021 年份 56.99 加元
+w-terrunyo-cabernet | Terrunyo Cabernet Sauvignon | BC 省：CONCHA Y TORO TERRUNYO PIRQUE 2021，0.75 升 56.99 加元；侯爵 27.99 加元；桑雅 2021 年份 234.99 加元
+w-santa-rita-casa-real | Santa Rita Casa Real Cabernet Sauvignon | 没有这一款的几家：BC 省价目只有 120 和 Cabernario，Lyndhurst、Slurp、NY Wines 搜索页没有
+w-carmen-gran-reserva-cabernet | Carmen Gran Reserva Cabernet Sauvignon | BC 省 Carmen Gran Reserva Maipo 赤霞珠 19.99 加元，0.75 升，没标年份；同表 120 是 12.99，蒙特斯欧法 27.99，同系列佳美娜 19.99
+w-de-martino-legado-carmenere | De Martino Legado Carmenère | 没有这一款的几家：BC 省价目、Slurp 第一页；Vinello 打不开
+w-vinedo-chadwick | Viñedo Chadwick | BC 省 VINEDO CHADWICK - ERRAZURIZ MAIPO 2019，0.75 升，459.99 加元；同表桑雅 2019 年份 204.99，VIK 249.99，紫天使 104.99 到 109.99（2015 年份 159.99）
+w-vik | VIK | BC 省 RED BLEND - VIK，0.75 升，249.99 加元，没标年份；桑雅 2021 年份 234.99
+w-los-vascos-le-dix | Los Vascos Le Dix | BC 省 2018 年份 89.99 加元，750 毫升
+w-emiliana-coyam | Emiliana Coyam | BC 省 29.99 加元，750 毫升，没标年份
+w-san-pedro-1865-carmenere | San Pedro 1865 Single Vineyard Carmenère | “CARMENERE - SAN PEDRO 1865 SINGLE VINEYARD MAULE 2020”，750 毫升，21.99 加元；同表蒙特斯欧法赤霞珠 27.99
+w-montes-alpha-m | Montes Alpha M | BC 省 104.99 加元，750 毫升，没标年份；同表紫天使 2020 年份 104.99、2021 年份 109.99，富乐 2017 年份 89.99
+w-montes-folly | Montes Folly | BC 省 2017 年份 89.99 加元，750 毫升
+w-clos-apalta | Clos Apalta | BC 省 750 毫升：2020 年份 179.99、2019 年份 169.99、2018 年份 189.99、2017 年份 189.99、2016 年份 204.99 加元；另有 3 升、6 升的大瓶
+w-nicolas-catena-zapata | Nicolás Catena Zapata | BC 省 2020 年份 154.99 加元，名字写 CABERNET SAUVIGNON MALBEC
+w-catena-alta-malbec | Catena Alta Malbec | BC 省只有 Catena Alta 赤霞珠 58.99 加元，没有马尔贝克款
+w-catena-malbec | Catena High Mountain Vines Malbec | BC 省 MALBEC - CATENA HIGH MOUNTAIN VINES 27.99 加元，没标年份
+w-alamos-malbec | Alamos Malbec | BC 省 MALBEC - ALAMOS MENDOZA 0.75 升 15.99 加元，没标年份；卡帝娜高山园 27.99 加元；翠帝 Reserve 马尔贝克 12.99 加元
+w-trapiche-iscay | Trapiche Iscay Malbec Cabernet Franc | BC 省 MALBEC CABERNET FRANC - TRAPICHE ISCAY MENDOZA 2012，0.75 升 79.99 加元；TRAPICHE RESERVE 马尔贝克 12.99 加元
+w-trivento-reserve-malbec | Trivento Reserve Malbec | BC 省 Reserve 17.99 加元；Golden Reserve 2022 年份 27.99 加元
+w-terrazas-reserva-malbec | Terrazas de los Andes Reserva Malbec | BC 省只有 Terrazas Grand 赤霞珠 65.99 加元，没有典藏马尔贝克
+w-luigi-bosca-malbec | Luigi Bosca Malbec | 2024 年份 750 毫升标 26.99 加元
+w-trapiche-melodias-malbec | Trapiche Melodías Malbec | 同厂 Reserve 马尔贝克 750 毫升 12.99 加元，不是这一款，所以没放进现价
+w-bousquet-malbec | Domaine Bousquet Organic Malbec | Domaine Bousquet Mendoza Organic Vegan 马尔贝克 750 毫升 18.99 加元、375 毫升 11.99 加元；Reserve Tupungato 24 年份 22.49 加元；Natural Origins 3 升 39.99 加元
+w-don-david-malbec | Don David Reserve Malbec | Michel Torino Don David Reserve 马尔贝克 750 毫升 19.99 加元，没标年份；同系列赤霞珠也是 19.99
+w-zuccardi-serie-a-malbec | Zuccardi Serie A Malbec | BC 省 0.75 升 24.99 加元，没标年份；Concreto Paraje Altamira 59.99 加元
+w-clos-de-los-siete | Clos de los Siete | BC 省 0.75 升 30.99 加元，没标年份
+w-garzon-tannat-reserva | Bodega Garzón Tannat Reserva | BC 省 0.75 升 24.99 加元，没标年份
+w-garzon-balasto | Garzón Balasto | BC 省 0.75 升 129.99 加元，没标年份
+w-delas-saint-esprit | Delas Saint-Esprit Côtes-du-Rhône Rouge | BC 省 750 毫升 24.99 加元，未含税，品名里写着 2017，所以只放进 ps，没当 2024 年份的现价；罗第丘 Seigneur de Maugiron 105.99 加元
+w-ogier-artesis | Ogier Artésis Côtes du Rhône Rouge Bio | BC 省有 Ogier 罗第丘 La Serine，750 毫升 78.99 加元，未含税；这款是奥吉尔自家的，不是斯特凡·奥吉耶的
+w-boisset-ursulines | Jean-Claude Boisset Bourgogne Pinot Noir Les Ursulines | BC 省：Pommard 1er Cru Les Arvelets 135.99 加元，Clos de Vougeot 470.99 加元，都是 750 毫升、未含税
+w-rosemount-diamond-shiraz | Rosemount Diamond Selection Shiraz | SHIRAZ - ROSEMOUNT ESTATE，1 升，17.49 加元，没含税
+w-george-wyndham-bin-555 | George Wyndham Bin 555 Shiraz | SHIRAZ - GEORGE WYNDHAM BIN 555，750 毫升，15.99 加元，没含税 // 同一份价目：McGuigan Black Label 红 11.99，Tyrrell’s Old Winery Shiraz 19.99
+w-taylors-estate-cabernet | Taylors Estate Cabernet Sauvignon | SHIRAZ - WAKEFIELD CLARE VALLEY 2021，750 毫升，15.99 加元，没含税
+w-tyrrells-hunter-shiraz | Tyrrell’s Shiraz | BC 省有 Tyrrell’s Old Winery Shiraz，19.99 加元，是另一款
+w-gato-negro-cabernet | Gato Negro Cabernet Sauvignon | BC 省：SAN PEDRO GATO NEGRO 赤霞珠 0.75 升 10.99 加元，1.5 升 17.99 加元，没标年份
+w-undurraga-aliwen-cabernet | Undurraga Aliwen Reserva Cabernet Sauvignon | BC 省 UNDURRAGA ALIWEN 佳美娜 15.49 加元
+w-montgras-de-vine-cabernet | MontGras Reserva De Vine Cabernet Sauvignon | BC 省 MONTGRAS DE VINE RESERVA 仙粉黛 11.99 加元
+w-castillo-de-molina-cabernet | Castillo de Molina Gran Reserva Cabernet Sauvignon | BC 省 1865 佳美娜 2020 年份 21.99 加元
+w-decoy-california-cabernet | Decoy California Cabernet Sauvignon | BC 省 39.99 加元，2018 年份，标着 California
+w-conundrum-red | Conundrum Red Blend | BC 省 26.99 加元，没标年份；佳慕纳帕赤霞珠 111.99 加元抄自本库那一款
+w-rodney-strong-sonoma-cabernet | Rodney Strong Sonoma County Cabernet Sauvignon | BC 省 30.49 加元，2018 年份，写着 Sonoma County；Alexander’s Crown 2018 年份 105.99 加元
+w-wente-southern-hills-cabernet | Wente Vineyards Southern Hills Cabernet Sauvignon | BC 省 22.99 加元，没标年份，写着 Livermore
+w-cline-old-vine-zinfandel | Cline Old Vine Zinfandel Lodi | BC 省 18.99 加元，CLINE OLD VINE LODI，没标年份
+w-carnivor-cabernet | Carnivor Cabernet Sauvignon | BC 省 19.99 加元，750 毫升，没标年份
+w-belle-glos-clark-telephone | Belle Glos Clark & Telephone Vineyard Pinot Noir | BC 省 63.99 加元，2018 年份
+w-zaccagnini-tralcetto | Zaccagnini Il Vino dal Tralcetto Montepulciano d’Abruzzo | BC 省 MONTEPULCIANO D’ABRUZZO - ZACCAGNINI TRALCETTO 0.75 升 22.99 加元
+w-gabbiano-chianti-classico | Castello di Gabbiano Chianti Classico | BC 省 CHIANTI CLASSICO - CASTELLO DI GABBIANO 0.75 升 22.99 加元 // BC 省 CHIANTI - GABBIANO CAVALIERE D’ORO 14.99；CHIANTI CLASSICO RISERVA - GABBIANO 31.99
+w-bolla-valpolicella | Bolla Valpolicella Classico | BC 省 VALPOLICELLA CLASSICO - BOLLA 0.75 升 15.99 加元
+w-beronia-reserva | Beronia Reserva | BC 省 RIOJA RESERVA - BERONIA 2019，0.75 升 25.99 加元
+w-babich-marlborough-pinot-noir | Babich Marlborough Pinot Noir | BC 省价目 27.99 加元，750 毫升，没标年份；同表蚝湾马尔堡黑皮诺 24.99 加元
+w-whitehaven-pinot-noir | Whitehaven Marlborough Pinot Noir | BC 省价目 24.99 加元，品名里写着 2018，750 毫升
+w-stoneleigh-pinot-noir | Stoneleigh Classic Marlborough Pinot Noir | BC 省价目 21.99 加元，品名里写着 2018，750 毫升；同表怀特黑文 24.99、百祺 27.99、Allan Scott Aroha Bay 19.99 // BC 省价目里 Lighter 有长相思和桃红
+w-spier-signature-merlot | Spier Signature Merlot | BC 省价目 14.99 加元，750 毫升，没标年份；同表 Seaward 赤霞珠 23.99
+w-trapet-chapelle | Domaine Trapet Père & Fils Chapelle-Chambertin Grand Cru | BC 省公开价目：CHAPELLE-CHAMBERTIN - DOMAINE TRAPET 2020，0.75 升，1100 加元
+w-chandon-briailles-pernand | Domaine Chandon de Briailles Pernand-Vergelesses 1er Cru Île des Vergelesses Rouge | BC 省价目里有好几条韦热莱斯岛，都没标年份，价不一样，所以没采用
+w-buisson-saint-romain | Domaine Henri & Gilles Buisson Saint-Romain Sous Roche Rouge | SAINT ROMAIN - BUISSON SOUS ROCHE 0.75 升 91.99 加元；SAINT ROMAIN - TAUPENOT MERME 2023 89.99 加元，没含税
+w-rostaing-ampodium | Domaine Rostaing Côte-Rôtie Ampodium | BC 省 Ampodium 2019 149.99 加元，0.75 升
+w-borgogno-barolo | Borgogno Barolo | BC 省价目里有 LANGHE NEBBIOLO - BORGOGNO NO NAME 2015
+w-damilano-lecinquevigne | Damilano Barolo Lecinquevigne | BC 省：Lecinquevigne 2020 年份 68.99 加元；Cannubi 169.99 加元，没标年份
+w-guado-al-tasso | Guado al Tasso Bolgheri Superiore | BC 省 219.99 加元，2021 年份，0.75 升
+w-castellare-sodi | Castellare di Castellina I Sodi di San Niccolò | BC 省 169.99 加元，没标年份，0.75 升
+w-isole-olena-cepparello | Isole e Olena Cepparello | BC 省 169.99 加元，2019 年份，0.75 升
+w-col-dorcia-brunello | Col d’Orcia Brunello di Montalcino | BC 省 75.99 加元，没标年份；另有一条同名的 119.99 加元，没采用
+w-argiano-brunello | Argiano Brunello di Montalcino | BC 省 2020 年份 99.99 加元；Vigna del Suolo 439.99 加元
+w-ciacci-brunello | Ciacci Piccolomini d’Aragona Brunello di Montalcino | BC 省 2012 年份 129.99 加元
+w-mastrojanni-brunello | Mastrojanni Brunello di Montalcino | BC 省 109.99 加元，没标年份
+w-fuligni-brunello | Fuligni Brunello di Montalcino | BC 省 2020 年份 175.99 加元，2016 年份 145.99 加元；珍藏 2016 年份 259.99、2019 年份 289.99、2012 年份 275.99
+w-tedeschi-amarone | Tedeschi Amarone della Valpolicella Marne 180 | BC 省 AMARONE - TEDESCHI 2019，0.75 升，68.99 加元；1.5 升 149.99 加元；没写是不是 Marne 180
+w-colgin | Colgin IX Estate Napa Valley Red Wine | BC 省价目：IX Estate 2018 标 1350、2014 标 1289 加元，750 毫升
+w-bond | BOND Quella Napa Valley Red Wine | BC 省价目：BOND QUELLA 2018，750 毫升，990 加元
+w-schrader | Schrader Cellars RBS Beckstoffer To Kalon Vineyard Cabernet Sauvignon | BC 省价目：SCHRADER RBS BECKSTOFFER TO KALON 2015 标 565 加元
+w-cakebread-cabernet | Cakebread Cellars Napa Valley Cabernet Sauvignon | BC 省 750 毫升 131.99 加元，没标年份，条目名前面带 (REPACK)
+w-freemark-abbey | Freemark Abbey Napa Valley Cabernet Sauvignon | BC 省 2017 年份 77.99 加元
+w-hess-cabernet | Hess Allomi Vineyard Napa Valley Cabernet Sauvignon | BC 省 Hess Select 北海岸赤霞珠 37.99 加元
+w-seghesio-zinfandel | Seghesio Sonoma County Zinfandel | BC 省 2021 年份 37.99 加元
+w-daou-cabernet | DAOU Paso Robles Cabernet Sauvignon | BC 省 38.99 加元，没标年份
+w-mollydooker-boxer | Mollydooker The Boxer Shiraz | BC 省 2019 年份 35.99 加元，0.75 升
+w-langmeil | Langmeil Valley Floor Shiraz | 谷底西拉 36.99 加元，0.75 升，没标年份
+w-glaetzer | Glaetzer Amon-Ra Shiraz | 拉之眼 600 加元，0.75 升
+w-wirra-wirra-church | Wirra Wirra Church Block Cabernet Sauvignon Shiraz Merlot | Church Block 2022 年份 24.99 加元，750 毫升；Farmers Heart 歌海娜 26.99
+w-yering-station | Yering Station Pinot Noir | Little Yering 黑皮诺 24.99 加元，是另一款
+w-salentein | Salentein Reserve Malbec | BC 省有 Salentein Reserve 品丽珠 24.99、Killka 赤霞珠 19.99、Portillo 黑皮诺 14.99 加元
+w-dona-paula | Doña Paula Estate Malbec | BC 省 MALBEC - DONA PAULA ESTATE MENDOZA UCO VALLEY 14.99 加元；Los Cardos 14.99；Single Vineyard 24.99，都是 0.75 升
+w-occhipinti | Arianna Occhipinti Il Frappato Terre Siciliane | BC 省 2016 年份 750 毫升 68.99 加元
+w-graci-etna | Graci Etna Rosso | BC 省有 Arcuria 2019 年份 110.99 加元，不是这一款，没放进价钱
+w-flowers-pinot | Flowers Sonoma Coast Pinot Noir | BC 省 PINOT NOIR - FLOWERS SONOMA COAST 2022，750 毫升，79.99 加元
+w-hahn-pinot | Hahn Founders Pinot Noir | BC 省 PINOT NOIR - HAHN MONTEREY 2020，750 毫升，24.99 加元
+w-domus-aurea | Domus Aurea | 活灵魂在 BC 省标 289.99 加元（队里已查好的）
+w-altair-sideral | Sideral | “SIDERAL - ALTAIR RAPEL VALLEY 2020”，0.75 升，39.99 加元；同表 1865 佳美娜 2020 是 21.99 // 2020 年份在 BC 价目上写的是拉佩尔谷，官网现在写卡恰波阿尔谷，产区挂了后者
+w-matetic-eq | Matetic EQ Cool Climate Syrah | 蕾妲珍藏黑皮诺在 BC 省标 17.99 加元（队里已查好的）
+w-neyen | Neyen Espíritu de Apalta | 阿帕塔园在 BC 省标 179.99 加元（队里已查好的）
+w-herencia-carmenere | Santa Carolina Herencia Carmenère | BC 省 Pacto Los Lingues 佳美娜 2023，19.99 加元
+w-yellow-tail-cabernet | [yellow tail] Cabernet Sauvignon | BC 省 2026-09：13.99 加元，0.75 升
+w-yellow-tail-merlot | [yellow tail] Merlot | BC 省 2026-09：13.99 加元，0.75 升
+w-lindemans-bin-45 | Lindeman's Bin 45 Cabernet Sauvignon | BC 省 2026-09：11.99 加元，0.75 升
+w-penfolds-28 | Penfolds Bin 28 Shiraz | BC 省 2026-09：BIN 28 KALIMNA 2022，48.99 加元
+w-penfolds-407 | Penfolds Bin 407 Cabernet Sauvignon | BC 省 2026-09：2023 年份 109.99 加元
+w-penfolds-st-henri | Penfolds St Henri Shiraz | BC 省 2026-09：2020 年份 164.99 加元
+w-penfolds-koonunga-hill | Penfolds Koonunga Hill Shiraz Cabernet | BC 省 2026-09：19.99 加元，没标年份
+w-penfolds-maxs | Penfolds Max’s Shiraz Cabernet | BC 省 2026-09 只有 Max's 赤霞珠，30.99 加元
+w-wolf-blass-yellow-cabernet | Wolf Blass Yellow Label Cabernet Sauvignon | BC 省 2026-09：18.99 加元，没标年份
+w-penfolds-150 | Penfolds Bin 150 Marananga Shiraz | BC 省 104.99 加元，0.75 升，没标年份
+w-jacobs-creek-double-barrel-shiraz | Jacob's Creek Double Barrel Shiraz | BC 省 19.99 加元，0.75 升，品名带 BAROSSA
+w-torbreck-woodcutters | Torbreck Woodcutter's Shiraz | BC 省 2023 年份 39.99 加元，0.75 升
+w-peter-lehmann-barossan | Peter Lehmann The Barossan Shiraz | BC 省 25.49 加元，0.75 升，没标年份；同一张价目里 Bin 28 2022 年份 48.99 加元
+w-nineteen-crimes-cabernet | 19 Crimes Cabernet Sauvignon | 加拿大 BC 省 CABERNET SAUVIGNON - 19 CRIMES LIMESTONE COAST 750 毫升 19.99 加元；同牌子的 SHIRAZ DURIF、CALIFORNIA RED BLEND 也是 19.99
+w-penfolds-128 | Penfolds Bin 128 Coonawarra Shiraz | 加拿大 BC 省 2019 年份 49.99 加元
+w-wynns-black-label | Wynns Coonawarra Estate Black Label Cabernet Sauvignon | 加拿大 BC 省 2023 年份 40.99 加元
+w-kim-crawford-pinot-noir | Kim Crawford Pinot Noir | PINOT NOIR - KIM CRAWFORD SOUTH ISLAND 2023，0.75 升，22.99 加元
+w-oyster-bay-pinot-noir | Oyster Bay Pinot Noir | PINOT NOIR - OYSTER BAY MARLBOROUGH，0.75 升，24.99 加元
+w-pegasus-bay-pinot-noir | Pegasus Bay Pinot Noir | PINOT NOIR - PEGASUS BAY，0.75 升，60.99 加元，没标年份
+w-felton-road-bannockburn | Felton Road Bannockburn Pinot Noir | PINOT NOIR - FELTON ROAD BANNOCKBURN，0.75 升，94.99 加元，没标年份
+w-barca-velha | Casa Ferreirinha Barca Velha | 750 毫升 550 加元，不含税，价目没写年份
+w-vale-meao | Quinta do Vale Meão | 2020 年份 750 毫升 215.99 加元，不含税；Meandro 37.99 加元；老船 550 加元
+w-roquette-cazes | Roquette & Cazes | 别处没查到：BC 省价目没有这一款
+w-porca-de-murca | Porca de Murça Tinto | DOURO - PORCA DE MURCA 750 毫升 13.99 加元，不含税，没写年份；老船 550 加元（550÷13.99≈39.3）
+w-grao-vasco-dao | Grão Vasco Dão | 750 毫升 11.99 加元，没标年份，不含税；同表小鹦鹉 11.47 加元
+w-luis-pato-baga | Luis Pato Baga Touriga Nacional | 2015 年份 750 毫升 23.99 加元，不含税；品名里写着 Beira Atlântico、Baga、Touriga Nacional
+w-periquita | Periquita Tinto | 加拿大 11.47 加元，不含税，没标年份
+w-tua-rita-redigaffi | Tua Rita Redigaffi | BC 省公开价目：TOSCANA - TUA RITA REDIGAFFI 750 毫升 384.99 加元，不含税，没标年份；产区写的是 Toscana
+w-aiguilhe-castillon | Château d'Aiguilhe Castillon Côtes de Bordeaux | BC 省公开价目：2019 年份 50 加元，2018 年份 60 加元，不含税
+w-tvrdos-vranac | Tvrdoš Vranac | 隔壁黑山 Plantaže 的 Vranac 14.99 加元，未含税
+w-7-deadly-zins | 7 Deadly Zins Old Vine Zinfandel Lodi | BC 省公开价目：SEVEN DEADLY ZINS LODI OLD VINE，750 毫升 24.99 加元，不含税
+w-falernia-carmenere-gran-reserva | Viña Falernia Carmenère Gran Reserva | 现价：BC 省公开价目 CARMENERE - FALERNIA GRAN RESERVA ELQUI VALLEY 2017，0.75 升，19.99 加元，不含税；同家 SYRAH RESERVA ELQUI 2015 是 16.99 加元
+w-manso-de-velasco | Miguel Torres Manso de Velasco Cabernet Sauvignon | 价钱没查到：BC 省价目、Hedonism 都没有这款
+w-las-moras-shiraz | Finca Las Moras Black Label Syrah | 价钱没查到：BC 省价目只有同家的霞多丽和丹娜，ABC Fine Wine 没有
+w-el-esteco-chanar-punco | El Esteco Chañar Punco | 价钱没查到：BC 省价目没有，Slurp、NY Wines 也没有
+w-cederberg-shiraz | Cederberg Shiraz | 价钱没查到：BC 省价目没有，NY Wines 没有，南非两家网店打不开；官网酒款页读出来是空的
+w-dauphine-fronsac | Château de La Dauphine | BC 省 2022 年份 55 加元
+w-puygueraud | Château Puygueraud | BC 省 2019 年份 40 加元
+w-vogue-bonnes-mares | Domaine Comte Georges de Vogüé Bonnes-Mares | Bonnes Mares Comte George de Vogue 2021 年份 1300 加元，2001 年份 1050 加元，未含税
+w-faiveley-clos-de-beze | Domaine Faiveley Chambertin-Clos de Bèze Grand Cru | Chambertin Clos de Beze Domaine Faiveley 2020 年份 950 加元，未含税
+w-drouhin-cote-de-nuits-villages | Joseph Drouhin Côte de Nuits-Villages | Cote de Nuits Villages Joseph Drouhin 750ml 76.99 加元，没标年份，未含税
+w-latour-aloxe-corton | Louis Latour Aloxe-Corton Domaine Latour | 他家一级园 Les Chaillots 2020 年份 155.99 加元，未含税
+w-pesquie-ventoux | Château Pesquié Terrasses Ventoux | BC 省 2022 年份 21.99 加元
+w-chapoutier-roussillon-villages | M. Chapoutier Côtes du Roussillon Villages | BC 省 ROUSSILLON VILLAGES - CHAPOUTIER BILA HAUT 0.75 升 16.99 加元，没标年份
+w-saint-verny-privilege | Desprat Saint-Verny Privilège Rouge Côtes d’Auvergne | BC 省“COTES D’AUVERGNE - PRIVILEGE”0.75 升 44.99 加元，没标年份
+w-produttori-langhe-nebbiolo | Produttori del Barbaresco Langhe Nebbiolo | BC 省 2024 年份 0.75 升 35.99 加元
+w-torres-purgatori | Torres Purgatori | BC 省 57.99 加元，0.75 升，没标年份
+w-laya-almansa | Laya | BC 省 ALMANSA - LAYA，0.75 升，19.99 加元，没标年份
+w-kistler-russian-river-pinot | Kistler Russian River Valley Pinot Noir | BC 省价目：PINOT NOIR - KISTLER RUSSIAN RIVER 2022，0.75 升，114.99 加元
+w-spottswoode-estate-cabernet | Spottswoode Estate Cabernet Sauvignon | BC 省价目：CABERNET SAUVIGNON - SPOTTSWOODE ESTATE NAPA 2019，0.75 升，399.99 加元
+w-dunn-howell-mountain | Dunn Vineyards Howell Mountain Cabernet Sauvignon | BC 省价目：CABERNET SAUVIGNON - DUNN HOWELL MOUNTAIN 2019，0.75 升，369.99 加元
+w-terrunyo-carmenere | Terrunyo Carmenere | 同一条线的赤霞珠：CONCHA Y TORO TERRUNYO PIRQUE 2021，0.75 升，56.99 加元
+w-pascual-toso-estate-malbec | Pascual Toso Estate Malbec | BC 省价目 MALBEC - PASCUAL TOSO ESTATE BOTTLED，0.75 升 13.99 加元，没写年份；卡帝娜 HIGH MOUNTAIN VINES 27.99
+w-zuccardi-concreto | Zuccardi Concreto Malbec | BC 省 MALBEC - ZUCCARDI CONCRETO VALLE DE UCO PARAJE ALTAMIRA 0.75 升 59.99 加元，没写年份；SERIE A 24.99
+w-masi-passo-doble | Masi Tupungato Passo Doble Malbec Corvina | BC 省 MALBEC CORVINA - MASI PASSO DOBLE TUPUNGATO ORGANIC，0.75 升 19.99 加元
+w-elsa-bianchi-malbec | Elsa Bianchi Malbec | BC 省 MALBEC - ELSA BIANCHI，0.75 升 15.99 加元，没写年份；ALAMOS 同价，见阿拉莫斯那条
+w-the-prisoner | The Prisoner Red Blend | BC 省 2019 年份 69.99 加元，750 毫升
+w-josh-cabernet | Josh Cellars Cabernet Sauvignon | BC 省 2018 年份 22.99 加元，750 毫升
+w-apothic-red | Apothic Red | BC 省 Apothic Winemakers Blend 750 毫升 17.99 加元，没标年份
+w-bogle-old-vine-zinfandel | Bogle Old Vine Zinfandel | BC 省公开价目里没有博格的红酒
+w-woodbridge-cabernet | Woodbridge by Robert Mondavi Cabernet Sauvignon | BC 省 750 毫升 14.99 加元，没标年份
+w-menage-a-trois-red | Ménage à Trois California Red Blend | BC 省 California Red - Folie a Deux Menage a Trois 750 毫升 20.49 加元，没标年份
+w-beringer-founders-estate-merlot | Beringer Founders' Estate Merlot | BC 省同系列赤霞珠 750 毫升 19.49 加元，没有梅洛
+w-meiomi-pinot-noir | Meiomi Pinot Noir | BC 省黑皮诺 30.49 加元，Bright 黑皮诺 30.49，赤霞珠 30.99，都是 750 毫升
+w-a-to-z-pinot-noir | A to Z Wineworks Oregon Pinot Noir | BC 省 2012 年份 38.99 加元，750 毫升
+w-caymus-napa-cabernet | Caymus Vineyards Napa Valley Cabernet Sauvignon | BC 省 Napa 2022 年份 750 毫升 111.99 加元，1 升 138.99；California 2022 是 79.99；Special Selection 是 249.99
+w-duckhorn-napa-merlot | Duckhorn Vineyards Napa Valley Merlot | BC 省 2026-09：MERLOT - DUCKHORN NAPA 2017，750 毫升 83.99 加元；Decoy 梅洛 2019 为 39.99 加元
+w-dominus | Dominus Estate | BC 省 2026-09：2018、2019 年份 750 毫升都是 500 加元
+w-screaming-eagle | Screaming Eagle Cabernet Sauvignon | BC 省 2026-09：2019、2021 年份 750 毫升各 5000 加元；The Flight 2018 为 2000，2019 为 2500，2020 为 2550
+w-bv-georges-de-latour | Beaulieu Vineyard Georges de Latour Private Reserve Cabernet Sauvignon | BC 省 179.99 加元，品名印到 GEORGES DE 就断了，标着 REPACK，没年份；BV 纳帕赤霞珠 2021 是 50.99
+w-silver-oak-alexander-valley | Silver Oak Alexander Valley Cabernet Sauvignon | BC 省 750 毫升 174.99 加元，品名写 REPACK，年份被截断看不出来
+w-beringer-knights-valley | Beringer Knights Valley Cabernet Sauvignon | BC 省 2020 年份 750 毫升 49.99 加元 // BC 省 Founders' Estate 赤霞珠 750 毫升 19.49 加元
+w-j-lohr-seven-oaks | J. Lohr Seven Oaks Cabernet Sauvignon | BC 省 2020 年份 750 毫升 25.99 加元；2018 年份 1.5 升 53.99；375 毫升 14.99；Hilltop 赤霞珠 52.99
+w-drouhin-oregon-pinot-noir | Domaine Drouhin Oregon Dundee Hills Pinot Noir | BC 省 2022 年份 750 毫升 59.99 加元，品名写 REPACK；自家勃艮第大区级黑皮诺 2022 年份 39.99 加元
+w-ste-michelle-indian-wells-cabernet | Chateau Ste. Michelle Indian Wells Cabernet Sauvignon | BC 省价目里的 Indian Wells 是 Columbia Valley Red 混酿 37.99 加元，不是这一款，没用
+w-columbia-crest-grand-estates-cabernet | Columbia Crest Grand Estates Cabernet Sauvignon | BC 省 21.99 加元，750 毫升，没标年份，没含税；同系列有梅洛。那张表写 14.5 度，按规矩不拿它当度数出处
+w-mission-hill-oculus | Mission Hill Oculus | 2020、2019 年份各 225.99 加元，2018 年份 185.99 加元，750 毫升，没含税 // y1 写 2020：BC 省价目里见得到的新年份就到 2020
+w-black-hills-nota-bene | Black Hills Estate Nota Bene | 2022 年份 69.99 加元，750 毫升，没含税
+439

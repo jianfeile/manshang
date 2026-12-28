@@ -1,0 +1,48 @@
+# lime ['青柠汁', '莱姆汁', '来檬汁', '青柠檬汁'] | Lime juice | en-US lime juice 莱姆 朱斯
+数 ["糖 1.7 克/100 毫升：对。美国农业部的数是每 100 克青柠汁含糖 1.69 克；按它给的 1 液盎司 30.8 克、1 杯 242 克折算，100 毫升是 1.73 到 1.76 克，只差 2% 到 4%。依据 https://api.nal.usda.gov/fdc/v1/food/168156?api_key=DEMO_KEY", "酸 6 克/100 毫升：对，但这是总酸（柠檬酸约 4 加苹果酸约 2），别写成“柠檬酸 6 克”。依据 https://vinepair.com/cocktail-college/techniques-acid-adjusting 和 https://www.illinoisscience.org/blog/three-ingredients-perfect-cocktail/ ；实验室只测柠檬酸的结果是每 100 毫升 4.58 克，对得上：https://pmc.ncbi.nlm.nih.gov/articles/PMC2637791/", "替代写“柠檬汁”：靠谱。两种汁总酸都约 6%，配方里糖和用量不用跟着改；但味道会变，Difford's 说两者的味道远不能互换，页面上最好补一句“味道会变”。依据 https://vinepair.com/cocktail-college/techniques-acid-adjusting 和 https://www.diffordsguide.com/encyclopedia/4540/cocktails/lemon-juice-and-how-to-squeeze-lemons"]
+没查到 ['青柠汁没有品牌官方。标“官方说的”，用的是美国药监、美国农业部、美国法规和国际调酒师协会的页面。', '没查到中国或欧盟专门管青柠汁的规定。', '国内市面上的青柠主要是哪种、产在哪，没查到可靠来源；只查到台湾种的是大溪地莱姆（联合新闻网）。', '酸碱度没有官方数，只见到一家调酒网站写 pH 1.8 到 2.0，没采用。', '对青柠过敏的说法没找到权威来源，没写。', '佛罗里达大学、加州大学戴维斯分校的青柠资料页打不开。', '搭什么吃只有一处来源。', '网页搜索次数这一轮大半时间是用完的，中文资料搜得不够全。网页内容是抓取工具转述的，没有逐字看原文。']
+0 【叫什么】(两处独立来源) 青柠也叫莱姆，榨出来就叫青柠汁、莱姆汁。 ｜  ｜ zh.wikipedia.org/wiki/%E9%9D%92%E6%AA%B8 health.udn.com/health/story/6037/7415859
+1 【叫什么】(两处独立来源) 植物志里的正名是来檬，俗名绿檬，指小个那种。 ｜ 西班牙语里好几个叫法都带 limón，容易跟柠檬叫混（普渡大学资料）。 ｜ iplant.cn/info/%E6%9D%A5%E6%AA%AC zh.wikipedia.org/wiki/%E9%9D%92%E6%AA%B8
+2 【是什么】(两处独立来源) 店里最常见的是波斯青柠：个头大、几乎没籽，种得最多。 ｜ 也叫塔希提（大溪地）青柠，是同一种。 ｜ en.wikipedia.org/wiki/Persian_lime diffordsguide.com/encyclopedia/4539/cocktails/lime-juice-and-how-to-ju
+3 【是什么】(两处独立来源) 小个的叫墨西哥青柠（Key lime）：籽多、皮薄，更香更酸。 ｜  ｜ en.wikipedia.org/wiki/Key_lime cocktail-society.com/barkeeping/lime-juice-cocktails-guide/
+4 【是什么】(官方说的) 美国规定，拿浓缩汁兑回来的青柠汁，酸够 4.5% 才算纯汁。 ｜ 按无水柠檬酸的重量算。 ｜ law.cornell.edu/cfr/text/21/101.30
+5 【从哪来】(两处独立来源) 老家在东南亚一带，后来传到中东、欧洲，西班牙人带去了美洲。 ｜ 普渡大学资料说，1520 年海地已经常见。 ｜ hort.purdue.edu/newcrop/morton/mexican_lime.html en.wikipedia.org/wiki/Lime_(fruit)
+6 【从哪来】(两处独立来源) 查基因的论文说，波斯青柠是柠檬和墨西哥青柠的后代。 ｜ 论文用的词是“很可能”。 ｜ pmc.ncbi.nlm.nih.gov/articles/PMC4817432/ en.wikipedia.org/wiki/Persian_lime
+7 【从哪来】(两处独立来源) 墨西哥是青柠大国，美国市面的鲜青柠几乎全从那儿来。 ｜ 2022 年美国进口的青柠里 92.6% 是墨西哥的。维基百科说墨西哥种得最多、出口也最多；搜索时也见到把柠檬青柠合着算、排印度第一的说法，原页没打开。 ｜ ers.usda.gov/data-products/charts-of-note/77740 freshplaza.com/north-america/article/9559449/mexico-produced-3-101-099
+8 【怎么做的】(官方说的) 一：先用清水把皮冲干净，不然皮上的细菌会混进汁里。 ｜ 美国药监说不要用肥皂、洗洁精洗。 ｜ fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-juice- extension.usu.edu/nutrition/research/limes
+9 【怎么做的】(两处独立来源) 二：放到室温，在桌上压着滚几下，汁更好出。 ｜ 别滚太狠：滚过头、籽破了，汁会更苦（Tales of the Cocktail）。 ｜ extension.usu.edu/nutrition/research/limes alphafoodie.com/how-to-juice-a-lime/
+10 【怎么做的】(说法不一) 三：拦腰横着切，切面朝下放进手压夹，合上用力压。 ｜ 横切是 Difford's 的说法；Alpha Foodie 说要竖着切，没讲原因。 ｜ diffordsguide.com/encyclopedia/4539/cocktails/lime-juice-and-how-to-ju alphafoodie.com/how-to-juice-a-lime/
+11 【怎么做的】(两处独立来源) 四：用细网滤掉果肉和籽；不滤，果肉占地方，量不准。 ｜  ｜ diffordsguide.com/encyclopedia/4539/cocktails/lime-juice-and-how-to-ju alphafoodie.com/how-to-juice-a-lime/
+12 【怎么做的】(说法不一) 一颗大约出 25 到 45 毫升，看品种和大小。 ｜ Difford's 写 25 到 30；Alpha Foodie 写中等个 30；美国农业部按一颗 44 克算；Cocktail Society 写波斯青柠约 45。 ｜ diffordsguide.com/encyclopedia/4539/cocktails/lime-juice-and-how-to-ju cocktail-society.com/barkeeping/lime-juice-cocktails-guide/
+13 【度数和糖】(官方说的) 不含酒精。每 100 克约 25 大卡，糖只有 1.7 克左右。 ｜ 美国农业部数据。维生素 C 30 毫克；同一个数据库里柠檬汁是 38.7 毫克。 ｜ api.nal.usda.gov/fdc/v1/food/168156?api_key=DEMO_KEY api.nal.usda.gov/fdc/v1/food/167747?api_key=DEMO_KEY
+14 【度数和糖】(两处独立来源) 酸大约占 6%：柠檬酸 4%，苹果酸 2%。 ｜ 有实验室只测柠檬酸：一升鲜青柠汁 45.8 克，鲜柠檬汁 48 克；青柠只测了两个样品。 ｜ vinepair.com/cocktail-college/techniques-acid-adjusting illinoisscience.org/blog/three-ingredients-perfect-cocktail/
+15 【什么味道】(说法不一) 香气说法不一：英美资料说比柠檬冲，中文资料说比柠檬淡。 ｜ 说冲的是 Difford's 和一位美国酒吧经理；说淡的是联合新闻网、食尚玩家、惠农网。小个的墨西哥青柠比波斯青柠香，这点没有分歧。 ｜ diffordsguide.com/encyclopedia/4540/cocktails/lemon-juice-and-how-to-s aol.com/know-substituting-lemon-lime-cocktails-003000636.html
+16 【什么味道】(两处独立来源) 喝进去很酸、几乎不甜，酸里带点酸苹果那种劲。 ｜ 那股劲来自苹果酸，就是苹果里的那种酸。 ｜ punchdrink.com/articles/drink-science-with-team-lyan-acidity-without-c themixer.com/en-us/learn/citric-acid-for-cocktails
+17 【什么味道】(两处独立来源) 中段比柠檬厚实，不会空，因为它多一种苹果酸。 ｜  ｜ tastingtable.com/2184963/best-cocktail-lime-juice-expert-pick/ reservebar.com/blogs/bartending-techniques/a-beginners-guide-using-cit
+18 【什么味道】(两处独立来源) 咽下去酸味留得久一点，最后带一点点苦。 ｜  ｜ themixer.com/en-us/learn/citric-acid-for-cocktails aol.com/know-substituting-lemon-lime-cocktails-003000636.html
+19 【什么味道】(两处独立来源) 放几个钟头会多一丝苦，反而不那么扎嘴，更圆。 ｜ 再放久苦味就盖过来了：America's Test Kitchen 说过了 6 小时，Tales of the Cocktail 说过了 10 小时。 ｜ americastestkitchen.com/how-tos/6429-when-fresh-squeezed-isnt-best talesofthecocktail.org/bitter-pill-swallow-dont-use-your-citrus-juice-
+20 【怎么喝】(官方说的) 得其利：白朗姆60、青柠汁20毫升，细糖两小勺，加冰摇，滤进冰杯。 ｜ 国际调酒师协会的方子。小勺指吧台用的长柄勺，不放装饰。 ｜ iba-world.com/iba-cocktail/daiquiri/
+21 【怎么喝】(官方说的) 玛格丽特：龙舌兰50、橙酒20、青柠汁15毫升，加冰摇，杯口可沾半圈盐。 ｜ 国际调酒师协会的方子，滤进冰过的鸡尾酒杯。 ｜ iba-world.com/iba-cocktail/margarita/
+22 【怎么喝】(官方说的) 莫吉托：白朗姆45、青柠汁20毫升、薄荷6枝、糖2茶匙，加满冰和苏打水。 ｜ 国际调酒师协会的方子。先把薄荷、糖、青柠汁一起捣一捣；薄荷枝和青柠片装饰。 ｜ iba-world.com/iba-cocktail/mojito/
+23 【怎么喝】(两处独立来源) 米切拉达：大杯加冰，青柠汁45毫升兑一瓶墨西哥淡啤，加几滴辣酱。 ｜ 杯口沾盐，插一角青柠。不放辣酱的叫切拉达。45 毫升是 Drake's 的用量，各家不一样。 ｜ us.drakes.com/blogs/news/mixing-up-a-michelada vinepair.com/cocktail-recipe/michelada/
+24 【调酒里干什么】(两处独立来源) 它管酸，把糖的甜和酒的冲都压住，常用比例是酒2、甜1、酸1。 ｜  ｜ diffordsguide.com/encyclopedia/4539/cocktails/lime-juice-and-how-to-ju illinoisscience.org/blog/three-ingredients-perfect-cocktail/
+25 【调酒里干什么】(两处独立来源) 跟白朗姆最合，配龙舌兰、橙酒也稳。 ｜ 大都会里也放 15 毫升，跟橙酒一样多。ReserveBar 的说法是，青柠常配金酒这类没颜色的酒，柠檬常配威士忌这类陈年酒。 ｜ tastingtable.com/2184963/best-cocktail-lime-juice-expert-pick/ aol.com/know-substituting-lemon-lime-cocktails-003000636.html
+26 【调酒里干什么】(两处独立来源) 常见的错：以为每颗一样酸。品种、季节都会变，先尝再调糖。 ｜  ｜ diffordsguide.com/encyclopedia/4539/cocktails/lime-juice-and-how-to-ju tastingtable.com/2184963/best-cocktail-lime-juice-expert-pick/
+27 【怎么挑】(两处独立来源) 挑沉手、皮滑、捏着有点软的；发皱、有大块伤的别买。 ｜ 小褐斑不碍事。发黄的说法不一：犹他州立大学说别买，Tasting Table 说浅黄的更熟、汁多、没那么酸。 ｜ extension.usu.edu/nutrition/research/limes diffordsguide.com/encyclopedia/4539/cocktails/lime-juice-and-how-to-ju
+28 【怎么挑】(两处独立来源) 瓶装的看字：写 cordial 的加了很多糖，不能当鲜汁用。 ｜ 不加糖的瓶装汁也差一截：VinePair 拿得其利试，现挤 10 分，一款瓶装汁 ReaLime 4.5 分，罗斯青柠糖汁 5.5 分。 ｜ cocktail-society.com/barkeeping/lime-juice-cocktails-guide/ en.wikipedia.org/wiki/Rose%27s_lime_juice
+29 【怎么放】(两处独立来源) 整颗：室温避光放一星期，装袋冷藏能放到四星期。 ｜ 切开的要密封冷藏，几天内用完。 ｜ extension.usu.edu/nutrition/research/limes tastingtable.com/1852268/how-to-choose-absolute-best-limes-grocery-sto
+30 【怎么放】(两处独立来源) 挤好的汁装进密封的瓶子冷藏，当天用完最好。 ｜ Food Republic 说一天左右就开始走味。 ｜ diffordsguide.com/encyclopedia/4539/cocktails/lime-juice-and-how-to-ju foodrepublic.com/1470779/how-long-fresh-lemon-lime-juice-last-fridge
+31 【怎么放】(两处独立来源) 再久也别过两三天；想存就冻成冰块，能放三四个月。 ｜  ｜ goodnature.com/juice-archives/does-lime-juice-go-bad-how-long-does-it- alphafoodie.com/how-to-juice-a-lime/
+32 【怎么放】(两处独立来源) 气味发怪、长霉、没了酸劲，就是坏了。 ｜ 颜色变深算不算坏，说法不一：Food Republic 当成坏的信号，Goodnature 说是正常变化，要靠闻和尝。 ｜ foodrepublic.com/1470779/how-long-fresh-lemon-lime-juice-last-fridge goodnature.com/juice-archives/does-lime-juice-go-bad-how-long-does-it-
+33 【别搞混】(两处独立来源) 青柠不是没熟的柠檬。切开看：皮厚有籽是柠檬，皮薄没籽是青柠。 ｜ 说的是店里常见的波斯青柠；小个的墨西哥青柠有籽。 ｜ health.udn.com/health/story/6037/7415859 supertaste.tvbs.com.tw/hot/340281
+34 【别搞混】(说法不一) 别靠颜色分：青柠熟透了也会变淡黄，店里是趁绿卖的。 ｜ 加州大学、普渡大学和台湾的资料都说熟了会黄；国内惠农网却说真青柠从头到尾都是绿的。 ｜ citrusvariety.ucr.edu/crc391 hort.purdue.edu/newcrop/morton/tahiti_lime.html
+35 【别搞混】(只有一处) 绿皮的香水柠檬是柠檬的一种，常被错认成青柠。 ｜ “常被错认”是买购网的说法；联合新闻网把香水柠檬归在柠檬类。 ｜ m.maigoo.com/citiao/956172.html health.udn.com/health/story/6037/7415859
+36 【没有它怎么办】(两处独立来源) 可以拿柠檬汁顶，两种汁差不多酸，用量不用改。 ｜ “用量不用改”是按两种汁酸度相同推出来的，来源里没有直接写一比一。 ｜ vinepair.com/cocktail-college/techniques-acid-adjusting diffordsguide.com/encyclopedia/4540/cocktails/lemon-juice-and-how-to-s
+37 【没有它怎么办】(两处独立来源) 换了味道会变：柠檬更圆更软，少了青柠那股冲劲。 ｜ Difford's 说两种汁的味道远不能互换；AOL 那位酒吧经理说，配龙舌兰还是青柠好。 ｜ diffordsguide.com/encyclopedia/4540/cocktails/lemon-juice-and-how-to-s aol.com/know-substituting-lemon-lime-cocktails-003000636.html
+38 【喝之前】(两处独立来源) 手上沾了青柠汁去晒太阳，一两天后可能红肿起泡，挤完先洗手。 ｜ DermNet 把调酒师列进容易中招的人；留下的深色印子可能很久才退。 ｜ dermnetnz.org/topics/phytophotodermatitis my.clevelandclinic.org/health/diseases/phytophotodermatitis
+39 【喝之前】(说法不一) 在吃不能配西柚的药，先问医生，有医学论文说青柠也会那样。 ｜ 美国药监的提醒只点了酸橙、柚子、橘柚，没点青柠。 ｜ pmc.ncbi.nlm.nih.gov/articles/PMC3589309/ fda.gov/consumers/consumer-updates/grapefruit-juice-and-some-drugs-don
+40 【喝之前】(官方说的) 孕妇、小孩、老人、抵抗力差的人，喝没杀菌的鲜榨汁要当心。 ｜ 说的是所有没杀菌的果汁，不是单指青柠汁。 ｜ fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-juice-
+41 【有意思的事】(两处独立来源) 刚挤的不一定最好：55 个人盲测，多数更爱放了四小时的。 ｜ 测的是青柠水。放进得其利就不一定：VinePair 那位调酒师给现挤 10 分，放四小时的 8.5 分。 ｜ cookingissues.com/2010/10/01/fresh-lime-juice-wtf/ americastestkitchen.com/how-tos/6429-when-fresh-squeezed-isnt-best
+42 【有意思的事】(两处独立来源) 英国人有个外号 limey，来自水手喝青柠汁防坏血病。 ｜  ｜ sciencehistory.org/stories/magazine/the-age-of-scurvy/ en.wikipedia.org/wiki/Limey
+43 【有意思的事】(两处独立来源) 英国海军后来把柠檬换成青柠，防病反而变差，坏血病又回来了。 ｜ 一处说是 1860 年换的，图的是用自家殖民地的货；1875 年的北极探险队又得了病。 ｜ idlewords.com/2010/03/scott_and_scurvy.htm sciencehistory.org/stories/magazine/the-age-of-scurvy/
+44 【搭什么吃】(只有一处) 佛罗里达人吃牛油果常配一角青柠，也拿它代替醋调酱汁。 ｜  ｜ hort.purdue.edu/newcrop/morton/tahiti_lime.html

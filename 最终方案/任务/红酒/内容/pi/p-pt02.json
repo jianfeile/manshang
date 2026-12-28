@@ -1,0 +1,178 @@
+[
+{
+"id": "w-grao-vasco-dao",
+"seq": null,
+"zh": "格朗瓦斯科 杜奥红",
+"aka": [],
+"name": "Grão Vasco Dão",
+"maker": "Sogrape",
+"reg": "pt-dao",
+"where": "葡萄牙 > 杜奥",
+"grapes": [
+"国家杜丽佳",
+"罗丽红"
+],
+"grapesFrom": "记忆",
+"tier": "平价",
+"cls": "",
+"why": "杜奥卖得最广的老牌子，酒身轻、松木味，配猪肉好。",
+"band": "cn100?",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": []
+},
+{
+"id": "w-luis-pato-baga",
+"seq": null,
+"zh": "路易帕托 巴加",
+"aka": [],
+"name": "Luis Pato Baga Touriga Nacional",
+"maker": "Luis Pato",
+"reg": "pt-bairrada",
+"where": "葡萄牙 > 百拉达",
+"grapes": [
+"巴加",
+"国家杜丽佳"
+],
+"grapesFrom": "网页",
+"tier": "代表",
+"cls": "",
+"why": "把又酸又涩的巴加驯服的那个人，配葡萄牙烤乳猪的标准答案。",
+"band": "",
+"note": "酒标写 Beira Atlântico，园子在百拉达。",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": []
+},
+{
+"id": "w-casa-santos-lima",
+"seq": null,
+"zh": "桑托斯利玛 麦穗红",
+"aka": [],
+"name": "Casa Santos Lima Espiga Tinto",
+"maker": "Casa Santos Lima",
+"reg": "pt-lisboa",
+"where": "葡萄牙 > 里斯本",
+"grapes": [
+"卡斯特劳",
+"罗丽红",
+"国家杜丽佳"
+],
+"grapesFrom": "记忆",
+"tier": "平价",
+"cls": "",
+"why": "里斯本周边出口最勤快的一家，德国网店 6.78 欧。",
+"band": "eu5-15、cn100?",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.vinello.eu/casa-santos-lima"
+]
+},
+{
+"id": "w-periquita",
+"seq": null,
+"zh": "小鹦鹉",
+"aka": [],
+"name": "Periquita Tinto",
+"maker": "José Maria da Fonseca",
+"reg": "pt-setubal",
+"where": "葡萄牙 > 塞图巴尔半岛",
+"grapes": [
+"卡斯特劳",
+"特林加岱拉",
+"罗丽红"
+],
+"grapesFrom": "记忆",
+"tier": "平价",
+"cls": "",
+"why": "葡萄牙最老的瓶装红酒牌子之一，德国网店 7.18 欧。",
+"band": "eu5-15、cn100?",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.vinello.eu/jose-maria-da-fonseca"
+]
+},
+{
+"id": "w-esporao-reserva",
+"seq": null,
+"zh": "埃斯波朗 珍藏红",
+"aka": [],
+"name": "Esporão Reserva Tinto",
+"maker": "Herdade do Esporão",
+"reg": "pt-alentejo",
+"where": "葡萄牙 > 阿连特茹",
+"grapes": [
+"特林加岱拉",
+"罗丽红",
+"赤霞珠",
+"紫北塞"
+],
+"grapesFrom": "记忆",
+"tier": "代表",
+"cls": "",
+"why": "每年换一位画家画酒标；酒庄 2026 年“全球最受敬佩”第 36 名。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.vinello.eu/esporao",
+"https://winenews.it/?p=586228"
+]
+},
+{
+"id": "w-monte-velho",
+"seq": null,
+"zh": "老山 阿连特茹红",
+"aka": [],
+"name": "Monte Velho Tinto",
+"maker": "Herdade do Esporão",
+"reg": "pt-alentejo",
+"where": "葡萄牙 > 阿连特茹",
+"grapes": [
+"罗丽红",
+"特林加岱拉",
+"国家杜丽佳",
+"西拉"
+],
+"grapesFrom": "记忆",
+"tier": "平价",
+"cls": "",
+"why": "埃斯波朗家的日常款，葡萄牙超市里的大牌子，德国网店 10.98 欧。",
+"band": "eu5-15、cn100?",
+"note": "德国网店标的是 Monte Velho Tinto Reserva，是不是平常那款没弄清。",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.vinello.eu/esporao"
+]
+},
+{
+"id": "w-pera-manca",
+"seq": null,
+"zh": "佩拉曼卡 红",
+"aka": [],
+"name": "Pêra-Manca Tinto",
+"maker": "Fundação Eugénio de Almeida (Cartuxa)",
+"reg": "pt-alentejo",
+"where": "葡萄牙 > 阿连特茹",
+"grapes": [
+"特林加岱拉",
+"罗丽红"
+],
+"grapesFrom": "记忆",
+"tier": "名庄",
+"cls": "",
+"why": "南部最贵的一瓶，只在好年份出，巴西人最爱收。",
+"band": "",
+"note": "",
+"sure": "凭记忆",
+"zhFrom": "通行（凭记忆）",
+"seen": []
+}
+]

@@ -1,0 +1,63 @@
+== "a"
+[6] ev campari 没问题
+[9] ev tequila 没问题
+[12] ev chartreuse 十字架和七颗星：压住小字「45 毫升，什么都没加」11 点高
+[15] ev svermouth 没问题
+[18] ev bitters 大出一截的纸标：压住小字「几滴，什么都没加」2 点高
+[21] ev tonic 玻璃上凸出来的树：压住小字「190 毫升，什么都没加」11 点高
+[24] ev grenadine 没问题
+报错 []  43.6 秒
+== "b"
+[6] ev campari 没问题
+[9] ev tequila 没问题
+[12] ev chartreuse 十字架和七颗星：压住小字「45 毫升，什么都没加」13 点高
+[15] ev svermouth 没问题
+[18] ev bitters 没问题
+[21] ev tonic 玻璃上凸出来的树：压住小字「190 毫升，什么都没加」13 点高
+[24] ev grenadine 没问题
+报错 []  43.6 秒
+== "c"
+[6] ev campari 没问题
+[9] ev tequila 没问题
+[12] ev chartreuse 没问题
+[15] ev svermouth 没问题
+[18] ev bitters 没问题
+[21] ev tonic 没问题
+[24] ev grenadine 没问题
+报错 []  43.6 秒
+== "d"
+[6] ev campari 没问题
+[9] ev tequila 没问题
+[12] ev chartreuse 没问题
+[15] ev svermouth 没问题
+[18] ev bitters 没问题
+[21] ev tonic 没问题
+[24] ev grenadine 没问题
+报错 []  43.6 秒
+== [386,540,3]
+[6] ev campari 这个红：压住小字「45 毫升，什么都没加」21 点高
+[9] ev tequila 没问题
+[12] ev chartreuse 十字架和七颗星：压住自己那个点
+[15] ev svermouth 公牛：压住小字「100 毫升，什么都没加」15 点高
+[18] ev bitters 大出一截的纸标：压住自己那个点
+[21] ev tonic 玻璃上凸出来的树：压住自己那个点
+[24] ev grenadine 没问题
+报错 []  43.6 秒
+== [610,308,3]
+[6] ev campari 没问题
+[9] ev tequila 没问题
+[12] ev chartreuse 十字架和七颗星：压住小字「45 毫升，什么都没加」18 点高
+[15] ev svermouth 没问题
+[18] ev bitters 大出一截的纸标：压住小字「几滴，什么都没加」18 点高
+[21] ev tonic 玻璃上凸出来的树：压住小字「190 毫升，什么都没加」18 点高
+[24] ev grenadine 没问题
+报错 []  43.6 秒
+== [871,547,2]
+[6] ev campari 没问题
+[9] ev tequila 没问题
+[12] ev chartreuse 没问题
+[15] ev svermouth 没问题
+[18] ev bitters 没问题
+[21] ev tonic 没问题
+[24] ev grenadine 没问题
+报错 []  43.6 秒

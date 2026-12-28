@@ -1,0 +1,156 @@
+[
+ {
+  "id": "w-shaw-smith-shiraz",
+  "seq": null,
+  "zh": "邵史密斯 西拉",
+  "aka": [],
+  "name": "Shaw + Smith Shiraz Adelaide Hills",
+  "maker": "Shaw + Smith",
+  "reg": "au-adelaidehills",
+  "where": "澳大利亚 > 南澳大利亚 > 阿德莱德山",
+  "grapes": [
+   "西拉"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "阿德莱德山",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-jasper-hill-georgias-paddock",
+  "seq": null,
+  "zh": "贾斯珀山 乔治娅园 西拉",
+  "aka": [],
+  "name": "Jasper Hill Georgia's Paddock Shiraz",
+  "maker": "Jasper Hill",
+  "reg": "au-heathcote",
+  "where": "澳大利亚 > 维多利亚 > 西斯寇特",
+  "grapes": [
+   "西拉"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "古老的红土",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-kooyong-massale-pinot-noir",
+  "seq": null,
+  "zh": "库勇 玛萨尔 黑皮诺",
+  "aka": [],
+  "name": "Kooyong Massale Pinot Noir",
+  "maker": "Kooyong",
+  "reg": "au-mornington",
+  "where": "澳大利亚 > 维多利亚 > 莫宁顿半岛",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "墨尔本南边海边",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-mount-langi-cliff-edge-shiraz",
+  "seq": null,
+  "zh": "朗节山 崖边 西拉",
+  "aka": [],
+  "name": "Mount Langi Ghiran Cliff Edge Shiraz",
+  "maker": "Mount Langi Ghiran",
+  "reg": "au-grampians",
+  "where": "澳大利亚 > 维多利亚 > 格兰屏",
+  "grapes": [
+   "西拉"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "格兰屏，胡椒味；便宜的 Cliff Edge 也行",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-bannockburn-pinot",
+  "seq": null,
+  "zh": "班诺克本 黑皮诺",
+  "aka": [],
+  "name": "Bannockburn Pinot Noir Geelong",
+  "maker": "Bannockburn",
+  "reg": "au-geelong",
+  "where": "澳大利亚 > 维多利亚 > 吉朗",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "吉朗",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-stonyridge-larose",
+  "seq": null,
+  "zh": "石脊 拉罗斯",
+  "aka": [],
+  "name": "Stonyridge Larose",
+  "maker": "Stonyridge",
+  "reg": "nz-auckland",
+  "where": "新西兰 > 奥克兰",
+  "grapes": [
+   "赤霞珠",
+   "小维多",
+   "马尔贝克"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "奥克兰外海的激流岛",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-neudorf-toms-block-pinot",
+  "seq": null,
+  "zh": "诺多夫 汤姆园 黑皮诺",
+  "aka": [],
+  "name": "Neudorf Tom's Block Pinot Noir Moutere",
+  "maker": "Neudorf",
+  "reg": "nz-nelson",
+  "where": "新西兰 > 尼尔森",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "尼尔森",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-springfield-whole-berry-cabernet",
+  "seq": null,
+  "zh": "斯普林菲尔德 整粒 赤霞珠",
+  "aka": [],
+  "name": "Springfield Estate Whole Berry Cabernet Sauvignon",
+  "maker": "Springfield Estate",
+  "reg": "za-breede",
+  "where": "南非 > 布里厄河谷",
+  "grapes": [
+   "皮诺塔吉"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "布里厄河谷",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ }
+]

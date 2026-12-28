@@ -1,0 +1,255 @@
+[
+ {
+  "id": "w-rinaldi-brunate",
+  "seq": null,
+  "zh": "里纳尔迪 巴罗洛",
+  "aka": [
+   "朱塞佩里纳尔迪"
+  ],
+  "name": "Giuseppe Rinaldi Barolo Brunate",
+  "maker": "Giuseppe Rinaldi",
+  "reg": "it-piemonte-barolo-barolo",
+  "where": "意大利 > 皮埃蒙特 > 巴罗洛 > 巴罗洛村",
+  "grapes": [
+   "内比奥罗"
+  ],
+  "tier": "名庄",
+  "cls": "DOCG",
+  "why": "老派巴罗洛，外号叫山羊胡子的那位，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-scavino-barolo",
+  "seq": null,
+  "zh": "斯卡维诺 巴罗洛",
+  "aka": [
+   "保罗斯卡维诺"
+  ],
+  "name": "Paolo Scavino Barolo",
+  "maker": "Paolo Scavino",
+  "reg": "it-piemonte-barolo-castiglione",
+  "where": "意大利 > 皮埃蒙特 > 巴罗洛 > 卡斯蒂廖内-法列托",
+  "grapes": [
+   "内比奥罗"
+  ],
+  "tier": "名庄",
+  "cls": "DOCG",
+  "why": "头一个用旋转发酵罐的，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-altare-arborina",
+  "seq": null,
+  "zh": "阿尔塔雷 阿尔博丽娜",
+  "aka": [
+   "埃利奥阿尔塔雷"
+  ],
+  "name": "Elio Altare Barolo Arborina",
+  "maker": "Elio Altare",
+  "reg": "it-piemonte-barolo-lamorra",
+  "where": "意大利 > 皮埃蒙特 > 巴罗洛 > 拉莫拉",
+  "grapes": [
+   "内比奥罗"
+  ],
+  "tier": "名庄",
+  "cls": "DOCG",
+  "why": "拿电锯把他爸的老木桶锯了的那位，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-clerico-ciabot",
+  "seq": null,
+  "zh": "克莱里科 恰博门汀",
+  "aka": [
+   "多米尼克克莱里科"
+  ],
+  "name": "Domenico Clerico Barolo Ciabot Mentin",
+  "maker": "Domenico Clerico",
+  "reg": "it-piemonte-barolo-monforte",
+  "where": "意大利 > 皮埃蒙特 > 巴罗洛 > 蒙福特-阿尔巴",
+  "grapes": [
+   "内比奥罗"
+  ],
+  "tier": "名庄",
+  "cls": "DOCG",
+  "why": "巴罗洛新派几个人里的一个，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-voerzio-barolo",
+  "seq": null,
+  "zh": "沃尔奇奥",
+  "aka": [
+   "罗伯特沃尔奇奥"
+  ],
+  "name": "Roberto Voerzio Barolo La Serra 或 Brunate",
+  "maker": "Roberto Voerzio",
+  "reg": "it-piemonte-barolo-lamorra",
+  "where": "意大利 > 皮埃蒙特 > 巴罗洛 > 拉莫拉",
+  "grapes": [
+   "内比奥罗"
+  ],
+  "tier": "名庄",
+  "cls": "DOCG",
+  "why": "一株藤只留几串，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-spinetta-barbaresco",
+  "seq": null,
+  "zh": "斯皮内塔 犀牛标",
+  "aka": [
+   "诗培纳",
+   "犀牛酒庄"
+  ],
+  "name": "La Spinetta 标上有犀牛的巴巴莱斯科",
+  "maker": "La Spinetta",
+  "reg": "it-piemonte-barbaresco-neive",
+  "where": "意大利 > 皮埃蒙特 > 巴巴莱斯科 > 内韦",
+  "grapes": [
+   "内比奥罗"
+  ],
+  "tier": "名庄",
+  "cls": "DOCG",
+  "why": "酒标是丢勒的犀牛，要核；产区看挑的哪块园挂",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-massolino-barolo",
+  "seq": null,
+  "zh": "马索里诺 巴罗洛",
+  "aka": [
+   "马索利诺"
+  ],
+  "name": "Massolino Barolo",
+  "maker": "Massolino",
+  "reg": "it-piemonte-barolo-serralunga",
+  "where": "意大利 > 皮埃蒙特 > 巴罗洛 > 塞拉伦加-阿尔巴",
+  "grapes": [
+   "内比奥罗"
+  ],
+  "tier": "代表",
+  "cls": "DOCG",
+  "why": "塞拉伦加村老家族，1896 年，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-mascarello-monprivato",
+  "seq": null,
+  "zh": "马斯卡雷洛 蒙普利瓦托",
+  "aka": [
+   "朱塞佩马斯卡雷洛"
+  ],
+  "name": "Giuseppe Mascarello Barolo Monprivato",
+  "maker": "Giuseppe Mascarello e Figlio",
+  "reg": "it-piemonte-barolo-castiglione",
+  "where": "意大利 > 皮埃蒙特 > 巴罗洛 > 卡斯蒂廖内-法列托",
+  "grapes": [
+   "内比奥罗"
+  ],
+  "tier": "名庄",
+  "cls": "DOCG",
+  "why": "跟巴托洛·马斯卡雷洛是两家",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-burlotto-pelaverga",
+  "seq": null,
+  "zh": "布洛托 佩拉维加",
+  "aka": [
+   "伯洛托"
+  ],
+  "name": "G.B. Burlotto Verduno Pelaverga",
+  "maker": "Comm. G.B. Burlotto",
+  "reg": "it-piemonte-verduno-pelaverga",
+  "where": "意大利 > 皮埃蒙特 > 维尔杜诺佩拉维加",
+  "grapes": [
+   "佩拉维加"
+  ],
+  "tier": "代表",
+  "cls": "DOC",
+  "why": "只在维尔杜诺一带种的葡萄，地图上还没有酒",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-gresy-martinenga",
+  "seq": null,
+  "zh": "格雷西 玛汀内加",
+  "aka": [
+   "格雷西侯爵"
+  ],
+  "name": "Marchesi di Grésy Barbaresco Martinenga",
+  "maker": "Tenute Cisa Asinari dei Marchesi di Grésy",
+  "reg": "it-piemonte-barbaresco-barbaresco",
+  "where": "意大利 > 皮埃蒙特 > 巴巴莱斯科 > 巴巴莱斯科村",
+  "grapes": [
+   "内比奥罗"
+  ],
+  "tier": "代表",
+  "cls": "DOCG",
+  "why": "一整块名园全归这一家，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-borgogno-barolo",
+  "seq": null,
+  "zh": "博尔戈诺 巴罗洛",
+  "aka": [
+   "勃高诺"
+  ],
+  "name": "Borgogno Barolo",
+  "maker": "Giacomo Borgogno & Figli",
+  "reg": "it-piemonte-barolo-barolo",
+  "where": "意大利 > 皮埃蒙特 > 巴罗洛 > 巴罗洛村",
+  "grapes": [
+   "内比奥罗"
+  ],
+  "tier": "代表",
+  "cls": "DOCG",
+  "why": "1761 年的老庄；跟法国人为 Bourgogne 打过名字官司，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-damilano-lecinquevigne",
+  "seq": null,
+  "zh": "达米拉诺 五园",
+  "aka": [
+   "达米兰诺"
+  ],
+  "name": "Damilano Barolo Lecinquevigne",
+  "maker": "Damilano",
+  "reg": "it-piemonte-barolo",
+  "where": "意大利 > 皮埃蒙特 > 巴罗洛",
+  "grapes": [
+   "内比奥罗"
+  ],
+  "tier": "常见",
+  "cls": "DOCG",
+  "why": "巴罗洛里价钱好说话、出口多的，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ }
+]

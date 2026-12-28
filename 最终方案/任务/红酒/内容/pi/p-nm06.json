@@ -1,0 +1,260 @@
+[
+ {
+  "id": "w-guado-al-tasso",
+  "seq": null,
+  "zh": "古道探索",
+  "aka": [
+   "瓜达塔索"
+  ],
+  "name": "Guado al Tasso Bolgheri Superiore",
+  "maker": "Tenuta Guado al Tasso（Marchesi Antinori）",
+  "reg": "it-toscana-bolgheri",
+  "where": "意大利 > 托斯卡纳 > 保格利",
+  "grapes": [
+   "赤霞珠",
+   "梅洛",
+   "品丽珠"
+  ],
+  "tier": "名庄",
+  "cls": "DOC",
+  "why": "安蒂诺里在保格利的庄；国内译名有好几个，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-grattamacco",
+  "seq": null,
+  "zh": "格拉塔玛可",
+  "aka": [
+   "格拉塔马科"
+  ],
+  "name": "Grattamacco Bolgheri Superiore",
+  "maker": "Podere Grattamacco",
+  "reg": "it-toscana-bolgheri",
+  "where": "意大利 > 托斯卡纳 > 保格利",
+  "grapes": [
+   "赤霞珠",
+   "梅洛",
+   "桑娇维塞"
+  ],
+  "tier": "名庄",
+  "cls": "DOC",
+  "why": "西施佳雅之后保格利第二家做装瓶酒的，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-macchiole-paleo",
+  "seq": null,
+  "zh": "玛奇奥勒 帕雷欧",
+  "aka": [
+   "马基奥勒"
+  ],
+  "name": "Le Macchiole Paleo Rosso",
+  "maker": "Le Macchiole",
+  "reg": "it-toscana-bolgheri",
+  "where": "意大利 > 托斯卡纳 > 保格利",
+  "grapes": [
+   "品丽珠"
+  ],
+  "tier": "名庄",
+  "cls": "IGT",
+  "why": "从混酿改成纯品丽珠，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-petrolo-galatrona",
+  "seq": null,
+  "zh": "佩特罗洛 嘉乐托纳",
+  "aka": [
+   "加拉特罗娜"
+  ],
+  "name": "Petrolo Galatrona",
+  "maker": "Petrolo",
+  "reg": "it-toscana",
+  "where": "意大利 > 托斯卡纳",
+  "grapes": [
+   "梅洛"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "托斯卡纳的纯梅洛；产区看现在酒标怎么写挂",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-san-giusto-chianti",
+  "seq": null,
+  "zh": "圣朱斯托 经典基安蒂",
+  "aka": [
+   "圣吉斯托"
+  ],
+  "name": "San Giusto a Rentennano Chianti Classico",
+  "maker": "Fattoria San Giusto a Rentennano",
+  "reg": "it-toscana-cc-gaiole",
+  "where": "意大利 > 托斯卡纳 > 经典基安蒂 > 加约莱",
+  "grapes": [
+   "桑娇维塞"
+  ],
+  "tier": "代表",
+  "cls": "DOCG",
+  "why": "老修道院改的庄，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-felsina-berardenga",
+  "seq": null,
+  "zh": "费希娜 经典基安蒂",
+  "aka": [
+   "菲尔西纳"
+  ],
+  "name": "Fèlsina Berardenga Chianti Classico",
+  "maker": "Fèlsina",
+  "reg": "it-toscana-cc-berardenga",
+  "where": "意大利 > 托斯卡纳 > 经典基安蒂 > 卡斯特尔诺沃-贝拉登加",
+  "grapes": [
+   "桑娇维塞"
+  ],
+  "tier": "代表",
+  "cls": "DOCG",
+  "why": "地图上这一片还没有酒",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-fonterutoli-cc",
+  "seq": null,
+  "zh": "凤都 经典基安蒂",
+  "aka": [
+   "枫特",
+   "丰特鲁托利"
+  ],
+  "name": "Fonterutoli Chianti Classico",
+  "maker": "Marchesi Mazzei",
+  "reg": "it-toscana-cc-castellina",
+  "where": "意大利 > 托斯卡纳 > 经典基安蒂 > 卡斯特利纳",
+  "grapes": [
+   "桑娇维塞"
+  ],
+  "tier": "代表",
+  "cls": "DOCG",
+  "why": "马泽伊家 1435 年起就在这儿，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-querciabella-cc",
+  "seq": null,
+  "zh": "奎西亚贝拉 经典基安蒂",
+  "aka": [
+   "美丽橡树"
+  ],
+  "name": "Querciabella Chianti Classico",
+  "maker": "Querciabella",
+  "reg": "it-toscana-cc-greve",
+  "where": "意大利 > 托斯卡纳 > 经典基安蒂 > 格雷韦",
+  "grapes": [
+   "桑娇维塞"
+  ],
+  "tier": "代表",
+  "cls": "DOCG",
+  "why": "不用动物制品的生物动力园子，要核；这一片还没有酒",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-castellare-sodi",
+  "seq": null,
+  "zh": "卡斯特拉雷 圣尼古拉",
+  "aka": [
+   "卡斯特拉尔"
+  ],
+  "name": "Castellare di Castellina I Sodi di San Niccolò",
+  "maker": "Castellare di Castellina",
+  "reg": "it-toscana-igt",
+  "where": "意大利 > 托斯卡纳 > 托斯卡纳 IGT（超级托斯卡纳）",
+  "grapes": [
+   "桑娇维塞",
+   "黑玛尔维萨"
+  ],
+  "tier": "名庄",
+  "cls": "IGT",
+  "why": "酒标每年换一只鸟，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-isole-olena-cepparello",
+  "seq": null,
+  "zh": "奥莱娜岛 赛普莱诺",
+  "aka": [
+   "伊索莱奥莱娜"
+  ],
+  "name": "Isole e Olena Cepparello",
+  "maker": "Isole e Olena",
+  "reg": "it-toscana-igt",
+  "where": "意大利 > 托斯卡纳 > 托斯卡纳 IGT（超级托斯卡纳）",
+  "grapes": [
+   "桑娇维塞"
+  ],
+  "tier": "名庄",
+  "cls": "IGT",
+  "why": "纯桑娇维塞；2022 年庄子卖了，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-selvapiana-rufina",
+  "seq": null,
+  "zh": "塞尔瓦皮亚纳 鲁菲娜基安蒂",
+  "aka": [
+   "赛瓦皮亚纳"
+  ],
+  "name": "Selvapiana Chianti Rufina",
+  "maker": "Fattoria Selvapiana",
+  "reg": "it-toscana-chianti-rufina",
+  "where": "意大利 > 托斯卡纳 > 基安蒂 > 基安蒂-鲁菲娜",
+  "grapes": [
+   "桑娇维塞"
+  ],
+  "tier": "代表",
+  "cls": "DOCG",
+  "why": "佛罗伦萨东边山里的老庄",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-volpaia-cc",
+  "seq": null,
+  "zh": "沃尔帕亚 经典基安蒂",
+  "aka": [
+   "沃帕亚"
+  ],
+  "name": "Castello di Volpaia Chianti Classico",
+  "maker": "Castello di Volpaia",
+  "reg": "it-toscana-cc-radda",
+  "where": "意大利 > 托斯卡纳 > 经典基安蒂 > 拉达",
+  "grapes": [
+   "桑娇维塞"
+  ],
+  "tier": "代表",
+  "cls": "DOCG",
+  "why": "整个中世纪小村子都是酒庄，要核；这一片还没有酒",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ }
+]

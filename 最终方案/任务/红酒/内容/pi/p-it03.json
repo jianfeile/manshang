@@ -1,0 +1,219 @@
+[
+{
+"id": "w-braida-bricco-delluccellone",
+"seq": null,
+"zh": "布莱达 乌切洛内 巴贝拉",
+"aka": [],
+"name": "Braida Bricco dell’Uccellone Barbera d’Asti",
+"maker": "Braida di Giacomo Bologna",
+"reg": "it-piemonte-barbera-asti",
+"where": "意大利 > 皮埃蒙特 > 阿斯蒂巴贝拉",
+"grapes": [
+"巴贝拉"
+],
+"grapesFrom": "网页",
+"tier": "代表",
+"cls": "DOCG",
+"why": "头一个把巴贝拉放进小橡木桶的，让这种便宜葡萄翻了身。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.vinello.eu/braida-di-giacomo-bologna"
+]
+},
+{
+"id": "w-travaglini-gattinara",
+"seq": null,
+"zh": "特拉瓦利尼 加蒂纳拉 珍藏",
+"aka": [],
+"name": "Travaglini Gattinara Riserva",
+"maker": "Travaglini",
+"reg": "it-piemonte-gattinara",
+"where": "意大利 > 皮埃蒙特 > 加蒂纳拉",
+"grapes": [
+"内比奥罗"
+],
+"grapesFrom": "产区规定",
+"tier": "代表",
+"cls": "DOCG",
+"why": "歪肩膀的瓶子一眼认得，山脚下的内比奥罗，比巴罗洛清瘦。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": []
+},
+{
+"id": "w-arpepe-valtellina",
+"seq": null,
+"zh": "阿尔佩佩 知更鸟 超级瓦尔泰利纳",
+"aka": [],
+"name": "ARPEPE Valtellina Superiore Il Pettirosso",
+"maker": "ARPEPE",
+"reg": "it-lombardia-valtellina-superiore",
+"where": "意大利 > 伦巴第 > 瓦尔泰利纳 > 超级瓦尔泰利纳",
+"grapes": [
+"内比奥罗"
+],
+"grapesFrom": "产区规定",
+"tier": "代表",
+"cls": "DOCG",
+"why": "陡坡梯田上的内比奥罗，比巴罗洛轻、香，懂行的人爱。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": []
+},
+{
+"id": "w-san-leonardo",
+"seq": null,
+"zh": "圣莱昂纳多",
+"aka": [],
+"name": "San Leonardo Vigneti delle Dolomiti",
+"maker": "Tenuta San Leonardo",
+"reg": "it-trentino",
+"where": "意大利 > 特伦蒂诺-上阿迪杰 > 特伦蒂诺",
+"grapes": [
+"赤霞珠",
+"品丽珠",
+"佳美娜"
+],
+"grapesFrom": "记忆",
+"tier": "名庄",
+"cls": "IGT",
+"why": "意大利北边山谷里的“波尔多”，清爽、耐放。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": []
+},
+{
+"id": "w-foradori-teroldego",
+"seq": null,
+"zh": "芙拉多里 特洛迪歌",
+"aka": [],
+"name": "Foradori Teroldego Vigneti delle Dolomiti",
+"maker": "Foradori",
+"reg": "it-trentino-teroldego",
+"where": "意大利 > 特伦蒂诺-上阿迪杰 > 罗塔利亚诺特洛迪歌",
+"grapes": [
+"特洛迪歌"
+],
+"grapesFrom": "网页",
+"tier": "代表",
+"cls": "IGT",
+"why": "阿尔卑斯山脚下的本地葡萄，被这家从量产货做成了名酒。",
+"band": "",
+"note": "酒标写多洛米蒂地区餐酒，园子在罗塔利亚诺平原。",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": []
+},
+{
+"id": "w-masi-campofiorin",
+"seq": null,
+"zh": "马西 坎波菲奥林",
+"aka": [],
+"name": "Masi Campofiorin Rosso del Veronese",
+"maker": "Masi Agricola",
+"reg": "it-veneto",
+"where": "意大利 > 威尼托",
+"grapes": [
+"科维纳",
+"罗蒂内拉",
+"莫利纳拉"
+],
+"grapesFrom": "记忆",
+"tier": "平价",
+"cls": "IGT",
+"why": "拿风干葡萄再发一遍酵，便宜尝到阿玛罗尼的影子，德国网店 13.98 欧。",
+"band": "eu5-15、cn100?",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.vinello.eu/masi-agricola"
+]
+},
+{
+"id": "w-quintarelli-amarone",
+"seq": null,
+"zh": "琨塔莱利 阿玛罗尼",
+"aka": [
+"昆塔雷利"
+],
+"name": "Giuseppe Quintarelli Amarone della Valpolicella Classico",
+"maker": "Giuseppe Quintarelli",
+"reg": "it-veneto-amarone",
+"where": "意大利 > 威尼托 > 瓦坡里切拉 > 阿玛罗尼",
+"grapes": [
+"科维纳",
+"科维诺尼",
+"罗蒂内拉"
+],
+"grapesFrom": "记忆",
+"tier": "名庄",
+"cls": "DOCG",
+"why": "阿玛罗尼的祖师爷，标签是手写体，几百欧一瓶还要排队。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://www.jd.com/tupian/122596d1e74fb4918a0bb.html",
+"https://www.jd.com/tupian/12259e389bb2cfe385287.html"
+]
+},
+{
+"id": "w-dal-forno-amarone",
+"seq": null,
+"zh": "达尔福诺 阿玛罗尼",
+"aka": [],
+"name": "Dal Forno Romano Amarone della Valpolicella",
+"maker": "Dal Forno Romano",
+"reg": "it-veneto-amarone",
+"where": "意大利 > 威尼托 > 瓦坡里切拉 > 阿玛罗尼",
+"grapes": [
+"科维纳",
+"科维诺尼",
+"罗蒂内拉"
+],
+"grapesFrom": "记忆",
+"tier": "名庄",
+"cls": "DOCG",
+"why": "黑、浓、猛的一路，跟琨塔莱利一老一新摆着看。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": []
+},
+{
+"id": "w-allegrini-amarone",
+"seq": null,
+"zh": "阿莱格里尼 阿玛罗尼",
+"aka": [],
+"name": "Allegrini Amarone della Valpolicella Classico",
+"maker": "Allegrini",
+"reg": "it-veneto-amarone",
+"where": "意大利 > 威尼托 > 瓦坡里切拉 > 阿玛罗尼",
+"grapes": [
+"科维纳",
+"科维诺尼",
+"罗蒂内拉"
+],
+"grapesFrom": "记忆",
+"tier": "代表",
+"cls": "DOCG",
+"why": "新派干净的阿玛罗尼，海外货架上常见。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": []
+}
+]

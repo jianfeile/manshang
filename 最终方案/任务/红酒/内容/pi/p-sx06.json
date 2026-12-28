@@ -1,0 +1,221 @@
+[
+ {
+  "id": "w-arena-grotte-di-sole",
+  "seq": null,
+  "zh": "阿雷纳 太阳洞 帕特里莫尼奥红",
+  "aka": [],
+  "name": "Domaine Jean-Baptiste Arena Patrimonio Grotte di Sole Rouge",
+  "maker": "Domaine Jean-Baptiste Arena",
+  "reg": "fr-corse-patrimonio",
+  "where": "法国 > 科西嘉 > 帕特里莫尼奥",
+  "grapes": [
+   "涅露秋"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "科西嘉头一个法定产区",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-vaccelli-ajaccio",
+  "seq": null,
+  "zh": "瓦切利 阿雅克肖红",
+  "aka": [],
+  "name": "Domaine de Vaccelli Ajaccio Rouge",
+  "maker": "Domaine de Vaccelli",
+  "reg": "fr-corse-ajaccio",
+  "where": "法国 > 科西嘉 > 阿雅克肖",
+  "grapes": [
+   "司棋卡雷洛"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "拿破仑老家",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-tiregand-pecharmant",
+  "seq": null,
+  "zh": "提尔冈庄 佩夏蒙",
+  "aka": [],
+  "name": "Château de Tiregand Pécharmant",
+  "maker": "Château de Tiregand",
+  "reg": "fr-sudouest-pecharmant",
+  "where": "法国 > 西南产区 > 贝尔热拉克 > 佩夏蒙",
+  "grapes": [
+   "梅洛",
+   "赤霞珠",
+   "品丽珠"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "贝尔热拉克里红酒最有劲的一块",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-baron-ardeuil-buzet",
+  "seq": null,
+  "zh": "阿尔德伊男爵 布泽红",
+  "aka": [],
+  "name": "Baron d’Ardeuil Buzet Rouge",
+  "maker": "Les Vignerons de Buzet",
+  "reg": "fr-sudouest-buzet",
+  "where": "法国 > 西南产区 > 布泽",
+  "grapes": [
+   "梅洛",
+   "赤霞珠",
+   "品丽珠"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "合作社做得最大",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-rotier-renaissance-gaillac",
+  "seq": null,
+  "zh": "罗捷 加亚克 文艺复兴红",
+  "aka": [],
+  "name": "Domaine Rotier Gaillac Renaissance Rouge",
+  "maker": "Domaine Rotier",
+  "reg": "fr-sudouest-gaillac",
+  "where": "法国 > 西南产区 > 加亚克",
+  "grapes": [
+   "布罗科",
+   "杜拉斯",
+   "西拉"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "法国最老的酿酒地方之一，本地葡萄多",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-laurens-marcillac-flars",
+  "seq": null,
+  "zh": "洛朗斯 马西亚克 弗拉尔斯红",
+  "aka": [],
+  "name": "Domaine Laurens Marcillac Flars Rouge",
+  "maker": "Domaine Laurens",
+  "reg": "fr-sudouest-marcillac",
+  "where": "法国 > 西南产区 > 马西亚克",
+  "grapes": [
+   "费尔萨瓦杜"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "红土山坡，当地叫 Mansois",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-arretxea-irouleguy",
+  "seq": null,
+  "zh": "阿雷切亚 伊鲁莱吉 传统红",
+  "aka": [],
+  "name": "Domaine Arretxea Irouléguy Tradition Rouge",
+  "maker": "Domaine Arretxea",
+  "reg": "fr-sudouest-irouleguy",
+  "where": "法国 > 西南产区 > 伊鲁莱吉",
+  "grapes": [
+   "丹娜",
+   "品丽珠",
+   "赤霞珠"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "巴斯克山里",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-elian-da-ros-chante-coucou",
+  "seq": null,
+  "zh": "埃利安达罗斯 布谷啼 马芒德丘红",
+  "aka": [],
+  "name": "Domaine Elian Da Ros Côtes du Marmandais Chante Coucou Rouge",
+  "maker": "Domaine Elian Da Ros",
+  "reg": "fr-sudouest-marmandais",
+  "where": "法国 > 西南产区 > 马芒德丘",
+  "grapes": [
+   "梅洛",
+   "品丽珠",
+   "阿布里乌"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "本地葡萄 Abouriou",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-plaisance-grand-lopin-anjou",
+  "seq": null,
+  "zh": "普莱桑斯城堡 大块地 安茹红",
+  "aka": [],
+  "name": "Château de Plaisance Anjou Rouge Grand Lopin",
+  "maker": "Château de Plaisance",
+  "reg": "fr-loire-anjou",
+  "where": "法国 > 卢瓦尔河谷 > 安茹-索米尔 > 安茹",
+  "grapes": [
+   "品丽珠"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "卢瓦尔",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-guiberteau-les-moulins-saumur",
+  "seq": null,
+  "zh": "吉贝托 磨坊 索米尔红",
+  "aka": [],
+  "name": "Domaine Guiberteau Saumur Rouge Les Moulins",
+  "maker": "Domaine Guiberteau",
+  "reg": "fr-loire-saumur",
+  "where": "法国 > 卢瓦尔河谷 > 安茹-索米尔 > 索米尔",
+  "grapes": [
+   "品丽珠"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "卢瓦尔",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-marionnet-touraine-gamay",
+  "seq": null,
+  "zh": "马里奥内 图赖讷佳美",
+  "aka": [],
+  "name": "Henry Marionnet Domaine de la Charmoise Touraine Gamay",
+  "maker": "Henry Marionnet",
+  "reg": "fr-loire-touraine",
+  "where": "法国 > 卢瓦尔河谷 > 图赖讷 > 图赖讷 AOC",
+  "grapes": [
+   "佳美"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "卢瓦尔",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ }
+]

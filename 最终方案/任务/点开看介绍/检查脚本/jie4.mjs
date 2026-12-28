@@ -1,0 +1,6 @@
+import { ui } from '../../../工具/逐瓶复查/公用.mjs';
+// 一连看好几样：node jie4.mjs <前缀> <w> <h> <mobile> <dpr> <id,id,…> [段]  每样先拍第一屏，再跳到那段拍一张
+const [, , pre, w, h, m, dpr, ids, sec] = process.argv; const steps = [ { wait: 1500 }, { ev: `document.getElementById('goCab').click()` }, { wait: 1700 } ];
+ids.split(',').forEach((id, i) => { steps.push({ ev: `const b=document.querySelector('#grid .card[data-id="${id}"]'); if(!b) return '没有 ${id}'; b.scrollIntoView({block:'center'}); b.click(); document.activeElement && document.activeElement.blur(); return document.getElementById('kName').textContent` }, { wait: 3300 }, { shot: pre + i + 'a.jpg' }); if (sec) steps.push({ ev: `const b=document.querySelector('.jump [data-j="${sec}"]'); if(!b) return '没有段'; b.click(); document.activeElement.blur(); return 1` }, { wait: 3200 }, { shot: pre + i + 'b.jpg' }); steps.push({ ev: `const b=document.getElementById('kX'); b.click(); return 1` }, { wait: 900 }); });
+const r = await ui({ w: +w, h: +h, mobile: m === '1', dpr: +dpr, url: '/dev/out/' + (process.env.JIE || 'jie') + '/index.html', steps });
+console.log(JSON.stringify(r.out.filter(x => x && (x.error || x.ev !== undefined))).slice(0, 900), JSON.stringify(r.logs).slice(0, 1500), r.error || '');

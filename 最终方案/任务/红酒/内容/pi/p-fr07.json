@@ -1,0 +1,223 @@
+[
+{
+"id": "w-canon",
+"seq": null,
+"zh": "卡侬",
+"aka": [
+"卡农"
+],
+"name": "Château Canon",
+"maker": "Château Canon",
+"reg": "fr-bordeaux-saint-emilion-gc",
+"where": "法国 > 波尔多 > 利布尔讷（右岸） > 圣埃美隆特级园",
+"grapes": [
+"梅洛",
+"品丽珠"
+],
+"grapesFrom": "记忆",
+"tier": "名庄",
+"cls": "圣埃美隆 2022 一级 B",
+"why": "圣埃美隆一级 B，香奈儿家的，这些年名声一路往上。",
+"band": "",
+"note": "京东上写“卡农”。别跟卡农-弗龙萨克产区弄混。",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://en.wikipedia.org/wiki/Classification_of_Saint-%C3%89milion_wine",
+"https://www.jd.com/hprm/12259967ae4343d2e3139.html"
+]
+},
+{
+"id": "w-troplong-mondot",
+"seq": null,
+"zh": "卓龙梦特",
+"aka": [
+"特朗梦特"
+],
+"name": "Château Troplong Mondot",
+"maker": "Château Troplong Mondot",
+"reg": "fr-bordeaux-saint-emilion-gc",
+"where": "法国 > 波尔多 > 利布尔讷（右岸） > 圣埃美隆特级园",
+"grapes": [
+"梅洛",
+"赤霞珠",
+"品丽珠"
+],
+"grapesFrom": "记忆",
+"tier": "名庄",
+"cls": "圣埃美隆 2022 一级 B",
+"why": "圣埃美隆一级 B，村里最高的那块坡，京东上有卖。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://en.wikipedia.org/wiki/Classification_of_Saint-%C3%89milion_wine",
+"https://www.jd.com/tupian/122596fb597b06ca4e36b.html",
+"https://www.jd.com/hprm/12259967ae4343d2e3139.html"
+]
+},
+{
+"id": "w-clos-fourtet",
+"seq": null,
+"zh": "福尔泰",
+"aka": [],
+"name": "Clos Fourtet",
+"maker": "Clos Fourtet",
+"reg": "fr-bordeaux-saint-emilion-gc",
+"where": "法国 > 波尔多 > 利布尔讷（右岸） > 圣埃美隆特级园",
+"grapes": [
+"梅洛",
+"赤霞珠",
+"品丽珠"
+],
+"grapesFrom": "记忆",
+"tier": "代表",
+"cls": "圣埃美隆 2022 一级 B",
+"why": "圣埃美隆一级 B，就在镇子边上，底下是老石窖。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://en.wikipedia.org/wiki/Classification_of_Saint-%C3%89milion_wine"
+]
+},
+{
+"id": "w-valandraud",
+"seq": null,
+"zh": "瓦兰德鲁",
+"aka": [],
+"name": "Château Valandraud",
+"maker": "Thunevin",
+"reg": "fr-bordeaux-saint-emilion-gc",
+"where": "法国 > 波尔多 > 利布尔讷（右岸） > 圣埃美隆特级园",
+"grapes": [
+"梅洛",
+"品丽珠"
+],
+"grapesFrom": "记忆",
+"tier": "代表",
+"cls": "圣埃美隆 2022 一级 B",
+"why": "“车库酒”出身，做到一级 B；国内红火的“坏男孩”也是这家出的。",
+"band": "",
+"note": "价：E.Leclerc 2026-12-25 标 184 欧（2018 年份）。",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://en.wikipedia.org/wiki/Classification_of_Saint-%C3%89milion_wine",
+"https://www.e.leclerc/cat/grande-cave",
+"https://www.jd.com/tupian/122596fb597b06ca4e36b.html"
+]
+},
+{
+"id": "w-fombrauge",
+"seq": null,
+"zh": "芳宝",
+"aka": [],
+"name": "Château Fombrauge",
+"maker": "Bernard Magrez",
+"reg": "fr-bordeaux-saint-emilion-gc",
+"where": "法国 > 波尔多 > 利布尔讷（右岸） > 圣埃美隆特级园",
+"grapes": [
+"梅洛",
+"品丽珠"
+],
+"grapesFrom": "记忆",
+"tier": "代表",
+"cls": "圣埃美隆 2022 列级",
+"why": "圣埃美隆列级，产量大，是这一带容易买到的正经列级酒。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://en.wikipedia.org/wiki/Classification_of_Saint-%C3%89milion_wine",
+"https://www.jd.com/hprm/12259967ae4343d2e3139.html"
+]
+},
+{
+"id": "w-le-pin",
+"seq": null,
+"zh": "里鹏",
+"aka": [
+"乐邦"
+],
+"name": "Le Pin",
+"maker": "Le Pin",
+"reg": "fr-bordeaux-pomerol",
+"where": "法国 > 波尔多 > 利布尔讷（右岸） > 波美侯",
+"grapes": [
+"梅洛"
+],
+"grapesFrom": "记忆",
+"tier": "名庄",
+"cls": "",
+"why": "跟柏图斯并称波美侯最贵的两家，产量极少，写右岸绕不开它。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": [
+"https://en.wikipedia.org/wiki/P%C3%A9trus_(wine)",
+"https://en.wikipedia.org/wiki/Pomerol"
+]
+},
+{
+"id": "w-lafleur",
+"seq": null,
+"zh": "花堡",
+"aka": [
+"拉弗尔"
+],
+"name": "Château Lafleur",
+"maker": "Château Lafleur",
+"reg": "fr-bordeaux-pomerol",
+"where": "法国 > 波尔多 > 利布尔讷（右岸） > 波美侯",
+"grapes": [
+"梅洛",
+"品丽珠"
+],
+"grapesFrom": "网页",
+"tier": "名庄",
+"cls": "",
+"why": "4 公顷的小园，2025 年宣布不再标波美侯、波尔多，全改标“法国葡萄酒”。",
+"band": "",
+"note": "新年份酒标上写 Vin de France，地图上仍放在波美侯。",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": [
+"https://en.wikipedia.org/wiki/Ch%C3%A2teau_Lafleur"
+]
+},
+{
+"id": "w-levangile",
+"seq": null,
+"zh": "乐王吉",
+"aka": [
+"乐王吉尔",
+"乐王吉古堡"
+],
+"name": "Château L’Évangile",
+"maker": "Domaines Barons de Rothschild (Lafite)",
+"reg": "fr-bordeaux-pomerol",
+"where": "法国 > 波尔多 > 利布尔讷（右岸） > 波美侯",
+"grapes": [
+"梅洛",
+"品丽珠"
+],
+"grapesFrom": "记忆",
+"tier": "名庄",
+"cls": "",
+"why": "拉菲集团在波美侯的庄，国内跟着拉菲一起卖。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://www.jd.com/tupian/122596d1e74fb4918a0bb.html",
+"https://www.jd.com/tupian/12259df906008efb72bcb.html",
+"https://www.maigoo.com/brand/19167.html"
+]
+}
+]

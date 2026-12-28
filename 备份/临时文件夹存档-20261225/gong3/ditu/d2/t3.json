@@ -1,0 +1,3 @@
+{"w":386,"h":630,"mobile":true,"dpr":2,"url":"/dev/out/hong/index.html","timeout":90000,"steps":[
+{"wait":3500},{"shot":"ht-p1.jpg"},{"ev":"({ready:document.body.className,at:APP.at,cols:WALL.L.cols,err:(window.__err||[]).slice(0,5),h:document.documentElement.scrollHeight,sw:document.documentElement.scrollWidth})"},
+{"ev":"scrollTo(0,560)"},{"wait":1800},{"shot":"ht-p2.jpg"},{"ev":"scrollTo(0,1400)"},{"wait":2200},{"shot":"ht-p3.jpg"}]}

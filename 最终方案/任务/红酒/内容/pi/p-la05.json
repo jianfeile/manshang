@@ -1,0 +1,209 @@
+[
+ {
+  "id": "w-lapostolle-cuvee-alexandre-cabernet",
+  "seq": null,
+  "zh": "蓝宝堂 亚历山大 赤霞珠",
+  "aka": [],
+  "name": "Lapostolle Cuvée Alexandre Cabernet Sauvignon",
+  "maker": "Lapostolle",
+  "reg": "cl-apalta",
+  "where": "智利 > 中央山谷 > 科尔查瓜谷 > 阿帕塔",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "grapesFrom": "网页",
+  "tier": "代表",
+  "cls": "",
+  "why": "跟 Clos Apalta 一家的中间档，官网在列；京东有这家的酒，没写是不是这款",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内有这家的酒，没写明是不是这款",
+  "zhFrom": "自译或凭记忆",
+  "seen": [
+   "https://lapostollewines.com/en/vinos/"
+  ]
+ },
+ {
+  "id": "w-nicolas-catena-zapata",
+  "seq": null,
+  "zh": "卡帝娜 尼古拉斯",
+  "aka": [
+   "卡氏家族 尼古拉斯"
+  ],
+  "name": "Nicolás Catena Zapata",
+  "maker": "Catena Zapata",
+  "reg": "ar-mendoza",
+  "where": "阿根廷 > 门多萨",
+  "grapes": [
+   "赤霞珠",
+   "马尔贝克"
+  ],
+  "grapesFrom": "网页",
+  "tier": "名庄",
+  "cls": "",
+  "why": "阿根廷的波尔多式混酿，京东叫“卡氏家族 尼古拉斯”，官网有 2022 年份",
+  "band": "",
+  "note": "加拿大的价目表把 2020 年份写成赤霞珠配马尔贝克；官网那一页没写葡萄。",
+  "sure": "查过",
+  "sale": "国内在卖",
+  "zhFrom": "63 款原稿",
+  "seen": [
+   "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=卡氏家族",
+   "https://catenazapata.com/wines"
+  ]
+ },
+ {
+  "id": "w-catena-alta-malbec",
+  "seq": null,
+  "zh": "卡帝娜 阿尔塔 马尔贝克",
+  "aka": [],
+  "name": "Catena Alta Malbec",
+  "maker": "Catena Zapata",
+  "reg": "ar-mendoza",
+  "where": "阿根廷 > 门多萨",
+  "grapes": [
+   "马尔贝克"
+  ],
+  "grapesFrom": "网页",
+  "tier": "代表",
+  "cls": "",
+  "why": "卡帝娜的中高档，官网有 2023 年份；国内没查到在卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "自译或凭记忆",
+  "seen": [
+   "https://catenazapata.com/wines"
+  ]
+ },
+ {
+  "id": "w-catena-malbec",
+  "seq": null,
+  "zh": "卡帝娜 高山葡萄园 马尔贝克",
+  "aka": [],
+  "name": "Catena High Mountain Vines Malbec",
+  "maker": "Catena Zapata",
+  "reg": "ar-mendoza",
+  "where": "阿根廷 > 门多萨",
+  "grapes": [
+   "马尔贝克"
+  ],
+  "grapesFrom": "网页",
+  "tier": "代表",
+  "cls": "",
+  "why": "高海拔马尔贝克的样板，官网有 2024 年份，加拿大有卖；国内没查到在卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "自译或凭记忆",
+  "seen": [
+   "https://catenazapata.com/wines"
+  ]
+ },
+ {
+  "id": "w-alamos-malbec",
+  "seq": null,
+  "zh": "阿拉莫斯 马尔贝克",
+  "aka": [],
+  "name": "Alamos Malbec",
+  "maker": "Alamos（Catena）",
+  "reg": "ar-mendoza",
+  "where": "阿根廷 > 门多萨",
+  "grapes": [
+   "马尔贝克"
+  ],
+  "grapesFrom": "网页",
+  "tier": "平价",
+  "cls": "",
+  "why": "卡帝娜家的便宜牌子，加拿大有卖；国内没查到在卖",
+  "band": "ca",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "自译或凭记忆",
+  "seen": []
+ },
+ {
+  "id": "w-trapiche-iscay",
+  "seq": null,
+  "zh": "翠帝 伊斯凯 马尔贝克品丽珠",
+  "aka": [],
+  "name": "Trapiche Iscay Malbec Cabernet Franc",
+  "maker": "Trapiche",
+  "reg": "ar-mendoza",
+  "where": "阿根廷 > 门多萨",
+  "grapes": [
+   "马尔贝克",
+   "品丽珠"
+  ],
+  "grapesFrom": "网页",
+  "tier": "代表",
+  "cls": "",
+  "why": "翠帝的高档款，加拿大有 2012 年份；国内没查到在卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "自译或凭记忆",
+  "seen": [
+   "https://en.wikipedia.org/wiki/Trapiche_(winery)"
+  ]
+ },
+ {
+  "id": "w-trivento-reserve-malbec",
+  "seq": null,
+  "zh": "风之语 珍酿 马尔贝克",
+  "aka": [],
+  "name": "Trivento Reserve Malbec",
+  "maker": "Trivento",
+  "reg": "ar-mendoza",
+  "where": "阿根廷 > 门多萨",
+  "grapes": [
+   "马尔贝克"
+  ],
+  "grapesFrom": "网页",
+  "tier": "平价",
+  "cls": "",
+  "why": "干露在阿根廷的牌子，京东有卖；买购网上的“风之语藏酿”标 69 元",
+  "band": "cn100",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内在卖",
+  "zhFrom": "网页",
+  "seen": [
+   "https://www.jd.com/tupian/12259440cf5276d4e5467.html?sort_type=sort_good_desc&extAttrValue=expand_name,@210984::19133&electedExtAttrSet=19133,",
+   "https://www.maigoo.com/news/601055.html"
+  ]
+ },
+ {
+  "id": "w-terrazas-reserva-malbec",
+  "seq": null,
+  "zh": "台阶 典藏 马尔贝克",
+  "aka": [
+   "安第斯台阶"
+  ],
+  "name": "Terrazas de los Andes Reserva Malbec",
+  "maker": "Terrazas de los Andes",
+  "reg": "ar-mendoza",
+  "where": "阿根廷 > 门多萨",
+  "grapes": [
+   "马尔贝克"
+  ],
+  "grapesFrom": "网页",
+  "tier": "代表",
+  "cls": "",
+  "why": "国内买得到的门多萨马尔贝克，京东有卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内在卖",
+  "zhFrom": "网页",
+  "seen": [
+   "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=TERRAZAS",
+   "https://www.jd.com/tupian/12259440cf5276d4e5467.html?sort_type=sort_good_desc&extAttrValue=expand_name,@210984::19133&electedExtAttrSet=19133,"
+  ]
+ }
+]

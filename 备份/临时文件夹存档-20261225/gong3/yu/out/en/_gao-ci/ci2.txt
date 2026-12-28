@@ -1,0 +1,67 @@
+40|a French wine merchant
+52|the Wine Society (UK)
+69|the estate
+102|the estate and two critics
+107|one critic
+119|several critics quoted by a British merchant
+122|three critics quoted by a British merchant
+132|the estate and British merchant Berry Bros
+137|the estate and two British merchants
+149|Berry Bros & Rudd (British merchant)
+151|Fame Lounge (US merchant)
+179|British merchant Berry Bros
+206|a review reposted on the estate’s website
+249|French merchant La Cave du Château
+426|critic Neal Martin
+440|the estate, which says about 15 years
+444|a review quoted on the Farr Vintners site
+449|a review quoted by a London merchant
+454|a French wine merchant
+596|the Wine Advocate (quoted by Farr Vintners)
+600|a review quoted by Farr Vintners
+619|critic Antonio Galloni
+622|the Wine Advocate
+706|the Penfolds website
+712|British Master of Wine Julia Harding (quoted on the estate’s website)
+824|Wine Spectator
+825|a critic (quoted by Farr Vintners)
+828|Wine Spectator (US magazine)
+832|an American critic (quoted by the shop)
+833|the estate’s vintage chart (an estimate)
+835|a review quoted by Farr Vintners
+837|Young, decant it an hour or two ahead. Past fifteen years, stand the bottle up overnight, pour slowly to leave the sediment behind, and don’t give it long in the air.
+840|Decant it an hour ahead. No decanter? Use big glasses.
+842|Open it half an hour ahead, or pour it into big glasses and take your time.
+844|No need to decant. Pour it and give the glass a swirl.
+845|Young, open it half an hour ahead. Past ten years, stand the bottle up for half a day, pour slowly to leave the sediment behind, and don’t give it long in the air.
+850|No need to decant. Open it and pour.
+855|Heavy sediment. Stand the bottle up for a day, then pour it off slowly.
+838|A large tulip-shaped glass (a Bordeaux glass)
+843|A tulip-shaped glass (a Bordeaux glass)
+846|A big round-bowled glass (a Burgundy glass)
+849|A glass with a roomy bowl, a third full
+851|An ordinary narrow-rimmed glass; a white wine glass will do too
+853|A small glass, a little at a time
+839|Re-corked, in the fridge: two or three days. Past fifteen years old, it only lasts the day.
+841|Re-corked, in the fridge: two or three days.
+847|Re-corked, in the fridge: about two days. An old wine only lasts the day.
+848|Re-corked, in the fridge: about two days.
+852|The bubbles won’t outlast the day you open it.
+854|Re-corked, in the fridge. Vintage port lasts a few days; tawny, a few months.
+879|Start with the Chinese label. The food safety law requires one on every imported wine, with the origin and the Chinese distributor’s name, address and contact details. Ring them and ask whether the bottle came through them.
+880|Imported wine made since 2022 should show the foreign producer’s registration number on the packaging. Type it into the customs list of registered overseas food producers and see if the right winery comes up.
+881|Far below the going rate? Stop and think. Someone paid 2,600 yuan for a Grange that usually sells for around 6,000. The winery took one look: fake.
+882|Once it’s open, look at the cork. The design and the vintage should match the capsule and the label; if they don’t, it may be an old bottle refilled. Some old wines have been properly re-corked, so ask first.
+883|“Genuine” popping up when you scan a code proves little. Check that the address really is the estate’s own site or, better, go to the site yourself. Even if it all adds up, you can’t be certain: real bottles get refilled with other wine.
+884|Not sure? Don’t open it. Keep the receipt and send photos to the estate or the importer. If you think you’ve bought a fake, ring 12315 in China: the market regulator can have the brand examine it.
+885|Nanjing Customs: how to choose imported wine (reposted by a drinks-trade site, 2023)
+886|Chinese customs notice: imported food made since 2022 must show a registration number (Beijing government site)
+887|Chinese customs Decree No. 280: rules on registering overseas producers of imported food (Chinese government site, in force from June 2026)
+888|Chinese customs Notice No. 27 of 2026: where to look up a registration number (Hunan government site)
+889|Chinese customs: registered overseas food producers (search by number)
+890|Vino Joy: fake Grange found in Guangxi (2019)
+891|Penfolds website: re-corking for old bottles
+892|Xinhua: the “genuine” code you scan may be a fake’s free pass (2026)
+893|Xinhua: real bottles, bad liquor inside (about baijiu, 2024)
+894|Beijing Daily: four cases of imported red ruled fake; refund plus tenfold damages
+895|Guangming Online: what to do if you’ve bought fake wine (2026)

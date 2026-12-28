@@ -1,0 +1,248 @@
+[
+ {
+  "id": "w-rauzan-gassies",
+  "seq": null,
+  "zh": "露仙歌",
+  "aka": [
+   "鲁臣歌西"
+  ],
+  "name": "Château Rauzan-Gassies",
+  "maker": "Château Rauzan-Gassies",
+  "reg": "fr-bordeaux-margaux",
+  "where": "法国 > 波尔多 > 梅多克 > 玛歌",
+  "grapes": [
+   "赤霞珠",
+   "梅洛"
+  ],
+  "tier": "名庄",
+  "cls": "1855 二级庄",
+  "why": "跟鲁臣世家原来是一整个庄，法国大革命前后分开的",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-durfort-vivens",
+  "seq": null,
+  "zh": "度韦",
+  "aka": [
+   "杜霍",
+   "杜佛维恩"
+  ],
+  "name": "Château Durfort-Vivens",
+  "maker": "Château Durfort-Vivens",
+  "reg": "fr-bordeaux-margaux",
+  "where": "法国 > 波尔多 > 梅多克 > 玛歌",
+  "grapes": [
+   "赤霞珠",
+   "梅洛"
+  ],
+  "tier": "名庄",
+  "cls": "1855 二级庄",
+  "why": "吕顿家的，走生物动力法那条路",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-kirwan",
+  "seq": null,
+  "zh": "麒麟",
+  "aka": [
+   "麒麟酒庄",
+   "奇旺"
+  ],
+  "name": "Château Kirwan",
+  "maker": "Château Kirwan",
+  "reg": "fr-bordeaux-margaux",
+  "where": "法国 > 波尔多 > 梅多克 > 玛歌",
+  "grapes": [
+   "赤霞珠",
+   "梅洛"
+  ],
+  "tier": "名庄",
+  "cls": "1855 三级庄",
+  "why": "国内叫麒麟，名字好记",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-malescot-st-exupery",
+  "seq": null,
+  "zh": "马利哥",
+  "aka": [
+   "圣埃佩里",
+   "马利斯科"
+  ],
+  "name": "Château Malescot St. Exupéry",
+  "maker": "Château Malescot St. Exupéry",
+  "reg": "fr-bordeaux-margaux",
+  "where": "法国 > 波尔多 > 梅多克 > 玛歌",
+  "grapes": [
+   "赤霞珠",
+   "梅洛"
+  ],
+  "tier": "名庄",
+  "cls": "1855 三级庄",
+  "why": "名字里有小王子作者家的姓，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-boyd-cantenac",
+  "seq": null,
+  "zh": "贝卡塔纳",
+  "aka": [
+   "博伊德康特纳"
+  ],
+  "name": "Château Boyd-Cantenac",
+  "maker": "Château Boyd-Cantenac",
+  "reg": "fr-bordeaux-margaux",
+  "where": "法国 > 波尔多 > 梅多克 > 玛歌",
+  "grapes": [
+   "赤霞珠",
+   "梅洛"
+  ],
+  "tier": "名庄",
+  "cls": "1855 三级庄",
+  "why": "产量不大，跟宝爵是一家人在做",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-cantenac-brown",
+  "seq": null,
+  "zh": "肯德布朗",
+  "aka": [
+   "康特纳布朗"
+  ],
+  "name": "Château Cantenac Brown",
+  "maker": "Château Cantenac Brown",
+  "reg": "fr-bordeaux-margaux",
+  "where": "法国 > 波尔多 > 梅多克 > 玛歌",
+  "grapes": [
+   "赤霞珠",
+   "梅洛"
+  ],
+  "tier": "名庄",
+  "cls": "1855 三级庄",
+  "why": "英国都铎式的大房子；近年用土盖了新酒窖，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-desmirail",
+  "seq": null,
+  "zh": "狄士美",
+  "aka": [
+   "德米拉伊"
+  ],
+  "name": "Château Desmirail",
+  "maker": "Château Desmirail",
+  "reg": "fr-bordeaux-margaux",
+  "where": "法国 > 波尔多 > 梅多克 > 玛歌",
+  "grapes": [
+   "赤霞珠",
+   "梅洛"
+  ],
+  "tier": "名庄",
+  "cls": "1855 三级庄",
+  "why": "名气小、价钱在三级庄里偏低，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-ferriere",
+  "seq": null,
+  "zh": "费里埃",
+  "aka": [
+   "费里埃尔"
+  ],
+  "name": "Château Ferrière",
+  "maker": "Château Ferrière",
+  "reg": "fr-bordeaux-margaux",
+  "where": "法国 > 波尔多 > 梅多克 > 玛歌",
+  "grapes": [
+   "赤霞珠",
+   "梅洛"
+  ],
+  "tier": "名庄",
+  "cls": "1855 三级庄",
+  "why": "1855 里面积最小的几家之一，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-marquis-dalesme",
+  "seq": null,
+  "zh": "碧加侯爵",
+  "aka": [
+   "阿莱姆侯爵",
+   "贝克侯爵"
+  ],
+  "name": "Château Marquis d’Alesme",
+  "maker": "Château Marquis d’Alesme",
+  "reg": "fr-bordeaux-margaux",
+  "where": "法国 > 波尔多 > 梅多克 > 玛歌",
+  "grapes": [
+   "赤霞珠",
+   "梅洛"
+  ],
+  "tier": "名庄",
+  "cls": "1855 三级庄",
+  "why": "酒庄里有不少中国味的装饰，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-pouget",
+  "seq": null,
+  "zh": "宝爵",
+  "aka": [
+   "普杰"
+  ],
+  "name": "Château Pouget",
+  "maker": "Château Pouget",
+  "reg": "fr-bordeaux-margaux",
+  "where": "法国 > 波尔多 > 梅多克 > 玛歌",
+  "grapes": [
+   "赤霞珠",
+   "梅洛"
+  ],
+  "tier": "名庄",
+  "cls": "1855 四级庄",
+  "why": "跟贝卡塔纳同一家人",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-prieure-lichine",
+  "seq": null,
+  "zh": "荔仙",
+  "aka": [
+   "普利欧利欣"
+  ],
+  "name": "Château Prieuré-Lichine",
+  "maker": "Château Prieuré-Lichine",
+  "reg": "fr-bordeaux-margaux",
+  "where": "法国 > 波尔多 > 梅多克 > 玛歌",
+  "grapes": [
+   "赤霞珠",
+   "梅洛"
+  ],
+  "tier": "名庄",
+  "cls": "1855 四级庄",
+  "why": "原来是修道院，后来归了写酒书的利欣",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ }
+]

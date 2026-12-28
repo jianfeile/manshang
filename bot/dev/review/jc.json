@@ -1,0 +1,114 @@
+{
+ "group": "jc",
+ "bottles": [
+  {
+   "id": "lime",
+   "product": "酒吧自制现榨青柠汁：小口玻璃瓶配不锈钢酒嘴，手写胶带标，旁边半个青柠",
+   "builderDoubt": "自制类，没找实物照片对照；倒酒时酒嘴会和水果一起被拿掉，水流从瓶口出来",
+   "photoChecked": false
+  },
+  {
+   "id": "lemon",
+   "product": "自制现榨柠檬汁：白瓷塞卡扣瓶，手写胶带标，旁边半个柠檬",
+   "builderDoubt": "自制类，没对照片；铁丝扣是简化的一圈，没做铰链，缩小后铁丝很细，边缘有点锯齿",
+   "photoChecked": false
+  },
+  {
+   "id": "oj",
+   "product": "自制现榨橙汁：宽口玻璃奶瓶配金色压盖，手写胶带标，旁边半个橙子",
+   "builderDoubt": "自制类，没对照片",
+   "photoChecked": false
+  },
+  {
+   "id": "grapefruit",
+   "product": "自制现榨西柚汁：方形冷榨果汁瓶配黑盖，手写胶带标，旁边半个粉西柚",
+   "builderDoubt": "自制类，没对照片",
+   "photoChecked": false
+  },
+  {
+   "id": "bloodorange",
+   "product": "自制现榨血橙汁：梨形玻璃瓶配软木球塞，手写胶带标，旁边半个血橙",
+   "builderDoubt": "自制类，没对照片；果汁是亮红色，真血橙汁会更暗、更偏橙一点",
+   "photoChecked": false
+  },
+  {
+   "id": "yuzu",
+   "product": "Yakami Orchard 矢上果树园 Yuzu Juice 375ml（深棕瓶、金盖、泼彩白标）",
+   "builderDoubt": "毛笔字用系统行楷代替，没有真标的手写飞白；泼彩是随机画的，位置只是大致像；背面内容是编排的示意",
+   "photoChecked": true
+  },
+  {
+   "id": "beet",
+   "product": "Biotta Beetroot 有机甜菜汁 500ml（锥形长颈瓶、金盖、绿字白标）",
+   "builderDoubt": "叶子和甜菜是简化插画，真标是照片；颈标底部的手写体一行字偏宽，两头绕到侧面看不全；颈标圆章里的外圈小字是凭印象写的",
+   "photoChecked": true
+  },
+  {
+   "id": "lychee",
+   "product": "Aroy-D Lychee in Syrup 565g 铁罐",
+   "builderDoubt": "荔枝是画的，不如真罐上的照片写实；AROY-D 用粗打字机体代替，字形比真的更方；罐身中段的加强筋没做（对照的那张也看不出）",
+   "photoChecked": true
+  },
+  {
+   "id": "strawc",
+   "product": "自制澄清草莓汁：实验室蓝盖试剂瓶（白色刻度），手写胶带标，旁边一颗草莓",
+   "builderDoubt": "自制类，没对照片，瓶形凭对蓝盖试剂瓶的了解做",
+   "photoChecked": false
+  },
+  {
+   "id": "espresso",
+   "product": "Bialetti Moka Express 三杯份摩卡壶（八面铝壶身、黑胶木把手和旋钮、小胡子先生图案）",
+   "builderDoubt": "真壶抛光更亮，这里偏哑光；小胡子先生是自己画的简化剪影；倒的时候水流从壶口正中出来，不是从壶嘴尖出来；瓶盖关着时看不到咖啡",
+   "photoChecked": true
+  },
+  {
+   "id": "coconut",
+   "product": "Coco López Cream of Coconut 15oz (425g) 罐",
+   "builderDoubt": "小鹦鹉和菠萝是简化卡通画法；飓风杯是画的，没有真罐照片的玻璃质感；侧面和背面内容是示意",
+   "photoChecked": true
+  },
+  {
+   "id": "coconutm",
+   "product": "Chaokoh Coconut Milk 400ml 罐",
+   "builderDoubt": "CHAOKOH 字形用粗打字机体代替，比真的更圆；左上角小人标很小很简化；底部一行泰文小字用横条带过",
+   "photoChecked": true
+  },
+  {
+   "id": "cream",
+   "product": "Elle & Vire Professionnel Crème Excellence 35% 1L 纸盒（无旋盖的蓝红白版）",
+   "builderDoubt": "泡芙是插画，真盒是照片；正面白色在影棚光下显浅灰；倒的时候纸盒没有开口，奶油从盒顶正中出来",
+   "photoChecked": true
+  },
+  {
+   "id": "egg",
+   "product": "小玻璃碗里的蛋清，旁边半个敲开的白蛋壳",
+   "builderDoubt": "自制类，没对照片；蛋清比真的更黄更浑一点，好让人看得见；碗口细边缩小后有点断断续续",
+   "photoChecked": false
+  },
+  {
+   "id": "wholeegg",
+   "product": "棕壳鸡蛋立在白瓷蛋托里",
+   "builderDoubt": "自制类，没对照片；倒的时候鸡蛋会被拿掉，只剩空蛋托在倒",
+   "photoChecked": false
+  },
+  {
+   "id": "water",
+   "product": "Evian 依云 75cl 玻璃瓶（水滴形长颈、银盖、竖排凸字）",
+   "builderDoubt": "真瓶轮廓边缘很淡，这里两侧偏深灰；evian 字体是接近的替代，不是原字形；凸字比照片上略明显",
+   "photoChecked": true
+  },
+  {
+   "id": "matcha",
+   "product": "丸久小山园 和光 WAKO 抹茶 40g 罐（浅绿盖、白身、浅蓝灰侧面）",
+   "builderDoubt": "和光两字用系统行楷，笔势比真的软；盖子绿色比真的略鲜；大图看的是 100g 罐，40g 的比例按缩略图估；没有放茶筅",
+   "photoChecked": true
+  },
+  {
+   "id": "sweetpot",
+   "product": "自制红薯泥：梅森罐、金色盖、牛皮纸手写标，旁边切开的小红薯",
+   "builderDoubt": "自制类，没对照片；罐身凸字用通用的 MASON，没有用具体品牌名",
+   "photoChecked": false
+  }
+ ],
+ "builderNotes": "两个文件都写完了：bot/js/b/jc.js 和 bot/dev/art/jc.js。18 个 id 全部有，没有缺图，也没有没用到的图；node --check 通过；全组分四张图渲染没有报错，没看到悬空零件、破面或镜像文字。转角度和看背面大部分款都做了；去盖倾倒没有逐瓶看：青柠、西柚、血橙没看过，Chaokoh 没单独看（和另两只铁罐同一套写法），草莓和摩卡壶倾倒时只看到画面里的一部分。\n\n看照片的过程：柚子汁和甜菜汁是在必应看的，之后必应一直断开连接，其余 7 款改用 DuckDuckGo 图片搜索，在同一个标签页里看，只看没下载，标签页已关。对照方法是照着照片截图量比例，再和渲染图来回比，没有做成并排拼图。photoChecked 为 false 的 9 款都是自制类或鸡蛋，按要求可以不对照片，是凭常识做的。\n\n给主控的提醒：\n1. 旁边的水果、草莓、红薯、蛋壳，以及蛋托里的鸡蛋，都放在 cap 组里，倒的时候会消失，这样不会跟着瓶子一起转。\n2. 水果用了零件的 make 写法自己铺网格，贴图宽度靠 cm 字段告诉打包程序。\n3. 果汁的液体颜色、浑浊度是我写死在瓶子里的，没有用原料表的颜色。\n4. 酒标上的中文、日文、泰文用的是本机字体，打包成图片时要在这台机器上做。\n5. 摩卡壶把手比设的 R 略宽，两侧还有余量，按 wall.js 的算法不会出格，但没有在真柜子里看过。"
+}

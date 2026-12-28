@@ -1,0 +1,1389 @@
+[
+ {
+  "id": "fr",
+  "say": [
+   [
+    "这是个什么地方",
+    "西边挨着大西洋，雨多，天气一年一个样；东边靠内陆，冬天冷；南边贴着地中海，夏天又干又晒。北头的香槟冷，葡萄熟得勉强，酸高；南头的普罗旺斯热，葡萄熟得透，酒劲大。"
+   ],
+   [
+    "怎么分",
+    "做红的先认六块：波尔多靠大西洋，几种葡萄兑着酿；勃艮第在东边，靠黑皮诺，颜色浅；博若莱接在它南头，用佳美，不怎么涩；罗讷河谷顺着河往南，西拉、歌海娜，带胡椒味；朗格多克贴着地中海，地大，果味熟；卢瓦尔偏北，品丽珠，清爽。香槟、阿尔萨斯多半是白的。"
+   ],
+   [
+    "酒喝起来",
+    "跟智利、澳大利亚的比，果味没那么甜熟，酸和涩都露在外头，空口喝有点寡，配上肉就顺了。怕涩的往勃艮第、博若莱找，要厚实、酒劲大的往南边找。"
+   ],
+   [
+    "酒标怎么认",
+    "标上有 Appellation（法定产区）的，葡萄、产量都有规矩；IGP 松一档，Vin de France 更松。Grand Cru 各地不一样：勃艮第指一块地，香槟指一个村，圣埃美隆指一套更严的规矩。"
+   ],
+   [
+    "从哪种喝起",
+    "头一瓶挑罗讷河谷丘（Côtes du Rhône）：果味足，涩不重，开瓶就能喝，超市里也常见。喝顺了再分两头走，爱清淡的去勃艮第，不怕涩的去波尔多。"
+   ],
+   [
+    "有意思的事",
+    "1860 年代，美国来的小虫子根瘤蚜啃起了葡萄根，法国酒的产量后来掉了七成。种葡萄的拉利曼出主意，把法国藤接在美国藤的根上，灵了。他去领三十多万法郎的悬赏，政府不给：这叫防住，不叫治好。"
+   ]
+  ],
+  "src": [
+   [
+    "维基百科：法国葡萄酒",
+    "https://en.wikipedia.org/wiki/French_wine"
+   ],
+   [
+    "维基百科：Grand Cru",
+    "https://fr.wikipedia.org/wiki/Grand_cru"
+   ],
+   [
+    "维基百科：根瘤蚜大灾",
+    "https://en.wikipedia.org/wiki/Great_French_Wine_Blight"
+   ]
+  ],
+  "fact": [
+   [
+    "香槟是法国几个大产区里最冷的，普罗旺斯也许是最暖的；朗格多克-鲁西永面积最大；Vin de France、IGP、AOP 三档，规矩一档比一档严",
+    "https://en.wikipedia.org/wiki/French_wine"
+   ],
+   [
+    "Grand Cru：勃艮第、阿尔萨斯按地块，香槟按村（17 个），圣埃美隆是单独一个法定产区",
+    "https://fr.wikipedia.org/wiki/Grand_cru"
+   ],
+   [
+    "根瘤蚜 1863 年在法国头一回有记录；政府悬赏 32 万多法郎找治法，提出嫁接的拉利曼去领，被以“没治好，只是防住了”为由拒绝",
+    "https://en.wikipedia.org/wiki/Great_French_Wine_Blight"
+   ],
+   [
+    "法国葡萄酒产量 1875 年 8450 万百升，1889 年 2340 万百升（算下来少了 72%）",
+    "https://en.wikipedia.org/wiki/Phylloxera"
+   ]
+  ]
+ },
+ {
+  "id": "fr-bordeaux",
+  "say": [
+   [
+    "这是个什么地方",
+    "法国西南角，离大西洋不远。加龙河、多尔多涅河在城北汇成吉伦特河口，葡萄园沿着水铺开，2024 年有十万公顷。冬天不冷，秋天爱下雨，哪种葡萄能赶上好天谁也说不准，酒庄干脆几种都种。"
+   ],
+   [
+    "怎么分",
+    "站在河上，脸朝大海，左手边叫左岸：梅多克、格拉夫，石子地，赤霞珠多，酒硬，要等。右手边叫右岸：圣埃美隆、波美侯那一片，黏土多，梅洛多，酒软些。两条河当中叫两海之间，红的大多标成普通波尔多。边上的布尔丘、波尔多丘，多半是家常酒。"
+   ],
+   [
+    "酒喝起来",
+    "拿智利赤霞珠比，它的果味收着，不甜，酸更清楚，头一口常让人觉得干巴巴的。倒出来放半个钟头，或者切块牛肉配着喝，就松开了。同一家的酒，晒得足的年份明显厚一截。"
+   ],
+   [
+    "酒标怎么认",
+    "地名越小，管得越严：波亚克严过梅多克，梅多克严过波尔多。写 Château 的，葡萄是自家地里的，也在自家酿，有没有城堡不管。名庄排名，红的有三份：梅多克、格拉夫、圣埃美隆各排各的。"
+   ],
+   [
+    "从哪种喝起",
+    "先喝梅洛多的：找右岸，或者标上写 Côtes de Bordeaux 的，年轻时就好入口。喝惯了再去左岸，从中级庄（Cru Bourgeois，比名庄低一档）起步。一上来就开名庄，年头不够，一嘴涩。"
+   ],
+   [
+    "有意思的事",
+    "1152 年，阿基坦（波尔多那一带）的女公爵埃莉诺改嫁亨利·金雀花，两年后亨利当上英国国王，波尔多的酒从此一船船往英国运。英国人到今天还管波尔多红酒叫 claret。"
+   ]
+  ],
+  "src": [
+   [
+    "维基百科：波尔多葡萄园",
+    "https://fr.wikipedia.org/wiki/Vignoble_de_Bordeaux"
+   ],
+   [
+    "维基百科：波尔多各产区",
+    "https://en.wikipedia.org/wiki/Bordeaux_wine_regions"
+   ],
+   [
+    "维基百科：波尔多葡萄酒",
+    "https://en.wikipedia.org/wiki/Bordeaux_wine"
+   ]
+  ],
+  "fact": [
+   [
+    "2024 年葡萄园 100737 公顷；红的约八成；海洋气候，冬天温和，秋天偏多雨",
+    "https://fr.wikipedia.org/wiki/Vignoble_de_Bordeaux"
+   ],
+   [
+    "左岸以赤霞珠为主，右岸梅洛多；两海之间供应了四分之三标成普通波尔多、超级波尔多的红酒",
+    "https://en.wikipedia.org/wiki/Bordeaux_wine_regions"
+   ],
+   [
+    "1152 年埃莉诺嫁给亨利·金雀花，亨利 1154 年成为英王，波尔多酒在英国打开销路；英国人用 claret 指波尔多红酒",
+    "https://en.wikipedia.org/wiki/Bordeaux_wine"
+   ],
+   [
+    "Château 的规定（2012 年 5 月 4 日法令）：要有法定产区，葡萄来自本庄，在本庄酿；不要求真有城堡",
+    "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_viticole"
+   ],
+   [
+    "几份评级名单：1855 年（梅多克，另加格拉夫的侯伯王）、格拉夫、圣埃美隆，各管各的",
+    "https://en.wikipedia.org/wiki/Bordeaux_wine"
+   ]
+  ]
+ },
+ {
+  "id": "fr-bordeaux-aoc",
+  "say": [
+   [
+    "这是个什么地方",
+    "吉伦特省五百来个村镇的葡萄都能用，2023 年种了五万两千公顷，红的大半出在两海之间那一带。大牌子东边收一点，西边收一点，兑得年年一个样；也有不少小酒庄自己种、自己装瓶。"
+   ],
+   [
+    "酒喝起来",
+    "比梅多克的轻，也没那么板，木桶味淡，涩感两三口就过去了。天热时放冰箱里镇二十分钟更顺口。番茄炒蛋、回锅肉这种家常菜，它接得住，也不抢味。"
+   ],
+   [
+    "酒标怎么认",
+    "Bordeaux Supérieur 的“超级”有规定：酿好至少养九个月才出门，藤也多半老一些。行会说，普通的放三到五年，超级的放五到八年。只比普通波尔多高一格，跟排过名的名庄不沾边。"
+   ],
+   [
+    "从哪种喝起",
+    "找近两三年的，标上有 Mis en bouteille au château，是在酒庄里装的瓶。图省事就拿大牌子，木桐嘉棣、拉菲传奇的波尔多红都在这一级，国内也好买。"
+   ],
+   [
+    "容易弄混的",
+    "标上的 Claret 和 Clairet 只差一个 i。Clairet 是颜色很深的桃红葡萄酒；Claret 是不怎么涩的红酒，冰过再喝，2025 年行会又把这个老叫法推了出来。"
+   ]
+  ],
+  "one": "日常喝的波尔多：红果子、李子味，涩感中等，三五年里喝掉就好。",
+  "src": [
+   [
+    "波尔多和超级波尔多行会",
+    "http://www.planete-bordeaux.fr/syndicat/presentation/nos-appellations"
+   ],
+   [
+    "维基百科：波尔多 AOC",
+    "https://fr.wikipedia.org/wiki/Bordeaux_(AOC)"
+   ],
+   [
+    "行会：Bordeaux Claret",
+    "https://www.planete-bordeaux.fr/actualites/bordeaux-claret"
+   ]
+  ],
+  "fact": [
+   [
+    "2023 年种植 52045 公顷，涉及约 505 个村镇；红的约占 75%",
+    "https://fr.wikipedia.org/wiki/Bordeaux_(AOC)"
+   ],
+   [
+    "行会：普通波尔多红放 3 到 5 年；超级波尔多红至少养 9 个月，放 5 到 8 年，藤“常常”老一些（fr.wikipedia.org 的 Bordeaux supérieur 页也说藤更老）",
+    "http://www.planete-bordeaux.fr/syndicat/presentation/nos-appellations"
+   ],
+   [
+    "两海之间供应了四分之三标成这一级的红酒",
+    "https://en.wikipedia.org/wiki/Bordeaux_wine_regions"
+   ],
+   [
+    "行会：Claret 是不怎么涩、没有明显木桶味的红酒，冰着喝，2025 年重新推出（这个写法 2011 年 12 月就准用了）",
+    "https://www.planete-bordeaux.fr/actualites/bordeaux-claret"
+   ],
+   [
+    "Clairet 是颜色很深的桃红，和 Claret 不是一回事",
+    "https://fr.wikipedia.org/wiki/Bordeaux-clairet"
+   ]
+  ]
+ },
+ {
+  "id": "fr-bordeaux-medoc",
+  "say": [
+   [
+    "这是个什么地方",
+    "波尔多城往北，大西洋和吉伦特河口夹出的一条半岛，葡萄园贴着河口铺了六十公里。地面多是河水冲来的石子，不存水，晒热了又慢慢散热，晚熟的赤霞珠靠它才熟得透。西边一大片松林替它挡着海风。"
+   ],
+   [
+    "酒喝起来",
+    "跟右岸的圣埃美隆比，果味没那么熟，天凉的年份会带点青椒气，涩味得靠肉来化。半岛北头黏土多，梅洛也多，酒软一些，倒有几分右岸的样子，早两年开也行。"
+   ],
+   [
+    "酒标怎么认",
+    "Grand Cru Classé 是列级庄，1855 年照卖价和名气排的 61 家，分五级。Cru Bourgeois 是中级庄，五年重评；带 Supérieur 的高一等，Exceptionnel 再高一等。"
+   ],
+   [
+    "从哪种喝起",
+    "找中级庄。行会说三四年就好喝，嫌硬就再放两年。名单有人管着，比看标上画的城堡靠得住，家数又多，不难碰上。"
+   ],
+   [
+    "容易弄混的",
+    "标上只写 Médoc 的，多半是半岛北头的酒，那一片从前叫下梅多克，2025 年统计，梅洛种得比赤霞珠还多。从 2025 年份起它还有了白的，标上写 Médoc blanc。"
+   ],
+   [
+    "有意思的事",
+    "名庄扎堆的地方，从前不少是沼泽。1599 年，国王亨利四世下令，从荷兰请人来挖沟排水。水排干了，波尔多的法官和酒商才陆续来买地种葡萄。"
+   ]
+  ],
+  "one": "颜色深，黑加仑和雪松味，涩得足，年轻时偏硬，放几年才顺口。",
+  "known": "左岸名庄多半在这条半岛上；2025 年评出的 170 家中级庄也全在这里。",
+  "src": [
+   [
+    "梅多克酒农行会",
+    "https://www.medoc-bordeaux.com/en/appellations-medoc/medoc/"
+   ],
+   [
+    "行会：1855 列级庄",
+    "https://www.medoc-bordeaux.com/en/crus/grands-crus-classes-1855/"
+   ],
+   [
+    "维基百科：梅多克葡萄园",
+    "https://fr.wikipedia.org/wiki/Vignoble_du_M%C3%A9doc"
+   ]
+  ],
+  "fact": [
+   [
+    "半岛南北约 60 公里、宽 10 公里；北头黏土多，酒更像圣埃美隆；北头从前叫 Bas-Médoc，如今标上只写 Médoc",
+    "https://en.wikipedia.org/wiki/Bordeaux_wine_regions"
+   ],
+   [
+    "2025 年中级庄 170 家，五年有效：Exceptionnel 14 家、Supérieur 36 家、Cru Bourgeois 120 家；行会说三四年就好喝，也耐放",
+    "https://www.medoc-bordeaux.com/en/crus/crus-bourgeois/"
+   ],
+   [
+    "1855 年名单按价钱、品质、名气排，五级分别是 5、14、14、10、18 家，合起来 61 家（含格拉夫的侯伯王）；只在 1973 年改过一次",
+    "https://www.medoc-bordeaux.com/en/crus/grands-crus-classes-1855/"
+   ],
+   [
+    "Médoc AOC 2025 年在产 4205 公顷，梅洛 57%、赤霞珠 37%；2025 年份起有了 Médoc 白",
+    "https://www.medoc-bordeaux.com/en/appellations-medoc/medoc/"
+   ],
+   [
+    "1599 年亨利四世下令请荷兰技工排水，之后波尔多的法官、酒商来买地",
+    "https://fr.wikipedia.org/wiki/Vignoble_du_M%C3%A9doc"
+   ]
+  ]
+ },
+ {
+  "id": "fr-bordeaux-haut-medoc",
+  "say": [
+   [
+    "这是个什么地方",
+    "从波尔多城边上的布朗克福一路往北，六十公里长，玛歌、波亚克那六个村包在里头，剩下的地都归它。地方大，有石子地，也有黏土地；有的靠河，有的靠林子。酒庄之间的差别比名村里大。"
+   ],
+   [
+    "酒喝起来",
+    "比起北头的梅多克，赤霞珠多一点，酒更板正；比起波亚克，浓度低一点，也没那么扒嘴。碰上羊腿、红烧牛肉这种油大的菜，那股涩正好用得上。"
+   ],
+   [
+    "酒标怎么认",
+    "标上认 Haut-Médoc。拉拉贡是三级庄，拉图嘉利是四级，还有三家五级，印 Grand Cru Classé。中级庄多得多，2025 年有五十来家，印 Cru Bourgeois。"
+   ],
+   [
+    "从哪种喝起",
+    "挑中级庄，放了五年上下的。左岸那副硬骨架它有，又不用像名村的酒那样久等，拿来认左岸是什么味，正合适。"
+   ],
+   [
+    "容易弄混的",
+    "Haut 是“上”，说的是靠上游、离波尔多近，没有高一等的意思。只写 Médoc 的也不是它的上级，多半是北边那位邻居。"
+   ],
+   [
+    "有意思的事",
+    "库萨克村的河边蹲着一座梅多克堡，1689 年动土，路易十四手下修城堡的沃邦监造。它跟河心的帕泰堡、对岸的布莱城堡三面架着炮，锁住开往波尔多的水路，2008 年进了世界遗产。"
+   ]
+  ],
+  "src": [
+   [
+    "梅多克酒农行会",
+    "https://www.medoc-bordeaux.com/en/appellations-medoc/haut-medoc/"
+   ],
+   [
+    "维基百科：上梅多克",
+    "https://fr.wikipedia.org/wiki/Haut-m%C3%A9doc_(AOC)"
+   ],
+   [
+    "维基百科：梅多克堡",
+    "https://fr.wikipedia.org/wiki/Fort_M%C3%A9doc"
+   ]
+  ],
+  "fact": [
+   [
+    "从布朗克福到圣瑟兰，南北约 37 英里（60 公里）；处在河口最靠上游的一段；赤霞珠 43%，北头的梅多克 37%",
+    "https://www.medoc-bordeaux.com/en/appellations-medoc/haut-medoc/"
+   ],
+   [
+    "1855 列级庄五家：La Lagune 三级，La Tour Carnet 四级，Belgrave、Camensac、Cantemerle 五级；2025 年中级庄 53 家；一般放五年左右喝",
+    "https://fr.wikipedia.org/wiki/Haut-m%C3%A9doc_(AOC)"
+   ],
+   [
+    "六个村级产区嵌在它里头；各处的土差别比别的大区级产区大",
+    "https://en.wikipedia.org/wiki/Haut-M%C3%A9doc_AOC"
+   ],
+   [
+    "梅多克堡在库萨克，沃邦主持，1689 年动土；和帕泰堡、布莱城堡一起护卫波尔多；2008 年列入世界遗产",
+    "https://fr.wikipedia.org/wiki/Fort_M%C3%A9doc"
+   ]
+  ]
+ },
+ {
+  "id": "fr-bordeaux-saint-estephe",
+  "say": [
+   [
+    "这是个什么地方",
+    "梅多克四个名村里靠北头的一个，跟波亚克挨着，离波尔多六十公里。石子底下黏土多，还有石灰岩，水走得慢。平常年份不算好处，赶上大旱，别处的藤渴得打蔫，这里的还撑得住。"
+   ],
+   [
+    "酒喝起来",
+    "跟玛歌正好两个脾气：玛歌先给你闻香，它先让你尝到劲，香气要等。梅洛占到四成，比波亚克多，太阳好的年份，那股涩外头能裹上一层熟李子味。"
+   ],
+   [
+    "酒标怎么认",
+    "标上认 Saint-Estèphe。1855 年排过名的印 Grand Cru Classé；中级庄印 Cru Bourgeois，2025 年有九家。飞龙世家两份名单都没上，名气照样不小。"
+   ],
+   [
+    "从哪种喝起",
+    "从中级庄入手，挑梅洛多的、年份老一点的。名庄的正牌开早了只有涩，想尝名庄的手艺，先拿副牌：同一家的第二款酒，多用年轻的藤，软得快。"
+   ],
+   [
+    "有意思的事",
+    "村里有座拉艾堡（Château La Haye），据说十六世纪的国王亨利二世常来这儿跟情人黛安娜·德·普瓦捷见面。门口的石头上刻着绞在一起的 H 和 D，今天的酒标上也印着。"
+   ]
+  ],
+  "src": [
+   [
+    "梅多克酒农行会",
+    "https://www.medoc-bordeaux.com/en/appellations-medoc/saint-estephe/"
+   ],
+   [
+    "维基百科：圣埃斯泰夫",
+    "https://fr.wikipedia.org/wiki/Saint-est%C3%A8phe_(AOC)"
+   ],
+   [
+    "拉艾堡官网",
+    "https://chateaulahaye.fr/"
+   ]
+  ],
+  "fact": [
+   [
+    "离波尔多约 60 公里；底土黏土比别的村多，有圣埃斯泰夫石灰岩；赤霞珠 51%、梅洛 41%（波亚克的梅洛是 30%）",
+    "https://www.medoc-bordeaux.com/en/appellations-medoc/saint-estephe/"
+   ],
+   [
+    "黏土排水慢，干旱的夏天占便宜；四个名村里最靠北",
+    "https://en.wikipedia.org/wiki/Bordeaux_wine_regions"
+   ],
+   [
+    "2025 年中级庄九家；Phélan Ségur 列在“没有分级的酒庄”里",
+    "https://fr.wikipedia.org/wiki/Saint-est%C3%A8phe_(AOC)"
+   ],
+   [
+    "副牌多用年轻的藤，早些能喝",
+    "https://en.wikipedia.org/wiki/Second_wine"
+   ],
+   [
+    "传说亨利二世和黛安娜·德·普瓦捷在拉艾堡幽会；入口石头上刻着绞在一起的 H 和 D，所有酒标上都有（官网自己说是传说）",
+    "https://chateaulahaye.fr/"
+   ]
+  ]
+ },
+ {
+  "id": "fr-bordeaux-pauillac",
+  "say": [
+   [
+    "这是个什么地方",
+    "波尔多往北四十多公里，吉伦特河左岸的一座小港口。村外是一座座石子堆的矮丘，高的有三十米，雨水顺坡就流进河里。藤脚下干爽，赤霞珠种到六成半，梅多克各村里数它多。"
+   ],
+   [
+    "酒喝起来",
+    "比圣朱利安多一股蛮劲。头几年涩得像嚼了口浓茶，舌头发干；放够了年头，涩退下去，反倒冒出紫罗兰那样的花香。加州的赤霞珠比它果味甜，也比它好亲近。"
+   ],
+   [
+    "酒标怎么认",
+    "标上认 Pauillac，1855 年排上名的十八家另印 Grand Cru Classé。名庄常出两款：正牌写酒庄名；副牌另起名字，早几年能喝。拉图还有第三款，干脆就叫 Pauillac。"
+   ],
+   [
+    "从哪种喝起",
+    "先试五级庄，或者名庄的副牌，挑年份老一点的。酒太硬，开瓶后倒进大杯子或者玻璃壶里晾一个钟头，再配一盘羊排，波亚克自己就出有名的羊羔。"
+   ],
+   [
+    "容易弄混的",
+    "看见 Lafite、Latour 先数字母，再看地名。Smith Haut Lafitte 两个 t，在佩萨克；La Tour Carnet 分开写，在上梅多克。两家也有名，跟拉菲、拉图没关系。"
+   ],
+   [
+    "有意思的事",
+    "每年 9 月，波亚克有一场马拉松，1985 年办起来的，起点终点都在这儿。跑的人多半穿着戏服，路上二十来处摆着酒，38 公里处端上生蚝，39 公里处是牛排。"
+   ]
+  ],
+  "src": [
+   [
+    "梅多克酒农行会",
+    "https://www.medoc-bordeaux.com/en/appellations-medoc/pauillac/"
+   ],
+   [
+    "维基百科：波亚克",
+    "https://fr.wikipedia.org/wiki/Pauillac_(AOC)"
+   ],
+   [
+    "维基百科：梅多克马拉松",
+    "https://fr.wikipedia.org/wiki/Marathon_du_M%C3%A9doc"
+   ]
+  ],
+  "fact": [
+   [
+    "波尔多往北四十来公里，左岸；石子丘高约 30 米；1855 年列级庄 18 家：一级 3、二级 2、四级 1、五级 12；配羊排，当地有出名的波亚克羊羔",
+    "https://fr.wikipedia.org/wiki/Pauillac_(AOC)"
+   ],
+   [
+    "2025 年赤霞珠 65%、梅洛 30%，梅多克八个产区里赤霞珠占得多的就是它；年轻时黑加仑、覆盆子，放久了有紫罗兰一类花香",
+    "https://www.medoc-bordeaux.com/en/appellations-medoc/pauillac/"
+   ],
+   [
+    "拉图的副牌叫 Les Forts de Latour，第三款就叫 Pauillac；La Tour Carnet 是另一家",
+    "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Latour"
+   ],
+   [
+    "Smith Haut Lafitte 在佩萨克-雷奥良的列级名单上",
+    "https://www.pessac-leognan.com/les-crus-classes-de-graves/"
+   ],
+   [
+    "梅多克马拉松 1985 年创办，每年 9 月，起点终点都在波亚克；23 处尝酒点，38 公里生蚝，39 公里牛排；多数人穿戏服跑",
+    "https://fr.wikipedia.org/wiki/Marathon_du_M%C3%A9doc"
+   ]
+  ]
+ },
+ {
+  "id": "fr-bordeaux-saint-julien",
+  "say": [
+   [
+    "这是个什么地方",
+    "夹在波亚克和玛歌中间，四个名村里数它小，2025 年不到九百公顷。石子地连成一整块，长五公里，宽三公里，五分之四以上在几家大庄手里。地差不多，主人也就那么几家，各家的酒脾气很近。"
+   ],
+   [
+    "酒喝起来",
+    "像从波亚克和玛歌各借了一半：骨架是波亚克的，没那么冲；香气像玛歌，肉又多一点。分不清左岸这几个村的，先喝它，再往两头各开一瓶，一比就清楚。"
+   ],
+   [
+    "酒标怎么认",
+    "标上认 Saint-Julien。印 Grand Cru Classé 的 1855 年排过名：二级五家、三级两家、四级四家。中级庄 2025 年一家都没有。没印字的，多半是副牌或者没上榜的小庄。"
+   ],
+   [
+    "从哪种喝起",
+    "先拿列级庄的副牌，也就是同一家的第二款酒，多用年轻的藤，软得快；正牌收着慢慢等。几家的脾气近，头一瓶喝着对路，换一家也错不到哪儿去。"
+   ],
+   [
+    "容易弄混的",
+    "名字里有 Léoville 的有三家，国内叫雄狮、乐夫巴顿、波菲。本来是一座庄园，大革命时分出一块，1840 年又分出一块，如今各酿各的，都排在二级。看 Léoville 后面跟的那个词。"
+   ],
+   [
+    "有意思的事",
+    "1942 年，亨利·马丁买下六公顷葡萄，往后又从龙船、金玫瑰这些列级庄手里一块块收地，凑出格洛丽亚（Château Gloria）。地是列级庄的地，酒庄没赶上 1855 年，名单上就没它。"
+   ]
+  ],
+  "src": [
+   [
+    "梅多克酒农行会",
+    "https://www.medoc-bordeaux.com/en/appellations-medoc/saint-julien/"
+   ],
+   [
+    "维基百科：圣朱利安",
+    "https://fr.wikipedia.org/wiki/Saint-julien_(AOC)"
+   ],
+   [
+    "维基百科：格洛丽亚",
+    "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Gloria"
+   ]
+  ],
+  "fact": [
+   [
+    "2025 年 895 公顷，18 家酒庄、11 家列级庄；石子地像一块三英里多长、两英里宽的长方形；大庄占葡萄园五分之四以上",
+    "https://www.medoc-bordeaux.com/en/appellations-medoc/saint-julien/"
+   ],
+   [
+    "1855 年列级庄：二级 5 家、三级 2 家、四级 4 家；2025 年中级庄名单里没有这个村的",
+    "https://fr.wikipedia.org/wiki/Saint-julien_(AOC)"
+   ],
+   [
+    "四个名村里它小（副牌多用年轻的藤，见 en.wikipedia.org 的 Second wine 页）",
+    "https://en.wikipedia.org/wiki/Bordeaux_wine_regions"
+   ],
+   [
+    "Léoville 原是一座庄园，大革命时分出 Barton，1840 年又分出 Poyferré，三家都是二级",
+    "https://en.wikipedia.org/wiki/Ch%C3%A2teau_L%C3%A9oville-Las_Cases"
+   ],
+   [
+    "亨利·马丁 1942 年买下 6 公顷，又从周围列级庄（含 Beychevelle、Gruaud-Larose）买地凑成 Château Gloria；没有列级",
+    "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Gloria"
+   ]
+  ]
+ },
+ {
+  "id": "fr-bordeaux-margaux",
+  "say": [
+   [
+    "这是个什么地方",
+    "波尔多往北三十公里，四个名村里离城近的一个，2025 年有一千五百多公顷。这里的土在梅多克算薄的，石子又多，水一漏就没，藤吃不饱。葡萄倒熟得早，比梅多克别处早七到十天。"
+   ],
+   [
+    "酒喝起来",
+    "还没喝先闻到香，黑加仑里裹着一股香水似的花香。喝完波亚克再喝它，像从浓茶换成了乌龙：香还在，涩不怎么抓舌头。靠南那几个村的壮一些，香气收着，偏李子味。"
+   ],
+   [
+    "酒标怎么认",
+    "酒庄地址写 Cantenac、Arsac 这些邻村的，也算玛歌，看小字里有没有 Appellation Margaux。1855 年排过名的有二十一家，一级到五级都齐了，光三级就占十家。"
+   ],
+   [
+    "从哪种喝起",
+    "怕涩又想尝左岸，先来这儿。找列级庄的副牌（同一家的第二款酒），或者中级庄，2025 年这里评上四家。放几年，花香就出来了；正牌更经得起放，也更耐闻。"
+   ],
+   [
+    "容易弄混的",
+    "玛歌是村名，也是一家酒庄。大字写 Château Margaux 的才是那家一级庄；大字写别的名字，小字才有 Margaux 的，是村里别家。Pavillon Rouge（红亭）是那家的副牌。"
+   ],
+   [
+    "有意思的事",
+    "1951 年，生在莫斯科的酒商李奇讷买下一座老修道院的葡萄园。他开了间谁都能进的尝酒屋，据说行里从前没人这么干；第二年又在路边竖起广告牌。酒庄后来改叫 Prieuré-Lichine。"
+   ]
+  ],
+  "one": "比邻村少几分涩，果香明显，喝着细，放久了香气越变越多。",
+  "src": [
+   [
+    "梅多克酒农行会",
+    "https://www.medoc-bordeaux.com/en/appellations-medoc/margaux/"
+   ],
+   [
+    "维基百科：玛歌",
+    "https://fr.wikipedia.org/wiki/Margaux_(AOC)"
+   ],
+   [
+    "维基百科：李奇讷",
+    "https://en.wikipedia.org/wiki/Alexis_Lichine"
+   ]
+  ],
+  "fact": [
+   [
+    "波尔多往北约 30 公里；2025 年 1550 公顷；列级庄 21 家、中级庄 4 家",
+    "https://www.medoc-bordeaux.com/en/appellations-medoc/margaux/"
+   ],
+   [
+    "1855 年 21 家：一级 1、二级 5、三级 10、四级 3、五级 2；产区包括 Arsac、Labarde、Margaux-Cantenac（2017 年两村合并）、Soussans；涩比别的梅多克轻",
+    "https://fr.wikipedia.org/wiki/Margaux_(AOC)"
+   ],
+   [
+    "土在梅多克里薄，石子占得多；葡萄比梅多克别处早熟 7 到 10 天；出名在香气，黑加仑味；靠南几个村的更壮、没那么香、偏李子",
+    "https://en.wikipedia.org/wiki/Margaux_AOC"
+   ],
+   [
+    "李奇讷 1913 年生在莫斯科，1951 年买下酒庄，开了对公众开放的品酒室（行业里头一回），1952 年起竖广告牌",
+    "https://en.wikipedia.org/wiki/Alexis_Lichine"
+   ],
+   [
+    "那里原是本笃会修士的小修道院，1953 年改名 Château Prieuré-Lichine",
+    "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Prieur%C3%A9-Lichine"
+   ]
+  ]
+ },
+ {
+  "id": "fr-bordeaux-graves",
+  "say": [
+   [
+    "这是个什么地方",
+    "从波尔多城南顺着加龙河左岸往上走，五十五公里，一直到朗贡。红的占八成左右。北头挨着城的那一段名庄多，1987 年分了出去，单叫佩萨克-雷奥良，剩下的才是今天标 Graves 的地方。"
+   ],
+   [
+    "酒喝起来",
+    "左岸和右岸的脾气它各占一点：没有梅多克那么硬，也没有圣埃美隆那么软厚。年轻时是红果子加一点香料，放上几年，烤咖啡豆的味道慢慢出来，五到十年里喝正好。"
+   ],
+   [
+    "酒标怎么认",
+    "标上认 Graves，见不到列级庄：1953 年评的格拉夫名单，上榜的如今全在佩萨克-雷奥良。写 Graves Supérieures 的是甜白，这名字 2025 年 9 月取消了，老酒上还看得到。"
+   ],
+   [
+    "从哪种喝起",
+    "找酒庄自己装瓶的红的，不用等多少年，也不用讲究，倒出来就能喝。配烤鸭、烧鹅正好，皮上的焦香跟它那股烟熏味接得上。"
+   ],
+   [
+    "容易弄混的",
+    "Graves de Vayres（韦雷-格拉夫）也带 Graves，可它在多尔多涅河边，跟这里隔着一整片两海之间，2023 年才三百八十公顷。"
+   ],
+   [
+    "有意思的事",
+    "写《论法的精神》的孟德斯鸠就是这儿的地主，1689 年生在波尔多往南十八公里的拉布雷德城堡。他自家有葡萄园，在巴黎和英国都替当地的酒说过话。"
+   ]
+  ],
+  "src": [
+   [
+    "维基百科：格拉夫",
+    "https://fr.wikipedia.org/wiki/Graves_(AOC)"
+   ],
+   [
+    "维基百科：拉布雷德",
+    "https://fr.wikipedia.org/wiki/La_Br%C3%A8de"
+   ]
+  ],
+  "fact": [
+   [
+    "左岸从波尔多到朗贡，长约 55 公里；2023 年 3087 公顷，红 2476、白 611；红的五到十年最好喝，有红果、香料、烘烤味；1953 年分级（1959 年补）的酒庄现在都在佩萨克-雷奥良；Graves-supérieures 2025 年 9 月 19 日并回 Graves；孟德斯鸠是当地地主，在巴黎和英国替当地酒说话",
+    "https://fr.wikipedia.org/wiki/Graves_(AOC)"
+   ],
+   [
+    "佩萨克-雷奥良 1987 年 9 月 9 日从格拉夫分出来",
+    "https://fr.wikipedia.org/wiki/Pessac-l%C3%A9ognan"
+   ],
+   [
+    "Graves de Vayres 在多尔多涅河左岸，2023 年 380 公顷",
+    "https://fr.wikipedia.org/wiki/Graves-de-vayres"
+   ],
+   [
+    "孟德斯鸠 1689 年 1 月 18 日生在拉布雷德城堡，波尔多往南 18 公里",
+    "https://fr.wikipedia.org/wiki/La_Br%C3%A8de"
+   ]
+  ]
+ },
+ {
+  "id": "fr-bordeaux-pessac",
+  "say": [
+   [
+    "这是个什么地方",
+    "出波尔多市中心往南，二十来分钟就到，有几家的葡萄园已经被居民楼围在当中。西边靠着大松林，风小；东边挨着加龙河，春天少打霜。"
+   ],
+   [
+    "酒喝起来",
+    "黑加仑、雪松味跟梅多克相近，多出来一股土味，像太阳晒热了的泥地，混着林子里的落叶。不用像波亚克那样苦等，头几年开也不扎嘴。"
+   ],
+   [
+    "酒标怎么认",
+    "标上认 Pessac-Léognan。评上级的印 Cru Classé de Graves：1953 年起评的，那时候还没分家；不分一级二级，如今十四家。侯伯王另外还在 1855 年的名单上。"
+   ],
+   [
+    "从哪种喝起",
+    "先挑没上名单的酒庄，或者上了名单那些庄的副牌（第二款酒），味道的路子是一样的。这里的白葡萄酒也有名，占五分之一，跟红的常用同一个酒庄名，买前看清瓶里的颜色。"
+   ],
+   [
+    "容易弄混的",
+    "Château Haut-Brion 是侯伯王，中间多出 La Mission 的是美讯侯伯王。两家原来是老对手，1983 年归了同一个东家，酒还是各酿各的。"
+   ],
+   [
+    "有意思的事",
+    "城里房子越盖越多，葡萄园被一口口吃掉，1975 年只剩五百公顷。1987 年这里从格拉夫分出来单立名字，酒农又种了回来，2023 年有一千八百六十公顷。"
+   ]
+  ],
+  "src": [
+   [
+    "佩萨克-雷奥良行会：列级庄",
+    "https://www.pessac-leognan.com/les-crus-classes-de-graves/"
+   ],
+   [
+    "维基百科：佩萨克-雷奥良",
+    "https://fr.wikipedia.org/wiki/Pessac-l%C3%A9ognan"
+   ],
+   [
+    "维基百科：侯伯王",
+    "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Haut-Brion"
+   ]
+  ],
+  "fact": [
+   [
+    "离波尔多市中心二十来分钟；西边松林挡风，东边加龙河减轻春霜；白的占五分之一",
+    "https://www.pessac-leognan.com/bienvenue-a-pessac-leognan/nos-5-piliers/"
+   ],
+   [
+    "北边有的葡萄园被居民区围着；红的带泥土味、黑加仑、雪松",
+    "https://en.wikipedia.org/wiki/Pessac-L%C3%A9ognan"
+   ],
+   [
+    "Cru Classé de Graves 如今 14 家，不分级，1953 年起评",
+    "https://www.pessac-leognan.com/les-crus-classes-de-graves/"
+   ],
+   [
+    "1975 年 500 公顷，2023 年 1860 公顷；1987 年 9 月 9 日法令单立产区；年轻时有果子、林下落叶、热土味，涩比梅多克轻",
+    "https://fr.wikipedia.org/wiki/Pessac-l%C3%A9ognan"
+   ],
+   [
+    "La Mission Haut-Brion 是老对手，1983 年被侯伯王的东家买下；侯伯王也在 1855 年名单上",
+    "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Haut-Brion"
+   ]
+  ]
+ },
+ {
+  "id": "fr-bordeaux-libournais",
+  "say": [
+   [
+    "这是个什么地方",
+    "波尔多往东三十公里，南边是多尔多涅河，西边是伊勒河，中间围出一片缓坡。黏土和石灰岩多，地凉，存得住水，赤霞珠不容易熟透，早熟的梅洛正合适，种得也就多。"
+   ],
+   [
+    "怎么分",
+    "圣埃美隆地方大，名气也大；圣埃美隆特级园是同一片地，规矩严一档。波美侯小，酒更软更厚，拉朗德-波美侯就在它隔壁。蒙塔涅、吕萨克、普瑟冈、圣乔治四个邻村，名字后头都能挂上圣埃美隆。西头的弗龙萨克在两条河夹着的坡上，酒要涩一些。"
+   ],
+   [
+    "酒喝起来",
+    "头一口就是果子，涩跟在后头。左岸的酒离了羊排显得凶，它配红烧肉、烧鸭就够。也别当它软塌塌的，石灰岩坡上出来的，酸得清楚，照样有劲。"
+   ],
+   [
+    "酒标怎么认",
+    "“右岸”“利布尔讷”都不上酒标，得认底下的名字：圣埃美隆写 Saint-Émilion，波美侯写 Pomerol。前头还挂着 Montagne、Lussac 这些字的，是那四个邻村的酒。"
+   ],
+   [
+    "从哪种喝起",
+    "从邻居喝起：蒙塔涅-圣埃美隆、拉朗德-波美侯，跟名气大的那两家只隔一条小溪，葡萄也一样是梅洛打头。喝着对路，再往圣埃美隆、波美侯走。"
+   ],
+   [
+    "有意思的事",
+    "1270 年前后，替英国国王管这一带的罗杰·德·莱本在两条河碰头的地方建了座城，城名就照他的姓叫。他老家在英国肯特郡，那边的村子到今天还叫莱本。"
+   ]
+  ],
+  "known": "柏图斯、白马都出在这儿；“右岸”说的是多尔多涅河的右岸。",
+  "src": [
+   [
+    "维基百科：利布尔讷葡萄园",
+    "https://fr.wikipedia.org/wiki/Vignoble_du_Libournais"
+   ],
+   [
+    "维基百科：利布尔讷",
+    "https://fr.wikipedia.org/wiki/Libourne"
+   ],
+   [
+    "维基百科：波尔多各产区",
+    "https://en.wikipedia.org/wiki/Bordeaux_wine_regions"
+   ]
+  ],
+  "fact": [
+   [
+    "利布尔讷离波尔多市中心 31 公里；1268–1270 年由英王的总管 Roger de Leybourne 建城，名字来自肯特郡的 Leybourne 村",
+    "https://fr.wikipedia.org/wiki/Libourne"
+   ],
+   [
+    "南到多尔多涅河，西到伊勒河；底下的产区名单；几乎全是红的，梅洛占大头",
+    "https://fr.wikipedia.org/wiki/Vignoble_du_Libournais"
+   ],
+   [
+    "圣埃美隆土凉而潮，赤霞珠难熟透，所以梅洛多",
+    "https://en.wikipedia.org/wiki/Bordeaux_wine_regions"
+   ],
+   [
+    "弗龙萨克夹在伊勒河和多尔多涅河之间，坡多，涩味厚实",
+    "https://fr.wikipedia.org/wiki/Fronsac_(AOC)"
+   ],
+   [
+    "拉朗德-波美侯和波美侯隔着巴尔巴讷溪；蒙塔涅-圣埃美隆也在这条溪的对岸，见 fr.wikipedia.org 的 Montagne-saint-émilion 页",
+    "https://fr.wikipedia.org/wiki/Lalande-de-pomerol_(AOC)"
+   ]
+  ]
+ },
+ {
+  "id": "fr-bordeaux-saint-emilion-gc",
+  "say": [
+   [
+    "这是个什么地方",
+    "利布尔讷往东，圣埃美隆老镇外头一圈坡地，跟普通圣埃美隆同一片，2023 年四千一百多公顷。坡顶是石灰岩，夏天石头里的水往上返，旱年藤也渴不着；坡脚、河边是沙子和石子，热得快，熟得早。"
+   ],
+   [
+    "酒喝起来",
+    "跟波美侯比，它酸一点、直一点：那边多半靠梅洛一种，这里的品丽珠能放到三成。年轻时木桶味抢在前头，放几年才退到果子后面。比左岸的波亚克好亲近，涩没那么扒嘴。"
+   ],
+   [
+    "酒标怎么认",
+    "光写 Grand Cru 的，只说明规矩严一档：产量低些，多养十个月。后头多了 Classé 才是评上的，2022 年那份有 85 家，管到 2031 年份；前头再带 Premier 的 14 家，又高一格。"
+   ],
+   [
+    "从哪种喝起",
+    "先挑没有 Classé 的，够浓，也不用供着。评上级的要多等几年，头一瓶犯不上。买前看清 Grand Cru 两个词在不在，少了它就是普通圣埃美隆。"
+   ],
+   [
+    "容易弄混的",
+    "同样写 Grand Cru，勃艮第说的是三十三块园子，一块一个名字；这里说的是一整个产区，几千公顷都能用。两边放在一起比高低，比不出名堂。"
+   ],
+   [
+    "有意思的事",
+    "2006 年的名单刚出来，四家掉下去的酒庄就告上法庭，2008 年整份作废，只好先用回 1996 年的。后来白马、欧颂、金钟三家自己退了出去，2022 年那份上没有它们。"
+   ]
+  ],
+  "one": "比普通圣埃美隆浓一圈、厚一圈，李子、黑樱桃味，木桶的烤香重，更能放。",
+  "src": [
+   [
+    "圣埃美隆行会：2022 年名单",
+    "https://vins-saint-emilion.com/en/welcome-in-the-vineyard/the-2022-classification/"
+   ],
+   [
+    "维基百科：圣埃美隆特级园",
+    "https://fr.wikipedia.org/wiki/Saint-%C3%A9milion_grand_cru"
+   ],
+   [
+    "维基百科：圣埃美隆的评级",
+    "https://en.wikipedia.org/wiki/Classification_of_Saint-%C3%89milion_wine"
+   ]
+  ],
+  "fact": [
+   [
+    "2023 年 4177 公顷；和圣埃美隆同一片地；典型比例梅洛六成、品丽珠近三成、赤霞珠一成；规矩比圣埃美隆严：产量低，多养十个月",
+    "https://fr.wikipedia.org/wiki/Saint-%C3%A9milion_grand_cru"
+   ],
+   [
+    "2022 年名单 85 家：14 家 Premier Grand Cru Classé（其中 2 家带 A），71 家 Grand Cru Classé，用到 2031 年份",
+    "https://vins-saint-emilion.com/en/welcome-in-the-vineyard/the-2022-classification/"
+   ],
+   [
+    "2006 年名单被四家降级酒庄告上法庭，2008 年 7 月作废，临时搬回 1996 年名单；白马、欧颂、金钟在 2021 到 2022 年间先后退出，不在 2022 年名单上",
+    "https://en.wikipedia.org/wiki/Classification_of_Saint-%C3%89milion_wine"
+   ],
+   [
+    "石灰岩台地夏天能给藤供水；坡脚沙黏土、河边石子地热得快、熟得早",
+    "https://vins-saint-emilion.com/en/welcome-in-the-vineyard/distinctives-features/"
+   ],
+   [
+    "勃艮第的 Grand Cru 是 33 个按地块算的产区",
+    "https://fr.wikipedia.org/wiki/Grand_cru"
+   ]
+  ]
+ },
+ {
+  "id": "fr-bordeaux-pomerol",
+  "say": [
+   [
+    "这是个什么地方",
+    "利布尔讷城外，长四公里，宽三公里，2023 年 780 公顷，没有像样的镇中心。当中一小片蓝黏土，才二十公顷，存得住水，长出的梅洛特别有肉。1956 年霜冻冻死不少品丽珠，补种的多是梅洛。"
+   ],
+   [
+    "酒喝起来",
+    "跟圣埃美隆比，酸低一点，肉多一点，滑得像热巧克力。喝左岸的波亚克像直着腰坐硬板凳，喝它像陷进沙发里。梅洛占八成，剩下的多是品丽珠，添一点香。"
+   ],
+   [
+    "酒标怎么认",
+    "标上只有 Pomerol 可认，找不到列级这类字。名字前头也未必有 Château，Petrus、Le Pin 就没有。印着 Grand Vin 的别当成级别，那是说这瓶是自家的正牌。"
+   ],
+   [
+    "从哪种喝起",
+    "收了五年上下就能开，不用像左岸那样等。这里多是六公顷上下的小庄，牌子记不过来，先挑梅洛占大头的；头一瓶嫌太软，再换品丽珠多一点的，背标上常写着比例。"
+   ],
+   [
+    "有意思的事",
+    "从前去西班牙孔波斯特拉朝圣的人打这儿过，医院骑士团盖了客栈给他们歇脚。有一处 1288 年就有记载，如今是酒庄 Château Gazin。英法百年战争毁了葡萄园，也是骑士团帮着补种的。"
+   ]
+  ],
+  "src": [
+   [
+    "维基百科：波美侯（法文）",
+    "https://fr.wikipedia.org/wiki/Pomerol_(AOC)"
+   ],
+   [
+    "维基百科：波美侯（英文）",
+    "https://en.wikipedia.org/wiki/Pomerol_AOC"
+   ]
+  ],
+  "fact": [
+   [
+    "约 3×4 公里；梅洛约 80%、品丽珠约 15%；蓝黏土约 20 公顷；2009 年平均每户 6 公顷；五年一般就能喝；1956 年春霜冻死很多品丽珠，改种梅洛；没有官方分级；Gazin 那处客栈 1288 年有记载，如今是 Château Gazin；医院骑士团帮着重种百年战争毁掉的葡萄园",
+    "https://en.wikipedia.org/wiki/Pomerol_AOC"
+   ],
+   [
+    "2023 年 780 公顷；12 世纪医院骑士团在此设客栈，接待去孔波斯特拉朝圣的人",
+    "https://fr.wikipedia.org/wiki/Pomerol_(AOC)"
+   ],
+   [
+    "波美侯没有明显的镇中心",
+    "https://en.wikipedia.org/wiki/Bordeaux_wine_regions"
+   ],
+   [
+    "Grand vin 指酒庄的正牌，跟副牌相对",
+    "https://en.wikipedia.org/wiki/Second_wine"
+   ]
+  ]
+ },
+ {
+  "id": "fr-bourgogne",
+  "say": [
+   [
+    "这是个什么地方",
+    "法国东边的内陆，北到夏布利，南到马孔，拉成两百五十公里长的一溜。离海远，冬天冷，夏天热，收葡萄前后说不准来场雨、来场冰雹。黑皮诺皮薄，怕的就是这个，所以年份好坏差得明显。"
+   ],
+   [
+    "怎么分",
+    "从北往南数：约讷冷，白的夏布利出名，红的少。夜丘几乎全做红的，酒有劲。伯恩丘红白都有，红的软一点。夏隆内丘果味直，好喝得早。马孔九成多是白的，红的多用佳美。夜丘、伯恩丘的坡后头地势更高，叫上夜丘、上伯恩丘。"
+   ],
+   [
+    "酒喝起来",
+    "跟波尔多比，颜色浅得透光，喝着也轻，涩不碍事，酸倒清楚。头一回喝多半嫌它淡，换个大肚子杯慢慢闻，好处都在香气里。放上几年，果味退了，会冒出蘑菇、湿树叶的味道。"
+   ],
+   [
+    "酒标怎么认",
+    "写 Bourgogne 的是大区；写村名的高一层；村名加 1er Cru 是一级园；特级园只写园名，村名省了，产量才占 1.5%。Vieilles Vignes 是老藤，几岁算老没人管，谁都能写。"
+   ],
+   [
+    "从哪种喝起",
+    "先喝大区级的，再挑个村级，买来放两三年。特级园别急着碰，少说要等五到七年，开早了香气锁着。认人比认地要紧：一块园子常有好多家分着种，记住喝着对路的那家。"
+   ],
+   [
+    "有意思的事",
+    "夜丘、伯恩丘合起来叫金丘（Côte d’Or）。1790 年法国划省，据说这儿起先就叫“没名字”，第戎的议员阿尔努想着秋天的葡萄坡，才起了这个名。也有人说，Or（金）是 Orient（东）叫短了。"
+   ]
+  ],
+  "one": "红的几乎全靠黑皮诺，颜色浅、不太涩，樱桃草莓味，细巧，好的越放越香。",
+  "src": [
+   [
+    "维基百科：勃艮第葡萄园",
+    "https://fr.wikipedia.org/wiki/Vignoble_de_Bourgogne"
+   ],
+   [
+    "维基百科：勃艮第葡萄酒",
+    "https://en.wikipedia.org/wiki/Burgundy_wine"
+   ],
+   [
+    "维基百科：金丘省",
+    "https://fr.wikipedia.org/wiki/C%C3%B4te-d%27Or"
+   ]
+  ],
+  "fact": [
+   [
+    "从夏布利北到马孔南约 250 公里；冬天冷、夏天较热；特级园约占产量 1.5%",
+    "https://fr.wikipedia.org/wiki/Vignoble_de_Bourgogne"
+   ],
+   [
+    "特级园标上只写园名，一级园写村名加 1er Cru，村级写村名，大区写 Bourgogne；收获前后可能有雨、雹、霜；继承把地越分越碎，有的只剩一两行藤；村级上市后两到四年喝，特级园至少放五到七年",
+    "https://en.wikipedia.org/wiki/Burgundy_wine"
+   ],
+   [
+    "金丘省 1790 年 3 月 4 日设立，短时间里叫过“Sans nom”（没名字，页上引的是 Jean-François Bazin 的书）；名字是第戎的议员 Arnoult 从秋天的葡萄坡想来的，另一说是“à l’orient”（朝东）截短了",
+    "https://fr.wikipedia.org/wiki/C%C3%B4te-d%27Or"
+   ],
+   [
+    "马孔：白 94%、红 5%、桃红 0.3%；红的用佳美或黑皮诺",
+    "https://fr.wikipedia.org/wiki/M%C3%A2con_(AOC)"
+   ],
+   [
+    "“老藤”没有法定、也没有公认的定义",
+    "https://en.wikipedia.org/wiki/Old_vine"
+   ]
+  ]
+ },
+ {
+  "id": "fr-bourgogne-aoc",
+  "say": [
+   [
+    "这是个什么地方",
+    "北到约讷，往南连博若莱那边也算进来，三百九十七个村镇的葡萄都能用，2023 年种了六千六百多公顷，六成多是红的。名村外圈的平地常归它：像沃恩村，过了公路往东，就只能写 Bourgogne。"
+   ],
+   [
+    "酒喝起来",
+    "酸走在前头，像咬开一颗有点酸的樱桃，咽下去很快就没了。比博若莱少一股糖果味，多一点泥土香。天热时放冰箱里冰一刻钟再倒，配白切鸡、清蒸鱼都不打架。"
+   ],
+   [
+    "酒标怎么认",
+    "Bourgogne 后头跟着地名的，范围小一圈，一共十四种，像 Côte d’Or、Côte Chalonnaise。写 Pinot Noir 的是黑皮诺，写 Gamay 的是佳美，味道是另一路。"
+   ],
+   [
+    "从哪种喝起",
+    "先找 Bourgogne Côte d’Or：2017 年才有的名字，只收夜丘、伯恩丘的葡萄，跟名村挨着，味道也近一些。收了两到六年里喝掉，放再久也变不成名村的样子。"
+   ],
+   [
+    "容易弄混的",
+    "名字里有勃艮第的，不全是黑皮诺。后头跟着 Passe-tout-grains 的兑了佳美，黑皮诺三成就够；Coteaux Bourguignons 是 2011 年改的名，佳美、黑皮诺都行。"
+   ],
+   [
+    "有意思的事",
+    "谁能叫勃艮第，是法院判出来的。1930 年 4 月 29 日的判决说，只认黑皮诺和霞多丽，佳美只能去做 Passe-tout-grains 这些。过了七年，才有正式的法定规矩。"
+   ]
+  ],
+  "src": [
+   [
+    "维基百科：勃艮第 AOC",
+    "https://fr.wikipedia.org/wiki/Bourgogne_(AOC)"
+   ],
+   [
+    "维基百科：Bourgogne Côte d’Or",
+    "https://fr.wikipedia.org/wiki/Bourgogne_c%C3%B4te-d%27or"
+   ],
+   [
+    "维基百科：Coteaux Bourguignons",
+    "https://fr.wikipedia.org/wiki/Coteaux-bourguignons"
+   ]
+  ],
+  "fact": [
+   [
+    "2023 年 6649 公顷（红 4214）；397 个市镇（约讷 55、金丘 91、索恩-卢瓦尔 166、罗讷 85）；14 个附加地名；红的放 2 到 6 年；1930 年 4 月 29 日判决只认黑皮诺、霞多丽，佳美只用于 passe-tout-grains 和 grand ordinaire；1937 年 7 月 31 日法令定下规矩",
+    "https://fr.wikipedia.org/wiki/Bourgogne_(AOC)"
+   ],
+   [
+    "Bourgogne Côte d’Or 2017 年设立，范围是夜丘和伯恩丘的 40 个村镇",
+    "https://fr.wikipedia.org/wiki/Bourgogne_c%C3%B4te-d%27or"
+   ],
+   [
+    "Passe-tout-grains：黑皮诺要超过 30%，佳美要超过 15%",
+    "https://fr.wikipedia.org/wiki/Bourgogne-passe-tout-grains"
+   ],
+   [
+    "Coteaux Bourguignons 2011 年改名，原叫 bourgogne grand ordinaire，佳美、黑皮诺都能用",
+    "https://fr.wikipedia.org/wiki/Coteaux-bourguignons"
+   ],
+   [
+    "沃恩村公路以东的地只能标 Bourgogne",
+    "https://en.wikipedia.org/wiki/Vosne-Roman%C3%A9e_wine"
+   ]
+  ]
+ },
+ {
+  "id": "fr-bourgogne-nuits",
+  "say": [
+   [
+    "这是个什么地方",
+    "从第戎城南边到科尔戈卢安，窄窄一条坡，二十公里长，窄的地方只有几百米，脸朝东，早上的太阳先晒到。名园多在半坡，海拔两百五到三百米，雨水留不住，葡萄晒得匀。"
+   ],
+   [
+    "怎么分",
+    "从北往南走：马沙内果味足，喝得早；菲克桑土味重一点；热夫雷-香贝丹、莫雷-圣丹尼酒身厚；香波-慕西尼细巧；伏旧村的地几乎全是伏旧园；沃恩-罗曼尼又浓又滑；夜-圣乔治没有特级园，酒硬实，得多放几年。"
+   ],
+   [
+    "酒喝起来",
+    "跟伯恩丘比，颜色深一点，涩多一分，咽下去留得久。年轻时常常闷着，闻半天只有一点酸樱桃；放够了年头，桂皮、松针、湿泥土一样样出来，像换了一瓶酒。"
+   ],
+   [
+    "酒标怎么认",
+    "标上写的是村名或者园名。Côte de Nuits-Villages（夜丘村庄）是几个小村合用的名字，2026 年 9 月起只剩南头三个村。带 Hautes-Côtes 的在坡后头，是另一片。"
+   ],
+   [
+    "从哪种喝起",
+    "先试马沙内，放两到五年就能开，果味足，不难懂。再挑一瓶名村的村级酒，标上只写村名的那种，两瓶一起喝，夜丘的紧实劲在哪儿，一比就明白。"
+   ],
+   [
+    "容易弄混的",
+    "两截的村名，后半截多半是本村叫得响的园子，后来才接上去：热夫雷 1847 年接上香贝丹，沃恩 1866 年接上罗曼尼。两截都写的是村里的酒，光写 Chambertin 的才是那块特级园。"
+   ]
+  ],
+  "src": [
+   [
+    "维基百科：夜丘（法文）",
+    "https://fr.wikipedia.org/wiki/C%C3%B4te_de_Nuits"
+   ],
+   [
+    "维基百科：夜丘（英文）",
+    "https://en.wikipedia.org/wiki/C%C3%B4te_de_Nuits"
+   ],
+   [
+    "维基百科：夜丘村庄",
+    "https://fr.wikipedia.org/wiki/C%C3%B4te-de-nuits-villages"
+   ]
+  ],
+  "fact": [
+   [
+    "第戎到科尔戈卢安，约 20 公里，宽很少过 800 米，朝东",
+    "https://fr.wikipedia.org/wiki/C%C3%B4te_de_Nuits"
+   ],
+   [
+    "一级园、特级园多在海拔 250 到 300 米；菲克桑土味重，热夫雷、莫雷酒身厚，沃恩浓而像绒布；夜-圣乔治没有特级园，要多放",
+    "https://en.wikipedia.org/wiki/C%C3%B4te_de_Nuits"
+   ],
+   [
+    "Côte de Nuits-Villages：2026 年 9 月起菲克桑、布罗雄退出，只剩 Corgoloin、Comblanchien、Premeaux-Prissey 三个村（马沙内红的放两到五年、红果味，见 fr.wikipedia.org 的 Marsannay (AOC) 页）",
+    "https://fr.wikipedia.org/wiki/C%C3%B4te-de-nuits-villages"
+   ],
+   [
+    "1847 年热夫雷的村名加上 Chambertin",
+    "https://fr.wikipedia.org/wiki/Gevrey-chambertin_(AOC)"
+   ],
+   [
+    "1866 年 4 月 11 日敕令，沃恩加上 Romanée",
+    "https://fr.wikipedia.org/wiki/Vosne-Roman%C3%A9e"
+   ]
+  ]
+ },
+ {
+  "id": "fr-bourgogne-gevrey",
+  "say": [
+   [
+    "这是个什么地方",
+    "第戎往南十五公里，夜丘里数它地多，2023 年四百多公顷，这还没算特级园。特级园在半坡上排成一排；村级的地一直铺到公路东边的平地上，所以同样写村名，酒能差出不少。"
+   ],
+   [
+    "酒喝起来",
+    "颜色在黑皮诺里算深的，除了樱桃，还有黑加仑、甘草味，带点野气。跟南边的香波-慕西尼摆在一起，一个像穿皮靴的，一个像穿布鞋的。头几年嚼得出涩，一级园往上，放十来年才圆。"
+   ],
+   [
+    "酒标怎么认",
+    "Gevrey-Chambertin 是村级；后头加了 1er Cru 和园名的是一级园，一共二十六块，圣雅克园名气大。特级园只写园名，九块的名字里都有 Chambertin。"
+   ],
+   [
+    "从哪种喝起",
+    "先喝村级的，买来放几年再开。地铺得大，好坏差得多，看准是谁家酿的再买，光认村名靠不住。喝着嫌硬，换香波-慕西尼；嫌不够劲，再往一级园走。"
+   ],
+   [
+    "容易弄混的",
+    "有两块特级园能借邻居的名字：贝日园（Clos de Bèze）可以只标 Chambertin；马索耶（Mazoyères）的可以标成香牡（Charmes），多半也这么标，所以香牡见得多。"
+   ],
+   [
+    "有意思的事",
+    "村里有座中世纪的老城堡，原先是修道院的产业。2012 年，老主人的后代把它连同两公顷多葡萄园卖给了澳门一位赌场高管。当地酒农合伙出过价，没争过。葡萄园后来交给卢梭酒庄照管。"
+   ]
+  ],
+  "src": [
+   [
+    "维基百科：热夫雷-香贝丹（法文）",
+    "https://fr.wikipedia.org/wiki/Gevrey-chambertin_(AOC)"
+   ],
+   [
+    "维基百科：热夫雷-香贝丹（英文）",
+    "https://en.wikipedia.org/wiki/Gevrey-Chambertin_wine"
+   ],
+   [
+    "维基百科：热夫雷-香贝丹城堡",
+    "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Gevrey-Chambertin"
+   ]
+  ],
+  "fact": [
+   [
+    "第戎往南 15 公里；2023 年 411 公顷（一级园 80）；26 块一级园、9 块特级园；颜色深，黑加仑、樱桃、麝香、甘草；一级园、特级园放十来年",
+    "https://fr.wikipedia.org/wiki/Gevrey-chambertin_(AOC)"
+   ],
+   [
+    "夜丘里面积大的村级产区，地伸到公路东边；贝日园可以只标 Chambertin",
+    "https://en.wikipedia.org/wiki/Gevrey-Chambertin_wine"
+   ],
+   [
+    "城堡原属克吕尼修道院；1858 年买主的后代 2012 年卖给澳门的 Louis Ng Chi Sing，带 2.3 公顷葡萄园；当地酒农联合出价没成；葡萄园交给 Armand Rousseau 酒庄打理",
+    "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Gevrey-Chambertin"
+   ],
+   [
+    "马索耶的酒 1945 年起可以标成 Charmes-Chambertin，单标 Mazoyères-Chambertin 的少",
+    "https://fr.wikipedia.org/wiki/Mazoy%C3%A8res-chambertin"
+   ]
+  ]
+ },
+ {
+  "id": "fr-bourgogne-vosne",
+  "say": [
+   [
+    "这是个什么地方",
+    "夹在伏旧和夜-圣乔治中间，村子不大，村级和一级园加起来才一百四十多公顷（2023 年），将近四成是一级园。特级园在半坡上一块挨一块，走几十步就换一个名字。"
+   ],
+   [
+    "酒喝起来",
+    "同在夜丘，热夫雷靠劲，它靠香：桂皮、丁香、干玫瑰，像推开了香料铺子的门。涩是有的，磨得很细。年轻时那股香还裹着，闻着不起眼，别急着说它不行。"
+   ],
+   [
+    "酒标怎么认",
+    "Vosne-Romanée 是村级；加 1er Cru 和园名的是一级园，一共十四块；特级园只写园名。隔壁弗拉热村没有自己的产区名，村酒也标 Vosne-Romanée，地址对不上不用慌。"
+   ],
+   [
+    "从哪种喝起",
+    "从村级的起，挑收了七八年的，倒进大肚子杯，先闻上几分钟再喝，急着咽就可惜了。喝着对路，再试一级园；特级园更要等。"
+   ],
+   [
+    "容易弄混的",
+    "带“罗曼尼”（Romanée）的有四个名字：沃恩-罗曼尼是村；罗曼尼园、罗曼尼康帝、罗曼尼-圣维旺是三块特级园，从坡上往下挨着排，主人不全是一家。"
+   ],
+   [
+    "有意思的事",
+    "1778 年，库尔泰佩和贝吉耶给勃艮第写地方志，写到这个村，说它“没有普通的酒”。那时候特级园、一级园这些名目还没影子，村里的酒已经有了这个名声。"
+   ]
+  ],
+  "one": "味道浓，入口滑得像绒布，红黑果子、香料加紫罗兰，香气一层接一层。",
+  "src": [
+   [
+    "维基百科：沃恩-罗曼尼 AOC",
+    "https://fr.wikipedia.org/wiki/Vosne-roman%C3%A9e_(AOC)"
+   ],
+   [
+    "维基百科：沃恩-罗曼尼（英文）",
+    "https://en.wikipedia.org/wiki/Vosne-Roman%C3%A9e_wine"
+   ]
+  ],
+  "fact": [
+   [
+    "伏旧和夜-圣乔治之间；2023 年 146.6 公顷，其中一级园 55.6；14 块一级园；放 5 到 15 年；1778 年库尔泰佩和贝吉耶写“il n’y a point de vins communs à Vône”",
+    "https://fr.wikipedia.org/wiki/Vosne-roman%C3%A9e_(AOC)"
+   ],
+   [
+    "弗拉热-埃雪索没有自己的产区名，村酒标 Vosne-Romanée",
+    "https://en.wikipedia.org/wiki/Vosne-Roman%C3%A9e_wine"
+   ],
+   [
+    "沃恩的酒浓、像绒布",
+    "https://en.wikipedia.org/wiki/C%C3%B4te_de_Nuits"
+   ],
+   [
+    "罗曼尼园是特级园，东边下坡就是罗曼尼康帝，归 Comte Liger-Belair 一家独有",
+    "https://en.wikipedia.org/wiki/La_Roman%C3%A9e"
+   ],
+   [
+    "罗曼尼-圣维旺西边挨着罗曼尼康帝，分在好几家手里，罗曼尼康帝酒庄占得多",
+    "https://en.wikipedia.org/wiki/Roman%C3%A9e-Saint-Vivant"
+   ]
+  ]
+ },
+ {
+  "id": "fr-bourgogne-beaune-cote",
+  "say": [
+   [
+    "这是个什么地方",
+    "接在夜丘南头，再往南二十五公里，从拉都瓦一直到马朗日，二十来个村。坡朝东南，比夜丘多晒一会儿太阳。土一段一个样，有的合适黑皮诺，有的合适霞多丽，所以红白都种。"
+   ],
+   [
+    "怎么分",
+    "北头围着科尔登山，拉都瓦、阿罗克斯、佩尔南，酒还带点夜丘的硬。中间是伯恩城，旁边的萨维尼圆润，绍黑轻快。往南是波玛、沃尔奈，做红的数这两个村名气大。再往南，默尔索、夏山这一段白的当家。到了南头，桑特奈九成是红的，酒朴实有劲。"
+   ],
+   [
+    "酒喝起来",
+    "草莓、红樱桃摆在前头，入口就是果子，不用先过涩那一关。头一回喝黑皮诺，从这边起比从夜丘起容易喜欢。想要劲大的，往北头的科尔登找。"
+   ],
+   [
+    "酒标怎么认",
+    "写 Corton 的是特级园，后头常跟着小地块名；别的写村名，带 1er Cru 的是一级园。夏山-蒙哈榭、桑特奈红的白的用同一个名字，标上不一定写明，先看瓶里的颜色。"
+   ],
+   [
+    "从哪种喝起",
+    "从绍黑的村级酒起，涩得轻，好懂。喝顺了，波玛和沃尔奈各开一瓶，隔壁两个村，一壮一细，黑皮诺能有多少花样一下就懂了。"
+   ],
+   [
+    "容易弄混的",
+    "四个名字像兄弟：Beaune 是城边的地；Côte de Beaune 是城后山上一片，2023 年三十来公顷；再加 Villages 的，十六个村合用；带 Hautes-Côtes 的在坡后高处。"
+   ]
+  ],
+  "src": [
+   [
+    "维基百科：伯恩丘（英文）",
+    "https://en.wikipedia.org/wiki/C%C3%B4te_de_Beaune"
+   ],
+   [
+    "维基百科：伯恩丘（法文）",
+    "https://fr.wikipedia.org/wiki/C%C3%B4te_de_Beaune"
+   ],
+   [
+    "维基百科：伯恩丘村庄",
+    "https://fr.wikipedia.org/wiki/C%C3%B4te-de-beaune-villages"
+   ]
+  ],
+  "fact": [
+   [
+    "约 25 公里；红的特级园只有科尔登；阿罗克斯-科尔登有夜丘的筋骨；波玛涩而厚，沃尔奈轻而细；萨维尼南边那片圆润些，绍黑比伯恩、萨维尼更轻；桑特奈九成是红的",
+    "https://en.wikipedia.org/wiki/C%C3%B4te_de_Beaune"
+   ],
+   [
+    "从拉都瓦到马朗日，二十个村，坡朝东南（夜丘朝东）",
+    "https://fr.wikipedia.org/wiki/C%C3%B4te_de_Beaune"
+   ],
+   [
+    "Côte de Beaune-Villages：16 个村能用，只许做红的",
+    "https://fr.wikipedia.org/wiki/C%C3%B4te-de-beaune-villages"
+   ],
+   [
+    "Côte de Beaune 单独是一个 AOC，在伯恩城后的山上，2023 年 32.4 公顷",
+    "https://fr.wikipedia.org/wiki/C%C3%B4te-de-beaune"
+   ],
+   [
+    "绍黑的红酒轻而柔，涩不重",
+    "https://fr.wikipedia.org/wiki/Chorey-l%C3%A8s-beaune_(AOC)"
+   ]
+  ]
+ },
+ {
+  "id": "fr-bourgogne-beaune",
+  "say": [
+   [
+    "这是个什么地方",
+    "伯恩是座老城，城墙还在，夹在第戎和里昂中间，大酒商的酒窖就在城底下。葡萄园铺在城边的坡上，海拔两三百米，2023 年四百公顷上下，四分之三以上是一级园，没有特级园。"
+   ],
+   [
+    "酒喝起来",
+    "没有波玛那么涩，也没有沃尔奈那么细，正好卡在当中：红樱桃，一点泥土味，酸收得住。一级园也不难等，六七年就好喝。"
+   ],
+   [
+    "酒标怎么认",
+    "写 Beaune 1er Cru 加园名的是一级园，一共四十二块。写 Hospices de Beaune 的是济贫院自家的地，六十来公顷都是人捐的，后头跟的人名，常常就是捐地的人。"
+   ],
+   [
+    "从哪种喝起",
+    "不用绕弯子，直接从 Beaune 1er Cru 喝起，它比村级还多，挑起来方便。杜鲁安、路易亚都这些大酒商在这儿都有自己的园子，头一瓶认他们的名字，好找。"
+   ],
+   [
+    "有意思的事",
+    "济贫院是 1443 年公爵的大臣罗兰和妻子盖的，专收穷人看病，屋顶铺着彩色釉瓦。1966 年拍《虎口脱险》，修女嬷嬷那家医院就在这儿取的景，那时候里头真的还住着病人。"
+   ]
+  ],
+  "src": [
+   [
+    "维基百科：伯恩 AOC",
+    "https://fr.wikipedia.org/wiki/Beaune_(AOC)"
+   ],
+   [
+    "维基百科：伯恩济贫院",
+    "https://en.wikipedia.org/wiki/Hospices_de_Beaune"
+   ],
+   [
+    "维基百科：虎口脱险（法文）",
+    "https://fr.wikipedia.org/wiki/La_Grande_Vadrouille"
+   ]
+  ],
+  "fact": [
+   [
+    "2023 年：信息框写 378 公顷（一级园 305），正文写 405.974 公顷（一级园 305.829）；42 块一级园，没有特级园；海拔 220 到 300 米；红的放 6 到 12 年",
+    "https://fr.wikipedia.org/wiki/Beaune_(AOC)"
+   ],
+   [
+    "城墙还在，大酒商的窖在城里，位于里昂和第戎之间",
+    "https://en.wikipedia.org/wiki/Beaune"
+   ],
+   [
+    "济贫院 1443 年由勃艮第公爵的大臣 Nicolas Rolin 和妻子建；约 61 公顷捐来的葡萄园；有的 cuvée 用捐赠人的名字",
+    "https://en.wikipedia.org/wiki/Hospices_de_Beaune"
+   ],
+   [
+    "La Grande Vadrouille（大陆译名《虎口脱险》，见 zh.wikipedia.org 的 虎口脫險 页）1966 年在伯恩济贫院拍过，彩色屋顶的医院就是它；拍的时候还是一家在用的医院",
+    "https://fr.wikipedia.org/wiki/La_Grande_Vadrouille"
+   ],
+   [
+    "杜鲁安在伯恩有一级园 Clos des Mouches；路易亚都 1826 年买下伯恩的 Clos des Ursules（见 en.wikipedia.org 的 Maison Louis Jadot 页）",
+    "https://en.wikipedia.org/wiki/Joseph_Drouhin"
+   ]
+  ]
+ },
+ {
+  "id": "fr-bourgogne-chalonnaise",
+  "say": [
+   [
+    "这是个什么地方",
+    "接在伯恩丘南头，从沙尼往南二十五公里，一个个缓坡，葡萄园夹着果园和牧场，不像北边连成一整条。名字来自东边索恩河上的沙隆城。气候跟北边差不多，雨还少一点。"
+   ],
+   [
+    "怎么分",
+    "从北往南五个村：布哲隆只做白的；吕利白多红少，红的简单爽快；梅尔居雷的红酒比别的村加起来还多，颜色深，厚实；日夫里八成是红的，比梅尔居雷轻一点；蒙塔尼又是只做白的。"
+   ],
+   [
+    "酒喝起来",
+    "比大区级的勃艮第有嚼头，又没有伯恩丘名村那么讲究，樱桃味底下垫着一层树叶、泥土。梅尔居雷涩得明白些，五年往上才顺；日夫里早一点，四年就行。"
+   ],
+   [
+    "酒标怎么认",
+    "认村名就行：Mercurey、Givry，后头带 1er Cru 的是一级园，梅尔居雷三十二块，日夫里三十八块。写 Bourgogne Côte Chalonnaise 的，葡萄从整片地里收。"
+   ],
+   [
+    "从哪种喝起",
+    "红的先开一瓶梅尔居雷，村级的就行，量大，好找。喝惯了伯恩丘的，再拿它的一级园去比，会发现差得没有想的那么远。"
+   ],
+   [
+    "有意思的事",
+    "这一带的古墓里挖出过两万多只双耳陶罐，装酒运酒用的，上头还盖着罗马的印。看来罗马人那会儿，这里就有人好这一口。"
+   ]
+  ],
+  "known": "红的看梅尔居雷和日夫里两个村，据说国王亨利四世就爱喝日夫里。",
+  "src": [
+   [
+    "维基百科：夏隆内丘",
+    "https://en.wikipedia.org/wiki/C%C3%B4te_Chalonnaise"
+   ],
+   [
+    "维基百科：梅尔居雷",
+    "https://fr.wikipedia.org/wiki/Mercurey_(AOC)"
+   ],
+   [
+    "维基百科：日夫里",
+    "https://fr.wikipedia.org/wiki/Givry_(AOC)"
+   ]
+  ],
+  "fact": [
+   [
+    "从 Chagny 往南 25 公里、宽 7 公里，果园牧场夹着葡萄园；名字来自索恩河上的沙隆；雨比金丘略少；没有特级园；古墓里出土两万多只带罗马印记的双耳罐",
+    "https://en.wikipedia.org/wiki/C%C3%B4te_Chalonnaise"
+   ],
+   [
+    "布哲隆、蒙塔尼全是白的；吕利白 217、红 127 公顷",
+    "https://fr.wikipedia.org/wiki/C%C3%B4te_chalonnaise"
+   ],
+   [
+    "梅尔居雷 2023 年红 520、白 115 公顷（红的比吕利 127、日夫里 244.4 加起来还多）；32 块一级园；红的放 5 到 10 年",
+    "https://fr.wikipedia.org/wiki/Mercurey_(AOC)"
+   ],
+   [
+    "日夫里 2023 年红 244.4（含一级园 117.8）、白 58.4 公顷（含一级园 18.4）；38 块一级园；红的放 4 到 8 年；库尔泰佩和村里酒农都说亨利四世最爱它",
+    "https://fr.wikipedia.org/wiki/Givry_(AOC)"
+   ]
+  ]
+ }
+]

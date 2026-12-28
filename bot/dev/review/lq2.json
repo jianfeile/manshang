@@ -1,0 +1,108 @@
+{
+ "group": "lq2",
+ "bottles": [
+  {
+   "id": "galliano",
+   "product": "Galliano L'Autentico 42.3%，70cl 高锥柱瓶（现行灰白麻点标）",
+   "builderDoubt": "红色大字用 Bodoni 压窄代替，真标的 GALLIANO 笔画更粗、带装饰感；标底那圈金叶画得比真的小。",
+   "photoChecked": true
+  },
+  {
+   "id": "cacao",
+   "product": "Tempus Fugit Crème de Cacao à la Vanille 24%，鼓颈、肩部凸字的现行瓶",
+   "builderDoubt": "真标是油画般的热带丛林和很繁的巴洛克框，这里是简化的叶子和卷纹，天空偏多；瓶颈里的酒偏粉棕，真瓶更偏琥珀黄。",
+   "photoChecked": true
+  },
+  {
+   "id": "becher",
+   "product": "Becherovka Original 38%，“THE ORIGINAL”大 JB 花押的那版标",
+   "builderDoubt": "正面只大改过一轮，第二轮只加了背标。玻璃绿得比较平，真瓶边缘更深；瓶身两侧的凹槽只用凸起线框示意。背标是按常见版式编的，没对过照片。",
+   "photoChecked": true
+  },
+  {
+   "id": "nonino",
+   "product": "Amaro Nonino Quintessentia 35%，700ml 药瓶形，月桂异形标",
+   "builderDoubt": "AMARO NONINO 真标是手工味更重的工艺美术字体，这里用 Marion 近似；真瓶塞是上粗下圆的锥形，这里只能在瓶颈外画一圈，看着是直筒。",
+   "photoChecked": true
+  },
+  {
+   "id": "montenegro",
+   "product": "Amaro Montenegro 23%，70cl 现行瓶",
+   "builderDoubt": "瓶颈空着的那段绿色偏平、像刷了漆，真瓶是透亮的深绿玻璃；徽章和奖牌比真标简单、也偏小；瓶腰凸字签名是自己写的，不是原签名。",
+   "photoChecked": true
+  },
+  {
+   "id": "fernet",
+   "product": "Fernet-Branca 39%，70cl",
+   "builderDoubt": "鹰和地球是自己画的简化版，姿态与真标不同；标上密排小字用短线代替；赭色底纹比真标淡。",
+   "photoChecked": true
+  },
+  {
+   "id": "underberg",
+   "product": "Underberg 20ml 44%，纸已撕开、露出瓶肩的样子",
+   "builderDoubt": "牛皮纸是贴着瓶身的平面，没有真纸的褶皱和翘边；Underberg 花体字用 Luminari 近似，真字更窄更尖。",
+   "photoChecked": true
+  },
+  {
+   "id": "orangecur",
+   "product": "Pierre Ferrand Dry Curaçao 40%，70cl",
+   "builderDoubt": "边框花草和橙花比真标稀疏；绸带卷曲较简单；红色签名改小并挪开，没有像真标那样压在字上。",
+   "photoChecked": true
+  },
+  {
+   "id": "falernum",
+   "product": "John D. Taylor's Velvet Falernum 11%，750ml 白标版",
+   "builderDoubt": "绿色丝绒带的纹理是随机斑点，真标是叶纹；两枚奖牌的图案是示意。",
+   "photoChecked": true
+  },
+  {
+   "id": "pimento",
+   "product": "St. Elizabeth Allspice Dram 22.5%，375ml 长颈木塞瓶",
+   "builderDoubt": "瓶颈里的酒真瓶是亮橙琥珀色，这里偏粉橙；瓶底真瓶会透出橙光，没有做出来。字是照感觉自己写的单线体，不是原字体。",
+   "photoChecked": true
+  },
+  {
+   "id": "absinthe",
+   "product": "Pernod Absinthe 68%，70cl 现行复古标",
+   "builderDoubt": "真瓶底部凹得很深、有一圈亮光，这里是平底；菱形标里的船锚是简化图形；瓶颈签名是近似手写体。",
+   "photoChecked": true
+  },
+  {
+   "id": "pandanliq",
+   "product": "Kota Pandan Liqueur 18%，700ml",
+   "builderDoubt": "斑斓叶是贴在瓶子正面的印刷层，不是泡在酒里，侧看会露馅，从背后看不到叶子；铜色徽记真标是菱形扇叶，这里画成了扇形。",
+   "photoChecked": true
+  },
+  {
+   "id": "walnut",
+   "product": "Nux Alpina Walnut Liqueur 30%，375ml 长颈木塞瓶",
+   "builderDoubt": "手写字用 SignPainter 近似，真标更圆、更复古；瓶身真瓶几乎全黑，这里仍略透红；瓶颈里的酒偏灰紫。",
+   "photoChecked": true
+  },
+  {
+   "id": "soy",
+   "product": "Kikkoman 龟甲万 150ml 红盖桌上瓶，黄字英文版",
+   "builderDoubt": "两个出液嘴做在左右两侧，比真瓶更突出；条形码放在背面，照片里那版在侧面。",
+   "photoChecked": true
+  },
+  {
+   "id": "orangefl",
+   "product": "Nielsen-Massey Orange Blossom Water 4 fl oz 琥珀色瓶（任务没有指定品牌，这款是我选的）",
+   "builderDoubt": "只看过搜索结果里的缩略图，没有打开大图。盾徽比真标粗、偏大，真标是细线雕版；真标上沿是拱形，这里是平的。",
+   "photoChecked": true
+  },
+  {
+   "id": "zspice",
+   "product": "Seedlip Spice 94，70cl，狐狸由叶子、豆荚、树皮和香料拼成（自己画的）",
+   "builderDoubt": "狐狸是自己的画法，偏平面插画，真标是写实的植物拼贴，气质不同；盖上封条的字是自己写的。底部玻璃里有一道深色弧线。",
+   "photoChecked": true
+  },
+  {
+   "id": "zgarden",
+   "product": "Seedlip Garden 108，70cl，兔子由豌豆荚、叶片和香草拼成（自己画的）",
+   "builderDoubt": "同样偏平面插画；兔子的下半身收成一条弯尾，乍看有点像鸟或海马。底部玻璃里也有那道深色弧线。",
+   "photoChecked": true
+  }
+ ],
+ "builderNotes": "17 款都做完了，id 和度数已用脚本逐个核对，与任务一致。交付文件是 bot/js/b/lq2.js 和 bot/dev/art/lq2.js，两个都通过 node --check。\n\n检查情况：\n- 正面、侧转 35 度、背面、开盖倾斜 110 度都出图看过，没有报错，也没看到悬空零件或镜像文字。\n- 开盖检查时发现加利安奴的玻璃瓶口比银色颈套短，开盖后像还封着，已把瓶颈加长并重新出图确认。\n- 侧面和背面的图是在最后几次小改之前出的，之后主要改了颜色、酒标图案、酱油瓶盖顶和加利安奴瓶颈，没有把全部角度重跑一遍。\n- 诺尼诺没有背标，KOTA 背面是空的。其他背标多是短线代替文字的示意，没有对过真瓶背面照片。\n\n看照片的情况：\n- 必应搜了十来次后开始断开连接，我改用同一个内置浏览器标签页里的 DuckDuckGo 图片搜索，只看，没有下载图片。\n- 最后一轮想重新打开照片时缩略图是空白的，所以对照用的是我之前看照片时浏览器工具自动存下的截图，不是重新搜的。\n- 对照是肉眼并排比，不是测量重合度；瓶形尺寸是从照片像素估的，整体高度没有官方尺寸可核。\n\n酒标都是照版式自己重画的，没有描摹官方图稿；品牌名和产品名按真标写，字体用系统里接近的代替。\n\n网站文件、引擎和别组文件我都没有改。除了上面两个文件，只在 dev/out 里留了 lq2-*.jpg 预览图，在 scratchpad 里留了自己的两个 .bak 备份和三个 lq2_edit*.py 改稿脚本，都可以删。我自己的标签页已关闭。\n\n如果还有时间，最值得再改的是蒙特内格罗的绿瓶颈、KOTA 的叶子和多香果酒瓶颈的颜色，这三处主要受引擎限制。"
+}

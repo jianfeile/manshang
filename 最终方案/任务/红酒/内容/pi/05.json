@@ -1,0 +1,122 @@
+[
+{
+"id": "w-changyu-noble-dragon",
+"seq": 52,
+"zh": "张裕 解百纳（特选级）",
+"name": "Changyu Cabernet",
+"country": "中国",
+"region": "山东",
+"sub": "烟台",
+"wave": 0
+},
+{
+"id": "w-greatwall-five-star",
+"seq": 53,
+"zh": "长城 五星 赤霞珠",
+"name": "Great Wall Five Star Cabernet Sauvignon",
+"country": "中国",
+"region": "河北",
+"sub": "怀来沙城",
+"wave": 0
+},
+{
+"id": "w-dynasty-dry-red",
+"seq": 54,
+"zh": "王朝 干红",
+"name": "Dynasty Dry Red",
+"country": "中国",
+"region": "天津",
+"sub": null,
+"wave": 0
+},
+{
+"id": "w-changyu-moser-xv",
+"seq": 55,
+"zh": "张裕摩塞尔十五世酒庄",
+"name": "Château Changyu Moser XV",
+"country": "中国",
+"region": "宁夏",
+"sub": "贺兰山东麓",
+"wave": 0
+},
+{
+"id": "w-jiabeilan-reserve",
+"seq": 56,
+"zh": "贺兰晴雪 加贝兰 珍藏",
+"name": "Helan Qingxue Jiabeilan Reserve",
+"country": "中国",
+"region": "宁夏",
+"sub": "贺兰山东麓",
+"wave": 0
+},
+{
+"id": "w-silver-heights-summit",
+"seq": 57,
+"zh": "银色高地 阙歌",
+"name": "Silver Heights The Summit",
+"country": "中国",
+"region": "宁夏",
+"sub": "贺兰山东麓",
+"wave": 0
+},
+{
+"id": "w-xige-n28",
+"seq": 58,
+"zh": "西鸽 N28",
+"name": "Xige Estate N.28",
+"country": "中国",
+"region": "宁夏",
+"sub": "贺兰山东麓",
+"wave": 0
+},
+{
+"id": "w-ao-yun",
+"seq": 59,
+"zh": "敖云",
+"name": "Ao Yun",
+"country": "中国",
+"region": "云南",
+"sub": "德钦",
+"wave": 0
+},
+{
+"id": "w-long-dai",
+"seq": 60,
+"zh": "瓏岱",
+"name": "Long Dai",
+"country": "中国",
+"region": "山东",
+"sub": "蓬莱丘山谷",
+"wave": 0
+},
+{
+"id": "w-grace-deep-blue",
+"seq": 61,
+"zh": "怡园 深蓝",
+"name": "Grace Vineyard Deep Blue",
+"country": "中国",
+"region": "山西",
+"sub": "太谷",
+"wave": 0
+},
+{
+"id": "w-franco-chinois-marselan",
+"seq": 62,
+"zh": "中法庄园 珍藏马瑟兰",
+"name": "Domaine Franco-Chinois Réserve Marselan",
+"country": "中国",
+"region": "河北",
+"sub": "怀来",
+"wave": 0
+},
+{
+"id": "w-tiansai-marselan",
+"seq": 63,
+"zh": "天塞 戈壁天际线 特别珍藏马瑟兰",
+"name": "Tiansai Skyline of Gobi Grand Reserve Marselan",
+"country": "中国",
+"region": "新疆",
+"sub": "焉耆盆地",
+"wave": 0
+}
+]

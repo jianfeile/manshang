@@ -1,0 +1,1543 @@
+[
+ {
+  "id": "w-aussieres-a",
+  "seq": null,
+  "zh": "奥希耶 经典A",
+  "short": "奥希耶经典A",
+  "aka": [
+   "拉菲奥希耶",
+   "奥希耶A"
+  ],
+  "name": "A d’Aussières Rouge",
+  "maker": "Domaine d’Aussières",
+  "mz": "奥希耶酒庄（拉菲集团）",
+  "reg": "fr-languedoc-paysdoc",
+  "cls": "奥克 IGP",
+  "rk": [],
+  "tier": "常见",
+  "gr": [
+   "西拉",
+   "歌海娜",
+   "马瑟兰",
+   "紫北塞",
+   "佳丽酿",
+   "梅洛"
+  ],
+  "pct": [
+   47.5,
+   17.5,
+   10,
+   7,
+   6,
+   5
+  ],
+  "pctv": "2025 年份，另有三种合起来 7%",
+  "abv": "13–14",
+  "lev": [
+   3,
+   2.5,
+   3,
+   3
+  ],
+  "kw": [
+   "黑莓",
+   "甜香料",
+   "迷迭香"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0,
+  "vin": 2025,
+  "y0": 2019,
+  "y1": 2025,
+  "type": "plain",
+  "now": {
+   "p": 123.8,
+   "c": "CNY",
+   "d": "2026-12-25",
+   "s": "拉菲海外旗舰店（买购网上看到的）",
+   "u": "https://www.maigoo.com/brand/product_19167.html",
+   "k": "参考价"
+  },
+  "text": {
+   "one": "拉菲集团在法国南边酿的日常红，西拉打头，不进木桶，果味直来直去。",
+   "what": [
+    "奥希耶在纳博讷附近，靠着地中海，1999 年归了拉菲那一家。瓶上写的是“奥克地区餐酒”，比庄里标科比埃的酒低一格。",
+    "2025 年份一共掺了九种葡萄，西拉占 47.5%，歌海娜 17.5%，马瑟兰 10%，剩下六种都是配角。"
+   ],
+   "money": [
+    "国内旗舰店参考价 123.8 元，没写是哪一年份。庄里还有一款奥希耶古堡，标的是科比埃，名字只差两个字，下单前看清瓶上有没有那个大写的 A。"
+   ],
+   "now": [
+    "2025 年份买回来就能开，2026 到 2028 年喝正合适，别留过 2029 年。它在不锈钢罐里发酵，又在罐里存着，图的就是新鲜，搁久了果子味先跑。"
+   ],
+   "get": "国内电商上拉菲的旗舰店就有，不用抢。",
+   "nose": "黑莓、黑李子在前头，后面有点甜香料，还有晒热的迷迭香那种草味。",
+   "mouth": "果汁感足，入口挺满，咽着倒清爽。涩只有一点点。",
+   "end": "留一小会儿黑果子味，干干净净就没了。",
+   "cmp": "红魔鬼赤霞珠有青椒味和咖啡味，这瓶没有，换成了黑莓和干草香。轻重、酸都差不多，这瓶的涩再轻一点。",
+   "land": [
+    "整个庄子 570 公顷，种葡萄的只有 167 公顷，三分之一不到，剩下的都是树林和长满野香草的灌木坡。",
+    "坡上土薄石头多，平地的土深、带沙。海风吹得进来，太阳再晒，酒也还有股清爽劲。"
+   ],
+   "food": [
+    [
+     "孜然羊肉串",
+     "孜然和酒里的干草味碰得上，羊油也有果味接着。"
+    ],
+    [
+     "青椒肉丝",
+     "家常小炒味道不重，配这种不涩的正好。"
+    ],
+    [
+     "披萨",
+     "番茄酱带酸甜，果味足的酒不会给盖住。"
+    ],
+    [
+     "清蒸鲈鱼（别配）",
+     "黑果子味太冲，鱼的鲜味就吃不出来了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-legende-bordeaux",
+     "同一个集团的波尔多，换成那边的路子"
+    ],
+    [
+     "w-jp-chenet",
+     "也是奥克地区的平价红，掺了赤霞珠"
+    ],
+    [
+     "w-ostal-cazes-minervois",
+     "米内瓦的平价红，换个村子比比"
+    ],
+    [
+     "w-guigal-cotes-du-rhone",
+     "更厚、胡椒味更重，酒劲也大"
+    ]
+   ],
+   "label": [
+    [
+     "A d’Aussières",
+     "酒名，大写的 A 就是“经典A”的 A"
+    ],
+    [
+     "Pays d’Oc",
+     "奥克地区餐酒，南法一大片地方都能用"
+    ],
+    [
+     "IGP",
+     "地区餐酒，管得比法定产区 AOC 松"
+    ],
+    [
+     "Domaines Barons de Rothschild (Lafite)",
+     "拉菲集团的名字，说明是谁家的庄"
+    ]
+   ],
+   "story": [
+    "酒庄说，罗马人在这儿就酿过酒，后来皇帝图密善下令拔藤，好让意大利本土的酒卖得动。1065 年地归了丰特弗鲁瓦修道院，修士又把葡萄种了回来。",
+    "大革命后庄子被没收，达吕伯爵买了去，他替拿破仑管过私人领地。1950 年代以前这儿还是个住着 180 人的酒村，后来荒了。1999 年，埃里克·德·罗斯柴尔德男爵买下了它。"
+   ],
+   "myth": [
+    [
+     "拉菲家的，喝着就该像拉菲。",
+     "拉菲古堡在波尔多，九成多是赤霞珠。这瓶葡萄长在地中海边，西拉占了快一半，也不进木桶，两种味道。"
+    ]
+   ],
+   "src": [
+    [
+     "拉菲官方目录：A d’Aussières 红",
+     "https://winedirectory.lafite.com/fr/le-repertoire-des-vins/produit-YCK2IF-a-daussieres-rouge"
+    ],
+    [
+     "拉菲官网：奥希耶的来历",
+     "https://www.lafite.com/fr/domaines/domaine-daussieres-fr/lire/"
+    ],
+    [
+     "买购网：参考价",
+     "https://www.maigoo.com/brand/product_19167.html"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "参考价 123.8 元，750 毫升，没标年份，推荐网店是拉菲罗斯柴尔德男爵酒业海外旗舰店",
+    "https://www.maigoo.com/brand/product_19167.html"
+   ],
+   [
+    "标的是 IGP Pays d’Oc，不是科比埃 AOC，所以产区改了",
+    "https://winedirectory.lafite.com/fr/le-repertoire-des-vins/produit-YCK2IF-a-daussieres-rouge"
+   ],
+   [
+    "2025 年份：西拉 47.5、歌海娜 17.5、马瑟兰 10、紫北塞 7、佳丽酿 6、梅洛 5、慕合怀特 4、赤霞珠 2.5、神索 0.5",
+    "https://winedirectory.lafite.com/fr/le-repertoire-des-vins/produit-YCK2IF-a-daussieres-rouge"
+   ],
+   [
+    "不锈钢罐发酵、存放，不进桶；黑果、甜香料、灌木香草；目录有 2019 到 2025 年份",
+    "https://winedirectory.lafite.com/fr/le-repertoire-des-vins/produit-YCK2IF-a-daussieres-rouge"
+   ],
+   [
+    "570 公顷，葡萄园 167 公顷；1065 年归丰特弗鲁瓦修道院；达吕伯爵；1950 年代前住 180 人；1999 年埃里克男爵买下",
+    "https://www.lafite.com/fr/domaines/domaine-daussieres-fr/lire/"
+   ],
+   [
+    "另有 Château d’Aussières，标科比埃 AOC",
+    "https://winedirectory.lafite.com/fr/le-repertoire-des-vins/produit-C236SF-chateau-daussieres"
+   ],
+   [
+    "京东上有奥希耶古堡的单支、整箱，没标价",
+    "https://www.jd.com/tupian/1225914f2738b1ca18a87.html"
+   ],
+   [
+    "酒精度是估的，按奥克红一般范围写",
+    "估的"
+   ],
+   [
+    "国内在卖哪一年份没写，年份是按官方目录最新一年摆的，算估的",
+    "估的"
+   ],
+   [
+    "中文“经典A”对应 A d’Aussières，是按名字推的，中文页没写原文",
+    "https://www.maigoo.com/brand/product_19167.html"
+   ]
+  ]
+ },
+ {
+  "id": "w-voulte-gasparets-corbieres",
+  "seq": null,
+  "zh": "拉武尔特-加斯帕雷 科比埃",
+  "short": "加斯帕雷科比埃",
+  "aka": [
+   "拉武尔特"
+  ],
+  "name": "Château La Voulte-Gasparets Corbières",
+  "maker": "Château La Voulte-Gasparets",
+  "mz": "拉武尔特-加斯帕雷酒庄",
+  "reg": "fr-languedoc-corbieres",
+  "cls": "科比埃 AOC",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "佳丽酿",
+   "歌海娜",
+   "慕合怀特",
+   "西拉"
+  ],
+  "pct": [
+   50,
+   25,
+   15,
+   10
+  ],
+  "pctv": "酒庄给 Cuvée Réservée 写的比例",
+  "abv": "13.5",
+  "lev": [
+   3.5,
+   3,
+   3,
+   3
+  ],
+  "kw": [
+   "黑莓",
+   "甘草",
+   "百里香",
+   "黑胡椒"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "bdx",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2018,
+  "y1": 2023,
+  "type": "midi",
+  "now": {
+   "p": 9.35,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "E.Leclerc（法国超市）",
+   "u": "https://www.e.leclerc/fp/chateau-la-voulte-gasparets-2023-corbieres-aop-rouge-75-cl-3489720112120",
+   "k": "圣诞酒展期间"
+  },
+  "ps": [
+   {
+    "p": 6.95,
+    "c": "EUR",
+    "v": 2022,
+    "d": "2026-12-25",
+    "s": "E.Leclerc（法国超市）",
+    "u": "https://www.e.leclerc/fp/chateau-la-voulte-gasparets-corbieres-aop-rouge-75-cl-3489720111116",
+    "k": "同庄便宜那款"
+   }
+  ],
+  "text": {
+   "one": "科比埃山里的家族老庄，用佳丽酿当主力，有黑果子和山野干草的味道。",
+   "what": [
+    "庄子在科比埃山区的布特纳克村。葡萄以佳丽酿为主，这品种颜色深，酸和涩都有。酒庄给科比埃正牌写的配方是它占一半，再掺歌海娜、慕合怀特，西拉只有一成。",
+    "红的做五款。这瓶标科比埃，再上一档的叫 Romain Pauc，标的是布特纳克村。"
+   ],
+   "money": [
+    "超市里 2023 年份 9.35 欧。同一家还有瓶 6.95 欧的 2022 年份，涩味更滑，超市说 5 年内喝掉；往上的 Romain Pauc 要 18.40 欧。三瓶庄名一样，看清年份和小字。"
+   ],
+   "now": [
+    "2023 年份眼下就能喝，到 2027 年都合适，想喝果子味的别拖过 2029 年。超市说它能放 8 年，只是放到后头果子味淡了，皮革、干草味会冒头。"
+   ],
+   "get": "法国的大超市就摆着，年底的圣诞酒展上也有它。",
+   "nose": "黑莓、甘草，再加一股晒干的百里香味，像夏天走在石头山上。",
+   "mouth": "一口下去挺满，有劲，涩味磨得细，不刮嘴。",
+   "end": "甘草味留在后头，带一点点胡椒。",
+   "cmp": "跟吉佳乐罗讷河谷红是一路的，轻重、涩都差不多。它酒劲小一档，多一股山野干草香。",
+   "land": [
+    "科比埃是一大片山，页岩、石灰岩、砂岩东一块西一块，常刮一种叫特拉蒙塔纳的大风。",
+    "藤平均 35 年，有几块地过了百年。老藤结得少，每公顷不超过 4000 升，汁就浓。"
+   ],
+   "food": [
+    [
+     "红烧兔肉",
+     "店里建议配野味，兔肉算家里做得到的一种。"
+    ],
+    [
+     "酱大骨",
+     "骨头边的肉又咸又香，佳丽酿的酸能解腻。"
+    ],
+    [
+     "香菇炖鸡",
+     "香菇的土香跟酒里的干草味很合。"
+    ],
+    [
+     "烤羊腿",
+     "撒把百里香再烤，酒里本来就有这味。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-aussieres-a",
+     "隔得不远，不进桶，果味更直"
+    ],
+    [
+     "w-ostal-cazes-minervois",
+     "北边米内瓦的红，价钱也不高"
+    ],
+    [
+     "w-lafage-authentique",
+     "再往南，桶里放过一年，更圆"
+    ],
+    [
+     "w-daumas-gassac",
+     "朗格多克的名庄，想往上喝可以看它"
+    ]
+   ],
+   "label": [
+    [
+     "Corbières",
+     "科比埃，法定产区名"
+    ],
+    [
+     "Corbières-Boutenac",
+     "只有 Romain Pauc 那款标，指布特纳克那一片"
+    ],
+    [
+     "Cuvée Réservée",
+     "庄里的一款酒名，不是官方等级"
+    ],
+    [
+     "Château",
+     "酒庄，不一定真有城堡"
+    ]
+   ],
+   "story": [
+    "从前说起佳丽酿，都嫌它产量大、味道糙。后来酿酒的把整串葡萄先闷一闷再发酵，糙劲少了，它反倒成了科比埃的招牌。",
+    "布特纳克这一片 2005 年 5 月从科比埃里分出来，单独有了名号，2022 年 9 月又把名字缩短成 Boutenac。这家正好在村里，2004 年盖了新的桶窖。"
+   ],
+   "src": [
+    [
+     "E.Leclerc：2023 年份",
+     "https://www.e.leclerc/fp/chateau-la-voulte-gasparets-2023-corbieres-aop-rouge-75-cl-3489720112120"
+    ],
+    [
+     "酒庄官网：Cuvée Réservée",
+     "https://lavoultegasparets.com/nos-vins/cuvee-reservee/"
+    ],
+    [
+     "酒庄官网",
+     "https://www.lavoultegasparets.com/"
+    ],
+    [
+     "维基百科（法文）：科比埃",
+     "https://fr.wikipedia.org/wiki/Corbi%C3%A8res_(AOC)"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2023 年份 750 毫升 9.35 欧，圣诞酒展 2026-11-02 到 2027-01-03；黑果、灌木香草、甘草，涩细；可喝到 8 年",
+    "https://www.e.leclerc/fp/chateau-la-voulte-gasparets-2023-corbieres-aop-rouge-75-cl-3489720112120"
+   ],
+   [
+    "便宜款 2022 年份 6.95 欧，酒精度 13.5；果味、胡椒、咖啡，更柔和",
+    "https://www.e.leclerc/fp/chateau-la-voulte-gasparets-corbieres-aop-rouge-75-cl-3489720111116"
+   ],
+   [
+    "Cuvée Réservée：佳丽酿 50、歌海娜 25、慕合怀特 15、西拉 10；先在罐里，再进用过 1 到 4 次的旧桶 6 个月；能放 8 年以上",
+    "https://lavoultegasparets.com/nos-vins/cuvee-reservee/"
+   ],
+   [
+    "超市页葡萄只列了佳丽酿一种，没写这瓶是不是 Cuvée Réservée，比例按酒庄的科比埃正牌款写，两处都说能放 8 年",
+    "https://www.e.leclerc/fp/chateau-la-voulte-gasparets-2023-corbieres-aop-rouge-75-cl-3489720112120"
+   ],
+   [
+    "9.35 欧那瓶的酒精度没查到，13.5 是用同庄 2022 年份便宜款的，算估的",
+    "https://www.e.leclerc/fp/chateau-la-voulte-gasparets-corbieres-aop-rouge-75-cl-3489720111116"
+   ],
+   [
+    "五款红，Romain Pauc 标 Corbières Boutenac，其余标 Corbières",
+    "https://lavoultegasparets.com/vins/"
+   ],
+   [
+    "Romain Pauc 2023 年份 18.40 欧",
+    "https://www.e.leclerc/recherche?q=voulte%20gasparets"
+   ],
+   [
+    "在布特纳克；藤平均约 35 年，有百年老藤；每公顷不超过 40 百升；2004 年新桶窖",
+    "https://www.lavoultegasparets.com/"
+   ],
+   [
+    "布特纳克 2005 年 5 月独立，2022 年 9 月改名；佳丽酿靠整串浸渍翻身；页岩、石灰岩、砂岩；特拉蒙塔纳风",
+    "https://fr.wikipedia.org/wiki/Corbi%C3%A8res_(AOC)"
+   ],
+   [
+    "年份滑条最老一年是估的",
+    "估的"
+   ]
+  ]
+ },
+ {
+  "id": "w-clos-des-fees-sorcieres",
+  "seq": null,
+  "zh": "精灵园 小女巫",
+  "short": "精灵园小女巫",
+  "aka": [
+   "仙女园"
+  ],
+  "name": "Domaine du Clos des Fées Les Sorcières",
+  "maker": "Domaine du Clos des Fées",
+  "mz": "精灵园酒庄",
+  "reg": "fr-roussillon-cdr",
+  "cls": "鲁西永丘 AOC",
+  "rk": [],
+  "tier": "新锐",
+  "gr": [
+   "西拉",
+   "歌海娜",
+   "佳丽酿"
+  ],
+  "pct": [
+   50,
+   30,
+   20
+  ],
+  "pctv": "酒庄说的大概",
+  "abv": "13.5",
+  "lev": [
+   3,
+   2.5,
+   3,
+   3
+  ],
+  "kw": [
+   "黑加仑",
+   "覆盆子",
+   "黑胡椒"
+  ],
+  "depth": 4,
+  "shape": "burgundy",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2025,
+  "y0": 2019,
+  "y1": 2025,
+  "type": "plain",
+  "now": {
+   "p": 12.95,
+   "c": "EUR",
+   "v": 2025,
+   "d": "2026-12-25",
+   "s": "E.Leclerc（法国超市）",
+   "u": "https://www.e.leclerc/fp/clos-des-fees-les-sorcieres-2025-cotes-du-roussillon-aop-rouge-75-cl-2030009532194",
+   "k": "圣诞酒展期间"
+  },
+  "text": {
+   "one": "一个侍酒师改行酿的酒，老藤掺年轻的藤，果味很冲，喝着却是滑的。",
+   "what": [
+    "比利牛斯山边的万格罗村，庄主埃尔韦·比泽尔早年是侍酒师。这是庄里的入门款，歌海娜和佳丽酿用 40 到 80 年的老藤，西拉的藤不到 25 年。"
+   ],
+   "money": [
+    "超市卖 12.95 欧，比同产区的拉法热真酿贵四欧。葡萄全靠手摘，老藤又结得少，本钱就高一些。"
+   ],
+   "now": [
+    "酒庄说装了瓶就能喝，放两三年还会再变好一点。2025 年份照这个算，2026 到 2028 年正当时，2029 年收尾。它没进过木桶，不用指望越老越香。"
+   ],
+   "get": "法国超市年底酒展上有，酒庄的网店也卖。",
+   "nose": "黑加仑、覆盆子，熟透了的那种甜香，凑近有点胡椒。",
+   "mouth": "一口下去全是果子，不厚不薄。涩味很细，滑溜溜地过去。",
+   "end": "咽下去还是果子味，不拖泥带水。",
+   "cmp": "喜欢黄尾袋鼠西拉那股果酱劲的，可以试它。都不怎么涩，它酸高一点，没有香草和摩卡味，喝着不腻。",
+   "land": [
+    "庄里的地散在好几个村，土色一处一个样：万格罗是碎石灰石坡，莫里那边是黑页岩，莱斯凯尔德是花岗岩。",
+    "这儿旱，风也大，奥普勒的石头高原上一年有 250 多天在刮风。葡萄不容易烂，果子小，味道浓。"
+   ],
+   "food": [
+    [
+     "葱爆羊肉",
+     "店里就建议配羊肉，大葱的甜跟果味也合。"
+    ],
+    [
+     "腊肠煲仔饭",
+     "腊肠油润带甜，有点酸的红酒解得开。"
+    ],
+    [
+     "卤鸭脖",
+     "微辣没事，它不涩，辣味不会给顶上来。"
+    ],
+    [
+     "火腿拼盘",
+     "切一盘就能开吃，咸味把果子味衬得更甜。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-lafage-authentique",
+     "同产区，九欧上下，多了木桶味"
+    ],
+    [
+     "w-voulte-gasparets-corbieres",
+     "往北一点，佳丽酿多，更有嚼头"
+    ],
+    [
+     "w-yellow-tail-shiraz",
+     "更甜更软，超市随手就有"
+    ],
+    [
+     "w-guigal-cotes-du-rhone",
+     "也是西拉、歌海娜，更厚一点"
+    ]
+   ],
+   "label": [
+    [
+     "Les Sorcières",
+     "女巫们，这款酒的名字"
+    ],
+    [
+     "Clos des Fées",
+     "仙女的园子，酒庄名"
+    ],
+    [
+     "Côtes du Roussillon",
+     "鲁西永丘，法定产区"
+    ],
+    [
+     "Vieilles Vignes",
+     "老藤，是庄里另一款酒，别认混"
+    ]
+   ],
+   "story": [
+    "比泽尔当过侍酒师，开过餐馆，写过酒书，1997 年决定自己动手。他没什么钱，1998 年头一批酒，是在朋友借他的酒窖里做出来的。",
+    "1999 年他有 7 公顷地能产葡萄，到 2006 年快 30 公顷。“小女巫”另在村里一间旧酒窖里酿，新种的西拉长成以后，也掺了进来。"
+   ],
+   "src": [
+    [
+     "酒庄官网：各款酒",
+     "https://www.closdesfees.com/les-vins/"
+    ],
+    [
+     "酒庄官网：来历",
+     "https://www.closdesfees.com/le-projet/"
+    ],
+    [
+     "酒庄官网：土地",
+     "https://www.closdesfees.com/la-terre/"
+    ],
+    [
+     "E.Leclerc：2025 年份",
+     "https://www.e.leclerc/fp/clos-des-fees-les-sorcieres-2025-cotes-du-roussillon-aop-rouge-75-cl-2030009532194"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2025 年份 750 毫升 12.95 欧，酒精度 13.5；黑加仑、覆盆子、熟果，涩细，滑；配羊肉、熟肉",
+    "https://www.e.leclerc/fp/clos-des-fees-les-sorcieres-2025-cotes-du-roussillon-aop-rouge-75-cl-2030009532194"
+   ],
+   [
+    "价在圣诞酒展期间，2026-11-02 到 2027-01-03",
+    "https://www.e.leclerc/fp/clos-des-fees-les-sorcieres-2025-cotes-du-roussillon-aop-rouge-75-cl-2030009532194"
+   ],
+   [
+    "西拉 50、歌海娜 30、佳丽酿 20；歌海娜和佳丽酿 40 到 80 年藤，西拉不到 25 年；手工采；不锈钢罐里养 8 个月",
+    "https://www.closdesfees.com/les-vins/"
+   ],
+   [
+    "装瓶后就能喝，两三年里还会变好",
+    "https://www.closdesfees.com/les-vins/"
+   ],
+   [
+    "1997 年开始，1998 年头一个年份；侍酒师、餐馆老板、酒类作者；借朋友的酒窖；1999 年 7 公顷，2006 年近 30 公顷；小女巫在村里旧酒窖酿",
+    "https://www.closdesfees.com/le-projet/"
+   ],
+   [
+    "万格罗石灰石碎坡，莫里黑土，莱斯凯尔德片麻岩、花岗岩，奥普勒一年刮风超过 250 天",
+    "https://www.closdesfees.com/la-terre/"
+   ],
+   [
+    "胡椒味按西拉同类写的，酒庄和店里没提；年份滑条最老一年、瓶型是估的",
+    "味道按同类写的"
+   ]
+  ]
+ },
+ {
+  "id": "w-lafage-authentique",
+  "seq": null,
+  "zh": "拉法热 真酿",
+  "short": "拉法热真酿",
+  "aka": [],
+  "name": "Domaine Lafage Cuvée Authentique Côtes du Roussillon Rouge",
+  "maker": "Domaine Lafage",
+  "mz": "拉法热酒庄",
+  "reg": "fr-roussillon-cdr",
+  "cls": "鲁西永丘 AOC",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "西拉",
+   "佳丽酿",
+   "歌海娜"
+  ],
+  "abv": "14–14.5",
+  "lev": [
+   3.5,
+   2.5,
+   2.5,
+   4
+  ],
+  "kw": [
+   "黑莓",
+   "李子",
+   "蓝莓",
+   "香草"
+  ],
+  "depth": 4,
+  "shape": "burgundy",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2019,
+  "y1": 2024,
+  "type": "midi",
+  "now": {
+   "p": 8.98,
+   "c": "EUR",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "Vinello（德国网店）",
+   "u": "https://www.vinello.eu/cotes-du-roussillon-cuvee-authentique-rouge-roussillon-domaine-lafage"
+  },
+  "text": {
+   "one": "法国最南边的平价红，黑果子熟透，带点木桶给的香草甜。",
+   "what": [
+    "拉法热是佩皮尼昂一带的酿酒人家，再往南就是西班牙。这瓶拿西拉、佳丽酿、歌海娜三种掺起来，酒标上的产区是鲁西永丘。"
+   ],
+   "money": [
+    "德国网店一瓶 8.98 欧，含税。它在法国小橡木桶里待了 12 个月，香草味就是这么来的，这个价不算贵。"
+   ],
+   "now": [
+    "2024 年份 2025 年起就能开，2026 到 2028 年正合适。店里建议从采收算起，5 年里喝掉。放过头，蓝莓味先没，只剩木头味。"
+   ],
+   "get": "德国的网店有货，牌子认准 Lafage 这个词。",
+   "nose": "黑莓、李子、蓝莓挤在一块，后头飘出香草和一点辣香料。",
+   "mouth": "滑，圆，比中等再厚一点。涩很软，14 度多的酒劲在喉咙里热一下。",
+   "end": "香草味里带点辣香料，能留上一阵。",
+   "cmp": "爱喝蒙特斯欧法的会觉得眼熟，都有熟果子和木桶香。这瓶薄一点，没那么涩，也少了烟草、烟熏味。",
+   "land": [
+    "鲁西永三面是山，东边敞着对海。佩皮尼昂一年晒太阳约 2488 小时，雨水只有 578 毫米左右，葡萄想不熟都难。",
+    "夏天又热又干，特拉蒙塔纳风再一吹，果子糖分足，酿出来度数就高。"
+   ],
+   "food": [
+    [
+     "糖醋排骨",
+     "酒里的熟果甜跟糖醋汁合得来，换瓶涩的就打架。"
+    ],
+    [
+     "烤鸡翅",
+     "皮焦、带点甜，正好衬那股香草味。"
+    ],
+    [
+     "黑椒牛柳",
+     "黑胡椒能把西拉的辣香料味勾出来。"
+    ],
+    [
+     "麻辣火锅（别配）",
+     "14 度多，碰上辣椒，嘴里会烧得慌。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-clos-des-fees-sorcieres",
+     "同产区，没进桶，果味更亮"
+    ],
+    [
+     "w-roche-mazet",
+     "奥克的赤霞珠，也是平价，路子更直"
+    ],
+    [
+     "w-montes-classic-cabernet",
+     "智利的平价赤霞珠，好找得多"
+    ],
+    [
+     "w-guigal-cotes-du-rhone",
+     "差不多厚，胡椒味更明显"
+    ]
+   ],
+   "label": [
+    [
+     "Cuvée Authentique",
+     "酒名，直译“地道的那一款”"
+    ],
+    [
+     "Côtes du Roussillon",
+     "鲁西永丘，1977 年定的法定产区"
+    ],
+    [
+     "Rouge",
+     "红，写在酒名后头"
+    ],
+    [
+     "Domaine Lafage",
+     "拉法热酒庄，姓氏就是庄名"
+    ]
+   ],
+   "story": [
+    "拉法热家从 1798 年起种葡萄。让-马克跟妻子埃利亚娜是学酿酒时认识的，两人先去南美、加州、南非和澳大利亚跟着收葡萄、酿酒，绕了一大圈才回家。",
+    "2001 年他们把家里的地全接了过来，2006 年又买下米拉弗洛尔庄园。儿子叫尼古拉，庄里有款老藤歌海娜就用了他的名字。"
+   ],
+   "src": [
+    [
+     "Vinello（德国网店）",
+     "https://www.vinello.eu/cotes-du-roussillon-cuvee-authentique-rouge-roussillon-domaine-lafage"
+    ],
+    [
+     "酒庄官网：家史",
+     "https://domaine-lafage.com/la-famille-lafage/histoire/"
+    ],
+    [
+     "维基百科（法文）：鲁西永丘",
+     "https://fr.wikipedia.org/wiki/C%C3%B4tes-du-roussillon"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2024 年份 750 毫升 8.98 欧含税；西拉、佳丽酿、歌海娜，没给比例",
+    "https://www.vinello.eu/cotes-du-roussillon-cuvee-authentique-rouge-roussillon-domaine-lafage"
+   ],
+   [
+    "酒精度参数表写 14.0，另一处写 14.5，所以写范围",
+    "https://www.vinello.eu/cotes-du-roussillon-cuvee-authentique-rouge-roussillon-domaine-lafage"
+   ],
+   [
+    "法国橡木小桶 12 个月；黑莓、李子、蓝莓、香草、辣香料；中等厚，涩软；软木塞；从采收起放 5 年",
+    "https://www.vinello.eu/cotes-du-roussillon-cuvee-authentique-rouge-roussillon-domaine-lafage"
+   ],
+   [
+    "1798 年起种葡萄；2001 年接手整个庄；2006 年买下 Mas Miraflors；在南美、加州、南非、澳大利亚干过",
+    "https://domaine-lafage.com/la-famille-lafage/histoire/"
+   ],
+   [
+    "有一款老藤歌海娜叫 Nicolas",
+    "https://www.vinello.eu/domaine-lafage"
+   ],
+   [
+    "儿子叫 Nicolas，有款酒用了他的名字",
+    "https://www.domaine-lafage.com/"
+   ],
+   [
+    "鲁西永丘 1977 年 AOC；佩皮尼昂年日照约 2488 小时、年雨量约 578 毫米；特拉蒙塔纳风",
+    "https://fr.wikipedia.org/wiki/C%C3%B4tes-du-roussillon"
+   ],
+   [
+    "年份滑条最老一年、瓶型是估的",
+    "估的"
+   ]
+  ]
+ },
+ {
+  "id": "w-berne-cotes-de-provence",
+  "seq": null,
+  "zh": "贝尔纳 普罗旺斯丘红",
+  "short": "贝尔纳红",
+  "aka": [
+   "贝尔纳酒庄",
+   "贝恩酒庄"
+  ],
+  "name": "Berne Grande Récolte Côtes de Provence Rouge",
+  "maker": "Château de Berne",
+  "mz": "贝尔纳酒庄",
+  "reg": "fr-provence-cdp",
+  "cls": "普罗旺斯丘 AOC",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "西拉",
+   "佳丽酿",
+   "赤霞珠"
+  ],
+  "abv": "13–14",
+  "lev": [
+   3,
+   2.5,
+   3,
+   3
+  ],
+  "kw": [
+   "李子",
+   "黑莓",
+   "甘草",
+   "黑胡椒"
+  ],
+  "depth": 3.5,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2019,
+  "y1": 2024,
+  "type": "midi",
+  "now": {
+   "p": 9.1,
+   "c": "EUR",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "E.Leclerc（法国超市）",
+   "u": "https://www.e.leclerc/fp/berne-grande-recolte-2024-cotes-de-provence-aop-rouge-75-cl-3760033590127",
+   "k": "圣诞酒展期间"
+  },
+  "text": {
+   "one": "产粉红酒出名的地方做的一瓶红，不厚也不硬，带李子和胡椒味。",
+   "what": [
+    "贝尔纳酒庄在普罗旺斯内陆的弗拉约斯克村，地有 500 来公顷，种葡萄的 150 公顷，按有机的规矩种。这瓶叫 Grande Récolte，葡萄是西拉、佳丽酿和赤霞珠。"
+   ],
+   "money": [
+    "法国超市 9.10 欧，正赶上年底的酒展。同在普罗旺斯，坦皮耶的邦多勒要 41 欧，这瓶不到它的四分之一，买来平常吃饭喝，不心疼。"
+   ],
+   "now": [
+    "2026 到 2028 年喝 2024 年份正合适。超市说 5 年内喝掉，买过的人留言劝大家别拖。超市还建议喝之前先倒进大瓶里醒一醒。"
+   ],
+   "get": "法国超市的普罗旺斯货架上找，粉红一大排，红的得找一找。",
+   "nose": "黑李子、黑莓，里头夹着甘草片的甜味，凑近了有胡椒。",
+   "mouth": "刚进嘴很软，涩是薄薄的一层，酸刚刚好，不会软塌塌的。",
+   "end": "收尾偏辣，像舌根上撒了几粒胡椒。",
+   "cmp": "比木桐嘉棣颜色深点，那瓶是酸樱桃、覆盆子的路子，这瓶是黑李子加胡椒。轻重、涩、酸倒是一个样，都好入口。",
+   "land": [
+    "普罗旺斯丘有将近 2 万公顷，石灰岩、红砂岩、泥灰岩都有。一年出太阳超过 2700 小时，雨集中在春天和秋天。",
+    "2024 年的酒里，粉红占了 88.5%，红的才 5.5%。这么晒的地方养得出浓红酒，只是做的人少。"
+   ],
+   "serve": {
+    "air": "超市建议先倒进大瓶里醒一醒"
+   },
+   "food": [
+    [
+     "番茄牛腩",
+     "番茄酸，酒也得有点酸才不寡淡，牛腩的油也给它带走了。"
+    ],
+    [
+     "茄子煲",
+     "普罗旺斯人也爱炖茄子，软烂带油，配软和的红。"
+    ],
+    [
+     "烤肠",
+     "胡椒味对胡椒味，简单省事。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-reserve-du-president-corse",
+     "科西嘉岛的平价红，更轻、更酸"
+    ],
+    [
+     "w-lafage-authentique",
+     "九欧上下，进过木桶，更浓"
+    ],
+    [
+     "w-mouton-cadet",
+     "差不多轻重，国内好买"
+    ],
+    [
+     "w-tempier-bandol",
+     "同在普罗旺斯，能放十来年的大个子"
+    ]
+   ],
+   "label": [
+    [
+     "Grande Récolte",
+     "酒名，直译“大丰收”，不是等级"
+    ],
+    [
+     "Côtes de Provence",
+     "普罗旺斯丘，法定产区"
+    ],
+    [
+     "Rouge",
+     "红，跟粉红 Rosé 分开就靠它"
+    ],
+    [
+     "Berne",
+     "酒庄名"
+    ]
+   ],
+   "story": [
+    "普罗旺斯丘的名号来得慢：1943 年先有了个初步的产地认可，1951 年往上提了一级，到 1977 年 10 月 24 日才正式当上法定产区。同在普罗旺斯的邦多勒，1941 年就定了，早它 36 年。"
+   ],
+   "src": [
+    [
+     "E.Leclerc：2024 年份",
+     "https://www.e.leclerc/fp/berne-grande-recolte-2024-cotes-de-provence-aop-rouge-75-cl-3760033590127"
+    ],
+    [
+     "贝尔纳酒庄官网",
+     "https://www.chateauberne.com/"
+    ],
+    [
+     "维基百科（法文）：普罗旺斯丘",
+     "https://fr.wikipedia.org/wiki/C%C3%B4tes-de-provence"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2024 年份 750 毫升 9.10 欧，优惠期 2026-11-02 到 2027-01-03",
+    "https://www.e.leclerc/fp/berne-grande-recolte-2024-cotes-de-provence-aop-rouge-75-cl-3760033590127"
+   ],
+   [
+    "葡萄列的是赤霞珠、佳丽酿、西拉，没给比例，没有歌海娜；黑果、李子、甘草、胡椒，尾巴偏辣；5 年内喝，建议先醒酒，有一条买家留言说别拖",
+    "https://www.e.leclerc/fp/berne-grande-recolte-2024-cotes-de-provence-aop-rouge-75-cl-3760033590127"
+   ],
+   [
+    "葡萄先后是估的：西拉是产区的主要品种，排头里；佳丽酿、赤霞珠按辅助品种排后面",
+    "https://fr.wikipedia.org/wiki/C%C3%B4tes-de-provence"
+   ],
+   [
+    "在弗拉约斯克，约 500 公顷地，150 公顷有机葡萄园",
+    "https://www.chateauberne.com/"
+   ],
+   [
+    "粉红 88.5%、白 6%、红 5.5%；2024 年 19874 公顷；年日照超过 2700 小时；1943、1951、1977 年",
+    "https://fr.wikipedia.org/wiki/C%C3%B4tes-de-provence"
+   ],
+   [
+    "酒精度是估的，按这类酒一般范围写",
+    "估的"
+   ],
+   [
+    "年份滑条最老一年是估的",
+    "估的"
+   ],
+   [
+    "酒庄网店 2023 年份标 12.90 欧、促销 10.32 欧，分不清单瓶还是整箱折算，没用",
+    "https://chateauberne-vin.com/"
+   ]
+  ]
+ },
+ {
+  "id": "w-tempier-bandol",
+  "seq": null,
+  "zh": "坦皮耶 邦多勒",
+  "short": "坦皮耶邦多勒",
+  "aka": [
+   "唐皮耶"
+  ],
+  "name": "Domaine Tempier Bandol Rouge “Lulu & Lucien”",
+  "maker": "Domaine Tempier",
+  "mz": "坦皮耶酒庄",
+  "reg": "fr-provence-bandol",
+  "cls": "邦多勒 AOC",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "慕合怀特",
+   "歌海娜",
+   "神索",
+   "佳丽酿",
+   "西拉"
+  ],
+  "abv": "13.5–14.5",
+  "lev": [
+   4,
+   4,
+   3.5,
+   3.5
+  ],
+  "kw": [
+   "烟草",
+   "皮革",
+   "红樱桃",
+   "桂皮"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "rho",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2005,
+  "y1": 2023,
+  "type": "bandol",
+  "win": [
+   2,
+   12
+  ],
+  "winb": "La Cave du Château（法国酒行）",
+  "now": {
+   "p": 41,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=tempier"
+  },
+  "ps": [
+   {
+    "p": 44,
+    "c": "EUR",
+    "v": 2022,
+    "d": "2026-12-25",
+    "s": "La Cave du Château（法国酒行）",
+    "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=tempier"
+   }
+  ],
+  "text": {
+   "one": "海边梯田上种出来的浓红酒，涩得明显，有皮革和烟草味。",
+   "what": [
+    "庄子在邦多勒边上的勒卡斯特莱，南边就是地中海。慕合怀特占 75%，这葡萄皮厚、晚熟，酿出来又深又涩，再拿歌海娜、神索几样调一调。",
+    "庄里的常规款，标上写 Lulu & Lucien，是老庄主夫妻俩的名字。另外几款是单块地的，写着 Tourtine、Migoua、Cabassaou。"
+   ],
+   "money": [
+    "法国的酒行里，2023 年份 41 欧，2022 年份 44 欧。单块地的贵不少：2023 年份的 Tourtine 和 Migoua 72 欧，Cabassaou 要 120 欧。"
+   ],
+   "now": [
+    "卖酒的说 2023 年份 2025 到 2035 年喝。现在能开，但涩得紧，提前倒出来晾一两个小时；等到 2028 年以后，涩味软下来，皮革味才出来。"
+   ],
+   "get": "法国的专门酒行有，超市难见。认 Lulu & Lucien 这几个字，这是常规款。",
+   "nose": "香料、烟草、红果子，底下压着一股皮革味，像翻开一只旧皮箱。",
+   "mouth": "厚实，涩得像嚼了口浓茶，过一会儿红果子才出来。",
+   "end": "烟草和香料味拖得长，牙龈上还有点紧。",
+   "cmp": "和靓茨伯一样有烟草味，涩和厚都矮它半档。没有黑加仑，换成了红樱桃、皮革和香料。",
+   "land": [
+    "葡萄种在一层层石头垒的梯田上，脸朝正南，对着海。土是石灰质的，又瘦又漏水。慕合怀特熟得晚，得在这种晒足太阳的地方才长得熟。",
+    "邦多勒的规矩也严：红酒里慕合怀特至少一半，在木桶里至少放 18 个月。"
+   ],
+   "serve": {
+    "air": "提前一两个小时倒出来晾"
+   },
+   "food": [
+    [
+     "红焖羊肉",
+     "羊膻味和皮革味是一个路数，涩也给肥肉化开了。"
+    ],
+    [
+     "酱牛腱",
+     "咸香有嚼劲，酒的劲道才不会压过菜。"
+    ],
+    [
+     "梅菜扣肉",
+     "肥肉多，正缺它这份涩来刮一刮油。"
+    ],
+    [
+     "白灼虾（别配）",
+     "涩味重的红酒碰上海鲜，容易泛出铁锈味。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-chateau-simone-palette",
+     "也在普罗旺斯，歌海娜多，没这么硬"
+    ],
+    [
+     "w-berne-cotes-de-provence",
+     "普罗旺斯的便宜红，买来就喝"
+    ],
+    [
+     "w-daumas-gassac",
+     "朗格多克的名庄，换个南法路子"
+    ],
+    [
+     "w-beaucastel",
+     "教皇新堡的名庄，也是南边的浓红"
+    ]
+   ],
+   "label": [
+    [
+     "Bandol",
+     "邦多勒，法定产区，1941 年定的"
+    ],
+    [
+     "Lulu & Lucien",
+     "常规款的名字，露露和吕西安"
+    ],
+    [
+     "La Tourtine / La Migoua / Cabassaou",
+     "三块地的名字，写了就是单块地的酒"
+    ],
+    [
+     "Domaine",
+     "酒庄，自己种自己酿"
+    ]
+   ],
+   "story": [
+    "1936 年夏天，圣艾蒂安来的小伙子吕西安·佩罗娶了露西·坦皮耶，大家叫她露露。她家在勒卡斯特莱守着这片地，已经两百年。1941 年，吕西安出力，给邦多勒争来了法定产区的名号。",
+    "1960 年代起，儿子让-马里和弗朗索瓦开始把几块好地分开装瓶。1999 年庄子交给达尼埃尔·拉维耶打理。2018 年买进拉伊迪埃的葡萄园，从 38 公顷长到快 60 公顷。"
+   ],
+   "src": [
+    [
+     "La Cave du Château：2023 年份",
+     "https://www.lacaveduchateau.com/domaine-tempier-lulu-a-lucien-2023-rouge-vtempballrc23b7ccu1.html"
+    ],
+    [
+     "La Cave du Château：2022 年份和酒庄来历",
+     "https://www.lacaveduchateau.com/domaine-tempier-lulu-a-lucien-2022-rouge-vtempballrc22b7ccu1.html"
+    ],
+    [
+     "La Cave du Château：各年份价钱",
+     "https://www.lacaveduchateau.com/catalogsearch/result/?q=tempier"
+    ],
+    [
+     "坦皮耶官网：各款酒",
+     "https://www.domainetempier.com/les-vins/"
+    ],
+    [
+     "维基百科（法文）：邦多勒",
+     "https://fr.wikipedia.org/wiki/Bandol_(AOC)"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Lulu & Lucien 2023 年份 750 毫升含税 41 欧，2022 年份 44 欧；Tourtine、Migoua 2023 年份各 72 欧，Cabassaou 120 欧",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=tempier"
+   ],
+   [
+    "慕合怀特 75%，其余歌海娜、神索、佳丽酿、西拉；大木桶 18 个月；香料、烟草、红果、皮革；2023 年份 2025 到 2035 年喝",
+    "https://www.lacaveduchateau.com/domaine-tempier-lulu-a-lucien-2023-rouge-vtempballrc23b7ccu1.html"
+   ],
+   [
+    "1936 年结婚；1941 年推动 AOC；1960 年代起分地块；1999 年拉维耶；2013 年生物动力；2018 年 38 公顷变近 60 公顷",
+    "https://www.lacaveduchateau.com/domaine-tempier-lulu-a-lucien-2022-rouge-vtempballrc22b7ccu1.html"
+   ],
+   [
+    "官网上 Lulu & Lucien 的网址写着 cuvee-classique，说是庄里的招牌款",
+    "https://www.domainetempier.com/les-vins/"
+   ],
+   [
+    "在 Le Plan du Castellet",
+    "https://www.domainetempier.com/"
+   ],
+   [
+    "AOC 1941 年 11 月 11 日；慕合怀特 50% 到 95%；木桶至少 18 个月；梯田朝南对海；能放十年以上",
+    "https://fr.wikipedia.org/wiki/Bandol_(AOC)"
+   ],
+   [
+    "酒精度是估的，按邦多勒一般范围写",
+    "估的"
+   ],
+   [
+    "年份滑条最老一年、瓶型是估的",
+    "估的"
+   ],
+   [
+    "名单里“把慕合怀特救回来的一家”没查到，没写",
+    "没查到"
+   ]
+  ]
+ },
+ {
+  "id": "w-chateau-simone-palette",
+  "seq": null,
+  "zh": "西蒙城堡 帕莱特",
+  "short": "西蒙城堡",
+  "aka": [
+   "西蒙酒庄",
+   "帕莱特红"
+  ],
+  "name": "Château Simone Palette Rouge",
+  "maker": "Château Simone",
+  "mz": "西蒙城堡",
+  "reg": "fr-provence-palette",
+  "cls": "帕莱特 AOC",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "歌海娜",
+   "慕合怀特",
+   "神索"
+  ],
+  "pct": [
+   45,
+   30,
+   5
+  ],
+  "pctv": "酒庄说的大概，另外 20% 是一堆杂品种",
+  "abv": "13.5–14",
+  "lev": [
+   4,
+   3.5,
+   3.5,
+   3
+  ],
+  "kw": [
+   "黑樱桃",
+   "松针",
+   "桂皮",
+   "皮革"
+  ],
+  "depth": 4,
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2005,
+  "y1": 2022,
+  "type": "midi-top",
+  "now": {
+   "p": 59,
+   "c": "EUR",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "La Cave du Château（法国酒行）",
+   "u": "https://www.lacaveduchateau.com/catalogsearch/result/?q=chateau+simone"
+  },
+  "geo": [
+   43.506,
+   5.495
+  ],
+  "text": {
+   "one": "艾克斯城外一家老庄，老藤混着好多种葡萄，桶里慢慢养，急不得。",
+   "what": [
+    "帕莱特这个产区总共 52 公顷，独立的庄只有 4 家，它是里头的一家。歌海娜 45%，慕合怀特 30%，神索 5%，剩下的两成里有西拉、佳丽酿，还有卡斯泰、马诺斯坎这种别处听不到的名字。"
+   ],
+   "money": [
+    "2022 年份在法国的酒行卖 59 欧，白的也是 59 欧，粉红 55 欧，三种颜色几乎一个价。产区小，藤又老，酒出得少，价就下不来。"
+   ],
+   "now": [
+    "2022 年份现在能喝了，不过 2031 到 2035 年更顺，最晚别过 2040 年。这会儿开，香味还没出来，先倒出来晾一个多小时。"
+   ],
+   "get": "法国的专门酒行才有，同一年份卖完就没了。",
+   "nose": "黑樱桃、桂皮，慢慢闻得到松针和一点皮革，香味细，要等。",
+   "mouth": "满满一口，涩味有劲但是很细，酸也够，喝着不腻。",
+   "end": "木头和香料味一点点退，过好一会儿才散。",
+   "cmp": "喝过瑞格尔侯爵珍藏的，会认得那股桂皮和松针味。它厚一点，涩多半档，少了香草甜，也没那么早能喝。",
+   "land": [
+    "葡萄园在蒙泰盖山的北坡，躲着太阳，四周是树林，山窝子又挡风。底下的阿尔克河送来水汽，自成一小片气候。",
+    "土是远古湖底留下的石灰碎石，掺着黏土和卵石。有几块地的藤超过 125 岁，死了一棵就补种一棵。"
+   ],
+   "food": [
+    [
+     "啤酒鸭",
+     "鸭肉有点野味，香料也多，跟桂皮味接得上。"
+    ],
+    [
+     "砂锅菌菇",
+     "老一点的年份配这个，蘑菇香和酒里的树林味是一家。"
+    ],
+    [
+     "迷迭香烤羊排",
+     "香草和松针味一路，羊油也需要这点涩。"
+    ],
+    [
+     "腊味合蒸",
+     "咸、香、油都重，它的酸能提一提。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-tempier-bandol",
+     "慕合怀特多，更涩，更野，还便宜些"
+    ],
+    [
+     "w-canarelli-figari",
+     "科西嘉的名家，换个岛尝尝"
+    ],
+    [
+     "w-berne-cotes-de-provence",
+     "普罗旺斯的便宜红，不用等"
+    ],
+    [
+     "w-vieux-telegraphe",
+     "教皇新堡的老庄，也以歌海娜出名"
+    ]
+   ],
+   "label": [
+    [
+     "Palette",
+     "帕莱特，1948 年定的小产区"
+    ],
+    [
+     "Château Simone",
+     "酒庄名，正牌酒就写这个"
+    ],
+    [
+     "Grands Carmes",
+     "庄里另一个牌子，写这个的不是正牌"
+    ],
+    [
+     "Rouge",
+     "红，这家白的、粉红的瓶子长得像"
+    ]
+   ],
+   "story": [
+    "这儿早先是艾克斯加尔默罗会修士的乡间宅子，很早就种上了葡萄。1830 年归了鲁吉耶家，到现在还是他们的。酒行说，这庄的酒能有今天的名声，第四代的让·鲁吉耶功劳不小。",
+    "酿法也老派：用手摘，野酵母发酵，竖着的老式压榨机。先在大木桶里待 8 个月，再换小一号的橡木桶养一年，不过滤就装瓶。"
+   ],
+   "src": [
+    [
+     "西蒙城堡官网：红酒",
+     "https://www.chateau-simone.fr/chateau-simone-rouge"
+    ],
+    [
+     "西蒙城堡官网：土地",
+     "https://www.chateau-simone.fr/terroir"
+    ],
+    [
+     "西蒙城堡官网：葡萄园",
+     "https://www.chateau-simone.fr/vignoble"
+    ],
+    [
+     "La Cave du Château：2022 年份",
+     "https://www.lacaveduchateau.com/chateau-simone-2022-rouge-vsimopalerc22b7ccu1.html"
+    ],
+    [
+     "维基百科（法文）：帕莱特",
+     "https://fr.wikipedia.org/wiki/Palette_(AOC)"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2022 年份红 750 毫升含税 59 欧，白 2023 年份 59 欧，粉红 2025 年份 55 欧",
+    "https://www.lacaveduchateau.com/catalogsearch/result/?q=chateau+simone"
+   ],
+   [
+    "歌海娜 45、慕合怀特 30、神索 5、其他 20（西拉、Castet、Manosquin、佳丽酿、几种麝香）；小型大桶 8 个月，橡木桶一年，不过滤；野酵母，手工采",
+    "https://www.chateau-simone.fr/chateau-simone-rouge"
+   ],
+   [
+    "酒行说 2022 年份 2025 年起可以喝；1830 年鲁吉耶家买下；第四代让·鲁吉耶",
+    "https://www.lacaveduchateau.com/chateau-simone-2022-rouge-vsimopalerc22b7ccu1.html"
+   ],
+   [
+    "原是艾克斯 Grands Carmes 的乡间宅子；1830 年起归鲁吉耶家",
+    "https://www.chateau-simone.fr/histoire"
+   ],
+   [
+    "蒙泰盖山北坡，湖相石灰碎石，阿尔克河，背风",
+    "https://www.chateau-simone.fr/terroir"
+   ],
+   [
+    "有的地块藤龄超过 125 年；缺了的藤一直有补种",
+    "https://www.chateau-simone.fr/vignoble"
+   ],
+   [
+    "1948 年 4 月 28 日 AOC；2024 年 52 公顷；4 家独立庄加 1 家合作社",
+    "https://fr.wikipedia.org/wiki/Palette_(AOC)"
+   ],
+   [
+    "酒精度是估的，按同类范围写",
+    "估的"
+   ],
+   [
+    "黑樱桃、松针、桂皮、皮革：酒庄只说香味细、结构满，具体味道按同类写的",
+    "味道按同类写的"
+   ],
+   [
+    "名单说它占产区大头、塞尚画过旁边的山，没在打开的网页里查到，没写",
+    "没查到"
+   ],
+   [
+    "年份滑条最老一年、瓶型是估的",
+    "估的"
+   ]
+  ]
+ },
+ {
+  "id": "w-reserve-du-president-corse",
+  "seq": null,
+  "zh": "总统珍藏 科西嘉红",
+  "short": "总统珍藏科西嘉",
+  "aka": [
+   "总统珍藏"
+  ],
+  "name": "Réserve du Président Corse Rouge",
+  "maker": "Réserve du Président",
+  "mz": "总统珍藏",
+  "reg": "fr-corse-aoc",
+  "cls": "科西嘉 AOC",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "涅露秋"
+  ],
+  "abv": "12.5",
+  "lev": [
+   2.5,
+   2.5,
+   3.5,
+   2
+  ],
+  "kw": [
+   "红樱桃",
+   "黑莓",
+   "野香草"
+  ],
+  "depth": 3,
+  "shape": "bordeaux",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2020,
+  "y1": 2024,
+  "type": "plain",
+  "now": {
+   "p": 5.8,
+   "c": "EUR",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "E.Leclerc（法国超市）",
+   "u": "https://www.e.leclerc/fp/reserve-du-president-2024-vin-de-corse-ou-corse-aop-rouge-75-cl-3268957044011"
+  },
+  "text": {
+   "one": "不到六欧的科西嘉岛红酒，葡萄跟意大利基安蒂用的是同一种。",
+   "what": [
+    "科西嘉是地中海里归法国管的一个岛，离意大利比离法国本土近。岛上叫涅露秋的葡萄，到了托斯卡纳就叫桑娇维塞。这瓶用的就是它，12.5 度，在法国超市是平价货。"
+   ],
+   "money": [
+    "2024 年份 5.80 欧。旁边还有瓶长得差不多的，2023 年份，标“美丽岛地区餐酒”，也是 5.80 欧。同样的钱，挑标科西嘉法定产区的这瓶。"
+   ],
+   "now": [
+    "店里让两年内喝掉，2024 年份正是现在开。最多拖到 2028 年，再放没什么好处，红果子味一淡，就只剩酸了。"
+   ],
+   "get": "法国超市的科西嘉货架上有，白的、粉红的摆在一起，拿红的认 Rouge。",
+   "nose": "红樱桃混着黑莓，再有一丝太阳晒过的野草香。",
+   "mouth": "别看度数低，喝着不寡淡。酸挺活泼，涩味细，不碍事。",
+   "end": "樱桃味很快收住，嘴里清清爽爽。",
+   "cmp": "鲁芬诺公爵珍藏也是这种葡萄，厚一档，还有黑巧克力和烟草味。这瓶轻、简单，涩和酸都低，平常吃饭开一瓶正好。",
+   "land": [
+    "岛上夏天又热又干，冬天才下雨。西边多是花岗岩碎成的沙土，东边平原是河水冲来的泥沙和泥灰岩。",
+    "岛上如今多半做粉红：2024 年的法定产区酒，100 瓶里有 73 瓶是粉红，红的只有 13 瓶。"
+   ],
+   "food": [
+    [
+     "番茄肉酱面",
+     "桑娇维塞配番茄，意大利人早试过了，酸对酸。"
+    ],
+    [
+     "红烧狮子头",
+     "酱汁浓，它有酸，吃第二个也不腻。"
+    ],
+    [
+     "番茄炒蛋",
+     "菜不重，酒也不重，番茄再酸，这酒也跟得上。"
+    ],
+    [
+     "冷切香肠",
+     "香肠又咸又油，它的酸正好清口。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-castiglioni-chianti",
+     "意大利那边的同一种葡萄，国内好找"
+    ],
+    [
+     "w-canarelli-figari",
+     "同在岛上，名家做的，浓得多"
+    ],
+    [
+     "w-ruffino-ducale",
+     "也是桑娇维塞，更厚，能多放几年"
+    ],
+    [
+     "w-berne-cotes-de-provence",
+     "对岸普罗旺斯的，软一点，带胡椒"
+    ]
+   ],
+   "label": [
+    [
+     "Réserve du Président",
+     "牌子名，直译“总统的珍藏”，不是等级"
+    ],
+    [
+     "Corse / Vin de Corse",
+     "科西嘉法定产区，1976 年定的"
+    ],
+    [
+     "Île de Beauté",
+     "美丽岛，科西嘉的外号，标它的是地区餐酒"
+    ],
+    [
+     "Nielluccio",
+     "涅露秋，就是桑娇维塞"
+    ]
+   ],
+   "story": [
+    "1960 年代初，约 1.7 万名从阿尔及利亚回来的法国人到了岛上，重新种起葡萄，图产量，酒卖得便宜。到 1970 年代，这种酒卖不动了。",
+    "后来二十年里，岛上的葡萄园从 3.2 万公顷缩到 1 万公顷上下。1990 年代初，才有一部分酒农掉过头，改成少产、做好。"
+   ],
+   "src": [
+    [
+     "E.Leclerc：2024 年份",
+     "https://www.e.leclerc/fp/reserve-du-president-2024-vin-de-corse-ou-corse-aop-rouge-75-cl-3268957044011"
+    ],
+    [
+     "E.Leclerc：科西嘉酒",
+     "https://www.e.leclerc/cat/vins-de-corse"
+    ],
+    [
+     "维基百科（法文）：科西嘉 AOC",
+     "https://fr.wikipedia.org/wiki/Corse_(AOC)"
+    ],
+    [
+     "维基百科（法文）：科西嘉葡萄园",
+     "https://fr.wikipedia.org/wiki/Vignoble_de_Corse"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2024 年份 750 毫升 5.80 欧，标科西嘉 AOP；酒精度 12.5；葡萄 Nielluccio；红果黑果，饱满细腻；两年内喝",
+    "https://www.e.leclerc/fp/reserve-du-president-2024-vin-de-corse-ou-corse-aop-rouge-75-cl-3268957044011"
+   ],
+   [
+    "2023 年份美丽岛 IGP 红也是 5.80 欧，别混",
+    "https://www.e.leclerc/cat/vins-de-corse"
+   ],
+   [
+    "AOC 1976 年 4 月 2 日；涅露秋就是桑娇维塞；西边花岗岩沙土，东边冲积土、泥灰岩；2024 年粉红 73%、白 14%、红 13%",
+    "https://fr.wikipedia.org/wiki/Corse_(AOC)"
+   ],
+   [
+    "1.7 万名阿尔及利亚回国者；32000 公顷减到约 10000 公顷；1990 年代初转做质量",
+    "https://fr.wikipedia.org/wiki/Vignoble_de_Corse"
+   ],
+   [
+    "野香草味、酸的高低按科西嘉红同类写的",
+    "味道按同类写的"
+   ],
+   [
+    "名单写的歌海娜没查到，超市页只列涅露秋一种",
+    "https://www.e.leclerc/fp/reserve-du-president-2024-vin-de-corse-ou-corse-aop-rouge-75-cl-3268957044011"
+   ],
+   [
+    "年份滑条最老一年是估的",
+    "估的"
+   ]
+  ]
+ }
+]

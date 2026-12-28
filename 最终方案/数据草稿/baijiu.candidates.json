@@ -1,0 +1,3810 @@
+[
+  {
+    "seq": 1,
+    "group": "十七家名酒当家款",
+    "zh": "贵州茅台酒（飞天）",
+    "en": "Kweichow Moutai (Feitian)",
+    "maker": "贵州茅台",
+    "aroma": "酱香",
+    "aromaNote": null,
+    "province": "贵州",
+    "city": "遵义",
+    "place": "贵州遵义仁怀茅台镇",
+    "appraisals": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "appraisalsOf": "茅台酒",
+    "qualityAppraisals": [],
+    "awardsNote": null,
+    "abv": 53,
+    "abvNote": null,
+    "abvAlt": [],
+    "edition": "飞天",
+    "volumeMl": null,
+    "grain": "高粱",
+    "grainNote": null,
+    "craft": "小麦做的高温大曲",
+    "bottle": "乳白色不透明玻璃瓶，直身圆柱、平肩、短细颈；瓶口里有防倒灌的小玻璃珠（倒出来是细细一股）",
+    "labelNotes": "红色旋盖外裹胶帽；瓶口系两根红飘带；正标白底，一条斜红带上写白字“贵州茅台酒”，左上角金色飞天图",
+    "priceTier": "超高端",
+    "priceNote": null,
+    "sources": [
+      {
+        "title": "维基·茅台酒",
+        "url": "https://zh.wikipedia.org/zh-cn/茅台酒",
+        "for": null,
+        "note": null
+      },
+      {
+        "title": "界面",
+        "url": "https://m.jiemian.com/article/13016154.html",
+        "for": "瓶和飘带",
+        "note": null
+      }
+    ],
+    "sourcesNote": null,
+    "status": "核对记录未单独提及",
+    "reviewTags": [],
+    "draftBatch": "第一批（06 稿点名）",
+    "photoChecked": false,
+    "checkedThisRound": [
+      "名酒届次：和本轮在新京报、人民网、维基等处读到的五届名单一致（没有官方原件）"
+    ],
+    "issues": [
+      "品牌题字和飞天图是注册商标，能否“照着重画”原稿拿不准（06 稿·待核对末条）"
+    ],
+    "derived": {
+      "timesListed": 5,
+      "makerAppraisals": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "abvBand": "53 度及以上",
+      "bottleMaterial": "乳白玻璃",
+      "opaque": true,
+      "bottleBasis": "有文字出处（界面：瓶和飘带），未对照片"
+    },
+    "suggested": {
+      "modelBatch": "样品",
+      "sample": true,
+      "needs": [
+        "乳白玻璃",
+        "红飘带",
+        "书法字（斜带上的酒名）"
+      ],
+      "ingredient": "酱香白酒（53 度）样品阶段先指向这一瓶"
+    },
+    "raw": {
+      "line": 30,
+      "酒名": "贵州茅台酒（飞天）",
+      "酒厂和产区": "贵州茅台／贵州遵义仁怀茅台镇",
+      "香型": "酱香",
+      "度数": "53",
+      "评选": "五届全中（1952–1989）",
+      "原料和曲": "高粱；小麦做的高温大曲",
+      "价位档": "超高端",
+      "瓶子外观": "乳白色不透明玻璃瓶，直身圆柱、平肩、短细颈；红色旋盖外裹胶帽，瓶口系两根红飘带；正标白底，一条斜红带上写白字“贵州茅台酒”，左上角金色飞天图；瓶口里有防倒灌的小玻璃珠，所以倒出来是细细一股",
+      "出处": "[维基·茅台酒](https://zh.wikipedia.org/zh-cn/茅台酒)；瓶和飘带：[界面](https://m.jiemian.com/article/13016154.html)"
+    }
+  },
+  {
+    "seq": 2,
+    "group": "十七家名酒当家款",
+    "zh": "五粮液（第八代）",
+    "en": "Wuliangye",
+    "maker": "五粮液",
+    "aroma": "浓香",
+    "aromaNote": null,
+    "province": "四川",
+    "city": "宜宾",
+    "place": "四川宜宾",
+    "appraisals": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "appraisalsOf": "五粮液",
+    "qualityAppraisals": [],
+    "awardsNote": null,
+    "abv": 52,
+    "abvNote": "出处栏注明：52 度见电商商品页，待核",
+    "abvAlt": [],
+    "edition": "第八代（原稿出处栏：2019 年上市）",
+    "volumeMl": null,
+    "grain": "高粱、大米、糯米、小麦、玉米五种粮",
+    "grainNote": null,
+    "craft": "大曲",
+    "bottle": "透明厚壁玻璃瓶，像个鼓，中间鼓、两头收，表面一圈竖棱；长颈",
+    "labelNotes": "正面红底金字的标和圆形徽记；红色盖子外面还套一层透明防伪外盖",
+    "priceTier": "高端",
+    "priceNote": null,
+    "sources": [
+      {
+        "title": "维基·五粮液",
+        "url": "https://zh.wikipedia.org/zh-cn/五粮液",
+        "for": null,
+        "note": null
+      },
+      {
+        "title": "川观",
+        "url": "https://cbgc.scol.com.cn/news/124571",
+        "for": "第八代 2019 年上市",
+        "note": null
+      }
+    ],
+    "sourcesNote": "52 度见电商商品页，待核",
+    "status": "核对记录点名：瓶形和颜色尤其要对图",
+    "reviewTags": [
+      "点名对图"
+    ],
+    "draftBatch": "第一批（06 稿点名）",
+    "photoChecked": false,
+    "checkedThisRound": [
+      "名酒届次：和本轮在新京报、人民网、维基等处读到的五届名单一致（没有官方原件）"
+    ],
+    "issues": [
+      "52 度出处是电商商品页，本表标“待核”；06 稿·待核对第 5 条却把五粮液列入“度数已查到出处”，两稿口径不一"
+    ],
+    "derived": {
+      "timesListed": 4,
+      "makerAppraisals": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "abvBand": "43–52 度",
+      "bottleMaterial": "透明玻璃",
+      "opaque": false,
+      "bottleBasis": "凭印象，未对照片"
+    },
+    "suggested": {
+      "modelBatch": "样品",
+      "sample": true,
+      "needs": [
+        "透明零件（透明防伪外盖）",
+        "无色酒在透明瓶里的液面和折射"
+      ],
+      "ingredient": null
+    },
+    "raw": {
+      "line": 31,
+      "酒名": "五粮液（第八代）",
+      "酒厂和产区": "五粮液／四川宜宾",
+      "香型": "浓香",
+      "度数": "52",
+      "评选": "四届（1963、1979、1984、1989）",
+      "原料和曲": "高粱、大米、糯米、小麦、玉米五种粮；大曲",
+      "价位档": "高端",
+      "瓶子外观": "透明厚壁玻璃瓶，像个鼓，中间鼓、两头收，表面一圈竖棱；长颈；正面红底金字的标和圆形徽记；红色盖子外面还套一层透明防伪外盖",
+      "出处": "[维基·五粮液](https://zh.wikipedia.org/zh-cn/五粮液)；第八代 2019 年上市：[川观](https://cbgc.scol.com.cn/news/124571)；52 度见电商商品页，待核"
+    }
+  },
+  {
+    "seq": 3,
+    "group": "十七家名酒当家款",
+    "zh": "泸州老窖特曲",
+    "en": "Luzhou Laojiao Tequ",
+    "maker": "泸州老窖",
+    "aroma": "浓香",
+    "aromaNote": null,
+    "province": "四川",
+    "city": "泸州",
+    "place": "四川泸州",
+    "appraisals": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "appraisalsOf": "泸州大曲酒（1952）／泸州老窖特曲（1963 起）",
+    "qualityAppraisals": [],
+    "awardsNote": null,
+    "abv": 52,
+    "abvNote": "“老字号”第十代这一款",
+    "abvAlt": [],
+    "edition": "“老字号”第十代",
+    "volumeMl": null,
+    "grain": "高粱（单粮，配料表写水、高粱、小麦）",
+    "grainNote": null,
+    "craft": "小麦大曲；泥窖发酵",
+    "bottle": "玻璃四方瓶（不是圆瓶）",
+    "labelNotes": "红色外盒；酒标、瓶盖颜色待对照片",
+    "priceTier": "中端～次高端",
+    "priceNote": "中端到次高端之间",
+    "sources": [
+      {
+        "title": "维基·泸州老窖",
+        "url": "https://zh.wikipedia.org/zh-cn/泸州老窖",
+        "for": null,
+        "note": null
+      },
+      {
+        "title": "什么值得买晒单",
+        "url": "https://post.smzdm.com/p/akl0l42r/",
+        "for": "瓶形、度数、配料",
+        "note": null
+      }
+    ],
+    "sourcesNote": null,
+    "status": "核对记录改过：圆瓶→玻璃四方瓶",
+    "reviewTags": [
+      "改过"
+    ],
+    "draftBatch": "两稿均未分批",
+    "photoChecked": false,
+    "checkedThisRound": [
+      "名酒届次：和本轮在新京报、人民网、维基等处读到的五届名单一致（没有官方原件）"
+    ],
+    "issues": [
+      "06 稿·代表样本 3 仍写“印象里是透明玻璃圆瓶配红色大标和金盖”，与本表（四方瓶）矛盾，以本表为准",
+      "价位跨两档，做筛选前要定一档",
+      "酒标、瓶盖颜色待对照片",
+      "玻璃是否透明原稿没写"
+    ],
+    "derived": {
+      "timesListed": 5,
+      "makerAppraisals": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "abvBand": "43–52 度",
+      "bottleMaterial": "玻璃（透明度未写）",
+      "opaque": null,
+      "bottleBasis": "有文字出处（什么值得买晒单），未对照片"
+    },
+    "suggested": {
+      "modelBatch": "批次1",
+      "sample": false,
+      "needs": [],
+      "ingredient": "浓香白酒（52 度）首选指向这一瓶"
+    },
+    "raw": {
+      "line": 32,
+      "酒名": "泸州老窖特曲",
+      "酒厂和产区": "泸州老窖／四川泸州",
+      "香型": "浓香",
+      "度数": "52（“老字号”第十代这一款）",
+      "评选": "五届全中",
+      "原料和曲": "高粱（单粮，配料表写水、高粱、小麦）；小麦大曲；泥窖发酵",
+      "价位档": "中端到次高端之间",
+      "瓶子外观": "玻璃四方瓶（不是圆瓶），红色外盒；酒标、瓶盖颜色待对照片",
+      "出处": "[维基·泸州老窖](https://zh.wikipedia.org/zh-cn/泸州老窖)；瓶形、度数、配料：[什么值得买晒单](https://post.smzdm.com/p/akl0l42r/)"
+    }
+  },
+  {
+    "seq": 4,
+    "group": "十七家名酒当家款",
+    "zh": "青花汾酒 20",
+    "en": "Fenjiu Qinghua 20",
+    "maker": "山西汾酒",
+    "aroma": "清香",
+    "aromaNote": null,
+    "province": "山西",
+    "city": "吕梁",
+    "place": "山西吕梁汾阳杏花村",
+    "appraisals": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "appraisalsOf": "汾酒",
+    "qualityAppraisals": [],
+    "awardsNote": null,
+    "abv": 53,
+    "abvNote": "另有 42",
+    "abvAlt": [
+      42
+    ],
+    "edition": "青花 20",
+    "volumeMl": null,
+    "grain": "高粱",
+    "grainNote": null,
+    "craft": "大麦加豌豆做的大曲；埋在地下的陶缸里发酵",
+    "bottle": "白底蓝花的青花瓷瓶，直筒带圆肩、短颈",
+    "labelNotes": "瓶身正中一个大“汾”字，周围写满各种字体的“酒”字",
+    "priceTier": "次高端",
+    "priceNote": null,
+    "sources": [
+      {
+        "title": "维基·汾酒",
+        "url": "https://zh.wikipedia.org/zh-cn/汾酒",
+        "for": null,
+        "note": null
+      },
+      {
+        "title": "什么值得买商品页",
+        "url": "https://www.smzdm.com/p/1120183/",
+        "for": "53 度",
+        "note": null
+      }
+    ],
+    "sourcesNote": "瓶身“汾”字加各种字体“酒”字的写法，多个商品页都这么写，形状仍待对照片",
+    "status": "核对记录未单独提及（出处栏注明形状仍待对照片）",
+    "reviewTags": [],
+    "draftBatch": "第一批（06 稿点名）",
+    "photoChecked": false,
+    "checkedThisRound": [
+      "名酒届次：和本轮在新京报、人民网、维基等处读到的五届名单一致（没有官方原件）"
+    ],
+    "issues": [
+      "评上名酒的是“汾酒”，不是这一瓶，属性卡要写清"
+    ],
+    "derived": {
+      "timesListed": 5,
+      "makerAppraisals": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "abvBand": "53 度及以上",
+      "bottleMaterial": "陶瓷",
+      "opaque": true,
+      "bottleBasis": "“汾”字加各体“酒”字有文字出处（多个商品页），形状未对照片"
+    },
+    "suggested": {
+      "modelBatch": "样品",
+      "sample": true,
+      "needs": [
+        "整瓶釉面花纹",
+        "青花纹样",
+        "书法大字（“汾”字和多种字体的“酒”字）"
+      ],
+      "ingredient": null
+    },
+    "raw": {
+      "line": 33,
+      "酒名": "青花汾酒 20",
+      "酒厂和产区": "山西汾酒／山西吕梁汾阳杏花村",
+      "香型": "清香",
+      "度数": "53（另有 42）",
+      "评选": "五届全中（评上的是“汾酒”）",
+      "原料和曲": "高粱；大麦加豌豆做的大曲；埋在地下的陶缸里发酵",
+      "价位档": "次高端",
+      "瓶子外观": "白底蓝花的青花瓷瓶，直筒带圆肩、短颈；瓶身正中一个大“汾”字，周围写满各种字体的“酒”字",
+      "出处": "[维基·汾酒](https://zh.wikipedia.org/zh-cn/汾酒)；53 度：[什么值得买商品页](https://www.smzdm.com/p/1120183/)；瓶身“汾”字加各种字体“酒”字的写法，多个商品页都这么写，形状仍待对照片"
+    }
+  },
+  {
+    "seq": 5,
+    "group": "十七家名酒当家款",
+    "zh": "西凤酒（绿瓶）",
+    "en": "Xifengjiu",
+    "maker": "陕西西凤",
+    "aroma": "凤香",
+    "aromaNote": null,
+    "province": "陕西",
+    "city": "宝鸡",
+    "place": "陕西宝鸡凤翔柳林镇",
+    "appraisals": [
+      1,
+      2,
+      4,
+      5
+    ],
+    "appraisalsOf": "西凤酒",
+    "qualityAppraisals": [],
+    "awardsNote": null,
+    "abv": 55,
+    "abvNote": "另有 45，待核",
+    "abvAlt": [],
+    "edition": "绿瓶（老酒友叫“绿脖西凤”）",
+    "volumeMl": null,
+    "grain": "高粱",
+    "grainNote": null,
+    "craft": "大麦加豌豆做的大曲；土窖发酵，存在叫“酒海”的大藤条容器里",
+    "bottle": "翠绿色玻璃瓶，直身长脖子",
+    "labelNotes": "白底红字标，有凤凰图案；金属旋盖",
+    "priceTier": "口粮",
+    "priceNote": null,
+    "sources": [
+      {
+        "title": "维基·西凤酒",
+        "url": "https://zh.wikipedia.org/zh-cn/西凤酒",
+        "for": null,
+        "note": null
+      }
+    ],
+    "sourcesNote": null,
+    "status": "核对记录点名：瓶形和颜色尤其要对图",
+    "reviewTags": [
+      "点名对图"
+    ],
+    "draftBatch": "第一批（06 稿点名）",
+    "photoChecked": false,
+    "checkedThisRound": [
+      "名酒届次：和本轮在新京报、人民网、维基等处读到的五届名单一致（没有官方原件）"
+    ],
+    "issues": [
+      "45 度版本待核"
+    ],
+    "derived": {
+      "timesListed": 4,
+      "makerAppraisals": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "abvBand": "53 度及以上",
+      "bottleMaterial": "有色玻璃",
+      "opaque": false,
+      "bottleBasis": "凭印象，未对照片"
+    },
+    "suggested": {
+      "modelBatch": "批次1",
+      "sample": false,
+      "needs": [],
+      "ingredient": null
+    },
+    "raw": {
+      "line": 34,
+      "酒名": "西凤酒（绿瓶）",
+      "酒厂和产区": "陕西西凤／陕西宝鸡凤翔柳林镇",
+      "香型": "凤香",
+      "度数": "55（另有 45，待核）",
+      "评选": "四届（1952、1963、1984、1989）",
+      "原料和曲": "高粱；大麦加豌豆做的大曲；土窖发酵，存在叫“酒海”的大藤条容器里",
+      "价位档": "口粮",
+      "瓶子外观": "翠绿色玻璃瓶，直身长脖子（老酒友叫“绿脖西凤”）；白底红字标，有凤凰图案；金属旋盖。待对照片",
+      "出处": "[维基·西凤酒](https://zh.wikipedia.org/zh-cn/西凤酒)"
+    }
+  },
+  {
+    "seq": 6,
+    "group": "十七家名酒当家款",
+    "zh": "董酒",
+    "en": "Dongjiu",
+    "maker": "贵州董酒",
+    "aroma": "董香",
+    "aromaNote": "也叫药香",
+    "province": "贵州",
+    "city": "遵义",
+    "place": "贵州遵义董公寺",
+    "appraisals": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "appraisalsOf": "董酒",
+    "qualityAppraisals": [],
+    "awardsNote": null,
+    "abv": 54,
+    "abvNote": "白标、红标、国密几款商品页都是 54；评奖时是 58°、38°",
+    "abvAlt": [],
+    "edition": null,
+    "volumeMl": null,
+    "grain": "高粱",
+    "grainNote": null,
+    "craft": "大曲、小曲一起用，做曲时加一百多味中草药",
+    "bottle": "待核。印象里老款是棕色瓶贴白标或红标，新款是深色陶瓷感的瓶",
+    "labelNotes": null,
+    "priceTier": "中端～次高端",
+    "priceNote": "中端到次高端（看款，待核）",
+    "sources": [
+      {
+        "title": "维基·董酒",
+        "url": "https://zh.wikipedia.org/zh-cn/董酒",
+        "for": null,
+        "note": null
+      },
+      {
+        "title": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202608073835494918.html",
+        "for": "董香国标",
+        "note": null
+      }
+    ],
+    "sourcesNote": null,
+    "status": "核对记录未单独提及",
+    "reviewTags": [],
+    "draftBatch": "两稿均未分批",
+    "photoChecked": false,
+    "checkedThisRound": [
+      "名酒届次：和本轮在新京报、人民网、维基等处读到的五届名单一致（没有官方原件）"
+    ],
+    "issues": [
+      "具体酒款未定（白标／红标／国密），瓶形和价位随款而变",
+      "瓶形待核"
+    ],
+    "derived": {
+      "timesListed": 4,
+      "makerAppraisals": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "abvBand": "53 度及以上",
+      "bottleMaterial": "待核",
+      "opaque": null,
+      "bottleBasis": "待核（只有印象）"
+    },
+    "suggested": {
+      "modelBatch": "批次3",
+      "sample": false,
+      "needs": [
+        "陶瓷釉面（对照片后定）"
+      ],
+      "ingredient": null
+    },
+    "raw": {
+      "line": 35,
+      "酒名": "董酒",
+      "酒厂和产区": "贵州董酒／贵州遵义董公寺",
+      "香型": "董香（也叫药香）",
+      "度数": "54（白标、红标、国密几款商品页都是 54；评奖时是 58°、38°）",
+      "评选": "四届（1963、1979、1984、1989）",
+      "原料和曲": "高粱；大曲、小曲一起用，做曲时加一百多味中草药",
+      "价位档": "中端到次高端（看款，待核）",
+      "瓶子外观": "待核。印象里老款是棕色瓶贴白标或红标，新款是深色陶瓷感的瓶",
+      "出处": "[维基·董酒](https://zh.wikipedia.org/zh-cn/董酒)；董香国标：[东方财富](https://finance.eastmoney.com/a/202608073835494918.html)"
+    }
+  },
+  {
+    "seq": 7,
+    "group": "十七家名酒当家款",
+    "zh": "古井贡酒 · 年份原浆 古 20",
+    "en": "Gujinggong Nianfen Yuanjiang Gu 20",
+    "maker": "古井贡酒",
+    "aroma": "浓香",
+    "aromaNote": null,
+    "province": "安徽",
+    "city": "亳州",
+    "place": "安徽亳州古井镇",
+    "appraisals": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "appraisalsOf": "古井贡酒",
+    "qualityAppraisals": [],
+    "awardsNote": null,
+    "abv": 52,
+    "abvNote": null,
+    "abvAlt": [],
+    "edition": "年份原浆 古 20",
+    "volumeMl": null,
+    "grain": "高粱、大米、小麦、糯米、玉米",
+    "grainNote": null,
+    "craft": "大曲",
+    "bottle": "不透明的瓶子，导购帖都叫它“盘龙玉玺”瓶",
+    "labelNotes": "瓶身有龙纹浮雕、砂金烤花；颜色两处说法不一（一处写黑色，一处写青瓷）",
+    "priceTier": "次高端",
+    "priceNote": null,
+    "sources": [
+      {
+        "title": "维基·古井贡酒",
+        "url": "https://zh.wikipedia.org/zh-cn/古井贡酒",
+        "for": null,
+        "note": null
+      },
+      {
+        "title": "什么值得买商品页",
+        "url": "https://www.smzdm.com/p/178226379/",
+        "for": "52 度",
+        "note": null
+      },
+      {
+        "title": "什么值得买",
+        "url": "https://post.smzdm.com/p/a2qd22e7/",
+        "for": "瓶子",
+        "note": "（黑色一说只在搜索摘要里看到）"
+      }
+    ],
+    "sourcesNote": null,
+    "status": "核对记录改过：半磨砂半透明方瓶→不透明“盘龙玉玺”瓶",
+    "reviewTags": [
+      "改过"
+    ],
+    "draftBatch": "两稿均未分批",
+    "photoChecked": false,
+    "checkedThisRound": [
+      "名酒届次：和本轮在新京报、人民网、维基等处读到的五届名单一致（没有官方原件）"
+    ],
+    "issues": [
+      "材质原稿没写（只写“不透明”）",
+      "颜色两处说法不一（黑色／青瓷），建模前必须对照片",
+      "06 稿·代表样本 7 仍写“圆角方瓶，半磨砂半透明，正面烫金大数字”，与本表矛盾，以本表为准"
+    ],
+    "derived": {
+      "timesListed": 4,
+      "makerAppraisals": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "abvBand": "43–52 度",
+      "bottleMaterial": "不透明（材质未写）",
+      "opaque": true,
+      "bottleBasis": "有文字出处（什么值得买；黑色一说只见搜索摘要），未对照片"
+    },
+    "suggested": {
+      "modelBatch": "批次2",
+      "sample": false,
+      "needs": [
+        "整瓶花纹或浮雕（对照片后定）"
+      ],
+      "ingredient": null
+    },
+    "raw": {
+      "line": 36,
+      "酒名": "古井贡酒 · 年份原浆 古 20",
+      "酒厂和产区": "古井贡酒／安徽亳州古井镇",
+      "香型": "浓香",
+      "度数": "52",
+      "评选": "四届（1963、1979、1984、1989）",
+      "原料和曲": "高粱、大米、小麦、糯米、玉米；大曲",
+      "价位档": "次高端",
+      "瓶子外观": "不透明的瓶子，导购帖都叫它“盘龙玉玺”瓶，瓶身有龙纹浮雕、砂金烤花；颜色两处说法不一（一处写黑色，一处写青瓷）。原稿写的“下半截磨砂、上半截透明”对不上，建模前必须对照片",
+      "出处": "[维基·古井贡酒](https://zh.wikipedia.org/zh-cn/古井贡酒)；52 度：[什么值得买商品页](https://www.smzdm.com/p/178226379/)；瓶子：[什么值得买](https://post.smzdm.com/p/a2qd22e7/)（黑色一说只在搜索摘要里看到）"
+    }
+  },
+  {
+    "seq": 8,
+    "group": "十七家名酒当家款",
+    "zh": "剑南春（水晶剑）",
+    "en": null,
+    "maker": "剑南春",
+    "aroma": "浓香",
+    "aromaNote": null,
+    "province": "四川",
+    "city": "德阳",
+    "place": "四川德阳绵竹",
+    "appraisals": [
+      3,
+      4,
+      5
+    ],
+    "appraisalsOf": "剑南春",
+    "qualityAppraisals": [],
+    "awardsNote": null,
+    "abv": 52,
+    "abvNote": "另有 38、46，待核",
+    "abvAlt": [],
+    "edition": "水晶剑",
+    "volumeMl": null,
+    "grain": "高粱、大米、糯米、小麦、玉米（待核）",
+    "grainNote": null,
+    "craft": "大曲",
+    "bottle": "透明玻璃圆柱瓶，瓶身有凸起的莲花纹",
+    "labelNotes": "腰间一圈红底金字的标；红色盖",
+    "priceTier": "次高端",
+    "priceNote": null,
+    "sources": [
+      {
+        "title": "维基·剑南春",
+        "url": "https://zh.wikipedia.org/zh-cn/剑南春",
+        "for": null,
+        "note": null
+      }
+    ],
+    "sourcesNote": null,
+    "status": "核对记录未单独提及",
+    "reviewTags": [],
+    "draftBatch": "第一批（06 稿点名）",
+    "photoChecked": false,
+    "checkedThisRound": [
+      "名酒届次：和本轮在新京报、人民网、维基等处读到的五届名单一致（没有官方原件）"
+    ],
+    "issues": [
+      "原料“五种粮”待核",
+      "38、46 度版本待核"
+    ],
+    "derived": {
+      "timesListed": 3,
+      "makerAppraisals": [
+        3,
+        4,
+        5
+      ],
+      "abvBand": "43–52 度",
+      "bottleMaterial": "透明玻璃",
+      "opaque": false,
+      "bottleBasis": "凭印象，未对照片"
+    },
+    "suggested": {
+      "modelBatch": "批次1",
+      "sample": false,
+      "needs": [
+        "玻璃凸纹（莲花纹，可先用凸纹贴图）"
+      ],
+      "ingredient": null
+    },
+    "raw": {
+      "line": 37,
+      "酒名": "剑南春（水晶剑）",
+      "酒厂和产区": "剑南春／四川德阳绵竹",
+      "香型": "浓香",
+      "度数": "52（另有 38、46，待核）",
+      "评选": "三届（1979、1984、1989）",
+      "原料和曲": "高粱、大米、糯米、小麦、玉米（待核）；大曲",
+      "价位档": "次高端",
+      "瓶子外观": "透明玻璃圆柱瓶，瓶身有凸起的莲花纹；腰间一圈红底金字的标；红色盖",
+      "出处": "[维基·剑南春](https://zh.wikipedia.org/zh-cn/剑南春)"
+    }
+  },
+  {
+    "seq": 9,
+    "group": "十七家名酒当家款",
+    "zh": "洋河 · 海之蓝",
+    "en": "Yanghe Haizhilan",
+    "maker": "洋河股份",
+    "aroma": "浓香",
+    "aromaNote": "主打“绵柔”",
+    "province": "江苏",
+    "city": "宿迁",
+    "place": "江苏宿迁洋河镇",
+    "appraisals": [
+      3,
+      4,
+      5
+    ],
+    "appraisalsOf": "洋河大曲",
+    "qualityAppraisals": [],
+    "awardsNote": null,
+    "abv": 52,
+    "abvNote": "另有 42",
+    "abvAlt": [
+      42
+    ],
+    "edition": "海之蓝",
+    "volumeMl": null,
+    "grain": "多种粮食（商品页配料写高粱、大米、糯米、玉米、小麦、大麦、豌豆，不是只用高粱）",
+    "grainNote": null,
+    "craft": "小麦、大麦、豌豆做大曲",
+    "bottle": "海蓝色玻璃瓶，像一滴水，瓶身光滑没有棱",
+    "labelNotes": "银白色字；蓝色或银色盖。蓝色是喷在玻璃上还是玻璃本身的颜色，待对照片",
+    "priceTier": "中端",
+    "priceNote": null,
+    "sources": [
+      {
+        "title": "维基·洋河大曲",
+        "url": "https://zh.wikipedia.org/zh-cn/洋河大曲",
+        "for": null,
+        "note": null
+      }
+    ],
+    "sourcesNote": null,
+    "status": "核对记录改过：原料由“只用高粱”改为多种粮食",
+    "reviewTags": [
+      "改过"
+    ],
+    "draftBatch": "第一批（06 稿点名）",
+    "photoChecked": false,
+    "checkedThisRound": [
+      "名酒届次：和本轮在新京报、人民网、维基等处读到的五届名单一致（没有官方原件）"
+    ],
+    "issues": [
+      "蓝色是喷涂还是玻璃本色待对照片（决定要不要做渐变／喷涂玻璃）",
+      "评上名酒的是“洋河大曲”，不是这一瓶"
+    ],
+    "derived": {
+      "timesListed": 3,
+      "makerAppraisals": [
+        3,
+        4,
+        5
+      ],
+      "abvBand": "43–52 度",
+      "bottleMaterial": "有色玻璃",
+      "opaque": false,
+      "bottleBasis": "凭印象，未对照片"
+    },
+    "suggested": {
+      "modelBatch": "批次2",
+      "sample": false,
+      "needs": [
+        "渐变或喷涂玻璃（对照片后定）"
+      ],
+      "ingredient": null
+    },
+    "raw": {
+      "line": 38,
+      "酒名": "洋河 · 海之蓝",
+      "酒厂和产区": "洋河股份／江苏宿迁洋河镇",
+      "香型": "浓香（主打“绵柔”）",
+      "度数": "52（另有 42）",
+      "评选": "三届（1979、1984、1989，评上的是“洋河大曲”）",
+      "原料和曲": "多种粮食（商品页配料写高粱、大米、糯米、玉米、小麦、大麦、豌豆，不是只用高粱）；小麦、大麦、豌豆做大曲",
+      "价位档": "中端",
+      "瓶子外观": "海蓝色玻璃瓶，像一滴水，瓶身光滑没有棱；银白色字；蓝色或银色盖。蓝色是喷在玻璃上还是玻璃本身的颜色，待对照片",
+      "出处": "[维基·洋河大曲](https://zh.wikipedia.org/zh-cn/洋河大曲)"
+    }
+  },
+  {
+    "seq": 10,
+    "group": "十七家名酒当家款",
+    "zh": "全兴大曲",
+    "en": null,
+    "maker": "全兴酒业",
+    "aroma": "浓香",
+    "aromaNote": null,
+    "province": "四川",
+    "city": "成都",
+    "place": "四川成都",
+    "appraisals": [
+      2,
+      4,
+      5
+    ],
+    "appraisalsOf": "全兴大曲",
+    "qualityAppraisals": [],
+    "awardsNote": null,
+    "abv": null,
+    "abvNote": "待核",
+    "abvAlt": [],
+    "edition": null,
+    "volumeMl": null,
+    "grain": null,
+    "grainNote": null,
+    "craft": null,
+    "bottle": null,
+    "labelNotes": null,
+    "priceTier": null,
+    "priceNote": "待核",
+    "sources": [
+      {
+        "title": "新京报",
+        "url": "https://m.bjnews.com.cn/detail/155143364614065.html",
+        "for": "香型和名酒",
+        "note": null
+      },
+      {
+        "title": "维基·水井坊",
+        "url": "https://zh.wikipedia.org/zh-cn/水井坊",
+        "for": "和水井坊的关系",
+        "note": null
+      }
+    ],
+    "sourcesNote": null,
+    "status": "核对记录未单独提及",
+    "reviewTags": [],
+    "draftBatch": "第二批（两稿均列为资料最不全）",
+    "photoChecked": false,
+    "checkedThisRound": [
+      "名酒届次：和本轮在新京报、人民网、维基等处读到的五届名单一致（没有官方原件）"
+    ],
+    "issues": [
+      "度数、原料、价位、瓶形全部待核",
+      "现款选哪一瓶未定"
+    ],
+    "derived": {
+      "timesListed": 3,
+      "makerAppraisals": [
+        2,
+        4,
+        5
+      ],
+      "abvBand": null,
+      "bottleMaterial": "待核",
+      "opaque": null,
+      "bottleBasis": "待核（无任何外观资料）"
+    },
+    "suggested": {
+      "modelBatch": "批次3",
+      "sample": false,
+      "needs": [
+        "对照片后定"
+      ],
+      "ingredient": null
+    },
+    "raw": {
+      "line": 39,
+      "酒名": "全兴大曲",
+      "酒厂和产区": "全兴酒业／四川成都",
+      "香型": "浓香",
+      "度数": "待核",
+      "评选": "三届（1963、1984、1989）",
+      "原料和曲": "待核",
+      "价位档": "待核",
+      "瓶子外观": "待核",
+      "出处": "香型和名酒：[新京报](https://m.bjnews.com.cn/detail/155143364614065.html)；和水井坊的关系：[维基·水井坊](https://zh.wikipedia.org/zh-cn/水井坊)"
+    }
+  },
+  {
+    "seq": 11,
+    "group": "十七家名酒当家款",
+    "zh": "双沟大曲（或珍宝坊）",
+    "en": null,
+    "maker": "双沟酒业（属洋河）",
+    "aroma": "浓香",
+    "aromaNote": null,
+    "province": "江苏",
+    "city": "宿迁",
+    "place": "江苏宿迁泗洪双沟镇",
+    "appraisals": [
+      4,
+      5
+    ],
+    "appraisalsOf": "双沟大曲",
+    "qualityAppraisals": [],
+    "awardsNote": null,
+    "abv": null,
+    "abvNote": "待核；外观栏另写：珍宝坊“君坊”大瓶 41.8 度，顶上 20 毫升小瓶装 68 度原浆",
+    "abvAlt": [],
+    "edition": "未定：双沟大曲 或 珍宝坊（“君坊”41.8 度，500+20 毫升）",
+    "volumeMl": null,
+    "grain": null,
+    "grainNote": null,
+    "craft": null,
+    "bottle": "“珍宝坊”确实是上下两截：顶上一个 20 毫升小瓶装 68 度原浆，下面大瓶装低度酒（“君坊”这款是 41.8 度），可以自己兑",
+    "labelNotes": "瓶子颜色、花纹待对照片",
+    "priceTier": "中端",
+    "priceNote": "中端（待核）",
+    "sources": [
+      {
+        "title": "澎湃",
+        "url": "https://www.thepaper.cn/newsDetail_forward_11332852",
+        "for": "名酒",
+        "note": null
+      },
+      {
+        "title": "什么值得买商品页",
+        "url": "https://www.smzdm.com/p/176482866/",
+        "for": "君坊 41.8 度、500+20 毫升",
+        "note": null
+      }
+    ],
+    "sourcesNote": "小瓶是 68 度原浆这一点来自搜索摘要，多个商品页说法一致",
+    "status": "核对记录未单独提及（外观格写“确实是上下两截”并给了商品页出处，但这处改动没列进核对记录）",
+    "reviewTags": [],
+    "draftBatch": "第二批（两稿均列为资料最不全）",
+    "photoChecked": false,
+    "checkedThisRound": [
+      "名酒届次：和本轮在新京报、人民网、维基等处读到的五届名单一致（没有官方原件）"
+    ],
+    "issues": [
+      "候选未定（双沟大曲／珍宝坊）",
+      "度数、原料待核",
+      "瓶子材质原稿没写",
+      "小瓶“68 度原浆”只来自搜索摘要",
+      "06 稿·瓶型与材质需求仍写“印象里是顶上叠一个小瓶（待核）”，本表已按商品页写成“确实是上下两截”"
+    ],
+    "derived": {
+      "timesListed": 2,
+      "makerAppraisals": [
+        4,
+        5
+      ],
+      "abvBand": null,
+      "bottleMaterial": "待核",
+      "opaque": null,
+      "bottleBasis": "结构有文字出处（商品页；小瓶 68 度来自搜索摘要），未对照片"
+    },
+    "suggested": {
+      "modelBatch": "批次3",
+      "sample": false,
+      "needs": [
+        "双层瓶（上小下大两只瓶，对照片后定）"
+      ],
+      "ingredient": null
+    },
+    "raw": {
+      "line": 40,
+      "酒名": "双沟大曲（或珍宝坊）",
+      "酒厂和产区": "双沟酒业（属洋河）／江苏宿迁泗洪双沟镇",
+      "香型": "浓香",
+      "度数": "待核",
+      "评选": "两届（1984、1989）",
+      "原料和曲": "待核",
+      "价位档": "中端（待核）",
+      "瓶子外观": "“珍宝坊”确实是上下两截：顶上一个 20 毫升小瓶装 68 度原浆，下面大瓶装低度酒（“君坊”这款是 41.8 度），可以自己兑，很适合做成上手玩法。瓶子颜色、花纹待对照片",
+      "出处": "名酒：[澎湃](https://www.thepaper.cn/newsDetail_forward_11332852)；君坊 41.8 度、500+20 毫升：[什么值得买商品页](https://www.smzdm.com/p/176482866/)；小瓶是 68 度原浆这一点来自搜索摘要，多个商品页说法一致"
+    }
+  },
+  {
+    "seq": 12,
+    "group": "十七家名酒当家款",
+    "zh": "黄鹤楼酒",
+    "en": null,
+    "maker": "黄鹤楼酒业（2016 年起属古井）",
+    "aroma": null,
+    "aromaNote": "评奖时的“特制黄鹤楼酒”是大曲清香（62°、54°、39°）；现在的产品有清香也有浓香，选哪款待定",
+    "province": "湖北",
+    "city": "武汉",
+    "place": "湖北武汉",
+    "appraisals": [
+      4,
+      5
+    ],
+    "appraisalsOf": "特制黄鹤楼酒",
+    "qualityAppraisals": [],
+    "awardsNote": null,
+    "abv": null,
+    "abvNote": "待核",
+    "abvAlt": [],
+    "edition": null,
+    "volumeMl": null,
+    "grain": null,
+    "grainNote": null,
+    "craft": null,
+    "bottle": null,
+    "labelNotes": null,
+    "priceTier": null,
+    "priceNote": "待核",
+    "sources": [
+      {
+        "title": "澎湃",
+        "url": "https://www.thepaper.cn/newsDetail_forward_11332852",
+        "for": "名酒",
+        "note": null
+      },
+      {
+        "title": "维基·第五届全国评酒会",
+        "url": "https://zh.wikipedia.org/zh-hans/第五届全国评酒会",
+        "for": "评奖时香型",
+        "note": null
+      },
+      {
+        "title": "维基·古井贡酒",
+        "url": "https://zh.wikipedia.org/zh-cn/古井贡酒",
+        "for": "归属",
+        "note": null
+      }
+    ],
+    "sourcesNote": null,
+    "status": "核对记录改过：补了评奖时香型（清香）",
+    "reviewTags": [
+      "改过"
+    ],
+    "draftBatch": "第二批（两稿均列为资料最不全）",
+    "photoChecked": false,
+    "checkedThisRound": [
+      "名酒届次：和本轮在新京报、人民网、维基等处读到的五届名单一致（没有官方原件）"
+    ],
+    "issues": [
+      "现款香型未定（清香／浓香），原稿未计入香型统计",
+      "度数、原料、价位、瓶形全部待核"
+    ],
+    "derived": {
+      "timesListed": 2,
+      "makerAppraisals": [
+        4,
+        5
+      ],
+      "abvBand": null,
+      "bottleMaterial": "待核",
+      "opaque": null,
+      "bottleBasis": "待核（无任何外观资料）"
+    },
+    "suggested": {
+      "modelBatch": "批次3",
+      "sample": false,
+      "needs": [
+        "对照片后定"
+      ],
+      "ingredient": null
+    },
+    "raw": {
+      "line": 41,
+      "酒名": "黄鹤楼酒",
+      "酒厂和产区": "黄鹤楼酒业（2016 年起属古井）／湖北武汉",
+      "香型": "评奖时的“特制黄鹤楼酒”是大曲清香（62°、54°、39°）；现在的产品有清香也有浓香，选哪款待定",
+      "度数": "待核",
+      "评选": "两届（1984、1989）",
+      "原料和曲": "待核",
+      "价位档": "待核",
+      "瓶子外观": "待核",
+      "出处": "名酒：[澎湃](https://www.thepaper.cn/newsDetail_forward_11332852)；评奖时香型：[维基·第五届全国评酒会](https://zh.wikipedia.org/zh-hans/第五届全国评酒会)；归属：[维基·古井贡酒](https://zh.wikipedia.org/zh-cn/古井贡酒)"
+    }
+  },
+  {
+    "seq": 13,
+    "group": "十七家名酒当家款",
+    "zh": "红花郎 10",
+    "en": "Langjiu Honghualang 10",
+    "maker": "郎酒",
+    "aroma": "酱香",
+    "aromaNote": null,
+    "province": "四川",
+    "city": "泸州",
+    "place": "四川泸州古蔺二郎镇",
+    "appraisals": [
+      4,
+      5
+    ],
+    "appraisalsOf": "郎酒",
+    "qualityAppraisals": [],
+    "awardsNote": null,
+    "abv": 53,
+    "abvNote": null,
+    "abvAlt": [],
+    "edition": "红花郎 10",
+    "volumeMl": null,
+    "grain": "高粱",
+    "grainNote": null,
+    "craft": "小麦高温大曲",
+    "bottle": "正红色陶瓷瓶，资料叫“葫芦宝瓶型”（鼓肚细颈）",
+    "labelNotes": "瓶身烤金色宝相花和一个金色大“郎”字，上方有“10”的标识；瓶盖也是红色（不是金色）",
+    "priceTier": "次高端",
+    "priceNote": null,
+    "sources": [
+      {
+        "title": "维基·郎酒",
+        "url": "https://zh.wikipedia.org/zh-cn/郎酒",
+        "for": null,
+        "note": null
+      },
+      {
+        "title": "酒排名",
+        "url": "https://www.jiupaiming.com/84903.html",
+        "for": "瓶子",
+        "note": null
+      },
+      {
+        "title": "什么值得买",
+        "url": "https://post.smzdm.com/p/a7nddr95/",
+        "for": "53 度",
+        "note": "（这一页没写瓶子材质）"
+      }
+    ],
+    "sourcesNote": null,
+    "status": "核对记录改过：瓶盖金色→红色，出处换成写明“陶瓷瓶”的",
+    "reviewTags": [
+      "改过"
+    ],
+    "draftBatch": "第一批（06 稿点名）",
+    "photoChecked": false,
+    "checkedThisRound": [
+      "名酒届次：和本轮在新京报、人民网、维基等处读到的五届名单一致（没有官方原件）"
+    ],
+    "issues": [
+      "06 稿·代表样本 9 仍写“金字金盖”，瓶盖颜色与本表（红盖）矛盾，以本表为准",
+      "评上名酒的是“郎酒”，不是这一瓶"
+    ],
+    "derived": {
+      "timesListed": 2,
+      "makerAppraisals": [
+        4,
+        5
+      ],
+      "abvBand": "53 度及以上",
+      "bottleMaterial": "陶瓷",
+      "opaque": true,
+      "bottleBasis": "有文字出处（酒排名：写明陶瓷瓶），未对照片"
+    },
+    "suggested": {
+      "modelBatch": "样品",
+      "sample": true,
+      "needs": [
+        "整瓶釉面花纹（鼓肚瓶，贴图防变形）",
+        "传统纹样（宝相花）",
+        "书法大字（“郎”字）"
+      ],
+      "ingredient": null
+    },
+    "raw": {
+      "line": 42,
+      "酒名": "红花郎 10",
+      "酒厂和产区": "郎酒／四川泸州古蔺二郎镇",
+      "香型": "酱香",
+      "度数": "53",
+      "评选": "两届（1984、1989，评上的是“郎酒”）",
+      "原料和曲": "高粱；小麦高温大曲",
+      "价位档": "次高端",
+      "瓶子外观": "正红色陶瓷瓶，资料叫“葫芦宝瓶型”（鼓肚细颈）；瓶身烤金色宝相花和一个金色大“郎”字，上方有“10”的标识；瓶盖也是红色（不是金色）",
+      "出处": "[维基·郎酒](https://zh.wikipedia.org/zh-cn/郎酒)；瓶子：[酒排名](https://www.jiupaiming.com/84903.html)；53 度：[什么值得买](https://post.smzdm.com/p/a7nddr95/)（这一页没写瓶子材质）"
+    }
+  },
+  {
+    "seq": 14,
+    "group": "十七家名酒当家款",
+    "zh": "武陵酒",
+    "en": null,
+    "maker": "武陵酒业",
+    "aroma": "酱香",
+    "aromaNote": "评奖时写“大曲酱香型”",
+    "province": "湖南",
+    "city": "常德",
+    "place": "湖南常德",
+    "appraisals": [
+      5
+    ],
+    "appraisalsOf": "武陵酒",
+    "qualityAppraisals": [
+      3,
+      4
+    ],
+    "awardsNote": "此前 1979、1984 两届是国家优质酒",
+    "abv": 53,
+    "abvNote": "评上的是 53°、48° 两款；现款待定",
+    "abvAlt": [],
+    "edition": null,
+    "volumeMl": null,
+    "grain": null,
+    "grainNote": null,
+    "craft": null,
+    "bottle": null,
+    "labelNotes": null,
+    "priceTier": null,
+    "priceNote": "待核",
+    "sources": [
+      {
+        "title": "新京报",
+        "url": "https://m.bjnews.com.cn/detail/155143364614065.html",
+        "for": "名酒",
+        "note": null
+      },
+      {
+        "title": "维基·第五届全国评酒会",
+        "url": "https://zh.wikipedia.org/zh-hans/第五届全国评酒会",
+        "for": "香型和度数",
+        "note": null
+      }
+    ],
+    "sourcesNote": null,
+    "status": "核对记录改过：确认是酱香",
+    "reviewTags": [
+      "改过"
+    ],
+    "draftBatch": "第二批（两稿均列为资料最不全）",
+    "photoChecked": false,
+    "checkedThisRound": [
+      "名酒届次：和本轮在新京报、人民网、维基等处读到的五届名单一致（没有官方原件）",
+      "国家优质酒届次：和本轮读到的维基条目一致（只有这一个来源）"
+    ],
+    "issues": [
+      "现款待定（53 是评奖时的度数之一）",
+      "原料、价位、瓶形待核",
+      "06 稿·待核对第 6 条仍写“武陵酒是不是酱香没有核实”，已被本表核对记录覆盖"
+    ],
+    "derived": {
+      "timesListed": 1,
+      "makerAppraisals": [
+        5
+      ],
+      "abvBand": "53 度及以上",
+      "bottleMaterial": "待核",
+      "opaque": null,
+      "bottleBasis": "待核（无任何外观资料）"
+    },
+    "suggested": {
+      "modelBatch": "批次3",
+      "sample": false,
+      "needs": [
+        "对照片后定"
+      ],
+      "ingredient": null
+    },
+    "raw": {
+      "line": 43,
+      "酒名": "武陵酒",
+      "酒厂和产区": "武陵酒业／湖南常德",
+      "香型": "酱香（评奖时写“大曲酱香型”）",
+      "度数": "53（评上的是 53°、48° 两款；现款待定）",
+      "评选": "一届（1989）；此前 1979、1984 两届是国家优质酒",
+      "原料和曲": "待核",
+      "价位档": "待核",
+      "瓶子外观": "待核",
+      "出处": "名酒：[新京报](https://m.bjnews.com.cn/detail/155143364614065.html)；香型和度数：[维基·第五届全国评酒会](https://zh.wikipedia.org/zh-hans/第五届全国评酒会)"
+    }
+  },
+  {
+    "seq": 15,
+    "group": "十七家名酒当家款",
+    "zh": "宝丰酒",
+    "en": null,
+    "maker": "宝丰酒业",
+    "aroma": "清香",
+    "aromaNote": null,
+    "province": "河南",
+    "city": "平顶山",
+    "place": "河南平顶山宝丰县",
+    "appraisals": [
+      5
+    ],
+    "appraisalsOf": "宝丰酒",
+    "qualityAppraisals": [],
+    "awardsNote": null,
+    "abv": null,
+    "abvNote": "待核",
+    "abvAlt": [],
+    "edition": null,
+    "volumeMl": null,
+    "grain": null,
+    "grainNote": null,
+    "craft": null,
+    "bottle": null,
+    "labelNotes": null,
+    "priceTier": null,
+    "priceNote": "待核",
+    "sources": [
+      {
+        "title": "新京报",
+        "url": "https://m.bjnews.com.cn/detail/155143364614065.html",
+        "for": "名酒",
+        "note": null
+      },
+      {
+        "title": "腾讯",
+        "url": "https://news.qq.com/rain/a/20261004A048XB00",
+        "for": "清香",
+        "note": null
+      }
+    ],
+    "sourcesNote": null,
+    "status": "核对记录未单独提及",
+    "reviewTags": [],
+    "draftBatch": "第二批（两稿均列为资料最不全）",
+    "photoChecked": false,
+    "checkedThisRound": [
+      "名酒届次：和本轮在新京报、人民网、维基等处读到的五届名单一致（没有官方原件）"
+    ],
+    "issues": [
+      "度数、原料、价位、瓶形全部待核",
+      "现款选哪一瓶未定"
+    ],
+    "derived": {
+      "timesListed": 1,
+      "makerAppraisals": [
+        5
+      ],
+      "abvBand": null,
+      "bottleMaterial": "待核",
+      "opaque": null,
+      "bottleBasis": "待核（无任何外观资料）"
+    },
+    "suggested": {
+      "modelBatch": "批次3",
+      "sample": false,
+      "needs": [
+        "对照片后定"
+      ],
+      "ingredient": null
+    },
+    "raw": {
+      "line": 44,
+      "酒名": "宝丰酒",
+      "酒厂和产区": "宝丰酒业／河南平顶山宝丰县",
+      "香型": "清香",
+      "度数": "待核",
+      "评选": "一届（1989）",
+      "原料和曲": "待核",
+      "价位档": "待核",
+      "瓶子外观": "待核",
+      "出处": "名酒：[新京报](https://m.bjnews.com.cn/detail/155143364614065.html)；清香：[腾讯](https://news.qq.com/rain/a/20261004A048XB00)"
+    }
+  },
+  {
+    "seq": 16,
+    "group": "十七家名酒当家款",
+    "zh": "宋河粮液",
+    "en": null,
+    "maker": "宋河酒业",
+    "aroma": "浓香",
+    "aromaNote": null,
+    "province": "河南",
+    "city": "周口",
+    "place": "河南周口鹿邑",
+    "appraisals": [
+      5
+    ],
+    "appraisalsOf": "宋河粮液",
+    "qualityAppraisals": [],
+    "awardsNote": null,
+    "abv": null,
+    "abvNote": "待核",
+    "abvAlt": [],
+    "edition": null,
+    "volumeMl": null,
+    "grain": null,
+    "grainNote": null,
+    "craft": null,
+    "bottle": null,
+    "labelNotes": null,
+    "priceTier": null,
+    "priceNote": "待核",
+    "sources": [
+      {
+        "title": "新京报",
+        "url": "https://m.bjnews.com.cn/detail/155143364614065.html",
+        "for": "名酒",
+        "note": null
+      }
+    ],
+    "sourcesNote": null,
+    "status": "核对记录未单独提及",
+    "reviewTags": [],
+    "draftBatch": "第二批（两稿均列为资料最不全）",
+    "photoChecked": false,
+    "checkedThisRound": [
+      "名酒届次：和本轮在新京报、人民网、维基等处读到的五届名单一致（没有官方原件）"
+    ],
+    "issues": [
+      "度数、原料、价位、瓶形全部待核",
+      "现款选哪一瓶未定"
+    ],
+    "derived": {
+      "timesListed": 1,
+      "makerAppraisals": [
+        5
+      ],
+      "abvBand": null,
+      "bottleMaterial": "待核",
+      "opaque": null,
+      "bottleBasis": "待核（无任何外观资料）"
+    },
+    "suggested": {
+      "modelBatch": "批次3",
+      "sample": false,
+      "needs": [
+        "对照片后定"
+      ],
+      "ingredient": null
+    },
+    "raw": {
+      "line": 45,
+      "酒名": "宋河粮液",
+      "酒厂和产区": "宋河酒业／河南周口鹿邑",
+      "香型": "浓香",
+      "度数": "待核",
+      "评选": "一届（1989）",
+      "原料和曲": "待核",
+      "价位档": "待核",
+      "瓶子外观": "待核",
+      "出处": "名酒：[新京报](https://m.bjnews.com.cn/detail/155143364614065.html)"
+    }
+  },
+  {
+    "seq": 17,
+    "group": "十七家名酒当家款",
+    "zh": "沱牌（或品味舍得）",
+    "en": null,
+    "maker": "舍得酒业",
+    "aroma": "浓香",
+    "aromaNote": null,
+    "province": "四川",
+    "city": "遂宁",
+    "place": "四川遂宁射洪沱牌镇",
+    "appraisals": [
+      5
+    ],
+    "appraisalsOf": "沱牌曲酒",
+    "qualityAppraisals": [],
+    "awardsNote": null,
+    "abv": 52,
+    "abvNote": "品味舍得，待核（沱牌款的度数原稿没写）",
+    "abvAlt": [],
+    "edition": "未定：沱牌 或 品味舍得",
+    "volumeMl": null,
+    "grain": null,
+    "grainNote": null,
+    "craft": null,
+    "bottle": null,
+    "labelNotes": null,
+    "priceTier": null,
+    "priceNote": "沱牌口粮；品味舍得次高端",
+    "sources": [
+      {
+        "title": "维基·舍得酒业",
+        "url": "https://zh.wikipedia.org/zh-cn/舍得酒业",
+        "for": null,
+        "note": null
+      }
+    ],
+    "sourcesNote": null,
+    "status": "核对记录未单独提及",
+    "reviewTags": [],
+    "draftBatch": "两稿均未分批",
+    "photoChecked": false,
+    "checkedThisRound": [
+      "名酒届次：和本轮在新京报、人民网、维基等处读到的五届名单一致（没有官方原件）"
+    ],
+    "issues": [
+      "候选未定（沱牌／品味舍得），价位档随之不同",
+      "52 度是品味舍得的，待核",
+      "原料、瓶形待核",
+      "外观和原料都是“待核”，但原稿“资料最不全”的 12 款里没列它"
+    ],
+    "derived": {
+      "timesListed": 1,
+      "makerAppraisals": [
+        5
+      ],
+      "abvBand": "43–52 度",
+      "bottleMaterial": "待核",
+      "opaque": null,
+      "bottleBasis": "待核（无任何外观资料）"
+    },
+    "suggested": {
+      "modelBatch": "批次3",
+      "sample": false,
+      "needs": [
+        "对照片后定"
+      ],
+      "ingredient": null
+    },
+    "raw": {
+      "line": 46,
+      "酒名": "沱牌（或品味舍得）",
+      "酒厂和产区": "舍得酒业／四川遂宁射洪沱牌镇",
+      "香型": "浓香",
+      "度数": "52（品味舍得，待核）",
+      "评选": "一届（1989，评上的是“沱牌曲酒”）",
+      "原料和曲": "待核",
+      "价位档": "沱牌口粮；品味舍得次高端",
+      "瓶子外观": "待核",
+      "出处": "[维基·舍得酒业](https://zh.wikipedia.org/zh-cn/舍得酒业)"
+    }
+  },
+  {
+    "seq": 18,
+    "group": "名酒厂另一款",
+    "zh": "国窖 1573",
+    "en": null,
+    "maker": "泸州老窖",
+    "aroma": "浓香",
+    "aromaNote": null,
+    "province": "四川",
+    "city": "泸州",
+    "place": "四川泸州",
+    "appraisals": [],
+    "appraisalsOf": null,
+    "qualityAppraisals": [],
+    "awardsNote": "本身未参评；用的老窖池始建于 1573 年，是全国重点文物保护单位",
+    "abv": 52,
+    "abvNote": "待核",
+    "abvAlt": [],
+    "edition": null,
+    "volumeMl": null,
+    "grain": "高粱（待核）",
+    "grainNote": null,
+    "craft": "小麦大曲；泥窖",
+    "bottle": "透明厚底玻璃瓶，方中带圆",
+    "labelNotes": "正面红色圆徽和“1573”字样；金色盖。瓶底有没有凸起的星形，待对照片",
+    "priceTier": "高端",
+    "priceNote": null,
+    "sources": [
+      {
+        "title": "维基·泸州老窖",
+        "url": "https://zh.wikipedia.org/zh-cn/泸州老窖",
+        "for": null,
+        "note": null
+      }
+    ],
+    "sourcesNote": null,
+    "status": "核对记录点名：瓶形和颜色尤其要对图",
+    "reviewTags": [
+      "点名对图"
+    ],
+    "draftBatch": "第一批（06 稿点名）",
+    "photoChecked": false,
+    "checkedThisRound": [],
+    "issues": [
+      "度数、原料待核",
+      "瓶底星形待对照片",
+      "做 id 时不能用纯数字（04-代码摸底·14 的风险提示：JS 会把纯数字键排到最前面）"
+    ],
+    "derived": {
+      "timesListed": 0,
+      "makerAppraisals": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "abvBand": "43–52 度",
+      "bottleMaterial": "透明玻璃",
+      "opaque": false,
+      "bottleBasis": "凭印象，未对照片"
+    },
+    "suggested": {
+      "modelBatch": "批次1",
+      "sample": false,
+      "needs": [
+        "瓶底凸纹（对照片后定）"
+      ],
+      "ingredient": null
+    },
+    "raw": {
+      "line": 54,
+      "酒名": "国窖 1573",
+      "酒厂和产区": "泸州老窖／四川泸州",
+      "香型": "浓香",
+      "度数": "52（待核）",
+      "评选": "本身未参评；用的老窖池始建于 1573 年，是全国重点文物保护单位",
+      "原料和曲": "高粱（待核）；小麦大曲；泥窖",
+      "价位档": "高端",
+      "瓶子外观": "透明厚底玻璃瓶，方中带圆；正面红色圆徽和“1573”字样；金色盖。瓶底有没有凸起的星形，待对照片",
+      "出处": "[维基·泸州老窖](https://zh.wikipedia.org/zh-cn/泸州老窖)"
+    }
+  },
+  {
+    "seq": 19,
+    "group": "名酒厂另一款",
+    "zh": "水井坊 · 井台",
+    "en": null,
+    "maker": "水井坊",
+    "aroma": "浓香",
+    "aromaNote": null,
+    "province": "四川",
+    "city": "成都",
+    "place": "四川成都",
+    "appraisals": [],
+    "appraisalsOf": null,
+    "qualityAppraisals": [],
+    "awardsNote": "本身未参评；原是全兴大曲推出的高档酒",
+    "abv": 52,
+    "abvNote": "另有 38",
+    "abvAlt": [
+      38
+    ],
+    "edition": "井台",
+    "volumeMl": null,
+    "grain": null,
+    "grainNote": null,
+    "craft": "泥窖固态发酵",
+    "bottle": "透明玻璃瓶（印象里瓶身是六面）；瓶底往里凹，凹面上烧了六幅小画，从正面透过酒能看到",
+    "labelNotes": "瓶底六幅小画画的是成都六处景点：武侯祠、杜甫草堂、九眼桥、合江亭、水井烧坊、望江楼；外盒是六角形。瓶身是不是六面、有没有木头底座，待对照片",
+    "priceTier": "次高端",
+    "priceNote": null,
+    "sources": [
+      {
+        "title": "维基·水井坊",
+        "url": "https://zh.wikipedia.org/zh-cn/水井坊",
+        "for": null,
+        "note": null
+      },
+      {
+        "title": "界面",
+        "url": "https://m.jiemian.com/article/7322260.html",
+        "for": "度数和定价",
+        "note": null
+      },
+      {
+        "title": "什么值得买",
+        "url": "https://post.smzdm.com/p/a0d3lz48/",
+        "for": "瓶底六幅画",
+        "note": null
+      }
+    ],
+    "sourcesNote": null,
+    "status": "核对记录未单独提及",
+    "reviewTags": [],
+    "draftBatch": "第一批（06 稿点名）",
+    "photoChecked": false,
+    "checkedThisRound": [],
+    "issues": [
+      "瓶身是否六面、有没有木底座待对照片；06 稿·瓶型与材质需求直接写成“水井坊的六面瓶”“水井坊的木座”，应视为待核",
+      "原料待核",
+      "原稿只写“原是全兴大曲推出的高档酒”，算不算“名酒厂另一款”、要不要挂全兴的届次，需定口径"
+    ],
+    "derived": {
+      "timesListed": 0,
+      "makerAppraisals": null,
+      "abvBand": "43–52 度",
+      "bottleMaterial": "透明玻璃",
+      "opaque": false,
+      "bottleBasis": "瓶底六幅画有文字出处（什么值得买），瓶身六面和木座只是印象，未对照片"
+    },
+    "suggested": {
+      "modelBatch": "批次2",
+      "sample": false,
+      "needs": [
+        "凹底内画",
+        "六面瓶和木底座（对照片后定）"
+      ],
+      "ingredient": null
+    },
+    "raw": {
+      "line": 55,
+      "酒名": "水井坊 · 井台",
+      "酒厂和产区": "水井坊／四川成都",
+      "香型": "浓香",
+      "度数": "52（另有 38）",
+      "评选": "本身未参评；原是全兴大曲推出的高档酒",
+      "原料和曲": "待核；泥窖固态发酵",
+      "价位档": "次高端",
+      "瓶子外观": "透明玻璃瓶（印象里瓶身是六面）；瓶底往里凹，凹面上烧了六幅小画，画的是成都六处景点：武侯祠、杜甫草堂、九眼桥、合江亭、水井烧坊、望江楼，从正面透过酒能看到；外盒是六角形。瓶身是不是六面、有没有木头底座，待对照片",
+      "出处": "[维基·水井坊](https://zh.wikipedia.org/zh-cn/水井坊)；度数和定价：[界面](https://m.jiemian.com/article/7322260.html)；瓶底六幅画：[什么值得买](https://post.smzdm.com/p/a0d3lz48/)"
+    }
+  },
+  {
+    "seq": 20,
+    "group": "名酒厂另一款",
+    "zh": "青花郎",
+    "en": null,
+    "maker": "郎酒",
+    "aroma": "酱香",
+    "aromaNote": null,
+    "province": "四川",
+    "city": "泸州",
+    "place": "四川泸州古蔺二郎镇",
+    "appraisals": [],
+    "appraisalsOf": null,
+    "qualityAppraisals": [],
+    "awardsNote": "本身未参评（郎酒 1984、1989 两届）",
+    "abv": 53,
+    "abvNote": null,
+    "abvAlt": [],
+    "edition": null,
+    "volumeMl": null,
+    "grain": "高粱",
+    "grainNote": null,
+    "craft": "小麦高温大曲",
+    "bottle": "和红花郎同一个鼓肚细颈的瓶形，换成蓝白青花配色",
+    "labelNotes": "金色盖",
+    "priceTier": "高端",
+    "priceNote": null,
+    "sources": [
+      {
+        "title": "凤凰",
+        "url": "https://finance.ifeng.com/c/8xKWyy1fRNl",
+        "for": null,
+        "note": null
+      }
+    ],
+    "sourcesNote": null,
+    "status": "核对记录点名：瓶形和颜色尤其要对图",
+    "reviewTags": [
+      "点名对图"
+    ],
+    "draftBatch": "第一批（06 稿点名）",
+    "photoChecked": false,
+    "checkedThisRound": [],
+    "issues": [
+      "材质是按“与红花郎同形”推定的陶瓷，原稿没明写，待对照片"
+    ],
+    "derived": {
+      "timesListed": 0,
+      "makerAppraisals": [
+        4,
+        5
+      ],
+      "abvBand": "53 度及以上",
+      "bottleMaterial": "陶瓷（推定）",
+      "opaque": true,
+      "bottleBasis": "凭印象，未对照片"
+    },
+    "suggested": {
+      "modelBatch": "批次2",
+      "sample": false,
+      "needs": [
+        "整瓶釉面花纹（复用红花郎瓶形）",
+        "青花纹样"
+      ],
+      "ingredient": null
+    },
+    "raw": {
+      "line": 56,
+      "酒名": "青花郎",
+      "酒厂和产区": "郎酒／四川泸州古蔺二郎镇",
+      "香型": "酱香",
+      "度数": "53",
+      "评选": "本身未参评（郎酒 1984、1989 两届）",
+      "原料和曲": "高粱；小麦高温大曲",
+      "价位档": "高端",
+      "瓶子外观": "和红花郎同一个鼓肚细颈的瓶形，换成蓝白青花配色；金色盖",
+      "出处": "[凤凰](https://finance.ifeng.com/c/8xKWyy1fRNl)"
+    }
+  },
+  {
+    "seq": 21,
+    "group": "名酒厂另一款",
+    "zh": "洋河 · 梦之蓝 M6+",
+    "en": null,
+    "maker": "洋河股份",
+    "aroma": "浓香",
+    "aromaNote": null,
+    "province": "江苏",
+    "city": "宿迁",
+    "place": "江苏宿迁",
+    "appraisals": [],
+    "appraisalsOf": null,
+    "qualityAppraisals": [],
+    "awardsNote": "本身未参评",
+    "abv": 52,
+    "abvNote": "另有 40.8，待核",
+    "abvAlt": [],
+    "edition": "M6+",
+    "volumeMl": null,
+    "grain": null,
+    "grainNote": null,
+    "craft": null,
+    "bottle": "深蓝色水滴形瓶，比海之蓝更高更修长",
+    "labelNotes": "瓶盖是一颗很大的透明球形盖。待对照片",
+    "priceTier": "次高端",
+    "priceNote": null,
+    "sources": [
+      {
+        "title": "维基·洋河大曲",
+        "url": "https://zh.wikipedia.org/zh-cn/洋河大曲",
+        "for": null,
+        "note": null
+      }
+    ],
+    "sourcesNote": null,
+    "status": "核对记录点名：瓶形和颜色尤其要对图",
+    "reviewTags": [
+      "点名对图"
+    ],
+    "draftBatch": "第一批（06 稿点名）",
+    "photoChecked": false,
+    "checkedThisRound": [],
+    "issues": [
+      "原料待核",
+      "40.8 度版本待核",
+      "原稿没写“玻璃”二字，材质是按同系列海之蓝推定的有色玻璃，待对照片"
+    ],
+    "derived": {
+      "timesListed": 0,
+      "makerAppraisals": [
+        3,
+        4,
+        5
+      ],
+      "abvBand": "43–52 度",
+      "bottleMaterial": "有色玻璃（推定）",
+      "opaque": false,
+      "bottleBasis": "凭印象，未对照片"
+    },
+    "suggested": {
+      "modelBatch": "批次2",
+      "sample": false,
+      "needs": [
+        "渐变或喷涂玻璃（对照片后定）",
+        "透明零件（水晶球盖）"
+      ],
+      "ingredient": null
+    },
+    "raw": {
+      "line": 57,
+      "酒名": "洋河 · 梦之蓝 M6+",
+      "酒厂和产区": "洋河股份／江苏宿迁",
+      "香型": "浓香",
+      "度数": "52（另有 40.8，待核）",
+      "评选": "本身未参评",
+      "原料和曲": "待核",
+      "价位档": "次高端",
+      "瓶子外观": "深蓝色水滴形瓶，比海之蓝更高更修长；瓶盖是一颗很大的透明球形盖。待对照片",
+      "出处": "[维基·洋河大曲](https://zh.wikipedia.org/zh-cn/洋河大曲)"
+    }
+  },
+  {
+    "seq": 22,
+    "group": "名酒厂另一款",
+    "zh": "习酒 · 窖藏 1988",
+    "en": null,
+    "maker": "贵州习酒",
+    "aroma": "酱香",
+    "aromaNote": null,
+    "province": "贵州",
+    "city": "遵义",
+    "place": "贵州遵义习水县习酒镇",
+    "appraisals": [],
+    "appraisalsOf": null,
+    "qualityAppraisals": [
+      5
+    ],
+    "awardsNote": "国家优质酒（1989 年 1 月的第五届，评上的是 52° 的“习酒”）；酒名里的 1988 据导购帖说是纪念 1988 年获奖，和评酒会差一年，哪个说法准待核",
+    "abv": 53,
+    "abvNote": "待核",
+    "abvAlt": [],
+    "edition": "窖藏 1988",
+    "volumeMl": null,
+    "grain": "高粱",
+    "grainNote": null,
+    "craft": "小麦高温大曲（待核）",
+    "bottle": "待核。印象里是矮胖的棕色陶瓷感圆瓶，金色字",
+    "labelNotes": null,
+    "priceTier": "次高端",
+    "priceNote": null,
+    "sources": [
+      {
+        "title": "维基·习酒",
+        "url": "https://zh.wikipedia.org/zh-cn/习酒",
+        "for": null,
+        "note": null
+      },
+      {
+        "title": "维基·第五届全国评酒会",
+        "url": "https://zh.wikipedia.org/zh-hans/第五届全国评酒会",
+        "for": "优质酒",
+        "note": null
+      }
+    ],
+    "sourcesNote": null,
+    "status": "核对记录补过国家优质酒届数；点名：瓶形和颜色尤其要对图",
+    "reviewTags": [
+      "补过优质酒届数",
+      "点名对图"
+    ],
+    "draftBatch": "两稿均未分批",
+    "photoChecked": false,
+    "checkedThisRound": [
+      "国家优质酒届次：和本轮读到的维基条目一致（只有这一个来源）"
+    ],
+    "issues": [
+      "酒名里的“1988”据导购帖是纪念 1988 年获奖，和评酒会（1989 年 1 月）差一年，哪个说法准待核",
+      "度数、用曲待核",
+      "瓶形只有印象",
+      "原稿把它放在“名酒厂的另一款”组，但习酒不在十七家名酒里（评选栏写的是 1989 年国家优质酒），分组口径待定"
+    ],
+    "derived": {
+      "timesListed": 0,
+      "makerAppraisals": [],
+      "abvBand": "53 度及以上",
+      "bottleMaterial": "待核",
+      "opaque": null,
+      "bottleBasis": "待核（只有印象）"
+    },
+    "suggested": {
+      "modelBatch": "批次3",
+      "sample": false,
+      "needs": [
+        "陶瓷釉面（对照片后定）"
+      ],
+      "ingredient": null
+    },
+    "raw": {
+      "line": 58,
+      "酒名": "习酒 · 窖藏 1988",
+      "酒厂和产区": "贵州习酒／贵州遵义习水县习酒镇",
+      "香型": "酱香",
+      "度数": "53（待核）",
+      "评选": "国家优质酒（1989 年 1 月的第五届，评上的是 52° 的“习酒”）；酒名里的 1988 据导购帖说是纪念 1988 年获奖，和评酒会差一年，哪个说法准待核",
+      "原料和曲": "高粱；小麦高温大曲（待核）",
+      "价位档": "次高端",
+      "瓶子外观": "待核。印象里是矮胖的棕色陶瓷感圆瓶，金色字",
+      "出处": "[维基·习酒](https://zh.wikipedia.org/zh-cn/习酒)；优质酒：[维基·第五届全国评酒会](https://zh.wikipedia.org/zh-hans/第五届全国评酒会)"
+    }
+  },
+  {
+    "seq": 23,
+    "group": "名酒厂另一款",
+    "zh": "茅台王子酒",
+    "en": null,
+    "maker": "贵州茅台",
+    "aroma": "酱香",
+    "aromaNote": null,
+    "province": "贵州",
+    "city": "遵义",
+    "place": "贵州仁怀茅台镇",
+    "appraisals": [],
+    "appraisalsOf": null,
+    "qualityAppraisals": [],
+    "awardsNote": "本身未参评",
+    "abv": 53,
+    "abvNote": "待核",
+    "abvAlt": [],
+    "edition": null,
+    "volumeMl": null,
+    "grain": "高粱",
+    "grainNote": null,
+    "craft": "小麦高温大曲（待核）",
+    "bottle": "待核。印象里瓶形接近飞天，白瓶配金黄色标",
+    "labelNotes": null,
+    "priceTier": "中端",
+    "priceNote": null,
+    "sources": [],
+    "sourcesNote": "待核",
+    "status": "核对记录点名：瓶形和颜色尤其要对图",
+    "reviewTags": [
+      "点名对图"
+    ],
+    "draftBatch": "两稿均未分批",
+    "photoChecked": false,
+    "checkedThisRound": [],
+    "issues": [
+      "整行没有出处（出处栏写“待核”）",
+      "度数、用曲待核",
+      "city 是按同厂的另一行（第 1 款）和 06 稿·产区表补的，本行产地原文是「贵州仁怀茅台镇」"
+    ],
+    "derived": {
+      "timesListed": 0,
+      "makerAppraisals": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "abvBand": "53 度及以上",
+      "bottleMaterial": "待核",
+      "opaque": null,
+      "bottleBasis": "待核（只有印象）"
+    },
+    "suggested": {
+      "modelBatch": "批次3",
+      "sample": false,
+      "needs": [
+        "乳白玻璃、红飘带（对照片后定）"
+      ],
+      "ingredient": "酱香白酒的备选指向（建好并核实度数后可替换飞天）"
+    },
+    "raw": {
+      "line": 59,
+      "酒名": "茅台王子酒",
+      "酒厂和产区": "贵州茅台／贵州仁怀茅台镇",
+      "香型": "酱香",
+      "度数": "53（待核）",
+      "评选": "本身未参评",
+      "原料和曲": "高粱；小麦高温大曲（待核）",
+      "价位档": "中端",
+      "瓶子外观": "待核。印象里瓶形接近飞天，白瓶配金黄色标",
+      "出处": "待核"
+    }
+  },
+  {
+    "seq": 24,
+    "group": "其他香型代表",
+    "zh": "酒鬼酒",
+    "en": "Jiugui",
+    "maker": "酒鬼酒",
+    "aroma": "馥郁香",
+    "aromaNote": null,
+    "province": "湖南",
+    "city": "湘西",
+    "place": "湖南湘西吉首",
+    "appraisals": [],
+    "appraisalsOf": null,
+    "qualityAppraisals": [],
+    "awardsNote": "未入名酒，五届的国家优质酒名单里也没有（酒鬼酒 1987 年才出第一版）；其他奖项待核",
+    "abv": 52,
+    "abvNote": null,
+    "abvAlt": [],
+    "edition": "未定：黄坛（土黄色）／红坛／紫坛",
+    "volumeMl": null,
+    "grain": "高粱、糯米、大米、小麦、玉米",
+    "grainNote": null,
+    "craft": "先用小曲糖化，再用大曲发酵",
+    "bottle": "粗陶瓶，做成一只扎了口的麻袋，表面是麻布纹；袋口扎绳",
+    "labelNotes": "正面贴一张菱形标。黄永玉设计，1987 年第一版。颜色分款：土黄色的叫“黄坛”，另有红坛、紫坛，选哪款要先定，标的颜色待对照片",
+    "priceTier": "次高端",
+    "priceNote": "次高端（待核）",
+    "sources": [
+      {
+        "title": "维基·酒鬼酒",
+        "url": "https://zh.wikipedia.org/zh-cn/酒鬼酒",
+        "for": null,
+        "note": null
+      },
+      {
+        "title": "腾讯",
+        "url": "https://news.qq.com/rain/a/20261004A048XB00",
+        "for": "原料工艺",
+        "note": null
+      },
+      {
+        "title": "澎湃",
+        "url": "https://www.thepaper.cn/newsDetail_forward_1950026",
+        "for": "设计和年份",
+        "note": null
+      }
+    ],
+    "sourcesNote": null,
+    "status": "核对记录查过：四届国家优质酒名单里没有",
+    "reviewTags": [
+      "查过名单"
+    ],
+    "draftBatch": "第一批（06 稿点名）",
+    "photoChecked": false,
+    "checkedThisRound": [],
+    "issues": [
+      "选哪个颜色款未定",
+      "标的颜色待对照片；06 稿·代表样本 10 写成“土黄色粗陶、菱形红纸标”，本表未确认",
+      "价位待核",
+      "其他奖项待核"
+    ],
+    "derived": {
+      "timesListed": 0,
+      "makerAppraisals": [],
+      "abvBand": "43–52 度",
+      "bottleMaterial": "粗陶",
+      "opaque": true,
+      "bottleBasis": "设计和年份有文字出处（澎湃），未对照片"
+    },
+    "suggested": {
+      "modelBatch": "批次2",
+      "sample": false,
+      "needs": [
+        "非旋转体造型（麻袋褶皱）",
+        "粗陶质感",
+        "扎绳"
+      ],
+      "ingredient": null
+    },
+    "raw": {
+      "line": 65,
+      "酒名": "酒鬼酒",
+      "酒厂和产区": "酒鬼酒／湖南湘西吉首",
+      "香型": "馥郁香",
+      "度数": "52",
+      "评选": "未入名酒，五届的国家优质酒名单里也没有（酒鬼酒 1987 年才出第一版）；其他奖项待核",
+      "原料和曲": "高粱、糯米、大米、小麦、玉米；先用小曲糖化，再用大曲发酵",
+      "价位档": "次高端（待核）",
+      "瓶子外观": "粗陶瓶，做成一只扎了口的麻袋，表面是麻布纹；袋口扎绳；正面贴一张菱形标。黄永玉设计，1987 年第一版。颜色分款：土黄色的叫“黄坛”，另有红坛、紫坛，选哪款要先定，标的颜色待对照片",
+      "出处": "[维基·酒鬼酒](https://zh.wikipedia.org/zh-cn/酒鬼酒)；原料工艺：[腾讯](https://news.qq.com/rain/a/20261004A048XB00)；设计和年份：[澎湃](https://www.thepaper.cn/newsDetail_forward_1950026)"
+    }
+  },
+  {
+    "seq": 25,
+    "group": "其他香型代表",
+    "zh": "四特酒",
+    "en": null,
+    "maker": "四特酒",
+    "aroma": "特香",
+    "aromaNote": null,
+    "province": "江西",
+    "city": "宜春",
+    "place": "江西宜春樟树",
+    "appraisals": [],
+    "appraisalsOf": null,
+    "qualityAppraisals": [
+      5
+    ],
+    "awardsNote": "国家优质酒（1989）",
+    "abv": null,
+    "abvNote": "待核（1989 年评上的是 54°）",
+    "abvAlt": [],
+    "edition": null,
+    "volumeMl": null,
+    "grain": "大米为主",
+    "grainNote": null,
+    "craft": "用大曲，曲是面粉、麦麸、酒糟做的（原稿注：维基四特酒页那句“小曲”说的是樟树旧时酒坊的土烧，不是现在的四特酒）",
+    "bottle": null,
+    "labelNotes": null,
+    "priceTier": null,
+    "priceNote": "待核",
+    "sources": [
+      {
+        "title": "维基·四特酒",
+        "url": "https://zh.wikipedia.org/zh-cn/四特酒",
+        "for": null,
+        "note": null
+      },
+      {
+        "title": "维基·白酒",
+        "url": "https://zh.wikipedia.org/zh-cn/白酒",
+        "for": "特香工艺",
+        "note": null
+      },
+      {
+        "title": "维基·第五届全国评酒会",
+        "url": "https://zh.wikipedia.org/zh-hans/第五届全国评酒会",
+        "for": "优质酒",
+        "note": null
+      }
+    ],
+    "sourcesNote": null,
+    "status": "核对记录改过：确认用大曲；补过国家优质酒届数",
+    "reviewTags": [
+      "改过",
+      "补过优质酒届数"
+    ],
+    "draftBatch": "第二批（两稿均列为资料最不全）",
+    "photoChecked": false,
+    "checkedThisRound": [
+      "国家优质酒届次：和本轮读到的维基条目一致（只有这一个来源）"
+    ],
+    "issues": [
+      "现款度数、价位、瓶形待核",
+      "06 稿·待核对第 6 条仍写“用大曲还是小曲两处说法不一”，已被本表核对记录覆盖"
+    ],
+    "derived": {
+      "timesListed": 0,
+      "makerAppraisals": [],
+      "abvBand": null,
+      "bottleMaterial": "待核",
+      "opaque": null,
+      "bottleBasis": "待核（无任何外观资料）"
+    },
+    "suggested": {
+      "modelBatch": "批次3",
+      "sample": false,
+      "needs": [
+        "对照片后定"
+      ],
+      "ingredient": null
+    },
+    "raw": {
+      "line": 66,
+      "酒名": "四特酒",
+      "酒厂和产区": "四特酒／江西宜春樟树",
+      "香型": "特香",
+      "度数": "待核（1989 年评上的是 54°）",
+      "评选": "国家优质酒（1989）",
+      "原料和曲": "大米为主；用大曲，曲是面粉、麦麸、酒糟做的（维基四特酒页那句“小曲”说的是樟树旧时酒坊的土烧，不是现在的四特酒）",
+      "价位档": "待核",
+      "瓶子外观": "待核",
+      "出处": "[维基·四特酒](https://zh.wikipedia.org/zh-cn/四特酒)；特香工艺：[维基·白酒](https://zh.wikipedia.org/zh-cn/白酒)；优质酒：[维基·第五届全国评酒会](https://zh.wikipedia.org/zh-hans/第五届全国评酒会)"
+    }
+  },
+  {
+    "seq": 26,
+    "group": "其他香型代表",
+    "zh": "一品景芝",
+    "en": null,
+    "maker": "景芝酒业",
+    "aroma": "芝麻香",
+    "aromaNote": null,
+    "province": "山东",
+    "city": "潍坊",
+    "place": "山东潍坊安丘景芝镇",
+    "appraisals": [],
+    "appraisalsOf": null,
+    "qualityAppraisals": [],
+    "awardsNote": "五届的名酒、国家优质酒名单里都没有；2006 年被定为芝麻香型代表（来自搜索摘要，待核）",
+    "abv": 52,
+    "abvNote": "“蓝淡雅”这一款；其他款待核",
+    "abvAlt": [],
+    "edition": "“蓝淡雅”（只有这一款查到度数，具体款待定）",
+    "volumeMl": null,
+    "grain": "高粱、小麦、麸皮（待核）",
+    "grainNote": null,
+    "craft": null,
+    "bottle": null,
+    "labelNotes": null,
+    "priceTier": "中端～次高端",
+    "priceNote": "中端到次高端（看款，待核）",
+    "sources": [
+      {
+        "title": "买购网·景芝产品榜",
+        "url": "https://www.maigoo.com/news/531270.html",
+        "for": null,
+        "note": null
+      }
+    ],
+    "sourcesNote": null,
+    "status": "核对记录查过：四届名单里没有",
+    "reviewTags": [
+      "查过名单"
+    ],
+    "draftBatch": "第二批（两稿均列为资料最不全）",
+    "photoChecked": false,
+    "checkedThisRound": [],
+    "issues": [
+      "具体款待定",
+      "“2006 年被定为芝麻香型代表”只来自搜索摘要，待核",
+      "原料、价位、瓶形待核"
+    ],
+    "derived": {
+      "timesListed": 0,
+      "makerAppraisals": [],
+      "abvBand": "43–52 度",
+      "bottleMaterial": "待核",
+      "opaque": null,
+      "bottleBasis": "待核（无任何外观资料）"
+    },
+    "suggested": {
+      "modelBatch": "批次3",
+      "sample": false,
+      "needs": [
+        "对照片后定"
+      ],
+      "ingredient": null
+    },
+    "raw": {
+      "line": 67,
+      "酒名": "一品景芝",
+      "酒厂和产区": "景芝酒业／山东潍坊安丘景芝镇",
+      "香型": "芝麻香",
+      "度数": "52（“蓝淡雅”这一款；其他款待核）",
+      "评选": "五届的名酒、国家优质酒名单里都没有；2006 年被定为芝麻香型代表（来自搜索摘要，待核）",
+      "原料和曲": "高粱、小麦、麸皮（待核）",
+      "价位档": "中端到次高端（看款，待核）",
+      "瓶子外观": "待核",
+      "出处": "[买购网·景芝产品榜](https://www.maigoo.com/news/531270.html)"
+    }
+  },
+  {
+    "seq": 27,
+    "group": "其他香型代表",
+    "zh": "衡水老白干",
+    "en": null,
+    "maker": "老白干酒",
+    "aroma": "老白干香",
+    "aromaNote": null,
+    "province": "河北",
+    "city": "衡水",
+    "place": "河北衡水",
+    "appraisals": [],
+    "appraisalsOf": null,
+    "qualityAppraisals": [],
+    "awardsNote": "未入名酒；酿造技艺是国家级非遗（2008）",
+    "abv": 67,
+    "abvNote": null,
+    "abvAlt": [],
+    "edition": null,
+    "volumeMl": null,
+    "grain": "高粱",
+    "grainNote": null,
+    "craft": "纯小麦做的中温大曲；地缸发酵",
+    "bottle": null,
+    "labelNotes": null,
+    "priceTier": "口粮～中端",
+    "priceNote": "口粮到中端（待核）",
+    "sources": [
+      {
+        "title": "维基·衡水老白干",
+        "url": "https://zh.wikipedia.org/zh-cn/衡水老白干",
+        "for": null,
+        "note": null
+      },
+      {
+        "title": "腾讯",
+        "url": "https://news.qq.com/rain/a/20261004A048XB00",
+        "for": "用曲",
+        "note": null
+      }
+    ],
+    "sourcesNote": null,
+    "status": "核对记录未单独提及",
+    "reviewTags": [],
+    "draftBatch": "两稿均未分批",
+    "photoChecked": false,
+    "checkedThisRound": [],
+    "issues": [
+      "67 度是哪一款原稿没写",
+      "瓶形、价位待核",
+      "外观是“待核”，但原稿“资料最不全”的 12 款里没列它"
+    ],
+    "derived": {
+      "timesListed": 0,
+      "makerAppraisals": [],
+      "abvBand": "53 度及以上",
+      "bottleMaterial": "待核",
+      "opaque": null,
+      "bottleBasis": "待核（无任何外观资料）"
+    },
+    "suggested": {
+      "modelBatch": "批次3",
+      "sample": false,
+      "needs": [
+        "对照片后定"
+      ],
+      "ingredient": null
+    },
+    "raw": {
+      "line": 68,
+      "酒名": "衡水老白干",
+      "酒厂和产区": "老白干酒／河北衡水",
+      "香型": "老白干香",
+      "度数": "67",
+      "评选": "未入名酒；酿造技艺是国家级非遗（2008）",
+      "原料和曲": "高粱；纯小麦做的中温大曲；地缸发酵",
+      "价位档": "口粮到中端（待核）",
+      "瓶子外观": "待核",
+      "出处": "[维基·衡水老白干](https://zh.wikipedia.org/zh-cn/衡水老白干)；用曲：[腾讯](https://news.qq.com/rain/a/20261004A048XB00)"
+    }
+  },
+  {
+    "seq": 28,
+    "group": "其他香型代表",
+    "zh": "桂林三花酒",
+    "en": null,
+    "maker": "桂林三花",
+    "aroma": "米香",
+    "aromaNote": null,
+    "province": "广西",
+    "city": "桂林",
+    "place": "广西桂林",
+    "appraisals": [],
+    "appraisalsOf": null,
+    "qualityAppraisals": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "awardsNote": "国家优质酒（1963、1979、1984、1989 四届；维基桂林三花酒页只写了前三届，第五届名单里也有“象山牌桂林三花酒”）；1957 年全国小曲酒评比第一",
+    "abv": 52,
+    "abvNote": "待核",
+    "abvAlt": [],
+    "edition": null,
+    "volumeMl": null,
+    "grain": "大米",
+    "grainNote": null,
+    "craft": "小曲；半固态发酵；放在溶洞里存",
+    "bottle": "待核。印象里是透明玻璃圆瓶，红白标，有象鼻山图案",
+    "labelNotes": null,
+    "priceTier": "口粮",
+    "priceNote": null,
+    "sources": [
+      {
+        "title": "维基·桂林三花酒",
+        "url": "https://zh.wikipedia.org/zh-cn/桂林三花酒",
+        "for": null,
+        "note": null
+      },
+      {
+        "title": "维基·第五届全国评酒会",
+        "url": "https://zh.wikipedia.org/zh-hans/第五届全国评酒会",
+        "for": "1989 年",
+        "note": null
+      }
+    ],
+    "sourcesNote": null,
+    "status": "核对记录改过：国家优质酒三届→四届（补 1989）",
+    "reviewTags": [
+      "改过"
+    ],
+    "draftBatch": "两稿均未分批",
+    "photoChecked": false,
+    "checkedThisRound": [
+      "国家优质酒届次：和本轮读到的维基条目一致（只有这一个来源）"
+    ],
+    "issues": [
+      "06 稿·分级与榜单 7 仍写“三届优质酒”，与本表（四届）矛盾，以本表核对记录为准",
+      "度数待核",
+      "瓶形只有印象"
+    ],
+    "derived": {
+      "timesListed": 0,
+      "makerAppraisals": [],
+      "abvBand": "43–52 度",
+      "bottleMaterial": "待核",
+      "opaque": null,
+      "bottleBasis": "待核（只有印象）"
+    },
+    "suggested": {
+      "modelBatch": "批次3",
+      "sample": false,
+      "needs": [
+        "对照片后定"
+      ],
+      "ingredient": null
+    },
+    "raw": {
+      "line": 69,
+      "酒名": "桂林三花酒",
+      "酒厂和产区": "桂林三花／广西桂林",
+      "香型": "米香",
+      "度数": "52（待核）",
+      "评选": "国家优质酒（1963、1979、1984、1989 四届；维基桂林三花酒页只写了前三届，第五届名单里也有“象山牌桂林三花酒”）；1957 年全国小曲酒评比第一",
+      "原料和曲": "大米；小曲；半固态发酵；放在溶洞里存",
+      "价位档": "口粮",
+      "瓶子外观": "待核。印象里是透明玻璃圆瓶，红白标，有象鼻山图案",
+      "出处": "[维基·桂林三花酒](https://zh.wikipedia.org/zh-cn/桂林三花酒)；1989 年：[维基·第五届全国评酒会](https://zh.wikipedia.org/zh-hans/第五届全国评酒会)"
+    }
+  },
+  {
+    "seq": 29,
+    "group": "其他香型代表",
+    "zh": "石湾玉冰烧",
+    "en": null,
+    "maker": "石湾酒厂",
+    "aroma": "豉香",
+    "aromaNote": null,
+    "province": "广东",
+    "city": "佛山",
+    "place": "广东佛山石湾",
+    "appraisals": [],
+    "appraisalsOf": null,
+    "qualityAppraisals": [
+      4,
+      5
+    ],
+    "awardsNote": "国家优质酒（1984、1989，评上的是 30° 的“豉味玉冰烧”）",
+    "abv": 29,
+    "abvNote": "另有 33，待核",
+    "abvAlt": [],
+    "edition": null,
+    "volumeMl": null,
+    "grain": "大米",
+    "grainNote": null,
+    "craft": "小曲酒饼；蒸出的酒再放进浸着陈年肥猪肉的陶缸里泡",
+    "bottle": "待核。印象里是透明玻璃瓶，红金色标",
+    "labelNotes": null,
+    "priceTier": "口粮",
+    "priceNote": null,
+    "sources": [
+      {
+        "title": "维基·玉冰烧",
+        "url": "https://zh.wikipedia.org/zh-cn/玉冰烧",
+        "for": null,
+        "note": null
+      },
+      {
+        "title": "维基·第四届全国评酒会",
+        "url": "https://zh.wikipedia.org/zh-hans/第四届全国评酒会",
+        "for": "优质酒",
+        "note": null
+      },
+      {
+        "title": "维基·第五届全国评酒会",
+        "url": "https://zh.wikipedia.org/zh-hans/第五届全国评酒会",
+        "for": "优质酒",
+        "note": null
+      }
+    ],
+    "sourcesNote": null,
+    "status": "核对记录补过国家优质酒届数",
+    "reviewTags": [
+      "补过优质酒届数"
+    ],
+    "draftBatch": "两稿均未分批",
+    "photoChecked": false,
+    "checkedThisRound": [
+      "国家优质酒届次：和本轮读到的维基条目一致（只有这一个来源）"
+    ],
+    "issues": [
+      "33 度版本待核",
+      "瓶形只有印象"
+    ],
+    "derived": {
+      "timesListed": 0,
+      "makerAppraisals": [],
+      "abvBand": "42 度及以下",
+      "bottleMaterial": "待核",
+      "opaque": null,
+      "bottleBasis": "待核（只有印象）"
+    },
+    "suggested": {
+      "modelBatch": "批次3",
+      "sample": false,
+      "needs": [
+        "对照片后定"
+      ],
+      "ingredient": null
+    },
+    "raw": {
+      "line": 70,
+      "酒名": "石湾玉冰烧",
+      "酒厂和产区": "石湾酒厂／广东佛山石湾",
+      "香型": "豉香",
+      "度数": "29（另有 33，待核）",
+      "评选": "国家优质酒（1984、1989，评上的是 30° 的“豉味玉冰烧”）",
+      "原料和曲": "大米；小曲酒饼；蒸出的酒再放进浸着陈年肥猪肉的陶缸里泡",
+      "价位档": "口粮",
+      "瓶子外观": "待核。印象里是透明玻璃瓶，红金色标",
+      "出处": "[维基·玉冰烧](https://zh.wikipedia.org/zh-cn/玉冰烧)；优质酒：[维基·第四届全国评酒会](https://zh.wikipedia.org/zh-hans/第四届全国评酒会)、[维基·第五届全国评酒会](https://zh.wikipedia.org/zh-hans/第五届全国评酒会)"
+    }
+  },
+  {
+    "seq": 30,
+    "group": "其他香型代表",
+    "zh": "白云边（12 年）",
+    "en": null,
+    "maker": "白云边",
+    "aroma": "兼香",
+    "aromaNote": "有的商品页写“浓酱兼香型”",
+    "province": "湖北",
+    "city": "荆州",
+    "place": "湖北荆州松滋",
+    "appraisals": [],
+    "appraisalsOf": null,
+    "qualityAppraisals": [
+      3,
+      4,
+      5
+    ],
+    "awardsNote": "国家优质酒（1979、1984、1989）",
+    "abv": 42,
+    "abvNote": "12 年这一款只查到 42 度、450 或 500 毫升，没查到 53 度的",
+    "abvAlt": [],
+    "edition": "12 年（450 或 500 毫升）",
+    "volumeMl": null,
+    "grain": null,
+    "grainNote": null,
+    "craft": null,
+    "bottle": "待核。商品页只写了水晶玻璃瓶、金色瓶帽",
+    "labelNotes": null,
+    "priceTier": "中端",
+    "priceNote": null,
+    "sources": [
+      {
+        "title": "维基·白云边酒",
+        "url": "https://zh.wikipedia.org/zh-cn/白云边酒",
+        "for": null,
+        "note": null
+      },
+      {
+        "title": "维基·第三届全国评酒会",
+        "url": "https://zh.wikipedia.org/zh-hans/第三届全国评酒会",
+        "for": "优质酒",
+        "note": null
+      },
+      {
+        "title": "维基·第四届全国评酒会",
+        "url": "https://zh.wikipedia.org/zh-hans/第四届全国评酒会",
+        "for": "优质酒",
+        "note": null
+      },
+      {
+        "title": "维基·第五届全国评酒会",
+        "url": "https://zh.wikipedia.org/zh-hans/第五届全国评酒会",
+        "for": "优质酒",
+        "note": null
+      },
+      {
+        "title": "什么值得买商品页",
+        "url": "https://www.smzdm.com/p/68950303/",
+        "for": "度数",
+        "note": null
+      }
+    ],
+    "sourcesNote": null,
+    "status": "核对记录补过国家优质酒届数",
+    "reviewTags": [
+      "补过优质酒届数"
+    ],
+    "draftBatch": "两稿均未分批",
+    "photoChecked": false,
+    "checkedThisRound": [
+      "国家优质酒届次：和本轮读到的维基条目一致（只有这一个来源）"
+    ],
+    "issues": [
+      "原料待核",
+      "瓶形待核",
+      "容量 450 还是 500 毫升待定"
+    ],
+    "derived": {
+      "timesListed": 0,
+      "makerAppraisals": [],
+      "abvBand": "42 度及以下",
+      "bottleMaterial": "待核",
+      "opaque": null,
+      "bottleBasis": "待核（商品页只有“水晶玻璃瓶、金色瓶帽”一句）"
+    },
+    "suggested": {
+      "modelBatch": "批次3",
+      "sample": false,
+      "needs": [
+        "对照片后定"
+      ],
+      "ingredient": null
+    },
+    "raw": {
+      "line": 71,
+      "酒名": "白云边（12 年）",
+      "酒厂和产区": "白云边／湖北荆州松滋",
+      "香型": "兼香（有的商品页写“浓酱兼香型”）",
+      "度数": "42（12 年这一款只查到 42 度、450 或 500 毫升，没查到 53 度的）",
+      "评选": "国家优质酒（1979、1984、1989）",
+      "原料和曲": "待核",
+      "价位档": "中端",
+      "瓶子外观": "待核。商品页只写了水晶玻璃瓶、金色瓶帽",
+      "出处": "[维基·白云边酒](https://zh.wikipedia.org/zh-cn/白云边酒)；优质酒：[维基·第三届全国评酒会](https://zh.wikipedia.org/zh-hans/第三届全国评酒会)、[维基·第四届全国评酒会](https://zh.wikipedia.org/zh-hans/第四届全国评酒会)、[维基·第五届全国评酒会](https://zh.wikipedia.org/zh-hans/第五届全国评酒会)；度数：[什么值得买商品页](https://www.smzdm.com/p/68950303/)"
+    }
+  },
+  {
+    "seq": 31,
+    "group": "其他香型代表",
+    "zh": "口子窖",
+    "en": null,
+    "maker": "口子酒业",
+    "aroma": "兼香",
+    "aromaNote": null,
+    "province": "安徽",
+    "city": "淮北",
+    "place": "安徽淮北",
+    "appraisals": [],
+    "appraisalsOf": null,
+    "qualityAppraisals": [
+      3,
+      5
+    ],
+    "awardsNote": "国家优质酒（1979、1989；1984 年那届名单里没有）",
+    "abv": null,
+    "abvNote": "看款：5 年型常见 40.8、50，6 年型常见 41、52（电商页，待定具体款）",
+    "abvAlt": [],
+    "edition": "未定：5 年型／6 年型",
+    "volumeMl": null,
+    "grain": null,
+    "grainNote": null,
+    "craft": null,
+    "bottle": null,
+    "labelNotes": null,
+    "priceTier": "中端",
+    "priceNote": null,
+    "sources": [
+      {
+        "title": "维基·口子窖",
+        "url": "https://zh.wikipedia.org/zh-cn/口子窖",
+        "for": null,
+        "note": null
+      },
+      {
+        "title": "维基·第三届全国评酒会",
+        "url": "https://zh.wikipedia.org/zh-hans/第三届全国评酒会",
+        "for": "优质酒",
+        "note": null
+      },
+      {
+        "title": "维基·第五届全国评酒会",
+        "url": "https://zh.wikipedia.org/zh-hans/第五届全国评酒会",
+        "for": "优质酒",
+        "note": null
+      }
+    ],
+    "sourcesNote": null,
+    "status": "核对记录补过国家优质酒届数",
+    "reviewTags": [
+      "补过优质酒届数"
+    ],
+    "draftBatch": "第二批（两稿均列为资料最不全）",
+    "photoChecked": false,
+    "checkedThisRound": [
+      "国家优质酒届次：和本轮读到的维基条目一致（只有这一个来源）"
+    ],
+    "issues": [
+      "具体款和度数待定",
+      "原料、瓶形待核"
+    ],
+    "derived": {
+      "timesListed": 0,
+      "makerAppraisals": [],
+      "abvBand": null,
+      "bottleMaterial": "待核",
+      "opaque": null,
+      "bottleBasis": "待核（无任何外观资料）"
+    },
+    "suggested": {
+      "modelBatch": "批次3",
+      "sample": false,
+      "needs": [
+        "对照片后定"
+      ],
+      "ingredient": null
+    },
+    "raw": {
+      "line": 72,
+      "酒名": "口子窖",
+      "酒厂和产区": "口子酒业／安徽淮北",
+      "香型": "兼香",
+      "度数": "看款：5 年型常见 40.8、50，6 年型常见 41、52（电商页，待定具体款）",
+      "评选": "国家优质酒（1979、1989；1984 年那届名单里没有）",
+      "原料和曲": "待核",
+      "价位档": "中端",
+      "瓶子外观": "待核",
+      "出处": "[维基·口子窖](https://zh.wikipedia.org/zh-cn/口子窖)；优质酒：[维基·第三届全国评酒会](https://zh.wikipedia.org/zh-hans/第三届全国评酒会)、[维基·第五届全国评酒会](https://zh.wikipedia.org/zh-hans/第五届全国评酒会)"
+    }
+  },
+  {
+    "seq": 32,
+    "group": "其他香型代表",
+    "zh": "天佑德青稞酒",
+    "en": null,
+    "maker": "天佑德",
+    "aroma": "清香",
+    "aromaNote": "用青稞做",
+    "province": "青海",
+    "city": "海东",
+    "place": "青海海东互助",
+    "appraisals": [],
+    "appraisalsOf": null,
+    "qualityAppraisals": [],
+    "awardsNote": "五届的名酒、国家优质酒名单里都没有",
+    "abv": 52,
+    "abvNote": "五星款；另有三星款 45",
+    "abvAlt": [
+      45
+    ],
+    "edition": "五星",
+    "volumeMl": null,
+    "grain": "青稞",
+    "grainNote": null,
+    "craft": null,
+    "bottle": null,
+    "labelNotes": null,
+    "priceTier": "中端",
+    "priceNote": "中端（待核）",
+    "sources": [
+      {
+        "title": "腾讯",
+        "url": "https://news.qq.com/rain/a/20261004A048XB00",
+        "for": "清香归类",
+        "note": null
+      }
+    ],
+    "sourcesNote": "待核（只在搜索摘要里看到，没打开原页）",
+    "status": "核对记录查过：四届名单里没有",
+    "reviewTags": [
+      "查过名单"
+    ],
+    "draftBatch": "第二批（两稿均列为资料最不全）",
+    "photoChecked": false,
+    "checkedThisRound": [],
+    "issues": [
+      "度数等资料只在搜索摘要里看到，没打开原页",
+      "用曲待核",
+      "价位、瓶形待核"
+    ],
+    "derived": {
+      "timesListed": 0,
+      "makerAppraisals": [],
+      "abvBand": "43–52 度",
+      "bottleMaterial": "待核",
+      "opaque": null,
+      "bottleBasis": "待核（无任何外观资料）"
+    },
+    "suggested": {
+      "modelBatch": "批次3",
+      "sample": false,
+      "needs": [
+        "对照片后定"
+      ],
+      "ingredient": null
+    },
+    "raw": {
+      "line": 73,
+      "酒名": "天佑德青稞酒",
+      "酒厂和产区": "天佑德／青海海东互助",
+      "香型": "清香（用青稞做）",
+      "度数": "52（五星款；另有三星款 45）",
+      "评选": "五届的名酒、国家优质酒名单里都没有",
+      "原料和曲": "青稞；曲待核",
+      "价位档": "中端（待核）",
+      "瓶子外观": "待核",
+      "出处": "待核（只在搜索摘要里看到，没打开原页）；清香归类：[腾讯](https://news.qq.com/rain/a/20261004A048XB00)"
+    }
+  },
+  {
+    "seq": 33,
+    "group": "其他香型代表",
+    "zh": "金门高粱酒（白金龙）",
+    "en": null,
+    "maker": "金门酒厂",
+    "aroma": "清香",
+    "aromaNote": null,
+    "province": "台湾",
+    "city": "金门",
+    "place": "台湾金门",
+    "appraisals": [],
+    "appraisalsOf": null,
+    "qualityAppraisals": [],
+    "awardsNote": "不在大陆评酒会体系里",
+    "abv": 58,
+    "abvNote": "厂里的酒从 38 到 66 度都有",
+    "abvAlt": [],
+    "edition": "白金龙（58 度）",
+    "volumeMl": null,
+    "grain": "高粱",
+    "grainNote": null,
+    "craft": null,
+    "bottle": "透明玻璃瓶，细长朴素",
+    "labelNotes": "白底酒标上一对龙。“白金龙”的叫法是“白标 + 金龙”（同厂还有黄标的“黄金龙”、陈年款“黑金龙”），所以龙应该是金色的；龙和字的颜色、瓶盖颜色都没找到文字描述，必须对照片",
+    "priceTier": "中端",
+    "priceNote": null,
+    "sources": [
+      {
+        "title": "维基·金门高粱酒",
+        "url": "https://zh.wikipedia.org/zh-cn/金門高粱酒",
+        "for": null,
+        "note": null
+      },
+      {
+        "title": "镜周刊",
+        "url": "https://www.mirrormedia.mg/story/20170317mkt001",
+        "for": "58 度俗称白金龙",
+        "note": null
+      },
+      {
+        "title": "新浪博客",
+        "url": "https://blog.sina.com.cn/s/blog_69bfad8d0100qv05.html",
+        "for": "白标、黄标",
+        "note": null
+      }
+    ],
+    "sourcesNote": null,
+    "status": "核对记录改过：“红色的龙”→按名字推断为金龙，并标明要对照片",
+    "reviewTags": [
+      "改过"
+    ],
+    "draftBatch": "第一批（06 稿点名）",
+    "photoChecked": false,
+    "checkedThisRound": [],
+    "issues": [
+      "龙的颜色只是按名字推断，必须对照片",
+      "用曲待核",
+      "不在大陆评酒会体系里（原稿）"
+    ],
+    "derived": {
+      "timesListed": 0,
+      "makerAppraisals": [],
+      "abvBand": "53 度及以上",
+      "bottleMaterial": "透明玻璃",
+      "opaque": false,
+      "bottleBasis": "叫法有文字出处（镜周刊、新浪博客），外观凭印象和名字推断，未对照片"
+    },
+    "suggested": {
+      "modelBatch": "批次1",
+      "sample": false,
+      "needs": [],
+      "ingredient": null
+    },
+    "raw": {
+      "line": 74,
+      "酒名": "金门高粱酒（白金龙）",
+      "酒厂和产区": "金门酒厂／台湾金门",
+      "香型": "清香",
+      "度数": "58（厂里的酒从 38 到 66 度都有）",
+      "评选": "不在大陆评酒会体系里",
+      "原料和曲": "高粱；曲待核",
+      "价位档": "中端",
+      "瓶子外观": "透明玻璃瓶，细长朴素；白底酒标上一对龙。“白金龙”的叫法是“白标 + 金龙”（同厂还有黄标的“黄金龙”、陈年款“黑金龙”），所以龙应该是金色的，原稿写成红色的龙对不上名字；龙和字的颜色、瓶盖颜色都没找到文字描述，必须对照片",
+      "出处": "[维基·金门高粱酒](https://zh.wikipedia.org/zh-cn/金門高粱酒)；58 度俗称白金龙：[镜周刊](https://www.mirrormedia.mg/story/20170317mkt001)；白标、黄标：[新浪博客](https://blog.sina.com.cn/s/blog_69bfad8d0100qv05.html)"
+    }
+  },
+  {
+    "seq": 34,
+    "group": "口粮酒",
+    "zh": "红星二锅头（绿瓶）",
+    "en": "Red Star Erguotou",
+    "maker": "北京红星",
+    "aroma": "清香",
+    "aromaNote": null,
+    "province": "北京",
+    "city": "北京",
+    "place": "北京",
+    "appraisals": [],
+    "appraisalsOf": null,
+    "qualityAppraisals": [],
+    "awardsNote": "无；酒厂前身 1949 年建厂",
+    "abv": 56,
+    "abvNote": null,
+    "abvAlt": [],
+    "edition": "绿瓶",
+    "volumeMl": null,
+    "grain": "高粱为主",
+    "grainNote": null,
+    "craft": null,
+    "bottle": "绿色玻璃瓶，直身，样子接近啤酒瓶",
+    "labelNotes": "白底标上一颗红五角星，红蓝两色字；红色铝旋盖。另有 100 毫升扁瓶“小二”",
+    "priceTier": "口粮",
+    "priceNote": null,
+    "sources": [
+      {
+        "title": "维基·红星二锅头",
+        "url": "https://zh.wikipedia.org/zh-cn/红星二锅头",
+        "for": null,
+        "note": null
+      },
+      {
+        "title": "维基·二锅头",
+        "url": "https://zh.wikipedia.org/zh-cn/二锅头",
+        "for": "度数和规格",
+        "note": null
+      }
+    ],
+    "sourcesNote": null,
+    "status": "核对记录点名：瓶形和颜色尤其要对图",
+    "reviewTags": [
+      "点名对图"
+    ],
+    "draftBatch": "第一批（06 稿点名）",
+    "photoChecked": false,
+    "checkedThisRound": [],
+    "issues": [
+      "用曲待核"
+    ],
+    "derived": {
+      "timesListed": 0,
+      "makerAppraisals": [],
+      "abvBand": "53 度及以上",
+      "bottleMaterial": "有色玻璃",
+      "opaque": false,
+      "bottleBasis": "凭印象，未对照片"
+    },
+    "suggested": {
+      "modelBatch": "批次1",
+      "sample": false,
+      "needs": [],
+      "ingredient": null
+    },
+    "raw": {
+      "line": 80,
+      "酒名": "红星二锅头（绿瓶）",
+      "酒厂和产区": "北京红星／北京",
+      "香型": "清香",
+      "度数": "56",
+      "评选": "无；酒厂前身 1949 年建厂",
+      "原料和曲": "高粱为主；曲待核",
+      "价位档": "口粮",
+      "瓶子外观": "绿色玻璃瓶，直身，样子接近啤酒瓶；白底标上一颗红五角星，红蓝两色字；红色铝旋盖。另有 100 毫升扁瓶“小二”",
+      "出处": "[维基·红星二锅头](https://zh.wikipedia.org/zh-cn/红星二锅头)；度数和规格：[维基·二锅头](https://zh.wikipedia.org/zh-cn/二锅头)"
+    }
+  },
+  {
+    "seq": 35,
+    "group": "口粮酒",
+    "zh": "牛栏山陈酿（“白牛二”）",
+    "en": null,
+    "maker": "顺鑫农业牛栏山酒厂",
+    "aroma": null,
+    "aromaNote": "不算十二香型：按 2022 年新国标它被划成“调香白酒”（界面 2024 年 1 月的报道这么写）；商家页面常写“浓香风格”。瓶上原话要看实物",
+    "province": "北京",
+    "city": "北京",
+    "place": "北京顺义",
+    "appraisals": [],
+    "appraisalsOf": null,
+    "qualityAppraisals": [],
+    "awardsNote": "无",
+    "abv": 42,
+    "abvNote": "另有 52",
+    "abvAlt": [
+      52
+    ],
+    "edition": "陈酿（“白牛二”）",
+    "volumeMl": null,
+    "grain": "配料里除了水和高粱，还有液态法白酒（也有商品页写成固液法白酒原酒）和食用香料",
+    "grainNote": null,
+    "craft": null,
+    "bottle": "透明玻璃直身瓶",
+    "labelNotes": "白色标（所以叫“白牛二”），红字。待对照片",
+    "priceTier": "口粮",
+    "priceNote": null,
+    "sources": [
+      {
+        "title": "新华网",
+        "url": "https://www.news.cn/food/20220531/d1d45af6a9234eb89a0019c53d50c09f/c.html",
+        "for": null,
+        "note": null
+      },
+      {
+        "title": "界面",
+        "url": "https://m.jiemian.com/article/7539405.html",
+        "for": null,
+        "note": null
+      },
+      {
+        "title": "界面 2024-01",
+        "url": "https://www.jiemian.com/article/10636323.html",
+        "for": "划为调香白酒",
+        "note": null
+      }
+    ],
+    "sourcesNote": null,
+    "status": "核对记录改过：按新国标是“调香白酒”；点名：瓶形和颜色尤其要对图",
+    "reviewTags": [
+      "改过",
+      "点名对图"
+    ],
+    "draftBatch": "第一批（06 稿点名）",
+    "photoChecked": false,
+    "checkedThisRound": [],
+    "issues": [
+      "不属十二香型，原稿未计入香型统计",
+      "2022 年新国标实施后这类酒不能再单叫“白酒”（原稿）；要不要放进“白酒”栏目需要定（06 稿·待核对第 7 条）",
+      "瓶上现在怎么标要看实物"
+    ],
+    "derived": {
+      "timesListed": 0,
+      "makerAppraisals": [],
+      "abvBand": "42 度及以下",
+      "bottleMaterial": "透明玻璃",
+      "opaque": false,
+      "bottleBasis": "凭印象，未对照片"
+    },
+    "suggested": {
+      "modelBatch": "批次1",
+      "sample": false,
+      "needs": [],
+      "ingredient": null
+    },
+    "raw": {
+      "line": 81,
+      "酒名": "牛栏山陈酿（“白牛二”）",
+      "酒厂和产区": "顺鑫农业牛栏山酒厂／北京顺义",
+      "香型": "不算十二香型：按 2022 年新国标它被划成“调香白酒”（界面 2024 年 1 月的报道这么写）；商家页面常写“浓香风格”。瓶上原话要看实物",
+      "度数": "42（另有 52）",
+      "评选": "无",
+      "原料和曲": "配料里除了水和高粱，还有液态法白酒（也有商品页写成固液法白酒原酒）和食用香料；2022 年新国标实施后这类酒不能再单叫“白酒”",
+      "价位档": "口粮",
+      "瓶子外观": "透明玻璃直身瓶，白色标（所以叫“白牛二”），红字。待对照片",
+      "出处": "[新华网](https://www.news.cn/food/20220531/d1d45af6a9234eb89a0019c53d50c09f/c.html)；[界面](https://m.jiemian.com/article/7539405.html)；划为调香白酒：[界面 2024-01](https://www.jiemian.com/article/10636323.html)"
+    }
+  },
+  {
+    "seq": 36,
+    "group": "口粮酒",
+    "zh": "黄盖玻汾",
+    "en": null,
+    "maker": "山西汾酒",
+    "aroma": "清香",
+    "aromaNote": null,
+    "province": "山西",
+    "city": "吕梁",
+    "place": "山西汾阳杏花村",
+    "appraisals": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "appraisalsOf": "汾酒",
+    "qualityAppraisals": [],
+    "awardsNote": null,
+    "abv": 53,
+    "abvNote": "475 毫升；42 度的是另一款“红盖玻汾”，盖子是红的，别混",
+    "abvAlt": [],
+    "edition": "黄盖（475 毫升）",
+    "volumeMl": 475,
+    "grain": "高粱",
+    "grainNote": null,
+    "craft": "大麦豌豆大曲；地缸发酵",
+    "bottle": "透明玻璃直身圆瓶，细长颈",
+    "labelNotes": "黄色铝旋盖；字和图案直接印在玻璃上，没有纸标。待对照片",
+    "priceTier": "口粮",
+    "priceNote": null,
+    "sources": [
+      {
+        "title": "维基·汾酒",
+        "url": "https://zh.wikipedia.org/zh-cn/汾酒",
+        "for": null,
+        "note": null
+      },
+      {
+        "title": "什么值得买商品页",
+        "url": "https://www.smzdm.com/p/166081171/",
+        "for": "红盖是 42 度 475 毫升",
+        "note": null
+      }
+    ],
+    "sourcesNote": "黄盖各商品页都是 53 度",
+    "status": "核对记录改过：只有 53 度（42 度是红盖玻汾）",
+    "reviewTags": [
+      "改过"
+    ],
+    "draftBatch": "第一批（06 稿点名）",
+    "photoChecked": false,
+    "checkedThisRound": [
+      "名酒届次：和本轮在新京报、人民网、维基等处读到的五届名单一致（没有官方原件）"
+    ],
+    "issues": [
+      "评选栏写“同汾酒（五届）”：评上的是“汾酒”，不是这一瓶",
+      "city 是按同厂的另一行（第 4 款）和 06 稿·产区表补的，本行产地原文是「山西汾阳杏花村」"
+    ],
+    "derived": {
+      "timesListed": 5,
+      "makerAppraisals": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "abvBand": "53 度及以上",
+      "bottleMaterial": "透明玻璃",
+      "opaque": false,
+      "bottleBasis": "凭印象，未对照片"
+    },
+    "suggested": {
+      "modelBatch": "批次1",
+      "sample": false,
+      "needs": [],
+      "ingredient": "清香白酒（53 度）首选指向这一瓶"
+    },
+    "raw": {
+      "line": 82,
+      "酒名": "黄盖玻汾",
+      "酒厂和产区": "山西汾酒／山西汾阳杏花村",
+      "香型": "清香",
+      "度数": "53（475 毫升；42 度的是另一款“红盖玻汾”，盖子是红的，别混）",
+      "评选": "同汾酒（五届）",
+      "原料和曲": "高粱；大麦豌豆大曲；地缸发酵",
+      "价位档": "口粮",
+      "瓶子外观": "透明玻璃直身圆瓶，细长颈，黄色铝旋盖；字和图案直接印在玻璃上，没有纸标。待对照片",
+      "出处": "[维基·汾酒](https://zh.wikipedia.org/zh-cn/汾酒)；红盖是 42 度 475 毫升：[什么值得买商品页](https://www.smzdm.com/p/166081171/)；黄盖各商品页都是 53 度"
+    }
+  },
+  {
+    "seq": 37,
+    "group": "口粮酒",
+    "zh": "尖庄",
+    "en": null,
+    "maker": "五粮液",
+    "aroma": "浓香",
+    "aromaNote": null,
+    "province": "四川",
+    "city": "宜宾",
+    "place": "四川宜宾",
+    "appraisals": [],
+    "appraisalsOf": null,
+    "qualityAppraisals": [],
+    "awardsNote": "五届的名酒、国家优质酒名单里都没有；其他奖项待核",
+    "abv": null,
+    "abvNote": "看款：“大光”50、“高光”52（来自搜索摘要，待定具体款）",
+    "abvAlt": [],
+    "edition": "未定：“大光”／“高光”",
+    "volumeMl": null,
+    "grain": null,
+    "grainNote": null,
+    "craft": null,
+    "bottle": null,
+    "labelNotes": null,
+    "priceTier": "口粮",
+    "priceNote": null,
+    "sources": [
+      {
+        "title": "维基·第五届全国评酒会",
+        "url": "https://zh.wikipedia.org/zh-hans/第五届全国评酒会",
+        "for": "不在名单",
+        "note": null
+      },
+      {
+        "title": "中华网",
+        "url": "https://m.tech.china.com/hea/articles/20260424/202604241854181.html",
+        "for": "度数",
+        "note": "（没打开原页）"
+      }
+    ],
+    "sourcesNote": null,
+    "status": "核对记录查过：四届名单里没有",
+    "reviewTags": [
+      "查过名单"
+    ],
+    "draftBatch": "第二批（两稿均列为资料最不全）",
+    "photoChecked": false,
+    "checkedThisRound": [],
+    "issues": [
+      "具体款和度数待定（度数来自搜索摘要，没打开原页）",
+      "原料、瓶形待核",
+      "其他奖项待核"
+    ],
+    "derived": {
+      "timesListed": 0,
+      "makerAppraisals": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "abvBand": null,
+      "bottleMaterial": "待核",
+      "opaque": null,
+      "bottleBasis": "待核（无任何外观资料）"
+    },
+    "suggested": {
+      "modelBatch": "批次3",
+      "sample": false,
+      "needs": [
+        "对照片后定"
+      ],
+      "ingredient": null
+    },
+    "raw": {
+      "line": 83,
+      "酒名": "尖庄",
+      "酒厂和产区": "五粮液／四川宜宾",
+      "香型": "浓香",
+      "度数": "看款：“大光”50、“高光”52（来自搜索摘要，待定具体款）",
+      "评选": "五届的名酒、国家优质酒名单里都没有；其他奖项待核",
+      "原料和曲": "待核",
+      "价位档": "口粮",
+      "瓶子外观": "待核",
+      "出处": "不在名单：[维基·第五届全国评酒会](https://zh.wikipedia.org/zh-hans/第五届全国评酒会)；度数：[中华网](https://m.tech.china.com/hea/articles/20260424/202604241854181.html)（没打开原页）"
+    }
+  },
+  {
+    "seq": 38,
+    "group": "口粮酒",
+    "zh": "小郎酒",
+    "en": null,
+    "maker": "郎酒",
+    "aroma": "兼香",
+    "aromaNote": "商品名写“浓酱兼香型”",
+    "province": "四川",
+    "city": "泸州",
+    "place": "四川泸州",
+    "appraisals": [],
+    "appraisalsOf": null,
+    "qualityAppraisals": [],
+    "awardsNote": "无",
+    "abv": 45,
+    "abvNote": null,
+    "abvAlt": [],
+    "edition": "100 毫升小瓶（“歪嘴郎”）",
+    "volumeMl": 100,
+    "grain": "五种粮食（商品页说法，待核）",
+    "grainNote": null,
+    "craft": null,
+    "bottle": "100 毫升透明玻璃小瓶，瓶嘴偏在一侧，所以叫“歪嘴郎”",
+    "labelNotes": "金色瓶帽。是不是扁瓶、瓶嘴朝哪边，待对照片",
+    "priceTier": "口粮",
+    "priceNote": "口粮（100 毫升小瓶）",
+    "sources": [
+      {
+        "title": "什么值得买",
+        "url": "https://post.smzdm.com/p/a7nddr95/",
+        "for": "小瓶兼香",
+        "note": null
+      }
+    ],
+    "sourcesNote": null,
+    "status": "核对记录未单独提及",
+    "reviewTags": [],
+    "draftBatch": "两稿均未分批",
+    "photoChecked": false,
+    "checkedThisRound": [],
+    "issues": [
+      "是不是扁瓶、瓶嘴朝哪边待对照片",
+      "原料待核",
+      "06 稿·待核对第 6 条仍写“小郎酒是不是兼香没有核实”，本表已给出处（什么值得买）"
+    ],
+    "derived": {
+      "timesListed": 0,
+      "makerAppraisals": [
+        4,
+        5
+      ],
+      "abvBand": "43–52 度",
+      "bottleMaterial": "透明玻璃",
+      "opaque": false,
+      "bottleBasis": "凭印象，未对照片"
+    },
+    "suggested": {
+      "modelBatch": "批次2",
+      "sample": false,
+      "needs": [
+        "不对称瓶口（歪嘴）",
+        "小瓶在柜格里的摆法"
+      ],
+      "ingredient": null
+    },
+    "raw": {
+      "line": 84,
+      "酒名": "小郎酒",
+      "酒厂和产区": "郎酒／四川泸州",
+      "香型": "兼香（商品名写“浓酱兼香型”）",
+      "度数": "45",
+      "评选": "无",
+      "原料和曲": "五种粮食（商品页说法，待核）",
+      "价位档": "口粮（100 毫升小瓶）",
+      "瓶子外观": "100 毫升透明玻璃小瓶，瓶嘴偏在一侧，所以叫“歪嘴郎”；金色瓶帽。是不是扁瓶、瓶嘴朝哪边，待对照片",
+      "出处": "小瓶兼香：[什么值得买](https://post.smzdm.com/p/a7nddr95/)"
+    }
+  },
+  {
+    "seq": 39,
+    "group": "新派白酒",
+    "zh": "江小白（表达瓶）",
+    "en": "Jiangxiaobai",
+    "maker": "江小白（江记酒庄）",
+    "aroma": "清香",
+    "aromaNote": "小曲清香，待核",
+    "province": "重庆",
+    "city": "重庆",
+    "place": "重庆江津白沙镇",
+    "appraisals": [],
+    "appraisalsOf": null,
+    "qualityAppraisals": [],
+    "awardsNote": "无；2012 年创立",
+    "abv": 40,
+    "abvNote": null,
+    "abvAlt": [],
+    "edition": "表达瓶（100 毫升）",
+    "volumeMl": 100,
+    "grain": "单一高粱",
+    "grainNote": null,
+    "craft": "小曲（待核）",
+    "bottle": "100 毫升细高的磨砂玻璃小瓶",
+    "labelNotes": "标上有一个戴黑框眼镜的卡通人和一句“语录”",
+    "priceTier": "口粮",
+    "priceNote": "口粮（100 毫升小瓶）",
+    "sources": [
+      {
+        "title": "维基·江小白",
+        "url": "https://zh.wikipedia.org/zh-cn/江小白",
+        "for": null,
+        "note": null
+      },
+      {
+        "title": "什么值得买商品页",
+        "url": "https://www.smzdm.com/p/7764161",
+        "for": "40 度、100 毫升",
+        "note": null
+      }
+    ],
+    "sourcesNote": null,
+    "status": "核对记录未单独提及",
+    "reviewTags": [],
+    "draftBatch": "第一批（06 稿点名）",
+    "photoChecked": false,
+    "checkedThisRound": [],
+    "issues": [
+      "“小曲清香”待核",
+      "用曲待核"
+    ],
+    "derived": {
+      "timesListed": 0,
+      "makerAppraisals": [],
+      "abvBand": "42 度及以下",
+      "bottleMaterial": "磨砂玻璃",
+      "opaque": false,
+      "bottleBasis": "凭印象，未对照片"
+    },
+    "suggested": {
+      "modelBatch": "批次1",
+      "sample": false,
+      "needs": [
+        "小瓶在柜格里的摆法"
+      ],
+      "ingredient": null
+    },
+    "raw": {
+      "line": 90,
+      "酒名": "江小白（表达瓶）",
+      "酒厂和产区": "江小白（江记酒庄）／重庆江津白沙镇",
+      "香型": "清香（小曲清香，待核）",
+      "度数": "40",
+      "评选": "无；2012 年创立",
+      "原料和曲": "单一高粱；小曲（待核）",
+      "价位档": "口粮（100 毫升小瓶）",
+      "瓶子外观": "100 毫升细高的磨砂玻璃小瓶；标上有一个戴黑框眼镜的卡通人和一句“语录”",
+      "出处": "[维基·江小白](https://zh.wikipedia.org/zh-cn/江小白)；40 度、100 毫升：[什么值得买商品页](https://www.smzdm.com/p/7764161)"
+    }
+  },
+  {
+    "seq": 40,
+    "group": "新派白酒",
+    "zh": "光良 59",
+    "en": null,
+    "maker": "光良酒业",
+    "aroma": "浓香",
+    "aromaNote": null,
+    "province": "四川",
+    "city": "成都",
+    "place": "公司注册在四川成都邛崃（具体哪家酒厂生产要看瓶标）",
+    "appraisals": [],
+    "appraisalsOf": null,
+    "qualityAppraisals": [],
+    "awardsNote": "无",
+    "abv": 42,
+    "abvNote": "另有 52",
+    "abvAlt": [
+      52
+    ],
+    "edition": "59",
+    "volumeMl": null,
+    "grain": "高粱、大米、糯米、小麦、玉米五种粮（只在搜索摘要里看到，待核）",
+    "grainNote": "瓶上的数字表示三年粮食基酒占不低于 59%",
+    "craft": null,
+    "bottle": "极简的瓶子。瓶形、颜色待对照片",
+    "labelNotes": "正面一个大数字“59”，配比直接印在瓶身上",
+    "priceTier": "口粮",
+    "priceNote": "口粮（70–100 元）",
+    "sources": [
+      {
+        "title": "界面",
+        "url": "https://www.jiemian.com/article/12051104.html",
+        "for": "数字含义和价位",
+        "note": null
+      },
+      {
+        "title": "买购网品牌页",
+        "url": "https://m.maigoo.com/brand/1631572.html",
+        "for": "公司地址",
+        "note": null
+      },
+      {
+        "title": "买购网",
+        "url": "https://m.maigoo.com/news/614189.html",
+        "for": "42、52 两个度数",
+        "note": null
+      }
+    ],
+    "sourcesNote": null,
+    "status": "核对记录未单独提及",
+    "reviewTags": [],
+    "draftBatch": "两稿均未分批",
+    "photoChecked": false,
+    "checkedThisRound": [],
+    "issues": [
+      "city 只是公司注册地，生产厂要看瓶标",
+      "原料只来自搜索摘要",
+      "瓶形、颜色待对照片，材质原稿没写"
+    ],
+    "derived": {
+      "timesListed": 0,
+      "makerAppraisals": [],
+      "abvBand": "42 度及以下",
+      "bottleMaterial": "待核",
+      "opaque": null,
+      "bottleBasis": "凭印象，未对照片"
+    },
+    "suggested": {
+      "modelBatch": "批次3",
+      "sample": false,
+      "needs": [
+        "对照片后定"
+      ],
+      "ingredient": null
+    },
+    "raw": {
+      "line": 91,
+      "酒名": "光良 59",
+      "酒厂和产区": "光良酒业／公司注册在四川成都邛崃（具体哪家酒厂生产要看瓶标）",
+      "香型": "浓香",
+      "度数": "42（另有 52）",
+      "评选": "无",
+      "原料和曲": "高粱、大米、糯米、小麦、玉米五种粮（只在搜索摘要里看到，待核）；瓶上的数字表示三年粮食基酒占不低于 59%",
+      "价位档": "口粮（70–100 元）",
+      "瓶子外观": "极简的瓶子，正面一个大数字“59”，配比直接印在瓶身上。瓶形、颜色待对照片",
+      "出处": "数字含义和价位：[界面](https://www.jiemian.com/article/12051104.html)；公司地址：[买购网品牌页](https://m.maigoo.com/brand/1631572.html)；42、52 两个度数：[买购网](https://m.maigoo.com/news/614189.html)"
+    }
+  },
+  {
+    "seq": 41,
+    "group": "新派白酒",
+    "zh": "谷小酒（米粒系列）",
+    "en": null,
+    "maker": "谷小酒",
+    "aroma": "浓香",
+    "aromaNote": "另有酱香款、清香的“清米粒”",
+    "province": "四川",
+    "city": "宜宾",
+    "place": "2018 年在成都创立，创始人刘飞；报道说产地选在宜宾（浓香）和茅台镇（酱香），浓香基酒来自“华夏酒厂”",
+    "appraisals": [],
+    "appraisalsOf": null,
+    "qualityAppraisals": [],
+    "awardsNote": "无",
+    "abv": 52,
+    "abvNote": "米粒浓香款，报道原话是“8 年 52 度的基酒”；清米粒是 50，来自搜索摘要",
+    "abvAlt": [],
+    "edition": "米粒系列·浓香款（2 两装）",
+    "volumeMl": null,
+    "grain": "五种粮食（报道写“五粮浓香型”，具体哪五种待核）",
+    "grainNote": null,
+    "craft": null,
+    "bottle": "瓶子做成一粒米的样子，上圆下窄、不规则，带弧面",
+    "labelNotes": "每个颜色一款，比如红米粒是大红瓶配金色“谷小酒”字样",
+    "priceTier": "口粮",
+    "priceNote": "口粮（官方价 20 元一瓶 2 两装）",
+    "sources": [
+      {
+        "title": "界面",
+        "url": "https://www.jiemian.com/article/8864638.html",
+        "for": null,
+        "note": null
+      },
+      {
+        "title": "钛媒体",
+        "url": "https://www.tmtpost.com/6403530.html",
+        "for": null,
+        "note": null
+      },
+      {
+        "title": "界面",
+        "url": "https://m.jiemian.com/article/2753545.html",
+        "for": "创始人、产地、基酒、瓶形",
+        "note": null
+      }
+    ],
+    "sourcesNote": null,
+    "status": "核对记录未单独提及",
+    "reviewTags": [],
+    "draftBatch": "两稿均未分批",
+    "photoChecked": false,
+    "checkedThisRound": [],
+    "issues": [
+      "city 取宜宾只是报道里浓香款的产地说法（公司创立在成都），待核",
+      "选哪个颜色款未定",
+      "原料待核",
+      "“52 度”是基酒度数的报道原话，成品标示度数待核",
+      "瓶子材质原稿没写",
+      "容量原稿写“2 两装”，没写毫升数",
+      "province 原文没写“四川”，是按成都、宜宾所在省补的"
+    ],
+    "derived": {
+      "timesListed": 0,
+      "makerAppraisals": [],
+      "abvBand": "43–52 度",
+      "bottleMaterial": "待核",
+      "opaque": null,
+      "bottleBasis": "瓶形有文字出处（界面），未对照片"
+    },
+    "suggested": {
+      "modelBatch": "批次2",
+      "sample": false,
+      "needs": [
+        "非旋转体造型（不规则米粒）",
+        "小瓶在柜格里的摆法"
+      ],
+      "ingredient": null
+    },
+    "raw": {
+      "line": 92,
+      "酒名": "谷小酒（米粒系列）",
+      "酒厂和产区": "谷小酒／2018 年在成都创立，创始人刘飞；报道说产地选在宜宾（浓香）和茅台镇（酱香），浓香基酒来自“华夏酒厂”",
+      "香型": "浓香（另有酱香款、清香的“清米粒”）",
+      "度数": "52（米粒浓香款，报道原话是“8 年 52 度的基酒”；清米粒是 50，来自搜索摘要）",
+      "评选": "无",
+      "原料和曲": "五种粮食（报道写“五粮浓香型”，具体哪五种待核）",
+      "价位档": "口粮（官方价 20 元一瓶 2 两装）",
+      "瓶子外观": "瓶子做成一粒米的样子，上圆下窄、不规则，带弧面；每个颜色一款，比如红米粒是大红瓶配金色“谷小酒”字样",
+      "出处": "[界面](https://www.jiemian.com/article/8864638.html)；[钛媒体](https://www.tmtpost.com/6403530.html)；创始人、产地、基酒、瓶形：[界面](https://m.jiemian.com/article/2753545.html)"
+    }
+  },
+  {
+    "seq": 42,
+    "group": "新派白酒",
+    "zh": "开山",
+    "en": null,
+    "maker": "开山酒业",
+    "aroma": null,
+    "aromaNote": "自称“净香型”（品牌自己提的说法，不在十二香型里）",
+    "province": null,
+    "city": null,
+    "place": "创始人唐炜，产地待核",
+    "appraisals": [],
+    "appraisalsOf": null,
+    "qualityAppraisals": [],
+    "awardsNote": "无",
+    "abv": 42,
+    "abvNote": "最畅销的“七贤”这一款",
+    "abvAlt": [],
+    "edition": "“七贤”",
+    "volumeMl": null,
+    "grain": "大米",
+    "grainNote": null,
+    "craft": "米粒先磨掉一部分表皮，低温发酵（创始人原话：主粮不是高粱）",
+    "bottle": "瓶底做成一座雪山的样子（品牌叫“昆仑玉珠峰”）。瓶身印象里是很素的白瓶，待对照片",
+    "labelNotes": null,
+    "priceTier": "中端",
+    "priceNote": "中端（有消费者说两百多，待核）",
+    "sources": [
+      {
+        "title": "钛媒体",
+        "url": "https://www.tmtpost.com/6403530.html",
+        "for": null,
+        "note": null
+      },
+      {
+        "title": "环球网",
+        "url": "https://m.huanqiu.com/article/9CaKrnKjm8f",
+        "for": "原料和工艺",
+        "note": null
+      }
+    ],
+    "sourcesNote": null,
+    "status": "核对记录未单独提及",
+    "reviewTags": [],
+    "draftBatch": "第二批（两稿均列为资料最不全）",
+    "photoChecked": false,
+    "checkedThisRound": [],
+    "issues": [
+      "产地待核",
+      "“净香型”是品牌自称，不在十二香型里，原稿未计入香型统计",
+      "价位待核",
+      "瓶身待对照片"
+    ],
+    "derived": {
+      "timesListed": 0,
+      "makerAppraisals": [],
+      "abvBand": "42 度及以下",
+      "bottleMaterial": "待核",
+      "opaque": null,
+      "bottleBasis": "瓶底造型有文字出处，瓶身只有印象，未对照片"
+    },
+    "suggested": {
+      "modelBatch": "批次3",
+      "sample": false,
+      "needs": [
+        "造型瓶底（雪山）",
+        "白瓶材质（对照片后定）"
+      ],
+      "ingredient": null
+    },
+    "raw": {
+      "line": 93,
+      "酒名": "开山",
+      "酒厂和产区": "开山酒业／创始人唐炜，产地待核",
+      "香型": "自称“净香型”（品牌自己提的说法，不在十二香型里）",
+      "度数": "42（最畅销的“七贤”这一款）",
+      "评选": "无",
+      "原料和曲": "大米（创始人原话：主粮不是高粱；米粒先磨掉一部分表皮，低温发酵）",
+      "价位档": "中端（有消费者说两百多，待核）",
+      "瓶子外观": "瓶底做成一座雪山的样子（品牌叫“昆仑玉珠峰”）。瓶身印象里是很素的白瓶，待对照片",
+      "出处": "[钛媒体](https://www.tmtpost.com/6403530.html)；原料和工艺：[环球网](https://m.huanqiu.com/article/9CaKrnKjm8f)"
+    }
+  },
+  {
+    "seq": 43,
+    "group": "新派白酒",
+    "zh": "明江白酒 Ming River",
+    "en": "Ming River",
+    "maker": "泸州老窖",
+    "aroma": "浓香",
+    "aromaNote": null,
+    "province": "四川",
+    "city": "泸州",
+    "place": "四川泸州（和几位外国创始人 2018 年合作推出，不在大陆卖）；美国由 Sazerac 旗下的 375 Park Avenue Spirits 进口",
+    "appraisals": [],
+    "appraisalsOf": null,
+    "qualityAppraisals": [],
+    "awardsNote": "无；专门做给国外酒吧调酒用的",
+    "abv": 45,
+    "abvNote": null,
+    "abvAlt": [],
+    "edition": null,
+    "volumeMl": null,
+    "grain": "高粱",
+    "grainNote": null,
+    "craft": "小麦曲；土窖连续发酵",
+    "bottle": "待核。查到的文字描述是：很厚重的透明玻璃瓶，偏敦实、方正，瓶口厚，木塞，侧面标上写“Baijiu”——和原稿“细高的圆柱瓶”对不上；标的颜色图案各处说法不一，必须对照片",
+    "labelNotes": null,
+    "priceTier": "中端",
+    "priceNote": "中端（国外售价，待核）",
+    "sources": [
+      {
+        "title": "Ming River 官网",
+        "url": "https://www.mingriver.com/about",
+        "for": null,
+        "note": null
+      },
+      {
+        "title": "China Daily",
+        "url": "https://www.chinadailyhk.com/article/180631",
+        "for": "泸州老窖出品",
+        "note": null
+      },
+      {
+        "title": "Tasting Table",
+        "url": "https://tastingtable.com/1814600/ming-river-sichuan-baijiu-bottle-guide",
+        "for": "泸州老窖出品",
+        "note": null
+      }
+    ],
+    "sourcesNote": null,
+    "status": "核对记录改过：确认是泸州老窖出品；瓶形文字描述是敦实方正，不是细高圆柱",
+    "reviewTags": [
+      "改过"
+    ],
+    "draftBatch": "两稿均未分批",
+    "photoChecked": false,
+    "checkedThisRound": [],
+    "issues": [
+      "不在大陆销售（原稿），放进栏目和以后“售卖”怎么处理需要定",
+      "标的颜色图案各处说法不一，必须对照片",
+      "06 稿·待核对第 8 条仍写“官网页面上没写是泸州老窖做的”，已被本表核对记录（China Daily、Tasting Table）覆盖"
+    ],
+    "derived": {
+      "timesListed": 0,
+      "makerAppraisals": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "abvBand": "43–52 度",
+      "bottleMaterial": "待核",
+      "opaque": null,
+      "bottleBasis": "待核（有文字描述：厚重透明玻璃、敦实方正、木塞；未对照片）"
+    },
+    "suggested": {
+      "modelBatch": "批次3",
+      "sample": false,
+      "needs": [
+        "对照片后定"
+      ],
+      "ingredient": "浓香白酒的备选指向（45 度；六杯白酒鸡尾酒有四杯出自它的官网）"
+    },
+    "raw": {
+      "line": 94,
+      "酒名": "明江白酒 Ming River",
+      "酒厂和产区": "泸州老窖／四川泸州（和几位外国创始人 2018 年合作推出，不在大陆卖）；美国由 Sazerac 旗下的 375 Park Avenue Spirits 进口",
+      "香型": "浓香",
+      "度数": "45",
+      "评选": "无；专门做给国外酒吧调酒用的",
+      "原料和曲": "高粱；小麦曲；土窖连续发酵",
+      "价位档": "中端（国外售价，待核）",
+      "瓶子外观": "待核。查到的文字描述是：很厚重的透明玻璃瓶，偏敦实、方正，瓶口厚，木塞，侧面标上写“Baijiu”——和原稿“细高的圆柱瓶”对不上；标的颜色图案各处说法不一，必须对照片",
+      "出处": "[Ming River 官网](https://www.mingriver.com/about)；泸州老窖出品：[China Daily](https://www.chinadailyhk.com/article/180631)、[Tasting Table](https://tastingtable.com/1814600/ming-river-sichuan-baijiu-bottle-guide)"
+    }
+  }
+]

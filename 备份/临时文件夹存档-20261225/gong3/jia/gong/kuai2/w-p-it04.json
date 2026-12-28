@@ -1,0 +1,1598 @@
+[
+ {
+  "id": "w-bertani-amarone",
+  "seq": null,
+  "look": "ita",
+  "screw": 0,
+  "shape": "bordeaux",
+  "zh": "贝塔尼 阿玛罗尼",
+  "short": "贝塔尼",
+  "aka": [],
+  "name": "Bertani Amarone della Valpolicella Classico",
+  "maker": "Bertani",
+  "mz": "贝塔尼酒庄",
+  "reg": "it-veneto-amarone",
+  "cls": "DOCG",
+  "rk": [
+   [
+    "docg",
+    1
+   ]
+  ],
+  "tier": "名庄",
+  "gr": [
+   "科维纳",
+   "罗蒂内拉"
+  ],
+  "pct": [
+   80,
+   20
+  ],
+  "pctv": "2015 年份",
+  "abv": 15.5,
+  "lev": [
+   4.5,
+   3,
+   3.5,
+   5
+  ],
+  "kw": [
+   "李子干",
+   "樱桃",
+   "香料",
+   "烟草"
+  ],
+  "depth": 3,
+  "vin": 2015,
+  "y0": 2008,
+  "y1": 2015,
+  "type": "amarone",
+  "now": {
+   "p": 110,
+   "c": "EUR",
+   "v": 2015,
+   "d": "2026-12-25",
+   "s": "Bernabei（意大利网店）",
+   "u": "https://www.bernabei.it/amarone-della-valpolicella-classico-doc-bertani-cassetta-in-legno",
+   "k": "木箱装"
+  },
+  "text": {
+   "one": "大木桶里慢慢放六年才装瓶的阿玛罗尼，颜色已经泛橙，烟草味重。",
+   "what": [
+    "阿玛罗尼要先把葡萄晾蔫再酿，这家晾 120 天。酿好进斯拉沃尼亚橡木桶，一放就是六年。",
+    "2015 年份八成科维纳、两成罗蒂内拉。科维纳是这一带的当家葡萄，樱桃味就从它来。"
+   ],
+   "money": [
+    "2015 年份在意大利网店 Bernabei 卖 110 欧，带木箱。贵就贵在压货：阿玛罗尼按规定放满两年就能卖，它光在桶里就待六年。",
+    "同样写着 Bertani 和 Amarone，Valpantena 那款只要 26.80 欧，Collezione 那款 22 欧，都是另外的酒。认准 Classico。"
+   ],
+   "now": [
+    "2015 年份现在正是时候，2024 到 2029 年最好喝，2035 年前喝完。眼下李子干、烟草味都出来了，不用再等。"
+   ],
+   "get": "意大利网店有 2015 年份，装在木箱里。",
+   "nose": "李子干、樱桃先出来，接着是香料，后头压着烟草。",
+   "mouth": "厚，可是滑，涩已经磨软了。酸还挺鲜，喝着不腻。",
+   "end": "烟草味慢慢淡下去，喉咙是暖的。",
+   "cmp": "瑞格尔侯爵珍藏也是木桶里放出来的。这瓶厚一格，酒劲更大，涩差不多，樱桃味换成了李子干。",
+   "land": [
+    "葡萄出自老产区里的诺瓦雷庄园。这一带在维罗纳北边的莱西尼山脚，好坡地一百五到四百六十米高。"
+   ],
+   "food": [
+    [
+     "红烧牛尾",
+     "炖出胶来，跟这股厚劲正合。"
+    ],
+    [
+     "腊味煲仔饭",
+     "腊肠的咸甜，跟李子干味是一路。"
+    ],
+    [
+     "熟成奶酪",
+     "切小块，越咸越显出酒里的果甜香。"
+    ],
+    [
+     "清蒸鱼（别配）",
+     "15 度的酒，一口就把鱼味盖没了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-quintarelli-amarone",
+     "同样六年木桶，更浓，近三百欧"
+    ],
+    [
+     "w-tommasi-amarone",
+     "也走大木桶，39 欧"
+    ],
+    [
+     "w-masi-costasera",
+     "三十多欧，果子更甜熟"
+    ],
+    [
+     "w-penfolds-389",
+     "不要晾过的味，只要厚，选它"
+    ]
+   ],
+   "label": [
+    [
+     "Classico",
+     "葡萄出自老产区，也是跟便宜那几款的分别"
+    ],
+    [
+     "Valpantena",
+     "旁边另一条山谷，写着它就是另一款"
+    ],
+    [
+     "Amarone",
+     "字面是“大苦”，为了跟甜的那种分开"
+    ]
+   ],
+   "story": [
+    "酒庄在诺瓦雷有座老别墅，1953 年贝塔尼家买下来当门面。据说“阿玛罗尼”这个叫法，就是 1936 年在这座别墅里起的。可这名字上酒标要晚得多：1953 年以前，市面上没有拿它当酒名卖的。"
+   ],
+   "myth": [
+    [
+     "阿玛罗尼是甜酒。",
+     "葡萄晾过，闻着像果干，糖却基本变成了酒精，所以有 15 度。同产区真正甜的那种叫 Recioto。"
+    ]
+   ],
+   "src": [
+    [
+     "Bernabei：2015 年份",
+     "https://www.bernabei.it/amarone-della-valpolicella-classico-doc-bertani-cassetta-in-legno"
+    ],
+    [
+     "维基百科：阿玛罗尼",
+     "https://en.wikipedia.org/wiki/Amarone"
+    ],
+    [
+     "维基百科：瓦坡里切拉",
+     "https://en.wikipedia.org/wiki/Valpolicella"
+    ],
+    [
+     "意大利文维基百科：诺瓦雷的别墅",
+     "https://it.wikipedia.org/wiki/Villa_Mosconi_Bertani"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2015 年份 0.75 升 110 欧，木箱；15.5 度；诺瓦雷庄园；晾 120 天；科维纳 80%、罗蒂内拉 20%；斯拉沃尼亚桶 72 个月；深石榴红带橙；李子干、樱桃、香料、烟草",
+    "https://www.bernabei.it/amarone-della-valpolicella-classico-doc-bertani-cassetta-in-legno"
+   ],
+   [
+    "1953 年 Bertani 家买下 Novare 的别墅当门面；1936 年“Amarone”这个叫法在这座别墅里起的（维基这一页提示缺出处）；2012 年起别墅归 Gaetano Bertani 一支",
+    "https://it.wikipedia.org/wiki/Villa_Mosconi_Bertani"
+   ],
+   [
+    "Valpantena 2023 年份 26.80 欧、Collezione 2023 年份 22 欧",
+    "https://www.bernabei.it/catalogsearch/result/?q=bertani+amarone"
+   ],
+   [
+    "1953 年以前没有用阿玛罗尼的名字上市；2009 年成 DOCG；规定至少陈 2 年（从次年 1 月 1 日算）；意思是大苦",
+    "https://en.wikipedia.org/wiki/Amarone"
+   ],
+   [
+    "Lessini 山坡 150–460 米；Classico 是最初的产区",
+    "https://en.wikipedia.org/wiki/Valpolicella"
+   ],
+   [
+    "名单说有科维诺尼、说 1967 年的还在卖：店里只写科维纳和罗蒂内拉，在卖的只见到 2015",
+    "没查到"
+   ],
+   [
+    "滑条最老的 2008 是估的，见到在卖的是 2015",
+    "估的"
+   ]
+  ]
+ },
+ {
+  "id": "w-tommasi-amarone",
+  "seq": null,
+  "look": "ita",
+  "screw": 0,
+  "shape": "bordeaux",
+  "zh": "托马斯 阿玛罗尼",
+  "short": "托马斯",
+  "aka": [],
+  "name": "Tommasi Amarone della Valpolicella Classico",
+  "maker": "Tommasi",
+  "mz": "托马斯酒庄",
+  "reg": "it-veneto-amarone",
+  "cls": "DOCG",
+  "rk": [
+   [
+    "docg",
+    1
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "科维纳",
+   "罗蒂内拉",
+   "科维诺尼"
+  ],
+  "pct": [
+   50,
+   30,
+   20
+  ],
+  "pctv": "2022 年份",
+  "abv": "15",
+  "lev": [
+   4.5,
+   3,
+   3,
+   5
+  ],
+  "kw": [
+   "熟樱桃",
+   "李子",
+   "甜香料",
+   "烟草"
+  ],
+  "depth": 4,
+  "vin": 2022,
+  "y0": 2012,
+  "y1": 2022,
+  "type": "amarone",
+  "now": {
+   "p": 39,
+   "c": "EUR",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "Bernabei（意大利网店）",
+   "u": "https://www.bernabei.it/amarone-della-valpolicella-classico-docg-tommasi"
+  },
+  "ps": [
+   {
+    "p": 72.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "三十九欧就能喝到的阿玛罗尼，大木桶里放两年半，熟樱桃味，15 度。",
+   "what": [
+    "托马斯家在瓦坡里切拉的老产区。葡萄摘下来先在通风的屋子里晾三个月左右，水分跑掉，糖和味道都浓了，再拿去酿。",
+    "2022 年份一半是科维纳，三成罗蒂内拉，两成科维诺尼。用的是老派的大橡木桶，放 30 个月，木头味不抢戏。"
+   ],
+   "money": [
+    "2022 年份在意大利网店 Bernabei 卖 39 欧。同一家店里，贝塔尼的阿玛罗尼要 110 欧，那瓶在桶里放六年，这瓶放两年半。",
+    "同一款在加拿大卖 72.99 加元，税另算。瓶上多了 Ca’ Florian 的是珍藏款，2016 年份要 85 欧，别当成一回事。"
+   ],
+   "now": [
+    "2022 年份 2026 年才算能喝，2031 到 2036 年最好，2042 年前喝完。眼下就开的话，先倒进醒酒器放一个钟头，酒劲会顺些。"
+   ],
+   "get": "Bernabei 有货。这家别的酒，苏宁上见得到。",
+   "nose": "熟透的樱桃和李子，后头带点甜香料和烟草。",
+   "mouth": "厚，暖烘烘的，涩很软，像含着一口温热的果酱。",
+   "end": "留下葡萄干似的甜香，热劲从喉咙往下走。",
+   "cmp": "喝过黄尾袋鼠西拉，会觉得果子味眼熟。这瓶厚得多，涩多一格，15 度的酒劲也不是一回事，得小口来。",
+   "land": [
+    "老产区背后就是莱西尼山。当地的科维纳晾上几个月，分量要少掉三成半到四成半，跑掉的多半是水，所以酿出来才这么浓。"
+   ],
+   "food": [
+    [
+     "东坡肉",
+     "酱油加糖，肥肉炖化，跟它一样浓。"
+    ],
+    [
+     "孜然羊肉",
+     "香料重，它的甜香料味接得住。"
+    ],
+    [
+     "阿玛罗尼炖牛肉",
+     "当地人的做法，酒进锅，也进杯。"
+    ],
+    [
+     "硬奶酪",
+     "饭后切几块，慢慢喝完剩下的半瓶。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-bertani-amarone",
+     "桶里放六年，烟草味重，110 欧"
+    ],
+    [
+     "w-allegrini-amarone",
+     "全新小桶，带烤面包味，68 欧"
+    ],
+    [
+     "w-zonin-ripasso",
+     "同一带的里帕索，十欧出头"
+    ],
+    [
+     "w-doppio-passo-primitivo",
+     "也是熟果味，涩更少，便宜"
+    ]
+   ],
+   "label": [
+    [
+     "Tommasi",
+     "这家人的姓"
+    ],
+    [
+     "Classico",
+     "葡萄出自瓦坡里切拉的老产区"
+    ],
+    [
+     "Amarone della Valpolicella",
+     "瓦坡里切拉的阿玛罗尼，法定不低于 14 度"
+    ],
+    [
+     "Ca’ Florian",
+     "多了这个名字就是珍藏款，价翻一倍"
+    ],
+    [
+     "Ripasso",
+     "同家另一款，轻一些，别拿错"
+    ]
+   ],
+   "story": [
+    "1902 年，祖父贾科莫从很小的一块葡萄园起家，现在管事的是第四代。阿玛罗尼升到 DOCG 这一档，是 2009 年 12 月的事。"
+   ],
+   "src": [
+    [
+     "Bernabei：2022 年份",
+     "https://www.bernabei.it/amarone-della-valpolicella-classico-docg-tommasi"
+    ],
+    [
+     "维基百科：阿玛罗尼",
+     "https://en.wikipedia.org/wiki/Amarone"
+    ],
+    [
+     "Bernabei：托马斯家",
+     "https://www.bernabei.it/tommasi"
+    ]
+   ],
+   "serve": {
+    "air": "年轻的先倒进醒酒器放一个小时；过了十五年的先站一夜，慢慢倒，把渣留在瓶底，别再久醒"
+   }
+  },
+  "fact": [
+   [
+    "2022 年份 0.75 升 39 欧；15 度；科维纳 50%、科维诺尼 20%、罗蒂内拉 30%；晾约 3 个月；斯拉沃尼亚大桶 30 个月；熟樱桃、李子、甜香料、烟草",
+    "https://www.bernabei.it/amarone-della-valpolicella-classico-docg-tommasi"
+   ],
+   [
+    "东坡肉、孜然羊肉这些配菜按同类写的",
+    ""
+   ],
+   [
+    "1902 年祖父 Giacomo 从一小块葡萄园开始，现在第四代",
+    "https://www.bernabei.it/tommasi"
+   ],
+   [
+    "Ca’ Florian 珍藏 2016 年份 85 欧",
+    "https://www.bernabei.it/catalogsearch/result/?q=tommasi+amarone"
+   ],
+   [
+    "BC 省 72.99 加元，没标年份",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "DOCG 是 2009-12-04；最低 14 度；1936 年得名",
+    "https://en.wikipedia.org/wiki/Amarone"
+   ],
+   [
+    "国内苏宁有这家的瓦坡里切拉（名单 seen）",
+    "https://search.suning.com/意大利红葡萄酒/"
+   ],
+   [
+    "滑条最老的 2012 是估的",
+    "估的"
+   ],
+   [
+    "贝塔尼阿玛罗尼 2015 年份 110 欧，桶里 72 个月",
+    "https://www.bernabei.it/amarone-della-valpolicella-classico-doc-bertani-cassetta-in-legno"
+   ]
+  ]
+ },
+ {
+  "id": "w-zonin-ripasso",
+  "seq": null,
+  "look": "ita",
+  "screw": 0,
+  "shape": "bordeaux",
+  "zh": "卓林 里帕索",
+  "short": "卓林里帕索",
+  "aka": [],
+  "name": "Zonin Valpolicella Ripasso Superiore",
+  "maker": "Zonin 1821",
+  "mz": "卓林酒庄",
+  "reg": "it-veneto-ripasso",
+  "cls": "DOC",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "科维纳",
+   "罗蒂内拉",
+   "莫利纳拉"
+  ],
+  "abv": "14",
+  "lev": [
+   3.5,
+   2.5,
+   3.5,
+   3.5
+  ],
+  "kw": [
+   "酸樱桃",
+   "甜樱桃",
+   "香草"
+  ],
+  "depth": 3.5,
+  "vin": 2023,
+  "y0": 2017,
+  "y1": 2023,
+  "type": "ripasso",
+  "now": {
+   "p": 10.48,
+   "c": "EUR",
+   "d": "2026-12-25",
+   "s": "Vinello（德国网店）",
+   "u": "https://www.vinello.eu/valpolicella-ripasso-superiore-doc-zonin"
+  },
+  "text": {
+   "one": "普通红酒倒进阿玛罗尼剩下的皮和籽里再泡一遍，十欧半，有 14 度。",
+   "what": [
+    "Ripasso 是“再过一遍”的意思：阿玛罗尼酿完剩下的皮和籽还有料，把普通的瓦坡里切拉倒进去再泡一回，颜色、涩味、酒精都会往上走一截。",
+    "卓林这款混了科维纳、莫利纳拉、罗蒂内拉三种本地葡萄，在斯拉沃尼亚来的橡木桶里放 18 个月。"
+   ],
+   "money": [
+    "德国网店卖 10.48 欧。同一家的阿玛罗尼要 27.70 欧，因为那款得整批晾葡萄，这款只借它剩下的皮。"
+   ],
+   "now": [
+    "货架上是 2022 和 2023 两个年份。2023 年份 2025 年起能喝，2026 到 2028 年最好，2030 年前喝掉，买了别存。"
+   ],
+   "get": "德国网店在卖。京东上有这家的基安蒂，别买岔了，瓶上要有 Ripasso。",
+   "nose": "酸樱桃和甜樱桃叠在一块，边上有一点香草。",
+   "mouth": "够浓，酸把它提着，不闷。涩只有薄薄一层。",
+   "end": "樱桃味拖一小会儿，舌根微微发热。",
+   "cmp": "鲁芬诺公爵珍藏的涩和酸都比它冲一点。两瓶轻重、酒劲一样，这瓶顺口些，樱桃味更甜熟。",
+   "land": [
+    "瓦坡里切拉从加尔达湖边往东铺开。湖那头是冰川推来的石子，中间是河水冲下来的砾石，再往东才有火山土。好坡地在北边山脚，一百五到四百六十米高。"
+   ],
+   "food": [
+    [
+     "南瓜焖饭",
+     "南瓜的甜，跟樱桃味处得来。"
+    ],
+    [
+     "糖醋里脊",
+     "它自己够酸，碰上糖醋不会发寡。"
+    ],
+    [
+     "烤鸡翅",
+     "皮焦油香，味道够重，不会被酒盖过去。"
+    ],
+    [
+     "蘑菇披萨",
+     "奶酪吃多了腻，靠它的酸解一解。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-masi-campofiorin",
+     "同几种葡萄，轻一点，14 欧"
+    ],
+    [
+     "w-tommasi-amarone",
+     "想喝整批晾过的，添到 39 欧"
+    ],
+    [
+     "w-zenato-bardolino",
+     "更淡，天热冰一下喝"
+    ]
+   ],
+   "label": [
+    [
+     "Ripasso",
+     "再过一遍，说的是泡第二回"
+    ],
+    [
+     "Valpolicella",
+     "产区名，维罗纳北边"
+    ],
+    [
+     "Superiore",
+     "至少放够一年，不低于 12 度"
+    ],
+    [
+     "DOC",
+     "法定产区，比 DOCG 低一档"
+    ]
+   ],
+   "story": [
+    "拿酒渣再泡一遍，1980 年代初由同乡马西家头一个当商品卖。规矩后来才跟上：2009 年底，里帕索有了自己的法定产区。",
+    "卓林家 1821 年在甘贝拉拉起家，1921 年立起自家的牌子，如今传到第七代，庄园从威尼托、皮埃蒙特一直分到普利亚和西西里。"
+   ],
+   "myth": [
+    [
+     "里帕索就是便宜的阿玛罗尼。",
+     "两种做法。阿玛罗尼的葡萄要整批晾上三四个月；里帕索的底子是普通酒，只在阿玛罗尼的皮渣里泡过一回。"
+    ]
+   ],
+   "src": [
+    [
+     "Vinello：这一款",
+     "https://www.vinello.eu/valpolicella-ripasso-superiore-doc-zonin"
+    ],
+    [
+     "Vinello：卓林全部的酒",
+     "https://www.vinello.eu/zonin"
+    ],
+    [
+     "维基百科：瓦坡里切拉",
+     "https://en.wikipedia.org/wiki/Valpolicella"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "含税 10.48 欧，0.75 升，14 度；Corvina、Molinara、Rondinella；斯拉沃尼亚桶 18 个月；酸樱桃、甜樱桃、香草；配南瓜、鲑鱼土豆饼；页面有 2022、2023 两个年份可选，没说价是哪一年的",
+    "https://www.vinello.eu/valpolicella-ripasso-superiore-doc-zonin"
+   ],
+   [
+    "同家阿玛罗尼 27.70 欧，有阿布鲁佐的酒",
+    "https://www.vinello.eu/zonin"
+   ],
+   [
+    "1821 年在 Gambellara 起家，1921 年立牌子，第七代；庄园在威尼托、弗留利、伦巴第、皮埃蒙特、托斯卡纳、普利亚、西西里",
+    "https://www.vinello.eu/zonin"
+   ],
+   [
+    "里帕索做法；马西 1980 年代初头一个商业推出；2009 年底单独成 DOC；Superiore 陈一年、12 度；湖边冰碛石、中部砾石、东边火山土",
+    "https://en.wikipedia.org/wiki/Valpolicella"
+   ],
+   [
+    "阿玛罗尼一般晾 120 天左右",
+    "https://en.wikipedia.org/wiki/Amarone"
+   ],
+   [
+    "京东上有这家的基安蒂和瓦坡里切拉（名单 seen）",
+    "https://www.jd.com/jiage/122592b63027aac7d973f.html"
+   ],
+   [
+    "名单写有科维诺尼，店家写的是莫利纳拉，照店家改了；比例没查到",
+    "https://www.vinello.eu/valpolicella-ripasso-superiore-doc-zonin"
+   ],
+   [
+    "滑条最老的 2017 是估的",
+    "估的"
+   ]
+  ]
+ },
+ {
+  "id": "w-zenato-bardolino",
+  "seq": null,
+  "look": "ita",
+  "screw": 0,
+  "shape": "bordeaux",
+  "zh": "泽纳托 巴多利诺",
+  "short": "泽纳托",
+  "aka": [],
+  "name": "Zenato Bardolino",
+  "maker": "Zenato",
+  "mz": "泽纳托酒庄",
+  "reg": "it-veneto-bardolino",
+  "cls": "DOC",
+  "rk": [],
+  "tier": "平价",
+  "gr": [
+   "科维纳",
+   "罗蒂内拉",
+   "莫利纳拉"
+  ],
+  "abv": "12.5",
+  "lev": [
+   2,
+   1.5,
+   3.5,
+   2
+  ],
+  "kw": [
+   "酸樱桃",
+   "紫罗兰",
+   "杏仁"
+  ],
+  "depth": 2,
+  "vin": 2025,
+  "y0": 2019,
+  "y1": 2025,
+  "type": "light",
+  "now": {
+   "p": 7.98,
+   "c": "EUR",
+   "v": 2025,
+   "d": "2026-12-25",
+   "s": "Vinello（德国网店）",
+   "u": "https://www.vinello.eu/bardolino-zenato"
+  },
+  "text": {
+   "one": "加尔达湖边的清淡红酒，没进木桶，7.98 欧，热天冰一冰就能喝。",
+   "what": [
+    "巴多利诺是加尔达湖东岸的小镇，酒跟着镇子叫。葡萄跟隔壁瓦坡里切拉是同一拨，科维纳放得少些，罗蒂内拉多些，所以淡。",
+    "这瓶在不锈钢罐里酿，也在罐里养，一天木桶没沾，图的就是鲜。酒里还留了一点糖，每升 6 克，尝不出甜，只觉得软。"
+   ],
+   "money": [
+    "2025 年份德国网店 7.98 欧。同一家的里帕索 20.78 欧，阿玛罗尼 43.98 欧，一个要泡皮渣，一个要晾葡萄，工多。",
+    "写着 Chiaretto 的也卖 7.98 欧，那是桃红，下单时看一眼颜色。"
+   ],
+   "now": [
+    "挑新的买。2025 年份现在就能开，2026 到 2029 年最好喝，拖过 2031 年，果子味跑光，就只剩酸了。"
+   ],
+   "get": "德国网店卖的是 2025 年份。一瓶不到八欧，运费另算，凑几瓶一起买才划算。",
+   "nose": "酸樱桃打头，带点紫罗兰的花香。",
+   "mouth": "轻，滑，涩几乎没有，酸得像没熟透的樱桃，隐约有点杏仁味。",
+   "end": "短，干净，嘴里剩点樱桃皮的味。",
+   "cmp": "路易亚都的勃艮第黑皮诺跟它一样轻、一样酸。这瓶涩还要少，酒劲也小半格，味道简单些，没有那股甘草味。",
+   "land": [
+    "湖边是冰川推出来的小土丘，往南就成了平地。一亩地收的葡萄多，罗蒂内拉的味道又偏淡，酒自然就稀一点，喝的是清爽。"
+   ],
+   "food": [
+    [
+     "番茄意面",
+     "都是酸口，谁也不压谁。"
+    ],
+    [
+     "凉拌鸡丝",
+     "菜清淡，得配这么淡的酒。"
+    ],
+    [
+     "葱油拌面",
+     "葱油香，它的酸正好解腻。"
+    ],
+    [
+     "酱肘子（别配）",
+     "酱味太重，喝着跟水一样。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-duboeuf-beaujolais-villages",
+     "也轻也果味，法国那边的"
+    ],
+    [
+     "w-masi-campofiorin",
+     "想厚一点，进过木桶，14 欧"
+    ],
+    [
+     "w-jadot-bourgogne",
+     "一样轻，多了草莓和甘草味"
+    ]
+   ],
+   "label": [
+    [
+     "Bardolino",
+     "湖边的镇名，也是产区名"
+    ],
+    [
+     "Chiaretto",
+     "写了它就是桃红，两款别弄混"
+    ],
+    [
+     "Classico",
+     "靠镇子那片老地方，这瓶没写"
+    ],
+    [
+     "DOC",
+     "法定产区，1968 年批下来的"
+    ]
+   ],
+   "serve": {
+    "air": "不用醒，买回来先放冰箱冷藏一会儿"
+   },
+   "story": [
+    "1960 年，塞尔焦·泽纳托跟伴侣卡拉·普罗斯佩罗在湖南岸的圣贝内代托起家。如今归纳迪娅和阿尔贝托管，自家葡萄园快一百公顷，湖边、维罗纳北面和托斯卡纳海边都有。"
+   ],
+   "src": [
+    [
+     "Vinello：巴多利诺",
+     "https://www.vinello.eu/bardolino-zenato"
+    ],
+    [
+     "Vinello：泽纳托全部的酒",
+     "https://www.vinello.eu/zenato"
+    ],
+    [
+     "泽纳托官网：家史",
+     "https://www.zenato.it/en/the-zenato-world/"
+    ],
+    [
+     "维基百科：巴多利诺",
+     "https://en.wikipedia.org/wiki/Bardolino_DOC"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2025 年份 0.75 升含税 7.98 欧；12.5 度；Corvina、Rondinella、Molinara；不锈钢罐；残糖 6.0 克；酸 5.7 克；软木塞；配意面、披萨、前菜、汤",
+    "https://www.vinello.eu/bardolino-zenato"
+   ],
+   [
+    "同家 Chiaretto 7.98 欧、Ripassa 20.78 欧、阿玛罗尼 43.98 欧",
+    "https://www.vinello.eu/zenato"
+   ],
+   [
+    "1960 年 Sergio Zenato 和 Carla Prospero 起家；Nadia 和 Alberto 接着做；近一百公顷，Lugana、瓦坡里切拉、保格利",
+    "https://www.zenato.it/en/the-zenato-world/"
+   ],
+   [
+    "产区在湖东南岸冰碛丘陵；科维纳少、罗蒂内拉多，酒体弱；产量高；1968 年 DOC",
+    "https://en.wikipedia.org/wiki/Bardolino_DOC"
+   ],
+   [
+    "樱桃、紫罗兰，入口果味足，带一点杏仁，涩轻；残糖 6 克",
+    "https://www.vinello.eu/bardolino-zenato"
+   ],
+   [
+    "比例没查到，名单没写莫利纳拉，照店家加上了",
+    "https://www.vinello.eu/bardolino-zenato"
+   ],
+   [
+    "滑条最老的 2019 是估的",
+    "估的"
+   ],
+   [
+    "Bardolino 镇在加尔达湖东岸",
+    "https://en.wikipedia.org/wiki/Bardolino"
+   ]
+  ]
+ },
+ {
+  "id": "w-solaia",
+  "seq": null,
+  "look": "ita",
+  "screw": 0,
+  "shape": "bordeaux",
+  "zh": "索拉雅",
+  "short": "索拉雅",
+  "aka": [
+   "索拉娅"
+  ],
+  "name": "Solaia",
+  "maker": "Marchesi Antinori",
+  "mz": "安东尼世家",
+  "reg": "it-toscana-igt",
+  "cls": "IGT",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "赤霞珠",
+   "桑娇维塞",
+   "品丽珠"
+  ],
+  "pct": [
+   80,
+   10,
+   10
+  ],
+  "pctv": "2023 年份",
+  "abv": "14",
+  "lev": [
+   4.5,
+   4,
+   3.5,
+   3.5
+  ],
+  "kw": [
+   "黑加仑",
+   "蓝莓",
+   "甘草",
+   "黑胡椒",
+   "可可"
+  ],
+  "depth": 4.5,
+  "vin": 2023,
+  "y0": 1994,
+  "y1": 2023,
+  "type": "supertuscan-top",
+  "geo": [
+   43.595,
+   11.233
+  ],
+  "now": {
+   "p": 340,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "Bernabei（意大利网店）",
+   "u": "https://www.bernabei.it/solaia-2023-antinori",
+   "k": "暂缺货"
+  },
+  "ps": [
+   {
+    "p": 350,
+    "c": "EUR",
+    "v": 2022,
+    "d": "2026-12-25",
+    "s": "Callmewine（意大利网店）",
+    "u": "https://www.callmewine.com/en/solaia-antinori-2022-P65709.htm",
+    "k": "暂缺货"
+   },
+   {
+    "p": 480,
+    "c": "EUR",
+    "v": 2012,
+    "d": "2026-12-25",
+    "s": "Bernabei（意大利网店）",
+    "u": "https://www.bernabei.it/solaia-2013-antinori"
+   },
+   {
+    "p": 420,
+    "c": "EUR",
+    "v": 2017,
+    "d": "2026-12-25",
+    "s": "Bernabei（意大利网店）",
+    "u": "https://www.bernabei.it/solaia-2017-antinori"
+   },
+   {
+    "p": 635,
+    "c": "CAD",
+    "v": 2020,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "托斯卡纳山坡上的赤霞珠，兑了一点本地的桑娇维塞，2023 年份 340 欧。",
+   "what": [
+    "安东尼世家的酒，二十公顷上下的园子，跟自家的天娜在同一座山上。天娜以桑娇维塞为主，它反过来：2023 年份赤霞珠八成，桑娇维塞和品丽珠各一成。",
+    "级别只写 IGT，地区餐酒那一档：想叫基安蒂，桑娇维塞得占七八成，它只有一成。酿好进全新的法国橡木桶，放 15 个月上下。"
+   ],
+   "money": [
+    "2023 年份意大利网店 Bernabei 标 340 欧，已经卖空。同一家的天娜 130 欧，这瓶要两倍半还多。",
+    "老年份没贵到离谱：2012 年份 480 欧，2017 年份 420 欧。加拿大 2020 年份 635 加元，税另算。"
+   ],
+   "now": [
+    "2023 年份得等，2029 年起能喝，2036 到 2045 年最好，能放到 2051 年。非要现在开，就提前两个钟头倒出来。等不及的，直接买 2012、2006 这些老年份。"
+   ],
+   "get": "意大利网店能挑老年份：2017、2012、2006 都有。2023 年份卖空了。",
+   "nose": "黑莓、蓝莓、黑加仑，李子和无花果，再往后是黑胡椒、甘草。",
+   "mouth": "饱满，有劲。涩多却细，贴着舌头铺开，不刮。",
+   "end": "可可和咖啡的苦香，留得很长。",
+   "cmp": "把靓茨伯搬到托斯卡纳晒太阳，大概就是它：一样厚一样酸，涩少半格，果子更熟，可可味多过烤木头味。",
+   "land": [
+    "坡朝西南，350 到 400 米高，是那座山上最晒的一片，底下是石灰岩和碎泥岩。白天热，夜里凉，赤霞珠熟得透，酸还在。"
+   ],
+   "food": [
+    [
+     "炭烤战斧牛排",
+     "油花多，肉有嚼头，年轻的酒也压得住。"
+    ],
+    [
+     "酱爆羊肉",
+     "羊味足，黑胡椒味正好帮腔。"
+    ],
+    [
+     "红烧鹿肉",
+     "野味的劲大，跟它旗鼓相当。"
+    ],
+    [
+     "水煮鱼（别配）",
+     "又麻又辣，涩味会变得更硬。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-tignanello",
+     "同一座庄园，桑娇维塞为主，130 欧"
+    ],
+    [
+     "w-sassicaia",
+     "海边的赤霞珠，瘦一点，290 欧"
+    ],
+    [
+     "w-guidalberto",
+     "也有赤霞珠，软，五十欧"
+    ],
+    [
+     "w-don-melchor",
+     "智利的赤霞珠，好懂，省一大截"
+    ]
+   ],
+   "label": [
+    [
+     "Solaia",
+     "酒名，也是那块园子的名字"
+    ],
+    [
+     "Marchesi Antinori",
+     "安东尼侯爵家"
+    ],
+    [
+     "Tenuta Tignanello",
+     "天娜庄园，两款酒都从这儿出"
+    ],
+    [
+     "Toscana IGT",
+     "托斯卡纳的地区餐酒"
+    ]
+   ],
+   "story": [
+    "1978 年头一回做，八成赤霞珠、两成品丽珠，里面没有本地葡萄。1979 年照旧，再往后才加进两成桑娇维塞。",
+    "酒庄说，年景特别好才做。1980、1981、1983、1984、1992 这五年都没做，见到写着这些年份的，要当心。"
+   ],
+   "src": [
+    [
+     "安东尼世家官网：索拉雅",
+     "https://www.antinori.it/en/vino/solaia/"
+    ],
+    [
+     "Bernabei：2023 年份",
+     "https://www.bernabei.it/solaia-2023-antinori"
+    ],
+    [
+     "Callmewine：2022 年份",
+     "https://www.callmewine.com/en/solaia-antinori-2022-P65709.htm"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2022 年份 75cl 350 欧，暂缺货；13.5 度；滑条最老的 1994 是估的",
+    "https://www.callmewine.com/en/solaia-antinori-2022-P65709.htm"
+   ],
+   [
+    "2023 年份 340 欧缺货；14 度；这家写新桶 18 个月，酒庄写 15 个月左右，正文跟酒庄；赤霞珠 80%、桑娇维塞 10%、品丽珠 10%；黑加仑、蓝莓、甜香料、烟草",
+    "https://www.bernabei.it/solaia-2023-antinori"
+   ],
+   [
+    "2017 年份 420 欧、2012 年份 480 欧、2006 年份 500 欧，有货",
+    "https://www.bernabei.it/catalogsearch/result/?q=solaia"
+   ],
+   [
+    "1978 年首次，80% 赤霞珠 20% 品丽珠，1979 年相同，后加 20% 桑娇维塞；1980、81、83、84、92 没做；约 20 公顷，350–400 米朝西南，alberese、galestro；2023 年份黑莓、蓝莓、黑加仑、李子、无花果、黑胡椒、甘草、可可、咖啡",
+    "https://www.antinori.it/en/vino/solaia/"
+   ],
+   [
+    "叫基安蒂要有至少 80% 桑娇维塞，经典基安蒂一处写 75%",
+    "https://en.wikipedia.org/wiki/Chianti_DOCG"
+   ],
+   [
+    "与天娜同一座山、最晒的一片；白天热、夜里凉；只在特别好的年份做；全新法国桶约 15 个月",
+    "https://www.antinori.it/en/vino/solaia/"
+   ],
+   [
+    "BC 省 2020 年份 635 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "天娜 2023 年份 130 欧",
+    "https://www.bernabei.it/tignanello-antinori-2022"
+   ],
+   [
+    "坐标用的是天娜庄园的",
+    "https://www.antinori.it/en/tenuta/tenute-antinori/tenuta-tignanello/"
+   ],
+   [
+    "名单说它是安东尼家最贵的一瓶，没查证，正文没写",
+    "没查到"
+   ]
+  ]
+ },
+ {
+  "id": "w-masseto",
+  "seq": null,
+  "look": "ita",
+  "screw": 0,
+  "shape": "bordeaux",
+  "zh": "马赛多",
+  "short": "马赛多",
+  "aka": [
+   "玛赛托"
+  ],
+  "name": "Masseto",
+  "maker": "Masseto",
+  "mz": "马赛多酒庄",
+  "reg": "it-toscana-igt",
+  "cls": "IGT",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "梅洛"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2023 年份",
+  "abv": "15",
+  "lev": [
+   5,
+   4,
+   3,
+   5
+  ],
+  "kw": [
+   "熟红果",
+   "甜香料",
+   "烟草",
+   "甘草"
+  ],
+  "depth": 4.5,
+  "vin": 2023,
+  "y0": 1996,
+  "y1": 2023,
+  "type": "supertuscan-top",
+  "now": {
+   "p": 880,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "Bernabei（意大利网店）",
+   "u": "https://www.bernabei.it/masseto-2023-tenuta-masseto",
+   "k": "暂缺货"
+  },
+  "ps": [
+   {
+    "p": 1000,
+    "c": "EUR",
+    "v": 2022,
+    "d": "2026-12-25",
+    "s": "Callmewine（意大利网店）",
+    "u": "https://www.callmewine.com/en/masseto-2022-P65379.htm",
+    "k": "暂缺货"
+   },
+   {
+    "p": 1200,
+    "c": "EUR",
+    "v": 2017,
+    "d": "2026-12-25",
+    "s": "Callmewine（意大利网店）",
+    "u": "https://www.callmewine.com/en/masseto-2017-P31945.htm"
+   },
+   {
+    "p": 1200,
+    "c": "CAD",
+    "v": 2022,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "保格利海边一座小山上的纯梅洛，葡萄长在蓝黏土里，八百多欧一瓶。",
+   "what": [
+    "马赛多是山名，在托斯卡纳靠海的保格利，望得见第勒尼安海。山上七公顷上下，只种梅洛，一年出三万瓶左右。",
+    "梅洛常被当成软和的配角。这里的重黏土把它养得又浓又壮，小橡木桶放两年，2023 年份有 15 度。"
+   ],
+   "money": [
+    "2023 年份意大利网店 Bernabei 标 880 欧，卖空了。Callmewine 的 2017 年份 1200 欧。加拿大 2022 年份 1200 加元，税另算。",
+    "瓶上多几个字母、写着 Massetino 的，是小一号的另一款，2023 年份 336 欧，别按正牌的价买。"
+   ],
+   "now": [
+    "2023 年份 2029 年起能开，2036 到 2045 年最好，2051 年前喝完。现在开，只剩一股子浓和热，细的地方尝不出来。"
+   ],
+   "get": "意大利网店时有时无，2023、2022 年份眼下都卖空了，2017 年份还有。",
+   "nose": "熟红果很浓，跟着是甜香料、烟草、甘草，还有一点青草味。",
+   "mouth": "又厚又滑，像热巧克力。涩不少，细得几乎抓不住。",
+   "end": "带点石头和草的凉味，把甜熟的那股劲收住。",
+   "cmp": "论厚，比奔富 389 还多半格；涩更多，磨得更细，没有那股椰子味。酒劲再大一格，得等好些年才肯松开。",
+   "land": [
+    "几百万年前这儿是海底，留下一层蓝黏土，里面还有海里生物的化石。园子分三块：高处黏土重，中间沙多，另一块混着石子。",
+    "海上来的湿风穿过葡萄藤，葡萄熟得慢一点，酸就留住了。"
+   ],
+   "food": [
+    [
+     "黑椒牛柳",
+     "肉嫩汁浓，跟它的软劲合得上。"
+    ],
+    [
+     "慢炖牛腱",
+     "炖够时候，筋化了，才配得上这股厚。"
+    ],
+    [
+     "北京烤鸭",
+     "皮上那层油，喝一口就化开了。"
+    ],
+    [
+     "酸辣粉（别配）",
+     "醋和辣一上来，这瓶的细处全白费。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-ornellaia",
+     "同一片海边，波尔多式混酿，好买些"
+    ],
+    [
+     "w-guidalberto",
+     "也在保格利，有四成梅洛，五十欧"
+    ],
+    [
+     "w-luce",
+     "桑娇维塞兑梅洛，一百来欧"
+    ],
+    [
+     "w-la-fleur-petrus",
+     "想看波尔多右岸怎么做梅洛"
+    ]
+   ],
+   "label": [
+    [
+     "Masseto",
+     "酒名，也是那座小山的名字"
+    ],
+    [
+     "Toscana IGT",
+     "托斯卡纳的地区餐酒，级别低，价不低"
+    ],
+    [
+     "Massetino",
+     "小一号的另一款，多了 -ino"
+    ],
+    [
+     "Cassetta in Legno",
+     "木箱装，店家常单写出来"
+    ]
+   ],
+   "story": [
+    "它原先是奥纳亚酒庄里的一块地，那家酒庄是洛多维科·安东尼办的。1986 年第一次装瓶，标上老老实实写着“梅洛”，第二年才改叫马赛多。2005 年起归花思蝶家。",
+    "意大利文维基百科说，2006 年它开始交给波尔多的酒商去卖，意大利酒里它是头一家。第二年，一瓶 15 升的大瓶拍出 5 万多美元。"
+   ],
+   "src": [
+    [
+     "维基百科（意大利文）：马赛多",
+     "https://it.wikipedia.org/wiki/Masseto"
+    ],
+    [
+     "马赛多官网：地块",
+     "https://www.masseto.com/en/the-place/"
+    ],
+    [
+     "Bernabei：2023 年份",
+     "https://www.bernabei.it/masseto-2023-tenuta-masseto"
+    ],
+    [
+     "Callmewine：2017 年份",
+     "https://www.callmewine.com/en/masseto-2017-P31945.htm"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "75cl：2022 年份 1000 欧（https://www.callmewine.com/en/masseto-2022-P65379.htm ，暂缺货），2017 年份 1200 欧，能加购物车；滑条最老的 1996 是估的",
+    "https://www.callmewine.com/en/masseto-2017-P31945.htm"
+   ],
+   [
+    "2023 年份 880 欧缺货；15 度；梅洛 100%；小桶 24 个月；熟红果、甜香料、烟草、甘草、矿物、草本",
+    "https://www.bernabei.it/masseto-2023-tenuta-masseto"
+   ],
+   [
+    "山名 Masseto；Lodovico Antinori 创办 Ornellaia，Masseto 在那里出产；1986 首个年份标“Merlot”，1987 起叫 Masseto；约 7 公顷，三块；约 3 万瓶；2005 年起归 Frescobaldi；2006 年上波尔多酒商市场，意大利头一款；2007 年 15 升拍过 5 万美元",
+    "https://it.wikipedia.org/wiki/Masseto"
+   ],
+   [
+    "蓝黏土，上新世海床，有海洋化石；山丘俯瞰第勒尼安海",
+    "https://www.masseto.com/en/the-place/"
+   ],
+   [
+    "湿润海风穿过葡萄藤，熟得慢，保住酸",
+    "https://www.masseto.com/en/the-place/"
+   ],
+   [
+    "BC 省 2022、2021 年份都是 1200 加元，2020 年份 1225 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "Massetino 2023 年份 336 欧，缺货",
+    "https://www.bernabei.it/massetino-2023"
+   ],
+   [
+    "名单说“意大利最贵的梅洛”“意大利的柏图斯”，没查证，正文没写",
+    "没查到"
+   ]
+  ]
+ },
+ {
+  "id": "w-guidalberto",
+  "seq": null,
+  "look": "ita",
+  "screw": 0,
+  "shape": "bordeaux",
+  "zh": "西施佳雅副牌",
+  "short": "小西施佳雅",
+  "aka": [
+   "小西施佳雅",
+   "圭达尔贝托"
+  ],
+  "name": "Guidalberto",
+  "maker": "Tenuta San Guido",
+  "mz": "圣圭多酒庄",
+  "reg": "it-toscana-igt",
+  "cls": "IGT",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "赤霞珠",
+   "梅洛"
+  ],
+  "pct": [
+   60,
+   40
+  ],
+  "pctv": "2024 年份",
+  "abv": "13.5",
+  "lev": [
+   3.5,
+   3,
+   3.5,
+   3
+  ],
+  "kw": [
+   "樱桃",
+   "李子",
+   "烟草",
+   "野草"
+  ],
+  "depth": 3.5,
+  "vin": 2024,
+  "y0": 2016,
+  "y1": 2024,
+  "type": "supertuscan",
+  "geo": [
+   43.227,
+   10.563
+  ],
+  "now": {
+   "p": 50.6,
+   "c": "EUR",
+   "v": 2024,
+   "d": "2026-12-25",
+   "s": "Bernabei（意大利网店）",
+   "u": "https://www.bernabei.it/guidalberto-tenuta-san-guido"
+  },
+  "ps": [
+   {
+    "p": 98.99,
+    "c": "CAD",
+    "v": 2024,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "西施佳雅那家的二号酒，掺了四成梅洛，软，不用等很多年，五十欧。",
+   "what": [
+    "国内叫它西施佳雅副牌，酒标上写的是 Guidalberto，买的时候认这个词。产地在托斯卡纳海边的保格利。",
+    "六成赤霞珠，四成梅洛，小橡木桶放 15 个月。酒庄做它就是想要香、要软，让人早几年能喝上。"
+   ],
+   "money": [
+    "2024 年份意大利网店 50.60 欧。正牌西施佳雅 2023 年份 290 欧，能买五瓶多这个。加拿大同年份卖 98.99 加元，税另算。"
+   ],
+   "now": [
+    "2024 年份 2026 年起能喝，刚好赶上。2030 到 2035 年最好，2039 年前喝完。现在开就提前一个钟头倒出来，果子味是鲜的，木头味还有点冲。"
+   ],
+   "get": "意大利网店有现货，不用抢。加拿大还有 1.5 升的。",
+   "nose": "樱桃、李子，后面是烟草，还有海边野草丛晒热了的味。",
+   "mouth": "滑，不沉。梅洛先把果子送上来，赤霞珠在后头收紧一下。",
+   "end": "清爽，烟草味淡淡留着，不发苦。",
+   "cmp": "蒙特斯欧法赤霞珠比它稠，甜熟味也多。两瓶涩差不多，这瓶酸高一点，多了股野草香，配饭更轻松。",
+   "land": [
+    "这瓶的软靠梅洛，所以酒庄给梅洛单挑了地：黏土和粉砂多，挨着那条出名的柏树大道，在小教堂和山坡之间。藤平均 18 岁上下。"
+   ],
+   "food": [
+    [
+     "香煎羊小排",
+     "野草味的酒配羊肉，像多撒了把香料。"
+    ],
+    [
+     "卤牛腱",
+     "切薄片，冷的也行，酱香不压它。"
+    ],
+    [
+     "蘑菇炖鸡",
+     "汤不油，配这种不沉的酒刚好。"
+    ],
+    [
+     "肉酱千层面",
+     "番茄酸，酒也有酸，吃不腻。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-sassicaia",
+     "正牌，没有梅洛，紧，要等，290 欧"
+    ],
+    [
+     "w-villa-antinori-rosso",
+     "托斯卡纳日常款，19 欧"
+    ],
+    [
+     "w-luce",
+     "山里来的，更浓，一百来欧"
+    ],
+    [
+     "w-lynch-bages",
+     "波尔多的样子，涩得多，更能放"
+    ]
+   ],
+   "label": [
+    [
+     "Guidalberto",
+     "酒名，取自庄主家的一位祖先"
+    ],
+    [
+     "Tenuta San Guido",
+     "圣圭多酒庄，跟西施佳雅同一家"
+    ],
+    [
+     "Toscana IGT",
+     "托斯卡纳的地区餐酒"
+    ],
+    [
+     "Le Difese",
+     "同一家更便宜的第三款，2002 年起有"
+    ]
+   ],
+   "story": [
+    "2000 年份是头一年。名字用的是圭达尔贝托·德拉·盖拉尔代斯卡，十九世纪初在这一带种地兴业，盖过磨坊和教堂，那条种满柏树的大道也是他规划的。"
+   ],
+   "myth": [
+    [
+     "它是西施佳雅挑剩下的酒。",
+     "它有自己的地块，也有自己的配方。四成是梅洛，正牌西施佳雅用的是赤霞珠和品丽珠，里面根本没有梅洛。"
+    ]
+   ],
+   "src": [
+    [
+     "酒庄官网：Guidalberto",
+     "https://www.tenutasanguido.com/en/guidalberto-en"
+    ],
+    [
+     "酒庄官网：三款酒",
+     "https://www.tenutasanguido.com/en/wines"
+    ],
+    [
+     "Bernabei：2024 年份",
+     "https://www.bernabei.it/guidalberto-tenuta-san-guido"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2024 年份 0.75 升 50.60 欧，有货；13.5 度；赤霞珠 60%、梅洛 40%；小桶 15 个月；樱桃、李子、烟草、地中海灌木",
+    "https://www.bernabei.it/guidalberto-tenuta-san-guido"
+   ],
+   [
+    "BC 省 2024 年份 98.99 加元，1.5 升 229.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "首个年份 2000；名字来自 Guidalberto della Gherardesca，19 世纪前几十年建工厂、教堂，规划 Viale dei Cipressi；追求香和柔顺",
+    "https://www.tenutasanguido.com/en/guidalberto-en"
+   ],
+   [
+    "地块在柏树大道旁、小教堂和山丘之间，黏土和粉砂，平均树龄 18 年；Le Difese 2002 年首发",
+    "https://www.tenutasanguido.com/en/wines"
+   ],
+   [
+    "西施佳雅 2023 年份 290 欧，赤霞珠 85%、品丽珠 15%（队里查好的）",
+    "https://www.bernabei.it/sassicaia-doc-2021-tenuta-san-guido"
+   ],
+   [
+    "坐标用的是 San Guido 这个小村",
+    "https://nominatim.openstreetmap.org/search?q=San+Guido+Castagneto+Carducci&format=json&limit=3"
+   ],
+   [
+    "滑条最老的 2016 是估的",
+    "估的"
+   ],
+   [
+    "盖的是 mills（磨坊）和教堂，页面另一版写 factories",
+    "https://www.tenutasanguido.com/en/guidalberto-en"
+   ]
+  ]
+ },
+ {
+  "id": "w-luce",
+  "seq": null,
+  "look": "ita",
+  "screw": 0,
+  "shape": "bordeaux",
+  "zh": "麓鹊",
+  "short": "麓鹊",
+  "aka": [
+   "Luce della Vite"
+  ],
+  "name": "Luce",
+  "maker": "Tenuta Luce",
+  "mz": "麓鹊酒庄",
+  "reg": "it-toscana-igt",
+  "cls": "IGT",
+  "rk": [],
+  "tier": "名庄",
+  "gr": [
+   "桑娇维塞",
+   "梅洛"
+  ],
+  "abv": "14",
+  "lev": [
+   4.5,
+   3.5,
+   3.5,
+   3.5
+  ],
+  "kw": [
+   "樱桃",
+   "李子",
+   "烟草",
+   "香草"
+  ],
+  "depth": 4,
+  "vin": 2023,
+  "y0": 2016,
+  "y1": 2023,
+  "type": "supertuscan-top",
+  "now": {
+   "p": 104,
+   "c": "EUR",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "Bernabei（意大利网店）",
+   "u": "https://www.bernabei.it/luce-della-vite-frescobaldi-2023"
+  },
+  "ps": [
+   {
+    "p": 149.99,
+    "c": "CAD",
+    "v": 2021,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   },
+   {
+    "p": 155.99,
+    "c": "CAD",
+    "v": 2016,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "蒙塔奇诺山上的桑娇维塞，兑了梅洛变得圆润，2023 年份 104 欧。",
+   "what": [
+    "蒙塔奇诺本来只认纯桑娇维塞，做出来叫布鲁奈罗。这家偏往里兑梅洛，酒庄说，这么兑着卖的，山上它是头一个。名分因此只能写 IGT。",
+    "酸和涩是桑娇维塞给的，软和圆是梅洛给的。小橡木桶放 24 个月，八成半是新桶，香草味从这儿来。"
+   ],
+   "money": [
+    "2023 年份意大利网店 104 欧。加拿大 2021 年份 149.99 加元，2016 年份 155.99 加元，老了五年，也没贵多少，税另算。",
+    "名字像的有好几款：Lucente 是便宜的那款，加拿大 44.99 加元；写着 Brunello 的又是另一瓶，199.99 加元。"
+   ],
+   "now": [
+    "2023 年份 2029 年起能喝，2036 年往后十来年是好时候，能存到 2051 年。眼下新桶味重，要尝它现在的样子，先倒出来放两个钟头。"
+   ],
+   "get": "意大利网店有 2023 年份，1.5 升大瓶也有。加拿大能找到 2016 年份的。",
+   "nose": "樱桃、李子熟得正好，跟着是烟草和香草。",
+   "mouth": "满，软，涩有一些，但不扎嘴。底下那股酸是桑娇维塞的，喝几口才觉出来。",
+   "end": "香草味先散，樱桃和烟草留在后头。",
+   "cmp": "跟鲁芬诺公爵珍藏同是桑娇维塞打底。这瓶多了梅洛，厚了一截，酸退半格，苦杏仁味让香草盖住了。",
+   "land": [
+    "园子在蒙塔奇诺村西南的坡上，朝南，地势高。太阳足，夜里凉，还有风，葡萄熟得慢，香气留得住。"
+   ],
+   "food": [
+    [
+     "红烧排骨",
+     "酱汁带点甜，跟香草味顺。"
+    ],
+    [
+     "野猪肉宽面",
+     "托斯卡纳的老搭配，国内用五花肉末代替。"
+    ],
+    [
+     "铁锅炖大鹅",
+     "肉紧油厚，它的酸正好解腻。"
+    ],
+    [
+     "干煸四季豆",
+     "焦香、咸香，配它的烟草味。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-tignanello",
+     "桑娇维塞兑赤霞珠，更紧，140 欧"
+    ],
+    [
+     "w-banfi-brunello",
+     "同一座山，纯桑娇维塞，36 欧"
+    ],
+    [
+     "w-nipozzano-riserva",
+     "同是花思蝶家的，日常价"
+    ],
+    [
+     "w-altesino-rosso-di-montalcino",
+     "也从这山上来，轻，不用等"
+    ]
+   ],
+   "label": [
+    [
+     "Luce",
+     "意大利语的“光”"
+    ],
+    [
+     "Luce della Vite",
+     "葡萄藤之光，网店常写这个全名，是同一瓶"
+    ],
+    [
+     "Lucente",
+     "同一家便宜的那款，词尾多了 -nte"
+    ],
+    [
+     "Toscana IGT",
+     "兑了梅洛，不能叫布鲁奈罗，就写这个"
+    ],
+    [
+     "Montalcino",
+     "蒙塔奇诺，酒庄所在的山城"
+    ]
+   ],
+   "story": [
+    "1970 年代，花思蝶家把梅洛带上了蒙塔奇诺。到 1990 年代中期，维托里奥·花思蝶遇上美国人罗伯特·蒙大菲，就是把纳帕红酒卖出名的那位，两家合伙，有了这瓶酒。"
+   ],
+   "src": [
+    [
+     "酒庄官网：Luce",
+     "https://www.tenutaluce.com/en/wines/luce/"
+    ],
+    [
+     "酒庄官网：庄园",
+     "https://www.tenutaluce.com/en/estate/"
+    ],
+    [
+     "Bernabei：2023 年份",
+     "https://www.bernabei.it/luce-della-vite-frescobaldi-2023"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2023 年份 0.75 升 104 欧；14 度；桑娇维塞和梅洛，没给比例；小桶 24 个月，85% 新桶；樱桃、李子、烟草、香草；花思蝶和蒙大维合作",
+    "https://www.bernabei.it/luce-della-vite-frescobaldi-2023"
+   ],
+   [
+    "最新 2023 年份；蒙塔奇诺第一款桑娇维塞兑梅洛",
+    "https://www.tenutaluce.com/en/wines/luce/"
+   ],
+   [
+    "园子在蒙塔奇诺村西南坡上",
+    "https://www.tenutaluce.com/en/wines/luce/"
+   ],
+   [
+    "1970 年代花思蝶把梅洛带到蒙塔奇诺；1990 年代中期 Vittorio Frescobaldi 和 Robert Mondavi 相遇；地势高、朝南，熟得慢",
+    "https://www.tenutaluce.com/en/estate/"
+   ],
+   [
+    "BC 省 0.75 升：Luce 2021 年份 149.99、2016 年份 155.99、Lucente 2021 年份 44.99、Luce Brunello 2018 年份 199.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "1.5 升 2022 年份 288 欧",
+    "https://www.bernabei.it/catalogsearch/result/?q=luce+della+vite"
+   ],
+   [
+    "比例没查到；太阳标的来历没查到，正文没写",
+    "没查到"
+   ],
+   [
+    "布鲁奈罗只许用桑娇维塞是产区规定，队里在别的布鲁奈罗里写过",
+    "https://en.wikipedia.org/wiki/Brunello_di_Montalcino"
+   ]
+  ]
+ }
+]

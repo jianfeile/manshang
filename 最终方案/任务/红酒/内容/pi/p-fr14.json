@@ -1,0 +1,225 @@
+[
+{
+"id": "w-jaboulet-thalabert",
+"seq": null,
+"zh": "嘉伯乐 塔拉贝尔园",
+"aka": [],
+"name": "Paul Jaboulet Aîné Crozes-Hermitage Domaine de Thalabert",
+"maker": "Paul Jaboulet Aîné",
+"reg": "fr-rhone-crozes-hermitage",
+"where": "法国 > 罗讷河谷 > 北罗讷 > 克罗兹-埃米塔日",
+"grapes": [
+"西拉"
+],
+"grapesFrom": "记忆",
+"tier": "代表",
+"cls": "",
+"why": "克罗兹-埃米塔日里最老资格的一块园，买得到又能放。",
+"band": "",
+"note": "价：E.Leclerc 2026-12-25 标 25 欧（2022 年份）。",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": [
+"https://www.e.leclerc/cat/vins-de-la-vallee-du-rhone?page=2"
+]
+},
+{
+"id": "w-chapoutier-les-meysonniers",
+"seq": null,
+"zh": "莎普蒂尔 克罗兹-埃米塔日",
+"aka": [],
+"name": "M. Chapoutier Crozes-Hermitage Les Meysonniers",
+"maker": "M. Chapoutier",
+"reg": "fr-rhone-crozes-hermitage",
+"where": "法国 > 罗讷河谷 > 北罗讷 > 克罗兹-埃米塔日",
+"grapes": [
+"西拉"
+],
+"grapesFrom": "记忆",
+"tier": "代表",
+"cls": "",
+"why": "二十来欧喝到正经北罗讷西拉，好买。",
+"band": "",
+"note": "“莎普蒂尔”是京东上的写法。",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": [
+"https://www.vinello.eu/m.-chapoutier"
+]
+},
+{
+"id": "w-cave-de-tain-crozes",
+"seq": null,
+"zh": "坦恩合作社 克罗兹-埃米塔日",
+"aka": [],
+"name": "Cave de Tain Crozes-Hermitage Nobles Rives",
+"maker": "Cave de Tain",
+"reg": "fr-rhone-crozes-hermitage",
+"where": "法国 > 罗讷河谷 > 北罗讷 > 克罗兹-埃米塔日",
+"grapes": [
+"西拉"
+],
+"grapesFrom": "记忆",
+"tier": "平价",
+"cls": "",
+"why": "酒农合作社做的，法国连锁酒铺十几欧，最便宜的北罗讷入口。",
+"band": "eu5-15",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": []
+},
+{
+"id": "w-clape-cornas",
+"seq": null,
+"zh": "克拉普 科尔纳斯",
+"aka": [],
+"name": "Domaine Auguste Clape Cornas",
+"maker": "Domaine Clape",
+"reg": "fr-rhone-cornas",
+"where": "法国 > 罗讷河谷 > 北罗讷 > 科尔纳斯",
+"grapes": [
+"西拉"
+],
+"grapesFrom": "产区规定",
+"tier": "名庄",
+"cls": "",
+"why": "科尔纳斯最老派的一家，这个村规定只许用西拉，黑、紧、要放。",
+"band": "",
+"note": "",
+"sure": "凭记忆",
+"zhFrom": "自译",
+"seen": []
+},
+{
+"id": "w-la-vieille-ferme",
+"seq": null,
+"zh": "老农庄",
+"aka": [],
+"name": "La Vieille Ferme Rouge",
+"maker": "Famille Perrin",
+"reg": "fr-rhone-sud",
+"where": "法国 > 罗讷河谷 > 南罗讷",
+"grapes": [
+"歌海娜",
+"西拉",
+"佳丽酿",
+"神索"
+],
+"grapesFrom": "记忆",
+"tier": "平价",
+"cls": "",
+"why": "标上两只鸡，德国网店 7.68 欧，便宜红里口碑稳的老牌子，也是佩兰家的。",
+"band": "eu5-15、cn100?",
+"note": "价：E.Leclerc 2026-12-25 标 4.58 欧（2025 年份），Vinello 7.68 欧。现在标“法国葡萄酒”（Vin de France），从前标旺度（Ventoux），加拿大那边的表上还写旺度。",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": [
+"https://www.e.leclerc/cat/vins-rouges",
+"https://www.vinello.eu/famille-perrin"
+]
+},
+{
+"id": "w-guigal-chateauneuf",
+"seq": null,
+"zh": "吉佳乐 教皇新堡",
+"aka": [],
+"name": "E. Guigal Châteauneuf-du-Pape Rouge",
+"maker": "E. Guigal",
+"reg": "fr-rhone-chateauneuf",
+"where": "法国 > 罗讷河谷 > 南罗讷 > 教皇新堡",
+"grapes": [
+"歌海娜",
+"西拉",
+"慕合怀特"
+],
+"grapesFrom": "记忆",
+"tier": "代表",
+"cls": "",
+"why": "国内京东上评论最多的教皇新堡之一，五千多条。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://www.jd.com/chanpin/3298924.html"
+]
+},
+{
+"id": "w-rayas",
+"seq": null,
+"zh": "稀雅丝",
+"aka": [
+"哈亚斯"
+],
+"name": "Château Rayas Châteauneuf-du-Pape Réservé",
+"maker": "Château Rayas",
+"reg": "fr-rhone-chateauneuf",
+"where": "法国 > 罗讷河谷 > 南罗讷 > 教皇新堡",
+"grapes": [
+"歌海娜"
+],
+"grapesFrom": "网页",
+"tier": "名庄",
+"cls": "",
+"why": "只用歌海娜，13 公顷朝北的沙地，清透得不像教皇新堡，也最难买。",
+"band": "",
+"note": "京东上写“哈亚斯”。",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": [
+"https://en.wikipedia.org/wiki/Ch%C3%A2teau_Rayas",
+"https://www.jd.com/chanpin/3298924.html"
+]
+},
+{
+"id": "w-clos-des-papes",
+"seq": null,
+"zh": "教皇园",
+"aka": [],
+"name": "Clos des Papes Châteauneuf-du-Pape Rouge",
+"maker": "Clos des Papes",
+"reg": "fr-rhone-chateauneuf",
+"where": "法国 > 罗讷河谷 > 南罗讷 > 教皇新堡",
+"grapes": [
+"歌海娜",
+"慕合怀特",
+"西拉"
+],
+"grapesFrom": "记忆",
+"tier": "名庄",
+"cls": "",
+"why": "一年只出一款红，不分高低档，教皇新堡经典一路的代表。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "自译",
+"seen": []
+},
+{
+"id": "w-vieux-telegraphe",
+"seq": null,
+"zh": "老电报",
+"aka": [],
+"name": "Domaine du Vieux Télégraphe Châteauneuf-du-Pape La Crau Rouge",
+"maker": "Vignobles Brunier",
+"reg": "fr-rhone-chateauneuf",
+"where": "法国 > 罗讷河谷 > 南罗讷 > 教皇新堡",
+"grapes": [
+"歌海娜",
+"慕合怀特",
+"西拉"
+],
+"grapesFrom": "记忆",
+"tier": "名庄",
+"cls": "",
+"why": "名字来自山头那座旧信号塔，鹅卵石地，壮而耐放。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": [
+"https://www.vinello.eu/vignobles-brunier"
+]
+}
+]

@@ -1,0 +1,155 @@
+[
+ {
+  "id": "w-ksara-reserve-du-couvent",
+  "seq": null,
+  "zh": "卡萨拉 修道院珍藏",
+  "aka": [],
+  "name": "Château Ksara Réserve du Couvent",
+  "maker": "Château Ksara",
+  "reg": "lb-bekaa",
+  "where": "黎巴嫩 > 贝卡谷地",
+  "grapes": [
+   "赤霞珠",
+   "西拉",
+   "品丽珠"
+  ],
+  "grapesFrom": "凭记忆",
+  "tier": "常见",
+  "cls": "",
+  "why": "黎巴嫩大厂里卖到国外卖得多的一款；国内没查到在卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "自译或凭记忆",
+  "seen": [
+   "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Ksara"
+  ]
+ },
+ {
+  "id": "w-chateau-kefraya",
+  "seq": null,
+  "zh": "凯弗拉亚酒庄 红",
+  "aka": [],
+  "name": "Château Kefraya",
+  "maker": "Château Kefraya",
+  "reg": "lb-bekaa",
+  "where": "黎巴嫩 > 贝卡谷地",
+  "grapes": [
+   "赤霞珠",
+   "西拉",
+   "品丽珠"
+  ],
+  "grapesFrom": "网页",
+  "tier": "代表",
+  "cls": "",
+  "why": "贝卡谷地的老酒庄，官网在列；国内没查到在卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "自译或凭记忆",
+  "seen": [
+   "https://www.chateaukefraya.com/"
+  ]
+ },
+ {
+  "id": "w-kefraya-breteches",
+  "seq": null,
+  "zh": "凯弗拉亚 布雷泰什",
+  "aka": [],
+  "name": "Château Kefraya Les Bretèches",
+  "maker": "Château Kefraya",
+  "reg": "lb-bekaa",
+  "where": "黎巴嫩 > 贝卡谷地",
+  "grapes": [
+   "神索",
+   "西拉",
+   "赤霞珠"
+  ],
+  "grapesFrom": "网页",
+  "tier": "平价",
+  "cls": "",
+  "why": "黎巴嫩酒里便宜的一款，官网在列；国内没查到在卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "自译或凭记忆",
+  "seen": [
+   "https://www.chateaukefraya.com/"
+  ]
+ },
+ {
+  "id": "w-galil-mountain-cabernet",
+  "seq": null,
+  "zh": "加利利山 赤霞珠",
+  "aka": [],
+  "name": "Galil Mountain Cabernet Sauvignon",
+  "maker": "Galil Mountain Winery",
+  "reg": "il-galilee",
+  "where": "以色列 > 加利利",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "grapesFrom": "网页",
+  "tier": "常见",
+  "cls": "",
+  "why": "给以色列留一个没有争议产地的，加拿大有卖；国内没查到在卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "自译或凭记忆",
+  "seen": []
+ },
+ {
+  "id": "w-syrocco",
+  "seq": null,
+  "zh": "西罗科 西拉",
+  "aka": [],
+  "name": "Syrocco Syrah",
+  "maker": "Thalvin & Alain Graillot",
+  "reg": "ma-rabat",
+  "where": "摩洛哥 > 拉巴特-卡萨布兰卡",
+  "grapes": [
+   "西拉"
+  ],
+  "grapesFrom": "凭记忆",
+  "tier": "代表",
+  "cls": "",
+  "why": "摩洛哥酒里国外买得到的一款，加拿大有卖；国内没查到在卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "自译或凭记忆",
+  "seen": []
+ },
+ {
+  "id": "w-hamilton-russell-pinot-noir",
+  "seq": null,
+  "zh": "汉密尔顿罗素 黑皮诺",
+  "aka": [],
+  "name": "Hamilton Russell Vineyards Pinot Noir",
+  "maker": "Hamilton Russell Vineyards",
+  "reg": "za-wb-heavalley",
+  "where": "南非 > 开普南海岸 > 沃克湾 > 天地谷",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "grapesFrom": "网页",
+  "tier": "代表",
+  "cls": "",
+  "why": "南非海边凉地方的黑皮诺，官网有 2025 年份；国内没查到在卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "自译或凭记忆",
+  "seen": [
+   "https://www.hamiltonrussellvineyards.com/",
+   "https://www.hamiltonrussellvineyards.com/our-wines"
+  ]
+ }
+]

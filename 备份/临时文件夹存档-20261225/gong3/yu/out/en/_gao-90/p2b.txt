@@ -1,0 +1,131 @@
+ch.one	Mostly Pinot Noir and Gamay, delicate, with clean red fruit. Merlot from the south is fuller.
+ch-valais.one	Dôle, a round blend of Pinot Noir and Gamay. Syrah and the old local grapes are sturdier.
+ch-vaud.one	Pinot Noir and Gamay in the main, some of it dainty and spicy, some strong and earthy.
+ch-geneve.known	The vines start where the city ends. Third largest region in the country.
+ch-ticino.one	Merlot has it all to itself: fresh and stony in the north, rich and full in the south. Most sees oak.
+ch-deutsch.one	Pinot Noir is called Blauburgunder here. It fills half the vineyards and tastes of many things at once.
+ch-deutsch-graubunden.known	The mountains in Heidi are these ones.
+ch-deutsch-zurich.one	Lakeside Pinot Noir: light, with strawberry and cherry. Drink it early.
+ch-deutsch-thurgau.one	Pinot Noir from the south shore of Lake Constance: light, crisp, red-fruited, no grip.
+lu.one	Pinot Noir is the only red that amounts to much: red fruit, light body, crisp acidity.
+hu.one	Spice is the signature. Kékfrankos has blackberry, pepper and sharp acidity; the south makes it fuller.
+hu-villany.one	Hungary’s most concentrated reds: deep ruby, fragrant, strong, very tannic. They keep.
+hu-szekszard.one	Black fruit, spice, full body. The old Kadarka grape is paler, fruity and peppery.
+hu-eger.one	“Bull’s Blood” blends several grapes: plenty of fruit and spice, and tannin that isn’t harsh.
+hu-sopron.one	Mostly Kékfrankos: black cherry and pepper, bright acidity, a slender body.
+hu-balatonboglar.one	On the south shore of Lake Balaton. Moderate acidity, round fruit, nothing heavy.
+hu-tolna.one	Round reds off loess soil, with cherry and spice. Everyday dinner wine.
+hu-tolna.known	More white grapes than red here. Red is a sideline.
+hu-pecs.one	Sunny south slopes. The little red there is comes soft and ripe, with plum and light tannin.
+hu-hajos.known	Over 1,200 cellars and press houses, enough to make up a village of their own.
+hu-kunsag.one	Sand on the Great Plain. The Kadarka is ruby, spicy and light, and doesn’t cost much.
+hu-matra.one	Volcanic foothills: clean fruit, bright acidity, light body. Drink it early.
+hu-bukk.one	Cool, near the mountains. Rather lean, crisp reds with cherry and not much tannin.
+cz-morava-pavlovice.one	Heavy clay. Full reds by Czech standards, with sour cherry, spice and cocoa.
+cz-morava-znojmo.one	On the cool side. Plenty of spice, bright acidity, a body between light and medium.
+cz-cechy.one	Cool, this far north, so the reds are quiet and sharp, red-fruited and rather pale.
+cz-cechy.known	Not 30~km north of Prague there’s a castle with wine cellars beneath it.
+sk.one	Blaufränkisch leads: medium-bodied and crisp, with black cherry and pepper.
+sk-nitra.one	Clean fruit, a little tart, a little spicy. An everyday red to have with food.
+sk-vychod.one	There isn’t much, and you seldom see it outside the area. Crisp, light, tasting of cherry.
+ro-muntenia-dealumare.one	Romania’s most famous slopes for red: blackcurrant and prune, a full body, and it lasts.
+ro-muntenia-stefanesti.one	From foothill slopes: balanced reds with cherry, plum and enough acidity.
+ro-oltenia.one	Known for its reds: lots of black fruit, full-bodied and soft.
+ro-oltenia-samburesti.one	Mainly Cabernet, with blackcurrant and green pepper. Solid, and it can be kept.
+ro-oltenia-segarcea.one	A hot southern plain. Ripe, soft reds with dark plum and not much tannin.
+ro-oltenia-mehedinti.one	Lots of sun by the Danube’s Iron Gates gorge. Rich, warming, black-fruited.
+ro-moldova.one	Mostly white. The reds are either pale and sharp or, as with Fetească Neagră, rich.
+ro-moldova-vrancea.one	Everyday red in quantity: simple fruit, soft, a little tart, low in price.
+ro-moldova-iasi.one	A more delicate Fetească Neagră, with blackcurrant, plum and bright acidity.
+ro-dobrogea-murfatlar.one	Soaked in sun, so soft and sweetly ripe, with black fruit. They make sweet wine too.
+ro-banat-recas.one	Fresh fruit, soft, light tannin. Good drinking for not much money.
+ro-crisana.one	The taste of old Austria-Hungary: peppery Kadarka, and Blaufränkisch with a firm bite.
+ro-crisana-minis.one	Kadarka from ruby to deep red, fresh-fruited and velvety. Better after two or three years.
+ro-transilvania.one	High, cool white-wine country. The reds are newer: fine, with bright acidity.
+md-codru.one	Wooded hills in the centre. The reds are light, round and velvety, with red berries and sweet spice.
+bg.one	Cabernet and Merlot are ripe and low in price; the local Mavrud is tannic and spicy.
+bg-danube-suhindol.one	Gamza’s old haunt. Not dark, soft, with raspberry; open it and drink it.
+bg-black-sea.one	White-wine country. The few reds are light and softly fruity, for drinking young.
+bg-rose.one	Not much red in the valley. What there is has cheerful fruit, medium body and little tannin.
+bg-thrace.one	Most of Bulgaria’s red: ripe black fruit and plum, with spice and herbs from the Mavrud.
+bg-thrace-asenovgrad.one	Mavrud’s home. Deep red and tannic, with mulberry and spice, rounder the longer it’s kept.
+bg-thrace-sakar.one	The hottest spot, by Turkey and Greece. Full, very ripe Merlot with dark plum.
+bg-thrace-sliven.one	From the foot of the Balkan range: straight black fruit, medium body, a softish feel.
+bg-struma.one	Hot wind blows up from Greece. Warm, fragrant reds with cherry, tobacco and spice.
+bg-struma-melnik.one	Not dark. Spice, leather, tobacco: some people compare it to Châteauneuf-du-Pape.
+gr-macedonia.one	The cool north is mostly Xinomavro: pale, with a complex scent, high acidity and tight tannin.
+gr-macedonia-amyndeon.one	A lakeside plateau where Xinomavro turns lighter and more fragrant, with bright acidity and fine tannin.
+gr-macedonia-goumenissa.one	Xinomavro has to be blended with Negoska here: more fruit, softer, higher in alcohol.
+gr-macedonia-drama.one	The Bordeaux grapes, aged in new barrels: intense blackcurrant, full body.
+gr-thessaly.one	Strong reds from the foothills, lighter ones from the plain. Simple fruit, fair prices.
+gr-thessaly-messenikola.one	Based on the local black grape: soft and medium-bodied, with cherry and herbs.
+gr-epirus.one	High, cool hills, and only a little red: crisp Cabernet that smells of green pepper.
+gr-peloponnese.one	Agiorgitiko is soft and sweet-fruited, with plum. There’s a fortified sweet red too.
+gr-crete.known	The Minoans’ vats for treading grapes are still here, among the oldest in the world.
+gr-crete-sitia.one	Mostly Liatiko, light-bodied, with cherry, rose and spice. They make it both dry and sweet.
+gr-crete-candia.one	Kotsifali with some Mandilaria. Red fruit and black, a little spice, medium tannin.
+gr-aegean-paros.one	Dark Mandilaria made with white grapes mixed in. Tannic and sharp, with a breath of sea air.
+gr-aegean-rhodes.one	All Mandilaria: dry, dark and tannic, yet light-bodied.
+gr-aegean-lemnos.one	Full-bodied Limnio with moderate tannin and acidity, and a stony, herbal note.
+gr-aegean-santorini.one	Mavrotragano grown in volcanic ash: dark, hard tannin, ripe forest fruit, spice, coffee.
+cy.one	The dry reds are soft and ripe, with little tannin. There’s also an ancient sweet wine from sun-dried grapes.
+cy-commandaria.one	The grapes are dried in the sun first. Amber and very sweet, with raisin, honey and caramel.
+cy-krasochoria.one	Hillside reds, round and soft, with ripe plum, herbs and light tannin.
+cy-laona.one	A plateau in the sea wind. Ancient Maratheftiko leads, with red fruit, violets and rose.
+mk-povardarie.one	A hot, dry valley. Rich, ripe black fruit, high alcohol, thick tannin.
+mk-povardarie-gevgelija.one	Next to Greece, and the hottest part. Fruit ripens early and sweet; the wine is full-bodied.
+mk-pcinja.one	A small eastern region. Everyday reds with simple fruit and moderate tannin.
+rs-tri-morave-zupa.one	Old-vine Prokupac country. Black cherry, fresh, goes down easily.
+rs-toplica.one	One of Prokupac’s main homes: dark fruit, freshness, and alcohol that can climb.
+me-skadar.one	A hot, sunny lake shore. Vranac is all red berries and jam, solidly tannic; chocolate comes in two years.
+me-skadar-podgorica.one	Vranac right across a big plain: vivid purple, red berries and jam, solid tannin.
+al.one	Lots of native grapes, dark and firmly tannic. Hard to find outside Albania.
+al-berat.one	Made from Vlosh: full-bodied, with solid tannin, ripe red fruit and a slightly bitter finish.
+al-berat.known	The old town, its windows stacked one above another, is a World Heritage site.
+hr-dalmatia-peljesac.one	Steep slopes by the sea: black cherry, fig, carob. Full, tannic, high in alcohol.
+hr-dalmatia-peljesac-dingac.one	Croatia’s most concentrated red: dried fruit and spice, thick and fiery. Ten years is no problem.
+hr-dalmatia-peljesac-postup.one	Full-bodied too, but a little gentler than Dingač next door, with black cherry and herbs.
+hr-dalmatia-hvar.one	Plavac Mali off the south slopes is strong: ruby, ripe black fruit. Blends with local grapes are lighter.
+hr-dalmatia-brac.one	Dark, from the south slopes at Bol. It leaves a pleasant bitterness behind.
+hr-istria.known	Red earth, as well known as the truffles and ham.
+hr-plesivica.one	From the hills south of the capital: light reds, pale, with bright acidity and red fruit.
+hr-podunavlje.one	Loess by the big river. Merlot and Blaufränkisch come ripe and soft, with plum.
+si-primorska-vipava.one	Wind through the pass keeps it fresh: cherry, bright acidity, not much body.
+si-primorska-istra.one	The warmest part of Slovenia. Dark Refošk, sharp and tannic, full of fruit.
+si-podravje.one	97% white. What little Pinot Noir there is comes delicate, red-fruited and crisp.
+ua.one	Mostly from the southern Black Sea coast: ripe, straightforward reds, and quite a few sweet ones.
+ua-odesa-shabo.one	Grown on sand at the river mouth: soft, ripe, balanced, easy to drink.
+ua-zakarpattia.one	In the western foothills, much like Hungary in style: crisp, light-bodied reds.
+ru-kuban.one	Black Sea reds, full-bodied, with plenty of black fruit and often some oak.
+ru-don.one	Old local grapes. Near-black, sharp and tannic, with plum, redcurrant and green pepper.
+ge.one	Saperavi is red even in the flesh. Intense black fruit, high acidity, tannin; some is semi-sweet.
+ge-kakheti.one	Saperavi’s home. Deep purple and tannic, with blackberry and liquorice. It lives a long time.
+ge-kakheti-kindzmarauli.one	Naturally semi-sweet: fermentation stops early and leaves some sugar. Black cherry, soft as velvet.
+ge-kakheti-kvareli.one	Dry wine from the same ground as Kindzmarauli: dark, balanced, smelling of the grape itself.
+ge-kakheti-mukuzani.one	Dry, all Saperavi, full-bodied after a long spell in oak, with black fruit and smoke.
+ge-kakheti-teliani.one	An appellation for Cabernet, rare in these parts. Dark, clearly spicy, balanced, the scent wide open.
+ge-imereti.one	Otskhanuri Sapere: colour with no bottom to it, very tannic and sharp, wild berries. It needs keeping.
+ge-racha-khvanchkara.one	Semi-sweet and velvet-soft: raspberry, bramble, and enough acidity to keep the sugar in check.
+am-ararat.one	A warm valley, so Areni has more body than up the mountain: cherry, pomegranate, violets, fine tannin.
+tr.one	Öküzgözü is crisp, cherryish, not very tannic. Boğazkere grabs your throat, with fig and spice.
+tr-marmara-kirklareli.one	Papazkarası, “priest’s black”: high acidity, some tannin, red fruit, flowers, spice.
+tr-anatolia.one	A high plateau with cold winters and hot summers. Mostly light reds, full of red fruit.
+tr-anatolia-kapadokya.one	A plateau of volcanic ash, better known for white. The reds are fresh and red-fruited.
+tr-east.known	The grape is Öküzgözü, “ox eye”, so called because the berries are big.
+tr-southeast.one	Black, with dried fruit, fig and spice. Full-bodied, with throat-grabbing tannin. It needs time.
+tr-mediterranean.one	From over 1,000~metres up above the sea: full-bodied, with tight black fruit and bright acidity.
+mt.one	The local Ġellewża is medium-bodied, with bright cherry. Syrah or Cabernet in the mix makes it fuller.
+gb.one	Still red is scarce, and tastes like it comes from somewhere cool: light tannin, lively acidity.
+gb-essex.one	Low-lying, sunny, and where English Pinot Noir does best. Light tannin, lively acidity.
+us.one	Ripe, round and fairly strong. Richest in California, fresher further north or nearer the coast.
+us-napa.one	Cabernet Sauvignon’s showpiece: full-bodied, very tannic, thick with blackcurrant and black cherry. It ages.
+us-napa-carneros.one	On the bay, windy and foggy. Crisp Pinot Noir with a tight structure, spice and red berries.
+us-napa-veeder.one	Mountain wine: wild berries, herbs and flowers, medium to firm tannin, a hard, muscular build.
+us-napa-stagsleap.one	Dark and fruity, yet soft in the mouth, as if someone had added Merlot. The tannin is fine.
+us-tx.one	Sunny and dry, so full, very ripe reds. Heat-proof grapes such as Tempranillo and Mourvèdre do well.
+us-sierra.one	Old hillside vineyards. Thick, jammy, strong Zinfandel with blackberry, and crisp Barbera that cuts through fat.
+us-mendocino.one	Warm inland, with full, ripe Cabernet and Zinfandel. The valleys by the sea get fog and lean, sharp Pinot Noir.
+hu-eger.known	Legend has it the defenders drank red for courage in the siege of 1552, and the enemy took it for bull’s blood.
+ba-trebinje.one	Red berries, jam and solid tannin from Vranac. Two years or more bring cinnamon and chocolate as well.
+us-napa-coombsville.one	Near the bay, where the fog lingers and it’s cooler. Restrained, stony reds, well structured, with smooth tannin.
+hu.known	Tokaj for sweet white, “Bull’s Blood” for red, and down south Villány, which specialises in big reds.

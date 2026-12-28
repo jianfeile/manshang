@@ -1,0 +1,1666 @@
+[
+ {
+  "id": "w-jadot-clos-des-ursules",
+  "seq": null,
+  "zh": "路易亚都 乌苏勒园",
+  "short": "乌苏勒园",
+  "aka": [
+   "亚都 乌苏勒"
+  ],
+  "name": "Louis Jadot Beaune 1er Cru Clos des Ursules Monopole",
+  "maker": "Maison Louis Jadot",
+  "mz": "路易亚都",
+  "reg": "fr-bourgogne-beaune",
+  "cls": "一级园",
+  "rk": [
+   [
+    "burg",
+    2
+   ]
+  ],
+  "tier": "名庄",
+  "gr": [
+   "黑皮诺"
+  ],
+  "abv": "13–13.5",
+  "lev": [
+   3,
+   3,
+   3.5,
+   3
+  ],
+  "kw": [
+   "红樱桃",
+   "覆盆子",
+   "香料",
+   "皮革"
+  ],
+  "depth": 2.5,
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "vin": 2018,
+  "y0": 2010,
+  "y1": 2023,
+  "type": "burg-1er",
+  "now": {
+   "p": 119.99,
+   "c": "CAD",
+   "v": 2018,
+   "d": "2026-09",
+   "s": "加拿大 BC 省专卖",
+   "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+   "tx": 0
+  },
+  "text": {
+   "one": "亚都家 1826 年就买下的老园子，比他们家酒行的岁数还大。",
+   "what": [
+    "勃艮第伯恩镇的一级园，黑皮诺酿的。一级园往上只剩特级园，伯恩有 42 块地排在一级。这一块整个归亚都家，所以酒名后头挂着 Monopole，独家的意思。"
+   ],
+   "money": [
+    "2018 年份在加拿大 BC 省标 119.99 加元。同一份价目里，他家波玛的一级园 2017 年份要 145.99，热夫雷的一级园 165.99 往上。三块地里，伯恩这块标得低。"
+   ],
+   "now": [
+    "2018 年份 2022 年起就能开，2028 到 2033 年正当时，别拖过 2039 年。那年又熟又浓，现在想喝也行，就是涩味还有点紧，开瓶先放半个小时。"
+   ],
+   "get": "加拿大 BC 省的专卖店有 2018 年份。别处去专卖勃艮第的店里问。",
+   "nose": "年轻时是红樱桃、覆盆子。放上几年，会冒出一点皮革味。",
+   "mouth": "先是一口红果子，接着涩味上来，明显，但不凶，最后酸把嘴洗干净。",
+   "end": "果子味先走，牙床上留一点像红茶的干。",
+   "cmp": "同是亚都家的黑皮诺，三十多加元那瓶勃艮第入门款轻得像果汁，这瓶厚一档、涩一档，酸倒是一样高。",
+   "land": [
+    "伯恩这片坡是黏土混石灰岩，出的红酒颜色偏深，涩味也足，跟南边沃尔奈那种轻巧的路子两样。"
+   ],
+   "food": [
+    [
+     "红烧鸡块",
+     "鸡肉嫩，酱汁有点甜，酸能把它提起来。"
+    ],
+    [
+     "香菇炖鸭",
+     "菇的鲜味跟老一点的年份对得上。"
+    ],
+    [
+     "烤猪颈肉",
+     "有肥有瘦，那点涩正好刮油。"
+    ],
+    [
+     "水煮鱼（别配）",
+     "又麻又辣，涩味和酒劲都给顶起来了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-jadot-bourgogne",
+     "同一家的入门款，先认认口味"
+    ],
+    [
+     "w-drouhin-clos-des-mouches",
+     "也在伯恩一级，贵一倍多"
+    ],
+    [
+     "w-faiveley-mercurey-framboisiere",
+     "往南走一段，更清爽"
+    ]
+   ],
+   "label": [
+    [
+     "Clos des Ursules",
+     "园子的名字。Clos 是有围墙的葡萄园"
+    ],
+    [
+     "Monopole",
+     "独占园，整块地只有一个主人"
+    ],
+    [
+     "Beaune 1er Cru",
+     "伯恩一级园，写成 Premier Cru 也是它"
+    ],
+    [
+     "Domaine des Héritiers Louis Jadot",
+     "自家地里种的葡萄；收来的葡萄酿的不写这行"
+    ]
+   ],
+   "story": [
+    "1826 年，亚都家买下这块地。又过了 33 年，路易·亨利·德尼·亚都才盘下一家姓勒梅尔-富勒的酒行，换上自己的名字开张。",
+    "酒行 1985 年卖给了美国进口商 Kobrand 的东家，那家公司从 1945 年起就在美国独家卖他们的勃艮第。"
+   ],
+   "src": [
+    [
+     "维基百科：路易亚都",
+     "https://en.wikipedia.org/wiki/Maison_Louis_Jadot"
+    ],
+    [
+     "Kobrand（美国进口商）：路易亚都的历史",
+     "https://www.kobrandwineandspirits.com/brand-page/louis-jadot-cote-dor-burgundies/about/"
+    ],
+    [
+     "维基百科（法文）：伯恩产区",
+     "https://fr.wikipedia.org/wiki/Beaune_(AOC)"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2018 年份 750 毫升 119.99 加元，未含税",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "Jadot 波玛 Rugiens 2017 年份 145.99，热夫雷 Estournelles St Jacques 165.99，Clos Saint Jacques 329.99 加元；勃艮第入门款 36.99",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "1826 年 Jadot 家买下 Clos des Ursules；标 Domaine des Héritiers Louis Jadot 的是自有葡萄园",
+    "https://en.wikipedia.org/wiki/Maison_Louis_Jadot"
+   ],
+   [
+    "1859 年 Louis Henry Denis Jadot 买下 Lemaire-Fouleux 酒行创立；1985 年 Kobrand 的所有者收购；Kobrand 1945 年起美国独家进口",
+    "https://www.kobrandwineandspirits.com/brand-page/louis-jadot-cote-dor-burgundies/about/"
+   ],
+   [
+    "Clos des Ursules 在伯恩一级园名单里；共 42 个一级园；黏土石灰岩；红酒涩、有力、颜色深，果香或动物香，放 6 到 12 年",
+    "https://fr.wikipedia.org/wiki/Beaune_(AOC)"
+   ],
+   [
+    "2023 年份 Drouhin Clos des Mouches 红 275.99 加元，对比用",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "酒精度是估的，按勃艮第一级园一般的样子写",
+    "估的"
+   ],
+   [
+    "味道按伯恩一级园同类写的",
+    "同类"
+   ],
+   [
+    "年份滑条两头（y0、y1）是估的",
+    "估的"
+   ]
+  ]
+ },
+ {
+  "id": "w-bouchard-greves-enfant-jesus",
+  "seq": null,
+  "zh": "宝尚 圣婴园",
+  "short": "宝尚 圣婴园",
+  "aka": [
+   "耶稣圣婴"
+  ],
+  "name": "Bouchard Père & Fils Beaune 1er Cru Grèves Vigne de l’Enfant Jésus",
+  "maker": "Bouchard Père & Fils",
+  "mz": "宝尚父子",
+  "reg": "fr-bourgogne-beaune",
+  "cls": "一级园",
+  "rk": [
+   [
+    "burg",
+    2
+   ]
+  ],
+  "tier": "名庄",
+  "gr": [
+   "黑皮诺"
+  ],
+  "abv": "13–14",
+  "lev": [
+   3,
+   2.5,
+   3.5,
+   3
+  ],
+  "kw": [
+   "紫罗兰",
+   "红樱桃",
+   "白胡椒",
+   "咖啡"
+  ],
+  "depth": 2.5,
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "vin": 2019,
+  "y0": 2002,
+  "y1": 2020,
+  "type": "burg-1er",
+  "now": {
+   "p": 205.99,
+   "c": "CAD",
+   "v": 2019,
+   "d": "2026-09",
+   "s": "加拿大 BC 省专卖",
+   "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+   "tx": 0
+  },
+  "ps": [
+   {
+    "p": 169.99,
+    "c": "CAD",
+    "v": 2017,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   },
+   {
+    "p": 329.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0,
+    "k": "没标年份"
+   }
+  ],
+  "text": {
+   "one": "名字翻过来是“圣婴耶稣的葡萄园”。酒是滑的，红果子里带紫罗兰香。",
+   "what": [
+    "伯恩镇有块一级园叫 Les Grèves，圣婴园是从里头单拿出来的一小片，另装一瓶。宝尚父子家的，用黑皮诺。普通的 Les Grèves 他们也做，名字像，是两瓶酒。"
+   ],
+   "money": [
+    "加拿大 BC 省，2017 年份 169.99 加元，2019 年份 205.99，还有一批没标年份的要 329.99，下单前先问是哪年。",
+    "他家普通的 Les Grèves，2021 年份在法国超市卖 55.95 欧。只差园子里那一小片地，价差出去老远。"
+   ],
+   "now": [
+    "2019 年份 2023 年起能喝，2030 到 2036 年是好时候，2042 年是底线。那年热，量少，酒浓。急着开就挑 2017 年份，那年的酒干净、好入口。"
+   ],
+   "get": "酒庄官网眼下的酒单没列它，多半得去酒商那儿找老年份。",
+   "nose": "2007 年份是紫罗兰、红樱桃，加一撮白胡椒；2002 年份带点浓缩咖啡味。",
+   "mouth": "刚入口滑溜溜的，涩味要过几秒才一点点爬上来，不硌嘴。",
+   "end": "红果子味留得挺久，木桶味只有淡淡一丝。",
+   "cmp": "瑞格尔侯爵珍藏一半是木头味，圣婴园几乎全是果子和花。酸一样高，涩和厚都轻半档，酒劲小一截。",
+   "land": [
+    "1855 年有人给伯恩的地排过名次，Les Grèves 列在头一档。这一带是黏土夹石灰岩，酒多半偏涩，圣婴园算是里头顺滑的。"
+   ],
+   "food": [
+    [
+     "烤乳鸽",
+     "肉细，带点野味，胡椒香正好接上。"
+    ],
+    [
+     "清炖狮子头",
+     "肉圆子软，汤清，压不住花香。"
+    ],
+    [
+     "葱油鸡",
+     "油润不咸，留得出地方给樱桃味。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-drouhin-clos-des-mouches",
+     "伯恩另一块名园，烟熏味多一些"
+    ],
+    [
+     "w-jadot-clos-des-ursules",
+     "同镇一级园，涩一点，便宜不少"
+    ],
+    [
+     "w-bouchard-bourgogne",
+     "同一家的打底款，平时喝"
+    ]
+   ],
+   "label": [
+    [
+     "Vigne de l’Enfant Jésus",
+     "圣婴耶稣的葡萄园，认准这一行"
+    ],
+    [
+     "Beaune Grèves",
+     "伯恩镇的 Grèves 园，只写这个的是普通款"
+    ],
+    [
+     "Premier Cru",
+     "一级园，上头还有特级园"
+    ],
+    [
+     "Père & Fils",
+     "父与子。伯恩还有一家 Bouchard Aîné，别拿错"
+    ]
+   ],
+   "story": [
+    "1820 年，伯纳德·布夏尔成了伯恩城堡的主人。这家人把城堡底下的通道改成酒窖，拿来存酒。",
+    "1995 年家族把生意卖给约瑟夫·昂里奥，2022 年又跟 Artémis 酒庄集团联了手。从 2025 年份起，自家的葡萄园全部拿到有机认证。"
+   ],
+   "src": [
+    [
+     "宝尚父子官网：历史",
+     "https://www.bouchard-pereetfils.com/fr/le-domaine"
+    ],
+    [
+     "维基百科（法文）：伯恩产区",
+     "https://fr.wikipedia.org/wiki/Beaune_(AOC)"
+    ],
+    [
+     "E.Leclerc（法国超市）：普通 Les Grèves",
+     "https://www.e.leclerc/fp/bouchard-pere-fils-les-greves-2021-beaune-1er-cru-aop-rouge-75-cl-3337694123232"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2019 年份 205.99 加元，2017 年份 169.99 加元，没标年份的 329.99 加元，都是 750 毫升，未含税",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "2007 年份紫罗兰、红樱桃、白胡椒，很滑，桶味轻；2010 年份先滑后涩；2002 年份隐约像浓缩咖啡",
+    "https://www.burgundy-report.com/?s=enfant+jesus+bouchard"
+   ],
+   [
+    "Les Grèves 1855 年列 tête de cuvée；黏土石灰岩；伯恩红酒偏涩有力",
+    "https://fr.wikipedia.org/wiki/Beaune_(AOC)"
+   ],
+   [
+    "1820 年 Bernard Bouchard 成为 Château de Beaune 主人，地下通道改酒窖；1995 年 Henriot；2022 年 Artémis Domaines；2025 年份起全部有机认证",
+    "https://www.bouchard-pereetfils.com/fr/le-domaine"
+   ],
+   [
+    "1995 年卖给 Joseph Henriot；一级园 74 公顷",
+    "https://en.wikipedia.org/wiki/Bouchard_P%C3%A8re_et_Fils"
+   ],
+   [
+    "官网酒单上有 Les Grèves，没看到圣婴园",
+    "https://www.bouchard-pereetfils.com/fr/liste-des-vins"
+   ],
+   [
+    "“修女、路易十四”那段得名故事没查到出处，正文没写",
+    "没查到"
+   ],
+   [
+    "酒精度是估的",
+    "估的"
+   ],
+   [
+    "年份滑条两头（y0、y1）是估的",
+    "估的"
+   ],
+   [
+    "普通 Beaune 1er Cru Les Grèves 2021 年份 75 厘升 55.95 欧，含税，有货",
+    "https://www.e.leclerc/fp/bouchard-pere-fils-les-greves-2021-beaune-1er-cru-aop-rouge-75-cl-3337694123232"
+   ]
+  ]
+ },
+ {
+  "id": "w-courcel-pommard-rugiens",
+  "seq": null,
+  "zh": "库塞尔 波玛 鲁吉安",
+  "short": "库塞尔 鲁吉安",
+  "aka": [
+   "库塞尔酒庄"
+  ],
+  "name": "Domaine de Courcel Pommard 1er Cru Les Rugiens",
+  "maker": "Domaine de Courcel",
+  "mz": "库塞尔酒庄",
+  "reg": "fr-bourgogne-pommard",
+  "cls": "一级园",
+  "rk": [
+   [
+    "burg",
+    2
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "黑皮诺"
+  ],
+  "abv": "13–14",
+  "lev": [
+   3.5,
+   4,
+   3.5,
+   3
+  ],
+  "kw": [
+   "黑樱桃",
+   "李子",
+   "香料",
+   "湿泥土"
+  ],
+  "depth": 3,
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2009,
+  "y1": 2023,
+  "type": "burg-1er",
+  "now": {
+   "p": 445.99,
+   "c": "CAD",
+   "d": "2026-09",
+   "s": "加拿大 BC 省专卖",
+   "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+   "tx": 0,
+   "k": "没标年份"
+  },
+  "text": {
+   "one": "以为黑皮诺都轻飘飘的？波玛这一瓶又黑又涩，得放着等。",
+   "what": [
+    "波玛在伯恩隔壁，村里只出红酒。库塞尔在这儿有好几块一级园，鲁吉安是要价高的那块。村里没有特级园，一级已经到头。"
+   ],
+   "money": [
+    "BC 省标 445.99 加元，没写年份。他家另一块一级园 Grand Clos des Epenots 2022 年份 309.99，Fremiers 249.99，都是一级，差在地块。",
+    "嫌贵可以换一家：法维莱也做鲁吉安，2023 年份 265.99 加元，2020 年份在法国超市 99 欧。"
+   ],
+   "now": [
+    "拿 2022 年份说，2026 年刚到能开的时候，2033 到 2039 年才算熟，往后能存到 2045 年。波玛年轻时涩，一般要等上十年。非要现在喝，早点开瓶，倒进大杯里慢慢等。"
+   ],
+   "get": "BC 省专卖店有货，别处多在勃艮第专门店里。标价常不写年份，先问清。",
+   "nose": "黑樱桃和李子打底，掺着香料。晃几下，有股雨后泥土的味道。",
+   "mouth": "2009 年份滑得像丝绒，涩其实不少，好在味道也足，盖得住。",
+   "end": "拖得长，黑果子味散了，嘴里还剩一点凉意，像刚喝过凉茶。",
+   "cmp": "鲁芬诺公爵珍藏也以涩出名，它还要再涩半档。果味更黑，酸低一些，没有巧克力和苦杏仁味。",
+   "land": [
+    "坡中间的土里有碎石，水留不住；往上是侏罗纪的泥灰岩。隔一条村界就是沃尔奈，那边的酒轻、细，波玛这边颜色深、涩味重。"
+   ],
+   "food": [
+    [
+     "酱烧牛尾",
+     "胶多肉烂，裹得住那股涩。"
+    ],
+    [
+     "东坡肉",
+     "一口肥的下去，再喝就不觉得涩了。"
+    ],
+    [
+     "炖羊腿",
+     "膻味重，得找个压得住的。"
+    ],
+    [
+     "清蒸鱼（别配）",
+     "鱼一碰涩味就发腥。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-drouhin-clos-des-mouches",
+     "挨着波玛的伯恩名园，软一些"
+    ],
+    [
+     "w-faiveley-nuits-porets",
+     "夜丘那边也偏硬的一瓶"
+    ],
+    [
+     "w-bouchard-volnay-caillerets",
+     "隔壁村，正好反着来，轻而香"
+    ]
+   ],
+   "label": [
+    [
+     "Les Rugiens",
+     "地块名，坡上坡下分两片，标上常只写这个"
+    ],
+    [
+     "Pommard Premier Cru",
+     "波玛村的一级园"
+    ],
+    [
+     "Domaine",
+     "酒庄，用自家葡萄；写 Maison 的多半是酒商"
+    ],
+    [
+     "Domaine de Courcel",
+     "库塞尔酒庄。同一块地别家也有，看清是谁家的"
+    ]
+   ],
+   "story": [
+    "1816 年，写酒书的朱利安就说，鲁吉安和埃佩诺两块地的酒，胜过村里别的酒。1855 年，拉瓦勒他们给勃艮第的地排名次，把它放进第一等。1861 年伯恩又排了一回：下鲁吉安整块列头等，上鲁吉安拆开，三个等级里都有。"
+   ],
+   "src": [
+    [
+     "维基百科（法文）：波玛产区",
+     "https://fr.wikipedia.org/wiki/Pommard_(AOC)"
+    ],
+    [
+     "维基百科：波玛葡萄酒",
+     "https://en.wikipedia.org/wiki/Pommard_wine"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "鲁吉安 445.99 加元，没标年份，750 毫升，未含税",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "Grand Clos des Epenots 2022 年份 309.99，Fremiers 249.99，法维莱鲁吉安 2023 年份 265.99、2020 年份 215.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "法维莱 Les Rugiens 2020 年份 75 cl 99 欧",
+    "https://www.e.leclerc/recherche?q=mercurey+faiveley"
+   ],
+   [
+    "1816 年 Jullien 说 Rugien 和 Epenaux 胜过其他；1855 年 Lavalle 等列 première cuvée；1861 年 Rugiens-Bas 整块列头等，Rugiens-Hauts 分在三等里；黏土石灰岩，坡中有砾石，坡上是牛津阶泥灰岩；只做红；年轻时涩，要放约十年",
+    "https://fr.wikipedia.org/wiki/Pommard_(AOC)"
+   ],
+   [
+    "波玛是伯恩丘里偏浓、偏涩的，跟沃尔奈相反；27 个一级园，没有特级园",
+    "https://en.wikipedia.org/wiki/Pommard_wine"
+   ],
+   [
+    "2009 年份：丝绒，涩更多、味道也更多，长，深色的矿物感",
+    "https://www.burgundy-report.com/?s=courcel+rugiens"
+   ],
+   [
+    "酒庄自己的历史、公顷、酿法没查到，官网连不上",
+    "没查到"
+   ],
+   [
+    "年份是估的：价没标年份，同一份价目里他家 Grand Clos 正卖 2022 年份",
+    "估的"
+   ],
+   [
+    "酒精度是估的；闻的味道按波玛一级园同类写的",
+    "估的"
+   ],
+   [
+    "年份滑条两头（y0、y1）是估的",
+    "估的"
+   ]
+  ]
+ },
+ {
+  "id": "w-bouchard-volnay-caillerets",
+  "seq": null,
+  "zh": "宝尚 沃尔奈 卡耶雷",
+  "short": "宝尚 卡耶雷",
+  "aka": [
+   "宝尚父子 沃尔奈"
+  ],
+  "name": "Bouchard Père & Fils Volnay 1er Cru Caillerets Ancienne Cuvée Carnot",
+  "maker": "Bouchard Père & Fils",
+  "mz": "宝尚父子",
+  "reg": "fr-bourgogne-volnay",
+  "cls": "一级园",
+  "rk": [
+   [
+    "burg",
+    2
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "黑皮诺"
+  ],
+  "abv": "13–14",
+  "lev": [
+   2.5,
+   2.5,
+   3.5,
+   3
+  ],
+  "kw": [
+   "紫罗兰",
+   "红樱桃",
+   "红醋栗",
+   "桂皮"
+  ],
+  "depth": 2,
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "vin": 2019,
+  "y0": 2005,
+  "y1": 2020,
+  "type": "burg-1er",
+  "now": {
+   "p": 145.99,
+   "c": "CAD",
+   "v": 2019,
+   "d": "2026-09",
+   "s": "加拿大 BC 省专卖",
+   "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+   "tx": 0
+  },
+  "text": {
+   "one": "沃尔奈的酒身子轻、香气细。卡耶雷这块地，两百年前就被写进了酒书。",
+   "what": [
+    "沃尔奈村的一级园，宝尚父子酿。地块叫 Caillerets，后面那串 Ancienne Cuvée Carnot 是这瓶酒的老名字，意思是“以前叫卡诺酒”。全用黑皮诺。"
+   ],
+   "money": [
+    "2019 年份在加拿大 BC 省卖 145.99 加元。同村一级园，法维莱的 Fremiets 2022 年份 185.99，2023 年份 199.99，比下来它还低些。"
+   ],
+   "now": [
+    "2019 年份从 2023 年起可以开，2030 到 2036 年喝着正好，最晚 2042 年。现在喝到的是花香和酸果子；想要桂皮、甘草那股老味道，得再忍几年。"
+   ],
+   "get": "官网现在的酒单上，沃尔奈列了三款，没有它。碰上的多是前几年的货。",
+   "nose": "紫罗兰先出来，后头是红樱桃和红醋栗。老了会转成桂皮、甘草，带点野味。",
+   "mouth": "身子轻，酸得爽利，像咬了颗没全熟的樱桃，涩只有薄薄一层。",
+   "end": "花香散得慢，嘴里清清爽爽，没有甜腻。",
+   "cmp": "黄尾袋鼠西拉是熟透的果酱，它是刚摘的红果子。颜色浅一半，酸高出一大截，涩倒只多一点点。",
+   "land": [
+    "沃尔奈的坡，顶上是白石灰岩，中间多石头，坡脚的土又黏又厚。全村能种的地 242 公顷，一级园就有 143 公顷，占了一多半，好地扎堆。"
+   ],
+   "food": [
+    [
+     "白切鸡",
+     "鸡皮的油让酸刮走，花香还在。"
+    ],
+    [
+     "松茸蒸蛋",
+     "又鲜又嫩，不跟它抢。"
+    ],
+    [
+     "糖醋小排",
+     "酸对酸，不过糖要少搁。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-courcel-pommard-rugiens",
+     "隔壁波玛，又涩又壮，另一个极端"
+    ],
+    [
+     "w-drouhin-bourgogne",
+     "轻巧的路子，价钱低得多"
+    ],
+    [
+     "w-bouchard-greves-enfant-jesus",
+     "同一家在伯恩的名园，厚一点"
+    ]
+   ],
+   "label": [
+    [
+     "Caillerets",
+     "地块名，也有人拼成 Cailleret"
+    ],
+    [
+     "Ancienne Cuvée Carnot",
+     "这款酒的老名字，宝尚家才有"
+    ],
+    [
+     "Volnay Premier Cru",
+     "沃尔奈村的一级园"
+    ],
+    [
+     "Bouchard Père & Fils",
+     "布夏尔父子，国内叫宝尚父子"
+    ]
+   ],
+   "story": [
+    "1395 年，勃艮第公爵菲利普二世下令，拔掉佳美，改种黑皮诺。公爵家在沃尔奈早就有葡萄园。1816 年朱利安写酒书，已经点了 Caillerets 的名；1855 年拉瓦勒他们排名次，又把它搁在头一档。",
+    "宝尚家置地是从隔壁村开始的：1775 年，约瑟夫·布夏尔买下头一批葡萄园，在波玛的 Les Combes。"
+   ],
+   "src": [
+    [
+     "维基百科（法文）：沃尔奈产区",
+     "https://fr.wikipedia.org/wiki/Volnay_(AOC)"
+    ],
+    [
+     "宝尚父子官网：历史",
+     "https://www.bouchard-pereetfils.com/fr/le-domaine"
+    ],
+    [
+     "宝尚父子官网：酒单",
+     "https://www.bouchard-pereetfils.com/fr/liste-des-vins"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2019 年份 750 毫升 145.99 加元，未含税",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "法维莱 Volnay Fremiets 2022 年份 185.99，2023 年份 199.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "1775 年 Joseph Bouchard 头一批葡萄园是 Pommard 1er Cru Les Combes，不是沃尔奈",
+    "https://www.bouchard-pereetfils.com/fr/le-domaine"
+   ],
+   [
+    "酒单上沃尔奈是 En Chevret、Frémiets Clos de la Rougeotte、Clos des Chênes 三款，没看到 Caillerets",
+    "https://www.bouchard-pereetfils.com/fr/liste-des-vins"
+   ],
+   [
+    "1395 年菲利普二世令；1816 年 Jullien、1855 年 Lavalle 等列 Caillerets 为 tête de cuvée；年轻时紫罗兰、酸的红果，老了甜香料（肉桂、甘草）、野味、煮李子（页面里没有松露）；1340 年公爵家在 Cailleret 有地；坡顶白石灰岩、中坡多石、坡脚厚重",
+    "https://fr.wikipedia.org/wiki/Volnay_(AOC)"
+   ],
+   [
+    "总面积约 242 公顷，一级园约 143 公顷",
+    "https://fr.wikipedia.org/wiki/Volnay_(AOC)"
+   ],
+   [
+    "味道按沃尔奈同类写的",
+    "同类"
+   ],
+   [
+    "酒精度是估的",
+    "估的"
+   ],
+   [
+    "年份滑条两头（y0、y1）是估的",
+    "估的"
+   ]
+  ]
+ },
+ {
+  "id": "w-drouhin-cote-de-beaune-villages",
+  "seq": null,
+  "zh": "杜鲁安 伯恩丘村庄",
+  "short": "伯恩丘村庄",
+  "aka": [
+   "约瑟夫杜鲁安 伯恩丘村庄"
+  ],
+  "name": "Joseph Drouhin Côte de Beaune-Villages",
+  "maker": "Maison Joseph Drouhin",
+  "mz": "杜鲁安",
+  "reg": "fr-bourgogne-beaune-villages",
+  "cls": "村级",
+  "rk": [
+   [
+    "burg",
+    3
+   ]
+  ],
+  "tier": "常见",
+  "gr": [
+   "黑皮诺"
+  ],
+  "abv": "12.5–13.5",
+  "lev": [
+   2.5,
+   2.5,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "红樱桃",
+   "覆盆子",
+   "红醋栗"
+  ],
+  "depth": 2.5,
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "vin": 2022,
+  "y0": 2018,
+  "y1": 2024,
+  "type": "burg-vil",
+  "win": [
+   2,
+   2,
+   5,
+   7
+  ],
+  "winb": "酒庄",
+  "now": {
+   "p": 23.18,
+   "c": "EUR",
+   "v": 2022,
+   "d": "2026-12-25",
+   "s": "Vinello（德国网店）",
+   "u": "https://www.vinello.eu/cote-de-beaune-villages-appellation-controlee-joseph-drouhin-375ml",
+   "ml": 375,
+   "k": "半瓶，6 支起卖"
+  },
+  "text": {
+   "one": "伯恩丘几个不出名的小村，葡萄凑成一瓶，买来就能开。",
+   "what": [
+    "伯恩丘上有一串村子，名气大的单卖自己的名字，剩下的可以合起来叫“伯恩丘村庄”。杜鲁安只挑其中几个村，挑谁不挑谁，靠一年年尝出来的经验。算村级。"
+   ],
+   "money": [
+    "德国网店有 2022 年份的半瓶，一支 23.18 欧，6 支起卖。同店里杜鲁安大区级的半瓶 14.98 欧，村级高一档，贵出 8 欧多。",
+    "写着同一个名字的整瓶，法国超市里别家的 2023 年份 18.94 欧就有。这瓶贵在杜鲁安的牌子和手工。"
+   ],
+   "now": [
+    "酒庄说头 2 到 5 年喝着合适，最多放 7 年。2022 年份这么算，到 2027 年都正好，2029 年是尾巴。半瓶装老得快些，买来就开，别往柜子里藏。"
+   ],
+   "get": "德国网店只见到半瓶，整瓶得去勃艮第专门店里找，不用抢。",
+   "nose": "新鲜的小红果，樱桃、覆盆子，香味细，凑近了才闻得全。",
+   "mouth": "滑，不厚，果子熟，酸没那么尖。涩轻轻带过。",
+   "end": "剩一点红醋栗的酸，过一会儿就干净了。",
+   "cmp": "红魔鬼赤霞珠有青椒、香草味，涩来得快。它没那些，只有红果子，颜色浅，酸高半档，身子也轻。",
+   "land": [
+    "地里是黏土和石灰岩。名单上不许有阿罗克斯-科尔登、伯恩、波玛、沃尔奈，这四个村自己的牌子够响，酒都写自家村名。"
+   ],
+   "food": [
+    [
+     "番茄牛腩",
+     "番茄酸，酒也酸，谁也不抢谁。"
+    ],
+    [
+     "蒜香排骨",
+     "油炸过的香，红果子味冲一冲就清爽。"
+    ],
+    [
+     "口蘑炒肉片",
+     "菇和黑皮诺本来就合得来。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-drouhin-bourgogne",
+     "同一家的大区级，轻一点"
+    ],
+    [
+     "w-drouhin-clos-des-mouches",
+     "同一家的一级园，能放很多年"
+    ],
+    [
+     "w-faiveley-mercurey-framboisiere",
+     "换个村，有名有姓的单块地"
+    ]
+   ],
+   "label": [
+    [
+     "Côte de Beaune-Villages",
+     "伯恩丘村庄，几个村合酿的村级酒"
+    ],
+    [
+     "Côte de Beaune",
+     "少了 Villages 就是另一款，BC 省标 99.99 加元"
+    ],
+    [
+     "Joseph Drouhin",
+     "酒商的名字，不是村名"
+    ],
+    [
+     "Pinot Noir",
+     "黑皮诺"
+    ]
+   ],
+   "story": [
+    "2023 年勃艮第热得出奇，杜鲁安说比 2022 年还热。难得的是量也大、质也好。葡萄是人工剪的，装在透气的小筐里运回去，梗全去掉，连皮泡上一两个星期，再进橡木桶住 10 到 14 个月，新桶占一成半到两成。"
+   ],
+   "src": [
+    [
+     "杜鲁安官网：伯恩丘村庄 2023",
+     "https://www.drouhin.com/en_US/wine/cote-de-beaune-villages/2023"
+    ],
+    [
+     "加拿大 BC 省公开价目（核对同名酒）",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ],
+    [
+     "Vinello（德国网店）：半瓶装",
+     "https://www.vinello.eu/cote-de-beaune-villages-appellation-controlee-joseph-drouhin-375ml"
+    ],
+    [
+     "杜鲁安官网：伯恩丘村庄 2022",
+     "https://www.drouhin.com/en_US/wine/cote-de-beaune-villages/2022"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "黑皮诺；不含 Aloxe-Corton、Beaune、Pommard、Volnay；只选几个村，靠品鉴和经验定",
+    "https://www.drouhin.com/en_US/wine/cote-de-beaune-villages/2023"
+   ],
+   [
+    "黏土、石灰岩；手工采、小筐，全去梗，浸渍发酵 1 到 2 周；桶陈 10 到 14 个月，新桶 15% 到 20%",
+    "https://www.drouhin.com/en_US/wine/cote-de-beaune-villages/2023"
+   ],
+   [
+    "2023 年是很热的年份，比 2022 年热，量和质都高；细红果香，顺滑",
+    "https://www.drouhin.com/en_US/wine/cote-de-beaune-villages/2023"
+   ],
+   [
+    "BC 省的 Côte de Beaune Rouge 99.99 加元是另一款，没当成它的价",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "涩和酸按同类写的",
+    "同类"
+   ],
+   [
+    "年份滑条两头（y0、y1）是估的",
+    "估的"
+   ],
+   [
+    "Vinello：2022 年份 375 毫升半瓶 23.18 欧，含税，6 支一组才卖；页面上有到货通知的表单，有没有现货看不准。整瓶那一页标着 9999 欧、没货，是占位的，没用",
+    "https://www.vinello.eu/cote-de-beaune-villages-appellation-controlee-joseph-drouhin-375ml"
+   ],
+   [
+    "Vinello：杜鲁安 Bourgogne Pinot Noir Laforêt 半瓶 14.98 欧",
+    "https://www.vinello.eu/joseph-drouhin"
+   ],
+   [
+    "E.Leclerc、abcfws、BC 省都没有这一款",
+    "没查到"
+   ],
+   [
+    "2 到 5 年喝合适，最多 7 年；16 度喝；2022 年份有黑莓、蓝莓、黑加仑、牡丹、紫罗兰，丰满清新；win 按这一页填的",
+    "https://www.drouhin.com/en_US/wine/cote-de-beaune-villages/2022"
+   ],
+   [
+    "酒精度：Vinello 写 2022 年份 13.5 度（同一页的参数表又写 13）；12.5 那一头是估的",
+    "https://www.vinello.eu/cote-de-beaune-villages-appellation-controlee-joseph-drouhin-375ml"
+   ],
+   [
+    "Jean Bouchard 2023 年份伯恩丘村庄 18.94 欧，Bouchard Aîné 2023 年份 20.90 欧，都是 75 厘升",
+    "https://www.e.leclerc/recherche?q=bourgogne+pinot+noir+bouchard+pere"
+   ]
+  ]
+ },
+ {
+  "id": "w-faiveley-mercurey-framboisiere",
+  "seq": null,
+  "zh": "法维莱 梅尔居雷 覆盆子园",
+  "short": "法维莱 覆盆子园",
+  "aka": [
+   "梅克雷 覆盆子园"
+  ],
+  "name": "Domaine Faiveley Mercurey La Framboisière Monopole",
+  "maker": "Domaine Faiveley",
+  "mz": "法维莱",
+  "reg": "fr-bourgogne-mercurey",
+  "cls": "村级",
+  "rk": [
+   [
+    "burg",
+    3
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "黑皮诺"
+  ],
+  "abv": "13–13.5",
+  "lev": [
+   3,
+   2.5,
+   3.5,
+   2.5
+  ],
+  "kw": [
+   "覆盆子",
+   "野草莓",
+   "红樱桃",
+   "木头"
+  ],
+  "depth": 2.5,
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2016,
+  "y1": 2024,
+  "type": "burg-vil",
+  "win": [
+   4,
+   8
+  ],
+  "winb": "酒庄",
+  "now": {
+   "p": 93.99,
+   "c": "CAD",
+   "v": 2023,
+   "d": "2026-09",
+   "s": "加拿大 BC 省专卖",
+   "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+   "tx": 0
+  },
+  "text": {
+   "one": "园里长过覆盆子，就叫覆盆子园，巧的是酒里也真有股莓子味。",
+   "what": [
+    "夏隆内丘的梅尔居雷村，从伯恩再往南。11 公顷多一块地，整个归法维莱，别家酿不出第二瓶。算村级，全是黑皮诺。"
+   ],
+   "money": [
+    "2023 年份在加拿大 BC 省卖 93.99 加元。同一份价目上，他家同村的一级园 Clos du Roy 94.99，只差 1 加元。冲着级别去，就买那瓶；想喝这块独占园，再挑它。"
+   ],
+   "now": [
+    "酒庄说能放 4 到 8 年。2023 年份 2027 年起开，2028 到 2030 年喝合适，2031 年到头。现在就想尝，倒大杯里晃一晃，等它把果味放出来。"
+   ],
+   "get": "BC 省专卖店有。他家光梅尔居雷就有七款，看清写的是哪块地。",
+   "nose": "一鼻子野莓、红果，香得很浓。",
+   "mouth": "比想的要饱满，红果子脆生生的，涩味软，酸得人直咽口水。",
+   "end": "莓子味留得久，末了有一点淡淡的木头味。",
+   "cmp": "同样是好入口的法国红，木桐嘉棣圆一些、顺一些，它酸得更精神，莓子味更鲜，厚薄和涩差不多。",
+   "land": [
+    "坡上土薄，全是石子，下雨立刻漏光；坡底换成黏土和粉砂，又紧又凉。一块园子两种脾气，最后都装进同一瓶。"
+   ],
+   "food": [
+    [
+     "京酱肉丝",
+     "酱甜，莓子味接得上，酸又能解腻。"
+    ],
+    [
+     "啤酒鸭",
+     "鸭肉不柴，酒的那点涩也够用。"
+    ],
+    [
+     "孜然鸡翅",
+     "皮脆油香，喝一口就清掉了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-faiveley-bourgogne",
+     "同一家的大区级，便宜一档"
+    ],
+    [
+     "w-faiveley-nuits-porets",
+     "同一家，夜丘的一级园，硬得多"
+    ],
+    [
+     "w-jadot-marsannay",
+     "别家的村级黑皮诺，更轻"
+    ]
+   ],
+   "label": [
+    [
+     "La Framboisière",
+     "法语 framboise 是覆盆子，这是长覆盆子的地方"
+    ],
+    [
+     "Monopole",
+     "独占园，整块地只有他一家"
+    ],
+    [
+     "Mercurey",
+     "村名，也是法定产区名"
+    ],
+    [
+     "Domaine Faiveley",
+     "法维莱自家葡萄园的酒"
+    ]
+   ],
+   "story": [
+    "1933 年，这块地成了法维莱的独占园，旁边挨着的 Clos Rochette 也是他家的。地里的藤分了好多批栽：老的是 1949 年、1964 年、1965 年、1968 年种下的，新的一批 2022 年才下地。"
+   ],
+   "src": [
+    [
+     "法维莱官网：覆盆子园",
+     "https://domaine-faiveley.com/en/wine-detail/mercurey-la-framboisiere-monopole/"
+    ],
+    [
+     "法维莱官网：酒款和地块",
+     "https://domaine-faiveley.com/en/our-oustanding-wines-and-terroirs/"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2023 年份 750 毫升 93.99 加元，未含税",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "同村一级园 Le Clos du Roy La Favorite 94.99 加元，没标年份",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "11 公顷 11 公亩；因覆盆子灌木得名；1933 年起独占；挨着 Clos Rochette",
+    "https://domaine-faiveley.com/en/wine-detail/mercurey-la-framboisiere-monopole/"
+   ],
+   [
+    "种植年份 1949、1964、1965、1968、1990、2010、2018、2022",
+    "https://domaine-faiveley.com/en/wine-detail/mercurey-la-framboisiere-monopole/"
+   ],
+   [
+    "坡上薄、多卵石的黏土石灰岩，排水好；坡底黏土粉砂，更紧更凉",
+    "https://domaine-faiveley.com/en/wine-detail/mercurey-la-framboisiere-monopole/"
+   ],
+   [
+    "浓的野莓、红果香，一丝木香，饱满、果味脆，涩柔；放 4 到 8 年，win 按这个起止填的，页面没写是哪一年份",
+    "https://domaine-faiveley.com/en/wine-detail/mercurey-la-framboisiere-monopole/"
+   ],
+   [
+    "官网把它列在村级",
+    "https://domaine-faiveley.com/en/our-oustanding-wines-and-terroirs/"
+   ],
+   [
+    "酒精度是估的",
+    "估的"
+   ],
+   [
+    "年份滑条两头（y0、y1）是估的",
+    "估的"
+   ]
+  ]
+ },
+ {
+  "id": "w-duboeuf-nouveau",
+  "seq": null,
+  "zh": "杜宝夫 博若莱新酒",
+  "short": "博若莱新酒",
+  "aka": [
+   "薄若莱新酒",
+   "薄酒莱新酒",
+   "宝祖利新酒"
+  ],
+  "name": "Georges Duboeuf Beaujolais Nouveau",
+  "maker": "Georges Duboeuf",
+  "mz": "杜宝夫",
+  "reg": "fr-beaujolais-aoc",
+  "cls": "大区级",
+  "rk": [
+   [
+    "bojo",
+    3
+   ]
+  ],
+  "tier": "平价",
+  "gr": [
+   "佳美"
+  ],
+  "abv": "13.5",
+  "lev": [
+   2,
+   1.5,
+   3,
+   3
+  ],
+  "kw": [
+   "樱桃",
+   "酒渍樱桃",
+   "覆盆子"
+  ],
+  "depth": 3,
+  "shape": "burgundy",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2026,
+  "y0": 2025,
+  "y1": 2026,
+  "type": "beaujolais-nouveau",
+  "now": {
+   "p": 7.45,
+   "c": "EUR",
+   "v": 2026,
+   "d": "2026-12-25",
+   "s": "E.Leclerc（法国超市）",
+   "u": "https://www.e.leclerc/recherche?q=beaujolais+nouveau+duboeuf"
+  },
+  "ps": [
+   {
+    "p": 9.95,
+    "c": "EUR",
+    "v": 2026,
+    "d": "2026-12-25",
+    "s": "杜宝夫官网商城",
+    "k": "6 瓶起卖",
+    "u": "https://www.duboeuf.com/fr/e-boutique/produit/beaujolais-nouveau-2026/"
+   }
+  ],
+  "text": {
+   "one": "秋天刚摘的葡萄，十一月就进了瓶，喝的就是这口新鲜。",
+   "what": [
+    "法国博若莱的当年新酒，佳美葡萄。摘下来六到八个星期就装瓶，每年十一月的第三个星期四才准开卖。杜宝夫是做这个出名的一家。"
+   ],
+   "money": [
+    "2026 年份在法国超市 7.45 欧，酒庄自己的网店 9.95 欧，得整箱买 6 瓶。没进过橡木桶，也不用压仓库，便宜得有道理。上一年剩下的，打折也别捡。"
+   ],
+   "now": [
+    "2026 年份现在正是喝的时候，几个月里喝完，拖到 2027 年已经是尾巴。放久了不会变好，鲜果味一跑，就只剩一瓶淡酒。"
+   ],
+   "get": "十一月下旬到过年前后最容易碰到，过了季就少了。",
+   "nose": "一开瓶就是樱桃，还有点像酒里泡过的樱桃，香得直来直去。",
+   "mouth": "入口就是一大口果汁，圆，几乎不涩。2026 年夏天太阳足，这一年的比较饱满。",
+   "end": "收得快，嘴里剩点果子的甜香，不发干。",
+   "cmp": "张裕解百纳已经算不涩了，新酒还要再少一档，也没有青椒味，更像带酒劲的樱桃汁。",
+   "land": [
+    "新酒的味道，一半靠做法。整串葡萄闷在灌满二氧化碳的大罐里，果子在自己肚子里先发酵，颜色和香味出来了，皮里的涩却没泡出多少。"
+   ],
+   "food": [
+    [
+     "卤味拼盘",
+     "卤味咸里带甜，跟樱桃味不打架。"
+    ],
+    [
+     "可乐鸡翅",
+     "甜咸口，果味重的酒不会被带偏。"
+    ],
+    [
+     "火腿片",
+     "咸，来口冰过的樱桃味就顺了。"
+    ],
+    [
+     "火锅",
+     "清汤、番茄锅底，冰过的果味正爽口。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-duboeuf-beaujolais-villages",
+     "同一家，不赶那一天，能多放两年"
+    ],
+    [
+     "w-brun-lancien",
+     "同一级别，老做法，不走果汁路线"
+    ],
+    [
+     "w-lapierre-morgon",
+     "博若莱里的特级村，更有分量"
+    ]
+   ],
+   "label": [
+    [
+     "Nouveau",
+     "新的，说的是当年刚酿的酒"
+    ],
+    [
+     "Beaujolais",
+     "博若莱，产区名"
+    ],
+    [
+     "2026",
+     "采收的年份，新酒只认最近这一年"
+    ],
+    [
+     "Georges Duboeuf",
+     "杜宝夫，创始人的名字，瓶标年年换图案"
+    ]
+   ],
+   "story": [
+    "博若莱原先规定，12 月 15 日以后才许卖。1951 年放宽，改成 11 月 15 日。1985 年又定到 11 月第三个星期四，零点过一分开卖。把这阵风吹起来的，主要是乔治·杜宝夫。他 2020 年去世，酒厂照样年年十一月出新酒。"
+   ],
+   "myth": [
+    [
+     "新酒好，多囤几瓶放着慢慢喝。",
+     "它不是拿来存的，几个月就走下坡，当季喝完再说。"
+    ]
+   ],
+   "src": [
+    [
+     "杜宝夫官网：2026 年份新酒",
+     "https://www.duboeuf.com/fr/e-boutique/produit/beaujolais-nouveau-2026/"
+    ],
+    [
+     "维基百科：博若莱新酒",
+     "https://en.wikipedia.org/wiki/Beaujolais_nouveau"
+    ],
+    [
+     "维基百科：乔治·杜宝夫",
+     "https://en.wikipedia.org/wiki/Georges_Duboeuf"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2026 年份 75 cl 7.45 欧（在搜索结果页上看到的，单品页没开）",
+    "https://www.e.leclerc/recherche?q=beaujolais+nouveau+duboeuf"
+   ],
+   [
+    "2026 年份官网 9.95 欧，只能按 6 瓶一箱买，页面没写是不是单瓶价，按 75 cl 单瓶理解；13.5 度；深紫红，樱桃、酒渍樱桃，饱满温润",
+    "https://www.duboeuf.com/fr/e-boutique/produit/beaujolais-nouveau-2026/"
+   ],
+   [
+    "1937 年起 12 月 15 日后才能卖，1951 年放宽，11 月 15 日，1985 年定 11 月第三个星期四，00:01",
+    "https://en.wikipedia.org/wiki/Beaujolais_nouveau"
+   ],
+   [
+    "佳美，手工采；二氧化碳浸渍；采后 6 到 8 周装瓶；13 度左右喝；几个月内喝完，不耐放",
+    "https://en.wikipedia.org/wiki/Beaujolais_nouveau"
+   ],
+   [
+    "1964 年创立公司；几乎凭一人之力把新酒推红；2020 年 1 月 4 日去世",
+    "https://en.wikipedia.org/wiki/Georges_Duboeuf"
+   ],
+   [
+    "没进橡木桶是按 6 到 8 周就装瓶的做法说的，按同类写的",
+    "同类"
+   ],
+   [
+    "年份滑条两头（y0、y1）是估的",
+    "估的"
+   ]
+  ]
+ },
+ {
+  "id": "w-brun-lancien",
+  "seq": null,
+  "zh": "布伦 金土地 老藤博若莱",
+  "short": "布伦 老藤",
+  "aka": [
+   "金土地酒庄",
+   "布伦 博若莱"
+  ],
+  "name": "Jean-Paul Brun Terres Dorées L’Ancien Beaujolais",
+  "maker": "Domaine des Terres Dorées",
+  "mz": "金土地酒庄",
+  "reg": "fr-beaujolais-aoc",
+  "cls": "大区级",
+  "rk": [
+   [
+    "bojo",
+    3
+   ]
+  ],
+  "tier": "代表",
+  "gr": [
+   "佳美"
+  ],
+  "abv": "12–13",
+  "lev": [
+   2,
+   2,
+   3.5,
+   2
+  ],
+  "kw": [
+   "红樱桃",
+   "覆盆子",
+   "干玫瑰"
+  ],
+  "depth": 2.5,
+  "shape": "burgundy",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2018,
+  "y0": 2018,
+  "y1": 2024,
+  "type": "beaujolais",
+  "now": {
+   "p": 29.99,
+   "c": "CAD",
+   "v": 2018,
+   "d": "2026-09",
+   "s": "加拿大 BC 省专卖",
+   "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+   "tx": 0
+  },
+  "text": {
+   "one": "佳美常被做成果汁味的快酒，布伦这瓶按老法子慢慢泡。",
+   "what": [
+    "让-保罗·布伦的酒庄叫金土地，在博若莱南头的沙尔奈村，离里昂不远。这款用老藤佳美，级别是博若莱里最低的大区级。酒名 L’Ancien，意思是老派的。"
+   ],
+   "money": [
+    "2018 年份在加拿大 BC 省标 29.99 加元，跟亚都那瓶博若莱村庄一个价。级别低一档还卖得一样，靠的是老藤和手工：葡萄先一串串挑过，再连皮泡上四到六个星期。"
+   ],
+   "now": [
+    "按这一级的常理，2018 年份 2019 到 2021 年喝合适，2022 年就该喝完，现在多半过了。它泡得久，也许撑得住，可别赌，挑近两三年的买。"
+   ],
+   "get": "找专卖小酒庄的店，报酒庄名 Terres Dorées，比报酒名管用。",
+   "nose": "红樱桃、覆盆子，加一点干花，没有糖果、香蕉那种甜味。",
+   "mouth": "轻，酸得爽口。泡皮久，涩比一般博若莱多一丝。",
+   "end": "干净，留一点淡淡的果酸，不甜不腻。",
+   "cmp": "路易亚都的勃艮第黑皮诺是它的好参照：轻重、涩、酸都一样，酒劲还小半档，葡萄换成佳美，花香多点。",
+   "land": [
+    "博若莱北边多是花岗岩，沙尔奈这头是石灰岩，跟勃艮第更像。布伦也像酿黑皮诺那样做佳美：先去梗再泡皮，不走整串闷罐的路子。"
+   ],
+   "food": [
+    [
+     "凉拌牛肉",
+     "带点醋和香菜，酒的酸不输它。"
+    ],
+    [
+     "砂锅豆腐",
+     "清淡，轻的酒才不会盖过去。"
+    ],
+    [
+     "煎饺",
+     "底焦油香，来点酸刚好。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-lapierre-morgon",
+     "墨贡是特级村，高两级，更有分量"
+    ],
+    [
+     "w-foillard-morgon",
+     "同在墨贡，皮丘那块坡上的"
+    ],
+    [
+     "w-duboeuf-beaujolais-villages",
+     "果汁味的那一路，十来欧"
+    ]
+   ],
+   "label": [
+    [
+     "L’Ancien",
+     "老派的，说的是做法"
+    ],
+    [
+     "Terres Dorées",
+     "金土地，酒庄名"
+    ],
+    [
+     "Vieilles Vignes",
+     "老藤。多少年算老，法国没有统一规定"
+    ],
+    [
+     "Beaujolais",
+     "只写这个词的，是大区级"
+    ]
+   ],
+   "story": [
+    "布伦 1977 年开始自己酿酒，1979 年立起“金土地”，手里只有 4 公顷。到 2011 年，自家的地有 30 公顷左右，后来过了 60 公顷。",
+    "他不买酵母，靠葡萄皮上自带的；也不年年加糖。发酵时加糖能把酒劲抬到 12、13 度，他觉得博若莱用不着。"
+   ],
+   "src": [
+    [
+     "Louis/Dressner（美国进口商）：让-保罗·布伦",
+     "https://louisdressner.com/producers/Brun/"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "2018 年份 750 毫升 29.99 加元，未含税",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "亚都 Combe aux Jacques 也是 29.99 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "1977 年开始酿酒，1979 年创立，4 公顷；2011 年约 30 公顷自有；2019 年后超过 60 公顷",
+    "https://louisdressner.com/producers/Brun/"
+   ],
+   [
+    "Charnay 村，博若莱南部，里昂以北，石灰岩",
+    "https://louisdressner.com/producers/Brun/"
+   ],
+   [
+    "老藤佳美，去梗，浸渍 4 到 6 周（讲的是他家通常做法，没单说这一款），水泥罐或橡木桶；不用整串或半碳酸浸渍",
+    "https://louisdressner.com/producers/Brun/"
+   ],
+   [
+    "本土酵母，不系统性加糖，装瓶时少量二氧化硫；他认为没必要为了到 12 至 13 度去加糖（说的不是这款酒的度数）",
+    "https://louisdressner.com/producers/Brun/"
+   ],
+   [
+    "味道有一部分按同类写的，来源只说清新、轻、易饮、重果味",
+    "同类"
+   ],
+   [
+    "酒精度是估的",
+    "估的"
+   ],
+   [
+    "y1 写 2024 是估的，没看到近几年的标价",
+    "估的"
+   ]
+  ]
+ },
+ {
+  "id": "w-jadot-combe-aux-jacques",
+  "seq": null,
+  "zh": "路易亚都 博若莱村庄",
+  "short": "亚都 博若莱",
+  "aka": [
+   "雅克谷",
+   "路易亚都 薄若莱村庄"
+  ],
+  "name": "Louis Jadot Beaujolais-Villages Combe aux Jacques",
+  "maker": "Maison Louis Jadot",
+  "mz": "路易亚都",
+  "reg": "fr-beaujolais-villages",
+  "cls": "村庄级",
+  "rk": [
+   [
+    "bojo",
+    2
+   ]
+  ],
+  "tier": "常见",
+  "gr": [
+   "佳美"
+  ],
+  "abv": "12.5–13",
+  "lev": [
+   2.5,
+   1.5,
+   3,
+   2.5
+  ],
+  "kw": [
+   "草莓",
+   "红樱桃",
+   "覆盆子"
+  ],
+  "depth": 2.5,
+  "shape": "burgundy",
+  "look": "bgn",
+  "screw": 0,
+  "vin": 2025,
+  "y0": 2019,
+  "y1": 2025,
+  "type": "beaujolais",
+  "now": {
+   "p": 12.75,
+   "c": "GBP",
+   "d": "2026-12-25",
+   "s": "英国阿斯达 Asda（比价网 Trolley 上看到的）",
+   "u": "https://trolley.co.uk/product/louis-jadot-beaujolais-villages/ZJH311",
+   "k": "促销前的价"
+  },
+  "ps": [
+   {
+    "p": 10.5,
+    "c": "GBP",
+    "d": "2026-12-25",
+    "s": "英国阿斯达 Asda（比价网 Trolley 上看到的）",
+    "u": "https://trolley.co.uk/product/louis-jadot-beaujolais-villages/ZJH311",
+    "k": "促销价"
+   },
+   {
+    "p": 29.99,
+    "c": "CAD",
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "英国几家大超市都摆着的博若莱，冰一冰，配家常菜就能开。",
+   "what": [
+    "勃艮第老酒商路易亚都做的博若莱，佳美葡萄。村庄级，比普通博若莱高一级，比写着村名的特级村低一级。葡萄主要来自雷妮村一带。"
+   ],
+   "money": [
+    "英国的 Asda 平常 12.75 镑，这阵子降到 10.50 镑，别的几家在 13 镑上下。加拿大 BC 省卖 29.99 加元。不急着喝，就等它降价再拿。"
+   ],
+   "now": [
+    "2025 年份现在就能喝，2026 到 2028 年滋味正足，到 2029 年就该收尾。瓶上写着 2021 年以前的，再便宜也别拿，果味早淡了。"
+   ],
+   "get": "在英国好找，Asda、Tesco、Sainsbury’s 这些大超市都有。",
+   "nose": "熟草莓、红樱桃，香味大大方方，不用使劲闻。",
+   "mouth": "汁水多，软，涩几乎感觉不到，但不寡淡。",
+   "end": "红莓味收得快，嘴里清爽。",
+   "cmp": "不爱吉佳乐世家罗讷河谷红那股胡椒和热劲，就换它：轻一圈，涩少一半，喝着像冰过的红莓。",
+   "land": [
+    "博若莱北边是花岗岩和沙子，土里锰多，亚都的葡萄就收自这一片。他们还往里兑一点特级村的，分量就比普通博若莱足些。"
+   ],
+   "food": [
+    [
+     "烤鸡",
+     "鸡肉味淡，涩不重的红酒不会盖过它。"
+    ],
+    [
+     "咕咾肉",
+     "酸甜口，果味重的红才不会显得苦。"
+    ],
+    [
+     "肉夹馍",
+     "肥瘦都有，来一口就不腻。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-duboeuf-beaujolais-villages",
+     "同一级别，更轻一点，十欧出头"
+    ],
+    [
+     "w-pierreux-brouilly",
+     "上一级的特级村，也不贵"
+    ],
+    [
+     "w-jadot-bourgogne",
+     "同一家，换成黑皮诺，酸高点"
+    ]
+   ],
+   "label": [
+    [
+     "Beaujolais-Villages",
+     "博若莱村庄，比只写 Beaujolais 的高一级"
+    ],
+    [
+     "Combe aux Jacques",
+     "亚都家酿这款酒的地方，combe 是小山谷"
+    ],
+    [
+     "Louis Jadot",
+     "路易亚都，1859 年开的勃艮第酒商"
+    ],
+    [
+     "Gamay",
+     "佳美，博若莱红酒用的葡萄"
+    ]
+   ],
+   "story": [
+    "亚都的老本行在伯恩，1859 年开张，做的是黑皮诺。往南到了博若莱，他们也有自己的产业，风车磨坊的雅克城堡就是他家的。这款村庄级沿用的倒是勃艮第那套做法：整串手摘，皮泡得久，颜色要深一些。"
+   ],
+   "src": [
+    [
+     "Trolley（英国超市比价）：路易亚都博若莱村庄",
+     "https://trolley.co.uk/product/louis-jadot-beaujolais-villages/ZJH311"
+    ],
+    [
+     "Kobrand（美国进口商）：路易亚都博若莱村庄",
+     "https://www.kobrandwineandspirits.com/product/louis_jadot_maconnais_and_beaujolais_wines_beaujolais_villages/"
+    ],
+    [
+     "维基百科：路易亚都",
+     "https://en.wikipedia.org/wiki/Maison_Louis_Jadot"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Asda 现价 10.50 镑，原价 12.75 镑，75cl；Morrisons、Tesco、Sainsbury’s 在 12.75 到 13 镑；没标年份",
+    "https://trolley.co.uk/product/louis-jadot-beaujolais-villages/ZJH311"
+   ],
+   [
+    "英国卖的这款写明主要来自 Régnié 村、在 Combe aux Jacques 酿，花岗岩，涩软",
+    "https://trolley.co.uk/product/louis-jadot-beaujolais-villages/ZJH311"
+   ],
+   [
+    "BC 省 Combe aux Jacques 750 毫升 29.99 加元，没标年份，未含税",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "Kobrand 列着 2019 到 2025 年份；北博若莱，花岗岩和沙，锰高；手工整串，长时间浸渍；兑入特级村的酒；多汁，熟红莓；配浅色红肉、烤白肉",
+    "https://www.kobrandwineandspirits.com/product/louis_jadot_maconnais_and_beaujolais_wines_beaujolais_villages/"
+   ],
+   [
+    "1859 年创立；风车磨坊的 Château des Jacques 是他家的",
+    "https://en.wikipedia.org/wiki/Maison_Louis_Jadot"
+   ],
+   [
+    "酒精度是估的",
+    "估的"
+   ],
+   [
+    "年份是估的：标价没写年份，进口商页面在列的新年份是 2025",
+    "估的"
+   ]
+  ]
+ }
+]

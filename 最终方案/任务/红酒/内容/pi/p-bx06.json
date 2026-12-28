@@ -1,0 +1,246 @@
+[
+ {
+  "id": "w-rouget",
+  "seq": null,
+  "zh": "鲁热",
+  "aka": [
+   "鲁杰"
+  ],
+  "name": "Château Rouget",
+  "maker": "Château Rouget",
+  "reg": "fr-bordeaux-pomerol",
+  "where": "法国 > 波尔多 > 利布尔讷（右岸） > 波美侯",
+  "grapes": [
+   "梅洛",
+   "品丽珠"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "波美侯里价钱还下得去手的",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-croix-de-gay",
+  "seq": null,
+  "zh": "格加十字",
+  "aka": [
+   "盖伊十字"
+  ],
+  "name": "Château La Croix de Gay",
+  "maker": "Château La Croix de Gay",
+  "reg": "fr-bordeaux-pomerol",
+  "where": "法国 > 波尔多 > 利布尔讷（右岸） > 波美侯",
+  "grapes": [
+   "梅洛",
+   "品丽珠"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "波美侯里价钱还下得去手的",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-meyney",
+  "seq": null,
+  "zh": "美妮",
+  "aka": [
+   "梅内"
+  ],
+  "name": "Château Meyney",
+  "maker": "Château Meyney",
+  "reg": "fr-bordeaux-saint-estephe",
+  "where": "法国 > 波尔多 > 梅多克 > 圣埃斯泰夫",
+  "grapes": [
+   "赤霞珠",
+   "梅洛",
+   "小味儿多"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "紧挨着玫瑰庄，靠河",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-haut-marbuzet",
+  "seq": null,
+  "zh": "奥马布泽",
+  "aka": [
+   "上马布泽"
+  ],
+  "name": "Château Haut-Marbuzet",
+  "maker": "Château Haut-Marbuzet",
+  "reg": "fr-bordeaux-saint-estephe",
+  "where": "法国 > 波尔多 > 梅多克 > 圣埃斯泰夫",
+  "grapes": [
+   "梅洛",
+   "赤霞珠"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "年轻时就好喝的圣埃斯泰夫，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-ormes-de-pez",
+  "seq": null,
+  "zh": "奥得比斯",
+  "aka": [
+   "佩兹榆树"
+  ],
+  "name": "Château Ormes de Pez",
+  "maker": "Château Ormes de Pez",
+  "reg": "fr-bordeaux-saint-estephe",
+  "where": "法国 > 波尔多 > 梅多克 > 圣埃斯泰夫",
+  "grapes": [
+   "赤霞珠",
+   "梅洛"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "靓茨伯那家人的",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-de-pez",
+  "seq": null,
+  "zh": "德佩兹",
+  "aka": [
+   "佩兹"
+  ],
+  "name": "Château de Pez",
+  "maker": "Château de Pez",
+  "reg": "fr-bordeaux-saint-estephe",
+  "where": "法国 > 波尔多 > 梅多克 > 圣埃斯泰夫",
+  "grapes": [
+   "赤霞珠",
+   "梅洛"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "路易王妃香槟那家人的，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-potensac",
+  "seq": null,
+  "zh": "波坦萨",
+  "aka": [
+   "宝德森"
+  ],
+  "name": "Château Potensac",
+  "maker": "Château Potensac",
+  "reg": "fr-bordeaux-medoc",
+  "where": "法国 > 波尔多 > 梅多克",
+  "grapes": [
+   "梅洛",
+   "赤霞珠",
+   "品丽珠"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "雄狮拉斯卡斯那家人在梅多克北头的庄",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-tour-de-by",
+  "seq": null,
+  "zh": "比尔塔",
+  "aka": [
+   "拉图比尔"
+  ],
+  "name": "Château La Tour de By",
+  "maker": "Château La Tour de By",
+  "reg": "fr-bordeaux-medoc",
+  "where": "法国 > 波尔多 > 梅多克",
+  "grapes": [
+   "赤霞珠",
+   "梅洛"
+  ],
+  "tier": "常见",
+  "cls": "",
+  "why": "园子里一座老灯塔；法国超市里常见",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-gloria",
+  "seq": null,
+  "zh": "歌丽雅",
+  "aka": [
+   "荣耀"
+  ],
+  "name": "Château Gloria",
+  "maker": "Château Gloria",
+  "reg": "fr-bordeaux-saint-julien",
+  "where": "法国 > 波尔多 > 梅多克 > 圣朱利安",
+  "grapes": [
+   "赤霞珠",
+   "梅洛"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "一块块从列级庄手里买地拼起来的，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-citran",
+  "seq": null,
+  "zh": "西特兰",
+  "aka": [
+   "仙特朗"
+  ],
+  "name": "Château Citran",
+  "maker": "Château Citran",
+  "reg": "fr-bordeaux-haut-medoc",
+  "where": "法国 > 波尔多 > 梅多克 > 上梅多克",
+  "grapes": [
+   "梅洛",
+   "赤霞珠"
+  ],
+  "tier": "常见",
+  "cls": "",
+  "why": "上梅多克老牌中级庄，要核现在评没评",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-fourcas-hosten",
+  "seq": null,
+  "zh": "富卡奥斯丹",
+  "aka": [
+   "富卡斯"
+  ],
+  "name": "Château Fourcas Hosten",
+  "maker": "Château Fourcas Hosten",
+  "reg": "fr-bordeaux-listrac",
+  "where": "法国 > 波尔多 > 梅多克 > 利斯特拉克-梅多克",
+  "grapes": [
+   "梅洛",
+   "赤霞珠"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "爱马仕那家人买下的，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ }
+]

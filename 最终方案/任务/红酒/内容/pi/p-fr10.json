@@ -1,0 +1,236 @@
+[
+{
+"id": "w-vogue-musigny",
+"seq": null,
+"zh": "武戈 慕西尼 老藤",
+"aka": [
+"武戈公爵",
+"沃居"
+],
+"name": "Domaine Comte Georges de Vogüé Musigny Grand Cru Vieilles Vignes",
+"maker": "Domaine Comte Georges de Vogüé",
+"reg": "fr-bourgogne-musigny",
+"where": "法国 > 勃艮第 > 夜丘 > 慕西尼",
+"grapes": [
+"黑皮诺"
+],
+"grapesFrom": "产区规定",
+"tier": "名庄",
+"cls": "特级园",
+"why": "慕西尼最大的地主，法国连锁酒铺的货架上真摆着卖。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": []
+},
+{
+"id": "w-bichot-clos-de-vougeot",
+"seq": null,
+"zh": "亚伯必修 伏旧园（弗兰丹庄园）",
+"aka": [
+"弗兰丹庄园 武若园"
+],
+"name": "Albert Bichot Clos de Vougeot Grand Cru Domaine du Clos Frantin",
+"maker": "Albert Bichot",
+"reg": "fr-bourgogne-clos-de-vougeot",
+"where": "法国 > 勃艮第 > 夜丘 > 伏旧园",
+"grapes": [
+"黑皮诺"
+],
+"grapesFrom": "产区规定",
+"tier": "名庄",
+"cls": "特级园",
+"why": "国内京东有卖的伏旧园，店里写成“弗兰丹庄园武若园特级园”。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://www.jd.com/tupian/122596d1e74fb4918a0bb.html",
+"https://www.jd.com/tupian/12259e389bb2cfe385287.html"
+]
+},
+{
+"id": "w-meo-camuzet-clos-de-vougeot",
+"seq": null,
+"zh": "美奥卡姿 伏旧园",
+"aka": [
+"梅奥-卡慕泽"
+],
+"name": "Domaine Méo-Camuzet Clos de Vougeot Grand Cru",
+"maker": "Domaine Méo-Camuzet",
+"reg": "fr-bourgogne-clos-de-vougeot",
+"where": "法国 > 勃艮第 > 夜丘 > 伏旧园",
+"grapes": [
+"黑皮诺"
+],
+"grapesFrom": "网页",
+"tier": "名庄",
+"cls": "特级园",
+"why": "伏旧园 50 公顷分给八十多家种，买对酒庄比认准园子要紧，这家是公认的一家。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": [
+"https://en.wikipedia.org/wiki/Clos_de_Vougeot"
+]
+},
+{
+"id": "w-drc-richebourg",
+"seq": null,
+"zh": "里奇堡（罗曼尼康帝酒庄）",
+"aka": [
+"李奇堡"
+],
+"name": "Domaine de la Romanée-Conti · Richebourg Grand Cru",
+"maker": "Domaine de la Romanée-Conti",
+"reg": "fr-bourgogne-richebourg",
+"where": "法国 > 勃艮第 > 夜丘 > 里奇堡",
+"grapes": [
+"黑皮诺"
+],
+"grapesFrom": "网页",
+"tier": "名庄",
+"cls": "特级园",
+"why": "罗曼尼康帝酒庄的另一块特级园，块头比前两块壮。",
+"band": "",
+"note": "里奇堡这块园子有好几家分着种，这里收的是罗曼尼康帝酒庄那份。",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://en.wikipedia.org/wiki/Domaine_de_la_Roman%C3%A9e-Conti",
+"https://en.wikipedia.org/wiki/List_of_Burgundy_Grand_Crus",
+"https://www.maigoo.com/brand/4235189.html"
+]
+},
+{
+"id": "w-drc-romanee-saint-vivant",
+"seq": null,
+"zh": "罗曼尼-圣维旺（罗曼尼康帝酒庄）",
+"aka": [
+"罗曼尼圣维望"
+],
+"name": "Domaine de la Romanée-Conti · Romanée-Saint-Vivant Grand Cru",
+"maker": "Domaine de la Romanée-Conti",
+"reg": "fr-bourgogne-romanee-saint-vivant",
+"where": "法国 > 勃艮第 > 夜丘 > 罗曼尼-圣维旺",
+"grapes": [
+"黑皮诺"
+],
+"grapesFrom": "网页",
+"tier": "名庄",
+"cls": "特级园",
+"why": "罗曼尼康帝酒庄里国内看得到有卖的一款，京东上写“罗曼尼圣维望”。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://en.wikipedia.org/wiki/Domaine_de_la_Roman%C3%A9e-Conti",
+"https://www.jd.com/tupian/122596d1e74fb4918a0bb.html",
+"https://www.jd.com/tupian/12259e389bb2cfe385287.html",
+"https://www.maigoo.com/brand/4235189.html"
+]
+},
+{
+"id": "w-drc-la-tache",
+"seq": null,
+"zh": "拉塔希",
+"aka": [
+"踏雪园",
+"拉塔什"
+],
+"name": "Domaine de la Romanée-Conti · La Tâche Grand Cru",
+"maker": "Domaine de la Romanée-Conti",
+"reg": "fr-bourgogne-la-tache",
+"where": "法国 > 勃艮第 > 夜丘 > 踏雪园",
+"grapes": [
+"黑皮诺"
+],
+"grapesFrom": "网页",
+"tier": "名庄",
+"cls": "特级园",
+"why": "跟罗曼尼康帝同一家，也是独占的特级园，6 公顷，量是康帝的四倍。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "电商",
+"seen": [
+"https://en.wikipedia.org/wiki/Domaine_de_la_Roman%C3%A9e-Conti",
+"https://en.wikipedia.org/wiki/List_of_Burgundy_Grand_Crus",
+"https://www.maigoo.com/brand/4235189.html"
+]
+},
+{
+"id": "w-bichot-hautes-cotes-de-nuits",
+"seq": null,
+"zh": "亚伯必修 上夜丘",
+"aka": [],
+"name": "Albert Bichot Bourgogne Hautes-Côtes de Nuits Les Dames Huguettes",
+"maker": "Albert Bichot",
+"reg": "fr-bourgogne-hautes-nuits",
+"where": "法国 > 勃艮第 > 上夜丘",
+"grapes": [
+"黑皮诺"
+],
+"grapesFrom": "产区规定",
+"tier": "常见",
+"cls": "大区级",
+"why": "上夜丘在名村背后的山坡上，便宜喝勃艮第的老办法。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": []
+},
+{
+"id": "w-faiveley-clos-des-cortons",
+"seq": null,
+"zh": "法维莱 科尔登 法维莱园",
+"aka": [
+"飞复来"
+],
+"name": "Domaine Faiveley Corton Clos des Cortons Faiveley Grand Cru Monopole",
+"maker": "Domaine Faiveley",
+"reg": "fr-bourgogne-corton",
+"where": "法国 > 勃艮第 > 伯恩丘 > 科尔登",
+"grapes": [
+"黑皮诺"
+],
+"grapesFrom": "产区规定",
+"tier": "名庄",
+"cls": "特级园",
+"why": "伯恩丘的红特级园，独占园，园名里就带自家姓。",
+"band": "",
+"note": "",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": []
+},
+{
+"id": "w-louis-latour-corton-grancey",
+"seq": null,
+"zh": "路易拉图 科尔登 格兰西",
+"aka": [],
+"name": "Louis Latour Château Corton Grancey Grand Cru",
+"maker": "Maison Louis Latour",
+"reg": "fr-bourgogne-corton",
+"where": "法国 > 勃艮第 > 伯恩丘 > 科尔登",
+"grapes": [
+"黑皮诺"
+],
+"grapesFrom": "产区规定",
+"tier": "名庄",
+"cls": "特级园",
+"why": "路易拉图的招牌特级园，在特级园里价算能够着；牌子 2026 年“全球最受敬佩”第 43 名。",
+"band": "",
+"note": "勃艮第的路易拉图跟波尔多一级庄拉图是两家。",
+"sure": "查过",
+"zhFrom": "通行（凭记忆）",
+"seen": [
+"https://winenews.it/?p=586228"
+]
+}
+]

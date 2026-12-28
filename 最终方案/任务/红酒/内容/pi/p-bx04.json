@@ -1,0 +1,248 @@
+[
+ {
+  "id": "w-olivier",
+  "seq": null,
+  "zh": "奥莉薇",
+  "aka": [
+   "奥利维尔"
+  ],
+  "name": "Château Olivier",
+  "maker": "Château Olivier",
+  "reg": "fr-bordeaux-pessac",
+  "where": "法国 > 波尔多 > 格拉夫 > 佩萨克-雷奥良",
+  "grapes": [
+   "赤霞珠",
+   "梅洛"
+  ],
+  "tier": "名庄",
+  "cls": "格拉夫列级庄",
+  "why": "一座带护城河的老城堡",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-bouscaut",
+  "seq": null,
+  "zh": "宝斯高",
+  "aka": [
+   "布斯考"
+  ],
+  "name": "Château Bouscaut",
+  "maker": "Château Bouscaut",
+  "reg": "fr-bordeaux-pessac",
+  "where": "法国 > 波尔多 > 格拉夫 > 佩萨克-雷奥良",
+  "grapes": [
+   "梅洛",
+   "赤霞珠",
+   "马尔贝克"
+  ],
+  "tier": "名庄",
+  "cls": "格拉夫列级庄",
+  "why": "吕顿家的",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-carmes-haut-brion",
+  "seq": null,
+  "zh": "卡门红颜容",
+  "aka": [
+   "卡尔姆侯伯王"
+  ],
+  "name": "Château Les Carmes Haut-Brion",
+  "maker": "Château Les Carmes Haut-Brion",
+  "reg": "fr-bordeaux-pessac",
+  "where": "法国 > 波尔多 > 格拉夫 > 佩萨克-雷奥良",
+  "grapes": [
+   "品丽珠",
+   "赤霞珠",
+   "梅洛"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "在波尔多市区里头，挨着侯伯王；不是列级，这些年价钱涨得快，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-beau-sejour-becot",
+  "seq": null,
+  "zh": "宝诗龙",
+  "aka": [
+   "博塞留贝戈"
+  ],
+  "name": "Château Beau-Séjour Bécot",
+  "maker": "Château Beau-Séjour Bécot",
+  "reg": "fr-bordeaux-saint-emilion-gc",
+  "where": "法国 > 波尔多 > 利布尔讷（右岸） > 圣埃美隆特级园",
+  "grapes": [
+   "梅洛",
+   "品丽珠"
+  ],
+  "tier": "名庄",
+  "cls": "圣埃美隆一级 B",
+  "why": "地底下是老采石场",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-beausejour-duffau",
+  "seq": null,
+  "zh": "博塞留",
+  "aka": [
+   "宝塞留",
+   "杜夫拉加洛斯"
+  ],
+  "name": "Château Beauséjour (héritiers Duffau-Lagarrosse)",
+  "maker": "Château Beauséjour",
+  "reg": "fr-bordeaux-saint-emilion-gc",
+  "where": "法国 > 波尔多 > 利布尔讷（右岸） > 圣埃美隆特级园",
+  "grapes": [
+   "梅洛",
+   "品丽珠"
+  ],
+  "tier": "名庄",
+  "cls": "圣埃美隆一级 B",
+  "why": "跟宝诗龙原来是一家，名字太像，常被弄混",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-belair-monange",
+  "seq": null,
+  "zh": "宝雅",
+  "aka": [
+   "贝莱尔莫南热"
+  ],
+  "name": "Château Bélair-Monange",
+  "maker": "Château Bélair-Monange",
+  "reg": "fr-bordeaux-saint-emilion-gc",
+  "where": "法国 > 波尔多 > 利布尔讷（右岸） > 圣埃美隆特级园",
+  "grapes": [
+   "梅洛",
+   "品丽珠"
+  ],
+  "tier": "名庄",
+  "cls": "圣埃美隆一级 B",
+  "why": "柏图斯那家人的，后来并进了马德莱娜，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-canon-la-gaffeliere",
+  "seq": null,
+  "zh": "卡农嘉芙丽",
+  "aka": [
+   "大炮嘉芙丽"
+  ],
+  "name": "Château Canon La Gaffelière",
+  "maker": "Château Canon La Gaffelière",
+  "reg": "fr-bordeaux-saint-emilion-gc",
+  "where": "法国 > 波尔多 > 利布尔讷（右岸） > 圣埃美隆特级园",
+  "grapes": [
+   "梅洛",
+   "品丽珠",
+   "赤霞珠"
+  ],
+  "tier": "名庄",
+  "cls": "圣埃美隆一级 B",
+  "why": "跟“卡农”是两家",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-larcis-ducasse",
+  "seq": null,
+  "zh": "拉斯杜卡斯",
+  "aka": [
+   "拉西杜卡斯"
+  ],
+  "name": "Château Larcis Ducasse",
+  "maker": "Château Larcis Ducasse",
+  "reg": "fr-bordeaux-saint-emilion-gc",
+  "where": "法国 > 波尔多 > 利布尔讷（右岸） > 圣埃美隆特级园",
+  "grapes": [
+   "梅洛",
+   "品丽珠"
+  ],
+  "tier": "名庄",
+  "cls": "圣埃美隆一级 B",
+  "why": "挨着柏菲的朝南坡",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-la-mondotte",
+  "seq": null,
+  "zh": "拉梦多",
+  "aka": [
+   "拉蒙多"
+  ],
+  "name": "La Mondotte",
+  "maker": "La Mondotte",
+  "reg": "fr-bordeaux-saint-emilion-gc",
+  "where": "法国 > 波尔多 > 利布尔讷（右岸） > 圣埃美隆特级园",
+  "grapes": [
+   "梅洛",
+   "品丽珠"
+  ],
+  "tier": "名庄",
+  "cls": "圣埃美隆一级 B",
+  "why": "四公顷多的小块地，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-pavie-macquin",
+  "seq": null,
+  "zh": "柏菲玛凯",
+  "aka": [
+   "柏菲马昆"
+  ],
+  "name": "Château Pavie Macquin",
+  "maker": "Château Pavie Macquin",
+  "reg": "fr-bordeaux-saint-emilion-gc",
+  "where": "法国 > 波尔多 > 利布尔讷（右岸） > 圣埃美隆特级园",
+  "grapes": [
+   "梅洛",
+   "品丽珠"
+  ],
+  "tier": "名庄",
+  "cls": "圣埃美隆一级 B",
+  "why": "跟柏菲是两家",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-trottevieille",
+  "seq": null,
+  "zh": "卓特威",
+  "aka": [
+   "老托特"
+  ],
+  "name": "Château Trotte Vieille",
+  "maker": "Château Trotte Vieille",
+  "reg": "fr-bordeaux-saint-emilion-gc",
+  "where": "法国 > 波尔多 > 利布尔讷（右岸） > 圣埃美隆特级园",
+  "grapes": [
+   "梅洛",
+   "品丽珠"
+  ],
+  "tier": "名庄",
+  "cls": "圣埃美隆一级 B",
+  "why": "园子里有一小块闹根瘤蚜以前的老藤，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ }
+]

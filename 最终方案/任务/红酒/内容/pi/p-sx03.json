@@ -1,0 +1,212 @@
+[
+ {
+  "id": "w-jadot-santenay-clos-de-malte",
+  "seq": null,
+  "zh": "路易亚都 桑特奈 马尔特园",
+  "aka": [],
+  "name": "Louis Jadot Santenay Clos de Malte Rouge",
+  "maker": "Maison Louis Jadot",
+  "reg": "fr-bourgogne-santenay",
+  "where": "法国 > 勃艮第 > 伯恩丘 > 桑特奈",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "金丘最南头",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-fontaine-gagnard-chassagne-rouge",
+  "seq": null,
+  "zh": "方丹-加尼亚 夏山-蒙哈榭 红",
+  "aka": [],
+  "name": "Domaine Fontaine-Gagnard Chassagne-Montrachet Rouge",
+  "maker": "Domaine Fontaine-Gagnard",
+  "reg": "fr-bourgogne-chassagne",
+  "where": "法国 > 勃艮第 > 伯恩丘 > 夏山-蒙哈榭",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "靠白的出名，其实也出红的",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-joblot-givry-preface",
+  "seq": null,
+  "zh": "若布洛 日夫里 序言",
+  "aka": [],
+  "name": "Domaine Joblot Givry Préface Rouge",
+  "maker": "Domaine Joblot",
+  "reg": "fr-bourgogne-givry",
+  "where": "法国 > 勃艮第 > 夏隆内丘 > 日夫里",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "传说亨利四世爱喝",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-antonin-rodet-rully-rouge",
+  "seq": null,
+  "zh": "安东尼罗代 吕利 红",
+  "aka": [],
+  "name": "Antonin Rodet Rully Rouge",
+  "maker": "Antonin Rodet",
+  "reg": "fr-bourgogne-rully",
+  "where": "法国 > 勃艮第 > 夏隆内丘 > 吕利",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "夏隆内丘",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-lapalus-macon-pierreclos",
+  "seq": null,
+  "zh": "拉帕吕 马孔-皮埃克洛 红",
+  "aka": [],
+  "name": "Domaine Lapalus Mâcon-Pierreclos Rouge",
+  "maker": "Domaine Lapalus",
+  "reg": "fr-bourgogne-macon",
+  "where": "法国 > 勃艮第 > 马孔",
+  "grapes": [
+   "佳美",
+   "黑皮诺"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "白的多，红的多用佳美",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-chateau-de-julienas-1582",
+  "seq": null,
+  "zh": "朱丽娜城堡 1582",
+  "aka": [],
+  "name": "Château de Juliénas Cuvée 1582 Juliénas",
+  "maker": "Château de Juliénas",
+  "reg": "fr-beaujolais-julienas",
+  "where": "法国 > 博若莱 > 博若莱特级村 > 朱丽娜",
+  "grapes": [
+   "佳美"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "博若莱十村之一",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-thillardon-chenas-vibrations",
+  "seq": null,
+  "zh": "蒂亚尔东 谢纳 振动",
+  "aka": [],
+  "name": "Domaine Thillardon Chénas Vibrations",
+  "maker": "Domaine Thillardon",
+  "reg": "fr-beaujolais-chenas",
+  "where": "法国 > 博若莱 > 博若莱特级村 > 谢纳",
+  "grapes": [
+   "佳美"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "博若莱十村里最小的",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-javernand-chiroubles-vieilles-vignes",
+  "seq": null,
+  "zh": "雅韦尔南 希露柏勒 老藤",
+  "aka": [],
+  "name": "Château de Javernand Chiroubles Vieilles Vignes",
+  "maker": "Château de Javernand",
+  "reg": "fr-beaujolais-chiroubles",
+  "where": "法国 > 博若莱 > 博若莱特级村 > 希露柏勒",
+  "grapes": [
+   "佳美"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "博若莱十村里最高、最轻的",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-hospices-de-beaujeu-regnie",
+  "seq": null,
+  "zh": "博热济贫院 雷妮",
+  "aka": [],
+  "name": "Hospices de Beaujeu Régnié",
+  "maker": "Hospices de Beaujeu",
+  "reg": "fr-beaujolais-regnie",
+  "where": "法国 > 博若莱 > 博若莱特级村 > 雷妮",
+  "grapes": [
+   "佳美"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "博若莱十村里最晚进来的",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-thivin-cote-de-brouilly",
+  "seq": null,
+  "zh": "蒂文堡 布鲁伊丘",
+  "aka": [],
+  "name": "Château Thivin Côte de Brouilly Les Sept Vignes",
+  "maker": "Château Thivin",
+  "reg": "fr-beaujolais-cote-de-brouilly",
+  "where": "法国 > 博若莱 > 博若莱特级村 > 布鲁伊丘",
+  "grapes": [
+   "佳美"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "蓝石头山坡",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-guigal-saint-joseph",
+  "seq": null,
+  "zh": "吉佳乐 圣约瑟夫 红",
+  "aka": [],
+  "name": "E. Guigal Saint-Joseph Rouge",
+  "maker": "E. Guigal",
+  "reg": "fr-rhone-saint-joseph",
+  "where": "法国 > 罗讷河谷 > 北罗讷 > 圣约瑟夫",
+  "grapes": [
+   "西拉"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "北罗讷里买得起的西拉",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ }
+]

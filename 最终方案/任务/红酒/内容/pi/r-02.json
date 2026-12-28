@@ -1,0 +1,433 @@
+[
+{
+"id": "fr-beaujolais",
+"zh": "博若莱",
+"name": "Beaujolais",
+"up": "法国",
+"rank": "大区",
+"big": 1,
+"kids": "博若莱 AOC、博若莱村庄、博若莱特级村、里昂丘",
+"reds": [
+"佳美"
+],
+"one": "佳美葡萄，果味足、几乎不涩，像刚榨的红莓汁带点酒劲，稍冰更好喝。",
+"known": "每年十一月第三个星期四上市的“博若莱新酒”就是这里的。",
+"src": [
+"https://fr.wikipedia.org/wiki/Vignoble_du_Beaujolais",
+"https://www.beaujolais.com/en/appellation/beaujolais/"
+]
+},
+{
+"id": "fr-beaujolais-crus",
+"zh": "博若莱特级村",
+"name": "Crus du Beaujolais",
+"up": "博若莱 < 法国",
+"rank": "AOC",
+"big": 0,
+"kids": "圣阿穆尔、朱丽娜、谢纳、风车磨坊、福乐里、希露柏勒、墨贡、雷妮、布鲁伊、布鲁伊丘",
+"reds": [
+"佳美"
+],
+"one": "同样是佳美，这十个村的更浓、更有层次，好的能放十年。",
+"known": "酒标上常常只写村名，不写“博若莱”，容易认不出来。",
+"src": [
+"https://fr.wikipedia.org/wiki/Vignoble_du_Beaujolais"
+]
+},
+{
+"id": "fr-rhone",
+"zh": "罗讷河谷",
+"name": "Vallée du Rhône",
+"up": "法国",
+"rank": "大区",
+"big": 1,
+"kids": "罗讷河谷丘、罗讷河谷村庄、北罗讷、南罗讷",
+"reds": [
+"歌海娜",
+"西拉",
+"佳丽酿",
+"慕合怀特"
+],
+"one": "北边用西拉，黑胡椒味、有劲；南边歌海娜打底，熟果子味、酒劲足、暖和。",
+"known": "教皇新堡、罗第丘、埃米塔日都在这条河边，七成多是红的。",
+"src": [
+"https://fr.wikipedia.org/wiki/Vignoble_de_la_vall%C3%A9e_du_Rh%C3%B4ne",
+"https://en.wikipedia.org/wiki/Rh%C3%B4ne_wine"
+]
+},
+{
+"id": "fr-rhone-nord",
+"zh": "北罗讷",
+"name": "Rhône septentrional",
+"up": "罗讷河谷 < 法国",
+"rank": "大区",
+"big": 0,
+"kids": "罗第丘、圣约瑟夫、埃米塔日、克罗兹-埃米塔日、科尔纳斯、迪瓦-沙蒂永",
+"reds": [
+"西拉"
+],
+"one": "只用西拉一种红葡萄，黑胡椒、黑橄榄、熏肉味，颜色深、有劲。",
+"known": "“西拉”这个品种最经典的样子就在这一段河边。",
+"src": [
+"https://en.wikipedia.org/wiki/Rh%C3%B4ne_wine"
+]
+},
+{
+"id": "fr-rhone-cote-rotie",
+"zh": "罗第丘",
+"name": "Côte-Rôtie",
+"up": "北罗讷 < 罗讷河谷 < 法国",
+"rank": "AOC",
+"big": 0,
+"kids": "",
+"reds": [
+"西拉"
+],
+"one": "浓郁又讲究，香料、红黑莓果、紫罗兰香，涩得极细。",
+"known": "名字是“烤过的山坡”；可以掺一点白葡萄维欧尼添香。",
+"src": [
+"https://www.vins-rhone.com/en/cotes-du-rhone-cru-aoc-cote-rotie",
+"https://en.wikipedia.org/wiki/Rh%C3%B4ne_wine"
+]
+},
+{
+"id": "fr-rhone-hermitage",
+"zh": "埃米塔日",
+"name": "Hermitage",
+"up": "北罗讷 < 罗讷河谷 < 法国",
+"rank": "AOC",
+"big": 0,
+"kids": "",
+"reds": [
+"西拉"
+],
+"one": "壮、厚、颜色深，年轻时很硬，放久了出紫罗兰、黑加仑、香料香。",
+"known": "名字是“隐士的小屋”；整座山坡只有一百三十多公顷。",
+"src": [
+"https://www.vins-rhone.com/en/cotes-du-rhone-cru-aoc-hermitage",
+"https://en.wikipedia.org/wiki/Hermitage_AOC"
+]
+},
+{
+"id": "fr-rhone-sud",
+"zh": "南罗讷",
+"name": "Rhône méridional",
+"up": "罗讷河谷 < 法国",
+"rank": "大区",
+"big": 0,
+"kids": "教皇新堡、吉贡达斯、瓦给拉斯、博姆-德-威尼斯、拉斯多、凯拉讷、万索布尔、利哈克、洛丹、旺度、吕贝隆、尼姆丘、格里尼昂-阿德玛尔、维瓦莱丘",
+"reds": [
+"歌海娜",
+"西拉",
+"慕合怀特",
+"神索"
+],
+"one": "歌海娜打底，熟红果、李子干、香草和巧克力味，酒劲大、暖身子。",
+"known": "",
+"src": [
+"https://en.wikipedia.org/wiki/Rh%C3%B4ne_wine",
+"https://www.vins-rhone.com/en/aoc-cotes-du-rhone"
+]
+},
+{
+"id": "fr-rhone-chateauneuf",
+"zh": "教皇新堡",
+"name": "Châteauneuf-du-Pape",
+"up": "南罗讷 < 罗讷河谷 < 法国",
+"rank": "AOC",
+"big": 0,
+"kids": "",
+"reds": [
+"歌海娜",
+"西拉",
+"慕合怀特",
+"神索"
+],
+"one": "酒劲足，熟果子、香草、皮革味，厚而复杂，余味长，能放很久。",
+"known": "可以用十几种葡萄兑着酿；名字来自当年住在阿维尼翁的教皇。",
+"src": [
+"https://www.vins-rhone.com/en/cotes-du-rhone-cru-aoc-chateauneuf-du-pape",
+"https://en.wikipedia.org/wiki/Rh%C3%B4ne_wine",
+"https://en.wikipedia.org/wiki/Ch%C3%A2teauneuf-du-Pape_AOC"
+]
+},
+{
+"id": "fr-rhone-cdr",
+"zh": "罗讷河谷丘",
+"name": "Côtes du Rhône",
+"up": "罗讷河谷 < 法国",
+"rank": "AOC",
+"big": 0,
+"kids": "",
+"reds": [
+"歌海娜",
+"西拉",
+"慕合怀特"
+],
+"one": "熟红果带香料味，暖和、大方，涩得适中，买来就能喝。",
+"known": "罗讷最大的一个名字，一百七十多个村都能用。",
+"src": [
+"https://www.vins-rhone.com/en/aoc-cotes-du-rhone"
+]
+},
+{
+"id": "fr-languedoc",
+"zh": "朗格多克",
+"name": "Languedoc",
+"up": "法国",
+"rank": "大区",
+"big": 1,
+"kids": "奥克地区餐酒、朗格多克 AOC、拉尔扎克台地、圣卢峰、福热尔、圣希尼昂、拉克拉普、米内瓦、科比埃、菲图、卡巴尔岱、玛尔佩尔、利慕",
+"reds": [
+"西拉",
+"歌海娜",
+"佳丽酿",
+"慕合怀特"
+],
+"one": "太阳晒得足，黑果子加百里香、迷迭香那种草香，酒身厚，涩得不重。",
+"known": "地中海边一大片葡萄园，“奥克地区餐酒”就是这儿的。",
+"src": [
+"https://en.wikipedia.org/wiki/Languedoc_wine",
+"https://languedoc-wines.com/en/appellations/pdo-languedoc/"
+]
+},
+{
+"id": "fr-languedoc-paysdoc",
+"zh": "奥克地区餐酒",
+"name": "Pays d'Oc",
+"up": "朗格多克 < 法国",
+"rank": "IGP",
+"big": 0,
+"kids": "",
+"reds": [
+"梅洛",
+"赤霞珠",
+"西拉",
+"歌海娜"
+],
+"one": "多半在标上直接写葡萄名，果味直白，涩得轻，买来就能喝。",
+"known": "法国产量最大的地区餐酒，标上写着 Pays d'Oc。",
+"src": [
+"https://fr.wikipedia.org/wiki/Pays-d'oc",
+"https://en.wikipedia.org/wiki/Languedoc_wine"
+]
+},
+{
+"id": "fr-roussillon",
+"zh": "鲁西永",
+"name": "Roussillon",
+"up": "法国",
+"rank": "大区",
+"big": 1,
+"kids": "鲁西永丘、鲁西永丘村庄、科利乌尔、班努斯、莫里",
+"reds": [
+"歌海娜",
+"西拉",
+"佳丽酿",
+"慕合怀特"
+],
+"one": "又热又干，酒色深、酒劲大，黑果子和甘草味；还有加了烈酒的甜红。",
+"known": "挨着西班牙，最出名的是配巧克力的甜红班努斯。",
+"src": [
+"https://fr.wikipedia.org/wiki/Vignoble_du_Roussillon",
+"https://fr.wikipedia.org/wiki/C%C3%B4tes-du-roussillon"
+]
+},
+{
+"id": "fr-provence",
+"zh": "普罗旺斯",
+"name": "Provence",
+"up": "法国",
+"rank": "大区",
+"big": 1,
+"kids": "普罗旺斯丘、艾克斯丘、瓦尔丘、邦多勒、莱博、卡西斯、帕莱特、贝莱、皮埃尔凡",
+"reds": [
+"歌海娜",
+"慕合怀特",
+"神索",
+"西拉"
+],
+"one": "红的不多，黑果子加山里香草味，好的很有嚼劲，能放十年以上。",
+"known": "九成是桃红；红的里头邦多勒名气最大。",
+"src": [
+"https://fr.wikipedia.org/wiki/Vignoble_de_Provence",
+"https://fr.wikipedia.org/wiki/C%C3%B4tes-de-provence"
+]
+},
+{
+"id": "fr-provence-bandol",
+"zh": "邦多勒",
+"name": "Bandol",
+"up": "普罗旺斯 < 法国",
+"rank": "AOC",
+"big": 0,
+"kids": "",
+"reds": [
+"慕合怀特",
+"歌海娜",
+"神索"
+],
+"one": "又浓又涩，黑果、皮革、香草味，少说要放几年，好的放十年以上。",
+"known": "普罗旺斯最有名的红；至少一半慕合怀特，桶里养满十八个月。",
+"src": [
+"https://fr.wikipedia.org/wiki/Bandol_(AOC)"
+]
+},
+{
+"id": "fr-corse",
+"zh": "科西嘉",
+"name": "Corse",
+"up": "法国",
+"rank": "大区",
+"big": 0,
+"kids": "科西嘉 AOC、帕特里莫尼奥、阿雅克肖",
+"reds": [
+"涅露秋（桑娇维塞）",
+"司棋卡雷洛",
+"歌海娜"
+],
+"one": "有海岛的干爽劲：一种清瘦带胡椒味，一种像意大利红酒，酸和涩都有。",
+"known": "岛上的主要红葡萄涅露秋，就是意大利的桑娇维塞。",
+"src": [
+"https://fr.wikipedia.org/wiki/Vignoble_de_Corse"
+]
+},
+{
+"id": "fr-sudouest",
+"zh": "西南产区",
+"name": "Sud-Ouest",
+"up": "法国",
+"rank": "大区",
+"big": 1,
+"kids": "卡奥尔、贝尔热拉克、杜拉斯丘、马芒德丘、布泽、布吕洛瓦、圣萨尔多、弗龙东、加亚克、凯尔西丘、马西亚克、昂特赖格-勒费勒、埃斯坦、米约丘",
+"reds": [
+"马尔贝克",
+"丹娜",
+"品丽珠",
+"梅洛"
+],
+"one": "靠近波尔多的像波尔多；再往南颜色发黑、涩得厉害，配鸭腿、炖肉正好。",
+"known": "马尔贝克和丹娜两种葡萄的老地盘，出了名的“黑酒”。",
+"src": [
+"https://fr.wikipedia.org/wiki/Vignoble_du_Sud-Ouest",
+"https://en.wikipedia.org/wiki/South_West_France_(wine_region)"
+]
+},
+{
+"id": "fr-sudouest-cahors",
+"zh": "卡奥尔",
+"name": "Cahors",
+"up": "西南产区 < 法国",
+"rank": "AOC",
+"big": 0,
+"kids": "",
+"reds": [
+"马尔贝克",
+"梅洛",
+"丹娜"
+],
+"one": "颜色黑紫，黑莓、香料味冲，年轻时很涩，配烤肉、炖鸭正好。",
+"known": "马尔贝克的法国老家，阿根廷那边的就是从法国过去的。",
+"src": [
+"https://www.vignobles-sudouest.fr/us/project/pdo-cahors/"
+]
+},
+{
+"id": "fr-sudouest-madiran",
+"zh": "马迪朗",
+"name": "Madiran",
+"up": "西南产区 < 法国",
+"rank": "AOC",
+"big": 0,
+"kids": "",
+"reds": [
+"丹娜",
+"品丽珠",
+"赤霞珠"
+],
+"one": "浓、密，黑樱桃、黑莓、胡椒、甘草味，涩得出名，放几年才顺。",
+"known": "主角“丹娜”是出了名的涩，要靠年头磨。",
+"src": [
+"https://www.vignobles-sudouest.fr/us/project/pdo-madiran/",
+"https://en.wikipedia.org/wiki/Tannat"
+]
+},
+{
+"id": "fr-loire",
+"zh": "卢瓦尔河谷",
+"name": "Vallée de la Loire",
+"up": "法国",
+"rank": "大区",
+"big": 1,
+"kids": "南特一带、安茹-索米尔、图赖讷、中央产区",
+"reds": [
+"品丽珠",
+"黑皮诺",
+"佳美"
+],
+"one": "红的以品丽珠为主，覆盆子、青椒、铅笔芯味，酸爽轻快，稍冰着喝。",
+"known": "两岸都是城堡的那条河；白的更多，红的看希农一带。",
+"src": [
+"https://en.wikipedia.org/wiki/Loire_Valley_(wine)",
+"https://fr.wikipedia.org/wiki/Chinon_(AOC)"
+]
+},
+{
+"id": "fr-loire-chinon",
+"zh": "希农",
+"name": "Chinon",
+"up": "图赖讷 < 卢瓦尔河谷 < 法国",
+"rank": "AOC",
+"big": 0,
+"kids": "",
+"reds": [
+"品丽珠",
+"赤霞珠"
+],
+"one": "覆盆子、铅笔芯味；石子地的轻，石灰坡的浓，带黑果和香料。",
+"known": "圣女贞德在希农城堡见到了后来的法国国王。",
+"src": [
+"https://fr.wikipedia.org/wiki/Chinon_(AOC)",
+"https://en.wikipedia.org/wiki/Loire_Valley_(wine)",
+"https://en.wikipedia.org/wiki/Ch%C3%A2teau_de_Chinon"
+]
+},
+{
+"id": "fr-alsace",
+"zh": "阿尔萨斯",
+"name": "Alsace",
+"up": "法国",
+"rank": "大区",
+"big": 0,
+"kids": "阿尔萨斯黑皮诺、阿尔萨斯特级园（红）",
+"reds": [
+"黑皮诺"
+],
+"one": "红的只有黑皮诺一种，樱桃味、清爽不涩，天气暖和以后越做越结实。",
+"known": "以白的出名；2022 年起有三块特级园的红酒也能标特级园。",
+"src": [
+"https://fr.wikipedia.org/wiki/Alsace_(AOC)",
+"https://fr.wikipedia.org/wiki/Alsace_grand_cru"
+]
+},
+{
+"id": "fr-jura",
+"zh": "汝拉",
+"name": "Jura",
+"up": "法国",
+"rank": "大区",
+"big": 0,
+"kids": "阿尔布瓦、汝拉丘",
+"reds": [
+"特鲁索",
+"普萨",
+"黑皮诺"
+],
+"one": "普萨颜色淡得像桃红，喝着轻；特鲁索颜色深些，带香料味、有点涩。",
+"known": "挨着瑞士的山区，本地葡萄别处很少见。",
+"src": [
+"https://fr.wikipedia.org/wiki/Arbois_(AOC)",
+"https://fr.wikipedia.org/wiki/C%C3%B4tes-du-jura"
+]
+}
+]

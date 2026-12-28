@@ -1,0 +1,236 @@
+[
+ {
+  "id": "w-kim-crawford-pinot-noir",
+  "seq": null,
+  "zh": "金凯福 黑皮诺",
+  "aka": [],
+  "name": "Kim Crawford Pinot Noir",
+  "maker": "Kim Crawford",
+  "reg": "nz",
+  "where": "新西兰",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "grapesFrom": "网页",
+  "tier": "平价",
+  "cls": "",
+  "why": "新西兰卖到国外卖得多的牌子，加拿大有 2023 年份；国内没查到在卖",
+  "band": "ca",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "自译或凭记忆",
+  "seen": []
+ },
+ {
+  "id": "w-te-mata-coleraine",
+  "seq": null,
+  "zh": "德迈 科尔雷恩",
+  "aka": [
+   "特玛塔 科尔雷恩"
+  ],
+  "name": "Te Mata Estate Coleraine",
+  "maker": "Te Mata Estate",
+  "reg": "nz-hawkesbay",
+  "where": "新西兰 > 霍克斯湾",
+  "grapes": [
+   "赤霞珠",
+   "梅洛",
+   "品丽珠"
+  ],
+  "grapesFrom": "网页",
+  "tier": "名庄",
+  "cls": "",
+  "why": "新西兰波尔多式混酿的样板，2018 年份赤霞珠占五成多；国内没查到在卖",
+  "band": "",
+  "note": "2018 年份是赤霞珠 52%、梅洛 33%、品丽珠 15%。",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "自译或凭记忆",
+  "seen": [
+   "https://www.temata.co.nz/coleraine/",
+   "https://en.wikipedia.org/wiki/Te_Mata_Estate"
+  ]
+ },
+ {
+  "id": "w-villa-maria-private-bin-pinot-noir",
+  "seq": null,
+  "zh": "新玛利 珍匣 黑皮诺",
+  "aka": [],
+  "name": "Villa Maria Private Bin Pinot Noir",
+  "maker": "Villa Maria",
+  "reg": "nz-marlborough",
+  "where": "新西兰 > 马尔堡",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "grapesFrom": "网页",
+  "tier": "常见",
+  "cls": "",
+  "why": "新西兰大厂的日常款，京东有卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内在卖",
+  "zhFrom": "网页",
+  "seen": [
+   "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=VILLA%20MARIA"
+  ]
+ },
+ {
+  "id": "w-oyster-bay-pinot-noir",
+  "seq": null,
+  "zh": "蚝湾 黑皮诺",
+  "aka": [],
+  "name": "Oyster Bay Pinot Noir",
+  "maker": "Oyster Bay",
+  "reg": "nz-marlborough",
+  "where": "新西兰 > 马尔堡",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "grapesFrom": "网页",
+  "tier": "平价",
+  "cls": "",
+  "why": "便宜的新西兰黑皮诺，京东有卖，加拿大也有",
+  "band": "cn100?",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内在卖",
+  "zhFrom": "网页",
+  "seen": [
+   "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=OYSTER%20BAY"
+  ]
+ },
+ {
+  "id": "w-pegasus-bay-pinot-noir",
+  "seq": null,
+  "zh": "飞马湾 黑皮诺",
+  "aka": [],
+  "name": "Pegasus Bay Pinot Noir",
+  "maker": "Pegasus Bay",
+  "reg": "nz-northcanterbury",
+  "where": "新西兰 > 北坎特伯雷",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "grapesFrom": "网页",
+  "tier": "代表",
+  "cls": "",
+  "why": "给北坎特伯雷留一个位置，加拿大有卖；国内没查到在卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "自译或凭记忆",
+  "seen": []
+ },
+ {
+  "id": "w-cloudy-bay-te-wahi",
+  "seq": null,
+  "zh": "云雾之湾 缇华怡 黑皮诺",
+  "aka": [
+   "蒂瓦希"
+  ],
+  "name": "Cloudy Bay Te Wahi Pinot Noir",
+  "maker": "Cloudy Bay",
+  "reg": "nz-centralotago",
+  "where": "新西兰 > 中奥塔哥",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "grapesFrom": "网页",
+  "tier": "名庄",
+  "cls": "",
+  "why": "云雾之湾在中奥塔哥做的高一档黑皮诺，京东有卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内在卖",
+  "zhFrom": "网页",
+  "seen": [
+   "https://www.jd.com/tupian/12259440cf5276d4e5467.html?extAttrValue=expand_name,&electedExtAttrSet=&sort_type=sort_good_desc&brand=云雾之湾（Cloudy%20Bay）",
+   "https://www.lvmh.com/en/our-maisons/wines-spirits/cloudy-bay"
+  ]
+ },
+ {
+  "id": "w-escarpment-kupe",
+  "seq": null,
+  "zh": "屹诺山 库佩 单一园 黑皮诺",
+  "aka": [],
+  "name": "Escarpment Kupe Single Vineyard Pinot Noir",
+  "maker": "Escarpment",
+  "reg": "nz-martinborough",
+  "where": "新西兰 > 怀拉拉帕 > 马丁堡",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "grapesFrom": "网页",
+  "tier": "代表",
+  "cls": "",
+  "why": "马丁堡的代表，2013 年份是 Wine Spectator 2015 年度第 7，京东有卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内在卖",
+  "zhFrom": "网页",
+  "seen": [
+   "https://www.jd.com/tupian/12259440cf5276d4e5467.html?sort_type=sort_good_desc&extAttrValue=expand_name,@211038::19133&electedExtAttrSet=19133,",
+   "https://top100.winespectator.com/2015/wine/7-escarpment/"
+  ]
+ },
+ {
+  "id": "w-ata-rangi-crimson-pinot-noir",
+  "seq": null,
+  "zh": "阿塔兰基 胭脂 黑皮诺",
+  "aka": [
+   "阿塔朗吉"
+  ],
+  "name": "Ata Rangi Crimson Pinot Noir",
+  "maker": "Ata Rangi",
+  "reg": "nz-martinborough",
+  "where": "新西兰 > 怀拉拉帕 > 马丁堡",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "grapesFrom": "网页",
+  "tier": "代表",
+  "cls": "",
+  "why": "马丁堡的老酒庄，这款是它便宜些的一档，京东有卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内在卖",
+  "zhFrom": "网页",
+  "seen": [
+   "https://www.jd.com/tupian/12259440cf5276d4e5467.html?sort_type=sort_good_desc&extAttrValue=expand_name,@211038::19133&electedExtAttrSet=19133,"
+  ]
+ },
+ {
+  "id": "w-felton-road-bannockburn",
+  "seq": null,
+  "zh": "飞腾路 班诺克本 黑皮诺",
+  "aka": [
+   "菲尔顿路"
+  ],
+  "name": "Felton Road Bannockburn Pinot Noir",
+  "maker": "Felton Road",
+  "reg": "nz-co-bannockburn",
+  "where": "新西兰 > 中奥塔哥 > 班诺克本",
+  "grapes": [
+   "黑皮诺"
+  ],
+  "grapesFrom": "网页",
+  "tier": "名庄",
+  "cls": "",
+  "why": "中奥塔哥黑皮诺的样板，进了 2026 年全球受推崇酒庄 50 强，加拿大有卖",
+  "band": "",
+  "note": "",
+  "sure": "查过",
+  "sale": "国内没查到在卖",
+  "zhFrom": "自译或凭记忆",
+  "seen": [
+   "https://www.vinetur.com/en/amp/2026032698211/catena-zapata-wins-worlds-most-admired-wine-brand-for-second-year-in-a-row.html"
+  ]
+ }
+]

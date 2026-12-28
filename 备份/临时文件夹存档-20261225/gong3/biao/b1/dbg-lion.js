@@ -1,0 +1,1 @@
+  { const z = TAG.Z['w-latour']; z.draw = (c, w, h, L, U) => { U_ = U.rnd; U.paper(c, w, h, '#fbf8f0'); lion(c, w / 2, 260, 3.1, { ink: '#26211c', bg: '#efdca6' }); lion(c, w * .3, 400, .8, { ink: '#26211c', bg: '#efdca6' }); }; }

@@ -1,0 +1,31 @@
+{
+ "group": "s1",
+ "bottles": [
+  {
+   "id": "gin",
+   "product": "Tanqueray London Dry Gin",
+   "builderDoubt": ""
+  },
+  {
+   "id": "vodka",
+   "product": "Absolut Vodka",
+   "builderDoubt": ""
+  },
+  {
+   "id": "scotch",
+   "product": "Johnnie Walker Black Label",
+   "builderDoubt": "方瓶斜标"
+  },
+  {
+   "id": "campari",
+   "product": "Campari",
+   "builderDoubt": ""
+  },
+  {
+   "id": "triple",
+   "product": "Cointreau",
+   "builderDoubt": ""
+  }
+ ],
+ "builderNotes": "样品，最早做的 5 款"
+}

@@ -1,0 +1,128 @@
+1|First growth (1855)
+25|Second growth (1855)
+28|Third growth (1855)
+29|Fourth growth (1855)
+31|Fifth growth (1855)
+34|Second wine of Lafite
+41|Former Premier Grand Cru Classé A, since withdrawn
+43|Saint-Émilion Premier Grand Cru Classé A
+45|Beaujolais-Villages
+49|Côtes du Rhône AOC
+53|Bordeaux AOC
+58|DOCG Riserva
+61|IGP
+64|Bourgogne AOC (regional)
+67|Premier cru
+70|Grand cru
+75|Châteauneuf-du-Pape AOC
+80|A DOC of its own
+84|Toscana IGT
+103|Gran Reserva
+110|Reserva
+128|Langton’s 1st Classified
+159|Special Selection
+162|Ningxia fourth growth
+166|Ningxia second growth
+204|WO Hemel-en-Aarde Valley
+227|Cru Classé de Graves
+230|Saint-Émilion Premier Grand Cru Classé B
+239|Saint-Émilion Grand Cru Classé
+251|Bordeaux Supérieur
+266|Ningxia third growth
+318|Selected
+326|Sweet
+335|Crianza
+344|Gran Vinya Classificada
+346|Vinya Classificada
+356|VDP.Gutswein
+370|PDO Naoussa
+373|PDO Amyndeon
+377|PDO Nemea
+393|Second wine of Cos d’Estournel
+395|Cru Bourgeois Exceptionnel 2025
+398|Second wine of Latour
+399|Second wine of Mouton
+402|Second wine of Château Margaux
+407|Second wine of Haut-Brion
+413|Village
+428|Regional
+430|Villages
+433|Beaujolais cru
+438|Côte-Rôtie AOC
+442|Hermitage AOC
+457|IGP
+461|Pays d’Oc IGP
+464|Corbières AOC
+467|Côtes du Roussillon AOC
+468|Côtes de Provence AOC
+469|Bandol AOC
+470|Palette AOC
+472|Vin de Corse AOC
+496|Colli della Toscana Centrale IGT
+510|DOC Riserva
+539|Select
+544|Icewine (sweet)
+563|DOC Classico
+588|Premier cru, monopole
+592|Cornas AOC
+594|Saint-Joseph AOC
+603|Val d’Arno di Sopra DOC
+607|DOCG Classico
+615|Its own DOP
+630|Langton’s 2nd Classified
+644|Chinon AOC
+645|Gigondas AOC
+647|Cairanne AOC
+648|Arbois AOC
+650|Vin de France
+651|Salento IGT
+654|Salento IGP
+655|Campania IGT
+657|Terre Siciliane IGT
+658|Sebino IGT
+664|Vino de Pago (VP)
+673|VDP.Ortswein
+674|VDP Grosses Gewächs (GG)
+678|DAC Reserve
+718|DOC, Cialla subzone
+721|Lazio IGP
+731|VDP.Gutswein
+732|Single vineyard
+737|Pozdní sběr (late harvest)
+738|PDO Dafnes
+740|PDO Rapsani
+757|Grand cru, monopole
+761|Mâcon AOC
+776|Vin doux naturel
+786|DOC, Predappio subzone
+794|Crianza
+796|Vinho Verde DOC, Lima sub-region
+798|Colares DOC
+856|1855 Classification
+864|Graves classification
+865|Cru Bourgeois
+868|Burgundy
+869|Beaujolais
+871|Italian DOCG
+872|Rioja ageing
+874|Vinos de Pago (Spain)
+875|Langton’s Classification (Australia, 2023 edition)
+878|Ningxia classified estates
+857|First growth
+858|Second growth
+859|Third growth
+860|Fourth growth
+861|Fifth growth
+862|Premier Grand Cru Classé A
+863|Cru Classé
+866|Exceptionnel
+867|Supérieur
+870|Cru
+873|Joven
+876|1st Classified
+877|2nd Classified
+9|Big name
+37|Benchmark
+48|Good value
+57|Easy to find
+299|New wave

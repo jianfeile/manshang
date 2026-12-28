@@ -1,0 +1,259 @@
+[
+ {
+  "id": "w-hacienda-monasterio",
+  "seq": null,
+  "zh": "修道院庄园",
+  "aka": [
+   "莫纳斯特里奥"
+  ],
+  "name": "Hacienda Monasterio",
+  "maker": "Hacienda Monasterio",
+  "reg": "es-cyl-ribera",
+  "where": "西班牙 > 卡斯蒂利亚-莱昂 > 杜埃罗河岸",
+  "grapes": [
+   "丹魄",
+   "赤霞珠"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "平古斯的彼得·西谢克在这儿管酿酒，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-perez-pascuas-pedrosa",
+  "seq": null,
+  "zh": "佩雷斯帕斯夸斯 佩德罗萨园 陈酿",
+  "aka": [
+   "佩德罗萨"
+  ],
+  "name": "Viña Pedrosa Crianza",
+  "maker": "Bodegas Hnos. Pérez Pascuas",
+  "reg": "es-cyl-ribera",
+  "where": "西班牙 > 卡斯蒂利亚-莱昂 > 杜埃罗河岸",
+  "grapes": [
+   "丹魄"
+  ],
+  "tier": "代表",
+  "cls": "陈酿",
+  "why": "三兄弟的老庄",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-arzuaga-crianza",
+  "seq": null,
+  "zh": "阿祖阿加 陈酿",
+  "aka": [
+   "阿尔苏阿加"
+  ],
+  "name": "Arzuaga Crianza",
+  "maker": "Bodegas Arzuaga Navarro",
+  "reg": "es-cyl-ribera",
+  "where": "西班牙 > 卡斯蒂利亚-莱昂 > 杜埃罗河岸",
+  "grapes": [
+   "丹魄"
+  ],
+  "tier": "常见",
+  "cls": "陈酿",
+  "why": "杜埃罗金三里那条路上带旅馆的大庄，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-matarromera-crianza",
+  "seq": null,
+  "zh": "玛塔罗梅拉 陈酿",
+  "aka": [
+   "马塔罗米拉"
+  ],
+  "name": "Matarromera Crianza",
+  "maker": "Bodega Matarromera",
+  "reg": "es-cyl-ribera",
+  "where": "西班牙 > 卡斯蒂利亚-莱昂 > 杜埃罗河岸",
+  "grapes": [
+   "丹魄"
+  ],
+  "tier": "代表",
+  "cls": "陈酿",
+  "why": "杜埃罗河岸",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-carmelo-rodero",
+  "seq": null,
+  "zh": "卡梅洛罗德罗 陈酿",
+  "aka": [
+   "卡梅罗"
+  ],
+  "name": "Carmelo Rodero Crianza",
+  "maker": "Bodegas Rodero",
+  "reg": "es-cyl-ribera",
+  "where": "西班牙 > 卡斯蒂利亚-莱昂 > 杜埃罗河岸",
+  "grapes": [
+   "丹魄",
+   "赤霞珠"
+  ],
+  "tier": "代表",
+  "cls": "陈酿",
+  "why": "从前给贝加西西里亚供葡萄，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-pago-capellanes",
+  "seq": null,
+  "zh": "卡佩兰园 陈酿",
+  "aka": [
+   "神父园"
+  ],
+  "name": "Pago de los Capellanes Crianza",
+  "maker": "Pago de los Capellanes",
+  "reg": "es-cyl-ribera",
+  "where": "西班牙 > 卡斯蒂利亚-莱昂 > 杜埃罗河岸",
+  "grapes": [
+   "丹魄"
+  ],
+  "tier": "代表",
+  "cls": "陈酿",
+  "why": "名字是神父们的地，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-abadia-retuerta",
+  "seq": null,
+  "zh": "雷图埃塔修道院 特选",
+  "aka": [
+   "雷托塔"
+  ],
+  "name": "Abadía Retuerta Selección Especial",
+  "maker": "Abadía Retuerta",
+  "reg": "es-cyl-abadia",
+  "where": "西班牙 > 卡斯蒂利亚-莱昂 > 雷图埃塔修道院园",
+  "grapes": [
+   "丹魄",
+   "赤霞珠",
+   "西拉"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "十二世纪修道院，如今也是酒店；2022 年有了自己的单一园名字，要核；这块地还没有酒",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-mauro",
+  "seq": null,
+  "zh": "茂罗",
+  "aka": [
+   "毛罗"
+  ],
+  "name": "Mauro",
+  "maker": "Bodegas Mauro",
+  "reg": "es-cyl-vt",
+  "where": "西班牙 > 卡斯蒂利亚-莱昂 > 卡斯蒂利亚-莱昂地区餐酒",
+  "grapes": [
+   "丹魄",
+   "西拉"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "贝加西西里亚出来的老酿酒师自己开的，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-numanthia",
+  "seq": null,
+  "zh": "努曼西亚",
+  "aka": [
+   "纽曼西亚"
+  ],
+  "name": "Numanthia",
+  "maker": "Bodega Numanthia",
+  "reg": "es-cyl-toro",
+  "where": "西班牙 > 卡斯蒂利亚-莱昂 > 托罗",
+  "grapes": [
+   "丹魄"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "酩悦轩尼诗家的托罗老藤，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-san-roman-toro",
+  "seq": null,
+  "zh": "圣罗曼 托罗",
+  "aka": [
+   "桑罗曼"
+  ],
+  "name": "San Román",
+  "maker": "San Román Bodegas y Viñedos",
+  "reg": "es-cyl-toro",
+  "where": "西班牙 > 卡斯蒂利亚-莱昂 > 托罗",
+  "grapes": [
+   "丹魄"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "跟茂罗同一家人",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-ultreia-saint-jacques",
+  "seq": null,
+  "zh": "乌尔特雷亚 圣雅克",
+  "aka": [
+   "劳尔佩雷斯"
+  ],
+  "name": "Ultreia Saint Jacques",
+  "maker": "Raúl Pérez Bodegas y Viñedos",
+  "reg": "es-cyl-bierzo",
+  "where": "西班牙 > 卡斯蒂利亚-莱昂 > 别尔索",
+  "grapes": [
+   "门西亚"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "名字是朝圣路上打招呼的话，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ },
+ {
+  "id": "w-cepa-21",
+  "seq": null,
+  "zh": "塞帕 21",
+  "aka": [
+   "21 号藤"
+  ],
+  "name": "Cepa 21",
+  "maker": "Bodegas Cepa 21",
+  "reg": "es-cyl-ribera",
+  "where": "西班牙 > 卡斯蒂利亚-莱昂 > 杜埃罗河岸",
+  "grapes": [
+   "丹魄"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "莫罗家在北坡的新庄，要核",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "国内叫法不一，挑最通行的，别的放进 aka"
+ }
+]

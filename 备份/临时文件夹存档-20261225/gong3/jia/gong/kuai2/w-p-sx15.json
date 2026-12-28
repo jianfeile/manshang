@@ -1,0 +1,742 @@
+[
+ {
+  "id": "w-quartz-reef-pinot",
+  "seq": null,
+  "zh": "石英礁 本迪戈 黑皮诺",
+  "short": "石英礁黑皮诺",
+  "aka": [
+   "石英礁酒庄",
+   "Quartz Reef"
+  ],
+  "name": "Quartz Reef Pinot Noir",
+  "maker": "Quartz Reef",
+  "mz": "石英礁酒庄",
+  "reg": "nz-co-bendigo",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "黑皮诺"
+  ],
+  "abv": "13–14",
+  "lev": [
+   3,
+   2.5,
+   3.5,
+   3
+  ],
+  "kw": [
+   "黑樱桃",
+   "李子",
+   "干草药"
+  ],
+  "depth": 3,
+  "shape": "burgundy",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2018,
+  "y1": 2023,
+  "type": "nz",
+  "now": {
+   "p": 59,
+   "c": "NZD",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "酒庄官网",
+   "u": "https://www.quartzreef.co.nz/"
+  },
+  "text": {
+   "one": "新西兰南岛内陆的黑皮诺，长在朝北的石子坡上，黑樱桃味很满。",
+   "what": [
+    "本迪戈在小镇克伦威尔的东北边，属于中奥塔哥。同是中奥塔哥，吉布斯顿又高又凉，酒轻；这儿坡朝北，南半球朝北才晒得着，黑皮诺更熟、更满口。",
+    "酒庄做三款黑皮诺，这款名字最短，只写葡萄和年份。葡萄园按生物动力法种，算有机种植里管得更严的一派，拿了认证，酒厂也有有机认证。"
+   ],
+   "money": [
+    "酒庄官网 2023 年份标 59 块（新西兰元）。同一个网页上，单独一缸发酵的 Velvet 要 90 块，那是 2021 年份，点单时别看串。"
+   ],
+   "now": [
+    "2023 年份现在开得了，果味正冲。2027 到 2031 年喝正合适，涩退下去，草药和泥土味会冒头。最晚 2034 年喝掉。"
+   ],
+   "get": "酒庄自己的网站有卖。国内想喝，得找做新西兰酒的进口商问。",
+   "nose": "黑樱桃、熟李子，后头跟着一点晒干的草药味。",
+   "mouth": "果子味足，滑，涩味薄薄一层，熟是熟，有酸撑着，喝不腻。",
+   "end": "留下樱桃核那样的一点点苦，不久就干净了。",
+   "cmp": "喝过路易亚都那瓶勃艮第的，这瓶重一档，涩和酒劲各多半格，酸差不多。那边是草莓，这边偏黑樱桃。",
+   "land": [
+    "本迪戈的葡萄园铺在缓坡上，地里多是石头。夏天日头毒，天一黑又冷又清朗：白天把果子晒熟，夜里把酸留住。"
+   ],
+   "food": [
+    [
+     "啤酒鸭",
+     "鸭肉带油，靠酒里的酸来解。"
+    ],
+    [
+     "蜜汁叉烧",
+     "甜咸口，碰上熟樱桃味不打架。"
+    ],
+    [
+     "菌菇炒牛肉",
+     "菌子有土香，跟黑皮诺是老搭配。"
+    ],
+    [
+     "清蒸鲈鱼（别配）",
+     "鱼太淡，红酒的涩会带出腥味。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-cloudy-bay-pinot-noir",
+     "马尔堡的，轻半格，涩也少半格"
+    ],
+    [
+     "w-jadot-bourgogne",
+     "法国的，轻一档，红果子味"
+    ],
+    [
+     "w-meyer-naekel-spaetburgunder",
+     "德国的，轻半格，涩和酸一样"
+    ]
+   ],
+   "label": [
+    [
+     "Quartz Reef",
+     "酒庄名，石英矿脉的意思"
+    ],
+    [
+     "Bendigo",
+     "本迪戈，澳大利亚也有个同名的产区"
+    ],
+    [
+     "Central Otago",
+     "中奥塔哥，新西兰南岛靠南的山区"
+    ],
+    [
+     "Single Ferment",
+     "单独一缸发酵，写这个的是另一款"
+    ]
+   ],
+   "story": [
+    "1998 年，鲁迪·鲍尔（Rudi Bauer）在本迪戈种下葡萄。酒庄说，那是本迪戈的头一片葡萄园。他带来的是奥地利那一套酿酒底子。",
+    "想上门尝酒，去克伦威尔镇上那条黑皮诺大道，品酒室在路的顶头，藏在酒厂里面。"
+   ],
+   "src": [
+    [
+     "石英礁酒庄官网",
+     "https://www.quartzreef.co.nz/"
+    ],
+    [
+     "新西兰葡萄酒协会：中奥塔哥",
+     "https://www.nzwine.com/en/regions/central-otago/"
+    ],
+    [
+     "维基百科：中奥塔哥产区",
+     "https://en.wikipedia.org/wiki/Central_Otago_wine_region"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Pinot Noir 2023 标 $59；Single Ferment “Velvet” Pinot Noir 2021 标 $90；页面只写 $，按新西兰官网算新西兰元",
+    "https://www.quartzreef.co.nz/"
+   ],
+   [
+    "页面说有三款黑皮诺（列出来两款）；葡萄园有 Demeter 生物动力认证，酒厂有 BioGro 有机认证",
+    "https://www.quartzreef.co.nz/"
+   ],
+   [
+    "Rudi Bauer 1998 年在 Bendigo 种下第一片葡萄园（原文 the first vineyard，是那儿的头一片，不只是他的头一片），奥地利酿酒传统；品酒室在 Cromwell 的 8 Hughes Crescent，Pinot Noir Drive 顶头",
+    "https://www.quartzreef.co.nz/"
+   ],
+   [
+    "Bendigo 在 Cromwell 东北，朝北缓坡，多石头，夏天日照强、夜里冷；Gibbston 海拔最高、偏凉，酒体轻",
+    "https://www.nzwine.com/en/regions/central-otago/"
+   ],
+   [
+    "味道按同类写的：官网单品页打不开（429），照中奥塔哥、本迪戈黑皮诺一般的样子写",
+    ""
+   ],
+   [
+    "酒精度 13–14 是估的",
+    ""
+   ],
+   [
+    "y0 2018 是估的；瓶封没查到，screw 写 0",
+    ""
+   ],
+   [
+    "Bendigo 是暖和的一块，台地 220 米和 330–350 米；没说是最热的，协会说最暖最干的一批里有班诺克本",
+    "https://en.wikipedia.org/wiki/Central_Otago_wine_region"
+   ]
+  ]
+ },
+ {
+  "id": "w-two-paddocks-first-paddock",
+  "seq": null,
+  "zh": "双围场 第一围场 黑皮诺",
+  "short": "双围场第一围场",
+  "aka": [
+   "Two Paddocks",
+   "The First Paddock"
+  ],
+  "name": "Two Paddocks Proprietor's Reserve The First Paddock Gibbston Pinot Noir",
+  "maker": "Two Paddocks",
+  "mz": "双围场酒庄",
+  "reg": "nz-co-gibbston",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "黑皮诺"
+  ],
+  "abv": "12.5",
+  "lev": [
+   3,
+   2.5,
+   3.5,
+   2
+  ],
+  "kw": [
+   "黑莓",
+   "黑李子",
+   "干草药",
+   "甜香料"
+  ],
+  "depth": 2.5,
+  "shape": "burgundy",
+  "look": "mod",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2016,
+  "y1": 2023,
+  "type": "nz-top",
+  "now": {
+   "p": 56.5,
+   "c": "GBP",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "N.Y. Wines（英国酒铺）",
+   "u": "https://www.nywines.co.uk/search?q=pinot+noir+new+zealand"
+  },
+  "text": {
+   "one": "新西兰皇后镇东边山谷里的黑皮诺，度数只有 12.5，黑莓味却很浓。",
+   "what": [
+    "皇后镇往东，顺着一条峡谷走，朝北的山坡上就是吉布斯顿的葡萄园。这里比邻近几块都高、都凉，葡萄熟得晚，黑皮诺一般偏轻。",
+    "双围场在中奥塔哥有好几块地，葡萄分开装瓶，都归在庄主珍藏系列里。这款在桶里待了 12 个月，新法国桶占 26%。"
+   ],
+   "money": [
+    "英国酒铺 N.Y. Wines 标 56.5 镑，2023 年份。只用一块地的葡萄，一共出了 156 箱。同系列的 The Fusilier 同价，The Major General 贵 4 镑多。"
+   ],
+   "now": [
+    "酒庄给这个年份定的喝法是 2026 到 2033 年。眼下刚能开，酸还有点冲；2028 到 2031 年喝更合适，拖过 2033 年就晚了。"
+   ],
+   "get": "英国酒铺里找得到。去皇后镇玩，可以顺路到吉布斯顿问问。",
+   "nose": "野黑莓、黑李子，夹着干草药和一点甜香料。",
+   "mouth": "味道浓，满口都是果子，有酸提着。酒劲不大，不烧嗓子。",
+   "end": "酸味拖着走，嘴里会自己冒口水。",
+   "cmp": "厚薄和涩跟木桐嘉棣差不多，酸高半格，酒劲小半格。木桐是酸樱桃，这瓶是黑莓，还多了干草药味。",
+   "land": [
+    "中奥塔哥在内陆，高山挡住了海风，一年雨量不到 600 毫米，坡上的土又留不住水，葡萄多半得浇。吉布斯顿的园子在海拔 320 到 420 米，凉，葡萄慢慢熟，酸留得住。"
+   ],
+   "food": [
+    [
+     "白切鸡",
+     "肉嫩味清，这瓶涩不重，盖不住鸡味。"
+    ],
+    [
+     "番茄牛腩",
+     "番茄的酸和酒的酸对得上。"
+    ],
+    [
+     "烟熏三文鱼",
+     "鱼肉油厚，酒里的酸能解腻。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-cloudy-bay-pinot-noir",
+     "马尔堡的，轻半格，多点烤面包味"
+    ],
+    [
+     "w-faiveley-bourgogne",
+     "勃艮第的，轻半格，偏红樱桃"
+    ],
+    [
+     "w-trimbach-pinot-noir",
+     "阿尔萨斯的，几乎不涩，便宜得多"
+    ]
+   ],
+   "label": [
+    [
+     "Two Paddocks",
+     "酒庄名，两块围起来的地"
+    ],
+    [
+     "The First Paddock",
+     "第一围场，1993 年种下的那块地"
+    ],
+    [
+     "Proprietor’s Reserve",
+     "庄主珍藏，这个系列的名字"
+    ],
+    [
+     "Gibbston",
+     "吉布斯顿，葡萄出自哪一片"
+    ]
+   ],
+   "story": [
+    "1993 年，双围场在吉布斯顿山谷种下头一批葡萄，就是第一围场这块地。中奥塔哥 1980 年才开始正经种葡萄卖酒，所以在当地它已经算老园子。",
+    "酒庄背后的人是演员山姆·尼尔（Sam Neill），《侏罗纪公园》里的格兰特博士就是他演的。"
+   ],
+   "src": [
+    [
+     "双围场官网：第一围场 2023",
+     "https://www.twopaddocks.com/store/proprietors-reserve-the-first-paddock-pinot-noir-gibbston-2023"
+    ],
+    [
+     "双围场酒庄官网",
+     "https://www.twopaddocks.com/"
+    ],
+    [
+     "N.Y. Wines：标价",
+     "https://www.nywines.co.uk/search?q=pinot+noir+new+zealand"
+    ],
+    [
+     "新西兰葡萄酒协会：中奥塔哥",
+     "https://www.nzwine.com/en/regions/central-otago/"
+    ],
+    [
+     "维基百科：中奥塔哥产区",
+     "https://en.wikipedia.org/wiki/Central_Otago_wine_region"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Two Paddocks First Paddock Pinot Noir 2023 标 56.50 英镑；The Fusilier 2023 也是 56.50，The Major General 2023 是 60.95",
+    "https://www.nywines.co.uk/search?q=pinot+noir+new+zealand"
+   ],
+   [
+    "酒庄商店全名：Proprietor's Reserve 'The First Paddock' Gibbston Pinot Noir 2023，同系列还有 Bannockburn、Alexandra 的几款",
+    "https://www.twopaddocks.com/store"
+   ],
+   [
+    "1993 年在 Gibbston Valley 种下第一批葡萄",
+    "https://www.twopaddocks.com/"
+   ],
+   [
+    "Gibbston 是中奥塔哥海拔最高的小产区，偏凉，朝北山坡，比邻近熟得晚，酒体较轻但浓郁",
+    "https://www.nzwine.com/en/regions/central-otago/"
+   ],
+   [
+    "年雨量 375 到 600 毫米，高山挡住海洋气候，土漏水快、多要灌溉；Gibbston 最冷、最高，葡萄园海拔 320–420 米",
+    "https://en.wikipedia.org/wiki/Central_Otago_wine_region"
+   ],
+   [
+    "中奥塔哥商业种植 1980 年开始",
+    "https://en.wikipedia.org/wiki/Central_Otago_wine_region"
+   ],
+   [
+    "Gibbston 在 Queenstown 以东，沿 Kawarau 峡谷分布",
+    "https://www.nzwine.com/en/regions/central-otago/"
+   ],
+   [
+    "2023 年份：野黑莓、干草药、带香料味的黑李子，口感浓密；酒精度 12.5；酒庄建议 2026–2033 年喝；1993 年种；12 个月桶陈，26% 新法国桶；156 箱；总酸 5.9 克/升",
+    "https://www.twopaddocks.com/store/proprietors-reserve-the-first-paddock-pinot-noir-gibbston-2023"
+   ],
+   [
+    "y0 2016 是估的；瓶封没查到；涩按同类写的，酒庄没说",
+    ""
+   ],
+   [
+    "中文名“双围场 第一围场”是自译，没查到通行叫法",
+    ""
+   ],
+   [
+    "Sam Neill 拥有 Two Paddocks；《侏罗纪公园》里演 Alan Grant 博士（同一页写他 2026 年 7 月 13 日去世，正文别写成在世的口气）",
+    "https://en.wikipedia.org/wiki/Sam_Neill"
+   ]
+  ],
+  "win": [
+   3,
+   10
+  ],
+  "winb": "酒庄"
+ },
+ {
+  "id": "w-guanyi-marselan",
+  "seq": null,
+  "zh": "冠颐 马瑟兰",
+  "short": "冠颐马瑟兰",
+  "aka": [
+   "冠颐马瑟兰干红葡萄酒"
+  ],
+  "name": "Guanyi Marselan",
+  "maker": "Guanyi Winery",
+  "mz": "冠颐酒庄",
+  "reg": "cn-heshuo",
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "gr": [
+   "马瑟兰"
+  ],
+  "abv": "14.5",
+  "lev": [
+   4,
+   3,
+   3,
+   4
+  ],
+  "kw": [
+   "蓝莓",
+   "黑巧克力",
+   "香叶",
+   "鼠尾草"
+  ],
+  "depth": 4.5,
+  "shape": "bordeaux",
+  "look": "cn",
+  "screw": 0,
+  "vin": 2023,
+  "y0": 2018,
+  "y1": 2023,
+  "type": "cn-mid",
+  "text": {
+   "one": "新疆博斯腾湖北边的马瑟兰，蓝莓、黑巧克力底下压着一股香叶味。",
+   "what": [
+    "博斯腾湖边上种葡萄的，焉耆名气大，和硕在它隔壁，湖的北边。2015 年，和硕葡萄酒单独批了国家地理标志。",
+    "马瑟兰是法国人拿赤霞珠和歌海娜配出来的葡萄，颜色深，涩却不硬。"
+   ],
+   "money": [
+    "新疆马瑟兰的价差得远：天塞的特别珍藏，礼盒折下来一瓶 393 元；尼雅传奇的混酿参考价 228 元。碰到冠颐，先拿这两个数比一比。"
+   ],
+   "now": [
+    "2023 年份眼下就能开，果味新鲜。想等它更顺，2027 到 2030 年喝。2033 年往后别留了，蓝莓味散了就剩酒劲。"
+   ],
+   "get": "牌子小，大超市难碰上。下单前认准“和硕”“马瑟兰”两个词。",
+   "nose": "先是炖肉用的香叶、鼠尾草，再是蓝莓和黑果子，后头有黑巧克力。",
+   "mouth": "滑，像化开的黑巧克力，带一点咸鲜。",
+   "end": "可可的微苦留在舌根，草叶味最后才走。",
+   "cmp": "轻重、涩、酸都跟蒙特斯欧法赤霞珠差不多，酒劲多半格。分别在味道：那瓶是咖啡、烟草，这瓶是蓝莓和香叶。",
+   "land": [
+    "新疆雨少日头长，葡萄攒糖快，难的是糖够了，味道还没跟上。和硕有些酒庄肯等，2017 年就把红葡萄留到很晚才收，糖攒得更足。"
+   ],
+   "food": [
+    [
+     "大盘鸡",
+     "里头本来就有香叶，味道连得上。"
+    ],
+    [
+     "红柳烤肉",
+     "羊油香重，要厚一点的酒来接。"
+    ],
+    [
+     "酱牛肉",
+     "卤料咸香，跟它那股咸鲜凑得到一块。"
+    ],
+    [
+     "黑椒猪排",
+     "胡椒辣，蓝莓味能缓一缓。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-tiansai-marselan",
+     "隔壁焉耆的，更厚，乌梅味重"
+    ],
+    [
+     "w-niya-legend-marselan",
+     "天山北边的，酸多半格，掺了别的葡萄"
+    ],
+    [
+     "w-copower-jade-marselan",
+     "宁夏的，涩少半格，带薄荷味"
+    ]
+   ],
+   "label": [
+    [
+     "马瑟兰",
+     "葡萄名，外文写作 Marselan"
+    ],
+    [
+     "冠颐",
+     "酒庄的牌子"
+    ],
+    [
+     "和硕",
+     "新疆的一个县，国家地理标志产区"
+    ],
+    [
+     "干红",
+     "糖基本发酵完了，不甜"
+    ]
+   ],
+   "story": [
+    "英国杂志 Decanter 每年办一场世界葡萄酒大赛。2026 年，这款 2023 年份的马瑟兰拿了银奖。那张名单上，和硕来的酒有两瓶，另一瓶是国菲酒庄的白葡萄酒。"
+   ],
+   "src": [
+    [
+     "Decanter 中文网：2026 年银奖名单",
+     "https://www.decanterchina.com/zh/%E7%BE%8E%E9%85%92%E7%BE%8E%E8%AF%84/2026%E5%B9%B4decanter%E4%B8%96%E7%95%8C%E8%91%A1%E8%90%84%E9%85%92%E5%A4%A7%E8%B5%9B%E8%8E%B7%E5%A5%96%E4%B8%AD%E5%9B%BD%E8%91%A1%E8%90%84%E9%85%92-%E9%93%B6%E5%A5%96-90-91%E5%88%86/"
+    ],
+    [
+     "Decanter 中国英文站：同一份名单",
+     "https://www.decanterchina.com/en/wine-reviews/2026-dwwa-award-winning-chinese-wines-silver-90-91-points"
+    ],
+    [
+     "Decanter 中国英文站：这一款",
+     "https://www.decanterchina.com/en/wine-reviews/2026-dwwa-award-winning-chinese-wines-silver-90-91-points/guanyi-winery-marselan-heshuo-hoxud-xinjiang-china-2023"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "冠颐马瑟兰干红葡萄酒（Guanyi Marselan）2023，新疆和硕，2026 年 DWWA 银奖",
+    "https://www.decanterchina.com/zh/%E7%BE%8E%E9%85%92%E7%BE%8E%E8%AF%84/2026%E5%B9%B4decanter%E4%B8%96%E7%95%8C%E8%91%A1%E8%90%84%E9%85%92%E5%A4%A7%E8%B5%9B%E8%8E%B7%E5%A5%96%E4%B8%AD%E5%9B%BD%E8%91%A1%E8%90%84%E9%85%92-%E9%93%B6%E5%A5%96-90-91%E5%88%86/"
+   ],
+   [
+    "月桂叶、鼠尾草、黑果、蓝莓、黑巧克力，口感丝滑，咸香",
+    "https://www.decanterchina.com/zh/%E7%BE%8E%E9%85%92%E7%BE%8E%E8%AF%84/2026%E5%B9%B4decanter%E4%B8%96%E7%95%8C%E8%91%A1%E8%90%84%E9%85%92%E5%A4%A7%E8%B5%9B%E8%8E%B7%E5%A5%96%E4%B8%AD%E5%9B%BD%E8%91%A1%E8%90%84%E9%85%92-%E9%93%B6%E5%A5%96-90-91%E5%88%86/"
+   ],
+   [
+    "国菲天香白葡萄酒 2024 也出自和硕，生产商国菲酒庄",
+    "https://www.decanterchina.com/zh/%E7%BE%8E%E9%85%92%E7%BE%8E%E8%AF%84/2026%E5%B9%B4decanter%E4%B8%96%E7%95%8C%E8%91%A1%E8%90%84%E9%85%92%E5%A4%A7%E8%B5%9B%E8%8E%B7%E5%A5%96%E4%B8%AD%E5%9B%BD%E8%91%A1%E8%90%84%E9%85%92-%E9%93%B6%E5%A5%96-90-91%E5%88%86/"
+   ],
+   [
+    "英文站同一条：Guanyi Winery, Marselan, Heshuo/Hoxud, Xinjiang 2023",
+    "https://www.decanterchina.com/en/wine-reviews/2026-dwwa-award-winning-chinese-wines-silver-90-91-points"
+   ],
+   [
+    "和硕葡萄酒 2015 年成为国家地理标志；在博斯腾湖北边（同组查过，在产区表里）",
+    "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%9C%B0%E7%90%86%E6%A0%87%E5%BF%97%E4%BA%A7%E5%93%81%E4%BF%9D%E6%8A%A4%E5%88%97%E8%A1%A8"
+   ],
+   [
+    "2017 年和硕有些酒庄把红葡萄留到很晚才收（同组查过）",
+    "https://www.decanterchina.com/en/columns/demeis-view-wine-communication-from-a-chinese-winemaker/chinese-wine-regions-2017-vintage-report-xinjiang-yunnan-shanxi-gansu-and-northeast-china"
+   ],
+   [
+    "新疆攒糖不难，难的是味道跟着熟（同组查过，邢威的话）",
+    "https://thechinavine.pages.dev/ch06_xinjiang/01_terroir/"
+   ],
+   [
+    "天塞特别珍藏马瑟兰两瓶礼盒折单瓶 393 元（同组查过）",
+    "https://wiki.smzdm.com/p/jm7mj77/"
+   ],
+   [
+    "尼雅传奇马瑟兰混酿参考价 228 元（同组查过）",
+    "https://www.maigoo.com/news/529764.html"
+   ],
+   [
+    "马瑟兰是赤霞珠和歌海娜配出来的，法国育成（同组查过，见 w-p-cn01、cn02）",
+    "https://www.decanterchina.com/zh/%E8%91%A1%E8%90%84%E9%85%92%E5%AD%A6%E4%B9%A0/%E8%91%A1%E8%90%84%E9%85%92%E5%B8%B8%E8%AF%86/%E9%A9%AC%E7%91%9F%E5%85%B0%E5%A4%A7%E4%BA%8B%E8%AE%B0-%E4%B8%AD%E5%9B%BD-%E6%BD%9C%E5%8A%9B%E7%89%B9%E8%89%B2%E5%93%81%E7%A7%8D-%E4%BB%8E%E4%BD%95%E8%80%8C%E6%9D%A5-%E9%A3%8E%E5%91%B3%E5%A6%82%E4%BD%95-4%E5%A4%A7%E4%BA%A7%E5%9C%B025%E6%AC%BE%E4%BE%9B%E4%BD%A0%E5%B0%9D%E8%AF%95-%E6%9D%8E%E5%BE%B7%E7%BE%8E"
+   ],
+   [
+    "轻重、涩、酸和收尾，味道按同类写的（照新疆马瑟兰一般的样子）",
+    ""
+   ],
+   [
+    "y0 2018 是估的；现价没查到；有没有进桶没查到",
+    ""
+   ],
+   [
+    "2026-12-25 核过：Decanter 中国的单页写 2023 年份马瑟兰 100%，14.5 度；酒劲照度数表跟着从 3.5 改成 4",
+    "https://www.decanterchina.com/en/wine-reviews/2026-dwwa-award-winning-chinese-wines-silver-90-91-points/guanyi-winery-marselan-heshuo-hoxud-xinjiang-china-2023"
+   ]
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "2023 年份",
+  "补": "2026-12-25"
+ },
+ {
+  "id": "w-dongfang-yuxing-marselan",
+  "seq": null,
+  "zh": "东方裕兴 戈蕊红 马瑟兰",
+  "short": "戈蕊红马瑟兰",
+  "aka": [
+   "戈蕊红",
+   "东方裕兴酒庄"
+  ],
+  "name": "Dongfang Yuxing Geruihong Marselan",
+  "maker": "Dongfang Yuxing Winery",
+  "mz": "东方裕兴酒庄",
+  "reg": "cn-helan-hongsipu",
+  "cls": "",
+  "rk": [],
+  "tier": "新锐",
+  "gr": [
+   "马瑟兰"
+  ],
+  "abv": "13–14.5",
+  "lev": [
+   3.5,
+   2.5,
+   3.5,
+   3.5
+  ],
+  "kw": [
+   "蓝莓",
+   "黑莓",
+   "黑胡椒",
+   "青草",
+   "烟熏培根"
+  ],
+  "depth": 4,
+  "shape": "bordeaux",
+  "look": "cn",
+  "screw": 0,
+  "vin": 2024,
+  "y0": 2020,
+  "y1": 2024,
+  "type": "cn-mid",
+  "text": {
+   "one": "贺兰山东麓最南头的马瑟兰，黑果子里夹着烟熏培根和青草味。",
+   "what": [
+    "贺兰山东麓从北往南排，红寺堡在末尾，海拔 1200 米上下，比北边几块都高，也凉。同样是宁夏红酒，这里的身子轻些，酸亮些。",
+    "戈蕊红是东方裕兴的牌子，底下有好几款，这瓶的名字里直接写着马瑟兰。"
+   ],
+   "money": [
+    "同在宁夏的留世蘭羽，也是马瑟兰，京东标 330 元，买戈蕊红可以拿它当个参照。问价时把款名说全，同牌子的“夜光杯”是另一瓶。"
+   ],
+   "now": [
+    "2024 年份不用久放。2025 年起就能喝，2027 到 2030 年味道更圆，过了 2033 年就别留了。那年八九月宁夏接连下雨，果子偏弱，经不住久存。"
+   ],
+   "get": "大超市里难见到，去红寺堡当地问最直接。",
+   "nose": "烟熏培根的油香，掐断的青草，再往里是蓝莓、黑莓。",
+   "mouth": "汁水多，咸鲜，带点肉味。酸亮，涩是软的。",
+   "end": "熏肉似的咸香停一会儿，黑莓味收尾。",
+   "cmp": "平时喝张裕解百纳的，这瓶涩差不多，厚半格，酸多半格，酒劲大出一截，青椒味换成了熏肉和青草。",
+   "land": [
+    "红寺堡前头少了大山挡风，春天容易落霜，地里多是沙子和黏土。天凉，葡萄熟得慢，酸不容易掉，所以喝着比北边几块清爽。"
+   ],
+   "food": [
+    [
+     "腊肉炒蒜薹",
+     "熏肉和青菜味，酒里也正好有这两样。"
+    ],
+    [
+     "手抓羊肉",
+     "清水煮的羊肉，正好搭酒里那点咸鲜。"
+    ],
+    [
+     "孜然羊排",
+     "香料重，酸亮的酒吃着不腻。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-legacy-peak-marselan",
+     "银川的，更厚，酒劲大半格，紫罗兰香"
+    ],
+    [
+     "w-pushang-marselan",
+     "也是宁夏马瑟兰，重一档，椰子味"
+    ],
+    [
+     "w-changyu-noble-dragon",
+     "轻半格，酒劲小，到处买得到"
+    ]
+   ],
+   "label": [
+    [
+     "戈蕊红",
+     "牌子名，拼音 Geruihong"
+    ],
+    [
+     "东方裕兴酒庄",
+     "酿酒的那一家，在红寺堡"
+    ],
+    [
+     "贺兰山东麓",
+     "宁夏的大产区名，2003 年批的地理标志"
+    ],
+    [
+     "马瑟兰",
+     "葡萄名，赤霞珠和歌海娜的后代"
+    ]
+   ],
+   "story": [
+    "1998 年起，20 多万人从宁夏南部的干旱山区搬到红寺堡，2009 年这儿才设了区。种葡萄酿酒，也为了让搬来的人有活干。",
+    "2025 年的 Decanter 世界葡萄酒大赛，东方裕兴的夜光杯 2022 年份拿了 Best in Show，那是金奖往上再挑出来的。这瓶马瑟兰 2024 年份同年拿金奖，2026 年拿银奖。"
+   ],
+   "src": [
+    [
+     "Decanter 中文网：2026 年银奖名单",
+     "https://www.decanterchina.com/zh/%E7%BE%8E%E9%85%92%E7%BE%8E%E8%AF%84/2026%E5%B9%B4decanter%E4%B8%96%E7%95%8C%E8%91%A1%E8%90%84%E9%85%92%E5%A4%A7%E8%B5%9B%E8%8E%B7%E5%A5%96%E4%B8%AD%E5%9B%BD%E8%91%A1%E8%90%84%E9%85%92-%E9%93%B6%E5%A5%96-90-91%E5%88%86/"
+    ],
+    [
+     "The China Vine：宁夏风土",
+     "https://thechinavine.pages.dev/ch05_ningxia/01_terroir/"
+    ],
+    [
+     "Decanter 中国英文站：2025 年金奖名单",
+     "https://www.decanterchina.com/en/wine-reviews/2025-dwwa-award-winning-chinese-wines-gold"
+    ],
+    [
+     "维基百科：红寺堡区",
+     "https://en.wikipedia.org/wiki/Hongsibu_District"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "戈蕊红马瑟兰干红葡萄酒 2024，宁夏贺兰山东麓，东方裕兴酒庄，2026 年 DWWA 银奖",
+    "https://www.decanterchina.com/zh/%E7%BE%8E%E9%85%92%E7%BE%8E%E8%AF%84/2026%E5%B9%B4decanter%E4%B8%96%E7%95%8C%E8%91%A1%E8%90%84%E9%85%92%E5%A4%A7%E8%B5%9B%E8%8E%B7%E5%A5%96%E4%B8%AD%E5%9B%BD%E8%91%A1%E8%90%84%E9%85%92-%E9%93%B6%E5%A5%96-90-91%E5%88%86/"
+   ],
+   [
+    "2025 年 DWWA：Geruihong Maselan 2024 金奖，黑醋栗、胡椒味，多汁，单宁柔顺；Geruihong Yeguangbei 2022 是 Best in Show",
+    "https://www.decanterchina.com/en/wine-reviews/2025-dwwa-award-winning-chinese-wines-gold"
+   ],
+   [
+    "草叶、肉类鲜味、烟熏培根的油脂感、蓝莓、黑莓，咸鲜",
+    "https://www.decanterchina.com/zh/%E7%BE%8E%E9%85%92%E7%BE%8E%E8%AF%84/2026%E5%B9%B4decanter%E4%B8%96%E7%95%8C%E8%91%A1%E8%90%84%E9%85%92%E5%A4%A7%E8%B5%9B%E8%8E%B7%E5%A5%96%E4%B8%AD%E5%9B%BD%E8%91%A1%E8%90%84%E9%85%92-%E9%93%B6%E5%A5%96-90-91%E5%88%86/"
+   ],
+   [
+    "同牌子还有戈蕊红夜光杯 2023",
+    "https://www.decanterchina.com/zh/%E7%BE%8E%E9%85%92%E7%BE%8E%E8%AF%84/2026%E5%B9%B4decanter%E4%B8%96%E7%95%8C%E8%91%A1%E8%90%84%E9%85%92%E5%A4%A7%E8%B5%9B%E8%8E%B7%E5%A5%96%E4%B8%AD%E5%9B%BD%E8%91%A1%E8%90%84%E9%85%92-%E9%93%B6%E5%A5%96-90-91%E5%88%86/"
+   ],
+   [
+    "红寺堡在贺兰山东麓最南端，约 1200 米，六个分区里海拔最高、最年轻；东方裕兴在红寺堡，是 2025 年 DWWA 的 Best in Show 获奖酒庄",
+    "https://thechinavine.pages.dev/ch05_ningxia/01_terroir/"
+   ],
+   [
+    "红寺堡是生态移民安置区，人从宁夏南部山区迁来，葡萄酒兼着扶贫和转型",
+    "https://thechinavine.pages.dev/ch05_ningxia/01_terroir/"
+   ],
+   [
+    "红寺堡几乎没有山挡着，偏凉，春霜几率比别处高；代表酒庄里有东方裕兴",
+    "https://www.decanterchina.com/zh/%E8%91%A1%E8%90%84%E9%85%92%E4%BA%A7%E5%8C%BA/%E4%B8%AD%E5%9B%BD/"
+   ],
+   [
+    "1998 年起移民安置，20 多万人，来自宁夏南部干旱地区，2009 年设区",
+    "https://en.wikipedia.org/wiki/Hongsibu_District"
+   ],
+   [
+    "红寺堡土壤以沙子、黏土为主，偏凉，酒偏轻、酸高",
+    "https://www.decanterchina.com/zh/%E8%A1%8C%E4%B8%9A%E6%96%B0%E9%97%BB/Decanter%E7%89%B9%E5%86%99/%E5%AE%81%E5%A4%8F%E4%BA%A7%E5%8C%BA2024-%E7%BE%A4%E6%98%9F%E7%9A%84%E6%95%85%E4%B9%A1-%E4%BA%A7%E5%8C%BA%E6%A1%A3%E6%A1%88-decanter%E6%9D%82%E5%BF%978%E6%9C%88%E5%88%8A"
+   ],
+   [
+    "贺兰山东麓 2003 年成为地理标志（同组查过）",
+    "https://www.mdpi.com/2311-7524/8/5/432/htm"
+   ],
+   [
+    "留世蘭羽马瑟兰京东标 330 元（同组查过）",
+    "https://wiki.smzdm.com/p/pg0mw65/"
+   ],
+   [
+    "宁夏 2024 年八九月接连下雨，烂果多，偏弱（同组查过，年份表里的）",
+    "http://www.winechina.com/html/2024/12/202412320457.html"
+   ],
+   [
+    "轻重、涩、酸和收尾，味道按同类写的（照红寺堡红酒偏轻、酸亮的说法）",
+    "https://www.decanterchina.com/zh/%E8%A1%8C%E4%B8%9A%E6%96%B0%E9%97%BB/Decanter%E7%89%B9%E5%86%99/%E5%AE%81%E5%A4%8F%E4%BA%A7%E5%8C%BA2024-%E7%BE%A4%E6%98%9F%E7%9A%84%E6%95%85%E4%B9%A1-%E4%BA%A7%E5%8C%BA%E6%A1%A3%E6%A1%88-decanter%E6%9D%82%E5%BF%978%E6%9C%88%E5%88%8A"
+   ],
+   [
+    "酒精度 13–14.5 是估的；y0 2020 是估的；现价没查到",
+    ""
+   ]
+  ]
+ }
+]

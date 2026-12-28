@@ -1,0 +1,156 @@
+[
+ {
+  "id": "w-falernia-carmenere-gran-reserva",
+  "seq": null,
+  "zh": "法莱尼亚 佳美娜 特级珍藏",
+  "aka": [],
+  "name": "Viña Falernia Carmenère Gran Reserva",
+  "maker": "Viña Falernia",
+  "reg": "cl-coquimbo",
+  "where": "智利 > 科金博",
+  "grapes": [
+   "佳美娜"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "智利最北边，沙漠边上",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-viejas-tinajas-cinsault",
+  "seq": null,
+  "zh": "德马丁诺 老陶罐 神索",
+  "aka": [],
+  "name": "De Martino Viejas Tinajas Cinsault",
+  "maker": "De Martino",
+  "reg": "cl-sur",
+  "where": "智利 > 南部大区",
+  "grapes": [
+   "神索"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "伊塔塔谷，陶罐酿的",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-manso-de-velasco",
+  "seq": null,
+  "zh": "桃乐丝 曼索 赤霞珠",
+  "aka": [],
+  "name": "Miguel Torres Manso de Velasco",
+  "maker": "Miguel Torres Chile",
+  "reg": "cl-curico",
+  "where": "智利 > 中央山谷 > 库里科谷",
+  "grapes": [
+   "赤霞珠"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "库里科谷百年老藤",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-las-moras-shiraz",
+  "seq": null,
+  "zh": "拉斯莫拉斯 黑标 西拉",
+  "aka": [],
+  "name": "Finca Las Moras Black Label Syrah",
+  "maker": "Finca Las Moras",
+  "reg": "ar-sanjuan",
+  "where": "阿根廷 > 圣胡安",
+  "grapes": [
+   "西拉"
+  ],
+  "tier": "平价",
+  "cls": "",
+  "why": "圣胡安",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-el-esteco-chanar-punco",
+  "seq": null,
+  "zh": "艾斯德科 查尼亚蓬科",
+  "aka": [],
+  "name": "El Esteco Chañar Punco",
+  "maker": "El Esteco",
+  "reg": "ar-catamarca",
+  "where": "阿根廷 > 卡塔马卡",
+  "grapes": [
+   "马尔贝克",
+   "赤霞珠"
+  ],
+  "tier": "名庄",
+  "cls": "",
+  "why": "卡塔马卡高山",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-tacama-tannat-petit-verdot",
+  "seq": null,
+  "zh": "塔卡马 特选 丹娜小维多",
+  "aka": [],
+  "name": "Tacama Triunfo Selección Especial Tannat Petit Verdot",
+  "maker": "Viña Tacama",
+  "reg": "pe-ica",
+  "where": "秘鲁 > 伊卡",
+  "grapes": [
+   "马尔贝克",
+   "丹娜"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "秘鲁",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-aranjuez-tannat",
+  "seq": null,
+  "zh": "阿兰胡埃斯 丹娜",
+  "aka": [],
+  "name": "Bodega Aranjuez Tannat",
+  "maker": "Bodega Aranjuez",
+  "reg": "bo-tarija",
+  "where": "玻利维亚 > 塔里哈",
+  "grapes": [
+   "丹娜"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "海拔两千米上下",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ },
+ {
+  "id": "w-cederberg-shiraz",
+  "seq": null,
+  "zh": "塞德堡 西拉",
+  "aka": [],
+  "name": "Cederberg Shiraz",
+  "maker": "Cederberg Private Cellar",
+  "reg": "za-cederberg",
+  "where": "南非 > 塞德堡",
+  "grapes": [
+   "西拉"
+  ],
+  "tier": "代表",
+  "cls": "",
+  "why": "南非最高的葡萄园之一",
+  "note": "凭记忆点的，全部要自己核过",
+  "sure": "凭记忆",
+  "zhFrom": "自译"
+ }
+]

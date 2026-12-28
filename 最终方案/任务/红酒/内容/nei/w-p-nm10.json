@@ -1,0 +1,2162 @@
+[
+ {
+  "seq": null,
+  "cls": "",
+  "rk": [],
+  "tier": "名庄",
+  "shape": "bordeaux",
+  "look": "nap",
+  "screw": 0,
+  "type": "napa-top",
+  "id": "w-colgin",
+  "zh": "寇金 九号园",
+  "short": "寇金 九号园",
+  "aka": [
+   "科尔金",
+   "寇金酒庄",
+   "Colgin",
+   "IX Estate"
+  ],
+  "name": "Colgin IX Estate Napa Valley Red Wine",
+  "maker": "Colgin Cellars",
+  "mz": "寇金酒庄",
+  "reg": "us-napa",
+  "gr": [
+   "赤霞珠",
+   "品丽珠",
+   "梅洛",
+   "小维多"
+  ],
+  "pct": [
+   68,
+   15,
+   10,
+   7
+  ],
+  "pctv": "2016 年份",
+  "abv": "14–15",
+  "lev": [
+   4.5,
+   4,
+   3,
+   4
+  ],
+  "kw": [
+   "黑莓",
+   "黑樱桃",
+   "可可",
+   "紫罗兰",
+   "烟草"
+  ],
+  "depth": 5,
+  "vin": 2018,
+  "y0": 2002,
+  "y1": 2023,
+  "now": {
+   "p": 1350,
+   "c": "CAD",
+   "v": 2018,
+   "d": "2026-09",
+   "s": "加拿大 BC 省专卖",
+   "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+   "tx": 0
+  },
+  "ps": [
+   {
+    "p": 1289,
+    "c": "CAD",
+    "v": 2014,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "普里查德山高处的一块园子，四样波尔多葡萄混着装，又浓又厚。",
+   "what": [
+    "安·寇金学艺术史，在苏富比、佳士得都干过，1992 年开了这个庄。IX 是罗马数字九，山上有片地原是姓隆的人家的，她买下的正好是其中第九块。",
+    "山上开出 20 英亩葡萄园，16 英亩种波尔多那几样葡萄，4 英亩种西拉。这瓶里赤霞珠打底，头一个年份是 2002 年。"
+   ],
+   "money": [
+    "加拿大 BC 省的专卖店标 1350 加元，2018 年份，没含税。2014 年份 1289 加元，早了四年，价反倒低一点。",
+    "同一个庄还有 Tychson Hill、Cariad，还有一款也叫 IX Estate 的西拉。看见价低一大截的，先看标上有没有 Syrah。"
+   ],
+   "now": [
+    "2018 年份 2026 年刚到能开的时候，黑果子味够浓，涩也还冲。2034 到 2042 年更合适，最晚别拖过 2049 年。"
+   ],
+   "get": "加拿大的专卖店有过 2014、2018 年份，看准标上的 IX Estate。",
+   "nose": "黑莓、紫罗兰，带点摩卡和黑甘草。",
+   "mouth": "黑樱桃、黑加仑挤得满满的，涩味又细又密，铺得满嘴。",
+   "end": "最后是李子和干烟叶。",
+   "cmp": "奔富 Bin 389 跟它一样厚，酒劲也一样。寇金的涩多半格，没有 389 那股椰子味，多出来的是紫罗兰。",
+   "land": [
+    "葡萄园在普里查德山，低头能看见亨尼西湖，海拔 335 到 425 米。坡朝东，早上晒得足，下午太阳就绕到背后去了。土是深橙色的，含铁多，分成 24 小块管。"
+   ],
+   "food": [
+    [
+     "黑椒牛仔骨",
+     "肉厚油多，黑椒跟它的黑果子味合得来。"
+    ],
+    [
+     "酱牛肉",
+     "酱香重，淡一点的红酒压不住。"
+    ],
+    [
+     "烤羊排",
+     "羊油化开，涩就软了。"
+    ],
+    [
+     "清蒸鲈鱼（别配）",
+     "鱼太嫩，涩味一上来，只剩腥。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-joseph-phelps-insignia",
+     "也是四样葡萄混的，涩一样，酸多半格"
+    ],
+    [
+     "w-opus-one",
+     "涩轻半格，名气大，好找"
+    ],
+    [
+     "w-mondavi-napa-cabernet",
+     "轻半格，价是零头"
+    ]
+   ],
+   "label": [
+    [
+     "IX Estate",
+     "九号园，山上那块地"
+    ],
+    [
+     "Colgin",
+     "庄主安·寇金的姓"
+    ],
+    [
+     "Napa Valley Red Wine",
+     "纳帕谷红葡萄酒，几样葡萄混的，所以没单写赤霞珠"
+    ]
+   ],
+   "story": [
+    "1988 年安·寇金头一回到纳帕，四年后有了自己的牌子，早年用的是豪厄尔山脚下 Herb Lamb 园子的葡萄。2000 年前后，她又买下山上一百二十来英亩荒地。",
+    "她和丈夫乔·文德是 9 月 9 日结的婚，也是九。2017 年底，做路易威登的那个集团买走酒庄六成股份，跟白马、滴金成了一家。"
+   ],
+   "src": [
+    [
+     "维基百科（英文）：寇金酒庄",
+     "https://en.wikipedia.org/wiki/Colgin_Cellars"
+    ],
+    [
+     "Napa Wine Project：寇金",
+     "https://www.napawineproject.com/colgin-cellars/"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "BC 省价目：IX Estate 2018 标 1350、2014 标 1289 加元，750 毫升",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "1992 年创立；Herb Lamb 1992–2007；维基说 1998 年买下普里查德山 125 英亩，Napa Wine Project 说 2000 年买 120 英亩，正文写“2000 年前后、一百二十来英亩”；底下是亨尼西湖；IX Estate 红头一年 2002；2017 年进 LVMH",
+    "https://en.wikipedia.org/wiki/Colgin_Cellars"
+   ],
+   [
+    "第 9 号地块；20 英亩里 16 英亩波尔多品种、4 英亩西拉；9 月 9 日结婚；苏富比、佳士得；海拔 1100–1400 英尺，朝东，24 块；LVMH 2017 年末买 60%",
+    "https://www.napawineproject.com/colgin-cellars/"
+   ],
+   [
+    "2016 年份 68/15/10/7；味道取自 2015、2016 年份的品尝记录",
+    "https://www.napawineproject.com/colgin-cellars/"
+   ],
+   [
+    "名单里说的口红唇印酒标没查到，正文没写；官网 403",
+    ""
+   ],
+   [
+    "酒精度是估的，没查到",
+    ""
+   ]
+  ]
+ },
+ {
+  "seq": null,
+  "cls": "",
+  "rk": [],
+  "tier": "名庄",
+  "shape": "bordeaux",
+  "look": "nap",
+  "screw": 0,
+  "type": "napa-top",
+  "id": "w-bryant-family",
+  "zh": "布莱恩特家族 赤霞珠",
+  "short": "布莱恩特家族",
+  "aka": [
+   "布赖恩特",
+   "布莱恩特",
+   "Bryant Family",
+   "Bryant Estate"
+  ],
+  "name": "Bryant Family Vineyard Cabernet Sauvignon",
+  "maker": "Bryant Family Vineyard",
+  "mz": "布莱恩特家族酒庄",
+  "reg": "us-napa",
+  "gr": [
+   "赤霞珠"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "酒庄说一直是纯赤霞珠",
+  "abv": "14–15",
+  "lev": [
+   4.5,
+   4,
+   3.5,
+   4
+  ],
+  "kw": [
+   "黑加仑",
+   "黑樱桃",
+   "鼠尾草",
+   "黑橄榄",
+   "烟草"
+  ],
+  "depth": 4.5,
+  "vin": 2022,
+  "y0": 1992,
+  "y1": 2023,
+  "text": {
+   "one": "普里查德山上一家小庄的纯赤霞珠，果子味里带点黑橄榄的咸。",
+   "what": [
+    "生意人唐·布莱恩特 1986 年在普里查德山买了地，后来又把隔壁 13 英亩也买下，全种成赤霞珠。",
+    "替他种藤的是大卫·阿布鲁，头十年酿酒的是海伦·特利，两个都是纳帕响当当的人物。"
+   ],
+   "money": [
+    "酒庄自己出好几款：Bettina 是混酿；DB4 是第二款，拿几块园子的葡萄混着酿，年轻时就好喝。标上写 Cabernet Sauvignon 的才是这瓶，几款的价不能混着比。"
+   ],
+   "now": [
+    "2022 年份还没到时候，最早 2029 年，2035 到 2042 年喝着顺，2048 年前喝掉。手上有 2011 年份的，可以拿出来了。"
+   ],
+   "get": "酒庄按名额卖给会员，外人要先排候补。",
+   "nose": "黑樱桃和黑加仑，夹着鼠尾草那种草药香。",
+   "mouth": "很浓，可是有酸托着，不腻。黑橄榄酱的咸味从中间冒出来。",
+   "end": "烟草味留得长，嘴里不黏。",
+   "cmp": "涩比靓茨伯轻半格，厚薄、酸、酒劲都一样。靓茨伯是烤木头和甘草，它带黑橄榄和鼠尾草。",
+   "land": [
+    "园子在 270 到 370 米的坡上，底下就是亨尼西湖。纳帕的早雾爬不到这么高，白天晒得足，坡又陡，石头又多，长出来的葡萄味道浓。"
+   ],
+   "food": [
+    [
+     "孜然羊腿",
+     "草药香碰上孜然，越嚼越香。"
+    ],
+    [
+     "红烧牛腩",
+     "炖出来的胶质能把涩裹住。"
+    ],
+    [
+     "橄榄菜炒肉末",
+     "它自己就有橄榄味，跟这盘菜说到一块去了。"
+    ],
+    [
+     "熟成牛排",
+     "肉味够浓，不会被酒盖掉。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-dunn-howell-mountain",
+     "也是山上的，更涩，要等更久"
+    ],
+    [
+     "w-spottswoode-estate-cabernet",
+     "轻半格，酒劲小，价低不少"
+    ],
+    [
+     "w-lynch-bages",
+     "波尔多的，涩多半格，国内好买"
+    ]
+   ],
+   "label": [
+    [
+     "Bryant Family Vineyard",
+     "布莱恩特家的葡萄园"
+    ],
+    [
+     "Cabernet Sauvignon",
+     "赤霞珠，这款只用它一样"
+    ],
+    [
+     "Bettina",
+     "同一家的混酿，用的是太太的名字"
+    ],
+    [
+     "DB4",
+     "价低一档的酒，拿赤霞珠和 Bettina 没用上的酒调的"
+    ]
+   ],
+   "story": [
+    "头一个年份是 1992 年。2009 年唐娶了贝蒂娜，同年头一回装瓶的混酿用了她的名字，拿赤霞珠、品丽珠、梅洛和小维多调的。酒庄官网还专门留了一页，给买家验真假。"
+   ],
+   "src": [
+    [
+     "酒庄官网：葡萄园",
+     "https://bryant.estate/estate/"
+    ],
+    [
+     "酒庄官网：酒款",
+     "https://bryant.estate/wines/"
+    ],
+    [
+     "维基百科（英文）：布莱恩特家族",
+     "https://en.wikipedia.org/wiki/Bryant_Family_Vineyard"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "1986 年买地，后来买下相邻 13 英亩；阿布鲁种的藤；海伦·特利酿头十年；2009 年头一瓶 Bettina",
+    "https://bryant.estate/estate/"
+   ],
+   [
+    "100% 赤霞珠；海拔 900–1200 英尺；黑加仑、黑樱桃、鼠尾草、橄榄酱、烟草，酸明亮",
+    "https://bryant.estate/wines/"
+   ],
+   [
+    "头一个年份 1992；DB4 是第二款酒",
+    "https://en.wikipedia.org/wiki/Bryant_Family_Vineyard"
+   ],
+   [
+    "按名额卖给会员，有候补名单，有 authenticate（验证）一栏",
+    "https://bryant.estate/"
+   ],
+   [
+    "最新年份到 2023",
+    "https://bryant.estate/vintages/"
+   ],
+   [
+    "维基说属圣海伦娜产区，店里的酒名写 Napa Valley，所以挂纳帕谷",
+    "https://en.wikipedia.org/wiki/Bryant_Family_Vineyard"
+   ],
+   [
+    "酒精度是估的，没查到",
+    ""
+   ],
+   [
+    "DB4 是混酿，2007 年推出，用 Bryant、Madrona、Thorevilos、Las Posadas 的葡萄，年轻时就好喝",
+    "https://bryant.estate/wines/"
+   ],
+   [
+    "酒庄列出 2021、2022、2023 三个年份；现价没查到",
+    "https://bryant.estate/vintages/"
+   ]
+  ]
+ },
+ {
+  "seq": null,
+  "cls": "",
+  "rk": [],
+  "tier": "名庄",
+  "shape": "bordeaux",
+  "look": "nap",
+  "screw": 0,
+  "type": "napa-top",
+  "id": "w-bond",
+  "zh": "邦德 奎拉",
+  "short": "邦德 奎拉",
+  "aka": [
+   "邦德酒庄",
+   "邦德",
+   "BOND",
+   "Quella"
+  ],
+  "name": "BOND Quella Napa Valley Red Wine",
+  "maker": "BOND Estates",
+  "mz": "邦德酒庄",
+  "reg": "us-napa",
+  "gr": [
+   "赤霞珠"
+  ],
+  "abv": "14–15",
+  "lev": [
+   4.5,
+   3.5,
+   3,
+   4
+  ],
+  "kw": [
+   "黑樱桃",
+   "黑加仑",
+   "烟草",
+   "雪松",
+   "草药"
+  ],
+  "depth": 4.5,
+  "vin": 2018,
+  "y0": 2006,
+  "y1": 2022,
+  "now": {
+   "p": 990,
+   "c": "CAD",
+   "v": 2018,
+   "d": "2026-09",
+   "s": "加拿大 BC 省专卖",
+   "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+   "tx": 0
+  },
+  "ps": [
+   {
+    "p": 3600,
+    "c": "HKD",
+    "v": 2012,
+    "d": "2026-12-25",
+    "s": "Lyndhurst（香港酒商）",
+    "u": "https://lyndhurstwine.com/products/bond-quella-2012"
+   }
+  ],
+  "text": {
+   "one": "名字是德语里的“泉水”，一块地单独装一款，一年就几百箱。",
+   "what": [
+    "哈兰酒庄那家人的另一个牌子。五块地散在纳帕各处，每块 7 到 11 英亩，分开酿，分开装瓶，名字各叫各的。",
+    "奎拉是第五块，也是来得晚的一块，头一个年份 2006 年。做的都是赤霞珠，差别全在地上。"
+   ],
+   "money": [
+    "加拿大的 2018 年份标 990 加元，没含税。香港一家酒商手里有 2012 年份，3600 港币，多放了六年，折下来反倒便宜。",
+    "贵在量少，一款一年 450 到 600 箱。想便宜些，可以找五块地剩下的酒调成的 Matriarch。"
+   ],
+   "now": [
+    "2018 年份 2026 年刚能喝，涩还紧。放到 2034 到 2042 年更舒服，别拖过 2049 年。急着喝就找 2012 年份的。"
+   ],
+   "get": "香港有酒商零卖，内地少见。五块地五种酒，认准 Quella。",
+   "nose": "深色樱桃、黑加仑，后头有干草药和雪松。",
+   "mouth": "汁水多，涩不轻不重，不扎嘴。",
+   "end": "咸鲜的味道慢慢退，留一点烟草。",
+   "cmp": "厚薄、涩、酸、酒劲都跟奔富 Bin 389 对得上，只是 389 像巧克力加椰子，它是樱桃加草药，少点甜。",
+   "land": [
+    "这块地在纳帕东边山脚，原先是河底，后来被地壳抬上了坡。圆滚滚的卵石里夹着白火山灰，底下还有一层红的火山土。"
+   ],
+   "food": [
+    [
+     "葱烧海参",
+     "浓油赤酱味道重，酒也浓，不会被盖掉。"
+    ],
+    [
+     "烤牛小排",
+     "油花多，正好让涩收一收。"
+    ],
+    [
+     "京酱肉丝",
+     "甜面酱偏甜，它果子味够，不会显酸。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-harlan-estate",
+     "同一家人的本庄，涩、酸、酒劲都一样"
+    ],
+    [
+     "w-dominus",
+     "轻半格，更涩，草药味换成铅笔芯"
+    ],
+    [
+     "w-far-niente-cabernet",
+     "轻重差不多，官网就能买"
+    ]
+   ],
+   "label": [
+    [
+     "BOND",
+     "庄主比尔·哈兰母亲娘家的姓"
+    ],
+    [
+     "Quella",
+     "德语，泉水"
+    ],
+    [
+     "Napa Valley Red Wine",
+     "纳帕谷红葡萄酒"
+    ],
+    [
+     "Matriarch",
+     "女族长，五块地剩下的酒调的第二款"
+    ]
+   ],
+   "story": [
+    "另外四块地的名字也有意思：Vecina 是西班牙语的“邻居”，它就挨着哈兰本庄；Pluribus 是拉丁语的“许多”，在春山半山腰；Melbury 是伦敦一个老街区。"
+   ],
+   "src": [
+    [
+     "Napa Wine Project：BOND",
+     "https://www.napawineproject.com/bond/"
+    ],
+    [
+     "维基百科（英文）：哈兰酒庄",
+     "https://en.wikipedia.org/wiki/Harlan_Estate"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "BC 省价目：BOND QUELLA 2018，750 毫升，990 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "香港 Lyndhurst：Bond Quella 2012，750 毫升，3600 港币（搜索页上看到的；复核时这家报 429，没再打开）",
+    "https://lyndhurstwine.com/search?q=bond+quella"
+   ],
+   [
+    "五块地各 7–11 英亩；Quella 头一年 2006，最晚加入；Vecina 头一年 1999；每款 450–600 箱，Matriarch 约 1200 箱",
+    "https://www.napawineproject.com/bond/"
+   ],
+   [
+    "Quella 是德语泉水；老河床抬升，卵石、白火山灰、红火山土；2011 年份的味道",
+    "https://www.napawineproject.com/bond/"
+   ],
+   [
+    "BOND 是哈兰家的酒庄之一；名字是比尔·哈兰母亲娘家的姓（见 Napa Wine Project 的 BOND 页）",
+    "https://en.wikipedia.org/wiki/Harlan_Estate"
+   ],
+   [
+    "葡萄只查到赤霞珠，没有比例；官网只有一个首页，没内容",
+    "https://www.bond.wine/"
+   ],
+   [
+    "酒精度是估的，没查到",
+    ""
+   ]
+  ]
+ },
+ {
+  "seq": null,
+  "cls": "",
+  "rk": [],
+  "tier": "名庄",
+  "shape": "bordeaux",
+  "look": "nap",
+  "screw": 0,
+  "type": "napa-top",
+  "id": "w-schrader",
+  "zh": "施拉德 RBS 赤霞珠",
+  "short": "施拉德 RBS",
+  "aka": [
+   "旭德",
+   "施拉德",
+   "Schrader",
+   "Schrader Cellars"
+  ],
+  "name": "Schrader Cellars RBS Beckstoffer To Kalon Vineyard Cabernet Sauvignon",
+  "maker": "Schrader Cellars",
+  "mz": "施拉德酒庄",
+  "reg": "us-napa-oakville",
+  "gr": [
+   "赤霞珠"
+  ],
+  "abv": "14.5",
+  "lev": [
+   5,
+   4,
+   3,
+   4
+  ],
+  "kw": [
+   "黑加仑",
+   "黑莓",
+   "可可",
+   "甘草"
+  ],
+  "depth": 5,
+  "vin": 2021,
+  "y0": 2001,
+  "y1": 2021,
+  "now": {
+   "p": 399.99,
+   "c": "USD",
+   "d": "2026-12-25",
+   "s": "ABC Fine Wine & Spirits（美国佛州连锁）",
+   "u": "https://abcfws.com/schrader-cellars-rbs-cabernet-sauvignon/803555",
+   "tx": 0
+  },
+  "ps": [
+   {
+    "p": 565,
+    "c": "CAD",
+    "v": 2015,
+    "d": "2026-09",
+    "s": "加拿大 BC 省专卖",
+    "u": "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices",
+    "tx": 0
+   }
+  ],
+  "text": {
+   "one": "名园 To Kalon 的赤霞珠，颜色黑得不透光，酒稠得挂嘴。",
+   "what": [
+    "弗雷德·施拉德原来做艺术品和古董生意，1998 年办了这个酒庄。葡萄来自奥克维尔的 To Kalon 园，跟大种植户贝克斯托弗家买的。",
+    "同一片园子他能装出好几款：RBS、T6、CCS，都是赤霞珠。还有一款 MB，也写着 To Kalon，用的是园里蒙大菲那一片，别拿混了。"
+   ],
+   "money": [
+    "美国佛州的连锁酒铺标 399.99 美元，没写年份，税另算。同店的 MB 也是这个价，那是另一片地的酒。加拿大的 2015 年份是 565 加元。",
+    "想花小钱认识这家，有个姐妹牌子 Double Diamond，也产自奥克维尔，2022 年份香港标 980 港币，便宜一大截。"
+   ],
+   "now": [
+    "2021 年份先收着，2029 年再动它，2037 到 2045 年味道才全放出来，2052 年之前喝光。等不及就找 2015 年份的，少等好几年。"
+   ],
+   "get": "酒庄要先排候补名单。美国有连锁酒铺零卖。",
+   "nose": "黑加仑、黑莓，熟得快成果酱，带可可香。",
+   "mouth": "浓，稠，一口下去全是黑果子，涩紧跟着上来。",
+   "end": "甘草和可可味，留得久。",
+   "cmp": "蒙特斯欧法喝着已经够稠，它还要再厚一格，涩也多一格，颜色黑得更彻底。果子味是一路的。",
+   "land": [
+    "To Kalon 在奥克维尔，1868 年汉密尔顿·克拉布头一个在这儿种葡萄。酒庄说，园里每一小块的赤霞珠，藤的来路都不一样，长出来的味道也各是各的。"
+   ],
+   "food": [
+    [
+     "红酒炖牛肉",
+     "汤汁收得浓，跟酒一样厚。"
+    ],
+    [
+     "烤牛肋排",
+     "大块肥瘦相间的肉，才跟得上它的分量。"
+    ],
+    [
+     "东坡肉",
+     "油脂厚，涩一刮就不腻了。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-opus-one",
+     "也在奥克维尔，轻半格，涩也轻半格"
+    ],
+    [
+     "w-heitz-marthas-vineyard",
+     "同村单块地，薄荷味重，轻一格"
+    ],
+    [
+     "w-caymus-napa-cabernet",
+     "一样厚，涩少一格，便宜得多"
+    ]
+   ],
+   "label": [
+    [
+     "RBS",
+     "这一款的代号，跟 T6、CCS 分开"
+    ],
+    [
+     "Beckstoffer To Kalon Vineyard",
+     "贝克斯托弗家的 To Kalon 园"
+    ],
+    [
+     "Oakville",
+     "奥克维尔，纳帕谷中段的小产区"
+    ],
+    [
+     "Cabernet Sauvignon",
+     "赤霞珠"
+    ]
+   ],
+   "story": [
+    "2000 年，施拉德从桶里尝到一口赤霞珠，打定主意要做一样有劲的，找到 To Kalon，起头只分到一小片藤。同一年，他请来酿酒师托马斯·里弗斯·布朗，这人之前拿手的是仙粉黛。酒庄说，从 2001 年份起才算走上了路。",
+    "现在这个牌子归星座集团，2004 年买下蒙大菲酒庄的也是它。"
+   ],
+   "src": [
+    [
+     "酒庄官网：来历",
+     "https://www.schradercellars.com/pages/about-schrader"
+    ],
+    [
+     "酒庄官网",
+     "https://www.schradercellars.com/"
+    ],
+    [
+     "加拿大 BC 省公开价目",
+     "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+    ],
+    [
+     "ABC Fine Wine：这款酒",
+     "https://abcfws.com/schrader-cellars-rbs-cabernet-sauvignon/803555"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "BC 省价目：SCHRADER RBS BECKSTOFFER TO KALON 2015 标 565 加元",
+    "https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices"
+   ],
+   [
+    "香港 Lyndhurst：Double Diamond Oakville 2022，980 港币",
+    "https://lyndhurstwine.com/search?q=schrader"
+   ],
+   [
+    "1998 年创立，原是艺术品古董商；2000 年尝到桶样，找到 Beckstoffer To Kalon；布朗 2000 年加入，之前做仙粉黛；To Kalon 1868 年始种；每块地各有各的克隆。果串特别小的那种只说用在 Heritage Clone 那款上，跟 RBS 不是一回事，正文已删",
+    "https://www.schradercellars.com/pages/about-schrader"
+   ],
+   [
+    "网站页脚版权写 Constellation Brands（星座集团）；哪年卖的没查到，没写",
+    "https://www.schradercellars.com/pages/about-schrader"
+   ],
+   [
+    "味道按同类写的",
+    ""
+   ],
+   [
+    "Schrader Cellars RBS 赤霞珠，750 毫升，399.99 美元，有货；没标年份，没注明是不是会员价；酒精度 14.5；同店 MB 也是 399.99",
+    "https://abcfws.com/schrader-cellars-rbs-cabernet-sauvignon/803555"
+   ],
+   [
+    "2021 年份是估的，店页没标年份",
+    "估的"
+   ],
+   [
+    "MB 是 Monastery Block，在 To Kalon 园西北边，以赤霞珠为主；RBS 是不是只用赤霞珠没核到，比例删了",
+    "https://www.schradercellars.com/pages/about-schrader"
+   ]
+  ]
+ },
+ {
+  "seq": null,
+  "cls": "",
+  "rk": [],
+  "tier": "名庄",
+  "shape": "bordeaux",
+  "look": "nap",
+  "screw": 0,
+  "type": "napa-top",
+  "id": "w-hundred-acre",
+  "zh": "百亩 凯莉摩根园 赤霞珠",
+  "short": "百亩 凯莉摩根",
+  "aka": [
+   "百英亩",
+   "百亩酒庄",
+   "Hundred Acre"
+  ],
+  "name": "Hundred Acre Kayli Morgan Vineyard Cabernet Sauvignon",
+  "maker": "Hundred Acre",
+  "mz": "百亩酒庄",
+  "reg": "us-napa",
+  "gr": [
+   "赤霞珠"
+  ],
+  "abv": "14–15.5",
+  "lev": [
+   5,
+   3.5,
+   3,
+   4.5
+  ],
+  "kw": [
+   "黑加仑",
+   "黑莓",
+   "香草",
+   "可可"
+  ],
+  "depth": 5,
+  "vin": 2017,
+  "y0": 2006,
+  "y1": 2021,
+  "now": {
+   "p": 4800,
+   "c": "HKD",
+   "v": 2017,
+   "d": "2026-12-25",
+   "s": "Lyndhurst（香港酒商）",
+   "u": "https://lyndhurstwine.com/search?q=hundred+acre"
+  },
+  "text": {
+   "one": "稠得发滑的纳帕赤霞珠，只用凯莉摩根这一块地的葡萄。",
+   "what": [
+    "酒庄在圣海伦娜。凯莉摩根是一块地的名字，这瓶赤霞珠就用那儿的葡萄。同一家的赤霞珠还有 Ark、Morgan’s Way、Few and Far Between。",
+    "同一家还出过一款西拉，叫 Ancient Way。名字各起各的，买之前把整行英文看完。"
+   ],
+   "money": [
+    "香港酒商标 4800 港币，2017 年份。同店里，他家别的赤霞珠从 4550 到 5800 港币，Wraith 2017 年份最低，Dark Ark 最高，这瓶在当中偏低。"
+   ],
+   "now": [
+    "2017 年份已经够得着了，涩还紧。放到 2030 至 2037 年更圆，2043 年是头。"
+   ],
+   "get": "酒庄直卖要排候补。香港有酒商零卖。",
+   "nose": "黑加仑、黑莓，熟得发甜，底下垫着香草和一点可可。",
+   "mouth": "稠，滑得像绸子，涩裹在果子里，不扎人。",
+   "end": "可可和香草的甜香，拖得不短。",
+   "cmp": "黄尾袋鼠西拉也是软滑一路，可它要重上两格，涩也多一格半，酒劲更冲。黄尾是樱桃果酱，它是黑莓加可可。",
+   "land": [
+    "酒庄所在的圣海伦娜在纳帕谷北段，夹在两道山当中，比旁边几个产区热一些，夏天常到三十多度。天热，葡萄熟得透，酒就稠，劲也大。"
+   ],
+   "food": [
+    [
+     "蜜汁叉烧",
+     "叉烧带甜，它的果子熟，两边都不吃亏。"
+    ],
+    [
+     "黑椒牛排",
+     "胡椒冲，它的果子味够浓，压得住。"
+    ],
+    [
+     "酱爆羊肉",
+     "酱浓肉膻，酒稠一点才不会没味。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-caymus-napa-cabernet",
+     "一样厚，涩再少半格，价是零头"
+    ],
+    [
+     "w-screaming-eagle",
+     "更贵的纳帕名庄，轻半格，涩多半格"
+    ],
+    [
+     "w-penfolds-389",
+     "轻半格，涩一样，国内到处有"
+    ]
+   ],
+   "label": [
+    [
+     "Hundred Acre",
+     "一百英亩，酒庄名"
+    ],
+    [
+     "Kayli Morgan Vineyard",
+     "凯莉摩根园，葡萄全从这块地来"
+    ],
+    [
+     "Napa Valley",
+     "纳帕谷"
+    ]
+   ],
+   "story": [
+    "从哪儿买，酒庄有话在先：只有授权经销商、进口商卖出来的，它才担保来路，别处买的不管。名单按国家列在官网上，买之前可以对一对。它还有两家姐妹酒庄，Fortunate Son 和 Summer Dreams。"
+   ],
+   "src": [
+    [
+     "百亩酒庄官网",
+     "https://www.hundredacre.com/"
+    ],
+    [
+     "百亩酒庄官网：经销商",
+     "https://www.hundredacre.com/locator/"
+    ],
+    [
+     "维基百科（英文）：圣海伦娜产区",
+     "https://en.wikipedia.org/wiki/St._Helena_AVA"
+    ],
+    [
+     "Lyndhurst（香港酒商）：标价",
+     "https://lyndhurstwine.com/search?q=hundred+acre"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "只担保授权经销商、进口商卖的酒；姐妹酒庄 Fortunate Son、Summer Dreams",
+    "https://www.hundredacre.com/locator/"
+   ],
+   [
+    "地址在圣海伦娜，要排候补；创办人、哪年开的没查到靠得住的出处，没写",
+    "https://www.hundredacre.com/"
+   ],
+   [
+    "酒精度是估的，没查到",
+    ""
+   ],
+   [
+    "圣海伦娜在纳帕谷北段，夹在 Vaca 和 Mayacamas 两道山之间，比邻近产区略热，夏天常到华氏九十多度",
+    "https://en.wikipedia.org/wiki/St._Helena_AVA"
+   ],
+   [
+    "味道按同类写的",
+    "同类"
+   ],
+   [
+    "香港 Lyndhurst 搜索页，都是 750 毫升：Kayli Morgan 2017 标 4800 港币；Wraith 2017 标 4550、2018 标 4950；Ark 2019、Morgan’s Way 2019 标 5250；Few and Far Between 2018 标 4900；Dark Ark 2018 标 5800；Ancient Way 西拉 2006 标 4850。单品页报 429",
+    "https://lyndhurstwine.com/search?q=hundred+acre"
+   ]
+  ]
+ },
+ {
+  "seq": null,
+  "cls": "",
+  "rk": [],
+  "tier": "名庄",
+  "shape": "bordeaux",
+  "look": "nap",
+  "screw": 0,
+  "type": "napa-top",
+  "id": "w-abreu",
+  "zh": "阿布鲁 托雷维洛斯",
+  "short": "阿布鲁",
+  "aka": [
+   "亚伯鲁",
+   "阿布鲁酒庄",
+   "Abreu",
+   "Thorevilos"
+  ],
+  "name": "Abreu Vineyards Thorevilos Napa Valley",
+  "maker": "Abreu Vineyards",
+  "mz": "阿布鲁酒庄",
+  "reg": "us-napa",
+  "gr": [
+   "赤霞珠"
+  ],
+  "abv": "14–15",
+  "lev": [
+   4.5,
+   4,
+   3.5,
+   4
+  ],
+  "kw": [
+   "黑莓",
+   "黑加仑",
+   "李子",
+   "雪松",
+   "烟草"
+  ],
+  "depth": 5,
+  "vin": 2014,
+  "y0": 2000,
+  "y1": 2021,
+  "now": {
+   "p": 5500,
+   "c": "HKD",
+   "v": 2014,
+   "d": "2026-12-25",
+   "s": "Lyndhurst（香港酒商）",
+   "u": "https://lyndhurstwine.com/products/abreu-thorevilos-2014"
+  },
+  "text": {
+   "one": "给啸鹰、哈兰、寇金这些名庄管过葡萄园的人，留给自己酿的一瓶。",
+   "what": [
+    "大卫·阿布鲁是种葡萄的，出身牧场人家，在纳帕长大。自己有四块地，托雷维洛斯是其中一块，另外三块叫 Madrona Ranch、Cappella、Las Posadas。",
+    "酒是赤霞珠打底的混酿。哪些葡萄同一天熟，就一起摘、一起下罐发酵，不管是什么品种。"
+   ],
+   "money": [
+    "香港标 5500 港币，2014 年份。同店 Cappella 2013 年份也是这个数。",
+    "四块地混着装的 Rothwell Hyde 便宜得多，2014 年份打折后 1650 港币，先喝它认认路子也行。"
+   ],
+   "now": [
+    "2014 年份已经能喝，往后几年香味出得更足。2028 到 2036 年最顺口，2043 年前喝掉。"
+   ],
+   "get": "香港有酒商零卖。酒庄官网只收会员，要排队。",
+   "nose": "黑莓、黑加仑，带一点巧克力和香草。",
+   "mouth": "满口深色果子，李子带点辣，涩有劲，酸也顶得住。",
+   "end": "雪松和干烟叶味，慢慢才散。",
+   "cmp": "比靓茨伯涩少半格，别的都一样。靓茨伯烤木头味重，它的果子更熟，李子味更多。",
+   "land": [
+    "这一带夹在圣海伦娜和豪厄尔山两个产区中间，哪边都不算，酒标只写纳帕谷。酒庄现在那片地有 200 英亩，葡萄占 40 英亩，土里小石子多，水漏得快。"
+   ],
+   "food": [
+    [
+     "酱肘子",
+     "皮糯油多，涩一搭上去就软了。"
+    ],
+    [
+     "烤鸭",
+     "鸭皮的油香配它的李子味，还省了甜面酱。"
+    ],
+    [
+     "干煸牛肉丝",
+     "又干又香又带点辣，酒里的李子也带点辣，正好凑一对。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-screaming-eagle",
+     "阿布鲁替它重种过葡萄园，价要高得多"
+    ],
+    [
+     "w-dunn-howell-mountain",
+     "隔壁山上的，涩多半格，更耐放"
+    ],
+    [
+     "w-spottswoode-estate-cabernet",
+     "圣海伦娜的，轻半格，酒劲小"
+    ]
+   ],
+   "label": [
+    [
+     "Thorevilos",
+     "托雷维洛斯，这块地的名字"
+    ],
+    [
+     "Abreu",
+     "庄主的姓"
+    ],
+    [
+     "Napa Valley",
+     "纳帕谷，它不属于下面哪个小产区"
+    ],
+    [
+     "Rothwell Hyde",
+     "同一家四块地混的那款，用的是早年住在豪厄尔山上一个人的名字"
+    ]
+   ],
+   "story": [
+    "叫托雷维洛斯的地，前后有两块。头一块 22 英亩，是他和酿酒师理查德·福曼一起种的，管到 2019 年，如今改名叫 Ecotone。2014 年份这样的老酒，是那时候的。",
+    "2019 年他在附近买下另一块，接着用老名字。那儿他小时候常去玩，没有葡萄，只有松树、红杉和一片老橄榄林。第二年山火烧过来，老房子和酒厂都没了。"
+   ],
+   "src": [
+    [
+     "酒庄官网：托雷维洛斯",
+     "https://abreuvineyards.com/wines/thorevilos"
+    ],
+    [
+     "酒庄官网：来历",
+     "https://abreuvineyards.com/about/roots"
+    ],
+    [
+     "维基百科（英文）：大卫·阿布鲁",
+     "https://en.wikipedia.org/wiki/David_Abreu"
+    ],
+    [
+     "Napa Wine Project：阿布鲁",
+     "https://www.napawineproject.com/abreu-vineyard/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "香港 Lyndhurst：Thorevilos 2014 标 5500 港币，Cappella 2013 标 5500，Rothwell Hyde 2014 标 1650（原价 1800），都是 750 毫升（复核时这家报 429，没再打开）",
+    "https://lyndhurstwine.com/search?q=abreu"
+   ],
+   [
+    "在圣海伦娜和豪厄尔山两个产区之间，不属于任何小产区；共 200 英亩，葡萄 40 英亩；多卵石，排水好",
+    "https://abreuvineyards.com/wines/thorevilos"
+   ],
+   [
+    "小时候常去，当时只有松树、红杉、老橄榄林；同一天熟的一起摘",
+    "https://abreuvineyards.com/"
+   ],
+   [
+    "牧场主家庭；四块地；从 100 桶里挑出约 12000 瓶",
+    "https://abreuvineyards.com/about/roots"
+   ],
+   [
+    "给啸鹰、哈兰、寇金、布莱恩特、阿劳霍等管过葡萄园；原来的 Thorevilos 园 22 英亩，跟福曼一起种、管到 2019 年，现名 Ecotone；2019 年买下的是附近另一块 200 英亩的地，2020 年 Glass Fire 烧掉那里的老房子和酒厂；Rothwell Hyde 是住在豪厄尔山的一个人；共同发酵；淘汰一半以上",
+    "https://www.napawineproject.com/abreu-vineyard/"
+   ],
+   [
+    "2006 年受聘给啸鹰重种；九十年代末跟 Richard Forman 合租 Thorevilos",
+    "https://en.wikipedia.org/wiki/David_Abreu"
+   ],
+   [
+    "味道按同类写的，参照同一家的 Rothwell Hyde 2015",
+    "https://www.napawineproject.com/abreu-vineyard/"
+   ],
+   [
+    "葡萄比例没查到；酒精度是估的",
+    ""
+   ]
+  ]
+ },
+ {
+  "seq": null,
+  "cls": "",
+  "rk": [],
+  "tier": "名庄",
+  "shape": "bordeaux",
+  "look": "nap",
+  "screw": 0,
+  "type": "napa-top",
+  "id": "w-eisele",
+  "zh": "艾瑟尔园 赤霞珠",
+  "short": "艾瑟尔园",
+  "aka": [
+   "爱斯乐",
+   "阿劳霍",
+   "Araujo",
+   "Eisele Vineyard"
+  ],
+  "name": "Eisele Vineyard Cabernet Sauvignon",
+  "maker": "Eisele Vineyard Estate",
+  "mz": "艾瑟尔园酒庄",
+  "reg": "us-napa-calistoga",
+  "gr": [
+   "赤霞珠"
+  ],
+  "abv": "14–15",
+  "lev": [
+   4.5,
+   4,
+   3.5,
+   4
+  ],
+  "kw": [
+   "黑树莓",
+   "樱桃",
+   "紫罗兰",
+   "李子"
+  ],
+  "depth": 4.5,
+  "vin": 2019,
+  "y0": 1991,
+  "y1": 2023,
+  "now": {
+   "p": 4250,
+   "c": "HKD",
+   "v": 2019,
+   "d": "2026-12-25",
+   "s": "Lyndhurst（香港酒商）",
+   "u": "https://lyndhurstwine.com/products/eisele-vineyard-cabernet-sauvignon-2019"
+  },
+  "ps": [
+   {
+    "p": 295,
+    "c": "GBP",
+    "v": 2001,
+    "d": "2026-12-25",
+    "s": "NY Wines（英国酒铺）",
+    "u": "https://nywines.co.uk/products/araujo-eisele-vineyard-cabernet-sauvignon-2001-bottle",
+    "k": "促销价，旧名阿劳霍"
+   }
+  ],
+  "text": {
+   "one": "酒庄换过东家，也改过名，那块地一直叫艾瑟尔，酒名就跟着地走。",
+   "what": [
+    "纳帕谷北头卡利斯托加的一块老园子，162 英亩里种了 38 英亩葡萄，赤霞珠占大头。",
+    "以前叫阿劳霍酒庄，2013 年，拉图背后的皮诺家买下，2016 年改成现在这个名字。2012 年份和更早的，标上写的是 Araujo。"
+   ],
+   "money": [
+    "香港标 4250 港币，2019 年份。同一家的第二款酒 Altagracia，2018 年份 1150 港币，四分之一出头。",
+    "老瓶子不见得更贵：英国一家店的 2001 年份，写着阿劳霍的旧名，打完折 295 英镑。"
+   ],
+   "now": [
+    "2019 年份 2027 年起才能喝，眼下涩得明显。放到 2035 到 2043 年合适，2050 年是头。写着 Araujo 的老年份，现在就能开。"
+   ],
+   "get": "香港、英国有酒商零卖。搜 Eisele 不够，再搜一遍 Araujo。",
+   "nose": "黑树莓、樱桃，夹着紫罗兰的香。",
+   "mouth": "涩细，不扎嘴。果子味新鲜，有酸提着，喝着不闷。",
+   "end": "李子味收尾，拖得挺长。",
+   "cmp": "跟靓茨伯放一起喝，厚薄、酸、酒劲都一样，涩少半格。差在味道：靓茨伯是烟草、烤木头，它是新鲜树莓。",
+   "land": [
+    "白天热，夜里能一下降二十多度。西边的山有个豁口，下午太平洋的凉风从那儿灌进来，葡萄才没晒过头，酸留得住。脚下是老河床，土薄，挖下去全是圆石头。"
+   ],
+   "food": [
+    [
+     "葱爆羊肉",
+     "葱香肉嫩，它的果子味不会盖过去。"
+    ],
+    [
+     "卤牛腱",
+     "肉紧，多嚼几口，涩就不显了。"
+    ],
+    [
+     "菌菇炖鸡",
+     "鲜味重，跟它的酸一起不腻口。"
+    ],
+    [
+     "煎鸭胸配樱桃汁",
+     "酱汁里的樱桃，酒里也有。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-chateau-montelena-cabernet",
+     "也在卡利斯托加，轻半格，涩少半格"
+    ],
+    [
+     "w-latour",
+     "同一个老板的波尔多，更涩，等更久"
+    ],
+    [
+     "w-inglenook-rubicon",
+     "轻半格，酸一样，便宜些"
+    ]
+   ],
+   "label": [
+    [
+     "Eisele Vineyard",
+     "艾瑟尔园，1969 年买下它的那对夫妇姓艾瑟尔"
+    ],
+    [
+     "Araujo Estate",
+     "2012 年份和更早用的名字"
+    ],
+    [
+     "Napa Valley",
+     "纳帕谷"
+    ],
+    [
+     "Altagracia",
+     "同一家的第二款酒"
+    ]
+   ],
+   "story": [
+    "1971 年，山脊酒庄拿这块地的葡萄单独装过一瓶，是加州头一批写明单块地的酒。后来约瑟夫·菲尔普斯接着用它，1974、1975 年份成了名。",
+    "1990 年阿劳霍夫妇买下园子，办起阿劳霍酒庄，一做二十多年，才把地、酒庄和牌子一起卖掉。"
+   ],
+   "src": [
+    [
+     "Napa Wine Project：艾瑟尔园",
+     "https://www.napawineproject.com/eisele-vineyard/"
+    ],
+    [
+     "维基百科（英文）：阿劳霍酒庄",
+     "https://en.wikipedia.org/wiki/Araujo_Estate_Wines"
+    ],
+    [
+     "维基百科（英文）：拉图",
+     "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Latour"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "NY Wines：Araujo Eisele Vineyard 2001，促销 295 英镑，原价 399，单瓶",
+    "https://www.nywines.co.uk/search?q=napa"
+   ],
+   [
+    "1990 年买下 162 英亩，含 38 英亩葡萄园；2013 年皮诺的 Artemis 收购；2016 年改名，维基说最后一个用 Araujo 名的年份是 2013，Napa Wine Project 说是 2012，正文写“2012 年份和更早”，两边都不错",
+    "https://en.wikipedia.org/wiki/Araujo_Estate_Wines"
+   ],
+   [
+    "1969 年 Eisele 夫妇买下；Ridge 1971；Phelps 1974、1975；山口的凉风、温差 40–50 华氏度、老河床圆石",
+    "https://www.napawineproject.com/eisele-vineyard/"
+   ],
+   [
+    "2019 年份：黑树莓、樱桃、紫罗兰，涩圆细；桶里 19 个月，全新橡木",
+    "https://www.napawineproject.com/eisele-vineyard/"
+   ],
+   [
+    "皮诺 1993 年买下拉图",
+    "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Latour"
+   ],
+   [
+    "2019 年份的比例没查到（2014 是 99% 赤霞珠，2021 是 100%），所以没写 pct；酒精度是估的",
+    "https://www.napawineproject.com/eisele-vineyard/"
+   ],
+   [
+    "香港 Lyndhurst 搜索页：Eisele Vineyard 赤霞珠 2019 标 4250 港币，Altagracia 2018 标 1150，都是 750 毫升",
+    "https://lyndhurstwine.com/search?q=eisele+vineyard"
+   ]
+  ]
+ },
+ {
+  "seq": null,
+  "cls": "",
+  "rk": [],
+  "tier": "名庄",
+  "shape": "bordeaux",
+  "look": "nap",
+  "screw": 0,
+  "type": "napa-top",
+  "id": "w-dalla-valle-maya",
+  "zh": "达拉瓦勒 玛雅",
+  "short": "达拉瓦勒玛雅",
+  "aka": [
+   "达拉维勒",
+   "达拉瓦莱",
+   "玛雅",
+   "Maya"
+  ],
+  "name": "Dalla Valle Vineyards Maya Proprietary Red",
+  "maker": "Dalla Valle Vineyards",
+  "mz": "达拉瓦勒酒庄",
+  "reg": "us-napa-oakville",
+  "gr": [
+   "赤霞珠",
+   "品丽珠"
+  ],
+  "pct": [
+   67,
+   33
+  ],
+  "pctv": "2023 年份",
+  "abv": "14–15",
+  "lev": [
+   4.5,
+   4,
+   3.5,
+   4
+  ],
+  "kw": [
+   "黑樱桃",
+   "黑加仑",
+   "桂皮",
+   "雪松",
+   "铅笔芯"
+  ],
+  "depth": 4.5,
+  "vin": 2023,
+  "y0": 1988,
+  "y1": 2023,
+  "win": [
+   5,
+   22
+  ],
+  "winb": "酒评人加洛尼",
+  "now": {
+   "p": 405,
+   "c": "GBP",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "Farr Vintners（伦敦酒商）",
+   "u": "https://www.farrvintners.com/wine.php?wine=119510",
+   "tx": 0,
+   "k": "英国保税价，3 瓶箱折单瓶"
+  },
+  "ps": [
+   {
+    "p": 410,
+    "c": "GBP",
+    "v": 2022,
+    "d": "2026-12-25",
+    "s": "Farr Vintners（伦敦酒商）",
+    "u": "https://www.farrvintners.com/winelist.php?region=35",
+    "tx": 0,
+    "k": "英国保税价，3 瓶箱折单瓶"
+   }
+  ],
+  "text": {
+   "one": "爹妈用女儿的名字给地起名，如今这瓶酒由女儿自己来酿。",
+   "what": [
+    "奥克维尔东边山坡上的小庄，20 英亩葡萄，一年总共约 2500 箱。玛雅是庄里的招牌。",
+    "赤霞珠里掺一大份品丽珠，图它花香足。掺多少每年变：2023 年份掺了三分之一，2022 年份反过来，品丽珠占了 55%。"
+   ],
+   "money": [
+    "伦敦酒商按三瓶一箱卖，2023 年份折下来 405 英镑一瓶，2022 年份 410 英镑，都没含税。",
+    "同一家还有 MDV、Collina 和一款普通赤霞珠，标上没有 Maya 这个词的，就不是这瓶。"
+   ],
+   "now": [
+    "酒评人加洛尼说 2023 年份 2028 到 2045 年喝。现在开早了，2032 到 2040 年是舒服的那一段。"
+   ],
+   "get": "伦敦有酒商整箱卖，一箱三瓶。国内少见。",
+   "nose": "先是花香，接着红果子、摩卡、桂皮，还有新皮子味。",
+   "mouth": "黑樱桃和黑加仑，后头有点铅笔芯味。涩来得密，酸也跟得上。",
+   "end": "咸鲜，最后一点雪松。",
+   "cmp": "蒙特斯欧法是纯果子加咖啡，它多了花香和桂皮。喝着重半格，涩多一格，酸也高一点。",
+   "land": [
+    "庄子在一片高台上，红色的火山土，含铁多，混着黏土和老石头。20 英亩分成 18 小块，各管各的。招牌用的那块在西南角。"
+   ],
+   "food": [
+    [
+     "五香牛肉",
+     "桂皮八角的香，它自己也有一点。"
+    ],
+    [
+     "香酥鸭",
+     "皮脆油厚，酸能把油腻带走。"
+    ],
+    [
+     "意式炖小牛膝",
+     "骨髓香浓，配得上这么多涩。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-dominus",
+     "轻半格，酒劲小些，也有铅笔芯味"
+    ],
+    [
+     "w-cain-five",
+     "五样葡萄混的，轻半格，涩少半格"
+    ],
+    [
+     "w-opus-one",
+     "也在奥克维尔，涩轻半格，好买得多"
+    ]
+   ],
+   "label": [
+    [
+     "Maya",
+     "玛雅，庄主的女儿"
+    ],
+    [
+     "Proprietary Red",
+     "自家混的红酒，所以没单写葡萄名"
+    ],
+    [
+     "Oakville",
+     "奥克维尔"
+    ]
+   ],
+   "story": [
+    "古斯塔夫·达拉瓦勒是意大利人，做潜水器材起家，太太直子生在神户。1982 年两人来纳帕买地，本想跟一位法国大厨合开度假村，没办成，才改酿酒。",
+    "1987 年女儿玛雅出生，那年新种的五英亩赤霞珠就叫了她的名字，1988 年酿出头一瓶。1995 年古斯塔夫去世，直子撑了下来。2021 年起玛雅当酿酒师。"
+   ],
+   "src": [
+    [
+     "酒庄官网：来历",
+     "https://www.dallavallevineyards.com/story"
+    ],
+    [
+     "酒庄官网：玛雅",
+     "https://www.dallavallevineyards.com/wines/maya"
+    ],
+    [
+     "Napa Wine Project：达拉瓦勒",
+     "https://www.napawineproject.com/dalla-valle-vineyards/"
+    ],
+    [
+     "Farr Vintners：玛雅 2023",
+     "https://www.farrvintners.com/wine.php?wine=119510"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Farr：2023 年份 3 瓶一箱 1215 英镑保税，折 405；2022 年份 1230，折 410",
+    "https://www.farrvintners.com/winelist.php?region=35"
+   ],
+   [
+    "2023 年份 67% 赤霞珠、33% 品丽珠；花香、红果、摩卡、桂皮、雪松、新皮子、黑加仑、石墨；加洛尼说 2028–2045，另一位说 2026–2040",
+    "https://www.farrvintners.com/wine.php?wine=119510"
+   ],
+   [
+    "1986 年建庄；1987 年种五英亩赤霞珠，用同年出生的女儿的名字",
+    "https://www.dallavallevineyards.com/story"
+   ],
+   [
+    "头一个年份 1988",
+    "https://www.dallavallevineyards.com/wines/maya"
+   ],
+   [
+    "20 英亩，18 块，含铁火山土",
+    "https://www.dallavallevineyards.com/vineyards"
+   ],
+   [
+    "1982 年买地；度假村没办成；1995 年古斯塔夫去世；约 2500 箱；2022 年份品丽珠 55%；玛雅 2021 年起任酿酒师",
+    "https://www.napawineproject.com/dalla-valle-vineyards/"
+   ],
+   [
+    "酒精度是估的，没查到",
+    ""
+   ]
+  ]
+ },
+ {
+  "seq": null,
+  "cls": "",
+  "rk": [],
+  "tier": "名庄",
+  "shape": "bordeaux",
+  "look": "nap",
+  "screw": 0,
+  "type": "napa-top",
+  "id": "w-scarecrow",
+  "zh": "稻草人 赤霞珠",
+  "short": "稻草人",
+  "aka": [
+   "史卡克罗",
+   "稻草人酒庄",
+   "Scarecrow"
+  ],
+  "name": "Scarecrow Cabernet Sauvignon",
+  "maker": "Scarecrow",
+  "mz": "稻草人酒庄",
+  "reg": "us-napa-rutherford",
+  "gr": [
+   "赤霞珠"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "维基百科说是纯赤霞珠",
+  "abv": "14–15",
+  "lev": [
+   4.5,
+   3.5,
+   3,
+   4.5
+  ],
+  "kw": [
+   "黑莓",
+   "李子",
+   "黑樱桃",
+   "摩卡",
+   "黑巧克力"
+  ],
+  "depth": 5,
+  "vin": 2023,
+  "y0": 2003,
+  "y1": 2023,
+  "text": {
+   "one": "参与过《绿野仙踪》的制片人种下的赤霞珠，外孙拿来酿酒，起名稻草人。",
+   "what": [
+    "地在卢瑟福，紧挨着炉边酒庄。现在种着 25 英亩，其中两英亩上下还是 1945 年那批老藤，八十多岁了，照样结果。",
+    "全靠下雨，不浇水。哪棵病了就系一条粉带子，连系三年才拔掉重种。"
+   ],
+   "money": [
+    "2005 年份当年在邮购名单上卖 150 美元一瓶，那是将近二十年前的价，别拿来当现在的行情。",
+    "钱不够可以看它的弟弟 M. Étain，用的是没选进正牌的那几桶，2008 年头一回出，名字也是从《绿野仙踪》里来的。"
+   ],
+   "now": [
+    "新出的这批太年轻，等到 2031 年再开，2039 到 2047 年味道全出来，能放到 2054 年。想早点喝，就找早几个年份的。"
+   ],
+   "get": "酒庄的邮购名单要等四年左右。",
+   "nose": "黑莓、黑李子、黑樱桃，后头有摩卡。",
+   "mouth": "厚，可是涩细，喝着软。酒劲不小，咽的时候有点热。",
+   "end": "黑巧克力和浓咖啡的苦香。",
+   "cmp": "它跟奔富 Bin 389 厚薄、涩、酸都一样，酒劲多半格。389 的椰子味是木桶给的，它更像黑李子蘸咖啡。",
+   "land": [
+    "老藤接在一种叫 St. George 的老式砧木上，也就是埋在土里的那截根。根瘤蚜虫专啃葡萄根，偏偏啃不动这种砧木，这两英亩才一直留到现在。"
+   ],
+   "food": [
+    [
+     "炭烤牛排",
+     "外头焦香，跟它的咖啡味是一类。"
+    ],
+    [
+     "梅菜扣肉",
+     "肥瘦各半，酒厚才不会被压下去。"
+    ],
+    [
+     "可乐鸡翅（别配）",
+     "菜太甜，酒会显得又苦又辣嗓子。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-inglenook-rubicon",
+     "就在隔壁，轻半格，更涩，便宜得多"
+    ],
+    [
+     "w-bv-georges-de-latour",
+     "同村老牌子，酒劲少半格，好买"
+    ],
+    [
+     "w-quintessa",
+     "也在卢瑟福，轻半格，草药味多"
+    ]
+   ],
+   "label": [
+    [
+     "Scarecrow",
+     "稻草人，《绿野仙踪》里缺脑子的那位"
+    ],
+    [
+     "Rutherford",
+     "卢瑟福，纳帕谷中段的小产区"
+    ],
+    [
+     "M. Étain",
+     "锡先生，就是铁皮人，这家的第二款酒"
+    ],
+    [
+     "Cabernet Sauvignon",
+     "赤霞珠，这瓶只用它一样"
+    ]
+   ],
+   "story": [
+    "科恩是米高梅的制片人，1943 年买下这块地，邻居炉边酒庄的主人劝他种赤霞珠。他种了 80 英亩，自己活到 100 岁，1996 年才走。",
+    "2003 年庄园打包出售，外孙布雷特·洛佩兹跟导演科波拉一起，花 3360 万美元接下来，当年就酿了头一瓶。2020 年山火的烟熏坏了葡萄，那年没有稻草人。"
+   ],
+   "src": [
+    [
+     "维基百科（英文）：稻草人",
+     "https://en.wikipedia.org/wiki/Scarecrow_(wine)"
+    ],
+    [
+     "Napa Wine Project：稻草人",
+     "https://www.napawineproject.com/scarecrow/"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "科恩 1943 年买地，1945 年种 80 英亩赤霞珠，活到 100 岁；现在 25 英亩",
+    "https://en.wikipedia.org/wiki/Scarecrow_(wine)"
+   ],
+   [
+    "约 2 英亩 1945 年老藤，St. George 砧木，不浇水，粉带子记三年；2003 年 3360 万美元卖给洛佩兹和科波拉；头一年 2003；2020 年没酿；等约 4 年；摩卡、黑巧克力、浓缩咖啡来自 2013 年份",
+    "https://www.napawineproject.com/scarecrow/"
+   ],
+   [
+    "100% 赤霞珠；2008 年的报道说 2005 年份在邮购名单上 150 美元一瓶",
+    "https://en.wikipedia.org/wiki/Scarecrow_(wine)"
+   ],
+   [
+    "M. Étain 用没选进 Scarecrow 的酒调，2008 年头一回推出，意思是锡先生；2013 年份的 Scarecrow 有黑莓、深色樱桃、黑李、巧克力、摩卡",
+    "https://www.napawineproject.com/scarecrow/"
+   ],
+   [
+    "现价没查到；2023 年份是估的；酒精度是估的",
+    "估的"
+   ]
+  ]
+ },
+ {
+  "seq": null,
+  "cls": "",
+  "rk": [],
+  "tier": "名庄",
+  "shape": "bordeaux",
+  "look": "nap",
+  "screw": 0,
+  "type": "napa-top",
+  "id": "w-continuum",
+  "zh": "延续",
+  "short": "延续",
+  "aka": [
+   "康田努",
+   "康缇努姆",
+   "延续酒庄",
+   "Continuum"
+  ],
+  "name": "Continuum Napa Valley Proprietary Red",
+  "maker": "Continuum Estate",
+  "mz": "延续酒庄",
+  "reg": "us-napa",
+  "gr": [
+   "赤霞珠",
+   "品丽珠",
+   "梅洛",
+   "小维多"
+  ],
+  "pct": [
+   46,
+   41,
+   7,
+   6
+  ],
+  "pctv": "2023 年份",
+  "abv": "14–15",
+  "lev": [
+   4,
+   3.5,
+   3.5,
+   4
+  ],
+  "kw": [
+   "草莓",
+   "樱桃",
+   "紫罗兰",
+   "鼠尾草",
+   "橙皮"
+  ],
+  "depth": 4,
+  "vin": 2023,
+  "y0": 2005,
+  "y1": 2023,
+  "win": [
+   4,
+   27
+  ],
+  "winb": "《葡萄酒倡导家》",
+  "now": {
+   "p": 170,
+   "c": "GBP",
+   "v": 2023,
+   "d": "2026-12-25",
+   "s": "Farr Vintners（伦敦酒商）",
+   "u": "https://www.farrvintners.com/wine.php?wine=118864",
+   "tx": 0,
+   "k": "英国保税价，6 瓶箱折单瓶"
+  },
+  "ps": [
+   {
+    "p": 158.33,
+    "c": "GBP",
+    "v": 2021,
+    "d": "2026-12-25",
+    "s": "Farr Vintners（伦敦酒商）",
+    "u": "https://www.farrvintners.com/wine.php?wine=107796",
+    "tx": 0,
+    "k": "英国保税价，6 瓶箱折单瓶"
+   },
+   {
+    "p": 108.33,
+    "c": "GBP",
+    "v": 2015,
+    "d": "2026-12-25",
+    "s": "Farr Vintners（伦敦酒商）",
+    "u": "https://www.farrvintners.com/wine.php?wine=68843",
+    "tx": 0,
+    "k": "英国保税价，6 瓶箱折单瓶"
+   }
+  ],
+  "text": {
+   "one": "蒙大菲家丢了老酒庄，儿女第二年从头再来，给新酒起名叫“延续”。",
+   "what": [
+    "开酒庄的是罗伯特·蒙大菲的儿子蒂姆和女儿玛西娅。葡萄园在普里查德山高处，71 英亩。",
+    "品丽珠放得特别多，2023 年份占了 41%，跟赤霞珠差不多对半，所以闻着花香重，不像多数纳帕那么黑浓。"
+   ],
+   "money": [
+    "伦敦酒商整箱卖，2023 年份折 170 英镑一瓶，没含税。2015 年份才 108 英镑，放了十年反倒便宜，喝老的划算。"
+   ],
+   "now": [
+    "《葡萄酒倡导家》给 2023 年份的说法是 2027 到 2050 年。2027 年起能开，2033 到 2043 年喝着最顺。"
+   ],
+   "get": "伦敦有酒商整箱卖。酒庄自己的网店也收订单，得先登记。",
+   "nose": "紫罗兰、玫瑰花瓣，还有鼠尾草。",
+   "mouth": "草莓、樱桃，夹着一丝橙皮。涩不硌嘴，酸得清爽，浓可是不压舌头。",
+   "end": "咸鲜，花香留到最后。",
+   "cmp": "瑞格尔侯爵珍藏的酸跟它一样，酒劲也一样，它再重半格、涩半格。那瓶是桂皮、香草，这瓶是花和橙皮。",
+   "land": [
+    "园子在 400 到 490 米高，雾上不来。红色的火山土，石头多，又瘦又漏水，藤长不旺，果子小。这些藤有 1991 年种的，也有 2010 年后补的。"
+   ],
+   "food": [
+    [
+     "番茄牛腩",
+     "番茄的酸对得上它的酸。"
+    ],
+    [
+     "迷迭香烤鸡",
+     "草药香和它的鼠尾草味连成一片。"
+    ],
+    [
+     "小炒黄牛肉",
+     "香辣里带鲜，油也不少，酒的酸能解腻。"
+    ],
+    [
+     "炭烤羊小排",
+     "羊肉嫩，不用太涩的酒。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-mondavi-napa-cabernet",
+     "他们家卖掉的那个老牌子，一样重，酸少"
+    ],
+    [
+     "w-opus-one-overture",
+     "轻半格，涩少半格，酸一样"
+    ],
+    [
+     "w-dominus",
+     "一样重，更涩，花香也有"
+    ]
+   ],
+   "label": [
+    [
+     "Continuum",
+     "英文，接连不断"
+    ],
+    [
+     "Sage Mountain Vineyard",
+     "鼠尾草山葡萄园，他们给自家这片地起的名"
+    ],
+    [
+     "Tim Mondavi",
+     "蒂姆·蒙大菲，酿酒的人"
+    ]
+   ],
+   "story": [
+    "罗伯特·蒙大菲 1966 年开了自己的酒庄，后来上了市。2004 年，家里被迫把它卖掉。2005 年，蒂姆和玛西娅另起炉灶，头三个年份的葡萄大半还是从 To Kalon 园来的。",
+    "2008、2009 年，他们在山上买下两块连着的地，才有了自己的园子。2023 年份是蒂姆给家里酿酒的第 50 个年头。"
+   ],
+   "src": [
+    [
+     "酒庄官网：来历",
+     "https://www.continuumestate.com/foundation/"
+    ],
+    [
+     "酒庄官网：葡萄园",
+     "https://www.continuumestate.com/our-site/"
+    ],
+    [
+     "酒庄官网：酒款",
+     "https://www.continuumestate.com/wine/"
+    ],
+    [
+     "Farr Vintners：2023 年份",
+     "https://www.farrvintners.com/wine.php?wine=118864"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "Farr：2023 年份 6 瓶一箱 1020 英镑保税，折 170；2021 年份 950，折 158.33；2015 年份 650，折 108.33",
+    "https://www.farrvintners.com/winelist.php?region=35"
+   ],
+   [
+    "2023 年份 46% 赤霞珠、41% 品丽珠、7% 梅洛、6% 小维多；蒂姆的第 50 个年份",
+    "https://www.continuumestate.com/wine/"
+   ],
+   [
+    "适饮 2027–2050（The Wine Advocate，2024 年 10 月）；草莓、樱桃、橙皮、玫瑰、紫罗兰、鼠尾草",
+    "https://www.farrvintners.com/wine.php?wine=118864"
+   ],
+   [
+    "2004 年被迫卖掉老酒庄，2005 年创立；头三年葡萄主要来自 To Kalon；2008、2009 年买地",
+    "https://www.continuumestate.com/foundation/"
+   ],
+   [
+    "共 173 英亩，葡萄 71 英亩；海拔 1325–1600 英尺；种的比例是赤霞珠 55、品丽珠 30、小维多 10、梅洛 5",
+    "https://www.continuumestate.com/our-site/"
+   ],
+   [
+    "酒精度是估的，没查到",
+    ""
+   ]
+  ]
+ },
+ {
+  "seq": null,
+  "cls": "",
+  "rk": [],
+  "tier": "名庄",
+  "shape": "bordeaux",
+  "look": "nap",
+  "screw": 0,
+  "type": "napa-top",
+  "id": "w-diamond-creek",
+  "zh": "钻石溪 火山坡 赤霞珠",
+  "short": "钻石溪 火山坡",
+  "aka": [
+   "钻石溪谷",
+   "钻石溪酒庄",
+   "火山山",
+   "Volcanic Hill"
+  ],
+  "name": "Diamond Creek Volcanic Hill Cabernet Sauvignon",
+  "maker": "Diamond Creek Vineyards",
+  "mz": "钻石溪酒庄",
+  "reg": "us-napa-diamond",
+  "gr": [
+   "赤霞珠"
+  ],
+  "abv": "14–15",
+  "lev": [
+   4.5,
+   4.5,
+   3.5,
+   4
+  ],
+  "kw": [
+   "黑树莓",
+   "黑莓",
+   "百里香",
+   "可可",
+   "桂皮"
+  ],
+  "depth": 5,
+  "vin": 2019,
+  "y0": 1978,
+  "y1": 2022,
+  "now": {
+   "p": 2250,
+   "c": "HKD",
+   "v": 2019,
+   "d": "2026-12-25",
+   "s": "Lyndhurst（香港酒商）",
+   "u": "https://lyndhurstwine.com/products/diamond-creek-napa-valley-cabernet-sauvignon-volcanic-hill-2019"
+  },
+  "ps": [
+   {
+    "p": 2200,
+    "c": "HKD",
+    "v": 2018,
+    "d": "2026-12-25",
+    "s": "Lyndhurst（香港酒商）",
+    "u": "https://lyndhurstwine.com/products/diamond-creek-napa-valley-cabernet-sauvignon-volcanic-hill-2018"
+   }
+  ],
+  "text": {
+   "one": "纳帕山里的老庄，这瓶出自火山灰坡，年轻时涩得厉害。",
+   "what": [
+    "钻石溪是纳帕西北角山里的小庄，1968 年开荒，只做赤霞珠。不到 20 英亩地分成四块，土不一样，酒就分开装。",
+    "火山坡 8 英亩，朝南，四块里它晒得多，酒也常常是当年涩得重的那款。"
+   ],
+   "money": [
+    "香港标 2250 港币，2019 年份。同一家的红石台、砾石草地两块，价也都在 2100 上下，不用为了省钱挑。",
+    "它早年有款酒卖到 100 美元一瓶，放在当时的加州是头一份。眼下在纳帕名庄里，它反倒不算贵。"
+   ],
+   "now": [
+    "急不得。2019 年份 2027 年才算能喝，那时候涩还很冲，2035 到 2043 年才顺，过了 2050 年就晚了。"
+   ],
+   "get": "香港酒商几块地、好几个年份都有。",
+   "nose": "黑树莓、黑莓，带百里香，还有可可粉。",
+   "mouth": "酸先跳出来，接着涩一粒一粒的，像浓茶喝到了茶叶末。",
+   "end": "干烟叶、桂皮，涩味留到最后。",
+   "cmp": "靓茨伯的轻重、涩、酸、酒劲，它一样不差。分得出来的是味道：靓茨伯有甘草和烤木头，它有百里香、桂皮。",
+   "land": [
+    "坡上铺着灰白的火山灰，又轻又松，抓一把像面粉。隔壁红石台是含铁的红土，砾石草地是老河滩，几步路就换一种土。"
+   ],
+   "food": [
+    [
+     "手抓羊肉",
+     "肥羊肉只撒盐，正好让涩咬着油。"
+    ],
+    [
+     "水煮牛肉（别配）",
+     "又麻又辣，加上它的涩，舌头受不了。"
+    ],
+    [
+     "红烧肉",
+     "肉皮带胶，嚼着糯，嘴里那点涩就不扎了。"
+    ],
+    [
+     "老奶酪",
+     "咸香硬实，越嚼酒越软。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-dunn-howell-mountain",
+     "对面山上的，一样涩，酒劲小半格"
+    ],
+    [
+     "w-lynch-bages",
+     "轻重涩酸全一样，国内好找"
+    ],
+    [
+     "w-mayacamas-mount-veeder-cabernet",
+     "也是山上老庄，更酸，轻半格"
+    ]
+   ],
+   "label": [
+    [
+     "Volcanic Hill",
+     "火山坡，地块名"
+    ],
+    [
+     "Red Rock Terrace",
+     "红石台，另一块地"
+    ],
+    [
+     "Gravelly Meadow",
+     "砾石草地，又一块"
+    ],
+    [
+     "Lake",
+     "湖边那块，不到 1 英亩，难得单独装瓶"
+    ],
+    [
+     "Diamond Mountain District",
+     "钻石山，2001 年批下来的小产区"
+    ]
+   ],
+   "story": [
+    "庄主阿尔·布朗斯坦想要波尔多两家一级庄的藤苗，美国不让直接带，他就先运到墨西哥海边，自己开飞机拉回卡利斯托加。",
+    "1972 年份是头一个正经卖的年份。他要在山里挖个湖，太太布茨觉得没戏，嘴上还是依了他。2006 年他走了，太太接着干到 2019 年。第二年，做香槟的路易王妃家买下酒庄。"
+   ],
+   "src": [
+    [
+     "酒庄官网：火山坡",
+     "https://diamondcreekvineyards.com/volcanic-hill/"
+    ],
+    [
+     "酒庄官网：阿尔和布茨",
+     "https://diamondcreekvineyards.com/al-and-boots-an-american-dream/"
+    ],
+    [
+     "Napa Wine Project：钻石溪",
+     "https://www.napawineproject.com/diamond-creek-vineyards/"
+    ],
+    [
+     "维基百科（英文）：钻石山产区",
+     "https://en.wikipedia.org/wiki/Diamond_Mountain_District_AVA"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "香港 Lyndhurst：Volcanic Hill 2019 标 2250、2018 标 2200；Red Rock Terrace 2018 标 2150；Gravelly Meadow 2018 标 2100 港币",
+    "https://lyndhurstwine.com/search?q=napa+cabernet"
+   ],
+   [
+    "约 8 英亩，朝南，火山灰土，海拔 530–610 英尺，庄里偏暖的一块",
+    "https://diamondcreekvineyards.com/volcanic-hill/"
+   ],
+   [
+    "不到 20 英亩分四块；湖的故事；阿尔 2006 年去世，布茨 2019 年去世",
+    "https://diamondcreekvineyards.com/al-and-boots-an-american-dream/"
+   ],
+   [
+    "藤苗来自波尔多两家一级庄，经墨西哥 Rosarita Beach 飞回；1972 年头一个商业年份；100 美元的说法；2019 年份的味道，估约二十年到巅峰；2020 年 3 月卖给路易王妃",
+    "https://www.napawineproject.com/diamond-creek-vineyards/"
+   ],
+   [
+    "2020 年 Rouzaud 家族（Louis Roederer）收购",
+    "https://diamondcreekvineyards.com/our-story/"
+   ],
+   [
+    "钻石山 2001 年获批；酒庄 1968 年创立",
+    "https://en.wikipedia.org/wiki/Diamond_Mountain_District_AVA"
+   ],
+   [
+    "酒精度是估的；2019 年份的葡萄比例没查到",
+    ""
+   ]
+  ]
+ },
+ {
+  "seq": null,
+  "cls": "",
+  "rk": [],
+  "tier": "代表",
+  "shape": "bordeaux",
+  "look": "nap",
+  "screw": 0,
+  "type": "napa-top",
+  "id": "w-corison",
+  "zh": "科里森 纳帕谷 赤霞珠",
+  "short": "科里森",
+  "aka": [
+   "柯瑞森",
+   "科里森酒庄",
+   "Corison"
+  ],
+  "name": "Corison Napa Valley Cabernet Sauvignon",
+  "maker": "Corison Winery",
+  "mz": "科里森酒庄",
+  "reg": "us-napa",
+  "gr": [
+   "赤霞珠"
+  ],
+  "pct": [
+   100
+  ],
+  "pctv": "各年份都是纯赤霞珠",
+  "abv": "13–14",
+  "lev": [
+   4,
+   3.5,
+   3.5,
+   3
+  ],
+  "kw": [
+   "红樱桃",
+   "覆盆子",
+   "红李子",
+   "干玫瑰",
+   "烟草"
+  ],
+  "depth": 4,
+  "vin": 2021,
+  "y0": 1987,
+  "y1": 2023,
+  "text": {
+   "one": "葡萄摘得偏早，酒精常年压在 14 度以下，在纳帕算清爽的一路。",
+   "what": [
+    "女酿酒师凯西·科里森 1987 年起自己做酒，丈夫威廉设计了那座谷仓样子的酒厂。",
+    "这是她的主打款，纯赤霞珠，葡萄来自卢瑟福到圣海伦娜之间的几处园子，在法国小橡木桶里放 20 个月。"
+   ],
+   "money": [
+    "同一家还有单块老园的 Kronos，香港的 2013 年份标 1780 港币，2002 年份 2900 港币。这瓶是几处园子的葡萄调的，标上没有 Kronos，别照那个价付。"
+   ],
+   "now": [
+    "酒劲不高，可也得等。2021 年份现在涩还满嘴都是，2029 年起算到时候，2037 到 2045 年喝着舒服，2052 年往后就别留了。"
+   ],
+   "get": "酒庄网店在卖。香港多是老年份的 Kronos。",
+   "nose": "干玫瑰、薰衣草打头，跟着是覆盆子、红李子。",
+   "mouth": "红樱桃、红李子，不甜腻。涩铺得满嘴，细细沙沙的，咽下去不烧喉咙。",
+   "end": "一点干草药，嘴里还是清爽的。",
+   "cmp": "蒙特斯欧法跟它一样重，涩和酸它各多半格，酒劲反倒小半格。欧法有咖啡和烟熏味，它是红果子加花香。",
+   "land": [
+    "这一段是山脚的缓坡，山上冲下来的砂石堆成的，水漏得快。葡萄不至于疯长，酸也留得住。她看中的就是这个，从头一年起就在这儿买葡萄。"
+   ],
+   "food": [
+    [
+     "清炖羊肉",
+     "汤清肉鲜，酒劲太大就糟蹋了。"
+    ],
+    [
+     "照烧鸡腿",
+     "酱汁带甜，它的酸能拉回来。"
+    ],
+    [
+     "蘑菇小炒肉",
+     "蘑菇鲜，肉片嫩，酒劲小的不会盖过它。"
+    ],
+    [
+     "煎三文鱼",
+     "鱼肥，这瓶涩软，红酒里算能搭的。"
+    ]
+   ],
+   "alt": [
+    [
+     "w-spottswoode-estate-cabernet",
+     "也在圣海伦娜，更涩半格，酒劲一样"
+    ],
+    [
+     "w-jordan-cabernet",
+     "同样收着酒劲，更轻更软，好入门"
+    ],
+    [
+     "w-silver-oak-napa",
+     "一样重，酒劲大一格，香草味足"
+    ]
+   ],
+   "label": [
+    [
+     "Corison",
+     "庄主凯西·科里森的姓"
+    ],
+    [
+     "Cabernet Sauvignon",
+     "赤霞珠"
+    ],
+    [
+     "Kronos Vineyard",
+     "克洛诺斯园，希腊神话里天和地的儿子"
+    ],
+    [
+     "Sunbasket",
+     "另一块自家园子，2015 年买的"
+    ]
+   ],
+   "story": [
+    "她 1975 年大学一毕业就来了纳帕，头一份活是在酒庄的品酒室接待客人。后来在查普利酒庄酿了近十年酒，1987 年用别人的厂房做出自己的头一批。",
+    "1995 年夫妻俩买下 Kronos 老园，1971 年种的藤，一英亩只收一吨多葡萄。1999 年，酒厂就盖在这块地上。"
+   ],
+   "src": [
+    [
+     "酒庄官网：来历",
+     "https://www.corison.com/our-story/"
+    ],
+    [
+     "酒庄官网：酿酒",
+     "https://www.corison.com/winemaking/"
+    ],
+    [
+     "Napa Wine Project：科里森",
+     "https://www.napawineproject.com/corison-winery/"
+    ],
+    [
+     "维基百科（英文）：凯西·科里森",
+     "https://en.wikipedia.org/wiki/Cathy_Corison"
+    ]
+   ]
+  },
+  "fact": [
+   [
+    "历来多在 12.8–13.4 度，都低于 14 度；2021 年份纳帕谷这款：干玫瑰、丁香花、薰衣草、覆盆子、红李子、红樱桃、烟叶、干草药，涩铺满嘴、带沙沙的颗粒。蓝莓、可可说的是同庄 Sunbasket 和 Kronos，已从这款删掉",
+    "https://www.napawineproject.com/corison-winery/"
+   ],
+   [
+    "较早采收；法国小橡木桶约 20 个月",
+    "https://www.corison.com/winemaking/"
+   ],
+   [
+    "1987 年起买葡萄酿酒，1995 年买 Kronos，1999 年盖酒厂，2015 年买 Sunbasket",
+    "https://www.corison.com/our-story/"
+   ],
+   [
+    "Kronos 1971 年种，每英亩 1.25 吨",
+    "https://www.corison.com/vineyards/"
+   ],
+   [
+    "1975 年毕业后到纳帕",
+    "https://en.wikipedia.org/wiki/Cathy_Corison"
+   ],
+   [
+    "香港 Lyndhurst：Kronos 2013 标 1780、2002 标 2900 港币",
+    "https://lyndhurstwine.com/search?q=corison"
+   ],
+   [
+    "酒标写 Napa Valley，所以挂纳帕谷，没挂圣海伦娜",
+    "https://www.corison.com/all-wines/"
+   ],
+   [
+    "这家的酒都只用一样葡萄，2021 年份纳帕谷这款是赤霞珠，来自 Sunbasket、Grech、Hayne 三处园子；酒精度是估的：酒庄历来都低于 14 度，多在 12.8–13.4，2021 年份的没核到",
+    "https://www.napawineproject.com/corison-winery/"
+   ],
+   [
+    "现价没查到，官网店铺页不显示价",
+    "https://www.corison.com/all-wines/"
+   ]
+  ]
+ }
+]
